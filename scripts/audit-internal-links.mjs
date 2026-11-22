@@ -20,6 +20,7 @@
  */
 import { readFile, readdir } from 'node:fs/promises';
 import { join, relative } from 'node:path';
+import { readAllSitemapXml } from './read-sitemap-xml.mjs';
 
 const DIST = 'dist';
 
@@ -51,7 +52,7 @@ for (const line of redirectsRaw.split('\n')) {
 const builtHtmlFiles = await walk(DIST);
 const builtPaths = new Set(builtHtmlFiles.map(htmlPathToUrlPath));
 
-const sitemapXml = await readFile(join(DIST, 'sitemap-0.xml'), 'utf8');
+const sitemapXml = await readAllSitemapXml(DIST);
 const sitemapPaths = new Set(
   [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace('https://marlbridge.com', ''))
 );

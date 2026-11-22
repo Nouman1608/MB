@@ -24,6 +24,7 @@
 import { readFile, readdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import { readAllSitemapXml } from './read-sitemap-xml.mjs';
 
 const DIST = 'dist';
 const SITE = 'https://marlbridge.com';
@@ -82,7 +83,7 @@ if (dynamicRuleCount >= DYNAMIC_CEILING) {
 
 
 // --- Load sitemap URLs ---
-const sitemapXml = await readFile(join(DIST, 'sitemap-0.xml'), 'utf8');
+const sitemapXml = await readAllSitemapXml(DIST);
 const sitemapUrls = [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 const sitemapPaths = new Set(sitemapUrls.map((u) => u.replace(SITE, '')));
 

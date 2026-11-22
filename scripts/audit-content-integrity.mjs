@@ -50,6 +50,7 @@
  */
 import { readFile, readdir } from 'node:fs/promises';
 import { join, relative } from 'node:path';
+import { readAllSitemapXml } from './read-sitemap-xml.mjs';
 
 const DIST = 'dist';
 const SITE = 'https://marlbridge.com';
@@ -70,7 +71,7 @@ function htmlPathToUrlPath(file) {
   return p;
 }
 
-const sitemapXml = await readFile(join(DIST, 'sitemap-0.xml'), 'utf8');
+const sitemapXml = await readAllSitemapXml(DIST);
 const sitemapPaths = new Set(
   [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(SITE, ''))
 );

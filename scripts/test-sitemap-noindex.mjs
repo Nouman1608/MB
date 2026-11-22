@@ -27,7 +27,7 @@ const ok = (msg) => console.log(`  ✓ ${msg}`);
 
 async function sitemapFiles() {
   const entries = await readdir('dist');
-  return entries.filter((f) => /^sitemap-\d+\.xml$/.test(f));
+  return entries.filter((f) => /^sitemap-(?!index).+\.xml$/.test(f));
 }
 
 async function sitemapUrls() {
