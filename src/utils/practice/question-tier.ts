@@ -275,7 +275,7 @@ export const HIGHER_LABELS_CHECKED: ReadonlySet<string> = new Set([
   'aqa-gcse-chemistry-8462-quantitative-chemistry-practice',
   'aqa-gcse-chemistry-8462-the-rate-and-extent-of-chemical-change-practice',
   'aqa-gcse-chemistry-8462-using-resources-practice',
-  'aqa-gcse-chemistry-atomic-structure-practice',
+  'aqa-gcse-chemistry-8462-atomic-structure-practice',
   'aqa-gcse-chemistry-ionic-bonding-practice',
   'aqa-gcse-chemistry-8462-atomic-structure-practice',  // 2026-10-04
   'aqa-gcse-chemistry-8462-chemical-bonds-and-ionic-compounds-practice',  // 2026-10-04
