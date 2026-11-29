@@ -128,6 +128,8 @@ const promptTrialHref = `/trial/?course=${encodeURIComponent(courseKey)}${oneToO
             trialHref={promptTrialHref}
             formatPhrase={promptFormat}
             onlineOnly={ONLINE_ONLY_SUBJECTS.includes(subject)}
+            whatsappInterest={qualificationName.startsWith('IB ') ? `${qualificationName} ${subjectName}` : `${boardName} ${qualificationName} ${subjectName}`}
+            pageTitle={`${titleCourse} printable checklist`}
           />
         </div>
       )}
