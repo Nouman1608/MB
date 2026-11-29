@@ -1,6 +1,6 @@
 ---
-title: "Cambridge International AS & A Level Computer Science (9618) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "9618 Past Papers, Grade Thresholds & Examiner Reports"
+title: "Cambridge International AS & A Level Computer Science (9618): Grade Thresholds and Examiner Report Notes"
+seoTitle: "9618 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "computer-science"
 level: ["a-levels"]

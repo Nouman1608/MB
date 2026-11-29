@@ -1,6 +1,6 @@
 ---
-title: "AQA GCSE Mathematics (8300) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "8300 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA GCSE Mathematics (8300): Grade Thresholds and Examiner Report Notes"
+seoTitle: "8300 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "mathematics"
 level: ["gcse"]

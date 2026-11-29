@@ -19,13 +19,14 @@
 import PageLayout from '../../../../layouts/PageLayout.astro';
 import Section from '../../../../components/layout/Section.astro';
 import Container from '../../../../components/layout/Container.astro';
+import PastPaperGrid from '../../../../components/academic/PastPaperGrid.astro';
 import { routes } from '../../../../utils/urls/routes';
 import { syllabusFor } from '../../../../data/academic/syllabuses';
 import { getResources } from '../../../../utils/content/collections';
 import { resourcesForCombination } from '../../../../utils/academic/combination-resources';
 import {
-  courseStaticPaths, courseListing, courseLabel, boardQualification, countLabel, documentKinds, yearRange,
-  PAST_PAPERS_INDEX_PATH, type LibraryCourse,
+  courseStaticPaths, courseGrid, gridSupportingDocuments, courseLabel, boardQualification, countLabel, documentKinds, yearRange,
+  documentLabel, PAST_PAPERS_INDEX_PATH, type LibraryCourse,
 } from '../../../../utils/past-papers/library';
 
 export async function getStaticPaths() {
@@ -34,7 +35,11 @@ export async function getStaticPaths() {
 
 const { course } = Astro.props as { course: LibraryCourse };
 const c = course.combination;
-const listing = courseListing(course);
+// 29 Nov 2026: question papers and mark schemes as a grid (series x paper);
+// examiner reports and grade thresholds listed apart, under their own name.
+const grid = courseGrid(course);
+const supporting = gridSupportingDocuments(course);
+const supportingHeading = `${documentLabel('grade-thresholds', c.boardSlug).label} and examiner reports`;
 const name = courseLabel(course);
 const kinds = documentKinds(course);
 const total = course.entries.length;
@@ -86,44 +91,42 @@ const kindsSentence = kinds.charAt(0).toUpperCase() + kinds.slice(1);
         </p>
         {guides.length > 0 && (
           <p class="m-0 mt-3 text-[15.5px] leading-[1.6] text-ink-mute">
-            Marlbridge's guide to this course's papers:{' '}
+            Grade thresholds and examiner-report notes (Marlbridge's guide, not past papers):{' '}
             {guides.map((g, i) => <>{i > 0 && '; '}<a href={routes.resource(g.id)} class="underline decoration-teal-500 underline-offset-2">{g.data.title}</a></>)}.
           </p>
         )}
       </div>
 
-      {listing.length > 1 && (
-        <nav aria-label="Years" class="mt-8">
-          <ul class="m-0 flex list-none flex-wrap gap-2 p-0">
-            {listing.map((y) => (
-              <li class="m-0"><a href={`#${y.anchor}`} class="inline-flex min-h-11 items-center rounded-sm border border-rule bg-white px-4 text-[15px] font-medium text-navy-800 no-underline hover:border-teal-500">{y.year}</a></li>
-            ))}
-          </ul>
-        </nav>
+      {grid.rows.length > 0 && (
+        <section aria-labelledby="grid-heading" class="mt-[clamp(32px,4vw,48px)]" data-past-paper-grid-section>
+          <h2 id="grid-heading" class="m-0 text-[length:var(--text-h2)] font-bold leading-[1.08] tracking-[-0.025em] text-navy-800">Question papers and mark schemes</h2>
+          <p class="m-0 mt-3 max-w-[70ch] text-[15.5px] leading-[1.6] text-ink-mute">
+            One row per exam series, one column per paper. A greyed entry has not been added to the library yet.
+          </p>
+          <PastPaperGrid grid={grid} caption={`${name} question papers and mark schemes by series and paper`} anchors />
+        </section>
       )}
 
-      {listing.map((y) => (
-        <section id={y.anchor} aria-labelledby={`${y.anchor}-heading`} class="mt-[clamp(32px,4vw,48px)] scroll-mt-24" data-past-paper-year={y.year}>
-          <h2 id={`${y.anchor}-heading`} class="m-0 text-[length:var(--text-h2)] font-bold leading-[1.08] tracking-[-0.025em] text-navy-800">{y.year}</h2>
-          {y.sessions.map((s) => (
-            <section id={s.anchor} aria-labelledby={`${s.anchor}-heading`} class="mt-6 scroll-mt-24" data-past-paper-session={s.anchor}>
-              <h3 id={`${s.anchor}-heading`} class="m-0 text-[21px] font-bold tracking-[-0.015em] text-navy-800">{s.label}</h3>
-              <ul class="m-0 mt-3 list-none border-y border-rule p-0">
-                {s.papers.map((p) => (
-                  <li class="m-0 flex flex-wrap items-center justify-between gap-x-6 gap-y-1 border-t border-rule px-1 py-1 first:border-t-0">
-                    <span class="text-[16px] leading-snug text-navy-800">{p.label}</span>
-                    <span class="flex flex-wrap items-center gap-x-5 gap-y-1">
-                      {p.documents.map((d) => (
-                        <a href={d.href} aria-label={d.accessibleName} data-past-paper-file={d.type} class="inline-flex min-h-11 items-center text-[15px] font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{d.label}{' '}<span class="ms-1 text-[13px] font-normal text-ink-mute">({d.format})</span></a>
-                      ))}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          ))}
+      {supporting.length > 0 && (
+        <section aria-labelledby="supporting-heading" class="mt-[clamp(32px,4vw,48px)]" data-past-paper-supporting>
+          <h2 id="supporting-heading" class="m-0 text-[length:var(--text-h2)] font-bold leading-[1.08] tracking-[-0.025em] text-navy-800">{supportingHeading}</h2>
+          <p class="m-0 mt-3 max-w-[70ch] text-[15.5px] leading-[1.6] text-ink-mute">
+            Documents published by {c.board} about each series. They are not past papers.
+          </p>
+          <ul class="m-0 mt-4 list-none border-y border-rule p-0">
+            {supporting.map((s) => (
+              <li id={s.anchor} class="m-0 flex flex-wrap items-center justify-between gap-x-6 gap-y-1 border-t border-rule px-1 py-1 first:border-t-0 scroll-mt-24">
+                <span class="text-[16px] leading-snug text-navy-800">{s.label}</span>
+                <span class="flex flex-wrap items-center gap-x-5 gap-y-1">
+                  {s.documents.map((d) => (
+                    <a href={d.href} aria-label={d.accessibleName} data-past-paper-file={d.type} class="inline-flex min-h-11 items-center text-[15px] font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{d.label}{d.paper && `, ${d.paper}`}{' '}<span class="ms-1 text-[13px] font-normal text-ink-mute">({d.format})</span></a>
+                  ))}
+                </span>
+              </li>
+            ))}
+          </ul>
         </section>
-      ))}
+      )}
 
       <p class="m-0 mt-10 text-[14px] text-ink-mute">
         A link that does not open, or a document under the wrong label?{' '}

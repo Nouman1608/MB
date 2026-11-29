@@ -1,6 +1,6 @@
 ---
-title: "Cambridge O Level Physics (5054) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "5054 Past Papers, Grade Thresholds & Examiner Reports"
+title: "Cambridge O Level Physics (5054): Grade Thresholds and Examiner Report Notes"
+seoTitle: "5054 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "physics"
 level: ["o-levels"]

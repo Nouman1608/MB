@@ -1,6 +1,6 @@
 ---
-title: "OCR GCSE Mathematics (J560) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "J560 Past Papers, Grade Thresholds & Examiner Reports"
+title: "OCR GCSE Mathematics (J560): Grade Thresholds and Examiner Report Notes"
+seoTitle: "J560 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "mathematics"
 level: ["gcse"]

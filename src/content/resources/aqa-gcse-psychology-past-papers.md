@@ -1,6 +1,6 @@
 ---
-title: "AQA GCSE Psychology (8182) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "8182 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA GCSE Psychology (8182): Grade Thresholds and Examiner Report Notes"
+seoTitle: "8182 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "psychology"
 level: ["gcse"]

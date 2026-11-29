@@ -1,0 +1,72 @@
+---
+/**
+ * Past-papers grid (29 Nov 2026) -- one course's question papers and mark
+ * schemes as a table: rows are series (year and session, e.g. "June 2025",
+ * "November 2025"), columns are papers (components), and each cell links the
+ * question paper (QP) and mark scheme (MS) the manifest lists, or shows
+ * "Not yet available", greyed, where it lists none.
+ *
+ * Built from courseGrid() in src/utils/past-papers/library.ts, which the
+ * page passes in. Like CoursePastPapers.astro this component does not read
+ * the manifest itself (scripts/test-past-paper-library.mjs [F]), so its prop
+ * types are declared here. Examiner reports and grade thresholds are not in
+ * this grid: pages list them separately (gridSupportingDocuments()).
+ */
+interface Doc { readonly href: string; readonly format: string; readonly accessibleName: string }
+interface Slot { readonly type: string; readonly short: string; readonly label: string; readonly document?: Doc }
+interface Column { readonly key: string; readonly label: string }
+interface Cell { readonly column: Column; readonly slots: readonly Slot[]; readonly empty: boolean }
+interface Row { readonly label: string; readonly anchor: string; readonly cells: readonly Cell[] }
+interface Props {
+  grid: { readonly columns: readonly Column[]; readonly rows: readonly Row[] };
+  /** Table caption, e.g. "Cambridge O Level Chemistry (5070) past papers by series and paper". */
+  caption: string;
+  /** Show only this many of the newest rows (the course page shows them all). */
+  maxRows?: number;
+  /** Give each row its series anchor (only once per page). */
+  anchors?: boolean;
+}
+const { grid, caption, maxRows, anchors = false } = Astro.props;
+const rows = maxRows === undefined ? grid.rows : grid.rows.slice(0, maxRows);
+const NOT_YET = 'Not yet available';
+---
+{rows.length > 0 && grid.columns.length > 0 && (
+  <>
+  <p class="m-0 mt-4 text-[14px] text-ink-mute" data-past-paper-legend>
+    <strong class="font-semibold text-navy-800">QP</strong> question paper · <strong class="font-semibold text-navy-800">MS</strong> mark scheme · <span class="text-ink-mute/70">greyed</span>: not yet available
+  </p>
+  <div class="mt-2 overflow-x-auto rounded-sm border border-rule" data-past-paper-grid tabindex="0" role="region" aria-label={caption}>
+    <table class="w-full min-w-max border-collapse text-left text-[14.5px]">
+      <caption class="sr-only">{caption}. Each cell links the question paper (QP) and mark scheme (MS); "{NOT_YET}" means the file has not been added yet.</caption>
+      <thead class="bg-ivory">
+        <tr>
+          <th scope="col" class="sticky left-0 z-[1] border-b border-rule bg-ivory px-3 py-2.5 font-semibold text-navy-800">Series</th>
+          {grid.columns.map((col) => (
+            <th scope="col" class="border-b border-l border-rule px-3 py-2.5 font-semibold whitespace-nowrap text-navy-800">{col.label}</th>
+          ))}
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map((row) => (
+          <tr id={anchors ? row.anchor : undefined} class="scroll-mt-24 border-t border-rule first:border-t-0" data-past-paper-session={row.anchor}>
+            <th scope="row" class="sticky left-0 z-[1] bg-white px-3 py-2 font-semibold whitespace-nowrap text-navy-800">{row.label}</th>
+            {row.cells.map((cell) => (
+              <td class={`border-l border-rule px-3 py-1.5 align-middle ${cell.empty ? 'bg-ivory/60' : ''}`} data-past-paper-cell={cell.empty ? 'empty' : 'listed'}>
+                {cell.empty
+                  ? <span class="text-[13px] text-ink-mute/70" aria-label={`${cell.column.label}, ${row.label}: ${NOT_YET.toLowerCase()}`}>{NOT_YET}</span>
+                  : (
+                    <span class="flex flex-wrap items-center gap-x-3 gap-y-0.5">
+                      {cell.slots.map((slot) => slot.document
+                        ? <a href={slot.document.href} aria-label={slot.document.accessibleName} title={`${slot.label} (${slot.document.format})`} data-past-paper-file={slot.type} class="inline-flex min-h-11 items-center font-semibold text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700 lg:min-h-9">{slot.short}</a>
+                        : <span class="inline-flex min-h-11 items-center text-[13px] text-ink-mute/70 lg:min-h-9" title={`${slot.label}: ${NOT_YET.toLowerCase()}`} data-past-paper-missing={slot.type}><span aria-hidden="true">{slot.short}</span><span class="sr-only">{slot.label}, {cell.column.label}, {row.label}: {NOT_YET.toLowerCase()}</span></span>)}
+                    </span>
+                  )}
+              </td>
+            ))}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  </>
+)}

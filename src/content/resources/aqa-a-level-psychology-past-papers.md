@@ -1,6 +1,6 @@
 ---
-title: "AQA A Level Psychology (7182) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "7182 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA A Level Psychology (7182): Grade Thresholds and Examiner Report Notes"
+seoTitle: "7182 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "psychology"
 level: ["a-levels"]

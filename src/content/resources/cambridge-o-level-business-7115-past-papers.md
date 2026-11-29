@@ -1,6 +1,6 @@
 ---
-title: "Cambridge O Level Business Studies (7115) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "7115 Past Papers, Grade Thresholds & Examiner Reports"
+title: "Cambridge O Level Business Studies (7115): Grade Thresholds and Examiner Report Notes"
+seoTitle: "7115 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "business"
 level: ["o-levels"]

@@ -1,6 +1,6 @@
 ---
-title: "OxfordAQA IGCSE Chemistry (9202) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "9202 Past Papers, Grade Thresholds & Examiner Reports"
+title: "OxfordAQA IGCSE Chemistry (9202): Grade Thresholds and Examiner Report Notes"
+seoTitle: "9202 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "chemistry"
 level: ["igcse"]

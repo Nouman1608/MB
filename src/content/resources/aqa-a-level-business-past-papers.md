@@ -1,6 +1,6 @@
 ---
-title: "AQA A-Level Business (7132) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "7132 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA A-Level Business (7132): Grade Thresholds and Examiner Report Notes"
+seoTitle: "7132 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "business"
 level: ["a-levels"]

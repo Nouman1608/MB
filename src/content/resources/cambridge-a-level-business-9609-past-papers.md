@@ -1,6 +1,6 @@
 ---
-title: "Cambridge International AS & A Level Business (9609) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "9609 Past Papers, Grade Thresholds & Examiner Reports"
+title: "Cambridge International AS & A Level Business (9609): Grade Thresholds and Examiner Report Notes"
+seoTitle: "9609 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "business"
 level: ["a-levels"]

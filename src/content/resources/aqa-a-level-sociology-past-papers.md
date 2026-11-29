@@ -1,6 +1,6 @@
 ---
-title: "AQA A Level Sociology (7192) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "7192 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA A Level Sociology (7192): Grade Thresholds and Examiner Report Notes"
+seoTitle: "7192 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "sociology"
 level: ["a-levels"]
