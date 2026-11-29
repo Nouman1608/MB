@@ -63,6 +63,7 @@ import {
   isHoneypotTripped,
   renderEmailBody,
   renderTrialAcknowledgement,
+  MULTI_VALUE_FIELDS,
   type EnquiryKind,
 } from '../_lib/enquiry-validation.ts';
 
@@ -244,7 +245,11 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
   const kindValue = form.get('enquiryKind');
   const kind = (typeof kindValue === 'string' ? kindValue : '') as EnquiryKind;
   const raw: Record<string, unknown> = {};
-  for (const [key, value] of form as unknown as Iterable<[string, FormDataEntryValue]>) raw[key] = value;
+  for (const [key, value] of form as unknown as Iterable<[string, FormDataEntryValue]>) {
+    // D-551: checkbox groups (MULTI_VALUE_FIELDS) arrive once per ticked box; join them.
+    if (MULTI_VALUE_FIELDS.has(key) && typeof raw[key] === 'string' && typeof value === 'string') raw[key] = `${raw[key]},${value}`;
+    else raw[key] = value;
+  }
 
   const result = validateEnquiry(kind, raw);
   if (!result.ok) {
@@ -284,7 +289,9 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
       ? `Marlbridge correction report — ${result.data.issueType ?? 'unspecified'}`
       : kind === 'trial'
         ? `Marlbridge trial request — ${result.data.name ?? 'unknown'}${result.data.subject ? ` — ${result.data.subject}` : ''}`
-        : `Marlbridge enquiry — ${result.data.name ?? 'unknown'}`;
+        : kind === 'schools'
+          ? `Marlbridge schools interest — ${result.data.school ?? 'unknown'} (${result.data.country ?? 'unknown'})`
+          : `Marlbridge enquiry — ${result.data.name ?? 'unknown'}`;
     await sendViaResend(env.RESEND_API_KEY, {
       subject,
       text: body,

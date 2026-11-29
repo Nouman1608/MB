@@ -12,7 +12,31 @@ import { TRIAL_TEACHERS } from './trial-teachers.ts';
 import { DIAL_CODES, DIAL_OTHER, hasInternationalPrefix, joinPhone } from './dial-codes.ts';
 
 
-export type EnquiryKind = 'student' | 'tutoring' | 'school' | 'trial' | 'correction';
+export type EnquiryKind = 'student' | 'tutoring' | 'school' | 'schools' | 'trial' | 'correction';
+
+/**
+ * D-551 (owner, 29 Nov 2026) -- the For Schools register-interest form
+ * (`schools`, English /schools/ page). The values a school can tick under
+ * "What does your school need?". Anything else is dropped. The older
+ * `school` kind stays for the translated /ar/ /ur/ /bn/ schools pages and
+ * for a cached English page that still posts it.
+ */
+export const SCHOOL_NEEDS = [
+  'exam-year-revision', 'teacher-cover', 'cohort-online-classes', 'resources-licence', 'other',
+] as const;
+export const SCHOOL_NEED_LABEL: Record<(typeof SCHOOL_NEEDS)[number], string> = {
+  'exam-year-revision': 'Revision classes for an exam year',
+  'teacher-cover': 'Teacher cover for a subject',
+  'cohort-online-classes': 'Online classes for a cohort',
+  'resources-licence': 'Study resources licence',
+  other: 'Other',
+};
+/**
+ * Fields a form may send more than once (checkboxes). The handler joins the
+ * repeated values with commas before validation; every other field keeps
+ * its last value, as before.
+ */
+export const MULTI_VALUE_FIELDS: ReadonlySet<string> = new Set(['needs']);
 
 /**
  * Section 9 of the Flagship Dominance/Trust programme brief (2026-08-31,
@@ -64,6 +88,14 @@ const FIELDS_BY_KIND: Record<EnquiryKind, { required: string[]; optional: string
   school: {
     required: ['name', 'school', 'role', 'email', 'country', 'message'],
     optional: ['phone'],
+  },
+  // D-551 -- register interest (English /schools/). Role, phone and message
+  // are optional; the phone, when given, needs a country code (checked
+  // below, as on the trial form). `needs` is the ticked checkboxes, joined
+  // with commas; a school must tick at least one or write a message.
+  schools: {
+    required: ['school', 'name', 'email', 'country'],
+    optional: ['role', 'phone', 'phoneCountry', 'needs', 'message'],
   },
   // D-286 (2026-09-23, owner brief of that date) -- the trial request is
   // structured again. This deliberately REVERSES the v1.x CLOSURE WS1
@@ -139,7 +171,7 @@ const TRIAL_RULES: Record<string, (v: string) => boolean> = {
  * limit. `subject` is deliberately not here: D-286/D-292 allow up to 300
  * characters and report a friendly error above that.
  */
-const SHORT_FIELDS = new Set(['phone', 'phoneCountry', 'programme', 'timezone', 'availability', 'course', 'teacher', 'source']);
+const SHORT_FIELDS = new Set(['phone', 'phoneCountry', 'programme', 'timezone', 'availability', 'course', 'teacher', 'source', 'role', 'needs']);
 const SHORT_FIELD_LENGTH = 200;
 
 const MAX_FIELD_LENGTH = 2000;
@@ -309,6 +341,30 @@ export function validateEnquiry(
     delete data.phoneCountry;
   }
 
+  // D-551 -- schools register interest: optional phone, but a number that is
+  // given must carry a country code (same rule and joining as the trial form).
+  if (kind === 'schools') {
+    if (data.phoneCountry !== undefined && !TRIAL_RULES.phoneCountry(data.phoneCountry)) delete data.phoneCountry;
+    if (data.phone) {
+      const phoneError = checkTrialPhone(data.phone, data.phoneCountry);
+      if (phoneError) errors.phone = phoneError;
+      else if (data.phoneCountry && data.phoneCountry !== DIAL_OTHER) {
+        const joined = joinPhone(data.phoneCountry, data.phone);
+        if (joined) data.phone = joined;
+      }
+    }
+    delete data.phoneCountry;
+    if (data.needs !== undefined) {
+      const picked = [...new Set(data.needs.split(',').map((x) => x.trim()))]
+        .filter((x) => (SCHOOL_NEEDS as readonly string[]).includes(x));
+      if (picked.length > 0) data.needs = SCHOOL_NEEDS.filter((x) => picked.includes(x)).join(',');
+      else delete data.needs;
+    }
+    if (!data.needs && !data.message && !errors.message) {
+      errors.needs = 'Please tick what your school needs, or tell us in the message.';
+    }
+  }
+
   if (kind === 'correction' && data.issueType && !(ISSUE_TYPES as readonly string[]).includes(data.issueType)) {
     errors.issueType = 'Please choose one of the listed issue types.';
   }
@@ -325,6 +381,7 @@ const KIND_LABEL: Record<EnquiryKind, string> = {
   student: 'Student / parent enquiry',
   tutoring: 'Tutoring enquiry',
   school: 'School enquiry',
+  schools: 'School register-interest form',
   trial: 'Free trial class request',
   correction: 'Correction report (not a tuition enquiry)',
 };
@@ -336,6 +393,7 @@ const FIELD_LABEL: Record<string, string> = {
   availability: 'Preferred times', course: 'Course id', format: 'Group or one-to-one',
   timezone: 'Time zone', teacher: 'Teacher asked for', source: 'Came from',
   pageUrl: 'Page', issueType: 'Issue type', description: 'What looks wrong',
+  needs: 'What the school needs',
 };
 
 /** Plain-text email body. Every value was already sanitized by validateEnquiry. */
@@ -346,6 +404,7 @@ const VALUE_LABEL: Record<string, Record<string, string>> = {
   format: { group: 'Group classes', 'one-to-one': 'One-to-one', 'help-me-decide': 'Help me decide' },
 };
 export const readable = (field: string, value: string): string => {
+  if (field === 'needs') return value.split(',').map((x) => SCHOOL_NEED_LABEL[x.trim() as keyof typeof SCHOOL_NEED_LABEL] ?? x.trim()).join(', ');
   if (field === 'availability') return value.split(',').map((x) => x.trim().replace('-', ' ')).join(', ');
   // D-330: the staff email names the teacher, and flags it as a preference.
   if (field === 'teacher') return Object.hasOwn(TRIAL_TEACHERS, value) ? `${TRIAL_TEACHERS[value]} (preference, not yet checked for availability)` : value;

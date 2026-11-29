@@ -509,3 +509,72 @@ test('renderTrialAcknowledgement: names IELTS and sets the time from the country
   assert.ok(!text.includes('your own time zone'));
   assert.ok(text.includes('in the time zone of the country you gave'));
 });
+
+// D-551 (owner, 29 Nov 2026) -- the For Schools register-interest form.
+const schoolsBase = { school: 'Example Grammar School', name: 'Sara Malik', email: 'sara@school.example', country: 'UAE' };
+
+test('validateEnquiry: schools needs school, contact name, email and country', () => {
+  const r = validateEnquiry('schools', { needs: 'other' });
+  assert.equal(r.ok, false);
+  if (!r.ok) for (const f of ['school', 'name', 'email', 'country']) assert.ok(r.errors[f], f);
+  assert.deepEqual([...ALLOWED_FIELDS_BY_KIND.schools.required].sort(), ['country', 'email', 'name', 'school']);
+});
+
+test('validateEnquiry: schools accepts role, phone and message as optional', () => {
+  const r = validateEnquiry('schools', { ...schoolsBase, needs: 'teacher-cover' });
+  assert.equal(r.ok, true);
+  if (r.ok) assert.equal('role' in r.data || 'phone' in r.data || 'message' in r.data, false);
+});
+
+test('validateEnquiry: schools needs a ticked need or a message', () => {
+  const none = validateEnquiry('schools', schoolsBase);
+  assert.equal(none.ok, false);
+  if (!none.ok) assert.ok(none.errors.needs);
+  assert.equal(validateEnquiry('schools', { ...schoolsBase, message: 'Chemistry cover for a term.' }).ok, true);
+  // Only unknown values ticked counts as nothing ticked.
+  const bogus = validateEnquiry('schools', { ...schoolsBase, needs: 'free-money,<script>' });
+  assert.equal(bogus.ok, false);
+});
+
+test('validateEnquiry: schools keeps only allow-listed needs, de-duplicated, in form order', () => {
+  const r = validateEnquiry('schools', { ...schoolsBase, needs: 'other,exam-year-revision,bogus,other,resources-licence' });
+  assert.equal(r.ok, true);
+  if (r.ok) {
+    assert.equal(r.data.needs, 'exam-year-revision,resources-licence,other');
+    const body = renderEmailBody('schools', r.data);
+    assert.ok(body.startsWith('School register-interest form via marlbridge.com'));
+    assert.ok(body.includes('School: Example Grammar School'));
+    assert.ok(body.includes('What the school needs: Revision classes for an exam year, Study resources licence, Other'));
+  }
+});
+
+test('validateEnquiry: schools phone is optional but needs a country code when given', () => {
+  const noCode = validateEnquiry('schools', { ...schoolsBase, needs: 'other', phone: '050 123 4567' });
+  assert.equal(noCode.ok, false);
+  if (!noCode.ok) assert.match(noCode.errors.phone, /country code/);
+  const joined = validateEnquiry('schools', { ...schoolsBase, needs: 'other', phoneCountry: 'PK', phone: '0300 1234567' });
+  assert.equal(joined.ok, true);
+  if (joined.ok) {
+    assert.equal(joined.data.phone, '+92 300 1234567');
+    assert.equal('phoneCountry' in joined.data, false);
+  }
+  const typed = validateEnquiry('schools', { ...schoolsBase, needs: 'other', phone: '+971 50 123 4567' });
+  assert.equal(typed.ok, true);
+  // A code chosen with no number is simply dropped.
+  const codeOnly = validateEnquiry('schools', { ...schoolsBase, needs: 'other', phoneCountry: 'AE' });
+  assert.equal(codeOnly.ok, true);
+  if (codeOnly.ok) assert.equal('phoneCountry' in codeOnly.data, false);
+});
+
+test('validateEnquiry: schools strips header-injection characters and drops unknown fields', () => {
+  const r = validateEnquiry('schools', { ...schoolsBase, school: 'Evil\r\nBcc: x@evil.example', needs: 'other', injected: 'x' });
+  assert.equal(r.ok, true);
+  if (r.ok) {
+    assert.ok(!/\r|\n/.test(r.data.school));
+    assert.equal('injected' in r.data, false);
+  }
+});
+
+test('validateEnquiry: the older school kind still validates (translated pages, cached forms)', () => {
+  assert.equal(validateEnquiry('school', { ...schoolsBase, role: 'Teacher', message: 'Hello' }).ok, true);
+});
