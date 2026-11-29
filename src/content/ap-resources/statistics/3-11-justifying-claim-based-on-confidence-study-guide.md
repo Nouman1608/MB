@@ -50,7 +50,7 @@ reviewedDate: 2026-11-08
 
 In Topic 3.10 you built intervals of the form
 
-**(p̂₁ − p̂₂) ± z* √[ p̂₁(1 − p̂₁)/n₁ + p̂₂(1 − p̂₂)/n₂ ]**
+**(p̂₁ − p̂₂) ± z\* √[ p̂₁(1 − p̂₁)/n₁ + p̂₂(1 − p̂₂)/n₂ ]**
 
 This topic is about what such an interval **means** and how to use it to answer a question.
 

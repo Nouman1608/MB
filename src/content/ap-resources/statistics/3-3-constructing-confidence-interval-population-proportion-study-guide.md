@@ -57,9 +57,9 @@ A **confidence interval** fixes this. It is an **interval estimate**: a range of
 
 For one population proportion, the course uses the **one-sample z-interval for a population proportion**:
 
-**p̂ ± z* √[ p̂(1 − p̂) / n ]**
+**p̂ ± z\* √[ p̂(1 − p̂) / n ]**
 
-Here p̂ is the sample proportion, n is the sample size and z* is a critical value from the standard normal distribution. This guide explains each piece, the conditions you must check first, and how to plan a sample size. Interpreting the interval and using it to judge a claim is Topic 3.4.
+Here p̂ is the sample proportion, n is the sample size and z\* is a critical value from the standard normal distribution. This guide explains each piece, the conditions you must check first, and how to plan a sample size. Interpreting the interval and using it to judge a claim is Topic 3.4.
 
 ## Step 1: name the procedure and define the parameter
 
@@ -84,16 +84,16 @@ The interval is only trustworthy when these conditions hold. Check each one **in
 |---|---|---|
 | Random | The data come from a random sample. | Without randomness, p̂ may be biased and the interval's confidence level means nothing. |
 | 10% | When sampling without replacement, n ≤ 10% of the population size N, that is, N ≥ 10n. | Keeps the observations close enough to independent for the standard-error formula to hold. |
-| Large counts (normality) | The observed successes np̂ and observed failures n(1 − p̂) are **both at least 10**. | Makes the sampling distribution of p̂ approximately normal, so z* is the right multiplier. |
+| Large counts (normality) | The observed successes np̂ and observed failures n(1 − p̂) are **both at least 10**. | Makes the sampling distribution of p̂ approximately normal, so z\* is the right multiplier. |
 
 Two points students often miss:
 
 - The large-counts check uses **observed counts** from the sample. In Topic 3.2 you used np and n(1 − p) because p was known. Here p is unknown, so you use p̂.
 - Writing "SRS ✓" earns little. Say *what* was random: "The 750 adults were selected at random from the town's electoral roll."
 
-## Step 3: the critical value z*
+## Step 3: the critical value z\*
 
-The critical value z* is the number of standard errors you go out on each side of p̂. It comes from the **standard normal distribution**: −z* and z* are the boundaries of the **middle C%** of the curve, where C% is the confidence level.
+The critical value z\* is the number of standard errors you go out on each side of p̂. It comes from the **standard normal distribution**: −z\* and z\* are the boundaries of the **middle C%** of the curve, where C% is the confidence level.
 
 <figure>
 <svg viewBox="0 0 640 240" role="img" aria-labelledby="zstar-title zstar-desc" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif">
@@ -117,13 +117,13 @@ The critical value z* is the number of standard errors you go out on each side o
 <figcaption>Figure 1. For 95% confidence, the middle 95% of the standard normal curve (shaded and labelled) lies between −1.96 and 1.96. Each tail holds (1 − 0.95)/2 = 0.025.</figcaption>
 </figure>
 
-To find z* for any confidence level C:
+To find z\* for any confidence level C:
 
 1. Each tail holds (1 − C)/2.
-2. So the area to the **left** of z* is (1 + C)/2.
+2. So the area to the **left** of z\* is (1 + C)/2.
 3. Use the inverse normal function with that area, mean 0 and standard deviation 1.
 
-| Confidence level C | Area in each tail | Area to the left of z* | z* |
+| Confidence level C | Area in each tail | Area to the left of z\* | z\* |
 |---|---|---|---|
 | 80% | 0.10 | 0.90 | 1.282 |
 | 90% | 0.05 | 0.95 | 1.645 |
@@ -143,7 +143,7 @@ The standard error estimates the standard deviation of the sampling distribution
 
 **Margin of error.** The margin of error (MOE) is the critical value times the standard error:
 
-**MOE = z* × SE(p̂) = z* √[ p̂(1 − p̂) / n ]**
+**MOE = z\* × SE(p̂) = z\* √[ p̂(1 − p̂) / n ]**
 
 The margin of error is **half the width** of the interval. The interval runs from p̂ − MOE to p̂ + MOE.
 
@@ -199,7 +199,7 @@ For example, a report gives the 95% interval (0.312, 0.388). Then p̂ = 0.700 ÷
 
 1. p̂ = 279 ÷ 750 = 0.372.
 2. SE = √(0.372 × 0.628 ÷ 750) = 0.01765.
-3. For 95% confidence, z* = 1.960.
+3. For 95% confidence, z\* = 1.960.
 4. MOE = 1.960 × 0.01765 = 0.0346.
 5. Interval: 0.372 ± 0.0346 = **(0.337, 0.407)**.
 
@@ -223,11 +223,11 @@ For example, a report gives the 95% interval (0.312, 0.388). Then p̂ = 0.700 ÷
 
 1. p̂ = 23 ÷ 200 = 0.115.
 2. SE = √(0.115 × 0.885 ÷ 200) = 0.02256.
-3. For 99% confidence, the area to the left of z* is 0.995, so z* = 2.576.
+3. For 99% confidence, the area to the left of z\* is 0.995, so z\* = 2.576.
 4. MOE = 2.576 × 0.02256 = 0.0581.
 5. Interval: 0.115 ± 0.0581 = **(0.057, 0.173)**.
 
-**(b)** Narrower. A 95% interval uses z* = 1.960 instead of 2.576, so the margin of error is smaller. (The 95% interval is (0.071, 0.159).) Topic 3.4 explores this trade-off.
+**(b)** Narrower. A 95% interval uses z\* = 1.960 instead of 2.576, so the margin of error is smaller. (The 95% interval is (0.071, 0.159).) Topic 3.4 explores this trade-off.
 
 **What if the condition had failed?** Suppose only 6 of the 200 orders had been late. Then np̂ = 6 < 10, the sampling distribution of p̂ would be noticeably skewed, and the z-interval should not be used. Say so clearly rather than calculating anyway.
 
@@ -235,11 +235,11 @@ For example, a report gives the 95% interval (0.312, 0.388). Then p̂ = 0.700 ÷
 
 **Question.** A fictional sports club wants to estimate the proportion of its members who would pay for a new indoor court, with 90% confidence and a margin of error of no more than 0.03 (3 percentage points). (a) How many members should it survey if it has no prior estimate? (b) A pilot survey suggests about 20% would pay. How many now?
 
-**Set up.** Start from MOE = z* √[p̂(1 − p̂)/n] and solve for n:
+**Set up.** Start from MOE = z\* √[p̂(1 − p̂)/n] and solve for n:
 
-**n = (z* / MOE)² × p̂(1 − p̂)**
+**n = (z\* / MOE)² × p̂(1 − p̂)**
 
-For 90% confidence, z* = 1.645.
+For 90% confidence, z\* = 1.645.
 
 **(a)** With no estimate, use p̂ = 0.5, so p̂(1 − p̂) = 0.25.
 
@@ -263,7 +263,7 @@ Round up to **482 members**.
 - **Defining p as "the proportion of the 750 adults".** That is p̂. The parameter refers to all adults in the population.
 - **Checking large counts with n ≥ 30.** For proportions the check is about counts: at least 10 successes **and** at least 10 failures in the sample.
 - **Using np and n(1 − p) with a made-up p.** For a confidence interval, use the observed counts np̂ and n(1 − p̂).
-- **Using invNorm(C) for z*.** Use the area to the left, (1 + C)/2. For 95%, that is invNorm(0.975) = 1.960.
+- **Using invNorm(C) for z\*.** Use the area to the left, (1 + C)/2. For 95%, that is invNorm(0.975) = 1.960.
 - **"The margin of error is the width."** The width is 2 × MOE. The MOE is the distance from p̂ to either end.
 - **Rounding a required sample size to the nearest whole number.** Always round up, or the margin of error will be a little too big.
 - **"The margin of error covers every kind of mistake."** It only allows for random sampling variation. It does not fix bias from a poor sampling method, non-response or a leading question.

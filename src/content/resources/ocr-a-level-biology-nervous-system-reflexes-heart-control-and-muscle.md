@@ -111,6 +111,7 @@ Data supplied: impulses travel at 60 m/s in the neurones. Each synapse (includin
   <!-- marlbridge-diagram:endocrine-thyroxine-adrenaline --><a href="/images/learning/biology/endocrine-thyroxine-adrenaline.svg" aria-label="Open full-size diagram: Endocrine signals act through target-cell receptors" title="Endocrine signals act through target-cell receptors"><img src="/images/learning/biology/endocrine-thyroxine-adrenaline.svg" width="1528" height="871" alt="A thyroid-axis negative feedback pathway is contrasted with rapid receptor-dependent adrenal-medullary signalling." title="Endocrine signals act through target-cell receptors" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a>
   <figcaption>Compare the slower thyroid feedback pathway with rapid adrenaline signalling; consult the adjacent text for the adenylyl cyclase/cAMP cascade. Select the diagram to enlarge it.</figcaption>
 </figure>
+
 The hypothalamus detects a threat, and the sympathetic division stimulates the adrenal glands to release **adrenaline** into the blood. Effects: heart rate and stroke volume rise, breathing deepens, pupils dilate, glycogen is broken down so blood glucose rises, and blood is diverted to muscles. Nervous impulses start the response and adrenaline sustains it. The survival value is that the body is ready for sudden action.
 
 ### Cell signalling (outline only)

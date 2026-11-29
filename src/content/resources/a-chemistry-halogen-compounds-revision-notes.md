@@ -142,7 +142,7 @@ chlorides (need heating with NaOH(aq)) > aryl chlorides (no reaction under these
   and explain that it generates the electrophile.
 - Do **not** use UV light when asked for a halogenoarene from methylbenzene: UV gives side-chain
   substitution.
-- Methylbenzene gives **2-** and **4-**chloromethylbenzene, not the 3-isomer.
+- Methylbenzene gives **2-** and <strong>4-</strong>chloromethylbenzene, not the 3-isomer.
 - Explain unreactivity with the **p-orbital / π-system overlap** and the **stronger C–Cl bond**. "Benzene is
   stable" on its own is not enough.
 - Chlorine is still more electronegative than carbon in chlorobenzene; the answer is bond strength

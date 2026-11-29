@@ -60,6 +60,7 @@ The number e is about 2.718. The graph of y = eˣ has four features to learn.
   <figcaption>For y=e^(3x+2)−4, the horizontal asymptote is y=−4 and the range is y&gt;−4. The curve is increasing. Its y-intercept is e²−4≈3.389, and its x-intercept is (ln 4−2)/3≈−0.205. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:maths-b25-shifted-exponential-asymptote-intercepts -->
+
  y = e^(3x + 2) − 4.
 
 ```

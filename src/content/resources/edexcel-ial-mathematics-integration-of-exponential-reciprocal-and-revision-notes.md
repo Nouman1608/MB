@@ -33,8 +33,8 @@ For full explanations and worked examples, read the [study guide](/resources/ede
 | Integrand | Integral | Note |
 |---|---|---|
 | e^kx | (1/k) e^kx + c | divide by k |
-| 1/x | ln|x| + c | modulus unless x > 0 is given |
-| 1/(2x) | ½ ln|x| + c | constant multiple comes out |
+| 1/x | ln\|x\| + c | modulus unless x > 0 is given |
+| 1/(2x) | ½ ln\|x\| + c | constant multiple comes out |
 | sin kx | −(1/k) cos kx + c | minus sign |
 | cos kx | (1/k) sin kx + c | no sign change |
 
@@ -56,9 +56,9 @@ Integrate sums and differences term by term. Constants multiply through.
 
 | Form | Result | Condition |
 |---|---|---|
-| f′(x)/f(x) | ln|f(x)| + c | numerator is f′(x), or a constant multiple of it |
+| f′(x)/f(x) | ln\|f(x)\| + c | numerator is f′(x), or a constant multiple of it |
 | f′(x)[f(x)]ⁿ | [f(x)]ⁿ⁺¹/(n + 1) + c | n ≠ −1 |
-| tan x | −ln|cos x| + c = ln|sec x| + c | from sin x / cos x |
+| tan x | −ln\|cos x\| + c = ln\|sec x\| + c | from sin x / cos x |
 | sec² kx | (1/k) tan kx + c | d/dx (tan x) = sec² x |
 
 ### Method in steps for recognition

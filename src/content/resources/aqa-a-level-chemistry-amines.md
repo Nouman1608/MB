@@ -241,6 +241,7 @@ halogenoalkane. The quaternary ion has no H on N to lose and no lone pair left, 
   <figcaption>Ethylamine and bromomethane: two-stage N-alkylation — Marlbridge Chemistry.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:chem-obj-aqa-ethylamine-bromomethane -->
+
  Describe each arrow.
 
 Step 1: a curly arrow from the lone pair on N of CH₃CH₂NH₂ to the δ+ carbon of CH₃Br.

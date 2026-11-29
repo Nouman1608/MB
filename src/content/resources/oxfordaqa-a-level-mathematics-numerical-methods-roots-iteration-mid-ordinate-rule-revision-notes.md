@@ -31,7 +31,7 @@ These notes condense section P2.9 (Numerical methods) of the OxfordAQA Internati
 |---|---|
 | Sign change | f continuous on [a, b], with f(a) and f(b) differing in sign → at least one root in (a, b) |
 | Iteration | Rearrange f(x) = 0 to x = g(x); use xₙ₊₁ = g(xₙ) from a starting value x₁ |
-| Convergence | Converges near α when |g′(α)| < 1 and x₁ is close enough |
+| Convergence | Converges near α when \|g′(α)\| < 1 and x₁ is close enough |
 | Staircase | 0 < g′(α) < 1: one-sided approach |
 | Cobweb | −1 < g′(α) < 0: alternates either side of α |
 | Strip width | h = (b − a)/n for n strips |

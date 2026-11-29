@@ -112,6 +112,7 @@ Urea is carried in the plasma (point 2.60) from the liver to the kidneys. Sweati
   <!-- marlbridge-diagram:complete-bio-urinary-kidney-anatomy --><a href="/images/learning/biology/complete-bio-urinary-kidney-anatomy.svg" aria-label="Open full-size diagram: Urinary anatomy: follow urine and locate kidney regions" title="Urinary anatomy: follow urine and locate kidney regions"><img src="/images/learning/biology/complete-bio-urinary-kidney-anatomy.svg" width="1528" height="871" alt="Original simplified urinary-system diagram labels two kidneys, two ureters, bladder and single urethra with urine-flow arrows. A separate longitudinal kidney section distinguishes outer cortex, inner medullary pyramids and central renal pelvis leading to ureter." title="Urinary anatomy: follow urine and locate kidney regions" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a>
   <figcaption>Locate the kidneys, ureters, bladder and urethra, then distinguish cortex, medulla and renal pelvis in a kidney section. Select the diagram to enlarge it.</figcaption>
 </figure>
+
 Follow a molecule of urea from the blood to the outside:
 
 - The **renal artery** brings blood, including urea, to each **kidney**.

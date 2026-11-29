@@ -34,7 +34,7 @@ These notes condense content statement **B7** of AQA A-level Mathematics (7357),
 | Asymptote | A line the curve approaches ever more closely without reaching it |
 | Vertical asymptote | A line x = k where y grows without limit, such as x = 0 for y = a/x |
 | Horizontal asymptote | A line y = k approached as x gets very large, such as y = 0 for y = a/x |
-| Modulus | |x| is the non-negative size of x |
+| Modulus | \|x\| is the non-negative size of x |
 | Direct proportion | y = kxⁿ: the graph of y against xⁿ is a line through the origin |
 | Inverse proportion | y = k/xⁿ: the graph of y against 1/xⁿ is a line through the origin |
 

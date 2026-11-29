@@ -37,9 +37,9 @@ Related pages: [sequences, series and binomial expansion](/resources/oxfordaqa-a
 | Case | What happens |
 |---|---|
 | n a positive integer | Series stops after n + 1 terms. True for all x. |
-| n negative or a fraction | Series is infinite. True only for |x| < 1. |
-| (1 + kx)ⁿ | Replace x by kx. Valid for |kx| < 1, so |x| < 1/|k|. |
-| (a + bx)ⁿ | Take out aⁿ(1 + (b/a)x)ⁿ. Valid for |x| < |a/b|. |
+| n negative or a fraction | Series is infinite. True only for \|x\| < 1. |
+| (1 + kx)ⁿ | Replace x by kx. Valid for \|kx\| < 1, so \|x\| < 1/\|k\|. |
+| (a + bx)ⁿ | Take out aⁿ(1 + (b/a)x)ⁿ. Valid for \|x\| < \|a/b\|. |
 
 ## Handy coefficient patterns
 
@@ -91,9 +91,9 @@ Worked reminder: (7 − x)/((1 − x)(1 + 2x)) = 2/(1 − x) + 5/(1 + 2x). Check
 
 | Part | Valid for |
 |---|---|
-| 1/(1 + 2x) | |x| < 1/2 |
-| 1/(3 − x) or 1/(3 − x)² | |x| < 3 |
-| Whole function | |x| < 1/2 (the narrowest) |
+| 1/(1 + 2x) | \|x\| < 1/2 |
+| 1/(3 − x) or 1/(3 − x)² | \|x\| < 3 |
+| Whole function | \|x\| < 1/2 (the narrowest) |
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/mathematics-series--03-gp-sum-to-infinity.webp" width="900" height="1030" alt="A graph of the partial sums of 81 + 54 + 36 + ... (first term 81, ratio 2/3) for n = 1 to 20. The points rise then flatten towards a dashed line at 243, the sum to infinity. At n = 5 the sum is 211, a gap of 32. The gap 243(2/3)^n first drops below 1 at n = 14." loading="lazy">
@@ -136,10 +136,10 @@ Pick out only the pairs of terms whose powers add to 3. This saves time and keep
 
 | Expression | Rewrite | Valid for |
 |---|---|---|
-| (1 + 5x)⁻¹ | u = 5x | |x| < 1/5 |
-| (2 + x)^(1/2) | √2 (1 + x/2)^(1/2) | |x| < 2 |
-| (3 − 2x)⁻² | (1/9)(1 − 2x/3)⁻² | |x| < 3/2 |
-| (1 − x²)^(1/2) | u = −x² | |x| < 1 |
+| (1 + 5x)⁻¹ | u = 5x | \|x\| < 1/5 |
+| (2 + x)^(1/2) | √2 (1 + x/2)^(1/2) | \|x\| < 2 |
+| (3 − 2x)⁻² | (1/9)(1 − 2x/3)⁻² | \|x\| < 3/2 |
+| (1 − x²)^(1/2) | u = −x² | \|x\| < 1 |
 
 In the last row, |x²| < 1 is the same as |x| < 1. If u is a power of x, solve the inequality for x itself.
 
@@ -172,7 +172,7 @@ In the last row, |x²| < 1 is the same as |x| < 1. If u is a power of x, solve t
 2. (1 + 2x)^(−1/2) = 1 − x + (3/8)(4x²) = **1 − x + 3x²/2 + …**
 3. 1/(5 + x) = (1/5)(1 + x/5)⁻¹ = **1/5 − x/25 + x²/125 …**, valid for **|x| < 5**.
 4. (2 − 5x)⁻² = (1/4)(1 − 5x/2)⁻², so |5x/2| < 1, giving **|x| < 2/5**.
-5. n = −1/3, u = −3x. The x² coefficient is [(−1/3)(−4/3)/2](9) = (2/9)(9) = **2**.
+5. n = −1/3, u = −3x. The x² coefficient is \[(−1/3)(−4/3)/2](9) = (2/9)(9) = **2**.
 6. **A/(1 − x) + B/(2 + x) + C/(2 + x)²**.
 7. 1/((1 + x)(1 − 2x)) = (1/3)/(1 + x) + (2/3)/(1 − 2x). The series is (1/3)(1 − x + x²) + (2/3)(1 + 2x + 4x²) = **1 + x + 3x² + …**, valid for |x| < 1/2.
 8. (1 − x²)^(1/2) with u = −x²: 1 + u/2 − u²/8 = **1 − x²/2 − x⁴/8 + …**, valid for |x| < 1.

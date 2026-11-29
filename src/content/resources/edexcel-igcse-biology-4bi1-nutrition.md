@@ -130,6 +130,7 @@ A graph shows rate against light intensity at 0.04% and at 0.4% carbon dioxide, 
   <!-- marlbridge-diagram:leaf-structure-functions --><a href="/images/learning/biology/leaf-structure-functions.svg" aria-label="Open full-size diagram: Leaf structure: tissues and adaptations" title="Leaf structure: tissues and adaptations"><img src="/images/learning/biology/leaf-structure-functions.svg" width="1528" height="871" alt="The upper surface has a cuticle and epidermis. Palisade cells contain many chloroplasts; spongy mesophyll has air spaces. Guard cells surround a pore in the lower epidermis. Labels link these structures to photosynthesis and gas exchange." title="Leaf structure: tissues and adaptations" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a>
   <figcaption>Leaf tissues and adaptations: locate palisade and spongy mesophyll, stomata and guard cells, and relate them to photosynthesis and gas exchange. Select the diagram to enlarge it.</figcaption>
 </figure>
+
 | Feature | Adaptation for photosynthesis |
 |---|---|
 | Broad, flat shape | Large surface area to absorb light |

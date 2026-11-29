@@ -43,7 +43,7 @@ Condensed for the final weeks. For the full explanation, use the
 
 The order matters: where rules conflict, the **earlier** one wins. In H₂O₂, oxygen must be −1 because hydrogen's +1 takes priority.
 
-**Worked example — finding Mn in MnO₄⁻.** Four oxygens contribute 4 × (−2) = −8. The ion's overall charge is −1, so Mn's oxidation number + (−8) = −1, giving **Mn = +7**. This is exactly why the ion is named manganate**(VII)** — the Roman numeral states the oxidation number directly, so naming and calculation should always agree.
+**Worked example — finding Mn in MnO₄⁻.** Four oxygens contribute 4 × (−2) = −8. The ion's overall charge is −1, so Mn's oxidation number + (−8) = −1, giving **Mn = +7**. This is exactly why the ion is named manganate<strong>(VII)</strong> — the Roman numeral states the oxidation number directly, so naming and calculation should always agree.
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/as-redox-processes--15-redox-oxidation-number-rules.webp" width="900" height="970" alt="Five rules for oxidation numbers, applied in order. An atom on its own is 0, for example Cl2 or Fe. A simple ion equals its charge, for example Na+ is +1 and O2- is -2. Combined oxygen is -2, except in peroxides where it is -1. Combined hydrogen is +1, except in metal hydrides where it is -1. The numbers in a neutral compound sum to 0, and in a polyatomic ion they sum to the ion charge." loading="lazy">

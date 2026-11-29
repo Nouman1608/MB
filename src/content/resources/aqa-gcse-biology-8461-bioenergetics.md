@@ -107,6 +107,7 @@ something else has become limiting.
   <!-- marlbridge-diagram:pondweed-photosynthesis-rate --><a href="/images/learning/biology/pondweed-photosynthesis-rate.svg" aria-label="Open full-size diagram: Investigating photosynthesis with pondweed" title="Investigating photosynthesis with pondweed"><img src="/images/learning/biology/pondweed-photosynthesis-rate.svg" width="1528" height="760" alt="A two-panel plan for the pondweed photosynthesis practical. Panel A shows pondweed submerged in sodium hydrogencarbonate solution in a sealed vessel, connected through an airtight delivery tube to a gas syringe. A lamp is separated from the vessel by a beaker water heat shield; distance is measured from the lamp to the pondweed and a thermometer monitors temperature. Panel B identifies distance or intensity as the changed factor, oxygen volume per fixed time as the measurement, and controlled conditions, acclimation and repeats. The 6.0 cubic centimetre in 5 minutes example is labelled as worked-example data only; it is not a practical result." title="Investigating photosynthesis with pondweed" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a>
   <figcaption>Pondweed photosynthesis practical: control lamp distance and temperature, collect gas, acclimatise, repeat and calculate a rate per unit time. Select the diagram to enlarge it.</figcaption>
 </figure>
+
 The specification requires you to investigate the effect of light intensity on the rate of photosynthesis
 using an aquatic organism such as pondweed.
 

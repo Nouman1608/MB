@@ -33,8 +33,8 @@ Each value x becomes y = ax + b.
 |---|---|
 | Mean | a × mean + b |
 | Median | a × median + b |
-| Standard deviation | |a| × standard deviation |
-| Interquartile range (IQR) | |a| × IQR |
+| Standard deviation | \|a\| × standard deviation |
+| Interquartile range (IQR) | \|a\| × IQR |
 
 Spread measures ignore b and ignore the sign of a. Centre measures follow the whole rule.
 

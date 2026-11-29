@@ -175,7 +175,7 @@ Cancel k, Q and |q|: 4/x² = 1/(d − x)². Both sides are positive, so take squ
 | 1 | (a) Outside the pair the forces are in the same direction, so they cannot cancel |
 | 1 | (b) Sets the two Coulomb magnitudes equal with the correct distances x and d − x |
 | 1 | (b) Solves to x = 2d/3, rejecting x = 2d with a reason (or taking the positive square root directly) |
-| 1 | (c) Independent of q, because |q| cancels from both sides |
+| 1 | (c) Independent of q, because \|q\| cancels from both sides |
 | 1 | (d) 0.40 m from the +4Q charge |
 
 Reasonableness check for (b) (no extra mark): the zero-force point must be nearer the **smaller** charge, and 2d/3 from +4Q is nearer +Q.

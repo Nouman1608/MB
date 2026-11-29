@@ -52,8 +52,8 @@ Notation: **∫ (a to b) f(x) dx** is the definite integral from x = a to x = b.
 | Substitution rule | ∫ f(g(x)) g′(x) dx = F(g(x)) + C, where F′ = f |
 | Linear inner function | ∫ f(ax + b) dx = (1/a) F(ax + b) + C |
 | Changing limits | ∫ (a to b) f(g(x)) g′(x) dx = ∫ (g(a) to g(b)) f(u) du |
-| Derivative over function | ∫ g′(x)/g(x) dx = ln|g(x)| + C |
-| A standard result | ∫ tan x dx = −ln|cos x| + C |
+| Derivative over function | ∫ g′(x)/g(x) dx = ln\|g(x)\| + C |
+| A standard result | ∫ tan x dx = −ln\|cos x\| + C |
 
 Typical choices of u: the base of a power, the inside of a root, the exponent of e, the input of sin or cos, a denominator whose derivative is in the numerator.
 

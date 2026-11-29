@@ -126,7 +126,7 @@ x = 3/2: −25/2 = 5C/2, so C = −5. [1]
 Result: 3 + 4/(x + 1) − 5/(2x − 3). **[5]**
 *Examiner insight:* If you write the fraction as proper partial fractions only, with no constant, the working will not match the given form. Compare degrees before you start.
 
-**7.** (1 + 4x)⁻³ = 1 + (−3)(4x) + [(−3)(−4)/2](4x)² + [(−3)(−4)(−5)/6](4x)³ [1]
+**7.** (1 + 4x)⁻³ = 1 + (−3)(4x) + \[(−3)(−4)/2](4x)² + \[(−3)(−4)(−5)/6](4x)³ [1]
 = 1 − 12x + 96x² [1] − 640x³ [1]
 Valid for |4x| < 1, so |x| < 1/4. [1] **[4]**
 *Examiner insight:* Put brackets round 4x before you square or cube it. Missing brackets are the usual reason the x² and x³ terms come out wrong.
