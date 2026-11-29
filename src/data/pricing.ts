@@ -92,6 +92,24 @@ export const statusInline = (r: { readonly status?: PriceStatus }): string => PR
 export const PRICE_STATUS_EXPLAINER =
   '"Set by Marlbridge" means the fee is fixed in that currency, and it is the amount you are invoiced. "Indicative" means the amount is a guide in your currency, converted from a set fee; what you are invoiced may differ slightly with the exchange rate.';
 
+/** Pricing-clarity round (29 Nov 2026) -- the short legend printed above the
+ * fee tables on /pricing/. Same meaning as PRICE_STATUS_EXPLAINER, in the
+ * "label = meaning" shape a table footnote needs. `marker` is the footnote
+ * mark printed beside every "Indicative" status cell. No fee, rule or FX
+ * policy changes with it. */
+export const PRICE_STATUS_LEGEND = {
+  marker: '*',
+  confirmed: 'a fixed fee in that currency, and the amount you are invoiced.',
+  indicative: 'converted from the PKR fee; we confirm the exact amount in writing before you pay.',
+} as const;
+
+/** The fee-tier column headings used in every fee table on /pricing/, saying
+ * which qualifications each rate covers (QUALIFICATION_TIER above). */
+export const FEE_TIER_HEADING: Readonly<Record<FeeTier, { readonly rate: string; readonly also: string }>> = {
+  'igcse': { rate: 'IGCSE / O Level rate', also: 'Also GCSE and International GCSE' },
+  'a-level': { rate: 'A Level rate', also: 'Also AS and International AS' },
+};
+
 /** D-297 -- the one explanation shown next to any indicative figure.
  * D-517 -- says what it means for the invoice, and no longer reads as if it
  * covered every row outside Pakistan. */
@@ -303,6 +321,24 @@ export const ONE_TO_ONE_TERMS = {
   conversionNote: 'Of the one-to-one fees, the Pakistan and US dollar rates are set by Marlbridge. The one-to-one figures for the other regions are indicative currency conversions of the Pakistan rate. They are not independently published regional rates, are refreshed as exchange rates move, and the exact fee is confirmed in writing before any payment.',
   notPermanentNote: 'These fees are reviewed periodically and are not guaranteed to remain unchanged.',  // D-349 (R-01): no "date above/below"; each page prints its own dated line next to this note.
 } as const;
+
+/**
+ * Pricing-clarity round (29 Nov 2026) -- worked monthly examples for
+ * one-to-one tuition, so a family can set a per-class fee beside a monthly
+ * group fee. These are class counts, not packages or fees: one-to-one stays
+ * billed per class (PRICING_TERMS.billingByFormat.oneToOne), and every total
+ * is computed from ONE_TO_ONE_PRICING by oneToOneMonthlyTotal(), never typed in.
+ */
+export const ONE_TO_ONE_SAMPLE_CLASSES_PER_MONTH: readonly number[] = [8, 12];
+export const ONE_TO_ONE_SAMPLE_NOTE =
+  'Examples only: one-to-one is billed per class, and you choose how many classes to book. 8 classes a month is about two a week; 12 is about three a week, the same number of classes a week as a group subject.';
+
+/** perClass x classes, rounded to the precision formatFee shows (3 decimals
+ * for KWD/BHD/OMR, otherwise whole units) so float noise never reaches a page. */
+export function oneToOneMonthlyTotal(perClass: number, classes: number, currency: string): number {
+  const places = THREE_DECIMAL_CURRENCIES.has(currency) ? 1000 : 1;
+  return Math.round(perClass * classes * places) / places;
+}
 
 export const PRICING_TERMS = {
   unit: 'per subject, per month',
