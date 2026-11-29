@@ -235,7 +235,7 @@ const sharedNotes = activeOnly()
     return shared > 0 ? { shared, o } : null;
   })
   .filter((x): x is { shared: number; o: Combination } => x !== null)
-  .map(({ shared, o }) => `${shared} of these ${resources.length} resource${resources.length === 1 ? ' is' : 's are'} also listed on the <a href="${academicHubPath(o)}" class="underline decoration-teal-500 underline-offset-2">${o.board} ${o.qualification} ${o.subject}</a> course (${syllabusFor(o.boardSlug, o.qualificationSlug, o.subjectSlug)?.code ?? o.qualification}). They are the same pages, counted once on each course.`);
+  .map(({ shared, o }) => `${shared} of these ${resources.length} resource${resources.length === 1 ? ' is' : 's are'} also listed on the <a href="${academicHubPath(o)}" class="underline decoration-teal-500 underline-offset-2">${o.board} ${o.qualification} ${o.subject}</a> course (${syllabusFor(o.boardSlug, o.qualificationSlug, o.subjectSlug)?.code ?? o.qualification}). ${[c.qualificationSlug, o.qualificationSlug].sort().join('+') === 'a-level+as-level' ? `They are AS & A Level ${c.subject} pages: one page serves both courses and is counted once on each.` : 'They are the same pages, counted once on each course.'}`);
 const articles = await relatedArticles({ subject: hubSlug, levels: [LEVEL_FOR_QUALIFICATION[c.qualificationSlug]].filter(Boolean), limit: 3 });
 
 /**
@@ -697,7 +697,7 @@ const jsonLd = [
         board={c.board}
         officialTitle={syllabus?.officialTitle ?? `${boardQualPhrase} ${c.subject}`}
         isMyp={c.qualificationSlug === 'ib-myp'}
-        context={{ board: c.board, qualification: c.qualification, subject: courseRenamed ? heading : c.subject, code: syllabus?.code }}
+        context={{ board: c.board, qualification: c.qualification, qualificationSlug: c.qualificationSlug, subject: courseRenamed ? heading : c.subject, code: syllabus?.code }}
       />
     </Container>
   </Section>
