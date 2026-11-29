@@ -160,7 +160,7 @@ const jsonLd = [
   </Fragment>
   <Section surface="white">
     <Container width="prose">
-      <div class="text-[17.5px] leading-[1.75] [&>p]:mt-5">
+      <div class="text-body leading-[1.75] [&>p]:mt-5">
         <p class="m-0">{d.bio}</p>
         <Content />
       </div>
@@ -168,7 +168,7 @@ const jsonLd = [
         <p class="mt-6 mb-label text-ink-mute">{d.credentials.join(' · ')}</p>
       )}
       {(d.links.linkedin || d.links.website) && (
-        <p class="mt-4 text-[15px]">
+        <p class="mt-4 text-small">
           {d.links.website && <a href={d.links.website} class="underline decoration-teal-500 underline-offset-2">Website</a>}
           {d.links.website && d.links.linkedin && ' · '}
           {d.links.linkedin && <a href={d.links.linkedin} class="underline decoration-teal-500 underline-offset-2">LinkedIn</a>}
@@ -177,8 +177,8 @@ const jsonLd = [
 
       {showTeachingPanel && (
         <section aria-labelledby="teaching-facts" class="mt-10 rounded-sm border border-rule bg-ivory p-[clamp(22px,2.4vw,32px)]">
-          <h2 id="teaching-facts" class="m-0 text-[19px] font-semibold tracking-[-0.015em] text-navy-800">Teaching</h2>
-          <dl class="m-0 mt-5 grid gap-3.5 text-[15.5px] leading-[1.6]">
+          <h2 id="teaching-facts" class="m-0 text-large font-semibold tracking-[-0.015em] text-navy-800">Teaching</h2>
+          <dl class="m-0 mt-5 grid gap-3.5 text-small leading-[1.6]">
             {teachingFacts.map((f) => (
               <div class="grid gap-1 sm:grid-cols-[minmax(150px,auto)_1fr] sm:gap-4">
                 <dt class="m-0 mb-label text-teal-700 sm:pt-1">{f.label}</dt>
@@ -187,12 +187,12 @@ const jsonLd = [
             ))}
           </dl>
           {d.sourceUrl && (
-            <p class="m-0 mt-5 border-t border-rule pt-4 text-[13px] leading-relaxed text-ink-mute">
+            <p class="m-0 mt-5 border-t border-rule pt-4 text-label leading-relaxed text-ink-mute">
               These details were taken from <a href={d.sourceUrl} rel="noopener" target="_blank" class="underline decoration-teal-500 underline-offset-2">the published faculty listing</a>{d.verifiedOn && <> and last checked on {d.verifiedOn.toISOString().slice(0, 10)}</>}. Where a school is listed above, it records where this teacher has previously worked — it is not an endorsement of Marlbridge by that school.
             </p>
           )}
           {!d.sourceUrl && d.sourceNote && (
-            <p class="m-0 mt-5 border-t border-rule pt-4 text-[13px] leading-relaxed text-ink-mute">
+            <p class="m-0 mt-5 border-t border-rule pt-4 text-label leading-relaxed text-ink-mute">
               Source for these details: {d.sourceNote}
             </p>
           )}
@@ -201,13 +201,13 @@ const jsonLd = [
 
       {isTeacher && (
         <section aria-labelledby="teacher-trial" class="mt-8 border-t border-rule pt-8">
-          <h2 id="teacher-trial" class="m-0 text-[19px] font-semibold tracking-[-0.015em] text-navy-800">Study with {d.name.split(' ')[0]}</h2>
-          <p class="m-0 mt-3 max-w-[62ch] text-[16.5px] leading-[1.65] text-ink-mute">
+          <h2 id="teacher-trial" class="m-0 text-large font-semibold tracking-[-0.015em] text-navy-800">Study with {d.name.split(' ')[0]}</h2>
+          <p class="m-0 mt-3 max-w-[62ch] text-body leading-[1.65] text-ink-mute">
             {PRICING_TERMS.freeTrial} Your request will say you asked for {d.name.split(' ')[0]}. We will tell you honestly whether {d.name.split(' ')[0]} has room at your level and time — we cannot guarantee a specific teacher in advance, but we will tell you who it is before the class is scheduled. {PRICING_TERMS.enquiryResponse.summary}
           </p>
           {/* D-330: what the next step involves and costs, from the canonical pricing data.
               Pakistan rows are the owner-set base rates; other regions are on /pricing/. */}
-          <dl class="m-0 mt-6 grid gap-3 text-[15.5px] leading-[1.6] sm:grid-cols-2">
+          <dl class="m-0 mt-6 grid gap-3 text-small leading-[1.6] sm:grid-cols-2">
             <div class="rounded-sm border border-rule bg-white p-4">
               <dt class="m-0 mb-label text-teal-700">Group classes</dt>
               <dd class="m-0 mt-1.5">Up to {PRICING_TERMS.maxGroupSize} students. {PRICING_TERMS.classFormat.group} In Pakistan from {formatFee(pkGroup.igcse, pkGroup.currency)} {pkGroup.currency} per subject per month (IGCSE, GCSE, O Level).</dd>
@@ -218,9 +218,9 @@ const jsonLd = [
             </div>
           </dl>
           {teachesOneToOneOnly && (
-            <p class="m-0 mt-3 text-[14px] text-ink-mute">{ONE_TO_ONE_ONLY_NOTE} In Pakistan {formatFee(ONE_TO_ONE_ONLY_PRICING.perClass, ONE_TO_ONE_ONLY_PRICING.currency)} {ONE_TO_ONE_ONLY_PRICING.currency} {ONE_TO_ONE_ONLY_PRICING.unit}.</p>
+            <p class="m-0 mt-3 text-small text-ink-mute">{ONE_TO_ONE_ONLY_NOTE} In Pakistan {formatFee(ONE_TO_ONE_ONLY_PRICING.perClass, ONE_TO_ONE_ONLY_PRICING.currency)} {ONE_TO_ONE_ONLY_PRICING.currency} {ONE_TO_ONE_ONLY_PRICING.unit}.</p>
           )}
-          <p class="m-0 mt-3 text-[14px] text-ink-mute">A Level, IB and other regions are priced differently: <a href={routes.pricing} class="underline decoration-teal-500 underline-offset-2">Fees in your currency</a>. {/* D7 (owner, audit 3): no 24/7 claim */}{PRICING_TERMS.groupClassTimes}</p>
+          <p class="m-0 mt-3 text-small text-ink-mute">A Level, IB and other regions are priced differently: <a href={routes.pricing} class="underline decoration-teal-500 underline-offset-2">Fees in your currency</a>. {/* D7 (owner, audit 3): no 24/7 claim */}{PRICING_TERMS.groupClassTimes}</p>
           <div class="mt-6 flex flex-wrap items-center gap-4">
             <Button href={`${routes.trial}?teacher=${author.id}&source=teacher`} variant="primary" data-cta="teacher-trial">Request a free trial with {d.name.split(' ')[0]}</Button>
             <Button href={routes.tutoring} variant="quiet">See all teachers</Button>
@@ -232,7 +232,7 @@ const jsonLd = [
     <Container>
       <VideoSection videos={videos} heading={`Lessons by ${d.name}`} id="teacher-videos" />
       {isPerson && (articles.length > 0 || resources.length > 0) && (
-        <p class="mt-[clamp(48px,6vw,72px)] border-t border-rule pt-8 text-[15px] text-ink-mute">
+        <p class="mt-[clamp(48px,6vw,72px)] border-t border-rule pt-8 text-small text-ink-mute">
           Published for Marlbridge by {d.name} — free to read whether or not you study with us.
         </p>
       )}
@@ -247,7 +247,7 @@ const jsonLd = [
         </RelatedGrid>
       )}
       {resourcePreview.length < resources.length && (
-        <p class="m-0 mt-6 text-[15.5px]"><a href={routes.authorResources(author.id)} class="underline decoration-teal-500 underline-offset-2">All {resources.length} resources by {d.name}</a></p>
+        <p class="m-0 mt-6 text-small"><a href={routes.authorResources(author.id)} class="underline decoration-teal-500 underline-offset-2">All {resources.length} resources by {d.name}</a></p>
       )}
     </Container>
   </Section>

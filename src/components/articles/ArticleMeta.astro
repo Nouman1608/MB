@@ -9,7 +9,7 @@ interface Props {
 }
 const { authorName, published, updated, minutes } = Astro.props;
 ---
-<div class="flex flex-wrap items-baseline gap-x-6 gap-y-2 border-y border-rule py-4 text-[14px] text-ink-mute">
+<div class="flex flex-wrap items-baseline gap-x-6 gap-y-2 border-y border-rule py-4 text-small text-ink-mute">
   <span>By <span class="font-medium text-navy-800">{authorName}</span></span>
   <span>Published <time datetime={published.toISOString()}>{formatDate(published)}</time></span>
   {updated && <span>Updated <time datetime={updated.toISOString()}>{formatDate(updated)}</time></span>}

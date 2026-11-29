@@ -17,7 +17,7 @@ const nav = NAV_COPY[locale];
 <LocaleLayout locale={locale} translationKey="tutoring" title={copy.title} description={copy.description} eyebrow={copy.eyebrow} heading={copy.heading} lead={copy.lead}>
   <TranslatedProse sections={copy.sections} dir={nav.dir} />
   <div class="mx-auto max-w-[72ch] px-[var(--spacing-gutter)] pb-6">
-    <a href={localePath(locale, 'pricing')} class="inline-flex min-h-11 items-center justify-center rounded-sm border border-navy-800 px-6 py-3 text-[15px] font-medium text-navy-800 hover:bg-navy-800 hover:text-ivory">
+    <a href={localePath(locale, 'pricing')} class="inline-flex min-h-11 items-center justify-center rounded-sm border border-navy-800 px-6 py-3 text-small font-medium text-navy-800 hover:bg-navy-800 hover:text-ivory">
       {nav.primaryNav.find((i) => i.key === 'pricing')?.label}
     </a>
   </div>

@@ -12,7 +12,7 @@ const { items } = Astro.props;
 // changes.
 ---
 <nav aria-label="Breadcrumb" class="mb-8">
-  <ol class="mx-0 -my-[11px] flex list-none flex-wrap items-baseline gap-x-2 gap-y-0 p-0 text-[13.5px] text-ink-mute lg:my-0 lg:items-center lg:gap-y-1">
+  <ol class="mx-0 -my-[11px] flex list-none flex-wrap items-baseline gap-x-2 gap-y-0 p-0 text-label text-ink-mute lg:my-0 lg:items-center lg:gap-y-1">
     {items.map((item, i) => (
       <li class={`m-0 flex items-center gap-2 ${i === items.length - 1 ? 'pb-[11px] lg:pb-0' : 'py-[11px] lg:py-0'}`}>
         {i > 0 && <span aria-hidden="true" class="text-rule">/</span>}

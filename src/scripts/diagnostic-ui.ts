@@ -110,24 +110,24 @@ function init(d: Data): void {
     d.questions.forEach((q, i) => {
       const li = el('li', 'm-0 rounded-sm border border-rule bg-white p-[clamp(18px,2.4vw,28px)]');
       li.append(el('p', 'm-0 mb-2 mb-label text-teal-700', `Question ${i + 1} · ${q.topicName} · ${q.marks} ${q.marks === 1 ? 'mark' : 'marks'}`));
-      const qd = el('div', 'diag-prose text-[16px] leading-[1.6]');
+      const qd = el('div', 'diag-prose text-body leading-[1.6]');
       trustedHtml(qd, q.qHtml);
       li.append(qd);
       if (answers[i].trim()) {
-        const yours = el('div', 'mt-3 rounded-sm bg-ivory p-3 text-[15px]');
+        const yours = el('div', 'mt-3 rounded-sm bg-ivory p-3 text-small');
         yours.append(el('p', 'm-0 mb-1 mb-label text-ink-mute', 'Your answer'));
         yours.append(el('p', 'm-0 whitespace-pre-wrap', answers[i]));
         li.append(yours);
       }
       li.append(el('p', 'm-0 mb-1 mt-4 mb-label text-teal-700', 'Worked answer'));
-      const ad = el('div', 'diag-prose text-[15.5px] leading-[1.6]');
+      const ad = el('div', 'diag-prose text-small leading-[1.6]');
       trustedHtml(ad, q.aHtml);
       li.append(ad);
       const fs = el('fieldset', 'mt-4 border-0 p-0');
-      fs.append(el('legend', 'mb-2 p-0 text-[14.5px] font-medium', `Self-assessed: how many marks do you award yourself for question ${i + 1}?`));
+      fs.append(el('legend', 'mb-2 p-0 text-small font-medium', `Self-assessed: how many marks do you award yourself for question ${i + 1}?`));
       const row = el('div', 'flex flex-wrap gap-2');
       for (let m = 0; m <= q.marks; m++) {
-        const lab = el('label', 'flex min-h-11 min-w-11 cursor-pointer items-center justify-center gap-2 rounded-sm border border-rule px-3 text-[15px] has-[:checked]:border-navy-800 has-[:checked]:bg-navy-800 has-[:checked]:text-ivory');
+        const lab = el('label', 'flex min-h-11 min-w-11 cursor-pointer items-center justify-center gap-2 rounded-sm border border-rule px-3 text-small has-[:checked]:border-navy-800 has-[:checked]:bg-navy-800 has-[:checked]:text-ivory');
         const r = el('input', 'sr-only');
         r.type = 'radio';
         r.name = `diag-m-${i}`;
@@ -182,11 +182,11 @@ function init(d: Data): void {
       const cls = ratio >= 1 ? 'bg-[#e6f4ea] text-[#1e5b33]' : ratio >= 0.5 ? 'bg-[#fff4d6] text-[#6b4b00]' : 'bg-[#fbe9e7] text-[#9a3412]';
       const li = el('li', 'm-0 rounded-sm border border-rule bg-white p-4');
       const head = el('div', 'flex flex-wrap items-center justify-between gap-2');
-      head.append(el('span', 'text-[15.5px] font-semibold text-navy-800', t.name));
-      head.append(el('span', `rounded-sm px-2 py-0.5 text-[12.5px] font-medium ${cls}`, `${status} · ${t.awarded}/${t.max}`));
+      head.append(el('span', 'text-small font-semibold text-navy-800', t.name));
+      head.append(el('span', `rounded-sm px-2 py-0.5 text-label font-medium ${cls}`, `${status} · ${t.awarded}/${t.max}`));
       li.append(head);
       if (ratio < 1 && d.recs[slug]?.length) {
-        const ul = el('ul', 'm-0 mt-2 grid list-none gap-1 p-0 text-[14px]');
+        const ul = el('ul', 'm-0 mt-2 grid list-none gap-1 p-0 text-small');
         for (const r of d.recs[slug]) {
           const a = el('a', 'underline decoration-teal-500 underline-offset-2 hover:text-teal-700', r.t);
           a.href = r.u;
@@ -200,7 +200,7 @@ function init(d: Data): void {
       // B9 -- retest just this topic in the practice bank. No topic is sent to analytics.
       const rt = ratio < 1 ? d.retest?.[slug] : undefined;
       if (rt) {
-        const a = el('a', 'mt-2 inline-flex min-h-11 items-center rounded-sm border border-rule bg-white px-4 text-[14px] font-medium text-navy-800 hover:border-teal-500', `Retest this topic (${rt.n} questions)`);
+        const a = el('a', 'mt-2 inline-flex min-h-11 items-center rounded-sm border border-rule bg-white px-4 text-small font-medium text-navy-800 hover:border-teal-500', `Retest this topic (${rt.n} questions)`);
         a.href = rt.u;
         // The accessible name starts with the visible text (WCAG 2.5.3); the topic is added for screen readers.
         a.append(el('span', 'sr-only', `: ${t.name}`));
@@ -228,8 +228,8 @@ function init(d: Data): void {
       const low = total > 0 && got / total < 0.6;
       trialBox.className = low ? 'rounded-sm border-2 border-gold-500 bg-ivory p-5' : 'rounded-sm border border-rule bg-white p-5';
       trialLink.className = low
-        ? 'mt-3 inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-5 text-[14.5px] font-medium text-ivory hover:bg-navy-700'
-        : 'mt-3 inline-flex min-h-11 items-center text-[14.5px] font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700';
+        ? 'mt-3 inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-5 text-small font-medium text-ivory hover:bg-navy-700'
+        : 'mt-3 inline-flex min-h-11 items-center text-small font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700';
       // D-338 -- only name one topic when it really is the weakest. If every
       // topic scored the same (e.g. all 0 after skipping), "the weakest" would
       // just be the first topic, so talk about "these topics" instead.
@@ -255,11 +255,11 @@ function init(d: Data): void {
     d.questions.forEach((q, i) => {
       const li = el('li', 'm-0 rounded-sm border border-rule bg-white p-4');
       li.append(el('p', 'm-0 mb-1 mb-label text-teal-700', `Question ${i + 1} · ${q.topicName} · you awarded ${awarded[i]}/${q.marks} (self-assessed)`));
-      const qd = el('div', 'diag-prose text-[15px] leading-[1.6]');
+      const qd = el('div', 'diag-prose text-small leading-[1.6]');
       trustedHtml(qd, q.qHtml);
-      const ad = el('div', 'diag-prose mt-2 border-s-2 border-gold-500 ps-3 text-[15px] leading-[1.6]');
+      const ad = el('div', 'diag-prose mt-2 border-s-2 border-gold-500 ps-3 text-small leading-[1.6]');
       trustedHtml(ad, q.aHtml);
-      const src = el('p', 'm-0 mt-2 text-[13px] text-ink-mute');
+      const src = el('p', 'm-0 mt-2 text-label text-ink-mute');
       const a = el('a', 'underline decoration-teal-500 underline-offset-2', q.sourceTitle);
       a.href = q.source;
       src.append(document.createTextNode('From: '), a);
