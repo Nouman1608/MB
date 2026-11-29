@@ -36,6 +36,8 @@ import { videoNodes } from '../../utils/schema/video';
 import { faqNode } from '../../utils/schema/faq';
 import { extractFaq } from '../../utils/content/faq-extract';
 import IbTrademarkNote from '../../components/ib/IbTrademarkNote.astro';
+import DedupeLinks from '../../components/content/DedupeLinks.astro';
+import { normaliseHref } from '../../utils/content/dedupe-links';
 import { isIbPage } from '../../components/ib/trademark';
 
 export async function getStaticPaths() {
@@ -271,8 +273,36 @@ const crumbFor = (p: (typeof coursePlans)[number]) => ({
 });
 
 const siblings = await topicSiblings(resource);
-const alsoResources = await relatedResources({ subject: d.subject.id, topic: d.topic, boards: d.boards, excludeId: resource.id, picked: d.relatedResources, limit: 3, sameCourseAs: resource });
+/**
+ * Conversion round (29 Nov 2026) -- each related link once. The "On this topic"
+ * line under the title is the one place for the same-topic study guide, notes,
+ * practice and diagnostic, so "Next steps" keeps only what that line and the
+ * course bar do not already link (the checklist), and drops the revision-
+ * planner prompt. Related resources skips pages already linked above, and the
+ * body's own "More on this topic" copies are removed at render (DedupeLinks).
+ */
+const courseBarHrefs = coursePlans.flatMap((p) => [p.hubHref, routes.resources]);
+const topicLineHrefs = (coursePlans.length > 0 ? onThisTopicOptions : [{ id: '', links: onThisTopic }]).flatMap((o) => o.links.map((l) => l.href));
+const aboveHrefs = new Set([...courseBarHrefs, ...topicLineHrefs].map(normaliseHref));
+const trimSteps = (steps: typeof nextStepsPlan.steps) => steps.filter((s) => s.kind !== 'planner' && !aboveHrefs.has(normaliseHref(s.href)));
+const nextStepsShown = { ...nextStepsPlan, steps: trimSteps(nextStepsPlan.steps) };
+const nextStepsOptions = coursePlans.length > 1 ? coursePlans.map((p) => ({ id: p.id, steps: trimSteps(p.steps) })) : undefined;
+const hasNextSteps = nextStepsOptions ? nextStepsOptions.some((o) => o.steps.length > 0) : nextStepsShown.steps.length > 0;
+const stepHrefs = (nextStepsOptions ?? [{ steps: nextStepsShown.steps }]).flatMap((o) => o.steps.map((s) => s.href));
+const linkedAbove = new Set([...aboveHrefs, ...stepHrefs.map(normaliseHref)]);
+const alsoResources = (await relatedResources({ subject: d.subject.id, topic: d.topic, boards: d.boards, excludeId: resource.id, picked: d.relatedResources, limit: 6, sameCourseAs: resource }))
+  .filter((r) => !linkedAbove.has(normaliseHref(resourceUrl(r))))
+  .slice(0, 3);
 const alsoArticles = await relatedArticles({ subject: d.subject.id, levels: d.level, picked: d.relatedArticles, limit: 2 });
+// The provenance box's syllabus-page line skips hubs the course bar already links.
+const provenanceHubs = syllabusHubs.filter((h) => !aboveHrefs.has(normaliseHref(h.href)));
+/** Everything the chrome links, so the body's "where next" lists do not repeat it. */
+const chromeHrefs = [
+  ...linkedAbove,
+  ...provenanceHubs.map((h) => h.href),
+  ...alsoResources.map((r) => resourceUrl(r)),
+  ...alsoArticles.map((a) => routes.article(a.id)),
+];
 
 // FAQPage from the page's visible "Frequently asked questions" section only (same rule as the hub pages).
 const faqItems = extractFaq(resource.body ?? '');
@@ -296,6 +326,14 @@ const searchTitle = resourceSearchTitle({
   syllabusCodes: d.syllabusCodes,
 });
 
+// Conversion round (29 Nov 2026) -- the tutoring box names the topic ("Stuck on
+// Ionic bonding?") and the WhatsApp prefill names the course and page.
+const shortTopic = (t?: string) => (t && t.length <= 70 ? t : undefined);
+const stuckOn = shortTopic(d.topic) ?? shortTopic(primaryPlan?.topic?.name) ?? 'this topic';
+const whatsappInterest = taughtCourse
+  ? `${taughtCourse.qualification.startsWith('IB ') ? taughtCourse.qualification : `${taughtCourse.board} ${taughtCourse.qualification}`} ${courseSubjectNames.length === 1 ? courseSubjectNames[0] : taughtCourse.subject}`
+  : classesAvailable ? (studyLabel || subject?.data.title) : undefined;
+
 // Audit P13/P17 -- the end-of-page tuition block: the full prompt where classes are
 // offered, a plain wrapper (with the "not offering" note) where they are not.
 // Typed loosely on purpose: the component and the plain 'div' take different props.
@@ -308,6 +346,11 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
       onlineOnly: matrixSubjects.some((s) => ONLINE_ONLY_SUBJECTS.includes(s)),
       note: `${oneToOneOnlyFee} ${PRICING_TERMS.enquiryResponse.short}`,
       class: 'mt-0',
+      compact: true,
+      topic: stuckOn,
+      subjectName: alignedSubjectName,
+      whatsappInterest,
+      pageTitle: d.title,
     }
   : { 'data-testid': 'no-classes' };
 ---
@@ -338,6 +381,7 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
   ]}
   jsonLd={jsonLd}
   noindex={pageNoindex}
+  whatsappInterest={whatsappInterest}
 >
   {coursePlans.length > 0 && (
     <nav slot="hero-extra" aria-label="Course" data-course-bar class="mt-6 max-w-[72ch] rounded-sm border border-rule bg-white px-4 py-3 text-[14.5px]">
@@ -429,12 +473,12 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
         </>
       ))}
     </p>
-    {syllabusHubs.length > 0 && (
+    {provenanceHubs.length > 0 && (
       <p class="m-0 mt-1">
         Syllabus page (what it covers and how it is assessed):{' '}
-        {syllabusHubs.map((h, i) => (
+        {provenanceHubs.map((h, i) => (
           <>
-            <a href={h.href} class="underline decoration-teal-500 underline-offset-2">{h.label}</a>{i < syllabusHubs.length - 1 ? '; ' : '.'}
+            <a href={h.href} class="underline decoration-teal-500 underline-offset-2">{h.label}</a>{i < provenanceHubs.length - 1 ? '; ' : '.'}
           </>
         ))}
       </p>
@@ -460,19 +504,9 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
       </details>
     )}
     <p class="m-0 mt-1"><a href={correctionHref} class="underline decoration-teal-500 underline-offset-2">Found an error? Report a correction.</a></p>
-    {/* D-326 -- GA4 (27 Aug-23 Sep 2026): resource pages take ~60% of views,
-        but only ~13% of visitors scroll to the tuition block at the foot of
-        the page, and 3 trial clicks came from all resource pages combined.
-        One line here, only where classes are really offered (classesAvailable,
-        D-296); the full block at the foot stays as it was. */}
-    {classesAvailable && (
-      <p class="m-0 mt-1">
-        {taughtCourseLabel
-          ? <>Need help with this topic? <a href={courseTrialHref} data-cta="resource-trial-top" class="font-medium text-navy-800 underline decoration-teal-500 underline-offset-2">Request a free trial class for {taughtCourseLabel}</a>.</>
-          : <>Want a teacher for this? Marlbridge teaches {subject?.data.title ?? 'this subject'} online.{' '}
-            <a href={courseTrialHref} data-cta="resource-trial-top" class="font-medium text-navy-800 underline decoration-teal-500 underline-offset-2">Request a free trial class</a>.</>}
-      </p>
-    )}
+    {/* D-326 put a one-line trial invitation here. Conversion round (29 Nov
+        2026): removed -- the page now has one tutoring box (end of page) plus
+        the header's trial button, instead of a sales line in every block. */}
   </div>
 
   {/* Hidden filter tags -- see the comment above boardNames/qualificationNames.
@@ -489,7 +523,7 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
   <Section surface="white">
     <Container>
       <div class="resource-content max-w-[68ch] text-[17.5px] leading-[1.75] [&>h2]:mt-10 [&>h2]:text-[24px] [&>h2]:font-semibold [&>h2]:text-navy-800 [&>h3]:mt-8 [&>h3]:text-[19px] [&>h3]:font-semibold [&>p]:mt-5 [&>ul]:mt-5 [&>ul]:ps-5 [&>ol]:mt-5 [&>ol]:ps-5 [&_a]:underline [&_a]:decoration-gold-500 [&_a]:underline-offset-2">
-        <Content />
+        <DedupeLinks covered={chromeHrefs}><Content /></DedupeLinks>
       </div>
 
       <VideoSection videos={videos} heading="Watch the lesson" id="resource-videos" />
@@ -511,7 +545,7 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
         </nav>
       )}
 
-      <ResourceNextSteps resource={resource} plan={nextStepsPlan} showSubscribe={false} options={coursePlans.length > 1 ? coursePlans.map((p) => ({ id: p.id, steps: p.steps })) : undefined} />
+      {hasNextSteps && <ResourceNextSteps resource={resource} plan={nextStepsShown} showSubscribe={false} options={nextStepsOptions} />}
 
       {alsoResources.length > 0 && (
         <RelatedGrid id="also-resources" title="Related resources">
@@ -570,9 +604,7 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
               </ul>
             </div>
           )}
-        {classesAvailable ? (
-          <p class="m-0 mt-4 text-[15px]"><a href={routes.tutoring} class="font-medium text-navy-800 underline decoration-teal-500 underline-offset-4 hover:text-teal-700">Meet the teachers</a></p>
-        ) : (
+        {!classesAvailable && (
           <p class="m-0 mt-5"><a href={routes.resources} class="inline-flex min-h-11 items-center justify-center rounded-sm border border-navy-800 px-6 py-3 text-[15px] font-medium text-navy-800 hover:bg-white">Browse free resources</a></p>
         )}
       </TuitionBlock>

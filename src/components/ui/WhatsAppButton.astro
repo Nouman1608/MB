@@ -31,7 +31,27 @@
  * country or any other personal data, all of which would end up in a
  * wa.me query string and therefore in browser history and referrer logs.
  */
-const phone = '923239149918';
+/**
+ * Conversion round (29 Nov 2026) -- the message now reads
+ * "Hi Marlbridge, I'm interested in <course> tuition (from: <page title>)"
+ * through the shared helper in src/utils/contact/whatsapp.ts. A page that
+ * knows its course passes it as `interest` (via the layout's
+ * `whatsappInterest`); course and checklist pages derive it from the ACTIVE
+ * matrix; other pages keep the route-family topic below. The page title is
+ * the layout's own `title` prop: authored, never visitor input.
+ */
+import { site } from '../../data/site';
+import { activeOnly } from '../../utils/academic';
+import { whatsappHref } from '../../utils/contact/whatsapp';
+
+interface Props {
+  /** The page's own title (BaseLayout passes its `title`). */
+  pageTitle?: string;
+  /** What the page teaches, e.g. "Cambridge O Level Chemistry"; overrides the route-derived topic. */
+  interest?: string;
+}
+const { pageTitle, interest: givenInterest } = Astro.props;
+const phone = site.whatsapp.number;
 
 const path = Astro.url.pathname;
 const segment = (i: number): string | undefined => {
@@ -44,19 +64,32 @@ const ACRONYMS = new Set(['ib', 'ap', 'igcse', 'gcse', 'aqa', 'ocr', 'ial', 'ks3
 const words = (slug: string): string =>
   slug.split('-').map((w) => (ACRONYMS.has(w) ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1))).join(' ');
 
-let context = '';
-if (path.startsWith('/programs/') && segment(1)) context = ` about ${words(segment(1)!)} tuition`;
-else if (path.startsWith('/subjects/') && segment(1)) context = ` about ${words(segment(1)!)} tuition`;
-else if (path.startsWith('/levels/') && segment(1)) context = ` about ${words(segment(1)!)} tuition`;
-else if (path.startsWith('/boards/') && segment(1)) context = ` about ${words(segment(1)!)} courses`;
-else if (path.startsWith('/authors/') && segment(1)) context = ` about studying with ${words(segment(1)!)}`;
-else if (path.startsWith('/pricing')) context = ' about tuition fees';
-else if (path.startsWith('/trial')) context = ' about a free trial class';
-else if (path.startsWith('/tutoring')) context = ' about tuition';
-else if (path.startsWith('/schools')) context = ' about working with my school';
+/** /boards/<b>/<q>/<s>/ and /checklists/<b>/<q>/<s>/ name one course of the ACTIVE matrix. */
+const courseFromPath = (): string | undefined => {
+  if (!(path.startsWith('/boards/') || path.startsWith('/checklists/'))) return undefined;
+  const [b, q, s] = [segment(1), segment(2), segment(3)];
+  if (!b || !q || !s) return undefined;
+  const c = activeOnly().find((x) => x.boardSlug === b && x.qualificationSlug === q && x.subjectSlug === s);
+  if (!c) return undefined;
+  return `${c.qualification.startsWith('IB ') ? c.qualification : `${c.board} ${c.qualification}`} ${c.subject}`;
+};
 
-const message = `Hi, I'd like to ask${context || ' about Marlbridge tutoring'}.`;
-const href = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+let interest = givenInterest ?? courseFromPath() ?? '';
+let about = '';
+if (!interest) {
+  if (path.startsWith('/programs/') && segment(1)) interest = words(segment(1)!);
+  else if (path.startsWith('/subjects/') && segment(1)) interest = words(segment(1)!);
+  else if (path.startsWith('/levels/') && segment(1)) interest = words(segment(1)!);
+  else if (path.startsWith('/boards/') && segment(1)) about = `about ${words(segment(1)!)} courses`;
+  else if (path.startsWith('/authors/') && segment(1)) about = `about studying with ${words(segment(1)!)}`;
+  else if (path.startsWith('/pricing')) about = 'about tuition fees';
+  else if (path.startsWith('/trial')) about = 'about a free trial class';
+  else if (path.startsWith('/tutoring')) about = 'about tuition';
+  else if (path.startsWith('/schools')) about = 'about working with my school';
+}
+// GA4 topic: the course or route family only, never the URL (D-149).
+const context = interest ? `about ${interest} tuition` : about;
+const href = whatsappHref(phone, { interest, about: about || undefined, from: pageTitle });
 ---
 <a
   href={href}

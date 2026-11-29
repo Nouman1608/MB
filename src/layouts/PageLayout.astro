@@ -15,6 +15,8 @@ type Props = SeoProps & {
   /** Pre-escaped HTML for the lead (e.g. chemistry subscripts); plain `lead` stays the text/meta source. */
   leadHtml?: string;
   headingFont?: 'display' | 'sans';
+  /** Passed through to BaseLayout for the WhatsApp prefill. */
+  whatsappInterest?: string;
 };
 const { eyebrow, eyebrowMode, heading, lead, leadHtml, headingFont = 'display', ...seo } = Astro.props;
 const headingClass = headingFont === 'display'
