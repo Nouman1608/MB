@@ -2,6 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { allResourceEntries } from './collections';
 import { sameCourse } from '../academic/combination-resources';
 import { PAGE_TWO_RESOURCES } from '../../data/search-boost';
+import { topicsFor, type SyllabusVersion } from '../../data/academic/syllabus-topics';
 
 /**
  * QIGT programme -- every place in this file that lists, links to, or
@@ -180,23 +181,75 @@ export async function resourcesForSubject(subjectId: string, resourceType?: stri
 }
 
 /**
- * Previous / next within the same topic, by `order`.
+ * Previous / next resource of the SAME TYPE in the same course, in syllabus
+ * order (revision notes -> revision notes, practice -> practice).
  * Navigation round (6 Oct 2026): and within the same course. Topic names are
  * shared across boards ("Organic chemistry", "Waves", "Number"), so matching
  * on the name alone chained AQA, Edexcel and Cambridge pages together.
+ *
+ * 29 Nov 2026: the chain used to hold every resource type of one topic,
+ * sorted by `order`. Notes and practice for a subtopic share the same `order`
+ * (5070 2.4 notes and 2.4 practice are both 2.4), so "Previous" on a notes
+ * page went to the same subtopic's practice questions, and a topic's first
+ * page had no link back to the previous topic. Now:
+ *   - only resources of the page's own `resourceType` are in the chain;
+ *   - when the course has an official topic list (syllabus-topics.ts) and the
+ *     page is mapped to it (`syllabusTopics`), the chain runs across the whole
+ *     course in syllabus order: topic position, then subtopic position, then
+ *     `order`. Pages of that type with no mapping are left out of it;
+ *   - otherwise (no topic record, or the page is not mapped) it falls back to
+ *     the old same-topic chain, still limited to the same type.
  */
+type SyllabusKey = readonly number[];
+function syllabusKey(r: CollectionEntry<'resources'>, record: SyllabusVersion): SyllabusKey | null {
+  let best: SyllabusKey | null = null;
+  for (const m of r.data.syllabusTopics ?? []) {
+    if (m.qualification !== record.qualificationSlug) continue;
+    const ti = record.topics.findIndex((t) => t.slug === m.topic);
+    if (ti < 0) continue;
+    const si = m.subtopic ? record.topics[ti].subtopics.findIndex((st) => st.slug === m.subtopic) : -1;
+    const key = [ti, m.subtopic && si < 0 ? Number.MAX_SAFE_INTEGER : si, r.data.order ?? 999];
+    if (!best || compareKeys(key, best) < 0) best = key;
+  }
+  return best;
+}
+function compareKeys(a: SyllabusKey, b: SyllabusKey): number {
+  for (let i = 0; i < Math.min(a.length, b.length); i++) if (a[i] !== b[i]) return a[i] - b[i];
+  return a.length - b.length;
+}
+
 export async function topicSiblings(entry: CollectionEntry<'resources'>) {
-  if (!entry.data.topic) return { prev: null, next: null };
-  // Collection order (not id order), so ties on `order` resolve as before.
+  // Collection order (not id order), so ties resolve as before (stable sort).
   const { bySubject } = await publishedViews();
-  const siblings = (bySubject.get(entry.data.subject.id) ?? [])
-    .filter((r) => r.data.topic === entry.data.topic && sameCourse(entry, r))
-    .sort((a, b) => (a.data.order ?? 999) - (b.data.order ?? 999));
-  const i = siblings.findIndex((r) => r.id === entry.id);
-  return {
-    prev: i > 0 ? siblings[i - 1] : null,
-    next: i >= 0 && i < siblings.length - 1 ? siblings[i + 1] : null,
+  const sameType = (bySubject.get(entry.data.subject.id) ?? [])
+    .filter((r) => r.data.resourceType === entry.data.resourceType && sameCourse(entry, r));
+  const pick = (list: CollectionEntry<'resources'>[]) => {
+    const i = list.findIndex((r) => r.id === entry.id);
+    return {
+      prev: i > 0 ? list[i - 1] : null,
+      next: i >= 0 && i < list.length - 1 ? list[i + 1] : null,
+    };
   };
+
+  const board = entry.data.boards[0];
+  const qualification = entry.data.qualifications[0];
+  const record = board && qualification ? topicsFor(board, qualification, entry.data.subject.id) : undefined;
+  const ownKey = record ? syllabusKey(entry, record) : null;
+  if (record && ownKey) {
+    const keyed = sameType
+      .map((r) => ({ r, key: syllabusKey(r, record) }))
+      .filter((x): x is { r: CollectionEntry<'resources'>; key: SyllabusKey } => x.key !== null)
+      .sort((a, b) => compareKeys(a.key, b.key))
+      .map((x) => x.r);
+    return pick(keyed);
+  }
+
+  if (!entry.data.topic) return { prev: null, next: null };
+  return pick(
+    sameType
+      .filter((r) => r.data.topic === entry.data.topic)
+      .sort((a, b) => (a.data.order ?? 999) - (b.data.order ?? 999)),
+  );
 }
 
 /** Published articles by one author, most recent first. */
