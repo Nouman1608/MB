@@ -23,7 +23,7 @@ import { nameRtlLang, recordRtlLang } from '../../utils/academic/rtl-names';
 import { routes } from '../../utils/urls/routes';
 import ModeIcon from './ModeIcon.astro';
 import { MODE } from './ResourceMode';
-import { shortTitle, type ShortTitleContext } from '../../utils/academic/short-title';
+import { shortTitle, courseNeutralTitle, type ShortTitleContext } from '../../utils/academic/short-title';
 
 interface Group { label: string; note: string; slugs: string[] }
 interface Tool { href: string; label: string; detail: string; cta: string }
@@ -75,6 +75,12 @@ const TYPE_TAG: Record<string, string> = { 'subject-guides': 'Course guide', 'le
 const tap = "relative after:absolute after:inset-x-0 after:-inset-y-1 after:content-[''] max-sm:inline-flex max-sm:min-h-9 max-sm:items-center";
 const pill = `${tap} inline-block max-w-full whitespace-normal break-words text-left leading-snug rounded-sm border border-gold-500 px-2 py-0.5 text-[13px] text-navy-800 no-underline hover:bg-ivory`;
 const searchText = (...parts: (string | undefined)[]) => parts.filter(Boolean).join(' ').toLowerCase();
+// Course-label fix (29 Nov 2026): a resource shared with a sibling course (0620 and 5070, AQA AS
+// 7135 and A-level 7136) is shown under this course's name: a title written for the other course
+// loses that course's prefix and code here (tooltip, visible text and search), never on its own page.
+const fullTitle = (r: { title: string; syllabusCodes: readonly string[] }) => courseNeutralTitle(r.title, context, r.syllabusCodes);
+const tip = (r: { title: string; syllabusCodes: readonly string[]; combined?: boolean }) =>
+  `${fullTitle(r)}${r.combined ? ' (covers several subtopics of this topic)' : ''}`;
 const hasAny = (g: KindGroups) => KIND_ORDER.some((k) => g[k].length > 0);
 // Review fix: search examples come from this course's own topic list, not
 // one subject's vocabulary.
@@ -176,7 +182,7 @@ const placeholder = exampleTerms.length ? `e.g. ${exampleTerms.join(', ')}` : 'a
                       {!multi && KIND_ORDER.map((k) => entry.groups[k].length > 0 && (
                         <span data-kind-group={k} class="contents">
                           {entry.groups[k].map((r) => (
-                            <a href={routes.resource(r.id)} data-res data-course-resource={k} title={r.title} data-search={searchText(r.title, r.description, MODE[k].label, TYPE_TAG[r.resourceType])} class={pill}>{MODE[k].singular}</a>
+                            <a href={routes.resource(r.id)} data-res data-course-resource={k} data-combined={r.combined ? '' : undefined} title={tip(r)} data-search={searchText(fullTitle(r), r.description, MODE[k].label, TYPE_TAG[r.resourceType])} class={pill}>{MODE[k].singular}</a>
                           ))}
                         </span>
                       ))}
@@ -191,7 +197,7 @@ const placeholder = exampleTerms.length ? `e.g. ${exampleTerms.join(', ')}` : 'a
                           <span class="w-[8.5rem] shrink-0 text-[13px] font-medium text-ink-mute">{entry.groups[k].length > 1 ? MODE[k].label : MODE[k].singular}</span>
                           <span class="flex min-w-0 flex-wrap gap-2">
                             {entry.groups[k].map((r) => (
-                              <a href={routes.resource(r.id)} data-res data-course-resource={k} title={r.title} data-search={searchText(r.title, r.description, MODE[k].label, TYPE_TAG[r.resourceType])} class={pill}>{entry.groups[k].length > 1 ? shortTitle(r.title, context) : MODE[k].singular}{r.combined && <span class="text-ink-mute"> (combined)</span>}</a>
+                              <a href={routes.resource(r.id)} data-res data-course-resource={k} data-combined={r.combined ? '' : undefined} title={tip(r)} data-search={searchText(fullTitle(r), r.description, MODE[k].label, TYPE_TAG[r.resourceType])} class={pill}>{entry.groups[k].length > 1 ? shortTitle(fullTitle(r), context) : MODE[k].singular}</a>
                             ))}
                           </span>
                         </div>
@@ -214,8 +220,8 @@ const placeholder = exampleTerms.length ? `e.g. ${exampleTerms.join(', ')}` : 'a
         {record && <p class="m-0 mt-1.5 text-[15px] text-ink-mute">Course guides, exam preparation and pages that span several topics.</p>}
         <ul class="m-0 mt-4 flex list-none flex-wrap gap-2 p-0">
           {KIND_ORDER.flatMap((k) => data.wholeCourse[k].map((r) => (
-            <li class="m-0" data-res data-search={searchText(r.title, r.description, MODE[k].label, TYPE_TAG[r.resourceType])}>
-              <a href={routes.resource(r.id)} data-course-resource={k} title={r.title} class={`${tap} inline-block max-w-full whitespace-normal break-words text-left leading-snug rounded-sm border border-gold-500 bg-white px-2.5 py-1 text-[14px] text-navy-800 no-underline hover:bg-ivory`}>{shortTitle(r.title, context)}</a>
+            <li class="m-0" data-res data-search={searchText(fullTitle(r), r.description, MODE[k].label, TYPE_TAG[r.resourceType])}>
+              <a href={routes.resource(r.id)} data-course-resource={k} title={fullTitle(r)} class={`${tap} inline-block max-w-full whitespace-normal break-words text-left leading-snug rounded-sm border border-gold-500 bg-white px-2.5 py-1 text-[14px] text-navy-800 no-underline hover:bg-ivory`}>{shortTitle(fullTitle(r), context)}</a>
             </li>
           )))}
         </ul>
