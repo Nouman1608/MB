@@ -118,35 +118,35 @@ AgNO₃ + NaCl → AgCl + NaNO₃
 **(b)** **(g)** [1]
 **(c)** **(s)** [1]
 
-**3.** Zn**(s)** + 2HCl**(aq)** → ZnCl₂**(aq)** + H₂**(g)**: Zn(s) and HCl(aq) [1]; ZnCl₂(aq) because a solution of the
+**3.** Zn<strong>(s)</strong> + 2HCl<strong>(aq)</strong> → ZnCl₂<strong>(aq)</strong> + H₂<strong>(g)</strong>: Zn(s) and HCl(aq) [1]; ZnCl₂(aq) because a solution of the
 salt forms [1]; H₂(g) because it bubbles off [1]. **[3]**
 
-**4.** 2Mg**(s)** + O₂**(g)** → 2MgO**(s)** [1] for Mg(s) and O₂(g); [1] for MgO(s). **[2]**
+**4.** 2Mg<strong>(s)</strong> + O₂<strong>(g)</strong> → 2MgO<strong>(s)</strong> [1] for Mg(s) and O₂(g); [1] for MgO(s). **[2]**
 
-**5.** CuO**(s)** + H₂SO₄**(aq)** → CuSO₄**(aq)** + H₂O**(l)** [1] each: CuO(s); H₂SO₄(aq); CuSO₄(aq) because it
+**5.** CuO<strong>(s)</strong> + H₂SO₄<strong>(aq)</strong> → CuSO₄<strong>(aq)</strong> + H₂O<strong>(l)</strong> [1] each: CuO(s); H₂SO₄(aq); CuSO₄(aq) because it
 forms a solution; H₂O(l). **[4]**
 
-**6.** CaCO₃**(s)** + 2HCl**(aq)** → CaCl₂**(aq)** + H₂O**(l)** + CO₂**(g)**: CaCO₃(s) and HCl(aq) [1]; CaCl₂(aq) [1];
+**6.** CaCO₃<strong>(s)</strong> + 2HCl<strong>(aq)</strong> → CaCl₂<strong>(aq)</strong> + H₂O<strong>(l)</strong> + CO₂<strong>(g)</strong>: CaCO₃(s) and HCl(aq) [1]; CaCl₂(aq) [1];
 CO₂(g) [1]; H₂O(l) [1]; explanation: water is a liquid made in the reaction, not a substance dissolved in a
 solvent, so it is not (aq) [1]. **[5]**
 
 **7. (a)** The state symbol of **water** is wrong [1].
 **(b)** Water is a pure liquid, not a substance dissolved in water, so it should be (l) [1].
-**(c)** 2K(s) + 2H₂O**(l)** → 2KOH(aq) + H₂(g) [1]
+**(c)** 2K(s) + 2H₂O<strong>(l)</strong> → 2KOH(aq) + H₂(g) [1]
 
-**8. (a)** PbBr₂**(l)** → Pb**(l)** + Br₂**(g)** [1] each. **[3]**
+**8. (a)** PbBr₂<strong>(l)</strong> → Pb<strong>(l)</strong> + Br₂<strong>(g)</strong> [1] each. **[3]**
 **(b)** The compound is **molten**, not dissolved in water [1].
 
-**9. (a)** AgNO₃**(aq)** + NaCl**(aq)** → AgCl**(s)** + NaNO₃**(aq)** [1] each. **[4]**
+**9. (a)** AgNO₃<strong>(aq)</strong> + NaCl<strong>(aq)</strong> → AgCl<strong>(s)</strong> + NaNO₃<strong>(aq)</strong> [1] each. **[4]**
 **(b)** A **precipitate** [1]
 **(c)** **Filter** the mixture [1]; the white solid is the **residue** on the filter paper, and the sodium nitrate
 solution passes through as the filtrate [1]. **[2]**
 
-**10. (a)** CaCO₃**(s)** → CaO**(s)** + CO₂**(g)** [1] for the two solids; [1] for the gas. **[2]**
+**10. (a)** CaCO₃<strong>(s)</strong> → CaO<strong>(s)</strong> + CO₂<strong>(g)</strong> [1] for the two solids; [1] for the gas. **[2]**
 **(b)** Carbon dioxide is a **gas** (g) [1] and escapes from the open crucible, so its mass is no longer in the
 solid left behind [1]. **[2]**
 
-**11. (a)** Fe**(s)** + CuSO₄**(aq)** → FeSO₄**(aq)** + Cu**(s)** [1] for Fe(s) and Cu(s); [1] for CuSO₄(aq); [1]
+**11. (a)** Fe<strong>(s)</strong> + CuSO₄<strong>(aq)</strong> → FeSO₄<strong>(aq)</strong> + Cu<strong>(s)</strong> [1] for Fe(s) and Cu(s); [1] for CuSO₄(aq); [1]
 for FeSO₄(aq). **[3]**
 **(b)** Any one: a **brown or pink-orange coating** forms on the nail; the nail changes colour [1].
 

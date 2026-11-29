@@ -52,7 +52,7 @@ In Topic 3.3 you estimated one population proportion with an interval of the for
 
 The point estimate is the difference in sample proportions, **p̂1 − p̂2**. In Topic 3.9 you saw that, with independent samples, p̂1 − p̂2 is unbiased for p1 − p2 and has standard deviation √[p1(1 − p1)/n1 + p2(1 − p2)/n2]. You cannot calculate that standard deviation now, because p1 and p2 are unknown. So, as in Topic 3.3, you replace each p with its sample estimate. This gives the **two-sample z-interval for a difference between population proportions**:
 
-**(p̂1 − p̂2) ± z* √[ p̂1(1 − p̂1)/n1 + p̂2(1 − p̂2)/n2 ]**
+**(p̂1 − p̂2) ± z\* √[ p̂1(1 − p̂1)/n1 + p̂2(1 − p̂2)/n2 ]**
 
 This guide builds the interval in four steps: identify the procedure and the parameter, check the conditions, calculate, and check the result. What the interval and the confidence level **mean**, and how to use them to judge a claim, is Topic 3.11.
 
@@ -78,7 +78,7 @@ Use subscripts that remind you of the groups (pF − pH) if that helps. The para
 |---|---|---|
 | Randomization | Two **independent random samples**, one from each population, **or** a **randomized experiment** (treatments randomly assigned). | Makes p̂1 − p̂2 unbiased and the two groups independent. |
 | 10% | When sampling without replacement: n1 ≤ 10% of N1 **and** n2 ≤ 10% of N2. **Not needed** for a randomized experiment. | Keeps observations within each sample close enough to independent for the standard-error formula. |
-| Normality (large counts) | The **observed** successes and failures in **both** groups are at least 10: n1p̂1, n1(1 − p̂1), n2p̂2, n2(1 − p̂2). | Makes the sampling distribution of p̂1 − p̂2 approximately normal, so z* is the right multiplier. |
+| Normality (large counts) | The **observed** successes and failures in **both** groups are at least 10: n1p̂1, n1(1 − p̂1), n2p̂2, n2(1 − p̂2). | Makes the sampling distribution of p̂1 − p̂2 approximately normal, so z\* is the right multiplier. |
 
 Two reminders:
 
@@ -93,9 +93,9 @@ Two reminders:
 
 It estimates how far p̂1 − p̂2 typically lands from p1 − p2 in repeated sampling. Add the two variance terms, then take one square root.
 
-**Critical value.** z* comes from the standard normal distribution exactly as in Topic 3.3: the area to the left of z* is (1 + C)/2. Common values are 1.645 (90%), 1.960 (95%), 2.326 (98%) and 2.576 (99%).
+**Critical value.** z\* comes from the standard normal distribution exactly as in Topic 3.3: the area to the left of z\* is (1 + C)/2. Common values are 1.645 (90%), 1.960 (95%), 2.326 (98%) and 2.576 (99%).
 
-**Margin of error.** MOE = z* × SE. It is half the width of the interval.
+**Margin of error.** MOE = z\* × SE. It is half the width of the interval.
 
 **Interval.** (p̂1 − p̂2) − MOE to (p̂1 − p̂2) + MOE.
 
@@ -151,7 +151,7 @@ It estimates how far p̂1 − p̂2 typically lands from p1 − p2 in repeated sa
 1. p̂F = 172 ÷ 400 = 0.43 and p̂H = 119 ÷ 350 = 0.34.
 2. Point estimate: p̂F − p̂H = 0.09.
 3. SE = √(0.43 × 0.57 ÷ 400 + 0.34 × 0.66 ÷ 350) = √(0.0006128 + 0.0006411) ≈ 0.03541.
-4. For 95% confidence, z* = 1.960.
+4. For 95% confidence, z\* = 1.960.
 5. MOE = 1.960 × 0.03541 ≈ 0.0694.
 6. Interval: 0.09 ± 0.0694 = **(0.021, 0.159)**.
 
@@ -175,13 +175,13 @@ It estimates how far p̂1 − p̂2 typically lands from p1 − p2 in repeated sa
 
 1. p̂S = 126 ÷ 150 = 0.84 and p̂D = 108 ÷ 150 = 0.72. Point estimate 0.12.
 2. SE = √(0.84 × 0.16 ÷ 150 + 0.72 × 0.28 ÷ 150) = √(0.000896 + 0.001344) ≈ 0.04733.
-3. For 90% confidence, z* = 1.645.
+3. For 90% confidence, z\* = 1.645.
 4. MOE = 1.645 × 0.04733 ≈ 0.0778.
 5. Interval: 0.12 ± 0.0778 = **(0.042, 0.198)**.
 
 **(b)** Reversing the order gives point estimate −0.12 and interval **(−0.198, −0.042)**. Both intervals say the same thing: soaked seeds germinated at a higher rate in this experiment. Choose one order, state it, and keep it.
 
-**(c)** Wider. A 95% interval uses z* = 1.960 instead of 1.645, so the margin of error grows to about 0.0928 and the interval becomes (0.027, 0.213).
+**(c)** Wider. A 95% interval uses z\* = 1.960 instead of 1.645, so the margin of error grows to about 0.0928 and the interval becomes (0.027, 0.213).
 
 ## Worked example 3: reading an interval, and when not to build one
 
@@ -206,7 +206,7 @@ The interval contains negative and positive values. Topic 3.11 explains what tha
 - **Checking the 10% condition in an experiment.** It is not needed; random assignment is what matters.
 - **Adding the two standard errors or the two margins of error.** Add the variance terms under one square root.
 - **"A negative endpoint is impossible."** The parameter is a difference, so negative values are possible.
-- **Using a t critical value.** Intervals for proportions use z*.
+- **Using a t critical value.** Intervals for proportions use z\*.
 
 ## Where this leads
 

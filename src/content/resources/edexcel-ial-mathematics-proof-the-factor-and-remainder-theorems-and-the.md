@@ -219,6 +219,7 @@ Note the minus signs. For centre (3, −5) the brackets are (x − 3) and (y + 5
   <figcaption>Completing the square in x²+y²+6x−8y+9=0 gives (x+3)²+(y−4)²=16. The centre is (−3,4) and the radius is 4. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:maths-b24-circle-completing-square-centre-radius -->
+
  x² + y² + 6x − 8y + 9 = 0. State its centre and radius.
 
 Complete the square in x and in y.

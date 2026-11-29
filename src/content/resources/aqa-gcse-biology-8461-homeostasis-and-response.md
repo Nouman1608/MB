@@ -117,6 +117,7 @@ Reaction time fell by **15.6%**.
   <!-- marlbridge-diagram:complete-bio-brain-midline --><a href="/images/learning/biology/complete-bio-brain-midline.svg" aria-label="Open full-size diagram: Brain regions: include the hypothalamus and pituitary" title="Brain regions: include the hypothalamus and pituitary"><img src="/images/learning/biology/complete-bio-brain-midline.svg" width="1528" height="871" alt="A simplified sagittal brain labels cerebrum, cerebellum, medulla, hypothalamus and pituitary. The hypothalamus is above the pituitary; the cerebellum is posterior to the brainstem." title="Brain regions: include the hypothalamus and pituitary" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a>
   <figcaption>Approximate sagittal brain locations: cerebrum, cerebellum, medulla, hypothalamus and pituitary. Select the diagram to enlarge it.</figcaption>
 </figure>
+
 Identify three regions on a diagram:
 
 - **Cerebral cortex** -- the large outer layer: consciousness, intelligence, memory and language.

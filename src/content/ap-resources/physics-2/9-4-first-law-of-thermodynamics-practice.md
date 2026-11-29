@@ -151,7 +151,7 @@ Two identical samples of gas start in the same state, pressure P₀ and volume V
 | Point | What earns it |
 |---|---|
 | 1 | Sketch: both curves start at the same point and go to 2V₀, with the adiabatic curve steeper and ending lower, both labelled |
-| 1 | Identifies sample 1 as having the larger |W| **because** its curve lies higher, so the area under it is larger |
+| 1 | Identifies sample 1 as having the larger \|W\| **because** its curve lies higher, so the area under it is larger |
 | 1 | Sample 1: ΔU = 0 so Q = −W, which is positive |
 | 1 | Sample 2: Q = 0 so ΔU = W < 0, and its temperature falls |
 | 1 | Concludes sample 1 ends at the higher temperature, linked to the ΔU values (or to the final pressures at the same volume, using PV = nRT) |

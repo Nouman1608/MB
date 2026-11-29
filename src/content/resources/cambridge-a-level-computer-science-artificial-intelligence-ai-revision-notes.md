@@ -27,7 +27,7 @@ featured: false
 reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379)."
 ---
 
-Topic 18 Artificial Intelligence (AI) covers how graphs help AI find routes (using Dijkstra's algorithm and A*), how artificial neural networks support machine learning, the categories of machine learning (supervised, unsupervised, reinforcement and deep learning) and why each is used, and back-propagation and regression. In Cambridge International AS & A Level Computer Science 9618 it is examined in Paper 3, where you trace searches on a given graph but are not asked to write the algorithms.
+Topic 18 Artificial Intelligence (AI) covers how graphs help AI find routes (using Dijkstra's algorithm and A\*), how artificial neural networks support machine learning, the categories of machine learning (supervised, unsupervised, reinforcement and deep learning) and why each is used, and back-propagation and regression. In Cambridge International AS & A Level Computer Science 9618 it is examined in Paper 3, where you trace searches on a given graph but are not asked to write the algorithms.
 
 Related: [Artificial Intelligence study guide](/resources/cambridge-a-level-computer-science-artificial-intelligence-ai-study-guide/) · [AI practice questions](/resources/cambridge-a-level-computer-science-artificial-intelligence-ai-practice/) · [Computer Science course hub](/boards/cambridge/a-level/computer-science/)
 
@@ -35,7 +35,7 @@ Related: [Artificial Intelligence study guide](/resources/cambridge-a-level-comp
 
 | Section | Candidates should be able to |
 |---|---|
-| 18.1 | Show understanding of how graphs can be used to aid AI: the purpose and structure of a graph; use A* and Dijkstra's algorithms to perform searches on a graph (writing the algorithms is not required) |
+| 18.1 | Show understanding of how graphs can be used to aid AI: the purpose and structure of a graph; use A\* and Dijkstra's algorithms to perform searches on a graph (writing the algorithms is not required) |
 | 18.1 | Show understanding of how artificial neural networks have helped with machine learning |
 | 18.1 | Show understanding of deep learning, machine learning and reinforcement learning and the reasons for using them, including the categories supervised and unsupervised learning |
 | 18.1 | Show understanding of back propagation of errors and regression methods in machine learning |
@@ -47,7 +47,7 @@ The social, economic and environmental impact of AI is AS content in Topic 7.
 | Term | Definition |
 |---|---|
 | Graph | A set of nodes (vertices) joined by edges; edges may be weighted and/or directed |
-| Heuristic | An estimate of the cost from a node to the goal, used by A* |
+| Heuristic | An estimate of the cost from a node to the goal, used by A\* |
 | Machine learning | A system improves its performance at a task by learning from data, rather than following fixed rules for every case |
 | Supervised learning | Learning from labelled data (inputs with the correct outputs) to predict outputs for new inputs |
 | Unsupervised learning | Finding patterns or groups in unlabelled data |
@@ -60,9 +60,9 @@ The social, economic and environmental impact of AI is AS content in Topic 7.
 
 A graph is an abstraction of a real problem: places as nodes and routes as edges, with weights for distance, time or cost. AI uses graphs to model maps (satnav, delivery routes), game worlds and robot paths, social and computer networks, and states of a problem, then searches the graph for the best route or solution.
 
-## Dijkstra versus A*
+## Dijkstra versus A\*
 
-| | Dijkstra | A* |
+| | Dijkstra | A\* |
 |---|---|---|
 | Chooses next | Unvisited node with the smallest distance from the start (g) | Open node with the smallest f = g + h |
 | Uses a heuristic? | No | Yes: h estimates the cost to the goal |
@@ -79,7 +79,7 @@ A graph is an abstraction of a real problem: places as nodes and routes as edges
   <figcaption>A* expands the node with the lowest f = g + h.</figcaption>
 </figure>
 
-## Worked example: Dijkstra and A* on the same graph
+## Worked example: Dijkstra and A\* on the same graph
 
 Edges: S–A 3, S–B 6, S–E 4, A–B 2, A–C 7, B–C 3, B–D 8, C–D 2, C–T 9, D–T 4, E–T 20. Find the shortest route from S to T.
 
@@ -97,7 +97,7 @@ Edges: S–A 3, S–B 6, S–E 4, A–B 2, A–C 7, B–C 3, B–D 8, C–D 2, C
 
 Route (follow predecessors back): S → A → B → C → D → T, cost 14.
 
-**A*** with heuristic h: S 10, A 9, B 7, C 5, D 4, E 15, T 0.
+**A\*** with heuristic h: S 10, A 9, B 7, C 5, D 4, E 15, T 0.
 
 | Expand | Open nodes after expanding (f = g + h) |
 |---|---|
@@ -108,7 +108,7 @@ Route (follow predecessors back): S → A → B → C → D → T, cost 14.
 | D (14) | T 14 + 0 = 14, E 19 |
 | T (14) | Goal reached |
 
-Same route and cost, but A* never expands E, because its high heuristic shows it leads away from the goal. Dijkstra expanded E at step 3.
+Same route and cost, but A\* never expands E, because its high heuristic shows it leads away from the goal. Dijkstra expanded E at step 3.
 
 ## How have neural networks helped machine learning?
 
@@ -155,7 +155,7 @@ Regression finds the relationship between input variables and a **numerical** ou
 ## Common mistakes and exam traps
 
 - Choosing the neighbour with the cheapest single edge in Dijkstra, instead of the unvisited node with the smallest total distance.
-- Using h alone in A*; the node chosen has the lowest g + h.
+- Using h alone in A\*; the node chosen has the lowest g + h.
 - Forgetting to give the final route as well as the cost.
 - Swapping supervised (labelled) and unsupervised (unlabelled) learning.
 - Saying back-propagation sends the inputs backwards; it sends the error back to adjust the weights.
@@ -163,9 +163,9 @@ Regression finds the relationship between input variables and a **numerical** ou
 
 ## Frequently asked questions
 
-**Will I have to write Dijkstra's or A* code?** No. The 9618 syllabus says candidates will not be required to write algorithms to set up, access or search graphs. You must trace them on a graph given in the question.
+**Will I have to write Dijkstra's or A\* code?** No. The 9618 syllabus says candidates will not be required to write algorithms to set up, access or search graphs. You must trace them on a graph given in the question.
 
-**Why must an A* heuristic not overestimate?** If it overestimates, A* may ignore the node on the true shortest path because its f value looks too high, and return a longer route.
+**Why must an A\* heuristic not overestimate?** If it overestimates, A\* may ignore the node on the true shortest path because its f value looks too high, and return a longer route.
 
 **Is deep learning a separate type from supervised learning?**
 Deep learning describes the kind of model (a network with many layers). It can be trained by supervised, unsupervised or reinforcement learning.

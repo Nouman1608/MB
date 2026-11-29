@@ -90,7 +90,9 @@ Why they are significant: a decision that improves profit on paper may fail beca
   </a>
   <figcaption>A decision framework weighs relevant closure costs, stakeholder effects, ethical threats, safeguards and a justified recommendation. Select the image to enlarge it.</figcaption>
 </figure>
-<!-- /marlbridge-diagram:ac-edx-social-ethical-decision-map -->\n
+<!-- /marlbridge-diagram:ac-edx-social-ethical-decision-map -->
+
+\n
 A **stakeholder** is any person or group with an interest in the business. Each one is affected differently by the same decision.
 
 | Stakeholder | Main interest | How a cost-cutting decision might affect them |

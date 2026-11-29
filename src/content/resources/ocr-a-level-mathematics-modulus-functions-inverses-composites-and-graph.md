@@ -31,8 +31,8 @@ Use it with the [revision notes](/resources/ocr-a-level-mathematics-modulus-func
 
 | Section | Skill | Stage |
 |---|---|---|
-| 1.02l | Use the modulus function and the notation |x| to solve equations and inequalities, including the rules for |p| = |q| and for |x − c| < d | Stage 2 (A Level only) |
-| 1.02s | Sketch y = |ax + b| from the graph of y = ax + b (single modulus sign only) | Stage 2 (A Level only) |
+| 1.02l | Use the modulus function and the notation \|x\| to solve equations and inequalities, including the rules for \|p\| = \|q\| and for \|x − c\| < d | Stage 2 (A Level only) |
+| 1.02s | Sketch y = \|ax + b\| from the graph of y = ax + b (single modulus sign only) | Stage 2 (A Level only) |
 | 1.02u | Use the definition of a function: domain, range, image, mapping, one-one, many-one, one-many | Stage 2 (A Level only) |
 | 1.02v | Find and use inverse and composite functions: fg, f², f⁻¹; the condition for an inverse; its graph as a reflection in y = x | Stage 2 (A Level only) |
 | 1.02w | Describe, find equations for and sketch single transformations: stretches and translations written af(x), f(x) + a, f(x + a) and f(ax) | Stage 1 (common with AS) |
@@ -44,9 +44,9 @@ Use it with the [revision notes](/resources/ocr-a-level-mathematics-modulus-func
 
 | If you have | Use |
 |---|---|
-| |p| = |q| | square both sides: p² = q² |
-| |x − c| < d (d > 0) | c − d < x < c + d |
-| |x − c| > d | x < c − d or x > c + d |
+| \|p\| = \|q\| | square both sides: p² = q² |
+| \|x − c\| < d (d > 0) | c − d < x < c + d |
+| \|x − c\| > d | x < c − d or x > c + d |
 
 **Example 1.** Solve |x − 6| = 3x − 2.
 

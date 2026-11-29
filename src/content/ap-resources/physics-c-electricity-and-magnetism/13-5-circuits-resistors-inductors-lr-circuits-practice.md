@@ -204,7 +204,7 @@ A battery of emf ℰ, a switch and a resistor R₁ are connected in series to ju
 **(a)** Junction P: the current in R₁ is I₁ = I_L + I₂. Loop through R₂ and L: I₂R₂ = L dI_L/dt, so I₂ = (L/R₂) dI_L/dt. Outer loop through the battery, R₁ and L: ℰ = I₁R₁ + L dI_L/dt. Substitute I₁:
 ℰ = R₁I_L + (R₁L/R₂) dI_L/dt + L dI_L/dt = **R₁I_L + L(1 + R₁/R₂) dI_L/dt**.
 
-**(b)** dI_L/dt = (ℰ/(R₁τ))e^(−t/τ). Substituting: R₁I_L + L(1 + R₁/R₂) dI_L/dt = ℰ − ℰe^(−t/τ) + [L(R₁ + R₂)/(R₂τ)](ℰ/R₁)e^(−t/τ). This equals ℰ for all t only if L(R₁ + R₂)/(R₁R₂τ) = 1, so
+**(b)** dI_L/dt = (ℰ/(R₁τ))e^(−t/τ). Substituting: R₁I_L + L(1 + R₁/R₂) dI_L/dt = ℰ − ℰe^(−t/τ) + \[L(R₁ + R₂)/(R₂τ)](ℰ/R₁)e^(−t/τ). This equals ℰ for all t only if L(R₁ + R₂)/(R₁R₂τ) = 1, so
 **τ = L(R₁ + R₂)/(R₁R₂) = L/R_p**, where R_p = R₁R₂/(R₁ + R₂) is R₁ and R₂ in parallel. Also I_L(0) = 0, as required.
 
 **(c)** As R₂ → ∞, (R₁ + R₂)/R₂ → 1, so τ → L/R₁, the series LR result. Physically, a very large R₂ carries almost no current, leaving a single loop.

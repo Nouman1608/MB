@@ -61,7 +61,7 @@ Data: G = 6.67 × 10⁻¹¹ N m² kg⁻²; GM(Earth) = 3.98 × 10¹⁴ N m² kg�
 | E(p) = mV = −GMm/r | Gravitational potential energy |
 | g = −ΔV/Δr | Field strength from potential gradient |
 | ΔV = area under g-r graph | Potential difference from a field graph |
-| Energy to infinity = m|V| | Removing a mass completely from a point |
+| Energy to infinity = m\|V\| | Removing a mass completely from a point |
 
 ## Graphs
 

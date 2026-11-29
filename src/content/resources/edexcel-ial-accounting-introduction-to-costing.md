@@ -59,7 +59,9 @@ Prudence and consistency, which sit behind inventory valuation, are explained in
   </a>
   <figcaption>A costing map links inventory valuation, labour remuneration, overhead absorption and job-cost build-up. Select the image to enlarge it.</figcaption>
 </figure>
-<!-- /marlbridge-diagram:ac-edx-introduction-to-costing-map -->\n
+<!-- /marlbridge-diagram:ac-edx-introduction-to-costing-map -->
+
+\n
 - **FIFO (first in, first out)** assumes the oldest units are issued first. Closing inventory is valued at the most recent prices.
 - **LIFO (last in, first out)** assumes the newest units are issued first. Closing inventory is valued at the oldest prices. LIFO is not permitted under the international standard on inventories (IAS 2), so a business reporting under international standards cannot use it in its published financial statements.
 - **NRV** is the estimated selling price less the costs to complete and sell the item. Inventory is valued at the **lower of cost and NRV**, which applies prudence.

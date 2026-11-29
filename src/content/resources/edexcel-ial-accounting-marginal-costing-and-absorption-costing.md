@@ -52,7 +52,9 @@ Overhead absorption rates come from the [Unit 1 costing guide](/resources/edexce
   </a>
   <figcaption>A worked comparison shows Ostrell’s $18 marginal and $26 absorption production costs and the $12,000 closing-inventory difference. Select the image to enlarge it.</figcaption>
 </figure>
-<!-- /marlbridge-diagram:ac-edx-marginal-vs-absorption-costing -->\n
+<!-- /marlbridge-diagram:ac-edx-marginal-vs-absorption-costing -->
+
+\n
 Both methods charge direct materials, direct labour and variable production overhead to each unit. They differ over **fixed production overhead**.
 
 - **Marginal costing** charges each unit with its variable production costs only. Fixed production overhead is a **period cost**: the whole amount is written off against that period's profit.

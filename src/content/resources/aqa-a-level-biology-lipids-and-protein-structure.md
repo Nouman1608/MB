@@ -159,6 +159,7 @@ Ethanol is needed because lipids do not dissolve in water. Keep ethanol away fro
   <!-- marlbridge-diagram:biology-amino-acid-peptide-bond --><a href="/images/learning/biology/biology-amino-acid-peptide-bond.svg" aria-label="Open full-size diagram: Amino-acid structure and peptide-bond formation" title="Amino-acid structure and peptide-bond formation"><img src="/images/learning/biology/biology-amino-acid-peptide-bond.svg" width="1600" height="1050" alt="Amino-acid structure and peptide-bond formation. Two general neutral-form amino acids join by condensation. A carboxyl OH and an amino H leave as water; the carbonyl carbon bonds to nitrogen to make the peptide linkage –CO–NH–. A companion short polypeptide schematic marks the free N and C termini and sequence backbone. R groups vary; this is not a stereochemical molecular model." title="Amino-acid structure and peptide-bond formation" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a>
   <figcaption>General amino-acid structure and the formation of a peptide bond between amino acids. Select the diagram to enlarge it.</figcaption>
 </figure>
+
 Proteins are polymers whose monomers are **amino acids**. Every amino acid has the same general structure around a central carbon.
 
 ```

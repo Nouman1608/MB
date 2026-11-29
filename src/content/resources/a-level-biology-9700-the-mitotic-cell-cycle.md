@@ -58,6 +58,7 @@ This topic uses the nucleus, centrioles and microtubules from [Cell structure](/
   <!-- marlbridge-diagram:biology-chromosome-telomere-structure --><a href="/images/learning/biology/biology-chromosome-telomere-structure.svg" aria-label="Open full-size diagram: Chromosome structure and telomere protection" title="Chromosome structure and telomere protection"><img src="/images/learning/biology/biology-chromosome-telomere-structure.svg" width="1600" height="1050" alt="Chromosome structure and telomere protection. Panel A labels the sister chromatids, centromere, telomere ends and DNA wrapped around histones. Panel B gives a simplified before/after end-replication schematic in which repeat-rich telomere DNA shortens before adjacent genes are lost. It is explicitly simplified and does not depict detailed strand-specific replication or telomerase." title="Chromosome structure and telomere protection" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a>
   <figcaption>Chromosome structure and telomere protection: DNA is packaged with histones, sister chromatids meet at a centromere, and telomere repeats buffer chromosome ends. Select the diagram to enlarge it.</figcaption>
 </figure>
+
 The syllabus limits you to five features.
 
 - **DNA**: each chromatid contains one very long DNA molecule.

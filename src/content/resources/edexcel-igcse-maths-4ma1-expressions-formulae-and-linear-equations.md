@@ -181,6 +181,7 @@ x = (4y + 5)/3       (divide by 3)
   <figcaption>A trapezium with parallel sides a=5 cm and b=9 cm has area A=42 cm². From A=½(a+b)h, multiply by 2 and divide by a+b to get h=2A/(a+b)=84/14=6 cm. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:maths-b26-trapezium-height-subject-rearrangement -->
+
 , then find h when A = 42, a = 5 and b = 9.
 
 ```

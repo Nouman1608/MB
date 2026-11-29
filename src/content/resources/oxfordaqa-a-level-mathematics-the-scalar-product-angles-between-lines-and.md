@@ -34,7 +34,7 @@ You need to write a line as r = a + tb. Vector equations of lines, intersections
 
 | Spec content (P2.10) | You must be able to | Stage |
 |---|---|---|
-| The scalar product | Evaluate (x, y, z).(a, b, c) = xa + yb + zc and use |u||v|cos θ | A-level, Unit P2 |
+| The scalar product | Evaluate (x, y, z).(a, b, c) = xa + yb + zc and use \|u\|\|v\|cos θ | A-level, Unit P2 |
 | Angle between two lines | Use direction vectors and the scalar product | A-level, Unit P2 |
 | Foot of the perpendicular | Find its coordinates from a point to a line | A-level, Unit P2 |
 | Perpendicular distance | Find the distance from a point to a line | A-level, Unit P2 |
