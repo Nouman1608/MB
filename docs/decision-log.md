@@ -17087,3 +17087,12 @@ Owner chose to skip hidden drafts in `scripts/check-duplicate-resource-scope.mjs
 - **Tests.** `functions/api/__tests__/enquiry-validation.test.mjs` and `enquiry-resend-integration.test.mjs` (in `test:api`).
 - **Not done.** No full build and no `astro check` (out of memory on this host); the form has not been seen rendered.
 
+## D-552 - Floating WhatsApp button placement (29 Nov 2026)
+
+- **Problem.** A design audit of marlbridge.com at 390x844 found the fixed WhatsApp button covering the homepage hero's last proof line ("WhatsApp replies within an hour… email the same day"). At the end of every page it also rested on the footer's bottom-right row, which holds "Cookie Settings", at any width below about 1,320px. From 640px up it covered the cookie banner's Accept button, because the banner only leaves room for it on phones (D-439).
+- **Hero.** A section marked `data-whatsapp-fab-hide` hides the button while that section is behind the button's corner (an IntersectionObserver on the bottom 96px of the viewport, rebuilt on resize). Only `HomeHero.astro` is marked. The hero already has its own trial and resources buttons. Hidden means `visibility: hidden`, so it also leaves the tab order. On a page with a marked section, a global style keeps the button hidden until the script has measured, so it never flashes over the hero; without JavaScript the homepage shows no floating button (other pages are unaffected, and the hero's trial button still works).
+- **Footer.** The footer's inner padding is `pb-24` below 1320px (was `pb-8`), so the button can rest under the last row. From 1320px the container's right edge clears it and `pb-8` returns.
+- **Cookie banner.** From 640px the button rises above the banner by the banner's height (`--mb-fab-lift`, set by a ResizeObserver on `[data-consent-banner]`, 0 once it is hidden or removed). Phones keep the D-439 layout.
+- **Motion.** The button fades and drops 12px over 200ms when it hides. The global reduced-motion rule makes that instant.
+- **Unchanged.** Size, colour, label, prefilled message and GA4 `whatsapp_click` tracking.
+
