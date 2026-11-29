@@ -1,6 +1,6 @@
 ---
-title: "OCR GCSE Economics (J205) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "J205 Past Papers, Grade Thresholds & Examiner Reports"
+title: "OCR GCSE Economics (J205): Grade Thresholds and Examiner Report Notes"
+seoTitle: "J205 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "economics"
 level: ["gcse"]

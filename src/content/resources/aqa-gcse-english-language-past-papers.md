@@ -1,6 +1,6 @@
 ---
-title: "AQA GCSE English Language (8700) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "8700 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA GCSE English Language (8700): Grade Thresholds and Examiner Report Notes"
+seoTitle: "8700 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "english"
 level: ["gcse"]

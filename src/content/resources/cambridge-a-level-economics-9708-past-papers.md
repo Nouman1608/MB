@@ -1,6 +1,6 @@
 ---
-title: "Cambridge International AS & A Level Economics (9708) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "9708 Past Papers, Grade Thresholds & Examiner Reports"
+title: "Cambridge International AS & A Level Economics (9708): Grade Thresholds and Examiner Report Notes"
+seoTitle: "9708 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "economics"
 level: ["a-levels"]

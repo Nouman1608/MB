@@ -1,6 +1,6 @@
 ---
-title: "AQA GCSE English Literature (8702) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "8702 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA GCSE English Literature (8702): Grade Thresholds and Examiner Report Notes"
+seoTitle: "8702 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "english-literature"
 level: ["gcse"]

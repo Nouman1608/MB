@@ -1,6 +1,6 @@
 ---
-title: "AQA GCSE World History (8145) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "8145 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA GCSE World History (8145): Grade Thresholds and Examiner Report Notes"
+seoTitle: "8145 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "world-history"
 level: ["gcse"]

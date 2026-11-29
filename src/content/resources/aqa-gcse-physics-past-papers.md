@@ -1,6 +1,6 @@
 ---
-title: "AQA GCSE Physics (8463) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "8463 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA GCSE Physics (8463): Grade Thresholds and Examiner Report Notes"
+seoTitle: "8463 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "physics"
 level: ["gcse"]

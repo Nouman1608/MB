@@ -1,6 +1,6 @@
 ---
-title: "AQA A-Level Biology (7402) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "7402 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA A-Level Biology (7402): Grade Thresholds and Examiner Report Notes"
+seoTitle: "7402 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "biology"
 level: ["a-levels"]

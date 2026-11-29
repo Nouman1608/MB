@@ -1,6 +1,6 @@
 ---
-title: "AQA A Level Physics (7408) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "7408 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA A Level Physics (7408): Grade Thresholds and Examiner Report Notes"
+seoTitle: "7408 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "physics"
 level: ["a-levels"]

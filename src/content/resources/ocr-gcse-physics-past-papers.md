@@ -1,6 +1,6 @@
 ---
-title: "OCR GCSE Physics A (J249) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "J249 Past Papers, Grade Thresholds & Examiner Reports"
+title: "OCR GCSE Physics A (J249): Grade Thresholds and Examiner Report Notes"
+seoTitle: "J249 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "physics"
 level: ["gcse"]

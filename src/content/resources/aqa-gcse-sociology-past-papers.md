@@ -1,6 +1,6 @@
 ---
-title: "AQA GCSE Sociology (8192) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "8192 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA GCSE Sociology (8192): Grade Thresholds and Examiner Report Notes"
+seoTitle: "8192 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "sociology"
 level: ["gcse"]

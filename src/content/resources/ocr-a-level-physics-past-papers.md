@@ -1,6 +1,6 @@
 ---
-title: "OCR A Level Physics A (H556) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "H556 Past Papers, Grade Thresholds & Examiner Reports"
+title: "OCR A Level Physics A (H556): Grade Thresholds and Examiner Report Notes"
+seoTitle: "H556 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "physics"
 level: ["a-levels"]

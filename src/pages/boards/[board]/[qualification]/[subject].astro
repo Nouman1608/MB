@@ -715,10 +715,10 @@ const jsonLd = [
         )}
         {/* 29 Nov 2026: every course page says where its past papers are. With
             library entries it links the course's past-paper library; without,
-            it says none is hosted yet and links the board's own page. */}
+            it says Marlbridge does not host papers (D-549a) and links the board's own page. */}
         <div class="m-0" data-hub-past-papers-status={hubPastPapers ? 'library' : 'none'}><dt class="m-0 mb-label text-teal-700">Past papers</dt><dd class="m-0 mt-1 text-ink">{hubPastPapers
           ? <a href={hubPastPapers.href} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">Past-paper library: {hubPastPapers.detail}</a>
-          : <>Not yet in the Marlbridge library{syllabus && <> — see <a href={syllabus.officialUrl} rel="nofollow noopener" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{c.board}'s page for {syllabus.code}</a></>}</>}</dd></div>
+          : <>Marlbridge doesn't host past papers{syllabus && <> — get them from <a href={syllabus.officialUrl} rel="nofollow noopener" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{c.board}'s page for {syllabus.code}</a></>}</>}</dd></div>
         {thresholdGuides.length > 0 && (
           <div class="m-0" data-hub-threshold-guides><dt class="m-0 mb-label text-teal-700">{thresholdsLabel}</dt><dd class="m-0 mt-1 text-ink">{thresholdGuides.map((g, i) => <>{i > 0 && ' · '}<a href={routes.resource(g.id)} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{thresholdGuides.length > 1 ? g.data.title.replace(/^.*?:\s*/, '') : "Marlbridge's notes by series"}</a></>)}</dd></div>
         )}

@@ -8,7 +8,7 @@ repository.
 
 The manifest is empty, so the site has no past-paper library page or sitemap URL yet. They appear when
 the first entry is added and the site is rebuilt. Until then each course page's "About this course" box
-says "Past papers: Not yet in the Marlbridge library" and links the board's own page for the syllabus.
+says "Past papers: Marlbridge doesn't host past papers" (owner decision D-549a) and links the board's own page for the syllabus.
 
 ## What a course gets once it has entries (grid, 29 Nov 2026)
 

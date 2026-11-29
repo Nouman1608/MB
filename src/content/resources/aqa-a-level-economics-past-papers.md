@@ -1,6 +1,6 @@
 ---
-title: "AQA A Level Economics (7136) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "7136 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA A Level Economics (7136): Grade Thresholds and Examiner Report Notes"
+seoTitle: "7136 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "economics"
 level: ["a-levels"]

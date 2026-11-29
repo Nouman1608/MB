@@ -1,6 +1,6 @@
 ---
-title: "Cambridge O Level Chemistry (5070) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "5070 Past Papers, Grade Thresholds & Examiner Reports"
+title: "Cambridge O Level Chemistry (5070): Grade Thresholds and Examiner Report Notes"
+seoTitle: "5070 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "chemistry"
 level: ["o-levels"]

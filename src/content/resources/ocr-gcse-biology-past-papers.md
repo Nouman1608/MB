@@ -1,6 +1,6 @@
 ---
-title: "OCR GCSE Biology A (J247) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "J247 Past Papers, Grade Thresholds & Examiner Reports"
+title: "OCR GCSE Biology A (J247): Grade Thresholds and Examiner Report Notes"
+seoTitle: "J247 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "biology"
 level: ["gcse"]

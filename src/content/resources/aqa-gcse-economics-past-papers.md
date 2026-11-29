@@ -1,6 +1,6 @@
 ---
-title: "AQA GCSE Economics (8136) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "8136 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA GCSE Economics (8136): Grade Thresholds and Examiner Report Notes"
+seoTitle: "8136 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "economics"
 level: ["gcse"]

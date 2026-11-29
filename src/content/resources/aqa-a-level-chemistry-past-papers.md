@@ -1,6 +1,6 @@
 ---
-title: "AQA A Level Chemistry (7405) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "7405 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA A Level Chemistry (7405): Grade Thresholds and Examiner Report Notes"
+seoTitle: "7405 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "chemistry"
 level: ["a-levels"]

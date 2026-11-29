@@ -1,6 +1,6 @@
 ---
-title: "OxfordAQA A Level Chemistry (9620) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "9620 Past Papers, Grade Thresholds & Examiner Reports"
+title: "OxfordAQA A Level Chemistry (9620): Grade Thresholds and Examiner Report Notes"
+seoTitle: "9620 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "chemistry"
 level: ["a-levels"]
