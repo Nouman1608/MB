@@ -101,7 +101,8 @@ export const TUITION_FAQS: readonly { question: string; answer: string }[] = [
   },
   {
     question: 'When do I start paying?',
-    answer: `${PRICING_TERMS.billing} ${PRICING_TERMS.enrolmentFee}`,
+    // D-550b: when the first group invoice is due, and when one-to-one is invoiced.
+    answer: `${PRICING_TERMS.billing} ${PRICING_TERMS.invoicing.firstGroupInvoice} ${PRICING_TERMS.invoicing.oneToOne} ${PRICING_TERMS.enrolmentFee}`,
   },
   {
     question: 'What if I need to stop?',

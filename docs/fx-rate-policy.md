@@ -54,6 +54,12 @@ if the currency market moves — Marlbridge does not want its fees drifting day 
 rates, and a converted price only changes when someone deliberately updates it, exactly like any
 other fee change.
 
+**Update, 29 Nov 2026, 22:45 PKT (D-550a).** Malaysia (MYR), Singapore (SGD) and Europe (EUR) are
+no longer conversions in any table. The owner set every fee for them directly: group, one-to-one,
+IB and AP/OCR/OxfordAQA one-to-one. They are labelled "Set by Marlbridge", get no drift check, and
+`scripts/validate-fx-policy.mjs` holds them in `OWNER_SET_REGION_RATES` like the base rates. The
+MYR, SGD and EUR rows stay in `FX_RATES` as the record, but no published figure uses them.
+
 ## The FX rate snapshot
 
 `src/data/fx-policy.ts` records a snapshot of PKR-per-unit for each of the eight currencies

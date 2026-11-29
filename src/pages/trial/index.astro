@@ -73,7 +73,8 @@ const faqs = [
   },
   {
     question: 'What happens if I want to continue after the trial?',
-    answer: `${PRICING_TERMS.billing} ${PRICING_TERMS.enrolmentFee} ${PRICING_TERMS.cancellationPolicy}`,
+    // D-550b: when the first group invoice is due.
+    answer: `${PRICING_TERMS.billing} ${PRICING_TERMS.invoicing.firstGroupInvoice} ${PRICING_TERMS.enrolmentFee} ${PRICING_TERMS.cancellationPolicy}`,
   },
   {
     question: 'Where does Marlbridge teach?',

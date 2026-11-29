@@ -13,7 +13,7 @@ import {
   isIndicative, INDICATIVE_NOTE, ONE_TO_ONE_ONLY_PRICING, ONE_TO_ONE_ONLY_CONVERSIONS,
   statusLabel, PRICE_STATUS_LABEL, PRICING_LAST_VERIFIED,
   GROUP_RATE_NOTE, ONE_TO_ONE_RATE_NOTE, IB_RATE_NOTE, ONE_TO_ONE_ONLY_RATE_NOTE,
-  PRICE_STATUS_LEGEND, FEE_TIER_HEADING, ONE_TO_ONE_SAMPLE_CLASSES_PER_MONTH, ONE_TO_ONE_SAMPLE_NOTE,
+  PRICE_STATUS_LEGEND, FEE_TIER_HEADING, D550_SET_DATE, ONE_TO_ONE_SAMPLE_CLASSES_PER_MONTH, ONE_TO_ONE_SAMPLE_NOTE,
   type PriceStatus,
 } from '../../data/pricing';
 import { monthlySamples } from '../../utils/pricing/region-card';
@@ -32,8 +32,10 @@ const compareRows: [string, string, string, string][] = [
   ['Free trial', 'A real group class', 'A real one-to-one class', 'A real one-to-one class'],
   // D-517: each column states its own billing basis (per subject per month, or per class).
   // D-522: the "month you've already paid for" sentence stays in the group column only.
-  ['Paying and stopping', `${PRICING_TERMS.billingByFormat.group} ${PRICING_TERMS.cancellationPolicy}`, `${PRICING_TERMS.billingByFormat.oneToOne} ${PRICING_TERMS.cancellationPolicyOneToOne}`, `${PRICING_TERMS.billingByFormat.oneToOne} ${PRICING_TERMS.cancellationPolicyOneToOne}`],
-  ['Other countries', 'Set by Marlbridge for the Gulf, UK and Europe; indicative conversions for Malaysia, Singapore and other countries', 'Set by Marlbridge for Pakistan and US dollars; indicative conversions elsewhere', 'Set for Pakistan and US dollars; indicative conversions for the listed regions'],
+  // D-550b: when the first invoice is due, mid-month starts, pauses and one-to-one invoicing.
+  ['Paying and stopping', `${PRICING_TERMS.billingByFormat.group} ${PRICING_TERMS.invoicing.firstGroupInvoice} ${PRICING_TERMS.invoicing.midMonthStart} ${PRICING_TERMS.cancellationPolicy}`, `${PRICING_TERMS.billingByFormat.oneToOne} ${PRICING_TERMS.invoicing.oneToOne} ${PRICING_TERMS.cancellationPolicyOneToOne}`, `${PRICING_TERMS.billingByFormat.oneToOne} ${PRICING_TERMS.invoicing.oneToOne} ${PRICING_TERMS.cancellationPolicyOneToOne}`],
+  // D-550a: Malaysia, Singapore and Europe are set by Marlbridge in every table.
+  ['Other countries', 'Set by Marlbridge for the Gulf, UK, Europe, Malaysia and Singapore; an indicative US dollar conversion for other countries', 'Set by Marlbridge for Pakistan, Europe, Malaysia, Singapore and US dollars; indicative conversions for the Gulf and UK', 'Set for Pakistan, Europe, Malaysia, Singapore and US dollars; indicative conversions for the Gulf and UK'],
 ];
 const example = discountWorkedExample();
 
@@ -67,12 +69,19 @@ const faqs = [
   },
   {
     question: 'How and when do I pay, and is there a registration fee?',
-    answer: `${PRICING_TERMS.billing} We accept ${PRICING_TERMS.paymentMethods.join(' and ')}. ${PRICING_TERMS.enrolmentFee}`,
+    // D-550b: first group invoice and one-to-one invoicing.
+    answer: `${PRICING_TERMS.billing} ${PRICING_TERMS.invoicing.firstGroupInvoice} ${PRICING_TERMS.invoicing.oneToOne} We accept ${PRICING_TERMS.paymentMethods.join(' and ')}. ${PRICING_TERMS.enrolmentFee}`,
+  },
+  {
+    // D-550b -- owner, 29 Nov 2026.
+    question: 'What if my child joins part-way through a month?',
+    answer: `Group classes: ${PRICING_TERMS.invoicing.midMonthStart} One-to-one classes: ${PRICING_TERMS.invoicing.oneToOne}`,
   },
   {
     question: 'What if I need to cancel or pause?',
     // Pricing-clarity round: states the one-to-one rule too (D-522 wording), not only the monthly group rule.
-    answer: `Group classes: ${PRICING_TERMS.cancellationPolicy} One-to-one classes: ${PRICING_TERMS.billingByFormat.oneToOne} ${PRICING_TERMS.cancellationPolicyOneToOne}`,
+    // D-550b: the group answer now says when a pause takes effect; one-to-one says when it is invoiced.
+    answer: `Group classes: ${PRICING_TERMS.cancellationPolicy} One-to-one classes: ${PRICING_TERMS.billingByFormat.oneToOne} ${PRICING_TERMS.invoicing.oneToOne} ${PRICING_TERMS.cancellationPolicyOneToOne}`,
   },
   {
     question: 'My country is not listed — what do I pay?',
@@ -85,7 +94,7 @@ const faqs = [
   },
   {
     question: 'How much does IB tuition cost?',
-    answer: `IB tuition (Middle Years Programme and Diploma Programme) is priced differently from the rest of the site: ${IB_PRICING.perClass.toLocaleString('en-US')} ${IB_PRICING.currency} ${IB_PRICING.unit}, ${IB_PRICING.deliveryMode} This rate is set for ${IB_PRICING.region} (last confirmed ${IB_PRICING.verifiedDate}); indicative conversions are shown for the listed regions, and every other country pays ${IB_USD_PRICING.myp} USD (MYP) or ${IB_USD_PRICING.dp} USD (Diploma Programme) per 1-hour class. ${IB_PRICING.unsupportedRegionNote}`,
+    answer: `IB tuition (Middle Years Programme and Diploma Programme) is priced differently from the rest of the site: ${IB_PRICING.perClass.toLocaleString('en-US')} ${IB_PRICING.currency} ${IB_PRICING.unit}, ${IB_PRICING.deliveryMode} This rate is set for ${IB_PRICING.region} (last confirmed ${IB_PRICING.verifiedDate}); the Europe, Malaysia and Singapore IB fees are set by Marlbridge (${D550_SET_DATE}), indicative conversions are shown for the other listed regions, and every other country pays ${IB_USD_PRICING.myp} USD (MYP) or ${IB_USD_PRICING.dp} USD (Diploma Programme) per 1-hour class. ${IB_PRICING.unsupportedRegionNote}`,
   },
   {
     question: 'How much does one-to-one (1:1) tuition cost?',
@@ -184,7 +193,7 @@ const faq = faqNode(faqs);
         Class times, boards taught and fees for families outside Pakistan are set out on the
         {' '}<a href="/international-tutoring/" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">international online tutoring page</a>.
       </p>
-      <p class="m-0 mt-3 max-w-[62ch] text-[13px] text-ink-mute">Pricing last verified {PRICING_LAST_VERIFIED}, the most recent of the dates given in each section of this page. Group fees set by Marlbridge were last confirmed {PRICING_VERIFIED_DATE}. {PRICING_TERMS.notPermanentNote}</p>
+      <p class="m-0 mt-3 max-w-[62ch] text-[13px] text-ink-mute">Pricing last verified {PRICING_LAST_VERIFIED}, the most recent of the dates given in each section of this page. Group fees set by Marlbridge were last confirmed {PRICING_VERIFIED_DATE}; the Malaysia and Singapore group fees were set {D550_SET_DATE}. {PRICING_TERMS.notPermanentNote}</p>
     </Container>
   </Section>
 
@@ -220,7 +229,7 @@ const faq = faqNode(faqs);
       <button type="button" hidden data-region-toggle="one-to-one-fee-table" aria-controls="one-to-one-fee-table" aria-expanded="true" class={toggleBtn}>See all regions</button>
       <p class="m-0 mt-6 text-[13px] text-ink-mute">{ONE_TO_ONE_TERMS.deliveryMode}</p>
       <p class="m-0 mt-3 max-w-[62ch] text-[13px] text-ink-mute">{ONE_TO_ONE_TERMS.conversionNote} {ONE_TO_ONE_RATE_NOTE}</p>
-      <p class="m-0 mt-3 max-w-[62ch] text-[13px] text-ink-mute">Pakistan one-to-one fee last confirmed {ONE_TO_ONE_TERMS.verifiedDate}; US dollar one-to-one fee set {ONE_TO_ONE_TERMS.usdVerifiedDate}. {ONE_TO_ONE_TERMS.notPermanentNote}</p>
+      <p class="m-0 mt-3 max-w-[62ch] text-[13px] text-ink-mute">Pakistan one-to-one fee last confirmed {ONE_TO_ONE_TERMS.verifiedDate}; US dollar one-to-one fee set {ONE_TO_ONE_TERMS.usdVerifiedDate}; Europe, Malaysia and Singapore one-to-one fees set {D550_SET_DATE}. {ONE_TO_ONE_TERMS.notPermanentNote}</p>
 
       {/* Pricing-clarity round (29 Nov 2026): monthly examples so a per-class fee can be set beside a monthly group fee.
           Every amount is ONE_TO_ONE_PRICING x the class count (oneToOneMonthlyTotal); nothing is typed in. */}
@@ -283,7 +292,7 @@ const faq = faqNode(faqs);
       </div>
       <div class="mt-4 overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
         <table id="ib-fee-table" data-region-table class="w-full min-w-[360px] max-w-[560px] border-collapse text-[15px]">
-          <caption class="sr-only">IB fee per 1-hour one-to-one class, indicative conversions of the Pakistan fee for the listed regions</caption>
+          <caption class="sr-only">IB fee per 1-hour one-to-one class in other currencies, each marked as set by Marlbridge or indicative</caption>
           <thead>
             <tr class="border-b border-rule text-left">
               <th scope="col" class="py-2 pr-4 mb-label text-teal-700">Region</th>
@@ -304,7 +313,7 @@ const faq = faqNode(faqs);
       </div>
       <button type="button" hidden data-region-toggle="ib-fee-table" aria-controls="ib-fee-table" aria-expanded="true" class={toggleBtn}>See all regions</button>
       <p class="m-0 mt-3 max-w-[62ch] text-[13px] text-ink-mute">{IB_PRICING.unsupportedRegionNote} {IB_RATE_NOTE}</p>
-      <p class="m-0 mt-3 text-[13px] text-ink-mute">Pakistan and US dollar IB fees last confirmed {IB_PRICING.verifiedDate}.</p>
+      <p class="m-0 mt-3 text-[13px] text-ink-mute">Pakistan and US dollar IB fees last confirmed {IB_PRICING.verifiedDate}; Europe, Malaysia and Singapore IB fees set {D550_SET_DATE}.</p>
     </Container>
   </Section>
 
@@ -343,8 +352,8 @@ const faq = faqNode(faqs);
       </div>
       <button type="button" hidden data-region-toggle="one-to-one-only-fee-table" aria-controls="one-to-one-only-fee-table" aria-expanded="true" class={toggleBtn}>See all regions</button>
       <p class="m-0 mt-3 max-w-[62ch] text-[12.5px] text-ink-mute">AP® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this website.</p>
-      <p class="m-0 mt-3 max-w-[62ch] text-[13px] text-ink-mute">The Pakistan and US dollar fees are set by Marlbridge. The other amounts are indicative conversions of the Pakistan fee; the exact fee is confirmed in writing before any payment. {ONE_TO_ONE_ONLY_RATE_NOTE}</p>
-      <p class="m-0 mt-3 text-[13px] text-ink-mute">Pakistan and US dollar fees last confirmed {ONE_TO_ONE_ONLY_PRICING.verifiedDate}.</p>
+      <p class="m-0 mt-3 max-w-[62ch] text-[13px] text-ink-mute">The Pakistan, Europe, Malaysia, Singapore and US dollar fees are set by Marlbridge. The other amounts are indicative conversions of the Pakistan fee; the exact fee is confirmed in writing before any payment. {ONE_TO_ONE_ONLY_RATE_NOTE}</p>
+      <p class="m-0 mt-3 text-[13px] text-ink-mute">Pakistan and US dollar fees last confirmed {ONE_TO_ONE_ONLY_PRICING.verifiedDate}; Europe, Malaysia and Singapore fees set {D550_SET_DATE}.</p>
     </Container>
   </Section>
 

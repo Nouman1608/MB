@@ -308,9 +308,10 @@ export const MARKETS: readonly Market[] = [
           'Malaysia is three hours ahead of Lahore all year, so a 5:00 pm class in Kuala Lumpur is 2:00 pm in Lahore. Group class times are agreed with the families in each group and confirmed before the trial; one-to-one class times are agreed with you before the first class. ' + REPLY_HOURS,
       },
       {
-        question: 'Why are the Malaysia fees marked "indicative"?',
+        // D-550a -- owner, 29 Nov 2026: the Malaysia fees are set in ringgit (were indicative, D-297).
+        question: 'Are the Malaysia fees fixed in ringgit?',
         answer:
-          'Marlbridge has not set a separate Malaysia price. The ringgit figures are conversions of the Pakistan fee at the exchange rate recorded on the date shown, so families can see the approximate cost. The exact fee is confirmed in writing before any payment.',
+          'Yes. Marlbridge sets the Malaysia fees in ringgit: group classes per subject per month, and one-to-one and IB classes per class. They are not currency conversions, and the ringgit amount on this page is the amount you are invoiced.',
       },
       {
         question: 'Can I pay in ringgit?',
@@ -327,7 +328,8 @@ export const MARKETS: readonly Market[] = [
      * the ~21 Singapore sessions with 5 s or more of engagement, July to
      * 9 Oct 2026, mapped from their landing pages to the course pages, all
      * taught. Fees: Singapore dollar conversions of the Pakistan fee, all
-     * indicative (owner, D-416).
+     * indicative (owner, D-416), until the owner set them in Singapore
+     * dollars on 29 Nov 2026 (D-550a).
      */
     slug: 'singapore',
     cities: [],
@@ -370,12 +372,13 @@ export const MARKETS: readonly Market[] = [
       {
         question: 'My child is in an IB school in Singapore. Can Marlbridge help?',
         answer:
-          'Yes. IB Diploma tuition is available one-to-one in the subjects listed on the IB board page, and MYP tuition in Mathematics, Sciences and Language Acquisition. IB classes are 1 hour each; the Singapore dollar IB figure on this page is an indicative conversion of the Pakistan fee, confirmed in writing before any payment.',
+          'Yes. IB Diploma tuition is available one-to-one in the subjects listed on the IB board page, and MYP tuition in Mathematics, Sciences and Language Acquisition. IB classes are 1 hour each; the Singapore dollar IB fee on this page is set by Marlbridge.',
       },
       {
         question: 'What does tuition cost from Singapore?',
         answer:
-          'Fees are shown on this page in Singapore dollars. Marlbridge has not set a separate Singapore price: the figures are conversions of the Pakistan fee at the exchange rate recorded on the date shown, so you can see the approximate cost, and the exact fee is confirmed in writing before any payment.',
+          // D-550a -- owner, 29 Nov 2026: set in Singapore dollars (were indicative, D-416).
+          'Fees are shown on this page in Singapore dollars and are set by Marlbridge: group classes per subject per month, and one-to-one and IB classes per class. They are not currency conversions, and the amount shown is the amount you are invoiced.',
       },
     ],
   },
@@ -471,7 +474,8 @@ export const MARKETS: readonly Market[] = [
       {
         question: 'What does tuition cost from Europe?',
         answer:
-          'Group classes have a set Europe fee per subject per month, shown on this page in euros. One-to-one and IB prices are shown as indicative conversions of the Pakistan rate, and the exact fee is confirmed in writing before any payment.',
+          // D-550a -- owner, 29 Nov 2026: one-to-one, IB and AP/OCR are set in euros too.
+          'Group classes have a set Europe fee per subject per month, and one-to-one, IB, AP and OCR classes have a set Europe fee per class, all shown on this page in euros. They are not currency conversions, and the amount shown is the amount you are invoiced.',
       },
       {
         question: 'Which countries does this page cover?',
