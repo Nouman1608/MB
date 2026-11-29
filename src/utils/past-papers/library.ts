@@ -251,3 +251,169 @@ export function courseListing(course: LibraryCourse): ListedYear[] {
     return { year, anchor: `y${year}`, sessions, count: ofYear.length };
   });
 }
+
+// ---- the grid --------------------------------------------------------------
+//
+// Past-papers grid (29 Nov 2026): one table per course. Rows are the series
+// (year and session, newest first), columns are the papers (components) the
+// manifest lists for the course, and each cell links the question paper and
+// mark scheme (and insert, where one is listed) of that paper in that
+// series. A document the manifest does not list is shown greyed as "not yet
+// available": nothing in a row, column or cell is invented, every row and
+// column comes from at least one manifest entry.
+//
+// Examiner reports and grade thresholds are not past papers: they are kept
+// out of the grid and listed by series in a separate, separately labelled
+// part of the page (gridSupportingDocuments).
+
+/** The document types a grid cell holds, in cell order. */
+export const GRID_TYPES = ['question-paper', 'mark-scheme', 'insert'] as const satisfies readonly DocumentType[];
+/** Question paper and mark scheme are always shown in a cell, as a link or as "not yet available". */
+export const GRID_REQUIRED_TYPES = ['question-paper', 'mark-scheme'] as const satisfies readonly DocumentType[];
+/** The short label each cell link carries ("QP", "MS", "Insert"). */
+export const GRID_SHORT_LABEL: Record<(typeof GRID_TYPES)[number], string> = {
+  'question-paper': 'QP',
+  'mark-scheme': 'MS',
+  'insert': 'Insert',
+};
+/** Text for a document the manifest does not list. */
+export const NOT_YET_AVAILABLE = 'Not yet available';
+
+const isGridType = (t: DocumentType): t is (typeof GRID_TYPES)[number] => (GRID_TYPES as readonly string[]).includes(t);
+
+export interface GridColumn {
+  /** "code|paper|variant". */
+  readonly key: string;
+  /** "Paper 4, variant 2"; prefixed with the syllabus code when the course's entries carry more than one. */
+  readonly label: string;
+}
+
+export interface GridSlot {
+  readonly type: (typeof GRID_TYPES)[number];
+  /** "QP", "MS", "Insert". */
+  readonly short: string;
+  /** "Question paper". */
+  readonly label: string;
+  /** The listed document, or undefined: shown greyed as "not yet available". */
+  readonly document?: ListedDocument;
+}
+
+export interface GridCell {
+  readonly column: GridColumn;
+  /** Question paper and mark scheme always; an insert only where one is listed. */
+  readonly slots: readonly GridSlot[];
+  /** True when the manifest lists no grid document for this paper in this series. */
+  readonly empty: boolean;
+}
+
+export interface GridRow {
+  readonly year: number;
+  readonly session: SessionKey;
+  /** "June 2024". */
+  readonly label: string;
+  /** Fragment id, e.g. "june-2024" (the same ids as the earlier listing). */
+  readonly anchor: string;
+  readonly cells: readonly GridCell[];
+}
+
+export interface CourseGrid {
+  readonly columns: readonly GridColumn[];
+  /** Newest year first; within a year the latest session first, specimen papers last. */
+  readonly rows: readonly GridRow[];
+  /** How many question papers, mark schemes and inserts the grid links. */
+  readonly count: number;
+}
+
+const sessionOrderDesc = (a: SessionKey, b: SessionKey): number => {
+  if (a === 'specimen' || b === 'specimen') return a === b ? 0 : a === 'specimen' ? 1 : -1;
+  return SESSIONS[b].order - SESSIONS[a].order;
+};
+
+const paperLabelOf = (e: PastPaperEntry): string =>
+  e.paper === undefined
+    ? WHOLE_SERIES_LABEL
+    : `${e.componentWord} ${e.paper}${e.variant !== undefined ? `, variant ${e.variant}` : ''}`;
+
+function listedDocument(e: PastPaperEntry, rowLabel: string, seriesLabel: string, courseName: string): ListedDocument {
+  const docLabel = documentLabel(e.type, e.board).label;
+  const format = fileFormat(e.file);
+  return { type: e.type, label: docLabel, href: e.file, format, accessibleName: `${docLabel} (${format}), ${rowLabel}, ${seriesLabel}, ${courseName}` };
+}
+
+/**
+ * One course's question papers, mark schemes and inserts as a grid. Rows and
+ * columns are exactly the series and papers that have at least one such
+ * document in the manifest; a missing document is a slot with no document.
+ */
+export function courseGrid(course: LibraryCourse): CourseGrid {
+  const name = courseLabel(course);
+  const showCode = course.codes.length > 1;
+  const gridEntries = course.entries.filter((e) => isGridType(e.type) && e.paper !== undefined);
+  const colKey = (e: PastPaperEntry) => [e.syllabusCode, e.paper ?? '', e.variant ?? ''].join('|');
+  const rowKey = (e: PastPaperEntry) => `${e.year}|${e.session}`;
+
+  const columnFirst = new Map<string, PastPaperEntry>();
+  for (const e of gridEntries) if (!columnFirst.has(colKey(e))) columnFirst.set(colKey(e), e);
+  const columns: GridColumn[] = [...columnFirst.entries()]
+    .sort(([, x], [, y]) => naturalCompare(x.syllabusCode, y.syllabusCode) || naturalCompare(x.paper ?? '', y.paper ?? '') || naturalCompare(x.variant ?? '', y.variant ?? ''))
+    .map(([key, e]) => ({ key, label: showCode ? `${e.syllabusCode}: ${paperLabelOf(e)}` : paperLabelOf(e) }));
+
+  const rowFirst = new Map<string, PastPaperEntry>();
+  for (const e of gridEntries) if (!rowFirst.has(rowKey(e))) rowFirst.set(rowKey(e), e);
+  const rows: GridRow[] = [...rowFirst.values()]
+    .sort((a, b) => b.year - a.year || sessionOrderDesc(a.session, b.session))
+    .map((r): GridRow => {
+      const label = sessionLabel(r.session, r.year);
+      const ofRow = gridEntries.filter((e) => e.year === r.year && e.session === r.session);
+      const cells = columns.map((column): GridCell => {
+        const here = ofRow.filter((e) => colKey(e) === column.key);
+        const slots = GRID_TYPES
+          .filter((t) => (GRID_REQUIRED_TYPES as readonly string[]).includes(t) || here.some((e) => e.type === t))
+          .map((type): GridSlot => {
+            const e = here.find((x) => x.type === type);
+            return {
+              type,
+              short: GRID_SHORT_LABEL[type],
+              label: documentLabel(type, course.combination.boardSlug).label,
+              document: e ? listedDocument(e, column.label, label, name) : undefined,
+            };
+          });
+        return { column, slots, empty: here.length === 0 };
+      });
+      return { year: r.year, session: r.session, label, anchor: r.session === 'specimen' ? `specimen-${r.year}` : `${r.session}-${r.year}`, cells };
+    });
+
+  return { columns, rows, count: gridEntries.length };
+}
+
+export interface SupportingSeries {
+  /** "June 2024". */
+  readonly label: string;
+  readonly anchor: string;
+  /** Each document labelled with what it is and, where it names one, its paper. */
+  readonly documents: readonly (ListedDocument & { readonly paper?: string })[];
+}
+
+/**
+ * The course's examiner reports and grade thresholds (or boundaries), by
+ * series, newest first: kept apart from the past-papers grid and never
+ * labelled as past papers.
+ */
+export function gridSupportingDocuments(course: LibraryCourse): SupportingSeries[] {
+  const name = courseLabel(course);
+  const showCode = course.codes.length > 1;
+  const support = course.entries.filter((e) => !isGridType(e.type) || e.paper === undefined);
+  const keys = [...new Map(support.map((e) => [`${e.year}|${e.session}`, e])).values()]
+    .sort((a, b) => b.year - a.year || sessionOrderDesc(a.session, b.session));
+  return keys.map((k): SupportingSeries => {
+    const label = sessionLabel(k.session, k.year);
+    const docs = support
+      .filter((e) => e.year === k.year && e.session === k.session)
+      .sort((a, b) => DOCUMENT_TYPES[a.type].order - DOCUMENT_TYPES[b.type].order || naturalCompare(a.paper ?? '', b.paper ?? '') || naturalCompare(a.variant ?? '', b.variant ?? ''))
+      .map((e) => {
+        const paper = e.paper === undefined ? undefined : (showCode ? `${e.syllabusCode}: ${paperLabelOf(e)}` : paperLabelOf(e));
+        return { ...listedDocument(e, paper ?? WHOLE_SERIES_LABEL, label, name), paper };
+      });
+    return { label, anchor: `${k.session === 'specimen' ? `specimen-${k.year}` : `${k.session}-${k.year}`}-reports`, documents: docs };
+  });
+}

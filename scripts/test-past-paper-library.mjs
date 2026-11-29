@@ -17,7 +17,9 @@
  *   [B] The committed manifest: whatever it holds, pages exist only for
  *       courses with entries. While it is empty (as shipped) that is nothing.
  *   [C] A fixture entry, in a temporary folder: a listing by year and
- *       session, for that course and no other.
+ *       session, for that course and no other, and the past-papers grid
+ *       (rows = series, columns = papers, QP/MS per cell, a missing file
+ *       shown as not yet available, examiner reports kept out of it).
  *   [D] Broken fixtures: each rule of checkManifest() rejects its case.
  *   [E] The same fixture placed in the real manifest folder, read by the
  *       real loader and the real validator, then removed, and the folder
@@ -39,8 +41,8 @@ import { courseCodes } from '../src/utils/academic/course-codes.ts';
 import { BOARD_SESSIONS, PAST_PAPER_FILE_HOSTS, PAST_PAPER_PUBLIC_PREFIX } from '../src/data/past-papers/config.ts';
 import { COURSES_DIR, checkManifest, courseFileName, loadLibrary, readCourseFiles } from '../src/utils/past-papers/manifest.ts';
 import {
-  PAST_PAPERS_INDEX_PATH, courseLibrary, courseListing, courseStaticPaths, hubLibraryLink, indexStaticPaths,
-  libraryCourses, libraryPaths, pastPapersCoursePath,
+  PAST_PAPERS_INDEX_PATH, NOT_YET_AVAILABLE, courseGrid, courseLibrary, courseListing, courseStaticPaths, gridSupportingDocuments,
+  hubLibraryLink, indexStaticPaths, libraryCourses, libraryPaths, pastPapersCoursePath,
 } from '../src/utils/past-papers/library.ts';
 
 let passed = 0;
@@ -150,7 +152,21 @@ try {
   check(same(rows[0].documents.map((d) => d.label), ['Question paper', 'Mark scheme']) && rows[1].documents[0].label === 'Examiner report', 'each link is labelled with what the document is');
   const names = listing.flatMap((y) => y.sessions.flatMap((s) => s.papers.flatMap((p) => p.documents.map((d) => d.accessibleName))));
   check(new Set(names).size === names.length && names.every((n) => n.includes(fc.board) && n.includes(code)), 'every link has its own accessible name, which names the board and the syllabus code');
-  const wording = JSON.stringify([link, listing]);
+  const grid = courseGrid(libraryCourses(entries)[0]);
+  check(same(grid.columns.map((c) => c.label), ['Paper 2', 'Paper 4, variant 2']), 'the grid has one column per paper the manifest lists, in order');
+  check(same(grid.rows.map((r) => r.label), listing.flatMap((y) => y.sessions.map((x) => x.label))) && grid.rows.length === 2, 'the grid has one row per series, newest first, and only series with a paper listed');
+  const cell = (r, c) => grid.rows[r].cells[c];
+  const slotHref = (r, c, t) => cell(r, c).slots.find((x) => x.type === t)?.document?.href;
+  check(cell(0, 1).empty === false && slotHref(0, 1, 'question-paper') === fileUrl('qp-4-2.pdf') && slotHref(0, 1, 'mark-scheme') === fileUrl('ms-4-2.pdf'), 'a cell links the question paper and mark scheme listed for it');
+  check(cell(0, 0).empty === true && cell(1, 1).empty === true, 'a paper with nothing listed in a series is an empty cell (not yet available), not an invented link');
+  check(slotHref(1, 0, 'question-paper') === fileUrl('qp-2-2023.pdf') && cell(1, 0).slots.some((x) => x.type === 'mark-scheme' && x.document === undefined), 'a listed question paper with no mark scheme shows the mark scheme as not yet available');
+  check(cell(0, 1).slots.map((x) => x.short).join(' ') === 'QP MS', 'cell links are labelled QP and MS');
+  check(grid.count === 3 && !grid.rows.some((r) => r.cells.some((c) => c.slots.some((x) => x.document?.type === 'examiner-report'))), 'the examiner report is not in the grid');
+  const support = gridSupportingDocuments(libraryCourses(entries)[0]);
+  check(support.length === 1 && support[0].documents.length === 1 && support[0].documents[0].type === 'examiner-report', 'the examiner report is listed apart, by series');
+  check(same(courseGrid({ ...libraryCourses(entries)[0], entries: [entries[2]] }).rows, []), 'a course with only examiner reports has an empty grid (no rows or columns invented)');
+  check(NOT_YET_AVAILABLE === 'Not yet available', 'the missing-file text is "Not yet available"');
+  const wording = JSON.stringify([link, listing, grid, support]);
   check(!/\b(official|free)\b/i.test(wording), 'no generated label says "official" or "free"');
 } finally {
   rmSync(tmp, { recursive: true, force: true });
