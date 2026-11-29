@@ -41,6 +41,11 @@ These notes condense section 12.2, Acid–base titrations, of the Cambridge O Le
 7. Stop at the first permanent colour change; read the burette.
 8. Rough titration first, then repeat until results are concordant (within 0.10 cm³).
 
+<figure class="topic-figure">
+  <img src="/images/learning/chemistry/chem-5070-titration-apparatus.svg" width="900" height="990" alt="A burette of acid, scale 0 at the top to 50 at the bottom, held in a clamp on a clamp stand above a conical flask of alkali and indicator on a white tile. Beside it, a volumetric pipette with a pipette filler, filled to its line, delivers exactly 25.0 cm3 of alkali. An inset shows the burette read at eye level at the bottom of the meniscus." loading="lazy">
+  <figcaption>Titration set-up: pipette the alkali into the flask, add acid from the burette over a white tile, read the burette at eye level.</figcaption>
+</figure>
+
 ## Why each technique point matters
 
 | Technique | What goes wrong without it |

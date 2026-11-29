@@ -33,6 +33,11 @@ These notes condense section 1.2, Diffusion, of the Cambridge O Level Chemistry 
 - When the mixture is uniform, particles still move, but there is **no net movement**.
 - Diffusing particles **collide** with other particles and change direction, so overall spreading is much slower than the particles' speed.
 
+<figure class="topic-figure">
+  <img src="/images/learning/chemistry/chem-5070-diffusion-particles.svg" width="900" height="648" alt="Two boxes of gas particles. At the start, diffusing particles such as bromine are crowded on the left (higher concentration) among air particles, and a dashed zig-zag shows one particle's random path. An arrow shows net movement from higher to lower concentration. Later, the diffusing particles are evenly spread: they still move, but there is no net movement." loading="lazy">
+  <figcaption>Random motion of particles gives net movement from higher to lower concentration until the mixture is even.</figcaption>
+</figure>
+
 ## Rate of diffusion
 
 | Factor | Change | Effect on rate | Particle reason |
@@ -66,6 +71,11 @@ Gases with equal Mr (N₂ and CO, both 28) diffuse at the same rate at the same 
 - Ring forms **nearer the HCl end**: NH₃ (Mr 17) diffuses faster than HCl (Mr 36.5).
 - Ring takes minutes: molecules collide with air molecules in the tube.
 - Ends sealed: no gas escapes, no draughts, and the gases are harmful.
+
+<figure class="topic-figure">
+  <img src="/images/learning/chemistry/chem-5070-ammonia-hcl-diffusion-tube.svg" width="900" height="558" alt="A sealed glass tube with cotton wool soaked in ammonia solution at the left end and in hydrochloric acid at the right end. A white ring of ammonium chloride forms nearer the hydrochloric acid end, because ammonia (Mr 17) travels further than hydrogen chloride (Mr 36.5) in the same time. Equation: NH3(g) + HCl(g) -> NH4Cl(s)." loading="lazy">
+  <figcaption>The white NH4Cl ring forms nearer the HCl end: lighter ammonia molecules diffuse faster.</figcaption>
+</figure>
 
 **Bromine in gas jars.** Brown bromine vapour spreads into an upper jar of air until the colour is even throughout both jars.
 

@@ -33,6 +33,11 @@ These notes condense section 2.4, Ion and ionic bonds, of the Cambridge O Level 
 - **Ionic lattice**: a giant, regular arrangement of alternating positive and negative ions.
 - Ionic bonds form between **metals** and **non-metals**, by **electron transfer** from metal to non-metal.
 
+<figure class="topic-figure">
+  <img src="/images/learning/chemistry/chem-5070-nacl-giant-ionic-lattice.svg" width="900" height="648" alt="One layer of the sodium chloride lattice: small Na+ ions and larger Cl- ions alternate along every row and column, so each ion is surrounded by ions of the opposite charge, with strong electrostatic attractions in all directions. Arrows show the lattice continues in every direction; the ions are in the ratio 1 : 1." loading="lazy">
+  <figcaption>A giant ionic lattice: oppositely charged ions alternate, held by strong electrostatic attractions in all directions.</figcaption>
+</figure>
+
 ## Ion charges from the Periodic Table
 
 | Group | I | II | III | V | VI | VII |
@@ -66,6 +71,11 @@ Rule: total positive charge = total negative charge. Quick method: swap the char
 5. Count: electrons lost by all metal atoms = electrons gained by all non-metal atoms.
 
 Example, sodium sulfide: two Na atoms each give one electron to one S atom. Draw [Na]⁺ twice and [S]²⁻ once, with 6 crosses and 2 dots on the sulfide ion.
+
+<figure class="topic-figure">
+  <img src="/images/learning/chemistry/chem-5070-ionic-dot-cross-nacl-mgo.svg" width="900" height="882" alt="Dot-and-cross diagrams. Sodium (2,8,1) transfers one electron to chlorine (2,8,7), giving [Na]+ (2,8) and [Cl]- (2,8,8). Magnesium (2,8,2) transfers two electrons to oxygen (2,6), giving [Mg]2+ (2,8) and [O]2- (2,8). Dots are the metal's electrons and crosses the non-metal's; each ion is in square brackets with its charge at the top right." loading="lazy">
+  <figcaption>Electron transfer in NaCl and MgO: each ion ends with a full outer shell, drawn in brackets with its charge.</figcaption>
+</figure>
 
 ## Properties explained
 

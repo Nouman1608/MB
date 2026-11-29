@@ -71,6 +71,11 @@ Each **double** bond uses up two of an atom's bonds; each **triple** bond uses t
 - A key if more than two kinds of atom (or use a third symbol).
 - Final count: 8 around every atom except H (2).
 
+<figure class="topic-figure">
+  <img src="/images/learning/chemistry/chem-5070-covalent-dot-cross-molecules.svg" width="900" height="1206" alt="Outer-shell dot-and-cross diagrams with overlapping circles. H2: one shared pair. Cl2: one shared pair and three non-bonding pairs on each Cl. H2O: two O-H shared pairs and two non-bonding pairs on O. CH4: four C-H shared pairs. CO2: two double bonds, each of two shared pairs, and two non-bonding pairs on each O. N2: a triple bond of three shared pairs and one non-bonding pair on each N." loading="lazy">
+  <figcaption>Each shared pair is one dot and one cross in the overlap; every atom ends with 8 outer electrons, hydrogen with 2.</figcaption>
+</figure>
+
 ## "Similar molecules": copy the pattern
 
 Atoms in the same group form the same number of bonds, so an unfamiliar molecule usually matches a named one.

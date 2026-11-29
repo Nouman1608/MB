@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1340" viewBox="0 0 1000 1340" role="img" aria-labelledby="c5070-covalent-title c5070-covalent-desc">
+<title id="c5070-covalent-title">Dot-and-cross diagrams for H2, Cl2, H2O, CH4, CO2 and N2</title>
+<desc id="c5070-covalent-desc">Six covalent molecules, outer shells only, drawn as overlapping circles. Each shared pair sits in the overlap as one dot and one cross. H2: one shared pair. Cl2: one shared pair and three non-bonding pairs on each chlorine. H2O: oxygen shares one pair with each hydrogen and keeps two non-bonding pairs. CH4: carbon shares one pair with each of four hydrogens. CO2: carbon forms a double bond, two shared pairs, with each oxygen; each oxygen keeps two non-bonding pairs. N2: a triple bond of three shared pairs, with one non-bonding pair on each nitrogen. Every atom ends with 8 outer electrons, except hydrogen with 2.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#13233A"/></marker><marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0C6964"/></marker><marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#A33A3A"/></marker><marker id="ahB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A5300"/></marker><marker id="ahM" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4C5A6B"/></marker><marker id="ahP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4840A8"/></marker></defs>
+<rect width="1000" height="1340" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="500.0" y="56.0" font-size="40" fill="#13233A" text-anchor="middle" font-weight="bold">Covalent bonding: dot-and-cross diagrams</text>
+<text x="500.0" y="98.0" font-size="28" fill="#4C5A6B" text-anchor="middle">Outer shells only. Each shared pair = one dot + one cross in the overlap.</text>
+<rect x="10.0" y="130.0" width="480.0" height="376.0" rx="16" fill="none" stroke="#DCE4E6" stroke-width="3"/>
+<rect x="510.0" y="130.0" width="480.0" height="376.0" rx="16" fill="none" stroke="#DCE4E6" stroke-width="3"/>
+<rect x="10.0" y="530.0" width="480.0" height="376.0" rx="16" fill="none" stroke="#DCE4E6" stroke-width="3"/>
+<rect x="510.0" y="530.0" width="480.0" height="376.0" rx="16" fill="none" stroke="#DCE4E6" stroke-width="3"/>
+<rect x="10.0" y="930.0" width="480.0" height="376.0" rx="16" fill="none" stroke="#DCE4E6" stroke-width="3"/>
+<rect x="510.0" y="930.0" width="480.0" height="376.0" rx="16" fill="none" stroke="#DCE4E6" stroke-width="3"/>
+<text x="250.0" y="174.0" font-size="30" fill="#13233A" text-anchor="middle" font-weight="bold">Hydrogen, H<tspan dy="6" font-size="21">2</tspan></text>
+<circle cx="217.0" cy="310.0" r="52" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="283.0" cy="310.0" r="52" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<text x="217.0" y="321.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold"></text>
+<text x="283.0" y="321.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold"></text>
+<text x="195.0" y="321.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold">H</text>
+<text x="305.0" y="321.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold">H</text>
+<circle cx="239.0" cy="310.0" r="8" fill="#0C6964"/>
+<path d="M253.0 302.0L269.0 318.0M269.0 302.0L253.0 318.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="250.0" y="446.0" font-size="28" fill="#13233A" text-anchor="middle">H–H   single bond (1 shared pair)</text>
+<circle cx="50.0" cy="478.0" r="8" fill="#0C6964"/>
+<text x="68.0" y="488.0" font-size="26" fill="#4C5A6B" text-anchor="start">H atom 1</text>
+<path d="M252.0 470.0L268.0 486.0M268.0 470.0L252.0 486.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="278.0" y="488.0" font-size="26" fill="#4C5A6B" text-anchor="start">H atom 2</text>
+<text x="750.0" y="174.0" font-size="30" fill="#13233A" text-anchor="middle" font-weight="bold">Chlorine, Cl<tspan dy="6" font-size="21">2</tspan></text>
+<circle cx="705.0" cy="310.0" r="72" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="795.0" cy="310.0" r="72" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<text x="705.0" y="321.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold"></text>
+<text x="795.0" y="321.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold"></text>
+<text x="679.0" y="321.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold">Cl</text>
+<text x="821.0" y="321.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold">Cl</text>
+<circle cx="739.0" cy="310.0" r="8" fill="#0C6964"/>
+<path d="M753.0 302.0L769.0 318.0M769.0 302.0L753.0 318.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="693.1" cy="239.0" r="8" fill="#0C6964"/>
+<circle cx="716.9" cy="239.0" r="8" fill="#0C6964"/>
+<circle cx="634.0" cy="321.9" r="8" fill="#0C6964"/>
+<circle cx="634.0" cy="298.1" r="8" fill="#0C6964"/>
+<circle cx="716.9" cy="381.0" r="8" fill="#0C6964"/>
+<circle cx="693.1" cy="381.0" r="8" fill="#0C6964"/>
+<path d="M775.1 231.0L791.1 247.0M791.1 231.0L775.1 247.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M798.9 231.0L814.9 247.0M814.9 231.0L798.9 247.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M858.0 290.1L874.0 306.1M874.0 290.1L858.0 306.1" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M858.0 313.9L874.0 329.9M874.0 313.9L858.0 329.9" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M798.9 373.0L814.9 389.0M814.9 373.0L798.9 389.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M775.1 373.0L791.1 389.0M791.1 373.0L775.1 389.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="750.0" y="446.0" font-size="28" fill="#13233A" text-anchor="middle">Cl–Cl   single bond</text>
+<circle cx="550.0" cy="478.0" r="8" fill="#0C6964"/>
+<text x="568.0" y="488.0" font-size="26" fill="#4C5A6B" text-anchor="start">Cl atom 1</text>
+<path d="M752.0 470.0L768.0 486.0M768.0 470.0L752.0 486.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="778.0" y="488.0" font-size="26" fill="#4C5A6B" text-anchor="start">Cl atom 2</text>
+<text x="250.0" y="574.0" font-size="30" fill="#13233A" text-anchor="middle" font-weight="bold">Water, H<tspan dy="6" font-size="21">2</tspan><tspan dy="-6">O</tspan></text>
+<circle cx="250.0" cy="690.0" r="72" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="183.8" cy="741.7" r="52" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="316.2" cy="741.7" r="52" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<text x="250.0" y="701.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold"></text>
+<text x="183.8" y="752.7" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold"></text>
+<text x="316.2" y="752.7" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold"></text>
+<text x="250.0" y="682.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold">O</text>
+<text x="169.8" y="769.7" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold">H</text>
+<text x="330.2" y="769.7" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold">H</text>
+<path d="M209.7 707.2L225.7 723.2M225.7 707.2L209.7 723.2" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="200.4" cy="728.8" r="8" fill="#0C6964"/>
+<path d="M274.3 707.2L290.3 723.2M290.3 707.2L274.3 723.2" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="299.6" cy="728.8" r="8" fill="#0C6964"/>
+<path d="M179.9 645.5L195.9 661.5M195.9 645.5L179.9 661.5" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M195.3 627.2L211.3 643.2M211.3 627.2L195.3 643.2" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M288.7 627.2L304.7 643.2M304.7 627.2L288.7 643.2" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M304.1 645.5L320.1 661.5M320.1 645.5L304.1 661.5" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="250.0" y="846.0" font-size="28" fill="#13233A" text-anchor="middle">H–O–H   2 non-bonding pairs on O</text>
+<path d="M42.0 870.0L58.0 886.0M58.0 870.0L42.0 886.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="68.0" y="888.0" font-size="26" fill="#4C5A6B" text-anchor="start">O electron</text>
+<circle cx="260.0" cy="878.0" r="8" fill="#0C6964"/>
+<text x="278.0" y="888.0" font-size="26" fill="#4C5A6B" text-anchor="start">H electron</text>
+<text x="750.0" y="574.0" font-size="30" fill="#13233A" text-anchor="middle" font-weight="bold">Methane, CH<tspan dy="6" font-size="21">4</tspan></text>
+<circle cx="750.0" cy="706.0" r="72" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="690.6" cy="646.6" r="52" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="809.4" cy="646.6" r="52" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="809.4" cy="765.4" r="52" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="690.6" cy="765.4" r="52" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<text x="750.0" y="717.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold"></text>
+<text x="690.6" y="657.6" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold"></text>
+<text x="809.4" y="657.6" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold"></text>
+<text x="809.4" y="776.4" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold"></text>
+<text x="690.6" y="776.4" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold"></text>
+<text x="750.0" y="717.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold">C</text>
+<text x="672.6" y="643.6" font-size="30" fill="#13233A" text-anchor="middle" font-weight="bold">H</text>
+<text x="827.4" y="643.6" font-size="30" fill="#13233A" text-anchor="middle" font-weight="bold">H</text>
+<text x="827.4" y="794.4" font-size="30" fill="#13233A" text-anchor="middle" font-weight="bold">H</text>
+<text x="672.6" y="794.4" font-size="30" fill="#13233A" text-anchor="middle" font-weight="bold">H</text>
+<path d="M713.0 669.0L729.0 685.0M729.0 669.0L713.0 685.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="705.5" cy="661.5" r="8" fill="#0C6964"/>
+<path d="M771.0 669.0L787.0 685.0M787.0 669.0L771.0 685.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="794.5" cy="661.5" r="8" fill="#0C6964"/>
+<path d="M771.0 727.0L787.0 743.0M787.0 727.0L771.0 743.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="794.5" cy="750.5" r="8" fill="#0C6964"/>
+<path d="M713.0 727.0L729.0 743.0M729.0 727.0L713.0 743.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="705.5" cy="750.5" r="8" fill="#0C6964"/>
+<text x="750.0" y="846.0" font-size="28" fill="#13233A" text-anchor="middle">four C–H single bonds</text>
+<path d="M542.0 870.0L558.0 886.0M558.0 870.0L542.0 886.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="568.0" y="888.0" font-size="26" fill="#4C5A6B" text-anchor="start">C electron</text>
+<circle cx="760.0" cy="878.0" r="8" fill="#0C6964"/>
+<text x="778.0" y="888.0" font-size="26" fill="#4C5A6B" text-anchor="start">H electron</text>
+<text x="250.0" y="974.0" font-size="30" fill="#13233A" text-anchor="middle" font-weight="bold">Carbon dioxide, CO<tspan dy="6" font-size="21">2</tspan></text>
+<circle cx="160.0" cy="1110.0" r="72" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="250.0" cy="1110.0" r="72" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="340.0" cy="1110.0" r="72" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<text x="160.0" y="1121.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold"></text>
+<text x="250.0" y="1121.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold"></text>
+<text x="340.0" y="1121.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold"></text>
+<text x="250.0" y="1080.0" font-size="30" fill="#13233A" text-anchor="middle" font-weight="bold">C</text>
+<text x="132.0" y="1121.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold">O</text>
+<text x="368.0" y="1121.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold">O</text>
+<path d="M186.0 1089.0L202.0 1105.0M202.0 1089.0L186.0 1105.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="216.0" cy="1097.0" r="8" fill="#0C6964"/>
+<path d="M186.0 1115.0L202.0 1131.0M202.0 1115.0L186.0 1131.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="216.0" cy="1123.0" r="8" fill="#0C6964"/>
+<circle cx="284.0" cy="1097.0" r="8" fill="#0C6964"/>
+<path d="M298.0 1089.0L314.0 1105.0M314.0 1089.0L298.0 1105.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="284.0" cy="1123.0" r="8" fill="#0C6964"/>
+<path d="M298.0 1115.0L314.0 1131.0M314.0 1115.0L298.0 1131.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M93.3 1060.2L109.3 1076.2M109.3 1060.2L93.3 1076.2" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M110.2 1043.3L126.2 1059.3M126.2 1043.3L110.2 1059.3" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M110.2 1160.7L126.2 1176.7M126.2 1160.7L110.2 1176.7" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M93.3 1143.8L109.3 1159.8M109.3 1143.8L93.3 1159.8" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M373.8 1043.3L389.8 1059.3M389.8 1043.3L373.8 1059.3" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M390.7 1060.2L406.7 1076.2M406.7 1060.2L390.7 1076.2" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M390.7 1143.8L406.7 1159.8M406.7 1143.8L390.7 1159.8" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M373.8 1160.7L389.8 1176.7M389.8 1160.7L373.8 1176.7" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="250.0" y="1246.0" font-size="28" fill="#13233A" text-anchor="middle">O=C=O   two double bonds</text>
+<circle cx="50.0" cy="1278.0" r="8" fill="#0C6964"/>
+<text x="68.0" y="1288.0" font-size="26" fill="#4C5A6B" text-anchor="start">C electron</text>
+<path d="M252.0 1270.0L268.0 1286.0M268.0 1270.0L252.0 1286.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="278.0" y="1288.0" font-size="26" fill="#4C5A6B" text-anchor="start">O electron</text>
+<text x="750.0" y="974.0" font-size="30" fill="#13233A" text-anchor="middle" font-weight="bold">Nitrogen, N<tspan dy="6" font-size="21">2</tspan></text>
+<circle cx="705.0" cy="1110.0" r="72" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="795.0" cy="1110.0" r="72" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<text x="705.0" y="1121.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold"></text>
+<text x="795.0" y="1121.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold"></text>
+<text x="675.0" y="1088.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold">N</text>
+<text x="825.0" y="1088.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold">N</text>
+<circle cx="739.0" cy="1084.0" r="8" fill="#0C6964"/>
+<path d="M753.0 1076.0L769.0 1092.0M769.0 1076.0L753.0 1092.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="739.0" cy="1110.0" r="8" fill="#0C6964"/>
+<path d="M753.0 1102.0L769.0 1118.0M769.0 1102.0L753.0 1118.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="739.0" cy="1136.0" r="8" fill="#0C6964"/>
+<path d="M753.0 1128.0L769.0 1144.0M769.0 1128.0L753.0 1144.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="634.0" cy="1121.9" r="8" fill="#0C6964"/>
+<circle cx="634.0" cy="1098.1" r="8" fill="#0C6964"/>
+<path d="M858.0 1090.1L874.0 1106.1M874.0 1090.1L858.0 1106.1" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M858.0 1113.9L874.0 1129.9M874.0 1113.9L858.0 1129.9" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="750.0" y="1246.0" font-size="28" fill="#13233A" text-anchor="middle">N≡N   triple bond (3 shared pairs)</text>
+<circle cx="550.0" cy="1278.0" r="8" fill="#0C6964"/>
+<text x="568.0" y="1288.0" font-size="26" fill="#4C5A6B" text-anchor="start">N atom 1</text>
+<path d="M752.0 1270.0L768.0 1286.0M768.0 1270.0L752.0 1286.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="778.0" y="1288.0" font-size="26" fill="#4C5A6B" text-anchor="start">N atom 2</text>
+</g>
+</svg>

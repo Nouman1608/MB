@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1100" viewBox="0 0 1000 1100" role="img" aria-labelledby="c5070-titration-title c5070-titration-desc">
+<title id="c5070-titration-title">Apparatus for an acid-base titration</title>
+<desc id="c5070-titration-desc">A burette containing acid is held in a clamp on a clamp stand, with its scale reading 0 at the top and 50 at the bottom, and a tap above the jet. Below it, a conical flask containing the alkali and a few drops of indicator stands on a white tile. To the right, a volumetric pipette with a pipette filler on top is filled to its line and delivers exactly 25.0 cm3 of alkali into the flask. An inset shows the burette being read at eye level, at the bottom of the meniscus.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#13233A"/></marker><marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0C6964"/></marker><marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#A33A3A"/></marker><marker id="ahB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A5300"/></marker><marker id="ahM" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4C5A6B"/></marker><marker id="ahP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4840A8"/></marker></defs>
+<rect width="1000" height="1100" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="500.0" y="56.0" font-size="40" fill="#13233A" text-anchor="middle" font-weight="bold">Acid–base titration apparatus</text>
+<rect x="70.0" y="1010.0" width="380.0" height="30.0" rx="4" fill="#DCE4E6" stroke="#13233A" stroke-width="3"/>
+<rect x="100.0" y="150.0" width="16.0" height="862.0" rx="2" fill="#DCE4E6" stroke="#13233A" stroke-width="3"/>
+<rect x="302" y="200" width="30" height="520" fill="#EDF7F6"/>
+<path d="M302 200Q317.0 212 332 200" stroke="#13233A" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="300.0" y="130.0" width="34.0" height="590.0" rx="2" fill="none" stroke="#13233A" stroke-width="3"/>
+<line x1="300.0" y1="200.0" x2="314.0" y2="200.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.0" y1="250.0" x2="314.0" y2="250.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.0" y1="300.0" x2="314.0" y2="300.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.0" y1="350.0" x2="314.0" y2="350.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.0" y1="400.0" x2="314.0" y2="400.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.0" y1="450.0" x2="314.0" y2="450.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.0" y1="500.0" x2="314.0" y2="500.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.0" y1="550.0" x2="314.0" y2="550.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.0" y1="600.0" x2="314.0" y2="600.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.0" y1="650.0" x2="314.0" y2="650.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.0" y1="700.0" x2="314.0" y2="700.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<text x="292.0" y="208.0" font-size="24" fill="#4C5A6B" text-anchor="end">0</text>
+<text x="292.0" y="708.0" font-size="24" fill="#4C5A6B" text-anchor="end">50</text>
+<path d="M300 720L312.0 750V815H322.0V750L334 720" stroke="#13233A" stroke-width="3" fill="#EDF7F6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="274.0" y="732.0" width="86.0" height="14.0" rx="4" fill="#8C97A6" stroke="#13233A" stroke-width="2"/>
+<rect x="96.0" y="300.0" width="30.0" height="30.0" rx="3" fill="#8C97A6" stroke="#13233A" stroke-width="3"/>
+<rect x="126.0" y="308.0" width="174.0" height="14.0" rx="2" fill="#8C97A6" stroke="#13233A" stroke-width="3"/>
+<rect x="292.0" y="296.0" width="50.0" height="38.0" rx="6" fill="none" stroke="#13233A" stroke-width="3"/>
+<path d="M245.4 930L207.0 982Q205.0 990 217.0 990H417.0Q429.0 990 427.0 982L388.6 930Z" fill="#F7E08A"/>
+<path d="M297.0 800V860L207.0 982Q205.0 990 217.0 990H417.0Q429.0 990 427.0 982L337.0 860V800" stroke="#13233A" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="167.0" y="990.0" width="300.0" height="18.0" rx="2" fill="#FFFFFF" stroke="#13233A" stroke-width="3"/>
+<text x="400.0" y="260.0" font-size="28" fill="#13233A" text-anchor="start" font-weight="bold">burette</text>
+<text x="400.0" y="292.0" font-size="28" fill="#13233A" text-anchor="start">contains the acid</text>
+<line x1="390.0" y1="251.0" x2="338.0" y2="250.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<text x="400.0" y="745.0" font-size="28" fill="#13233A" text-anchor="start" font-weight="bold">tap</text>
+<line x1="390.0" y1="736.0" x2="362.0" y2="739.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<text x="450.0" y="870.0" font-size="28" fill="#13233A" text-anchor="start" font-weight="bold">conical flask</text>
+<line x1="440.0" y1="861.0" x2="375.0" y2="895.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<text x="450.0" y="930.0" font-size="28" fill="#13233A" text-anchor="start" font-weight="bold">alkali +</text>
+<text x="450.0" y="962.0" font-size="28" fill="#13233A" text-anchor="start">indicator</text>
+<line x1="440.0" y1="921.0" x2="387.0" y2="950.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<text x="495.0" y="1020.0" font-size="28" fill="#13233A" text-anchor="start" font-weight="bold">white tile</text>
+<line x1="485.0" y1="1011.0" x2="467.0" y2="1000.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<text x="30.0" y="1075.0" font-size="26" fill="#4C5A6B" text-anchor="start">clamp stand</text>
+<text x="740.0" y="140.0" font-size="30" fill="#13233A" text-anchor="middle" font-weight="bold">Volumetric pipette</text>
+<ellipse cx="730" cy="200" rx="34" ry="26" fill="#A3B3C8" stroke="#13233A" stroke-width="3"/>
+<rect x="723.0" y="224.0" width="14.0" height="30.0" rx="3" fill="#A3B3C8" stroke="#13233A" stroke-width="2"/>
+<path d="M724 254V420Q690 430 690 480V540Q690 590 724 600V720L730 740L736 720V600Q770 590 770 540V480Q770 430 736 420V254" stroke="#13233A" stroke-width="3" fill="#EDF7F6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="710.0" y1="320.0" x2="750.0" y2="320.0" stroke="#13233A" stroke-width="3" stroke-linecap="round"/>
+<text x="790.0" y="205.0" font-size="28" fill="#13233A" text-anchor="start" font-weight="bold">pipette filler</text>
+<line x1="780.0" y1="196.0" x2="766.0" y2="200.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<text x="790.0" y="312.0" font-size="28" fill="#13233A" text-anchor="start" font-weight="bold">line: fill to</text>
+<text x="790.0" y="344.0" font-size="28" fill="#13233A" text-anchor="start">25.0 cm³</text>
+<line x1="780.0" y1="303.0" x2="752.0" y2="320.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<text x="790.0" y="520.0" font-size="28" fill="#13233A" text-anchor="start" font-weight="bold">delivers</text>
+<text x="790.0" y="552.0" font-size="28" fill="#13233A" text-anchor="start">exactly</text>
+<text x="790.0" y="584.0" font-size="28" fill="#13233A" text-anchor="start">25.0 cm³</text>
+<line x1="780.0" y1="511.0" x2="772.0" y2="510.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<text x="730.0" y="790.0" font-size="26" fill="#4C5A6B" text-anchor="middle">alkali → flask</text>
+<rect x="640.0" y="830.0" width="345.0" height="240.0" rx="12" fill="#FFFFFF" stroke="#DCE4E6" stroke-width="3"/>
+<text x="812.5" y="866.0" font-size="26" fill="#13233A" text-anchor="middle" font-weight="bold">Reading the burette</text>
+<path d="M780 950Q810 976 840 950V1040H780Z" fill="#EDF7F6"/>
+<line x1="780.0" y1="890.0" x2="780.0" y2="1045.0" stroke="#13233A" stroke-width="3" stroke-linecap="round"/>
+<line x1="840.0" y1="890.0" x2="840.0" y2="1045.0" stroke="#13233A" stroke-width="3" stroke-linecap="round"/>
+<path d="M780 950Q810 976 840 950" stroke="#13233A" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="710.0" y1="963.0" x2="840.0" y2="963.0" stroke="#A33A3A" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6"/>
+<path d="M666 963Q688 945 710 963Q688 981 666 963Z" stroke="#13233A" stroke-width="3" fill="#FFFFFF" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="692.0" cy="963.0" r="7" fill="#13233A" stroke="#13233A" stroke-width="1"/>
+<text x="854.0" y="950.0" font-size="24" fill="#A33A3A" text-anchor="start" font-weight="bold">eye level,</text>
+<text x="854.0" y="978.0" font-size="24" fill="#A33A3A" text-anchor="start">bottom of</text>
+<text x="854.0" y="1006.0" font-size="24" fill="#A33A3A" text-anchor="start">meniscus</text>
+</g>
+</svg>

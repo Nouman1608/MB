@@ -50,6 +50,11 @@ Memory aid: **OIL RIG** (Oxidation Is Loss, Reduction Is Gain of electrons) and 
 - Electrodes: cations **gain** electrons at the cathode; anions **lose** electrons at the anode.
 - Electrolyte: **ions** move; electrons never travel through it.
 
+<figure class="topic-figure">
+  <img src="/images/learning/chemistry/chem-5070-electrolysis-molten-lead-bromide.svg" width="900" height="972" alt="Molten lead(II) bromide in a heated crucible with two graphite electrodes wired to a d.c. power supply. The anode (+) is joined to the positive terminal and the cathode (-) to the negative. Electrons flow in the wires from anode to cathode. Br- ions move to the anode, where red-brown bromine forms (2Br- -> Br2 + 2e-); Pb2+ ions move to the cathode, where grey molten lead forms and collects at the bottom (Pb2+ + 2e- -> Pb)." loading="lazy">
+  <figcaption>Electrolysis of molten PbBr2: lead at the cathode, bromine at the anode; ions carry the charge through the electrolyte.</figcaption>
+</figure>
+
 ## Product rules
 
 - Metals or hydrogen at the cathode; non-metals (other than hydrogen) at the anode.
