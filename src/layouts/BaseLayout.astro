@@ -9,7 +9,11 @@ import ConsentAnalytics from '../components/analytics/ConsentAnalytics.astro';
 import TrialFunnelEvents from '../components/analytics/TrialFunnelEvents.astro';
 import WhatsAppButton from '../components/ui/WhatsAppButton.astro';
 
-type Props = SeoProps & { isHome?: boolean };
+type Props = SeoProps & {
+  isHome?: boolean;
+  /** What the page teaches, for the WhatsApp prefill, e.g. "Cambridge O Level Chemistry". */
+  whatsappInterest?: string;
+};
 const props = Astro.props;
 ---
 <!doctype html>
@@ -48,6 +52,6 @@ const props = Astro.props;
     <Footer />
     <ConsentAnalytics />
     <TrialFunnelEvents />
-    <WhatsAppButton />
+    <WhatsAppButton pageTitle={props.title} interest={props.whatsappInterest} />
   </body>
 </html>
