@@ -337,3 +337,48 @@ test(
     },
   ),
 );
+
+// D-551 (owner, 29 Nov 2026) -- the For Schools register-interest form posts
+// one `needs` value per ticked checkbox; the handler joins them, sends one
+// staff email (no acknowledgement) with the school in the subject and the
+// school's address as Reply-To.
+test(
+  'onRequestPost delivers a schools register-interest submission with every ticked need',
+  withMockFetch(
+    (url) => {
+      if (url === 'https://api.resend.com/emails') return new Response(JSON.stringify({ id: 'mock-id' }), { status: 200 });
+      throw new Error(`Unexpected fetch to ${url}`);
+    },
+    async (calls) => {
+      const form = new FormData();
+      for (const [k, v] of Object.entries({
+        website: '', enquiryKind: 'schools', school: 'Example Grammar School', name: 'Sara Malik',
+        email: 'sara@school.example', country: 'UAE', phoneCountry: 'AE', phone: '50 123 4567',
+      })) form.set(k, v);
+      form.append('needs', 'exam-year-revision');
+      form.append('needs', 'teacher-cover');
+      const request = new Request('https://marlbridge.com/api/enquiry', {
+        method: 'POST', body: form, headers: { Origin: ORIGIN, 'CF-Connecting-IP': '203.0.113.9' },
+      });
+      const response = await onRequestPost({ request, env: { RESEND_API_KEY: 'test-key' } });
+      const json = await response.json();
+      assert.equal(response.status, 200);
+      assert.deepEqual(json, { ok: true });
+      const sends = calls.filter((c) => c.url === 'https://api.resend.com/emails');
+      assert.equal(sends.length, 1, 'staff notification only; no acknowledgement for schools');
+      const body = JSON.parse(sends[0].init.body);
+      assert.equal(body.reply_to, 'sara@school.example');
+      assert.match(body.subject, /schools interest — Example Grammar School \(UAE\)/);
+      assert.match(body.text, /What the school needs: Revision classes for an exam year, Teacher cover for a subject/);
+      assert.match(body.text, /Phone: \+971/);
+    },
+  ),
+);
+
+test('onRequestPost rejects a schools submission with nothing ticked and no message', async () => {
+  const request = makeRequest({ website: '', enquiryKind: 'schools', school: 'S', name: 'N', email: 'n@school.example', country: 'UAE' });
+  const response = await onRequestPost({ request, env: { RESEND_API_KEY: 'test-key' } });
+  const json = await response.json();
+  assert.equal(response.status, 400);
+  assert.ok(json.errors.needs);
+});

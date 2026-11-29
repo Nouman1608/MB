@@ -8,11 +8,11 @@ import { routes } from '../../utils/urls/routes';
 <PageLayout
   translationKey="schools"
   title="Free Study Resources for Schools and Teachers"
-  description="Marlbridge shares its academic resources with schools and teachers, and is developing partnership work in curriculum support and teacher development."
+  description="Free Marlbridge study resources for schools and teachers, and a form to tell us what your school needs. We reply within two working days."
   path={routes.schools}
   eyebrow="For Schools"
   heading="Working with schools"
-  lead="Marlbridge shares its academic resources with schools and teachers. Partnership work in curriculum support and teacher development is in development."
+  lead="Marlbridge shares its academic resources with schools and teachers. Tell us what your school needs and we'll get back to you within two working days."
   breadcrumbs={[{ label: 'Home', href: routes.home }, { label: 'For Schools', href: routes.schools }]}
 >
   <Section surface="white">
@@ -20,13 +20,14 @@ import { routes } from '../../utils/urls/routes';
       <div class="max-w-[68ch] text-[17.5px] leading-[1.7]">
         <p class="m-0">Our published resources are free for schools and teachers to use with their classes. No licence, no account, no attribution required — though we appreciate a link.</p>
         <p class="m-0 mt-5">This covers printing copies for a full year group and uploading resources to your school's LMS (Google Classroom, Moodle, or similar) for students to access directly. Please use resources as published rather than editing, relabelling or rebranding them — if you'd like to adapt our material, or use it somewhere this page doesn't cover, just ask.</p>
-        <p class="m-0 mt-5">Beyond that, we would rather build what schools actually need than announce a service list we cannot yet deliver. If curriculum support, teacher development or shared assessment material would help your department, tell us specifically what the gap is.</p>
+        <p class="m-0 mt-5">If your school needs more than the free resources, such as revision classes for an exam year, cover for a subject, online classes for a cohort or a licence to adapt our study resources, register your interest below. We'll read what you tell us and reply honestly about what we can do.</p>
       </div>
 
-      <section aria-labelledby="school-enquiry" class="mt-[clamp(48px,6vw,80px)] border-t border-rule pt-10">
-        <h2 id="school-enquiry" class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Talk to us</h2>
-        <p class="m-0 mb-8 max-w-[62ch] text-[17px] text-ink-mute">We reply to every school enquiry, including the ones we have to say no to.</p>
-        <EnquiryForm kind="school" />
+      {/* D-551 (owner, 29 Nov 2026): register-interest form, linked from the homepage For Schools band. */}
+      <section id="register-interest" aria-labelledby="register-interest-heading" class="mt-[clamp(48px,6vw,80px)] scroll-mt-24 border-t border-rule pt-10">
+        <h2 id="register-interest-heading" class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Register your school's interest</h2>
+        <p class="m-0 mb-8 max-w-[62ch] text-[17px] text-ink-mute">Tell us what your school needs and we'll get back to you within two working days.</p>
+        <EnquiryForm kind="schools" />
       </section>
     </Container>
   </Section>
