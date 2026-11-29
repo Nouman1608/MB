@@ -143,6 +143,7 @@ A region inside both curves has the pole as one corner of each slice, so each pi
 </svg>
 <figcaption>Figure 1. The hatched crescent is inside the cardioid (solid) and outside the circle (dashed). It runs from θ = −π/3 to θ = π/3, the angles where the two curves meet. On every ray in that range the cardioid is the outer curve.</figcaption>
 </figure>
+
 1. **Sketch.** The circle has radius 3. The cardioid has r = 4 at θ = 0 and r = 0 at θ = π (its cusp is at the pole). So the cardioid pokes out beyond the circle only on the right, near θ = 0 (Figure 1).
 2. **Find where they meet.** 2 + 2 cos θ = 3 gives cos θ = ½, so θ = −π/3 and θ = π/3, where r = 3. Pole check: the circle never reaches the pole, so there are no other shared points.
 3. **Decide which is outer.** Test θ = 0: cardioid r = 4, circle r = 3. So on −π/3 < θ < π/3 the cardioid is outer.

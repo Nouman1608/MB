@@ -64,7 +64,9 @@ The specification groups the first four as the discounted methods and calls ARR 
   </a>
   <figcaption>A method map separates discounted from non-discounted project-appraisal methods and shows how to set up project cash flows. Select the image to enlarge it.</figcaption>
 </figure>
-<!-- /marlbridge-diagram:ac-edx-project-appraisal-methods -->\n
+<!-- /marlbridge-diagram:ac-edx-project-appraisal-methods -->
+
+\n
 A project is a long-term spending decision, such as a new machine, a branch or a delivery fleet.
 Before you apply any method, set out the project's **net cash flow** for each year.
 

@@ -129,7 +129,7 @@ skill -- not simply reciting configurations from memory.
 <!-- marlbridge-diagram:chem-obj-magnesium-successive-ionisation-log -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
   <a href="/images/learning/chemistry/chem-obj-magnesium-successive-ionisation-log.svg" aria-label="Open full-size diagram: chem-obj-magnesium-successive-ionisation-log"><img src="/images/learning/chemistry/chem-obj-magnesium-successive-ionisation-log.svg" width="1528" height="940" alt="Logarithmic plot of the twelve successive magnesium ionisation energies, based on NIST Atomic Spectra Database data. It highlights the principal-shell boundaries after removals 2 and 10, and notes that removal 9 changes from 2p to 2s within n equals 2." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
-  <figcaption>Successive ionisation energies of magnesium on a logarithmic scale — [NIST Atomic Spectra Database values](https://physics.nist.gov/cgi-bin/ASD/ie.pl?at_num_out=on&biblio=on&e_out=0&el_name_out=on&format=1&level_out=on&seq_out=on&shells_out=on&spectra=Mg&unc_out=on&units=1), interpreted by shell and subshell — Marlbridge Chemistry.</figcaption>
+  <figcaption>Successive ionisation energies of magnesium on a logarithmic scale — <a href="https://physics.nist.gov/cgi-bin/ASD/ie.pl?at_num_out=on&amp;biblio=on&amp;e_out=0&amp;el_name_out=on&amp;format=1&amp;level_out=on&amp;seq_out=on&amp;shells_out=on&amp;spectra=Mg&amp;unc_out=on&amp;units=1" rel="noopener">NIST Atomic Spectra Database values</a>, interpreted by shell and subshell — Marlbridge Chemistry.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:chem-obj-magnesium-successive-ionisation-log -->
 

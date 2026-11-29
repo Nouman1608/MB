@@ -35,14 +35,14 @@ Related pages: the [Cambridge O Level Statistics hub](/boards/cambridge/o-level/
 | With replacement | Each item is returned before the next pick, so every pick faces the same collection |
 | Without replacement | Items are kept out, so the collection shrinks and later probabilities change |
 | Complement | "Not A", with P(not A) = 1 − P(A) |
-| Conditional probability | P(A|B) is the probability of A given that B has happened |
+| Conditional probability | P(A\|B) is the probability of A given that B has happened |
 
 ## Formulas and rules
 
 | Situation | Rule |
 |---|---|
 | Independent A and B | P(A ∩ B) = P(A) × P(B) |
-| Independent, test | A and B are independent if P(A ∩ B) = P(A) × P(B), equivalently P(A|B) = P(A) |
+| Independent, test | A and B are independent if P(A ∩ B) = P(A) × P(B), equivalently P(A\|B) = P(A) |
 | Three independent events | P(A ∩ B ∩ C) = P(A) × P(B) × P(C) |
 | Either or both | P(A ∪ B) = P(A) + P(B) − P(A ∩ B) |
 | Neither (independent) | P(not A and not B) = (1 − P(A)) × (1 − P(B)) |

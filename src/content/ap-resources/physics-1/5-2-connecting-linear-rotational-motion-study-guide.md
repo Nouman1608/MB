@@ -85,7 +85,7 @@ The velocity vector is tangent to the circular path, perpendicular to the radius
 | Angular quantity | Corresponding linear quantity at fixed radius r |
 |---|---|
 | Signed angular displacement Δθ (rad) | Signed arc displacement Δs_t = rΔθ (m) |
-| Signed angular velocity ω (rad/s) | Signed tangential component v_t = rω (m/s); speed v = r|ω| |
+| Signed angular velocity ω (rad/s) | Signed tangential component v_t = rω (m/s); speed v = r\|ω\| |
 | Signed angular acceleration α (rad/s²) | Signed tangential acceleration a_t = rα (m/s²) |
 
 These relations work in both directions. A no-slip string leaving a spool has speed r|ω|; to infer the sign of ω or α, also use the stated positive sense and the direction of the string's motion. In the counterclockwise examples below ω is positive, so the printed v = rω can be read directly as a speed.

@@ -138,7 +138,9 @@ A reserve is not cash.
   </a>
   <figcaption>A company diagram traces profit and other comprehensive income into equity and contrasts cash-raising rights issues with bonus issues. Select the image to enlarge it.</figcaption>
 </figure>
-<!-- /marlbridge-diagram:ac-edx-limited-companies-equity-flow -->\n
+<!-- /marlbridge-diagram:ac-edx-limited-companies-equity-flow -->
+
+\n
 - **Authorised**: the maximum the company may issue (a note).
 - **Issued**: shares actually allotted.
 - **Called-up**: the part of the issue price asked for so far.
