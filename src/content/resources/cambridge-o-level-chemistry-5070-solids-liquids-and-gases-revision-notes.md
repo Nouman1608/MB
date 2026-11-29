@@ -46,6 +46,11 @@ These notes condense section 1.1, Solids, liquids and gases, of the Cambridge O 
 
 Memory hook: a liquid is a "jumbled solid", not a "squashed gas". Its particles are as close as in a solid; only the order is lost.
 
+<figure class="topic-figure">
+  <img src="/images/learning/chemistry/chem-5070-states-particle-diagrams.svg" width="900" height="765" alt="Three containers of identical particles. Solid: touching, in a regular lattice, vibrating about fixed positions. Liquid: the same number of particles, still touching but irregular, sliding past each other. Gas: a few particles far apart, moving fast in random directions. Arrows below: melting and boiling take energy in; freezing and condensing give energy out." loading="lazy">
+  <figcaption>Solid, liquid and gas: a liquid keeps the solid's close spacing but loses its regular arrangement.</figcaption>
+</figure>
+
 ## Changes of state
 
 | Process | Direction | Energy | Particle explanation |

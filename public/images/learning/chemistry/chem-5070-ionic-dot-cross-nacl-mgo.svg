@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="980" viewBox="0 0 1000 980" role="img" aria-labelledby="c5070-ionic-title c5070-ionic-desc">
+<title id="c5070-ionic-title">Ionic bonding: dot-and-cross diagrams for sodium chloride and magnesium oxide</title>
+<desc id="c5070-ionic-desc">Dots are electrons from the metal atom; crosses are electrons from the non-metal atom. Sodium chloride: a sodium atom (2,8,1) transfers its one outer electron to a chlorine atom (2,8,7), giving a sodium ion Na+ (2,8) and a chloride ion Cl- (2,8,8), each drawn in square brackets with its charge. Magnesium oxide: a magnesium atom (2,8,2) transfers its two outer electrons to an oxygen atom (2,6), giving Mg2+ (2,8) and O2- (2,8). Every ion has a full outer shell.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#13233A"/></marker><marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0C6964"/></marker><marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#A33A3A"/></marker><marker id="ahB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A5300"/></marker><marker id="ahM" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4C5A6B"/></marker><marker id="ahP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4840A8"/></marker></defs>
+<rect width="1000" height="980" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="500.0" y="56.0" font-size="40" fill="#13233A" text-anchor="middle" font-weight="bold">Ionic bonding: dot-and-cross diagrams</text>
+<text x="500.0" y="100.0" font-size="28" fill="#4C5A6B" text-anchor="middle">Electrons are transferred from the metal atom to the non-metal atom</text>
+<circle cx="250.0" cy="141.0" r="8" fill="#0C6964"/>
+<text x="268.0" y="151.0" font-size="28" fill="#13233A" text-anchor="start">electron from the metal</text>
+<path d="M582.0 133.0L598.0 149.0M598.0 133.0L582.0 149.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="608.0" y="151.0" font-size="28" fill="#13233A" text-anchor="start">electron from the non-metal</text>
+<rect x="20.0" y="180.0" width="960.0" height="380.0" rx="18" fill="none" stroke="#DCE4E6" stroke-width="3"/>
+<text x="44.0" y="224.0" font-size="32" fill="#13233A" text-anchor="start" font-weight="bold">Sodium chloride, NaCl</text>
+<circle cx="125.0" cy="380.0" r="26" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="125.0" cy="380.0" r="50" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="125.0" cy="380.0" r="74" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<text x="125.0" y="392.2" font-size="34" fill="#13233A" text-anchor="middle" font-weight="bold">Na</text>
+<circle cx="125.0" cy="354.0" r="8" fill="#0C6964"/>
+<circle cx="125.0" cy="406.0" r="8" fill="#0C6964"/>
+<circle cx="150.9" cy="337.3" r="8" fill="#0C6964"/>
+<circle cx="167.7" cy="354.1" r="8" fill="#0C6964"/>
+<circle cx="167.7" cy="405.9" r="8" fill="#0C6964"/>
+<circle cx="150.9" cy="422.7" r="8" fill="#0C6964"/>
+<circle cx="99.1" cy="422.7" r="8" fill="#0C6964"/>
+<circle cx="82.3" cy="405.9" r="8" fill="#0C6964"/>
+<circle cx="82.3" cy="354.1" r="8" fill="#0C6964"/>
+<circle cx="99.1" cy="337.3" r="8" fill="#0C6964"/>
+<circle cx="199.0" cy="380.0" r="8" fill="#0C6964"/>
+<circle cx="345.0" cy="380.0" r="26" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="345.0" cy="380.0" r="50" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="345.0" cy="380.0" r="74" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<text x="345.0" y="392.2" font-size="34" fill="#13233A" text-anchor="middle" font-weight="bold">Cl</text>
+<path d="M337.0 346.0L353.0 362.0M353.0 346.0L337.0 362.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M337.0 398.0L353.0 414.0M353.0 398.0L337.0 414.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M362.9 329.3L378.9 345.3M378.9 329.3L362.9 345.3" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M379.7 346.1L395.7 362.1M395.7 346.1L379.7 362.1" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M379.7 397.9L395.7 413.9M395.7 397.9L379.7 413.9" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M362.9 414.7L378.9 430.7M378.9 414.7L362.9 430.7" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M311.1 414.7L327.1 430.7M327.1 414.7L311.1 430.7" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M294.3 397.9L310.3 413.9M310.3 397.9L294.3 413.9" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M294.3 346.1L310.3 362.1M310.3 346.1L294.3 362.1" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M311.1 329.3L327.1 345.3M327.1 329.3L311.1 345.3" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M325.1 299.0L341.1 315.0M341.1 299.0L325.1 315.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M348.9 299.0L364.9 315.0M364.9 299.0L348.9 315.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M410.0 360.1L426.0 376.1M426.0 360.1L410.0 376.1" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M410.0 383.9L426.0 399.9M426.0 383.9L410.0 399.9" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M348.9 445.0L364.9 461.0M364.9 445.0L348.9 461.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M325.1 445.0L341.1 461.0M341.1 445.0L325.1 461.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M263.0 372.0L279.0 388.0M279.0 372.0L263.0 388.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M205 362 C223 285 249 285 263 354" stroke="#0C6964" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ahT)"/>
+<text x="236.0" y="288.0" font-size="28" fill="#0C6964" text-anchor="middle" font-weight="bold">1 e<tspan dy="-10" font-size="20">−</tspan></text>
+<line x1="455.0" y1="380.0" x2="515.0" y2="380.0" stroke="#13233A" stroke-width="5" stroke-linecap="round" marker-end="url(#ah)"/>
+<circle cx="628.0" cy="380.0" r="26" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="628.0" cy="380.0" r="50" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<text x="628.0" y="392.2" font-size="34" fill="#13233A" text-anchor="middle" font-weight="bold">Na</text>
+<circle cx="628.0" cy="354.0" r="8" fill="#0C6964"/>
+<circle cx="628.0" cy="406.0" r="8" fill="#0C6964"/>
+<circle cx="616.1" cy="331.4" r="8" fill="#0C6964"/>
+<circle cx="639.9" cy="331.4" r="8" fill="#0C6964"/>
+<circle cx="676.6" cy="368.1" r="8" fill="#0C6964"/>
+<circle cx="676.6" cy="391.9" r="8" fill="#0C6964"/>
+<circle cx="639.9" cy="428.6" r="8" fill="#0C6964"/>
+<circle cx="616.1" cy="428.6" r="8" fill="#0C6964"/>
+<circle cx="579.4" cy="391.9" r="8" fill="#0C6964"/>
+<circle cx="579.4" cy="368.1" r="8" fill="#0C6964"/>
+<path d="M576 294H562V466H576" stroke="#13233A" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M680 294H694V466H680" stroke="#13233A" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="702.0" y="320.0" font-size="34" fill="#13233A" text-anchor="start" font-weight="bold">+</text>
+<circle cx="845.0" cy="380.0" r="26" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="845.0" cy="380.0" r="50" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="845.0" cy="380.0" r="74" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<text x="845.0" y="392.2" font-size="34" fill="#13233A" text-anchor="middle" font-weight="bold">Cl</text>
+<path d="M837.0 346.0L853.0 362.0M853.0 346.0L837.0 362.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M837.0 398.0L853.0 414.0M853.0 398.0L837.0 414.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M862.9 329.3L878.9 345.3M878.9 329.3L862.9 345.3" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M879.7 346.1L895.7 362.1M895.7 346.1L879.7 362.1" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M879.7 397.9L895.7 413.9M895.7 397.9L879.7 413.9" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M862.9 414.7L878.9 430.7M878.9 414.7L862.9 430.7" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M811.1 414.7L827.1 430.7M827.1 414.7L811.1 430.7" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M794.3 397.9L810.3 413.9M810.3 397.9L794.3 413.9" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M794.3 346.1L810.3 362.1M810.3 346.1L794.3 362.1" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M811.1 329.3L827.1 345.3M827.1 329.3L811.1 345.3" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M825.1 299.0L841.1 315.0M841.1 299.0L825.1 315.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M848.9 299.0L864.9 315.0M864.9 299.0L848.9 315.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M910.0 360.1L926.0 376.1M926.0 360.1L910.0 376.1" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M910.0 383.9L926.0 399.9M926.0 383.9L910.0 399.9" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M848.9 445.0L864.9 461.0M864.9 445.0L848.9 461.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M825.1 445.0L841.1 461.0M841.1 445.0L825.1 461.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="772.0" cy="391.9" r="8" fill="#0C6964"/>
+<path d="M764.0 360.1L780.0 376.1M780.0 360.1L764.0 376.1" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M767 280H753V480H767" stroke="#13233A" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M923 280H937V480H923" stroke="#13233A" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="945.0" y="306.0" font-size="34" fill="#13233A" text-anchor="start" font-weight="bold">−</text>
+<text x="119.0" y="516.0" font-size="30" fill="#13233A" text-anchor="end" font-weight="bold">Na</text>
+<text x="131.0" y="516.0" font-size="30" fill="#13233A" text-anchor="start">2,8,1</text>
+<text x="339.0" y="516.0" font-size="30" fill="#13233A" text-anchor="end" font-weight="bold">Cl</text>
+<text x="351.0" y="516.0" font-size="30" fill="#13233A" text-anchor="start">2,8,7</text>
+<text x="622.0" y="516.0" font-size="30" fill="#13233A" text-anchor="end" font-weight="bold">Na<tspan dy="-11" font-size="21">+</tspan></text>
+<text x="634.0" y="516.0" font-size="30" fill="#13233A" text-anchor="start">2,8</text>
+<text x="839.0" y="516.0" font-size="30" fill="#13233A" text-anchor="end" font-weight="bold">Cl<tspan dy="-11" font-size="21">−</tspan></text>
+<text x="851.0" y="516.0" font-size="30" fill="#13233A" text-anchor="start">2,8,8</text>
+<rect x="20.0" y="580.0" width="960.0" height="380.0" rx="18" fill="none" stroke="#DCE4E6" stroke-width="3"/>
+<text x="44.0" y="624.0" font-size="32" fill="#13233A" text-anchor="start" font-weight="bold">Magnesium oxide, MgO</text>
+<circle cx="125.0" cy="780.0" r="26" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="125.0" cy="780.0" r="50" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="125.0" cy="780.0" r="74" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<text x="125.0" y="792.2" font-size="34" fill="#13233A" text-anchor="middle" font-weight="bold">Mg</text>
+<circle cx="125.0" cy="754.0" r="8" fill="#0C6964"/>
+<circle cx="125.0" cy="806.0" r="8" fill="#0C6964"/>
+<circle cx="150.9" cy="737.3" r="8" fill="#0C6964"/>
+<circle cx="167.7" cy="754.1" r="8" fill="#0C6964"/>
+<circle cx="167.7" cy="805.9" r="8" fill="#0C6964"/>
+<circle cx="150.9" cy="822.7" r="8" fill="#0C6964"/>
+<circle cx="99.1" cy="822.7" r="8" fill="#0C6964"/>
+<circle cx="82.3" cy="805.9" r="8" fill="#0C6964"/>
+<circle cx="82.3" cy="754.1" r="8" fill="#0C6964"/>
+<circle cx="99.1" cy="737.3" r="8" fill="#0C6964"/>
+<circle cx="198.0" cy="768.1" r="8" fill="#0C6964"/>
+<circle cx="198.0" cy="791.9" r="8" fill="#0C6964"/>
+<circle cx="345.0" cy="780.0" r="26" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="345.0" cy="780.0" r="50" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<text x="345.0" y="792.2" font-size="34" fill="#13233A" text-anchor="middle" font-weight="bold">O</text>
+<path d="M337.0 746.0L353.0 762.0M353.0 746.0L337.0 762.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M337.0 798.0L353.0 814.0M353.0 798.0L337.0 814.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M325.1 723.4L341.1 739.4M341.1 723.4L325.1 739.4" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M348.9 723.4L364.9 739.4M364.9 723.4L348.9 739.4" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M385.6 760.1L401.6 776.1M401.6 760.1L385.6 776.1" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M385.6 783.9L401.6 799.9M401.6 783.9L385.6 799.9" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M348.9 820.6L364.9 836.6M364.9 820.6L348.9 836.6" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M325.1 820.6L341.1 836.6M341.1 820.6L325.1 836.6" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M205 762 C223 685 273 685 287 754" stroke="#0C6964" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ahT)"/>
+<text x="248.0" y="688.0" font-size="28" fill="#0C6964" text-anchor="middle" font-weight="bold">2 e<tspan dy="-10" font-size="20">−</tspan></text>
+<line x1="455.0" y1="780.0" x2="515.0" y2="780.0" stroke="#13233A" stroke-width="5" stroke-linecap="round" marker-end="url(#ah)"/>
+<circle cx="628.0" cy="780.0" r="26" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="628.0" cy="780.0" r="50" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<text x="628.0" y="792.2" font-size="34" fill="#13233A" text-anchor="middle" font-weight="bold">Mg</text>
+<circle cx="628.0" cy="754.0" r="8" fill="#0C6964"/>
+<circle cx="628.0" cy="806.0" r="8" fill="#0C6964"/>
+<circle cx="616.1" cy="731.4" r="8" fill="#0C6964"/>
+<circle cx="639.9" cy="731.4" r="8" fill="#0C6964"/>
+<circle cx="676.6" cy="768.1" r="8" fill="#0C6964"/>
+<circle cx="676.6" cy="791.9" r="8" fill="#0C6964"/>
+<circle cx="639.9" cy="828.6" r="8" fill="#0C6964"/>
+<circle cx="616.1" cy="828.6" r="8" fill="#0C6964"/>
+<circle cx="579.4" cy="791.9" r="8" fill="#0C6964"/>
+<circle cx="579.4" cy="768.1" r="8" fill="#0C6964"/>
+<path d="M576 694H562V866H576" stroke="#13233A" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M680 694H694V866H680" stroke="#13233A" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="702.0" y="720.0" font-size="34" fill="#13233A" text-anchor="start" font-weight="bold">2+</text>
+<circle cx="855.0" cy="780.0" r="26" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<circle cx="855.0" cy="780.0" r="50" fill="none" stroke="#4C5A6B" stroke-width="2.5"/>
+<text x="855.0" y="792.2" font-size="34" fill="#13233A" text-anchor="middle" font-weight="bold">O</text>
+<path d="M847.0 746.0L863.0 762.0M863.0 746.0L847.0 762.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M847.0 798.0L863.0 814.0M863.0 798.0L847.0 814.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M835.1 723.4L851.1 739.4M851.1 723.4L835.1 739.4" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M858.9 723.4L874.9 739.4M874.9 723.4L858.9 739.4" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M895.6 760.1L911.6 776.1M911.6 760.1L895.6 776.1" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M895.6 783.9L911.6 799.9M911.6 783.9L895.6 799.9" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M858.9 820.6L874.9 836.6M874.9 820.6L858.9 836.6" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M835.1 820.6L851.1 836.6M851.1 820.6L835.1 836.6" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="806.4" cy="791.9" r="8" fill="#0C6964"/>
+<circle cx="806.4" cy="768.1" r="8" fill="#0C6964"/>
+<path d="M801 694H787V866H801" stroke="#13233A" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M909 694H923V866H909" stroke="#13233A" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="931.0" y="720.0" font-size="34" fill="#13233A" text-anchor="start" font-weight="bold">2−</text>
+<text x="119.0" y="916.0" font-size="30" fill="#13233A" text-anchor="end" font-weight="bold">Mg</text>
+<text x="131.0" y="916.0" font-size="30" fill="#13233A" text-anchor="start">2,8,2</text>
+<text x="339.0" y="916.0" font-size="30" fill="#13233A" text-anchor="end" font-weight="bold">O</text>
+<text x="351.0" y="916.0" font-size="30" fill="#13233A" text-anchor="start">2,6</text>
+<text x="622.0" y="916.0" font-size="30" fill="#13233A" text-anchor="end" font-weight="bold">Mg<tspan dy="-11" font-size="21">2+</tspan></text>
+<text x="634.0" y="916.0" font-size="30" fill="#13233A" text-anchor="start">2,8</text>
+<text x="849.0" y="916.0" font-size="30" fill="#13233A" text-anchor="end" font-weight="bold">O<tspan dy="-11" font-size="21">2−</tspan></text>
+<text x="861.0" y="916.0" font-size="30" fill="#13233A" text-anchor="start">2,8</text>
+</g>
+</svg>

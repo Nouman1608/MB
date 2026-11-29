@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1080" viewBox="0 0 1000 1080" role="img" aria-labelledby="c5070-electrolysis-title c5070-electrolysis-desc">
+<title id="c5070-electrolysis-title">Electrolysis of molten lead(II) bromide</title>
+<desc id="c5070-electrolysis-desc">A crucible of molten lead(II) bromide, the electrolyte, is heated to keep it molten. Two graphite electrodes dip into it and are wired to a d.c. power supply. The electrode joined to the positive terminal is the anode (+); the one joined to the negative terminal is the cathode (-). Electrons flow through the wires from the anode, through the power supply, to the cathode. In the electrolyte, Pb2+ ions move to the cathode and Br- ions move to the anode. Red-brown bromine gas forms at the anode: 2Br- -&gt; Br2 + 2e- (oxidation). Grey molten lead forms at the cathode and collects at the bottom: Pb2+ + 2e- -&gt; Pb (reduction).</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#13233A"/></marker><marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0C6964"/></marker><marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#A33A3A"/></marker><marker id="ahB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8A5300"/></marker><marker id="ahM" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4C5A6B"/></marker><marker id="ahP" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4840A8"/></marker></defs>
+<rect width="1000" height="1080" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="500.0" y="56.0" font-size="40" fill="#13233A" text-anchor="middle" font-weight="bold">Electrolysis of molten lead(II) bromide</text>
+<text x="500.0" y="112.0" font-size="28" fill="#13233A" text-anchor="middle" font-weight="bold">d.c. power supply</text>
+<line x1="488.0" y1="134.0" x2="488.0" y2="206.0" stroke="#13233A" stroke-width="4" stroke-linecap="round"/>
+<line x1="512.0" y1="150.0" x2="512.0" y2="190.0" stroke="#13233A" stroke-width="9" stroke-linecap="butt"/>
+<text x="466.0" y="154.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold">+</text>
+<text x="536.0" y="154.0" font-size="32" fill="#13233A" text-anchor="middle" font-weight="bold">−</text>
+<path d="M488 170H330V300" stroke="#13233A" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M512 170H670V300" stroke="#13233A" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="370.0" y1="192.0" x2="450.0" y2="192.0" stroke="#0C6964" stroke-width="4" stroke-linecap="round" marker-end="url(#ahT)"/>
+<text x="410.0" y="226.0" font-size="28" fill="#0C6964" text-anchor="middle" font-weight="bold">e<tspan dy="-10" font-size="20">−</tspan></text>
+<line x1="550.0" y1="192.0" x2="630.0" y2="192.0" stroke="#0C6964" stroke-width="4" stroke-linecap="round" marker-end="url(#ahT)"/>
+<text x="590.0" y="226.0" font-size="28" fill="#0C6964" text-anchor="middle" font-weight="bold">e<tspan dy="-10" font-size="20">−</tspan></text>
+<text x="500.0" y="266.0" font-size="26" fill="#0C6964" text-anchor="middle" font-style="italic">electrons flow in the wires, from anode to cathode</text>
+<path d="M210 520V720Q210 740 230 740H770Q790 740 790 720V520Z" fill="#F3D69B" opacity="0.7"/>
+<path d="M210 440V720Q210 740 230 740H770Q790 740 790 720V440" stroke="#13233A" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="210.0" y1="520.0" x2="790.0" y2="520.0" stroke="#8A5300" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 6"/>
+<ellipse cx="670" cy="724" rx="70" ry="13" fill="#8C97A6" stroke="#4C5A6B" stroke-width="2"/>
+<circle cx="666.0" cy="694.0" r="7" fill="#8C97A6" stroke="#4C5A6B" stroke-width="2"/>
+<circle cx="680.0" cy="664.0" r="7" fill="#8C97A6" stroke="#4C5A6B" stroke-width="2"/>
+<rect x="312.0" y="300.0" width="36.0" height="340.0" rx="3" fill="#4C5A6B" stroke="#13233A" stroke-width="3"/>
+<rect x="652.0" y="300.0" width="36.0" height="340.0" rx="3" fill="#4C5A6B" stroke="#13233A" stroke-width="3"/>
+<circle cx="364.0" cy="600.0" r="9" fill="#C2702E" stroke="#8A5300" stroke-width="2"/>
+<circle cx="366.0" cy="560.0" r="8" fill="#C2702E" stroke="#8A5300" stroke-width="2"/>
+<circle cx="360.0" cy="488.0" r="9" fill="#C2702E" stroke="#8A5300" stroke-width="2"/>
+<circle cx="376.0" cy="460.0" r="7" fill="#C2702E" stroke="#8A5300" stroke-width="2"/>
+<circle cx="294.0" cy="580.0" r="8" fill="#C2702E" stroke="#8A5300" stroke-width="2"/>
+<circle cx="292.0" cy="500.0" r="9" fill="#C2702E" stroke="#8A5300" stroke-width="2"/>
+<circle cx="300.0" cy="465.0" r="7" fill="#C2702E" stroke="#8A5300" stroke-width="2"/>
+<text x="470.0" y="585.0" font-size="28" fill="#A33A3A" text-anchor="middle" font-weight="bold">Br<tspan dy="-10" font-size="20">−</tspan></text>
+<line x1="436.0" y1="575.0" x2="386.0" y2="575.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" marker-end="url(#ahR)"/>
+<text x="560.0" y="585.0" font-size="28" fill="#0C6964" text-anchor="middle" font-weight="bold">Pb<tspan dy="-10" font-size="20">2+</tspan></text>
+<line x1="596.0" y1="575.0" x2="646.0" y2="575.0" stroke="#0C6964" stroke-width="4" stroke-linecap="round" marker-end="url(#ahT)"/>
+<text x="470.0" y="645.0" font-size="28" fill="#A33A3A" text-anchor="middle" font-weight="bold">Br<tspan dy="-10" font-size="20">−</tspan></text>
+<line x1="436.0" y1="635.0" x2="386.0" y2="635.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" marker-end="url(#ahR)"/>
+<text x="560.0" y="645.0" font-size="28" fill="#0C6964" text-anchor="middle" font-weight="bold">Pb<tspan dy="-10" font-size="20">2+</tspan></text>
+<line x1="596.0" y1="635.0" x2="646.0" y2="635.0" stroke="#0C6964" stroke-width="4" stroke-linecap="round" marker-end="url(#ahT)"/>
+<text x="470.0" y="705.0" font-size="28" fill="#A33A3A" text-anchor="middle" font-weight="bold">Br<tspan dy="-10" font-size="20">−</tspan></text>
+<line x1="436.0" y1="695.0" x2="386.0" y2="695.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" marker-end="url(#ahR)"/>
+<text x="610.0" y="705.0" font-size="28" fill="#A33A3A" text-anchor="middle" font-weight="bold">Br<tspan dy="-10" font-size="20">−</tspan></text>
+<line x1="576.0" y1="695.0" x2="526.0" y2="695.0" stroke="#A33A3A" stroke-width="4" stroke-linecap="round" marker-end="url(#ahR)"/>
+<line x1="170.0" y1="748.0" x2="830.0" y2="748.0" stroke="#4C5A6B" stroke-width="6" stroke-linecap="round"/>
+<line x1="200.0" y1="748.0" x2="170.0" y2="900.0" stroke="#4C5A6B" stroke-width="5" stroke-linecap="round"/>
+<line x1="800.0" y1="748.0" x2="830.0" y2="900.0" stroke="#4C5A6B" stroke-width="5" stroke-linecap="round"/>
+<rect x="482.0" y="830.0" width="36.0" height="70.0" rx="3" fill="#DCE4E6" stroke="#4C5A6B" stroke-width="3"/>
+<path d="M500 760C470 795 484 815 488 828H512C516 815 530 795 500 760Z" stroke="#C2702E" stroke-width="2" fill="#F3D69B" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="560.0" y="830.0" font-size="26" fill="#13233A" text-anchor="start">heat (keeps the</text>
+<text x="560.0" y="862.0" font-size="26" fill="#13233A" text-anchor="start">electrolyte molten)</text>
+<text x="40.0" y="330.0" font-size="30" fill="#A33A3A" text-anchor="start" font-weight="bold">anode (+)</text>
+<line x1="185.0" y1="320.0" x2="306.0" y2="340.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<text x="960.0" y="330.0" font-size="30" fill="#0C6964" text-anchor="end" font-weight="bold">cathode (−)</text>
+<line x1="792.0" y1="322.0" x2="694.0" y2="340.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<text x="40.0" y="380.0" font-size="26" fill="#4C5A6B" text-anchor="start">graphite</text>
+<text x="40.0" y="410.0" font-size="26" fill="#4C5A6B" text-anchor="start">electrodes</text>
+<text x="40.0" y="455.0" font-size="28" fill="#8A5300" text-anchor="start" font-weight="bold">bromine gas</text>
+<text x="40.0" y="487.0" font-size="26" fill="#8A5300" text-anchor="start">(red-brown)</text>
+<line x1="185.0" y1="470.0" x2="286.0" y2="498.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<text x="40.0" y="590.0" font-size="28" fill="#13233A" text-anchor="start">molten</text>
+<text x="40.0" y="622.0" font-size="28" fill="#13233A" text-anchor="start">lead(II)</text>
+<text x="40.0" y="654.0" font-size="28" fill="#13233A" text-anchor="start">bromide,</text>
+<text x="40.0" y="686.0" font-size="28" fill="#13233A" text-anchor="start" font-weight="bold">PbBr<tspan dy="6" font-size="20">2</tspan></text>
+<text x="40.0" y="716.0" font-size="26" fill="#4C5A6B" text-anchor="start">(electrolyte)</text>
+<line x1="160.0" y1="640.0" x2="250.0" y2="660.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<text x="960.0" y="690.0" font-size="28" fill="#13233A" text-anchor="end" font-weight="bold">molten lead</text>
+<text x="960.0" y="722.0" font-size="26" fill="#4C5A6B" text-anchor="end">(grey)</text>
+<line x1="815.0" y1="705.0" x2="740.0" y2="722.0" stroke="#13233A" stroke-width="2" stroke-linecap="round"/>
+<rect x="40.0" y="930.0" width="920.0" height="132.0" rx="14" fill="#EDF7F6" stroke="#DCE4E6" stroke-width="2"/>
+<text x="60.0" y="978.0" font-size="28" fill="#A33A3A" text-anchor="start" font-weight="bold">Anode (oxidation):</text>
+<text x="345.0" y="978.0" font-size="30" fill="#13233A" text-anchor="start">2Br<tspan dy="-11" font-size="21">−</tspan><tspan dx="8" dy="11">→ Br</tspan><tspan dy="6" font-size="21">2</tspan><tspan dx="8" dy="-6">+ 2e</tspan><tspan dy="-11" font-size="21">−</tspan></text>
+<text x="60.0" y="1030.0" font-size="28" fill="#0C6964" text-anchor="start" font-weight="bold">Cathode (reduction):</text>
+<text x="345.0" y="1030.0" font-size="30" fill="#13233A" text-anchor="start">Pb<tspan dy="-11" font-size="21">2+</tspan><tspan dx="8" dy="11">+ 2e</tspan><tspan dy="-11" font-size="21">−</tspan><tspan dx="8" dy="11">→ Pb</tspan></text>
+<text x="940.0" y="1004.0" font-size="26" fill="#4C5A6B" text-anchor="end" font-style="italic">In the electrolyte,</text>
+<text x="940.0" y="1036.0" font-size="26" fill="#4C5A6B" text-anchor="end" font-style="italic">ions move, not electrons</text>
+</g>
+</svg>
