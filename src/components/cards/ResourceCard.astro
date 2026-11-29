@@ -6,7 +6,7 @@ import { boardBySlug } from '../../data/academic/boards';
 import { STUDY_KIND } from '../../utils/academic/combination-resources';
 import { MODE, ACTION } from '../academic/ResourceMode';
 import ModeIcon from '../academic/ModeIcon.astro';
-import { shortTitle, type ShortTitleContext } from '../../utils/academic/short-title';
+import { shortTitle, courseNeutralTitle, type ShortTitleContext } from '../../utils/academic/short-title';
 
 interface Props {
   entry: CollectionEntry<'resources'>;
@@ -44,11 +44,14 @@ const Heading = headingLevel;
 const kind = STUDY_KIND[entry.data.resourceType];
 const mode = MODE[kind];
 const typeLabel = meta.title.charAt(0) + meta.title.slice(1).toLowerCase();
-const title = context ? shortTitle(entry.data.title, context) : entry.data.title;
+// Course-label fix (29 Nov 2026): in a course's listing, a page shared with a sibling course
+// does not carry the other course's prefix or code (courseNeutralTitle), tooltip included.
+const fullTitle = context ? courseNeutralTitle(entry.data.title, context, entry.data.syllabusCodes) : entry.data.title;
+const title = context ? shortTitle(fullTitle, context) : entry.data.title;
 ---
 <a href={resourceUrl(entry)} class={`group flex h-full flex-col gap-2.5 rounded-md border border-rule bg-white p-[clamp(20px,2.2vw,28px)] transition-colors duration-150 ${mode.hoverBorder} hover:text-navy-800`}>
   <p class={`m-0 inline-flex w-fit items-center gap-1.5 rounded-full px-2.5 py-0.5 mb-label ${mode.tint} ${mode.text}`}><ModeIcon kind={kind} size={16} />{typeLabel}</p>
-  <Heading class="m-0 line-clamp-4 text-[19px] font-bold leading-snug tracking-[-0.01em] text-navy-800" title={entry.data.title !== title ? entry.data.title : undefined}>{title}</Heading>
+  <Heading class="m-0 line-clamp-4 text-[19px] font-bold leading-snug tracking-[-0.01em] text-navy-800" title={fullTitle !== title ? fullTitle : undefined}>{title}</Heading>
   <p class="m-0 line-clamp-4 text-[15.5px] leading-relaxed text-ink-mute">{entry.data.description}</p>
   <p class="m-0 mt-auto pt-2 text-[13px] text-ink-mute">{[subjectTitle, boardLabel, levels].filter(Boolean).join(' · ')}</p>
   <span class={`text-[14.5px] font-semibold underline decoration-transparent decoration-2 underline-offset-4 transition-colors group-hover:decoration-current ${mode.text}`}>{ACTION[entry.data.resourceType] ?? 'Open'}</span>

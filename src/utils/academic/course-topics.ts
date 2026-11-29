@@ -32,11 +32,16 @@ export interface CourseResourceItem {
   description: string;
   resourceType: CollectionEntry<'resources'>['data']['resourceType'];
   kind: StudyKind;
+  /** The resource's own syllabus codes, so the course page can show a title written for a sibling course without that course's code. */
+  syllabusCodes: readonly string[];
   /**
    * P6: true when this resource covers two or more subtopics of the topic it is listed under AND
    * the same topic also has a stand-alone resource of the same kind for one of those subtopics
    * (OxfordAQA 9202 "Nanoparticles" and "Structure and bonding of carbon, and nanoparticles").
-   * The course page marks such a resource "combined", so the two read as different things.
+   * Course-label fix (29 Nov 2026): no longer printed as a "(combined)" suffix, which appeared on
+   * about 2,500 links in 130 courses and read as part of the title ("Revision Notes (combined)").
+   * The two titles already differ; the course page puts the flag in the link's tooltip and a
+   * data-combined attribute instead.
    */
   combined?: boolean;
 }
@@ -76,6 +81,7 @@ export function courseTopics(c: Combination, allResources: readonly CollectionEn
     description: r.data.description,
     resourceType: r.data.resourceType,
     kind: STUDY_KIND[r.data.resourceType],
+    syllabusCodes: r.data.syllabusCodes ?? [],
   });
   const mapped = new Set<string>();
   const topics = (record?.topics ?? []).map((t) => {

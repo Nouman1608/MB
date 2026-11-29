@@ -91,7 +91,7 @@ const searchTitle = resourceListingTitle(subjectTitle, meta.title, courseGroups.
           </div>
           <ul class="m-0 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
             {g.items.map((entry) => (
-              <li class="m-0"><ResourceCard entry={entry} subjectTitle={subjectTitle} context={{ board: g.c.board, qualification: g.c.qualification, subject: g.c.subject, code: g.code }} /></li>
+              <li class="m-0"><ResourceCard entry={entry} subjectTitle={subjectTitle} context={{ board: g.c.board, qualification: g.c.qualification, qualificationSlug: g.c.qualificationSlug, subject: g.c.subject, code: g.code }} /></li>
             ))}
           </ul>
         </section>

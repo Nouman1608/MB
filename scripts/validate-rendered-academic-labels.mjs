@@ -113,8 +113,11 @@ const levelLabel = (levels, stage, qualifications, boards) => {
   const effectiveStage = stage ?? (qualifications?.includes('as-level') ? 'AS' : undefined);
   const asContentOfALevel = stage === 'AS' && !qualifications?.includes('as-level')
     && !!boards?.some((b) => SEPARATE_AS_QUALIFICATION_BOARDS.includes(b));
+  // Course-label fix (29 Nov 2026): a page shared by the AS and the A Level reads "AS & A LEVEL".
+  const sharedAsAndA = !stage && !!qualifications?.includes('as-level') && !!qualifications?.includes('a-level');
   return levels
     .map((l) => {
+      if (l === 'a-levels' && sharedAsAndA) return 'AS & A LEVEL';
       if (l === 'a-levels' && asContentOfALevel) return 'A LEVEL (AS CONTENT)';
       if (l === 'a-levels' && effectiveStage === 'AS') return 'AS LEVEL';
       if (l === 'a-levels' && effectiveStage === 'A') return 'A LEVEL';

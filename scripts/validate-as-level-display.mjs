@@ -42,6 +42,19 @@ if (!fnMatch) {
   }
 }
 
+// --- 1b. Course-label fix (29 Nov 2026): shared AS + A Level pages -----------
+// A resource tagged for both (qualifications: ["a-level", "as-level"]) is one page listed on
+// both course pages, so it must read "AS & A LEVEL", not "AS LEVEL" alone; and an AS Level
+// entry in the course browser that opens the A Level page must say it is the AS & A Level course.
+if (fnMatch && !fnMatch[1].includes("'AS & A LEVEL'")) {
+  errors.push(`${collectionsPath}: resourceLevelLabel() no longer labels pages shared by the AS and the A Level "AS & A LEVEL".`);
+}
+const finderPath = 'src/components/tools/CourseFinder.astro';
+const finderSrc = await readFile(finderPath, 'utf8');
+if (!/AS_AND_A = 'AS & A Level'/.test(finderSrc) || !/e\.asVia \? `\$\{AS_AND_A\} \$\{e\.s\}`/.test(finderSrc)) {
+  errors.push(`${finderPath}: AS Level entries that open the A Level course page must be named "AS & A Level <Subject>".`);
+}
+
 // --- 2. Every call site must pass all 3 arguments --------------------------
 const callSiteGlobs = [
   'src/components/cards/ResourceCard.astro',
@@ -84,4 +97,4 @@ if (errors.length) {
   console.error('');
   process.exit(1);
 }
-console.log(`AS Level display OK — resourceLevelLabel() derives AS from qualifications, all ${callSiteGlobs.length} call sites pass it through.`);
+console.log(`AS Level display OK — resourceLevelLabel() derives AS from qualifications and labels shared AS & A Level pages, the course browser names them, all ${callSiteGlobs.length} call sites pass it through.`);
