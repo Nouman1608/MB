@@ -40,7 +40,7 @@ Short on time? This page is the recap. For explanations and worked examples, use
 - σ is rarely known, so you estimate the standard deviation of x̄ with the **standard error** s/√n.
 - Standardising with s gives a **t** statistic, which follows a **t-distribution** with df = n − 1.
 - t-distributions: symmetric, bell-shaped, centred at 0, with **heavier tails** than the standard normal. As df grows they approach the standard normal.
-- Heavier tails mean t* > z*, so intervals are wider, especially for small n.
+- Heavier tails mean t\* > z\*, so intervals are wider, especially for small n.
 - **Matched pairs** (two linked measurements per individual): subtract in a stated order and treat the differences as one sample.
 
 ## Key relationships
@@ -50,9 +50,9 @@ Short on time? This page is the recap. For explanations and worked examples, use
 | Point estimate | x̄ (or x̄d) |
 | Standard error | SE = s/√n |
 | Degrees of freedom | df = n − 1 (n = number of differences for pairs) |
-| Critical value | t* for the central C% of t(df); invT(1 − (1 − C)/2, df) |
-| Margin of error | ME = t* × s/√n |
-| Interval | x̄ ± t* × s/√n |
+| Critical value | t\* for the central C% of t(df); invT(1 − (1 − C)/2, df) |
+| Margin of error | ME = t\* × s/√n |
+| Interval | x̄ ± t\* × s/√n |
 
 ## Conditions
 
@@ -64,7 +64,7 @@ Short on time? This page is the recap. For explanations and worked examples, use
 
 ## Mistakes to avoid
 
-1. **Using z*** when σ is unknown.
+1. **Using z\*** when σ is unknown.
 2. **df = n** instead of n − 1.
 3. **Two-sample methods for paired data.** Pairs → differences → one sample.
 4. **No order of subtraction** in a μd definition.
@@ -74,7 +74,7 @@ Short on time? This page is the recap. For explanations and worked examples, use
 
 ## Quick self-check
 
-1. What is t* for a 90% interval from a sample of 20? *(df = 19, t* ≈ 1.729)*
+1. What is t\* for a 90% interval from a sample of 20? *(df = 19, t\* ≈ 1.729)*
 2. A sample of 36 has s = 12 cm. What is the standard error? *(12/√36 = 2 cm)*
 3. Fifteen students each take a test before and after a course. What are the degrees of freedom for an interval for μd? *(15 differences, so df = 14)*
 

@@ -124,8 +124,8 @@ slang and the English loan (یار، فنکشن، زبردست) and using formal
 that is short and on topic, and any opening that engages the reader directly, for example with a
 question.
 
-**6.** کیا آپ نے کبھی سوچا ہے کہ ہم روزانہ کتنا پانی ضائع کرتے ہیں**؟** اگر ہر طالب علم ایک بالٹی پانی
-بچائے**،** تو سال بھر میں ہزاروں لیٹر بچ سکتے ہیں**۔** One mark for the question mark after the first
+**6.** کیا آپ نے کبھی سوچا ہے کہ ہم روزانہ کتنا پانی ضائع کرتے ہیں<strong>؟</strong> اگر ہر طالب علم ایک بالٹی پانی
+بچائے<strong>،</strong> تو سال بھر میں ہزاروں لیٹر بچ سکتے ہیں<strong>۔</strong> One mark for the question mark after the first
 sentence; one mark for the comma before تو and the full stop at the end [2].
 
 **7.** For example: **ہمارے شہر میں نئی سڑکیں اور عمارتیں بنانے کے لیے بہت سے پرانے درخت کاٹ دیے گئے

@@ -109,9 +109,9 @@ Heavier tails mean **larger critical values**. For 95% confidence:
 
 | df | 2 | 4 | 9 | 19 | 29 | 99 | standard normal |
 |---|---|---|---|---|---|---|---|
-| t* | 4.303 | 2.776 | 2.262 | 2.093 | 2.045 | 1.984 | z* = 1.960 |
+| t\* | 4.303 | 2.776 | 2.262 | 2.093 | 2.045 | 1.984 | z\* = 1.960 |
 
-Small samples pay a price: a larger t* and a wider interval. t-distributions are also used for **test statistics** about μ when σ is unknown (Topics 4.4 and 4.5).
+Small samples pay a price: a larger t\* and a wider interval. t-distributions are also used for **test statistics** about μ when σ is unknown (Topics 4.4 and 4.5).
 
 ## Choosing the procedure and defining the parameter
 
@@ -133,7 +133,7 @@ Small samples pay a price: a larger t* and a wider interval. t-distributions are
 |---|---|---|
 | Randomization | The data come from a random sample **or** a randomized experiment. | Makes the values independent and the estimate unbiased. |
 | 10% | When sampling without replacement, n ≤ 10% of N. | Keeps the values close enough to independent for s/√n to be the right standard error. |
-| Sample data | You are told the population is approximately normal; **or** the sample size is at least 30; **or**, for a smaller sample, a graph of the data shows no strong skewness and no outliers. | Makes the sampling distribution of x̄ close enough to normal for t* to be accurate. |
+| Sample data | You are told the population is approximately normal; **or** the sample size is at least 30; **or**, for a smaller sample, a graph of the data shows no strong skewness and no outliers. | Makes the sampling distribution of x̄ close enough to normal for t\* to be accurate. |
 
 For **matched pairs**, apply the sample data condition to the **differences**: the number of differences is at least 30, or the differences show no strong skewness or outliers. The two original columns do not need to pass on their own.
 
@@ -143,9 +143,9 @@ When n < 30, **look at the data**: make a dot plot or boxplot, or use the 1.5 ×
 
 1. **Point estimate:** x̄ (or x̄d for differences).
 2. **Standard error:** SE = s/√n (or s_d/√n).
-3. **Critical value:** t* for the central C% of a t-distribution with df = n − 1. On a calculator, t* = invT(1 − (1 − C)/2, df). For 95%, that is invT(0.975, df).
-4. **Margin of error:** ME = t* × SE.
-5. **Interval:** **x̄ ± t* × s/√n**.
+3. **Critical value:** t\* for the central C% of a t-distribution with df = n − 1. On a calculator, t\* = invT(1 − (1 − C)/2, df). For 95%, that is invT(0.975, df).
+4. **Margin of error:** ME = t\* × SE.
+5. **Interval:** **x̄ ± t\* × s/√n**.
 
 Keep unrounded values until the final step. Check with the one-sample t-interval function on your calculator.
 
@@ -169,11 +169,11 @@ Keep unrounded values until the final step. Check with the one-sample t-interval
 
 1. x̄ = 149.6 ÷ 14 ≈ **10.6857 minutes**; s ≈ **1.9139 minutes**.
 2. SE = 1.9139/√14 ≈ **0.5115 minutes**.
-3. df = 13, so t* = invT(0.975, 13) ≈ **2.160**.
+3. df = 13, so t\* = invT(0.975, 13) ≈ **2.160**.
 4. ME = 2.160 × 0.5115 ≈ **1.105 minutes**.
 5. Interval: 10.6857 ± 1.105 = **(9.58, 11.79) minutes**.
 
-**Check.** The point estimate sits in the middle: (9.58 + 11.79)/2 ≈ 10.69. Using z* = 1.96 by mistake would give a margin of error of only 1.0025 minutes: too narrow. What the interval tells you about the service is Topic 4.3's job.
+**Check.** The point estimate sits in the middle: (9.58 + 11.79)/2 ≈ 10.69. Using z\* = 1.96 by mistake would give a margin of error of only 1.0025 minutes: too narrow. What the interval tells you about the service is Topic 4.3's job.
 
 ## Worked example 2: matched pairs
 
@@ -199,7 +199,7 @@ Keep unrounded values until the final step. Check with the one-sample t-interval
 
 1. x̄d = 4.2 ÷ 10 = **0.42 km/L**; s_d ≈ **0.2044 km/L**.
 2. SE = 0.2044/√10 ≈ **0.0646 km/L**.
-3. df = 9, so t* = invT(0.95, 9) ≈ **1.833**.
+3. df = 9, so t\* = invT(0.95, 9) ≈ **1.833**.
 4. ME = 1.833 × 0.0646 ≈ **0.1185 km/L**.
 5. Interval: 0.42 ± 0.1185 = **(0.30, 0.54) km/L**.
 
@@ -213,19 +213,19 @@ Keep unrounded values until the final step. Check with the one-sample t-interval
 
 1. **Procedure:** one-sample t-interval for μ = the true mean length, in minutes, of the most recent visit for all 9,000 members.
 2. **Conditions:** random sample ✓; 48 ≤ 10% of 9,000 = 900 ✓; n = 48 ≥ 30, so the skew in the sample does not stop the procedure ✓.
-3. SE = 15.6/√48 ≈ 2.2517 minutes. df = 47, t* = invT(0.995, 47) ≈ 2.685. ME = 2.685 × 2.2517 ≈ 6.0447 minutes.
+3. SE = 15.6/√48 ≈ 2.2517 minutes. df = 47, t\* = invT(0.995, 47) ≈ 2.685. ME = 2.685 × 2.2517 ≈ 6.0447 minutes.
 4. Interval: 41.8 ± 6.0447 = **(35.76, 47.84) minutes**.
 
 ## Common misconceptions
 
-- **Using z* with s.** When σ is unknown, the critical value comes from a t-distribution with n − 1 df.
+- **Using z\* with s.** When σ is unknown, the critical value comes from a t-distribution with n − 1 df.
 - **Using df = n.** For one sample, or one sample of differences, df = n − 1.
 - **Treating paired data as two independent samples.** If the values are linked in pairs, subtract first and work with one sample of differences.
 - **Forgetting the order of subtraction.** State it in the parameter, and keep it the same throughout.
 - **Checking the sample data condition on the wrong values.** For matched pairs, check the differences.
 - **Writing "n ≥ 30" when n is 14.** For a small sample you must look at the data and describe its shape and any outliers.
 - **Citing the 10% condition for an experiment with volunteers.** The 10% condition applies to sampling without replacement from a population.
-- **Rounding too early.** Rounding x̄, s or t* early can move the endpoints in the second decimal place.
+- **Rounding too early.** Rounding x̄, s or t\* early can move the endpoints in the second decimal place.
 
 ## Where this leads
 

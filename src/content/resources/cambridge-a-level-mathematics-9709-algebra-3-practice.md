@@ -101,7 +101,7 @@ Related: the [3.1 Algebra study guide](/resources/cambridge-a-level-mathematics-
 
 **3.** Remainder = p(−3/2) = 2(−27/8) + 9/4 + 15/2 + 4 [1] = −27/4 + 9/4 + 30/4 + 16/4 = **7** [1]
 
-**4.** (1 + 2x)⁻³ = 1 + (−3)(2x) + [(−3)(−4)/2](2x)² + [(−3)(−4)(−5)/6](2x)³. First two terms 1 − 6x [1]. x² term 6 × 4x² = 24x² [1]. x³ term −10 × 8x³ = −80x³ [1]. So **1 − 6x + 24x² − 80x³**, valid for |2x| < 1, that is **|x| < 1/2** [1]
+**4.** (1 + 2x)⁻³ = 1 + (−3)(2x) + \[(−3)(−4)/2](2x)² + \[(−3)(−4)(−5)/6](2x)³. First two terms 1 − 6x [1]. x² term 6 × 4x² = 24x² [1]. x³ term −10 × 8x³ = −80x³ [1]. So **1 − 6x + 24x² − 80x³**, valid for |2x| < 1, that is **|x| < 1/2** [1]
 
 **5.** 3x² − 9x − 3 ≡ A(x − 2)² + B(x + 1)(x − 2) + C(x + 1) [1]. x = −1: 3 + 9 − 3 = 9A, so A = 1 [1]. x = 2: 12 − 18 − 3 = 3C, so C = −3 [1]. Compare x²: 3 = A + B, so B = 2. **1/(x + 1) + 2/(x − 2) − 3/(x − 2)²** [1]
 

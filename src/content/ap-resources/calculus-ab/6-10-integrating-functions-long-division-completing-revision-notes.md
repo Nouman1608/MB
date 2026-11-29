@@ -55,7 +55,7 @@ Notation: **∫ (a to b) f(x) dx** is the definite integral from x = a to x = b.
 | Completing the square | x² + bx + c = (x + b/2)² + (c − b²/4) | Sum of squares when b² − 4c < 0 |
 | Arctan form (a > 0) | ∫ du/(a² + u²) | (1/a) arctan(u/a) + C |
 | Arcsin form (a > 0) | ∫ du/√(a² − u²) | arcsin(u/a) + C |
-| Derivative over function | ∫ g′(x)/g(x) dx | ln|g(x)| + C |
+| Derivative over function | ∫ g′(x)/g(x) dx | ln\|g(x)\| + C |
 
 ## Assumptions behind the method
 

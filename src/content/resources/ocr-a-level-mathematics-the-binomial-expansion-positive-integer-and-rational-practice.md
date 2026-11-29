@@ -110,7 +110,7 @@ Multiply by 1/2: **1/2 + x/16 + x²/64 + 7x³/1536 + …** Valid when |3x/8| < 1
 **(c)** The power is a positive integer, so the expansion is finite (seven terms) and holds **for all x** [1]. **[1]**
 *Examiner insight:* Divide the constant by the coefficient of x, not the other way round. A one-line check is whether the boundary makes bx/a equal to 1.
 
-**8. (a)** (1 − 2x)^(1/2) = 1 + (1/2)(−2x) + [(1/2)(−1/2)/2](−2x)² + [(1/2)(−1/2)(−3/2)/6](−2x)³ [1].
+**8. (a)** (1 − 2x)^(1/2) = 1 + (1/2)(−2x) + \[(1/2)(−1/2)/2](−2x)² + \[(1/2)(−1/2)(−3/2)/6](−2x)³ [1].
 = 1 − x [1] − x²/2 − x³/2 [1].
 **1 − x − x²/2 − x³/2 + …** **[3]**
 **(b)** 1 − 2x = 0.94 gives x = 0.03 [1]. 1 − 0.03 − 0.00045 − 0.0000135 = 0.9695365, so **0.96954** [1]. **[2]**

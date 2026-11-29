@@ -33,7 +33,7 @@ reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379)."
 
 Related: [Artificial Intelligence revision notes](/resources/cambridge-a-level-computer-science-artificial-intelligence-ai-revision-notes/) · [Artificial Intelligence study guide](/resources/cambridge-a-level-computer-science-artificial-intelligence-ai-study-guide/)
 
-These questions cover Topic 18 Artificial Intelligence (AI) of Cambridge International AS & A Level Computer Science 9618, A Level content assessed in Paper 3. As in the syllabus, you trace Dijkstra's algorithm and A* on a given graph but do not write code for them. Answers are in mark-scheme style.
+These questions cover Topic 18 Artificial Intelligence (AI) of Cambridge International AS & A Level Computer Science 9618, A Level content assessed in Paper 3. As in the syllabus, you trace Dijkstra's algorithm and A\* on a given graph but do not write code for them. Answers are in mark-scheme style.
 
 ---
 
@@ -49,7 +49,7 @@ P–Q 5, P–R 2, R–Q 1, Q–S 4, R–S 7, R–U 9, S–U 2, S–V 6, U–V 1
 **(a)** Use Dijkstra's algorithm to find the shortest distance from P to every other node. Show the order in which nodes are fixed and every update. **[5]**
 **(b)** State the shortest route from P to V. **[1]**
 
-**3.** In an A* search, three nodes are open:
+**3.** In an A\* search, three nodes are open:
 
 | Node | Cost from start (g) | Heuristic to goal (h) |
 |---|---|---|
@@ -57,9 +57,9 @@ P–Q 5, P–R 2, R–Q 1, Q–S 4, R–S 7, R–U 9, S–U 2, S–V 6, U–V 1
 | Y | 4 | 10 |
 | Z | 9 | 3 |
 
-**(a)** Calculate f for each node and state which node A* expands next. **[2]**
-**(b)** Explain why A* usually expands fewer nodes than Dijkstra's algorithm. **[2]**
-**(c)** State the condition the heuristic must meet for A* to be guaranteed to find the shortest path. **[1]**
+**(a)** Calculate f for each node and state which node A\* expands next. **[2]**
+**(b)** Explain why A\* usually expands fewer nodes than Dijkstra's algorithm. **[2]**
+**(c)** State the condition the heuristic must meet for A\* to be guaranteed to find the shortest path. **[1]**
 
 **4.** Explain how artificial neural networks have helped with machine learning. **[3]**
 
@@ -84,7 +84,7 @@ P–Q 5, P–R 2, R–Q 1, Q–S 4, R–S 7, R–U 9, S–U 2, S–V 6, U–V 1
 ## Answers
 
 **1. (a)** A graph is a set of nodes / vertices [1] joined by edges, which may have weights (such as distance or cost) and may be directed [1].
-**(b)** Each delivery location is a node and each road is an edge weighted with its distance or travel time [1]. The AI searches the graph (e.g. with A* or Dijkstra) to find the shortest / quickest route between locations [1].
+**(b)** Each delivery location is a node and each road is an edge weighted with its distance or travel time [1]. The AI searches the graph (e.g. with A\* or Dijkstra) to find the shortest / quickest route between locations [1].
 
 **2. (a)**
 
@@ -101,8 +101,8 @@ Marks: P fixed first and initial distances [1]; R next with Q updated to 3 [1]; 
 
 **(b)** P → R → Q → S → U → V (distance 10) [1].
 
-**3. (a)** f(X) = 13, f(Y) = 14, f(Z) = 12 [1]; A* expands **Z**, which has the lowest f [1].
-**(b)** A* adds a heuristic estimate of the remaining distance to the cost so far [1], so it gives priority to nodes that appear to lead towards the goal and does not explore nodes leading away from it, whereas Dijkstra expands nodes in every direction in order of distance from the start [1].
+**3. (a)** f(X) = 13, f(Y) = 14, f(Z) = 12 [1]; A\* expands **Z**, which has the lowest f [1].
+**(b)** A\* adds a heuristic estimate of the remaining distance to the cost so far [1], so it gives priority to nodes that appear to lead towards the goal and does not explore nodes leading away from it, whereas Dijkstra expands nodes in every direction in order of distance from the start [1].
 **(c)** The heuristic must never overestimate the true remaining cost (it must be admissible) [1].
 
 **4.** Any three: neural networks model connected layers of nodes (input, hidden, output) with weighted connections [1]; they learn by adjusting the weights from training examples rather than by being given rules [1]; this lets machines learn complex, non-linear patterns that are hard to program, such as recognising images or speech [1]; with many hidden layers (deep learning) they can learn features automatically from large data sets [1]; their accuracy improves as more data is used for training [1].
@@ -125,7 +125,7 @@ Marks: P fixed first and initial distances [1]; R next with Q updated to 3 [1]; 
 
 - In Dijkstra, fixing the neighbour joined by the cheapest edge instead of the unvisited node with the smallest total distance.
 - Giving the distance but not the route, or the route but not the distance, when both are asked for.
-- Choosing the A* node with the lowest h or lowest g alone.
+- Choosing the A\* node with the lowest h or lowest g alone.
 - Describing back-propagation as sending the inputs back through the network.
 - Justifying a learning type without mentioning whether the data is labelled.
 
@@ -134,7 +134,7 @@ Marks: P fixed first and initial distances [1]; R next with Q updated to 3 [1]; 
 **How should I set out a Dijkstra trace?**
 Use a table with one row per node fixed, recording each update and keeping the old values visible. Examiners award marks for intermediate updates as well as for the final answer.
 
-**Is A* always faster than Dijkstra?** It usually expands fewer nodes when the heuristic is good. With a heuristic of 0 for every node it behaves exactly like Dijkstra.
+**Is A\* always faster than Dijkstra?** It usually expands fewer nodes when the heuristic is good. With a heuristic of 0 for every node it behaves exactly like Dijkstra.
 
 **Can a neural network use regression?**
 Yes. A network whose output is a number (such as a price) is doing regression; one whose output is a class is doing classification.

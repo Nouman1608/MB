@@ -107,17 +107,17 @@ Evaluate each reagent as a way of deciding which iron ion is present. For each, 
 **(d)** White precipitate, which does not dissolve in excess [1] **[4]**
 *Examiner insight:* Where the question says "dropwise, then in excess", the mark needs both the precipitate and what happens in excess; a single word such as "blue" is not enough.
 
-**5. (a)** [Fe(H₂O)₆]²⁺(aq) + 2NH₃(aq) → [Fe(H₂O)₄(OH)₂](s) + 2NH₄⁺(aq) [1]; ammonia acts as a Brønsted–Lowry base (proton acceptor) [1]
-**(b)** [Cu(H₂O)₄(OH)₂](s) + 4NH₃(aq) → [Cu(NH₃)₄(H₂O)₂]²⁺(aq) + 2H₂O(l) + 2OH⁻(aq) [1]; co-ordination number **6** [1] **[4]**
+**5. (a)** [Fe(H₂O)₆]²⁺(aq) + 2NH₃(aq) → \[Fe(H₂O)₄(OH)₂](s) + 2NH₄⁺(aq) [1]; ammonia acts as a Brønsted–Lowry base (proton acceptor) [1]
+**(b)** \[Cu(H₂O)₄(OH)₂](s) + 4NH₃(aq) → [Cu(NH₃)₄(H₂O)₂]²⁺(aq) + 2H₂O(l) + 2OH⁻(aq) [1]; co-ordination number **6** [1] **[4]**
 *Examiner insight:* In (b) the answer of 4 confuses the number of ammonia ligands with the co-ordination number; the two water ligands still count.
 
 **6. (a)** n(Al³⁺) = 0.0800 × 20.0/1000 = 1.60 × 10⁻³ mol; n(OH⁻) = 3 × 1.60 × 10⁻³ = 4.80 × 10⁻³ mol [1]. V = 4.80 × 10⁻³ / 0.400 = 0.0120 dm³ = **12.0 cm³** [1]
 **(b)** n(OH⁻) = 4 × 1.60 × 10⁻³ = 6.40 × 10⁻³ mol, so V = **16.0 cm³** [1]
-**(c)** [Al(H₂O)₃(OH)₃](s) + OH⁻(aq) → [Al(H₂O)₂(OH)₄]⁻(aq) + H₂O(l) [1]
+**(c)** \[Al(H₂O)₃(OH)₃](s) + OH⁻(aq) → [Al(H₂O)₂(OH)₄]⁻(aq) + H₂O(l) [1]
 **(d)** Ammonia is a weak base; its OH⁻ concentration is too low to remove a fourth proton [1] **[5]**
 *Examiner insight:* Show the amount in moles at each stage so your method is visible, and check that (b) uses the 1 : 4 ratio rather than adding 1 : 3 twice.
 
-**7.** Copper: blue-green precipitate, no effervescence [1]; [Cu(H₂O)₆]²⁺(aq) + CO₃²⁻(aq) → CuCO₃(s) + 6H₂O(l) [1]. Aluminium: white precipitate with effervescence [1]; 2[Al(H₂O)₆]³⁺(aq) + 3CO₃²⁻(aq) → 2[Al(H₂O)₃(OH)₃](s) + 3CO₂(g) + 3H₂O(l) [1]. The 3+ aqua ion is acidic enough (higher charge/size ratio) to protonate carbonate, giving CO₂, so a hydroxide forms; the 2+ ion is not acidic enough, so the metal carbonate precipitates [1] **[5]**
+**7.** Copper: blue-green precipitate, no effervescence [1]; [Cu(H₂O)₆]²⁺(aq) + CO₃²⁻(aq) → CuCO₃(s) + 6H₂O(l) [1]. Aluminium: white precipitate with effervescence [1]; 2[Al(H₂O)₆]³⁺(aq) + 3CO₃²⁻(aq) → 2\[Al(H₂O)₃(OH)₃](s) + 3CO₂(g) + 3H₂O(l) [1]. The 3+ aqua ion is acidic enough (higher charge/size ratio) to protonate carbonate, giving CO₂, so a hydroxide forms; the 2+ ion is not acidic enough, so the metal carbonate precipitates [1] **[5]**
 *Examiner insight:* An equation producing Al₂(CO₃)₃ is a chemical error and gains no credit, however well balanced it is.
 
 **8. (a)** n(CO₂) = pV/RT = (1.00 × 10⁵ × 1.20 × 10⁻⁴)/(8.31 × 300) = **4.81 × 10⁻³ mol** [1]
@@ -128,7 +128,7 @@ Evaluate each reagent as a way of deciding which iron ion is present. For each, 
 **9. (a)** Fe³⁺: orange-brown precipitate with NaOH(aq) [1]. NH₄⁺: on warming with NaOH a gas turns damp red litmus blue, which is ammonia [1]. Both conclusions stated with the matching evidence [1]
 **(b)** Sulfate, SO₄²⁻ [1]
 **(c)** Positive charge from one NH₄⁺ and one Fe³⁺ is 1 + 3 = 4, so two SO₄²⁻ ions are needed [1]: **NH₄Fe(SO₄)₂** [1]
-**(d)** [Fe(H₂O)₆]³⁺(aq) + 3OH⁻(aq) → [Fe(H₂O)₃(OH)₃](s) + 3H₂O(l) [1]
+**(d)** [Fe(H₂O)₆]³⁺(aq) + 3OH⁻(aq) → \[Fe(H₂O)₃(OH)₃](s) + 3H₂O(l) [1]
 **(e)** [Fe(H₂O)₆]³⁺(aq) + H₂O(l) ⇌ [Fe(H₂O)₅(OH)]²⁺(aq) + H₃O⁺(aq) [1]; the small, highly charged Fe³⁺ ion polarises the water ligands, weakening O–H bonds so that H⁺ is released [1] **[9]**
 *Examiner insight:* In (a) the identification marks need the observation that supports them; naming both ions without saying which result shows which gains less credit.
 

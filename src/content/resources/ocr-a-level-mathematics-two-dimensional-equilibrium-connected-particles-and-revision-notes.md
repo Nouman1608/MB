@@ -31,7 +31,7 @@ These notes condense outcomes 3.03l to 3.03q of the OCR A Level Mathematics A sp
 |---|---|
 | Force F inclined at θ to a line | Part along the line F cos θ; part at right angles F sin θ |
 | Resultant of forces | Add i-parts and j-parts: R = (ΣX)i + (ΣY)j |
-| Magnitude and direction | √(Rx² + Ry²); tan α = |Ry| / |Rx|, then fix the quadrant |
+| Magnitude and direction | √(Rx² + Ry²); tan α = \|Ry\| / \|Rx\|, then fix the quadrant |
 | Equilibrium (3.03m) | Resultant is zero; resolved parts sum to zero in any direction |
 | Weight on a plane at angle α | mg sin α down the plane, mg cos α into it |
 | Newton's third law (3.03l) | Equal in size and opposite in direction, on different bodies |

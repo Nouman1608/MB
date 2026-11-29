@@ -33,7 +33,7 @@ Use it with the [revision notes](/resources/edexcel-ial-mathematics-integration-
 | Topic | What you must be able to do |
 |---|---|
 | 5.1 | Integrate e^kx, 1/x, sin kx and cos kx, and their sums and differences, for example sin 3x, e^5x and 1/(2x) |
-| 5.2 | Integrate by recognition of known derivatives, including ∫ f′(x)/f(x) dx = ln|f(x)| + c and ∫ f′(x)[f(x)]ⁿ dx = [f(x)]ⁿ⁺¹/(n + 1) + c, for example tan x and sec² 2x |
+| 5.2 | Integrate by recognition of known derivatives, including ∫ f′(x)/f(x) dx = ln\|f(x)\| + c and ∫ f′(x)[f(x)]ⁿ dx = [f(x)]ⁿ⁺¹/(n + 1) + c, for example tan x and sec² 2x |
 | 5.2 | Use trigonometric identities to integrate, for example sin² x, tan² x and cos² 3x |
 
 Every result here is something you can check by differentiating. Do that habitually: differentiate your answer and see whether the original integrand comes back.
@@ -45,7 +45,7 @@ Each result below reverses a derivative you already know.
 | Integrand | Integral |
 |---|---|
 | e^kx | (1/k) e^kx + c |
-| 1/x | ln|x| + c |
+| 1/x | ln\|x\| + c |
 | sin kx | −(1/k) cos kx + c |
 | cos kx | (1/k) sin kx + c |
 
