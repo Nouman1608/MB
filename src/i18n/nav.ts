@@ -66,10 +66,10 @@ export interface EnquiryFormLabels {
  * word order. */
 export interface CookieBannerCopy {
   regionLabel: string;
-  optinShort: string;
-  optinLong: string;
-  optoutShort: string;
-  optoutLong: string;
+  /** The single banner message (one wording for every region, see
+   * ConsentAnalytics.astro). Before, four variants (opt-in/opt-out x
+   * short/long) were all in the markup and plain-text views showed them all. */
+  message: string;
   seePrefix: string;
   policyLink: string;
   seeSuffix: string;
@@ -121,10 +121,7 @@ export const NAV_COPY: Record<LocaleCode, NavCopy> = {
     cookieSettingsLabel: 'إعدادات ملفات تعريف الارتباط',
     cookieBanner: {
       regionLabel: 'الموافقة على ملفات تعريف الارتباط',
-      optinShort: 'هل تسمح بملفات تعريف الارتباط الخاصة بالتحليلات؟ لا يُضبط أي منها ما لم توافق.',
-      optinLong: 'نودّ استخدام Google Analytics لفهم كيفية استخدام الزوار للموقع. لا يُضبط أي ملف تعريف ارتباط للتحليلات ما لم توافق.',
-      optoutShort: 'نستخدم ملفات تعريف الارتباط الخاصة بالتحليلات. اختر «رفض» لإيقافها.',
-      optoutLong: 'نستخدم Google Analytics لفهم كيفية استخدام الزوار للموقع. اختر «رفض» لإيقافه على هذا الجهاز.',
+      message: 'تساعدنا ملفات تعريف الارتباط الخاصة بالتحليلات (Google Analytics) على فهم كيفية استخدام الزوار للموقع. اختر «موافقة» للسماح بها أو «رفض» لإيقافها على هذا الجهاز.',
       seePrefix: 'راجع', policyLink: 'سياسة ملفات تعريف الارتباط', seeSuffix: '.',
       reject: 'رفض', accept: 'موافقة',
     },
@@ -211,10 +208,7 @@ export const NAV_COPY: Record<LocaleCode, NavCopy> = {
     cookieSettingsLabel: 'کوکی کی ترتیبات',
     cookieBanner: {
       regionLabel: 'کوکی کی رضامندی',
-      optinShort: 'تجزیاتی کوکیز کی اجازت دیں؟ جب تک آپ قبول نہ کریں، کوئی کوکی سیٹ نہیں ہوتی۔',
-      optinLong: 'ہم Google Analytics استعمال کرنا چاہتے ہیں تاکہ سمجھ سکیں کہ زائرین سائٹ کیسے استعمال کرتے ہیں۔ جب تک آپ قبول نہ کریں، کوئی تجزیاتی کوکی سیٹ نہیں ہوتی۔',
-      optoutShort: 'ہم تجزیاتی کوکیز استعمال کرتے ہیں۔ انہیں بند کرنے کے لیے "مسترد" منتخب کریں۔',
-      optoutLong: 'ہم Google Analytics استعمال کرتے ہیں تاکہ سمجھ سکیں کہ زائرین سائٹ کیسے استعمال کرتے ہیں۔ اس آلے پر اسے بند کرنے کے لیے "مسترد" منتخب کریں۔',
+      message: 'تجزیاتی کوکیز (Google Analytics) ہمیں یہ سمجھنے میں مدد دیتی ہیں کہ زائرین سائٹ کیسے استعمال کرتے ہیں۔ اجازت دینے کے لیے "قبول" اور اس آلے پر انہیں بند کرنے کے لیے "مسترد" منتخب کریں۔',
       seePrefix: 'ہماری', policyLink: 'کوکی پالیسی', seeSuffix: ' دیکھیں۔',
       reject: 'مسترد', accept: 'قبول',
     },
@@ -302,10 +296,7 @@ export const NAV_COPY: Record<LocaleCode, NavCopy> = {
     cookieSettingsLabel: 'কুকি সেটিংস',
     cookieBanner: {
       regionLabel: 'কুকি সম্মতি',
-      optinShort: 'অ্যানালিটিক্স কুকির অনুমতি দেবেন? আপনি গ্রহণ না করলে কোনো কুকি সেট হয় না।',
-      optinLong: 'দর্শকরা সাইট কীভাবে ব্যবহার করে তা বুঝতে আমরা Google Analytics ব্যবহার করতে চাই। আপনি গ্রহণ না করলে কোনো অ্যানালিটিক্স কুকি সেট হয় না।',
-      optoutShort: 'আমরা অ্যানালিটিক্স কুকি ব্যবহার করি। এগুলো বন্ধ করতে "প্রত্যাখ্যান" বেছে নিন।',
-      optoutLong: 'দর্শকরা সাইট কীভাবে ব্যবহার করে তা বুঝতে আমরা Google Analytics ব্যবহার করি। এই ডিভাইসে এটি বন্ধ করতে "প্রত্যাখ্যান" বেছে নিন।',
+      message: 'অ্যানালিটিক্স কুকি (Google Analytics) আমাদের বুঝতে সাহায্য করে দর্শকরা সাইট কীভাবে ব্যবহার করে। অনুমতি দিতে "গ্রহণ" বেছে নিন, অথবা এই ডিভাইসে এগুলো বন্ধ করতে "প্রত্যাখ্যান" বেছে নিন।',
       seePrefix: 'আমাদের', policyLink: 'কুকি নীতি', seeSuffix: ' দেখুন।',
       reject: 'প্রত্যাখ্যান', accept: 'গ্রহণ',
     },

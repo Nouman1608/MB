@@ -92,7 +92,12 @@ export function sourceKind(url: string): 'subject brief' | 'specification' | 'co
   return 'course page';
 }
 
-export function assessmentAnswer(a: Assessment, ctx: { courseLabel: string; boardName: string; statusCaveat?: string }): string {
+/**
+ * `omitVerifiedDate` (29 Nov 2026): the course page shows one "Last updated"
+ * date near the top instead of a check date in every section, so its FAQ
+ * answer leaves the date out. Other callers keep it.
+ */
+export function assessmentAnswer(a: Assessment, ctx: { courseLabel: string; boardName: string; statusCaveat?: string; omitVerifiedDate?: boolean }): string {
   const staged = isStagedAsA(a);
   const weightingProse = (comp: AssessmentComponent): string => {
     if (comp.asWeightingPercent != null && comp.asWeightingPercent !== comp.weightingPercent) {
@@ -153,5 +158,5 @@ export function assessmentAnswer(a: Assessment, ctx: { courseLabel: string; boar
   const modelPhrase = a.assessmentModel ? ` It is a ${a.assessmentModel.replace('-', ' ')} qualification.` : '';
   // Only a subject brief is relabelled: a board course page hosts the specification the figures were read from.
   const kind = sourceKind(a.officialSourceUrl) === 'subject brief' ? 'subject brief' : 'specification';
-  return `${ctx.courseLabel} (${a.code}) is assessed through: ${componentList}.${scopeNote}${modelPhrase} Source: official ${ctx.boardName} ${kind}, verified ${a.verifiedOn}.${ctx.statusCaveat ?? ''}`;
+  return `${ctx.courseLabel} (${a.code}) is assessed through: ${componentList}.${scopeNote}${modelPhrase} Source: official ${ctx.boardName} ${kind}${ctx.omitVerifiedDate ? '' : `, verified ${a.verifiedOn}`}.${ctx.statusCaveat ?? ''}`;
 }
