@@ -1,6 +1,6 @@
 ---
-title: "Cambridge International AS & A Level Biology (9700) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "9700 Past Papers, Grade Thresholds & Examiner Reports"
+title: "Cambridge International AS & A Level Biology (9700): Grade Thresholds and Examiner Report Notes"
+seoTitle: "9700 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "biology"
 level: ["a-levels"]

@@ -1,6 +1,6 @@
 ---
-title: "AQA GCSE Biology (8461) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "8461 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA GCSE Biology (8461): Grade Thresholds and Examiner Report Notes"
+seoTitle: "8461 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "biology"
 level: ["gcse"]

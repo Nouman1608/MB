@@ -1,6 +1,6 @@
 ---
-title: "Cambridge IGCSE Biology (0610) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "0610 Past Papers, Grade Thresholds & Examiner Reports"
+title: "Cambridge IGCSE Biology (0610): Grade Thresholds and Examiner Report Notes"
+seoTitle: "0610 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "biology"
 level: ["igcse"]

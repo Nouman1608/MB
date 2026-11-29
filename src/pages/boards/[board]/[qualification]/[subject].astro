@@ -27,7 +27,7 @@ import RelatedGrid from '../../../../components/layout/RelatedGrid.astro';
 import CTA from '../../../../components/ui/CTA.astro';
 import CourseTopicResources from '../../../../components/academic/CourseTopicResources.astro';
 import CoursePastPapers from '../../../../components/academic/CoursePastPapers.astro';
-import { courseLibrary, courseListing, countLabel, yearRange } from '../../../../utils/past-papers/library';
+import { courseLibrary, courseGrid, gridSupportingDocuments, courseLabel as pastPaperCourseLabel, documentLabel, countLabel, yearRange } from '../../../../utils/past-papers/library';
 import { courseTopics } from '../../../../utils/academic/course-topics';
 import { LEVEL_FOR_QUALIFICATION, activeOnly, offersClasses, offeringsForSubject, academicHubPath, boardPath, levelPath, isFlagshipCode, type Combination } from '../../../../utils/academic';
 import { subjectBySlug } from '../../../../data/academic/subjects';
@@ -110,6 +110,11 @@ const hubPastPapers = hubLibraryLink(c);
 // (year, series, paper, variant, a link per document). Same manifest, same
 // functions as /past-papers/; undefined for a course with no entries.
 const hubPastPaperCourse = courseLibrary(c);
+// 29 Nov 2026: grade thresholds and examiner reports are not past papers.
+// The label for them on this page, and Marlbridge's own guide(s) to them
+// (resourceType "past-papers", which hold thresholds and examiner-report
+// notes, not papers), linked under that label and never as "Past papers".
+const thresholdsLabel = `${documentLabel('grade-thresholds', c.boardSlug).label} and examiner reports`;
 
 /**
  * v2.0 AUTHORITY/PRACTICE/TOOLS/GROWTH MEGA PROGRAMME WS2 -- every academic
@@ -214,6 +219,7 @@ const allResources = await getResources();
 // D-286: the filter lives in utils/academic/combination-resources.ts so the
 // revision tools and this hub cannot disagree about a combination's resources.
 const resources = resourcesForCombination(c, allResources);
+const thresholdGuides = resources.filter((r) => r.data.resourceType === 'past-papers');
 
 // Navigation round (6 Oct 2026): the course's resources by official topic,
 // grouped as study guides / revision notes / practice questions. Replaces
@@ -730,8 +736,14 @@ const jsonLd = [
         {checklistHref && (
           <div class="m-0"><dt class="m-0 mb-label text-teal-700">Topic checklist</dt><dd class="m-0 mt-1 text-ink"><a href={checklistHref} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">Printable {syllabus?.code ?? ''} checklist</a></dd></div>
         )}
-        {hubPastPapers && (
-          <div class="m-0"><dt class="m-0 mb-label text-teal-700">{hubPastPapers.label}</dt><dd class="m-0 mt-1 text-ink"><a href={hubPastPapers.href} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{hubPastPapers.detail}</a></dd></div>
+        {/* 29 Nov 2026: every course page says where its past papers are. With
+            library entries it links the course's past-paper library; without,
+            it says Marlbridge does not host papers (D-549a) and links the board's own page. */}
+        <div class="m-0" data-hub-past-papers-status={hubPastPapers ? 'library' : 'none'}><dt class="m-0 mb-label text-teal-700">Past papers</dt><dd class="m-0 mt-1 text-ink">{hubPastPapers
+          ? <a href={hubPastPapers.href} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">Past-paper library: {hubPastPapers.detail}</a>
+          : <>Marlbridge doesn't host past papers{syllabus && <> — get them from <a href={syllabus.officialUrl} rel="nofollow noopener" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{c.board}'s page for {syllabus.code}</a></>}</>}</dd></div>
+        {thresholdGuides.length > 0 && (
+          <div class="m-0" data-hub-threshold-guides><dt class="m-0 mb-label text-teal-700">{thresholdsLabel}</dt><dd class="m-0 mt-1 text-ink">{thresholdGuides.map((g, i) => <>{i > 0 && ' · '}<a href={routes.resource(g.id)} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{thresholdGuides.length > 1 ? g.data.title.replace(/^.*?:\s*/, '') : "Marlbridge's notes by series"}</a></>)}</dd></div>
         )}
         <div class="m-0"><dt class="m-0 mb-label text-teal-700">Specification code and title</dt><dd class="m-0 mt-1 text-ink">{syllabus ? <>Checked against the official {c.board} specification</> : 'Not yet verified against an official source'}</dd></div>
         {practiceCount > 0 && (
@@ -933,7 +945,10 @@ const jsonLd = [
     <Section surface="white" spacing="md" border>
       <Container>
         <CoursePastPapers
-          listing={courseListing(hubPastPaperCourse)}
+          grid={courseGrid(hubPastPaperCourse)}
+          courseName={pastPaperCourseLabel(hubPastPaperCourse)}
+          hasSupporting={gridSupportingDocuments(hubPastPaperCourse).length > 0}
+          supportingLabel={thresholdsLabel}
           href={hubPastPaperCourse.path}
           board={c.board}
           countText={countLabel(hubPastPaperCourse.entries.length)}

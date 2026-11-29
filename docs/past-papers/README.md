@@ -6,8 +6,46 @@ The site holds the listings. The owner supplies every file. A working session do
 copy or transcribe a board's paper, mark scheme or examiner report, and no paper text is kept in this
 repository.
 
-The manifest is empty, so the site has no past-paper page, link or sitemap URL. They appear when the
-first entry is added and the site is rebuilt.
+The manifest is empty, so the site has no past-paper library page or sitemap URL yet. They appear when
+the first entry is added and the site is rebuilt. Until then each course page's "About this course" box
+says "Past papers: Marlbridge doesn't host past papers" (owner decision D-549a) and links the board's own page for the syllabus.
+
+## What a course gets once it has entries (grid, 29 Nov 2026)
+
+- **Library page** `/past-papers/<board>/<qualification>/<subject>/`: a grid headed "Question papers and
+  mark schemes". One row per series (year and session: "June 2025", "November 2025", newest first), one
+  column per paper the manifest lists ("Paper 1, variant 2" ...). Each cell links **QP** (question paper)
+  and **MS** (mark scheme), plus **Insert** where one is listed. A document that is not in the manifest is
+  shown greyed: a missing MS next to a listed QP, or "Not yet available" for a paper with nothing listed in
+  that series. Rows and columns come only from manifest entries: nothing is added for a series or paper
+  that has no file.
+- **Examiner reports and grade thresholds** are kept out of the grid, in their own section headed
+  "Grade thresholds and examiner reports" ("Grade boundaries ..." for boards other than Cambridge). They
+  are never labelled "Past papers".
+- **Course page** `/boards/<board>/<qualification>/<subject>/`: a "Past papers" link under the heading, a
+  "Past papers" row in "About this course" pointing at the library, and a "Past papers" section with the
+  newest four series of the grid and a link to the full library.
+- Marlbridge's own `past-papers` guides (grade thresholds and examiner-report notes, in
+  `src/content/resources/`) are linked on the course page under "Grade thresholds and examiner reports",
+  not under "Past papers".
+
+The grid is built by `courseGrid()` and the separate list by `gridSupportingDocuments()` in
+`src/utils/past-papers/library.ts`, drawn by `src/components/academic/PastPaperGrid.astro`.
+
+## Quick start: from a file in R2 to a cell in the grid
+
+1. Upload the PDF to the R2 bucket `marlbridge-past-papers` under its key, for example
+   `cambridge/5070/2025-june/5070-2025-june-p1-v2-qp.pdf` (naming below).
+2. Check that `https://papers.marlbridge.com/<key>` opens in a browser.
+3. Add one line to the course file (create it if needed), e.g.
+   `src/data/past-papers/courses/cambridge-o-level-chemistry-5070.json`:
+   `{ "year": 2025, "session": "june", "paper": "1", "variant": "2", "type": "question-paper", "file": "https://papers.marlbridge.com/cambridge/5070/2025-june/5070-2025-june-p1-v2-qp.pdf" }`
+   The `file` field is the R2 key with `https://papers.marlbridge.com/` in front. Cambridge's Oct/Nov
+   series is `"session": "november"`, Feb/March is `"march"`.
+4. Run `npm run validate:past-papers` and `npm run test:past-papers`, commit, build and deploy.
+
+Only list a file that is really in the bucket. The site does not read the bucket: the manifest is the
+list, and a line for a file that is not uploaded gives a broken link.
 
 ## What exists
 
@@ -20,7 +58,7 @@ first entry is added and the site is rebuilt.
 | Test | `scripts/test-past-paper-library.mjs` |
 | Index page, built only when a course has entries | `/past-papers/` |
 | Course page, built only for a course with entries | `/past-papers/<board>/<qualification>/<subject>/` |
-| Link on the course hub, shown only for a course with entries | `/boards/<board>/<qualification>/<subject>/` |
+| Link and grid on the course hub, shown only for a course with entries (otherwise a "not yet in the library" line) | `/boards/<board>/<qualification>/<subject>/` |
 
 A listing attaches to a course the site already has: the board, qualification and subject slugs of an
 active row in `src/data/academic/matrix.ts`, and one of that course's syllabus codes.

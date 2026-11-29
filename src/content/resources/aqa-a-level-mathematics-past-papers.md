@@ -1,6 +1,6 @@
 ---
-title: "AQA A Level Mathematics (7357) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "7357 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA A Level Mathematics (7357): Grade Thresholds and Examiner Report Notes"
+seoTitle: "7357 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "mathematics"
 level: ["a-levels"]

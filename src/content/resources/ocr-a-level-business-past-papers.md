@@ -1,6 +1,6 @@
 ---
-title: "OCR A Level Business (H431) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "H431 Past Papers, Grade Thresholds & Examiner Reports"
+title: "OCR A Level Business (H431): Grade Thresholds and Examiner Report Notes"
+seoTitle: "H431 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "business"
 level: ["a-levels"]

@@ -1,6 +1,6 @@
 ---
-title: "Cambridge O Level English Language (1123) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "1123 Past Papers, Grade Thresholds & Examiner Reports"
+title: "Cambridge O Level English Language (1123): Grade Thresholds and Examiner Report Notes"
+seoTitle: "1123 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "english"
 level: ["o-levels"]

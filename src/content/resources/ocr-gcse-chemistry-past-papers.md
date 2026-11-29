@@ -1,6 +1,6 @@
 ---
-title: "OCR GCSE Chemistry A (J248) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "J248 Past Papers, Grade Thresholds & Examiner Reports"
+title: "OCR GCSE Chemistry A (J248): Grade Thresholds and Examiner Report Notes"
+seoTitle: "J248 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "chemistry"
 level: ["gcse"]

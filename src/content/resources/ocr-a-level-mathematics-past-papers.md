@@ -1,6 +1,6 @@
 ---
-title: "OCR A Level Mathematics A (H240) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "H240 Past Papers, Grade Thresholds & Examiner Reports"
+title: "OCR A Level Mathematics A (H240): Grade Thresholds and Examiner Report Notes"
+seoTitle: "H240 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "mathematics"
 level: ["a-levels"]

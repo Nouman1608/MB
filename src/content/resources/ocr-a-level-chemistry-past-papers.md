@@ -1,6 +1,6 @@
 ---
-title: "OCR A Level Chemistry A (H432) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "H432 Past Papers, Grade Thresholds & Examiner Reports"
+title: "OCR A Level Chemistry A (H432): Grade Thresholds and Examiner Report Notes"
+seoTitle: "H432 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "chemistry"
 level: ["a-levels"]
