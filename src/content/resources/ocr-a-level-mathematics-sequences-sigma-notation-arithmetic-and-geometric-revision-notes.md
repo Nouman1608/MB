@@ -72,7 +72,7 @@ Proving monotonic: show uₙ₊₁ − uₙ has one sign for every n. Spotting p
 | Rule | add d each time | multiply by r each time |
 | nth term | uₙ = a + (n − 1)d | uₙ = a rⁿ⁻¹ |
 | Sum of n terms | Sₙ = n/2 (2a + (n − 1)d) = n/2 (a + l) | Sₙ = a(1 − rⁿ)/(1 − r) = a(rⁿ − 1)/(r − 1) |
-| Sum to infinity | none (diverges unless all terms 0) | S∞ = a/(1 − r), only if |r| < 1 |
+| Sum to infinity | none (diverges unless all terms 0) | S∞ = a/(1 − r), only if \|r\| < 1 |
 | Finding the parameter | subtract two terms and divide by the gap | divide two terms, take a root |
 
 The specification gives a formulae sheet in each paper and lists the two nth term formulae as ones to know. Learn every line above anyway.

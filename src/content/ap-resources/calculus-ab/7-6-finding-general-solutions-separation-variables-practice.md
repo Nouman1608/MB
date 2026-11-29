@@ -170,7 +170,7 @@ dy = (x + y) dx, so y = x²/2 + xy + C.
 | 1 | Identifies that y was treated as a constant when integrating with respect to x |
 | 1 | Correct implicit derivative, dy/dx = (x + y)/(1 − x), and the conclusion |
 | 1 | Factors to x(y + 1) and separates correctly |
-| 1 | y = A e^(x²/2) − 1 (or ln|y + 1| = x²/2 + C) |
+| 1 | y = A e^(x²/2) − 1 (or ln\|y + 1\| = x²/2 + C) |
 </details>
 
 ## Question 7 (constructed response · stretch)

@@ -53,7 +53,9 @@ Use the IAS terms examiners use: revenue, inventory, other receivables (prepayme
   </a>
   <figcaption>A pathway from an adjusted trial balance to entity-specific statements for sole traders, partnerships, clubs and manufacturers. Select the image to enlarge it.</figcaption>
 </figure>
-<!-- /marlbridge-diagram:ac-edx-financial-statements-organisations -->\n
+<!-- /marlbridge-diagram:ac-edx-financial-statements-organisations -->
+
+\n
 Revenue less cost of sales (opening inventory + purchases − closing inventory) gives **gross profit**. Add other operating income and deduct expenses to reach **profit for the year**. The statement of financial position lists non-current assets at carrying value, current assets, current liabilities, non-current liabilities, and capital (opening capital + profit − drawings).
 
 Every adjustment has two effects:

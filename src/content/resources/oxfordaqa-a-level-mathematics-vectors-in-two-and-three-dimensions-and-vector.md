@@ -39,7 +39,7 @@ The specification says column vectors will be used in questions, but you may use
 | Addition and scalar multiples | Combine vectors by components and explain the geometry |
 | AB = OB − OA | Find the vector between two points from their position vectors |
 | Parallel vectors | Recognise and use vectors that are scalar multiples |
-| Position vectors, distance between two points | Use OA, find AB and |AB| |
+| Position vectors, distance between two points | Use OA, find AB and \|AB\| |
 | Lines r = a + tb | Write a line from a point and direction, or from two points |
 | Intersection, parallel and skew lines | Decide whether two lines meet, and where |
 

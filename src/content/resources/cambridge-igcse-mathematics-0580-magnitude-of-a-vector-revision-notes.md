@@ -34,7 +34,7 @@ Calculate the magnitude of a vector (x, y) as √(x² + y²). Magnitudes are wri
 | Term | Meaning |
 |---|---|
 | Magnitude | The length of a vector; never negative |
-| Modulus signs | The vertical bars in |**a**| |
+| Modulus signs | The vertical bars in \|**a**\| |
 | Displacement | A change of position, given by a vector; its magnitude is the straight-line distance |
 | Exact value | A simplified surd such as 2√13, not a rounded decimal |
 | Pythagorean triple | Three whole numbers with a² + b² = c², such as 5, 12, 13 |

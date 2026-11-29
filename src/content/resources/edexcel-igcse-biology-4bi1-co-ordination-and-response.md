@@ -125,6 +125,7 @@ A seedling grown in the dark, or lit evenly from above, grows straight up becaus
   <!-- marlbridge-diagram:complete-bio-neurone-morphologies --><a href="/images/learning/biology/complete-bio-neurone-morphologies.svg" aria-label="Open full-size diagram: Sensory, relay and motor neurones: structure and direction" title="Sensory, relay and motor neurones: structure and direction"><img src="/images/learning/biology/complete-bio-neurone-morphologies.svg" width="1528" height="871" alt="Three actual cell sketches distinguish a sensory side-branch cell body, a short branched relay cell and a motor cell body with long axon. A separate receptor-CNS-effector map distinguishes structural drawings from functional arrows." title="Sensory, relay and motor neurones: structure and direction" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a>
   <figcaption>Compare sensory, relay and motor neurone structures and trace the receptor-to-CNS-to-effector pathway. Select the diagram to enlarge it.</figcaption>
 </figure>
+
 Humans co-ordinate responses in two ways.
 
 | Feature | Nervous | Hormonal |
@@ -299,6 +300,7 @@ The blood vessels do not move up or down in the skin. The arterioles change thei
   <!-- marlbridge-diagram:adh-water-feedback --><a href="/images/learning/biology/adh-water-feedback.svg" aria-label="Open full-size diagram: ADH adjusts collecting-duct water permeability" title="ADH adjusts collecting-duct water permeability"><img src="/images/learning/biology/adh-water-feedback.svg" width="1528" height="871" alt="Osmoreceptor to ADH to aquaporin feedback, including the reversed response after excess water intake." title="ADH adjusts collecting-duct water permeability" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a>
   <figcaption>ADH negative feedback: osmoreceptors change ADH release, collecting-duct permeability changes, and urine concentration responds. Select the diagram to enlarge it.</figcaption>
 </figure>
+
 A hormone is a chemical secreted by a gland into the blood, which carries it to target organs.
 
 | Hormone | Source | Role and effects |

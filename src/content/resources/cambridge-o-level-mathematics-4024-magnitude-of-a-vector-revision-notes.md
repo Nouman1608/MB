@@ -40,11 +40,11 @@ These notes summarise section 7.3, Magnitude of a vector, of the Cambridge O Lev
 | Term | Meaning |
 |---|---|
 | Magnitude | the length of a vector |
-| Modulus signs | the vertical lines in |a| |
+| Modulus signs | the vertical lines in \|a\| |
 | Exact form | a surd answer such as 2√5, not a decimal |
 | Surd simplification | √(k²m) = k√m, for example √20 = 2√5 |
 | Pythagorean triple | whole numbers with x² + y² = z², such as 5, 12, 13 |
-| Scalar multiple rule | |ka| = |k| × |a| |
+| Scalar multiple rule | \|ka\| = \|k\| × \|a\| |
 
 ## Quick values to recognise
 

@@ -76,6 +76,7 @@ Sexual reproduction gives **variation**, so some offspring may survive a change 
   <!-- marlbridge-diagram:complete-bio-complete-flower-sections --><a href="/images/learning/biology/complete-bio-complete-flower-sections.svg" aria-label="Open full-size diagram: Flower structures: include sepals and compare pollination" title="Flower structures: include sepals and compare pollination"><img src="/images/learning/biology/complete-bio-complete-flower-sections.svg" width="1528" height="871" alt="A complete original flower section identifies stigma, style, ovary, ovules, anthers, filaments, petals and sepals. Paired insect/wind models contrast internal versus hanging anthers and internal versus exposed feathery stigma, with pollination-group qualifications." title="Flower structures: include sepals and compare pollination" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a>
   <figcaption>Locate the flower reproductive structures and compare insect- and wind-pollination adaptations. Select the diagram to enlarge it.</figcaption>
 </figure>
+
 - **Sepals** protect the bud; **petals** surround the sex organs.
 - **Stamen** (male) = **anther**, which makes pollen, on a stalk called the **filament**.
 - **Carpel** (female) = **stigma**, which receives pollen, a **style**, and an **ovary** containing one or more **ovules**.

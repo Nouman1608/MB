@@ -46,7 +46,7 @@ These notes condense section 2.9 of the IB *Mathematics: analysis and approaches
 | Logarithm | logₐ x is the power a must be raised to, to give x |
 | Natural logarithm | ln x = logₑ x |
 | Growth / decay | Increasing / decreasing exponential |
-| Half-life | Time for a decaying quantity to halve: ln 2/|k| for A e^(kt) |
+| Half-life | Time for a decaying quantity to halve: ln 2/\|k\| for A e^(kt) |
 | Doubling time | Time for a growing quantity to double: ln 2/k |
 
 ## Comparing graphs

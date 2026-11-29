@@ -115,7 +115,7 @@ On AQA's assessment-resources page for 7135, linked above. Papers, mark schemes 
 **Are the grade thresholds the same every year?**
 No. AQA sets them after each series. Compare the tables: an A grade needed 102 out of 140 in June 2025 and 97 in June 2024. Do not assume a future series will match.
 
-**Is there a grade A* at AS?**
+**Is there a grade A\* at AS?**
 No. AS grades run from A to E, so the tables above stop at A.
 
 **What are notional component boundaries?**

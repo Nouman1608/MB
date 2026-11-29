@@ -82,7 +82,7 @@ Useful conversions: 1 mA = 10⁻³ A, 1 kΩ = 10³ Ω, 1 mm² = 10⁻⁶ m², 1 
 | Component | Shape (I against V) | Why |
 |---|---|---|
 | Ohmic conductor (metal at constant temperature) | Straight line through the origin | R constant |
-| Filament lamp | S-shaped, symmetrical about the origin; flattens at high |V| | Temperature rises, so R rises |
+| Filament lamp | S-shaped, symmetrical about the origin; flattens at high \|V\| | Temperature rises, so R rises |
 | Semiconductor diode | Very little current in reverse, or forward below roughly 0.6 V; steep rise beyond that | Conducts one way only |
 
 If V is plotted vertically and I horizontally, each curve is reflected in the line y = x, so the lamp curve bends upwards: V rises faster than I. Ohmic gradient is R on a V-I graph and 1/R on an I-V graph.
