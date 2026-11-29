@@ -215,7 +215,7 @@ For h < 0, g(2 + h) = 3 + |h| = 3 − h, so the average over [2 + h, 2] is (g(2)
 | Point | What earns it |
 |---|---|
 | 1 | Both averages correct: 1 and −1 |
-| 1 | General result for each side, including the correct treatment of |h| = −h for h < 0 |
+| 1 | General result for each side, including the correct treatment of \|h\| = −h for h < 0 |
 | 1 | Explains that the symmetric average 0 comes from two different one-sided behaviours cancelling, so it does not show a rate at x = 2 |
 | 1 | Concludes there is no single rate at x = 2 because the left and right averages approach different values (−1 and 1), and describes the graph as a V shape with a sharp corner at (2, 3) |
 </details>

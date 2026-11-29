@@ -140,6 +140,7 @@ If a string passes over a smooth fixed pulley or peg, the tension is the same on
   <figcaption>A 7 kg mass descends and a 4 kg mass rises on a light inextensible string over a smooth fixed pulley. Both have acceleration magnitude a and the string tension is T. Equations 7g−T=7a and T−4g=4a give a=3g/11=2.67 m s⁻² and T=56g/11=49.9 N for g=9.8 m s⁻². Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:maths-b23-connected-particles-7kg-4kg -->
+
  at the ends of a light inextensible string over a smooth fixed pulley. They are released from rest with the 7 kg particle 1.5 m above the ground. Find the acceleration and the tension before the 7 kg particle lands.
 
 ```

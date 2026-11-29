@@ -51,9 +51,9 @@ Short on time? This page is the recap. For explanations, graphs and worked examp
 | Equilibrium: Qd = Qs | find the row or the crossing point |
 | Height of demand = willingness to pay = marginal benefit | for each unit |
 | Height of supply = minimum acceptable price = marginal cost | for each unit |
-| **CS = ½ × Q* × (demand price intercept − P*)** | straight-line demand |
-| **PS = ½ × Q* × (P* − supply price intercept)** | straight-line supply |
-| Spending = P* × Q* | not the same as CS |
+| **CS = ½ × Q\* × (demand price intercept − P\*)** | straight-line demand |
+| **PS = ½ × Q\* × (P\* − supply price intercept)** | straight-line supply |
+| Spending = P\* × Q\* | not the same as CS |
 
 | Quantity traded | Marginal benefit vs marginal cost | Effect of one more unit on total surplus |
 |---|---|---|

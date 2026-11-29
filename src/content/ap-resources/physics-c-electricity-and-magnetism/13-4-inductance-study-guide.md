@@ -201,7 +201,7 @@ Where can the stored energy go? If the current is allowed to fall through a **re
 3. (c) Air core: U = ½(1.579 × 10⁻³ H)(2.0 A)² = **3.16 × 10⁻³ J**. With the core: U = ½(0.4737 H)(2.0 A)² = **0.947 J**.
 4. (d) L ∝ N²/ℓ, so the factor is 2²/2 = **2**: about 3.16 mH.
 
-**Check.** The field inside the air-cored solenoid is B = μ₀NI/ℓ = 5.03 × 10⁻³ T. The flux linkage per ampere, NBA/I, is 1.58 × 10⁻³ H, matching (a). The background energy-density method, [B²/(2μ₀)](Aℓ), also gives 3.16 × 10⁻³ J.
+**Check.** The field inside the air-cored solenoid is B = μ₀NI/ℓ = 5.03 × 10⁻³ T. The flux linkage per ampere, NBA/I, is 1.58 × 10⁻³ H, matching (a). The background energy-density method, \[B²/(2μ₀)](Aℓ), also gives 3.16 × 10⁻³ J.
 
 ## Worked example 2: reading the emf from a current graph
 

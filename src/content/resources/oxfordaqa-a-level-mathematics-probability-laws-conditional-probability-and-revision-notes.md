@@ -41,8 +41,8 @@ These revision notes follow the OxfordAQA International AS and A-level Mathemati
 | Complement | P(A') = 1 − P(A) | Use for "at least one" |
 | Addition, any two events | P(A ∪ B) = P(A) + P(B) − P(A ∩ B) | Spec: two events only |
 | Addition, mutually exclusive | P(A ∪ B) = P(A) + P(B) | Spec: two or more events |
-| Multiplication | P(A ∩ B) = P(A) × P(B | A) = P(B) × P(A | B) | Spec: two or more events |
-| Conditional | P(B | A) = P(A ∩ B) / P(A) | Rearranged multiplication law |
+| Multiplication | P(A ∩ B) = P(A) × P(B \| A) = P(B) × P(A \| B) | Spec: two or more events |
+| Conditional | P(B \| A) = P(A ∩ B) / P(A) | Rearranged multiplication law |
 | Independent | P(A ∩ B) = P(A) × P(B) | Spec: two or more events |
 
 For three events in sequence: P(A ∩ B ∩ C) = P(A) × P(B | A) × P(C | A ∩ B).

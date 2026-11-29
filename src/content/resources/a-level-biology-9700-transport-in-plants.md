@@ -55,6 +55,7 @@ Useful links: the [Cambridge A Level Biology hub](/boards/cambridge/a-level/biol
   <!-- marlbridge-diagram:complete-bio-vascular-sections --><a href="/images/learning/biology/complete-bio-vascular-sections.svg" aria-label="Open full-size diagram: Find xylem and phloem in a root, stem and leaf" title="Find xylem and phloem in a root, stem and leaf"><img src="/images/learning/biology/complete-bio-vascular-sections.svg" width="1528" height="871" alt="Simplified root has central cross-shaped xylem and phloem between the arms. Stem vascular bundles form a ring with xylem inward and phloem outward. Leaf-vein xylem lies above phloem; both epidermises identify the leaf orientation." title="Find xylem and phloem in a root, stem and leaf" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a>
   <figcaption>Compare xylem and phloem positions in root, stem and leaf transverse sections. Select the diagram to enlarge it.</figcaption>
 </figure>
+
 All three organs are from **herbaceous dicotyledonous** plants (non-woody plants with two seed leaves).
 
 | Organ (TS) | Where the vascular tissue is | Xylem and phloem arrangement |
@@ -174,6 +175,7 @@ Recalibrate at every objective lens. The value of 1 epu changes with magnificati
   <!-- marlbridge-diagram:biology-root-water-pathways --><a href="/images/learning/biology/biology-root-water-pathways.svg" aria-label="Open full-size diagram: Two pathways carry water from soil to xylem" title="Two pathways carry water from soil to xylem"><img src="/images/learning/biology/biology-root-water-pathways.svg" width="1000" height="650" alt="Schematic radial route: apoplast water moves through walls but is stopped by the endodermal Casparian strip; symplast water crosses a membrane and moves through cytoplasm and plasmodesmata. Water must enter endodermal cytoplasm before reaching xylem." title="Two pathways carry water from soil to xylem" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a>
   <figcaption>Follow water through apoplast and symplast pathways; the Casparian strip requires water to cross a membrane before entering the xylem. Select the diagram to enlarge it.</figcaption>
 </figure>
+
 Some **mineral ions and organic compounds** are carried through the plant **dissolved in water**.
 
 Water enters root hair cells by osmosis, down a water potential gradient. It then crosses the cortex by two pathways.
@@ -225,6 +227,7 @@ Water enters root hair cells by osmosis, down a water potential gradient. It the
   <!-- marlbridge-diagram:biology-xerophyte-leaf-cross-section --><a href="/images/learning/biology/biology-xerophyte-leaf-cross-section.svg" aria-label="Open full-size diagram: A rolled xerophyte leaf slows water loss" title="A rolled xerophyte leaf slows water loss"><img src="/images/learning/biology/biology-xerophyte-leaf-cross-section.svg" width="1000" height="690" alt="Marram-like leaf cross-section: rolled margins enclose humid air; stomata lie in inner grooves with hairs, while a thick cuticle covers the outer surface. These features reduce the water-vapour gradient and diffusion from the leaf." title="A rolled xerophyte leaf slows water loss" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a>
   <figcaption>Marram-like rolled xerophyte leaf section: locate stomata, hairs, humid air space and thick cuticle, then relate them to reduced water loss. Select the diagram to enlarge it.</figcaption>
 </figure>
+
 Xerophytes are adapted to reduce water loss by transpiration. You must be able to make **annotated drawings** of TS xerophyte leaves: labels name the feature, and annotations explain how it reduces water loss. Marram grass is a common example.
 
 | Adaptation | How it reduces water loss |

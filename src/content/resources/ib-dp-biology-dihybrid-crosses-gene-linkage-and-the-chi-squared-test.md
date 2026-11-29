@@ -131,7 +131,7 @@ Alleles of linked genes are written beside **vertical lines** that stand for the
 |---|---|---|
 | Homologue 1 | S and H | S and h |
 | Homologue 2 | s and h | s and H |
-| Written as | SH | sh | Sh | sH |
+| Written as | SH \| sh | Sh \| sH |
 
 
 **Why linked alleles can fail to assort independently.** Whole chromosomes, not single genes, are moved to the poles in anaphase I. Two alleles on the same chromosome travel together to the same gamete unless the chromosome is broken and rejoined. That happens through **crossing over** in prophase I, when non-sister chromatids of a bivalent exchange segments at chiasmata. The closer two loci are, the smaller the chance that a chiasma forms between them, so the more strongly the alleles stay together.

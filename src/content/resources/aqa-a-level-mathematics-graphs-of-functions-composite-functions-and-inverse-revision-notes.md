@@ -38,7 +38,7 @@ Quick links: [course hub](/boards/aqa/a-level/mathematics/) | [checklist](/check
 | Root | A value of x where the curve meets the x-axis (y = 0) |
 | Repeated root | A factor (x − a)² gives a touch at a. A factor (x − a)³ gives a flat crossing at a |
 | Asymptote | A line the curve approaches but never reaches |
-| Modulus | |u| is the non-negative size of u. |u| = u if u ≥ 0 and |u| = −u if u < 0 |
+| Modulus | \|u\| is the non-negative size of u. \|u\| = u if u ≥ 0 and \|u\| = −u if u < 0 |
 | Proportional | y ∝ x means y = kx for a constant k. The constant k is found from one pair of values |
 | Composite function | gf(x) = g(f(x)). Apply f first |
 | One-one function | Each output comes from only one input. Only these have inverses |
@@ -171,7 +171,7 @@ Neither curve meets either axis. y = a/x is unchanged by a half-turn about the o
 | gf and fg | gf applies f first. They usually differ |
 | f⁻¹(x) and 1/f(x) | The inverse function is not the reciprocal |
 | Touching and crossing | Even power of a factor: touch. Odd power: cross |
-| Vertical and horizontal asymptote | x = 0 comes from division by zero. y = 0 is the limit of the curve for large |x| |
+| Vertical and horizontal asymptote | x = 0 comes from division by zero. y = 0 is the limit of the curve for large \|x\| |
 | Domain of f and of f⁻¹ | Domain of f⁻¹ is the range of f |
 
 ## Quick self-test

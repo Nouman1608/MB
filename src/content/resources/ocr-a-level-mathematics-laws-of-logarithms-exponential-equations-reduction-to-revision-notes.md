@@ -38,7 +38,7 @@ Then test yourself with the [practice questions](/resources/ocr-a-level-mathemat
 | 1.06g | a^x = b gives x = ln b / ln a; e^x = b gives x = ln b |
 | 1.06h | y = ax^n: plot lg y against lg x; gradient n, intercept lg a |
 | 1.06h | y = kb^x: plot lg y (or ln y) against x; gradient lg b (or ln b), intercept lg k (or ln k) |
-| 1.06i | N = N₀e^(kt): growth for k > 0, decay for k < 0; doubling or half-life time is ln 2 / |k| |
+| 1.06i | N = N₀e^(kt): growth for k > 0, decay for k < 0; doubling or half-life time is ln 2 / \|k\| |
 
 Change of base is excluded from the laws outcome.
 
