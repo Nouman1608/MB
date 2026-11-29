@@ -68,15 +68,30 @@ test('one-to-one: per class by default, never discounted, totals only when class
   assert.equal(n.period, 'for 8 classes');
 });
 
-test('IB: Pakistan, conversions (indicative) and US dollar MYP/DP', () => {
+test('IB: Pakistan, conversions (indicative), owner-set rows and US dollar MYP/DP', () => {
   assert.equal(calculateFee({ region: 'Pakistan', format: 'ib', ibProgramme: 'dp' }).total, IB_PRICING.perClass);
   assert.equal(calculateFee({ region: 'Other countries', format: 'ib', ibProgramme: 'myp' }).total, IB_USD_PRICING.myp);
   assert.equal(calculateFee({ region: 'Other countries', format: 'ib', ibProgramme: 'dp' }).total, IB_USD_PRICING.dp);
   for (const c of IB_CONVERSIONS) {
     const r = calculateFee({ region: c.region, format: 'ib', ibProgramme: 'dp' });
     assert.equal(r.total, c.perClass);
-    assert.equal(r.indicative, true);
+    // D-550a: the Europe, Malaysia and Singapore IB rows are set by Marlbridge.
+    assert.equal(r.indicative, c.status === 'indicative', `${c.region} IB indicative flag`);
   }
+  assert.equal(calculateFee({ region: 'Malaysia', format: 'ib', ibProgramme: 'dp' }).indicative, false);
+  assert.equal(calculateFee({ region: 'Kuwait', format: 'ib', ibProgramme: 'dp' }).indicative, true);
+});
+
+test('D-550a: Malaysia, Singapore and Europe fees are owner-set in every table', () => {
+  const my = calculateFee({ region: 'Malaysia', format: 'group', igcseSubjects: 1 });
+  assert.equal(my.total, 280);
+  assert.equal(my.indicative, false);
+  assert.equal(calculateFee({ region: 'Singapore', format: 'group', aLevelSubjects: 1 }).total, 110);
+  assert.equal(calculateFee({ region: 'Singapore', format: 'one-to-one', tier: 'aLevel' }).total, 20);
+  const eu = calculateFee({ region: 'Europe', format: 'one-to-one-only' });
+  assert.equal(eu.total, 20);
+  assert.equal(eu.indicative, false);
+  assert.equal(calculateFee({ region: 'Europe', format: 'one-to-one', tier: 'igcse' }).indicative, false);
 });
 
 test('unknown region or no subjects: no invented price', () => {

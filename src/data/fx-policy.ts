@@ -95,9 +95,13 @@ export const FX_RATES: readonly FxRate[] = [
   { currency: 'BHD', pkrPerUnit: 738.55 },
   { currency: 'OMR', pkrPerUnit: 722.02 },
   { currency: 'GBP', pkrPerUnit: 378.64 },
+  // D-550a -- owner, 29 Nov 2026: every euro fee is now owner-set, so no
+  // published EUR row is converted at this rate; kept as the record.
   { currency: 'EUR', pkrPerUnit: 323.83 },
   // D-297 -- added 2026-09-23 for the Malaysia rows (owner request, same
   // source as the rows above; that day's rate: 1 PKR = 0.014703 MYR).
+  // D-550a -- the Malaysia rows are owner-set since 29 Nov 2026; no
+  // published row is converted at this rate any more. Kept as the record.
   { currency: 'MYR', pkrPerUnit: 68.01, asOf: '2026-09-23' },
   // D-311 -- added 2026-09-24 for the US dollar rows (owner request, same
   // source; that day's rate: 1 USD = 276.970859 PKR).
@@ -106,6 +110,8 @@ export const FX_RATES: readonly FxRate[] = [
   // exchangerate-api endpoint was unreachable from the build environment, so
   // this is XE's mid-market rate dated 2026-10-05 (1 SGD = 216.20 PKR);
   // other published rates that week ranged 215-219.
+  // D-550a -- the Singapore rows are owner-set since 29 Nov 2026; no
+  // published row is converted at this rate any more. Kept as the record.
   { currency: 'SGD', pkrPerUnit: 216.20, asOf: '2026-10-05', source: 'XE mid-market rate' },
 ] as const;
 

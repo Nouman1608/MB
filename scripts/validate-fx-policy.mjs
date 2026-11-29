@@ -24,6 +24,9 @@
  *         more than FX_TOLERANCE_PERCENT. This does not mean the price is
  *         wrong -- it means a human should look at whether it still is.
  *
+ * D-550a: the Malaysia, Singapore and Europe rows are owner-set prices in
+ * every table (OWNER_SET_REGION_RATES); they are checked in [1], not for drift.
+ *
  * Usage: node --experimental-strip-types scripts/validate-fx-policy.mjs
  */
 import {
@@ -66,6 +69,16 @@ const APPROVED_BASE_RATES = {
   ibUsdDp: 25,
 };
 
+/** D-550a -- owner, 29 Nov 2026: Malaysia, Singapore and Europe fees set
+ * directly in their own currency (no longer conversions). Same rule as
+ * APPROVED_BASE_RATES: change only with a paired decision-log entry. */
+const OWNER_SET_REGION_RATES = {
+  Malaysia: { group: [280, 350], oneToOne: [50, 60], perClass: 90 },
+  Singapore: { group: [90, 110], oneToOne: [16, 20], perClass: 30 },
+  Europe: { group: [70, 90], oneToOne: [11, 12], perClass: 20 },
+};
+const OWNER_SET_REGIONS = new Set(Object.keys(OWNER_SET_REGION_RATES));
+
 const oneToOnePakistan = ONE_TO_ONE_PRICING.find((r) => r.region === 'Pakistan');
 const regionPakistan = REGION_PRICING.find((r) => r.region === 'Pakistan');
 const oneToOneUsd = ONE_TO_ONE_PRICING.find((r) => r.region === 'Other countries');
@@ -81,6 +94,25 @@ const baseChecks = [
   ['IB_USD_PRICING myp', IB_USD_PRICING.myp, APPROVED_BASE_RATES.ibUsdMyp],
   ['IB_USD_PRICING dp', IB_USD_PRICING.dp, APPROVED_BASE_RATES.ibUsdDp],
 ];
+for (const [region, rates] of Object.entries(OWNER_SET_REGION_RATES)) {
+  const g = REGION_PRICING.find((r) => r.region === region);
+  const o = ONE_TO_ONE_PRICING.find((r) => r.region === region);
+  const ib = IB_CONVERSIONS.find((r) => r.region === region);
+  const oo = ONE_TO_ONE_ONLY_CONVERSIONS.find((r) => r.region === region);
+  baseChecks.push(
+    [`REGION_PRICING ${region} igcse (D-550a)`, g?.igcse, rates.group[0]],
+    [`REGION_PRICING ${region} aLevel (D-550a)`, g?.aLevel, rates.group[1]],
+    [`ONE_TO_ONE_PRICING ${region} igcse (D-550a)`, o?.igcse, rates.oneToOne[0]],
+    [`ONE_TO_ONE_PRICING ${region} aLevel (D-550a)`, o?.aLevel, rates.oneToOne[1]],
+    [`IB_CONVERSIONS ${region} perClass (D-550a)`, ib?.perClass, rates.perClass],
+    [`ONE_TO_ONE_ONLY_CONVERSIONS ${region} perClass (D-550a)`, oo?.perClass, rates.perClass],
+  );
+  /** @type {Array<[string, { status?: string } | undefined]>} */
+  const rows = [['REGION_PRICING', g], ['ONE_TO_ONE_PRICING', o], ['IB_CONVERSIONS', ib], ['ONE_TO_ONE_ONLY_CONVERSIONS', oo]];
+  for (const [table, row] of rows) {
+    baseChecks.push([`${table} ${region} status (D-550a)`, row?.status ?? 'confirmed', 'confirmed']);
+  }
+}
 
 console.log('[1] Approved base rates unchanged from the last explicitly-approved value');
 for (const [label, actual, approved] of baseChecks) {
@@ -170,12 +202,12 @@ if (!oneToOnePakistan) {
 
 // --- [2e] owner-set group rates are an explicit, closed list ---------------
 // A group row may be 'confirmed' only if the owner set that rate (D-012,
-// D-043, D-149). Any other region -- e.g. Malaysia, which the owner asked to
-// be shown as a PKR conversion (D-297) -- must be 'indicative', so a new
-// country can never be published as a confirmed price by accident.
+// D-043, D-149; Malaysia and Singapore, D-550a). Any other region must be
+// 'indicative', so a new country can never be published as a confirmed
+// price by accident.
 const OWNER_SET_GROUP_REGIONS = new Set([
   'Pakistan', 'Saudi Arabia', 'United Arab Emirates', 'Qatar', 'Kuwait',
-  'Bahrain', 'Oman', 'United Kingdom', 'Europe',
+  'Bahrain', 'Oman', 'United Kingdom', 'Europe', 'Malaysia', 'Singapore',
 ]);
 console.log('\n[2e] Only owner-set regions carry confirmed group fees');
 for (const row of REGION_PRICING) {
@@ -188,6 +220,16 @@ for (const row of REGION_PRICING) {
 // --- [2f] D-311: IB conversions --------------------------------------------
 console.log(`\n[2f] IB fee conversions are labelled indicative and within ${FX_TOLERANCE_PERCENT}% of what FX_RATES implies`);
 for (const row of IB_CONVERSIONS) {
+  // D-550a -- owner-set IB rows are prices, not conversions: no drift check.
+  if (OWNER_SET_REGIONS.has(row.region)) {
+    if (row.status !== 'confirmed') {
+      console.log(`  ✗ IB_CONVERSIONS ${row.region}: owner-set fee (D-550a), must be status 'confirmed'.`);
+      problems++;
+    } else {
+      console.log(`  ✓ IB_CONVERSIONS ${row.region} (${row.currency}): ${row.perClass}, set by Marlbridge (no drift check)`);
+    }
+    continue;
+  }
   if (row.status !== 'indicative') {
     console.log(`  ✗ IB_CONVERSIONS ${row.region}: must be status 'indicative'.`);
     problems++;
@@ -215,11 +257,12 @@ console.log(`\n[2g] One-to-one-only course fee conversions are labelled indicati
 // D-517 -- owner, 22 Nov 2026: the US dollar fee for these courses is set by
 // Marlbridge, like the Pakistan fee. It is a price, not a conversion: it must
 // be 'confirmed' and gets no drift check. Every other row stays indicative.
-const OWNER_SET_ONE_TO_ONE_ONLY_REGIONS = new Set(['Other countries']);
+// D-550a -- owner, 29 Nov 2026: Europe, Malaysia and Singapore are set too.
+const OWNER_SET_ONE_TO_ONE_ONLY_REGIONS = new Set(['Other countries', ...OWNER_SET_REGIONS]);
 for (const row of ONE_TO_ONE_ONLY_CONVERSIONS) {
   if (OWNER_SET_ONE_TO_ONE_ONLY_REGIONS.has(row.region)) {
     if (row.status !== 'confirmed') {
-      console.log(`  ✗ ONE_TO_ONE_ONLY_CONVERSIONS ${row.region}: owner-set fee (D-517), must be status 'confirmed'.`);
+      console.log(`  ✗ ONE_TO_ONE_ONLY_CONVERSIONS ${row.region}: owner-set fee (D-517/D-550a), must be status 'confirmed'.`);
       problems++;
     } else {
       console.log(`  ✓ ONE_TO_ONE_ONLY_CONVERSIONS ${row.region} (${row.currency}): ${row.perClass}, set by Marlbridge (no drift check)`);
@@ -252,7 +295,8 @@ for (const row of ONE_TO_ONE_ONLY_CONVERSIONS) {
 
 console.log(`\n[2d] Indicative group-fee rows are within ${FX_TOLERANCE_PERCENT}% of what FX_RATES implies, and every conversion is labelled indicative`);
 // D-313 -- one-to-one rows the owner set directly (not conversions).
-const OWNER_SET_ONE_TO_ONE_REGIONS = new Set(['Pakistan', 'Other countries']);
+// D-550a -- plus Europe, Malaysia and Singapore (29 Nov 2026).
+const OWNER_SET_ONE_TO_ONE_REGIONS = new Set(['Pakistan', 'Other countries', ...OWNER_SET_REGIONS]);
 for (const row of ONE_TO_ONE_PRICING) {
   if (OWNER_SET_ONE_TO_ONE_REGIONS.has(row.region)) continue;
   if (row.status !== 'indicative') {

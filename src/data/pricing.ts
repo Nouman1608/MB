@@ -25,6 +25,18 @@ import { FX_RATES, fxRateDate, fxRateNote } from './fx-policy.ts';
  * date is PRICING_LAST_VERIFIED, derived at the foot of this file (D-517). */
 export const PRICING_VERIFIED_DATE = '2026-08-20';
 
+/** D-550a -- the day the owner set the Malaysia and Singapore fees (group,
+ * one-to-one, IB and AP/OCR) and the Europe one-to-one, IB and AP/OCR fees. */
+export const D550_SET_DATE = '2026-11-29';
+
+/** D-550a -- the regions whose every row is owner-set, with the date each
+ * table's fee was set. Read by the country pages for their dated line. */
+export const REGION_SET_DATES: Readonly<Record<string, { readonly group: string; readonly perClass: string }>> = {
+  Malaysia: { group: D550_SET_DATE, perClass: D550_SET_DATE },
+  Singapore: { group: D550_SET_DATE, perClass: D550_SET_DATE },
+  Europe: { group: PRICING_VERIFIED_DATE, perClass: D550_SET_DATE },
+};
+
 export type FeeTier = 'igcse' | 'a-level';
 
 /** Which Marlbridge qualification labels map to which fee tier. Anything
@@ -53,12 +65,15 @@ export const QUALIFICATION_TIER: Record<string, FeeTier> = {
  *                   exact fee is confirmed on enquiry. Always labelled as
  *                   such wherever it is shown.
  *
- * D-517 (owner, 22 Nov 2026) -- which rows are which:
+ * D-517 (owner, 22 Nov 2026) -- which rows are which; D-550a (owner,
+ * 29 Nov 2026) sets Malaysia, Singapore and Europe in every table:
  *   group       set: Pakistan, Saudi Arabia, UAE, Qatar, Kuwait, Bahrain,
- *               Oman, UK, Europe. Indicative: Malaysia, Singapore, US dollars.
- *   one-to-one  set: Pakistan and US dollars. Indicative: every other row.
+ *               Oman, UK, Europe, Malaysia, Singapore. Indicative: US dollars.
+ *   one-to-one  set: Pakistan, Europe, Malaysia, Singapore and US dollars.
+ *               Indicative: the Gulf rows and the UK.
  *   IB, AP, OCR, OxfordAQA Islamiyat / Pakistan Studies (one-to-one only)
- *               set: Pakistan and US dollars. Indicative: every other row.
+ *               set: Pakistan, Europe, Malaysia, Singapore and US dollars.
+ *               Indicative: the Gulf rows and the UK.
  */
 export type PriceStatus = 'confirmed' | 'indicative';
 
@@ -117,9 +132,9 @@ export const INDICATIVE_NOTE =
   'Indicative: a guide in your currency, converted from the Pakistan fee. What you are invoiced may differ slightly with the exchange rate, and the exact fee is confirmed in writing before any payment.';
 
 /** Monthly group fees by region. All rows are owner-set ('confirmed')
- * except Malaysia, which the owner asked on 23 Sep 2026 to be shown as the
- * current PKR->MYR conversion of the Pakistan rate ('indicative', D-297).
- * Every other country is told to enquire. */
+ * except the US dollar row ('indicative', D-311). Malaysia and Singapore were
+ * indicative PKR conversions (D-297, D-416) until the owner set them on
+ * 29 Nov 2026 (D-550a). */
 export const REGION_PRICING: readonly RegionPricing[] = [
   { region: 'Pakistan', currency: 'PKR', symbol: 'Rs', igcse: 19000, aLevel: 24000 },
   { region: 'Saudi Arabia', currency: 'SAR', symbol: 'SAR', igcse: 270, aLevel: 330 },
@@ -130,11 +145,10 @@ export const REGION_PRICING: readonly RegionPricing[] = [
   { region: 'Oman', currency: 'OMR', symbol: 'OMR', igcse: 28.0, aLevel: 34.0 },
   { region: 'United Kingdom', currency: 'GBP', symbol: '£', igcse: 60, aLevel: 75 },
   { region: 'Europe', currency: 'EUR', symbol: '€', igcse: 70, aLevel: 90 },
-  // D-297 -- Rs 19,000 / Rs 24,000 at 68.01 PKR per MYR (FX_RATES, 2026-09-23).
-  { region: 'Malaysia', currency: 'MYR', symbol: 'RM', igcse: 279, aLevel: 353, status: 'indicative' },
-  // D-416 -- owner, 10 Oct 2026: Singapore dollar prices for /singapore/.
-  // Rs 19,000 / Rs 24,000 at 216.20 PKR per SGD (FX_RATES, 2026-10-05).
-  { region: 'Singapore', currency: 'SGD', symbol: 'S$', igcse: 88, aLevel: 111, status: 'indicative' },
+  // Owner-set D-550a (29 Nov 2026).
+  { region: 'Malaysia', currency: 'MYR', symbol: 'RM', igcse: 280, aLevel: 350, status: 'confirmed' },
+  // Owner-set D-550a (29 Nov 2026).
+  { region: 'Singapore', currency: 'SGD', symbol: 'S$', igcse: 90, aLevel: 110, status: 'confirmed' },
   // D-311 -- owner, 24 Sep 2026: "use the USD price" for every country
   // without a set fee. Rs 19,000 / Rs 24,000 at 276.97 PKR per USD
   // (FX_RATES, 2026-09-24), rounded to whole dollars.
@@ -160,7 +174,8 @@ export const IB_PRICING = {
   perClass: 6000,
   unit: 'per 1-hour class',
   deliveryMode: 'One-to-one only, 1 hour per class. There is no group option for IB.',
-  unsupportedRegionNote: 'The Pakistan and US dollar IB fees are set by Marlbridge. IB fees in the other listed currencies are indicative conversions of the Pakistan fee; countries without their own row pay the US dollar IB price. The exact fee is confirmed in writing before any payment.',
+  // D-550a: Europe, Malaysia and Singapore IB fees are set by Marlbridge too.
+  unsupportedRegionNote: 'The IB fees for Pakistan, Europe, Malaysia, Singapore and in US dollars are set by Marlbridge. IB fees in the other listed currencies are indicative conversions of the Pakistan fee; countries without their own row pay the US dollar IB price. The exact fee is confirmed in writing before any payment.',
   verifiedDate: '2026-09-24',
 } as const;
 
@@ -169,17 +184,19 @@ export interface IbConversion {
   readonly currency: string;
   readonly symbol: string;
   readonly perClass: number;
-  /** D-517: 'confirmed' only for an owner-set row (the US dollar AP/OCR fee). */
+  /** D-517: 'confirmed' only for an owner-set row (the US dollar AP/OCR fee;
+   * D-550a: also Europe, Malaysia and Singapore). */
   readonly status: PriceStatus;
 }
 
 /**
  * D-311 -- the owner asked (24 Sep 2026) for the Pakistan IB fee to be
- * converted for other regions. Every row is an indicative conversion of
+ * converted for other regions. Each indicative row is a conversion of
  * IB_PRICING.perClass at the FX_RATES snapshot (src/data/fx-policy.ts),
  * rounded like formatFee (whole units; 3 decimals for KWD/BHD/OMR).
- * validate-fx-policy.mjs [2f] fails the build if any row drifts from what
- * FX_RATES implies.
+ * validate-fx-policy.mjs [2f] fails the build if any indicative row drifts
+ * from what FX_RATES implies. D-550a (owner, 29 Nov 2026): the Europe,
+ * Malaysia and Singapore rows are owner-set ('confirmed'), not conversions.
  */
 export const IB_CONVERSIONS: readonly IbConversion[] = [
   { region: 'Saudi Arabia', currency: 'SAR', symbol: 'SAR', perClass: 81, status: 'indicative' },
@@ -189,9 +206,10 @@ export const IB_CONVERSIONS: readonly IbConversion[] = [
   { region: 'Bahrain', currency: 'BHD', symbol: 'BHD', perClass: 8.124, status: 'indicative' },
   { region: 'Oman', currency: 'OMR', symbol: 'OMR', perClass: 8.310, status: 'indicative' },
   { region: 'United Kingdom', currency: 'GBP', symbol: '£', perClass: 16, status: 'indicative' },
-  { region: 'Europe', currency: 'EUR', symbol: '€', perClass: 19, status: 'indicative' },
-  { region: 'Malaysia', currency: 'MYR', symbol: 'RM', perClass: 88, status: 'indicative' },
-  { region: 'Singapore', currency: 'SGD', symbol: 'S$', perClass: 28, status: 'indicative' },
+  // Owner-set D-550a (29 Nov 2026).
+  { region: 'Europe', currency: 'EUR', symbol: '€', perClass: 20, status: 'confirmed' },
+  { region: 'Malaysia', currency: 'MYR', symbol: 'RM', perClass: 90, status: 'confirmed' },
+  { region: 'Singapore', currency: 'SGD', symbol: 'S$', perClass: 30, status: 'confirmed' },
 ] as const;
 
 /**
@@ -220,9 +238,11 @@ export const ibConversionFor = (region: string): IbConversion | undefined =>
  * do the conversions in other currencies". No group option for these.
  *
  * D-517 -- owner, 22 Nov 2026: the Pakistan and US dollar fees are set by
- * Marlbridge (the US dollar fee was shown as indicative until then). Every
- * other row is an indicative conversion of Rs 6,000 at the FX_RATES snapshot
- * (src/data/fx-policy.ts); validate-fx-policy.mjs [2g] checks each row.
+ * Marlbridge (the US dollar fee was shown as indicative until then).
+ * D-550a -- owner, 29 Nov 2026: the Europe, Malaysia and Singapore fees are
+ * set by Marlbridge too. Every other row is an indicative conversion of
+ * Rs 6,000 at the FX_RATES snapshot (src/data/fx-policy.ts);
+ * validate-fx-policy.mjs [2g] checks each row.
  */
 export const ONE_TO_ONE_ONLY_PRICING = {
   region: 'Pakistan',
@@ -244,9 +264,10 @@ export const ONE_TO_ONE_ONLY_CONVERSIONS: readonly IbConversion[] = [
   { region: 'Bahrain', currency: 'BHD', symbol: 'BHD', perClass: 8.124, status: 'indicative' },
   { region: 'Oman', currency: 'OMR', symbol: 'OMR', perClass: 8.310, status: 'indicative' },
   { region: 'United Kingdom', currency: 'GBP', symbol: '£', perClass: 16, status: 'indicative' },
-  { region: 'Europe', currency: 'EUR', symbol: '€', perClass: 19, status: 'indicative' },
-  { region: 'Malaysia', currency: 'MYR', symbol: 'RM', perClass: 88, status: 'indicative' },
-  { region: 'Singapore', currency: 'SGD', symbol: 'S$', perClass: 28, status: 'indicative' },
+  // Owner-set D-550a (29 Nov 2026).
+  { region: 'Europe', currency: 'EUR', symbol: '€', perClass: 20, status: 'confirmed' },
+  { region: 'Malaysia', currency: 'MYR', symbol: 'RM', perClass: 90, status: 'confirmed' },
+  { region: 'Singapore', currency: 'SGD', symbol: 'S$', perClass: 30, status: 'confirmed' },
   { region: 'Other countries', currency: 'USD', symbol: 'US$', perClass: 22, status: 'confirmed' },
 ] as const;
 
@@ -285,6 +306,8 @@ export function isOneToOneOnlyCourse(boardSlug: string, subjectSlug: string): bo
  * consistent with how those three currencies are already handled elsewhere
  * in this file. These converted rows are NOT independently-set regional
  * rates the way REGION_PRICING's rows are -- see ONE_TO_ONE_TERMS.conversionNote.
+ * D-550a (owner, 29 Nov 2026): the Europe, Malaysia and Singapore rows are
+ * now owner-set rates ('confirmed'), not conversions.
  */
 export const ONE_TO_ONE_PRICING: readonly RegionPricing[] = [
   { region: 'Pakistan', currency: 'PKR', symbol: 'Rs', igcse: 3500, aLevel: 4000 },
@@ -295,11 +318,10 @@ export const ONE_TO_ONE_PRICING: readonly RegionPricing[] = [
   { region: 'Bahrain', currency: 'BHD', symbol: 'BHD', igcse: 4.872, aLevel: 5.568, status: 'indicative' },
   { region: 'Oman', currency: 'OMR', symbol: 'OMR', igcse: 4.984, aLevel: 5.696, status: 'indicative' },
   { region: 'United Kingdom', currency: 'GBP', symbol: '£', igcse: 9, aLevel: 11, status: 'indicative' },
-  { region: 'Europe', currency: 'EUR', symbol: '€', igcse: 11, aLevel: 12, status: 'indicative' },
-  // D-297 -- Rs 3,500 / Rs 4,000 at 68.01 PKR per MYR (FX_RATES, 2026-09-23).
-  { region: 'Malaysia', currency: 'MYR', symbol: 'RM', igcse: 51, aLevel: 59, status: 'indicative' },
-  // D-416 -- Rs 3,500 / Rs 4,000 at 216.20 PKR per SGD (FX_RATES, 2026-10-05).
-  { region: 'Singapore', currency: 'SGD', symbol: 'S$', igcse: 16, aLevel: 19, status: 'indicative' },
+  // Owner-set D-550a (29 Nov 2026).
+  { region: 'Europe', currency: 'EUR', symbol: '€', igcse: 11, aLevel: 12, status: 'confirmed' },
+  { region: 'Malaysia', currency: 'MYR', symbol: 'RM', igcse: 50, aLevel: 60, status: 'confirmed' },
+  { region: 'Singapore', currency: 'SGD', symbol: 'S$', igcse: 16, aLevel: 20, status: 'confirmed' },
   // D-313 -- owner-set US dollar one-to-one rate, 24 Sep 2026 (US$13 IGCSE,
   // US$15 A Level); replaces the D-311 conversion (13 / 14).
   { region: 'Other countries', currency: 'USD', symbol: 'US$', igcse: 13, aLevel: 15 },
@@ -318,7 +340,8 @@ export const ONE_TO_ONE_TERMS = {
   firstConversionRateDate: '2026-08-22',
   // D-517: the rate sources and dates are no longer written into this
   // sentence; ONE_TO_ONE_RATE_NOTE below builds them from the data.
-  conversionNote: 'Of the one-to-one fees, the Pakistan and US dollar rates are set by Marlbridge. The one-to-one figures for the other regions are indicative currency conversions of the Pakistan rate. They are not independently published regional rates, are refreshed as exchange rates move, and the exact fee is confirmed in writing before any payment.',
+  // D-550a: Europe, Malaysia and Singapore are set by Marlbridge too.
+  conversionNote: 'Of the one-to-one fees, the Pakistan, Europe, Malaysia, Singapore and US dollar rates are set by Marlbridge. The one-to-one figures for the other regions are indicative currency conversions of the Pakistan rate. They are not independently published regional rates, are refreshed as exchange rates move, and the exact fee is confirmed in writing before any payment.',
   notPermanentNote: 'These fees are reviewed periodically and are not guaranteed to remain unchanged.',  // D-349 (R-01): no "date above/below"; each page prints its own dated line next to this note.
 } as const;
 
@@ -339,6 +362,9 @@ export function oneToOneMonthlyTotal(perClass: number, classes: number, currency
   const places = THREE_DECIMAL_CURRENCIES.has(currency) ? 1000 : 1;
   return Math.round(perClass * classes * places) / places;
 }
+
+/** D-550b -- owner, 29 Nov 2026: how a pause works (one wording, used twice below). */
+const PAUSE_RULE = "A pause takes effect from the next month: the month you've already paid for runs to its end, then billing stops.";
 
 export const PRICING_TERMS = {
   unit: 'per subject, per month',
@@ -404,11 +430,21 @@ export const PRICING_TERMS = {
   /** D-296 -- no longer says "the fee shown above": the sentence also appears
    * on pages that show no fee (home, tutoring, trial, programme pages). */
   enrolmentFee: 'There is no separate registration or enrolment fee — the tuition fee is the only cost.',
-  cancellationPolicy: "You can cancel or pause at any time. The month you've already paid for isn't refunded, but you won't be billed again once you cancel.",
+  // D-550b -- owner, 29 Nov 2026: a pause takes effect from the next month.
+  cancellationPolicy: `You can cancel or pause at any time. ${PAUSE_RULE} The month you've already paid for isn't refunded, but you won't be billed again once you cancel.`,
   /** D-522 -- owner, 23 Nov 2026: the "month you've already paid for" sentence
    * is about monthly billing, so it does not belong beside one-to-one tuition,
    * which is billed per class. This is the part that holds for one-to-one. */
   cancellationPolicyOneToOne: 'You can cancel or pause at any time.',
+  /** D-550b -- owner, 29 Nov 2026: when invoices are sent and paid. These
+   * answer the open questions of D-549; no fee, discount or refund rule
+   * changes with them. `pause` is the same rule cancellationPolicy states. */
+  invoicing: {
+    firstGroupInvoice: 'The first group invoice is sent after the free trial class and is paid before the second class.',
+    midMonthStart: 'If you join part-way through a month, the first month is pro-rated by the number of classes left in that month.',
+    pause: PAUSE_RULE,
+    oneToOne: 'One-to-one classes are invoiced monthly in advance, for the classes booked that month.',
+  },
   /**
    * Owner confirmed directly in chat, 2026-09-06 (see docs/decision-log.md
    * D-149). Three service facts that were previously stated nowhere on the
@@ -520,7 +556,7 @@ export function discountWorkedExample() {
  */
 const indicativeCurrencies = (rows: readonly { readonly currency: string; readonly status?: PriceStatus }[]): string[] =>
   rows.filter((r) => r.status === 'indicative').map((r) => r.currency);
-/** Group table: Malaysia, Singapore and US dollar rows. */
+/** Group table: the US dollar row (Malaysia and Singapore are set, D-550a). */
 export const GROUP_RATE_NOTE = fxRateNote(indicativeCurrencies(REGION_PRICING));
 /** One-to-one table. The Gulf, UK and Europe rows were converted at the
  * 2026-08-22 rates (ONE_TO_ONE_TERMS.firstConversionRateDate). */
@@ -546,6 +582,7 @@ export const PRICING_DATES: Readonly<Record<string, string>> = {
   'US dollar IB fee': IB_USD_PRICING.verifiedDate,
   'AP, OCR and OxfordAQA one-to-one fee': ONE_TO_ONE_ONLY_PRICING.verifiedDate,
   'first one-to-one conversion rates': ONE_TO_ONE_TERMS.firstConversionRateDate,
+  'Malaysia, Singapore and Europe fees set by Marlbridge': D550_SET_DATE,
   ...Object.fromEntries(FX_RATES.map((r) => [`${r.currency} exchange rate`, fxRateDate(r.currency)])),
 };
 /** ISO dates sort as text, so the last one is the most recent. */

@@ -157,7 +157,8 @@ export function calculateFee(input: CalcInput): CalcResult {
   else {
     const conv = ibConversionFor(input.region);
     if (!conv) return empty('', 'per class', ['There is no IB price for this region. Please ask us for a written quote.']);
-    currency = conv.currency; perClass = conv.perClass; indicative = true;
+    // D-550a: the Europe, Malaysia and Singapore IB rows are set by Marlbridge, not conversions.
+    currency = conv.currency; perClass = conv.perClass; indicative = conv.status === 'indicative';
   }
   notes.push('IB is one-to-one only, 1 hour per class. The multi-subject and sibling discounts do not apply.');
   if (indicative) notes.push(INDICATIVE_NOTE);

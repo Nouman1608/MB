@@ -214,7 +214,7 @@ if (apConfig?.AP_LIBRARY_PUBLIC) {
   } catch (e) { console.warn(`llms.txt: advanced-course flashcards not listed (${e.message}).`); }
 }
 
-const { REGION_PRICING, PRICING_TERMS, PRICING_VERIFIED_DATE } = JSON.parse(tsx('src/data/pricing.ts'));
+const { REGION_PRICING, PRICING_TERMS, PRICING_VERIFIED_DATE, D550_SET_DATE } = JSON.parse(tsx('src/data/pricing.ts'));
 // Only the keys are needed; the full topic records exceed execSync's buffer.
 const CURRENT_SYLLABUS_KEYS = JSON.parse(execSync(
   `node --experimental-strip-types --no-warnings -e "` +
@@ -296,7 +296,7 @@ const lines = [
   '',
   '## Group class fees',
   '',
-  `Monthly group fees per subject by region; fees set by Marlbridge last confirmed ${PRICING_VERIFIED_DATE}. One-to-one and IB fees are per class; the [pricing page](${SITE_URL}/pricing/) has them and marks any figure that is a currency conversion rather than a set price. ${PRICING_TERMS.freeTrial}`,
+  `Monthly group fees per subject by region; fees set by Marlbridge last confirmed ${PRICING_VERIFIED_DATE} (Malaysia and Singapore set ${D550_SET_DATE}). One-to-one and IB fees are per class; the [pricing page](${SITE_URL}/pricing/) has them and marks any figure that is a currency conversion rather than a set price. ${PRICING_TERMS.freeTrial}`,
   '',
   ...feeLines,
   '',

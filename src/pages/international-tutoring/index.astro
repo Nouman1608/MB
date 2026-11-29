@@ -44,18 +44,18 @@ const subjectNames = [...new Set(subjectNameBySlug.values())].sort((a, b) => a.l
 const confirmedRegions = REGION_PRICING.filter((r) => !isIndicative(r)).map((r) => r.region);
 const usdGroup = REGION_PRICING.find((r) => r.currency === 'USD')!;
 const usdOne = ONE_TO_ONE_PRICING.find((r) => r.currency === 'USD')!;
-
-const indicativeRegions = [
-  ...new Set([...REGION_PRICING, ...ONE_TO_ONE_PRICING].filter(isIndicative).map((r) => r.region)),
-];
+// D-550a -- regions whose one-to-one fee is set by Marlbridge (Pakistan and US dollars excluded: named separately).
+const oneToOneSetRegions = ONE_TO_ONE_PRICING.filter((r) => !isIndicative(r) && r.region !== 'Pakistan' && r.currency !== 'USD').map((r) => r.region);
+const oneToOneIndicativeRegions = ONE_TO_ONE_PRICING.filter(isIndicative).map((r) => r.region);
+const listJoin = (xs: readonly string[]) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}`);
 
 const COUNTRY_PAGES = [
   { href: '/pakistan/', name: 'Pakistan', note: 'In person in Lahore or online. PKR fees, including IB.' },
   { href: '/uk/', name: 'United Kingdom', note: 'AQA, OCR, Pearson Edexcel and Cambridge. GBP fees, UK-friendly class times.' },
   { href: '/uae/', name: 'United Arab Emirates', note: 'Pearson Edexcel, Cambridge, OxfordAQA, AQA. AED fees, one hour behind Lahore.' },
   { href: '/qatar/', name: 'Qatar', note: 'Pearson Edexcel, Cambridge, IB. QAR fees, two hours behind Lahore.' },
-  { href: '/malaysia/', name: 'Malaysia', note: 'Cambridge IGCSE and A Level. Indicative RM fees, three hours ahead of Lahore.' },
-  { href: '/singapore/', name: 'Singapore', note: 'IB, Cambridge IGCSE and A Level for international schools. Indicative S$ fees, three hours ahead of Lahore.' },
+  { href: '/malaysia/', name: 'Malaysia', note: 'Cambridge IGCSE and A Level. Ringgit fees, three hours ahead of Lahore.' },
+  { href: '/singapore/', name: 'Singapore', note: 'IB, Cambridge IGCSE and A Level for international schools. Singapore dollar fees, three hours ahead of Lahore.' },
   // D-460 -- no search data is held for these, so the notes name only fees and time.
   { href: '/oman/', name: 'Oman', note: 'OMR fees, one hour behind Lahore.' },
   { href: '/gulf/', name: 'The Gulf', note: 'Saudi Arabia, Kuwait and Bahrain, with all six Gulf countries side by side: SAR, KWD and BHD fees and time zones.' },
@@ -92,7 +92,7 @@ const faqs = [
   },
   {
     question: 'How much does it cost outside Pakistan?',
-    answer: `Group fees are set for ${confirmedRegions.filter((r) => r !== 'Pakistan').join(', ')}. One-to-one fees outside Pakistan${indicativeRegions.includes('Malaysia') ? ', and all Malaysia and Singapore fees,' : ''} are shown as indicative currency conversions of the Pakistan fee. For any other country, US dollar prices apply: ${formatFee(usdGroup.igcse, 'USD')}–${formatFee(usdGroup.aLevel, 'USD')} USD per subject per month for group classes (indicative), ${formatFee(usdOne.igcse, 'USD')}–${formatFee(usdOne.aLevel, 'USD')} USD per one-to-one class, and IB at ${IB_USD_PRICING.myp} USD (MYP) or ${IB_USD_PRICING.dp} USD (Diploma) per 1-hour one-to-one class. In Pakistan IB is ${IB_PRICING.perClass.toLocaleString('en-US')} ${IB_PRICING.currency} per 1-hour class, converted indicatively for the other listed currencies. There are no automatic currency conversions at checkout, because there is no checkout: fees are agreed by email and paid by ${PRICING_TERMS.paymentMethods.join(' or ')}.`,
+    answer: `Group fees are set for ${confirmedRegions.filter((r) => r !== 'Pakistan').join(', ')}. One-to-one, IB, AP and OCR fees are also set for ${listJoin(oneToOneSetRegions)}. One-to-one fees for ${listJoin(oneToOneIndicativeRegions)} are shown as indicative currency conversions of the Pakistan fee. For any other country, US dollar prices apply: ${formatFee(usdGroup.igcse, 'USD')}–${formatFee(usdGroup.aLevel, 'USD')} USD per subject per month for group classes (indicative), ${formatFee(usdOne.igcse, 'USD')}–${formatFee(usdOne.aLevel, 'USD')} USD per one-to-one class, and IB at ${IB_USD_PRICING.myp} USD (MYP) or ${IB_USD_PRICING.dp} USD (Diploma) per 1-hour one-to-one class. In Pakistan IB is ${IB_PRICING.perClass.toLocaleString('en-US')} ${IB_PRICING.currency} per 1-hour class, converted indicatively for the other listed currencies that have no set IB fee. There are no automatic currency conversions at checkout, because there is no checkout: fees are agreed by email and paid by ${PRICING_TERMS.paymentMethods.join(' or ')}.`,
   },
   {
     question: 'My country is not listed. Can my child still be taught?',
@@ -208,8 +208,8 @@ const faq = faqNode(faqs);
     <Container>
       <h2 id="intl-fees" class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">How fees work</h2>
       <ul class="m-0 grid max-w-[80ch] list-none gap-4 p-0">
-        <li class="m-0 rounded-sm border border-rule bg-white p-5"><p class="m-0 font-semibold text-navy-800">Set by Marlbridge</p><p class="m-0 mt-1 text-[15px] text-ink-mute">Group fees for {confirmedRegions.join(', ')}; one-to-one, IB, AP and OCR fees for Pakistan and in US dollars. A set fee is fixed in that currency and is the amount you are invoiced.</p></li>
-        <li class="m-0 rounded-sm border border-rule bg-white p-5"><p class="m-0 font-semibold text-navy-800">Indicative</p><p class="m-0 mt-1 text-[15px] text-ink-mute">Currency conversions of the Pakistan fee, shown so you can see the approximate cost in your currency: one-to-one and IB fees in the listed countries outside Pakistan, all Malaysia and Singapore fees, and US dollar group fees. What you are invoiced may differ slightly with the exchange rate, and the exact fee is confirmed in writing before any payment.</p></li>
+        <li class="m-0 rounded-sm border border-rule bg-white p-5"><p class="m-0 font-semibold text-navy-800">Set by Marlbridge</p><p class="m-0 mt-1 text-[15px] text-ink-mute">Group fees for {confirmedRegions.join(', ')}; one-to-one, IB, AP and OCR fees for Pakistan, {oneToOneSetRegions.join(', ')} and in US dollars. A set fee is fixed in that currency and is the amount you are invoiced.</p></li>
+        <li class="m-0 rounded-sm border border-rule bg-white p-5"><p class="m-0 font-semibold text-navy-800">Indicative</p><p class="m-0 mt-1 text-[15px] text-ink-mute">Currency conversions of the Pakistan fee, shown so you can see the approximate cost in your currency: one-to-one, IB, AP and OCR fees for {listJoin(oneToOneIndicativeRegions)}, and US dollar group fees. What you are invoiced may differ slightly with the exchange rate, and the exact fee is confirmed in writing before any payment.</p></li>
         <li class="m-0 rounded-sm border border-rule bg-white p-5"><p class="m-0 font-semibold text-navy-800">Every other country: US dollars</p><p class="m-0 mt-1 text-[15px] text-ink-mute">Group classes {formatFee(usdGroup.igcse, 'USD')}–{formatFee(usdGroup.aLevel, 'USD')} USD per subject per month; one-to-one {formatFee(usdOne.igcse, 'USD')}–{formatFee(usdOne.aLevel, 'USD')} USD per class; IB {IB_USD_PRICING.myp} USD (MYP) or {IB_USD_PRICING.dp} USD (Diploma) per 1-hour one-to-one class. Group fees are indicative; one-to-one and IB US dollar prices are set by Marlbridge.</p></li>
       </ul>
       <p class="m-0 mt-5 max-w-[70ch] text-[15px] text-ink-mute">All figures, discounts and terms are on the <a href={routes.pricing} class="underline decoration-teal-500 underline-offset-2">pricing page</a>. {PRICING_TERMS.billing} {PRICING_TERMS.cancellationPolicy}</p>
