@@ -192,7 +192,8 @@ for (const file of resourceFiles) {
   }
 
   const levelMatch = html.match(/data-pagefind-filter="Level"[^>]*>([^<]*)</);
-  const renderedLevel = levelMatch?.[1]?.trim();
+  // The label sits in HTML, so 'AS & A LEVEL' arrives as 'AS &amp; A LEVEL'; compare the text a reader sees.
+  const renderedLevel = levelMatch?.[1]?.replace(/&amp;/g, '&').trim();
   if (renderedLevel !== expectedLevel) {
     errors.push(`${at}: Level shows "${renderedLevel ?? '(missing)'}" but frontmatter (level=[${levels.join(', ')}], stage=${stage ?? '(none)'}) implies "${expectedLevel}"`);
   }
