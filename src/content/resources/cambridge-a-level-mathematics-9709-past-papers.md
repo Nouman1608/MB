@@ -1,6 +1,6 @@
 ---
-title: "Cambridge International AS & A Level Mathematics (9709) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "9709 Past Papers, Grade Thresholds & Examiner Reports"
+title: "Cambridge International AS & A Level Mathematics (9709): Grade Thresholds and Examiner Report Notes"
+seoTitle: "9709 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "mathematics"
 level: ["a-levels"]

@@ -1,6 +1,6 @@
 ---
-title: "Cambridge International AS & A Level Physics (9702) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "9702 Past Papers, Grade Thresholds & Examiner Reports"
+title: "Cambridge International AS & A Level Physics (9702): Grade Thresholds and Examiner Report Notes"
+seoTitle: "9702 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "physics"
 level: ["a-levels"]

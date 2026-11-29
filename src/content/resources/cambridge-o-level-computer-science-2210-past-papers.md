@@ -1,6 +1,6 @@
 ---
-title: "Cambridge O Level Computer Science (2210) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "2210 Past Papers, Grade Thresholds & Examiner Reports"
+title: "Cambridge O Level Computer Science (2210): Grade Thresholds and Examiner Report Notes"
+seoTitle: "2210 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "computer-science"
 level: ["o-levels"]

@@ -1,6 +1,6 @@
 ---
-title: "AQA GCSE Chemistry (8462) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "8462 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA GCSE Chemistry (8462): Grade Thresholds and Examiner Report Notes"
+seoTitle: "8462 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "chemistry"
 level: ["gcse"]

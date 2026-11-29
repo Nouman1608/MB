@@ -1,6 +1,6 @@
 ---
-title: "AQA A-Level Accounting (7127) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "7127 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA A-Level Accounting (7127): Grade Thresholds and Examiner Report Notes"
+seoTitle: "7127 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "accounting"
 level: ["a-levels"]

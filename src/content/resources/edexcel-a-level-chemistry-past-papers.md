@@ -1,6 +1,6 @@
 ---
-title: "Pearson Edexcel A Level Chemistry (YCH11) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "YCH11 Past Papers, Grade Thresholds & Examiner Reports"
+title: "Pearson Edexcel A Level Chemistry (YCH11): Grade Thresholds and Examiner Report Notes"
+seoTitle: "YCH11 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "chemistry"
 level: ["a-levels"]

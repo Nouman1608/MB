@@ -1,6 +1,6 @@
 ---
-title: "Pearson Edexcel IGCSE Chemistry (4CH1) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "4CH1 Past Papers, Grade Thresholds & Examiner Reports"
+title: "Pearson Edexcel IGCSE Chemistry (4CH1): Grade Thresholds and Examiner Report Notes"
+seoTitle: "4CH1 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "chemistry"
 level: ["igcse"]

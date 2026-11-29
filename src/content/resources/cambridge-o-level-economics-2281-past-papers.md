@@ -1,6 +1,6 @@
 ---
-title: "Cambridge O Level Economics (2281) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "2281 Past Papers, Grade Thresholds & Examiner Reports"
+title: "Cambridge O Level Economics (2281): Grade Thresholds and Examiner Report Notes"
+seoTitle: "2281 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "economics"
 level: ["o-levels"]

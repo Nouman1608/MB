@@ -1,6 +1,6 @@
 ---
-title: "OCR GCSE Business (J204) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "J204 Past Papers, Grade Thresholds & Examiner Reports"
+title: "OCR GCSE Business (J204): Grade Thresholds and Examiner Report Notes"
+seoTitle: "J204 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "business"
 level: ["gcse"]

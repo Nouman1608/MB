@@ -1,6 +1,6 @@
 ---
-title: "OCR A Level Economics (H460) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "H460 Past Papers, Grade Thresholds & Examiner Reports"
+title: "OCR A Level Economics (H460): Grade Thresholds and Examiner Report Notes"
+seoTitle: "H460 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "economics"
 level: ["a-levels"]

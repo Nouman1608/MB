@@ -1,6 +1,6 @@
 ---
-title: "AQA A Level English Language (7702) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "7702 Past Papers, Grade Thresholds & Examiner Reports"
+title: "AQA A Level English Language (7702): Grade Thresholds and Examiner Report Notes"
+seoTitle: "7702 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "english"
 level: ["a-levels"]

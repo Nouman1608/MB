@@ -1,6 +1,6 @@
 ---
-title: "OCR A Level Biology A (H420) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "H420 Past Papers, Grade Thresholds & Examiner Reports"
+title: "OCR A Level Biology A (H420): Grade Thresholds and Examiner Report Notes"
+seoTitle: "H420 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "biology"
 level: ["a-levels"]

@@ -1,6 +1,6 @@
 ---
-title: "Cambridge IGCSE Chemistry (0620) Past Papers: Grade Thresholds and Examiner Report Notes"
-seoTitle: "0620 Past Papers, Grade Thresholds & Examiner Reports"
+title: "Cambridge IGCSE Chemistry (0620): Grade Thresholds and Examiner Report Notes"
+seoTitle: "0620 Grade Thresholds & Examiner Reports"
 resourceType: "past-papers"
 subject: "chemistry"
 level: ["igcse"]
