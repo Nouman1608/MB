@@ -15,6 +15,7 @@
  */
 import {
   REGION_PRICING, ONE_TO_ONE_PRICING, INDICATIVE_NOTE, formatFee, isIndicative, statusLabel,
+  ONE_TO_ONE_SAMPLE_CLASSES_PER_MONTH, oneToOneMonthlyTotal,
   type RegionPricing,
 } from '../../data/pricing.ts';
 
@@ -30,6 +31,15 @@ export interface RegionFeeBlock {
   status: string;
 }
 
+/** A worked monthly example for one-to-one tuition (pricing-clarity round,
+ * 29 Nov 2026): `classes` one-to-one classes in a month at the row's per-class
+ * fee. Computed by oneToOneMonthlyTotal(), formatted like the tables. */
+export interface MonthlySample {
+  classes: number;
+  igcse: string;
+  aLevel: string;
+}
+
 export interface RegionFeeCard {
   /** The REGION_PRICING region name: the value of the region select. */
   region: string;
@@ -41,6 +51,8 @@ export interface RegionFeeCard {
   group: RegionFeeBlock;
   /** One-to-one classes, per class. Null if the region has no one-to-one row. */
   oneToOne: RegionFeeBlock | null;
+  /** One-to-one monthly examples (8 and 12 classes). Empty if no one-to-one row. */
+  oneToOneSamples: MonthlySample[];
   /** INDICATIVE_NOTE when either block is indicative, otherwise empty. */
   note: string;
 }
@@ -54,6 +66,14 @@ const block = (row: RegionPricing): RegionFeeBlock => ({
   status: statusLabel(row),
 });
 
+export function monthlySamples(row: RegionPricing): MonthlySample[] {
+  return ONE_TO_ONE_SAMPLE_CLASSES_PER_MONTH.map((classes) => ({
+    classes,
+    igcse: money(oneToOneMonthlyTotal(row.igcse, classes, row.currency), row.currency),
+    aLevel: money(oneToOneMonthlyTotal(row.aLevel, classes, row.currency), row.currency),
+  }));
+}
+
 export function regionFeeCard(row: RegionPricing): RegionFeeCard {
   const one = ONE_TO_ONE_PRICING.find((r) => r.region === row.region);
   const group = block(row);
@@ -64,6 +84,7 @@ export function regionFeeCard(row: RegionPricing): RegionFeeCard {
     optionLabel: row.region === 'Other countries' ? 'Another country (US dollars)' : row.region,
     group,
     oneToOne,
+    oneToOneSamples: one ? monthlySamples(one) : [],
     note: group.indicative || oneToOne?.indicative ? INDICATIVE_NOTE : '',
   };
 }

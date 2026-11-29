@@ -11,9 +11,12 @@ import {
   REGION_PRICING, PRICING_TERMS, PRICING_VERIFIED_DATE, formatFee, IB_PRICING, IB_CONVERSIONS, IB_USD_PRICING,
   ONE_TO_ONE_PRICING, ONE_TO_ONE_TERMS, combinedDiscountPercent, discountWorkedExample,
   isIndicative, INDICATIVE_NOTE, ONE_TO_ONE_ONLY_PRICING, ONE_TO_ONE_ONLY_CONVERSIONS,
-  statusLabel, PRICE_STATUS_LABEL, PRICE_STATUS_EXPLAINER, PRICING_LAST_VERIFIED,
+  statusLabel, PRICE_STATUS_LABEL, PRICING_LAST_VERIFIED,
   GROUP_RATE_NOTE, ONE_TO_ONE_RATE_NOTE, IB_RATE_NOTE, ONE_TO_ONE_ONLY_RATE_NOTE,
+  PRICE_STATUS_LEGEND, FEE_TIER_HEADING, ONE_TO_ONE_SAMPLE_CLASSES_PER_MONTH, ONE_TO_ONE_SAMPLE_NOTE,
+  type PriceStatus,
 } from '../../data/pricing';
+import { monthlySamples } from '../../utils/pricing/region-card';
 
 const combinedPercent = combinedDiscountPercent();
 // D-330: the three ways tuition is priced, side by side. Pakistan rows are the owner-set base rates.
@@ -33,6 +36,17 @@ const compareRows: [string, string, string, string][] = [
   ['Other countries', 'Set by Marlbridge for the Gulf, UK and Europe; indicative conversions for Malaysia, Singapore and other countries', 'Set by Marlbridge for Pakistan and US dollars; indicative conversions elsewhere', 'Set for Pakistan and US dollars; indicative conversions for the listed regions'],
 ];
 const example = discountWorkedExample();
+
+// Pricing-clarity round (29 Nov 2026): presentation helpers only; no fee changes.
+const isInd = (r: { readonly status?: PriceStatus }) => (r.status ?? 'confirmed') === 'indicative';
+const regionLabel = (region: string) => region === 'Other countries' ? 'Other countries (US dollars)' : region === 'United Arab Emirates' ? 'United Arab Emirates (UAE)' : region;
+const tierTh = 'py-3 pr-4 align-bottom';
+const tierAlso = 'mt-0.5 block text-[12.5px] font-normal normal-case tracking-normal text-ink-mute';
+const toggleBtn = 'mt-3 inline-flex min-h-11 items-center rounded-sm border border-navy-800 px-4 text-[14.5px] font-medium text-navy-800 hover:bg-ivory';
+const footLink = 'no-underline text-teal-700 hover:underline';
+
+// Pricing-clarity round: monthly examples for the Pakistan one-to-one row, computed (8 and 12 classes).
+const pkSampleSentence = `For example, ${monthlySamples(pk1).map((x) => `${x.classes} classes a month comes to ${x.igcse} (IGCSE / O Level) or ${x.aLevel} (A Level)`).join('; ')}. It is still billed per class.`;
 
 const faqs = [
   {
@@ -57,7 +71,8 @@ const faqs = [
   },
   {
     question: 'What if I need to cancel or pause?',
-    answer: PRICING_TERMS.cancellationPolicy,
+    // Pricing-clarity round: states the one-to-one rule too (D-522 wording), not only the monthly group rule.
+    answer: `Group classes: ${PRICING_TERMS.cancellationPolicy} One-to-one classes: ${PRICING_TERMS.billingByFormat.oneToOne} ${PRICING_TERMS.cancellationPolicyOneToOne}`,
   },
   {
     question: 'My country is not listed — what do I pay?',
@@ -74,7 +89,7 @@ const faqs = [
   },
   {
     question: 'How much does one-to-one (1:1) tuition cost?',
-    answer: `One-to-one classes are priced per class rather than per subject per month. For IGCSE/GCSE/O Level it is ${formatFee(ONE_TO_ONE_PRICING[0].igcse, ONE_TO_ONE_PRICING[0].currency)} ${ONE_TO_ONE_PRICING[0].currency} ${ONE_TO_ONE_TERMS.unit}, and for A Level it is ${formatFee(ONE_TO_ONE_PRICING[0].aLevel, ONE_TO_ONE_PRICING[0].currency)} ${ONE_TO_ONE_PRICING[0].currency} ${ONE_TO_ONE_TERMS.unit}, confirmed for ${ONE_TO_ONE_PRICING[0].region}. See the one-to-one table on this page for other regions. ${ONE_TO_ONE_TERMS.conversionNote}`,
+    answer: `One-to-one classes are priced per class rather than per subject per month. For IGCSE/GCSE/O Level it is ${formatFee(ONE_TO_ONE_PRICING[0].igcse, ONE_TO_ONE_PRICING[0].currency)} ${ONE_TO_ONE_PRICING[0].currency} ${ONE_TO_ONE_TERMS.unit}, and for A Level it is ${formatFee(ONE_TO_ONE_PRICING[0].aLevel, ONE_TO_ONE_PRICING[0].currency)} ${ONE_TO_ONE_PRICING[0].currency} ${ONE_TO_ONE_TERMS.unit}, confirmed for ${ONE_TO_ONE_PRICING[0].region}. ${pkSampleSentence} See the one-to-one tables on this page for other regions. ${ONE_TO_ONE_TERMS.conversionNote}`,
   },
 ];
 const faq = faqNode(faqs);
@@ -125,31 +140,40 @@ const faq = faqNode(faqs);
       <FeeCalculator />
 
       <h2 id="group-fees" class="m-0 mb-4 mt-12 scroll-mt-24 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Group classes, by region</h2>
-      {/* D-517: every fee row on this page carries one of two labels; this line says what they mean. */}
-      <p id="fee-status" class="m-0 mb-5 max-w-[62ch] scroll-mt-24 text-[15.5px] leading-relaxed text-ink-mute">{PRICE_STATUS_EXPLAINER}</p>
+      {/* D-517: every fee row on this page carries one of two labels; this legend says what they mean.
+          Pricing-clarity round: "label = meaning" legend; the footnote marker beside each "Indicative" cell links here. */}
+      <div id="fee-status" class="mb-5 max-w-[62ch] scroll-mt-24 rounded-sm border border-rule bg-white p-4">
+        <p id="fee-legend" class="m-0 mb-2 mb-label text-teal-700">What the Status column means</p>
+        <dl class="m-0 grid gap-1.5 text-[15px] leading-relaxed">
+          <div><dt class="inline font-semibold text-ink">{PRICE_STATUS_LABEL.confirmed}</dt> <dd class="inline m-0 text-ink-mute">= {PRICE_STATUS_LEGEND.confirmed}</dd></div>
+          <div><dt class="inline font-semibold text-ink">{PRICE_STATUS_LABEL.indicative}<sup aria-hidden="true">{PRICE_STATUS_LEGEND.marker}</sup></dt> <dd class="inline m-0 text-ink-mute">= {PRICE_STATUS_LEGEND.indicative}</dd></div>
+        </dl>
+        <p class="m-0 mt-2 text-[13px] text-ink-mute">GCSE and International GCSE are charged at the IGCSE / O Level rate; AS and International AS at the A Level rate.</p>
+      </div>
       <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
-        <table class="w-full min-w-[560px] border-collapse text-[15px]">
+        <table id="group-fee-table" data-region-table class="w-full min-w-[560px] border-collapse text-[15px]">
           <caption class="sr-only">Group-class fees per subject per month, by region</caption>
           <thead>
             <tr class="border-b border-rule text-left">
-              <th scope="col" class="py-3 pr-4 mb-label text-teal-700">Region</th>
-              <th scope="col" class="py-3 pr-4 mb-label text-teal-700">GCSE / IGCSE / O Level</th>
-              <th scope="col" class="py-3 pr-4 mb-label text-teal-700">AS / A Level</th>
-              <th scope="col" class="py-3 mb-label text-teal-700">Status</th>
+              <th scope="col" class="py-3 pr-4 align-bottom mb-label text-teal-700">Region</th>
+              <th scope="col" class={tierTh}><span class="mb-label text-teal-700">{FEE_TIER_HEADING.igcse.rate}</span><span class={tierAlso}>{FEE_TIER_HEADING.igcse.also}</span></th>
+              <th scope="col" class={tierTh}><span class="mb-label text-teal-700">{FEE_TIER_HEADING['a-level'].rate}</span><span class={tierAlso}>{FEE_TIER_HEADING['a-level'].also}</span></th>
+              <th scope="col" class="py-3 align-bottom mb-label text-teal-700">Status</th>
             </tr>
           </thead>
           <tbody>
             {REGION_PRICING.map((r) => (
-              <tr class="border-b border-rule">
+              <tr data-region={r.region} class="border-b border-rule">
                 <th scope="row" class="py-3 pr-4 text-left font-normal text-ink">{r.region}{r.region === 'United Arab Emirates' ? ' (UAE)' : ''}</th>
                 <td class="py-3 pr-4 text-ink-mute">{formatFee(r.igcse, r.currency)} {r.currency} <span class="text-[13px] text-ink-mute">/subject/month</span></td>
                 <td class="py-3 pr-4 text-ink-mute">{formatFee(r.aLevel, r.currency)} {r.currency} <span class="text-[13px] text-ink-mute">/subject/month</span></td>
-                <td class="py-3 text-ink-mute">{statusLabel(r)}</td>
+                <td class="py-3 text-ink-mute">{statusLabel(r)}{isInd(r) && <sup><a href="#fee-legend" class={footLink} aria-label="What Indicative means">{PRICE_STATUS_LEGEND.marker}</a></sup>}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
+      <button type="button" hidden data-region-toggle="group-fee-table" aria-controls="group-fee-table" aria-expanded="true" class={toggleBtn}>See all regions</button>
       {REGION_PRICING.some(isIndicative) && (
         <p class="m-0 mt-4 max-w-[62ch] text-[13px] text-ink-mute">Rows marked "{PRICE_STATUS_LABEL.confirmed}" are not currency conversions. {INDICATIVE_NOTE} {GROUP_RATE_NOTE}</p>
       )}
@@ -171,31 +195,72 @@ const faq = faqNode(faqs);
         One-to-one tuition is priced per class rather than per subject per month. The multi-subject and sibling discounts above do not apply to one-to-one classes. AP courses, OCR courses, and OxfordAQA Islamiyat and Pakistan Studies, are one-to-one only at their own fee: <a href="#one-to-one-only" class="underline decoration-teal-500 underline-offset-2">see below</a>.
       </p>
       <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
-        <table class="w-full min-w-[560px] border-collapse text-[15px]">
+        <table id="one-to-one-fee-table" data-region-table class="w-full min-w-[560px] border-collapse text-[15px]">
           <caption class="sr-only">One-to-one fees per class, by region</caption>
           <thead>
             <tr class="border-b border-rule text-left">
-              <th scope="col" class="py-3 pr-4 mb-label text-teal-700">Region</th>
-              <th scope="col" class="py-3 pr-4 mb-label text-teal-700">GCSE / IGCSE / O Level</th>
-              <th scope="col" class="py-3 pr-4 mb-label text-teal-700">AS / A Level</th>
-              <th scope="col" class="py-3 mb-label text-teal-700">Status</th>
+              <th scope="col" class="py-3 pr-4 align-bottom mb-label text-teal-700">Region</th>
+              <th scope="col" class={tierTh}><span class="mb-label text-teal-700">{FEE_TIER_HEADING.igcse.rate}</span><span class={tierAlso}>{FEE_TIER_HEADING.igcse.also}</span></th>
+              <th scope="col" class={tierTh}><span class="mb-label text-teal-700">{FEE_TIER_HEADING['a-level'].rate}</span><span class={tierAlso}>{FEE_TIER_HEADING['a-level'].also}</span></th>
+              <th scope="col" class="py-3 align-bottom mb-label text-teal-700">Status</th>
             </tr>
           </thead>
           <tbody>
             {ONE_TO_ONE_PRICING.map((r) => (
-              <tr class="border-b border-rule">
+              <tr data-region={r.region} class="border-b border-rule">
                 <th scope="row" class="py-3 pr-4 text-left font-normal text-ink">{r.region === 'Other countries' ? 'Other countries (US dollars)' : r.region}{r.region === 'United Arab Emirates' ? ' (UAE)' : ''}</th>
                 <td class="py-3 pr-4 text-ink-mute">{formatFee(r.igcse, r.currency)} {r.currency} <span class="text-[13px] text-ink-mute">{ONE_TO_ONE_TERMS.unit}</span></td>
                 <td class="py-3 pr-4 text-ink-mute">{formatFee(r.aLevel, r.currency)} {r.currency} <span class="text-[13px] text-ink-mute">{ONE_TO_ONE_TERMS.unit}</span></td>
-                <td class="py-3 text-ink-mute">{statusLabel(r)}</td>
+                <td class="py-3 text-ink-mute">{statusLabel(r)}{isInd(r) && <sup><a href="#fee-legend" class={footLink} aria-label="What Indicative means">{PRICE_STATUS_LEGEND.marker}</a></sup>}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
+      <button type="button" hidden data-region-toggle="one-to-one-fee-table" aria-controls="one-to-one-fee-table" aria-expanded="true" class={toggleBtn}>See all regions</button>
       <p class="m-0 mt-6 text-[13px] text-ink-mute">{ONE_TO_ONE_TERMS.deliveryMode}</p>
       <p class="m-0 mt-3 max-w-[62ch] text-[13px] text-ink-mute">{ONE_TO_ONE_TERMS.conversionNote} {ONE_TO_ONE_RATE_NOTE}</p>
       <p class="m-0 mt-3 max-w-[62ch] text-[13px] text-ink-mute">Pakistan one-to-one fee last confirmed {ONE_TO_ONE_TERMS.verifiedDate}; US dollar one-to-one fee set {ONE_TO_ONE_TERMS.usdVerifiedDate}. {ONE_TO_ONE_TERMS.notPermanentNote}</p>
+
+      {/* Pricing-clarity round (29 Nov 2026): monthly examples so a per-class fee can be set beside a monthly group fee.
+          Every amount is ONE_TO_ONE_PRICING x the class count (oneToOneMonthlyTotal); nothing is typed in. */}
+      <h3 id="one-to-one-monthly" class="m-0 mb-3 mt-10 scroll-mt-24 text-[20px] font-semibold leading-snug text-navy-800">One-to-one: sample monthly totals</h3>
+      <p class="m-0 mb-5 max-w-[62ch] text-[15.5px] leading-relaxed text-ink-mute">{ONE_TO_ONE_SAMPLE_NOTE}</p>
+      <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
+        <table id="one-to-one-monthly-table" data-region-table class="w-full min-w-[680px] border-collapse text-[15px]">
+          <caption class="sr-only">Sample monthly totals for one-to-one classes, by region: the per-class fee times the number of classes</caption>
+          <thead>
+            <tr class="text-left">
+              <td class="pt-3 pr-4"></td>
+              <th scope="colgroup" colspan={ONE_TO_ONE_SAMPLE_CLASSES_PER_MONTH.length} class="pt-3 pr-4 align-bottom"><span class="mb-label text-teal-700">{FEE_TIER_HEADING.igcse.rate}</span><span class={tierAlso}>{FEE_TIER_HEADING.igcse.also}</span></th>
+              <th scope="colgroup" colspan={ONE_TO_ONE_SAMPLE_CLASSES_PER_MONTH.length} class="pt-3 pr-4 align-bottom"><span class="mb-label text-teal-700">{FEE_TIER_HEADING['a-level'].rate}</span><span class={tierAlso}>{FEE_TIER_HEADING['a-level'].also}</span></th>
+              <td class="pt-3"></td>
+            </tr>
+            <tr class="border-b border-rule text-left">
+              <th scope="col" class="py-2 pr-4 align-bottom mb-label text-teal-700">Region</th>
+              {[0, 1].map(() => ONE_TO_ONE_SAMPLE_CLASSES_PER_MONTH.map((n) => (
+                <th scope="col" class="py-2 pr-4 align-bottom text-[13px] font-medium text-ink-mute">{n} classes a month</th>
+              )))}
+              <th scope="col" class="py-2 align-bottom mb-label text-teal-700">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            {ONE_TO_ONE_PRICING.map((r) => {
+              const samples = monthlySamples(r);
+              return (
+                <tr data-region={r.region} class="border-b border-rule">
+                  <th scope="row" class="py-3 pr-4 text-left font-normal text-ink">{regionLabel(r.region)}</th>
+                  {samples.map((x) => <td class="whitespace-nowrap py-3 pr-4 tabular-nums text-ink-mute">{x.igcse}</td>)}
+                  {samples.map((x) => <td class="whitespace-nowrap py-3 pr-4 tabular-nums text-ink-mute">{x.aLevel}</td>)}
+                  <td class="py-3 text-ink-mute">{statusLabel(r)}{isInd(r) && <sup><a href="#fee-legend" class={footLink} aria-label="What Indicative means">{PRICE_STATUS_LEGEND.marker}</a></sup>}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      <button type="button" hidden data-region-toggle="one-to-one-monthly-table" aria-controls="one-to-one-monthly-table" aria-expanded="true" class={toggleBtn}>See all regions</button>
+      <p class="m-0 mt-3 max-w-[62ch] text-[13px] text-ink-mute">Each total is the per-class fee in the table above times the number of classes. A total built from an indicative fee is indicative too. The multi-subject and sibling discounts do not apply to one-to-one classes.</p>
     </Container>
   </Section>
 
@@ -217,7 +282,7 @@ const faq = faqNode(faqs);
         <p class="m-0 mt-2 text-[13px] text-ink-mute">One-to-one only. {PRICE_STATUS_LABEL[IB_USD_PRICING.status]}, not a currency conversion.</p>
       </div>
       <div class="mt-4 overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
-        <table class="w-full min-w-[360px] max-w-[560px] border-collapse text-[15px]">
+        <table id="ib-fee-table" data-region-table class="w-full min-w-[360px] max-w-[560px] border-collapse text-[15px]">
           <caption class="sr-only">IB fee per 1-hour one-to-one class, indicative conversions of the Pakistan fee for the listed regions</caption>
           <thead>
             <tr class="border-b border-rule text-left">
@@ -228,15 +293,16 @@ const faq = faqNode(faqs);
           </thead>
           <tbody>
             {IB_CONVERSIONS.map((r) => (
-              <tr class="border-b border-rule">
+              <tr data-region={r.region} class="border-b border-rule">
                 <th scope="row" class="py-2 pr-4 text-left font-normal text-ink">{r.region}</th>
                 <td class="py-2 pr-4 text-ink-mute">{formatFee(r.perClass, r.currency)} {r.currency}</td>
-                <td class="py-2 text-ink-mute">{statusLabel(r)}</td>
+                <td class="py-2 text-ink-mute">{statusLabel(r)}{isInd(r) && <sup><a href="#fee-legend" class={footLink} aria-label="What Indicative means">{PRICE_STATUS_LEGEND.marker}</a></sup>}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
+      <button type="button" hidden data-region-toggle="ib-fee-table" aria-controls="ib-fee-table" aria-expanded="true" class={toggleBtn}>See all regions</button>
       <p class="m-0 mt-3 max-w-[62ch] text-[13px] text-ink-mute">{IB_PRICING.unsupportedRegionNote} {IB_RATE_NOTE}</p>
       <p class="m-0 mt-3 text-[13px] text-ink-mute">Pakistan and US dollar IB fees last confirmed {IB_PRICING.verifiedDate}.</p>
     </Container>
@@ -255,7 +321,7 @@ const faq = faqNode(faqs);
         <p class="m-0 mt-2 text-[13px] text-ink-mute">One-to-one only. {PRICE_STATUS_LABEL.confirmed}.</p>
       </div>
       <div class="mt-4 overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
-        <table class="w-full min-w-[360px] max-w-[560px] border-collapse text-[15px]">
+        <table id="one-to-one-only-fee-table" data-region-table class="w-full min-w-[360px] max-w-[560px] border-collapse text-[15px]">
           <caption class="sr-only">Fee per one-to-one class for AP courses, OCR courses and OxfordAQA Islamiyat and Pakistan Studies in other currencies, each marked as set by Marlbridge or indicative</caption>
           <thead>
             <tr class="border-b border-rule text-left">
@@ -266,15 +332,16 @@ const faq = faqNode(faqs);
           </thead>
           <tbody>
             {ONE_TO_ONE_ONLY_CONVERSIONS.map((r) => (
-              <tr class="border-b border-rule">
+              <tr data-region={r.region} class="border-b border-rule">
                 <th scope="row" class="py-2 pr-4 text-left font-normal text-ink">{r.region === 'Other countries' ? 'Other countries (US dollars)' : r.region}</th>
                 <td class="py-2 pr-4 text-ink-mute">{formatFee(r.perClass, r.currency)} {r.currency}</td>
-                <td class="py-2 text-ink-mute">{statusLabel(r)}</td>
+                <td class="py-2 text-ink-mute">{statusLabel(r)}{isInd(r) && <sup><a href="#fee-legend" class={footLink} aria-label="What Indicative means">{PRICE_STATUS_LEGEND.marker}</a></sup>}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
+      <button type="button" hidden data-region-toggle="one-to-one-only-fee-table" aria-controls="one-to-one-only-fee-table" aria-expanded="true" class={toggleBtn}>See all regions</button>
       <p class="m-0 mt-3 max-w-[62ch] text-[12.5px] text-ink-mute">AP® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this website.</p>
       <p class="m-0 mt-3 max-w-[62ch] text-[13px] text-ink-mute">The Pakistan and US dollar fees are set by Marlbridge. The other amounts are indicative conversions of the Pakistan fee; the exact fee is confirmed in writing before any payment. {ONE_TO_ONE_ONLY_RATE_NOTE}</p>
       <p class="m-0 mt-3 text-[13px] text-ink-mute">Pakistan and US dollar fees last confirmed {ONE_TO_ONE_ONLY_PRICING.verifiedDate}.</p>

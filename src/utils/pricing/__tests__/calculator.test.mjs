@@ -130,3 +130,43 @@ test('region card: Pakistan is first and carries no indicative mark; the UAE lab
   // Three-decimal currencies keep their precision, as in the tables.
   assert.match(REGION_FEE_CARDS.find((c) => c.region === 'Kuwait').group.igcse, /^\d+\.\d{3} KWD$/);
 });
+
+// Pricing-clarity round (29 Nov 2026) -- one-to-one monthly examples and the region guess.
+test('region card: one-to-one monthly examples are the per-class row times the class count', async () => {
+  const { REGION_FEE_CARDS } = await import('../region-card.ts');
+  const { formatFee, ONE_TO_ONE_SAMPLE_CLASSES_PER_MONTH, THREE_DECIMAL_CURRENCIES } = await import('../../../data/pricing.ts');
+  for (const card of REGION_FEE_CARDS) {
+    const o = ONE_TO_ONE_PRICING.find((r) => r.region === card.region);
+    assert.deepEqual(card.oneToOneSamples.map((x) => x.classes), [...ONE_TO_ONE_SAMPLE_CLASSES_PER_MONTH]);
+    for (const x of card.oneToOneSamples) {
+      const places = THREE_DECIMAL_CURRENCIES.has(o.currency) ? 1000 : 1;
+      assert.equal(x.igcse, `${formatFee(Math.round(o.igcse * x.classes * places) / places, o.currency)} ${o.currency}`);
+      assert.equal(x.aLevel, `${formatFee(Math.round(o.aLevel * x.classes * places) / places, o.currency)} ${o.currency}`);
+    }
+  }
+  const uk = REGION_FEE_CARDS.find((c) => c.region === 'United Kingdom');
+  const ukRow = ONE_TO_ONE_PRICING.find((r) => r.region === 'United Kingdom');
+  assert.equal(uk.oneToOneSamples[0].igcse, `${(ukRow.igcse * 8).toLocaleString('en-US')} GBP`);
+  assert.match(REGION_FEE_CARDS.find((c) => c.region === 'Kuwait').oneToOneSamples[0].igcse, /^\d+\.\d{3} KWD$/);
+});
+
+test('visitor region: time zone first, then a listed country in the browser languages', async () => {
+  const { guessVisitorRegion, regionForTimeZone, regionForLanguages } = await import('../visitor-region.ts');
+  const regions = REGION_PRICING.map((r) => r.region);
+  assert.equal(regionForTimeZone('Asia/Karachi'), 'Pakistan');
+  assert.equal(regionForTimeZone('Asia/Dubai'), 'United Arab Emirates');
+  assert.equal(regionForTimeZone('Europe/London'), 'United Kingdom');
+  assert.equal(regionForTimeZone('Europe/Berlin'), 'Europe');
+  assert.equal(regionForTimeZone('Asia/Kolkata'), 'Other countries');
+  assert.equal(regionForTimeZone('UTC'), undefined);
+  assert.equal(regionForTimeZone('Etc/GMT-5'), undefined);
+  assert.equal(regionForLanguages(['en-US', 'ar-SA']), 'Saudi Arabia');
+  assert.equal(regionForLanguages(['en-US']), undefined);
+  assert.equal(regionForLanguages(['de-DE']), 'Europe');
+  assert.equal(guessVisitorRegion({ timeZone: 'Asia/Singapore', languages: ['en-GB'] }, regions), 'Singapore');
+  assert.equal(guessVisitorRegion({ timeZone: 'UTC', languages: ['en-GB'] }, regions), 'United Kingdom');
+  assert.equal(guessVisitorRegion({ timeZone: undefined, languages: [] }, regions), undefined);
+  for (const zone of ['Asia/Karachi', 'Asia/Riyadh', 'Asia/Qatar', 'Asia/Kuwait', 'Asia/Bahrain', 'Asia/Muscat', 'Asia/Kuala_Lumpur', 'America/New_York']) {
+    assert.ok(regions.includes(guessVisitorRegion({ timeZone: zone }, regions)), zone);
+  }
+});
