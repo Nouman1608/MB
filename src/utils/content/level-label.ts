@@ -48,8 +48,13 @@ export const resourceLevelLabel = (
   const effectiveStage = stage ?? (qualifications?.includes('as-level') ? 'AS' : undefined);
   const asContentOfALevel = stage === 'AS' && !qualifications?.includes('as-level')
     && !!boards?.some((b) => SEPARATE_AS_QUALIFICATION_BOARDS.includes(b));
+  // Course-label fix (29 Nov 2026): one page written for both the AS and the A Level
+  // (qualifications: ["a-level", "as-level"], e.g. AQA Economics 7135/7136, OCR H060/H460) is
+  // listed on both course pages, so it is labelled for both rather than "AS LEVEL" alone.
+  const sharedAsAndA = !stage && !!qualifications?.includes('as-level') && !!qualifications?.includes('a-level');
   return levels
     .map((l) => {
+      if (l === 'a-levels' && sharedAsAndA) return 'AS & A LEVEL';
       if (l === 'a-levels' && asContentOfALevel) return 'A LEVEL (AS CONTENT)';
       if (l === 'a-levels' && effectiveStage === 'AS') return 'AS LEVEL';
       if (l === 'a-levels' && effectiveStage === 'A') return 'A LEVEL';
@@ -69,6 +74,7 @@ const LEVEL_DISPLAY: Record<string, string> = {
   'A LEVELS': 'A Level',
   'A LEVEL': 'A Level',
   'AS LEVEL': 'AS Level',
+  'AS & A LEVEL': 'AS & A Level',
   'A LEVEL (AS CONTENT)': 'A Level (AS content)',
   FOUNDATION: 'Foundation',
 };
