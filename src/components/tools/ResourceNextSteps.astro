@@ -39,14 +39,14 @@ const { course, steps } = given ?? await resourceNextSteps(resource);
 ---
 <div class="mt-12 border-t border-rule pt-8">
 <nav aria-labelledby="next-steps-heading" data-next-steps>
-  <h2 id="next-steps-heading" class="m-0 mb-4 text-[20px] font-semibold tracking-[-0.01em] text-navy-800">Next steps</h2>
+  <h2 id="next-steps-heading" class="m-0 mb-4 text-large font-semibold tracking-[-0.01em] text-navy-800">Next steps</h2>
   {(options && options.length > 0 ? options : [{ id: '', steps }]).map((o, i) => (
     <ul class="m-0 grid list-none gap-3 p-0 sm:grid-cols-2" data-course-option={o.id || undefined} hidden={i > 0}>
       {o.steps.map((s) => (
         <li class="m-0">
           <a href={s.href} data-next-step={s.kind} class="flex h-full flex-col gap-0.5 rounded-sm border border-rule bg-white px-4 py-3 transition-colors hover:border-teal-500">
-            <span class="text-[15px] font-semibold text-navy-800">{s.label}</span>{' '}
-            <span class="text-[13.5px] text-ink-mute">{s.detail}</span>
+            <span class="text-small font-semibold text-navy-800">{s.label}</span>{' '}
+            <span class="text-label text-ink-mute">{s.detail}</span>
           </a>
         </li>
       ))}

@@ -32,11 +32,11 @@ const NOT_YET = 'Not yet available';
 ---
 {rows.length > 0 && grid.columns.length > 0 && (
   <>
-  <p class="m-0 mt-4 text-[14px] text-ink-mute" data-past-paper-legend>
+  <p class="m-0 mt-4 text-small text-ink-mute" data-past-paper-legend>
     <strong class="font-semibold text-navy-800">QP</strong> question paper · <strong class="font-semibold text-navy-800">MS</strong> mark scheme · <span class="text-ink-mute/70">greyed</span>: not yet available
   </p>
   <div class="mt-2 overflow-x-auto rounded-sm border border-rule" data-past-paper-grid tabindex="0" role="region" aria-label={caption}>
-    <table class="w-full min-w-max border-collapse text-left text-[14.5px]">
+    <table class="w-full min-w-max border-collapse text-left text-small">
       <caption class="sr-only">{caption}. Each cell links the question paper (QP) and mark scheme (MS); "{NOT_YET}" means the file has not been added yet.</caption>
       <thead class="bg-ivory">
         <tr>
@@ -53,12 +53,12 @@ const NOT_YET = 'Not yet available';
             {row.cells.map((cell) => (
               <td class={`border-l border-rule px-3 py-1.5 align-middle ${cell.empty ? 'bg-ivory/60' : ''}`} data-past-paper-cell={cell.empty ? 'empty' : 'listed'}>
                 {cell.empty
-                  ? <span class="text-[13px] text-ink-mute/70" aria-label={`${cell.column.label}, ${row.label}: ${NOT_YET.toLowerCase()}`}>{NOT_YET}</span>
+                  ? <span class="text-label text-ink-mute/70" aria-label={`${cell.column.label}, ${row.label}: ${NOT_YET.toLowerCase()}`}>{NOT_YET}</span>
                   : (
                     <span class="flex flex-wrap items-center gap-x-3 gap-y-0.5">
                       {cell.slots.map((slot) => slot.document
                         ? <a href={slot.document.href} aria-label={slot.document.accessibleName} title={`${slot.label} (${slot.document.format})`} data-past-paper-file={slot.type} class="inline-flex min-h-11 items-center font-semibold text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700 lg:min-h-9">{slot.short}</a>
-                        : <span class="inline-flex min-h-11 items-center text-[13px] text-ink-mute/70 lg:min-h-9" title={`${slot.label}: ${NOT_YET.toLowerCase()}`} data-past-paper-missing={slot.type}><span aria-hidden="true">{slot.short}</span><span class="sr-only">{slot.label}, {cell.column.label}, {row.label}: {NOT_YET.toLowerCase()}</span></span>)}
+                        : <span class="inline-flex min-h-11 items-center text-label text-ink-mute/70 lg:min-h-9" title={`${slot.label}: ${NOT_YET.toLowerCase()}`} data-past-paper-missing={slot.type}><span aria-hidden="true">{slot.short}</span><span class="sr-only">{slot.label}, {cell.column.label}, {row.label}: {NOT_YET.toLowerCase()}</span></span>)}
                     </span>
                   )}
               </td>

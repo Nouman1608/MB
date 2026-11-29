@@ -9,9 +9,9 @@
  */
 import { REGIONS } from '../../utils/pricing/calculator';
 import { routes } from '../../utils/urls/routes';
-const input = 'min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-[15.5px] text-ink';
-const label = 'text-[14.5px] font-medium text-ink';
-const choice = 'flex min-h-11 cursor-pointer items-center gap-2 rounded-sm border border-rule px-3 text-[14.5px] has-[:checked]:border-navy-800 has-[:checked]:bg-ivory';
+const input = 'min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-small text-ink';
+const label = 'text-small font-medium text-ink';
+const choice = 'flex min-h-11 cursor-pointer items-center gap-2 rounded-sm border border-rule px-3 text-small has-[:checked]:border-navy-800 has-[:checked]:bg-ivory';
 ---
 <form data-fee-calc class="grid gap-6 rounded-sm border border-rule bg-white p-[clamp(18px,2.4vw,28px)] lg:grid-cols-[1fr_minmax(280px,380px)]" aria-labelledby="fee-calc-heading" onsubmit="return false">
   <div class="grid gap-5">
@@ -39,7 +39,7 @@ const choice = 'flex min-h-11 cursor-pointer items-center gap-2 rounded-sm borde
         <label for="fc-alevel" class={label}>AS / A Level subjects</label>
         <input id="fc-alevel" name="aLevelSubjects" type="number" inputmode="numeric" min="0" max="20" value="0" class={input} />
       </div>
-      <label class="flex min-h-11 items-center gap-2 text-[14.5px] sm:col-span-2"><input type="checkbox" name="sibling" class="h-4 w-4" />A brother or sister is also enrolled in group classes</label>
+      <label class="flex min-h-11 items-center gap-2 text-small sm:col-span-2"><input type="checkbox" name="sibling" class="h-4 w-4" />A brother or sister is also enrolled in group classes</label>
     </div>
     <div data-fc-one hidden class="grid gap-4 sm:grid-cols-2">
       <fieldset class="m-0 border-0 p-0 sm:col-span-2">
@@ -62,17 +62,17 @@ const choice = 'flex min-h-11 cursor-pointer items-center gap-2 rounded-sm borde
     <div data-fc-classes hidden class="grid max-w-[260px] gap-1.5">
       <label for="fc-classes" class={label}>Number of classes (optional)</label>
       <input id="fc-classes" name="classes" type="number" inputmode="numeric" min="0" max="200" value="" placeholder="e.g. 8" aria-describedby="fc-classes-hint" class={input} />
-      <p id="fc-classes-hint" class="m-0 text-[13px] text-ink-mute">One-to-one is charged per class. Leave empty to see the price of one class.</p>
+      <p id="fc-classes-hint" class="m-0 text-label text-ink-mute">One-to-one is charged per class. Leave empty to see the price of one class.</p>
     </div>
   </div>
 
   <div class="rounded-sm bg-ivory p-5">
     <p class="m-0 mb-label text-teal-700">Estimate</p>
-    <output data-fc-out for="fc-region fc-igcse fc-alevel fc-classes" aria-live="polite" class="mt-2 block text-[15px] leading-relaxed">
+    <output data-fc-out for="fc-region fc-igcse fc-alevel fc-classes" aria-live="polite" class="mt-2 block text-small leading-relaxed">
       <noscript>The calculator needs JavaScript. Every fee is in the tables below.</noscript>
     </output>
-    <a data-fc-trial href={`${routes.trial}?source=pricing`} data-cta="pricing-trial" class="mt-4 inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-5 py-3 text-[15px] font-medium text-ivory hover:bg-navy-700">Request a free trial class</a>
-    <p class="m-0 mt-2 text-[12.5px] text-ink-mute">An estimate, not a quote or a booking. The fee is confirmed in writing before any payment.</p>
+    <a data-fc-trial href={`${routes.trial}?source=pricing`} data-cta="pricing-trial" class="mt-4 inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-5 py-3 text-small font-medium text-ivory hover:bg-navy-700">Request a free trial class</a>
+    <p class="m-0 mt-2 text-label text-ink-mute">An estimate, not a quote or a booking. The fee is confirmed in writing before any payment.</p>
   </div>
 </form>
 
@@ -107,14 +107,14 @@ const choice = 'flex min-h-11 cursor-pointer items-center gap-2 rounded-sm borde
           p(`Before discount: ${money(r.subtotal)} ${r.period}`, 'm-0 mt-2');
           p(`Discount (${r.discountPercent}%): −${money(r.discountAmount)}`, 'm-0');
         }
-        p(`Total: ${money(r.total)} ${r.period}`, 'm-0 mt-2 text-[20px] font-semibold text-navy-800');
+        p(`Total: ${money(r.total)} ${r.period}`, 'm-0 mt-2 text-large font-semibold text-navy-800');
         p(PRICE_STATUS_LABEL[r.indicative ? 'indicative' : 'confirmed'], 'm-0 mt-1 inline-block rounded-sm border border-gold-500 px-1.5 py-0.5 mb-label text-teal-700');
       }
       const ul = document.createElement('ul');
-      ul.className = 'm-0 mt-3 grid gap-1 ps-4 text-[13.5px] text-ink-mute';
+      ul.className = 'm-0 mt-3 grid gap-1 ps-4 text-label text-ink-mute';
       for (const n of r.notes) { const li = document.createElement('li'); li.textContent = n; ul.append(li); }
       if (r.notes.length) frag.append(ul);
-      if (r.needsQuote) p('Ask for a written quote: we will confirm this case before any payment.', 'm-0 mt-2 text-[14px] font-medium text-ink');
+      if (r.needsQuote) p('Ask for a written quote: we will confirm this case before any payment.', 'm-0 mt-2 text-small font-medium text-ink');
       out.replaceChildren(frag);
       // Carry the chosen format to the trial form, which shows it and lets the family change it.
       const q = new URLSearchParams({ source: 'pricing' });

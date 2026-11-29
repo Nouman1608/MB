@@ -99,33 +99,33 @@ const MARKET_LINKS = [
 ---
 {compact ? (
 <aside data-tutoring-prompt data-tutoring-compact aria-labelledby="tutoring-prompt-heading" class:list={[extraClass, 'rounded-sm border border-teal-500 bg-ivory p-[clamp(20px,2.4vw,28px)]']}>
-  <h2 id="tutoring-prompt-heading" class="m-0 text-[22px] font-semibold leading-snug text-navy-800">Stuck on {topic ?? label}?</h2>
-  <p class="m-0 mt-3 max-w-[60ch] text-[16px] leading-[1.6] text-ink-mute">
+  <h2 id="tutoring-prompt-heading" class="m-0 text-title font-semibold leading-snug text-navy-800">Stuck on {topic ?? label}?</h2>
+  <p class="m-0 mt-3 max-w-[60ch] text-body leading-[1.6] text-ink-mute">
     Book a free trial class with {specialist}, taught live {formatPhrase}. {PRICING_TERMS.freeTrial}{note}
   </p>
   <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
-    <a href={trialHref} data-cta="resource-trial-mid" data-prompt-action="trial" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-6 py-3 text-[15px] font-medium text-ivory transition-colors duration-150 hover:bg-navy-700">Book a free trial class</a>
-    <a href={whatsappHref} target="_blank" rel="noopener noreferrer" data-whatsapp-button data-link-location="resource_prompt" data-page-context={`about ${waInterest} tuition`} data-prompt-action="whatsapp" class="inline-flex min-h-11 items-center text-[14.5px] text-ink-mute underline decoration-[#25D366] underline-offset-4 hover:text-navy-800">or ask on WhatsApp</a>
+    <a href={trialHref} data-cta="resource-trial-mid" data-prompt-action="trial" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-6 py-3 text-small font-medium text-ivory transition-colors duration-150 hover:bg-navy-700">Book a free trial class</a>
+    <a href={whatsappHref} target="_blank" rel="noopener noreferrer" data-whatsapp-button data-link-location="resource_prompt" data-page-context={`about ${waInterest} tuition`} data-prompt-action="whatsapp" class="inline-flex min-h-11 items-center text-small text-ink-mute underline decoration-[#25D366] underline-offset-4 hover:text-navy-800">or ask on WhatsApp</a>
   </div>
   <slot />
 </aside>
 ) : (
 <aside data-tutoring-prompt aria-labelledby="tutoring-prompt-heading" class:list={[extraClass, 'rounded-sm border border-teal-500 bg-ivory p-[clamp(20px,2.4vw,28px)]']}>
-  <h2 id="tutoring-prompt-heading" class="m-0 text-[22px] font-semibold leading-snug text-navy-800">Stuck on {label}?</h2>
-  <p class="m-0 mt-3 max-w-[60ch] text-[16px] leading-[1.6] text-ink-mute">
+  <h2 id="tutoring-prompt-heading" class="m-0 text-title font-semibold leading-snug text-navy-800">Stuck on {label}?</h2>
+  <p class="m-0 mt-3 max-w-[60ch] text-body leading-[1.6] text-ink-mute">
     A Marlbridge subject teacher can take you through it live, {formatPhrase}. {PRICING_TERMS.freeTrial}{note}
   </p>
   {MARKET_LINKS.filter((m) => m.local).map((m) => (
-    <p data-market-local={m.slug} hidden class="m-0 mt-3 max-w-[60ch] text-[15px] leading-[1.6] text-ink">
+    <p data-market-local={m.slug} hidden class="m-0 mt-3 max-w-[60ch] text-small leading-[1.6] text-ink">
       {m.local} <a href={m.href} class="font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">See {m.name} fees and times</a>.
     </p>
   ))}
   <div data-prompt-actions class="mt-5 flex flex-wrap items-center gap-3">
-    <a href={trialHref} data-cta="resource-trial-mid" data-prompt-action="trial" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-6 py-3 text-[15px] font-medium text-ivory transition-colors duration-150 hover:bg-navy-700">Book a free trial class</a>
-    <a href={whatsappHref} target="_blank" rel="noopener noreferrer" data-whatsapp-button data-link-location="resource_prompt" data-page-context={`about ${waInterest} tuition`} data-prompt-action="whatsapp" class="inline-flex min-h-11 items-center justify-center rounded-sm border border-navy-800 px-6 py-3 text-[15px] font-medium text-navy-800 hover:bg-white">Ask on WhatsApp</a>
+    <a href={trialHref} data-cta="resource-trial-mid" data-prompt-action="trial" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-6 py-3 text-small font-medium text-ivory transition-colors duration-150 hover:bg-navy-700">Book a free trial class</a>
+    <a href={whatsappHref} target="_blank" rel="noopener noreferrer" data-whatsapp-button data-link-location="resource_prompt" data-page-context={`about ${waInterest} tuition`} data-prompt-action="whatsapp" class="inline-flex min-h-11 items-center justify-center rounded-sm border border-navy-800 px-6 py-3 text-small font-medium text-navy-800 hover:bg-white">Ask on WhatsApp</a>
   </div>
   <slot />
-  <p data-market-list class="m-0 mt-4 text-[14px] leading-[1.6] text-ink-mute">
+  <p data-market-list class="m-0 mt-4 text-small leading-[1.6] text-ink-mute">
     Local fees and class times:{' '}
     {MARKET_LINKS.map((m, i) => (
       <><a href={m.href} class="underline decoration-rule underline-offset-2 hover:text-teal-700">{m.name}</a>{i < MARKET_LINKS.length - 1 ? ' · ' : '.'}</>

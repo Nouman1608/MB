@@ -62,24 +62,24 @@ const grand = total + apCards;
     <Container>
       {families.length > 1 && (
         <nav aria-label="Subjects" class="mb-10 flex flex-wrap gap-2">
-          {families.map((f) => <a href={`#${f.id}`} class="rounded-full border border-rule px-3.5 py-1.5 text-[14.5px] font-medium text-navy-800 no-underline hover:border-teal-500">{f.label}</a>)}
-          {apDecks.length > 0 && <a href="#advanced-courses" class="rounded-full border border-rule px-3.5 py-1.5 text-[14.5px] font-medium text-navy-800 no-underline hover:border-teal-500">Advanced courses</a>}
+          {families.map((f) => <a href={`#${f.id}`} class="rounded-full border border-rule px-3.5 py-1.5 text-small font-medium text-navy-800 no-underline hover:border-teal-500">{f.label}</a>)}
+          {apDecks.length > 0 && <a href="#advanced-courses" class="rounded-full border border-rule px-3.5 py-1.5 text-small font-medium text-navy-800 no-underline hover:border-teal-500">Advanced courses</a>}
         </nav>
       )}
       {families.map((f) => (
         <section id={f.id} class="mb-12 scroll-mt-24" aria-labelledby={`${f.id}-heading`}>
-          <h2 id={`${f.id}-heading`} class="m-0 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">{f.label} <span class="text-[16px] font-normal text-ink-mute">{f.count.toLocaleString('en-GB')} cards</span></h2>
+          <h2 id={`${f.id}-heading`} class="m-0 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">{f.label} <span class="text-body font-normal text-ink-mute">{f.count.toLocaleString('en-GB')} cards</span></h2>
           {f.quals.map((q) => (
             <div class="mt-5">
-              <h3 class="m-0 mb-3 text-[16px] font-semibold text-ink">{q.label}</h3>
+              <h3 class="m-0 mb-3 text-body font-semibold text-ink">{q.label}</h3>
               <ul class="m-0 grid list-none gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
                 {q.items.map(({ deck, c, topics, exams }) => (
                   <li class="m-0">
                     <a href={flashcardsPath(deck)} class="block h-full rounded-sm border border-rule bg-white p-4 no-underline hover:border-teal-500">
                       <span class="mb-label text-teal-700">{c.board}{codeSuffix(deck) && ` · ${deck.syllabusCode}`}</span>
-                      <span class="mt-1 block text-[16.5px] font-semibold text-navy-800">{c.qualification} {c.subject}</span>
-                      <span class="mt-1 block text-[14px] text-ink-mute">{deck.cards.length} cards · {topics} topic{topics === 1 ? '' : 's'} · {deck.syllabusSeries}</span>
-                      {exams.length > 0 && <span class={`mt-1 block text-[13.5px] ${exams.some((e) => e.outgoing) ? "text-ink font-medium" : "text-ink-mute"}`}>{exams.map((e) => e.label).join("; ")}</span>}
+                      <span class="mt-1 block text-body font-semibold text-navy-800">{c.qualification} {c.subject}</span>
+                      <span class="mt-1 block text-small text-ink-mute">{deck.cards.length} cards · {topics} topic{topics === 1 ? '' : 's'} · {deck.syllabusSeries}</span>
+                      {exams.length > 0 && <span class={`mt-1 block text-label ${exams.some((e) => e.outgoing) ? "text-ink font-medium" : "text-ink-mute"}`}>{exams.map((e) => e.label).join("; ")}</span>}
                     </a>
                   </li>
                 ))}
@@ -90,22 +90,22 @@ const grand = total + apCards;
       ))}
       {apDecks.length > 0 && (
         <section id="advanced-courses" class="mb-12 scroll-mt-24" aria-labelledby="advanced-courses-heading">
-          <h2 id="advanced-courses-heading" class="m-0 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Advanced courses (US curriculum) <span class="text-[16px] font-normal text-ink-mute">{apDecks.reduce((n, d) => n + d.cards, 0).toLocaleString('en-GB')} cards</span></h2>
-          <p class="m-0 mt-2 max-w-[70ch] text-[15px] leading-[1.6] text-ink-mute">Written to the 2026–27 course frameworks for the May 2027 exams, one set per unit.</p>
+          <h2 id="advanced-courses-heading" class="m-0 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Advanced courses (US curriculum) <span class="text-body font-normal text-ink-mute">{apDecks.reduce((n, d) => n + d.cards, 0).toLocaleString('en-GB')} cards</span></h2>
+          <p class="m-0 mt-2 max-w-[70ch] text-small leading-[1.6] text-ink-mute">Written to the 2026–27 course frameworks for the May 2027 exams, one set per unit.</p>
           <ul class="m-0 mt-5 grid list-none gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
             {apDecks.map(({ c, cards, units }) => (
               <li class="m-0">
                 <a href={apFlashcardsPath(c.slug)} class="block h-full rounded-sm border border-rule bg-white p-4 no-underline hover:border-teal-500">
                   <span class="mb-label text-teal-700">Advanced course</span>
-                  <span class="mt-1 block text-[16.5px] font-semibold text-navy-800">{c.name}</span>
-                  <span class="mt-1 block text-[14px] text-ink-mute">{cards} cards · {units} unit{units === 1 ? '' : 's'} · 2026–27 framework</span>
+                  <span class="mt-1 block text-body font-semibold text-navy-800">{c.name}</span>
+                  <span class="mt-1 block text-small text-ink-mute">{cards} cards · {units} unit{units === 1 ? '' : 's'} · 2026–27 framework</span>
                 </a>
               </li>
             ))}
           </ul>
         </section>
       )}
-      <p class="m-0 mt-4 max-w-[70ch] text-[14.5px] leading-[1.6] text-ink-mute">For a course without flashcards, the <a href="/checklists/" class="underline decoration-teal-500 underline-offset-2">printable topic checklists</a> and <a href="/practice/" class="underline decoration-teal-500 underline-offset-2">self-check practice questions</a> cover the same syllabus.</p>
+      <p class="m-0 mt-4 max-w-[70ch] text-small leading-[1.6] text-ink-mute">For a course without flashcards, the <a href="/checklists/" class="underline decoration-teal-500 underline-offset-2">printable topic checklists</a> and <a href="/practice/" class="underline decoration-teal-500 underline-offset-2">self-check practice questions</a> cover the same syllabus.</p>
     </Container>
   </Section>
 </PageLayout>

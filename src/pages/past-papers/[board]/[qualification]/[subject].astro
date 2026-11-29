@@ -63,7 +63,7 @@ const kindsSentence = kinds.charAt(0).toUpperCase() + kinds.slice(1);
     { label: `${c.subject} (${course.codes.join(', ')})`, href: course.path },
   ]}
 >
-  <dl slot="hero-extra" class="m-0 mt-7 flex flex-wrap gap-x-8 gap-y-3 text-[14px]">
+  <dl slot="hero-extra" class="m-0 mt-7 flex flex-wrap gap-x-8 gap-y-3 text-small">
     <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Syllabus </dt><dd class="m-0 inline text-ink-mute">{course.codes.join(', ')}</dd></div>
     <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Published by </dt><dd class="m-0 inline text-ink-mute">{c.board}</dd></div>
     <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Documents </dt><dd class="m-0 inline text-ink-mute">{total}, {yearRange(course)}</dd></div>
@@ -81,16 +81,16 @@ const kindsSentence = kinds.charAt(0).toUpperCase() + kinds.slice(1);
     <Container>
       <div class="max-w-[70ch] rounded-md border border-rule bg-ivory p-[clamp(20px,2.6vw,32px)]" data-past-paper-notice>
         <h2 class="m-0 text-[length:var(--text-h3)] font-bold leading-[1.15] tracking-[-0.015em] text-navy-800">About these documents</h2>
-        <p class="m-0 mt-3 text-[15.5px] leading-[1.6] text-ink-mute">
+        <p class="m-0 mt-3 text-small leading-[1.6] text-ink-mute">
           Every file on this page is a document published by {c.board}, and each link says which kind of document it is.
           Marlbridge hosts the files and did not write them.
           {syllabus && <> For the current syllabus and the newest series, check <a href={syllabus.officialUrl} rel="nofollow noopener" class="underline decoration-teal-500 underline-offset-2">{c.board}'s own page for {syllabus.code}</a>.</>}
         </p>
-        <p class="m-0 mt-3 text-[15.5px] leading-[1.6] text-ink-mute">
+        <p class="m-0 mt-3 text-small leading-[1.6] text-ink-mute">
           Marlbridge's own practice questions are original and are not taken from these papers.
         </p>
         {guides.length > 0 && (
-          <p class="m-0 mt-3 text-[15.5px] leading-[1.6] text-ink-mute">
+          <p class="m-0 mt-3 text-small leading-[1.6] text-ink-mute">
             Grade thresholds and examiner-report notes (Marlbridge's guide, not past papers):{' '}
             {guides.map((g, i) => <>{i > 0 && '; '}<a href={routes.resource(g.id)} class="underline decoration-teal-500 underline-offset-2">{g.data.title}</a></>)}.
           </p>
@@ -100,7 +100,7 @@ const kindsSentence = kinds.charAt(0).toUpperCase() + kinds.slice(1);
       {grid.rows.length > 0 && (
         <section aria-labelledby="grid-heading" class="mt-[clamp(32px,4vw,48px)]" data-past-paper-grid-section>
           <h2 id="grid-heading" class="m-0 text-[length:var(--text-h2)] font-bold leading-[1.08] tracking-[-0.025em] text-navy-800">Question papers and mark schemes</h2>
-          <p class="m-0 mt-3 max-w-[70ch] text-[15.5px] leading-[1.6] text-ink-mute">
+          <p class="m-0 mt-3 max-w-[70ch] text-small leading-[1.6] text-ink-mute">
             One row per exam series, one column per paper. A greyed entry has not been added to the library yet.
           </p>
           <PastPaperGrid grid={grid} caption={`${name} question papers and mark schemes by series and paper`} anchors />
@@ -110,16 +110,16 @@ const kindsSentence = kinds.charAt(0).toUpperCase() + kinds.slice(1);
       {supporting.length > 0 && (
         <section aria-labelledby="supporting-heading" class="mt-[clamp(32px,4vw,48px)]" data-past-paper-supporting>
           <h2 id="supporting-heading" class="m-0 text-[length:var(--text-h2)] font-bold leading-[1.08] tracking-[-0.025em] text-navy-800">{supportingHeading}</h2>
-          <p class="m-0 mt-3 max-w-[70ch] text-[15.5px] leading-[1.6] text-ink-mute">
+          <p class="m-0 mt-3 max-w-[70ch] text-small leading-[1.6] text-ink-mute">
             Documents published by {c.board} about each series. They are not past papers.
           </p>
           <ul class="m-0 mt-4 list-none border-y border-rule p-0">
             {supporting.map((s) => (
               <li id={s.anchor} class="m-0 flex flex-wrap items-center justify-between gap-x-6 gap-y-1 border-t border-rule px-1 py-1 first:border-t-0 scroll-mt-24">
-                <span class="text-[16px] leading-snug text-navy-800">{s.label}</span>
+                <span class="text-body leading-snug text-navy-800">{s.label}</span>
                 <span class="flex flex-wrap items-center gap-x-5 gap-y-1">
                   {s.documents.map((d) => (
-                    <a href={d.href} aria-label={d.accessibleName} data-past-paper-file={d.type} class="inline-flex min-h-11 items-center text-[15px] font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{d.label}{d.paper && `, ${d.paper}`}{' '}<span class="ms-1 text-[13px] font-normal text-ink-mute">({d.format})</span></a>
+                    <a href={d.href} aria-label={d.accessibleName} data-past-paper-file={d.type} class="inline-flex min-h-11 items-center text-small font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{d.label}{d.paper && `, ${d.paper}`}{' '}<span class="ms-1 text-label font-normal text-ink-mute">({d.format})</span></a>
                   ))}
                 </span>
               </li>
@@ -128,7 +128,7 @@ const kindsSentence = kinds.charAt(0).toUpperCase() + kinds.slice(1);
         </section>
       )}
 
-      <p class="m-0 mt-10 text-[14px] text-ink-mute">
+      <p class="m-0 mt-10 text-small text-ink-mute">
         A link that does not open, or a document under the wrong label?{' '}
         <a href={routes.reportCorrection} class="underline decoration-teal-500 underline-offset-2">Report a correction</a>.
       </p>

@@ -149,7 +149,7 @@ const dialByCountry = JSON.stringify(Object.fromEntries(DIAL_CODES.flatMap((d) =
     <FormField name="phone" label={isSchools ? 'Phone or WhatsApp' : t.phone} required={phoneRequired} hint={isSchools ? 'Choose the country code, then type the number.' : t.phoneHint}>
       <div class="flex gap-2">
         <label for="phoneCountry" class="sr-only">{t.phoneCountryLabel}</label>
-        <select id="phoneCountry" name="phoneCountry" autocomplete="tel-country-code" data-phone-country data-dial-by-country={dialByCountry} class="min-h-11 w-[8.5rem] shrink-0 rounded-sm border border-rule bg-white px-2 text-[15px] text-ink">
+        <select id="phoneCountry" name="phoneCountry" autocomplete="tel-country-code" data-phone-country data-dial-by-country={dialByCountry} class="min-h-11 w-[8.5rem] shrink-0 rounded-sm border border-rule bg-white px-2 text-small text-ink">
           <option value="">{t.phoneCountryPlaceholder}</option>
           {DIAL_CODES.map((d) => <option value={d.id}>{`${d.name} ${d.dial}`}</option>)}
           <option value={DIAL_OTHER}>{t.phoneCountryOther}</option>
@@ -166,14 +166,14 @@ const dialByCountry = JSON.stringify(Object.fromEntries(DIAL_CODES.flatMap((d) =
 
   {isSchools && (
     <fieldset id="needs" tabindex="-1" data-schools-needs class="m-0 border-0 p-0 sm:col-span-2" aria-describedby="needs-hint needs-error">
-      <legend class="mb-2 p-0 text-[14px] font-medium text-navy-800">What does your school need?</legend>
-      <p id="needs-hint" class="m-0 mb-2 text-[13.5px] text-ink-mute">Tick all that apply, or tell us in the message.</p>
+      <legend class="mb-2 p-0 text-small font-medium text-navy-800">What does your school need?</legend>
+      <p id="needs-hint" class="m-0 mb-2 text-label text-ink-mute">Tick all that apply, or tell us in the message.</p>
       <div class="grid gap-1 sm:grid-cols-2">
         {schoolNeedOptions.map((o) => (
-          <label class="flex min-h-11 items-center gap-2 text-[15px] text-ink"><input type="checkbox" name="needs" value={o.value} class="h-4 w-4" />{o.label}</label>
+          <label class="flex min-h-11 items-center gap-2 text-small text-ink"><input type="checkbox" name="needs" value={o.value} class="h-4 w-4" />{o.label}</label>
         ))}
       </div>
-      <p id="needs-error" data-error-for="needs" hidden class="m-0 mt-1 text-[13.5px] font-medium text-error"></p>
+      <p id="needs-error" data-error-for="needs" hidden class="m-0 mt-1 text-label font-medium text-error"></p>
     </fieldset>
   )}
 
@@ -188,7 +188,7 @@ const dialByCountry = JSON.stringify(Object.fromEntries(DIAL_CODES.flatMap((d) =
   </FormField>
 
   {kind === 'trial' && (
-    <p class="m-0 sm:col-span-2 text-[13.5px] text-ink-mute">
+    <p class="m-0 sm:col-span-2 text-label text-ink-mute">
       {t.trialNote}
     </p>
   )}
@@ -216,13 +216,13 @@ const dialByCountry = JSON.stringify(Object.fromEntries(DIAL_CODES.flatMap((d) =
       handles the one thing on this site that DOES need an opt-in
       (GA4 analytics). Adding a checkbox on top would add friction to a
       lead-generation form without a corresponding legal requirement. */}
-  <p class="m-0 sm:col-span-2 text-[13.5px] text-ink-mute">
+  <p class="m-0 sm:col-span-2 text-label text-ink-mute">
     {t.privacyPrefix}<a href={t.privacyHref ?? '/legal/privacy/'} class="underline decoration-teal-500 underline-offset-2">{t.privacyLinkText}</a>{t.privacySuffix}
   </p>
 
   <div class="sm:col-span-2">
-    <button type="submit" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-[15px] font-medium text-ivory transition-colors hover:bg-navy-700 disabled:opacity-60">{kind === 'trial' && t.submitTrial ? t.submitTrial : isSchools ? 'Register interest' : t.submit}</button>
-    <p class="m-0 mt-3 text-[13.5px] text-ink-mute">
+    <button type="submit" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-small font-medium text-ivory transition-colors hover:bg-navy-700 disabled:opacity-60">{kind === 'trial' && t.submitTrial ? t.submitTrial : isSchools ? 'Register interest' : t.submit}</button>
+    <p class="m-0 mt-3 text-label text-ink-mute">
       {t.preferEmail} <a href={mailto} class="underline decoration-teal-500 underline-offset-2">{FALLBACK_EMAIL}</a>.
     </p>
   </div>
@@ -314,14 +314,14 @@ const dialByCountry = JSON.stringify(Object.fromEntries(DIAL_CODES.flatMap((d) =
       if (!validate() || !status) return;
       button?.setAttribute('disabled', 'true');
       status.textContent = strings.sending;
-      status.className = 'sm:col-span-2 mt-2 text-[15px] text-ink-mute';
+      status.className = 'sm:col-span-2 mt-2 text-small text-ink-mute';
 
       const result = await submitEnquiry((form.dataset.kind as EnquiryKind) ?? 'student', new FormData(form));
       button?.removeAttribute('disabled');
 
       if (result.ok) {
         status.textContent = strings.success;
-        status.className = 'sm:col-span-2 mt-2 rounded-sm border border-[#B9D3C6] bg-[#F1F7F4] p-4 text-[15px] text-success';
+        status.className = 'sm:col-span-2 mt-2 rounded-sm border border-[#B9D3C6] bg-[#F1F7F4] p-4 text-small text-success';
         // GA4 key event -- see docs/decision-log.md D-003 (consent-gated gtag defined in
         // ConsentAnalytics.astro). Only fires downstream once the visitor has granted
         // analytics consent; gtag queues safely if window.gtag is undefined.
@@ -331,7 +331,7 @@ const dialByCountry = JSON.stringify(Object.fromEntries(DIAL_CODES.flatMap((d) =
         form.reset();
       } else {
         status.textContent = result.message ?? strings.genericError;
-        status.className = 'sm:col-span-2 mt-2 rounded-sm border border-[#E3BDBD] bg-[#FBF2F2] p-4 text-[15px] text-error';
+        status.className = 'sm:col-span-2 mt-2 rounded-sm border border-[#E3BDBD] bg-[#FBF2F2] p-4 text-small text-error';
       }
     });
   });

@@ -75,7 +75,7 @@ const itemList = {
   <Section surface="white">
     <Container>
       <ApDraftBanner />
-      <div class="max-w-[72ch] text-[17px] leading-[1.7]">
+      <div class="max-w-[72ch] text-body leading-[1.7]">
         <p class="m-0"><strong class="text-navy-800">How to use this library.</strong> Pick your exact course below. Each course page shows the official unit roadmap with exam weightings, the May 2027 exam format, and every Marlbridge resource available for each topic. Start a topic with the study guide, check yourself with the practice questions, then use the revision notes and “I can…” checklist before tests.</p>
         <p class="m-0 mt-4">Physics 1 and Physics 2 are algebra-based; Physics C: Mechanics and Physics C: Electricity and Magnetism use calculus. They are separate courses and exams, so pick the one you are entered for. Calculus BC includes all of Calculus AB plus extra topics, which are labelled “BC only”.</p>
         <p class="m-0 mt-4">Computer Science A is a Java programming course; Computer Science Principles is a broader introduction with no set language and a Create performance task. English Language and Composition studies nonfiction argument and rhetoric; English Literature and Composition studies fiction, poetry and drama. Resources for these four courses are being written: their course pages already show the full unit roadmap and exam format.</p>
@@ -88,9 +88,9 @@ const itemList = {
             {courses.map((c) => (
               <li class="m-0">
                 <a href={apUrls.course(c.slug)} class="flex h-full flex-col gap-2 rounded-sm border border-rule bg-white p-[clamp(22px,2.2vw,30px)] transition-colors duration-150 hover:border-teal-500 focus-visible:border-gold-500">
-                  <span class="text-[18px] font-semibold tracking-[-0.01em] text-navy-800">{apVisibleName(c)}</span>
-                  <span class="text-[14.5px] leading-[1.55] text-ink-mute">{c.units.length} units{c.unitNumbering ? ` (${c.unitNumbering.split(' (')[0]})` : ''} · exam {formatExamDate(c.examDate)}</span>
-                  <span class="mt-auto pt-2 font-mono text-[12px] text-ink-mute">{countFor(c.slug)} Marlbridge resources so far</span>
+                  <span class="text-body font-semibold tracking-[-0.01em] text-navy-800">{apVisibleName(c)}</span>
+                  <span class="text-small leading-[1.55] text-ink-mute">{c.units.length} units{c.unitNumbering ? ` (${c.unitNumbering.split(' (')[0]})` : ''} · exam {formatExamDate(c.examDate)}</span>
+                  <span class="mt-auto pt-2 font-mono text-label text-ink-mute">{countFor(c.slug)} Marlbridge resources so far</span>
                 </a>
               </li>
             ))}
@@ -110,7 +110,7 @@ const itemList = {
           ['practice-questions', 'Original multiple-choice and free-response questions at different difficulties, each with a full worked solution and suggested Marlbridge mark points.'],
           ['topic-checklist', '“I can…” statements you can test yourself against, each linked to where it is taught.'],
         ].map(([t, d]) => (
-          <div><dt class="m-0 text-[16.5px] font-semibold text-navy-800">{apTypeLabel[t]}</dt><dd class="m-0 mt-1 text-[15px] leading-[1.6] text-ink-mute">{d}</dd></div>
+          <div><dt class="m-0 text-body font-semibold text-navy-800">{apTypeLabel[t]}</dt><dd class="m-0 mt-1 text-small leading-[1.6] text-ink-mute">{d}</dd></div>
         ))}
       </dl>
       <h2 class="m-0 mb-6 mt-[clamp(40px,5vw,64px)] text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Questions</h2>

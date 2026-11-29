@@ -50,8 +50,8 @@ const generatedAt = new Date().toISOString().slice(0, 10);
 >
   <Section>
     <Container>
-      <p class="mb-2 text-sm font-medium uppercase tracking-wide text-ink-mute">Internal — not linked from the site</p>
-      <h1 class="m-0 mb-3 text-[28px] font-semibold text-navy-900">Practice-question gap dashboard</h1>
+      <p class="mb-2 text-small font-medium uppercase tracking-wide text-ink-mute leading-[1.43]">Internal — not linked from the site</p>
+      <h1 class="m-0 mb-3 text-headline font-semibold text-navy-900">Practice-question gap dashboard</h1>
       <p class="mb-8 max-w-[68ch] text-navy-700">
         For each of the five flagship specifications, every official syllabus subtopic and how many
         parsed practice questions currently map to it. A subtopic with <strong>zero</strong> questions
@@ -59,7 +59,7 @@ const generatedAt = new Date().toISOString().slice(0, 10);
         from the live question bank and the official syllabus topic taxonomy — this reflects exactly
         what's in the repo right now, nothing cached or manually maintained. Built {generatedAt}.
       </p>
-      <p class="mb-8 max-w-[68ch] rounded-lg border border-rule bg-ivory p-4 text-sm text-ink-mute">
+      <p class="mb-8 max-w-[68ch] rounded-lg border border-rule bg-ivory p-4 text-small text-ink-mute leading-[1.43]">
         Two things this number deliberately does <em>not</em> fold in silently — both shown per spec
         below instead: subtopics under a topic that's only recorded name-only in the syllabus data
         (no subtopic breakdown exists yet to measure against), and subtopics under a topic where a
@@ -69,39 +69,39 @@ const generatedAt = new Date().toISOString().slice(0, 10);
 
       <div class="mb-10 grid grid-cols-1 gap-4 sm:grid-cols-3">
         <div class="rounded-lg border border-rule bg-ivory p-4">
-          <p class="m-0 text-2xl font-semibold text-navy-900">{totalGaps}</p>
-          <p class="m-0 text-sm text-ink-mute">subtopics with zero questions</p>
+          <p class="m-0 text-title font-semibold text-navy-900 leading-[1.333]">{totalGaps}</p>
+          <p class="m-0 text-small text-ink-mute leading-[1.43]">subtopics with zero questions</p>
         </div>
         <div class="rounded-lg border border-rule bg-ivory p-4">
-          <p class="m-0 text-2xl font-semibold text-navy-900">{totalThin}</p>
-          <p class="m-0 text-sm text-ink-mute">subtopics with 1–2 questions</p>
+          <p class="m-0 text-title font-semibold text-navy-900 leading-[1.333]">{totalThin}</p>
+          <p class="m-0 text-small text-ink-mute leading-[1.43]">subtopics with 1–2 questions</p>
         </div>
         <div class="rounded-lg border border-rule bg-ivory p-4">
-          <p class="m-0 text-2xl font-semibold text-navy-900">{reports.reduce((s, r) => s + r.totalQuestions, 0)}</p>
-          <p class="m-0 text-sm text-ink-mute">total practice questions, all 5 codes</p>
+          <p class="m-0 text-title font-semibold text-navy-900 leading-[1.333]">{reports.reduce((s, r) => s + r.totalQuestions, 0)}</p>
+          <p class="m-0 text-small text-ink-mute leading-[1.43]">total practice questions, all 5 codes</p>
         </div>
       </div>
 
       {reports.map((r) => (
         <div class="mb-12 border-t border-rule pt-8">
           <div class="mb-4 flex flex-wrap items-baseline justify-between gap-2">
-            <h2 class="m-0 text-xl font-semibold text-navy-900">
+            <h2 class="m-0 text-large font-semibold text-navy-900 leading-[1.4]">
               {specLabel(r)} <span class="font-normal text-ink-mute">({r.code}, {r.syllabusSeries})</span>
             </h2>
-            <p class="m-0 text-sm text-ink-mute">
+            <p class="m-0 text-small text-ink-mute leading-[1.43]">
               {r.totalQuestions} questions · {r.coveredSubtopics}/{r.totalSubtopics} subtopics covered ({r.coveragePct}%)
             </p>
           </div>
 
           {r.gaps.length === 0 ? (
-            <p class="mb-4 text-sm text-success">No zero-question subtopics.</p>
+            <p class="mb-4 text-small text-success leading-[1.43]">No zero-question subtopics.</p>
           ) : (
             <>
-              <h3 class="mb-2 text-sm font-semibold uppercase tracking-wide text-navy-700">
+              <h3 class="mb-2 text-small font-semibold uppercase tracking-wide text-navy-700 leading-[1.43]">
                 Gaps — zero questions ({r.gaps.length})
               </h3>
               <div class="mb-6 overflow-x-auto">
-                <table class="w-full min-w-[480px] border-collapse text-sm">
+                <table class="w-full min-w-[480px] border-collapse text-small leading-[1.43]">
                   <thead>
                     <tr class="border-b border-rule text-left text-ink-mute">
                       <th class="py-1.5 pr-4 font-medium">Topic</th>
@@ -123,11 +123,11 @@ const generatedAt = new Date().toISOString().slice(0, 10);
 
           {r.thin.length > 0 && (
             <details class="mb-2">
-              <summary class="cursor-pointer text-sm font-semibold uppercase tracking-wide text-navy-700">
+              <summary class="cursor-pointer text-small font-semibold uppercase tracking-wide text-navy-700 leading-[1.43]">
                 Thin — 1–2 questions ({r.thin.length})
               </summary>
               <div class="mt-2 overflow-x-auto">
-                <table class="w-full min-w-[480px] border-collapse text-sm">
+                <table class="w-full min-w-[480px] border-collapse text-small leading-[1.43]">
                   <thead>
                     <tr class="border-b border-rule text-left text-ink-mute">
                       <th class="py-1.5 pr-4 font-medium">Topic</th>
@@ -151,17 +151,17 @@ const generatedAt = new Date().toISOString().slice(0, 10);
 
           {r.topicOnlyTagged.length > 0 && (
             <details class="mb-2">
-              <summary class="cursor-pointer text-sm font-semibold uppercase tracking-wide text-navy-700">
+              <summary class="cursor-pointer text-small font-semibold uppercase tracking-wide text-navy-700 leading-[1.43]">
                 Topic-tagged only, not subtopic-level ({r.topicOnlyTagged.length} resource file{r.topicOnlyTagged.length === 1 ? '' : 's'})
               </summary>
-              <p class="mt-2 max-w-[68ch] text-xs text-ink-mute">
+              <p class="mt-2 max-w-[68ch] text-label text-ink-mute leading-[1.333]">
                 Real questions exist for these topics, but the resource file's frontmatter doesn't say
                 which subtopic — so the subtopics under these topics are excluded from both the gap
                 list and the coverage count above, rather than being guessed at either way.
               </p>
-              <ul class="mt-2 list-disc pl-5 text-sm text-navy-900">
+              <ul class="mt-2 list-disc pl-5 text-small text-navy-900 leading-[1.43]">
                 {r.topicOnlyTagged.map((t) => (
-                  <li>{t.topicNumber}. {t.topicName} — <code class="text-xs">{t.resourceSlug}</code> ({t.questionCount} question{t.questionCount === 1 ? '' : 's'})</li>
+                  <li>{t.topicNumber}. {t.topicName} — <code class="text-label leading-[1.333]">{t.resourceSlug}</code> ({t.questionCount} question{t.questionCount === 1 ? '' : 's'})</li>
                 ))}
               </ul>
             </details>
@@ -169,15 +169,15 @@ const generatedAt = new Date().toISOString().slice(0, 10);
 
           {r.topicsWithoutTaxonomy.length > 0 && (
             <details class="mb-2">
-              <summary class="cursor-pointer text-sm font-semibold uppercase tracking-wide text-navy-700">
+              <summary class="cursor-pointer text-small font-semibold uppercase tracking-wide text-navy-700 leading-[1.43]">
                 No subtopic taxonomy recorded ({r.topicsWithoutTaxonomy.length} topic{r.topicsWithoutTaxonomy.length === 1 ? '' : 's'})
               </summary>
-              <p class="mt-2 max-w-[68ch] text-xs text-ink-mute">
+              <p class="mt-2 max-w-[68ch] text-label text-ink-mute leading-[1.333]">
                 The official syllabus topic data records these topics by name only — no subtopic
                 breakdown has been researched yet — so there's nothing to measure a subtopic-level gap
                 against for them.
               </p>
-              <ul class="mt-2 list-disc pl-5 text-sm text-navy-900">
+              <ul class="mt-2 list-disc pl-5 text-small text-navy-900 leading-[1.43]">
                 {r.topicsWithoutTaxonomy.map((t) => (
                   <li>{t.topicNumber}. {t.topicName}</li>
                 ))}
@@ -187,7 +187,7 @@ const generatedAt = new Date().toISOString().slice(0, 10);
         </div>
       ))}
 
-      <p class="mt-4 max-w-[68ch] text-xs text-ink-mute">
+      <p class="mt-4 max-w-[68ch] text-label text-ink-mute leading-[1.333]">
         Scope: only the five flagship specifications carry practice-question data at all (see
         FLAGSHIP_DEFINITIONS in src/utils/academic/index.ts) — this dashboard can't show a gap for any
         other syllabus because there's no practice-question bank for one to be measured against. A
