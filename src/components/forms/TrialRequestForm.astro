@@ -57,6 +57,7 @@ import { site } from '../../data/site';
 import { TRIAL_SOURCES } from '../../../functions/_lib/enquiry-validation';
 import { DIAL_CODES, DIAL_OTHER } from '../../../functions/_lib/dial-codes';
 import LazyTurnstile from './LazyTurnstile.astro';
+import { whatsappHref } from '../../utils/contact/whatsapp';
 
 const BOARDS = [
   { value: 'not-sure', label: 'Not sure' },
@@ -76,7 +77,7 @@ const PROGRAM_TO_QUAL: Record<string, string> = {
 const courses = Object.fromEntries(activeOnly().filter(offersClasses).map((c) => {
   const code = syllabusFor(c.boardSlug, c.qualificationSlug, c.subjectSlug)?.code;
   const qual = c.qualification.startsWith('IB ') ? c.qualification : c.qualification;
-  return [`${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}`, { q: c.qualificationSlug, b: c.boardSlug, label: `${qual} ${c.subject}${code ? ` (${code})` : ''}`, hub: `/boards/${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}/` }];
+  return [`${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}`, { q: c.qualificationSlug, b: c.boardSlug, label: `${qual} ${c.subject}${code ? ` (${code})` : ''}`, wa: `${qual.startsWith('IB ') ? qual : `${c.board} ${qual}`} ${c.subject}`, hub: `/boards/${c.boardSlug}/${c.qualificationSlug}/${c.subjectSlug}/` }];
 }));
 const teachers = Object.fromEntries((await getAuthors()).filter((a) => a.data.entityType === 'person' && a.data.subjectsTaught.length > 0).map((a) => [a.id, a.data.name]));
 // D-311: 'Other countries' is a pricing row (USD), not a country; de-duplicated.
@@ -88,8 +89,21 @@ const slots = [
 // D-466: country name (and aliases) -> dial-code id, so choosing a country
 // pre-selects its calling code until the visitor picks one themselves.
 const dialByCountry = Object.fromEntries(DIAL_CODES.flatMap((d) => [d.name, ...(d.aliases ?? [])].map((n) => [n.toLowerCase(), d.id])));
-const data = JSON.stringify({ courses, teachers, programToQual: PROGRAM_TO_QUAL, sources: TRIAL_SOURCES, dialByCountry }).replace(/</g, '\\u003c');
-const waHref = `https://wa.me/923239149918?text=${encodeURIComponent("Hi, I'd like to ask about a free trial class.")}`;
+// Conversion round (29 Nov 2026) -- the reverse: choosing a calling code fills
+// an empty Country. Only codes that belong to one country: +1, +7, +44 and the
+// other codes shared by several countries or territories (in the world, not
+// just in this list) leave Country to the visitor.
+const SHARED_DIALS = new Set(['+1', '+7', '+39', '+44', '+47', '+61', '+212', '+262', '+358', '+590', '+599']);
+const dialUses = DIAL_CODES.reduce<Record<string, number>>((m, d) => ({ ...m, [d.dial]: (m[d.dial] ?? 0) + 1 }), {});
+const countryByDial = Object.fromEntries(DIAL_CODES
+  .filter((d) => !SHARED_DIALS.has(d.dial) && dialUses[d.dial] === 1)
+  .map((d) => [d.id, d.name]));
+// Conversion round (29 Nov 2026): the prefill names the page; when a ?course=
+// link matched the build-time allow-list, the script below also names that
+// course (authored data only, never what the visitor typed; D-149).
+const WA_FROM = 'Free trial class page';
+const data = JSON.stringify({ courses, teachers, programToQual: PROGRAM_TO_QUAL, sources: TRIAL_SOURCES, dialByCountry, countryByDial, wa: { number: site.whatsapp.number, from: WA_FROM } }).replace(/</g, '\\u003c');
+const waHref = whatsappHref(site.whatsapp.number, { about: 'about a free trial class', from: WA_FROM });
 const field = 'min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-[15.5px] text-ink aria-[invalid=true]:border-error';
 const labelCls = 'text-[14.5px] font-medium text-ink';
 ---
@@ -215,7 +229,7 @@ const labelCls = 'text-[14.5px] font-medium text-ink';
       <button type="submit" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-[15px] font-medium text-ivory transition-colors hover:bg-navy-700 disabled:opacity-60">Request my free trial class</button>
       <a href={waHref} target="_blank" rel="noopener noreferrer" data-trial-whatsapp class="inline-flex min-h-11 items-center gap-2 text-[15px] font-medium text-navy-800 underline decoration-[#25D366] underline-offset-4">Prefer WhatsApp? Message us</a>
     </div>
-    <p class="m-0 text-[13.5px] text-ink-mute">Or email <a href={`mailto:${FALLBACK_EMAIL}`} class="underline decoration-teal-500 underline-offset-2">{FALLBACK_EMAIL}</a>. The WhatsApp message opens with a general greeting only; add your details in the chat if you wish.</p>
+    <p class="m-0 text-[13.5px] text-ink-mute">Or email <a href={`mailto:${FALLBACK_EMAIL}`} class="underline decoration-teal-500 underline-offset-2">{FALLBACK_EMAIL}</a>. The WhatsApp message names only this page (and the course, if you came from a course page); add your details in the chat if you wish.</p>
   </div>
   <div data-form-status role="status" aria-live="polite"></div>
   {/* D-330: shown only after the server has accepted the request (result.ok). */}
@@ -231,7 +245,7 @@ const labelCls = 'text-[14.5px] font-medium text-ink';
       <li>The trial class is free, with no obligation to continue.</li>
     </ol>
     <p data-trial-ack class="m-0 mt-4"></p>
-    <p class="m-0 mt-3">Made a mistake, or need to add something? Email <a href={`mailto:${FALLBACK_EMAIL}`} class="underline decoration-teal-500 underline-offset-2">{FALLBACK_EMAIL}</a> or <a href={waHref} target="_blank" rel="noopener noreferrer" class="underline decoration-[#25D366] underline-offset-2">message us on WhatsApp</a>.</p>
+    <p class="m-0 mt-3">Made a mistake, or need to add something? Email <a href={`mailto:${FALLBACK_EMAIL}`} class="underline decoration-teal-500 underline-offset-2">{FALLBACK_EMAIL}</a> or <a href={waHref} target="_blank" rel="noopener noreferrer" data-trial-whatsapp-success class="underline decoration-[#25D366] underline-offset-2">message us on WhatsApp</a>.</p>
     <p data-trial-next class="m-0 mt-3"></p>
   </section>
 </form>
@@ -239,13 +253,16 @@ const labelCls = 'text-[14.5px] font-medium text-ink';
 
 <script>
   import { submitEnquiry } from '../../utils/forms/submit';
+  import { whatsappHref } from '../../utils/contact/whatsapp';
 
   interface Data {
-    courses: Record<string, { q: string; b: string; label: string; hub: string }>;
+    courses: Record<string, { q: string; b: string; label: string; wa: string; hub: string }>;
     teachers: Record<string, string>;
     programToQual: Record<string, string>;
     sources: string[];
     dialByCountry: Record<string, string>;
+    countryByDial: Record<string, string>;
+    wa: { number: string; from: string };
   }
   const has = (o: object, k: string) => Object.prototype.hasOwnProperty.call(o, k);
 
@@ -290,8 +307,23 @@ const labelCls = 'text-[14.5px] font-medium text-ink';
     // ---- D-466: the Country field pre-selects the calling code until the
     // visitor chooses a code themselves ----
     let codeChosen = false;
-    phoneCountry.addEventListener('change', () => { codeChosen = true; });
-    form.querySelector<HTMLInputElement>('#trial-country')!.addEventListener('change', (e) => {
+    const countryIn = form.querySelector<HTMLInputElement>('#trial-country')!;
+    // Conversion round (29 Nov 2026) -- and choosing a code fills Country when
+    // the code belongs to one country only (not +1, +7, +44...). A country the
+    // visitor typed is never replaced; one this script filled follows the code
+    // (and is cleared again for a shared code or "Other").
+    let autoCountry = '';
+    phoneCountry.addEventListener('change', () => {
+      codeChosen = true;
+      const current = countryIn.value.trim();
+      if (current && current !== autoCountry) return;
+      const next = has(data.countryByDial ?? {}, phoneCountry.value) ? data.countryByDial[phoneCountry.value] : '';
+      if (countryIn.value === next) return;
+      countryIn.value = next;
+      autoCountry = next;
+      countryIn.dispatchEvent(new Event('input', { bubbles: true }));
+    });
+    countryIn.addEventListener('change', (e) => {
       const name = (e.target as HTMLInputElement).value.trim().toLowerCase();
       const id = data.dialByCountry?.[name];
       if (!codeChosen && id && has(data.dialByCountry, name)) phoneCountry.value = id;
@@ -308,6 +340,9 @@ const labelCls = 'text-[14.5px] font-medium text-ink';
       courseIn.value = courseId;
       qualIn.value = c.q;
       notes.push(c.label);
+      // The WhatsApp links name the allow-listed course (authored data, D-149).
+      const wa = whatsappHref(data.wa.number, { interest: c.wa, from: data.wa.from });
+      form.querySelectorAll<HTMLAnchorElement>('a[data-trial-whatsapp], a[data-trial-whatsapp-success]').forEach((a) => { a.href = wa; });
     } else {
       const program = params.get('program') ?? '';
       if (has(data.programToQual, program)) qualIn.value = data.programToQual[program];

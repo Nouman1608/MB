@@ -1,0 +1,18 @@
+---
+/**
+ * Conversion round (29 Nov 2026) -- renders a resource body with the copies of
+ * links the page chrome already carries taken out (see
+ * src/utils/content/dedupe-links.ts for the exact, narrow rules). The body is
+ * rendered as usual into the default slot and only its HTML string is changed,
+ * so content files and their hashes stay as they are.
+ */
+import { dedupeResourceLinks } from '../../utils/content/dedupe-links';
+
+interface Props {
+  /** Hrefs the page already links outside the body (course bar, On this topic, Next steps, related lists). */
+  covered: readonly string[];
+}
+const { covered } = Astro.props;
+const html = Astro.slots.has('default') ? await Astro.slots.render('default') : '';
+---
+<Fragment set:html={dedupeResourceLinks(html, covered)} />

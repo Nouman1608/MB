@@ -41,6 +41,8 @@
  * Atlantic/ (Cyprus, the Canaries, Madeira, the Azores, Iceland, the Faroes).
  */
 import { PRICING_TERMS, REGION_PRICING, formatFee } from '../../data/pricing';
+import { site } from '../../data/site';
+import { whatsappHref as waLink } from '../../utils/contact/whatsapp';
 
 interface Props {
   /** Course or subject the page teaches, e.g. "Cambridge IGCSE Chemistry (0620)". */
@@ -53,8 +55,23 @@ interface Props {
   note?: string;
   /** CSS margin override; the block sits at the page end on resource pages. */
   class?: string;
+  /**
+   * Conversion round (29 Nov 2026) -- the one tuition box on a revision-note /
+   * resource page: "Stuck on <topic>?", one trial button and a small WhatsApp
+   * link; no country list, no time-zone reordering. Checklist pages keep the
+   * full box.
+   */
+  compact?: boolean;
+  /** Compact box: what the reader is stuck on (the page's topic). Defaults to `label`. */
+  topic?: string;
+  /** Compact box: the subject the specialist teaches, e.g. "Chemistry". */
+  subjectName?: string;
+  /** WhatsApp prefill: the course, e.g. "Cambridge O Level Chemistry". Defaults to `label`. */
+  whatsappInterest?: string;
+  /** WhatsApp prefill: the page the visitor writes from. */
+  pageTitle?: string;
 }
-const { label, trialHref, formatPhrase, onlineOnly = false, note = '', class: extraClass = 'mt-12' } = Astro.props;
+const { label, trialHref, formatPhrase, onlineOnly = false, note = '', class: extraClass = 'mt-12', compact = false, topic, subjectName, whatsappInterest, pageTitle } = Astro.props;
 
 // D-405 -- the UK line names GCSE/A Level, evening UK times and the set GBP group fee.
 const ukRow = REGION_PRICING.find((r) => r.region === 'United Kingdom');
@@ -62,7 +79,10 @@ const ukLocal = ukRow
   ? `For UK students: live online GCSE and A Level classes after school and in the evening UK time, with group classes from ${ukRow.symbol}${formatFee(ukRow.igcse, ukRow.currency)} a month per subject.`
   : 'For families in the UK: live online classes, fees and class times in UK time.';
 
-const whatsappHref = `https://wa.me/923239149918?text=${encodeURIComponent(`Hi, I'd like to ask about ${label} classes.`)}`;
+const waInterest = whatsappInterest ?? label;
+const whatsappHref = waLink(site.whatsapp.number, { interest: waInterest, from: pageTitle });
+/** "a Chemistry specialist" / "an English specialist". */
+const specialist = subjectName ? `${/^[aeiou]/i.test(subjectName) ? 'an' : 'a'} ${subjectName} specialist` : 'a subject specialist';
 
 const MARKET_LINKS = [
   { slug: 'pakistan', href: '/pakistan/', name: 'Pakistan', local: onlineOnly ? 'In Pakistan, this course is taught live online, with fees in rupees.' : 'In Pakistan, classes are in person at our Lahore academy or live online, with fees in rupees.' },
@@ -77,6 +97,19 @@ const MARKET_LINKS = [
   { slug: 'europe', href: '/europe/', name: 'Europe', local: 'For families in Europe: live online classes, fees in euros and class times in your time zone.' },
 ] as const;
 ---
+{compact ? (
+<aside data-tutoring-prompt data-tutoring-compact aria-labelledby="tutoring-prompt-heading" class:list={[extraClass, 'rounded-sm border border-teal-500 bg-ivory p-[clamp(20px,2.4vw,28px)]']}>
+  <h2 id="tutoring-prompt-heading" class="m-0 text-[22px] font-semibold leading-snug text-navy-800">Stuck on {topic ?? label}?</h2>
+  <p class="m-0 mt-3 max-w-[60ch] text-[16px] leading-[1.6] text-ink-mute">
+    Book a free trial class with {specialist}, taught live {formatPhrase}. {PRICING_TERMS.freeTrial}{note}
+  </p>
+  <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
+    <a href={trialHref} data-cta="resource-trial-mid" data-prompt-action="trial" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-6 py-3 text-[15px] font-medium text-ivory transition-colors duration-150 hover:bg-navy-700">Book a free trial class</a>
+    <a href={whatsappHref} target="_blank" rel="noopener noreferrer" data-whatsapp-button data-link-location="resource_prompt" data-page-context={`about ${waInterest} tuition`} data-prompt-action="whatsapp" class="inline-flex min-h-11 items-center text-[14.5px] text-ink-mute underline decoration-[#25D366] underline-offset-4 hover:text-navy-800">or ask on WhatsApp</a>
+  </div>
+  <slot />
+</aside>
+) : (
 <aside data-tutoring-prompt aria-labelledby="tutoring-prompt-heading" class:list={[extraClass, 'rounded-sm border border-teal-500 bg-ivory p-[clamp(20px,2.4vw,28px)]']}>
   <h2 id="tutoring-prompt-heading" class="m-0 text-[22px] font-semibold leading-snug text-navy-800">Stuck on {label}?</h2>
   <p class="m-0 mt-3 max-w-[60ch] text-[16px] leading-[1.6] text-ink-mute">
@@ -89,7 +122,7 @@ const MARKET_LINKS = [
   ))}
   <div data-prompt-actions class="mt-5 flex flex-wrap items-center gap-3">
     <a href={trialHref} data-cta="resource-trial-mid" data-prompt-action="trial" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-6 py-3 text-[15px] font-medium text-ivory transition-colors duration-150 hover:bg-navy-700">Book a free trial class</a>
-    <a href={whatsappHref} target="_blank" rel="noopener noreferrer" data-whatsapp-button data-link-location="resource_prompt" data-page-context={`about ${label} classes`} data-prompt-action="whatsapp" class="inline-flex min-h-11 items-center justify-center rounded-sm border border-navy-800 px-6 py-3 text-[15px] font-medium text-navy-800 hover:bg-white">Ask on WhatsApp</a>
+    <a href={whatsappHref} target="_blank" rel="noopener noreferrer" data-whatsapp-button data-link-location="resource_prompt" data-page-context={`about ${waInterest} tuition`} data-prompt-action="whatsapp" class="inline-flex min-h-11 items-center justify-center rounded-sm border border-navy-800 px-6 py-3 text-[15px] font-medium text-navy-800 hover:bg-white">Ask on WhatsApp</a>
   </div>
   <slot />
   <p data-market-list class="m-0 mt-4 text-[14px] leading-[1.6] text-ink-mute">
@@ -99,6 +132,7 @@ const MARKET_LINKS = [
     ))}
   </p>
 </aside>
+)}
 
 <script>
   /** Browser time zone -> country page. Read locally, never transmitted. */
@@ -125,7 +159,7 @@ const MARKET_LINKS = [
   const market = marketForZone(zone);
 
   document.querySelectorAll<HTMLElement>('[data-tutoring-prompt]').forEach((box) => {
-    if (!market) return;
+    if (!market || box.hasAttribute('data-tutoring-compact')) return;
     box.dataset.market = market;
     const local = box.querySelector<HTMLElement>(`[data-market-local="${market}"]`);
     if (local) local.hidden = false;
