@@ -100,7 +100,7 @@ The answers show one acceptable set of points with a [1] for each creditworthy p
 **2.** What-if analysis changes input values to see the effect on the output [1]; goal seek sets a target value for the output and finds the input value needed to reach it [1]. **[2]**
 *Examiner insight:* "Changing data" alone describes what-if; say which way round goal seek works.
 
-**3. (a)** **=B4*(B1-B2)-B3** (or equivalent): tickets × (price − cost) [1], minus hall hire [1].
+**3. (a)** **=B4\*(B1-B2)-B3** (or equivalent): tickets × (price − cost) [1], minus hall hire [1].
 **(b)** 160 × 4.50 − 450 = **£270** [1]
 **(c)** Each ticket earns £1 more, so profit rises by 160 × 1 = £160 [1], to **£430** [1].
 **(d)** Set cell B5 [1]; to value 0 [1]; by changing cell B4 [1]; goal seek returns **100** tickets [1]. **[9]**

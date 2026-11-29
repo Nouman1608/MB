@@ -105,12 +105,12 @@ Every idea here is explained at length, with worked examples, in the [study guid
 | Situation | General equation |
 |---|---|
 | Hydrolysis (acidity) | [M(H₂O)₆]ⁿ⁺(aq) + H₂O(l) ⇌ [M(H₂O)₅(OH)]⁽ⁿ⁻¹⁾⁺(aq) + H₃O⁺(aq) |
-| 2+ ion with OH⁻ | [M(H₂O)₆]²⁺(aq) + 2OH⁻(aq) → [M(H₂O)₄(OH)₂](s) + 2H₂O(l) |
-| 3+ ion with OH⁻ | [M(H₂O)₆]³⁺(aq) + 3OH⁻(aq) → [M(H₂O)₃(OH)₃](s) + 3H₂O(l) |
-| 2+ ion with NH₃ (base) | [M(H₂O)₆]²⁺(aq) + 2NH₃(aq) → [M(H₂O)₄(OH)₂](s) + 2NH₄⁺(aq) |
-| 3+ ion with NH₃ (base) | [M(H₂O)₆]³⁺(aq) + 3NH₃(aq) → [M(H₂O)₃(OH)₃](s) + 3NH₄⁺(aq) |
+| 2+ ion with OH⁻ | [M(H₂O)₆]²⁺(aq) + 2OH⁻(aq) → \[M(H₂O)₄(OH)₂](s) + 2H₂O(l) |
+| 3+ ion with OH⁻ | [M(H₂O)₆]³⁺(aq) + 3OH⁻(aq) → \[M(H₂O)₃(OH)₃](s) + 3H₂O(l) |
+| 2+ ion with NH₃ (base) | [M(H₂O)₆]²⁺(aq) + 2NH₃(aq) → \[M(H₂O)₄(OH)₂](s) + 2NH₄⁺(aq) |
+| 3+ ion with NH₃ (base) | [M(H₂O)₆]³⁺(aq) + 3NH₃(aq) → \[M(H₂O)₃(OH)₃](s) + 3NH₄⁺(aq) |
 | 2+ ion with CO₃²⁻ | [M(H₂O)₆]²⁺(aq) + CO₃²⁻(aq) → MCO₃(s) + 6H₂O(l) |
-| 3+ ion with CO₃²⁻ | 2[M(H₂O)₆]³⁺(aq) + 3CO₃²⁻(aq) → 2[M(H₂O)₃(OH)₃](s) + 3CO₂(g) + 3H₂O(l) |
+| 3+ ion with CO₃²⁻ | 2[M(H₂O)₆]³⁺(aq) + 3CO₃²⁻(aq) → 2\[M(H₂O)₃(OH)₃](s) + 3CO₂(g) + 3H₂O(l) |
 
 Three specific equations sit outside the patterns:
 

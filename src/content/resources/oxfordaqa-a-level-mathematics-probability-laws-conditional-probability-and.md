@@ -33,7 +33,7 @@ Related pages: [revision notes](/resources/oxfordaqa-a-level-mathematics-probabi
 |---|---|
 | Elementary probability | Assign probabilities from relative frequencies or equally likely outcomes; understand set notation |
 | Addition law | Use P(A ∪ B) = P(A) + P(B) − P(A ∩ B) for two events; use P(A ∪ B) = P(A) + P(B) for mutually exclusive events; use P(A') = 1 − P(A) |
-| Multiplication law and conditional probability | Use P(A ∩ B) = P(A) × P(B | A) = P(B) × P(A | B) |
+| Multiplication law and conditional probability | Use P(A ∩ B) = P(A) × P(B \| A) = P(B) × P(A \| B) |
 | Independent events | Use P(A ∩ B) = P(A) × P(B), and test whether events are independent |
 | Application | Solve simple problems by counting, frequency tables and relative frequency tables |
 
@@ -54,7 +54,7 @@ Set notation you need to read:
 | A ∪ B | A or B or both |
 | A ∩ B | A and B |
 | A' | not A (the complement) |
-| P(B | A) | probability of B given that A has happened |
+| P(B \| A) | probability of B given that A has happened |
 
 The spec says set notation must be understood but its use is not essential. You can write "A or B" in words, provided your meaning is clear.
 

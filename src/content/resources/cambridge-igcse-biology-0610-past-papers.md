@@ -30,7 +30,7 @@ Cambridge publishes recent papers, mark schemes, examiner reports and grade thre
 
 Use the three documents together. Sit the paper first, with no notes and a timer. Mark it with the mark scheme, which tells you what earned each mark. Then read the examiner report for that series. It tells you where candidates lost marks, which is often where you lost them too.
 
-The papers summarised here (2022 to 2024) were set on earlier versions of the 0610 syllabus. The current syllabus is for exams in 2026, 2027 and 2028. Check the syllabus version on the paper's front cover against the current syllabus before you rely on any question. Under the current syllabus, Core candidates sit Papers 1 and 3 (grades C to G) and Extended candidates sit Papers 2 and 4 (grades A* to G); both tiers also sit one practical paper, either Paper 5 (Practical Test) or Paper 6 (Alternative to Practical). A two-digit number such as 42 means Paper 4, variant 2: Papers 41, 42 and 43 are different versions of Paper 4 set in the same series.
+The papers summarised here (2022 to 2024) were set on earlier versions of the 0610 syllabus. The current syllabus is for exams in 2026, 2027 and 2028. Check the syllabus version on the paper's front cover against the current syllabus before you rely on any question. Under the current syllabus, Core candidates sit Papers 1 and 3 (grades C to G) and Extended candidates sit Papers 2 and 4 (grades A\* to G); both tiers also sit one practical paper, either Paper 5 (Practical Test) or Paper 6 (Alternative to Practical). A two-digit number such as 42 means Paper 4, variant 2: Papers 41, 42 and 43 are different versions of Paper 4 set in the same series.
 
 ## Series index
 
@@ -58,7 +58,7 @@ The papers summarised here (2022 to 2024) were set on earlier versions of the 06
 | June 2019 | Not summarised here | Not summarised here ([Cambridge past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-biology-0610/past-papers/)) | Not summarised here |
 | March 2019 | Not summarised here | Not summarised here ([Cambridge past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-biology-0610/past-papers/)) | Not summarised here |
 
-In each threshold table, a row is one entry option and the Components column shows the three papers that option combines. Core options show no A*, A or B thresholds because Core is graded C to G.
+In each threshold table, a row is one entry option and the Components column shows the three papers that option combines. Core options show no A\*, A or B thresholds because Core is graded C to G.
 
 ## What examiners keep saying
 
@@ -104,7 +104,7 @@ November 2024 covered a lot of ground: transport in plants and animals, where di
 
 ### Grade thresholds – November 2024
 
-| Option | Components | Max | A* | A | B | C | D | E | F | G |
+| Option | Components | Max | A\* | A | B | C | D | E | F | G |
 |---|---|---|---|---|---|---|---|---|---|---|
 | BX | 21, 41, 51 | 200 | 163 | 140 | 117 | 95 | 81 | 68 | 56 | 44 |
 | BY | 22, 42, 52 | 200 | 170 | 147 | 124 | 101 | 87 | 73 | 60 | 47 |
@@ -136,7 +136,7 @@ June 2024 drew on enzymes, diffusion and osmosis, digestion, circulation, homeos
 
 ### Grade thresholds – June 2024
 
-| Option | Components | Max | A* | A | B | C | D | E | F | G |
+| Option | Components | Max | A\* | A | B | C | D | E | F | G |
 |---|---|---|---|---|---|---|---|---|---|---|
 | BX | 21, 41, 51 | 200 | 162 | 134 | 106 | 79 | 69 | 59 | 49 | 39 |
 | BY | 22, 42, 52 | 200 | 173 | 146 | 119 | 92 | 78 | 64 | 51 | 38 |
@@ -166,7 +166,7 @@ March 2024 centred on photosynthesis and limiting factors, enzymes and digestion
 
 ### Grade thresholds – March 2024
 
-| Option | Components | Max | A* | A | B | C | D | E | F | G |
+| Option | Components | Max | A\* | A | B | C | D | E | F | G |
 |---|---|---|---|---|---|---|---|---|---|---|
 | BY | 22, 42, 52 | 200 | 161 | 142 | 123 | 105 | 90 | 75 | 58 | 41 |
 | CY | 22, 42, 62 | 200 | 163 | 144 | 125 | 106 | 90 | 75 | 59 | 43 |
@@ -190,7 +190,7 @@ November 2023 focused on osmosis and water potential, digestion and absorption, 
 
 ### Grade thresholds – November 2023
 
-| Option | Components | Max | A* | A | B | C | D | E | F | G |
+| Option | Components | Max | A\* | A | B | C | D | E | F | G |
 |---|---|---|---|---|---|---|---|---|---|---|
 | BX | 21, 41, 51 | 200 | 166 | 141 | 116 | 91 | 77 | 63 | 51 | 39 |
 | BY | 22, 42, 52 | 200 | 161 | 138 | 115 | 93 | 80 | 68 | 56 | 44 |
@@ -222,7 +222,7 @@ June 2023 leaned on osmosis and water potential, transpiration, enzymes, limitin
 
 ### Grade thresholds – June 2023
 
-| Option | Components | Max | A* | A | B | C | D | E | F | G |
+| Option | Components | Max | A\* | A | B | C | D | E | F | G |
 |---|---|---|---|---|---|---|---|---|---|---|
 | BX | 21, 41, 51 | 200 | 165 | 137 | 109 | 82 | 69 | 57 | 46 | 35 |
 | BY | 22, 42, 52 | 200 | 164 | 140 | 116 | 93 | 79 | 65 | 51 | 37 |
@@ -253,7 +253,7 @@ In March 2023 candidates were confident on magnification, food tests and teeth. 
 
 ### Grade thresholds – March 2023
 
-| Option | Components | Max | A* | A | B | C | D | E | F | G |
+| Option | Components | Max | A\* | A | B | C | D | E | F | G |
 |---|---|---|---|---|---|---|---|---|---|---|
 | BY | 22, 42, 52 | 200 | 153 | 133 | 113 | 94 | 80 | 67 | 54 | 41 |
 | CY | 22, 42, 62 | 200 | 153 | 133 | 113 | 94 | 80 | 67 | 54 | 41 |
@@ -277,7 +277,7 @@ November 2022 drew on human nutrition and teeth, plant transport, gas exchange, 
 
 ### Grade thresholds – November 2022
 
-| Option | Components | Max | A* | A | B | C | D | E | F | G |
+| Option | Components | Max | A\* | A | B | C | D | E | F | G |
 |---|---|---|---|---|---|---|---|---|---|---|
 | BX | 21, 41, 51 | 200 | 151 | 130 | 109 | 88 | 75 | 63 | 51 | 39 |
 | BY | 22, 42, 52 | 200 | 154 | 134 | 114 | 94 | 80 | 66 | 52 | 38 |
@@ -310,7 +310,7 @@ June 2022 leaned on cells, biological molecules, enzymes, transport, gas exchang
 
 ### Grade thresholds – June 2022
 
-| Option | Components | Max | A* | A | B | C | D | E | F | G |
+| Option | Components | Max | A\* | A | B | C | D | E | F | G |
 |---|---|---|---|---|---|---|---|---|---|---|
 | BX | 21, 41, 51 | 200 | 156 | 130 | 104 | 79 | 66 | 54 | 42 | 30 |
 | BY | 22, 42, 52 | 200 | 157 | 132 | 107 | 83 | 68 | 54 | 40 | 26 |
@@ -343,7 +343,7 @@ March 2022 drew on cell structure, food tests, photosynthesis and leaf structure
 
 ### Grade thresholds – March 2022
 
-| Option | Components | Max | A* | A | B | C | D | E | F | G |
+| Option | Components | Max | A\* | A | B | C | D | E | F | G |
 |---|---|---|---|---|---|---|---|---|---|---|
 | BY | 22, 42, 52 | 200 | 144 | 125 | 106 | 88 | 76 | 64 | 52 | 40 |
 | CY | 22, 42, 62 | 200 | 144 | 125 | 106 | 88 | 76 | 64 | 52 | 40 |
@@ -372,13 +372,13 @@ The grade thresholds on this page are copied from Cambridge International's grad
 They were set on earlier versions of the 0610 syllabus. The current syllabus is for exams in 2026, 2027 and 2028, so check the syllabus version on a paper's front cover before relying on any question.
 
 **Which papers do Core and Extended candidates sit in Cambridge IGCSE Biology 0610?**
-Under the current syllabus, Core candidates sit Papers 1 and 3 (grades C to G) and Extended candidates sit Papers 2 and 4 (grades A* to G). Both also sit one practical paper, Paper 5 or Paper 6.
+Under the current syllabus, Core candidates sit Papers 1 and 3 (grades C to G) and Extended candidates sit Papers 2 and 4 (grades A\* to G). Both also sit one practical paper, Paper 5 or Paper 6.
 
 **What does a paper number such as 42 mean?**
 It means Paper 4, variant 2. Papers 41, 42 and 43 are different versions of Paper 4 set in the same series.
 
-**Why do Core options show no A*, A or B thresholds?**
-Core is graded C to G, so the threshold tables show no A*, A or B grades for Core entry options.
+**Why do Core options show no A\*, A or B thresholds?**
+Core is graded C to G, so the threshold tables show no A\*, A or B grades for Core entry options.
 
 **How should I use past papers to improve?**
 Sit a full paper under timed conditions, mark it strictly with the official mark scheme, read the notes for that series, revise the weak topic, and re-test a week later with a paper from a different series.

@@ -41,7 +41,7 @@ When you are ready, test yourself with the [complex numbers practice questions](
 - **i**: the number with i² = −1. Powers cycle: i, −1, −i, 1.
 - **Cartesian form**: z = a + bi, a, b ∈ ℝ.
 - **Re z = a**, **Im z = b**. Both are real numbers.
-- **Conjugate**: z* = a − bi. Reflection of z in the real axis.
+- **Conjugate**: z\* = a − bi. Reflection of z in the real axis.
 - **Modulus**: |z| = √(a² + b²). Distance from the origin.
 - **Argument**: arg z, the angle from the positive real axis. These notes use −π < arg z ≤ π unless a question states another range.
 - **Complex plane** (Argand diagram): z = a + bi is plotted at (a, b).
@@ -60,7 +60,7 @@ When you are ready, test yourself with the [complex numbers practice questions](
 | Polar form | z = r(cos θ + i sin θ) = r cis θ |
 | Euler form | z = re^(iθ) |
 | Polar to Cartesian | a = r cos θ, b = r sin θ |
-| Modulus times conjugate | z z* = \|z\|² |
+| Modulus times conjugate | z z\* = \|z\|² |
 | Product | r₁ cis θ₁ × r₂ cis θ₂ = r₁r₂ cis(θ₁ + θ₂) |
 | Quotient | r₁ cis θ₁ ÷ r₂ cis θ₂ = (r₁/r₂) cis(θ₁ − θ₂) |
 | De Moivre | (r cis θ)ⁿ = rⁿ cis nθ |
@@ -131,7 +131,7 @@ When you are ready, test yourself with the [complex numbers practice questions](
 
 **Multiple angle.** Real part of (c + is)³ gives cos 3θ = 4cos³θ − 3cos θ.
 
-**Equation with a conjugate.** To solve z + 3z* = 8 + 4i, let z = a + bi. Then a + bi + 3a − 3bi = 4a − 2bi. Equate parts: 4a = 8 and −2b = 4, so z = 2 − 2i. Always substitute a + bi when z and z* appear together.
+**Equation with a conjugate.** To solve z + 3z* = 8 + 4i, let z = a + bi. Then a + bi + 3a − 3bi = 4a − 2bi. Equate parts: 4a = 8 and −2b = 4, so z = 2 − 2i. Always substitute a + bi when z and z\* appear together.
 
 **Square root by equating parts.** (x + iy)² = −5 + 12i gives x² − y² = −5 and xy = 6. Then x⁴ + 5x² − 36 = 0, so x² = 4 and the roots are ±(2 + 3i).
 
@@ -166,7 +166,7 @@ When you are ready, test yourself with the [complex numbers practice questions](
 
 - **Modulus vs argument.** The modulus is a length and is never negative. The argument is an angle and has a range.
 - **Im z vs bi.** Im(2 − 7i) = −7, not −7i.
-- **Conjugate vs negative.** For z = a + bi, z* = a − bi but −z = −a − bi.
+- **Conjugate vs negative.** For z = a + bi, z\* = a − bi but −z = −a − bi.
 - **Product vs sum in polar form.** Products and quotients are easy in polar or Euler form. Sums are easy in Cartesian form. Convert to suit the operation.
 - **Multiply vs divide geometrically.** Multiplying by r cis θ scales by r and rotates anticlockwise by θ. Dividing scales by 1/r and rotates clockwise by θ. Multiplying by i is a rotation of π/2 anticlockwise.
 - **Adding geometrically.** z₁ + z₂ is the fourth vertex of the parallelogram on the origin, z₁ and z₂.
@@ -230,8 +230,8 @@ For z = a + bi, Im z = b, which is a real number. So Im(2 − 7i) = −7, not �
 **How do you divide complex numbers in Cartesian form?**
 Multiply the top and bottom by the conjugate of the denominator. The denominator becomes c² + d², a real number, and you can split the result into real and imaginary parts.
 
-**How do you solve an equation with z and z* in it?**
-Substitute z = a + bi and z* = a − bi, collect terms, then equate the real parts and the imaginary parts to get two equations for a and b.
+**How do you solve an equation with z and z\* in it?**
+Substitute z = a + bi and z\* = a − bi, collect terms, then equate the real parts and the imaginary parts to get two equations for a and b.
 
 **What shape do the roots of zⁿ = w make on an Argand diagram?**
 They are the vertices of a regular n-gon centred at the origin, all with the same modulus and spaced 2π/n apart. Area questions can use n × ½r² sin(2π/n).

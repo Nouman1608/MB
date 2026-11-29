@@ -32,7 +32,7 @@ Use it with the [revision notes](/resources/oxfordaqa-a-level-mathematics-binomi
 
 | Spec | What you must be able to do |
 |---|---|
-| P2.2 | Expand (1 + x)ⁿ as a series for any rational n, with |x| < 1 |
+| P2.2 | Expand (1 + x)ⁿ as a series for any rational n, with \|x\| < 1 |
 | P2.2 | Expand (a + bx)ⁿ by taking out a factor, and state the range of x for which it is valid |
 | P2.2 | Expand a rational function as a series, including by using partial fractions |
 

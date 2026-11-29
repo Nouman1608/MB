@@ -33,10 +33,10 @@ These notes condense the integration techniques in OCR A Level Mathematics A (H2
 | 1.08g | Area = lim (δx→0) Σ f(x)δx = ∫ f(x) dx |
 | 1.09f | Trapezium rule: (h/2)[y₀ + yₙ + 2(y₁ + … + yₙ₋₁)], with h = (b − a)/n |
 | 1.08h | ∫ f'(x)[f(x)]ⁿ dx = [f(x)]ⁿ⁺¹/(n + 1) + c, for n ≠ −1 |
-| 1.08h | ∫ k f'(x)/f(x) dx = k ln|f(x)| + c |
+| 1.08h | ∫ k f'(x)/f(x) dx = k ln\|f(x)\| + c |
 | 1.08h | Substitution: u = g(x); replace x, dx and the limits |
 | 1.08i | ∫ u (dv/dx) dx = uv − ∫ v (du/dx) dx |
-| 1.08j | Split into partial fractions, then ∫ 1/(px + q) dx = (1/p) ln|px + q| |
+| 1.08j | Split into partial fractions, then ∫ 1/(px + q) dx = (1/p) ln\|px + q\| |
 
 ## 1.08g and 1.09f: sums, rectangles and trapezia
 
@@ -149,7 +149,7 @@ For √(a² − x²) try x = a sin θ, and use cos²θ = ½(1 + cos 2θ).
 | Integrand looks like | First try |
 |---|---|
 | f'(x) times a power of f(x) | Recognition, or u = f(x) |
-| A fraction whose top is a multiple of the derivative of the bottom | k ln|f(x)| |
+| A fraction whose top is a multiple of the derivative of the bottom | k ln\|f(x)\| |
 | A linear factor times a power of a linear bracket | u = the bracket |
 | A square root of x or of a linear expression | u = the root |
 | √(a² − x²) or 1/√(a² − x²) | x = a sin θ |

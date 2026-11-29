@@ -195,7 +195,9 @@ Parts of a circle: centre, radius, chord, diameter, circumference, tangent, arc,
   <a href="/images/learning/mathematics/maths-b14-circle-theorem-centre-circumference.svg" aria-label="Open full-size diagram: maths-b14-circle-theorem-centre-circumference"><img src="/images/learning/mathematics/maths-b14-circle-theorem-centre-circumference.svg" width="1600" height="1050" alt="Shows the source example: central angle AOC is 118°, so angle ABC at the circumference subtending the same minor arc is 59°." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>Shows the source example: central angle AOC is 118°, so angle ABC at the circumference subtending the same minor arc is 59°. Select the image to enlarge it.</figcaption>
 </figure>
-<!-- /marlbridge-diagram:maths-b14-circle-theorem-centre-circumference --> Angle ABC = 118° ÷ 2 = **59°**, because the angle at the centre is twice the angle at the circumference.
+<!-- /marlbridge-diagram:maths-b14-circle-theorem-centre-circumference -->
+
+Angle ABC = 118° ÷ 2 = **59°**, because the angle at the centre is twice the angle at the circumference.
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/aqa-gcse-maths-8300-geometry-and-measures--10-geo-alternate-segment.webp" width="900" height="880" alt="A circle with a tangent at T and chord TA making 56 degrees; the angle TBA in the alternate segment is also 56 degrees. The angle between a tangent and a chord equals the angle in the alternate segment." loading="lazy">

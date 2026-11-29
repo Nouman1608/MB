@@ -90,12 +90,12 @@ Topic 6.2 used left, right and midpoint sums with tables and graphs. Each one fo
 
 1. **Partition** the interval [a, b]: choose points a = x₀ < x₁ < x₂ < … < xₙ = b. This cuts [a, b] into n subintervals.
 2. **Width** of the ith subinterval: Δxᵢ = xᵢ − xᵢ₋₁.
-3. **Sample point**: choose any point xᵢ* in the ith subinterval [xᵢ₋₁, xᵢ].
+3. **Sample point**: choose any point xᵢ\* in the ith subinterval [xᵢ₋₁, xᵢ].
 4. **Multiply and add**: the Riemann sum is
 
-**Σ (i = 1 to n) f(xᵢ*) Δxᵢ**
+**Σ (i = 1 to n) f(xᵢ\*) Δxᵢ**
 
-Each product f(xᵢ*) Δxᵢ is the signed area of one rectangle: positive if f(xᵢ*) > 0, negative if f(xᵢ*) < 0. A left sum chooses xᵢ* = xᵢ₋₁, a right sum chooses xᵢ* = xᵢ, and a midpoint sum chooses the middle of each subinterval.
+Each product f(xᵢ\*) Δxᵢ is the signed area of one rectangle: positive if f(xᵢ\*) > 0, negative if f(xᵢ\*) < 0. A left sum chooses xᵢ\* = xᵢ₋₁, a right sum chooses xᵢ\* = xᵢ, and a midpoint sum chooses the middle of each subinterval.
 
 <figure>
 <svg viewBox="0 0 520 340" role="img" aria-labelledby="rs-title rs-desc" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif">
@@ -153,22 +153,22 @@ For example, on [1, 4] with n = 6, Δx = 3/6 = 1/2, and the right endpoints are 
 As you make the rectangles thinner, a Riemann sum for a continuous function gets closer and closer to one number. That number is the **definite integral**:
 
 > **Definition.** For f continuous on [a, b],
-> **∫ (a to b) f(x) dx = lim Σ (i = 1 to n) f(xᵢ*) Δxᵢ**, where the limit is taken as the largest width Δxᵢ shrinks to 0.
+> **∫ (a to b) f(x) dx = lim Σ (i = 1 to n) f(xᵢ\*) Δxᵢ**, where the limit is taken as the largest width Δxᵢ shrinks to 0.
 
 Three things to notice:
 
 - **The largest width must shrink.** With unequal widths it is not enough to let n grow: one wide piece could stay wide. With equal widths, Δx = (b − a)/n, so "largest width → 0" is the same as **n → ∞**.
-- **The sample points do not matter in the limit.** For a continuous function, left, right, midpoint or any other choice of xᵢ* gives the same limit. That is why the integral has one value, while L₆ and R₆ can differ.
+- **The sample points do not matter in the limit.** For a continuous function, left, right, midpoint or any other choice of xᵢ\* gives the same limit. That is why the integral has one value, while L₆ and R₆ can differ.
 - **The notation records the recipe.** The integral sign ∫ is a stretched S for "sum". f(x) is the height of a typical rectangle. dx is what a width Δx becomes in the limit. The numbers a and b say where the partition starts and ends.
 
 | Riemann sum | Definite integral |
 |---|---|
 | Σ (i = 1 to n) | ∫ (a to b) |
-| f(xᵢ*) or f(a + iΔx) | f(x) |
+| f(xᵢ\*) or f(a + iΔx) | f(x) |
 | Δx | dx |
 | a finite number of rectangles | the limit as widths → 0 |
 
-The integral is a **signed** area: regions below the x-axis count as negative, because there f(xᵢ*) < 0 in every product. In context (Topic 6.1) it is the net accumulated change.
+The integral is a **signed** area: regions below the x-axis count as negative, because there f(xᵢ\*) < 0 in every product. In context (Topic 6.1) it is the net accumulated change.
 
 ## Translating a limit of sums into an integral
 

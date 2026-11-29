@@ -43,7 +43,7 @@ Related pages: the [course hub](/boards/edexcel/a-level/mathematics/), the [prin
 | Variance | Σx²/n − (mean)², or Σfx²/Σf − (mean)² |
 | Standard deviation | √variance |
 | Coding y = (x − a)/b | mean of x = b × (mean of y) + a; SD of x = b × (SD of y) |
-| Linear change y = ax + b | mean becomes a × mean + b; SD becomes |a| × SD; variance becomes a² × variance |
+| Linear change y = ax + b | mean becomes a × mean + b; SD becomes \|a\| × SD; variance becomes a² × variance |
 
 The specification lists the mean, standard deviation and interquartile range formulae among those you are expected to know.
 

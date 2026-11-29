@@ -65,6 +65,7 @@ Polythene tunnels are cheaper and easier to put up over field crops but give les
   <!-- marlbridge-diagram:complete-bio-photosynthesis-rate-curves --><a href="/images/learning/biology/complete-bio-photosynthesis-rate-curves.svg" aria-label="Open full-size diagram: Photosynthesis: rising rates, plateaus and an optimum" title="Photosynthesis: rising rates, plateaus and an optimum"><img src="/images/learning/biology/complete-bio-photosynthesis-rate-curves.svg" width="1528" height="871" alt="Illustrative light-response curves share a rising low-light region but have different carbon-dioxide-dependent plateaus at the same temperature. A second qualitative curve shows a temperature optimum and decline at excessive heat. Neither curve is empirical data." title="Photosynthesis: rising rates, plateaus and an optimum" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;" /></a>
   <figcaption>Schematic light, carbon-dioxide and temperature response curves illustrate rate limits; they are not measured data. Select the diagram to enlarge it.</figcaption>
 </figure>
+
 Photosynthesis is limited by whichever factor is in shortest supply. Outside, carbon dioxide concentration and temperature often limit the rate. In a glasshouse, growers burn paraffin or gas, which releases carbon dioxide **and** heat.
 
 - More carbon dioxide → faster photosynthesis → more glucose for growth → higher yield.

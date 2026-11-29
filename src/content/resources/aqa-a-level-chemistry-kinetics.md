@@ -184,6 +184,7 @@ optical path and obscuration threshold stay comparable.
   <figcaption>Keep the viewing path and endpoint threshold comparable. Reciprocal time supports a relative comparison and only approximates initial rate for a sufficiently small conversion.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:chem-batch-temperature-disappearing-cross -->
+
 Sulfur dioxide is toxic and irritates the lungs, so work in a well-ventilated room and keep the volumes small.
 
 **Worked example 3.** A student obtains these times.
