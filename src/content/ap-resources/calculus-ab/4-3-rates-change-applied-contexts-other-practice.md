@@ -154,7 +154,7 @@ Note the input here is distance, not time. The same unit rule applies.
 
 ## Question 6 (constructed response · core)
 
-In a chemistry experiment, the concentration of a reactant A, in moles per litre (mol/L), is modelled by [A](t) = 0.80/(1 + 0.5t), where t is measured in seconds.
+In a chemistry experiment, the concentration of a reactant A, in moles per litre (mol/L), is modelled by \[A](t) = 0.80/(1 + 0.5t), where t is measured in seconds.
 
 (a) Find [A]′(t).
 (b) Find [A]′(2), with units, and interpret it.
@@ -164,7 +164,7 @@ In a chemistry experiment, the concentration of a reactant A, in moles per litre
 <details>
 <summary>Worked solution and suggested Marlbridge rubric</summary>
 
-**(a)** Write [A](t) = 0.80(1 + 0.5t)⁻¹. By the chain rule, [A]′(t) = −0.80(1 + 0.5t)⁻² × 0.5 = **−0.4/(1 + 0.5t)²**.
+**(a)** Write \[A](t) = 0.80(1 + 0.5t)⁻¹. By the chain rule, [A]′(t) = −0.80(1 + 0.5t)⁻² × 0.5 = **−0.4/(1 + 0.5t)²**.
 
 **(b)** [A]′(2) = −0.4/(1 + 1)² = −0.4/4 = **−0.1 mol/L per second**. At t = 2 seconds, the concentration of A is decreasing at a rate of 0.1 mol/L per second.
 

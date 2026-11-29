@@ -36,7 +36,7 @@ Use it with the [revision notes](/resources/ocr-a-level-mathematics-sequences-si
 | 1.04g | Use sigma notation for sums of series | A Level only |
 | 1.04h | Arithmetic sequences and series: nth term and Sₙ | A Level only |
 | 1.04i | Geometric sequences and series: nth term, finite sum, convergent versus divergent | A Level only |
-| 1.04j | Sum to infinity of a convergent geometric series, with |r| < 1 | A Level only |
+| 1.04j | Sum to infinity of a convergent geometric series, with \|r\| < 1 | A Level only |
 | 1.04k | Modelling with sequences and series, including inequalities with exponentials and logarithms | A Level only |
 
 ## Sequences (1.04e, 1.04f)

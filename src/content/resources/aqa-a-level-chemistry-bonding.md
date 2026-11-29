@@ -176,6 +176,7 @@ Together these give the specification's four types of crystal structure, each wi
   <figcaption>Six named crystal examples across four structural types. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:chem-obj-six-crystal-structures -->
+
 graphite) and **molecular** (iodine and ice). Melting a molecular crystal such as iodine or ice
 overcomes only the relatively weak forces between molecules, not the covalent bonds inside them, which
 is why molecular substances have much lower melting points than macromolecular ones.
@@ -282,6 +283,7 @@ permanent dipole and only van der Waals forces act between its molecules.
   <figcaption>Intermolecular forces and the open ice lattice. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:chem-delta-intermolecular-ice -->
+
 regular lattice that holds the molecules further apart than in liquid water, so ice is less dense than
 water and floats. Hydrogen bonding also explains the anomalously high boiling points of H2O, NH3 and HF
 compared with the hydrides of the other elements in their groups.

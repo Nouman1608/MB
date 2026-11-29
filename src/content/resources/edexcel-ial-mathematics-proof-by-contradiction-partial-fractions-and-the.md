@@ -39,7 +39,7 @@ Use it with the [revision notes](/resources/edexcel-ial-mathematics-proof-by-con
 |---|---|
 | 1.1 | Proof by contradiction, including the irrationality of √2, the infinity of primes, and unfamiliar proofs |
 | 2.1 | Partial fractions with denominators such as (ax + b)(cx + d)(ex + f) and (ax + b)(cx + d)², where the numerator degree may equal or exceed the denominator degree |
-| 4.1 | The binomial series for any rational n; the expansion of (ax + b)ⁿ for |x| < b/a; expansion of rational functions by partial fractions |
+| 4.1 | The binomial series for any rational n; the expansion of (ax + b)ⁿ for \|x\| < b/a; expansion of rational functions by partial fractions |
 
 Quadratic factors in the denominator, such as x² + a, are not required in 2.1.
 

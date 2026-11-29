@@ -171,19 +171,19 @@ Result: 1 + 1/(x − 1) − 1/(x + 1)
 | Result | Statement |
 |---|---|
 | General series | (1 + x)ⁿ = 1 + nx + n(n − 1)/2! x² + n(n − 1)(n − 2)/3! x³ + ... |
-| Validity for (1 + x)ⁿ | |x| < 1 (when n is not a non-negative integer) |
+| Validity for (1 + x)ⁿ | \|x\| < 1 (when n is not a non-negative integer) |
 | Linear bracket | (ax + b)ⁿ = bⁿ(1 + (a/b)x)ⁿ |
-| Validity for (ax + b)ⁿ | |ax/b| < 1, that is |x| < |b/a| |
+| Validity for (ax + b)ⁿ | \|ax/b\| < 1, that is \|x\| < \|b/a\| |
 | Positive integer n | the series stops; valid for every x |
 
 ### Common series to recognise
 
 | Expression | Series | Valid for |
 |---|---|---|
-| (1 + x)⁻¹ | 1 − x + x² − x³ + ... | |x| < 1 |
-| (1 + x)^(1/2) | 1 + x/2 − x²/8 + x³/16 − ... | |x| < 1 |
-| (1 + x)^(1/3) | 1 + x/3 − x²/9 + 5x³/81 − ... | |x| < 1 |
-| (1 + 2x)⁻³ | 1 − 6x + 24x² − 80x³ + ... | |x| < 1/2 |
+| (1 + x)⁻¹ | 1 − x + x² − x³ + ... | \|x\| < 1 |
+| (1 + x)^(1/2) | 1 + x/2 − x²/8 + x³/16 − ... | \|x\| < 1 |
+| (1 + x)^(1/3) | 1 + x/3 − x²/9 + 5x³/81 − ... | \|x\| < 1 |
+| (1 + 2x)⁻³ | 1 − 6x + 24x² − 80x³ + ... | \|x\| < 1/2 |
 
 ### Method in steps
 

@@ -71,7 +71,7 @@ The words change with the context. The mathematics does not. That is the skill t
 | T(h), air temperature at altitude h metres | °C | °C per metre | How temperature changes as you climb |
 | m(x), mass of the first x cm of a rod | grams | grams per cm | How dense the rod is at that point (linear density) |
 | Q(t), electric charge past a point, t in seconds | coulombs | coulombs per second (amperes) | The electric current |
-| [A](t), concentration of a reactant, t in seconds | mol/L | mol/L per second | How fast the reactant is used up |
+| \[A](t), concentration of a reactant, t in seconds | mol/L | mol/L per second | How fast the reactant is used up |
 
 Notice two things. First, the input is not always time: altitude, number of items and distance along a rod work exactly the same way. Second, the units of the derivative always come from the same rule.
 

@@ -51,7 +51,7 @@ Course links: [hub](/boards/edexcel/a-level/mathematics/), [checklist](/checklis
 | Test statistic | The statistic used to decide, for example the count X |
 | Critical region | Outcomes of the test statistic for which H₀ is rejected |
 | Critical value | The boundary of the critical region |
-| Actual significance level | P(test statistic in the critical region | H₀ true) |
+| Actual significance level | P(test statistic in the critical region \| H₀ true) |
 
 **Census versus sample.** Census: exact, but slow, costly, and impossible if testing destroys the item. Sample:
 cheaper and faster, but results vary and a poor frame causes bias.

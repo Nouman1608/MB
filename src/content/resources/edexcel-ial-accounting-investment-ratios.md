@@ -64,7 +64,9 @@ Return on capital employed then shows how well management used all the long-term
   </a>
   <figcaption>A formula map summarises EPS, P/E, DPS, dividend yield, dividend cover and ROCE, with ordinary-share adjustments. Select the image to enlarge it.</figcaption>
 </figure>
-<!-- /marlbridge-diagram:ac-edx-investment-ratios-formula-map -->\n
+<!-- /marlbridge-diagram:ac-edx-investment-ratios-formula-map -->
+
+\n
 Appendix 7 of the specification says its formulae are not given to you in the examinations: you must know them.
 
 | Ratio | Formula | Usual unit |

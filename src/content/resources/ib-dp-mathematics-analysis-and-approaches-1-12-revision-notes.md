@@ -35,7 +35,7 @@ These notes condense **syllabus section 1.12** of IB DP Mathematics: Analysis an
 |---|---|---|
 | Re z | a | −6 |
 | Im z | b (real) | 8 |
-| z* | a − bi | −6 − 8i |
+| z\* | a − bi | −6 − 8i |
 | \|z\| | √(a² + b²) | 10 |
 | arg z | angle from positive real axis | π − arctan(4/3) ≈ 2.21 |
 
@@ -48,21 +48,21 @@ These notes condense **syllabus section 1.12** of IB DP Mathematics: Analysis an
 
 **Conjugate facts**
 
-- z + z* = 2 Re z; z − z* = 2i Im z
+- z + z\* = 2 Re z; z − z\* = 2i Im z
 - zz* = |z|²
-- (z ± w)* = z* ± w*; (zw)* = z*w*; (z/w)* = z*/w*
-- z = z* if and only if z is real
+- (z ± w)* = z\* ± w\*; (zw)* = z\*w*; (z/w)* = z\*/w\*
+- z = z\* if and only if z is real
 
 **Equal complex numbers.** a + bi = c + di ⇔ a = c and b = d. One complex equation gives two real equations.
 
-**Equations involving z and z*.** Substitute z = a + bi, expand, collect real and imaginary parts, solve the simultaneous equations.
+**Equations involving z and z\*.** Substitute z = a + bi, expand, collect real and imaginary parts, solve the simultaneous equations.
 
 **Quadratics with real coefficients.** If the discriminant is negative, the roots are p ± qi, a conjugate pair: z = (−b ± i√(4ac − b²))/(2a).
 
 **Complex plane (Argand diagram)**
 
 - z = a + bi is the point (a, b).
-- z*: reflection in the real axis. −z: rotation by π about the origin.
+- z\*: reflection in the real axis. −z: rotation by π about the origin.
 - z + w: parallelogram (vector) addition.
 - |z − w|: distance between the points z and w.
 
@@ -80,7 +80,7 @@ These notes condense **syllabus section 1.12** of IB DP Mathematics: Analysis an
 | Real part, Re z | a in a + bi |
 | Imaginary part, Im z | b in a + bi (a real number) |
 | Purely imaginary | A complex number with real part 0, such as 5i |
-| Conjugate, z* | a − bi |
+| Conjugate, z\* | a − bi |
 | Modulus, \|z\| | √(a² + b²), the distance from the origin |
 | Argument, arg z | The angle from the positive real axis to z |
 | Complex plane, Argand diagram | The plane with a real and an imaginary axis |
@@ -90,7 +90,7 @@ These notes condense **syllabus section 1.12** of IB DP Mathematics: Analysis an
 - **Im z includes i.** Im(5 − 2i) = −2, not −2i.
 - **Calculator argument.** arctan(b/a) gives the wrong quadrant whenever a < 0.
 - **Conjugate of the wrong number.** When dividing, multiply by the conjugate of the denominator.
-- **Sign in iz*.** i(a − bi) = b + ai, not −b + ai.
+- **Sign in iz\*.** i(a − bi) = b + ai, not −b + ai.
 - **√(−a)√(−b).** √(−4) × √(−9) = 2i × 3i = −6, not √36 = 6.
 - **Unstated range for arg.** If a question uses 0 ≤ θ < 2π, give 4π/3, not −2π/3.
 - **Modulus is never negative.** |−3 − 4i| = 5.
@@ -100,22 +100,22 @@ These notes condense **syllabus section 1.12** of IB DP Mathematics: Analysis an
 1. Simplify i³⁸.
 2. Find (3 − 2i)(4 + i).
 3. Write (1 + 3i)/(1 − i) in the form a + bi.
-4. Write down Re z, Im z and z* for z = −2 + 7i.
+4. Write down Re z, Im z and z\* for z = −2 + 7i.
 5. Find |z| for z = 5 − 12i.
 6. Find arg z, exactly, for z = −√3 + i.
 7. Solve z² + 4z + 13 = 0.
 8. Find real x and y with x + 2y + (x − y)i = 7 + i.
-9. Solve 3z + z* = 8 − 4i.
+9. Solve 3z + z\* = 8 − 4i.
 10. Show that zz* is real for any complex number z.
 11. Find the distance between 1 + 5i and 4 + i on the complex plane.
-12. Describe the position of z* relative to z on an Argand diagram.
+12. Describe the position of z\* relative to z on an Argand diagram.
 
 **Answers**
 
 1. 38 = 4 × 9 + 2, so i³⁸ = i² = −1.
 2. 12 + 3i − 8i − 2i² = 14 − 5i.
 3. (1 + 3i)(1 + i)/2 = (1 + 4i − 3)/2 = −1 + 2i.
-4. Re z = −2, Im z = 7, z* = −2 − 7i.
+4. Re z = −2, Im z = 7, z\* = −2 − 7i.
 5. √(25 + 144) = 13.
 6. Second quadrant, reference angle π/6, so arg z = 5π/6.
 7. z = (−4 ± √(16 − 52))/2 = (−4 ± 6i)/2 = −2 ± 3i.

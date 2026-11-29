@@ -152,7 +152,7 @@ For **f(x) = a sin(b(x + c)) + d** (or the cosine version):
 
 | Parameter | Effect |
 |---|---|
-| a | amplitude |a|; vertical stretch, scale factor a |
+| a | amplitude \|a\|; vertical stretch, scale factor a |
 | b | period 2π/b (360°/b in degrees); horizontal stretch, scale factor 1/b |
 | c | horizontal translation by −c |
 | d | vertical translation by d; the principal axis is y = d |

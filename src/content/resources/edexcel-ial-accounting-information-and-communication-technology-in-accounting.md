@@ -50,7 +50,9 @@ This builds on Unit 1 outcome 1.1.7 (ICT in recording transactions, reconciliati
   </a>
   <figcaption>A flow map connects transaction capture, spreadsheet and accounting-package processing, management reports and audit-trail controls. Select the image to enlarge it.</figcaption>
 </figure>
-<!-- /marlbridge-diagram:ac-edx-ict-accounting-data-controls -->\n
+<!-- /marlbridge-diagram:ac-edx-ict-accounting-data-controls -->
+
+\n
 Management information helps managers plan, decide and control: budgets, product costs, who owes money, sales by product. ICT produces it faster and more often than a manual system.
 
 ### Spreadsheets
