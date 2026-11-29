@@ -15,12 +15,18 @@
  * a fee. Without JavaScript the Pakistan card, the trial button and the
  * tables all still show, and the region select stays disabled with a note.
  *
- * The region is the visitor's own choice: nothing is detected from the
- * connection, sent anywhere or stored.
+ * Pricing-clarity round (29 Nov 2026): the select now starts on the
+ * visitor's likely region, guessed in the browser from the device time zone
+ * (src/utils/pricing/visitor-region.ts; the Worker exposes no country to the
+ * page). Nothing is sent anywhere or stored, and any region can still be
+ * chosen. The same script narrows each fee table marked `data-region-table`
+ * to the chosen region's row, with a "See all regions" button beside it;
+ * without JavaScript every table shows every row and the buttons stay hidden.
+ * The card also shows one-to-one monthly examples (8 and 12 classes).
  */
 import Button from '../ui/Button.astro';
 import { routes } from '../../utils/urls/routes';
-import { PRICING_TERMS, ONE_TO_ONE_TERMS } from '../../data/pricing';
+import { PRICING_TERMS, ONE_TO_ONE_TERMS, FEE_TIER_HEADING } from '../../data/pricing';
 import { REGION_FEE_CARDS } from '../../utils/pricing/region-card';
 
 const first = REGION_FEE_CARDS[0];
@@ -40,6 +46,7 @@ const link = 'underline decoration-teal-500 underline-offset-2 hover:text-teal-7
     <select id="rf-region" data-rf-select disabled class="min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-[15.5px] text-ink">
       {REGION_FEE_CARDS.map((c) => <option value={c.region}>{c.optionLabel}</option>)}
     </select>
+    <p data-rf-guess hidden class={small}>Chosen from your device's time zone and language settings. You can pick another region.</p>
     <noscript><p class={small}>Choosing another region needs JavaScript. Every region's fees are in the tables below.</p></noscript>
   </div>
 
@@ -68,6 +75,17 @@ const link = 'underline decoration-teal-500 underline-offset-2 hover:text-teal-7
         <div class={row}><dt class={term}>AS / A Level</dt><dd data-rf="one-alevel" class={amount}>{first.oneToOne?.aLevel}</dd></div>
       </dl>
       <p class={`${small} mt-1`}>{PRICING_TERMS.classFormat.oneToOne}</p>
+      {/* Pricing-clarity round: monthly examples, computed from the per-class row. */}
+      <p class={`${blockHead} mt-3`}><span class="mb-label text-teal-700">Sample monthly totals, one-to-one</span></p>
+      <dl class="m-0 mt-2 grid gap-1">
+        {first.oneToOneSamples.map((x, i) => (
+          <div class="grid gap-0.5">
+            <dt class={term}>{x.classes} classes a month</dt>
+            <dd class="m-0 text-[14.5px] tabular-nums text-ink"><span data-rf={`sample-${i}-igcse`}>{x.igcse}</span> <span class="text-ink-mute">({FEE_TIER_HEADING.igcse.rate})</span> · <span data-rf={`sample-${i}-alevel`}>{x.aLevel}</span> <span class="text-ink-mute">({FEE_TIER_HEADING['a-level'].rate})</span></dd>
+          </div>
+        ))}
+      </dl>
+      <p class={`${small} mt-1`}>Billed per class; these are examples, not packages. <a href="#one-to-one-monthly" class={link}>Every region's examples</a>.</p>
     </div>
 
     <p data-rf="note" hidden={!first.note} class={`${small} mt-4`}>{first.note}</p>
@@ -85,8 +103,11 @@ const link = 'underline decoration-teal-500 underline-offset-2 hover:text-teal-7
 </div>
 
 <script>
+  import { guessVisitorRegion } from '../../utils/pricing/visitor-region';
+
   interface Block { igcse: string; aLevel: string; indicative: boolean; status: string }
-  interface Card { region: string; label: string; group: Block; oneToOne: Block | null; note: string }
+  interface Sample { classes: number; igcse: string; aLevel: string }
+  interface Card { region: string; label: string; group: Block; oneToOne: Block | null; oneToOneSamples: Sample[]; note: string }
 
   const root = document.querySelector<HTMLElement>('[data-region-fees]');
   const select = root?.querySelector<HTMLSelectElement>('[data-rf-select]');
@@ -124,15 +145,62 @@ const link = 'underline decoration-teal-500 underline-offset-2 hover:text-teal-7
       text('one-igcse', card.oneToOne?.igcse ?? '');
       text('one-alevel', card.oneToOne?.aLevel ?? '');
       flagText('one', card.oneToOne?.status ?? '');
+      card.oneToOneSamples.forEach((x, i) => {
+        text(`sample-${i}-igcse`, x.igcse);
+        text(`sample-${i}-alevel`, x.aLevel);
+      });
       text('note', card.note);
       show('[data-rf="note"]', card.note !== '');
     };
-    if (cards.length) {
-      select.addEventListener('change', render);
-      // A browser may restore the select's value on reload or on going back; keep the card in step with it.
-      window.addEventListener('pageshow', render);
-      select.disabled = false;
+
+    // Pricing-clarity round: each table marked data-region-table shows only the
+    // chosen region's row until its "See all regions" button is pressed. A
+    // table with no row for the region (e.g. the IB conversions for Pakistan)
+    // stays complete and keeps its button hidden.
+    const tables = [...document.querySelectorAll<HTMLElement>('[data-region-table]')];
+    const expanded = new Set<HTMLElement>();
+    const filterTables = () => {
+      const card = cards.find((c) => c.region === select.value);
+      if (!card) return;
+      for (const table of tables) {
+        const rows = [...table.querySelectorAll<HTMLTableRowElement>('tr[data-region]')];
+        const toggle = document.querySelector<HTMLButtonElement>(`[data-region-toggle="${table.id}"]`);
+        const hasRow = rows.some((r) => r.dataset.region === card.region);
+        const showAll = !hasRow || expanded.has(table);
+        for (const r of rows) r.hidden = !showAll && r.dataset.region !== card.region;
+        if (!toggle) continue;
+        toggle.hidden = !hasRow;
+        toggle.setAttribute('aria-expanded', String(showAll));
+        toggle.textContent = showAll ? `Show ${card.label} only` : `See all regions (${rows.length})`;
+      }
+    };
+    for (const table of tables) {
+      document.querySelector<HTMLButtonElement>(`[data-region-toggle="${table.id}"]`)?.addEventListener('click', () => {
+        if (expanded.has(table)) expanded.delete(table);
+        else expanded.add(table);
+        filterTables();
+      });
+    }
+    const update = () => {
       render();
+      filterTables();
+    };
+
+    if (cards.length) {
+      // Start on the visitor's likely region, unless the browser restored an earlier choice.
+      if (select.selectedIndex === 0) {
+        let timeZone: string | undefined;
+        try { timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch { /* no guess */ }
+        const guess = guessVisitorRegion({ timeZone, languages: navigator.languages ?? [navigator.language] }, cards.map((c) => c.region));
+        if (guess && guess !== select.value) select.value = guess;
+        const hint = root.querySelector<HTMLElement>('[data-rf-guess]');
+        if (hint && guess) hint.hidden = false;
+      }
+      select.addEventListener('change', update);
+      // A browser may restore the select's value on reload or on going back; keep the card in step with it.
+      window.addEventListener('pageshow', update);
+      select.disabled = false;
+      update();
     }
   }
 </script>
