@@ -158,11 +158,11 @@ For a converging lens with object distance sₒ:
 | Object position | sᵢ | Image |
 |---|---|---|
 | Very far away | just beyond f | real, inverted, tiny (this is how you find f quickly) |
-| Beyond 2f (e.g. 3f) | between f and 2f (1.5f) | real, inverted, reduced (|M| = 0.5) |
+| Beyond 2f (e.g. 3f) | between f and 2f (1.5f) | real, inverted, reduced (\|M\| = 0.5) |
 | At 2f | 2f | real, inverted, same size |
-| Between f and 2f (e.g. 1.5f) | beyond 2f (3f) | real, inverted, enlarged (|M| = 2) |
+| Between f and 2f (e.g. 1.5f) | beyond 2f (3f) | real, inverted, enlarged (\|M\| = 2) |
 | At f | no image: rays leave parallel | — |
-| Inside f (e.g. 0.5f) | negative (−f) | virtual, upright, enlarged (|M| = 2) |
+| Inside f (e.g. 0.5f) | negative (−f) | virtual, upright, enlarged (\|M\| = 2) |
 
 For a diverging lens, a real object **always** gives a virtual, upright, reduced image between the lens and the near focal point. At sₒ = |f| the image is |f|/2 from the lens with |M| = 0.5; for a very distant object the image approaches F and shrinks.
 

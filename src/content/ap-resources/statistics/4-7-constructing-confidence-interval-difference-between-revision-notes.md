@@ -40,7 +40,7 @@ Short on time? This page is the recap. For explanations and worked examples, use
 - Use a **two-sample t-interval for μ₁ − μ₂** when a quantitative response is measured in **two independent** groups.
 - If the values come in linked pairs (same subject twice, matched pairs), the data are **paired**: use a one-sample t-interval on the differences instead.
 - The **parameter** names the order of subtraction, the response variable (with units) and both populations or treatments.
-- The interval is **point estimate ± t* × SE**, with t from a t-distribution because σ₁ and σ₂ are unknown.
+- The interval is **point estimate ± t\* × SE**, with t from a t-distribution because σ₁ and σ₂ are unknown.
 
 ## Key relationships
 
@@ -50,8 +50,8 @@ Short on time? This page is the recap. For explanations and worked examples, use
 | Standard error | SE = √(s₁²/n₁ + s₂²/n₂) |
 | Degrees of freedom | from technology; always between the smaller of n₁ − 1 and n₂ − 1, and n₁ + n₂ − 2 |
 | Conservative df | smaller of n₁ − 1 and n₂ − 1 (slightly wider interval) |
-| Margin of error | t* × SE |
-| Interval | (x̄₁ − x̄₂) ± t* √(s₁²/n₁ + s₂²/n₂) |
+| Margin of error | t\* × SE |
+| Interval | (x̄₁ − x̄₂) ± t\* √(s₁²/n₁ + s₂²/n₂) |
 | Reverse the order of subtraction | both limits change sign and swap places |
 
 ## Conditions
@@ -63,7 +63,7 @@ Short on time? This page is the recap. For explanations and worked examples, use
 ## Mistakes to avoid
 
 1. **Adding standard deviations** (s₁/√n₁ + s₂/√n₂) instead of variance terms.
-2. **Using z\*** instead of t*.
+2. **Using z\*** instead of t\*.
 3. **Using df = n₁ + n₂ − 2** as if it were exact. It is only the upper bound.
 4. **Choosing "pooled"** on the calculator.
 5. **Treating paired data as independent.**

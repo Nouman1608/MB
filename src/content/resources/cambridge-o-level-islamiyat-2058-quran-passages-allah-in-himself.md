@@ -29,7 +29,7 @@ This is the first of the three groups in Appendix 1. Related pages: [Major Theme
 
 ## How Question 1 is set (applies to every passage below)
 
-The syllabus (Paper 1, Question 1) says three passages are set from Appendix 1 and candidates may choose any two, for 8 marks. Section 5.1 says candidates explore (1) the major theme or themes in each passage and (2) the importance of those themes in the lives of Muslims today, and must show knowledge of the original Arabic as well as the translation. The site's own record of the 2058/11 June 2024 paper (decision log E697) gives the wording "(a) themes [4], (b) importance in a Muslim's life today [4]". The 4 and 4 split is **not re-verified against the paper in this draft**.
+The syllabus (Paper 1, Question 1) says three passages are set from Appendix 1 and candidates may choose any two, for 8 marks. Section 5.1 says candidates explore (1) the major theme or themes in each passage and (2) the importance of those themes in the lives of Muslims today, and must show knowledge of the original Arabic as well as the translation. Expect part (a) to ask for a passage's themes and part (b) for their importance in a Muslim's life today; check the marks printed on the paper for how the 8 marks are split.
 
 **Answer pattern for each passage you choose:** (1) name the theme in the passage's own terms; (2) point to the verse number or Arabic word that shows it; (3) for part (b), give one concrete way a Muslim acts or thinks differently today because of it. Do not narrate the passage line by line.
 
@@ -79,7 +79,7 @@ The syllabus (Paper 1, Question 1) says three passages are set from Appendix 1 a
 
 > وَمِنْ آيَاتِهِ اللَّيْلُ وَالنَّهَارُ وَالشَّمْسُ وَالْقَمَرُ لَا تَسْجُدُوا لِلشَّمْسِ وَلَا لِلْقَمَرِ وَاسْجُدُوا لِلَّهِ الَّذِي خَلَقَهُنَّ إِن كُنتُمْ إِيَّاهُ تَعْبُدُونَ
 
-**How the exam asks about it:** The decision log (E697) records this passage as set in the 2058/11 June 2024 paper; that is a site record, not checked against the paper for this draft. As one of three passages printed in Arabic and English, you may choose it. Part (a) asks for its main theme or themes; part (b) asks why those themes matter to Muslims today.
+**How the exam asks about it:** If this is one of the three passages printed in Arabic and English, you may choose it. Part (a) asks for its main theme or themes; part (b) asks why those themes matter to Muslims today.
 
 **How to answer:** Name the theme (only God is to be worshipped), point to the signs the verse names, and say why creation points to the Creator and is not itself to be worshipped. In (b) say how a Muslim can value nature without worshipping it.
 

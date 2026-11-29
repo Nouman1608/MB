@@ -154,7 +154,7 @@ The best way to learn the signals is to compare integrals that look almost the s
 | ∫ 1/(x² + 9) dx | No x on top; x² + 9 has no real roots | arctan form, with 9 = 3² | (1/3) arctan(x/3) + C |
 | ∫ x²/(x² + 9) dx | Top degree 2 = bottom degree 2 | Long division: 1 − 9/(x² + 9) | x − 3 arctan(x/3) + C |
 | ∫ x³/(x² + 9) dx | Top degree 3 > bottom degree 2 | Long division: x − 9x/(x² + 9), then substitution | x²/2 − (9/2) ln(x² + 9) + C |
-| ∫ 1/(x² − 9) dx (**BC only**) | x² − 9 = (x − 3)(x + 3), different linear factors | Partial fractions | (1/6) ln|(x − 3)/(x + 3)| + C |
+| ∫ 1/(x² − 9) dx (**BC only**) | x² − 9 = (x − 3)(x + 3), different linear factors | Partial fractions | (1/6) ln\|(x − 3)/(x + 3)\| + C |
 
 Notice three things.
 

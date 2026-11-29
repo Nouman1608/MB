@@ -6,7 +6,8 @@
  * 1. a hand-written `seoTitle` in the page's frontmatter, if present;
  * 2. the same words reordered course-first with a short type,
  *    "<Course> <n.n> <Topic> <Short type>", when that fits in 60 characters;
- * 3. otherwise the full title, unchanged.
+ * 3. otherwise the course-first form with the short type, over 60 characters (owner, 29 Nov 2026);
+ *    titles that do not follow the pattern keep the full title with "AP " in front.
  * Every result starts with "AP" (audit 3, item 28): titles over 60 characters are accepted (D-529).
  * The on-page heading always stays the full title.
  */
@@ -44,9 +45,26 @@ export function apSearchTitle(title: string, seoTitle?: string): string {
     ];
     const fit = candidates.find((c) => c.length <= SEARCH_TITLE_MAX);
     if (fit) return fit;
-    // No AP form fits: keep the earlier behaviour (course-first short form, else the full title).
-    const old = `AP ${course} ${num} ${topic} ${short}`;
-    return old.length <= SEARCH_TITLE_MAX ? old : withAp(title);
+    return overLengthTitle(candidates);
   }
   return withAp(title);
+}
+
+/**
+ * Study-guide audit (29 Nov 2026): no course-first form fits in 60 characters.
+ * 55 study guides (and more resource types) reach this point. Until now they fell back to
+ * the full title with "AP " in front, which reads topic-first and puts the course last:
+ *   "AP Introduction to Optimization Problems: Study Guide (Calculus AB 5.10)"   (72 chars)
+ * The shortest course-first candidate for these pages is 62–64 characters:
+ *   "AP Calculus AB 5.10: Introduction to Optimization Problems Guide"
+ * D-529 accepts titles over 60 (Google shortens the display; it does not penalise length).
+ * Owner decision (29 Nov 2026): use the course-first form with the short type anyway, so
+ * the words people search ("AP Calculus AB 5.10") come first and survive truncation.
+ *
+ * @param candidates  the course-first forms, longest to shortest (none fits in 60):
+ *                    [0] full type, [1] short type, [2] short type without the colon
+ * @returns the <title> to use
+ */
+function overLengthTitle(candidates: string[]): string {
+  return candidates[1];
 }

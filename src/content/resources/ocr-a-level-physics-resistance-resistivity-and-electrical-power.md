@@ -86,7 +86,7 @@ Plot current on the vertical axis and p.d. on the horizontal axis. Read resistan
 | Component | Shape of I-V graph | What happens to resistance |
 |---|---|---|
 | Fixed resistor (constant temperature) | Straight line through origin, same in both directions | Constant |
-| Filament lamp | Curve through origin that flattens as |V| increases; symmetrical about the origin | Increases as the filament heats up |
+| Filament lamp | Curve through origin that flattens as \|V\| increases; symmetrical about the origin | Increases as the filament heats up |
 | NTC thermistor | Curve that steepens as p.d. increases | Decreases as it heats up |
 | Semiconductor diode | Almost zero current in reverse; almost zero in forward until about 0.6 V to 0.7 V, then current rises very steeply | Very large in reverse and below the threshold; small above it |
 | LED | Like a diode but with a higher forward threshold (the value depends on colour, roughly 1.5 V to 3 V); light is emitted when it conducts | Same pattern as the diode |

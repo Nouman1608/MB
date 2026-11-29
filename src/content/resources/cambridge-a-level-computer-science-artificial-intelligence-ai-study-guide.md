@@ -60,9 +60,9 @@ A **priority queue** is used to select the smallest distance efficiently. Dijkst
 </figure>
 
 
-### A* algorithm
+### A\* algorithm
 
-**A\*** is an improvement that is aimed at one destination. For each node it uses **f = g + h**, where **g** is the cost so far from the start and **h** is a **heuristic**, an estimate of the remaining cost to the goal (for example the straight-line distance on a map). It always expands the node with the lowest f, so it heads towards the goal and usually examines fewer nodes. If the heuristic never overestimates the true cost, A* still finds the shortest path. A heuristic of 0 for every node makes A* behave like Dijkstra. Typical uses are route planning, games and robot navigation.
+**A\*** is an improvement that is aimed at one destination. For each node it uses **f = g + h**, where **g** is the cost so far from the start and **h** is a **heuristic**, an estimate of the remaining cost to the goal (for example the straight-line distance on a map). It always expands the node with the lowest f, so it heads towards the goal and usually examines fewer nodes. If the heuristic never overestimates the true cost, A\* still finds the shortest path. A heuristic of 0 for every node makes A\* behave like Dijkstra. Typical uses are route planning, games and robot navigation.
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-artificial-intelligence-ai-study-guide--03-ai-astar-f-score.webp" width="900" height="830" alt="A path from Start to a node (g, cost so far) and on to the Goal (h, estimate). Two bars: first node g 5 + h 3 = f 8, second g 2 + h 7 = f 9. A* expands the lower f, the first node." loading="lazy">
@@ -120,11 +120,11 @@ Find the shortest route from A to F. The edges and weights are: A-B 4, A-C 2, B-
 
 The shortest distance to F is 13. Following the predecessors back: F came from E, E from D, D from B, B from C and C from A. The route is A, C, B, D, E, F, with total 2 + 1 + 5 + 2 + 3 = 13. Notice that the direct-looking route A, B, D, F costs 4 + 5 + 6 = 15, which is longer, and that B's distance was improved at step 2.
 
-## Worked example 2: a neuron and an A* value
+## Worked example 2: a neuron and an A\* value
 
 A neuron has two inputs 0.5 and 0.8, weights 0.4 and -0.2, and a bias of 0.1. The weighted sum is 0.5 x 0.4 + 0.8 x (-0.2) + 0.1 = 0.20 - 0.16 + 0.10 = 0.14. With a step activation that outputs 1 when the sum is above 0, the neuron outputs 1. If back-propagation found the output should have been 0, it would reduce the weight on the input that contributed most, here 0.4, and the bias.
 
-For A*, suppose a node has a cost so far of g = 5 and a straight-line estimate to the goal of h = 3. Its score is f = 5 + 3 = 8. Another node with g = 2 and h = 7 has f = 9, so A* expands the first node, even though the second has travelled less far.
+For A\*, suppose a node has a cost so far of g = 5 and a straight-line estimate to the goal of h = 3. Its score is f = 5 + 3 = 8. Another node with g = 2 and h = 7 has f = 9, so A\* expands the first node, even though the second has travelled less far.
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-artificial-intelligence-ai-study-guide--05-ai-neuron.webp" width="900" height="830" alt="A neuron with inputs 0.5 and 0.8, weights 0.4 and minus 0.2 and bias 0.1 gives a sum of 0.14; a step activation outputs 1." loading="lazy">
@@ -138,7 +138,7 @@ For A*, suppose a node has a cost so far of g = 5 and a straight-line estimate t
 - Choosing the neighbour with the smallest edge instead of the unvisited node with the smallest total distance.
 - Confusing supervised learning (labelled data, known answers) with unsupervised learning (no labels).
 - Describing back-propagation as passing inputs backwards. It passes the error backwards to adjust weights.
-- Forgetting that A* needs a heuristic, or giving an overestimating heuristic.
+- Forgetting that A\* needs a heuristic, or giving an overestimating heuristic.
 - Writing that AI "thinks" or "understands"; describe what it does with data.
 
 ## Exam technique
@@ -147,8 +147,8 @@ For a Dijkstra trace, lay out a table with a column for each node and cross out 
 
 ## Check your understanding
 
-1. Define a heuristic in A*. *An estimate of the remaining cost from a node to the goal, used with the cost so far to choose which node to expand.*
-2. State one difference between Dijkstra's algorithm and A*. *Dijkstra explores outwards by distance so far only; A* adds a heuristic estimate to head towards the goal.*
+1. Define a heuristic in A\*. *An estimate of the remaining cost from a node to the goal, used with the cost so far to choose which node to expand.*
+2. State one difference between Dijkstra's algorithm and A\*. *Dijkstra explores outwards by distance so far only; A\* adds a heuristic estimate to head towards the goal.*
 3. Describe supervised learning with an example. *It learns from labelled data so it can predict labels for new data, such as classifying emails as spam.*
 4. Give a use of reinforcement learning. *A game-playing program or a robot learning actions that earn rewards.*
 5. Name the three types of layer in a neural network. *Input, hidden and output.*
@@ -158,8 +158,8 @@ For a Dijkstra trace, lay out a table with a column for each node and cross out 
 
 ## Frequently asked questions
 
-**What is the difference between Dijkstra's algorithm and A*?**
-Dijkstra's algorithm explores outwards using only the distance so far. A* adds a heuristic estimate of the remaining cost, using f = g + h, so it heads towards one goal and usually examines fewer nodes.
+**What is the difference between Dijkstra's algorithm and A\*?**
+Dijkstra's algorithm explores outwards using only the distance so far. A\* adds a heuristic estimate of the remaining cost, using f = g + h, so it heads towards one goal and usually examines fewer nodes.
 
 **What is the difference between supervised and unsupervised learning?**
 Supervised learning trains on labelled data where each example has the correct answer, such as emails marked spam. Unsupervised learning uses unlabelled data and finds structure itself, such as clustering customers.

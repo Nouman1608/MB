@@ -90,7 +90,7 @@ Related: [binomial expansion study guide](/resources/edexcel-a-level-mathematics
 
 ## Answers
 
-**1.** Using n = −½ with x replaced by −2x: 1 + (−½)(−2x) + [(−½)(−3/2)/2](−2x)² + [(−½)(−3/2)(−5/2)/6](−2x)³ [1].
+**1.** Using n = −½ with x replaced by −2x: 1 + (−½)(−2x) + \[(−½)(−3/2)/2](−2x)² + \[(−½)(−3/2)(−5/2)/6](−2x)³ [1].
 
 = **1 + x** [1] **+ (3/2)x² + (5/2)x³** [1].
 
@@ -114,7 +114,7 @@ Coefficient of x² = 6 × (−4)² = **96** [1].
 
 **6.** Valid for |4x/3| < 1, so **|x| < 3/4** [1]. Since 0.8 > 0.75, x = 0.8 lies **outside the range of validity**, so the series does not converge there and cannot be used [1].
 
-**7. (a)** (1 − 4x)^(1/2) = 1 + (½)(−4x) + [(½)(−½)/2](−4x)² + [(½)(−½)(−3/2)/6](−4x)³ [1].
+**7. (a)** (1 − 4x)^(1/2) = 1 + (½)(−4x) + \[(½)(−½)/2](−4x)² + \[(½)(−½)(−3/2)/6](−4x)³ [1].
 
 = **1 − 2x − 2x² − 4x³** [2] (one mark for any two correct non-constant terms).
 
@@ -158,7 +158,7 @@ Then a = −2 ÷ (−½), so **a = 4** [1].
 
 **11. (a)** (2 − x)⁻² = 2⁻²(1 − x/2)⁻² = ¼(1 − x/2)⁻² [1].
 
-(1 − x/2)⁻² = 1 + (−2)(−x/2) + [(−2)(−3)/2](−x/2)² = 1 + x + (3/4)x² [1].
+(1 − x/2)⁻² = 1 + (−2)(−x/2) + \[(−2)(−3)/2](−x/2)² = 1 + x + (3/4)x² [1].
 
 So (2 − x)⁻² = 1/4 + x/4 + (3/16)x² [1].
 

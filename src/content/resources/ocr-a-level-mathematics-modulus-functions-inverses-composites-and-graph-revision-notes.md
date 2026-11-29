@@ -31,11 +31,11 @@ Stage 1 content is common with AS (H230). Stage 2 content is A Level only. Only 
 
 | Fact | Detail |
 |---|---|
-| Definition | |x| = x if x ≥ 0; |x| = −x if x < 0 |
-| Two moduli | |p| = |q| gives p² = q² |
-| Less than | |x − c| < d means c − d < x < c + d |
-| Greater than | |x − c| > d means x < c − d or x > c + d |
-| Graph | y = |ax + b|: V shape, vertex on the x-axis at x = −b/a, y-intercept |b| |
+| Definition | \|x\| = x if x ≥ 0; \|x\| = −x if x < 0 |
+| Two moduli | \|p\| = \|q\| gives p² = q² |
+| Less than | \|x − c\| < d means c − d < x < c + d |
+| Greater than | \|x − c\| > d means x < c − d or x > c + d |
+| Graph | y = \|ax + b\|: V shape, vertex on the x-axis at x = −b/a, y-intercept \|b\| |
 
 **Method: equation |linear| = linear.**
 1. Write two cases: inside = right side, and −(inside) = right side.
