@@ -48,7 +48,7 @@ Short on time? This page is the recap. For explanations, Figure 1 and the worked
 | ΔU = Q + W | all in J; Q > 0 into gas; W > 0 when work is done on the gas | link heating, work and internal energy |
 | W = −PΔV | P in Pa, V in m³ | find work on the gas at constant (or average) pressure |
 | U = (3/2)nRT = (3/2)PV | R = 8.31 J/(mol·K), T in K | find U or ΔU for an ideal monatomic gas |
-| ΔU_cycle = 0, Q_net = −W_net | |W_net| = enclosed area | analyse a closed cycle |
+| ΔU_cycle = 0, Q_net = −W_net | \|W_net\| = enclosed area | analyse a closed cycle |
 
 | Process | Condition | First law becomes |
 |---|---|---|

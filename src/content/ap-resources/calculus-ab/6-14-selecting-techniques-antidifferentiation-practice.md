@@ -137,9 +137,9 @@ For each integral, state the signal you see and the technique you will use, then
 
 | Point | What earns it |
 |---|---|
-| 1 | (a) Splits the fraction into powers and integrates all three terms correctly, including ln|x| |
+| 1 | (a) Splits the fraction into powers and integrates all three terms correctly, including ln\|x\| |
 | 1 | (b) Names substitution with u = eˣ + 3 and obtains ln(eˣ + 3) + C |
-| 1 | (c) Divides first and obtains x²/2 + x − ln|x + 1| + C |
+| 1 | (c) Divides first and obtains x²/2 + x − ln\|x + 1\| + C |
 | 1 | (d) Differentiates and shows the result simplifies to the original integrand |
 
 Acceptable alternative for (c): substitute w = x + 1 so x² + 2x = w² − 1, then ∫ (w − 1/w) dw = w²/2 − ln|w| + C. This differs from the answer above only by a constant. Omitting + C throughout costs one point in total (take it from (a)), not one per part.

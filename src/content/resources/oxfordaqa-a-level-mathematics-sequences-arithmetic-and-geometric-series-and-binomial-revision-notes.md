@@ -52,7 +52,7 @@ Check your formulae booklet to see which of these it gives, but know them all.
 | Rule | Add the common difference d | Multiply by the common ratio r |
 | Test | Differences are equal | Ratios are equal |
 | nth term | a + (n − 1)d | a rⁿ⁻¹ |
-| Sum to infinity | Never exists (unless every term is 0) | Exists only if |r| < 1 |
+| Sum to infinity | Never exists (unless every term is 0) | Exists only if \|r\| < 1 |
 
 A sequence is the list of terms. A series is the sum of the terms. Σ notation describes a series.
 
@@ -64,7 +64,7 @@ A sequence is the list of terms. A series is the sum of the terms. Σ notation d
 | x(n+1) in terms of x(n) | Repeated substitution; L = f(L) for a limit |
 | A constant difference | Arithmetic formulae |
 | A constant ratio | Geometric formulae |
-| "Sum to infinity" or "converges" | |r| < 1, then a/(1 − r) |
+| "Sum to infinity" or "converges" | \|r\| < 1, then a/(1 − r) |
 | A bracket raised to a small power | Pascal's triangle |
 | A bracket raised to a larger power, or one coefficient | nCr |
 

@@ -51,7 +51,7 @@ reviewedDate: 2026-11-08
 
 ## From one mean to two
 
-In Topic 4.2 you estimated one population mean with x̄ ± t* (s/√n). Many questions compare two groups instead. Do parcels from one depot take longer to arrive than parcels from another? Does a new fertiliser grow heavier plants than the standard one?
+In Topic 4.2 you estimated one population mean with x̄ ± t\* (s/√n). Many questions compare two groups instead. Do parcels from one depot take longer to arrive than parcels from another? Does a new fertiliser grow heavier plants than the standard one?
 
 To answer, you take a sample from each group and compare the sample means. The difference x̄₁ − x̄₂ is your best single estimate of the true difference μ₁ − μ₂. But another pair of samples would give a different difference. In Topic 4.6 you saw how much x̄₁ − x̄₂ varies from sample to sample. Now you turn that knowledge into a confidence interval: a range of plausible values for μ₁ − μ₂.
 
@@ -103,15 +103,15 @@ Two common slips: mixing up the randomization and 10% conditions, and checking o
 
 Variances add, not standard deviations. Square each s, divide by its own n, add, then take one square root.
 
-**Critical value t\*:** for a C% interval, t* cuts off the central C% of a t-distribution. The degrees of freedom (df) for two samples come from a long formula that technology applies for you. The value is usually not a whole number. It always lies in this range:
+**Critical value t\*:** for a C% interval, t\* cuts off the central C% of a t-distribution. The degrees of freedom (df) for two samples come from a long formula that technology applies for you. The value is usually not a whole number. It always lies in this range:
 
 **smaller of (n₁ − 1, n₂ − 1) ≤ df ≤ n₁ + n₂ − 2**
 
-If you cannot use technology for df, use the **smaller of n₁ − 1 and n₂ − 1**. This conservative df gives a slightly larger t* and so a slightly wider interval. It never claims more precision than the data support.
+If you cannot use technology for df, use the **smaller of n₁ − 1 and n₂ − 1**. This conservative df gives a slightly larger t\* and so a slightly wider interval. It never claims more precision than the data support.
 
-**Margin of error:** t* × SE. **Interval:**
+**Margin of error:** t\* × SE. **Interval:**
 
-**(x̄₁ − x̄₂) ± t* √(s₁²/n₁ + s₂²/n₂)**
+**(x̄₁ − x̄₂) ± t\* √(s₁²/n₁ + s₂²/n₂)**
 
 On a graphing calculator, use the two-sample t-interval function and choose **not** to pool. Pooling assumes the two population standard deviations are equal, which the course does not assume.
 
@@ -139,11 +139,11 @@ On a graphing calculator, use the two-sample t-interval function and choose **no
 1. Point estimate: 26.4 − 22.9 = **3.5 hours**.
 2. Variance terms: 6.8²/40 = 1.1560 and 5.1²/35 = 0.7431. Sum = 1.8991.
 3. SE = √1.8991 = **1.3781 hours**.
-4. Technology gives df = 71.41 (between 34 and 73, as expected) and t* = **1.9937**.
+4. Technology gives df = 71.41 (between 34 and 73, as expected) and t\* = **1.9937**.
 5. Margin of error = 1.9937 × 1.3781 = **2.7476 hours**.
 6. Interval: 3.5 ± 2.7476 = **(0.75, 6.25) hours**.
 
-**Check.** With the conservative df = 34, t* = 2.0322, the margin of error is 2.8006 hours and the interval is (0.70, 6.30) hours: slightly wider, as expected. The point estimate 3.5 sits exactly in the middle of the interval.
+**Check.** With the conservative df = 34, t\* = 2.0322, the margin of error is 2.8006 hours and the interval is (0.70, 6.30) hours: slightly wider, as expected. The point estimate 3.5 sits exactly in the middle of the interval.
 
 <figure>
 <svg viewBox="0 0 640 170" role="img" aria-labelledby="anat-title anat-desc" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif">
@@ -229,11 +229,11 @@ What the interval tells you about the claim "North is slower" is the job of Topi
 1. Means: x̄_new = 514 ÷ 10 = 51.4 g; x̄_std = 450 ÷ 10 = 45.0 g. Point estimate = **6.4 g**.
 2. Standard deviations (calculator, Sx): s_new = 4.326 g; s_std = 4.082 g.
 3. Variance terms (using the unrounded s values): s_new²/10 = 1.8711 and s_std²/10 = 1.6667. SE = √3.5378 = **1.8809 g**.
-4. Technology: df = 17.94 (between 9 and 18), t* for 90% = **1.7344**.
+4. Technology: df = 17.94 (between 9 and 18), t\* for 90% = **1.7344**.
 5. Margin of error = 1.7344 × 1.8809 = **3.2622 g**.
 6. Interval: 6.4 ± 3.2622 = **(3.14, 9.66) grams**.
 
-**Check.** With the conservative df = 9, t* = 1.8331 and the interval is (2.95, 9.85) g. Because this was a randomized experiment, the parameter is about the two **treatments**, for plants like these, not about a wider population of basil.
+**Check.** With the conservative df = 9, t\* = 1.8331 and the interval is (2.95, 9.85) g. Because this was a randomized experiment, the parameter is about the two **treatments**, for plants like these, not about a wider population of basil.
 
 ## Worked example 3: which procedure?
 

@@ -129,7 +129,7 @@ A linear transformation does both steps: multiply by b, then add a. The order ma
 | Quantity | Rule for y = a + bx |
 |---|---|
 | Mean | ȳ = a + b x̄ |
-| Standard deviation | |b| × (sd of x) |
+| Standard deviation | \|b\| × (sd of x) |
 | Variance | b² × (variance of x) |
 
 The constant a appears in the mean rule only. It never touches the standard deviation.

@@ -56,8 +56,8 @@ Suppose every value x is changed to y = ax + b. This is called **coding**.
 | Change | New mean | New standard deviation |
 |---|---|---|
 | Add b | x̄ + b | σ (unchanged) |
-| Multiply by a | a × x̄ | |a| × σ |
-| Both: y = ax + b | a × x̄ + b | |a| × σ |
+| Multiply by a | a × x̄ | \|a\| × σ |
+| Both: y = ax + b | a × x̄ + b | \|a\| × σ |
 
 The standard deviation never takes b into account, and it is never negative. If a = −2, the spread is multiplied by 2, not −2.
 
@@ -90,7 +90,7 @@ The median is one value in the ordered list, so it is changed in exactly the sam
 |---|---|---|
 | Add b | median + b | IQR (unchanged) |
 | Multiply by a (a > 0) | a × median | a × IQR |
-| y = ax + b | a × median + b | |a| × IQR |
+| y = ax + b | a × median + b | \|a\| × IQR |
 
 **Negative multipliers need care.** If a is negative, the order of the data reverses. The old upper quartile becomes the new lower quartile. The median still follows y = ax + b, but the IQR is multiplied by |a|.
 
