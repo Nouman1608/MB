@@ -82,6 +82,9 @@ export interface NavCopy {
   dir: 'rtl' | 'ltr';
   reviewBanner: string;
   skipToContent: string;
+  /** D-553 -- accessible names for the phone/tablet menu button in LocaleLayout. */
+  menuOpenLabel: string;
+  menuCloseLabel: string;
   languageLabel: string;
   englishLabel: string;
   homeLabel: string;
@@ -113,6 +116,8 @@ export const NAV_COPY: Record<LocaleCode, NavCopy> = {
     htmlLang: 'ar', dir: 'rtl',
     reviewBanner: 'تمت ترجمة هذه الصفحة بمساعدة الذكاء الاصطناعي وهي في انتظار مراجعة فريق مارلبريدج. إذا كان هناك ما يحتاج إلى توضيح، يُرجى التواصل معنا باللغة الإنجليزية.',
     skipToContent: 'الانتقال إلى المحتوى',
+    menuOpenLabel: 'فتح القائمة',
+    menuCloseLabel: 'إغلاق القائمة',
     languageLabel: 'اللغة',
     englishLabel: 'English',
     homeLabel: 'الرئيسية',
@@ -200,6 +205,8 @@ export const NAV_COPY: Record<LocaleCode, NavCopy> = {
     htmlLang: 'ur', dir: 'rtl',
     reviewBanner: 'اس صفحے کا ترجمہ AI کی مدد سے کیا گیا ہے اور یہ مارل برج ٹیم کے جائزے کا منتظر ہے۔ اگر کچھ واضح نہ ہو تو براہ کرم ہم سے انگریزی میں رابطہ کریں۔',
     skipToContent: 'مواد پر جائیں',
+    menuOpenLabel: 'مینو کھولیں',
+    menuCloseLabel: 'مینو بند کریں',
     languageLabel: 'زبان',
     englishLabel: 'English',
     homeLabel: 'ہوم',
@@ -288,6 +295,8 @@ export const NAV_COPY: Record<LocaleCode, NavCopy> = {
     htmlLang: 'bn', dir: 'ltr',
     reviewBanner: 'এই পৃষ্ঠাটি AI-সহায়তায় অনুবাদ করা হয়েছে এবং মার্লব্রিজ টিমের পর্যালোচনার অপেক্ষায় রয়েছে। কিছু অস্পষ্ট মনে হলে অনুগ্রহ করে ইংরেজিতে আমাদের সাথে যোগাযোগ করুন।',
     skipToContent: 'মূল বিষয়বস্তুতে যান',
+    menuOpenLabel: 'মেনু খুলুন',
+    menuCloseLabel: 'মেনু বন্ধ করুন',
     languageLabel: 'ভাষা',
     englishLabel: 'English',
     homeLabel: 'হোম',

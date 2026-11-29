@@ -20,6 +20,8 @@
  */
 import '../styles/global.css';
 import '../styles/fonts.css';
+// D-553 -- Nastaliq face and Urdu line heights, scoped to html[lang="ur"].
+import '../styles/urdu.css';
 import ConsentAnalytics from '../components/analytics/ConsentAnalytics.astro';
 import { site } from '../data/site';
 import { NAV_COPY, type LocaleCode } from '../i18n/nav';
@@ -68,6 +70,17 @@ const switcherLinks: { code: string; label: string; href: string }[] = [
   ...TRANSLATED_LOCALES.map((code) => ({ code, label: localeLabels[code], href: localePath(code, translationKey) })),
 ];
 
+/**
+ * D-553 -- where the inline desktop nav takes over from the menu button.
+ * Nastaliq words are wider and need taller lines, so the eight Urdu links
+ * wrap onto two rows inside the 80px header at 1024px; they fit on one row
+ * from 1280px. Arabic and Bengali keep 1024px. Full class names, so Tailwind
+ * finds them in this file.
+ */
+const desktopNav = locale === 'ur'
+  ? { show: 'xl:flex', hide: 'xl:hidden', fromPx: 1280 }
+  : { show: 'lg:flex', hide: 'lg:hidden', fromPx: 1024 };
+
 const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
 ---
 <!doctype html>
@@ -111,6 +124,8 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
     <meta name="twitter:image" content={absoluteUrl(site.ogImage)} />
     <meta name="twitter:image:alt" content={site.name} />
     <link rel="preload" href="/fonts/public-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin />
+    {/* D-553 -- nearly every word on an Urdu page is set in this face, so it is fetched early. */}
+    {locale === 'ur' && <link rel="preload" href="/fonts/noto-nastaliq-urdu-arabic-var.woff2" as="font" type="font/woff2" crossorigin />}
     <script type="application/ld+json" is:inline set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': jsonLd })} />
   </head>
   <body class="bg-ivory text-ink">
@@ -118,13 +133,15 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
 
     {/* D-443 -- the sticky header is one 64px row: logo and the trial button. Before, the trial
         button was hidden below 640px, and the 8 menu links wrapped into the sticky area (129px
-        tall on a phone). The menu links and, on phones, the language switcher now sit in a
-        row that scrolls away (see below). The button reuses nav.ctaTrial, so no new wording. */}
+        tall on a phone). The button reuses nav.ctaTrial, so no new wording.
+        D-553 -- below 1024px (1280px for Urdu, see desktopNav) the menu links (and, on phones, the language switcher) now open
+        from a menu button in that row, as on the English site, instead of a row of small
+        wrapping links under the header. The sticky row stays one 64px line. */}
     <header class="sticky top-0 z-50 border-b border-navy-rule bg-navy-800">
       <div class="mx-auto flex h-16 items-center justify-between gap-3 px-[var(--spacing-gutter)] max-w-[var(--container-site)] sm:gap-4 lg:h-20">
         {/* D-461: 44px touch height for the home link (it was 28px); the 64px row is unchanged. */}
         <a href={path} class="inline-flex min-h-11 shrink-0 items-center text-[17px] font-semibold text-ivory">Marlbridge</a>
-        <nav aria-label="Primary" class="hidden flex-wrap items-center gap-x-5 gap-y-1 text-[14.5px] lg:flex">
+        <nav aria-label="Primary" class={`hidden flex-wrap items-center gap-x-5 gap-y-1 text-[14.5px] ${desktopNav.show}`}>
           {nav.primaryNav.map((item) => (
             <a href={localePath(locale, item.key)} class="border-b border-transparent py-1 text-ivory hover:border-teal-500 hover:text-white">{item.label}</a>
           ))}
@@ -135,26 +152,44 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
               switcher stays in the header; on phones it moves to the row below. */}
           <nav aria-label={nav.languageLabel} class="hidden gap-2 text-[13.5px] sm:flex">
             {switcherLinks.map((l) => (
-              <a href={l.href} class={`inline-flex min-h-6 min-w-6 items-center justify-center px-1 ${l.href === path ? 'font-semibold text-white' : 'text-ivory/70 hover:text-white'}`}>{l.label}</a>
+              <a href={l.href} lang={l.code} hreflang={l.code} class={`inline-flex min-h-6 min-w-6 items-center justify-center px-1 ${l.href === path ? 'font-semibold text-white' : 'text-ivory/70 hover:text-white'}`}>{l.label}</a>
             ))}
           </nav>
+          <button
+            type="button"
+            id="locale-menu-toggle"
+            aria-label={nav.menuOpenLabel}
+            aria-expanded="false"
+            aria-controls="locale-menu"
+            data-label-open={nav.menuOpenLabel}
+            data-label-close={nav.menuCloseLabel}
+            data-desktop-from={desktopNav.fromPx}
+            class={`flex h-11 w-11 shrink-0 flex-col items-center justify-center gap-[5px] rounded-sm border border-navy-rule ${desktopNav.hide}`}
+          >
+            <span class="block h-[1.5px] w-[18px] bg-ivory"></span>
+            <span class="block h-[1.5px] w-[18px] bg-ivory"></span>
+          </button>
         </div>
       </div>
+      {/* Inside the sticky header so it opens where the button is, however far down the page.
+          Scrolls on its own when a short landscape screen cannot fit the whole list. */}
+      <div id="locale-menu" hidden class={`max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-navy-rule bg-navy-800 ${desktopNav.hide}`}>
+        <nav aria-label="Primary" class="mx-auto flex max-w-[var(--container-site)] flex-col px-[var(--spacing-gutter)] pb-6 pt-1">
+          {nav.primaryNav.map((item) => {
+            const href = localePath(locale, item.key);
+            return (
+              <a href={href} aria-current={href === path ? 'page' : undefined} class={`border-b border-navy-rule py-3 text-[19px] font-semibold ${href === path ? 'text-white' : 'text-ivory'} hover:text-white`}>{item.label}</a>
+            );
+          })}
+        </nav>
+        {/* From 640px the switcher is already in the header row. */}
+        <nav aria-label={nav.languageLabel} class="mx-auto flex max-w-[var(--container-site)] flex-wrap gap-x-2 gap-y-1 px-[var(--spacing-gutter)] pb-6 text-[15px] sm:hidden">
+          {switcherLinks.map((l) => (
+            <a href={l.href} lang={l.code} hreflang={l.code} aria-current={l.href === path ? 'page' : undefined} class={`inline-flex min-h-11 items-center rounded-sm px-3 ${l.href === path ? 'bg-navy-700 font-semibold text-white' : 'text-ivory/80 hover:text-white'}`}>{l.label}</a>
+          ))}
+        </nav>
+      </div>
     </header>
-    {/* Compact menu row for phones and tablets (the desktop <nav> above is hidden below lg).
-        Outside the sticky header on purpose, so it scrolls away. */}
-    <div class="border-b border-navy-rule bg-navy-800 px-[var(--spacing-gutter)] py-2 lg:hidden">
-      <nav aria-label="Primary" class="flex flex-wrap gap-x-4 gap-y-1 text-[13px]">
-        {nav.primaryNav.map((item) => (
-          <a href={localePath(locale, item.key)} class="text-ivory/80 hover:text-white">{item.label}</a>
-        ))}
-      </nav>
-      <nav aria-label={nav.languageLabel} class="mt-2 flex flex-wrap gap-x-3 gap-y-1 border-t border-navy-rule pt-2 text-[13.5px] sm:hidden">
-        {switcherLinks.map((l) => (
-          <a href={l.href} class={`inline-flex min-h-8 items-center px-1 ${l.href === path ? 'font-semibold text-white' : 'text-ivory/70 hover:text-white'}`}>{l.label}</a>
-        ))}
-      </nav>
-    </div>
 
     <div role="note" class="border-b border-[#E3BDBD] bg-[#FBF2F2] px-[var(--spacing-gutter)] py-3 text-center text-[13.5px] text-[#7A3B3B]">
       {nav.reviewBanner}
@@ -221,5 +256,34 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
     </footer>
     {/* Audit 3 item 17/19 -- banner text and cookie-policy link in this page's language. */}
     <ConsentAnalytics locale={locale} />
+    {/* D-553 -- same behaviour as the English menu (MobileMenu.astro): Escape closes and
+        returns focus to the button, Tab from the last link comes back to the button, and
+        the menu closes when the window widens to the desktop nav. Labels come from
+        NAV_COPY so screen readers hear them in the page's language. */}
+    <script>
+      const btn = document.getElementById('locale-menu-toggle');
+      const menu = document.getElementById('locale-menu');
+      if (btn && menu) {
+        const setOpen = (open: boolean) => {
+          menu.hidden = !open;
+          btn.setAttribute('aria-expanded', String(open));
+          btn.setAttribute('aria-label', (open ? btn.dataset.labelClose : btn.dataset.labelOpen) ?? '');
+        };
+        btn.addEventListener('click', () => setOpen(menu.hidden));
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && !menu.hidden) { setOpen(false); btn.focus(); }
+        });
+        menu.addEventListener('keydown', (e) => {
+          if (e.key !== 'Tab') return;
+          const items = menu.querySelectorAll<HTMLElement>('a');
+          if (!items.length) return;
+          const first = items[0], last = items[items.length - 1];
+          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); btn.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); btn.focus(); }
+        });
+        const desktopFrom = Number(btn.dataset.desktopFrom) || 1024;
+        window.addEventListener('resize', () => { if (window.innerWidth >= desktopFrom) setOpen(false); });
+      }
+    </script>
   </body>
 </html>
