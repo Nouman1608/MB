@@ -121,7 +121,7 @@ const faqs = faqTemplates[locale]();
         </thead>
         <tbody>
           {REGION_PRICING.map((r) => (
-            <tr class="border-b border-[#E7E1D4]">
+            <tr class="border-b border-rule">
               <td class="px-3 py-2 text-ink">{rn(r.region)}</td>
               <td class="px-3 py-2 text-ink-mute">{formatFee(r.igcse, r.currency)} {r.currency} <span class="text-label">{T.perSubjectMonth}</span></td>
               <td class="px-3 py-2 text-ink-mute">{formatFee(r.aLevel, r.currency)} {r.currency} <span class="text-label">{T.perSubjectMonth}</span></td>
@@ -153,7 +153,7 @@ const faqs = faqTemplates[locale]();
         </thead>
         <tbody>
           {ONE_TO_ONE_PRICING.map((r) => (
-            <tr class="border-b border-[#E7E1D4]">
+            <tr class="border-b border-rule">
               <td class="px-3 py-2 text-ink">{rn(r.region)}</td>
               <td class="px-3 py-2 text-ink-mute">{formatFee(r.igcse, r.currency)} {r.currency} <span class="text-label">{T.perClass}</span></td>
               <td class="px-3 py-2 text-ink-mute">{formatFee(r.aLevel, r.currency)} {r.currency} <span class="text-label">{T.perClass}</span></td>

@@ -179,7 +179,7 @@ function init(d: Data): void {
     for (const [slug, t] of sorted) {
       const ratio = t.awarded / t.max;
       const status = ratio >= 1 ? 'Full marks on this question' : ratio >= 0.5 ? 'Some gaps — practise this' : 'Needs practice';
-      const cls = ratio >= 1 ? 'bg-[#e6f4ea] text-[#1e5b33]' : ratio >= 0.5 ? 'bg-[#fff4d6] text-[#6b4b00]' : 'bg-[#fbe9e7] text-[#9a3412]';
+      const cls = ratio >= 1 ? 'bg-success-100 text-success' : ratio >= 0.5 ? 'bg-gold-100 text-gold-600' : 'bg-error-100 text-error';
       const li = el('li', 'm-0 rounded-sm border border-rule bg-white p-4');
       const head = el('div', 'flex flex-wrap items-center justify-between gap-2');
       head.append(el('span', 'text-small font-semibold text-navy-800', t.name));

@@ -167,7 +167,7 @@ const ISSUE_TYPES = [
 
       if (result.ok) {
         status.textContent = STRINGS.success;
-        status.className = 'sm:col-span-2 mt-2 rounded-sm border border-[#B9D3C6] bg-[#F1F7F4] p-4 text-small text-success';
+        status.className = 'sm:col-span-2 mt-2 rounded-sm border border-success-200 bg-success-50 p-4 text-small text-success';
         // A plain, non-key GA4 custom event -- NOT generate_lead (a
         // correction report is not a sales lead) and not starred as a key
         // event, matching this repo's practice of only starring a key
@@ -176,7 +176,7 @@ const ISSUE_TYPES = [
         form.reset();
       } else {
         status.textContent = result.message ?? STRINGS.genericError;
-        status.className = 'sm:col-span-2 mt-2 rounded-sm border border-[#E3BDBD] bg-[#FBF2F2] p-4 text-small text-error';
+        status.className = 'sm:col-span-2 mt-2 rounded-sm border border-error-200 bg-error-50 p-4 text-small text-error';
       }
     });
   });

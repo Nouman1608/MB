@@ -32,12 +32,18 @@
   --color-teal-600: #127F79;
   --color-teal-700: #0C6964;   /* accent text, primary buttons */
   --color-teal-800: #0A524F;
-  --color-gold-600: #7A5E10;   /* gold TEXT on light -- AA (white 6.1:1) */
+  --color-navy-50: #E8EEF7;    /* D-556: pale navy chip (revision planner "learn") */
+  --color-gold-600: #7A5E10;   /* gold TEXT on light -- AA (white 6.1:1, gold-100 5.6:1) */
   --color-gold-500: #E0AE2E;   /* highlight: trial CTA, marks on navy */
   --color-gold-400: #EDC253;
-  --color-learn-50: #EDF7F6;
+  --color-gold-200: #E4D7A8;   /* D-556: notice border */
+  --color-gold-100: #FFF4D6;   /* D-556: notice and "partly right" chip background */
+  --color-gold-50: #FFF8E6;    /* D-556: pale notice panel */
+  /* D-556: learn-50 and learn-700 were copies of teal-50 and teal-700 and could
+     drift apart unnoticed; they now point at teal. learn-200 has no teal twin. */
+  --color-learn-50: var(--color-teal-50);
   --color-learn-200: #B9E1DC;
-  --color-learn-700: #0C6964;
+  --color-learn-700: var(--color-teal-700);
   --color-revise-50: #FFF5E0;
   --color-revise-200: #F3D69B;
   --color-revise-700: #8A5300;
@@ -49,8 +55,15 @@
   --color-ink-mute: #4C5A6B;
   --color-on-navy: #C9D4E2;
   --color-on-navy-mute: #A3B3C8;
-  --color-success: #176B4D;
-  --color-error: #A33A3A;
+  --color-success: #176B4D;    /* on success-100 5.7:1 */
+  --color-success-200: #B9D3C6; /* D-556: success alert border */
+  --color-success-100: #E6F4EA; /* D-556: "correct" / "secure" chip */
+  --color-success-50: #F1F7F4;  /* D-556: success alert background */
+  --color-error: #A33A3A;      /* on error-50 5.9:1, on error-100 5.6:1 */
+  --color-error-200: #E3BDBD;  /* D-556: error alert border */
+  --color-error-100: #FBE9E7;  /* D-556: "needs practice" chip */
+  --color-error-50: #FBF2F2;   /* D-556: error alert background */
+  --color-whatsapp: #25D366;   /* D-556: WhatsApp's own brand green, for its button and links */
 
   /* Two families: Bricolage Grotesque for headings and display, Public Sans
      for reading and UI. --font-mono now points at Public Sans with tabular
@@ -252,5 +265,5 @@
 /* Lesson figures (topic diagrams). Images are hosted on img.marlbridge.com. */
 .topic-figure { margin: 2rem 0; }
 .topic-figure img { display: block; width: 100%; height: auto; background: #fff; border: 1px solid rgba(0, 0, 0, 0.12); border-radius: 8px; }
-.topic-figure figcaption { margin-top: 0.5rem; font-size: 0.9rem; line-height: 1.5; color: #475467; }
+.topic-figure figcaption { margin-top: 0.5rem; font-size: 0.9rem; line-height: 1.5; color: var(--color-ink-mute); }
 .topic-figure .figure-draft-note { display: block; margin-top: 0.25rem; font-style: italic; }

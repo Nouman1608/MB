@@ -125,7 +125,7 @@ const labelCls = 'text-small font-medium text-ink';
       the link at its foot. The same option is offered before the fields. */}
   <p class="m-0 text-small text-ink-mute">
     Takes about a minute. Fields marked <span class="text-error">*</span> are required. Prefer to talk first?{' '}
-    <a href={waHref} target="_blank" rel="noopener noreferrer" data-trial-whatsapp data-wa-position="top" class="font-medium text-navy-800 underline decoration-[#25D366] underline-offset-4">Message us on WhatsApp</a>.
+    <a href={waHref} target="_blank" rel="noopener noreferrer" data-trial-whatsapp data-wa-position="top" class="font-medium text-navy-800 underline decoration-whatsapp underline-offset-4">Message us on WhatsApp</a>.
   </p>
 
   {/* D-330: a teacher preference from ?teacher= is shown and can be removed.
@@ -227,13 +227,13 @@ const labelCls = 'text-small font-medium text-ink';
     <p class="m-0 text-small text-ink-mute">We match you with a specialist teacher and confirm a time with you. We set the time in the time zone of the country you enter above; if your country has more than one time zone, tell us which in the message. By sending, you agree to our <a href="/legal/privacy/" class="underline decoration-teal-500 underline-offset-2">Privacy Policy</a>; we use your details only to respond.</p>
     <div class="flex flex-wrap items-center gap-4">
       <button type="submit" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-small font-medium text-ivory transition-colors hover:bg-navy-700 disabled:opacity-60">Request my free trial class</button>
-      <a href={waHref} target="_blank" rel="noopener noreferrer" data-trial-whatsapp class="inline-flex min-h-11 items-center gap-2 text-small font-medium text-navy-800 underline decoration-[#25D366] underline-offset-4">Prefer WhatsApp? Message us</a>
+      <a href={waHref} target="_blank" rel="noopener noreferrer" data-trial-whatsapp class="inline-flex min-h-11 items-center gap-2 text-small font-medium text-navy-800 underline decoration-whatsapp underline-offset-4">Prefer WhatsApp? Message us</a>
     </div>
     <p class="m-0 text-label text-ink-mute">Or email <a href={`mailto:${FALLBACK_EMAIL}`} class="underline decoration-teal-500 underline-offset-2">{FALLBACK_EMAIL}</a>. The WhatsApp message names only this page (and the course, if you came from a course page); add your details in the chat if you wish.</p>
   </div>
   <div data-form-status role="status" aria-live="polite"></div>
   {/* D-330: shown only after the server has accepted the request (result.ok). */}
-  <section data-trial-success hidden tabindex="-1" aria-labelledby="trial-success-heading" class="rounded-sm border border-[#B9D3C6] bg-[#F1F7F4] p-[clamp(18px,2.4vw,28px)] text-small leading-relaxed text-ink">
+  <section data-trial-success hidden tabindex="-1" aria-labelledby="trial-success-heading" class="rounded-sm border border-success-200 bg-success-50 p-[clamp(18px,2.4vw,28px)] text-small leading-relaxed text-ink">
     <h2 id="trial-success-heading" class="m-0 text-large font-semibold text-navy-800">Request received</h2>
     <p class="m-0 mt-2"><strong>Thank you — we're on it.</strong> {PRICING_TERMS.enquiryResponse.summary}</p>
     <dl data-trial-summary class="m-0 mt-4 grid gap-2 sm:grid-cols-[minmax(170px,auto)_1fr] sm:gap-x-4"></dl>
@@ -245,7 +245,7 @@ const labelCls = 'text-small font-medium text-ink';
       <li>The trial class is free, with no obligation to continue.</li>
     </ol>
     <p data-trial-ack class="m-0 mt-4"></p>
-    <p class="m-0 mt-3">Made a mistake, or need to add something? Email <a href={`mailto:${FALLBACK_EMAIL}`} class="underline decoration-teal-500 underline-offset-2">{FALLBACK_EMAIL}</a> or <a href={waHref} target="_blank" rel="noopener noreferrer" data-trial-whatsapp-success class="underline decoration-[#25D366] underline-offset-2">message us on WhatsApp</a>.</p>
+    <p class="m-0 mt-3">Made a mistake, or need to add something? Email <a href={`mailto:${FALLBACK_EMAIL}`} class="underline decoration-teal-500 underline-offset-2">{FALLBACK_EMAIL}</a> or <a href={waHref} target="_blank" rel="noopener noreferrer" data-trial-whatsapp-success class="underline decoration-whatsapp underline-offset-2">message us on WhatsApp</a>.</p>
     <p data-trial-next class="m-0 mt-3"></p>
   </section>
 </form>
@@ -538,7 +538,7 @@ const labelCls = 'text-small font-medium text-ink';
       button.disabled = false;
       track('trial_form_error', { stage: 'server', fields: result.errors ? Object.keys(result.errors).join(',') : 'send_failed' });
       if (result.errors) for (const [k, m] of Object.entries(result.errors)) setError(k, m);
-      status.className = 'rounded-sm border border-[#E3BDBD] bg-[#FBF2F2] p-4 text-small text-error';
+      status.className = 'rounded-sm border border-error-200 bg-error-50 p-4 text-small text-error';
       status.textContent = `${result.message ?? 'Your request could not be sent.'} Everything you typed is still here. You can also email ${'hello@marlbridge.com'} or use WhatsApp.`;
       // D-330: a Turnstile token is single-use, so a retry needs a fresh one.
       try { (window as unknown as { turnstile?: { reset: () => void } }).turnstile?.reset(); } catch { /* widget not loaded */ }

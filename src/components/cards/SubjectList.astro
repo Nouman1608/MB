@@ -16,7 +16,7 @@ const { subjects, counts } = Astro.props;
         <span class="flex min-w-0 items-baseline gap-2.5">
           <span class="font-display text-title tracking-[-0.01em] font-semibold leading-[1.333]">{subject.data.title}</span>
           {counts && counts[subject.id] > 0 && (
-            <span class="shrink-0 whitespace-nowrap rounded-sm border border-[#E4D7A8] bg-[#FBF7EA] px-1.5 py-0.5 mb-label text-teal-700">
+            <span class="shrink-0 whitespace-nowrap rounded-sm border border-gold-200 bg-gold-50 px-1.5 py-0.5 mb-label text-teal-700">
               {counts[subject.id]} {counts[subject.id] === 1 ? 'resource' : 'resources'}
             </span>
           )}

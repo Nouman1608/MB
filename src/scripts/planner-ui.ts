@@ -353,10 +353,10 @@ function init(): void {
   /* ---------- rendering the plan ---------- */
 
   const KIND_CLASS: Record<string, string> = {
-    learn: 'bg-[#E8EEF7] text-navy-800',
-    practice: 'bg-[#fff4d6] text-[#6b4b00]',
-    review: 'bg-[#e6f4ea] text-[#1e5b33]',
-    mixed: 'bg-[#f3e8f7] text-[#5b2a6b]',
+    learn: 'bg-navy-50 text-navy-800',
+    practice: 'bg-gold-100 text-gold-600',
+    review: 'bg-success-100 text-success',
+    mixed: 'bg-practise-50 text-practise-700',
     catchup: 'bg-ivory text-ink-mute',
   };
 
