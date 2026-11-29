@@ -1,14 +1,16 @@
 ---
 import Container from '../layout/Container.astro';
+// D-551 (owner, 29 Nov 2026): a short pitch and a link to the register-interest
+// form on /schools/. No partnership, school count or other claim.
 ---
 <section aria-labelledby="schools-heading" class="border-t border-rule bg-ivory py-[clamp(36px,4.5vw,56px)]">
   <Container>
     <div class="flex flex-wrap items-baseline justify-between gap-x-10 gap-y-4">
       <h2 id="schools-heading" class="m-0 shrink-0 mb-eyebrow text-teal-700">For Schools</h2>
       <p class="m-0 max-w-[66ch] flex-1 basis-[30ch] text-[16.5px] leading-[1.6] text-ink-mute">
-        Marlbridge shares its academic resources with schools and teachers. Partnership work in curriculum support and teacher development is in development — tell us what your school needs.
+        Need exam-year revision classes, cover for a subject, online classes for a cohort or a licence for our study resources? Tell us what your school needs and we'll get back to you within two working days.
       </p>
-      <a href="/schools/" class="shrink-0 border-b border-gold-500 pb-1 text-[15px] font-medium text-navy-800 hover:text-teal-700">Talk to us</a>
+      <a href="/schools/#register-interest" class="inline-flex min-h-11 shrink-0 items-center justify-center rounded-sm bg-navy-800 px-6 py-3 text-[15px] font-medium text-ivory transition-colors hover:bg-navy-700">Register your school's interest</a>
     </div>
   </Container>
 </section>
