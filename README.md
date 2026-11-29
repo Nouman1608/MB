@@ -255,6 +255,12 @@ with allow-listed preselection from `?course=`, `?program=`, `?teacher=`, `?form
 D-292 "Subjects" box; D-293 every visible field compulsory, empty ones marked with a red *). Do not add
 fields to either form without recording a new decision-log entry.
 
+The English /schools/ page renders `EnquiryForm kind="schools"` (D-551): a register-interest form
+with school name, contact name, email and country (required), optional role and phone/WhatsApp
+(country code required when a number is given), "What does your school need?" checkboxes
+(`needs`, allow-listed in `SCHOOL_NEEDS`, joined by the handler) and an optional message; at least
+one box or a message is required. The translated schools pages keep the older `school` kind.
+
 `functions/api/subscribe.ts` (optional revision emails, double opt-in, hidden until configured —
 see `docs/growth/newsletter-setup.md`) and `functions/api/workshop-register.ts` (workshop
 registration with duplicate prevention) are routed in `src/worker/index.ts` (D-289).

@@ -12,7 +12,7 @@
  * never claims success on the client side; it only ever reports what the
  * server actually did.
  */
-export type EnquiryKind = 'student' | 'tutoring' | 'school' | 'trial' | 'correction';
+export type EnquiryKind = 'student' | 'tutoring' | 'school' | 'schools' | 'trial' | 'correction';
 
 export interface SubmitResult { ok: boolean; message?: string; errors?: Record<string, string>; /** D-330: trial only -- the family acknowledgement was accepted by the email provider. */ acknowledged?: boolean }
 
