@@ -34,6 +34,11 @@ These notes condense outcomes 1.1.1 and 1.1.2 of the Pearson Edexcel Internation
 - **Financial accounting**: statements of the whole business, mainly for external users, about past periods.
 - **Management accounting**: detailed internal information to plan and decide.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-role-and-purpose-of-accounting--01-record-analyse-communicate.webp" width="900" height="607" alt="Three stages: record (transactions entered in books of prime entry and the ledger, usually by a bookkeeper), analyse (balances summarised, adjusted and turned into totals, comparisons and ratios, usually by an accountant) and communicate (results presented in financial statements and reports). Bookkeeping is the recording stage; accounting includes it but goes further." loading="lazy">
+  <figcaption>Bookkeeping is the recording stage; accounting turns records into information.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
@@ -72,6 +77,11 @@ Conflict example: an owner wants high profit for a lender but low taxable profit
 | Time | Past | Past used to plan the future |
 | Format | Standard, IAS terms | Flexible |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-role-and-purpose-of-accounting--02-financial-vs-management.webp" width="900" height="649" alt="Comparison table of financial accounting and management accounting by main users, content, time focus, format and frequency. Financial accounting is mainly external, past periods, standard formats and usually annual; management accounting is internal, used to plan the future, in any helpful format and as often as managers need." loading="lazy">
+  <figcaption>Financial and management accounting compared.</figcaption>
+</figure>
+
 ## Limits of accounting information
 
 - Money measurement: skills, reputation and loyalty are not recorded.
@@ -82,6 +92,11 @@ Conflict example: an owner wants high profit for a lender but low taxable profit
 - Totals can hide problems in one part of the business.
 - Small businesses' statements may not be audited.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-role-and-purpose-of-accounting--03-useful-information.webp" width="900" height="647" alt="Five qualities of useful information: relevant, reliable, comparable, understandable and timely. Two trade-offs: timely against reliable, because quick figures contain more estimates; and reliable against relevant, because historic cost figures come from invoices but may be less relevant when prices have changed." loading="lazy">
+  <figcaption>Five qualities of useful information, and where they conflict.</figcaption>
+</figure>
+
 ## Management uses with a figure
 
 | Use | Example (invented figures) |
@@ -90,6 +105,11 @@ Conflict example: an owner wants high profit for a lender but low taxable profit
 | Control | Wages for the month were $14,600 against a planned $12,000; the $2,600 overspend is investigated |
 | Decision making | Hiring a van costs $7,200 a year; buying one for $24,000 with a 4-year life and $4,000 residual value costs $5,000 a year in depreciation, so buying raises profit by $2,200 a year |
 | Safeguarding assets | An inventory count shows $900 less than the records, prompting a check for theft or recording errors |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-role-and-purpose-of-accounting--04-buy-or-hire-van.webp" width="900" height="651" alt="Kestrel Crafts hire charge of 7,200 dollars a year compared with annual depreciation of 5,000 dollars if a 24,000 dollar van with residual value 4,000 and life 4 years is bought, so buying improves profit by 2,200 a year. Cash use, breakdown risk and flexibility are not settled by the figures." loading="lazy">
+  <figcaption>The figures favour buying by $2,200 a year, but do not settle the decision.</figcaption>
+</figure>
 
 ## Building an evaluation
 

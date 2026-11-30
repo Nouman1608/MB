@@ -54,6 +54,11 @@ A trial balance lists **balances**, not transactions, so every account is balanc
 
 Receipts total 10,370 and payments total 11,040, so payments exceed receipts by 670. The balance b/d sits on the **credit** side: the business has an overdraft of 670 and it goes in the credit column. Reading the side wrongly is the most common reason a bank balance ends up in the wrong column.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-trial-balance--01-bank-account-to-column.webp" width="900" height="585" alt="The bank account of Corrin Print for March 2026. Debits: balance b/d 2,640, trade receivables 6,310, revenue 1,420 and balance c/d 670; credits: trade payables 4,980, wages 3,750, drawings 900 and rent 1,410; each side totals 11,040. The balance b/d of 670 sits on the credit side, an overdraft, so it goes in the credit column of the trial balance." loading="lazy">
+  <figcaption>The side of the balance b/d decides the trial balance column.</figcaption>
+</figure>
+
 ## Step 2: put each balance in the right column
 
 The rule comes from double entry: a debit balance is an asset, an expense or drawings; a credit balance is a liability, income or capital. The items below cause most of the errors.
@@ -69,6 +74,11 @@ The rule comes from double entry: a debit balance is an asset, an expense or dra
 | Bank overdraft | Credit | Money owed to the bank |
 | Opening inventory | Debit | An asset brought forward from last year |
 | Closing inventory | Not in the trial balance | Recorded only when the financial statements are prepared, so it is usually given as a note below the trial balance |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-trial-balance--02-column-rules.webp" width="900" height="753" alt="Two columns. Debit: assets, expenses, drawings, sales returns, carriage inwards and outwards, opening inventory. Credit: liabilities, income, capital, purchases returns, allowance for irrecoverable debts, provision for depreciation, rent and commission received, bank overdraft. Closing inventory is not in the trial balance." loading="lazy">
+  <figcaption>Debit and credit columns, with the items that cause most errors.</figcaption>
+</figure>
 
 ## Worked example 1: redrafting a trial balance
 
@@ -135,6 +145,11 @@ Closing inventory of 5,100 is shown as a note: it will be used in the cost of sa
 
 **Checking the arithmetic.** The draft debit total was 185,760. Remove 5,100 (closing inventory), 900, 400, 1,750 and 280 (moved to credit), and add 1,300 (sales returns): 185,760 − 8,430 + 1,300 = 178,630. The draft credit total was 176,600. Add 3,330 (the four items moved in) and remove 1,300: 178,630. Moving a balance from one column to the other changes the **difference** between the totals by twice that balance, which is why one misplaced item of 400 creates a gap of 800.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-trial-balance--03-redraft-trial-balance.webp" width="900" height="707" alt="Six misplaced items in the Harlow Cycle Repairs draft trial balance: closing inventory 5,100 removed, sales returns 1,300 moved to debit, and purchases returns 900, allowance for irrecoverable debts 400, bank overdraft 1,750 and discount received 280 moved to credit. The draft totals of 185,760 and 176,600 become 178,630 on both sides." loading="lazy">
+  <figcaption>Six corrections turn a trial balance that does not agree into one that does.</figcaption>
+</figure>
+
 ## Finding a missing figure
 
 When one balance is missing, usually capital, it is the amount that makes the totals agree. Suppose capital were not given above: the debit total is 178,630 and the credits other than capital total 131,930, so capital is 178,630 − 131,930 = 46,700. Show this subtraction: a figure that simply appears in the table gives no evidence of method.
@@ -156,6 +171,11 @@ When one balance is missing, usually capital, it is the amount that makes the to
 > A trial balance can agree even when the books contain errors, because some errors put equal amounts on the debit and credit sides. **[point]** For example, if repairs of $900 are debited to the motor van account instead of repairs, both totals are still correct, but non-current assets are overstated and profit is overstated by $900. **[linked development]**
 
 The second sentence earns the mark for *explain* because it shows the consequence. Naming "error of principle" alone would only identify the limitation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-trial-balance--04-what-it-proves.webp" width="900" height="703" alt="What a trial balance does: checks the arithmetic of double entry, lists balances ready for the statements and shows that an error exists. What it cannot do: five limitations, including that some errors leave it agreeing, it does not locate errors, it is not a financial statement, it is drawn up before year-end adjustments and it covers one date only." loading="lazy">
+  <figcaption>An agreeing trial balance checks the arithmetic, nothing more.</figcaption>
+</figure>
 
 ## Common mistakes
 

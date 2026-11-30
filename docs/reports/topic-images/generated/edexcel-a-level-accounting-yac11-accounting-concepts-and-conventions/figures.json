@@ -1,0 +1,38 @@
+[
+ {
+  "file": "edexcel-a-level-accounting-yac11-accounting-concepts-and-conventions--01-nine-concepts.webp",
+  "width": 900,
+  "height": 847,
+  "after": "## The nine in one table",
+  "alt": "Nine cards, one for each concept or convention: going concern, prudence, accruals, consistency, historic cost, materiality, money measurement, realisation and business entity. Each shows a one-line rule and a typical breach, such as capitalising a 40 dollar calculator for materiality.",
+  "caption": "The nine concepts: one rule and one typical breach each.",
+  "bytes": 194942
+ },
+ {
+  "file": "edexcel-a-level-accounting-yac11-accounting-concepts-and-conventions--02-draft-profit-bridge.webp",
+  "width": 900,
+  "height": 751,
+  "after": "## Worked example: correcting a draft profit",
+  "alt": "Bridge from a draft profit of 38,400 dollars to a corrected profit of 36,660 dollars. Private insurance adds 1,100, the sale or return error takes off 1,000, rent received in advance takes off 900, the calculator takes off 40 and damaged inventory takes off 900.",
+  "caption": "Five breaches turn a draft profit of 38,400 into a corrected 36,660.",
+  "bytes": 113580
+ },
+ {
+  "file": "edexcel-a-level-accounting-yac11-accounting-concepts-and-conventions--03-concepts-conflict.webp",
+  "width": 900,
+  "height": 677,
+  "after": "## When concepts conflict",
+  "alt": "Five pairs of concepts that conflict: prudence and accruals, prudence and consistency, historic cost and relevance, prudence and neutrality, and materiality and completeness, each with how the tension is usually resolved.",
+  "caption": "Five conflicts between concepts and how each is resolved.",
+  "bytes": 138690
+ },
+ {
+  "file": "edexcel-a-level-accounting-yac11-accounting-concepts-and-conventions--04-ias-links.webp",
+  "width": 900,
+  "height": 677,
+  "after": "## 1.1.10 International Accounting Standards",
+  "alt": "Four standards with what they cover and the concepts they put into practice: IAS 1 presentation of financial statements, IAS 2 inventories, IAS 8 accounting policies and errors, and IAS 16 property, plant and equipment.",
+  "caption": "Four standards and the concepts each puts into practice.",
+  "bytes": 129012
+ }
+]

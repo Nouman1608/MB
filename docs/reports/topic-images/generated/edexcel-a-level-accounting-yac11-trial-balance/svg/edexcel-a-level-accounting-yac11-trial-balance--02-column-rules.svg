@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 753" width="900" height="753" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="753" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Which column does each balance go in?</text>
+
+<rect x="40" y="105" width="400" height="400" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="240" y="142" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Debit column</text>
+<text x="60" y="176" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Assets  ·  Expenses  ·  Drawings</text>
+<text x="60" y="206" font-size="13" font-weight="700" fill="#b5602e" text-anchor="start">Items that cause most errors</text>
+<rect x="56" y="218" width="368" height="46" rx="8" fill="#ffffff" stroke="#2e6b62" stroke-width="2"/>
+<text x="68" y="238" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="start">Sales returns</text>
+<text x="68" y="256" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">reduces revenue</text>
+<rect x="56" y="272" width="368" height="46" rx="8" fill="#ffffff" stroke="#2e6b62" stroke-width="2"/>
+<text x="68" y="292" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="start">Carriage inwards and outwards</text>
+<text x="68" y="310" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">both expenses</text>
+<rect x="56" y="326" width="368" height="46" rx="8" fill="#ffffff" stroke="#2e6b62" stroke-width="2"/>
+<text x="68" y="346" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="start">Opening inventory</text>
+<text x="68" y="364" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">brought forward</text>
+<rect x="460" y="105" width="400" height="400" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="660" y="142" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">Credit column</text>
+<text x="480" y="176" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Liabilities  ·  Income  ·  Capital</text>
+<text x="480" y="206" font-size="13" font-weight="700" fill="#b5602e" text-anchor="start">Items that cause most errors</text>
+<rect x="476" y="218" width="368" height="46" rx="8" fill="#ffffff" stroke="#8a6d0d" stroke-width="2"/>
+<text x="488" y="238" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="start">Purchases returns</text>
+<text x="488" y="256" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">reduces purchases</text>
+<rect x="476" y="272" width="368" height="46" rx="8" fill="#ffffff" stroke="#8a6d0d" stroke-width="2"/>
+<text x="488" y="292" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="start">Allowance for irrecoverable debts</text>
+<text x="488" y="310" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">reduces receivables</text>
+<rect x="476" y="326" width="368" height="46" rx="8" fill="#ffffff" stroke="#8a6d0d" stroke-width="2"/>
+<text x="488" y="346" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="start">Provision for depreciation</text>
+<text x="488" y="364" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">reduces the asset</text>
+<rect x="476" y="380" width="368" height="46" rx="8" fill="#ffffff" stroke="#8a6d0d" stroke-width="2"/>
+<text x="488" y="400" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="start">Rent received, commission received</text>
+<text x="488" y="418" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">income</text>
+<rect x="476" y="434" width="368" height="46" rx="8" fill="#ffffff" stroke="#8a6d0d" stroke-width="2"/>
+<text x="488" y="454" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="start">Bank overdraft</text>
+<text x="488" y="472" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">owed to the bank</text>
+<rect x="40" y="524" width="820" height="52" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="450" y="556" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Closing inventory is not in the trial balance: it is usually given as a note below it.</text>
+<rect x="40" y="596" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="632" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Debit: asset, expense or drawings. Credit: liability, income or capital.</text><text x="60" y="662" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Allowances and provisions go in the credit column because they reduce an asset.</text><text x="60" y="692" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Do not put them in the debit column because they “belong to” an asset.</text>
+</svg>

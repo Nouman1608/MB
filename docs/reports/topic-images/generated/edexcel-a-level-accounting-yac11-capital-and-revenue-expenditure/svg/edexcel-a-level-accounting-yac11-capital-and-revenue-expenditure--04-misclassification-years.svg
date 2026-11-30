@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 669" width="900" height="669" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="669" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Effect on profit of a misclassification</text>
+
+<rect x="40" y="100" width="400" height="390" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="240" y="130" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Error A: repair capitalised</text>
+<text x="240" y="152" font-size="12.5" font-weight="400" fill="#4a5568" text-anchor="middle">$6,000 repair debited to equipment; depreciation</text><text x="240" y="168" font-size="12.5" font-weight="400" fill="#4a5568" text-anchor="middle">1,200 a year</text>
+<line x1="60" y1="292" x2="420" y2="292" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="76" y="244" width="44" height="48" rx="3" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="98" y="236" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="middle">+4,800</text>
+<text x="98" y="470" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">Year 1</text>
+<rect x="144" y="292" width="44" height="12" rx="3" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="166" y="324" font-size="14" font-weight="700" fill="#b5602e" text-anchor="middle">−1,200</text>
+<text x="166" y="470" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">Yr 2</text>
+<rect x="212" y="292" width="44" height="12" rx="3" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="234" y="324" font-size="14" font-weight="700" fill="#b5602e" text-anchor="middle">−1,200</text>
+<text x="234" y="470" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">Yr 3</text>
+<rect x="280" y="292" width="44" height="12" rx="3" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="302" y="324" font-size="14" font-weight="700" fill="#b5602e" text-anchor="middle">−1,200</text>
+<text x="302" y="470" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">Yr 4</text>
+<rect x="348" y="292" width="44" height="12" rx="3" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="370" y="324" font-size="14" font-weight="700" fill="#b5602e" text-anchor="middle">−1,200</text>
+<text x="370" y="470" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">Yr 5</text>
+<text x="64" y="184" font-size="12.5" font-weight="700" fill="#2e6b62" text-anchor="start">above the line: profit overstated</text>
+<text x="64" y="202" font-size="12.5" font-weight="700" fill="#b5602e" text-anchor="start">below the line: profit understated</text>
+<rect x="460" y="100" width="400" height="390" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="660" y="130" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Error B: machine expensed</text>
+<text x="660" y="152" font-size="12.5" font-weight="400" fill="#4a5568" text-anchor="middle">$15,000 machine charged to repairs; depreciation</text><text x="660" y="168" font-size="12.5" font-weight="400" fill="#4a5568" text-anchor="middle">3,000 a year</text>
+<line x1="480" y1="292" x2="840" y2="292" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="496" y="292" width="44" height="120" rx="3" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="518" y="432" font-size="14" font-weight="700" fill="#b5602e" text-anchor="middle">−12,000</text>
+<text x="518" y="470" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">Year 1</text>
+<rect x="564" y="262" width="44" height="30" rx="3" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="586" y="254" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="middle">+3,000</text>
+<text x="586" y="470" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">Yr 2</text>
+<rect x="632" y="262" width="44" height="30" rx="3" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="654" y="254" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="middle">+3,000</text>
+<text x="654" y="470" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">Yr 3</text>
+<rect x="700" y="262" width="44" height="30" rx="3" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="722" y="254" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="middle">+3,000</text>
+<text x="722" y="470" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">Yr 4</text>
+<rect x="768" y="262" width="44" height="30" rx="3" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="790" y="254" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="middle">+3,000</text>
+<text x="790" y="470" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">Yr 5</text>
+<text x="484" y="184" font-size="12.5" font-weight="700" fill="#2e6b62" text-anchor="start">above the line: profit overstated</text>
+<text x="484" y="202" font-size="12.5" font-weight="700" fill="#b5602e" text-anchor="start">below the line: profit understated</text>
+<rect x="40" y="512" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="548" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Over five years the profit errors cancel, but every individual year is wrong.</text><text x="60" y="578" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Error B also understates non-current assets by $12,000 at the end of Year 1.</text><text x="60" y="608" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">State the effect on profit and on the statement of financial position.</text>
+</svg>
