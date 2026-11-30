@@ -46,9 +46,19 @@ Jeffrey Arnett's article "The psychology of globalization" (2002) is a theoretic
 
 **Evaluation.** Arnett's ideas are useful for organising research, but they are descriptive and broad, and much of the evidence he drew on came from different kinds of sources. A theory that predicts integration, confusion or a return to tradition can be hard to test, because almost any outcome can be fitted to it. Use it to frame an answer and support it with studies.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-influence-of-globalisation--01-arnett-identity.webp" width="900" height="620" alt="Arnett (2002) proposed four consequences of globalisation for identity: bicultural identity, identity confusion, self-selected cultures and a longer emerging adulthood. His account is a descriptive theoretical review that can fit almost any outcome." loading="lazy">
+  <figcaption>Arnett’s four proposed consequences for identity.</figcaption>
+</figure>
+
 ## Globalisation-based acculturation
 
 Chen, Benet-Martínez and Bond (2008) extended acculturation research to people who stay at home but are exposed to a global culture, calling this **globalization-based acculturation**. In research in Hong Kong, they found that **bicultural identity integration**, the sense that one's two cultural identities fit together rather than conflict, was associated with better psychological adjustment. This links Arnett's bicultural identity to Berry's acculturation model: integration of two identities seems to be associated with well-being whether the contact comes from migration or from globalisation. The research is correlational, so it cannot show that integration causes better adjustment; well-adjusted people may also find it easier to integrate their identities.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-influence-of-globalisation--02-globalisation-acculturation.webp" width="900" height="648" alt="Acculturation usually follows migration; globalisation-based acculturation comes from global media, brands and online networks without moving. Chen, Benet-Martinez and Bond (2008) in Hong Kong linked bicultural identity integration with better psychological adjustment, but the research is correlational." loading="lazy">
+  <figcaption>Bicultural identity integration was associated with better adjustment.</figcaption>
+</figure>
 
 ## Behaviour and attitudes to the body: Becker et al. (2002)
 
@@ -60,11 +70,21 @@ Becker and colleagues used a natural experiment in Fiji. Television, carrying ma
 
 **Evaluation.** A natural experiment allowed the researchers to study a real cultural change that could never be manipulated. The interviews add credibility, because girls themselves linked their attitudes to television. However, the two samples were different girls, other changes in Fiji (economic development, schooling, other contact with Western culture) happened at the same time, and the measures were self-report. The questionnaire was developed in Western countries, which raises the question of whether it measures the same thing in Fiji: an etic measure applied to a new culture.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-influence-of-globalisation--03-becker-fiji.webp" width="900" height="668" alt="Becker et al. (2002): television became widely available in one province of Fiji in 1995. Girls were surveyed shortly after and three years later. Disordered eating attitudes rose markedly and self-induced vomiting was reported only in the later sample; interviews showed girls admiring television characters." loading="lazy">
+  <figcaption>A natural experiment: eating attitudes before and after television.</figcaption>
+</figure>
+
 ## Behaviour: global identity and cooperation
 
 Buchan and colleagues (2009) studied participants in six countries using a public goods game. Each person could keep money, contribute to a local group or contribute to a global group whose members came from several countries. Participants whose lives were more exposed to globalisation, and those living in more globalised countries, tended to contribute more to the global group, and the researchers linked this to a stronger sense of identification with a global community.
 
 This study is useful because it measures **behaviour** (real choices about money), not just attitudes, and because it used a standard procedure in very different societies. Limitations: an economic game is an artificial setting, and "exposure to globalisation" is a broad variable that may be connected to education or income.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-influence-of-globalisation--04-buchan-global-group.webp" width="900" height="654" alt="Buchan and colleagues (2009): in a public goods game in six countries, participants could keep money, contribute to a local group or contribute to a global group. Those more exposed to globalisation tended to contribute more to the global group." loading="lazy">
+  <figcaption>Greater exposure to globalisation, more giving to the global group.</figcaption>
+</figure>
 
 ## Evaluating research on globalisation
 

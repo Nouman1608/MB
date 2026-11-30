@@ -1,0 +1,38 @@
+[
+ {
+  "file": "ib-dp-psychology-2027-cognitive-load-and-dual-processing--01-three-loads.webp",
+  "width": 900,
+  "height": 598,
+  "after": "### Three kinds of load",
+  "alt": "Table of the three kinds of cognitive load: intrinsic load (set by complexity and prior knowledge), extraneous load (caused by presentation) and germane load (effort building schemas), each with an example. Below, the design aim: reduce extraneous load, manage intrinsic load and leave capacity for germane load.",
+  "caption": "Reduce extraneous load, manage intrinsic load, leave capacity for germane load.",
+  "bytes": 119014
+ },
+ {
+  "file": "ib-dp-psychology-2027-cognitive-load-and-dual-processing--02-clt-effects.webp",
+  "width": 900,
+  "height": 686,
+  "after": "### Key findings and effects",
+  "alt": "Four boxes describe the worked-example effect (Sweller and Cooper, 1985), the split-attention effect (Chandler and Sweller, 1991), the redundancy effect and the expertise reversal effect. A note lists three ways of measuring cognitive load: self-report effort ratings, a secondary task and physiological measures such as pupil dilation.",
+  "caption": "Four effects from cognitive load theory, and how load is measured.",
+  "bytes": 154580
+ },
+ {
+  "file": "ib-dp-psychology-2027-cognitive-load-and-dual-processing--03-system-1-system-2.webp",
+  "width": 900,
+  "height": 602,
+  "after": "## 2. Dual processing theory",
+  "alt": "Table comparing System 1 (fast, automatic, mostly unconscious, based on habits and heuristics, efficient but prone to bias) with System 2 (slow, controlled, conscious, based on rules and analysis, able to check and correct but limited in capacity). A note summarises the bat and ball problem, anchoring and availability, and the Shiv and Fedorikhin study.",
+  "caption": "System 1 is fast and efficient but prone to bias; System 2 is slow, effortful and limited.",
+  "bytes": 116430
+ },
+ {
+  "file": "ib-dp-psychology-2027-cognitive-load-and-dual-processing--04-connecting-the-theories.webp",
+  "width": 900,
+  "height": 628,
+  "after": "## 3. Connecting the two theories",
+  "alt": "A flow from high load, to less working-memory capacity for System 2, to more System 1 errors. Beneath it, two boxes show how design can support System 2 by reducing extraneous load and how schemas make System 1 effective for experts. A note gives applications to learning and health.",
+  "caption": "High load limits System 2 and increases System 1 errors; good design and schemas help.",
+  "bytes": 121976
+ }
+]

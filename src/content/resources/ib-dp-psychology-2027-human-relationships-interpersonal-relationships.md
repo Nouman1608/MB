@@ -64,6 +64,11 @@ In a well-known study, Wedekind and colleagues (1995) asked women to smell T-shi
 - **Limitations:** biological reductionism (love is far more than chemistry); many studies use small samples of mostly male or student participants; intranasal oxytocin effects may be small and context dependent; results may differ for people in long-term relationships.
 - **Concepts:** causality, measurement, perspective (reductionist versus holistic).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships-interpersonal-relationships--01-chemical-messengers.webp" width="900" height="812" alt="A table-style diagram of four chemical messengers with a study, a finding and a caution: oxytocin (Kosfeld et al. 2005), dopamine (Aron et al. 2005), testosterone (Dabbs et al. 1987) and pheromones (Wedekind et al. 1995)." loading="lazy">
+  <figcaption>Four chemical messengers, the study behind each and its main caution.</figcaption>
+</figure>
+
 ## 2. Cognitive explanations
 
 A cognitive explanation says that how we **think** about other people shapes relationships. The guide's overview mentions "purely cognitive models". Choose one or more.
@@ -77,6 +82,11 @@ Byrne's research and later work suggest that we like people whose attitudes are 
 Thibaut and Kelley's social exchange theory says we weigh the rewards and costs of a relationship and compare the outcome with our **comparison level** (what we expect) and the **comparison level for alternatives**. Rusbult's **investment model** adds that commitment rises with satisfaction and with investment (time, shared friends, emotional effort) and falls if alternatives look attractive. Equity theory says that partners are happiest when ratio of inputs to outputs seems fair.
 
 **Worked example.** Two friends have grown apart. Ayesha puts in most of the effort in keeping contact and gets little back. By social exchange, rewards are falling and costs rising. By the investment model, Ayesha will stay if she has invested a lot and has few attractive alternatives. A strong answer uses the model to predict whether the friendship continues.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships-interpersonal-relationships--02-investment-model.webp" width="900" height="777" alt="Social exchange theory weighs rewards and costs against comparison levels. In Rusbult’s investment model, satisfaction and investment raise commitment while attractive alternatives lower it. Equity theory says partners are happiest when inputs and outputs seem fair." loading="lazy">
+  <figcaption>Satisfaction and investment raise commitment; attractive alternatives lower it.</figcaption>
+</figure>
 
 ### Attributions and expectations
 
@@ -105,6 +115,11 @@ Communication is how partners exchange meaning. The guide asks for the **role of
 
 **Concepts:** measurement (coding behaviour), culture and perspective, change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships-interpersonal-relationships--03-communication.webp" width="900" height="647" alt="Four boxes summarise communication in relationships: self-disclosure (Altman and Taylor, Aron et al. 1997), Gottman’s four damaging conflict patterns, language style and accommodation, and digital communication." loading="lazy">
+  <figcaption>Self-disclosure, conflict patterns, language style and digital communication.</figcaption>
+</figure>
+
 ## 4. Strategies for improving relationships
 
 Strategies follow from the explanations above. A good answer names the strategy, says which explanation it rests on and evaluates the evidence.
@@ -118,6 +133,11 @@ Strategies follow from the explanations above. A good answer names the strategy,
 | Anger management and social skills training | Cognitive and social learning accounts of aggression | Spot triggers, reframe hostile interpretations, practise calm responses | Supports for children and adolescents; transfer outside the programme varies |
 
 **Worked example.** A pair of flatmates quarrel over chores. The strategy is to schedule a weekly check-in with rules: each person states a need without blaming, the other repeats it back, and then they agree one change. The rule of repeating back reduces defensiveness (communication) and encourages charitable attributions (cognitive). A good evaluation notes that the flatmates must both want to change.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships-interpersonal-relationships--04-improvement-strategies.webp" width="900" height="757" alt="A table-style diagram of five strategies for improving relationships, each linked to the explanation it is based on: communication training, attribution retraining, structured self-disclosure, shared goals and contact between groups, and anger management and social skills training." loading="lazy">
+  <figcaption>Each improvement strategy rests on an explanation.</figcaption>
+</figure>
 
 ## The class practical: a survey or questionnaire
 

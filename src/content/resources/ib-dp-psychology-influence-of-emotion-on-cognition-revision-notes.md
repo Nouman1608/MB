@@ -49,6 +49,11 @@ These notes cover **the influence of emotion on cognitive processes** (IB DP Psy
 | Amygdala | a brain structure involved in emotion that interacts with memory systems |
 | Propranolol | a drug that blocks beta-adrenergic receptors, reducing the effect of arousal hormones |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-influence-of-emotion-on-cognition--01-flashbulb-memory.webp" width="900" height="650" alt="Brown and Kulik (1977): a surprising and important event triggers a process called Now Print, recording the scene almost like a photograph, producing a vivid flashbulb memory strengthened by rehearsal. The categories of detail were place, ongoing activity, informant, own feelings, others’ feelings and aftermath." loading="lazy">
+  <figcaption>Brown and Kulik’s flashbulb memory account.</figcaption>
+</figure>
+
 ## Studies at a glance
 
 | Study | Design | Finding | Shows |
@@ -60,6 +65,11 @@ These notes cover **the influence of emotion on cognitive processes** (IB DP Psy
 | Cahill et al. (1994) | propranolol or placebo; emotional or neutral slide story; test a week later | memory advantage for the emotional story disappeared with propranolol | arousal hormones support emotional memory |
 | Sharot et al. (2007) | fMRI during recall of 9/11, about three years later | greater amygdala activation in people who had been close to the World Trade Center | a neural basis for vivid emotional memory |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-influence-of-emotion-on-cognition--02-accuracy-or-confidence.webp" width="900" height="517" alt="Neisser and Harsch (1992) found Challenger memories changed after two and a half years while confidence stayed high. Talarico and Rubin (2003) found consistency declined at a similar rate for 11 September and everyday memories, but vividness and belief in accuracy stayed high only for the 11 September memories." loading="lazy">
+  <figcaption>Emotion preserves confidence, not accuracy.</figcaption>
+</figure>
+
 ## Evaluation points to have ready
 
 - **Retrospective self-report** (Brown and Kulik) cannot measure accuracy.
@@ -69,6 +79,11 @@ These notes cover **the influence of emotion on cognitive processes** (IB DP Psy
 - **Natural events cannot be manipulated**, so researchers cannot control how much each participant rehearsed or watched coverage.
 - **Alternative explanation:** repeated media coverage and retelling may produce vividness, not a special mechanism.
 - **Ethics:** studying memories of real disasters needs sensitivity to distress; laboratory analogues avoid this but lose realism.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-influence-of-emotion-on-cognition--03-attention-and-amygdala.webp" width="900" height="547" alt="Emotional arousal narrows attention, as in weapon focus (Loftus, Loftus and Messo, 1987), and engages arousal hormones and the amygdala (Cahill et al., 1994; Sharot et al., 2007), which helps explain why emotional memories feel strong without showing they are accurate." loading="lazy">
+  <figcaption>Arousal, attention and the amygdala help explain why emotional memories feel strong.</figcaption>
+</figure>
 
 ## Exam traps
 

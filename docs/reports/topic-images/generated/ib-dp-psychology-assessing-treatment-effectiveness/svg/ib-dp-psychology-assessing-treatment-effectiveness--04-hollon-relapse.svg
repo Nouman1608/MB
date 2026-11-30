@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 512" width="900" height="512" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="512" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Relapse as an outcome</text>
+
+<text x="450" y="110" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">Hollon et al. (2005) followed patients who had responded</text>
+<rect x="20" y="130" width="270" height="110" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="155" y="166" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Cognitive therapy</text>
+<text x="155" y="194" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Responded, then stopped</text><text x="155" y="213" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">therapy</text>
+<rect x="315" y="130" width="270" height="110" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="450" y="166" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Medication, then placebo</text>
+<text x="450" y="194" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Responded, then switched to</text><text x="450" y="213" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">placebo</text>
+<rect x="610" y="130" width="270" height="110" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="745" y="166" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">Medication, continued</text>
+<text x="745" y="194" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Responded, then stayed on</text><text x="745" y="213" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">medication</text>
+<path d="M155 242 L155 272 L450 272 L450 244" fill="none" stroke="#1e2a44" stroke-width="3"/>
+<rect x="215" y="258" width="180" height="28" rx="0" fill="#f4f6f6" stroke="#f4f6f6" stroke-width="0"/>
+<text x="305" y="279" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">less likely to relapse than</text>
+<path d="M155 242 L155 322 L745 322 L745 244" fill="none" stroke="#2e6b62" stroke-width="3"/>
+<rect x="325" y="308" width="260" height="28" rx="0" fill="#f4f6f6" stroke="#f4f6f6" stroke-width="0"/>
+<text x="455" y="329" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="middle">about as likely to stay well as</text>
+<rect x="20" y="360" width="860" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="40" y="396" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">One measurement point is not enough</text><text x="40" y="426" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">DeRubeis et al. (2005): cognitive therapy as effective as medication after 16 weeks.</text><text x="40" y="456" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The effect during treatment and after treatment are different questions.</text>
+</svg>

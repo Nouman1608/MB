@@ -35,6 +35,11 @@ These notes condense the class practical requirements of the IB Psychology cours
 - Keep a brief record: aim, procedure, sampling technique, sample findings, ethics. It is not assessed.
 - **Paper 2 Section A** tests the method, not the context.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-class-practicals--01-four-practicals.webp" width="900" height="678" alt="Table of the four class practicals: interview for health and well-being (one participant or three to eight in a focus group), observation for human development (one participant), survey or questionnaire for human relationships (10 participants) and experiment for learning and cognition (five participants). A note lists the guide rules for running them." loading="lazy">
+  <figcaption>Each context has one required type of practical and a minimum sample for student-led work.</figcaption>
+</figure>
+
 ## The practicals
 
 | Context | Method | Minimum sample (student-led) | Example suggestions in the guide |
@@ -71,6 +76,11 @@ These notes condense the class practical requirements of the IB Psychology cours
 - Quasi-experiment: pre-existing groups, so no random allocation, weaker causality.
 - Designs: independent measures, repeated measures, matched pairs. Counterbalance for order effects.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-class-practicals--02-four-methods.webp" width="900" height="580" alt="Four boxes compare interview, observation, survey or questionnaire and experiment, giving the variants, strengths and limitations of each. A true experiment allocates participants randomly and supports causal claims; a quasi-experiment uses existing groups and is weaker on causality." loading="lazy">
+  <figcaption>Know the variants, strengths and limitations of each method.</figcaption>
+</figure>
+
 ## Sampling techniques
 
 | Technique | How | Strength | Limit |
@@ -80,6 +90,11 @@ These notes condense the class practical requirements of the IB Psychology cours
 | Stratified | Proportion from each subgroup | Representative | Needs population data |
 | Random | Equal chance for all | Least biased | Needs a full list |
 | Snowball | Participants recruit others | Reaches hidden groups | Not representative |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-class-practicals--03-sampling-techniques.webp" width="900" height="610" alt="Table of five sampling techniques (self-selected, opportunity, stratified, random and snowball), each with how it works, one advantage and one disadvantage." loading="lazy">
+  <figcaption>Five sampling techniques, each with one advantage and one disadvantage.</figcaption>
+</figure>
 
 ## Ethics rules to learn
 
@@ -101,6 +116,11 @@ These notes condense the class practical requirements of the IB Psychology cours
 | 1b | Application of a concept | 4 | Link the concept to your practical at least twice |
 | 1c | Compare and contrast | 6 | Use comparison words; cover both similarities and differences |
 | 1d | Design | 6 | Ordered, repeatable steps: sampling, materials, procedure, ethics, analysis |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-class-practicals--04-paper-2-section-a.webp" width="900" height="696" alt="The four Paper 2 Section A questions: 1a knowledge and understanding of the research methodology (4 marks), 1b application of a concept to the practical (4 marks), 1c compare and contrast (6 marks) and 1d design (6 marks), with how to prepare for each." loading="lazy">
+  <figcaption>Section A tests the method, not the topic: four questions, four skills.</figcaption>
+</figure>
 
 ## Mini model: designing an observation (1d style)
 

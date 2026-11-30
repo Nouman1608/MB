@@ -46,6 +46,11 @@ These notes condense two terms from the cognitive approach (SL and HL, first ass
 - **Cognitive bias:** a systematic error in thinking, such as anchoring or confirmation bias.
 - **Secondary task:** an extra task used to measure how much capacity the main task uses.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-cognitive-load-and-dual-processing--01-three-loads.webp" width="900" height="598" alt="Table of the three kinds of cognitive load: intrinsic load (set by complexity and prior knowledge), extraneous load (caused by presentation) and germane load (effort building schemas), each with an example. Below, the design aim: reduce extraneous load, manage intrinsic load and leave capacity for germane load." loading="lazy">
+  <figcaption>Reduce extraneous load, manage intrinsic load, leave capacity for germane load.</figcaption>
+</figure>
+
 ## Cognitive load theory
 
 - **Three loads:** intrinsic (task and learner), extraneous (presentation), germane (schema building). Aim: cut extraneous load, manage intrinsic load, protect germane load.
@@ -56,6 +61,11 @@ These notes condense two terms from the cognitive approach (SL and HL, first ass
 - **Measurement:** self-rated effort, secondary-task performance, pupil dilation. All indirect.
 - **Evaluate:** strong experimental support and practical use; the three loads are hard to separate; subjective measures; short lab tasks and student samples.
 - **Concepts:** measurement, causality, change.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-cognitive-load-and-dual-processing--02-clt-effects.webp" width="900" height="686" alt="Four boxes describe the worked-example effect (Sweller and Cooper, 1985), the split-attention effect (Chandler and Sweller, 1991), the redundancy effect and the expertise reversal effect. A note lists three ways of measuring cognitive load: self-report effort ratings, a secondary task and physiological measures such as pupil dilation." loading="lazy">
+  <figcaption>Four effects from cognitive load theory, and how load is measured.</figcaption>
+</figure>
 
 ## Dual processing theory
 
@@ -72,11 +82,21 @@ These notes condense two terms from the cognitive approach (SL and HL, first ass
 - **Evaluate:** simple and explains many biases; descriptive labels, not two brain systems; hard to falsify; lab tasks; Western student samples.
 - **Concepts:** bias, perspective, causality, change (nudges and debiasing).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-cognitive-load-and-dual-processing--03-system-1-system-2.webp" width="900" height="602" alt="Table comparing System 1 (fast, automatic, mostly unconscious, based on habits and heuristics, efficient but prone to bias) with System 2 (slow, controlled, conscious, based on rules and analysis, able to check and correct but limited in capacity). A note summarises the bat and ball problem, anchoring and availability, and the Shiv and Fedorikhin study." loading="lazy">
+  <figcaption>System 1 is fast and efficient but prone to bias; System 2 is slow, effortful and limited.</figcaption>
+</figure>
+
 ## Links between the theories
 
 - High load uses up working memory, so System 2 has less capacity and System 1 errors increase.
 - Strong schemas make System 1 accurate for experts.
 - Reducing extraneous load leaves room for System 2 analysis.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-cognitive-load-and-dual-processing--04-connecting-the-theories.webp" width="900" height="628" alt="A flow from high load, to less working-memory capacity for System 2, to more System 1 errors. Beneath it, two boxes show how design can support System 2 by reducing extraneous load and how schemas make System 1 effective for experts. A note gives applications to learning and health." loading="lazy">
+  <figcaption>High load limits System 2 and increases System 1 errors; good design and schemas help.</figcaption>
+</figure>
 
 ## Concept links to prepare
 
