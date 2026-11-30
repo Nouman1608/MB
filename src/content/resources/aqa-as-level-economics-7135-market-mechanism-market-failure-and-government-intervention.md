@@ -53,6 +53,11 @@ Most extended answers follow the same route: the market outcome, why it is a mis
 
 Through these functions the **price mechanism** answers what to produce, how to produce and for whom, without central direction.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-market-mechanism-market-failure-and-government-intervention--01-three-functions-of-prices.webp" width="900" height="577" alt="Three cards for the functions of prices, each with a sudden rise in demand for electric bicycles as the example. Signalling: price changes tell buyers and sellers conditions have changed, so rising prices show producers consumers want more bicycles. Incentive: higher prices raise potential profit, so firms expand output and new firms enter. Rationing: higher prices limit demand to the quantity available, so buyers who value bicycles less drop out." loading="lazy">
+  <figcaption>Prices signal, give incentives and ration: shown for a rise in demand for electric bicycles.</figcaption>
+</figure>
+
 ## 3.1.5.2 Market failure
 
 Market failure occurs whenever a market leads to a **misallocation of resources**: too much or too little of a good is produced compared with what would maximise economic welfare. **Complete market failure** means a market is missing altogether (a pure public good). **Partial market failure** means the market exists but produces the wrong quantity or at the wrong price (an external cost, a demerit good, monopoly).
@@ -62,6 +67,11 @@ Market failure occurs whenever a market leads to a **misallocation of resources*
 A pure public good is **non-rival** (one person's use does not reduce what is left for others) and **non-excludable** (people who do not pay cannot be stopped from benefiting). Together these create the **free-rider problem**: people can benefit without paying, so a private firm cannot raise enough revenue and the good is not provided. A flood barrier protecting a town is a standard example.
 
 A public good can become **quasi-public** when one of the characteristics weakens. A road is non-excludable until a toll is introduced, and it becomes rival when congested. **Technological change** matters too: television broadcasting became excludable once encrypted signals and subscriptions were possible, so it could be sold privately.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-market-mechanism-market-failure-and-government-intervention--04-public-goods.webp" width="900" height="682" alt="Flow chart showing that a pure public good is non-rival and non-excludable, which creates the free-rider problem because people can benefit without paying, so a private firm cannot raise enough revenue and the good is not provided, a complete market failure. A side panel explains quasi-public goods, where one characteristic weakens, such as a road with a toll or encrypted television broadcasting." loading="lazy">
+  <figcaption>Non-rival and non-excludable goods suffer the free-rider problem.</figcaption>
+</figure>
 
 ## 3.1.5.4 Externalities on demand and supply diagrams
 
@@ -85,6 +95,11 @@ Tax revenue = 2 x 350 = 700 thousand pounds a week
 ```
 
 The tax shifts supply up by 2, output falls by 50 thousand towards the level that accounts for the external cost, and the cost is shared equally because demand and supply have equal slopes here. With price-inelastic demand, consumers would bear more of the tax and output would fall less.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-market-mechanism-market-failure-and-government-intervention--02-tax-on-external-cost.webp" width="900" height="662" alt="Supply and demand diagram for single-use plastic cartons. In the free market demand D and supply S meet at a price of 10 and quantity of 400 thousand a week. A tax of 2 shifts supply up to S plus tax, so the price rises to 11 and quantity falls to 350. Producers keep 9. The shaded rectangle is tax revenue of 2 times 350, which is 700 thousand pounds a week." loading="lazy">
+  <figcaption>A tax of 2 raises the price to 11, cuts quantity to 350 and raises 700 thousand pounds a week.</figcaption>
+</figure>
 
 ## 3.1.5.5 Merit and demerit goods
 
@@ -112,6 +127,11 @@ Without intervention the market mechanism is likely to produce a very unequal an
 | Regulation | Harmful products or practices | Monitoring and enforcement costs |
 
 **Maximum price example.** In a city's rental market, Qd = 5,000 - 4R and Qs = -1,000 + 2R, where R is monthly rent. Equilibrium: 6,000 = 6R, so R = 1,000 and 1,000 homes are let. A maximum rent of 800 raises quantity demanded to 1,800 and cuts quantity supplied to 600: a shortage of 1,200 homes. Tenants who find a home gain, but 400 fewer homes are let than before.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-market-mechanism-market-failure-and-government-intervention--03-maximum-rent.webp" width="900" height="657" alt="Supply and demand diagram for a city rental market with monthly rent on the vertical axis and homes let on the horizontal axis. Equilibrium is a rent of 1,000 with 1,000 homes let. A maximum rent of 800, set below equilibrium, cuts quantity supplied to 600 and raises quantity demanded to 1,800, a shortage of 1,200 homes." loading="lazy">
+  <figcaption>A maximum rent of 800 creates a shortage of 1,200 homes.</figcaption>
+</figure>
 
 ## 3.1.5.9 Government failure
 

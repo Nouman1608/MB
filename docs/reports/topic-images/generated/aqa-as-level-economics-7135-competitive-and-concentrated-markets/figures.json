@@ -1,0 +1,38 @@
+[
+ {
+  "file": "aqa-as-level-economics-7135-competitive-and-concentrated-markets--01-market-structures.webp",
+  "width": 900,
+  "height": 722,
+  "after": "## 3.1.4.1 Telling market structures apart",
+  "alt": "Four cards comparing market structures. Perfect competition: very many firms, identical product, free entry, no price-setting power. Many firms with differentiated products: many firms, differentiated product, fairly easy entry, some price-setting power. A few large firms: few dominate, identical or differentiated product, barriers to entry, considerable power. Pure monopoly: one firm, unique product, very high barriers, greatest power.",
+  "caption": "Market structures differ by number of firms, product differentiation and ease of entry.",
+  "bytes": 126042
+ },
+ {
+  "file": "aqa-as-level-economics-7135-competitive-and-concentrated-markets--02-concentration-ratios.webp",
+  "width": 900,
+  "height": 542,
+  "after": "### Worked example: concentration ratios",
+  "alt": "A single bar showing mobile phone network market shares: firm A 31 percent, B 24, C 17, D 9, E 7 and all others 12. A bracket over the first three firms shows the three-firm concentration ratio of 72 percent, and a longer bracket over the first five shows the five-firm ratio of 88 percent.",
+  "caption": "CR3 is 72% and CR5 is 88%: the market is highly concentrated.",
+  "bytes": 68178
+ },
+ {
+  "file": "aqa-as-level-economics-7135-competitive-and-concentrated-markets--03-monopoly-demand-curve.webp",
+  "width": 900,
+  "height": 682,
+  "after": "### Using a demand curve, not the theory-of-firm diagram",
+  "alt": "A downward-sloping demand curve with price on the vertical axis and quantity on the horizontal axis. At the competitive price of 4 the quantity bought is 1,100. At the higher monopoly price of 6 the quantity falls to 700. The shaded triangle shows buyers who valued the good at between 4 and 6 and no longer buy.",
+  "caption": "Raising price from 4 to 6 moves the market up its demand curve and cuts quantity from 1,100 to 700.",
+  "bytes": 89472
+ },
+ {
+  "file": "aqa-as-level-economics-7135-competitive-and-concentrated-markets--04-lrac-economies-of-scale.webp",
+  "width": 900,
+  "height": 652,
+  "after": "### Using a long-run average cost curve to show benefits",
+  "alt": "A downward-sloping long-run average cost curve. Each of 20 small firms producing 5,000 units has an average cost of 5, higher on the curve. One large firm producing 100,000 units has an average cost of 3, lower on the curve. A dashed line at 4 shows a price the large firm could charge with a margin of 1 that is still below the small firms cost.",
+  "caption": "One large firm lower down the LRAC curve can price below the small firms’ average cost.",
+  "bytes": 86836
+ }
+]

@@ -91,6 +91,11 @@ These notes condense **3.1.2 Price determination in a competitive market** of AQ
 - Algebra: set Qd = Qs. For Qd = 200 - 5P and Qs = 20 + 10P, 180 = 15P, so P = 12 and Q = 140. At P = 10, Qd = 150 and Qs = 120, an excess demand of 30.
 - **Elasticity sets the split.** For a given rise in demand, inelastic supply gives a large price rise and a small quantity rise; elastic supply gives the reverse.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-price-determination-in-a-competitive-market--03-simultaneous-shifts.webp" width="900" height="657" alt="Two supply and demand diagrams. In the first, demand and supply both shift right, so quantity rises while the price change is uncertain. In the second, demand shifts right and supply shifts left, so price rises while the change in quantity is uncertain." loading="lazy">
+  <figcaption>When demand and supply both shift, one of price and quantity is certain and the other is not.</figcaption>
+</figure>
+
 ## 3.1.2.6 Interrelationships
 
 | Link | Direction of the knock-on |
@@ -100,6 +105,11 @@ These notes condense **3.1.2 Price determination in a competitive market** of AQ
 | Composite demand | More of a good used in market A, supply to market B falls, B's price rises |
 | Derived demand | Demand for final good rises, demand for its inputs (labour, materials) rises |
 | Joint supply | Output of A rises, supply of by-product B rises, price of B falls |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-price-determination-in-a-competitive-market--02-five-linkages.webp" width="900" height="662" alt="Five rows each showing a chain between markets: joint demand (printer price falls, demand for ink cartridges rises), substitutes (rail fares rise, demand for coach travel rises), composite demand (more land for housing, farm rents rise), derived demand (demand for new homes rises, demand for bricklayers and bricks rises) and joint supply (more beef, more hides supplied, leather price falls)." loading="lazy">
+  <figcaption>The five linkages between markets, each with its chain from the lesson.</figcaption>
+</figure>
 
 ## Exam traps
 
