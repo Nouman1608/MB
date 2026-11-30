@@ -14,7 +14,7 @@ stage: "A"
 syllabusTopics:
   - qualification: "a-level"
     topic: "paper-3-advanced-physical-geography-options-9696"
-description: "Wave energy, sediment transport, coastal landforms and management strategies -- Coastal Environments, one of the four Advanced Physical Geography options on Paper 3, distinct from the site's existing Paper 1 and Paper 2 core-content study guides."
+description: "Wave energy, sediment transport, coastal landforms and management strategies -- Coastal Environments, one of the four Advanced Physical Geography options on Paper 3 of Cambridge 9696."
 author: "marlbridge-academic-team"
 publishedDate: 2026-09-09
 featured: false
@@ -24,8 +24,8 @@ reviewedDate: 2026-10-09
 ---
 
 This guide covers **Coastal Environments**, one of the four options available on Paper 3 (Advanced
-Physical Geography Options) in Cambridge International A Level Geography (9696). It is distinct from the
-site's existing guides to [Paper 1 Core Physical Geography](/resources/a-level-cambridge-geography-core-physical-geography/)
+Physical Geography Options) in Cambridge International A Level Geography (9696). It is distinct from our
+guides to [Paper 1 Core Physical Geography](/resources/a-level-cambridge-geography-core-physical-geography/)
 and [Paper 2 Core Human Geography](/resources/a-level-cambridge-geography-core-human-geography/), which cover
 the compulsory core content studied by every candidate -- Paper 3's four options (Tropical environments,
 Coastal environments, Hazardous environments, and Hot arid and semi-arid environments) are not all studied

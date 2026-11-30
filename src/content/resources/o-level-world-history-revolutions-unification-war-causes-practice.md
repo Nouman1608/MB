@@ -45,7 +45,7 @@ Related: [The Nineteenth Century revision notes](/resources/o-level-world-histor
 
 ---
 
-This page practises three of the six Option A key questions in Cambridge O Level History 2147 (2024-2026): **1.1 Were the revolutions of 1848 important?**, **1.3 How was Germany unified?** and **1.6 What caused the First World War?** The site's existing Nineteenth Century practice page covers other key questions. On Paper 1 you answer two Section A questions; in each option, two questions come from key questions 1-3 and two from key questions 4-6. Each question is worth 20 marks: (a) 4, (b) 6, (c) 10.
+This page practises three of the six Option A key questions in Cambridge O Level History 2147 (2024-2026): **1.1 Were the revolutions of 1848 important?**, **1.3 How was Germany unified?** and **1.6 What caused the First World War?** Our Nineteenth Century practice page covers other key questions. On Paper 1 you answer two Section A questions; in each option, two questions come from key questions 1-3 and two from key questions 4-6. Each question is worth 20 marks: (a) 4, (b) 6, (c) 10.
 
 ## Question 1: The revolutions of 1848 (key question 1.1)
 

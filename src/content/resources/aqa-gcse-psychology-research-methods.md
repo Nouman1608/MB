@@ -25,7 +25,7 @@ featured: false
 ---
 
 This guide covers **Section 3.1.4: Research Methods**, part of Paper 1 (Cognition and Behaviour) in AQA
-GCSE Psychology (8182). It is distinct from the site's existing guide to
+GCSE Psychology (8182). It is distinct from our guide to
 [Paper 1: Cognition and Behaviour](/resources/aqa-gcse-psychology-cognition-and-behaviour/), which covers the paper as a
 whole, including Memory (3.1.1), Perception (3.1.2) and Development (3.1.3) -- this guide focuses
 specifically on Research Methods, the fourth and final section of Paper 1.
