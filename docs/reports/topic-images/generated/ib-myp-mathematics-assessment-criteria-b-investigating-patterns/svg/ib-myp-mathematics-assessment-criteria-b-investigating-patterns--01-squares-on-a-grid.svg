@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Investigation 1: squares on a grid</text>
+
+<rect x="80" y="130" width="72" height="72" rx="0" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="80" y="202" width="72" height="72" rx="0" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="80" y="274" width="72" height="72" rx="0" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="152" y="130" width="72" height="72" rx="0" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="152" y="202" width="72" height="72" rx="0" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="152" y="274" width="72" height="72" rx="0" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="224" y="130" width="72" height="72" rx="0" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="224" y="202" width="72" height="72" rx="0" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="224" y="274" width="72" height="72" rx="0" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="80" y="130" width="216" height="216" rx="0" fill="none" stroke="#b5602e" stroke-width="6"/>
+<rect x="152" y="202" width="144" height="144" rx="0" fill="none" stroke="#8a6d0d" stroke-width="6"/>
+<text x="188" y="380" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">one 2 × 2 square</text>
+<text x="188" y="116" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">3 × 3 grid</text>
+<text x="80" y="416" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Counting by size:</text>
+<text x="80" y="442" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">nine 1 × 1, four 2 × 2, one 3 × 3</text>
+<text x="80" y="468" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">9 + 4 + 1 = 14</text>
+<rect x="400" y="130" width="150" height="38" rx="0" fill="#b5d3cf" stroke="#c9d6d4" stroke-width="2"/>
+<text x="410" y="155" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">n</text>
+<rect x="550" y="130" width="58" height="38" rx="0" fill="#b5d3cf" stroke="#c9d6d4" stroke-width="2"/>
+<text x="579" y="155" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<rect x="608" y="130" width="58" height="38" rx="0" fill="#b5d3cf" stroke="#c9d6d4" stroke-width="2"/>
+<text x="637" y="155" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<rect x="666" y="130" width="58" height="38" rx="0" fill="#b5d3cf" stroke="#c9d6d4" stroke-width="2"/>
+<text x="695" y="155" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<rect x="724" y="130" width="58" height="38" rx="0" fill="#b5d3cf" stroke="#c9d6d4" stroke-width="2"/>
+<text x="753" y="155" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<rect x="782" y="130" width="58" height="38" rx="0" fill="#b5d3cf" stroke="#c9d6d4" stroke-width="2"/>
+<text x="811" y="155" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<rect x="400" y="168" width="150" height="38" rx="0" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="410" y="193" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Squares S</text>
+<rect x="550" y="168" width="58" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="579" y="193" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<rect x="608" y="168" width="58" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="637" y="193" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<rect x="666" y="168" width="58" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="695" y="193" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">14</text>
+<rect x="724" y="168" width="58" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="753" y="193" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">30</text>
+<rect x="782" y="168" width="58" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="811" y="193" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">55</text>
+<rect x="400" y="206" width="150" height="38" rx="0" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="410" y="231" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">1st differences</text>
+<rect x="550" y="206" width="58" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<rect x="608" y="206" width="58" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="637" y="231" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">4</text>
+<rect x="666" y="206" width="58" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="695" y="231" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">9</text>
+<rect x="724" y="206" width="58" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="753" y="231" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">16</text>
+<rect x="782" y="206" width="58" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="811" y="231" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">25</text>
+<rect x="400" y="244" width="150" height="38" rx="0" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="410" y="269" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">2nd differences</text>
+<rect x="550" y="244" width="58" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<rect x="608" y="244" width="58" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<rect x="666" y="244" width="58" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="695" y="269" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">5</text>
+<rect x="724" y="244" width="58" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="753" y="269" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">7</text>
+<rect x="782" y="244" width="58" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="811" y="269" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">9</text>
+<rect x="400" y="282" width="150" height="38" rx="0" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="410" y="307" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">3rd differences</text>
+<rect x="550" y="282" width="58" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<rect x="608" y="282" width="58" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<rect x="666" y="282" width="58" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<rect x="724" y="282" width="58" height="38" rx="0" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="753" y="307" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<rect x="782" y="282" width="58" height="38" rx="0" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="811" y="307" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="400" y="350" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">First differences are the square numbers.</text>
+<text x="400" y="376" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Third differences are constant, so the rule is cubic.</text>
+<rect x="400" y="398" width="440" height="52" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="620" y="432" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">S = n(n + 1)(2n + 1) / 6</text>
+<rect x="60" y="520" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Work systematically: count by size, tabulate, then take differences.</text><text x="80" y="586" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Verify with n = 6: 36 + 25 + 16 + 9 + 4 + 1 = 91, and the rule gives 91.</text><text x="80" y="616" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A k × k square has (n − k + 1)² positions, which explains the sum of squares.</text>
+</svg>

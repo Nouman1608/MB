@@ -37,6 +37,11 @@ Criterion A is marked out of 8 and has three strands. In Year 5 they ask you to:
 
 The strands form a chain. A wrong choice at strand i usually breaks strands ii and iii, but a correct choice with a slip in strand ii still shows understanding, which is why visible working matters. An answer alone gives the teacher evidence for strand iii only.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-a-knowing-and-understanding--01-three-strands-chain.webp" width="900" height="582" alt="Three boxes joined by arrows: strand i selects appropriate mathematics, strand ii applies it successfully, strand iii solves problems correctly in a variety of contexts. Under each box is what a teacher looks for on the page." loading="lazy">
+  <figcaption>Criterion A is a chain: a wrong choice at strand i usually breaks strands ii and iii.</figcaption>
+</figure>
+
 ## Familiar and unfamiliar situations
 
 The top band needs challenging problems in **unfamiliar** situations as well as familiar ones. "Unfamiliar" does not mean new mathematics. It means the problem does not announce which mathematics to use. Problems usually become unfamiliar in one of these ways:
@@ -89,6 +94,11 @@ A cylindrical water tank has internal diameter 1.2 m. The water in it is 0.9 m d
 
 The hidden step is the conversion from cubic metres to litres. A response that divides 1.0179 by 35 has selected the right mathematics but not applied it successfully. A response that rounds 29.08 up to 30 has applied it but not solved the problem as asked, because the 30th day is not full.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-a-knowing-and-understanding--02-hidden-step-tank.webp" width="900" height="682" alt="A cylindrical tank of internal diameter 1.2 m holding water 0.9 m deep, with the working: radius 0.6 m, volume 1.0179 cubic metres, which is 1017.9 litres, divided by 35 litres a day gives 29.08, so 29 full days." loading="lazy">
+  <figcaption>The hidden step is converting cubic metres to litres; the count of full days rounds down to 29.</figcaption>
+</figure>
+
 ## Worked example 2: topics combined
 
 A right-angled triangle has shorter sides x cm and (x + 7) cm and hypotenuse 13 cm. Find its perimeter.
@@ -108,6 +118,11 @@ A length cannot be negative, so x = 5. The sides are 5 cm, 12 cm and 13 cm, and 
 
 What makes this unfamiliar is that neither "quadratic" nor "Pythagoras" appears in the question. Rejecting x = −12 with a reason shows the solution is correct in context, not just algebraically.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-a-knowing-and-understanding--03-topics-combined-triangle.webp" width="900" height="622" alt="Right-angled triangle with shorter sides x and x plus 7 and hypotenuse 13 centimetres. Pythagoras gives x squared plus 7x minus 60 equals 0, so x is 5 (rejecting minus 12), giving sides 5, 12 and 13 and perimeter 30 centimetres." loading="lazy">
+  <figcaption>Pythagoras leads to a quadratic; x = −12 is rejected, so the perimeter is 30 cm.</figcaption>
+</figure>
+
 ## Worked example 3: two routes, one choice
 
 A coat costs 80 after a 20% discount. What was the price before the discount?
@@ -116,6 +131,11 @@ A coat costs 80 after a 20% discount. What was the price before the discount?
 - Route 2 (equation): let p be the original price. 0.8p = 80, so p = 100.
 
 A common wrong selection is to add 20% of 80 to get 96. That treats 20% of the *sale* price as the discount. Checking the answer by applying the discount to it (100 × 0.8 = 80) catches the error immediately, and 96 × 0.8 = 76.8 shows why 96 is wrong.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-a-knowing-and-understanding--04-two-routes-coat.webp" width="900" height="698" alt="Bar diagram of a coat price: a sale price of 80 is 80 percent of the original 100, with a discount of 20. A second bar shows the wrong answer 96, made by adding 20 percent of 80, which fails the check because 96 times 0.8 is 76.8." loading="lazy">
+  <figcaption>Both routes give 100, and checking the answer exposes the wrong choice of 96.</figcaption>
+</figure>
 
 ## Common mistakes
 

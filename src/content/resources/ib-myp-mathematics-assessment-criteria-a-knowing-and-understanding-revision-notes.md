@@ -37,6 +37,11 @@ These notes condense Criterion A (knowing and understanding) from the IB *Mathem
 | What rises through the bands | The difficulty of the problems (simple, more complex, challenging) and, at the top, unfamiliar situations |
 | Typical task | Tests and examination-style questions |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-a-knowing-and-understanding--01-three-strands-chain.webp" width="900" height="582" alt="Three boxes joined by arrows: strand i selects appropriate mathematics, strand ii applies it successfully, strand iii solves problems correctly in a variety of contexts. Under each box is what a teacher looks for on the page." loading="lazy">
+  <figcaption>Criterion A is a chain: a wrong choice at strand i usually breaks strands ii and iii.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning for Criterion A |
@@ -67,6 +72,11 @@ These links help with strand i. They are starting points, not rules.
 | "Average" with one value missing | Total = mean × number of values |
 | Two events in sequence | Tree diagram or multiplying probabilities |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-a-knowing-and-understanding--03-topics-combined-triangle.webp" width="900" height="622" alt="Right-angled triangle with shorter sides x and x plus 7 and hypotenuse 13 centimetres. Pythagoras gives x squared plus 7x minus 60 equals 0, so x is 5 (rejecting minus 12), giving sides 5, 12 and 13 and perimeter 30 centimetres." loading="lazy">
+  <figcaption>Pythagoras leads to a quadratic; x = −12 is rejected, so the perimeter is 30 cm.</figcaption>
+</figure>
+
 ## The checking toolkit
 
 - **Substitute back** into the original equation or condition.
@@ -74,6 +84,11 @@ These links help with strand i. They are starting points, not rules.
 - **Reverse the operation**: after an inverse percentage, apply the percentage to your answer.
 - **Second method**: an equation and a unit-rate approach should agree.
 - **Context check**: no negative lengths, no probability above 1, whole numbers where items are counted.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-a-knowing-and-understanding--04-two-routes-coat.webp" width="900" height="698" alt="Bar diagram of a coat price: a sale price of 80 is 80 percent of the original 100, with a discount of 20. A second bar shows the wrong answer 96, made by adding 20 percent of 80, which fails the check because 96 times 0.8 is 76.8." loading="lazy">
+  <figcaption>Both routes give 100, and checking the answer exposes the wrong choice of 96.</figcaption>
+</figure>
 
 ## Rounding a count
 
@@ -83,6 +98,11 @@ These links help with strand i. They are starting points, not rules.
 | Full days, complete items made, whole people served | Down | The last part-day or part-item is not complete |
 | Money | To 2 d.p. (or the currency's smallest unit) | Smaller amounts cannot be paid |
 | Measurements from data given to 3 s.f. | 3 s.f. | Do not claim more accuracy than the data has |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-a-knowing-and-understanding--02-hidden-step-tank.webp" width="900" height="682" alt="A cylindrical tank of internal diameter 1.2 m holding water 0.9 m deep, with the working: radius 0.6 m, volume 1.0179 cubic metres, which is 1017.9 litres, divided by 35 litres a day gives 29.08, so 29 full days." loading="lazy">
+  <figcaption>The hidden step is converting cubic metres to litres; the count of full days rounds down to 29.</figcaption>
+</figure>
 
 ## Exam traps
 

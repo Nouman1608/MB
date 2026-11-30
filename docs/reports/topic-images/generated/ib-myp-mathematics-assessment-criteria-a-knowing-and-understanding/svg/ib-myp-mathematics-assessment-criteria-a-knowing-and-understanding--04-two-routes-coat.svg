@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 698" width="900" height="698" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="698" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Two routes, one check: the sale coat</text>
+
+<text x="80" y="124" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Correct: the original price is 100</text>
+<rect x="80" y="138" width="400" height="56" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="280" y="173" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">sale price 80</text>
+<rect x="480" y="138" width="100" height="56" rx="0" fill="#e9c3a8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="530" y="173" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">20</text>
+<text x="80" y="218" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">80 is 80% of the original</text>
+<text x="420" y="218" font-size="15" font-weight="400" fill="#b5602e" text-anchor="start">discount: 20% of 100</text>
+<text x="80" y="262" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Wrong: adding 20% of the sale price gives 96</text>
+<rect x="80" y="276" width="400" height="56" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="280" y="311" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">sale price 80</text>
+<rect x="480" y="276" width="80" height="56" rx="0" fill="#e9c3a8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="520" y="311" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">16</text>
+<text x="560" y="356" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">20% of 80 is 16, but the discount was taken off 100</text>
+<rect x="80" y="384" width="380" height="120" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="100" y="416" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Route 1: 80 ÷ 0.8 = 100</text>
+<text x="100" y="448" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Route 2: 0.8p = 80, so p = 100</text>
+<text x="100" y="482" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Check: 100 × 0.8 = 80  (correct)</text>
+<rect x="500" y="384" width="320" height="120" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="520" y="416" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">Checking the wrong answer</text>
+<text x="520" y="452" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">96 × 0.8 = 76.8</text>
+<text x="520" y="484" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">not 80, so 96 fails the check</text>
+<rect x="60" y="536" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="572" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A coat costs 80 after a 20% discount. What was the price before?</text><text x="80" y="602" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Always test the answer by applying the discount to it.</text><text x="80" y="632" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Choosing between routes: pick the one with fewer steps or easier checks.</text>
+</svg>
