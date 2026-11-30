@@ -1,0 +1,38 @@
+[
+ {
+  "file": "oxfordaqa-igcse-sociology-9292-interpreting-data--01-percentage-points-and-change.webp",
+  "width": 900,
+  "height": 628,
+  "after": "### Percentages and percentage points",
+  "alt": "Bar chart of invented data on households with internet access. Country X rose from 20 percent in 2010 to 60 percent in 2020, a rise of 40 percentage points or a 200 percent increase. Country Y rose from 70 percent to 91 percent, a rise of 21 percentage points or a 30 percent increase.",
+  "caption": "The same rise as percentage points and as percentage change (invented data).",
+  "bytes": 96574
+ },
+ {
+  "file": "oxfordaqa-igcse-sociology-9292-interpreting-data--02-raw-numbers-and-rates.webp",
+  "width": 900,
+  "height": 571,
+  "after": "### Raw numbers and rates",
+  "alt": "Two bar charts of invented data. Raw recorded thefts: Town A 1,200 and Town B 900. Rate per 1,000 people: Town A 30 and Town B 45, because Town A has 40,000 people and Town B 20,000. Town B has the higher rate.",
+  "caption": "Compare rates, not raw numbers, when populations differ (invented data).",
+  "bytes": 70200
+ },
+ {
+  "file": "oxfordaqa-igcse-sociology-9292-interpreting-data--03-mean-and-median.webp",
+  "width": 900,
+  "height": 568,
+  "after": "### Averages",
+  "alt": "Bar chart of five invented weekly incomes: 200, 250, 300, 350 and 2,000. The mean is 620 and the median is 300. The one very high income pulls the mean up, so the median is a better picture of a typical person.",
+  "caption": "One very high value pulls the mean up; the median stays at 300 (invented data).",
+  "bytes": 56512
+ },
+ {
+  "file": "oxfordaqa-igcse-sociology-9292-interpreting-data--04-qualitative-extract.webp",
+  "width": 900,
+  "height": 765,
+  "after": "## Part 2: qualitative data",
+  "alt": "Steps for interpreting a qualitative extract, using invented youth club field notes. Identify themes, quote evidence, interpret meaning, consider the research process including the Hawthorne effect, and state limits such as one evening, one club and missing voices.",
+  "caption": "Themes, evidence, meaning, research process and limits (invented extract).",
+  "bytes": 125740
+ }
+]

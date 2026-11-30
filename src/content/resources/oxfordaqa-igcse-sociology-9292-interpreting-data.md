@@ -83,6 +83,11 @@ These are different, and the difference is often tested.
 For Country Y, the rise of 21 percentage points is a percentage increase of 21 ÷ 70 × 100 = **30%**.
 Both statements are correct; they answer different questions, so use the term the question asks for.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-interpreting-data--01-percentage-points-and-change.webp" width="900" height="628" alt="Bar chart of invented data on households with internet access. Country X rose from 20 percent in 2010 to 60 percent in 2020, a rise of 40 percentage points or a 200 percent increase. Country Y rose from 70 percent to 91 percent, a rise of 21 percentage points or a 30 percent increase." loading="lazy">
+  <figcaption>The same rise as percentage points and as percentage change (invented data).</figcaption>
+</figure>
+
 ### Raw numbers and rates
 
 Raw numbers can mislead when populations differ in size.
@@ -99,6 +104,11 @@ Raw numbers can mislead when populations differ in size.
 Town A has more thefts, but the **rate per 1,000 people** is 1,200 ÷ 40,000 × 1,000 = **30** in Town A
 and 900 ÷ 20,000 × 1,000 = **45** in Town B. Relative to its population, Town B has the higher rate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-interpreting-data--02-raw-numbers-and-rates.webp" width="900" height="571" alt="Two bar charts of invented data. Raw recorded thefts: Town A 1,200 and Town B 900. Rate per 1,000 people: Town A 30 and Town B 45, because Town A has 40,000 people and Town B 20,000. Town B has the higher rate." loading="lazy">
+  <figcaption>Compare rates, not raw numbers, when populations differ (invented data).</figcaption>
+</figure>
+
 ### Averages
 
 Tables sometimes give, or ask you to work out, an average. The **mean** adds the values and divides by
@@ -106,6 +116,11 @@ how many there are; the **median** is the middle value when they are placed in o
 weekly incomes of 200, 250, 300, 350 and 2,000, the mean is 3,100 ÷ 5 = **620**, but the median is
 **300**. One very high income pulls the mean up, so the median gives a better picture of a typical
 person. This matters when interpreting data on wealth and income (3.2.1.3).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-interpreting-data--03-mean-and-median.webp" width="900" height="568" alt="Bar chart of five invented weekly incomes: 200, 250, 300, 350 and 2,000. The mean is 620 and the median is 300. The one very high income pulls the mean up, so the median is a better picture of a typical person." loading="lazy">
+  <figcaption>One very high value pulls the mean up; the median stays at 300 (invented data).</figcaption>
+</figure>
 
 ### Charts and graphs
 
@@ -162,6 +177,11 @@ The specification names "extracts from field notes and unstructured interviews".
 For an **unstructured interview extract**, follow the same steps, paying attention to the
 interviewee's own words, feelings and explanations, and to whether the interviewer's questions or
 presence may have shaped the answers.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-interpreting-data--04-qualitative-extract.webp" width="900" height="765" alt="Steps for interpreting a qualitative extract, using invented youth club field notes. Identify themes, quote evidence, interpret meaning, consider the research process including the Hawthorne effect, and state limits such as one evening, one club and missing voices." loading="lazy">
+  <figcaption>Themes, evidence, meaning, research process and limits (invented extract).</figcaption>
+</figure>
 
 ## Linking data to sociology
 

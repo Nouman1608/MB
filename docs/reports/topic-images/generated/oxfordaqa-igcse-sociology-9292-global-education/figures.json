@@ -1,0 +1,38 @@
+[
+ {
+  "file": "oxfordaqa-igcse-sociology-9292-global-education--01-literacy-rates.webp",
+  "width": 900,
+  "height": 710,
+  "after": "## Literacy rates",
+  "alt": "The UNESCO definition of literacy, and the adult literacy rate as the percentage of people aged 15 and over who are literate. Global patterns: close to universal in many high-income countries and lowest in parts of sub-Saharan Africa and South Asia; within countries lower in rural areas, among older people and poorer groups, with women the majority of adults lacking basic literacy. Four checks when comparing countries: age group, gender gap, change over time and how literacy was measured.",
+  "caption": "What literacy means and what to check when comparing countries.",
+  "bytes": 141910
+ },
+ {
+  "file": "oxfordaqa-igcse-sociology-9292-global-education--02-poverty-three-levels.webp",
+  "width": 900,
+  "height": 615,
+  "after": "## Effects of poverty on schools and education",
+  "alt": "Poverty affects education at three levels. Family: children may work, fees and books are unaffordable, hunger and illness reduce attendance, and there is no quiet space for homework. School: large classes, few trained teachers, textbook shortages and poor buildings. Country: low tax revenue or high debt means less spending, and conflict and displacement close schools.",
+  "caption": "Poverty affects the family, the school and the country.",
+  "bytes": 101026
+ },
+ {
+  "file": "oxfordaqa-igcse-sociology-9292-global-education--03-gender-and-other-inequalities.webp",
+  "width": 900,
+  "height": 584,
+  "after": "## Gender and other inequalities in access",
+  "alt": "Two lists. Gender: reasons some girls have less access include domestic work, early marriage, families prioritising sons, safety concerns, lack of separate toilets and restrictive laws. Other inequalities: disability, rural location, ethnicity, caste and language, refugees and conflict, and social class. These intersect, so a girl with a disability in a poor rural area faces several barriers at once.",
+  "caption": "Gender and other inequalities intersect.",
+  "bytes": 118724
+ },
+ {
+  "file": "oxfordaqa-igcse-sociology-9292-global-education--04-digital-divide.webp",
+  "width": 900,
+  "height": 649,
+  "after": "## Inequalities in access to digital education",
+  "alt": "The digital divide in education involves four things: devices, connection, electricity, and skills and support. During the COVID-19 school closures of 2020, children with devices and internet at home could continue learning while many without could not, widening gaps within and between countries.",
+  "caption": "The digital divide: devices, connection, electricity and skills.",
+  "bytes": 104878
+ }
+]
