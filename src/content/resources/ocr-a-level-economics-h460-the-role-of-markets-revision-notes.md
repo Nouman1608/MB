@@ -71,6 +71,11 @@ These notes condense **The role of markets** (topics 2.1 to 2.11) from Component
 | Welfare loss (externality) | ½ × gap between market and optimum quantity × external cost or benefit per unit |
 | Marginal value | Change in total ÷ change in units |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-the-role-of-markets--01-equilibrium-and-surplus.webp" width="900" height="662" alt="Supply and demand diagram for the e-bike market with price in currency units and quantity in thousands. Demand and supply meet at a price of 1,000 and a quantity of 500. Consumer surplus is the triangle above the price and below demand, 250 million cu. Producer surplus is the triangle below the price and above supply, 166.7 million cu." loading="lazy">
+  <figcaption>Consumer and producer surplus at the e-bike equilibrium.</figcaption>
+</figure>
+
 ## Quick worked chain (invented)
 
 Demand Qd = 600 − 2P; supply Qs = 3P − 150 (P in cu, Q in thousands).
@@ -79,6 +84,11 @@ Demand Qd = 600 − 2P; supply Qs = 3P − 150 (P in cu, Q in thousands).
 - Point PED = −2 × 150 ÷ 300 = **−1.0**; PES = 3 × 150 ÷ 300 = **1.5**.
 - Consumer surplus: demand meets the axis at P = 300, so ½ × 300 × 150 = **22,500 thousand cu**.
 - A tax of 25 cu per unit shifts supply to Qs = 3(P − 25) − 150 = 3P − 225. New equilibrium: 600 − 2P = 3P − 225, so **P = 165**, **Q = 270**. Consumers pay 15 of the tax (60%), producers 10 (40%). Tax revenue = 25 × 270 = **6,750 thousand cu**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-the-role-of-markets--02-rise-in-income.webp" width="900" height="662" alt="Supply and demand diagram where a rise in income shifts e-bike demand right from D0 to D1. The equilibrium moves from a price of 1,000 and quantity of 500 thousand to a price of 1,080 and quantity of 560 thousand, an extension along the supply curve." loading="lazy">
+  <figcaption>A rise in income shifts demand right and extends supply.</figcaption>
+</figure>
 
 ## Related markets: direction of effects
 
@@ -97,6 +107,11 @@ Demand Qd = 600 − 2P; supply Qs = 3P − 150 (P in cu, Q in thousands).
 - **Information failure:** merit goods under-consumed, demerit goods over-consumed; asymmetric information and moral hazard distort choices.
 - **Public goods:** free-riding means the market may provide none.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-the-role-of-markets--03-positive-externality.webp" width="900" height="662" alt="Diagram of a positive consumption externality in the e-bike market. Marginal social benefit lies 200 cu above marginal private benefit. The market produces 500 thousand e-bikes, but the social optimum is 560 thousand at 1,080 cu. The small triangle between them is the welfare loss of 6 million cu." loading="lazy">
+  <figcaption>Buyers ignore the external benefit, so too few e-bikes are bought.</figcaption>
+</figure>
+
 ## Evaluating intervention
 
 | Ask | Why it matters |
@@ -106,6 +121,11 @@ Demand Qd = 600 − 2P; supply Qs = 3P − 150 (P in cu, Q in thousands).
 | How elastic are demand and supply? | A tax on an inelastic good raises revenue but changes behaviour little |
 | Are there unintended consequences? | Price controls cause shortages or surpluses; high taxes encourage evasion |
 | Is a cheaper tool available? | Information provision may fix an information failure at low cost |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-the-role-of-markets--04-subsidy-and-cost.webp" width="900" height="662" alt="Diagram of a 200 cu subsidy to e-bike producers shifting supply down. The new equilibrium is a price of 880 cu paid by consumers and 560 thousand e-bikes, the social optimum. Producers receive 1,080 cu. The shaded rectangle shows the cost to government of 112 million cu a year." loading="lazy">
+  <figcaption>A 200 cu subsidy reaches the social optimum at a cost of 112 million cu a year.</figcaption>
+</figure>
 
 ## Exam traps
 
