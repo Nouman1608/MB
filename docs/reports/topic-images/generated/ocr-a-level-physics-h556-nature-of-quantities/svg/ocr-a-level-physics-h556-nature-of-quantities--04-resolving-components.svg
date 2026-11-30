@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 622" width="900" height="622" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="622" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Resolving vectors into components</text>
+
+<text x="230" y="108" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Resolving F</text>
+<line x1="90" y1="330" x2="420" y2="330" stroke="#4a5568" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="426" y="336" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">x</text>
+<line x1="90" y1="330" x2="284.5964906293581" y2="194.34165527574896" stroke="#1e2a44" stroke-width="5" marker-end="url(#ah)"/>
+<line x1="286.5964906293581" y1="192.34165527574896" x2="286.5964906293581" y2="330" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="90" y1="356" x2="286.5964906293581" y2="356" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="312.5964906293581" y1="330" x2="312.5964906293581" y2="196.34165527574896" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="220" y="388" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="middle">Fx = F cos θ</text>
+<text x="326.5964906293581" y="267.1708276378745" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Fy = F sin θ</text>
+<text x="170" y="222.34165527574896" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">F</text>
+<path d="M150 330 A60 60 0 0 0 139.14912265733952 295.58541381893724" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="160" y="318" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">θ</text>
+<text x="680" y="108" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Weight W on a slope</text>
+<polygon points="500,360 840,360 840,163.70090847552726" fill="#efdfa8" stroke="#1e2a44" stroke-width="3"/>
+<polygon points="661.0,267.0 713.0,237.0 693.0,202.4 641.0,232.4" fill="#b5d3cf" stroke="#1e2a44" stroke-width="3"/>
+<line x1="677" y1="234.7149915858512" x2="677" y2="364.7149915858512" stroke="#1e2a44" stroke-width="5" marker-end="url(#ah)"/>
+<line x1="677" y1="234.7149915858512" x2="620.7083487540115" y2="267.2149915858512" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="677" y1="234.7149915858512" x2="733.2916512459885" y2="332.21499158585124" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="685" y="386.7149915858512" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">W</text>
+<text x="557" y="252.7149915858512" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="end">W sin θ</text>
+<text x="739" y="334.7149915858512" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">W cos θ</text>
+<text x="557" y="272.7149915858512" font-size="15" font-weight="400" fill="#2b5a9a" text-anchor="end">down the slope</text>
+<text x="739" y="354.7149915858512" font-size="15" font-weight="400" fill="#b5602e" text-anchor="start">into the slope</text>
+<path d="M570 360 A70 70 0 0 0 560.6217782649107 325" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="582" y="348" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">θ</text>
+<rect x="60" y="430" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="466" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The component next to the angle uses cos; the one opposite uses sin.</text><text x="80" y="496" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">If the angle is given from the vertical, the vertical component is F cos θ.</text><text x="80" y="526" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Several vectors: resolve each, add the x and y components, then R = √(Σx² + Σy²).</text><text x="80" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Example: 10 N, 6.0 N and 8.0 N at 225° give R = 4.36 N at 4.5° above +x.</text>
+</svg>

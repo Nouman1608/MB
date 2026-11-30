@@ -58,6 +58,11 @@ Points that catch people out:
 
 Example pairs make good exam answers: a runner completing one lap of a 400 m track has travelled a **distance** of 400 m but has a **displacement** of zero.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-nature-of-quantities--01-scalars-and-vectors.webp" width="900" height="772" alt="Two columns: scalars (distance, speed, mass, time, temperature, energy, work, power, pressure, density, volume, charge) and vectors (displacement, velocity, weight and every other force, acceleration, momentum, electric and gravitational field strength). A runner completing one lap of a 400 metre track has travelled a distance of 400 metres but a displacement of zero." loading="lazy">
+  <figcaption>Scalars have magnitude only; vectors also have direction.</figcaption>
+</figure>
+
 ## Adding vectors (2.3.1(b)-(c))
 
 Scalars add arithmetically: 3 kg + 4 kg = 7 kg. Vectors add **tip to tail**: draw the first vector, start the second at its tip, and the **resultant** runs from the start of the first to the tip of the second. 3 N + 4 N can give anything from 1 N to 7 N, depending on the angle between them.
@@ -98,6 +103,11 @@ The resultant is 7.0 km on a bearing of about 022°.
 
 A careful drawing usually agrees with calculation to within a few per cent. Examiners give credit for a stated scale, accurate lengths and angles, and a labelled resultant with an arrow.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-nature-of-quantities--02-walker-tip-to-tail.webp" width="900" height="682" alt="Vector triangle for a walker who goes 5.0 kilometres due north and then 3.0 kilometres on a bearing of 060 degrees. The interior angle between the legs is 120 degrees, the resultant is 7.0 kilometres, and it lies 21.8 degrees east of north." loading="lazy">
+  <figcaption>Vectors add tip to tail; the resultant joins the start to the finish.</figcaption>
+</figure>
+
 ## Subtracting vectors
 
 To find a − b, add a and the reverse of b: a − b = a + (−b). The most common use is **change in velocity**, Δv = v − u, which is needed whenever an object changes direction.
@@ -112,6 +122,11 @@ direction: the triangle is equilateral, so Δv points 30° west of north
 ```
 
 The speed did not change, but the velocity changed by 20 m s⁻¹, so the car accelerated. This is the idea behind circular motion in Module 5.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-nature-of-quantities--03-change-in-velocity.webp" width="900" height="602" alt="Vector diagram for a car travelling at 20 metres per second east and then 20 metres per second at 60 degrees north of east. Adding the reverse of u to v gives a change in velocity of 20 metres per second pointing 30 degrees west of north, because the triangle is equilateral." loading="lazy">
+  <figcaption>To find v − u, add v and the reverse of u.</figcaption>
+</figure>
 
 ## Resolving vectors (2.3.1(d))
 
@@ -144,6 +159,11 @@ R = √(4.34² + 0.34²) = 4.36 N at tan⁻¹(0.34 / 4.34) = 4.5° above +x
 ```
 
 If the sums were both zero, the forces would be in equilibrium; that idea is used in section 3.2.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-nature-of-quantities--04-resolving-components.webp" width="900" height="622" alt="Left: a vector F at angle theta to the x-axis resolved into Fx = F cos theta and Fy = F sin theta. Right: a block on a slope inclined at theta, with its weight W resolved into W sin theta down the slope and W cos theta into the slope." loading="lazy">
+  <figcaption>Next to the angle use cos; opposite the angle use sin.</figcaption>
+</figure>
 
 ## Common errors
 

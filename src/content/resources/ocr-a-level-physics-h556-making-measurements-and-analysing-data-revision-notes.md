@@ -41,12 +41,22 @@ Quick recall for section 2.2, Making measurements and analysing data, of the OCR
 | Worst line | Steepest or shallowest straight line passing through all error bars |
 | Percentage difference | \|experimental − accepted\| ÷ accepted × 100 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-making-measurements-and-analysing-data--02-accuracy-precision.webp" width="900" height="612" alt="Four targets with five readings each. Tightly grouped on the centre is precise and accurate; tightly grouped away from the centre is precise but inaccurate; scattered evenly around the centre is accurate on average but not precise; scattered and off-centre is neither." loading="lazy">
+  <figcaption>Accuracy is closeness to the true value; precision is agreement between repeats.</figcaption>
+</figure>
+
 ## Errors at a glance
 
 - Systematic error: averaging does **not** help; correct it, recalibrate, or change technique. Reduces **accuracy**.
 - Random error: repeat and average to reduce it. Reduces **precision**.
 - A systematic error on a straight-line graph gives an unexpected intercept but leaves the gradient unchanged if every reading is shifted by the same amount.
 - Zero error correction: corrected reading = reading − zero reading (watch the sign).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-making-measurements-and-analysing-data--01-systematic-vs-random.webp" width="900" height="652" alt="Two graphs of y against x. With a systematic error the plotted line is shifted away from the true relationship and gains an intercept. With a random error the points scatter either side of the line." loading="lazy">
+  <figcaption>A systematic error shifts the line; a random error scatters the points.</figcaption>
+</figure>
 
 ## Finding an absolute uncertainty
 
@@ -70,6 +80,11 @@ Round uncertainties to one or two significant figures; match the value's decimal
 | 1/a | same percentage uncertainty |
 | ka (k exact, such as π or 4) | same percentage uncertainty |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-making-measurements-and-analysing-data--03-combining-uncertainties.webp" width="900" height="642" alt="The three rules for combining uncertainties: add absolute uncertainties for sums and differences, add percentage uncertainties for products and quotients, and multiply the percentage uncertainty by the power for aⁿ. A bar shows the pendulum example: 0.31 per cent for length plus twice 0.62 per cent for the period gives 1.5 per cent in g." loading="lazy">
+  <figcaption>In g = 4π²l/T² the period is squared, so its percentage uncertainty counts twice.</figcaption>
+</figure>
+
 ## Worked reminders
 
 - Temperature rise: (78.0 ± 0.5) − (22.0 ± 0.5) = 56.0 ± 1.0 °C, which is 1.8 %.
@@ -86,6 +101,11 @@ Round uncertainties to one or two significant figures; match the value's decimal
 4. Gradients from large triangles.
 5. Gradient uncertainty: |best − worst| (or half of steepest − shallowest; say which).
 6. % uncertainty in gradient carries over to a quantity that equals the gradient or its reciprocal.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-making-measurements-and-analysing-data--04-worst-line-gradient.webp" width="900" height="670" alt="Graph of T squared against l with error bars, showing a best-fit line of gradient 4.02 and a steeper worst line of gradient 4.18 seconds squared per metre, both through the origin. The difference of 0.16 is 4.0 per cent of the best gradient, giving g = 9.8 plus or minus 0.4 metres per second squared." loading="lazy">
+  <figcaption>The best-fit and worst-line gradients give the uncertainty in the gradient.</figcaption>
+</figure>
 
 ## Comparing with an accepted value
 

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 672" width="900" height="672" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="672" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The six S.I. base units</text>
+
+<rect x="60" y="100" width="248" height="96" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="108" cy="148" r="30" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/>
+<text x="108" y="157" font-size="27" font-weight="700" fill="#1e2a44" text-anchor="middle">kg</text>
+<text x="152" y="140" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Mass</text>
+<text x="152" y="166" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">kilogram</text>
+<rect x="326" y="100" width="248" height="96" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="374" cy="148" r="30" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/>
+<text x="374" y="157" font-size="27" font-weight="700" fill="#1e2a44" text-anchor="middle">m</text>
+<text x="418" y="140" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Length</text>
+<text x="418" y="166" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">metre</text>
+<rect x="592" y="100" width="248" height="96" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="640" cy="148" r="30" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/>
+<text x="640" y="157" font-size="27" font-weight="700" fill="#1e2a44" text-anchor="middle">s</text>
+<text x="684" y="140" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Time</text>
+<text x="684" y="166" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">second</text>
+<rect x="60" y="212" width="248" height="96" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="108" cy="260" r="30" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/>
+<text x="108" y="269" font-size="27" font-weight="700" fill="#1e2a44" text-anchor="middle">A</text>
+<text x="152" y="252" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Current</text>
+<text x="152" y="278" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">ampere</text>
+<rect x="326" y="212" width="248" height="96" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="374" cy="260" r="30" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/>
+<text x="374" y="269" font-size="27" font-weight="700" fill="#1e2a44" text-anchor="middle">K</text>
+<text x="418" y="252" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Temperature</text>
+<text x="418" y="278" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">kelvin</text>
+<rect x="592" y="212" width="248" height="96" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="640" cy="260" r="30" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/>
+<text x="640" y="269" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">mol</text>
+<text x="684" y="252" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Amount of</text>
+<text x="684" y="274" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">substance: mole</text>
+<text x="450" y="346" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Two traps</text>
+<rect x="60" y="364" width="380" height="118" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="80" y="398" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Charge is not a base quantity</text>
+<text x="80" y="430" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The coulomb is derived from the base</text>
+<text x="80" y="454" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">unit ampere:  1 C = 1 A s</text>
+<rect x="460" y="364" width="380" height="118" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="480" y="398" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Temperature must be in kelvin</text>
+<text x="480" y="430" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">T / K = θ / °C + 273 before pV = nRT</text>
+<text x="480" y="454" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">A temperature difference is the same in K and °C</text>
+<rect x="60" y="510" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="546" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Every other unit is a product of powers of these six base units.</text><text x="80" y="576" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Give base units with negative powers, not fraction bars: m s⁻¹, not m/s.</text><text x="80" y="606" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Quantity = number × unit: 0.25 A is the number 0.25 times the ampere.</text>
+</svg>
