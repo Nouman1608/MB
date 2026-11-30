@@ -46,6 +46,11 @@ Every externality depends on one idea: a **third party** is anyone affected by a
 - If the producer or consumer making the decision pays it, it is **private**.
 - If someone else bears it, without being paid compensation, it is **external**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-externalities--01-private-or-external.webp" width="900" height="798" alt="A cost arises from an activity. If the producer or consumer making the decision pays it, it is private. If someone else bears it without compensation, it is external. Three external costs with third parties: pollution from a cement works harms residents, farmers and the health service; congestion from warehouse lorries delays road users, bus passengers and shops; environmental damage from a quarry affects walkers, wildlife and future generations." loading="lazy">
+  <figcaption>Ask who pays: private if the decision maker, external if a third party.</figcaption>
+</figure>
+
 ## External costs of production (points a and b)
 
 **External costs** are costs of an activity that fall on third parties and are not paid for by the producer.
@@ -99,6 +104,11 @@ External share of social cost = 10 000 ÷ 28 000 × 100 = 35.7%
 
 The airport sees costs of 18 000, but society bears 28 000. If the flights bring in revenue of 24 000 a day, the airport makes a private profit of 6 000, yet society loses 28 000 − 24 000 = 4 000 a day once all costs are counted (treating the revenue as the value of the flights to passengers).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-externalities--02-airport-social-costs.webp" width="900" height="678" alt="Bars showing an airport’s costs per day. Private costs are 18 000. External costs are noise and air pollution of 7 500 plus congestion of 2 500, which is 10 000. Social costs are 18 000 plus 10 000, which is 28 000. Revenue of 24 000 is marked, so society loses 4 000 a day." loading="lazy">
+  <figcaption>Social costs are the airport’s costs plus the external costs.</figcaption>
+</figure>
+
 ### Worked example 2: a college course
 
 *Invented figures.* A two-year engineering course has a social benefit of 54 000 per student. The private benefit to the student, mainly higher future earnings, is 39 000.
@@ -108,6 +118,11 @@ External benefit = 54 000 − 39 000 = 15 000 per student
 ```
 
 If the course costs the student 42 000 in fees and lost earnings, a student comparing only private benefit (39 000) with cost (42 000) would not enrol. But the social benefit (54 000) is greater than the cost, so society would gain if the student enrolled. This is why the course is under-consumed without support.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-externalities--03-course-social-benefit.webp" width="900" height="578" alt="Bars showing the benefit of an engineering course per student. Private benefit is 39 000. Social benefit is 39 000 plus an external benefit of 15 000, which is 54 000. A dashed line marks the cost to the student of 42 000, above the private benefit but below the social benefit." loading="lazy">
+  <figcaption>The private benefit is below the cost, but the social benefit is above it.</figcaption>
+</figure>
 
 ### Worked example 3: classifying items
 
