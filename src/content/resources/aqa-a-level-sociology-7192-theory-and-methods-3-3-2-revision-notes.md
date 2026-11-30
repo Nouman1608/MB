@@ -73,6 +73,16 @@ Full explanations are in the [Theory and Methods 3.3.2 study guide](/resources/a
   realist: "broken windows" (Wilson and Kelling, 1982). Postmodernist: no theory can claim authority.
 - Constraints: funding, elections, ideology, media reporting.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-sociology-7192-theory-and-methods-3-3-2--01-two-axes.webp" width="900" height="518" alt="A grid with consensus and conflict as rows and structural and social action as columns. Functionalism is structural consensus; Marxism and most feminism are structural conflict; labelling theory is social action with conflict over the power to define." loading="lazy">
+  <figcaption>Placing a theory on both axes lets you criticise it precisely.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-sociology-7192-theory-and-methods-3-3-2--02-sociology-and-science.webp" width="900" height="745" alt="Five positions on whether sociology is a science: the positivist inductive model, Popper’s falsificationism, Kuhn’s paradigms, realism, and the interpretivist objection, with a crime statistics example." loading="lazy">
+  <figcaption>Name what each view implies for sociology, not just the thinker.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
@@ -94,6 +104,11 @@ Full explanations are in the [Theory and Methods 3.3.2 study guide](/resources/a
 | Value relevance | Values legitimately guide choice of topic (Weber) |
 | Social problem | Behaviour causing public concern and policy action |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-sociology-7192-theory-and-methods-3-3-2--03-value-freedom.webp" width="900" height="764" alt="A table of five positions on values in sociology: classical positivism, Weber, 1950s value freedom, committed sociology and feminist or postmodernist reflexivity, with a crime example below." loading="lazy">
+  <figcaption>Each position says whether values can, or should, be kept out of research.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **Two axes, two criticisms.** "Ignores inequality" and "treats people as puppets" are different
@@ -107,6 +122,11 @@ Full explanations are in the [Theory and Methods 3.3.2 study guide](/resources/a
 - **Policy is a full specification area.** Many answers treat it as an afterthought.
 - **Crime examples help, but stay on the question.** Use a crime study to illustrate a theoretical
   point, not to retell the study.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-sociology-7192-theory-and-methods-3-3-2--04-sociology-and-policy.webp" width="900" height="847" alt="A table of six perspectives (positivist or functionalist, social democratic, Marxist, feminist, New Right or right realist, postmodernist), each with whether sociology should inform policy and a crime-related illustration." loading="lazy">
+  <figcaption>Each perspective gives a different answer on the link between sociology and policy.</figcaption>
+</figure>
 
 ## Self-test
 
