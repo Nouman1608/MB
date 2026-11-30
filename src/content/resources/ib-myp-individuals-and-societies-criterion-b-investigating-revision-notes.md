@@ -35,6 +35,11 @@ Read the [Criterion B study guide](/resources/ib-myp-individuals-and-societies-c
 - Maximum 8, in bands 1-2, 3-4, 5-6 and 7-8.
 - In the on-screen examination, the Investigating task is worth 26 marks (20 for Criterion B, 6 for Criterion A), out of 80 for the whole examination.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-b-investigating--01-four-strands.webp" width="900" height="622" alt="Four connected boxes for the Criterion B strands: i formulate a research question and justify its relevance, ii formulate and follow an action plan, iii use research methods to collect and record information, iv evaluate the process and results. A dashed arrow from the methods box back to the action plan shows that plans can be revised depending on findings." loading="lazy">
+  <figcaption>The four strands of Criterion B run from question to evaluation; plans can be revised.</figcaption>
+</figure>
+
 ## Top-band wording (Year 5, 7-8)
 
 | Strand | Descriptor | Plain words |
@@ -70,6 +75,11 @@ The guide lists seven things to consider.
 
 A strong question names the **topic, place, time and aspect**. Compare "Tourism" with "To what extent has the growth of tourism since 2010 improved or worsened daily life for residents of a named coastal town, in terms of jobs, housing costs and crowding?"
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-b-investigating--02-sharpening-a-question.webp" width="900" height="851" alt="Four research questions about tourism in the fictional town of Seabridge, getting narrower from too broad, to not focused, to better, to stronger. The strongest names a place, a time period (since 2010) and three aspects: jobs, housing costs and crowding." loading="lazy">
+  <figcaption>A strong question names a place, a time period and the aspects to investigate.</figcaption>
+</figure>
+
 ## Justifying relevance
 
 Use three steps.
@@ -91,6 +101,11 @@ Use three steps.
 | Presentation | graphs, maps, report, quotations |
 | Review points | when and how the plan will be revised |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-b-investigating--03-seabridge-action-plan.webp" width="900" height="608" alt="An action plan for the Seabridge investigation. Four sub-questions on visitor numbers, jobs, housing costs and crowding lead to a five-week timeline: write questions and request interviews, gather secondary data, questionnaires and observation, analyse, write up." loading="lazy">
+  <figcaption>Sub-questions shape the methods and a week-by-week timeline.</figcaption>
+</figure>
+
 ## Choosing methods
 
 | Method | Strength | Weakness |
@@ -102,6 +117,11 @@ Use three steps.
 | Fieldwork measurement | first-hand data | needs accuracy and sampling |
 
 Use at least two different kinds so that findings can be compared (triangulation).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-b-investigating--04-methods-and-limits.webp" width="900" height="844" alt="A table of five research methods, what each is good for and what to watch out for, followed by a neutral questionnaire question next to a leading question to avoid." loading="lazy">
+  <figcaption>Each method suits a different kind of evidence and has its own risks.</figcaption>
+</figure>
 
 ## Recording information
 
