@@ -56,6 +56,16 @@ Check the full guide for the precise outcomes.
 4. **Actuator** carries out the action.
 5. **Feedback:** the sensor measures the new state, and the loop repeats.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-control-systems--01-closed-loop.webp" width="900" height="652" alt="Block diagram of a closed-loop control system. A set point feeds a controller; the sensor sends its measurement to the controller, which decides and sends a signal to the actuator, which acts on the physical process. A feedback path returns from the process to the sensor so the result of the output is measured again." loading="lazy">
+  <figcaption>In closed-loop control the sensor measures the result of the output and the loop repeats.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-control-systems--02-adc-dac-path.webp" width="900" height="522" alt="Signal path from sensor to actuator: the sensor produces an analogue signal, an ADC converts it to binary, the controller processes it, a DAC converts it back to analogue where the actuator needs that, and the actuator produces physical action." loading="lazy">
+  <figcaption>An ADC sits between an analogue sensor and the processor; a DAC may be needed on the output side.</figcaption>
+</figure>
+
 ## Open versus closed loop
 
 | | Open-loop | Closed-loop |
@@ -77,6 +87,11 @@ Check the full guide for the precise outcomes.
 | Burglar alarm | Motion, door contact | Siren, light |
 | Traffic lights (adaptive) | Induction loop, camera | Light signals |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-control-systems--04-greenhouse.webp" width="900" height="602" alt="Greenhouse control system: a soil-moisture sensor and a temperature sensor feed a controller, which drives a water pump and a vent motor. A feedback line returns from the outputs to the sensors so the result is measured again." loading="lazy">
+  <figcaption>The greenhouse controller reads both sensors, switches the pump or vent motor, and reads again.</figcaption>
+</figure>
+
 ## Design choices to explain
 
 - **Tolerance band:** stops the actuator switching on and off continuously around the set point.
@@ -87,6 +102,11 @@ Check the full guide for the precise outcomes.
   to a fixed cycle).
 - **Redundant sensors:** duplicated sensors allow a faulty reading to be detected in safety-critical
   systems.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-control-systems--03-tolerance-band.webp" width="900" height="552" alt="Number line of temperature with a set point of 21 degrees Celsius and a tolerance band from 20.5 to 21.5 degrees. Below 20.5 the heater is switched on, above 21.5 it is switched off, and inside the band no change is made." loading="lazy">
+  <figcaption>The tolerance band stops rapid switching of the heater around the set point.</figcaption>
+</figure>
 
 ## Pseudocode pattern
 

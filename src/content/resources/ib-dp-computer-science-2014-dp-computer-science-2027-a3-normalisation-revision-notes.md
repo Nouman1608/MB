@@ -47,6 +47,11 @@ for keys, SQL and the relational model, see the
 | Referential integrity | Every foreign key value matches an existing primary key |
 | Denormalisation | Deliberately storing some data more than once to speed up reads |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a3-normalisation--01-three-anomalies.webp" width="900" height="658" alt="The flat student and course table with the repeated 10B and Mr Shah cells shaded, and the Ceramics course row shaded. Three cards explain the update anomaly (change every 10B row), the insertion anomaly (a new drama course cannot be added until a student enrols) and the deletion anomaly (deleting Lina Park removes the only record of Ceramics)." loading="lazy">
+  <figcaption>Repeating facts in one table causes update, insertion and deletion anomalies.</figcaption>
+</figure>
+
 ## The three tests
 
 | Normal form | Test | Fix |
@@ -83,6 +88,16 @@ Teacher); Enrolment(**StudentID, CourseCode**, Grade).
 3NF: Student(**StudentID**, StudentName, FormGroup); Form(**FormGroup**, FormTutor); Course and
 Enrolment unchanged.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a3-normalisation--03-second-normal-form.webp" width="900" height="624" alt="The 1NF table with composite key StudentID and CourseCode is split into three tables: Student (StudentID, StudentName, FormGroup, FormTutor), Course (CourseCode, CourseTitle, Teacher) and Enrolment (StudentID, CourseCode, Grade), whose key fields are also foreign keys." loading="lazy">
+  <figcaption>2NF: each group of attributes moves to a table keyed by what it depends on.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a3-normalisation--04-third-normal-form.webp" width="900" height="696" alt="Final 3NF design of four tables: Form (FormGroup, FormTutor), Student (StudentID, StudentName, FormGroup), Enrolment (StudentID, CourseCode, Grade) and Course (CourseCode, CourseTitle, Teacher), linked by foreign keys. Changing a tutor is one update, a new course can be inserted before anyone enrols, and deleting an enrolment leaves the course." loading="lazy">
+  <figcaption>3NF removes the transitive dependency by moving FormTutor into its own Form table.</figcaption>
+</figure>
+
 ## Spotting dependencies from scenario wording
 
 | Scenario says | Dependency | Consequence |
@@ -92,6 +107,11 @@ Enrolment unchanged.
 | "Every form group has one tutor" | FormGroup → FormTutor | Separate Form table for 3NF |
 | "A customer can place many orders" | OrderID → CustomerID | CustomerID is a foreign key in Order |
 | "A book may have several authors" | No single-value dependency | Needs a link table such as BookAuthor |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a3-normalisation--02-functional-dependencies.webp" width="900" height="592" alt="Dependency diagram: StudentID determines StudentName and FormGroup; FormGroup determines FormTutor; CourseCode determines CourseTitle and Teacher; the pair StudentID and CourseCode together determine Grade." loading="lazy">
+  <figcaption>The functional dependencies in the student and course table.</figcaption>
+</figure>
 
 ## Benefits and costs
 

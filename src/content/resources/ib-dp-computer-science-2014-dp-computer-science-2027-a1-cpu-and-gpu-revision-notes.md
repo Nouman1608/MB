@@ -67,6 +67,16 @@ high throughput, good at the same operation on lots of data.**
 | Handles branching | Well | Poorly: diverging cores take turns |
 | System role | Runs the OS, manages devices, coordinates | Receives work from the CPU |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-cpu-and-gpu--01-design-aims.webp" width="900" height="667" alt="Side-by-side comparison. A CPU is drawn as a few large, complex cores each with its own control logic, aiming for low latency by finishing one stream of instructions quickly. A GPU is drawn as a large grid of small simple cores driven by one control unit, aiming for high throughput by processing many similar operations at once." loading="lazy">
+  <figcaption>A CPU has few complex cores (low latency); a GPU has many simple cores (high throughput).</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-cpu-and-gpu--02-branch-divergence.webp" width="900" height="710" alt="Two rows of GPU cores. In the first, all eight cores perform the same instruction on different data at the same time. In the second, half the group follows the IF branch while the other half waits, then the other half follows the ELSE branch while the first half waits, so the group runs at half speed." loading="lazy">
+  <figcaption>When a group of GPU cores must take different branches, the halves take turns.</figcaption>
+</figure>
+
 ## Choosing a processor: the dependency test
 
 1. Can the work be split into many pieces?
@@ -91,11 +101,21 @@ CPU prepares data → copies it to GPU memory (discrete GPU) → sends a kernel 
 items in parallel → results copied back → CPU continues. The copy is an **overhead**: worth it for
 large jobs, possibly not for small ones.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-cpu-and-gpu--04-offloading.webp" width="900" height="682" alt="Four-step sequence: the CPU prepares data in main memory; the CPU copies data to GPU memory and sends a kernel; the GPU runs the kernel across its cores in parallel; results are copied back and the CPU continues with the sequential parts." loading="lazy">
+  <figcaption>Offloading: the CPU hands data parallel work to the GPU and takes the results back.</figcaption>
+</figure>
+
 ## Simplified step count (illustrative figures)
 
 Steps ≈ number of independent items ÷ number of cores. For 2,073,600 pixels: 8 CPU cores need
 259,200 steps; 2048 GPU cores need 1013 steps (2,073,600 ÷ 2048 = 1012.5, rounded up). State that the
 model ignores clock speed and transfer time.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-cpu-and-gpu--03-image-filter-steps.webp" width="900" height="567" alt="Bar chart of simplified steps to process 2,073,600 pixels: an 8-core CPU needs 259,200 steps shown as a long bar, while a 2048-core GPU needs 1013 steps shown as a very short bar, roughly 256 times fewer." loading="lazy">
+  <figcaption>In the simplified model the GPU needs roughly 256 times fewer steps.</figcaption>
+</figure>
 
 ## Exam traps
 

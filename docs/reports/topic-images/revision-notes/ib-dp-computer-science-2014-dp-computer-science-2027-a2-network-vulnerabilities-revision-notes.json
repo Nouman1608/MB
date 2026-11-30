@@ -1,0 +1,21 @@
+{
+  "page": "ib-dp-computer-science-2014-dp-computer-science-2027-a2-network-vulnerabilities-revision-notes",
+  "placements": [
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a2-network-vulnerabilities--01-three-terms.webp",
+      "after": "## Key terms"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a2-network-vulnerabilities--02-threat-countermeasure.webp",
+      "after": "## Threat → countermeasure pairs"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a2-network-vulnerabilities--04-sql-injection.webp",
+      "after": "## Threat → countermeasure pairs"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a2-network-vulnerabilities--03-encryption.webp",
+      "after": "## Encryption in four lines"
+    }
+  ]
+}

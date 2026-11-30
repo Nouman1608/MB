@@ -68,6 +68,11 @@ Three ideas link all server types:
 3. **Availability.** Clients depend on the server; if it fails, the service stops. Important services
    use backup servers or **load balancing** to share requests between several servers.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a2-client-server-peer-to-peer--02-server-types.webp" width="900" height="627" alt="Nine cards, one for each server type: web, file, database, email, DNS, DHCP, print, proxy and application, each with a short description of the service it provides." loading="lazy">
+  <figcaption>Each server type provides one kind of service.</figcaption>
+</figure>
+
 ## The client-server model
 
 In a **client-server** network, dedicated servers provide services, and clients request them.
@@ -117,6 +122,11 @@ as both client and server, sharing its own resources directly with other peers.
 - **Availability depends on peers:** a file is only available while a peer holding it is online.
 - **Performance:** a peer's own work slows down when others access its resources.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a2-client-server-peer-to-peer--01-two-models.webp" width="900" height="632" alt="Two network diagrams side by side. In client-server, several clients send requests to one server that provides the service. In peer-to-peer, five peers are all connected to each other and each acts as both client and server." loading="lazy">
+  <figcaption>In client-server a dedicated server provides; in peer-to-peer every peer is both client and server.</figcaption>
+</figure>
+
 ## Comparison table (SL and HL)
 
 | Criterion | Client-server | Peer-to-peer |
@@ -146,6 +156,11 @@ A strong answer weighs the scenario's details, not the models in general:
 - **Recommendation:** client-server, because protecting the drawings matters more to this office than
   the extra cost; a small file server is affordable at this scale.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a2-client-server-peer-to-peer--03-office-scenario.webp" width="900" height="652" alt="Decision diagram for a five-person architecture office. Peer-to-peer is small enough and cheap but each computer needs its own backup and a drawing is unavailable if its computer is off. Client-server gives one file server with one copy of every drawing and central backups at extra cost. The recommendation is client-server." loading="lazy">
+  <figcaption>For the office, protecting the drawings outweighs the extra cost of a file server.</figcaption>
+</figure>
+
 ## Worked example: an annotated model answer (HL)
 
 **Question.** A school's network uses a proxy server. Explain **two** functions of the proxy server.
@@ -157,6 +172,11 @@ A strong answer weighs the scenario's details, not the models in general:
 > context]**. It also stores copies of frequently requested pages **[1: function, caching]**, so when
 > many students open the same page in a lesson it is sent from the proxy instead of the internet,
 > saving bandwidth and loading faster **[1: explanation in context]**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a2-client-server-peer-to-peer--04-proxy-server.webp" width="900" height="572" alt="School computers send requests through a proxy server to the internet. The proxy filters requests against a list of blocked sites and caches frequently requested pages so they are sent from the proxy, saving bandwidth." loading="lazy">
+  <figcaption>A proxy filters requests and caches frequently requested pages.</figcaption>
+</figure>
 
 ## Hybrid systems
 

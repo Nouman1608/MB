@@ -1,0 +1,21 @@
+{
+  "page": "ib-dp-computer-science-2014-dp-computer-science-2027-a1-pipelining-multi-core-revision-notes",
+  "placements": [
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-pipelining-multi-core--01-pipeline-overlap.webp",
+      "after": "## Drawing a pipeline diagram"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-pipelining-multi-core--03-branch-cost.webp",
+      "after": "## Drawing a pipeline diagram"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-pipelining-multi-core--02-hazards.webp",
+      "after": "## Hazards at a glance"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-pipelining-multi-core--04-extra-cores.webp",
+      "after": "## Multi-core at a glance"
+    }
+  ]
+}

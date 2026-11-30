@@ -1,0 +1,21 @@
+{
+  "page": "ib-dp-computer-science-2014-dp-computer-science-2027-a3-normalisation-revision-notes",
+  "placements": [
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a3-normalisation--01-three-anomalies.webp",
+      "after": "## Key terms"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a3-normalisation--02-functional-dependencies.webp",
+      "after": "## Spotting dependencies from scenario wording"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a3-normalisation--03-second-normal-form.webp",
+      "after": "## Mini example (from the study guide)"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a3-normalisation--04-third-normal-form.webp",
+      "after": "## Mini example (from the study guide)"
+    }
+  ]
+}
