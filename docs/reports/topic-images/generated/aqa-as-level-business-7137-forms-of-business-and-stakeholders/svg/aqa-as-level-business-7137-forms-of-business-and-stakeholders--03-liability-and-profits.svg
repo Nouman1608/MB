@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 652" width="900" height="652" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="652" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Liability and profits across the forms of business</text>
+
+<text x="242" y="130" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">Liability</text>
+<text x="532" y="130" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">Distribution of profits</text>
+<rect x="50" y="146" width="170" height="58" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="62" y="181" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Sole trader</text>
+<rect x="230" y="146" width="280" height="58" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="242" y="181" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Unlimited</text>
+<rect x="520" y="146" width="330" height="58" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="532" y="181" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">All to the owner</text>
+<rect x="50" y="212" width="170" height="58" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="62" y="247" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Ltd</text>
+<rect x="230" y="212" width="280" height="58" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="242" y="247" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Limited</text>
+<rect x="520" y="212" width="330" height="58" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="532" y="247" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Dividends to shareholders</text>
+<rect x="50" y="278" width="170" height="58" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="62" y="313" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">plc</text>
+<rect x="230" y="278" width="280" height="58" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="242" y="313" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Limited</text>
+<rect x="520" y="278" width="330" height="58" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="532" y="313" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Dividends to shareholders</text>
+<rect x="50" y="344" width="170" height="58" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="62" y="379" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Co-operative</text>
+<rect x="230" y="344" width="280" height="58" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="242" y="369" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Usually limited if registered as a</text>
+<text x="242" y="388" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">society or company</text>
+<rect x="520" y="344" width="330" height="58" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="532" y="369" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Shared among members, often by how</text>
+<text x="532" y="388" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">much they use or work in it</text>
+<rect x="50" y="410" width="170" height="58" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="62" y="445" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Social enterprise</text>
+<rect x="230" y="410" width="280" height="58" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="242" y="445" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Usually limited if incorporated</text>
+<rect x="520" y="410" width="330" height="58" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="532" y="445" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Mainly reinvested in the social aim</text>
+<rect x="50" y="490" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Unlimited liability: personal possessions can be taken to pay the business’s debts.</text><text x="70" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Limited liability: shareholders can lose only what they have invested.</text><text x="70" y="586" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Limited liability encourages investment, but suppliers and lenders bear more of the risk.</text>
+</svg>
