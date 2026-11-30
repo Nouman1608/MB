@@ -55,6 +55,11 @@ Price paid by buyers rose 0.30; sellers keep 1.30 − 0.40 = 0.90, so they bear 
 - **Advantages:** the polluter (and buyer) pays; revenue can fund clean-up or recycling; firms have an incentive to switch to cleaner products.
 - **Disadvantages:** the right tax is hard to measure; if demand is price inelastic, sales and pollution fall only a little; taxes on everyday goods can take a larger share of poorer households' income.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-government-intervention--03-bottle-tax.webp" width="900" height="678" alt="Price of a single-use plastic bottle before and after a tax of 0.40. Before the tax the price is 1.00 and 50 million are sold. After the tax the price is 1.30, made up of 0.90 kept by sellers and 0.40 tax, and 42 million are sold. Buyers pay 0.30 more and sellers bear 0.10." loading="lazy">
+  <figcaption>Buyers and sellers share the burden of the tax.</figcaption>
+</figure>
+
 ### Subsidies
 
 A subsidy is a payment from the government to producers (or consumers) that lowers costs, so supply rises, the price falls and more is bought. It suits goods with external benefits, such as vaccinations, or cleaner alternatives to polluting goods.
@@ -109,6 +114,11 @@ Year 2 pollution cut = 300 − 210 = 90 tonnes (30%)
 | A few large emitters | Pollution permits | Total cap is certain; cuts happen where cheapest |
 | Illegal one-off dumping | Fines | Punishes rule-breaking |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-government-intervention--01-choosing-policies.webp" width="900" height="784" alt="Five situations matched to the policy often suited. An extremely dangerous substance suits regulation or a ban. Many small sources such as single-use packaging suit taxation. A good with external benefits such as vaccination suits a subsidy. A few large emitters suit pollution permits. Illegal one-off dumping suits fines." loading="lazy">
+  <figcaption>Match the policy to the situation, and give the reason.</figcaption>
+</figure>
+
 ## Regulating competition (point c)
 
 | Aim | What the government does | Why |
@@ -146,6 +156,11 @@ A minimum wage is the lowest wage per hour that employers are legally allowed to
 - Equilibrium: wage 10, employment 7 500.
 - Minimum wage of 11: employment 7 000 (500 fewer jobs); surplus 9 000 − 7 000 = **2 000**.
 - Raised to 12: employment 6 500; surplus 10 500 − 6 500 = **4 000**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-government-intervention--02-minimum-wage-diagram.webp" width="900" height="698" alt="Labour market diagram for care workers with wage per hour on the vertical axis and quantity of labour on the horizontal axis. Demand slopes down and supply slopes up, meeting at a wage of 10 and employment of 7 500. A minimum wage of 11 gives 7 000 demanded and 9 000 supplied, a surplus of 2 000. Raised to 12, 6 500 are demanded and 10 500 supplied, a surplus of 4 000." loading="lazy">
+  <figcaption>A minimum wage above equilibrium creates a surplus of labour; raising it widens the surplus.</figcaption>
+</figure>
 
 ### Advantages and disadvantages
 

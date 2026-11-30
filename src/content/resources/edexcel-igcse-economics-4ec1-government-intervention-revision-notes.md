@@ -52,6 +52,11 @@ These notes condense section 1.2.6, Government intervention, of the Pearson Edex
 
 **Matching rule:** taxes, fines, regulation and permits target **external costs**; subsidies are for **external benefits** (or cleaner substitutes).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-government-intervention--01-choosing-policies.webp" width="900" height="784" alt="Five situations matched to the policy often suited. An extremely dangerous substance suits regulation or a ban. Many small sources such as single-use packaging suit taxation. A good with external benefits such as vaccination suits a subsidy. A few large emitters suit pollution permits. Illegal one-off dumping suits fines." loading="lazy">
+  <figcaption>Match the policy to the situation, and give the reason.</figcaption>
+</figure>
+
 ## Calculation drills (invented)
 
 - **Tax revenue:** tax per unit × quantity after the tax. 0.50 × 30 000 = **15 000**.

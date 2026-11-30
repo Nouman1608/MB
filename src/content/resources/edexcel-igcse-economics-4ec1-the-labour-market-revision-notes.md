@@ -48,6 +48,11 @@ These notes condense section 1.2.5, The labour market, of the Pearson Edexcel In
 | Substitutes, including machines | Machines become dearer or less able to do the job | Machines become cheaper or better |
 | Productivity of the workforce | Workers become more productive | Productivity falls |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-labour-market--01-derived-demand.webp" width="900" height="488" alt="A four step chain of derived demand. A housing boom raises demand for new homes, building firms need to produce more, they hire more bricklayers and electricians, so demand for construction labour shifts right." loading="lazy">
+  <figcaption>Demand for labour is derived from demand for the final product.</figcaption>
+</figure>
+
 ## Supply of labour: eight factors
 
 | Factor | Increases supply | Decreases supply |
@@ -60,6 +65,11 @@ These notes condense section 1.2.5, The labour market, of the Pearson Edexcel In
 | Female participation | Rises (childcare, flexible work) | Falls |
 | Skills and qualifications | More people qualified for the job | Fewer qualified |
 | Mobility | Workers can move place or job easily | Barriers such as housing costs or lack of retraining |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-labour-market--02-supply-factors.webp" width="900" height="760" alt="Eight factors affecting the supply of labour with an example and effect for each. Population growth increases supply. Emigration decreases supply at home. A larger share of people over retirement age decreases it. Raising the retirement age increases it. Raising the school-leaving age decreases it in the short run. Better childcare raises female participation and increases supply. More people qualifying as accountants increases supply for accountancy jobs. Cheaper housing and retraining increase supply where workers are needed." loading="lazy">
+  <figcaption>Each factor shifts the supply of labour in a clear direction.</figcaption>
+</figure>
 
 ## Quantity and quality for business
 
@@ -85,6 +95,11 @@ These notes condense section 1.2.5, The labour market, of the Pearson Edexcel In
 
 **Shortage and surplus:** below equilibrium, demand exceeds supply (shortage); above it, supply exceeds demand (surplus).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-labour-market--03-city-h-diagram.webp" width="900" height="758" alt="Labour market diagram for delivery drivers in City H with wage per hour on the vertical axis and quantity of labour on the horizontal axis. Demand D and supply S meet at a wage of 11 and employment of 2 200. Demand shifts right to D1 because of online shopping, creating a shortage of 400 at a wage of 11, so the wage and employment rise." loading="lazy">
+  <figcaption>A rise in demand pushes both the wage and employment up.</figcaption>
+</figure>
+
 ## Trade unions
 
 - Aim: improve working conditions (safety, hours, holidays, fair treatment) and increase wages.
@@ -93,6 +108,11 @@ These notes condense section 1.2.5, The labour market, of the Pearson Edexcel In
 - Deciding factor: whether productivity rises with pay, and whether firms can pass on costs.
 
 *Drill (invented):* at the equilibrium wage of 10, firms employ 500; a union wins a wage of 12, at which firms demand 440. Jobs fall by 60, or **12%**; the 440 who stay earn 2 more an hour.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-labour-market--04-union-wage.webp" width="900" height="728" alt="Labour market diagram for delivery drivers in City H. Equilibrium is at a wage of 11 and employment of 2 200. A union wage of 13 means firms demand only 1 800 drivers while 3 000 would like to work." loading="lazy">
+  <figcaption>A union wage above equilibrium raises pay but cuts employment.</figcaption>
+</figure>
 
 ## Exam traps
 

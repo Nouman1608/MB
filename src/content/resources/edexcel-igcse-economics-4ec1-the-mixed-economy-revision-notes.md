@@ -50,6 +50,11 @@ These notes condense section 1.1.5, The mixed economy, of the Pearson Edexcel In
 
 Write a difference as one comparison: "A private firm aims for profit, *whereas* a public organisation aims to provide a service."
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-mixed-economy--01-private-and-public.webp" width="900" height="670" alt="Comparison of the private and public sector. Ownership: private firms are owned by individuals or shareholders, whereas public organisations are owned by the state on behalf of citizens. Control: private firms are run by owners or appointed managers, whereas public organisations are controlled by ministers, councils or appointed officials. Aims: private firms usually aim for profit, whereas public organisations usually aim to provide a service for the public." loading="lazy">
+  <figcaption>Compare the sectors like with like, using “whereas”.</figcaption>
+</figure>
+
 ## What, how, for whom
 
 - **What:** markets produce what consumers will pay for; government provides what the market will not (public goods) and changes quantities through taxes, subsidies and rules.
@@ -77,6 +82,16 @@ Write a difference as one comparison: "A private firm aims for profit, *whereas*
 
 **Free rider calculation (invented):** a park costs 9 000 a year; 3 000 households value it at 5 each (total 15 000). Only 800 pay voluntarily: 800 × 5 = 4 000, a shortfall of 5 000. Tax of 9 000 ÷ 3 000 = 3 each leaves each household 5 − 3 = 2 better off.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-mixed-economy--02-testing-public-goods.webp" width="900" height="692" alt="Table testing six goods. A lighthouse, national defence and a public fireworks display are non-excludable and non-rival, so they are public goods. A ticketed football match is excludable and partly rival, a school place and a sandwich are excludable and rival, so none of these are public goods." loading="lazy">
+  <figcaption>A public good must be both non-excludable and non-rival.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-mixed-economy--03-free-rider-fireworks.webp" width="900" height="608" alt="Bars for a fireworks display in a town of 5 000 households. Total benefit is 30 000 and the cost is 20 000. Voluntary payments from 1 200 households paying 6 each raise only 7 200, a shortfall of 12 800, so no firm provides the display." loading="lazy">
+  <figcaption>Free riders leave a shortfall, so a profit-seeking firm will not supply the good.</figcaption>
+</figure>
+
 ## Relative importance of the sectors
 
 Measures:
@@ -99,6 +114,11 @@ Reasons the share differs: political choices about taxes and services; income le
 | Government | Sale revenue; subsidies saved; less to manage | Loss of control and future profits; one-off revenue only |
 
 **Deciding factor:** whether the privatised firm faces competition or effective regulation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-mixed-economy--04-privatisation-telephone.webp" width="900" height="648" alt="Before and two years after privatisation of a state telephone company. The monthly line charge falls from 20 to 17, a fall of 15 percent. Employees fall from 12 000 to 9 600, a fall of 20 percent or 2 400 jobs. Rival firms allowed rise from 0 to 2. The government raised 600 million, which equals 15 years of the old 40 million subsidy." loading="lazy">
+  <figcaption>Lower prices followed because rivals entered, at a cost of jobs.</figcaption>
+</figure>
 
 ## Exam traps
 
