@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 542" width="900" height="542" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="542" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Minority influence</text>
+
+<text x="450" y="116" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">Moscovici et al. (1969): “green” answers to blue slides</text>
+<text x="50" y="160" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Consistent minority</text>
+<text x="50" y="178" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">said “green” on every trial</text>
+<rect x="330" y="140" width="463.1" height="40" rx="5" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="805.1" y="168" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">8.42%</text>
+<text x="50" y="227" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Inconsistent minority</text>
+<rect x="330" y="200" width="68.75" height="40" rx="5" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="410.75" y="228" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">1.25%</text>
+<rect x="50" y="260" width="250" height="90" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="175" y="292" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Consistency</text>
+<text x="175" y="318" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Same view over time and</text>
+<text x="175" y="336" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">among members</text>
+<rect x="325" y="260" width="250" height="90" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="450" y="292" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Commitment</text>
+<text x="450" y="318" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Personal sacrifice shows</text>
+<text x="450" y="336" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">belief (augmentation)</text>
+<rect x="600" y="260" width="250" height="90" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="725" y="292" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Flexibility</text>
+<text x="725" y="318" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Appropriate compromise,</text>
+<text x="725" y="336" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">not rigid repetition</text>
+<rect x="50" y="380" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="416" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A minority can change a majority’s view, usually through internalisation.</text><text x="70" y="446" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Evaluate: naming slide colours is artificial and the effect was small in absolute terms.</text><text x="70" y="476" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Real minorities, such as campaigners, face hostility and power differences.</text>
+</svg>

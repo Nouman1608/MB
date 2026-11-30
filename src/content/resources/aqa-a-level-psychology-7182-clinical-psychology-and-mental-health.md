@@ -51,6 +51,11 @@ This guide covers **Clinical Psychology and Mental Health**, one of the four com
 
 No single definition is adequate alone; in practice, clinicians use several together.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-clinical-psychology-and-mental-health--01-definitions.webp" width="900" height="612" alt="Four cards summarising the definitions of abnormality: statistical infrequency, deviation from social norms, failure to function adequately and deviation from ideal mental health, each with one limitation." loading="lazy">
+  <figcaption>The four definitions of abnormality and one limitation of each.</figcaption>
+</figure>
+
 ## Characteristics of the three disorders
 
 | Disorder | Behavioural | Emotional | Cognitive |
@@ -77,6 +82,16 @@ No single definition is adequate alone; in practice, clinicians use several toge
 
 *Evaluation of treatments.* SD suits a wide range of patients, including those with learning difficulties, and patients can control the pace. Flooding is quicker and so cheaper, but it is highly distressing; patients must give fully informed consent, and some drop out, making the phobia worse.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-clinical-psychology-and-mental-health--02-two-process-model.webp" width="900" height="562" alt="Flow diagram of the two-process model. Acquisition: a neutral stimulus paired with an unconditioned stimulus becomes a conditioned stimulus producing fear. Maintenance: avoiding the stimulus reduces anxiety, which is negative reinforcement, so avoidance is repeated." loading="lazy">
+  <figcaption>Mowrer's two-process model: acquisition and maintenance.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-clinical-psychology-and-mental-health--03-sd-and-flooding.webp" width="900" height="572" alt="Two panels comparing systematic desensitisation, with relaxation and an anxiety hierarchy climbed step by step, and flooding, with immediate exposure to the most frightening situation until the fear subsides." loading="lazy">
+  <figcaption>Systematic desensitisation compared with flooding.</figcaption>
+</figure>
+
 ## The cognitive approach to depression
 
 **Beck's negative triad** (1967). Depressed people have **faulty information processing**, attending to the negative and ignoring the positive, and **negative self-schemas** formed in childhood. These produce a triad of negative views about:
@@ -97,6 +112,11 @@ No single definition is adequate alone; in practice, clinicians use several toge
 - **Behavioural activation** encourages the client to return to rewarding activities.
 
 *Evaluation.* CBT addresses causes rather than symptoms and has long-lasting effects for many clients. It needs motivation and energy, so severely depressed clients may need medication first.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-clinical-psychology-and-mental-health--04-beck-and-ellis.webp" width="900" height="607" alt="Beck's negative triad of negative views about the self, the world and the future, and Ellis's ABC model: an activating event, a belief and a consequence." loading="lazy">
+  <figcaption>Beck's negative triad and Ellis's ABC model.</figcaption>
+</figure>
 
 ## The biological approach to OCD
 
