@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 632" width="900" height="632" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="632" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Moving between forms: words, diagram, expression</text>
+
+<rect x="110" y="162" width="340" height="28" rx="0" fill="#d9d3c0" stroke="#9c8f6e" stroke-width="2.5"/>
+<text x="280" y="182" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle">long wall (no fence needed)</text>
+<rect x="140" y="190" width="280" height="180" rx="0" fill="#dce9e7" stroke="none" stroke-width="0"/>
+<line x1="140" y1="190" x2="140" y2="370" stroke="#b5602e" stroke-width="6" stroke-linecap="round"/>
+<line x1="420" y1="190" x2="420" y2="370" stroke="#b5602e" stroke-width="6" stroke-linecap="round"/>
+<line x1="140" y1="370" x2="420" y2="370" stroke="#b5602e" stroke-width="6" stroke-linecap="round"/>
+<text x="124" y="286" font-size="21" font-weight="700" fill="#b5602e" text-anchor="end">x m</text>
+<text x="436" y="286" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">x m</text>
+<text x="280" y="406" font-size="21" font-weight="700" fill="#b5602e" text-anchor="middle">(40 − 2x) m</text>
+<text x="280" y="286" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">area A</text>
+<text x="60" y="112" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">1. Words to diagram</text>
+<rect x="560" y="190" width="290" height="200" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="576" y="112" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">2. Diagram to expression</text>
+<text x="576" y="226" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Fencing: 40 m in all</text>
+<text x="576" y="262" font-size="24" font-weight="700" fill="#b5602e" text-anchor="start">A = x(40 − 2x)</text>
+<text x="576" y="298" font-size="24" font-weight="700" fill="#b5602e" text-anchor="start">A = 40x − 2x²</text>
+<text x="576" y="340" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">The model only makes sense</text>
+<text x="576" y="362" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">for 0 &lt; x &lt; 20.</text>
+<line x1="486" y1="280" x2="548" y2="280" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<rect x="60" y="470" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="506" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A farmer has 40 m of fencing for a rectangular pen against a long wall.</text><text x="80" y="536" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Label the two sides at right angles to the wall x m; the third side is (40 − 2x) m.</text><text x="80" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Each form carries the same information in a new way.</text>
+</svg>

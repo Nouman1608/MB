@@ -48,6 +48,11 @@ All five strands apply in every year; Years 1 and 3 ask you to describe or expla
 | Check accuracy | iv | How accurate is the input data, and so the answer? How should I round? |
 | Judge the answer | v | Does it make sense? What are the model's limits? |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-d-applying-mathematics-in-real-life-contexts--01-real-life-routine.webp" width="900" height="632" alt="Six numbered stages for a real-life task: understand the situation, state assumptions, choose a strategy, carry it out, check accuracy and judge the answer, each with the question to ask and the Criterion D strand it evidences." loading="lazy">
+  <figcaption>The six stages of a real-life task, mapped to strands i to v.</figcaption>
+</figure>
+
 ## Strand i: identifying relevant elements
 
 Real situations contain information you do not need and leave out information you do. Sort it explicitly:
@@ -92,6 +97,11 @@ Cost B = 3 × 30 + 0.35d =  90 + 0.35d
 
 **Makes sense?** The answer depends on the 250 km estimate, which is uncertain. Because the break-even distance is 300 km, Company B stays cheaper unless the family drives 50 km more than planned. That is a justified recommendation: it gives the answer, the condition under which it changes, and the evidence.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-d-applying-mathematics-in-real-life-contexts--02-car-hire-break-even.webp" width="900" height="682" alt="Graph of cost against distance for two car hire companies. Company A is 135 plus 0.20d and Company B is 90 plus 0.35d. The lines cross at 300 kilometres. At 250 kilometres A costs 185 and B costs 177.50, so B is cheaper." loading="lazy">
+  <figcaption>Company B is cheaper below the 300 km break-even distance; Company A is cheaper above it.</figcaption>
+</figure>
+
 ## Strand iv: justifying the degree of accuracy
 
 Accuracy has two parts. First, the answer should be rounded in a way the context needs: money to the cent, people and tins to whole numbers, measurements to the precision of the data. Second, the answer can be no more accurate than the information it came from. To *justify* the accuracy, show how much the answer could change if the inputs were at the edges of their accuracy.
@@ -116,6 +126,11 @@ Tins        = 70.8 ÷ 30 = 2.36, so 3 tins
 
 **Makes sense?** Three tins leave roughly 0.6 of a tin spare, which also covers some waste or a third coat on a patch. The answer is sensible for the situation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-d-applying-mathematics-in-real-life-contexts--03-paint-accuracy-range.webp" width="900" height="662" alt="Number line of tins needed between 2 and 3. Smallest measurements give 2.28 tins, the measured values 2.36 tins and the largest measurements 2.45 tins. All three round up to 3 tins." loading="lazy">
+  <figcaption>Across the whole measurement range the answer rounds up to 3 tins.</figcaption>
+</figure>
+
 ## Strand v: does the solution make sense?
 
 Check the answer against reality in three ways:
@@ -135,6 +150,11 @@ n = 7: 200 × 0.8⁷ = 41.9 mg   (below 50)
 ```
 
 The amount first falls below 50 mg after **7 hours**. Justifying whether this makes sense means discussing the model, not just the arithmetic. The model treats the decrease as happening in steps each hour, when the real decrease is continuous, so the amount actually crosses 50 mg somewhere between 6 and 7 hours. It also assumes the same percentage rate for every patient and at every concentration. The answer is a reasonable estimate, but a real dosing decision would need measured data.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-d-applying-mathematics-in-real-life-contexts--04-medicine-decay-model.webp" width="900" height="682" alt="Graph of the amount of medicine in the body, A equals 200 times 0.8 to the power n milligrams, against time in hours. It is 52.4 mg at 6 hours, above the 50 mg line, and 41.9 mg at 7 hours, below it." loading="lazy">
+  <figcaption>The amount first falls below 50 mg after 7 hours; the real crossing lies between 6 and 7 hours.</figcaption>
+</figure>
 
 ## Common mistakes
 
