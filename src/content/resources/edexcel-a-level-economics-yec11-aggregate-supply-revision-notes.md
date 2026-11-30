@@ -67,6 +67,11 @@ Full explanations and a model answer are in the [2.3.3 study guide](/resources/e
 
 **Exchange rates have two effects.** A depreciation shifts SRAS left (dearer imported inputs) but can shift AD right (cheaper exports, dearer imports). Mention both in evaluation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-economics-yec11-aggregate-supply--01-sras-move-or-shift.webp" width="900" height="870" alt="Short-run aggregate supply diagram with the general price level on the vertical axis and real national output on the horizontal axis. A rise in the price level is shown as a movement up along the SRAS curve. A rise in costs is shown as a shift of the whole curve to the left." loading="lazy">
+  <figcaption>A price-level change moves along SRAS; a cost change shifts it.</figcaption>
+</figure>
+
 ## Item 3: LRAS shapes
 
 **Classical (vertical).**
@@ -87,6 +92,11 @@ section 3  vertical        full capacity: only prices rise
 - Wages and prices are slow to fall, so the economy can stay below full employment.
 - Policy message: in a recession, higher AD can raise output with little inflation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-economics-yec11-aggregate-supply--02-lras-classical-keynesian.webp" width="900" height="820" alt="Two long-run aggregate supply diagrams side by side. The classical LRAS is a vertical line at full-employment output. The Keynesian LRAS has three sections: horizontal at low output, upward sloping in the middle, and vertical at full capacity." loading="lazy">
+  <figcaption>Classical LRAS is vertical; Keynesian LRAS has three sections.</figcaption>
+</figure>
+
 ## Item 3: LRAS factors (the six named in the specification)
 
 | Factor | Example of a rightward shift | Example of a leftward shift |
@@ -99,6 +109,11 @@ section 3  vertical        full capacity: only prices rise
 | Competition policy | Breaking up monopolies, opening markets | Weak enforcement lets firms become complacent |
 
 **Calculation pattern.** Capacity = workers (or hours) × output per worker (or hour). Percentage changes combine by multiplying growth factors: a 2% rise in workers and a 3% rise in productivity give 1.02 × 1.03 = 1.0506, a 5.06% rise.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-economics-yec11-aggregate-supply--03-lras-shift-factors.webp" width="900" height="890" alt="Long-run aggregate supply diagram showing a vertical LRAS curve shifting to the right to LRAS1, meaning higher capacity. A panel lists the six named factors: technology, productivity, education and skills, regulation and tax, demography and migration, and competition policy." loading="lazy">
+  <figcaption>Six named factors can shift LRAS to the right.</figcaption>
+</figure>
 
 ## Evaluation points that fit most AS questions
 

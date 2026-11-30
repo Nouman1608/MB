@@ -69,6 +69,11 @@ saving          = 15% × 40 000 = 6 000, added to wealth
 
 A rise in share prices would increase wealth with no change in income, which is why the two must be kept apart.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-economics-yec11-national-income--01-circular-flow-j-w.webp" width="900" height="650" alt="Circular flow diagram. Households and firms exchange spending on output and factor incomes. Withdrawals (saving, taxation, imports) leak out from households. Injections (investment, government spending, exports) enter at firms. A net injection raises income; a net withdrawal lowers it." loading="lazy">
+  <figcaption>Withdrawals leave the flow and injections enter it; income adjusts until they match.</figcaption>
+</figure>
+
 ## Item 2: injections and withdrawals
 
 | | Injections (J) | Withdrawals (W) |
@@ -96,6 +101,11 @@ change in Y = 100 = 30 ÷ 0.3
 ```
 
 The rise in income is 100 ÷ 30 = 3.33 times the injection. That ratio is the multiplier, 1/MPW.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-economics-yec11-national-income--02-equilibrium-w-equals-j.webp" width="900" height="800" alt="Graph with national income on the horizontal axis. A rising line W = 0.3Y crosses a flat line J = 450 at Y = 1500. After injections rise to 480 the new equilibrium is Y = 1600, a rise of 100 for an injection of 30." loading="lazy">
+  <figcaption>Equilibrium where W = J: an injection of 30 raises income by 100.</figcaption>
+</figure>
 
 ## Item 3: equilibrium real national output
 
@@ -140,6 +150,11 @@ The two formulas agree when the MPC measures the share of extra income spent on 
 | All rounds | 200 | 20 | 50 | 30 | 100 |
 
 Total income rises by 200, twice the injection. Total withdrawals are 20 + 50 + 30 = 100, exactly equal to the injection: the process stops when the new withdrawals match the new injection.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-economics-yec11-national-income--03-multiplier-rounds.webp" width="900" height="660" alt="Bar chart of three multiplier rounds. Round 1 is 100, split 50 spent on domestic output and 50 withdrawn. Round 2 is 50 and round 3 is 25, each half of the last. Total income rises by 200, twice the injection." loading="lazy">
+  <figcaption>Each round is half the size of the last, so a 100 injection raises income by 200.</figcaption>
+</figure>
 
 ### Significance for AD and economic activity
 
