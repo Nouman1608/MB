@@ -189,7 +189,7 @@ You will not be asked to prove that the approximation holds. You should be able 
 - **Flipping the ratio.** [Intermediate] = (k₁ / k₋₁) × [reactants], forward over reverse. Writing k₋₁ / k₁ gives the right orders but the wrong rate constant.
 - **"Equilibrium means equal concentrations."** It means equal forward and reverse **rates**. In Worked example 2, [Z] is far smaller than [Z₂].
 - **Forgetting the power from a coefficient.** In Z₂ ⇌ 2Z the reverse rate is k₋₁[Z]², which gives a square root, not a factor of 2.
-- **"Matching the rate law proves the mechanism."** It shows the mechanism is consistent with the data. Another mechanism may give the same rate law (see Practice Question 5).
+- **"Matching the rate law proves the mechanism."** It shows the mechanism is consistent with the data. Another mechanism may give the same rate law (see Question 5 in the practice questions for this topic).
 
 ## Where this leads
 

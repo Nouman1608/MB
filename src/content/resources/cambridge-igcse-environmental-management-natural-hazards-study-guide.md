@@ -58,12 +58,6 @@ The point inside the Earth where an earthquake starts is the **focus**; the poin
 
 Primary effects: buildings and bridges collapse, people are killed or injured, and roads and pipes are broken. Volcanoes add lava flows, ash fall and pyroclastic flows. Secondary effects: fires from broken gas pipes, landslides, tsunamis after undersea quakes, contaminated water and disease, homelessness, and economic loss.
 
-<figure class="topic-figure">
-  <img src="https://img.marlbridge.com/cambridge-igcse-environmental-management-natural-hazards-study-guide--18-h-storm-surge.webp" width="900" height="700" alt="A cross-section from sea to low coast. Strong wind and low pressure raise the sea surface above normal sea level, and this storm surge flows onto the low coast and floods it. The lesson says this is often the cause of the greatest loss of life." loading="lazy">
-  <figcaption>A storm surge is a rise in sea level driven by wind and low pressure.</figcaption>
-</figure>
-
-
 ### Management
 
 Earthquakes cannot be reliably predicted, so measures concentrate on preparation: earthquake-resistant buildings, strict building codes, public drills, emergency supplies and land-use planning. Volcanoes can often be monitored with seismometers, gas sensors and ground-deformation measurements, which allows evacuation zones and warnings. Fertile volcanic soils and geothermal energy explain why some people choose to live near volcanoes, which is a useful point for balanced answers.
@@ -89,6 +83,11 @@ Tropical cyclones, also called hurricanes or typhoons depending on the region, f
 - Torrential rain causes flooding and landslides.
 - A storm surge, a rise in sea level driven by wind and low pressure, can flood coasts; this is often the cause of the greatest loss of life.
 - Secondary effects include disease, loss of crops and disrupted supplies.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-environmental-management-natural-hazards-study-guide--18-h-storm-surge.webp" width="900" height="700" alt="A cross-section from sea to low coast. Strong wind and low pressure raise the sea surface above normal sea level, and this storm surge flows onto the low coast and floods it. The lesson says this is often the cause of the greatest loss of life." loading="lazy">
+  <figcaption>A storm surge is a rise in sea level driven by wind and low pressure.</figcaption>
+</figure>
 
 ### Management
 

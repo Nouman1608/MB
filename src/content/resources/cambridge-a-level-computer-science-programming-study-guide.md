@@ -33,7 +33,7 @@ featured: false
 reviewNote: "2026-11-08: credited to harris-khan (accountable teacher, D-379)."
 ---
 
-Programming is the skill that Paper 2 tests most directly. You must write correct code in a language you have studied (Cambridge allows Python, Java or Visual Basic for the practical paper) and read and write Cambridge pseudocode in the theory papers. This guide uses Cambridge pseudocode and covers the basic building blocks, the three constructs and the structured approach using procedures and functions.
+Programming is the skill that Paper 2 tests most directly. You must read and write Cambridge pseudocode in the written papers, and at A Level you also write working code in Python, Java or Visual Basic (VB.NET) for the practical paper (Paper 4). This guide uses Cambridge pseudocode and covers the basic building blocks, the three constructs and the structured approach using procedures and functions.
 
 ## Where this fits in the specification
 
@@ -59,7 +59,7 @@ The arithmetic operators are +, -, *, / and the integer operators DIV (whole-num
 
 ### String handling
 
-Strings are processed with library functions: LENGTH(s), LEFT(s, n), RIGHT(s, n), MID(s, start, n), UCASE(s), LCASE(s), and conversion functions such as INT, STR and CHAR/ASC for characters and codes. Positions in Cambridge pseudocode strings start at 1. So MID("COMPUTER", 4, 3) returns "PUT". A common use is checking the first letter of a name or building a user ID from parts of several fields.
+Strings are processed with library functions: LENGTH(s), LEFT(s, n), RIGHT(s, n), MID(s, start, n), UCASE(s), LCASE(s), and conversion functions such as INT, NUM_TO_STR, STR_TO_NUM, and CHR/ASC for characters and codes. Positions in Cambridge pseudocode strings start at 1. So MID("COMPUTER", 4, 3) returns "PUT". A common use is checking the first letter of a name or building a user ID from parts of several fields.
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-programming-study-guide--01-pg-div-mod.webp" width="900" height="700" alt="Seventeen dots are shared into three full groups of five with two left over. So 17 DIV 5 is 3 and 17 MOD 5 is 2, and 5 x 3 + 2 gives back 17." loading="lazy">
@@ -215,7 +215,7 @@ For program-writing questions, plan inputs, processing and outputs before coding
 ## Frequently asked questions
 
 **Which programming languages can be used for Cambridge 9618 Computer Science?**
-According to this guide, Cambridge allows Python, Java or Visual Basic for the practical paper, while the theory papers use Cambridge pseudocode.
+Cambridge allows Python, Java or Visual Basic (VB.NET) for the A Level practical paper (Paper 4); Papers 1 to 3, including the AS programming paper (Paper 2), use Cambridge pseudocode.
 
 **What is the difference between BYVAL and BYREF in Cambridge pseudocode?**
 BYVAL passes a copy, so changes inside the module do not affect the original variable. BYREF passes a reference, so changes alter the caller's variable.

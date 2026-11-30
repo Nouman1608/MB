@@ -170,7 +170,7 @@ It takes 4 comparisons, whereas a linear search needs 8. Now search for 30. The 
 
 Trace Factorial(4). The calls wind down: Factorial(4) needs 4 x Factorial(3); Factorial(3) needs 3 x Factorial(2); Factorial(2) needs 2 x Factorial(1); Factorial(1) returns 1, the base case. Unwinding: Factorial(2) = 2 x 1 = 2, Factorial(3) = 3 x 2 = 6, Factorial(4) = 4 x 6 = 24. Four calls were made and 4 frames sat on the stack at the deepest point.
 
-Now consider a recursive Fibonacci function that returns n when n is 0 or 1 and otherwise returns Fib(n - 1) + Fib(n - 2). Fib(6) is 8, but counting the calls shows 25 are made (Fib(6) calls Fib(5) and Fib(4), and so on down to the base cases), because the same values are recalculated many times. An iterative loop would need only 6 additions, which illustrates why a recursive solution is not always the efficient choice.
+Now consider a recursive Fibonacci function that returns n when n is 0 or 1 and otherwise returns Fib(n - 1) + Fib(n - 2). Fib(6) is 8, but counting the calls shows 25 are made (Fib(6) calls Fib(5) and Fib(4), and so on down to the base cases), because the same values are recalculated many times. An iterative loop would need only 5 additions, which illustrates why a recursive solution is not always the efficient choice.
 
 ## Common mistakes
 
@@ -199,7 +199,7 @@ For a trace, show a table with one row per iteration or per call, and show the u
 ## Frequently asked questions
 
 **How many comparisons does a binary search need?**
-The maximum is the smallest power of 2 that is at least the number of items plus 1, so 11 items need at most 4 comparisons and 1,000 items need at most 10.
+The maximum is the smallest whole number k for which 2 to the power k is at least the number of items plus 1, so 11 items need at most 4 comparisons and 1,000 items need at most 10.
 
 **How does an insertion sort work?**
 It builds a sorted section at the start of the list, taking each unsorted item in turn, shifting larger sorted items one place right and inserting the item into the gap.

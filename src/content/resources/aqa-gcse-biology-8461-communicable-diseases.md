@@ -13,7 +13,7 @@ syllabusTopics:
   - qualification: "gcse"
     topic: "infection-and-response-aqa-gcse-biology"
     subtopic: "communicable-diseases-aqa-gcse-biology"
-description: "AQA GCSE Biology 8461 section 4.3.1 in depth: how pathogens spread and cause illness, the nine named diseases, defences, vaccines and drug trials."
+description: "AQA GCSE Biology 8461 section 4.3.1 in depth: how pathogens spread and cause illness, the seven named diseases, defences, vaccines and drug trials."
 author: "marlbridge-academic-team"
 reviewer: "hina-mogul"
 reviewStatus: "reviewed"

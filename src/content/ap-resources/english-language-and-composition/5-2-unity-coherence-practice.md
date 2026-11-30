@@ -113,7 +113,7 @@ A paragraph argues that a cycle lane would make short trips safer. Which sentenc
 
 ## Question 4 (multiple choice · core)
 
-In *The American Crisis* (Thomas Paine, 1776), the second sentence reads: "The summer soldier and the sunshine patriot will, in this crisis, shrink from the service of their country; but he that stands it now, deserves the love and thanks of man and woman." What is the function of "but" in this sentence?
+In *The American Crisis* (Thomas Paine, 1776), the second sentence reads: "The summer soldier and the sunshine patriot will, in this crisis, shrink from the service of their country; but he that stands by it now, deserves the love and thanks of man and woman." What is the function of "but" in this sentence?
 
 - (A) It adds a second example of the same kind of person.
 - (B) It contrasts those who shrink from the crisis with the one who stands, linking the two clauses by opposition.

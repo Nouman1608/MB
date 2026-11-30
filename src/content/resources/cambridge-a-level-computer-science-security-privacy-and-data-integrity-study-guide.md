@@ -34,7 +34,7 @@ This topic asks two related questions about the data a computer system holds. Is
 
 ## Where this fits in the specification
 
-Topic 6 is an AS Level topic, so it can be examined on Paper 1 (Theory Fundamentals) and in the theory parts of Paper 2. It splits into data security (6.1) and data integrity (6.2). Questions often give a short scenario, such as a clinic storing patient records, and ask you to apply ideas rather than recite lists.
+Topic 6 is an AS Level topic, so it is examined on Paper 1 (Theory Fundamentals); validation routines may also appear as programming tasks on Paper 2. It splits into data security (6.1) and data integrity (6.2). Questions often give a short scenario, such as a clinic storing patient records, and ask you to apply ideas rather than recite lists.
 
 ## Data security and privacy
 

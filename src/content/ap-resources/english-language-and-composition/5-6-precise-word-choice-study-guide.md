@@ -152,7 +152,7 @@ In Thomas Paine's *The American Crisis* (1776) the phrase "the summer soldier an
 
 > Last month a ceiling tile fell, and a swimmer slipped on the **dangerously** wet floor.
 
-"Dangerously" is an adverb that does two jobs: it qualifies the floor and conveys the writer's concern.
+"Dangerously" is an adverb that does two jobs: it qualifies the adjective "wet" and conveys the writer's concern.
 
 **Step 5: Check for support.** "Falling apart" is a judgement, so the precise details that follow must earn it, and they do.
 
