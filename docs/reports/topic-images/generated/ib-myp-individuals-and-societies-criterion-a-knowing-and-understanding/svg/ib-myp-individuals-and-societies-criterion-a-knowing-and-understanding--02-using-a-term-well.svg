@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 695" width="900" height="695" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="695" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Strand i: using a term well</text>
+
+<rect x="40" y="110" width="200" height="100" rx="12" fill="#b5602e" stroke="#b5602e" stroke-width="2"/>
+<text x="140" y="156" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">Weak</text>
+<text x="140" y="180" font-size="15" font-weight="400" fill="#ffffff" text-anchor="middle">no term</text>
+<rect x="260" y="110" width="600" height="100" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.2"/><text x="278" y="164.06" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">"Lots of people moved to cities."</text>
+<line x1="450" y1="213" x2="450" y2="237" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="40" y="240" width="200" height="100" rx="12" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="140" y="286" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">Better</text>
+<text x="140" y="310" font-size="15" font-weight="400" fill="#ffffff" text-anchor="middle">term used</text>
+<rect x="260" y="240" width="600" height="100" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.2"/><text x="278" y="281.56" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">"Rural to urban migration increased the population of</text><text x="278" y="306.4" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">cities."</text>
+<line x1="450" y1="343" x2="450" y2="367" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="40" y="370" width="200" height="111" rx="12" fill="#8a6d0d" stroke="#8a6d0d" stroke-width="2"/>
+<text x="140" y="421.5" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">Best</text>
+<text x="140" y="445.5" font-size="15" font-weight="400" fill="#ffffff" text-anchor="middle">several terms, each</text>
+<text x="140" y="464.5" font-size="15" font-weight="400" fill="#ffffff" text-anchor="middle">accurate and linked</text>
+<rect x="260" y="370" width="600" height="111" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.2"/><text x="278" y="404.56" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">"Rural to urban migration, driven by push factors such</text><text x="278" y="429.4" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">as unemployment on farms and pull factors such as</text><text x="278" y="454.24" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">factory jobs, caused rapid urbanisation."</text>
+<text x="450" y="513" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Terms in the best answer: rural to urban migration, push factors, pull factors, urbanisation</text>
+<rect x="60" y="537" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="573" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Using terminology in context means using a term correctly, in a sentence where it fits.</text><text x="80" y="603" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Do not drop terms in to impress: a term used wrongly lowers your accuracy.</text><text x="80" y="633" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">If you are unsure, use a simpler term correctly.</text>
+</svg>

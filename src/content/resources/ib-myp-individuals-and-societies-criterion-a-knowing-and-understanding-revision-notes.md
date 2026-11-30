@@ -46,6 +46,11 @@ Read the [Criterion A study guide](/resources/ib-myp-individuals-and-societies-c
 
 What moves you up: more relevant terms, used accurately, with more detail and better examples.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-a-knowing-and-understanding--01-year-5-bands.webp" width="900" height="719" alt="Four columns for the Year 5 bands of Criterion A, 1-2, 3-4, 5-6 and 7-8, rising from left to right. Terminology moves from limited, to some, to a range, to a consistently wide range used effectively. Knowledge moves from basic, to adequate, to substantial, to excellent, through descriptions, explanations and examples." loading="lazy">
+  <figcaption>Criterion A, Year 5: terminology and knowledge descriptors rise through the four bands.</figcaption>
+</figure>
+
 ## Command terms
 
 | Term | Guide meaning | In practice |
@@ -67,6 +72,11 @@ What moves you up: more relevant terms, used accurately, with more detail and be
 4. **Example**: a named case and how it shows the idea.
 
 Use the order that fits the question. For "describe", focus on detail. For "explain", focus on reasons.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-a-knowing-and-understanding--03-point-detail-reason-example.webp" width="900" height="730" alt="Four stacked boxes labelled P, D, R and E for point, detail, reason and example, filled in for the worked example on urbanisation: the definition, how it happens, the push and pull factors behind it, and the example of migration to cities in south-east Brazil." loading="lazy">
+  <figcaption>Point, detail, reason, example: one answer on urbanisation.</figcaption>
+</figure>
 
 ## Key terms to know
 
@@ -97,6 +107,11 @@ Use the order that fits the question. For "describe", focus on detail. For "expl
 - **Opportunity cost**: the next best alternative given up when a choice is made.
 
 Check your own course for the exact definitions your teacher uses.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-a-knowing-and-understanding--02-using-a-term-well.webp" width="900" height="695" alt="Three sentences about migration to cities, ranked from weak to best. The weak sentence uses no term. The better one uses rural to urban migration. The best one uses rural to urban migration, push factors, pull factors and urbanisation, each accurately and linked." loading="lazy">
+  <figcaption>The best sentence uses several terms accurately and links them.</figcaption>
+</figure>
 
 ## Worked calculation
 
