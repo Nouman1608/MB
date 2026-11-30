@@ -1,0 +1,38 @@
+[
+ {
+  "file": "oxfordaqa-igcse-mathematics-9260-fractions-decimal-and-percentages--01-equivalents-line.webp",
+  "width": 900,
+  "height": 622,
+  "after": "## 1. Three ways of writing one number",
+  "alt": "Number line from 0 to 1 marking 1/8, 1/4, 3/8, 1/2 and 3/4 with their decimals 0.125, 0.25, 0.375, 0.5 and 0.75 and percentages 12.5%, 25%, 37.5%, 50% and 75%. Below it, worked conversions of 7/25, 3/40 and 11/20.",
+  "caption": "A fraction, a decimal and a percentage are three names for one value.",
+  "bytes": 82076
+ },
+ {
+  "file": "oxfordaqa-igcse-mathematics-9260-fractions-decimal-and-percentages--02-ordering-mixed-forms.webp",
+  "width": 900,
+  "height": 692,
+  "after": "## 2. Comparing and ordering",
+  "alt": "Zoomed number line from 0.620 to 0.640 placing 5/8 (0.6250), 62.6% (0.6260), 0.63 (0.6300) and 7/11 (0.6363...) in order from smallest to largest.",
+  "caption": "Convert to decimals to compare: 5/8, 62.6%, 0.63, 7/11.",
+  "bytes": 73412
+ },
+ {
+  "file": "oxfordaqa-igcse-mathematics-9260-fractions-decimal-and-percentages--03-recurring-to-fraction.webp",
+  "width": 900,
+  "height": 652,
+  "after": "## 3. Recurring decimals (Extension only)",
+  "alt": "Working to write 0.454545... as a fraction: x equals 0.454545..., 100x equals 45.454545..., subtracting gives 99x equals 45, so x equals 45 over 99, which simplifies to 5 over 11.",
+  "caption": "Two repeating digits: multiply by 100 and subtract, so x = 45/99 = 5/11.",
+  "bytes": 84792
+ },
+ {
+  "file": "oxfordaqa-igcse-mathematics-9260-fractions-decimal-and-percentages--04-single-multiplier-tank.webp",
+  "width": 900,
+  "height": 642,
+  "after": "## 4. Fractions, decimals and percentages as operators (N13)",
+  "alt": "Three bars for a 1,200 litre water tank. After Monday 35% is used and 0.65 remains, which is 780 litres. After Tuesday 3/5 of the remainder is used, leaving 0.26 of the tank, which is 312 litres.",
+  "caption": "Operators multiply: 0.65 × 2/5 = 0.26, so 0.26 × 1,200 = 312 litres remain.",
+  "bytes": 70004
+ }
+]

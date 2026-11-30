@@ -60,6 +60,11 @@ Condensed notes for section 3.1.2, *Fractions, decimal and percentages* (stateme
 | 1/25 | 0.04 | 4% |
 | 1/9 | 0.111... | 11.1...% |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-mathematics-9260-fractions-decimal-and-percentages--01-equivalents-line.webp" width="900" height="622" alt="Number line from 0 to 1 marking 1/8, 1/4, 3/8, 1/2 and 3/4 with their decimals 0.125, 0.25, 0.375, 0.5 and 0.75 and percentages 12.5%, 25%, 37.5%, 50% and 75%. Below it, worked conversions of 7/25, 3/40 and 11/20." loading="lazy">
+  <figcaption>A fraction, a decimal and a percentage are three names for one value.</figcaption>
+</figure>
+
 ## Converting: the methods
 
 - **Fraction → decimal:** divide numerator by denominator. Non-calculator shortcut: scale the denominator to 10, 100 or 1,000. 13/16 = 0.8125 by short division.
@@ -74,6 +79,11 @@ Condensed notes for section 3.1.2, *Fractions, decimal and percentages* (stateme
 2. Write all to the same number of decimal places.
 3. Order by place value.
 4. Write the answer using the original forms.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-mathematics-9260-fractions-decimal-and-percentages--02-ordering-mixed-forms.webp" width="900" height="692" alt="Zoomed number line from 0.620 to 0.640 placing 5/8 (0.6250), 62.6% (0.6260), 0.63 (0.6300) and 7/11 (0.6363...) in order from smallest to largest." loading="lazy">
+  <figcaption>Convert to decimals to compare: 5/8, 62.6%, 0.63, 7/11.</figcaption>
+</figure>
 
 ## Recurring decimals (Extension only)
 
@@ -96,12 +106,22 @@ Condensed notes for section 3.1.2, *Fractions, decimal and percentages* (stateme
 
 **Patterns to recognise:** one repeating digit d gives d/9; two repeating digits ab give ab/99.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-mathematics-9260-fractions-decimal-and-percentages--03-recurring-to-fraction.webp" width="900" height="652" alt="Working to write 0.454545... as a fraction: x equals 0.454545..., 100x equals 45.454545..., subtracting gives 99x equals 45, so x equals 45 over 99, which simplifies to 5 over 11." loading="lazy">
+  <figcaption>Two repeating digits: multiply by 100 and subtract, so x = 45/99 = 5/11.</figcaption>
+</figure>
+
 ## Operators (N13)
 
 - "Of" means multiply: 3/20 of 900 = 900 × 3/20 = 135, and 15% of 900 = 0.15 × 900 = 135.
 - Operators greater than 1 increase: 9/8 of 64 = 72.
 - One after another: multiply the operators. 80% of 45% of 500 = 0.8 × 0.45 × 500 = 180.
 - "Of the remainder": find what is left first. If 1/4 is spent and then 1/3 of the rest, the fraction left is 3/4 × 2/3 = 1/2.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-mathematics-9260-fractions-decimal-and-percentages--04-single-multiplier-tank.webp" width="900" height="642" alt="Three bars for a 1,200 litre water tank. After Monday 35% is used and 0.65 remains, which is 780 litres. After Tuesday 3/5 of the remainder is used, leaving 0.26 of the tank, which is 312 litres." loading="lazy">
+  <figcaption>Operators multiply: 0.65 × 2/5 = 0.26, so 0.26 × 1,200 = 312 litres remain.</figcaption>
+</figure>
 
 ## One quantity as a fraction or percentage of another (N14)
 
