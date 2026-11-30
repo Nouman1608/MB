@@ -44,6 +44,11 @@ These notes are for **HL only**. The technology extension is assessed in Paper 3
 | Funding | Who pays for research | Possible influence on questions and reporting |
 | Replication crisis | Many findings not replicated | Limits confidence |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-technology--01-research-difficulties.webp" width="900" height="667" alt="Six boxes list difficulties of studying technology: isolating variables, sampling bias, correlational designs with bidirectional ambiguity, researcher and confirmation bias, publication bias and funding, and findings that have not been replicated." loading="lazy">
+  <figcaption>Six difficulties the guide lists when studying technology.</figcaption>
+</figure>
+
 ## Areas of inquiry (from the guide)
 
 - **Health and well-being:** technology in prevention and treatment; technology and mental health problems; effectiveness of tele-therapy.
@@ -63,6 +68,11 @@ These notes are for **HL only**. The technology extension is assessed in Paper 3
 | Cognition | Ward et al. (2017) | Presence of own phone reduced cognitive capacity | Replication mixed |
 | Development | AI simulations | Test whether a model of learning can work | Shows possibility, not what children actually do |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-technology--02-example-evidence.webp" width="900" height="812" alt="A table-style diagram of five example studies on technology: Twenge and colleagues 2018, Orben and Przybylski 2019, Kramer, Guillory and Hancock 2014, Sparrow, Liu and Wegner 2011, and Ward and colleagues 2017, each with what was reported and a caution about design or replication." loading="lazy">
+  <figcaption>Example studies on technology, each with a caution about the design.</figcaption>
+</figure>
+
 ## Concepts and technology
 
 - **Causality:** correlational data cannot show that screen time causes harm.
@@ -71,6 +81,11 @@ These notes are for **HL only**. The technology extension is assessed in Paper 3
 - **Change:** technology changes behaviour (and behaviour change interventions use technology).
 - **Perspective:** optimistic versus pessimistic views; biological, cognitive and sociocultural accounts.
 - **Responsibility:** consent in online experiments, protecting privacy, reporting uncertainty.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-technology--03-checking-a-correlation.webp" width="900" height="792" alt="A constructed example with 500 teenagers: app use and poor sleep have a moderate positive correlation, r = +0.45. Arrows show three possible explanations: app use harming sleep, poor sleepers turning to the app, or anxiety causing both. The data show a moderate relationship but not direction or cause." loading="lazy">
+  <figcaption>A correlation of +0.45 does not show that the app damages sleep.</figcaption>
+</figure>
 
 ## Paper 3 technique
 

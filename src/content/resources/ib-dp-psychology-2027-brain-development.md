@@ -37,6 +37,11 @@ Developmental psychologists compare accounts of what drives change. Some emphasi
 | Critical period | A limited time window when experience is needed for normal development | Is development impossible or reduced if experience is missed? |
 | Neuroplasticity | The brain's structure and function change in response to experience | How far can the brain change, and at what ages? |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-brain-development--01-three-ideas.webp" width="900" height="572" alt="Three columns compare maturation (ordered change with age, mostly driven by genes), critical period (a limited window when experience is needed) and neuroplasticity (structure and function change with experience), each with its key question. A note explains that maturation sets a timetable, critical or sensitive periods say when experience matters most, and neuroplasticity shows how much change remains possible." loading="lazy">
+  <figcaption>Keep maturation, critical periods and neuroplasticity separate and use each precisely.</figcaption>
+</figure>
+
 ## 1. Brain maturation
 
 **Brain maturation** is the biological process by which the brain grows and refines with age. Key processes are:
@@ -60,6 +65,11 @@ Developmental psychologists compare accounts of what drives change. Some emphasi
 - *Reductionism:* explaining behaviour only by brain structure ignores learning, culture and motivation.
 - **Concepts:** causality, measurement (imaging), perspective (biological versus sociocultural).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-brain-development--02-maturation.webp" width="900" height="620" alt="Three boxes name the processes of brain maturation: synaptogenesis, synaptic pruning and myelination. An arrow from sensory and motor areas, which mature earlier, leads to the prefrontal cortex, linked to planning, impulse control and judgement, which continues to mature into the early twenties. A note gives the worked example of a 7-year-old and a 16-year-old." loading="lazy">
+  <figcaption>Regions mature at different rates; the prefrontal cortex continues into the early twenties.</figcaption>
+</figure>
+
 ## 2. Critical periods
 
 A **critical period** is a limited time window when a particular experience is needed for a function to develop normally. A related, weaker idea is a **sensitive period**, when the brain is especially responsive but development is still possible later with more effort. Many researchers now prefer "sensitive period" for most human abilities.
@@ -76,6 +86,11 @@ A **critical period** is a limited time window when a particular experience is n
 - Ethical and practical limits mean there are no true experiments on humans. Evidence comes from natural experiments and case studies, which have confounds.
 
 **Concepts:** causality (case studies cannot isolate causes), responsibility (ethics of deprivation research and of using vulnerable cases), change, bias (small samples, researcher interpretation).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-brain-development--03-critical-period-evidence.webp" width="900" height="882" alt="Definitions of critical period and sensitive period, followed by a table of evidence: Hubel and Wiesel kitten studies, the case of Genie, Johnson and Newport (1989) and the English and Romanian Adoptees study, each with what it found and its limit. A note concludes that evidence mostly supports sensitive periods rather than fixed deadlines." loading="lazy">
+  <figcaption>Each piece of critical-period evidence comes with a limit: ethics, confounds or a spread of outcomes.</figcaption>
+</figure>
 
 ## 3. Neuroplasticity
 
@@ -96,6 +111,11 @@ A **critical period** is a limited time window when a particular experience is n
 - *Limitation:* imaging changes are small and the functional meaning is unclear. Plasticity can also be maladaptive (for example pain that persists after injury).
 - *Limitation:* the evidence from animals involves ethical and generalisation issues.
 - **Concepts:** change, causality, measurement.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-brain-development--04-neuroplasticity-evidence.webp" width="900" height="776" alt="A table of neuroplasticity evidence: Maguire et al. (2000) on London taxi drivers, Draganski et al. (2004) on learning to juggle, environmental enrichment in rats and recovery of language after early brain injury in children, each with its strength or caution. A note lists applications to development." loading="lazy">
+  <figcaption>Experience changes the brain, but correlational and animal evidence needs caution.</figcaption>
+</figure>
 
 ## Bringing the three ideas together
 

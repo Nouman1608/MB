@@ -1,0 +1,29 @@
+[
+ {
+  "file": "ib-dp-psychology-2027-neurotransmission--01-five-steps.webp",
+  "width": 900,
+  "height": 692,
+  "after": "## The process of neurotransmission",
+  "alt": "Diagram of a synapse with five numbered steps: an action potential reaches the presynaptic terminal, vesicles release neurotransmitter into the synaptic cleft, molecules bind to receptors on the postsynaptic neuron, the neuron becomes more or less likely to fire, and the signal ends by reuptake or enzyme breakdown.",
+  "caption": "Neurotransmission in five steps.",
+  "bytes": 135220
+ },
+ {
+  "file": "ib-dp-psychology-2027-neurotransmission--02-drug-actions.webp",
+  "width": 900,
+  "height": 657,
+  "after": "## How drugs and treatments change neurotransmission",
+  "alt": "Five types of drug action on neurotransmission with examples: agonist (nicotine), antagonist (some antipsychotic drugs), reuptake inhibitor (SSRIs, cocaine), precursor (L-DOPA) and enhancer of inhibition (benzodiazepines).",
+  "caption": "Each type of drug action changes a different part of the process.",
+  "bytes": 142960
+ },
+ {
+  "file": "ib-dp-psychology-2027-neurotransmission--03-neurotransmitters-and-hormones.webp",
+  "width": 900,
+  "height": 637,
+  "after": "## Neurotransmitters, hormones and the wider system",
+  "alt": "Comparison of neurotransmitters (released by neurons at synapses, crossing a gap of a few nanometres, lasting milliseconds) and hormones (released by glands into the blood, acting on distant targets over seconds to hours), with noradrenaline and the HPA axis as examples of overlap.",
+  "caption": "Neurotransmitters and hormones differ in route and timing but overlap.",
+  "bytes": 115896
+ }
+]

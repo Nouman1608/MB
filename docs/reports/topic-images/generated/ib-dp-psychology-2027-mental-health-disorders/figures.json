@@ -1,0 +1,38 @@
+[
+ {
+  "file": "ib-dp-psychology-2027-mental-health-disorders--01-biological-explanations.webp",
+  "width": 900,
+  "height": 682,
+  "after": "## 1. Biological explanations",
+  "alt": "Three biological explanations of depression, each with evidence and a limitation: genetics (twin studies, heritability roughly a third to two-fifths), neurotransmitters (monoamine hypothesis, Moncrieff 2022), and the stress system (cortisol, hippocampal volume).",
+  "caption": "Biological explanations: evidence and limitation for each.",
+  "bytes": 157770
+ },
+ {
+  "file": "ib-dp-psychology-2027-mental-health-disorders--02-becks-model.webp",
+  "width": 900,
+  "height": 617,
+  "after": "## 2. Cognitive models",
+  "alt": "Beck cognitive model: negative schemas activated by stress produce the cognitive triad of negative views of the self, the world and the future; a student fails one test, avoids studying and gets another poor result, in a cycle.",
+  "caption": "Beck: schemas, the cognitive triad and a self-reinforcing cycle.",
+  "bytes": 97920
+ },
+ {
+  "file": "ib-dp-psychology-2027-mental-health-disorders--03-prevalence-differences.webp",
+  "width": 900,
+  "height": 622,
+  "after": "## 3. Cultural differences in prevalence and approaches",
+  "alt": "Five possible reasons for differences in reported prevalence between cultures: real differences in risk, cultural expression of symptoms, stigma and help-seeking, measurement bias, and gender or cultural bias in diagnosis.",
+  "caption": "Reported prevalence reflects risk, expression, stigma and measurement.",
+  "bytes": 151448
+ },
+ {
+  "file": "ib-dp-psychology-2027-mental-health-disorders--04-areas-together.webp",
+  "width": 900,
+  "height": 547,
+  "after": "## Bringing the areas together",
+  "alt": "A chain linking the four areas: a genetic vulnerability, triggered by a stressful life event, activates negative schemas, with symptom expression and recognition shaped by culture. The diathesis-stress model bridges the areas.",
+  "caption": "Strong answers show the areas interacting.",
+  "bytes": 90828
+ }
+]

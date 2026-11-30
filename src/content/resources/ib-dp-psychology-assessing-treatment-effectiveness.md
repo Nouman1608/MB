@@ -35,6 +35,11 @@ Two words are often confused:
 
 A treatment can show strong efficacy and weaker effectiveness. The learning objective uses "effectiveness" broadly, but naming the distinction is a quick way to show critical thinking.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-assessing-treatment-effectiveness--01-efficacy-effectiveness.webp" width="900" height="442" alt="Efficacy means whether a treatment works under ideal, controlled conditions; effectiveness means whether it works in ordinary clinical practice. A treatment can show strong efficacy and weaker effectiveness." loading="lazy">
+  <figcaption>Efficacy is tested under ideal conditions; effectiveness in practice.</figcaption>
+</figure>
+
 ## How effectiveness is measured
 
 **Outcome measures.** Most trials use a symptom rating scale, either completed by a clinician (such as the Hamilton Rating Scale for Depression) or by the patient (such as the Beck Depression Inventory). Results are then summarised in different ways:
@@ -52,6 +57,11 @@ A treatment that produces quick response but frequent relapse may be less useful
 
 **Randomisation and blinding.** Random allocation spreads participant variables across groups. In drug trials, double-blind procedures prevent expectations from affecting outcomes. Psychological therapies cannot be double-blind, because both client and therapist know what is being delivered, although the person rating symptoms can be kept blind.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-assessing-treatment-effectiveness--02-outcome-measures.webp" width="900" height="567" alt="Four outcome measures (response, remission, relapse, drop-out) and the reason trials need a comparison group: spontaneous remission and regression to the mean. Comparisons include placebo, wait-list control, treatment as usual or another active treatment." loading="lazy">
+  <figcaption>Outcome measures and why trials need comparison groups.</figcaption>
+</figure>
+
 ## A four-arm trial: TADS (2004)
 
 The **Treatment for Adolescents with Depression Study** (TADS Team, 2004) is useful because it compared a biological treatment, a psychological treatment and their combination in one trial.
@@ -62,11 +72,21 @@ The **Treatment for Adolescents with Depression Study** (TADS Team, 2004) is use
 
 **What it shows about assessing effectiveness.** The conclusion depends on **when** outcomes are measured: a 12-week result favoured medication, while longer follow-up narrowed the gap. The placebo arm only controlled the medication conditions; the CBT-alone group was not blind, which makes the comparison harder to interpret. And the sample of adolescents limits generalisation to adults.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-assessing-treatment-effectiveness--03-tads-design.webp" width="900" height="567" alt="TADS 2004: adolescents aged 12 to 17 with major depressive disorder were randomly allocated for 12 weeks to fluoxetine, CBT, fluoxetine with CBT, or a placebo pill. The combination gave the greatest improvement; fluoxetine beat placebo; CBT alone was not clearly better than placebo at 12 weeks." loading="lazy">
+  <figcaption>TADS compared a drug, a therapy, both and a placebo.</figcaption>
+</figure>
+
 ## Relapse as an outcome: Hollon et al. (2005)
 
 **DeRubeis et al. (2005)** found cognitive therapy as effective as medication for moderate to severe depression after 16 weeks, as the revision notes record. **Hollon et al. (2005)** followed the patients who had responded. Those who had responded to cognitive therapy and then stopped it were less likely to relapse than those who had responded to medication and were then switched to placebo, and about as likely to stay well as those who continued medication.
 
 This illustrates why one measurement point is not enough. A treatment's effect during treatment and its effect after treatment ends are different questions, and the answer to the second may favour psychological treatment.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-assessing-treatment-effectiveness--04-hollon-relapse.webp" width="900" height="512" alt="Hollon et al. 2005: patients who responded to cognitive therapy and then stopped were less likely to relapse than those who responded to medication and were switched to placebo, and about as likely to stay well as those who continued medication." loading="lazy">
+  <figcaption>Relapse after treatment ends can favour cognitive therapy.</figcaption>
+</figure>
 
 ## Sources of bias in treatment research
 
@@ -75,6 +95,11 @@ This illustrates why one measurement point is not enough. A treatment's effect d
 - **Attrition.** If the patients who did badly drop out, the remaining group looks better than the treatment really is. Analysing all randomised patients ("intention to treat") reduces this problem.
 - **Sampling.** Trials often exclude people with other disorders, suicidal thoughts or substance use, so trial samples may be less ill or less complex than clinic patients, which lowers effectiveness in practice.
 - **Culture.** Most trials are run in Western countries; outcome scales and therapies may need adapting before results can be generalised.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-assessing-treatment-effectiveness--05-sources-of-bias.webp" width="900" height="617" alt="Five sources of bias in treatment research: publication bias, researcher allegiance, attrition, sampling and culture, each with a short explanation." loading="lazy">
+  <figcaption>Five sources of bias to name when evaluating treatment studies.</figcaption>
+</figure>
 
 ## Meta-analysis
 

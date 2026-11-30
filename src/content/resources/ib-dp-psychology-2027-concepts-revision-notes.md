@@ -33,6 +33,11 @@ These notes condense the six concepts of the IB Psychology course for first asse
 - The related terms in the guide are suggestions. Any other term is accepted if the link is relevant, explained and clearly justified.
 - Markbands reward: explained knowledge, critical analysis, **links between concepts**, a reasoned conclusion consistent with the argument, and accurate terminology.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-concepts--01-six-concepts.webp" width="900" height="634" alt="Six boxes summarise the concepts of bias, causality, change, measurement, perspective and responsibility. A note explains how concepts are assessed: Paper 1 Section C (15 marks) and Paper 2 Section B (15 marks) reward explained links between concepts." loading="lazy">
+  <figcaption>Six concepts, assessed through explained links between them.</figcaption>
+</figure>
+
 ## One question per concept
 
 The guide gives a model question for each concept. Memorise them, because they work as prompts for any study.
@@ -56,6 +61,11 @@ The guide gives a model question for each concept. Memorise them, because they w
 - **Controls:** random sampling, double-blind designs, standardised procedures, reflexivity, inter-rater reliability, triangulation.
 - **Do not stop at naming.** Say how the bias changes what was collected or how it was read.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-concepts--02-bias-three-homes.webp" width="900" height="686" alt="Three columns show where bias is found: in the research process, in theories and approaches, and in everyday thinking. A table gives how researcher bias, sampling bias and publication bias change the picture." loading="lazy">
+  <figcaption>Bias appears in research, in theories and in everyday thinking.</figcaption>
+</figure>
+
 ## Causality
 
 - Psychologists aim for cause and effect, but behaviour is usually several variables **interacting**.
@@ -65,6 +75,11 @@ The guide gives a model question for each concept. Memorise them, because they w
 - Controls: extraneous variables, placebos, double-blind, wait-listing.
 - **Internal validity** = did the independent variable cause the change? **External validity** = does it generalise? **Mundane realism** = realism of the task.
 - **Significance** is about chance, not importance.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-concepts--03-causality-claims.webp" width="900" height="725" alt="Left: a correlation between variable A and variable B, where A may cause B or B may cause A (bidirectional ambiguity) and a third variable may explain both. Right: a true experiment, where an independent variable is manipulated and a dependent variable measured with extraneous variables controlled. A table defines internal validity, external validity, mundane realism and significance." loading="lazy">
+  <figcaption>A correlation shows a relationship; a true experiment is best placed to support a causal claim.</figcaption>
+</figure>
 
 ## Change
 
@@ -109,6 +124,11 @@ A top-band answer links concepts and explains each link. Good pairs:
 - **Causality and responsibility:** a strong causal design (for example withholding a treatment) may cost participants, so ethics limits the design.
 - **Change and measurement:** judging change needs a repeated or longitudinal measure.
 - **Perspective and bias:** reductionism favours one explanation and can hide others.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-concepts--04-worked-example-links.webp" width="900" height="593" alt="A constructed practice study of sleep and exam marks is analysed through four concepts: bias (self-selected sample), causality (correlational, bidirectional ambiguity), measurement (self-reported hours) and responsibility (telling the public about uncertainty)." loading="lazy">
+  <figcaption>Each concept raises a different question about the same study.</figcaption>
+</figure>
 
 ## Common mistakes
 

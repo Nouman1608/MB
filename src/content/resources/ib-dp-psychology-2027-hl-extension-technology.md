@@ -40,6 +40,11 @@ It then lists the difficulties of studying technology.
 - Because the topic is new, there is **publication bias**, and there are questions about the **funding** of research.
 - Researchers may make assumptions about the positive or negative effects of technology, and findings from various studies have **not been replicated**, which contributes to the **replication crisis** in psychology.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-technology--01-research-difficulties.webp" width="900" height="667" alt="Six boxes list difficulties of studying technology: isolating variables, sampling bias, correlational designs with bidirectional ambiguity, researcher and confirmation bias, publication bias and funding, and findings that have not been replicated." loading="lazy">
+  <figcaption>Six difficulties the guide lists when studying technology.</figcaption>
+</figure>
+
 ## Areas of inquiry in each context
 
 | Context | Areas of inquiry printed in the guide |
@@ -71,6 +76,11 @@ These are examples. Select ones you know well and always note the design.
 - Ward and colleagues (2017) reported that the mere presence of one's smartphone reduced available cognitive capacity in a lab setting. Attempts to replicate this have been mixed, so it is a useful example of the replication problem.
 - Technology in the classroom: studies of laptop use during lectures have often found a negative association with learning, but results depend on how the technology is used.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-technology--02-example-evidence.webp" width="900" height="812" alt="A table-style diagram of five example studies on technology: Twenge and colleagues 2018, Orben and Przybylski 2019, Kramer, Guillory and Hancock 2014, Sparrow, Liu and Wegner 2011, and Ward and colleagues 2017, each with what was reported and a caution about design or replication." loading="lazy">
+  <figcaption>Example studies on technology, each with a caution about the design.</figcaption>
+</figure>
+
 ## Research problems for Paper 3
 
 1. **Correlation and causation.** A graph showing that more hours of social media use go with lower well-being does not show that use causes lower well-being. Poorer well-being may lead to more use, or a third variable such as loneliness may affect both.
@@ -99,6 +109,11 @@ A researcher surveyed 500 teenagers about the hours they spent on a video-sharin
 - **What they do not show:** direction or cause. Teenagers who cannot sleep may turn to the app (bidirectional ambiguity), or anxiety may cause both.
 - **Measurement:** hours of use are self-reported; the sleep scale is also self-report.
 - **Better conclusion:** among these teenagers, heavier use of the app was moderately related to poorer reported sleep; an experiment or longitudinal study would be needed to test whether the app causes the difference.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-technology--03-checking-a-correlation.webp" width="900" height="792" alt="A constructed example with 500 teenagers: app use and poor sleep have a moderate positive correlation, r = +0.45. Arrows show three possible explanations: app use harming sleep, poor sleepers turning to the app, or anxiety causing both. The data show a moderate relationship but not direction or cause." loading="lazy">
+  <figcaption>A correlation of +0.45 does not show that the app damages sleep.</figcaption>
+</figure>
 
 ## Common mistakes
 

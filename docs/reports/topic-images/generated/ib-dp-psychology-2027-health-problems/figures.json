@@ -1,0 +1,38 @@
+[
+ {
+  "file": "ib-dp-psychology-2027-health-problems--01-three-lenses.webp",
+  "width": 900,
+  "height": 680,
+  "after": "## Why these three areas",
+  "alt": "Three boxes name the three lenses: prevalence (where and when), social learning (how acquired) and stress (what makes it worse). A table defines obesity, drug misuse and social media addiction with a measurement point for each. A note says the definition changes the prevalence figures.",
+  "caption": "Prevalence, social learning and stress give three lenses on each health problem.",
+  "bytes": 134828
+ },
+ {
+  "file": "ib-dp-psychology-2027-health-problems--02-prevalence-factors.webp",
+  "width": 900,
+  "height": 644,
+  "after": "## 1. Prevalence of health problems",
+  "alt": "Two columns list factors that may explain changes in obesity prevalence over time (food environment, activity, marketing, economic and urban change) and differences between populations (income and education, culture, policy, measurement and sampling). A note covers correlational evidence, natural experiments and the ecological fallacy.",
+  "caption": "Present prevalence explanations as plausible and tested, not proven.",
+  "bytes": 159804
+ },
+ {
+  "file": "ib-dp-psychology-2027-health-problems--03-social-learning.webp",
+  "width": 900,
+  "height": 752,
+  "after": "## 2. Social learning",
+  "alt": "Bandura social learning theory has four conditions: attention, retention, reproduction and motivation. A table applies it to obesity and eating, drug misuse and social media addiction, with Birch and colleagues (1980) and Harris, Bargh and Brownell (2009). A note gives evaluation and uses for prevention.",
+  "caption": "Social learning explains how health behaviours spread through families, peers and media.",
+  "bytes": 174410
+ },
+ {
+  "file": "ib-dp-psychology-2027-health-problems--04-stress-routes.webp",
+  "width": 900,
+  "height": 800,
+  "after": "## 3. Stress and health",
+  "alt": "A diagram with stress at the top splitting into two routes. The direct physiological route: chronic cortisol affecting appetite, fat storage and the immune system, with Epel and colleagues (2000) and Kiecolt-Glaser and colleagues (1984). The indirect behavioural route: coping behaviours such as eating more energy-dense food, sleeping less, smoking or drinking more, leading to obesity, drug misuse and compulsive use.",
+  "caption": "Stress affects health problems directly through physiology and indirectly through coping behaviour.",
+  "bytes": 164724
+ }
+]

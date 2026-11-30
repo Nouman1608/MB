@@ -50,6 +50,11 @@ The four areas move outward from the child: the first close relationship (attach
 - *Determinism:* the claim that infancy determines adult relationships is too strong, since many people change.
 - **Concepts:** causality, measurement (classification in a lab procedure), bias (cultural), change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-development-of-self--01-attachment.webp" width="900" height="812" alt="A chain from early relationships to an internal working model to later relationships and self-concept. A table gives the three Strange Situation patterns (securely attached, insecure-avoidant, insecure-resistant) with behaviour on reunion and the link to self. A note gives Harlow, the Minnesota Longitudinal Study and limits." loading="lazy">
+  <figcaption>Early attachment builds an internal working model that carries into the self.</figcaption>
+</figure>
+
 ## 2. Enculturation of social norms
 
 **Enculturation** is the process by which a person learns the norms, values and practices of their own culture, mainly in childhood, through family, school, language, media and community. It is a sociocultural term in the guide, and the learning objective here is its role in the **development of self**.
@@ -64,6 +69,11 @@ The four areas move outward from the child: the first close relationship (attach
 - *Strengths:* explains why self-concept varies across societies; supported by cross-cultural comparisons and cultural dimensions research.
 - *Limitations:* the individualist-collectivist contrast is a simplification; individuals within cultures differ; globalisation mixes cultural messages, so enculturation may be less uniform. Cross-cultural questionnaires may impose Western ideas of the self (an etic bias), so emic research is needed.
 - **Concepts:** perspective (etic and emic), bias, measurement, change.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-development-of-self--02-enculturation-self.webp" width="900" height="758" alt="Enculturation is defined as learning your own culture. Markus and Kitayama (1991) contrast an independent self in many Western, individualist settings with an interdependent self in many East Asian and other collectivist settings. Four mechanisms are shown: social learning, reinforcement, instruction and language." loading="lazy">
+  <figcaption>Enculturation shapes what it means to have a self.</figcaption>
+</figure>
 
 ## 3. Peer influence
 
@@ -84,6 +94,11 @@ During childhood and adolescence, peers become a major source of feedback, norms
 - *Limitations:* adolescents choose their friends, so similarity may reflect selection, not influence; most studies use Western samples; lab tasks may not predict real behaviour.
 - **Concepts:** causality, change, responsibility (peer pressure and wellbeing).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-development-of-self--03-peer-influence.webp" width="900" height="668" alt="Four ways peers influence the self: social comparison, conformity and acceptance, social learning and looking-glass processes. A table gives Gardner and Steinberg (2005) and group socialisation theory with their cautions. A note gives a worked example of a fourteen-year-old who stops drawing." loading="lazy">
+  <figcaption>Peers influence the self through comparison, conformity, learning and looking-glass processes.</figcaption>
+</figure>
+
 ## 4. Role of childhood experiences
 
 The guide asks for the **role of childhood experiences** in the development of self. This area asks you to weigh how early life shapes who we become, and to consider both harmful and protective experiences.
@@ -99,6 +114,11 @@ The guide asks for the **role of childhood experiences** in the development of s
 - *Strengths:* longitudinal designs can follow the same people; findings inform policy and early intervention.
 - *Limitations:* correlational designs and confounds (family income, genes), retrospective reports, and the ethics of studying distressing experiences.
 - **Concepts:** causality (confounding), change, responsibility, measurement.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-development-of-self--04-childhood-experiences.webp" width="900" height="632" alt="A table of evidence on childhood experiences: Felitti and colleagues (1998) on adverse childhood experiences, early deprivation and recovery, and Mischel delay of gratification with the smaller link found by Watts, Duncan and Quan (2018). A note interprets the evidence and lists limits." loading="lazy">
+  <figcaption>Childhood experiences matter, but temperament, later relationships and confounds all play a part.</figcaption>
+</figure>
 
 ## Putting the four areas together
 
