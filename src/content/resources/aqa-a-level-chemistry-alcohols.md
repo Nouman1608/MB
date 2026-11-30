@@ -276,7 +276,7 @@ RCHO + [O] → RCOOH. Use a water bath, not a flame: organic liquids are flammab
 
 <!-- marlbridge-diagram:chem-obj-alcohol-elimination-practical -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/images/learning/chemistry/chem-obj-alcohol-elimination-practical.svg" aria-label="Open full-size diagram: chem-obj-alcohol-elimination-practical"><img src="/images/learning/chemistry/chem-obj-alcohol-elimination-practical.svg" width="1528" height="940" alt="Source example: butan-2-ol loses water through a secondary carbocation; beta-H loss gives but-1-ene or E/Z-but-2-ene. Practical panel shows the prescribed cyclohexanol/cyclohexene wash and safe venting." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <a href="/images/learning/chemistry/chem-obj-alcohol-elimination-practical.svg" aria-label="Open full-size diagram: chem-obj-alcohol-elimination-practical"><img src="/images/learning/chemistry/chem-obj-alcohol-elimination-practical.svg" width="1528" height="940" alt="Worked example: butan-2-ol loses water through a secondary carbocation; beta-H loss gives but-1-ene or E/Z-but-2-ene. Practical panel shows the prescribed cyclohexanol/cyclohexene wash and safe venting." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
   <figcaption>Alcohol dehydration and cyclohexene purification — Marlbridge Chemistry.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:chem-obj-alcohol-elimination-practical -->

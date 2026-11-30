@@ -24,7 +24,7 @@ featured: false
 ---
 
 This guide expands on **Subtopic 2.3: The period of rule of the Rightly Guided Caliphs and their
-importance as leaders**, part of Paper 2 in Cambridge IGCSE Islamiyat (0493). The site's existing guide to
+importance as leaders**, part of Paper 2 in Cambridge IGCSE Islamiyat (0493). Our guide to
 [Paper 2](/resources/igcse-cambridge-islamiyat-paper-2/) covers all four Paper 2 subtopics at overview
 level; this guide develops 2.3 specifically, in the depth needed for the "explain the significance of"
 style questions this subtopic commonly attracts.

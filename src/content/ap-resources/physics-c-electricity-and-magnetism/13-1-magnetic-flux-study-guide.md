@@ -207,8 +207,8 @@ If B is uniform and the surface is flat, the integral reduces to B·A, so the un
 
 <!-- marlbridge-diagram:physcem-b15-solenoid-flux-loop-area -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/images/learning/physics/physcem-b15-solenoid-flux-loop-area.svg" aria-label="Open full-size diagram: physcem-b15-solenoid-flux-loop-area"><img src="/images/learning/physics/physcem-b15-solenoid-flux-loop-area.svg" width="1600" height="1050" alt="For an ideal long solenoid of radius R, B is uniform inside and nearly zero outside. A coaxial loop inside has flux Bπr²; a larger loop around it has the same flux BπR² because the added area is outside the field. Source example: 4.74 μWb per turn." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
-  <figcaption>For an ideal long solenoid of radius R, B is uniform inside and nearly zero outside. A coaxial loop inside has flux Bπr²; a larger loop around it has the same flux BπR² because the added area is outside the field. Source example: 4.74 μWb per turn. Select the image to enlarge it.</figcaption>
+  <a href="/images/learning/physics/physcem-b15-solenoid-flux-loop-area.svg" aria-label="Open full-size diagram: physcem-b15-solenoid-flux-loop-area"><img src="/images/learning/physics/physcem-b15-solenoid-flux-loop-area.svg" width="1600" height="1050" alt="For an ideal long solenoid of radius R, B is uniform inside and nearly zero outside. A coaxial loop inside has flux Bπr²; a larger loop around it has the same flux BπR² because the added area is outside the field. Worked example: 4.74 μWb per turn." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <figcaption>For an ideal long solenoid of radius R, B is uniform inside and nearly zero outside. A coaxial loop inside has flux Bπr²; a larger loop around it has the same flux BπR² because the added area is outside the field. Worked example: 4.74 μWb per turn. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:physcem-b15-solenoid-flux-loop-area -->
 
