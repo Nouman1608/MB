@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 762" width="900" height="762" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="762" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Planning: frequency of a vibrating wire against tension</text>
+
+<rect x="60" y="420" width="740" height="18" rx="0" fill="#cbbf9f" stroke="#9c8f6e" stroke-width="2.5"/>
+<rect x="88" y="250" width="14" height="170" rx="0" fill="#9aa6ad" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="88" y="296" width="46" height="12" rx="0" fill="#9aa6ad" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="762" y="340" width="12" height="80" rx="0" fill="#9aa6ad" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="768" cy="321" r="19" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<line x1="134" y1="302" x2="768" y2="302" stroke="#2b5a9a" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M768 302 Q790 305 787 330 L787 372" fill="none" stroke="#2b5a9a" stroke-width="3.5"/>
+<polygon points="278,420 322,420 306,302 294,302" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<polygon points="538,420 582,420 566,302 554,302" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<path d="M300 308 Q430 234 560 308" fill="none" stroke="#b5602e" stroke-width="3" stroke-dasharray="7 6"/>
+<path d="M300 308 Q430 376 560 308" fill="none" stroke="#b5602e" stroke-width="3" stroke-dasharray="7 6"/>
+<rect x="365" y="366" width="130" height="54" rx="6" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="430" y="388" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Vibration</text>
+<text x="430" y="407" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">generator</text>
+<line x1="430" y1="366" x2="430" y2="302" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<rect x="340" y="500" width="180" height="58" rx="8" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="430" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Signal generator</text>
+<path d="M430 420 L430 500" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="4 4"/>
+<rect x="770" y="372" width="34" height="12" rx="0" fill="#9aa6ad" stroke="#1e2a44" stroke-width="2"/>
+<rect x="766" y="386" width="42" height="14" rx="0" fill="#c3ccd1" stroke="#1e2a44" stroke-width="2"/>
+<rect x="766" y="402" width="42" height="14" rx="0" fill="#c3ccd1" stroke="#1e2a44" stroke-width="2"/>
+<rect x="766" y="418" width="42" height="14" rx="0" fill="#c3ccd1" stroke="#1e2a44" stroke-width="2"/>
+<rect x="742" y="470" width="90" height="12" rx="0" fill="#efdfa8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="787" y="500" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Sand tray</text>
+<line x1="430" y1="150" x2="302" y2="150" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="430" y1="150" x2="558" y2="150" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="300" y1="150" x2="300" y2="292" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="560" y1="150" x2="560" y2="292" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="430" y="138" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">l = 0.600 m, bridge centre to bridge centre</text>
+<text x="116" y="238" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Clamp</text>
+<text x="300" y="462" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Bridge</text>
+<text x="560" y="462" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Bridge</text>
+<text x="220" y="334" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">Steel wire</text>
+<text x="768" y="280" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Pulley</text>
+<text x="745" y="392" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">Hanger with slotted</text>
+<text x="745" y="413" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">masses: T = mg</text>
+<rect x="60" y="600" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="636" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Raise the signal frequency until the wire vibrates in one large loop (first harmonic).</text><text x="80" y="666" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">f = (1 ÷ 2l) √(T ÷ μ), so with l and μ fixed, f is proportional to √T.</text><text x="80" y="696" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Plot f against √T: a straight line through the origin confirms the relationship.</text>
+</svg>

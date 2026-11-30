@@ -69,6 +69,11 @@ New compared with Unit 3: **amending units** and **rounding figures yourself**.
 
 Worked reminder: an exponential decay falls by the same **fraction** in equal times, so ln y falls by the same **amount**. Counts of 800, 640, 470, 410, 328 every 30 s: ratios 0.80, 0.73, 0.87, 0.80. The 470 is odd; expected 640 × 0.80 = 512.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-implementation-and-measurements-unit-6--01-discharge-faulty-reading.webp" width="900" height="762" alt="Graph of ln (V / V) against time for a capacitor discharge from 0 to 60 seconds. Six points lie on a straight line with gradient minus 0.0200 per second. The 20 second point was recorded as 1.297 but should be 1.392, so the reading was probably taken about 5 seconds late and should be repeated." loading="lazy">
+  <figcaption>The 20 s point is off the line: repeat it, do not delete it.</figcaption>
+</figure>
+
 ## Improvements bank (Units 4 and 5 contexts)
 
 | Weakness | Improvement | Error reduced |
@@ -82,6 +87,16 @@ Worked reminder: an exponential decay falls by the same **fraction** in equal ti
 | Gas readings taken immediately after compression | Wait for temperature to settle | Temperature change during readings |
 | Heating with no lid or insulation | Insulate the beaker or block, use a lid | Energy lost to surroundings |
 | Collision speeds from a stopwatch | Light gates or video analysis with a scale | Reaction time; timing short intervals |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-implementation-and-measurements-unit-6--02-set-squares-diameter.webp" width="900" height="752" alt="End view of a cylinder lying against a metre rule. Two set squares touch its widest points and drop the edges onto the scale at 112.0 and 187.5 millimetres, giving a diameter of 75.5 millimetres without parallax." loading="lazy">
+  <figcaption>Set squares carry each edge straight down to the scale: d = 75.5 mm.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-implementation-and-measurements-unit-6--03-fiducial-marker-timing.webp" width="900" height="812" alt="Displacement-time curve of an oscillating mass. At the top of the swing the mass is nearly still, so the start instant is vague; at the equilibrium position it moves fastest, so a fiducial marker there gives a sharp instant. Bars show that timing 20 oscillations cuts the reaction-time uncertainty from 5 percent to 1.25 percent." loading="lazy">
+  <figcaption>Time from the equilibrium position, and time many oscillations.</figcaption>
+</figure>
 
 ## Number and range
 

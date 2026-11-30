@@ -55,6 +55,11 @@ You plan an experiment Pearson sets; you do not carry it out. Write the answer i
 
 Choosing: calculate (half resolution ÷ quantity) × 100% for each option and pick the one well under 1–2%. Check the range: the quantity must fit the instrument.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-planning-unit-3--01-choose-instrument.webp" width="900" height="692" alt="Bar chart on a log scale of the percentage uncertainty when measuring a 16 mm glass marble: ruler 3.1 percent, Vernier calipers 0.31 percent (chosen), micrometer 0.031 percent. The Vernier calipers are chosen because they are under 1 percent and grip a sphere across its widest point." loading="lazy">
+  <figcaption>The best instrument gives the smallest percentage uncertainty that still fits the object.</figcaption>
+</figure>
+
 ## Calibration checks
 
 - Micrometer, Vernier: close the jaws; non-zero reading = zero error; subtract it from every reading.
@@ -64,6 +69,11 @@ Choosing: calculate (half resolution ÷ quantity) × 100% for each option and pi
 - Thermometer: melting ice should read 0 °C.
 
 Calibration removes **systematic** error. Repeats reduce **random** error. Neither does the other's job.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-planning-unit-3--02-systematic-random-error.webp" width="900" height="732" alt="Two number lines with a dashed true value. In the first, all readings sit to the right of the true value, a systematic zero error that repeating cannot remove. In the second, readings scatter on both sides of the true value, a random error reduced by repeats. A panel lists calibration checks for a micrometer, newton-meter, thermometer and signal generator." loading="lazy">
+  <figcaption>Calibration removes a systematic error; repeats reduce a random one.</figcaption>
+</figure>
 
 ## Unit 1 and 2 core practicals: planning points
 
@@ -77,6 +87,11 @@ Calibration removes **systematic** error. Repeats reduce **random** error. Neith
 | 6 Laser and grating | Grating-to-screen distance | Locating spot centres: measure between orders on both sides | Laser: never look into the beam; remove reflective objects |
 | 7 Resistivity | Wire temperature: small current, switch off between readings | Diameter: micrometer at several places and orientations | Hot wire: low current |
 | 8 E.m.f. and internal resistance | Cell temperature: switch off between readings | Meter resolution: use the most sensitive range | Short circuit heating: include a protective resistor |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-planning-unit-3--03-vibrating-wire-setup.webp" width="900" height="762" alt="Apparatus diagram: a steel wire clamped at the left, passing over two bridges 0.600 metres apart and over a pulley to a hanger with slotted masses above a sand tray. A vibration generator under the wire is driven by a signal generator, and the wire vibrates in one loop between the bridges." loading="lazy">
+  <figcaption>Vibrating-wire set-up: one loop between the bridges, tension set by the masses.</figcaption>
+</figure>
 
 ## Repeats: when they help
 
