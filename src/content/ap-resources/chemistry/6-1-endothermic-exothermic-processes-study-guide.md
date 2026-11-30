@@ -27,7 +27,7 @@ next: "mb-ap-chem-6.1-practice"
 framework: { schoolYear: "2026-27", examSeries: "May 2027" }
 sources: ["ced-chemistry", "page-chemistry"]
 keyPoints:
-  - "Exothermic: the system loses energy to the surroundings. Endothermic: the system gains energy from the surroundings."
+  - "Exothermic: the system releases heat to the surroundings. Endothermic: the system absorbs heat from the surroundings."
   - "The thermometer usually sits in the surroundings. If the water warms up, the process inside it is exothermic; if the water cools, the process is endothermic."
   - "Melting, boiling and sublimation are endothermic; freezing, condensing and deposition are exothermic."
   - "Energy lost by the system equals energy gained by the surroundings. It can move as heat or as work."
@@ -65,7 +65,7 @@ For the constant-pressure processes considered later in this unit, when only pre
 <figure>
 <svg viewBox="0 0 640 240" role="img" aria-labelledby="exo-endo-title exo-endo-desc" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif">
 <title id="exo-endo-title">Direction of energy transfer in exothermic and endothermic processes</title>
-<desc id="exo-endo-desc">Two panels. Left panel, labelled exothermic: a box marked system, energy falls, sits inside a larger dashed box marked surroundings. Three arrows point outward from the system into the surroundings, labelled energy out as heat or work. The caption under the panel says the surroundings warm up. Right panel, labelled endothermic: the same boxes, but the three arrows point inward from the surroundings to the system, labelled energy in as heat or work, and the system box says energy rises. The caption under the panel says the surroundings cool down.</desc>
+<desc id="exo-endo-desc">Two panels. Left panel, labelled exothermic: a box marked system, energy falls, sits inside a larger dashed box marked surroundings. Three arrows point outward from the system into the surroundings, labelled heat out. The caption under the panel says the surroundings warm up. Right panel, labelled endothermic: the same boxes, but the three arrows point inward from the surroundings to the system, labelled heat in, and the system box says energy rises. The caption under the panel says the surroundings cool down.</desc>
 <defs><marker id="ee1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#1d2b44"/></marker></defs>
 <text x="160" y="22" text-anchor="middle" font-size="16" font-weight="600" fill="#1d2b44">Exothermic</text>
 <rect x="15" y="35" width="290" height="160" rx="8" fill="#ffffff" stroke="#1d2b44" stroke-width="2" stroke-dasharray="6 4"/>
@@ -76,7 +76,7 @@ For the constant-pressure processes considered later in this unit, when only pre
 <path d="M217 125 H290" stroke="#1d2b44" stroke-width="2.5" marker-end="url(#ee1)"/>
 <path d="M103 125 H30" stroke="#1d2b44" stroke-width="2.5" marker-end="url(#ee1)"/>
 <path d="M160 93 V62" stroke="#1d2b44" stroke-width="2.5" marker-end="url(#ee1)"/>
-<text x="160" y="182" text-anchor="middle" font-size="13" fill="#1d2b44">energy out (heat or work)</text>
+<text x="160" y="182" text-anchor="middle" font-size="13" fill="#1d2b44">heat out</text>
 <text x="160" y="222" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2b44">Surroundings warm up</text>
 <text x="480" y="22" text-anchor="middle" font-size="16" font-weight="600" fill="#1d2b44">Endothermic</text>
 <rect x="335" y="35" width="290" height="160" rx="8" fill="#ffffff" stroke="#1d2b44" stroke-width="2" stroke-dasharray="6 4"/>
@@ -87,7 +87,7 @@ For the constant-pressure processes considered later in this unit, when only pre
 <path d="M610 125 H540" stroke="#1d2b44" stroke-width="2.5" marker-end="url(#ee1)"/>
 <path d="M350 125 H420" stroke="#1d2b44" stroke-width="2.5" marker-end="url(#ee1)"/>
 <path d="M480 62 V90" stroke="#1d2b44" stroke-width="2.5" marker-end="url(#ee1)"/>
-<text x="480" y="182" text-anchor="middle" font-size="13" fill="#1d2b44">energy in (heat or work)</text>
+<text x="480" y="182" text-anchor="middle" font-size="13" fill="#1d2b44">heat in</text>
 <text x="480" y="222" text-anchor="middle" font-size="13" font-weight="600" fill="#1d2b44">Surroundings cool down</text>
 </svg>
 <figcaption>Figure 1. The arrow direction carries the meaning: arrows leave the system in an exothermic process and enter it in an endothermic one. The dashed outline marks the surroundings.</figcaption>

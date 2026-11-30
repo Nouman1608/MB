@@ -54,3 +54,16 @@ test('courseNeutralTitle leaves titles that name both courses, an AS stage, or a
   const unit = 'Edexcel International A Level Business: Marketing and People (WBS11)';
   assert.equal(courseNeutralTitle(unit, { board: 'Pearson Edexcel', qualification: 'A Level', qualificationSlug: 'a-level', subject: 'Business', code: 'YBS11' }, ['WBS11/01']), unit);
 });
+
+test('D-554: a course name ending at " -- " keeps the heading after it', () => {
+  const ess = { board: 'IB', qualification: 'DP', subject: 'Environmental Systems and Societies' };
+  assert.equal(shortTitle('IB DP Environmental Systems and Societies -- HL lenses: environmental law, economics and ethics Study Guide', ess), 'HL lenses: environmental law, economics and ethics');
+  const langB = { board: 'IB', qualification: 'DP', subject: 'Language B' };
+  assert.equal(shortTitle('IB Diploma Programme Language B -- Paper 1: productive skills and text types Study Guide', langB), 'Paper 1: productive skills and text types');
+});
+
+test('D-554: a real "... in Practice" ending is not a resource-type suffix', () => {
+  const myp = { board: 'IB', qualification: 'MYP', subject: 'Mathematics' };
+  assert.equal(shortTitle('IB MYP Mathematics: The Four Assessment Criteria in Practice', myp), 'The Four Assessment Criteria in Practice');
+  assert.equal(shortTitle('IB MYP Mathematics: Criterion A -- Practice', myp), 'Criterion A');
+});

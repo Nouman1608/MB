@@ -169,7 +169,7 @@ Two different reasons can explain why little change is observed: the stated mixt
 | A driven, far-from-equilibrium mixture changes negligibly until a suitable catalyst or initiation is supplied | A kinetic barrier is limiting the observed rate |
 | A suitable catalyst changes the time taken but not the final composition at the same temperature and overall loading | The catalyst changes rates, not the equilibrium constant |
 
-The sign of ΔG° fixes whether K is greater or less than1. It does not alone determine the actual direction at every composition or a universal amount of product: actual reaction driving force also depends on Q, as developed later in this unit. A catalyst cannot change K or the equilibrium composition under otherwise fixed conditions, but reactant loading, stoichiometry or removal of products can change the amount obtained. Do not use positive ΔG° alone to claim that substantial product is impossible in every setup.
+The sign of ΔG° fixes whether K is greater or less than 1. It does not alone determine the actual direction at every composition or a universal amount of product: actual reaction driving force also depends on Q, as developed later in this unit. A catalyst cannot change K or the equilibrium composition under otherwise fixed conditions, but reactant loading, stoichiometry or removal of products can change the amount obtained. Do not use positive ΔG° alone to claim that substantial product is impossible in every setup.
 
 ## Writing the argument
 

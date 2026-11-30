@@ -27,7 +27,7 @@ Automated and emerging technologies asks how computers can run processes and mak
 
 ## Where this fits in the specification
 
-In Cambridge IGCSE Computer Science 0478 this is the last topic in the "Computer systems" half of the syllabus, after data representation, data transmission, hardware, software and the internet. It builds on the hardware topic (a microprocessor is a type of processor) and on data representation (sensors produce analogue readings that must be converted before a computer can use them). The topic covers three areas: automated systems, robotics and artificial intelligence. Questions can appear on either written paper, so be ready for short definitions and for longer scenario questions.
+In Cambridge IGCSE Computer Science 0478 this is the last topic in the "Computer systems" half of the syllabus, after data representation, data transmission, hardware, software and the internet. It builds on the hardware topic (a microprocessor is a type of processor) and on data representation (sensors produce analogue readings that must be converted before a computer can use them). The topic covers three areas: automated systems, robotics and artificial intelligence. Topic 6 is examined on Paper 1 (Computer Systems), so be ready for short definitions and for longer scenario questions.
 
 ## Automated systems
 

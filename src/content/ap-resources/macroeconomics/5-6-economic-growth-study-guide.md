@@ -152,7 +152,7 @@ The aggregate production function shows that **output per capita rises with phys
 
 ## Worked example 2: where did Kestria's growth come from?
 
-**Kestria** is a second fictional country that also uses the valda.
+**Kestria** is a second fictional country; its figures are given in valdas (VD).
 
 | | Year 1 | Year 2 |
 |---|---|---|

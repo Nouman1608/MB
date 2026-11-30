@@ -40,7 +40,7 @@ Read "London" by William Blake (1794). Spelling and punctuation follow a ninetee
 
 > I wander through each chartered street,  
 > Near where the chartered Thames does flow,  
-> A mark in every face I meet,  
+> And mark in every face I meet,  
 > Marks of weakness, marks of woe.
 >
 > In every cry of every man,  
@@ -189,7 +189,7 @@ Build an **evidence ledger** for the claim: *The speaker moves from what he sees
 
 | Quotation | Job | Why it fits |
 |---|---|---|
-| "A mark in every face I meet" | Illustrates | Shows the speaker's first mode: seeing faces |
+| "And mark in every face I meet" | Illustrates | Shows the speaker's first mode: seeing faces |
 | "The mind-forged manacles I hear" | Amplifies | Marks the shift from seeing to hearing, and the oppression is invisible |
 | "the chimney-sweeper's cry" | Exemplifies | A concrete instance of a sound that carries accusation |
 | "through midnight streets I hear" | Amplifies / associates | Repeats "hear" and sets the listening at night, when much is hidden |

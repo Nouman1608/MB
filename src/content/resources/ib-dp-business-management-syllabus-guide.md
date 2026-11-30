@@ -102,7 +102,7 @@ a stake in it, and how it can grow -- that every later unit assumes.
 - **3.3 Costs and revenues**
 - **3.4 Final accounts**
 - **3.5 Profitability and liquidity ratio analysis**
-- **3.6 Efficiency ratio analysis** (HL only)
+- **3.6 Debt/equity ratio analysis** (HL only)
 - **3.7 Cash flow**
 - **3.8 Investment appraisal**
 - **3.9 Budgets** (HL only)
@@ -191,7 +191,7 @@ The units are Unit 1 Introduction to business management, Unit 2 Human resource 
 Unit 5, Operations management, has the highest concentration, with five of its nine sub-topics HL only. It runs to 15 hours at SL but 45 hours at HL.
 
 **Which sub-topics are HL only in IB Business Management?**
-The HL only sub-topics are 2.5 Organizational culture, 2.7 Industrial/employee relations, 3.6 Efficiency ratio analysis, 3.9 Budgets, 4.3 Sales forecasting, 4.6 International marketing, and 5.3, 5.6, 5.7, 5.8 and 5.9 in Operations management.
+The HL only sub-topics are 2.5 Organizational culture, 2.7 Industrial/employee relations, 3.6 Debt/equity ratio analysis, 3.9 Budgets, 4.3 Sales forecasting, 4.6 International marketing, and 5.3, 5.6, 5.7, 5.8 and 5.9 in Operations management.
 
 ## Official syllabus
 

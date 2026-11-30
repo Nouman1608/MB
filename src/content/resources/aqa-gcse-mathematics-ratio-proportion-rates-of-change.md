@@ -24,7 +24,7 @@ reviewNote: "2026-11-08: FAQ section added; please re-review; previously reviewe
 ---
 
 This guide covers **Topic 3: Ratio, proportion and rates of change** in AQA GCSE Mathematics (8300),
-which follows the site's existing guides to Topic 1 (Number) and Topic 2 (Algebra). Ratio and proportion
+which follows our guides to Topic 1 (Number) and Topic 2 (Algebra). Ratio and proportion
 questions appear across both Foundation and Higher tier papers and are commonly combined with other
 strands, particularly algebra and geometry, in longer multi-step problems.
 

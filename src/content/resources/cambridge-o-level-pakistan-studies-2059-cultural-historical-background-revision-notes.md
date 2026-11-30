@@ -33,7 +33,7 @@ author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
 reviewStatus: "reviewed"
 reviewedDate: 2026-11-26
-reviewNote: "Reviewed and approved by Sir Azam Siddique, owner-reported 26 November 2026; no corrections supplied."
+reviewNote: "Reviewed and approved by Sir Azam Siddique, owner-reported 26 November 2026; no corrections supplied. 2026-11-30 (D-553, owner request): KQ3 course, reasons for failure and immediate consequences of 1857, and KQ4 Two-Nation Theory and Hindi-Urdu Controversy, and KQ5 why Urdu was chosen, its advantages and the promotion of regional languages, added after that review to replace drafting notes; not yet teacher-reviewed."
 publishedDate: 2026-11-25
 featured: false
 ---
@@ -91,7 +91,17 @@ The syllabus says the two focus points on British expansion do not need detailed
 
 **Immediate cause:** greased cartridges for the Enfield rifle (rumoured cow and pig fat); punishment of soldiers who refused at Meerut; mutiny in May 1857 and march on Delhi.
 
-**Consequence recorded in existing pages:** after 1857 the British blamed the Muslims for the War. (The other consequences, the course of the War and the reasons for failure are on the syllabus but are not covered here; use the syllabus and your class notes.)
+**Course:** Meerut sepoys proclaimed Bahadur Shah Zafar their leader at Delhi (May 1857); fighting at Lucknow, Kanpur, Jhansi and in Awadh; Delhi retaken September 1857, Lucknow March 1858. The Punjab, Sindh and the frontier stayed largely quiet, and Punjabi troops helped retake Delhi.
+
+**Why it failed:** fighting confined to the north and centre; many rulers (the Nizam of Hyderabad, the Sikh princes) loyal to the British; no single leader or plan (Bahadur Shah Zafar old and powerless; Nana Sahib, the Rani of Jhansi and Tantia Tope fought separately); British discipline, weapons, telegraph, sea power and resources; loyal Sikh, Gurkha and Punjabi regiments.
+
+**Immediate consequences:**
+- Government of India Act 1858: rule passed from the East India Company to the Crown; Secretary of State for India; the Governor-General became Viceroy.
+- End of the Mughal Empire: Bahadur Shah Zafar exiled to Rangoon (died 1862).
+- Queen Victoria's Proclamation (1858): no more annexations; no interference in religion; posts open to Indians.
+- Army reform: more British soldiers in proportion; artillery in British hands; recruitment from loyal groups.
+- Muslims blamed most: loss of land, posts and influence; fell behind Hindus in education and government jobs.
+- Indian Councils Act 1861: a few Indian members on the Viceroy's legislative council.
 
 ## Key Question 4: Sir Syed Ahmad Khan
 
@@ -102,19 +112,29 @@ The syllabus says the two focus points on British expansion do not need detailed
 | Organisations | Scientific Society; Muhammadan Educational Conference (including translations into Urdu) |
 | Aligarh College | Muhammadan Anglo-Oriental College; opened as a school in 1875; modelled on Oxford and Cambridge; residential; Western subjects and Islamic studies |
 | Later | Became Aligarh Muslim University in 1920; trained many future leaders of the Pakistan Movement |
-| Two-Nation Theory; Hindi-Urdu Controversy | On the syllabus; not covered here, use the syllabus and your class notes |
+| Hindi-Urdu Controversy | 1867, Benares: Hindu campaign to replace Urdu (Persian script) with Hindi (Devanagari) as the official language; 1900: MacDonnell allowed Hindi officially alongside Urdu; Mohsin-ul-Mulk's Urdu Defence Association |
+| Two-Nation Theory | Muslims and Hindus as separate nations (religion, culture, history, language); stated by Sir Syed after the 1867 controversy (to Mr Shakespeare, Commissioner of Benares); majority-rule elections would outvote Muslims, so stay out of Congress (founded 1885); basis of the Pakistan Movement (Iqbal 1930, Lahore Resolution 1940) |
 
 ## Key Question 5: Urdu and regional languages
 
 - Syllabus content: why Urdu was chosen as the national language; its advantages and disadvantages; promotion of Balochi, Punjabi, Pushto and Sindhi.
+- Why Urdu was chosen: symbol of Muslim identity in the Pakistan Movement (Hindi-Urdu Controversy); Persian-Arabic script and vocabulary linked to Islam; rich literature (Ghalib, Iqbal, Sir Syed); not the language of one province; already a link language in West Pakistan; Quaid-e-Azam's Dhaka declaration, March 1948.
+- Advantages: unites people from different provinces; one national identity; a common language for government, education and the media.
 - Disadvantages: first language of only a small proportion of people; resentment in East Pakistan, where Bengali was the majority language; protesters killed in Dhaka, February 1952; regional cultures felt undervalued; Sindhi-Urdu tension and language riots in Sindh, 1972; English still used in government, law and higher education.
 - 1956 Constitution: Urdu and Bengali national languages.
+- Regional languages since 1947:
+  - Sindhi: Shah Abdul Latif Bhitai; Sindhi Adabi Board; taught in Sindh's schools; Sindh Language Bill 1972 (official in Sindh alongside Urdu).
+  - Pushto: Pushto Academy, University of Peshawar, 1955 (Rahman Baba, Khushal Khan Khattak).
+  - Balochi: Balochi Academy, Quetta, 1961.
+  - Punjabi: most speakers; Sufi poetry (Waris Shah, Bulleh Shah); taught at university, used in literature, film and broadcasting; least official support.
+  - All: Radio Pakistan and PTV broadcasts; regional newspapers and magazines; Pakistan Academy of Letters, 1976; 1973 Constitution lets provinces promote their languages alongside Urdu.
 
 ## Exam traps
 
 - Confusing Syed Ahmad Barelvi (Jihad Movement) with Sir Syed Ahmad Khan (Aligarh Movement).
 - Writing about the Faraizi Movement in an answer on the Jihad Movement.
 - Saying Awadh was annexed under the Doctrine of Lapse.
+- Saying Sir Syed demanded a separate Muslim state: he wanted Muslim interests protected within British India.
 - Writing only about the cartridges in a 14-mark answer on the causes of 1857-58, with no counter-argument.
 - Treating the three reformers separately without comparing their contributions.
 - Naming a person or event without saying why it mattered.

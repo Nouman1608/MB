@@ -24,7 +24,7 @@ featured: false
 ---
 
 This guide covers **Topic 3: Microeconomic decision makers** in Cambridge IGCSE Economics (0455),
-following the site's existing guides to [the basic economic problem](/resources/igcse-economics-the-basic-economic-problem/)
+following our guides to [the basic economic problem](/resources/igcse-economics-the-basic-economic-problem/)
 and [the allocation of resources](/resources/igcse-economics-the-allocation-of-resources/). Where those
 two topics establish the foundations of scarcity, choice and how markets allocate resources, Topic 3 turns
 to the specific economic agents -- households, workers, firms -- who make the decisions those foundations

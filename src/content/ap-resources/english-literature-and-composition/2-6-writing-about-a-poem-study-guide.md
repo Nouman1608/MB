@@ -32,7 +32,7 @@ faqs:
   - question: "How is a paragraph about a poem different from one about a story?"
     answer: "The method is the same: a claim supported by evidence and a link. In a poem the evidence is usually a quoted phrase or line, and you often explain how a device such as a metaphor or a line break produces an effect."
   - question: "How do I show line breaks when quoting?"
-    answer: "Put a forward slash with a space on each side where the line ends: 'Look on my works, ye Mighty, and despair!' or 'the heart that fed; / And on the pedestal'. Keep capital letters and punctuation as in the poem."
+    answer: "Put a forward slash with a space on each side where the line ends: 'My name is Ozymandias, king of kings: / Look on my works, ye Mighty, and despair!' or 'the heart that fed; / And on the pedestal'. Keep capital letters and punctuation as in the poem."
   - question: "What is a device-to-effect chain?"
     answer: "It is a way of moving from what the poet does (a metaphor, a shift, a repeated word) to what it does to the idea or the reader. A good chain names the device, quotes it, and explains the effect in this poem."
   - question: "Do I have to name every device I notice?"

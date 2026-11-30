@@ -143,7 +143,7 @@ Each character has a position called an **index**, and the **first character is 
 <figcaption>Figure 1. The ten characters of microscope, each above its index (0 to 9). The bracket shows substring(2, 6): it starts at index 2 and stops just before index 6, so it is the four characters cros.</figcaption>
 </figure>
 
-The Java Quick Reference lists these `String` methods. All are instance methods, called on a `String` object (Topic 1.14).
+The Java Quick Reference includes these `String` methods (it also lists `split`, which you will use with text files in Topic 4.6). All are instance methods, called on a `String` object (Topic 1.14).
 
 | Method | Returns | What it does |
 |---|---|---|

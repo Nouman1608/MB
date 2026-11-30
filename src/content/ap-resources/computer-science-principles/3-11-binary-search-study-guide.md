@@ -34,7 +34,7 @@ faqs:
   - question: "Why must the data be sorted for binary search?"
     answer: "Because binary search discards half of the data after each comparison. That is only safe if everything in the discarded half is on the wrong side of the target, which sorting guarantees."
   - question: "How many checks does binary search need for 1000 items?"
-    answer: "At most 10, because 2 to the power 10 is 1,024, so 10 halvings reduce 1,000 items to one candidate."
+    answer: "At most 10: nine halvings reduce 1,000 items to one candidate (1,000 → 500 → … → 1), and the tenth check examines that candidate. Equivalently, 2 to the power 10 is 1,024, the first power of 2 above 1,000."
   - question: "Is binary search always faster than linear search?"
     answer: "No. For a small list or a target near the start, linear search can be as quick. Binary search is usually far faster for large sorted data."
   - question: "Do I need to write binary search code for the exam?"
@@ -64,7 +64,7 @@ Binary search finds a target value in a **sorted** list. The steps are:
 4. If the target is **larger**, eliminate the lower half, keeping the upper part.
 5. Repeat on the remaining half until the target is found or no elements remain.
 
-Each check removes **about half** of what is left. That is why it is so fast: after 10 checks a list of 1,000 values has been narrowed to a single candidate.
+Each check removes **about half** of what is left. That is why it is so fast: after 9 checks a list of 1,000 values has been narrowed to a single candidate, and a 10th check settles it.
 
 **Why the data must be sorted.** Step 3 is only valid because in a sorted list everything above the middle element is at least as big. If the data is in no order, throwing away half the list may throw away the target. So the exam fact is simple: **binary search requires the data to be in sorted order**. Linear search has no such requirement.
 
@@ -143,7 +143,7 @@ Notice what happens when the list **doubles**: binary search needs only **one mo
 
 **Check.** The table values agree with a program check that ran binary search on every possible target in every list length up to 3,000 and recorded the worst case, and with the doubling rule for the larger sizes. Binary search is "often more efficient" than linear search on sorted data. It is not *always* faster: if the target is the first item, a linear search needs one check.
 
-**Part B. What goes wrong with unsorted data.** Search for 5 in `[9, 2, 14, 5, 11]`, which is *not* sorted. The middle value is 14 (position 3). Since 5 < 14, binary search discards positions 3 to 5, including the 5 itself. It next looks at the lower half, `[9, 2]`, finds the middle value 9 and then 2, and reports **not found**, even though 5 is in the list. This was confirmed by running the code above, which returns position 0.
+**Part B. What goes wrong with unsorted data.** Search for 5 in `[9, 2, 14, 5, 11]`, which is *not* sorted. The middle value is 14 (position 3). Since 5 < 14, binary search discards positions 3 to 5, including the 5 itself. It next looks at the lower half, `[9, 2]`, whose middle value is 9. Since 5 < 9, it discards 9 and everything above it, leaving no elements, and reports **not found**, even though 5 is in the list. This was confirmed by running the code above, which returns position 0.
 
 Binary search therefore gives wrong answers on unsorted data. If the data is unsorted, either use linear search or sort it first.
 

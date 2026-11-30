@@ -66,7 +66,7 @@ These are the errors most likely to make a reader stumble.
 | Fragment | "Because the vote was close." | Attach it to a main clause |
 | Misused apostrophe | "The councils decision", "the vote's were close" | "The council's decision"; "the votes were close" |
 | Unclear pronoun | "The mayor told the clerk she was late." | Name the person: "The mayor told the clerk that the clerk was late." |
-| Misplaced modifier | "Covered in dust, the clerk found the file." | "The clerk found the file, covered in dust." (see Topic 8.6) |
+| Misplaced modifier | "Covered in dust, the clerk found the file." | "The clerk found the file covered in dust." (see Topic 8.6) |
 
 Most of these produce **ambiguity** or **confusion**, which is why they matter more than a stray spelling slip.
 

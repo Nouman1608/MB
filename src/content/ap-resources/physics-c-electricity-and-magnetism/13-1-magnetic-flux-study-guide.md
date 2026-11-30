@@ -32,7 +32,7 @@ keyPoints:
   - "For a uniform field and a flat surface, Φ_B = B·A = BA cos θ, where θ is the angle between B and the area vector (the normal), not the surface."
   - "The sign of the flux comes from the dot product: positive when B has a component along A, negative when it points against A."
   - "When B changes across a surface, Φ_B = ∫B·dA: split the surface into strips or rings on which B is constant."
-  - "The net magnetic flux through any closed surface is zero, because magnetic field lines always form closed loops."
+  - "The net magnetic flux through any closed surface is zero, because magnetic field lines have no starting or ending points (there are no magnetic monopoles)."
 faqs:
   - question: "Is magnetic flux the same thing as magnetic field?"
     answer: "No. The field B is a vector at each point, measured in tesla. Flux is a scalar that adds up the perpendicular part of B over a whole surface, measured in webers (T·m²)."
@@ -207,8 +207,8 @@ If B is uniform and the surface is flat, the integral reduces to B·A, so the un
 
 <!-- marlbridge-diagram:physcem-b15-solenoid-flux-loop-area -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/images/learning/physics/physcem-b15-solenoid-flux-loop-area.svg" aria-label="Open full-size diagram: physcem-b15-solenoid-flux-loop-area"><img src="/images/learning/physics/physcem-b15-solenoid-flux-loop-area.svg" width="1600" height="1050" alt="For an ideal long solenoid of radius R, B is uniform inside and nearly zero outside. A coaxial loop inside has flux Bπr²; a larger loop around it has the same flux BπR² because the added area is outside the field. Source example: 4.74 μWb per turn." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
-  <figcaption>For an ideal long solenoid of radius R, B is uniform inside and nearly zero outside. A coaxial loop inside has flux Bπr²; a larger loop around it has the same flux BπR² because the added area is outside the field. Source example: 4.74 μWb per turn. Select the image to enlarge it.</figcaption>
+  <a href="/images/learning/physics/physcem-b15-solenoid-flux-loop-area.svg" aria-label="Open full-size diagram: physcem-b15-solenoid-flux-loop-area"><img src="/images/learning/physics/physcem-b15-solenoid-flux-loop-area.svg" width="1600" height="1050" alt="For an ideal long solenoid of radius R, B is uniform inside and nearly zero outside. A coaxial loop inside has flux Bπr²; a larger loop around it has the same flux BπR² because the added area is outside the field. Worked example: 4.74 μWb per turn." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <figcaption>For an ideal long solenoid of radius R, B is uniform inside and nearly zero outside. A coaxial loop inside has flux Bπr²; a larger loop around it has the same flux BπR² because the added area is outside the field. Worked example: 4.74 μWb per turn. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:physcem-b15-solenoid-flux-loop-area -->
 

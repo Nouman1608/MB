@@ -28,7 +28,7 @@ framework: { schoolYear: "2026-27", examSeries: "May 2027" }
 sources: ["ced-chemistry", "page-chemistry"]
 keyPoints:
   - "Strong acids (HCl, HBr, HI, HClO₄, HNO₃ and H₂SO₄) ionise completely in water, so [H₃O⁺] equals the acid's starting concentration."
-  - "Group 1 and group 2 hydroxides are strong bases: they dissociate completely, giving [OH⁻] = c for MOH and 2c for M(OH)₂."
+  - "Group 1 hydroxides and the heavier group 2 hydroxides (Ca(OH)₂, Sr(OH)₂, Ba(OH)₂) are strong bases: they dissociate completely, giving [OH⁻] = c for MOH and 2c for M(OH)₂."
   - "Find whichever of [H₃O⁺] or [OH⁻] comes straight from the solute, take −log, then use pH + pOH = 14.00 at 25 °C."
   - "In a strong acid solution, almost no acid molecules remain; the main species are H₃O⁺ and the conjugate base anion, plus a tiny [OH⁻] set by K_w."
   - "Strong means fully ionised, not concentrated: a dilute strong acid is still strong."

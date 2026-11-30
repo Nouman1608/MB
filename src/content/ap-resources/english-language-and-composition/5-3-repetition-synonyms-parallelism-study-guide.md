@@ -142,10 +142,10 @@ These four devices often work together. Consider this passage (Marlbridge exampl
 
 > A library is a promise. It promises that a child who has no books at home will find them; it promises that a jobseeker who has no computer will find one; it promises that a lonely person will find company. A town that keeps this promise keeps something more than a building.
 
-- **Repetition:** "promise" appears four times, keeping the paragraph on one idea.
+- **Repetition:** "promise" (or "promises") appears five times, keeping the paragraph on one idea.
 - **Parallel structure:** three "it promises that..." clauses in matching form.
 - **Pronouns:** "It" in sentence 2 refers to "library"; "this promise" in sentence 3 links back clearly to "promise".
-- **Synonym:** "keeps something more than a building" shifts from the abstract promise to a concrete contrast.
+- **Contrast:** "keeps something more than a building" sets the abstract promise against the concrete building.
 
 ## Worked example 1: repairing a passage
 
