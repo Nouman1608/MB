@@ -42,6 +42,11 @@ The guide opens with a simple claim: people are social and interdependent. We in
 
 The guide's sub-headings ("Group behaviour" and "Interpersonal relationships") are for convenience. They are not used to form examination questions. A question will therefore draw on the content terms and the concepts, and will name a context, rather than saying "this is a group behaviour question".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships--01-two-aspects.webp" width="900" height="764" alt="A tree diagram: the human relationships context splits into group behaviour (acculturation, compliance techniques, conformity, cultural dimensions, social identity theory, social learning) and interpersonal relationships (chemical messengers, cognitive explanations, communication and language, strategies for improving relationships), where one or more of social relationships or interpersonal conflict and aggression is studied." loading="lazy">
+  <figcaption>The two aspects of the human relationships context and their areas of study.</figcaption>
+</figure>
+
 ## The areas of study you must cover
 
 For group behaviour, the guide lists six areas with learning objectives.
@@ -91,6 +96,11 @@ The guide describes the papers as follows. Treat these as the official structure
 
 The guide also gives the weightings of each paper and the internal assessment, which are the same for every context. Check the assessment section of the guide or your teacher's materials for the full table.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships--02-assessment-structure.webp" width="900" height="757" alt="Boxes show the assessment structure: Paper 1 (35 marks) with Section A (8 marks), Section B (12 marks) and Section C (15 marks); Paper 2 (35 marks) with Section A on class practicals and Section B evaluating an unseen study; and Paper 3, HL only, using the HL extensions." loading="lazy">
+  <figcaption>How Papers 1, 2 and 3 assess the context.</figcaption>
+</figure>
+
 ## How to approach the extended response (Paper 1 Section C)
 
 The 15-mark markband rewards five things: understanding of the demands of the question, explained knowledge of content and concepts, critical analysis, links between concepts and a reasoned conclusion. The top band expects links between concepts throughout the response, precise terminology and a clearly stated, consistent conclusion.
@@ -112,6 +122,11 @@ Suppose the question is: **"Evaluate the use of psychological research to change
 - **Concept 3, responsibility.** Compliance techniques can be used to manipulate people. Researchers who show that a technique works have a duty to explain the risks. Stigma is a risk for groups studied in acculturation research.
 - **Concept 4, perspective or bias.** Most conformity and attraction research has used Western student samples. An emic approach could give a more valid view of how a group works in a specific culture.
 - **Conclusion.** For example: research gives strong evidence that group behaviour can be changed, with the most convincing strategies being those that change identity and goals rather than only instructions, but the evidence is weaker on long-term change outside controlled settings.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships--03-section-c-plan.webp" width="900" height="774" alt="Five numbered steps for a Paper 1 Section C answer: decode the question, choose three to four concepts, pick evidence that does work, argue in paragraphs with a claim, evidence, evaluation and concept link, and finish with a conclusion that weighs the evidence." loading="lazy">
+  <figcaption>A five-step plan for the 15-mark extended response.</figcaption>
+</figure>
 
 ## Common mistakes
 

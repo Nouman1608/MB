@@ -48,6 +48,11 @@ These notes cover globalisation within the HL extension **Culture** (IB DP Psych
 | Natural experiment | a study of a change the researcher did not cause, such as the arrival of television |
 | Etic measure | a tool developed in one culture and applied to another |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-influence-of-globalisation--01-arnett-identity.webp" width="900" height="620" alt="Arnett (2002) proposed four consequences of globalisation for identity: bicultural identity, identity confusion, self-selected cultures and a longer emerging adulthood. His account is a descriptive theoretical review that can fit almost any outcome." loading="lazy">
+  <figcaption>Arnett’s four proposed consequences for identity.</figcaption>
+</figure>
+
 ## Research table
 
 | Study or theory | Key point | Strength | Limitation |
@@ -57,12 +62,22 @@ These notes cover globalisation within the HL extension **Culture** (IB DP Psych
 | Becker et al. (2002) | after television arrived in a Fijian province, more adolescent girls showed disordered eating attitudes, and girls linked this to admiring television characters | natural experiment with interviews adding credibility | different girls in each sample; other social changes; Western questionnaire |
 | Buchan et al. (2009) | people more exposed to globalisation contributed more to a global group in a public goods game across six countries | measures behaviour with real money; many cultures | artificial game; exposure linked to education and income |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-influence-of-globalisation--03-becker-fiji.webp" width="900" height="668" alt="Becker et al. (2002): television became widely available in one province of Fiji in 1995. Girls were surveyed shortly after and three years later. Disordered eating attitudes rose markedly and self-induced vomiting was reported only in the later sample; interviews showed girls admiring television characters." loading="lazy">
+  <figcaption>A natural experiment: eating attitudes before and after television.</figcaption>
+</figure>
+
 ## Linking to the core
 
 - **Acculturation (Berry):** integration is again linked to well-being; globalisation adds acculturation without migration.
 - **Social identity theory:** a global in-group can form; Buchan's findings fit identification with a larger group.
 - **Social cognitive theory:** television characters as models whose behaviour and appearance are observed and imitated, as the Fiji interviews suggest.
 - **Cultural dimensions:** globalisation may shift societies on dimensions such as individualism, but national averages hide individual variation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-influence-of-globalisation--02-globalisation-acculturation.webp" width="900" height="648" alt="Acculturation usually follows migration; globalisation-based acculturation comes from global media, brands and online networks without moving. Chen, Benet-Martinez and Bond (2008) in Hong Kong linked bicultural identity integration with better psychological adjustment, but the research is correlational." loading="lazy">
+  <figcaption>Bicultural identity integration was associated with better adjustment.</figcaption>
+</figure>
 
 ## Evaluation checklist
 
@@ -71,6 +86,11 @@ These notes cover globalisation within the HL extension **Culture** (IB DP Psych
 - Were the same people followed over time, or different people compared?
 - Was the measure developed in the culture being studied?
 - Does the interpretation assume that change is "Westernisation" or that it is harmful?
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-influence-of-globalisation--04-buchan-global-group.webp" width="900" height="654" alt="Buchan and colleagues (2009): in a public goods game in six countries, participants could keep money, contribute to a local group or contribute to a global group. Those more exposed to globalisation tended to contribute more to the global group." loading="lazy">
+  <figcaption>Greater exposure to globalisation, more giving to the global group.</figcaption>
+</figure>
 
 ## Model paragraph (evaluation)
 

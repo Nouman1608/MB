@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 657" width="900" height="657" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="657" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Where drugs act on the synapse</text>
+
+<text x="40" y="118" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Type of action</text>
+<text x="250" y="118" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">What it does</text>
+<text x="590" y="118" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Example</text>
+<rect x="20" y="128" width="860" height="58" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="36" y="163" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Agonist</text>
+<text x="250" y="153" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Mimics or boosts a neurotransmitter's</text><text x="250" y="172" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">effect</text>
+<text x="590" y="153" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Nicotine acts on acetylcholine</text><text x="590" y="172" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">receptors</text>
+<rect x="20" y="194" width="860" height="58" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="36" y="229" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Antagonist</text>
+<text x="250" y="219" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Blocks a receptor so the</text><text x="250" y="238" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">neurotransmitter cannot act</text>
+<text x="590" y="219" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Some antipsychotic drugs block</text><text x="590" y="238" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">dopamine receptors</text>
+<rect x="20" y="260" width="860" height="58" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="36" y="284" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">Reuptake</text><text x="36" y="303" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">inhibitor</text>
+<text x="250" y="285" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Blocks removal from the cleft so the</text><text x="250" y="304" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">neurotransmitter acts for longer</text>
+<text x="590" y="285" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">SSRIs (serotonin); cocaine blocks</text><text x="590" y="304" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">dopamine reuptake</text>
+<rect x="20" y="326" width="860" height="58" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="36" y="361" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Precursor</text>
+<text x="250" y="351" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Supplies the raw material for making</text><text x="250" y="370" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">the neurotransmitter</text>
+<text x="590" y="351" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">L-DOPA is converted to dopamine in</text><text x="590" y="370" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Parkinson's disease treatment</text>
+<rect x="20" y="392" width="860" height="58" rx="12" fill="#e6efd8" stroke="#6f9a52" stroke-width="2.5"/>
+<text x="36" y="416" font-size="16" font-weight="700" fill="#6f9a52" text-anchor="start">Enhancer of</text><text x="36" y="435" font-size="16" font-weight="700" fill="#6f9a52" text-anchor="start">inhibition</text>
+<text x="250" y="417" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Increases the effect of an inhibitory</text><text x="250" y="436" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">transmitter</text>
+<text x="590" y="417" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Benzodiazepines enhance GABA's</text><text x="590" y="436" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">effect</text>
+<rect x="20" y="475" width="860" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="40" y="511" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Worked example: SSRIs</text><text x="40" y="541" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">They block the transporters that return serotonin to the presynaptic neuron.</text><text x="40" y="571" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">More serotonin stays in the cleft, so postsynaptic receptors are stimulated more.</text><text x="40" y="601" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Mood effects take weeks, so "low serotonin causes low mood" is too simple (Moncrieff et al., 2022).</text>
+</svg>

@@ -37,6 +37,11 @@ Related: [revision notes](/resources/ib-dp-psychology-2027-hl-extension-motivati
 
 The guide links motivation to **change** and **causation**, and says motivation for learning, especially intrinsic motivation, has been shown to result in long-term improvements in cognition. Motivation is also linked to the learning and cognition context and to the questioning that drives student inquiry.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-motivation--01-types-of-motive.webp" width="900" height="627" alt="Four boxes compare primary motives (biological, measured by physiological tests such as glucose tests), secondary motives (learned or social, often measured by self-report and open to demand characteristics), intrinsic motivation (from within) and extrinsic motivation (from rewards or punishments)." loading="lazy">
+  <figcaption>Primary and secondary motives, intrinsic and extrinsic motivation, and how they are measured.</figcaption>
+</figure>
+
 ## Areas of inquiry in each context
 
 | Context | Areas of inquiry printed in the guide |
@@ -60,6 +65,11 @@ When these needs are supported, motivation becomes more internal and well-being 
 
 **Evaluation.** SDT has support from many studies in education, health and sport. It is often tested by questionnaire, so there are demand characteristics. Critics question whether the three needs are truly universal, or whether the importance of autonomy differs across cultures. It also overlaps with other theories.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-motivation--02-self-determination-theory.webp" width="900" height="678" alt="Self-determination theory proposes three needs: autonomy, competence and relatedness. When supported, motivation becomes more internal and well-being improves; when blocked or when rewards feel like pressure, motivation shifts towards the external. Motivation is shown as a continuum from external control to intrinsic motivation." loading="lazy">
+  <figcaption>Three basic needs and the continuum from external control to intrinsic motivation.</figcaption>
+</figure>
+
 ## Example studies and theories
 
 **Lepper, Greene and Nisbett (1973).** Preschool children who liked drawing were put into three conditions. One group expected a "good player" award for drawing, one received the award unexpectedly and one received no award. Later, in free play, the children who had expected the reward spent noticeably less time drawing than the other groups. This is called the **overjustification effect**: an external reward for something already enjoyed can reduce intrinsic motivation. Evaluation: a field experiment with a clear control group and a behavioural measure, which reduces demand characteristics; the participants were young children from one nursery, and the effect may depend on how the reward is framed.
@@ -73,6 +83,11 @@ When these needs are supported, motivation becomes more internal and well-being 
 **Models of behaviour change in health.** The transtheoretical model (Prochaska and DiClemente) describes stages of change from pre-contemplation to maintenance. It is often used in health, but critics say the stages are not distinct.
 
 **Growth mindset (Dweck).** Believing that ability can be developed is linked with more persistence after setbacks. Evidence for large effects has been mixed, which makes it a good example for discussing replication.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-motivation--03-overjustification-study.webp" width="900" height="677" alt="Lepper, Greene and Nisbett (1973): preschool children who liked drawing were in three conditions, expected award, unexpected award and no award. In free play later, children who had expected the reward spent noticeably less time drawing than the others, an example of the overjustification effect." loading="lazy">
+  <figcaption>Children who expected a reward later drew less: the overjustification effect.</figcaption>
+</figure>
 
 ## Applying motivation in each context
 
@@ -99,6 +114,11 @@ A teacher gives points for reading to one class (Class A) but not to another (Cl
 - **Analysis:** minutes fell below the comparison class, which is consistent with overjustification. The difference is 14 minutes.
 - **Limitations:** the classes were not randomly assigned; one teacher who is also the researcher may influence results (researcher bias); only one measure of motivation is used; no baseline before the scheme.
 - **Conclusion:** the finding is consistent with the idea that extrinsic rewards can reduce later intrinsic motivation, but the design does not justify "rewards reduce motivation" as a general claim.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-motivation--04-checking-a-rewards-claim.webp" width="900" height="707" alt="A constructed example. After a points scheme ended, free reading was 41 minutes per week in Class A and 55 in Class B. The claim that rewards reduce motivation is checked against limitations: no random assignment, the teacher is also the researcher, one measure and no baseline." loading="lazy">
+  <figcaption>A constructed rewards example: consistent with overjustification, but not a general claim.</figcaption>
+</figure>
 
 ## Common mistakes
 

@@ -33,6 +33,11 @@ These notes are for **HL only**. The culture extension is assessed in Paper 3 (1
 - The extension is applied **inside** the four contexts; Paper 3 sources will fit one extension within one context.
 - Related concept: **perspective** (including Indigenous perspectives), and also bias, measurement and responsibility.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-culture--01-levels-and-research-problems.webp" width="900" height="747" alt="Three boxes show the levels psychologists consider: local culture, the culture a person is enculturated into, and global culture. Cultural diffusion leads to questions about globalisation and health, identity and relationships. Below, two research problems are named: the ecological fallacy and imposed etic bias." loading="lazy">
+  <figcaption>Three cultural levels, and the two research problems the guide names.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
@@ -47,12 +52,22 @@ These notes are for **HL only**. The culture extension is assessed in Paper 3 (1
 | Indigenous psychology | Psychology developed from within Indigenous communities and their perspectives |
 | Transferability | How far qualitative findings can apply to another context |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-culture--03-etic-emic-berry.webp" width="900" height="622" alt="Etic means comparing cultures with the same measures and emic means studying a culture from the inside. An arrow from etic leads to imposed etic bias, where a measure from one culture is used as if it applied in another. Below are Berry’s four acculturation strategies: integration, assimilation, separation and marginalisation." loading="lazy">
+  <figcaption>Etic and emic approaches, imposed etic bias and Berry’s four strategies.</figcaption>
+</figure>
+
 ## Areas of inquiry (from the guide)
 
 - **Health and well-being:** culture in health and well-being; diagnosing and treating mental health issues; cross-cultural prevalence.
 - **Human development:** cultural dimensions in children's social and cognitive development; Western models and Indigenous cultures; culture and the self.
 - **Human relationships:** cross-cultural relationship strategies; cross-cultural communication.
 - **Learning and cognition:** culture and learning and cognition; bilingualism and other cognitive processes; similarity and difference across cultures.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-culture--02-areas-of-inquiry.webp" width="900" height="667" alt="Four boxes list the areas of inquiry the guide prints for culture in the contexts of health and well-being, human development, human relationships, and learning and cognition." loading="lazy">
+  <figcaption>Areas of inquiry for the culture extension in each of the four contexts.</figcaption>
+</figure>
 
 ## Example evidence (examples only)
 
@@ -77,6 +92,11 @@ These notes are for **HL only**. The culture extension is assessed in Paper 3 (1
 | Researcher and cultural bias | Researcher's own culture shapes questions and interpretation; use reflexivity and local researchers |
 | Transferability | Describe context in detail for qualitative studies |
 | Responsibility | Avoid stereotypes and stigma; report uncertainty |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-culture--04-checking-a-claim.webp" width="900" height="744" alt="A constructed example. Mean scores out of 10 for preference for working alone were 7.2 in country X and 5.4 in country Y. The claim that people in country X prefer to work alone is checked for data analysis, limitation of the sample and bias from translation, leading to a more careful conclusion about these university students." loading="lazy">
+  <figcaption>Checking a cross-cultural claim for data, sample and bias.</figcaption>
+</figure>
 
 ## Paper 3 technique
 

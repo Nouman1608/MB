@@ -42,6 +42,11 @@ Typical features of a flashbulb memory, in the categories Brown and Kulik used, 
 
 **Evaluation.** The study relied on retrospective self-report, with no record of what participants actually experienced at the time, so it measured vividness and confidence, not accuracy. Its strength is that it identified a real phenomenon, the feeling of a vivid memory, and two factors that seem to produce it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-influence-of-emotion-on-cognition--01-flashbulb-memory.webp" width="900" height="650" alt="Brown and Kulik (1977): a surprising and important event triggers a process called Now Print, recording the scene almost like a photograph, producing a vivid flashbulb memory strengthened by rehearsal. The categories of detail were place, ongoing activity, informant, own feelings, others’ feelings and aftermath." loading="lazy">
+  <figcaption>Brown and Kulik’s flashbulb memory account.</figcaption>
+</figure>
+
 ## Testing accuracy: Neisser and Harsch (1992)
 
 To test accuracy, a researcher needs a record made at the time. **Neisser and Harsch (1992)** gave American university students a questionnaire the morning after the explosion of the space shuttle *Challenger* in 1986, asking how they had heard the news. About two and a half years later, students answered the same questions and rated their confidence.
@@ -58,6 +63,11 @@ Consistency declined at a similar rate for both kinds of memory. What differed w
 
 This study adds a control condition that Neisser and Harsch lacked. It suggests that emotion does not preserve accuracy; it preserves confidence. That is a precise conclusion you can use in an essay: emotion influences the **subjective quality** of memory more than its accuracy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-influence-of-emotion-on-cognition--02-accuracy-or-confidence.webp" width="900" height="517" alt="Neisser and Harsch (1992) found Challenger memories changed after two and a half years while confidence stayed high. Talarico and Rubin (2003) found consistency declined at a similar rate for 11 September and everyday memories, but vividness and belief in accuracy stayed high only for the 11 September memories." loading="lazy">
+  <figcaption>Emotion preserves confidence, not accuracy.</figcaption>
+</figure>
+
 ## Emotion and attention: weapon focus
 
 Emotion can also narrow attention. **Loftus, Loftus and Messo (1987)** showed participants slides of a customer in a restaurant who held either a gun or a cheque. Eye-movement recording showed more fixations on the gun, and participants who saw the gun were less able to identify the customer afterwards. This **weapon focus** effect suggests that an emotionally arousing object captures attention, so less of the surrounding scene is encoded. It also offers a different way of using emotion and cognition in an essay: emotion influences what is attended to in the first place, which then affects what can be remembered.
@@ -70,6 +80,11 @@ Two studies show why emotional events may be remembered differently:
 - **Sharot et al. (2007)** asked people in New York, about three years after 11 September 2001, to recall the day while their brains were scanned with fMRI. Those who had been in downtown Manhattan, close to the World Trade Center, showed greater amygdala activation when recalling the attacks than when recalling ordinary summer events; those who had been further away in midtown did not show this difference so clearly.
 
 Use these as supporting evidence: they suggest a mechanism (arousal hormones and the amygdala) that explains why emotional memories feel strong, without showing that they are accurate.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-influence-of-emotion-on-cognition--03-attention-and-amygdala.webp" width="900" height="547" alt="Emotional arousal narrows attention, as in weapon focus (Loftus, Loftus and Messo, 1987), and engages arousal hormones and the amygdala (Cahill et al., 1994; Sharot et al., 2007), which helps explain why emotional memories feel strong without showing they are accurate." loading="lazy">
+  <figcaption>Arousal, attention and the amygdala help explain why emotional memories feel strong.</figcaption>
+</figure>
 
 ## Worked example: planning a 15-mark Section C response
 

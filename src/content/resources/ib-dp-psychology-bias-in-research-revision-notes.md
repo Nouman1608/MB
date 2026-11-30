@@ -34,6 +34,11 @@ These notes cover **bias** in research for IB DP Psychology (first assessment 20
 - **Researcher bias:** comes from how the researcher designs, collects, analyses or reports.
 - **Reflexivity:** the researcher's reflection on their own influence on the research.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-bias-in-research--01-bias-versus-error.webp" width="900" height="632" alt="Two targets. Random error shows scattered results around the centre, so results are less precise. Bias shows results clustered consistently away from the centre. Bias can come from participants, the researcher or the study design." loading="lazy">
+  <figcaption>Random error is scatter; bias is a consistent push in one direction.</figcaption>
+</figure>
+
 ## Participant bias: type, trigger, fix
 
 | Type | Typical trigger in a study | Fix |
@@ -44,6 +49,11 @@ These notes cover **bias** in research for IB DP Psychology (first assessment 20
 | Dominant respondent | focus group with one confident member | skilled moderator; smaller groups; extra individual interviews |
 | Sensitivity bias | painful or embarrassing subject | rapport; trained interviewer; right to skip questions |
 | Placebo effect | participants expect a treatment to work | placebo control group; blind procedures |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-bias-in-research--02-participant-bias.webp" width="900" height="674" alt="Table of six participant biases with what happens and how to reduce each: demand characteristics, social desirability, acquiescence, dominant respondent, sensitivity bias and placebo effect." loading="lazy">
+  <figcaption>Participant biases and how to reduce them.</figcaption>
+</figure>
 
 ## Researcher bias: type, trigger, fix
 
@@ -56,6 +66,11 @@ These notes cover **bias** in research for IB DP Psychology (first assessment 20
 | Sampling bias | volunteers or one convenient group | random or stratified sampling; clear purposive criteria |
 | Biased reporting | only supportive findings reported | report all themes; supporting quotations |
 | Cultural bias | outsider interprets behaviour by own norms | emic approach; local co-researchers; reflexivity |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-bias-in-research--03-researcher-bias.webp" width="900" height="773" alt="Table of seven researcher biases with what happens and how to reduce each: confirmation bias, expectancy effects, leading questions, question order, sampling bias, biased reporting and cultural bias." loading="lazy">
+  <figcaption>Researcher biases and how to reduce them.</figcaption>
+</figure>
 
 ## Key terms
 
@@ -77,12 +92,22 @@ These notes cover **bias** in research for IB DP Psychology (first assessment 20
 | Main strategies | random allocation, standardisation, blind procedures, control groups | reflexivity, triangulation, recording, neutral questions, rapport |
 | What a good answer shows | controls are built into the procedure | bias is made visible and checked, not removed |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-bias-in-research--04-reflexivity.webp" width="900" height="577" alt="Two kinds of reflexivity: personal (the researcher's background and beliefs) and epistemological (how the design shaped the findings). Reflexivity is recorded in a research diary and makes possible bias visible without removing it." loading="lazy">
+  <figcaption>Reflexivity makes possible bias visible.</figcaption>
+</figure>
+
 ## Paper 3 answer recipe
 
 1. Read the summary twice; mark the setting, recruitment, researcher background and analysis.
 2. Pick three or four biases that genuinely apply.
 3. For each: where it arises in this study, a realistic strategy, and how far the strategy would work.
 4. End with which bias matters most and why.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-bias-in-research--05-paper-3-example.webp" width="900" height="618" alt="Worked example linking details of a study of teachers' stress to risks of bias and strategies: staff room setting and social desirability, painful subject and sensitivity bias, former-teacher researcher and confirmation bias, online forum recruitment and sampling bias." loading="lazy">
+  <figcaption>Each study detail points to a risk and a strategy.</figcaption>
+</figure>
 
 ## Exam traps
 
