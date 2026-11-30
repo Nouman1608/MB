@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 710" width="900" height="710" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="710" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">What a useful lab record contains</text>
+
+<rect x="60" y="110" width="520" height="410" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/>
+<rect x="84" y="140" width="472" height="50" rx="6" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="112" cy="165" r="14" fill="#2e6b62"/>
+<path d="M105 165 L110 170 L120 159" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="140" y="162" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Date, title or aim</text>
+<text x="140" y="182" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">at the top of every activity</text>
+<rect x="84" y="202" width="472" height="50" rx="6" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="112" cy="227" r="14" fill="#2e6b62"/>
+<path d="M105 227 L110 232 L120 221" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="140" y="224" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Method followed</text>
+<text x="140" y="244" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">or a reference, with changes noted</text>
+<rect x="84" y="264" width="472" height="50" rx="6" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="112" cy="289" r="14" fill="#2e6b62"/>
+<path d="M105 289 L110 294 L120 283" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="140" y="286" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Raw data</text>
+<text x="140" y="306" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">tables with quantity / unit headings</text>
+<rect x="84" y="326" width="472" height="50" rx="6" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="112" cy="351" r="14" fill="#2e6b62"/>
+<path d="M105 351 L110 356 L120 345" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="140" y="348" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Observations</text>
+<text x="140" y="368" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">written as they happened</text>
+<rect x="84" y="388" width="472" height="50" rx="6" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="112" cy="413" r="14" fill="#2e6b62"/>
+<path d="M105 413 L110 418 L120 407" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="140" y="410" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Processing and conclusion</text>
+<text x="140" y="430" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">plus a brief evaluation</text>
+<rect x="84" y="450" width="472" height="50" rx="6" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="112" cy="475" r="14" fill="#2e6b62"/>
+<path d="M105 475 L110 480 L120 469" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="140" y="472" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Sources</text>
+<text x="140" y="492" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">of any information used</text>
+<rect x="610" y="130" width="250" height="150" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="626" y="162" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start">Contemporaneous</text>
+<text x="626" y="190" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">written at the time,</text>
+<text x="626" y="212" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">not from memory</text>
+<text x="626" y="244" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">It is evidence for CPAC.</text>
+<rect x="610" y="300" width="250" height="150" rx="14" fill="#f6e4dc" stroke="#b5602e" stroke-width="2.5"/>
+<text x="626" y="332" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">Record straight away</text>
+<text x="626" y="360" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">to the resolution of</text>
+<text x="626" y="382" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">the instrument</text>
+<text x="626" y="414" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">and describe changes</text>
+<text x="626" y="434" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">precisely.</text>
+<rect x="60" y="548" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="584" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">CPAC asks for data "recorded methodically using appropriate units and conventions".</text><text x="80" y="614" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Describe a change precisely: "pale green solution turned yellow-brown", not "changed colour".</text><text x="80" y="644" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Write-up order: aim, method, results, analysis, conclusion, evaluation.</text>
+</svg>

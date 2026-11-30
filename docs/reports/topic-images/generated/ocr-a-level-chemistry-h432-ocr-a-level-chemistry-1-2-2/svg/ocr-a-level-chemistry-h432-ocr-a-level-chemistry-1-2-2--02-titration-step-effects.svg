@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 710" width="900" height="710" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="710" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Titration steps: reason and effect if missed</text>
+
+<text x="40" y="126" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">Step</text>
+<text x="450" y="126" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">Reason</text>
+<text x="670" y="126" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">If missed</text>
+<rect x="40" y="140" width="820" height="46" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="54" y="169" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="start">Rinse burette with the titrant</text>
+<text x="450" y="169" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">water would dilute it</text>
+<rect x="660" y="147" width="190" height="32" rx="16" fill="#b5602e"/>
+<text x="755" y="168" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">Titre too large</text>
+<rect x="40" y="196" width="820" height="46" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="54" y="225" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="start">Rinse pipette with the solution it delivers</text>
+<text x="450" y="225" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">water dilutes the aliquot</text>
+<rect x="660" y="203" width="190" height="32" rx="16" fill="#2b5a9a"/>
+<text x="755" y="224" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">Titre too small</text>
+<rect x="40" y="252" width="820" height="46" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="54" y="281" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="start">Rinse conical flask with distilled water only</text>
+<text x="450" y="281" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">rinsing with analyte adds moles</text>
+<rect x="660" y="259" width="190" height="32" rx="16" fill="#b5602e"/>
+<text x="755" y="280" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">Titre too large</text>
+<rect x="40" y="308" width="820" height="46" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="54" y="337" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="start">Remove funnel, fill the burette tip</text>
+<text x="450" y="337" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">drips or a bubble alter it</text>
+<rect x="660" y="315" width="190" height="32" rx="16" fill="#8a6d0d"/>
+<text x="755" y="336" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">Drips: small; bubble: large</text>
+<rect x="40" y="364" width="820" height="46" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="54" y="393" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="start">Read at eye level, bottom of meniscus</text>
+<text x="450" y="393" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">avoids parallax</text>
+<rect x="660" y="371" width="190" height="32" rx="16" fill="#4a5568"/>
+<text x="755" y="392" font-size="13.5" font-weight="700" fill="#ffffff" text-anchor="middle">Systematic reading error</text>
+<rect x="40" y="420" width="820" height="46" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="54" y="449" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="start">Transfer all washings to the volumetric flask</text>
+<text x="450" y="449" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">every mole must reach it</text>
+<rect x="660" y="427" width="190" height="32" rx="16" fill="#2b5a9a"/>
+<text x="755" y="448" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">Standard solution too dilute</text>
+<rect x="40" y="476" width="820" height="46" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="54" y="505" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="start">Invert the stoppered flask several times</text>
+<text x="450" y="505" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">solution must be uniform</text>
+<rect x="660" y="483" width="190" height="32" rx="16" fill="#4a5568"/>
+<text x="755" y="504" font-size="14.5" font-weight="700" fill="#ffffff" text-anchor="middle">Titres not concordant</text>
+<rect x="60" y="548" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="584" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Written questions ask what happens to the reading if a step is missed.</text><text x="80" y="614" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">State the direction of change in the reading and in the calculated answer.</text><text x="80" y="644" font-size="15.5" font-weight="400" fill="#2e6b62" text-anchor="start">Burette rinsed with water, not alkali: titre too large, concentration found too small.</text>
+</svg>

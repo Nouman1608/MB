@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 632" width="900" height="632" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="632" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Continuous monitoring: rate from mass loss</text>
+
+<line x1="140" y1="400" x2="790" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="140" y1="400" x2="140" y2="100" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="786" y="440" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end"></text><text x="126" y="88" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">mass / g</text><text x="786" y="458" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">time / s</text>
+<line x1="140" y1="400" x2="140" y2="408" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="140" y="428" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">0</text>
+<line x1="320" y1="400" x2="320" y2="408" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="320" y="428" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">30</text>
+<line x1="500" y1="400" x2="500" y2="408" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="500" y="428" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">60</text>
+<line x1="680" y1="400" x2="680" y2="408" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="680" y="428" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">90</text>
+<line x1="132" y1="383.60000000000326" x2="140" y2="383.60000000000326" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="126" y="388.60000000000326" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">151.84</text>
+<line x1="132" y1="318.00000000000466" x2="140" y2="318.00000000000466" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="126" y="323.00000000000466" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">152.00</text>
+<line x1="132" y1="252.40000000000606" x2="140" y2="252.40000000000606" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="126" y="257.40000000000606" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">152.16</text>
+<line x1="132" y1="154.00000000000233" x2="140" y2="154.00000000000233" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="126" y="159.00000000000233" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">152.40</text>
+<text x="126" y="405" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">151.80</text>
+<path d="M140 154.00000000000233 L320 252.40000000000606 L500 326.20000000000886 L680 383.60000000000326" fill="none" stroke="#2b5a9a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="140" y1="252.40000000000606" x2="320" y2="252.40000000000606" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="140" y1="154.00000000000233" x2="140" y2="252.40000000000606" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="230" y="278.40000000000606" font-size="14" font-weight="700" fill="#b5602e" text-anchor="middle">0 to 30 s</text>
+<text x="332" y="181.2000000000042" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">lost 0.24 g in 30 s</text>
+<text x="332" y="201.2000000000042" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">rate = 0.0080 g s⁻¹</text>
+<line x1="500" y1="383.60000000000326" x2="680" y2="383.60000000000326" stroke="#2e6b62" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="500" y1="326.20000000000886" x2="500" y2="383.60000000000326" stroke="#2e6b62" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="518" y="286.20000000000886" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">60 to 90 s: lost 0.14 g</text>
+<text x="518" y="306.20000000000886" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">rate = 0.0047 g s⁻¹</text>
+<circle cx="140" cy="154.00000000000233" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="320" cy="252.40000000000606" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="500" cy="326.20000000000886" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="680" cy="383.60000000000326" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="146" y="388" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start" font-style="italic">axis starts at 151.80 g</text>
+<rect x="60" y="470" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="506" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Marble chips and HCl in an open flask on a balance; CO₂ escapes (invented data).</text><text x="80" y="536" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Mean rate over a 30 s interval = mass lost ÷ 30 s; the rate falls as the acid is used up.</text><text x="80" y="566" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Cotton wool in the neck stops acid spray, which would exaggerate the mass loss.</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 592" width="900" height="592" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="592" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Judging a method: gas volume against syringe size</text>
+
+<line x1="300" y1="125" x2="300" y2="375" stroke="#1e2a44" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="310" y="128" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">100 cm³: the gas syringe is full</text>
+<line x1="130" y1="135" x2="130" y2="375" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="134" y="138" width="403.59999999999997" height="26" fill="#f4f6f6"/><text x="138" y="156" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">25.0 cm³ of 1.0 mol dm⁻³ HCl with excess Mg</text>
+<rect x="130" y="170" width="510" height="50" rx="4" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="648" y="185" width="182.79999999999998" height="26" fill="#f4f6f6"/><text x="652" y="203" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">about 300 cm³ of H₂</text>
+<rect x="134" y="248" width="330" height="26" fill="#f4f6f6"/><text x="138" y="266" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">5.00 cm³ of the acid from a pipette</text>
+<rect x="130" y="280" width="102" height="50" rx="4" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="312" y="295" width="173.6" height="26" fill="#f4f6f6"/><text x="316" y="313" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">about 60 cm³ of H₂</text>
+<rect x="60" y="400" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="436" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Mg + 2HCl → MgCl₂ + H₂. n(HCl) = 1.0 × 25.0 ÷ 1000 = 0.025 mol, so n(H₂) = 0.0125 mol.</text><text x="80" y="466" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Volume = 0.0125 × 24 000 = 300 cm³, three times the syringe capacity: not appropriate.</text><text x="80" y="496" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">For at most 100 cm³ of H₂, use 8.33 cm³ of acid or less; 5.00 cm³ gives about 60 cm³.</text><text x="80" y="526" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Molar gas volume taken as 24.0 dm³ mol⁻¹. Bar lengths are to scale.</text>
+</svg>

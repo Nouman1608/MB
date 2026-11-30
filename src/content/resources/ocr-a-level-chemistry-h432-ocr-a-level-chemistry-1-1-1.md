@@ -50,6 +50,11 @@ An examiner reading your plan should be able to carry it out without asking you 
 7. **Safety:** the main hazards and how the risk is reduced.
 8. **Processing:** how the readings give the answer: a calculation, or a graph and what is read from it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-1--01-plan-parts.webp" width="900" height="642" alt="Eight numbered boxes in two rows: aim, chemistry, variables, apparatus, quantities, method, safety and processing, with a short description of what each part of a complete experimental plan must contain." loading="lazy">
+  <figcaption>A complete plan has eight parts, from the aim to the processing of the results.</figcaption>
+</figure>
+
 ## Choosing apparatus
 
 Choose each item for the size and precision of the measurement it makes.
@@ -95,6 +100,16 @@ volume = 0.0125 × 24 000 = 300 cm³      (three times the syringe capacity)
 
 For 1.1.1(c), the method is not appropriate as planned. Volume of acid giving at most 100 cm³ of hydrogen: n(H₂) = 100 ÷ 24 000 = 4.17 × 10⁻³ mol, so n(HCl) = 8.33 × 10⁻³ mol, which is 8.33 cm³ of acid. Using 5.00 cm³ of acid from a pipette gives about 60 cm³, well within range.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-1--02-vinegar-titre-size.webp" width="900" height="612" alt="Two bars drawn to scale against a dashed line at 50 cm cubed marking the end of the burette. Undiluted vinegar would need a titre of 212.5 cm cubed, far beyond the burette; after diluting 25.0 cm cubed to 250.0 cm cubed the titre is 21.25 cm cubed, which fits." loading="lazy">
+  <figcaption>Diluting the vinegar tenfold brings the titre from 212.5 cm³ to 21.25 cm³.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-1--03-gas-syringe-limit.webp" width="900" height="592" alt="Two bars drawn to scale against a dashed line at 100 cm cubed marking a full gas syringe. 25.0 cm cubed of 1.0 mol per dm cubed hydrochloric acid with excess magnesium gives about 300 cm cubed of hydrogen, three times too much; 5.00 cm cubed of acid gives about 60 cm cubed, which fits." loading="lazy">
+  <figcaption>Calculate the expected gas volume before choosing the syringe.</figcaption>
+</figure>
+
 ## Variables and how to control them
 
 The independent variable is what you change; the dependent variable is what you measure; controlled variables are everything else that could change the result. Statement 1.1.1(b) says "where appropriate": in a titration to find one concentration there is no independent variable, but the temperature and the indicator are still kept the same.
@@ -117,6 +132,11 @@ Time how long the precipitate takes to hide a cross under the flask; 1/time is a
 **Range and number of values.** Use at least five temperatures across a wide range, such as about 20 °C to 60 °C in roughly 10 °C steps, so a graph shows the trend clearly. Repeat each temperature.
 
 **Safety.** Sulfur dioxide is toxic and an irritant, so work in a well-ventilated room, do not inhale over the flask, and take care if anyone has asthma. Dispose of the mixture promptly.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-1--04-thiosulfate-variables.webp" width="900" height="602" alt="A conical flask standing on a cross, viewed from above, with a sulfur precipitate forming. Three panels show the independent variable (temperature), the dependent variable (time for the cross to disappear) and the controlled variables (concentration and volume of both solutions, the flask, the cross and the observer)." loading="lazy">
+  <figcaption>Temperature is changed, the time for the cross to vanish is measured, and the rest is controlled.</figcaption>
+</figure>
 
 ## Judging a method: the 1.1.1(c) questions
 
