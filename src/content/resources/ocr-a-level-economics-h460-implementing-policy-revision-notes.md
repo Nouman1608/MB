@@ -50,6 +50,11 @@ These notes condense **Implementing policy** (topics 3.1 Fiscal policy, 3.2 Mone
 
 Note the difference between the deficit (a flow in one year) and the debt (the stock built up over many years).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-implementing-policy--01-match-instrument-to-problem.webp" width="900" height="690" alt="Five macroeconomic problems matched to their likely cause and the instrument that targets it. Weak aggregate demand calls for expansionary fiscal or monetary policy. Excess aggregate demand calls for contractionary policy. An energy price shock shifting SRAS left needs mainly time. Limited long-run aggregate supply and poor competitiveness call for supply-side policy." loading="lazy">
+  <figcaption>Diagnose the cause first, then pick the instrument that targets it.</figcaption>
+</figure>
+
 ## Tax rate method
 
 - Average tax rate = total tax ÷ total income × 100.
@@ -57,11 +62,21 @@ Note the difference between the deficit (a flow in one year) and the debt (the s
 
 **Quick example.** Tax is 0% on the first 10,000 cu and 25% above that. Income 40,000 cu: tax = 0.25 × 30,000 = **7,500 cu**; average rate = 7,500 ÷ 40,000 = **18.75%**; marginal rate = **25%**. Because the average rate rises with income, the tax is progressive.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-implementing-policy--02-average-and-marginal-tax-rates.webp" width="900" height="624" alt="Bar chart of average and marginal tax rates for the invented income tax. At 10,000 cu both are 0 percent. At 30,000 cu the average rate is 12.0 percent and the marginal rate 20 percent. At 60,000 cu the average rate is 19.3 percent and the marginal rate 40 percent. The average rate rises with income, so the tax is progressive." loading="lazy">
+  <figcaption>The average tax rate rises with income: a progressive tax.</figcaption>
+</figure>
+
 ## Deficit split
 
 Cyclical deficit = size of negative output gap × response of the deficit per 1% of gap. Structural = actual − cyclical.
 
 **Quick example.** Deficit 6% of GDP; output gap −2%; response 0.6 per 1% of gap. Cyclical = **1.2%**; structural = **4.8%**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-implementing-policy--03-cyclical-and-structural-deficit.webp" width="900" height="572" alt="A bar split into two parts showing Country Ardan's budget deficit of 5.0 percent of GDP: a cyclical part of 1.5 percent that growth would close, and a structural part of 3.5 percent that needs discretionary tax rises or spending cuts." loading="lazy">
+  <figcaption>Only the cyclical part of a deficit closes as the economy recovers.</figcaption>
+</figure>
 
 ## Fiscal policy: effectiveness
 
@@ -82,6 +97,11 @@ Interest rate cut → cheaper borrowing, lower mortgage payments, higher asset p
 | Independent central bank adds credibility | Weak when confidence is low or rates are near zero |
 | Inflation target anchors expectations | Affects the whole economy, not specific regions |
 | QE available when rates are very low | Can inflate asset prices; exchange rate effects hit exporters |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-implementing-policy--04-monetary-policy-transmission.webp" width="900" height="652" alt="Flow diagram of monetary policy. A cut in the policy interest rate works through four channels: cheaper borrowing and less rewarding saving, falling mortgage payments, rising asset prices, and a depreciating currency. Together they shift aggregate demand right, raising real output and the price level." loading="lazy">
+  <figcaption>A rate cut shifts AD right through four channels.</figcaption>
+</figure>
 
 ## Supply-side policy: types and effectiveness
 

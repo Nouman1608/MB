@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" width="900" height="690" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="690" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Match the instrument to the problem</text>
+
+<text x="155" y="120" font-size="15" font-weight="700" fill="#4a5568" text-anchor="middle">PROBLEM</text>
+<text x="465" y="120" font-size="15" font-weight="700" fill="#4a5568" text-anchor="middle">LIKELY CAUSE</text>
+<text x="757" y="120" font-size="15" font-weight="700" fill="#4a5568" text-anchor="middle">INSTRUMENT</text>
+<rect x="30" y="134" width="250" height="66" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="44" y="152" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">High unemployment,</text><text x="44" y="172" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">low inflation,</text><text x="44" y="192" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">negative output gap</text>
+<line x1="284" y1="167" x2="326" y2="167" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="330" y="134" width="270" height="66" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="344" y="162" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Weak aggregate</text><text x="344" y="182" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">demand</text>
+<line x1="604" y1="167" x2="636" y2="167" stroke="#2b5a9a" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="640" y="134" width="235" height="66" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="652" y="162" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">Expansionary fiscal</text><text x="652" y="182" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">or monetary policy</text>
+<rect x="30" y="210" width="250" height="66" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="44" y="238" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">High inflation,</text><text x="44" y="258" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">positive output gap</text>
+<line x1="284" y1="243" x2="326" y2="243" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="330" y="210" width="270" height="66" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="344" y="238" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Excess aggregate</text><text x="344" y="258" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">demand</text>
+<line x1="604" y1="243" x2="636" y2="243" stroke="#2b5a9a" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="640" y="210" width="235" height="66" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="652" y="238" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">Contractionary monetary</text><text x="652" y="258" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">or fiscal policy</text>
+<rect x="30" y="286" width="250" height="66" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="44" y="314" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">High inflation with</text><text x="44" y="334" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">falling output</text>
+<line x1="284" y1="319" x2="326" y2="319" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="330" y="286" width="270" height="66" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="344" y="314" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Leftward shift of SRAS,</text><text x="344" y="334" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">e.g. an energy price shock</text>
+<line x1="604" y1="319" x2="636" y2="319" stroke="#2e6b62" stroke-width="2.5" marker-end="url(#ahT)"/>
+<rect x="640" y="286" width="235" height="66" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="652" y="314" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">Mainly time; supply-side</text><text x="652" y="334" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">measures over the longer term</text>
+<rect x="30" y="362" width="250" height="66" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="44" y="390" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Slow trend growth,</text><text x="44" y="410" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">weak productivity</text>
+<line x1="284" y1="395" x2="326" y2="395" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="330" y="362" width="270" height="66" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="344" y="390" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Limited long-run</text><text x="344" y="410" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">aggregate supply</text>
+<line x1="604" y1="395" x2="636" y2="395" stroke="#2e6b62" stroke-width="2.5" marker-end="url(#ahT)"/>
+<rect x="640" y="362" width="235" height="66" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="652" y="400" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">Supply-side policy</text>
+<rect x="30" y="438" width="250" height="66" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="44" y="456" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Persistent current account</text><text x="44" y="476" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">deficit from poor</text><text x="44" y="496" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">competitiveness</text>
+<line x1="284" y1="471" x2="326" y2="471" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="330" y="438" width="270" height="66" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="344" y="466" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">High unit costs, weak</text><text x="344" y="486" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">non-price factors</text>
+<line x1="604" y1="471" x2="636" y2="471" stroke="#2e6b62" stroke-width="2.5" marker-end="url(#ahT)"/>
+<rect x="640" y="438" width="235" height="66" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="652" y="466" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">Supply-side policy,</text><text x="652" y="486" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">possibly a lower exchange rate</text>
+<rect x="50" y="528" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="564" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Start every policy question by diagnosing the problem with the AD/AS model.</text><text x="70" y="594" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Demand-side tools (blue) shift AD; supply-side tools (green) shift LRAS.</text><text x="70" y="624" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Using a demand tool for a supply problem is the most common error here.</text>
+</svg>
