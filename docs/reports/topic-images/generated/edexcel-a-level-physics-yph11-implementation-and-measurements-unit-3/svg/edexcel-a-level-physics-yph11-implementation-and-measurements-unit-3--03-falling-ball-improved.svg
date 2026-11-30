@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 752" width="900" height="752" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="752" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Improving the falling-ball experiment</text>
+
+<rect x="360" y="130" width="120" height="370" rx="14" fill="#fbf5dd" stroke="#1e2a44" stroke-width="3"/>
+<rect x="361.5" y="170" width="117" height="328.5" rx="12" fill="#f0dd9c" stroke="none" stroke-width="0"/>
+<line x1="360" y1="170" x2="480" y2="170" stroke="#8a6d0d" stroke-width="3" stroke-linecap="round"/>
+<text x="344" y="175" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="end">oil surface</text>
+<rect x="352" y="296" width="136" height="8" rx="3" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<rect x="352" y="456" width="136" height="8" rx="3" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<text x="344" y="305" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">upper band</text>
+<text x="344" y="465" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">lower band</text>
+<circle cx="420" cy="215" r="11" fill="#7a7f86" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="420" y1="232" x2="420" y2="284" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="420" y1="320" x2="420" y2="440" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<line x1="530" y1="300" x2="530" y2="460" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="530" y1="460" x2="530" y2="300" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="546" y="372" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">longer gap than</text>
+<text x="546" y="392" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">0.300 m, or use</text>
+<text x="546" y="412" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">light gates</text>
+<line x1="530" y1="170" x2="530" y2="300" stroke="#2e6b62" stroke-width="2.5" marker-end="url(#ahT)"/>
+<line x1="530" y1="300" x2="530" y2="170" stroke="#2e6b62" stroke-width="2.5" marker-end="url(#ahT)"/>
+<text x="546" y="232" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">at least 10 cm,</text>
+<text x="546" y="252" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">so v is terminal</text>
+<text x="546" y="272" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">before timing</text>
+<rect x="150" y="240" width="14" height="200" rx="7" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="157" cy="452" r="14" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="153" y="330" width="8" height="110" rx="4" fill="#b5602e" stroke="none" stroke-width="0"/>
+<text x="157" y="226" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Thermometer:</text>
+<text x="157" y="242" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start"></text>
+<text x="157" y="484" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">keep oil at a</text>
+<text x="157" y="502" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">constant temperature</text>
+<text x="60" y="140" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Ball diameter:</text>
+<text x="60" y="162" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">micrometer, e.g. 2.00 mm</text>
+<text x="620" y="470" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">View the bands at eye level,</text>
+<text x="620" y="490" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">or film the fall against a scale</text>
+<text x="620" y="510" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">(no parallax)</text>
+<rect x="60" y="560" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="596" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Each improvement is paired with a reason.</text><text x="80" y="626" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Micrometer: a ruler’s 0.5 mm is 25% of a 2 mm ball.</text><text x="80" y="656" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Longer gap or light gates: 0.15 s of reaction time on a 1.0 s interval is about 15%.</text><text x="80" y="686" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Constant temperature: viscosity changes with temperature.</text>
+</svg>
