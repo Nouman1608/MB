@@ -62,6 +62,11 @@ Compare the percentage error with the total percentage uncertainty from the appa
 
 The **margin of error** of a result is its absolute uncertainty. A result of 0.0898 ± 0.0007 mol dm⁻³ lies somewhere between 0.0891 and 0.0905 mol dm⁻³.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-4--01-precision-accuracy.webp" width="900" height="742" alt="Three rows of dots on a number line with a dashed line marking the true value. In the first row the dots are tightly clustered but all to one side of the true value: precise but inaccurate. In the second they are widely spread around the true value: accurate on average but imprecise. In the third they are tightly clustered on the true value: precise and accurate." loading="lazy">
+  <figcaption>Precision is closeness of repeats; accuracy is closeness to the true value.</figcaption>
+</figure>
+
 ## 1.1.4(b): anomalies
 
 An anomaly is a measurement that does not fit the pattern of the others.
@@ -74,6 +79,11 @@ An anomaly is a measurement that does not fit the pattern of the others.
 - Suggest a cause that fits a time that is too long: for example, the stopwatch was started before the acid was added, or the mixture had cooled below 40 °C.
 
 On a graph, an anomalous point lies well off the trend of the others. Do not draw the best-fit line through it; circle it and say why it was ignored.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-4--02-anomaly.webp" width="900" height="527" alt="Dot plot of four times for a cross to disappear at 40 degrees Celsius: 31, 32 and 33 seconds agree closely, while 46 seconds is circled as anomalous. The anomaly is left out of the mean, which is 32 seconds." loading="lazy">
+  <figcaption>Leave the anomaly out of the mean and say why.</figcaption>
+</figure>
 
 ## 1.1.4(c) and (e): limitations and improvements
 
@@ -108,6 +118,11 @@ total percentage uncertainty ≈ 0.80%
 
 The titre is the largest contribution. It could be reduced by using a more dilute titrant, giving a larger titre, or a larger pipetted volume. A larger titre with the same ±0.10 cm³ gives a smaller percentage.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-4--03-titration-uncertainty.webp" width="900" height="632" alt="A stacked bar of percentage uncertainties in a titration: pipette 0.24 per cent, volumetric flask 0.12 per cent and titre 0.44 per cent, giving a total of about 0.80 per cent. The titre, found from two burette readings, is the largest contribution." loading="lazy">
+  <figcaption>Add percentage uncertainties; the titre contributes most.</figcaption>
+</figure>
+
 ## Full evaluation: water of crystallisation
 
 **Worked example 3.** A student heats hydrated copper(II) sulfate, CuSO₄·xH₂O, in a crucible once, for five minutes, and finds:
@@ -135,6 +150,11 @@ x = 0.04506 ÷ 0.01056 = 4.27
 **Evaluation.** The error (about 15%) is far larger than the uncertainty (about 0.4%), so the balance cannot explain the difference. The value of x is too low, which fits not all the water being removed: the residue still contained water, so its mass was too high and the water lost too low. The student heated only once. **Improvement:** heat, cool and reweigh repeatedly until two successive masses agree (heating to constant mass). This tests directly whether all the water has gone.
 
 Notice the structure: result, error, uncertainty, comparison, the limitation that explains the direction of the error, and an improvement that fixes that limitation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-4--04-water-of-crystallisation-evaluation.webp" width="900" height="612" alt="Mass ladder for heating hydrated copper(II) sulfate in a crucible: 15.214 g empty, 16.900 g after heating and 17.711 g with the hydrated salt, giving 1.686 g of residue and 0.811 g of water lost. This gives 0.01056 mol of CuSO4 and 0.04506 mol of water, so x = 4.27 against an accepted 5, an error of minus 14.6 per cent against an uncertainty of about 0.37 per cent." loading="lazy">
+  <figcaption>The error is far bigger than the uncertainty, so the fault is in the procedure: heat to constant mass.</figcaption>
+</figure>
 
 ## Common mistakes
 
