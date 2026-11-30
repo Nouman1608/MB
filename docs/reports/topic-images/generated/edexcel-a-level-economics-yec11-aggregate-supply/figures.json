@@ -1,0 +1,29 @@
+[
+ {
+  "file": "edexcel-a-level-economics-yec11-aggregate-supply--01-sras-move-or-shift.webp",
+  "width": 900,
+  "height": 870,
+  "after": "### Movement or shift?",
+  "alt": "Short-run aggregate supply diagram with the general price level on the vertical axis and real national output on the horizontal axis. A rise in the price level is shown as a movement up along the SRAS curve. A rise in costs is shown as a shift of the whole curve to the left.",
+  "caption": "A price-level change moves along SRAS; a cost change shifts it.",
+  "bytes": 112214
+ },
+ {
+  "file": "edexcel-a-level-economics-yec11-aggregate-supply--02-lras-classical-keynesian.webp",
+  "width": 900,
+  "height": 820,
+  "after": "### Why the shape matters",
+  "alt": "Two long-run aggregate supply diagrams side by side. The classical LRAS is a vertical line at full-employment output. The Keynesian LRAS has three sections: horizontal at low output, upward sloping in the middle, and vertical at full capacity.",
+  "caption": "Classical LRAS is vertical; Keynesian LRAS has three sections.",
+  "bytes": 101798
+ },
+ {
+  "file": "edexcel-a-level-economics-yec11-aggregate-supply--03-lras-shift-factors.webp",
+  "width": 900,
+  "height": 890,
+  "after": "### Factors that shift both curves",
+  "alt": "Long-run aggregate supply diagram showing a vertical LRAS curve shifting to the right to LRAS1, meaning higher capacity. A panel lists the six named factors: technology, productivity, education and skills, regulation and tax, demography and migration, and competition policy.",
+  "caption": "Six named factors can shift LRAS to the right.",
+  "bytes": 70374
+ }
+]

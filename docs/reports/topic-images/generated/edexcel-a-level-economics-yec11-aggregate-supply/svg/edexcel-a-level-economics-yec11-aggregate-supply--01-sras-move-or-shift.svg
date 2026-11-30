@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 870" width="900" height="870" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="870" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Movement along SRAS or shift of SRAS</text>
+
+<line x1="110" y1="600" x2="790" y2="600" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="600" x2="110" y2="130" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="786" y="634" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Real national output</text><text x="96" y="120" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">General price level</text>
+<path d="M180 530 L640 180" fill="none" stroke="#2b5a9a" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M130 477 L520 180" fill="none" stroke="#b5602e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 7"/>
+<text x="650" y="176" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">SRAS</text>
+<text x="505" y="172" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">SRAS<tspan font-size="14" dy="5">1</tspan></text>
+<circle cx="310" cy="432" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="470" cy="310" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M322 418 L456 324" fill="none" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ahT)"/>
+<text x="500" y="338" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Price level rises: move along</text>
+<line x1="417" y1="350" x2="310" y2="350" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="510" y="450" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Costs rise: whole curve</text>
+<text x="510" y="472" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">shifts left (SRAS to SRAS<tspan font-size="12" dy="4">1</tspan>)</text>
+<rect x="60" y="650" width="780" height="170" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="80" y="686" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Which one moves the economy along the curve, and which shifts it?</text>
+<text x="80" y="718" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Change in the price level: movement along SRAS (costs unchanged).</text>
+<text x="80" y="746" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Change in costs (energy, exchange rate, taxes on firms): SRAS shifts.</text>
+<text x="80" y="774" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Left shift = costs up, less supplied at every price level.</text>
+<text x="80" y="802" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Right shift = costs down, more supplied at every price level.</text>
+<text x="450" y="850" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle" font-style="italic">Illustrative, shape only</text>
+</svg>
