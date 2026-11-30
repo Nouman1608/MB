@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 612" width="900" height="612" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="612" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Checking homogeneity with base units</text>
+
+<rect x="60" y="100" width="380" height="290" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="250" y="142" font-size="28" font-weight="700" fill="#b5602e" text-anchor="middle">E = kx</text>
+<text x="84" y="190" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">units of k × x:</text>
+<text x="84" y="216" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">kg s⁻² × m = kg m s⁻²</text>
+<text x="84" y="246" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">units of energy:</text>
+<text x="84" y="272" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">kg m² s⁻²</text>
+<text x="84" y="302" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">kg m s⁻² is a force</text>
+<text x="84" y="328" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">not an energy</text>
+<text x="250" y="372" font-size="21" font-weight="700" fill="#b5602e" text-anchor="middle">not homogeneous, so wrong</text>
+<rect x="460" y="100" width="380" height="290" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="650" y="142" font-size="28" font-weight="700" fill="#2e6b62" text-anchor="middle">E = ½kx²</text>
+<text x="484" y="190" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">units of k × x²:</text>
+<text x="484" y="216" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">kg s⁻² × m² = kg m² s⁻²</text>
+<text x="484" y="246" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">units of energy:</text>
+<text x="484" y="272" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">kg m² s⁻²</text>
+<text x="484" y="302" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">the check confirms the power of x</text>
+<text x="484" y="328" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">but cannot confirm the ½</text>
+<text x="650" y="372" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">homogeneous</text>
+<rect x="60" y="420" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="456" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">An equation is homogeneous when every term has the same base units.</text><text x="80" y="486" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Pure numbers such as ½ or 2π have no units, so the check cannot see them.</text><text x="80" y="516" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A homogeneous equation can still be wrong, so it is never "proved correct".</text><text x="80" y="546" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Drag: F = ½ρAv²C. ρAv² is kg m s⁻², the base units of force, so C has no unit.</text>
+</svg>

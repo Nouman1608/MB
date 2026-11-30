@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 572" width="900" height="572" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="572" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Derived units in base units</text>
+
+<rect x="35" y="160" width="130" height="130" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="100" y="206" font-size="32" font-weight="700" fill="#2e6b62" text-anchor="middle">N</text>
+<text x="100" y="234" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">newton</text>
+<text x="100" y="268" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">kg m s⁻²</text>
+<text x="100" y="320" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">F = ma</text>
+<line x1="167" y1="225" x2="208" y2="225" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="187" y="208" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">× m</text>
+<rect x="210" y="160" width="130" height="130" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="275" y="206" font-size="32" font-weight="700" fill="#2e6b62" text-anchor="middle">J</text>
+<text x="275" y="234" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">joule</text>
+<text x="275" y="268" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">kg m² s⁻²</text>
+<text x="275" y="320" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">W = Fx</text>
+<line x1="342" y1="225" x2="383" y2="225" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="362" y="208" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">÷ s</text>
+<rect x="385" y="160" width="130" height="130" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="450" y="206" font-size="32" font-weight="700" fill="#2e6b62" text-anchor="middle">W</text>
+<text x="450" y="234" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">watt</text>
+<text x="450" y="268" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">kg m² s⁻³</text>
+<text x="450" y="320" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">P = W/t</text>
+<line x1="517" y1="225" x2="558" y2="225" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="537" y="208" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">÷ A</text>
+<rect x="560" y="160" width="130" height="130" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="625" y="206" font-size="32" font-weight="700" fill="#2b5a9a" text-anchor="middle">V</text>
+<text x="625" y="234" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">volt</text>
+<text x="625" y="268" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">kg m² s⁻³ A⁻¹</text>
+<text x="625" y="320" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">V = W/Q</text>
+<line x1="692" y1="225" x2="733" y2="225" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="712" y="208" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">÷ A</text>
+<rect x="735" y="160" width="130" height="130" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="800" y="206" font-size="32" font-weight="700" fill="#2b5a9a" text-anchor="middle">Ω</text>
+<text x="800" y="234" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">ohm</text>
+<text x="800" y="268" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">kg m² s⁻³ A⁻²</text>
+<text x="800" y="320" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">R = V/I</text>
+<text x="450" y="130" font-size="19" font-weight="700" fill="#4a5568" text-anchor="middle">Each unit follows from a defining equation</text>
+<text x="450" y="378" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle" font-style="italic">Method: make the quantity the subject, substitute base units, then collect the powers of each.</text>
+<rect x="60" y="410" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="446" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Worked example: G = Fr² ÷ (Mm), because F = GMm ÷ r².</text><text x="80" y="476" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Units of G = (kg m s⁻²)(m²) ÷ (kg × kg) = kg m³ s⁻² ÷ kg² = m³ kg⁻¹ s⁻².</text><text x="80" y="506" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The same method gives the base units of any constant.</text>
+</svg>

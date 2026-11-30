@@ -1,0 +1,21 @@
+{
+  "page": "ocr-a-level-physics-h556-making-measurements-and-analysing-data-revision-notes",
+  "placements": [
+    {
+      "src": "https://img.marlbridge.com/ocr-a-level-physics-h556-making-measurements-and-analysing-data--01-systematic-vs-random.webp",
+      "after": "## Errors at a glance"
+    },
+    {
+      "src": "https://img.marlbridge.com/ocr-a-level-physics-h556-making-measurements-and-analysing-data--02-accuracy-precision.webp",
+      "after": "## Definitions"
+    },
+    {
+      "src": "https://img.marlbridge.com/ocr-a-level-physics-h556-making-measurements-and-analysing-data--03-combining-uncertainties.webp",
+      "after": "## Combining rules"
+    },
+    {
+      "src": "https://img.marlbridge.com/ocr-a-level-physics-h556-making-measurements-and-analysing-data--04-worst-line-gradient.webp",
+      "after": "## Graph method"
+    }
+  ]
+}

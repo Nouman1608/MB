@@ -50,6 +50,11 @@ A **zero error** is a systematic error where an instrument shows a non-zero read
 
 Parallax can be either kind. Viewing a scale from a slightly different angle each time gives random error; always viewing from the same wrong angle gives a systematic error.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-making-measurements-and-analysing-data--01-systematic-vs-random.webp" width="900" height="652" alt="Two graphs of y against x. With a systematic error the plotted line is shifted away from the true relationship and gains an intercept. With a random error the points scatter either side of the line." loading="lazy">
+  <figcaption>A systematic error shifts the line; a random error scatters the points.</figcaption>
+</figure>
+
 ## Precision, accuracy and resolution (2.2.1(b))
 
 The specification points to the ASE *Language of Measurement* for these terms.
@@ -59,6 +64,11 @@ The specification points to the ASE *Language of Measurement* for these terms.
 - **Resolution**: the smallest change in the quantity that an instrument can show, such as 0.01 mm on a digital caliper.
 
 A set of readings can be precise but inaccurate (tightly grouped, all shifted by a zero error) or accurate on average but imprecise (widely scattered round the true value). Do not use "precise" to mean "has many decimal places".
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-making-measurements-and-analysing-data--02-accuracy-precision.webp" width="900" height="612" alt="Four targets with five readings each. Tightly grouped on the centre is precise and accurate; tightly grouped away from the centre is precise but inaccurate; scattered evenly around the centre is accurate on average but not precise; scattered and off-centre is neither." loading="lazy">
+  <figcaption>Accuracy is closeness to the true value; precision is agreement between repeats.</figcaption>
+</figure>
 
 ## Absolute and percentage uncertainty
 
@@ -119,6 +129,11 @@ g = 9.81 ± 0.15 m s⁻²
 
 Timing twenty oscillations divides the timing uncertainty by twenty. Timing one swing with the same ± 0.2 s would give a 12 % uncertainty in T and about 25 % in g.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-making-measurements-and-analysing-data--03-combining-uncertainties.webp" width="900" height="642" alt="The three rules for combining uncertainties: add absolute uncertainties for sums and differences, add percentage uncertainties for products and quotients, and multiply the percentage uncertainty by the power for aⁿ. A bar shows the pendulum example: 0.31 per cent for length plus twice 0.62 per cent for the period gives 1.5 per cent in g." loading="lazy">
+  <figcaption>In g = 4π²l/T² the period is squared, so its percentage uncertainty counts twice.</figcaption>
+</figure>
+
 ## Graphs, error bars and worst lines (2.2.1(d))
 
 1. Plot each point with an **error bar** showing its absolute uncertainty, using the larger uncertainty if only one variable can be shown.
@@ -138,6 +153,11 @@ g        = 4π² / 4.02 = 9.82 m s⁻²
 g uses 1/gradient, so % in g = 4.0 %
 Δg = 0.040 × 9.82 = 0.39 m s⁻²   →   g = 9.8 ± 0.4 m s⁻²
 ```
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-making-measurements-and-analysing-data--04-worst-line-gradient.webp" width="900" height="670" alt="Graph of T squared against l with error bars, showing a best-fit line of gradient 4.02 and a steeper worst line of gradient 4.18 seconds squared per metre, both through the origin. The difference of 0.16 is 4.0 per cent of the best gradient, giving g = 9.8 plus or minus 0.4 metres per second squared." loading="lazy">
+  <figcaption>The best-fit and worst-line gradients give the uncertainty in the gradient.</figcaption>
+</figure>
 
 ## Percentage difference
 
