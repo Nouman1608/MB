@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 730" width="900" height="730" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="730" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Strand ii: point, detail, reason, example</text>
+
+<text x="450" y="100" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle" font-style="italic">Worked example 1 (geography): explain what urbanisation is and why it happens</text>
+<rect x="200" y="122" width="660" height="84" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.2"/><text x="216" y="156.14" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Urbanisation is the increase in the proportion of a country's</text><text x="216" y="179.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">population living in towns and cities.</text>
+<circle cx="70" cy="156" r="28" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="70" y="166.08" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">P</text>
+<text x="104" y="162" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Point</text>
+<line x1="450" y1="207" x2="450" y2="221" stroke="#2e6b62" stroke-width="2.5" marker-end="url(#ahT)"/>
+<rect x="200" y="224" width="660" height="84" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.2"/><text x="216" y="258.14" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">It happens when the urban population grows faster than the rural</text><text x="216" y="281.59999999999997" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">population, so the urban share rises.</text>
+<circle cx="70" cy="258" r="28" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/><text x="70" y="268.08" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">D</text>
+<text x="104" y="264" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Detail</text>
+<line x1="450" y1="309" x2="450" y2="323" stroke="#2e6b62" stroke-width="2.5" marker-end="url(#ahT)"/>
+<rect x="200" y="326" width="660" height="103" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.2"/><text x="216" y="357.64" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">People migrate to cities because of pull factors such as jobs,</text><text x="216" y="381.09999999999997" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">schools and hospitals, and push factors in the countryside such</text><text x="216" y="404.56" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">as low incomes, shortage of land or poor services.</text>
+<circle cx="70" cy="369.5" r="28" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="70" y="379.58" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">R</text>
+<text x="104" y="375.5" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Reason</text>
+<line x1="450" y1="430" x2="450" y2="444" stroke="#2e6b62" stroke-width="2.5" marker-end="url(#ahT)"/>
+<rect x="200" y="447" width="660" height="103" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.2"/><text x="216" y="478.64" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">In Brazil during the second half of the twentieth century, many</text><text x="216" y="502.09999999999997" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">people moved from rural areas in the north-east to the large</text><text x="216" y="525.56" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">cities in the south-east in search of work.</text>
+<circle cx="70" cy="490.5" r="28" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/><text x="70" y="500.58" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">E</text>
+<text x="104" y="496.5" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Example</text>
+<rect x="60" y="572" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="608" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Pattern: point, detail, reason, example (PDRE).</text><text x="80" y="638" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Description is what is happening. Explanation is why. An example is a specific case.</text><text x="80" y="668" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Terms used: urbanisation, migration, push and pull factors, natural increase.</text>
+</svg>

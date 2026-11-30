@@ -76,6 +76,11 @@ Rule: value and limitations must be linked to **the question asked**. A source c
 - "It is valuable because ..."
 - "However, it is limited because ..., so it cannot show ..."
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-d-thinking-critically--01-opvl-source-analysis.webp" width="900" height="812" alt="The four OPVL questions, origin, purpose, value and limitations, each linked to the answer for Source A, an invented inspector's report from 1842. Origin: a government inspector who visited and counted. Purpose: to inform the government. Value: specific, checkable detail and a balanced view. Limitations: one visit and some second-hand information." loading="lazy">
+  <figcaption>OPVL applied to a source: origin, purpose, value and limitations.</figcaption>
+</figure>
+
 ## Bias: what to say
 
 Do not stop at "it is biased". Say **what** the bias is, **why** it exists and **how** it affects the evidence. Then say what the source is still useful for. A biased source, such as a company's advert, can be an excellent source for the company's point of view.
@@ -87,6 +92,11 @@ Do not stop at "it is biased". Say **what** the bias is, **why** it exists and *
 3. **State the implication**: what follows for people or events if their view is accepted.
 
 Example: a council wants a new road. The owner of a shop in the area supports it because more traffic means more customers. Residents oppose it because of noise and air pollution. Implication: if the road is built, shop income may rise but residents' health and quality of life may suffer, so the council must weigh economic against social and environmental effects.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-d-thinking-critically--02-perspectives-and-implications.webp" width="900" height="672" alt="A table of four perspectives on factory work: mill owner, government inspector, working family and doctor or reformer. For each it gives why they hold the view and the implication, for example the mill owner resists regulation and stresses jobs and wages." loading="lazy">
+  <figcaption>Each perspective has reasons behind it and implications that follow from it.</figcaption>
+</figure>
 
 ## Building an argument
 
@@ -100,6 +110,11 @@ Example: a council wants a new road. The owner of a shop in the area supports it
 
 Synthesis means combining ideas from different sources into something new, not summarising source A and then source B. Use linking words such as "both suggest", "in contrast", "taken together".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-d-thinking-critically--03-building-an-argument.webp" width="900" height="866" alt="A flow from a claim about factory work in Hartwell, through evidence from two invented sources, to reasoning and a qualified conclusion that the improvement was partial and unequal. Source A, the inspector, gives regular wages and better food but also child labour and coughs. Source B, the mill owner, gives no evidence and benefits from the mill." loading="lazy">
+  <figcaption>Synthesis: combine evidence from more than one source into a qualified conclusion.</figcaption>
+</figure>
+
 ## Discussing concepts, models and issues
 
 1. Define the idea or model.
@@ -108,6 +123,11 @@ Synthesis means combining ideas from different sources into something new, not s
 4. Weigh up and conclude.
 
 Models simplify reality. State what the model explains well and what it leaves out.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-d-thinking-critically--04-discussing-ideas.webp" width="900" height="651" alt="Four steps for discussing an idea: define it, explain the arguments for it with evidence, explain the arguments against with evidence, then weigh up and conclude. Below are tips for visual sources such as cartoons and maps, and for data sources such as graphs and tables." loading="lazy">
+  <figcaption>Discuss an idea in four steps: define, argue for, argue against, weigh up.</figcaption>
+</figure>
 
 ## Visual and data sources
 
