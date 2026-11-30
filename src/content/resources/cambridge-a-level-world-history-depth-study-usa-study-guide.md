@@ -105,7 +105,7 @@ It is examined on **Paper 4: Depth study** (1 hour 45 minutes, 60 marks, 30% of 
 
 Claim: "Johnson's civil rights legislation was achieved within a year of Kennedy's death."
 
-Kennedy was assassinated in November 1963. The Civil Rights Act was passed in July 1964, roughly 8 months later, and the Voting Rights Act in August 1965, roughly 21 months later. So the first statement is true for the Civil Rights Act (about 8 months) but not for the Voting Rights Act (about 21 months).
+Kennedy was assassinated in November 1963. The Civil Rights Act was passed in July 1964, roughly 8 months later, and the Voting Rights Act in August 1965, roughly 21 months later. So the claim is true for the Civil Rights Act (about 8 months) but not for the Voting Rights Act (about 21 months).
 
 Check the arithmetic: November 1963 to July 1964 = 8 months (Nov to Jul). November 1963 to August 1965 = 21 months (12 months to November 1964 plus 9 months to August 1965).
 

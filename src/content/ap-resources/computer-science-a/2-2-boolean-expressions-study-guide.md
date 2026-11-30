@@ -277,7 +277,7 @@ false
 - **"= and == are interchangeable."** `=` stores a value, `==` compares two values. They are different operators with different results.
 - **"A relational expression can have a numeric result."** It cannot. `a > b` is true or false, never a number.
 - **"3 < x < 9 means x is between 3 and 9."** It is a compile-time error in Java. Use two comparisons and a logical operator.
-- **"At least" and "more than" are the same."** "At least 18" is `>= 18`; "more than 18" is `> 18`. They differ when the value is exactly 18.
+- **"'At least' and 'more than' are the same."** "At least 18" is `>= 18`; "more than 18" is `> 18`. They differ when the value is exactly 18.
 - **"The comparison is exact when numbers look exact."** Integer division truncates, and doubles carry round-off error, so what you see on paper is not always what the computer compares.
 - **"You can use < with Strings."** The relational operators `<`, `>`, `<=` and `>=` are for numeric values only.
 - **"Precedence goes left to right across everything."** Arithmetic is evaluated before the relational operator, regardless of where the comparison sits.

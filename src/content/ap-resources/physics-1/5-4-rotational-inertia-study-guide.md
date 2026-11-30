@@ -213,7 +213,7 @@ You cannot read I directly from an ordinary meter, but you can compare rotationa
 
 Combining gives **α = mgr / (I + mr²)**, so **I = mgr/α − mr²**. The platform torque is Tr and changes when α changes. Only when mr² is small compared with I and friction is negligible may Tr ≈ mgr serve as a justified constant-torque approximation.
 
-At fixed m and r, increasing I still reduces α. If α is constant during a run, timing a fixed angular displacement from rest gives Δθ = ½αt²; a longer time indicates the larger I under these controlled conditions. Topic5.6 develops the same coupled linear and rotational analysis.
+At fixed m and r, increasing I still reduces α. If α is constant during a run, timing a fixed angular displacement from rest gives Δθ = ½αt²; a longer time indicates the larger I under these controlled conditions. Topic 5.6 develops the same coupled linear and rotational analysis.
 
 ## Common misconceptions
 

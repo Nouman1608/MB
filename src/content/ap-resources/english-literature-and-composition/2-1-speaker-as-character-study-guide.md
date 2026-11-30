@@ -111,7 +111,7 @@ William Blake's "London", from *Songs of Experience* (1794), begins (text as in 
 
 > I wander through each chartered street,  
 > Near where the chartered Thames does flow,  
-> A mark in every face I meet,  
+> And mark in every face I meet,  
 > Marks of weakness, marks of woe.
 >
 > In every cry of every man,  
@@ -126,7 +126,7 @@ William Blake's "London", from *Songs of Experience* (1794), begins (text as in 
 **Step 3: What do the details reveal?**
 
 - "chartered" is used twice, of the street and of the river. A charter is a legal document that grants or controls rights. Applying it to a street and a river suggests that even the natural and the public are owned or regulated.
-- "A mark in every face I meet, / Marks of weakness, marks of woe": the repeated "mark" and "every" show a speaker who sees the same signs of suffering wherever he looks. The speaker does not select; the pattern is relentless.
+- "And mark in every face I meet, / Marks of weakness, marks of woe": the speaker "mark[s]" (notices) "Marks of weakness" in every face, so the verb and the noun repeat, and the act of seeing and the thing seen become the same. The repeated "mark" and "every" show a speaker who sees the same signs of suffering wherever he looks. The speaker does not select; the pattern is relentless.
 - "every cry of every man, / In every infant's cry of fear, / In every voice, in every ban": the repeated "every" in each line drives the point that suffering is universal in this city.
 - "The mind-forged manacles I hear": the speaker *hears* something that is not a physical sound. "Mind-forged" suggests that the bonds are created by the mind, by attitudes people accept, and "manacles" are chains. The sense of hearing makes the idea immediate.
 

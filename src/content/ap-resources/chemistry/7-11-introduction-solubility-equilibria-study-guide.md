@@ -7,7 +7,7 @@ unit: 7
 topics: ["7.11"]
 resourceType: "study-guide"
 prerequisites:
-  - "Writing equilibrium constant expressions and leaving out pure solids (Topic 7.4)"
+  - "Writing equilibrium constant expressions and leaving out pure solids (Topic 7.3)"
   - "Comparing Q with K to predict the direction of change (Topic 7.10)"
   - "Precipitation reactions and the ions that are always soluble (Topic 4.7)"
 prerequisiteResources: ["mb-ap-chem-7.10-study-guide"]
@@ -96,7 +96,7 @@ A solution in this state is **saturated**. The test for a saturated solution is 
 
 ## The solubility-product constant, K<sub>sp</sub>
 
-Because dissolving is a reversible reaction at equilibrium, you can write an equilibrium constant for it. It is called the **solubility-product constant**, **K<sub>sp</sub>**. Write it exactly as you learned in Topic 7.4:
+Because dissolving is a reversible reaction at equilibrium, you can write an equilibrium constant for it. It is called the **solubility-product constant**, **K<sub>sp</sub>**. Write it exactly as you learned in Topic 7.3:
 
 1. Write the dissolving equation with the solid on the left and the separate aqueous ions on the right.
 2. Multiply the equilibrium ion concentrations together, each raised to the power of its coefficient.

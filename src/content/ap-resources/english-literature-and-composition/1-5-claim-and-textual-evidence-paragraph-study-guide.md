@@ -112,7 +112,7 @@ Evidence is **relevant** when it bears on your claim, **specific** when it is a 
 
 Edgar Allan Poe's "The Tell-Tale Heart" (1843) opens with the narrator's words: "True!—nervous—very, very dreadfully nervous I had been and am; but why will you say that I am mad?" A few lines later he says: "The disease had sharpened my senses—not destroyed—not dulled them."
 
-**Step 1: Read for what the details suggest.** The narrator says he is "nervous" three times over ("very, very dreadfully") and then asks why anyone would call him "mad". He is answering an accusation nobody in the text has yet made. The second line recasts his "disease" as a gift ("sharpened my senses").
+**Step 1: Read for what the details suggest.** The narrator says he is "nervous" twice, intensifying the second with "very, very dreadfully", and then asks why anyone would call him "mad". He is answering an accusation nobody in the text has yet made. The second line recasts his "disease" as a gift ("sharpened my senses").
 
 **Step 2: Decide a claim.** The details suggest that he is insisting on his sanity more than a calm person would need to. A claim: *Poe's narrator reveals his anxiety by defending his sanity before anyone has accused him.*
 
@@ -142,7 +142,7 @@ Recall Mr. Alder from [Topic 1.1](/advanced-course-resources/english-literature-
 
 **Step 2: Choose a claim that needs defence.** *Mr. Alder treats a small complaint as a threat to be managed instead of a request to be answered.*
 
-**Step 3: Pick specific evidence of different kinds.** An action (he "counted the till twice, which was one more time than the coins required"), a line of speech ("Everything is only something") and a timed act (turns the sign "four minutes early").
+**Step 3: Pick specific evidence of different kinds.** An action (he rejects the receipt by claiming the warranty ended in March), a line of speech ("Everything is only something", his answer to "It's only a tin") and a timed act (turns the sign "four minutes early").
 
 **Step 4: Write the revision.**
 

@@ -128,7 +128,7 @@ The sentence **orients** the audience at once: it names who is addressing whom, 
 
 ## Reading a real conclusion
 
-Abraham Lincoln closed his Second Inaugural Address (1865, public domain) with: "With malice toward none, with charity for all, with firmness in the right as God gives us to see the right, let us strive on to finish the work we are in."
+Abraham Lincoln closed his Second Inaugural Address (1865, public domain) with: "With malice toward none, with charity for all, with firmness in the right as God gives us to see the right, let us strive on to finish the work we are in, to bind up the nation's wounds..."
 
 The ending is a **call to act** ("let us strive on"), a **change in attitude** (malice and charity) and a **connection** to the work the nation is already doing. The repeated "with" phrases make a rhythm that leaves a settled, unified feeling. It does not repeat the speech; it directs its meaning forward.
 

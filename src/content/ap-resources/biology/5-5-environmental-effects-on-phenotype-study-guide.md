@@ -154,7 +154,7 @@ The other means were: clone P at 18 °C, 31 cm; clone Q at 12, 18 and 24 °C, 30
 
 **(d) Interaction.** Clone P is much more plastic: its height rises by about 1.5 cm for each 1 °C, against about 0.3 cm per °C for clone Q. Because the slopes differ, the lines cross at about 19 °C. Clone Q is taller in the cool chambers, and clone P is taller in the warm one. So neither clone is simply "the tall genotype": the answer depends on temperature. That is a **genotype-by-environment interaction**.
 
-**Check.** The supplied ranges are descriptive, not a significance test. With one chamber per temperature, extra cuttings in that chamber cannot estimate independent between-chamber variation. Add treatment-level replication before making a strong temperature-causation or uncertainty claim; analyse at the level at which temperature was assigned.
+**Check.** The four heights per chamber (20–24 cm at 12 °C and 38–42 cm at 24 °C for clone P) show the spread within a chamber; they are descriptive, not a significance test. With one chamber per temperature, extra cuttings in that chamber cannot estimate independent between-chamber variation. Add treatment-level replication before making a strong temperature-causation or uncertainty claim; analyse at the level at which temperature was assigned.
 
 ## Worked example 2: temperature-dependent sex determination
 

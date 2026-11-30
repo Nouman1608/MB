@@ -132,7 +132,7 @@ A binding **price floor** above the monopoly price works the other way: buyers t
 
 **Monopolistic competition.** Each firm also faces a downward-sloping demand curve, so the same logic applies: a ceiling a little below its price can raise its output in the short run.
 
-**Monopsony.** A price floor in a labour market is a **minimum wage**. A monopsony hires where MRC = MRP and pays the lower wage from the supply curve. A minimum wage set above that wage makes MRC equal the minimum wage over the range where workers are willing to work. Up to the wage where supply meets MRP, a minimum wage raises **both** the wage and employment. In a perfectly competitive labour market, a binding minimum wage always **reduces** employment.
+**Monopsony.** A price floor in a labour market is a **minimum wage**. A monopsony hires where MRC = MRP and pays the lower wage from the supply curve. A minimum wage set above that wage makes MRC equal the minimum wage over the range where workers are willing to work. A minimum wage above the monopsony wage but below the MRP at the monopsony quantity raises **both** the wage and employment, and employment is highest when the minimum wage equals the wage where supply meets MRP. In a perfectly competitive labour market, a binding minimum wage always **reduces** employment.
 
 ## Regulating a natural monopoly
 
@@ -255,7 +255,7 @@ The firm produces where MC (= Q) equals the ceiling, as long as buyers want that
 - **"Regulating a natural monopoly at P = MC lets the firm break even."** P = MC is below ATC, so the firm makes a loss and needs a lump-sum subsidy. P = ATC gives zero economic profit.
 - **"A per-unit subsidy is fine for the natural monopoly loss."** It would shift MC and change output. Covering the loss needs a lump-sum payment.
 - **"Any government intervention fixes a market failure."** Only policies that correct the underlying incentive raise efficiency. A per-unit tax on a monopoly increases deadweight loss.
-- **"A minimum wage always reduces employment."** In a monopsony, a minimum wage up to the level where supply meets MRP raises employment.
+- **"A minimum wage always reduces employment."** In a monopsony, a minimum wage above the monopsony wage but below the MRP at the monopsony quantity raises employment.
 - **"Breaking up any monopoly helps."** For a natural monopoly, two firms would duplicate fixed costs and raise ATC.
 
 ## Where this leads

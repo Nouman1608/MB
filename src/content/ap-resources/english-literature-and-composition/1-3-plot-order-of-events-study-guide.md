@@ -84,7 +84,7 @@ A writer can tell events in the order they happen, or can rearrange them. Common
 - **Flashback.** The narrative jumps to earlier events. This often supplies a cause or changes how we read the present.
 - **Withholding.** Key information is delayed, so the reader experiences surprise or suspense at the same time as a character.
 
-When you analyse a sequence, ask what the *order* does that another order could not do. Writing "the flashback gives background" is weak. Writing "the flashback follows the reader's puzzled reaction to Pell's calm, so the explanation turns calm into ambivalence" is analysis.
+When you analyse a sequence, ask what the *order* does that another order could not do. Writing "the flashback gives background" is weak. Writing "the flashback follows the reader's puzzled reaction to a character's unexplained calm, so the explanation turns calm into ambivalence" is analysis.
 
 <figure>
 <svg viewBox="0 0 640 150" role="img" aria-labelledby="f3-t f3-d" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif">
@@ -139,14 +139,14 @@ Edgar Allan Poe's "The Tell-Tale Heart" (1843) begins: "True!—nervous—very, 
 
 **Step 4: Link to character and meaning.** The plot shows that the lateness, first presented as a fault, is a deliberate kindness: someone once built eight minutes of grace into the school day for a father who was late. Mr. Voss's final action preserves it. The structure turns a mechanical problem into a story about care and keeping a promise made by someone else.
 
-*Model paragraph opening:* "The plot of 'The Bell' reverses the expectation set up in its first sentence. Mr. Voss, the only person who 'minded' the late bell, is the one who preserves it after the note in the clapper reveals that the delay was a kindness, so the sequence of request, discovery and decision turns a fault into an act of care."
+*Model paragraph opening:* "The plot of the passage reverses the expectation set up in its first sentence. Mr. Voss, the only person who 'minded' the late bell, is the one who preserves it after the note in the clapper reveals that the delay was a kindness, so the sequence of request, discovery and decision turns a fault into an act of care."
 
 ## Strong and weak statements about plot
 
 | Weak | Why it is weak | Stronger |
 |---|---|---|
 | "First he finds the note, then he fixes the bell." | Lists; wrongly states the outcome | "The discovery of the note reverses his purpose: he now restores the lateness." |
-| "The flashback gives background." | Names a feature without an effect | "The flashback explains Pell's calm, turning it from indifference into ambivalence." |
+| "The flashback gives background." | Names a feature without an effect | "The flashback explains the character's calm, turning it from indifference into ambivalence." |
 | "The climax is exciting." | Evaluates; does not explain function | "The climax is the discovery of the note, because it changes what the delay means." |
 
 ## Checking your inference

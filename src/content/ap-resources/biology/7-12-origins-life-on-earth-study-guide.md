@@ -199,7 +199,7 @@ If RNA came first, DNA and proteins must have taken over most of its jobs later.
 
 ## Worked example 1: putting the dates in proportion
 
-**Question.** Imagine Earth's whole history, from 4.6 bya to now, squeezed into one 24-hour day starting at midnight. (a) At what times do conditions become suitable for life (3.9 bya) and do the earliest fossils appear (3.5 bya)? (b) How long is the plausible window? (c) For what percentage of Earth's history has there been fossil evidence of life?
+**Question.** Imagine Earth's whole history, from 4.6 bya to now, squeezed into one 24-hour day starting at midnight. (a) At what times do the course-model habitability marker (3.9 bya) and the earliest widely accepted fossils (3.5 bya) fall? (b) How long is the plausible window? (c) For what percentage of Earth's history has there been fossil evidence of life?
 
 1. Scale: 24 hours represent 4.6 billion years, so 1 billion years = 24 ÷ 4.6 = 5.217 hours (about 313 minutes).
 2. 3.9 bya is 4.6 − 3.9 = **0.7 billion years** after Earth formed: 0.7 × 5.217 = 3.652 hours, about **03:39**.

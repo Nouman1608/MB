@@ -12,7 +12,7 @@ order: 1
 syllabusTopics:
   - qualification: "igcse"
     topic: "the-market-system-edexcel-igcse-economics"
-description: "Topic 1 of Edexcel IGCSE Economics 4EC1: the economic problem, economic assumptions, demand and supply, elasticity, the mixed economy and externalities."
+description: "Section 1.1 of Edexcel IGCSE Economics 4EC1: the economic problem, economic assumptions, demand and supply, elasticity, the mixed economy and externalities."
 author: "marlbridge-academic-team"
 reviewer: "salman-ahmad"
 reviewStatus: "reviewed"

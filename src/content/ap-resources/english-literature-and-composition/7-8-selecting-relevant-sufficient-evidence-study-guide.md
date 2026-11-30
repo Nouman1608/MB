@@ -174,10 +174,10 @@ How you lead into a quotation shows what you want it to do. Compare these stems.
 
 | Job | Stem | Example |
 |---|---|---|
-| Illustrate | "The narrator shows ... when ..." | The narrator shows his composure when he "said that it was very healthy". |
+| Illustrate | "The narrator shows ... when ..." | The narrator shows his composure when he continues, "as was my wont, to smile in his face". |
 | Exemplify | "One example is ..." | One example is her repeated deflection, "a dull note from the agent". |
 | Amplify | "This is intensified when ..." | This is intensified when she holds the letter to the lamp. |
-| Qualify | "Yet ..." or "Although ..." | Yet the "low voice" suggests that the cheer is partly private encouragement. |
+| Qualify | "Yet ..." or "Although ..." | Yet his heart "grew sick", which suggests a feeling he must explain away. |
 
 Choosing the stem is a small way of making sure that you know what each piece of evidence is doing.
 

@@ -200,7 +200,7 @@ Name the variables: **independent** m, **dependent** T, **controlled** the sprin
 
 ## Common misconceptions
 
-- **"A heavier bob makes a pendulum swing slower."** Mass is not in T_p (FAQ above).
+- **"A heavier bob makes a pendulum swing slower."** Mass is not in T_p (see the Quick questions below).
 - **"Gravity changes the period of a spring."** g is not in T_s; it only moves the equilibrium.
 - **"Double the mass, double the period."** T ∝ √m, so the period rises by √2 ≈ 1.41.
 - **"A bigger swing takes longer."** Not for SHM: amplitude is in neither equation.

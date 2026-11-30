@@ -197,7 +197,7 @@ You cannot actually cool a real gas to zero pressure. Long before that, it would
 4. (c) The tank is rigid and sealed, so V and n are fixed and P ∝ T. T₂ = 87 + 273 = 360 K.
 5. P₂ = P₁ × T₂/T₁ = (2.5 × 10⁵ Pa)(360 K ÷ 300 K) = **3.0 × 10⁵ Pa**.
 
-**Interpretation and check.** The absolute temperature rose by a factor of 1.2, so the pressure rose by the same factor. If you had used Celsius, you would get a factor of 87/27 = 3.2 and a pressure of 8.1 × 10⁵ Pa, more than three times too big. A 60-degree rise on a summer day does not triple the pressure in a tank. That sanity check tells you Celsius ratios are wrong.
+**Interpretation and check.** The absolute temperature rose by a factor of 1.2, so the pressure rose by the same factor. If you had used Celsius, you would get a factor of 87/27 = 3.2 and a pressure of 8.1 × 10⁵ Pa, almost three times (2.7 times) too big. A 60-degree rise on a summer day does not triple the pressure in a tank. That sanity check tells you Celsius ratios are wrong.
 
 ## Worked example 2: finding absolute zero from data
 
