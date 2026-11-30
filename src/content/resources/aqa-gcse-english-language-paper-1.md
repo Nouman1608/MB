@@ -33,8 +33,7 @@ This guide covers **Paper 1: Explorations in Creative Reading and
 Writing**, the first of two examined components in AQA GCSE English
 Language (8700), for first teaching 2015. It focuses on the paper's
 official structure, marks and assessment objectives -- for reading
-technique and creative-writing craft, use the site's existing
-[Paper 1 revision notes](/resources/gcse-english-language-paper-1-revision-notes/)
+technique and creative-writing craft, use our [Paper 1 revision notes](/resources/gcse-english-language-paper-1-revision-notes/)
 and [Paper 1 practice questions](/resources/gcse-english-language-paper-1-practice/).
 Together with [Paper 2](/resources/aqa-gcse-english-language-paper-2/),
 Paper 1 makes up the whole of the assessed GCSE.

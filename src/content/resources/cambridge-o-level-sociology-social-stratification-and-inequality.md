@@ -27,7 +27,7 @@ reviewNote: "2026-11-08: FAQ section added; please re-review; previously reviewe
 ---
 
 This guide expands on **Topic 3: Social Stratification and Inequality**, part of Paper 1 in Cambridge
-O Level Sociology (2251). The site's existing guide to
+O Level Sociology (2251). Our guide to
 [Paper 1: Research Methods, Identity and Inequality](/resources/o-level-sociology-research-methods-identity-and-inequality/)
 covers all three Paper 1 topics, with Topic 3 discussed mainly through its connection to Topic 2 (Identity) --
 this guide develops Topic 3's own content in depth. (In the syllabus, 1.1-1.3 are the three sub-topics of

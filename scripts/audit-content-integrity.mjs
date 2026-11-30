@@ -161,6 +161,12 @@ const INTERNAL_NOTE_PATTERNS = [
   { re: /\binternalNotes\b/, label: 'internal field name (internalNotes)' },
   { re: /\bvalidator(?:'s|s)?\b/, label: 'reference to an internal validator' },
   { re: /\bdecision[- ]log\b/i, label: 'reference to the decision log' },
+  // D-553 (study-guide audit, 30 Nov 2026): generator and drafting wording found on live
+  // pages -- "the site's existing guide", "the existing pages state", "the source example"
+  // in figure captions, "not re-checked here", "this draft does not state", "not for publication".
+  { re: /\bsite(?:'|’)s (?:existing|own record)\b|\bexisting pages\b/i, label: 'generator wording about the site\'s own pages' },
+  { re: /\b[Ss]ource (?:worked )?examples?\b|\bsource equation\b/, label: 'generator wording ("source example")' },
+  { re: /\bnot re-?checked here\b|\b(?:in|for) this draft\b|\bthis draft does not\b|\bnot for publication\b/i, label: 'drafting note' },
   // Round 51 (I405, D-273): any finding ID, not only the current number
   // ranges (an old 'I282' and 'Audit I07' slipped past the ranged form).
   // Tested against a full build first: zero matches. The E900-E999 food-

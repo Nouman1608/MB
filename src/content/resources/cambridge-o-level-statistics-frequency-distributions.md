@@ -25,7 +25,7 @@ featured: false
 ---
 
 This guide covers **Topic 3: Formation of data into ungrouped or grouped frequency distributions** in
-Cambridge O Level Statistics (4040), following the site's existing guides to
+Cambridge O Level Statistics (4040), following our guides to
 [Data and Its Collection](/resources/o-level-cambridge-statistics-data-and-its-collection/) and
 [Summary Representation of Data](/resources/o-level-cambridge-statistics-summary-representation-of-data/).
 Where those two topics establish how data is collected and summarised in simple charts, Topic 3 turns to
