@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 782" width="900" height="782" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="782" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Doppler effect: wavefronts from a moving source</text>
+
+<circle cx="336.8" cy="330" r="208" fill="none" stroke="#2b5a9a" stroke-width="3"/>
+<circle cx="336.8" cy="330" r="5" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="357.6" cy="330" r="156" fill="none" stroke="#2b5a9a" stroke-width="3"/>
+<circle cx="357.6" cy="330" r="5" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="378.4" cy="330" r="104" fill="none" stroke="#2b5a9a" stroke-width="3"/>
+<circle cx="378.4" cy="330" r="5" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="399.2" cy="330" r="52" fill="none" stroke="#2b5a9a" stroke-width="3"/>
+<circle cx="399.2" cy="330" r="5" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="420" cy="330" r="11" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="438" y1="330" x2="498" y2="330" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="444" y="306" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">source, uₛ</text>
+<line x1="514.6" y1="364" x2="543.8" y2="364" stroke="#2e6b62" stroke-width="2.5" marker-end="url(#ahT)"/>
+<line x1="543.8" y1="364" x2="514.6" y2="364" stroke="#2e6b62" stroke-width="2.5" marker-end="url(#ahT)"/>
+<line x1="200.60000000000002" y1="364" x2="129.8" y2="364" stroke="#b5602e" stroke-width="2.5" marker-end="url(#ahR)"/>
+<line x1="129.8" y1="364" x2="200.60000000000002" y2="364" stroke="#b5602e" stroke-width="2.5" marker-end="url(#ahR)"/>
+<text x="580" y="390" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">ahead (teal arrows):</text>
+<text x="580" y="412" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">λ′ = (v − uₛ) ÷ f</text>
+<text x="580" y="446" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">behind (rust arrows):</text>
+<text x="580" y="468" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">λ′ = (v + uₛ) ÷ f</text>
+<circle cx="800" cy="330" r="10" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="800" y="306" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">observer A</text>
+<text x="800" y="286" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">higher f′</text>
+<circle cx="60" cy="330" r="10" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="36" y="276" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">observer B</text>
+<text x="36" y="296" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">lower f′</text>
+<text x="450" y="90" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">Each circle is centred where the source was when it emitted it</text>
+<rect x="60" y="590" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="626" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Wavefronts are emitted one period T apart; the wave speed v in the medium is unchanged.</text><text x="80" y="656" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The source moves uₛ T between wavefronts, so they bunch up ahead and spread out behind.</text><text x="80" y="686" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Ahead: f′ = v ÷ λ′ = f v ÷ (v − uₛ). The source has changed the wavelength in the medium.</text><text x="80" y="716" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A moving observer meets wavefronts more often, but λ itself is unchanged.</text>
+</svg>
