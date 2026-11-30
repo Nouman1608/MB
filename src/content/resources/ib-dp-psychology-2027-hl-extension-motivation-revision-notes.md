@@ -35,6 +35,11 @@ These notes are for **HL only**. The motivation extension is assessed in Paper 3
 - Links to concepts: **change** and **causality**; also measurement, bias and responsibility.
 - Motivation for learning, especially intrinsic, has been linked with long-term improvements in cognition.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-motivation--01-types-of-motive.webp" width="900" height="627" alt="Four boxes compare primary motives (biological, measured by physiological tests such as glucose tests), secondary motives (learned or social, often measured by self-report and open to demand characteristics), intrinsic motivation (from within) and extrinsic motivation (from rewards or punishments)." loading="lazy">
+  <figcaption>Primary and secondary motives, intrinsic and extrinsic motivation, and how they are measured.</figcaption>
+</figure>
+
 ## Measuring motivation
 
 | Type | How the guide says it is measured | Problem |
@@ -64,6 +69,11 @@ Other operationalisations: time on task, persistence, effort, questionnaire scor
 - External pressure can reduce internal motivation.
 - Strengths: wide support in education, health and sport. Limits: self-report measures, possible cultural differences in the value of autonomy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-motivation--02-self-determination-theory.webp" width="900" height="678" alt="Self-determination theory proposes three needs: autonomy, competence and relatedness. When supported, motivation becomes more internal and well-being improves; when blocked or when rewards feel like pressure, motivation shifts towards the external. Motivation is shown as a continuum from external control to intrinsic motivation." loading="lazy">
+  <figcaption>Three basic needs and the continuum from external control to intrinsic motivation.</figcaption>
+</figure>
+
 ## Examples to use
 
 - **Lepper, Greene and Nisbett (1973):** children who expected an award for drawing later spent less free time drawing. **Overjustification effect.** Field experiment with behavioural measure; young children, one setting.
@@ -73,6 +83,11 @@ Other operationalisations: time on task, persistence, effort, questionnaire scor
 - **Prochaska and DiClemente:** stages of change in health behaviour.
 - **Dweck:** growth mindset; mixed evidence, good for replication.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-motivation--03-overjustification-study.webp" width="900" height="677" alt="Lepper, Greene and Nisbett (1973): preschool children who liked drawing were in three conditions, expected award, unexpected award and no award. In free play later, children who had expected the reward spent noticeably less time drawing than the others, an example of the overjustification effect." loading="lazy">
+  <figcaption>Children who expected a reward later drew less: the overjustification effect.</figcaption>
+</figure>
+
 ## Strategies for application
 
 | Context | Strategy | Evaluation point |
@@ -81,6 +96,11 @@ Other operationalisations: time on task, persistence, effort, questionnaire scor
 | Development | Praise for effort instead of rewards for outcomes | Rewards may lower later interest |
 | Relationships | Fair recognition and goals at work | Short-term gains may fade |
 | Learning | Autonomy-supportive teaching | Hard to separate from teacher quality |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-motivation--04-checking-a-rewards-claim.webp" width="900" height="707" alt="A constructed example. After a points scheme ended, free reading was 41 minutes per week in Class A and 55 in Class B. The claim that rewards reduce motivation is checked against limitations: no random assignment, the teacher is also the researcher, one measure and no baseline." loading="lazy">
+  <figcaption>A constructed rewards example: consistent with overjustification, but not a general claim.</figcaption>
+</figure>
 
 ## Paper 3 technique
 

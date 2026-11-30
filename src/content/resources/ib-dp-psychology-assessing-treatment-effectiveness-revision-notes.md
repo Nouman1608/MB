@@ -33,6 +33,11 @@ These notes cover the effectiveness of treatment, part of "Prevention and treatm
 3. **Measured when?** End of treatment, or months later?
 4. **Who was studied?** Age, severity, other conditions, culture.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-assessing-treatment-effectiveness--01-efficacy-effectiveness.webp" width="900" height="442" alt="Efficacy means whether a treatment works under ideal, controlled conditions; effectiveness means whether it works in ordinary clinical practice. A treatment can show strong efficacy and weaker effectiveness." loading="lazy">
+  <figcaption>Efficacy is tested under ideal conditions; effectiveness in practice.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
@@ -52,6 +57,11 @@ These notes cover the effectiveness of treatment, part of "Prevention and treatm
 | Researcher allegiance | a tendency for results to favour the treatment the researchers prefer |
 | Meta-analysis | statistical combination of results from many studies |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-assessing-treatment-effectiveness--02-outcome-measures.webp" width="900" height="567" alt="Four outcome measures (response, remission, relapse, drop-out) and the reason trials need a comparison group: spontaneous remission and regression to the mean. Comparisons include placebo, wait-list control, treatment as usual or another active treatment." loading="lazy">
+  <figcaption>Outcome measures and why trials need comparison groups.</figcaption>
+</figure>
+
 ## Studies at a glance
 
 | Study | Design | Finding | Assessment point |
@@ -63,6 +73,16 @@ These notes cover the effectiveness of treatment, part of "Prevention and treatm
 | Turner et al. (2008) | compared registered antidepressant trials with published papers | negative trials often unpublished or presented positively | published literature overstates effectiveness |
 | Luborsky et al. (1999) | analysis of psychotherapy comparisons | results tended to favour the researchers' preferred therapy | researcher allegiance |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-assessing-treatment-effectiveness--03-tads-design.webp" width="900" height="567" alt="TADS 2004: adolescents aged 12 to 17 with major depressive disorder were randomly allocated for 12 weeks to fluoxetine, CBT, fluoxetine with CBT, or a placebo pill. The combination gave the greatest improvement; fluoxetine beat placebo; CBT alone was not clearly better than placebo at 12 weeks." loading="lazy">
+  <figcaption>TADS compared a drug, a therapy, both and a placebo.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-assessing-treatment-effectiveness--04-hollon-relapse.webp" width="900" height="512" alt="Hollon et al. 2005: patients who responded to cognitive therapy and then stopped were less likely to relapse than those who responded to medication and were switched to placebo, and about as likely to stay well as those who continued medication." loading="lazy">
+  <figcaption>Relapse after treatment ends can favour cognitive therapy.</figcaption>
+</figure>
+
 ## Design strengths and problems
 
 | Feature | Strength | Problem |
@@ -73,6 +93,11 @@ These notes cover the effectiveness of treatment, part of "Prevention and treatm
 | Short follow-up | quick, cheaper, less drop-out | misses relapse |
 | Long follow-up | shows lasting effects | attrition; other life events intervene |
 | Meta-analysis | large combined sample | quality and comparability of included studies |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-assessing-treatment-effectiveness--05-sources-of-bias.webp" width="900" height="617" alt="Five sources of bias in treatment research: publication bias, researcher allegiance, attrition, sampling and culture, each with a short explanation." loading="lazy">
+  <figcaption>Five sources of bias to name when evaluating treatment studies.</figcaption>
+</figure>
 
 ## Exam traps
 

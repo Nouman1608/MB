@@ -50,6 +50,16 @@ These notes cover **risk and protective factors in health** for the Health and w
 | Buffering effect | benefit mainly under high stress |
 | Prospective design | measuring the factor first and following people forward to see who becomes ill |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-risk-and-protective-factors--01-risk-and-protective.webp" width="900" height="624" alt="A risk factor increases the likelihood of a health problem; a protective factor reduces it or reduces the harm done by a risk factor. Factors can be biological, psychological or social, linking to the biopsychosocial model." loading="lazy">
+  <figcaption>Risk and protective factors act at biological, psychological and social levels.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-risk-and-protective-factors--02-two-routes.webp" width="900" height="572" alt="A risk or protective factor can affect health through a behavioural pathway, changing what people do, or a physiological pathway, changing the body directly, such as chronic stress keeping the HPA axis active and high cortisol suppressing parts of the immune response." loading="lazy">
+  <figcaption>Say which pathway a study supports.</figcaption>
+</figure>
+
 ## Studies at a glance
 
 | Study | Factor | Design | Finding | Key evaluation point |
@@ -60,6 +70,11 @@ These notes cover **risk and protective factors in health** for the Health and w
 | Cohen et al. (1997) | social network diversity (protective) | network questionnaire, then viral exposure | more diverse networks, lower susceptibility to colds | combines controlled exposure with a naturally varying factor |
 | Cohen and Wills (1985) | social support | review | integration has a main effect; perceived support buffers under stress | theoretical framework rather than a single test |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-risk-and-protective-factors--03-studies-at-a-glance.webp" width="900" height="583" alt="Three studies: Felitti et al. (1998) on adverse childhood experiences as a risk factor; Cohen, Tyrrell and Smith (1991) on stress and the common cold; Berkman and Syme (1979) on social ties as a protective factor over nine years." loading="lazy">
+  <figcaption>Two risk-factor studies and one protective-factor study.</figcaption>
+</figure>
+
 ## Evaluation checklist
 
 - **Correlation and causation:** most factors cannot be manipulated; say what else could explain the link.
@@ -69,6 +84,11 @@ These notes cover **risk and protective factors in health** for the Health and w
 - **Mechanism:** does the study show the behavioural route, the physiological route or neither?
 - **Ethics:** viral challenge studies need informed consent, medical supervision and a mild illness.
 - **Culture:** what counts as support, and how adversity is reported, varies between cultures.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-risk-and-protective-factors--04-buffering-hypothesis.webp" width="900" height="576" alt="Cohen and Wills (1985): social support may have a main effect, beneficial at all levels of stress, or a buffering effect, protecting mainly when stress is high. Both occur: being part of a network has a general benefit, while having someone to rely on in a crisis acts as a buffer." loading="lazy">
+  <figcaption>Main effect and buffering effect of social support.</figcaption>
+</figure>
 
 ## Model paragraph
 

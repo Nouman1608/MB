@@ -50,6 +50,11 @@ Related: [overview of the context](/resources/ib-dp-psychology-2027-human-relati
 - Research is mostly correlational and self-reported, so it cannot show whether integration causes good mental health or well-adjusted people choose integration.
 - **Concepts:** change, perspective and responsibility (avoiding stigma when reporting results on immigrant groups).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships-group-behaviour--01-berry-acculturation.webp" width="900" height="667" alt="A two by two grid of Berry’s model. Keeping own culture and contact with the new culture gives integration; keeping own culture without contact gives separation; not keeping own culture but having contact gives assimilation; neither gives marginalisation. Each cell has the lesson’s example." loading="lazy">
+  <figcaption>Berry’s four acculturation strategies from two questions.</figcaption>
+</figure>
+
 ## 2. Conformity
 
 **Conformity** is a change in behaviour or belief to match the group, because of real or imagined group pressure. Two reasons are usually distinguished (Deutsch and Gerard, 1955).
@@ -68,6 +73,11 @@ Related: [overview of the context](/resources/ib-dp-psychology-2027-human-relati
 - Ethics: deception and stress for participants, so debriefing is essential.
 - Culture: a meta-analysis by Bond and Smith (1996) of conformity studies using the Asch task in several countries found higher levels in collectivist than individualist cultures, which links conformity to cultural dimensions.
 - **Concepts:** causality, bias, responsibility and measurement (is a line task a valid measure of real social pressure?).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships-group-behaviour--02-conformity.webp" width="900" height="730" alt="Normative influence (going along to be liked) and informational influence (going along because the group seems to know better) are contrasted, with Asch’s line experiments, Sherif’s autokinetic effect study and the Bond and Smith meta-analysis on culture." loading="lazy">
+  <figcaption>Normative and informational influence, with Asch, Sherif and Bond and Smith.</figcaption>
+</figure>
 
 ## 3. Cultural dimensions
 
@@ -111,6 +121,11 @@ The result is **in-group favouritism** and, sometimes, hostility to the out-grou
 - Ethics of the camp study: boys were deceived and put in conflict, so protection from harm matters.
 - **Concepts:** change, causality, bias (in-group bias) and responsibility.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships-group-behaviour--03-social-identity-theory.webp" width="900" height="707" alt="Social identity theory: categorisation, identification and comparison lead to in-group favouritism and sometimes hostility to the out-group. Tajfel’s minimal group studies and Sherif’s Robbers Cave study are summarised below." loading="lazy">
+  <figcaption>Three SIT processes, the minimal group studies and Robbers Cave.</figcaption>
+</figure>
+
 ## 5. Compliance techniques
 
 **Compliance** is going along with a direct request. Unlike conformity, it needs no group pressure, only a request. The guide asks you to apply one or more techniques to change group behaviour.
@@ -131,6 +146,11 @@ The result is **in-group favouritism** and, sometimes, hostility to the out-grou
 - Limitation: effects vary by culture and situation, and some replications show small effects.
 - Responsibility: the same techniques can manipulate people, so a researcher who publishes them has a duty to consider misuse. Cost-benefit analysis applies.
 - **Concepts:** change, causality, responsibility.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships-group-behaviour--04-compliance-techniques.webp" width="900" height="682" alt="Four compliance techniques shown as two-step sequences: foot-in-the-door (small request then larger), door-in-the-face (large request refused then smaller), low-ball (agreement then raised cost) and that’s-not-all (offer improved before answering)." loading="lazy">
+  <figcaption>Four compliance techniques as two-step sequences.</figcaption>
+</figure>
 
 ## 6. Social learning
 

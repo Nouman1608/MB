@@ -50,6 +50,11 @@ Neurons communicate by electrical signals within a cell and chemical signals bet
 
 **Be careful with wording.** A neurotransmitter is not "the chemical for" one emotion. Each system affects many behaviours, and each behaviour involves many systems. Revise each as a two-part claim: what the chemical does at the synapse, and what behaviour that mechanism is proposed to explain.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-neurotransmission--01-five-steps.webp" width="900" height="692" alt="Diagram of a synapse with five numbered steps: an action potential reaches the presynaptic terminal, vesicles release neurotransmitter into the synaptic cleft, molecules bind to receptors on the postsynaptic neuron, the neuron becomes more or less likely to fire, and the signal ends by reuptake or enzyme breakdown." loading="lazy">
+  <figcaption>Neurotransmission in five steps.</figcaption>
+</figure>
+
 ## How drugs and treatments change neurotransmission
 
 Understanding the stages shows exactly where a substance can act.
@@ -67,6 +72,11 @@ Understanding the stages shows exactly where a substance can act.
 **Worked example (Parkinson's disease).** Parkinson's disease involves loss of dopamine-producing neurons in a movement-related region. Giving the precursor L-DOPA allows the brain to make more dopamine and reduces movement symptoms. This shows how understanding the process improves health directly. A limitation is that the benefit often declines over years and side effects occur, and the treatment does not stop the loss of neurons.
 
 **Worked example (reward and addiction).** Olds and Milner (1954) found that rats would press a lever to receive electrical stimulation of certain brain regions, which became associated with reward systems rich in dopamine. Many addictive drugs boost dopamine activity in reward pathways, for example cocaine by blocking reuptake. Understanding this helps explain why drugs are reinforcing and supports treatments that target reward systems or cravings. The animal evidence raises ethical and generalisation questions, and addiction also involves learning, stress and social factors.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-neurotransmission--02-drug-actions.webp" width="900" height="657" alt="Five types of drug action on neurotransmission with examples: agonist (nicotine), antagonist (some antipsychotic drugs), reuptake inhibitor (SSRIs, cocaine), precursor (L-DOPA) and enhancer of inhibition (benzodiazepines)." loading="lazy">
+  <figcaption>Each type of drug action changes a different part of the process.</figcaption>
+</figure>
 
 ## How understanding neurotransmission allows psychologists to improve health and wellness
 
@@ -92,6 +102,11 @@ A balanced answer also states the cautions: neurotransmitters work in networks, 
 ## Neurotransmitters, hormones and the wider system
 
 The guide groups neurotransmission with chemical messengers in general. Compare the two systems when you revise. Neurotransmitters act across a gap of a few nanometres, and the signal lasts milliseconds before reuptake or breakdown. Hormones are released by glands into the blood and act on distant targets over seconds to hours. Some chemicals do both jobs: noradrenaline is a neurotransmitter in the brain and, as adrenaline, a hormone released in the stress response. A good answer can use this overlap to show that the systems interact. For example, a stressful event triggers the HPA axis to release cortisol, and cortisol in turn changes the sensitivity of serotonin and dopamine systems. This makes it hard to point to a single chemical as the cause of a behaviour, and it supports the diathesis-stress model, in which biological vulnerability and environmental stress combine.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-neurotransmission--03-neurotransmitters-and-hormones.webp" width="900" height="637" alt="Comparison of neurotransmitters (released by neurons at synapses, crossing a gap of a few nanometres, lasting milliseconds) and hormones (released by glands into the blood, acting on distant targets over seconds to hours), with noradrenaline and the HPA axis as examples of overlap." loading="lazy">
+  <figcaption>Neurotransmitters and hormones differ in route and timing but overlap.</figcaption>
+</figure>
 
 ## Using neurotransmission in an exam answer
 

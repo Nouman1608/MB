@@ -33,6 +33,11 @@ These notes condense the **brain development** area of the human development con
 | Critical periods | The extent to which they explain development | Window when experience is needed; sensitive period is weaker | Hubel and Wiesel (kittens); Genie; Johnson and Newport (1989); English and Romanian Adoptees study |
 | Neuroplasticity | Role in human development | Brain changes with experience | Maguire et al. (2000); Draganski et al. (2004) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-brain-development--01-three-ideas.webp" width="900" height="572" alt="Three columns compare maturation (ordered change with age, mostly driven by genes), critical period (a limited window when experience is needed) and neuroplasticity (structure and function change with experience), each with its key question. A note explains that maturation sets a timetable, critical or sensitive periods say when experience matters most, and neuroplasticity shows how much change remains possible." loading="lazy">
+  <figcaption>Keep maturation, critical periods and neuroplasticity separate and use each precisely.</figcaption>
+</figure>
+
 ## Key definitions
 
 - **Maturation:** ordered biological change with age, mostly driven by genes.
@@ -55,6 +60,11 @@ These notes condense the **brain development** area of the human development con
 - **Evaluate:** objective and longitudinal; correlational; Western samples; reductionist; experience also shapes maturation.
 - **Concepts:** causality, measurement, perspective.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-brain-development--02-maturation.webp" width="900" height="620" alt="Three boxes name the processes of brain maturation: synaptogenesis, synaptic pruning and myelination. An arrow from sensory and motor areas, which mature earlier, leads to the prefrontal cortex, linked to planning, impulse control and judgement, which continues to mature into the early twenties. A note gives the worked example of a 7-year-old and a 16-year-old." loading="lazy">
+  <figcaption>Regions mature at different rates; the prefrontal cortex continues into the early twenties.</figcaption>
+</figure>
+
 ## Critical periods
 
 | Evidence | Finding | Evaluation |
@@ -68,6 +78,11 @@ These notes condense the **brain development** area of the human development con
 - **Limits:** no true experiments on humans for ethical reasons.
 - **Concepts:** causality, responsibility, change, bias.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-brain-development--03-critical-period-evidence.webp" width="900" height="882" alt="Definitions of critical period and sensitive period, followed by a table of evidence: Hubel and Wiesel kitten studies, the case of Genie, Johnson and Newport (1989) and the English and Romanian Adoptees study, each with what it found and its limit. A note concludes that evidence mostly supports sensitive periods rather than fixed deadlines." loading="lazy">
+  <figcaption>Each piece of critical-period evidence comes with a limit: ethics, confounds or a spread of outcomes.</figcaption>
+</figure>
+
 ## Neuroplasticity
 
 - **Maguire et al. (2000):** taxi drivers had a larger posterior hippocampus, related to years of driving. Correlational.
@@ -76,6 +91,11 @@ These notes condense the **brain development** area of the human development con
 - **Recovery after early brain injury:** children often recover language better than adults.
 - **Application:** early intervention, teaching and practice can change development.
 - **Evaluate:** plasticity may be maladaptive; imaging changes are small; animal studies have ethical issues.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-brain-development--04-neuroplasticity-evidence.webp" width="900" height="776" alt="A table of neuroplasticity evidence: Maguire et al. (2000) on London taxi drivers, Draganski et al. (2004) on learning to juggle, environmental enrichment in rats and recovery of language after early brain injury in children, each with its strength or caution. A note lists applications to development." loading="lazy">
+  <figcaption>Experience changes the brain, but correlational and animal evidence needs caution.</figcaption>
+</figure>
 
 ## Linking the three ideas
 

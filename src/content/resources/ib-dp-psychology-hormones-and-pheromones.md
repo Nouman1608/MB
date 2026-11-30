@@ -40,6 +40,11 @@ Three hormones are useful examples for the IB course:
 
 The table only shows a link. For any hormone you write about, state the mechanism (where it is released and what it acts on) and then the specific behaviour, supported by a named study.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-hormones-and-pheromones--01-how-hormones-act.webp" width="900" height="621" alt="A hormone is released by an endocrine gland into the bloodstream, which carries it to target cells with matching receptors. Three example hormones: cortisol, linked to the stress response and memory; oxytocin, linked to bonding and trust; testosterone, linked to dominance and aggression." loading="lazy">
+  <figcaption>Hormones travel in the blood to target cells with matching receptors.</figcaption>
+</figure>
+
 ## Cortisol and memory: Newcomer et al. (1999)
 
 **Aim.** To find out whether cortisol at levels like those produced by major stress impairs verbal declarative memory.
@@ -51,6 +56,11 @@ The table only shows a link. For any hormone you write about, state the mechanis
 **Conclusion.** High cortisol levels can impair verbal declarative memory, and the effect appears to be reversible. A likely mechanism is cortisol acting on receptors in the hippocampus, a region involved in forming declarative memories.
 
 **Evaluation.** Because cortisol was manipulated and participants were randomly allocated, the study supports a causal claim, which correlational studies of stressed people cannot. Double-blind procedures reduce expectancy effects. On the other hand, taking cortisol tablets is not the same as experiencing real stress, which involves other hormones and the person's appraisal of events, so ecological validity is limited. The study tested only one kind of memory, and the participants were healthy adults, so generalising to older people or to chronically stressed groups needs other evidence.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-hormones-and-pheromones--02-cortisol-memory.webp" width="900" height="639" alt="Newcomer et al. (1999): healthy adults took high-dose cortisol, low-dose cortisol or a placebo for four days. The high-dose group recalled less of a prose passage than the placebo group; the low-dose group showed no clear impairment; memory returned to normal when treatment stopped." loading="lazy">
+  <figcaption>High-dose cortisol impaired recall, and the effect was reversible.</figcaption>
+</figure>
 
 ## Oxytocin and trust: Kosfeld et al. (2005)
 
@@ -64,6 +74,11 @@ The table only shows a link. For any hormone you write about, state the mechanis
 
 **Evaluation.** The control condition is a strength, because it rules out a simple increase in risk-taking. However, the sample was all male, and a nasal spray may not show how oxytocin works when the body releases it naturally. Later reviewers, notably Nave, Camerer and McCullough (2015), concluded that attempts to replicate the effect of oxytocin on trust have been inconsistent, so the original finding should be presented as influential but not settled. De Dreu and colleagues (2011) also found that oxytocin increased favouritism towards the participant's own ethnic in-group, which suggests its effect depends on who the other person is. That makes "the trust hormone" an oversimplified label.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-hormones-and-pheromones--03-oxytocin-trust.webp" width="900" height="630" alt="Kosfeld et al. (2005): participants given oxytocin by nasal spray transferred more money to a human trustee than those given a placebo, but oxytocin made no difference when playing against a computer that returned money at random." loading="lazy">
+  <figcaption>The computer condition showed the effect was about trust, not risk.</figcaption>
+</figure>
+
 ## Pheromones: the human debate
 
 A **pheromone** is a chemical signal released by one member of a species that affects the behaviour or physiology of another member of the same species. The term was introduced by Karlson and Lüscher in 1959. Researchers sometimes distinguish **releaser** pheromones, which trigger an immediate behaviour such as mating, from **primer** pheromones, which cause slower physiological change such as altering reproductive cycles.
@@ -76,6 +91,11 @@ The question for the IB course is whether humans have pheromones at all. Evidenc
 - **Hare et al. (2017)** tested two much-publicised candidate chemicals, androstadienone and estratetraenol, and found that they did not change how participants judged the gender or attractiveness of faces.
 
 **Evaluating the evidence.** Wyatt (2015) argued that no human pheromone has yet been chemically identified, partly because candidate molecules were chosen without first showing which chemical in a body odour causes a reliable effect. Body odour preferences, as in Wedekind's study, may also be learned or cultural rather than an innate pheromone response. Human behaviour is strongly shaped by cognition and context, which makes a single chemical's effect hard to isolate; participants' expectations can also produce an effect. A balanced answer says that some findings are consistent with human chemical signalling, but the case for human pheromones remains unproven.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-hormones-and-pheromones--04-pheromone-evidence.webp" width="900" height="692" alt="Four pieces of evidence on human pheromones: McClintock (1971) menstrual synchrony, later not replicated; Stern and McClintock (1998) cycle changes; Wedekind et al. (1995) odour preferences linked to MHC genes; Hare et al. (2017) two candidate chemicals had no effect. Wyatt (2015) argued no human pheromone has been identified." loading="lazy">
+  <figcaption>Some findings fit human chemical signalling, but the case remains unproven.</figcaption>
+</figure>
 
 ## Worked example: a Section A answer
 

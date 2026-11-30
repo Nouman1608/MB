@@ -1,0 +1,29 @@
+[
+ {
+  "file": "ib-dp-psychology-2027-hl-extension-technology--01-research-difficulties.webp",
+  "width": 900,
+  "height": 667,
+  "after": "## What the guide says",
+  "alt": "Six boxes list difficulties of studying technology: isolating variables, sampling bias, correlational designs with bidirectional ambiguity, researcher and confirmation bias, publication bias and funding, and findings that have not been replicated.",
+  "caption": "Six difficulties the guide lists when studying technology.",
+  "bytes": 113886
+ },
+ {
+  "file": "ib-dp-psychology-2027-hl-extension-technology--02-example-evidence.webp",
+  "width": 900,
+  "height": 812,
+  "after": "## Example evidence by context",
+  "alt": "A table-style diagram of five example studies on technology: Twenge and colleagues 2018, Orben and Przybylski 2019, Kramer, Guillory and Hancock 2014, Sparrow, Liu and Wegner 2011, and Ward and colleagues 2017, each with what was reported and a caution about design or replication.",
+  "caption": "Example studies on technology, each with a caution about the design.",
+  "bytes": 188374
+ },
+ {
+  "file": "ib-dp-psychology-2027-hl-extension-technology--03-checking-a-correlation.webp",
+  "width": 900,
+  "height": 792,
+  "after": "## Worked mini-analysis (constructed for practice)",
+  "alt": "A constructed example with 500 teenagers: app use and poor sleep have a moderate positive correlation, r = +0.45. Arrows show three possible explanations: app use harming sleep, poor sleepers turning to the app, or anxiety causing both. The data show a moderate relationship but not direction or cause.",
+  "caption": "A correlation of +0.45 does not show that the app damages sleep.",
+  "bytes": 136992
+ }
+]

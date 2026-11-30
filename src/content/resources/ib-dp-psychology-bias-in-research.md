@@ -32,6 +32,11 @@ This guide covers **bias**, one of the ideas the IB DP Psychology course (first 
 
 A Paper 3 answer must apply this to the study in front of you. A list of every bias you know, with no link to the study, is the most common reason for a low mark.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-bias-in-research--01-bias-versus-error.webp" width="900" height="632" alt="Two targets. Random error shows scattered results around the centre, so results are less precise. Bias shows results clustered consistently away from the centre. Bias can come from participants, the researcher or the study design." loading="lazy">
+  <figcaption>Random error is scatter; bias is a consistent push in one direction.</figcaption>
+</figure>
+
 ## Participant bias
 
 | Type | What happens | How to reduce it |
@@ -42,6 +47,11 @@ A Paper 3 answer must apply this to the study in front of you. A list of every b
 | Dominant respondent | in a focus group, one confident person steers the discussion and others follow | a trained moderator who invites quieter members; smaller groups; individual interviews as well |
 | Sensitivity bias | participants are reluctant to discuss a topic they find embarrassing or painful | rapport, a skilled interviewer, the right to skip questions, a private setting |
 | Placebo effect | expectations of a treatment produce a change in themselves | a placebo control group and single- or double-blind procedures |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-bias-in-research--02-participant-bias.webp" width="900" height="674" alt="Table of six participant biases with what happens and how to reduce each: demand characteristics, social desirability, acquiescence, dominant respondent, sensitivity bias and placebo effect." loading="lazy">
+  <figcaption>Participant biases and how to reduce them.</figcaption>
+</figure>
 
 ## Researcher bias
 
@@ -55,6 +65,11 @@ A Paper 3 answer must apply this to the study in front of you. A list of every b
 | Biased reporting | some findings are reported and others left out | reporting all themes, including those that contradict expectations; supporting themes with quotations |
 | Cultural bias | the researcher interprets behaviour through the norms of their own culture | an emic approach; involving researchers from the participants' culture; reflexivity |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-bias-in-research--03-researcher-bias.webp" width="900" height="773" alt="Table of seven researcher biases with what happens and how to reduce each: confirmation bias, expectancy effects, leading questions, question order, sampling bias, biased reporting and cultural bias." loading="lazy">
+  <figcaption>Researcher biases and how to reduce them.</figcaption>
+</figure>
+
 ## Reflexivity: the key qualitative tool
 
 **Reflexivity** is the researcher's deliberate reflection on how they themselves may influence the research. Two kinds are often distinguished:
@@ -63,6 +78,11 @@ A Paper 3 answer must apply this to the study in front of you. A list of every b
 - **Epistemological reflexivity**: how the design itself, such as the choice of method or the wording of questions, may have shaped the findings. Would a focus group have produced different themes from individual interviews?
 
 Reflexivity is often recorded in a research diary. It does not remove bias, but it makes possible bias visible so that others can judge the findings.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-bias-in-research--04-reflexivity.webp" width="900" height="577" alt="Two kinds of reflexivity: personal (the researcher's background and beliefs) and epistemological (how the design shaped the findings). Reflexivity is recorded in a research diary and makes possible bias visible without removing it." loading="lazy">
+  <figcaption>Reflexivity makes possible bias visible.</figcaption>
+</figure>
 
 ## Quantitative and qualitative contrasts
 
@@ -92,6 +112,11 @@ The study summary below is original, written for this guide.
 5. **Conclude** with a judgement: the most serious risk is researcher bias, because she alone analysed the data, so researcher triangulation and reflexivity are the most important steps.
 
 Answers in the top band (5 to 6 marks) discuss several relevant biases, apply each to the study with explicit reference to the source, propose a realistic strategy and comment on how far the strategy would work.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-bias-in-research--05-paper-3-example.webp" width="900" height="618" alt="Worked example linking details of a study of teachers' stress to risks of bias and strategies: staff room setting and social desirability, painful subject and sensitivity bias, former-teacher researcher and confirmation bias, online forum recruitment and sampling bias." loading="lazy">
+  <figcaption>Each study detail points to a risk and a strategy.</figcaption>
+</figure>
 
 ## Common mistakes
 

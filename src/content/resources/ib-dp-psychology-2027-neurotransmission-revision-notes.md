@@ -33,6 +33,11 @@ These notes condense **neurotransmission** from the biological approach (SL and 
 4. **Effect:** excitatory (more likely to fire) or inhibitory (less likely to fire).
 5. **Ending:** reuptake into the presynaptic neuron, or breakdown by enzymes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-neurotransmission--01-five-steps.webp" width="900" height="692" alt="Diagram of a synapse with five numbered steps: an action potential reaches the presynaptic terminal, vesicles release neurotransmitter into the synaptic cleft, molecules bind to receptors on the postsynaptic neuron, the neuron becomes more or less likely to fire, and the signal ends by reuptake or enzyme breakdown." loading="lazy">
+  <figcaption>Neurotransmission in five steps.</figcaption>
+</figure>
+
 ## Key definitions
 
 - **Neurotransmitter:** a chemical released by a neuron that crosses a synapse to affect another cell.
@@ -59,6 +64,11 @@ These notes condense **neurotransmission** from the biological approach (SL and 
 
 Do not write "the happiness chemical". Each system has many roles.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-neurotransmission--03-neurotransmitters-and-hormones.webp" width="900" height="637" alt="Comparison of neurotransmitters (released by neurons at synapses, crossing a gap of a few nanometres, lasting milliseconds) and hormones (released by glands into the blood, acting on distant targets over seconds to hours), with noradrenaline and the HPA axis as examples of overlap." loading="lazy">
+  <figcaption>Neurotransmitters and hormones differ in route and timing but overlap.</figcaption>
+</figure>
+
 ## How substances act
 
 | Action | Effect | Example |
@@ -68,6 +78,11 @@ Do not write "the happiness chemical". Each system has many roles.
 | Reuptake inhibitor | Keeps the transmitter in the cleft longer | SSRIs; cocaine (dopamine) |
 | Precursor | Raises production | L-DOPA to dopamine |
 | Enhancer of inhibition | Strengthens GABA's effect | Benzodiazepines |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-neurotransmission--02-drug-actions.webp" width="900" height="657" alt="Five types of drug action on neurotransmission with examples: agonist (nicotine), antagonist (some antipsychotic drugs), reuptake inhibitor (SSRIs, cocaine), precursor (L-DOPA) and enhancer of inhibition (benzodiazepines)." loading="lazy">
+  <figcaption>Each type of drug action changes a different part of the process.</figcaption>
+</figure>
 
 ## Improving health and wellness: three uses
 

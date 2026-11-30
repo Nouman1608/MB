@@ -41,6 +41,11 @@ These notes condense the learning and cognition context (SL and HL) of the IB Ps
 | Environmental influences | Influence of one or more factors on one process | Loftus and Palmer (1974) |
 | Improving a process | One or more strategies | Spaced practice, retrieval practice, mnemonics |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-learning-and-cognition--01-simple-to-complex.webp" width="900" height="622" alt="Four boxes ordered from simpler to most complex: conditioning, mental representations, social learning, and thinking and decision-making, with a strip noting attention, perception, memory and language as other processes." loading="lazy">
+  <figcaption>The context runs from simple conditioning to complex thinking.</figcaption>
+</figure>
+
 ## Key definitions
 
 - **Metacognition:** thinking about your own thinking.
@@ -78,12 +83,27 @@ These notes condense the learning and cognition context (SL and HL) of the IB Ps
 
 **Improving a process.** Spaced practice, retrieval practice, elaborative rehearsal, mnemonics, the cognitive interview. For each, state the evidence and whether it works outside the lab.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-learning-and-cognition--02-anchoring-bias.webp" width="900" height="567" alt="Tversky and Kahneman 1974: a wheel stopping at 10 led to a median estimate of about 25, and a wheel stopping at 65 led to a median of about 45, for the percentage of African countries in the United Nations." loading="lazy">
+  <figcaption>An irrelevant anchor shifted the estimates.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-learning-and-cognition--03-memory-models.webp" width="900" height="597" alt="The multi-store model (sensory, short-term and long-term memory linked by attention and rehearsal) beside the working memory model (central executive, phonological loop, visuospatial sketchpad and the episodic buffer added in 2000)." loading="lazy">
+  <figcaption>Multi-store and working memory models compared.</figcaption>
+</figure>
+
 ## The experiment practical
 
 - Type: true or quasi-experiment. Minimum sample for student-led work is five participants.
 - Examples in the guide (suggestions only): Loftus and Palmer (1974), Masuda and Nisbett (2001), Tversky and Kahneman (1974), music and memory (Mozart effect).
 - Know the independent and dependent variables, hypothesis, design (independent measures, repeated measures or matched pairs), controls, sampling technique, ethics and one limitation.
 - True experiment: random allocation. Quasi-experiment: groups already exist (such as two cultures), so causality is weaker.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-learning-and-cognition--04-loftus-palmer.webp" width="900" height="522" alt="Loftus and Palmer 1974: the verb smashed gave a mean speed estimate of about 41 mph against about 34 mph for hit, and 32 per cent of the smashed group reported broken glass against 14 per cent of the hit group." loading="lazy">
+  <figcaption>Question wording changed speed estimates and later recall.</figcaption>
+</figure>
 
 ## Concept links to prepare
 

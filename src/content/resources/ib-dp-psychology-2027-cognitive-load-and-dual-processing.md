@@ -45,12 +45,22 @@ Both theories start from the same fact: the mind has limited capacity for consci
 
 The design aim is to **reduce extraneous load**, **manage intrinsic load** (for example by splitting a task into steps) and **leave capacity for germane load**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-cognitive-load-and-dual-processing--01-three-loads.webp" width="900" height="598" alt="Table of the three kinds of cognitive load: intrinsic load (set by complexity and prior knowledge), extraneous load (caused by presentation) and germane load (effort building schemas), each with an example. Below, the design aim: reduce extraneous load, manage intrinsic load and leave capacity for germane load." loading="lazy">
+  <figcaption>Reduce extraneous load, manage intrinsic load, leave capacity for germane load.</figcaption>
+</figure>
+
 ### Key findings and effects
 
 - **Worked-example effect.** Sweller and Cooper (1985) reported that learners who studied worked algebra examples before practising performed better, with less time, than learners who solved all problems themselves. For novices, studying a solved example reduces the load of searching for a method and frees capacity to build a schema.
 - **Split-attention effect.** When learners must integrate two sources that are separated (such as a diagram and text), working memory is used to hold and link them. Chandler and Sweller (1991) found that learning improved when text was placed within the diagram. The fix is to integrate sources.
 - **Redundancy effect.** Repeating the same information in several forms (a diagram plus a spoken description plus the same text) wastes capacity.
 - **Expertise reversal effect.** Support that helps novices (such as worked examples) can become extraneous load for experts, who already hold the schema. Good teaching adjusts as expertise grows.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-cognitive-load-and-dual-processing--02-clt-effects.webp" width="900" height="686" alt="Four boxes describe the worked-example effect (Sweller and Cooper, 1985), the split-attention effect (Chandler and Sweller, 1991), the redundancy effect and the expertise reversal effect. A note lists three ways of measuring cognitive load: self-report effort ratings, a secondary task and physiological measures such as pupil dilation." loading="lazy">
+  <figcaption>Four effects from cognitive load theory, and how load is measured.</figcaption>
+</figure>
 
 ### Worked example (redesigning a lesson)
 
@@ -102,6 +112,11 @@ A tired driver at the end of a long shift sees a pedestrian step out and brakes 
 - **Limitations:** the two systems are descriptive labels, not separate brain systems; the model is hard to falsify because a result can be explained as System 1 or System 2 after the event; some tasks involve a blend; and findings come from lab tasks with Western student samples.
 - **Concepts:** bias (cognitive biases), perspective (cognitive model versus other approaches), causality (load experiments), change (nudges and debiasing strategies).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-cognitive-load-and-dual-processing--03-system-1-system-2.webp" width="900" height="602" alt="Table comparing System 1 (fast, automatic, mostly unconscious, based on habits and heuristics, efficient but prone to bias) with System 2 (slow, controlled, conscious, based on rules and analysis, able to check and correct but limited in capacity). A note summarises the bat and ball problem, anchoring and availability, and the Shiv and Fedorikhin study." loading="lazy">
+  <figcaption>System 1 is fast and efficient but prone to bias; System 2 is slow, effortful and limited.</figcaption>
+</figure>
+
 ## 3. Connecting the two theories
 
 | Link | Explanation |
@@ -112,6 +127,11 @@ A tired driver at the end of a long shift sees a pedestrian step out and brakes 
 | Both are cognitive models | They explain behaviour by internal information processing, which sociocultural and biological approaches may challenge |
 
 **Application to learning and health.** In learning, reduce extraneous load and give worked examples to novices. In health decisions, a stressed or distracted person is more likely to rely on habit, so making the healthy choice the default can help (a nudge).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-cognitive-load-and-dual-processing--04-connecting-the-theories.webp" width="900" height="628" alt="A flow from high load, to less working-memory capacity for System 2, to more System 1 errors. Beneath it, two boxes show how design can support System 2 by reducing extraneous load and how schemas make System 1 effective for experts. A note gives applications to learning and health." loading="lazy">
+  <figcaption>High load limits System 2 and increases System 1 errors; good design and schemas help.</figcaption>
+</figure>
 
 ## Using the theories in an exam answer
 
