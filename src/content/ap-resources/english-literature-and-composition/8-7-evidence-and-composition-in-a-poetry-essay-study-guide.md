@@ -139,7 +139,7 @@ William Blake's "London" (1794) appears in part in Topic 8.3 and is the poem for
 
 > I wander through each chartered street,  
 > Near where the chartered Thames does flow,  
-> A mark in every face I meet,  
+> And mark in every face I meet  
 > Marks of weakness, marks of woe.
 >
 > In every cry of every man,  
@@ -151,7 +151,7 @@ William Blake's "London" (1794) appears in part in Topic 8.3 and is the poem for
 
 A student claims that Blake's speaker sees the city as a place of confinement. Here is the student's paragraph.
 
-> Blake's speaker walks through London and says "I wander through each chartered street, / Near where the chartered Thames does flow, / A mark in every face I meet, / Marks of weakness, marks of woe. / In every cry of every man, / In every infant's cry of fear". This shows that London is a sad place. The poem is sad and the speaker feels sad.
+> Blake's speaker walks through London and says "I wander through each chartered street, / Near where the chartered Thames does flow, / And mark in every face I meet / Marks of weakness, marks of woe. / In every cry of every man, / In every infant's cry of fear". This shows that London is a sad place. The poem is sad and the speaker feels sad.
 
 **Audit.**
 

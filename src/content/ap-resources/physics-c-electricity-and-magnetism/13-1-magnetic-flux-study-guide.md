@@ -32,7 +32,7 @@ keyPoints:
   - "For a uniform field and a flat surface, Φ_B = B·A = BA cos θ, where θ is the angle between B and the area vector (the normal), not the surface."
   - "The sign of the flux comes from the dot product: positive when B has a component along A, negative when it points against A."
   - "When B changes across a surface, Φ_B = ∫B·dA: split the surface into strips or rings on which B is constant."
-  - "The net magnetic flux through any closed surface is zero, because magnetic field lines always form closed loops."
+  - "The net magnetic flux through any closed surface is zero, because magnetic field lines have no starting or ending points (there are no magnetic monopoles)."
 faqs:
   - question: "Is magnetic flux the same thing as magnetic field?"
     answer: "No. The field B is a vector at each point, measured in tesla. Flux is a scalar that adds up the perpendicular part of B over a whole surface, measured in webers (T·m²)."

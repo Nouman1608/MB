@@ -113,7 +113,7 @@ Think of tossing a coin. Ten tosses can easily give 7 heads (70%); a thousand to
 <figcaption>Figure 1. Computer model, not real data: each generation's alleles are a random sample of the previous generation's, with no selection, mutation or migration. Small populations drift far and can fix or lose the allele; large ones barely move.</figcaption>
 </figure>
 
-**Reading Figure 1.** All six populations start at 0.5 and experience no selection at all. Within 15 generations, two of the three small populations reached 1.0 (the allele is **fixed**: every copy is that allele) or 0 (the allele is **lost**). Once that happens, drift cannot bring the allele back; only mutation or gene flow can. The large populations stayed between 0.44 and 0.69. The direction of drift is random; which allele wins is a matter of chance.
+**Reading Figure 1.** All six populations start at 0.5 and experience no selection at all. Within 15 generations, two of the three small populations reached 1.0 (the allele is **fixed**: every copy is that allele) or 0 (the allele is **lost**). Once that happens, drift cannot bring the allele back; only mutation or gene flow can. The large populations stayed between 0.44 and 0.69 throughout and ended between 0.51 and 0.65. The direction of drift is random; which allele wins is a matter of chance.
 
 Consequences of drift:
 

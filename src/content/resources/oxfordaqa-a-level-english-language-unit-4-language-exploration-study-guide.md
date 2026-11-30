@@ -108,7 +108,7 @@ High-level work links evidence to ideas. For example, a study of workplace talk 
 
 ## Writing up or answering
 
-If you follow the investigation route, organise the report with a clear introduction that states the question and rationale, a section on method and data with ethical considerations, a main analysis organised by theme or feature, an evaluation and conclusion, and a list of sources and an appendix of data. If you follow the exam route, expect to compare or discuss language material and to write well-structured essays, so practise planning arguments and integrating examples and concepts quickly.
+If you follow the investigation route, organise the report with a clear introduction that states the question and rationale, a section on method and data with ethical considerations, a main analysis organised by theme or feature, an evaluation and conclusion, and a list of sources and an appendix of data. If you follow the exam route, expect to devise a research question on the data provided, analyse at least two of the texts or data sets and write a report under the headings Aim(s), Method, Analysis and Conclusion, so practise doing this quickly.
 
 In either case, write in a formal, precise style. Define terms, quote exact examples, keep paragraphs focused on one idea, and signpost your argument.
 

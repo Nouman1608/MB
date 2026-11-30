@@ -122,7 +122,7 @@ ROCE                  = (30,000 / 150,000) x 100 = 20%
 </figure>
 
 
-## 3.6 Efficiency ratio analysis (HL only)
+## 3.6 Debt/equity ratio analysis (HL only)
 
 Four ratios: **stock turnover** (how many times stock is sold and replaced in a period -- low
 turnover can mean overstocking or slow-moving goods), **debtor days** (how long, on average, credit
@@ -244,7 +244,7 @@ A high gearing ratio means a large proportion of a business's capital employed c
 Payback ignores profitability after the payback point, average rate of return ignores the timing of returns, and net present value (HL only) depends on a chosen discount rate that involves judgement.
 
 **Which Unit 3 topics are HL only in IB Business Management?**
-Efficiency ratio analysis (3.6), budgets (3.9), depreciation within final accounts, and net present value within investment appraisal are HL only.
+Debt/equity ratio analysis (3.6), budgets (3.9), depreciation within final accounts, and net present value within investment appraisal are HL only.
 
 ## Official syllabus
 

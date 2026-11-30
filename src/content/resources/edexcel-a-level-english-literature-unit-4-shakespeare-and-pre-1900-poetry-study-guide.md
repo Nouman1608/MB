@@ -120,7 +120,7 @@ Use a sequence for every poem: situation, form, language, movement and effect. T
 
 ### Comparison and wider reading
 
-If your question asks you to consider more than one poem, organise by point of comparison. Where the specification permits wider reading, briefly use a second poem or poet by the same writer to support a claim, but keep your focus on the one named in the question.
+If your question asks you to consider more than one poem, organise by point of comparison. Where the specification permits wider reading, briefly use a second poem by the same poet, or a poem by another poet from the same period, to support a claim, but keep your focus on the one named in the question.
 
 ## Planning and timing
 

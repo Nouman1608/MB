@@ -31,7 +31,7 @@ reviewedDate: 2026-11-08
 
 ## Methods that belong to the class
 
-So far you have called methods by name, from inside the same class that defines them. In Topic 1.9 you also called `Math.sqrt`-style methods in documentation. What is the difference between a call like `square(6)` and a call like `Math.sqrt(16)`?
+So far you have called methods by name, from inside the same class that defines them. In Topic 1.7 you also called `Math.sqrt`-style methods from their documentation. What is the difference between a call like `square(6)` and a call like `Math.sqrt(16)`?
 
 The answer is where the method **belongs**.
 

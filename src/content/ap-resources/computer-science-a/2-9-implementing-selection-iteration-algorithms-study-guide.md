@@ -315,7 +315,7 @@ public class CountDigit {
 
 ## Worked example 2: choosing the right start value
 
-**Question.** A student writes a loop to find the **smallest** of the first six values of `value(k)` above, but initialises `min` to 0. What does the program report, and what is the fault? Then give a reliable fix for values 3, 5, 6, 4, 9, 7.
+**Question.** A student writes a loop to find the **smallest** of the values 3, 5, 6, 4, 9, 7, but initialises `min` to 0. What does the program report, and what is the fault? Then give a reliable fix.
 
 **Solution.** With `min = 0` and the test `if (v < min)`, no value can ever replace 0 unless it is negative. For the list 3, 5, 6, 4, 9, 7 the program reports 0, which is not in the data. The fault is the **initial value**: it must be at least as large as every value that could occur, or be the first value itself.
 
@@ -369,7 +369,7 @@ The standard algorithms are the raw material of the free-response question on me
 - **"`n / 10` gives the last digit."** `n % 10` is the last digit; `n / 10` is what remains.
 - **"Changing the parameter changes the caller's variable."** The parameter is a copy of an `int`, so the caller's variable is unchanged.
 - **"Dividing by 0 is fine when the count is empty."** `(double) sum / 0` gives infinity or NaN, and `sum / 0` with ints throws an exception. Test for an empty data set first.
-- **"The loop to find divisors can stop at n."** For divisors of n, `d` must reach n itself (`d <= n`); for primality, `d < n` is enough because n always divides itself.
+- **"The loop to find divisors can stop before n (`d < n`)."** For divisors of n, `d` must reach n itself (`d <= n`); for primality, `d < n` is enough because n always divides itself.
 
 ## Where this leads
 

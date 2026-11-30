@@ -126,7 +126,7 @@ A fictional country has a population of 4.2 million living in an area of 14,000 
 
 A town has 12,000 people aged 0 to 14, 54,000 aged 15 to 64 and 9,000 aged 65 and over.
 
-1. Dependents = 12,000 + 9,000 = 21,000.
+1. Dependants = 12,000 + 9,000 = 21,000.
 2. Dependency ratio = 21,000 / 54,000 x 100 = 38.9, to one decimal place.
 
 This means about 39 dependants for every 100 people of working age. If the old-age group rises to 15,000 while the rest stay unchanged, the ratio becomes 27,000 / 54,000 x 100 = 50.

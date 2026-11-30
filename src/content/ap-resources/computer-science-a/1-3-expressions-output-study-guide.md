@@ -72,7 +72,7 @@ That raises a problem: how do you put a double quote **inside** a string, when a
 | `\\` | a single backslash | `"C:\\notes"` | C:\notes |
 | `\n` | a new line | `"A\nB"` | A, then B on the next line |
 
-Each escape sequence is written with **two** characters but counts as **one** character in the string. A lone backslash followed by anything else is a syntax error, and a string whose closing quote is missing is also a syntax error.
+Each escape sequence is written with **two** characters but counts as **one** character in the string. Java has a few other escape sequences, such as `\t` for a tab, but a backslash followed by a character that is not a valid escape (for example `\q`) is a syntax error, and a string whose closing quote is missing is also a syntax error.
 
 ## Arithmetic expressions
 

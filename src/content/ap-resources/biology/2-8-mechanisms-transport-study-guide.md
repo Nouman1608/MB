@@ -193,7 +193,7 @@ So the two ions leak in opposite directions. Na⁺ leaks in and K⁺ leaks out, 
 
 ## Common misconceptions
 
-- **"Active transport means moving against the gradient."** The defining feature is the direct use of metabolic energy by a membrane protein. Moving from low to high concentration is what it makes possible, not its definition.
+- **"Active transport means moving against the gradient."** The defining feature is that a membrane protein couples movement to an energy source: directly (primary) or through an ion gradient (secondary). Moving from low to high concentration is what it makes possible, not its definition.
 - **"Facilitated diffusion uses energy because it uses a protein."** Channels and carriers in facilitated diffusion are passive. Only pumps couple movement to ATP.
 - **"The pump swaps Na⁺ and K⁺ one for one."** It moves three Na⁺ out and two K⁺ in, so one net positive charge leaves per cycle.
 - **"ATP is pushed through the membrane with the ions."** ATP stays inside. It transfers a phosphate to the pump, and that changes the pump's shape.

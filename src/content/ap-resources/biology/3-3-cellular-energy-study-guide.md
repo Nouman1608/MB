@@ -26,7 +26,7 @@ next: "mb-ap-bio-3.3-practice"
 framework: { schoolYear: "2026-27", examSeries: "May 2027" }
 sources: ["ced-biology", "page-biology"]
 keyPoints:
-  - "Every living system needs a constant energy input. Energy coming in must be greater than energy lost, or order breaks down and the organism dies."
+  - "Every living system needs a constant energy input. Energy input must at least match the energy an organism uses and loses; a sustained shortfall uses up reserves, and then order breaks down and the organism dies."
   - "Life obeys thermodynamics: energy is converted, never created, and each conversion releases some heat, which raises the disorder of the surroundings."
   - "Cells couple energy-releasing reactions to energy-requiring ones, most often through ATP → ADP + Pᵢ."
   - "Energy pathways run in many small steps; the product of one step is the reactant of the next, so energy is released in controlled amounts."

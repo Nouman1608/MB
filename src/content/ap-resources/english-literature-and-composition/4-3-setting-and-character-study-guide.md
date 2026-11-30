@@ -120,7 +120,7 @@ In each case the four-step method still applies: detail, mood, character, meanin
 
 - **"Setting is just where the story happens."** Setting is chosen detail. If you cannot say what a detail does, look for the mood or the character link.
 - **"Mood words are enough."** "Gloomy" is a start; you need to point to the details that create the gloom and say what it adds to the interpretation.
-- **"Setting always matches the character's feelings."** Often it contrasts with them, as in Chopin's spring. A mismatch can be the point.
+- **"Setting always matches the character's feelings."** Often it contrasts with what the occasion seems to demand, as in Chopin's spring, which clashes with the expected mourning but matches Louise's hidden feelings. A mismatch can be the point.
 - **"Weather is always a symbol."** Weather can simply establish time and mood. Claim symbolism only when the text repeats or stresses the detail.
 - **"Setting and character are separate topics."** A character's choices about their surroundings (what they keep, hide or ignore) are characterisation.
 - **"Quoting lots of description proves the point."** Choose the two or three details that carry the mood or the character link and discuss them.

@@ -125,7 +125,7 @@ The table shows the fictional valda–kesta rate at the start of each month for 
 <line x1="70" y1="250" x2="610" y2="250" stroke="#1d2b44" stroke-width="2"/>
 <line x1="70" y1="40" x2="70" y2="250" stroke="#1d2b44" stroke-width="2"/>
 <g font-size="12" fill="#1d2b44" text-anchor="end">
-<text x="62" y="225">4.0</text><text x="62" y="197">4.2</text><text x="62" y="168">4.4</text><text x="62" y="140">4.6</text><text x="62" y="111">4.8</text><text x="62" y="83">5.0</text><text x="62" y="54">5.2</text>
+<text x="62" y="254">3.8</text><text x="62" y="225">4.0</text><text x="62" y="197">4.2</text><text x="62" y="168">4.4</text><text x="62" y="140">4.6</text><text x="62" y="111">4.8</text><text x="62" y="83">5.0</text><text x="62" y="54">5.2</text>
 </g>
 <g stroke="#1d2b44" stroke-width="1"><line x1="65" y1="221.4" x2="70" y2="221.4"/><line x1="65" y1="192.9" x2="70" y2="192.9"/><line x1="65" y1="164.3" x2="70" y2="164.3"/><line x1="65" y1="135.7" x2="70" y2="135.7"/><line x1="65" y1="107.1" x2="70" y2="107.1"/><line x1="65" y1="78.6" x2="70" y2="78.6"/><line x1="65" y1="50" x2="70" y2="50"/></g>
 <g font-size="13" fill="#1d2b44" text-anchor="middle">

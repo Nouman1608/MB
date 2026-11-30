@@ -155,7 +155,7 @@ The Scanner has a hidden cursor. Each `next` call returns the item after the cur
 
 ## Reading whole lines and cutting them up
 
-Many files hold records, one per line, with fields separated by a character such as a comma:
+Many files hold records, one per line, with fields separated by a character such as a comma, as in this file, `scores.csv`:
 
 ```
 Amira,72

@@ -162,13 +162,13 @@ Notice that the analogy comes first and the explicit claim follows. The familiar
 
 **Task.** Read this passage, written by Marlbridge. Explain what the second sentence does for the argument.
 
-> The cuts to the library will hurt every part of the town. Last winter, between two and four on weekday afternoons, the reading room held eleven pensioners, six job-seekers and a student revising for her driving theory test, all within sight of the radiator. Take that room away and you take away not a service but a place where these seventeen people were, for a few hours, not alone and not cold.
+> The cuts to the library will hurt every part of the town. Last winter, between two and four on weekday afternoons, the reading room held eleven pensioners, six job-seekers and a student revising for her driving theory test, all within sight of the radiator. Take that room away and you take away not a service but a place where these eighteen people were, for a few hours, not alone and not cold.
 
 **Solution.**
 
 1. **Exemplifies.** The sentence gives a specific, representative case of who the library serves: pensioners, job-seekers and a student.
 2. **Illustrates and sets a mood.** "Within sight of the radiator" is a small detail that makes the cold and warmth physical. The reader sees the room.
-3. **Appeals to emotion and values.** The count of seventeen people and the phrase "not alone and not cold" evoke the values of care and community.
+3. **Appeals to emotion and values.** The count of eighteen people and the phrase "not alone and not cold" evoke the values of care and community.
 4. **Supports the claim's scope.** The mix of people (pensioners, job-seekers, a student) supports "every part of the town" by showing variety.
 
 **Check.** A weaker answer would say "it gives an example". A stronger answer names several jobs and links each to the claim and the audience. Note that the example is specific and counted, which also builds credibility: it sounds like someone who was there.
