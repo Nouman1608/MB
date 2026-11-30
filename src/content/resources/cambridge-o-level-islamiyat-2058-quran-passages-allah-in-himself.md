@@ -75,7 +75,7 @@ The syllabus (Paper 1, Question 1) says three passages are set from Appendix 1 a
 
 **Key Arabic terms to learn (transliteration):** aya (sign; plural ayat), sujud (prostration/worship), shams, qamar.
 
-**Arabic (copied from the site's existing Paper 1 practice page, which records it as Tanzil text checked against the syllabus appendix; not re-checked here):**
+**Arabic:**
 
 > وَمِنْ آيَاتِهِ اللَّيْلُ وَالنَّهَارُ وَالشَّمْسُ وَالْقَمَرُ لَا تَسْجُدُوا لِلشَّمْسِ وَلَا لِلْقَمَرِ وَاسْجُدُوا لِلَّهِ الَّذِي خَلَقَهُنَّ إِن كُنتُمْ إِيَّاهُ تَعْبُدُونَ
 

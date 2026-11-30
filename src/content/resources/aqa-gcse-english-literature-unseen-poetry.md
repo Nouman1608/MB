@@ -28,7 +28,7 @@ reviewNote: "2026-11-08 recheck: description rewritten to 140-160 characters nam
 ---
 
 This guide covers **Section C: Unseen Poetry**, part of Paper 2 (Modern Texts and Poetry) in AQA GCSE
-English Literature (8702). It is distinct from the site's existing guide to
+English Literature (8702). It is distinct from our guide to
 [Modern Texts and Poetry](/resources/aqa-gcse-english-literature-paper-2/), which focuses on Section A
 (the studied modern prose or drama text) and Section B (the studied poetry anthology cluster) -- this
 guide focuses specifically on Section C, where poems have never been seen before the exam.
