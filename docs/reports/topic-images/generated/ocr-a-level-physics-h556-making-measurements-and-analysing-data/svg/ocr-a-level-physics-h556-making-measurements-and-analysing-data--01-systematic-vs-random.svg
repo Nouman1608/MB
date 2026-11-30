@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 652" width="900" height="652" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="652" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Systematic and random errors on a graph</text>
+
+<line x1="70" y1="380" x2="410" y2="380" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="70" y1="380" x2="70" y2="180" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="406" y="420" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">x</text><text x="56" y="168" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">y</text>
+<line x1="70" y1="380" x2="370" y2="190" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="400" y="340" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">dashed: true relationship</text>
+<line x1="70" y1="336" x2="370" y2="146" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<circle cx="120" cy="304.335" r="7" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="170" cy="272.67" r="7" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="220" cy="241.005" r="7" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="270" cy="209.34" r="7" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="320" cy="177.675" r="7" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="110" y1="380" x2="110" y2="336" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="122" y="362" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">intercept</text>
+<text x="230" y="124" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">Systematic error</text>
+<line x1="490" y1="380" x2="830" y2="380" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="490" y1="380" x2="490" y2="180" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="826" y="420" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">x</text><text x="476" y="168" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">y</text>
+<line x1="490" y1="380" x2="790" y2="190" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="820" y="340" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">dashed: true relationship</text>
+<circle cx="540" cy="330.335" r="7" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="590" cy="336.67" r="7" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="640" cy="271.005" r="7" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="690" cy="269.34000000000003" r="7" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="740" cy="199.675" r="7" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="650" y="124" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">Random error</text>
+<rect x="60" y="460" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="496" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Systematic: every reading shifts the same way, so the line gains an intercept.</text><text x="80" y="526" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Random: readings scatter either side of the true value, so points scatter about the line.</text><text x="80" y="556" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Repeating and averaging reduces random error but does nothing for a systematic one.</text><text x="80" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A zero error is systematic: correct every reading, taking account of its sign.</text>
+</svg>

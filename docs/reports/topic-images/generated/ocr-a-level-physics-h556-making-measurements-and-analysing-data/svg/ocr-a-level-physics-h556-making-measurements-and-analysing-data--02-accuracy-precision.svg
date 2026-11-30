@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 612" width="900" height="612" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="612" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Accuracy and precision</text>
+
+<circle cx="135" cy="235" r="78" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="135" cy="235" r="51.480000000000004" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="135" cy="235" r="25.740000000000002" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="127" cy="229" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="141" cy="226" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="132" cy="243" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="144" cy="240" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="135" cy="234" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="135" y="349" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">precise and</text>
+<text x="135" y="371" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">accurate</text>
+<circle cx="345" cy="235" r="78" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="345" cy="235" r="51.480000000000004" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="345" cy="235" r="25.740000000000002" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="379" cy="205" r="7" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="389" cy="201" r="7" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="383" cy="213" r="7" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="393" cy="209" r="7" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="385" cy="206" r="7" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="345" y="349" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">precise but</text>
+<text x="345" y="371" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">inaccurate</text>
+<circle cx="555" cy="235" r="78" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="555" cy="235" r="51.480000000000004" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="555" cy="235" r="25.740000000000002" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="507" cy="205" r="7" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="597" cy="199" r="7" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="521" cy="273" r="7" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="605" cy="263" r="7" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="559" cy="237" r="7" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="555" y="349" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">accurate on average,</text>
+<text x="555" y="371" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">not precise</text>
+<circle cx="765" cy="235" r="78" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="765" cy="235" r="51.480000000000004" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="765" cy="235" r="25.740000000000002" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="813" cy="193" r="7" fill="#8a6d0d" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="753" cy="185" r="7" fill="#8a6d0d" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="823" cy="249" r="7" fill="#8a6d0d" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="785" cy="283" r="7" fill="#8a6d0d" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="725" cy="265" r="7" fill="#8a6d0d" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="765" y="349" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">neither precise</text>
+<text x="765" y="371" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">nor accurate</text>
+<text x="450" y="108" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle" font-style="italic">The centre of each target is the true value; each dot is one reading</text>
+<rect x="60" y="420" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="456" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Accuracy: how close a measurement is to the true value. Systematic errors reduce it.</text><text x="80" y="486" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Precision: how closely repeated measurements agree. Random errors reduce it.</text><text x="80" y="516" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Resolution is different: the smallest change an instrument can show, such as 0.01 mm.</text><text x="80" y="546" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Do not use "precise" to mean "has many decimal places".</text>
+</svg>

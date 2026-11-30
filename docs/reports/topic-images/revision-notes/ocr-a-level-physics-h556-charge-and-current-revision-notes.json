@@ -1,0 +1,21 @@
+{
+  "page": "ocr-a-level-physics-h556-charge-and-current-revision-notes",
+  "placements": [
+    {
+      "src": "https://img.marlbridge.com/ocr-a-level-physics-h556-charge-and-current--01-charge-from-it-graph.webp",
+      "after": "## Definitions"
+    },
+    {
+      "src": "https://img.marlbridge.com/ocr-a-level-physics-h556-charge-and-current--02-charge-carriers.webp",
+      "after": "## Carriers"
+    },
+    {
+      "src": "https://img.marlbridge.com/ocr-a-level-physics-h556-charge-and-current--03-kirchhoff-junctions.webp",
+      "after": "## Kirchhoff's first law in steps"
+    },
+    {
+      "src": "https://img.marlbridge.com/ocr-a-level-physics-h556-charge-and-current--04-drift-velocity-anev.webp",
+      "after": "## Drift velocity in steps"
+    }
+  ]
+}
