@@ -62,6 +62,11 @@ understand and question the conditions of their lives, developing **critical con
 than simply teaching them to repeat words. For Freire, literacy is political: it can either keep
 people passive or help them change their situation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-global-education--01-literacy-rates.webp" width="900" height="710" alt="The UNESCO definition of literacy, and the adult literacy rate as the percentage of people aged 15 and over who are literate. Global patterns: close to universal in many high-income countries and lowest in parts of sub-Saharan Africa and South Asia; within countries lower in rural areas, among older people and poorer groups, with women the majority of adults lacking basic literacy. Four checks when comparing countries: age group, gender gap, change over time and how literacy was measured." loading="lazy">
+  <figcaption>What literacy means and what to check when comparing countries.</figcaption>
+</figure>
+
 ## Differences in educational provision
 
 **Provision** means what education is available and on what terms. It varies in:
@@ -96,6 +101,11 @@ Poverty affects education at the level of the **family**, the **school** and the
 These effects connect to the **material** explanations of attainment in 3.1.2.4, now applied between
 countries rather than within one.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-global-education--02-poverty-three-levels.webp" width="900" height="615" alt="Poverty affects education at three levels. Family: children may work, fees and books are unaffordable, hunger and illness reduce attendance, and there is no quiet space for homework. School: large classes, few trained teachers, textbook shortages and poor buildings. Country: low tax revenue or high debt means less spending, and conflict and displacement close schools." loading="lazy">
+  <figcaption>Poverty affects the family, the school and the country.</figcaption>
+</figure>
+
 ## Gender and other inequalities in access
 
 **Gender.** In some societies girls have less access to education than boys. Reasons include:
@@ -123,6 +133,11 @@ help to explain how gender expectations shape access and choices.
 These inequalities **intersect**: a girl with a disability in a poor rural area faces several barriers
 at once.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-global-education--03-gender-and-other-inequalities.webp" width="900" height="584" alt="Two lists. Gender: reasons some girls have less access include domestic work, early marriage, families prioritising sons, safety concerns, lack of separate toilets and restrictive laws. Other inequalities: disability, rural location, ethnicity, caste and language, refugees and conflict, and social class. These intersect, so a girl with a disability in a poor rural area faces several barriers at once." loading="lazy">
+  <figcaption>Gender and other inequalities intersect.</figcaption>
+</figure>
+
 ## Inequalities in access to digital education
 
 The **digital divide** is the gap between those who have access to digital technology and the skills
@@ -137,6 +152,11 @@ During the **COVID-19** school closures of 2020, many schools moved to online le
 devices and internet at home could continue; many without them could not, widening existing gaps both
 within and between countries. Online learning (3.1.2.1) can widen access, but only where the digital
 divide has been addressed.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-global-education--04-digital-divide.webp" width="900" height="649" alt="The digital divide in education involves four things: devices, connection, electricity, and skills and support. During the COVID-19 school closures of 2020, children with devices and internet at home could continue learning while many without could not, widening gaps within and between countries." loading="lazy">
+  <figcaption>The digital divide: devices, connection, electricity and skills.</figcaption>
+</figure>
 
 ## Worked example 1: a short-answer question
 

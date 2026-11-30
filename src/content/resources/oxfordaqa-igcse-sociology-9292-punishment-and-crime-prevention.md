@@ -46,6 +46,11 @@ Societies punish offenders for several reasons, which often overlap or conflict.
 Exam questions may ask you to identify an aim from an example, or to explain why aims conflict. For
 instance, a short prison sentence may satisfy retribution but do little for rehabilitation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-punishment-and-crime-prevention--01-aims-of-punishment.webp" width="900" height="596" alt="Six aims of punishment with examples. Retribution: a long sentence for a serious violent offence. Deterrence: publicised heavy fines. Rehabilitation: education, training or drug treatment in prison. Incapacitation: imprisonment or driving bans. Reparation: compensation or unpaid community work. Denunciation: a court formally condemning the offence in sentencing." loading="lazy">
+  <figcaption>Six aims of punishment, each with an example.</figcaption>
+</figure>
+
 ## Types of punishment
 
 Punishments vary between societies and over time:
@@ -90,6 +95,11 @@ sentence may become a master status that makes reoffending more likely.
 criticised justice systems for treating domestic abuse less seriously than violence in public, which
 leaves many women without protection.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-punishment-and-crime-prevention--02-foucault-panopticon.webp" width="900" height="612" alt="A circle of cells around a central tower, Bentham's panopticon, where inmates can always be watched without knowing when. Foucault argued punishment moved from public physical spectacles such as executions to discipline, controlling the mind through constant observation, so that people who might be watched at any time begin to watch themselves." loading="lazy">
+  <figcaption>Foucault: the panopticon as a model of discipline through observation.</figcaption>
+</figure>
+
 ## Crime prevention: types of policing
 
 | Type | Main idea | Points for evaluation |
@@ -99,6 +109,11 @@ leaves many women without protection.
 | **Zero-tolerance policing** | Strict enforcement against even minor offences, often linked to the "broken windows" idea of Wilson and Kelling (1982) that visible disorder encourages more serious crime | May reduce disorder, but can damage relations with communities that feel targeted |
 | **Intelligence-led and predictive policing** | Using data to target places and people judged at risk | Efficient use of resources, but data may reproduce existing biases |
 | **Situational crime prevention** | Reducing opportunities for crime through design: locks, lighting, CCTV (associated with Ronald Clarke) | Can work locally, but crime may be **displaced** to other places or times |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-punishment-and-crime-prevention--03-types-of-policing.webp" width="900" height="751" alt="Five types of policing with their main idea and a point for evaluation: policing by consent, community policing, zero-tolerance policing, intelligence-led and predictive policing, and situational crime prevention." loading="lazy">
+  <figcaption>Five types of policing and a point of evaluation for each.</figcaption>
+</figure>
 
 ## Surveillance
 
@@ -117,6 +132,11 @@ Sociological debates about surveillance include:
 - **Displacement:** does visible surveillance simply move crime elsewhere?
 - **Privacy and power:** who watches, who is watched, and who controls the data?
 - **Inequality:** some groups and areas are watched more closely than others.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-punishment-and-crime-prevention--04-surveillance-debates.webp" width="900" height="611" alt="Surveillance includes CCTV, number-plate recognition, facial recognition, monitoring of online activity and data from phones, cards and apps. Zuboff argued technology companies collect data to predict and influence behaviour for profit. Four debates: effectiveness, displacement, privacy and power, and inequality." loading="lazy">
+  <figcaption>Forms of surveillance, Zuboff's argument and four debates.</figcaption>
+</figure>
 
 ## Worked example 1: a short-answer question
 

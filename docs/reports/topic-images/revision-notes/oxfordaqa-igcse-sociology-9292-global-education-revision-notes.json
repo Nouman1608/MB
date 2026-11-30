@@ -1,0 +1,21 @@
+{
+  "page": "oxfordaqa-igcse-sociology-9292-global-education-revision-notes",
+  "placements": [
+    {
+      "src": "https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-global-education--01-literacy-rates.webp",
+      "after": "## Literacy in five points"
+    },
+    {
+      "src": "https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-global-education--02-poverty-three-levels.webp",
+      "after": "## Effects of poverty"
+    },
+    {
+      "src": "https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-global-education--03-gender-and-other-inequalities.webp",
+      "after": "## Gender and other inequalities"
+    },
+    {
+      "src": "https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-global-education--04-digital-divide.webp",
+      "after": "## Digital education"
+    }
+  ]
+}

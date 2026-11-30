@@ -66,6 +66,11 @@ violence, much of it hidden from official statistics. Men are more often victims
 public and by strangers, and most victims of homicide worldwide are men, while women who are killed
 are far more likely to be killed by a partner or family member.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-patterns-of-offending-and-victimisation--01-gender-patterns.webp" width="900" height="738" alt="Gender patterns. Offending: men are the large majority of recorded offenders and prisoners; women offend less and more often commit property offences. Victimisation: women are far more likely to suffer domestic abuse and sexual violence; men more often suffer public violence by strangers. Explanations: Connell on hegemonic masculinity, Heidensohn on the social control of women, Pollak on the chivalry thesis with the double deviance criticism, and Adler on the disputed liberation thesis." loading="lazy">
+  <figcaption>Gender: the offending and victimisation patterns, and four named explanations.</figcaption>
+</figure>
+
 ## Social class
 
 **Offending pattern.** Working-class people, especially young men from poorer areas, are
@@ -90,6 +95,11 @@ classes, such as white-collar and corporate crime, are under-recorded.
 **Victimisation pattern.** People in poorer areas are more likely to be victims of burglary and
 violence, while having fewer resources to protect themselves.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-patterns-of-offending-and-victimisation--02-social-class-explanations.webp" width="900" height="693" alt="Social class and offending. Working-class people are over-represented in official statistics for street and property crime, while white-collar and corporate crime are under-recorded. Explanations: Merton on strain and innovation, Albert Cohen on status frustration and subcultures, Hirschi on social bonds, the Marxist view of selective policing, and Cicourel on labelling." loading="lazy">
+  <figcaption>Social class: five explanations of the pattern in official statistics.</figcaption>
+</figure>
+
 ## Age
 
 **Offending pattern.** Recorded offending is highest among people in their late teens and early
@@ -107,6 +117,11 @@ twenties, then declines with age. This is often called the **age-crime curve**.
 **Victimisation pattern.** Young people are also more likely to be victims of violent crime. Older
 people are less often victims of most crimes, but may be targeted by fraud and scams, and may report
 greater fear of crime than their risk suggests.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-patterns-of-offending-and-victimisation--03-age-crime-curve.webp" width="900" height="640" alt="An illustrative curve, not real data, of recorded offending by age: it rises to a peak in the late teens and early twenties then falls with age. Three explanations: peer groups and status, less to lose as commitments grow, and visibility and policing, including moral panics focused on youth." loading="lazy">
+  <figcaption>The age-crime curve: highest in the late teens and early twenties (illustrative shape).</figcaption>
+</figure>
 
 ## Ethnicity
 
@@ -131,6 +146,11 @@ be stopped and searched, and minority ethnic groups are over-represented in pris
 
 **Victimisation pattern.** Minority ethnic groups are more likely to experience racially motivated
 crime and harassment, which may be under-reported where trust in the police is low.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-patterns-of-offending-and-victimisation--04-ethnicity-explanations.webp" width="900" height="676" alt="Over-representation of some minority ethnic groups in stop and search, arrests and prison is explained by institutional racism (the Macpherson Report 1999), stereotyping and moral panics (Hall and colleagues 1978, Gilroy), socio-economic disadvantage and marginalisation." loading="lazy">
+  <figcaption>Ethnicity: the criminal justice pattern and four explanations.</figcaption>
+</figure>
 
 ## Worked example 1: a short-answer question
 
