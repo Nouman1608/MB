@@ -65,6 +65,11 @@ Read the [Criterion C study guide](/resources/ib-myp-sciences-criterion-c-proces
 - Accurate points, and a best-fit line or smooth curve.
 - Anomalies marked and explained.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-c-processing-and-evaluating--02-time-and-rate-graphs.webp" width="900" height="662" alt="Two line graphs against water temperature from 10 to 50 degrees Celsius. Mean dissolving time falls from 146 seconds to 27 seconds as a curve that is steep at first and then flattens. Rate rises from 6.85 to 37.0 times 10 to the minus 3 per second as a curve that gets steeper." loading="lazy">
+  <figcaption>The same results as a falling time curve and a rising rate curve.</figcaption>
+</figure>
+
 ## Calculations
 
 - **Mean** = sum of usable values ÷ number of values. Example: 142, 150, 146 gives (142 + 150 + 146) ÷ 3 = 146.
@@ -82,6 +87,11 @@ Read the [Criterion C study guide](/resources/ib-myp-sciences-criterion-c-proces
 4. Suggest a cause (for example a late stopwatch start).
 5. If time allows, repeat that measurement.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-c-processing-and-evaluating--01-results-table-anomaly.webp" width="900" height="616" alt="Results table of dissolving times for five water temperatures with three trials each, mean time and rate. At 40 degrees Celsius the third trial of 66 seconds is highlighted as an anomaly and excluded, giving a mean of 40.5 seconds. Means are 146, 95, 61, 40.5 and 27 seconds, and rates are 6.85, 10.5, 16.4, 24.7 and 37.0 times 10 to the minus 3 per second." loading="lazy">
+  <figcaption>Mark the anomaly, exclude it from the mean, then convert means to rates.</figcaption>
+</figure>
+
 ## Interpreting results: pattern, numbers, science
 
 1. **Pattern**: say what happens to the dependent variable as the independent variable changes.
@@ -89,6 +99,11 @@ Read the [Criterion C study guide](/resources/ib-myp-sciences-criterion-c-proces
 3. **Science**: explain with a scientific idea (particle collisions, energy transfer, enzyme shape, forces).
 
 A good sentence: "As the temperature rose from 10 °C to 50 °C, the mean time fell from 146 s to 27 s because the particles had more kinetic energy and collided more often."
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-c-processing-and-evaluating--03-pattern-numbers-science.webp" width="900" height="586" alt="Three cards for interpreting results. Pattern: mean time fell from 146 to 27 seconds as temperature rose from 10 to 50 degrees Celsius. Numbers: drops of 85 and 34 seconds, and a rate about 5.4 times larger. Science: particles have more kinetic energy, so they hit the tablet more often and with more energy." loading="lazy">
+  <figcaption>Interpretation has three parts: pattern, numbers, scientific explanation.</figcaption>
+</figure>
 
 ## Evaluating the hypothesis
 
