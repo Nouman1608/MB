@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 752" width="900" height="752" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="752" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Sampling variability is not bias</text>
+
+<text x="60" y="128" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Random sample, n = 50</text>
+<text x="60" y="152" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">estimates scatter by chance: 7.40, 8.10</text>
+<line x1="60" y1="210" x2="840" y2="210" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="395" cy="210" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="505" cy="192" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="430" cy="210" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="540" cy="192" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="380" cy="210" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="480" cy="192" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="450" y1="170" x2="450" y2="234" stroke="#1e2a44" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="840" y="262" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="end">Variability: a larger sample would scatter less</text>
+<text x="60" y="278" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Random sample, n = 500</text>
+<text x="60" y="302" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">estimates sit close to the true mean</text>
+<line x1="60" y1="360" x2="840" y2="360" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="435" cy="360" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="462" cy="342" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="448" cy="360" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="470" cy="342" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="442" cy="360" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="455" cy="342" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="450" y1="320" x2="450" y2="384" stroke="#1e2a44" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="840" y="412" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="end">Variability falls as the sample grows</text>
+<text x="60" y="428" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Biased method: lunchtime only, n = 500</text>
+<text x="60" y="452" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">tight, but consistently too high</text>
+<line x1="60" y1="510" x2="840" y2="510" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="598" cy="510" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="612" cy="492" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="604" cy="510" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="620" cy="492" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="596" cy="510" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="608" cy="492" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="450" y1="470" x2="450" y2="534" stroke="#1e2a44" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="840" y="562" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">Bias: a larger sample does not help</text>
+<text x="450" y="126" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">true population mean (dashed)</text>
+<text x="450" y="588" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle" font-style="italic">estimated mean spend per customer</text>
+<rect x="60" y="620" width="780" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="656" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Variability is chance: each random sample holds different members; use a larger sample.</text><text x="80" y="686" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Bias is a method that systematically favours some members. The cure is to change the method.</text>
+</svg>
