@@ -60,6 +60,11 @@ The specification is careful on two points. **Equilibrium income need not be ful
 could settle at 1,600 with many workers unemployed. And **nominal income** can rise because prices rise, so **real
 national income** is the indicator of economic performance.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-how-the-macroeconomy-works--01-injections-and-withdrawals.webp" width="900" height="682" alt="Line chart for Country C with national income in billion on the horizontal axis. Injections are a flat line at 400. Withdrawals rise from 250 at income of 1,000 to 450 at income of 1,800, crossing injections at 400 at income of 1,600, the equilibrium. A dashed line shows injections rising to 450, with a new equilibrium at income of 1,800." loading="lazy">
+  <figcaption>Equilibrium income is where injections equal withdrawals.</figcaption>
+</figure>
+
 ## The multiplier from the marginal propensity to consume
 
 The **marginal propensity to consume (MPC)** is the fraction of an extra unit of income that is spent on
@@ -87,6 +92,11 @@ effect.
 spending raises prices rather than real output; extra government borrowing may raise interest rates and reduce
 private investment; and a fall in confidence can lower the MPC. The multiplier works **in reverse** too: a
 fall of 10 billion in exports with k = 5 cuts national income by 50 billion.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-how-the-macroeconomy-works--02-multiplier-rounds.webp" width="900" height="667" alt="Bar chart of the multiplier rounds for Country C with an MPC of 0.8. An injection of 20 billion is followed by spending of 16, 12.8 and 10.24 billion in successive rounds, and so on. The rounds sum to a total change in national income of 100 billion, since k is 5." loading="lazy">
+  <figcaption>Each round of spending is 0.8 of the last, so 20 billion becomes 100 billion.</figcaption>
+</figure>
 
 ## The determinants of aggregate demand
 
@@ -139,6 +149,11 @@ effects depending on where the economy is:
 Which view you apply is an evaluation point: if an extract describes high unemployment and idle factories, the
 Keynesian horizontal range supports a strong output response to higher AD.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-how-the-macroeconomy-works--03-keynesian-as.webp" width="900" height="767" alt="The Keynesian aggregate supply curve with price level on the vertical axis and real national output on the horizontal axis. It is horizontal where there is large spare capacity, rising as bottlenecks appear and vertical at full capacity. A rise in AD raises output with little price effect in the horizontal range, both output and prices in the rising range and only the price level in the vertical range." loading="lazy">
+  <figcaption>The effect of a rise in AD depends on which range of AS the economy is in.</figcaption>
+</figure>
+
 ## Demand-side and supply-side shocks
 
 **Demand-side shock (invented).** A recession in Country C's main trading partners cuts exports by 15 billion. AD
@@ -152,6 +167,11 @@ worsens unemployment.
 
 The specification asks you to understand "how global economic events can affect the domestic economy": both
 examples start abroad and reach the domestic economy through trade and costs.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-how-the-macroeconomy-works--04-demand-and-supply-shocks.webp" width="900" height="637" alt="Two aggregate demand and supply diagrams. In the demand-side shock, AD shifts left, so the price level and real output both fall. In the supply-side shock, SRAS shifts left, so the price level rises and real output falls, a combination called stagflation." loading="lazy">
+  <figcaption>A fall in AD lowers output and prices; a fall in SRAS lowers output but raises prices.</figcaption>
+</figure>
 
 ## Common errors
 

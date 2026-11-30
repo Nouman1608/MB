@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 697" width="900" height="697" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="697" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Country P: the output gap</text>
+
+<line x1="120" y1="450" x2="120" y2="130" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="110" y="118" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Real GDP (billion)</text>
+<line x1="120" y1="311.53846153846155" x2="590" y2="311.53846153846155" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="130" y="301.53846153846155" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Potential output: 2,000</text>
+<rect x="230" y="311.53846153846155" width="70" height="92.30769230769232" rx="0" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<circle cx="265" cy="403.84615384615387" r="10" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="265" y="437.84615384615387" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Actual 1,960</text>
+<text x="265" y="339.53846153846155" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">−40</text>
+<rect x="430" y="196.1538461538462" width="70" height="115.38461538461536" rx="0" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="465" cy="196.1538461538462" r="10" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="465" y="178.1538461538462" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Actual 2,050</text>
+<text x="465" y="299.53846153846155" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">+50</text>
+<text x="265" y="488" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">−2.0%</text>
+<text x="265" y="510" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">negative output gap</text>
+<text x="465" y="488" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">+2.5%</text>
+<text x="465" y="510" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">positive output gap</text>
+<rect x="625" y="150" width="235" height="250" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="641" y="182" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Output gap =</text>
+<text x="641" y="204" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">(actual − potential)</text>
+<text x="641" y="226" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">÷ potential × 100</text>
+<text x="641" y="266" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Potential output cannot</text>
+<text x="641" y="286" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">be observed directly. It</text>
+<text x="641" y="306" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">is estimated, so a</text>
+<text x="641" y="326" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">measured gap is uncertain</text>
+<text x="641" y="346" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">and often revised.</text>
+<rect x="50" y="535" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="571" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Actual 1,960: −40 ÷ 2,000 = −2.0%, real GDP below productive potential.</text><text x="70" y="601" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Actual 2,050: +50 ÷ 2,000 = +2.5%, real GDP above potential.</text><text x="70" y="631" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A negative output gap is not negative growth: real GDP can grow while still below potential.</text>
+</svg>

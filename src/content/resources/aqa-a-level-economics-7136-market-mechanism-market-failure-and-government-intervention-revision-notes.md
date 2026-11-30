@@ -43,6 +43,11 @@ All figures are invented.
 - Extending markets into new areas can change the activity itself (the specification's example: a market
   for blood alters the motives for giving).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-market-mechanism-market-failure-and-government-intervention--01-prices.webp" width="900" height="692" alt="Flow diagram. A drought cuts avocado supply, so the price rises. Three boxes show the functions of prices: rationing, where shoppers buy fewer; signalling, where the price rise tells producers and consumers about scarcity; and incentive, where growers in other regions plant more because it is profitable." loading="lazy">
+  <figcaption>The three functions of prices, shown with the avocado drought example.</figcaption>
+</figure>
+
 ## Market failure (3.1.8.2)
 
 - **Definition:** a market leads to a misallocation of resources.
@@ -76,6 +81,11 @@ All figures are invented.
 - Absence of **property rights** is a root cause: nobody can charge for the harm or benefit.
 - Technology can change goods: broadcasting became excludable through encryption and subscriptions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-market-mechanism-market-failure-and-government-intervention--02-cement.webp" width="900" height="682" alt="Diagram of a negative production externality in the invented cement market. Demand is P = 100 minus Q, marginal private cost is P = 20 plus Q and marginal social cost is P = 40 plus Q. The market produces Q = 40 at P = 60 but the social optimum is Q = 30 at P = 70. The small triangle between them is the welfare loss of 100." loading="lazy">
+  <figcaption>The market over-produces cement by 10 units, a welfare loss of 100.</figcaption>
+</figure>
+
 ## Market imperfections (3.1.8.6)
 
 - **Imperfect or asymmetric information:** buyers misjudge quality or long-term effects.
@@ -95,6 +105,11 @@ All figures are invented.
 | Property rights | Shared resources | Hard to define for air or oceans |
 | Pollution permits | Emissions | Setting the cap; volatile permit prices |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-market-mechanism-market-failure-and-government-intervention--03-max-rent.webp" width="900" height="677" alt="Supply and demand diagram for the invented rental market. Equilibrium is a rent of 20 and 300 homes. A maximum rent of 15 below equilibrium leaves quantity demanded at 350 and quantity supplied at 200, a shortage of 150 homes." loading="lazy">
+  <figcaption>A maximum price below equilibrium creates a shortage of 150 homes.</figcaption>
+</figure>
+
 ## Competition and ownership (3.1.8.7–3.1.8.8)
 
 - **Competition policy:** prevents abuse of market power, for example through scrutiny of mergers and
@@ -111,6 +126,11 @@ All figures are invented.
   **administrative costs**.
 - Interventions can **create distortions** and have **unintended consequences**.
 - So market failure alone does not prove that intervention will raise welfare.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-market-mechanism-market-failure-and-government-intervention--04-failure.webp" width="900" height="712" alt="Four boxes applying the sources of government failure to the cement tax: inadequate information about the true external cost, conflicting objectives such as cheap housebuilding, administrative costs of measuring emissions and collecting the tax, and unintended consequences such as production moving to a country with weaker rules." loading="lazy">
+  <figcaption>Each source of government failure applied to the cement tax.</figcaption>
+</figure>
 
 ## Worked reminders (invented)
 

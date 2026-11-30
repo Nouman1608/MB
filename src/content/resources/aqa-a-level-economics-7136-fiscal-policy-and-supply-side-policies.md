@@ -66,6 +66,11 @@ Pound for pound, extra spending raises AD more than an equal tax cut, because pa
 on imports, or both) before it enters the flow. The tax cut may still be preferred if it improves incentives to
 work and invest, which affects AS: a reminder that fiscal policy works on both sides of the economy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-fiscal-policy-and-supply-side-policies--01-spending-or-tax-cut.webp" width="900" height="667" alt="Bar chart for Country N, where the MPC is 0.75 and the multiplier is 4. Option A, raising spending by 10 billion, is a first-round injection of 10 and a final rise in national income of up to 40 billion. Option B, cutting income tax by 10 billion, has first-round spending of 7.5 and a final rise of up to 30 billion." loading="lazy">
+  <figcaption>Pound for pound, extra spending raises AD more than an equal tax cut.</figcaption>
+</figure>
+
 ## Taxes: direct, indirect, progressive, regressive
 
 **Direct taxes** are levied on income and wealth and paid directly to the government by the person taxed (income
@@ -93,6 +98,11 @@ classic principles were equity (according to ability to pay), certainty (taxpaye
 distortion of decisions) and flexibility (rates can be changed as conditions change). Use these as criteria when
 asked about "the relative merits of different UK taxes", such as income tax, National Insurance contributions,
 VAT, corporation tax, excise duties and council tax.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-fiscal-policy-and-supply-side-policies--02-income-tax-bands.webp" width="900" height="677" alt="Step chart of Country N marginal income tax rates against income: 0 per cent up to 10,000, 20 per cent from 10,000 to 40,000 and 40 per cent above 40,000. An income of 30,000 pays tax of 4,000, an average rate of 13.3 per cent and a marginal rate of 20 per cent. An income of 60,000 pays tax of 14,000, an average rate of 23.3 per cent and a marginal rate of 40 per cent." loading="lazy">
+  <figcaption>The average rate rises with income, so this tax is progressive.</figcaption>
+</figure>
 
 ## Deficits, debt and the OBR, in brief
 
@@ -136,6 +146,11 @@ Many policies work through both demand and supply, at different speeds:
 | Cut in corporation tax | Retained profits may raise investment, raising AD | Larger capital stock raises capacity |
 | Training subsidies | Spending on training providers raises AD slightly | Skills reduce structural unemployment |
 | Cut in benefits | Lower consumption reduces AD | Stronger incentive to work may raise labour supply |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-fiscal-policy-and-supply-side-policies--03-demand-and-supply-effects.webp" width="900" height="727" alt="Table drawn as flow boxes with four policies: more spending on rail infrastructure, a cut in corporation tax, training subsidies and a cut in benefits. For each, one box gives the short-run demand-side effect and another the long-run supply-side effect, as set out in the lesson." loading="lazy">
+  <figcaption>Fiscal policy works on both sides of the economy, at different speeds.</figcaption>
+</figure>
 
 ## Evaluating policies in this sub-section
 
