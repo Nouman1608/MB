@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Specialisation raises total output</text>
+
+<line x1="100" y1="420" x2="820" y2="420" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<rect x="160" y="270" width="90" height="150" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="205" y="260" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">50</text>
+<text x="205" y="444" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">fish</text>
+<rect x="270" y="300" width="90" height="120" rx="4" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="315" y="290" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">40</text>
+<text x="315" y="444" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">baskets</text>
+<text x="260" y="476" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">No specialisation</text>
+<rect x="480" y="180" width="90" height="240" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="525" y="170" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">80</text>
+<text x="525" y="444" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">fish</text>
+<rect x="590" y="240" width="90" height="180" rx="4" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="635" y="230" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">60</text>
+<text x="635" y="444" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">baskets</text>
+<text x="580" y="476" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Specialisation</text>
+<line x1="420" y1="330" x2="470" y2="330" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="450" y="108" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Total output of two villages, 10 workers each</text>
+<rect x="50" y="520" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Coast: 8 fish or 2 baskets per worker.   Hill: 2 fish or 6 baskets per worker.</text><text x="70" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Coast fishes (10 × 8 = 80) and Hill weaves (10 × 6 = 60): output of both goods rises.</text><text x="70" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">But Coast has no baskets and Hill no fish, so they must exchange: specialisation leads to exchange.</text>
+</svg>

@@ -1,0 +1,29 @@
+[
+ {
+  "file": "oxfordaqa-igcse-economics-9214-economic-foundations--01-economic-groups.webp",
+  "width": 900,
+  "height": 622,
+  "after": "## The main economic groups and their interactions",
+  "alt": "Diagram of consumers, producers and government. Consumers send spending and labour to producers, who send goods and services and income back. Producers and consumers pay taxes to the government. The government provides spending and rules to producers and public services, benefits and pensions to consumers.",
+  "caption": "Money, goods, taxes and services flow in both directions between the three groups.",
+  "bytes": 99118
+ },
+ {
+  "file": "oxfordaqa-igcse-economics-9214-economic-foundations--02-factors-of-production.webp",
+  "width": 900,
+  "height": 662,
+  "after": "## 3.1.1.2 The nature of an economic resource",
+  "alt": "Four cards for the factors of production with an example and reward each: land earns rent, labour earns wages, capital earns interest and enterprise earns profit. Money saved in a bank is not a factor of production.",
+  "caption": "Land, labour, capital and enterprise earn rent, wages, interest and profit.",
+  "bytes": 110558
+ },
+ {
+  "file": "oxfordaqa-igcse-economics-9214-economic-foundations--03-opportunity-cost-field.webp",
+  "width": 900,
+  "height": 582,
+  "after": "### Worked example 3: a producer weighs up its options",
+  "alt": "Bar chart of the net benefit of three uses of one field: growing vegetables 3,500, running a summer campsite 2,200 and renting the field 2,800. Vegetables are best, and the opportunity cost of growing them is the next best alternative, renting, at 2,800.",
+  "caption": "The opportunity cost of the best option is the next best alternative: 2,800.",
+  "bytes": 97980
+ }
+]
