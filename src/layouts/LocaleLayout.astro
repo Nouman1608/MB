@@ -156,7 +156,7 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
       </nav>
     </div>
 
-    <div role="note" class="border-b border-[#E3BDBD] bg-[#FBF2F2] px-[var(--spacing-gutter)] py-3 text-center text-label text-[#7A3B3B]">
+    <div role="note" class="border-b border-error-200 bg-error-50 px-[var(--spacing-gutter)] py-3 text-center text-label text-error">
       {nav.reviewBanner}
     </div>
 
@@ -203,7 +203,7 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
           </ul>
         </div>
       </div>
-      <div class="mx-auto mt-8 flex max-w-[var(--container-site)] flex-wrap items-center justify-between gap-4 border-t border-[#22314B] pt-6">
+      <div class="mx-auto mt-8 flex max-w-[var(--container-site)] flex-wrap items-center justify-between gap-4 border-t border-navy-rule pt-6">
         <a href={enUrl} class="text-label underline decoration-teal-500 underline-offset-2 text-on-navy-mute hover:text-white">{nav.backToEnglish}</a>
         <div class="flex flex-wrap items-center gap-4">
           {/* Same "Cookie Settings" control as the English footer

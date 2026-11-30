@@ -556,9 +556,9 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
       };
       const MASTERY_CLASS = {
         'not-started': 'bg-ivory text-ink-mute',
-        'needs-review': 'bg-[#fbe9e7] text-[#9a3412]',
-        'developing': 'bg-[#fff4d6] text-[#8a6100]',
-        'secure': 'bg-[#e6f4ea] text-[#1e6b3a]',
+        'needs-review': 'bg-error-100 text-error',
+        'developing': 'bg-gold-100 text-gold-600',
+        'secure': 'bg-success-100 text-success',
       };
 
       function applyFilter() {
@@ -1119,7 +1119,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
   }
   #mb-practice-question :global(code),
   #mb-practice-answer :global(code) {
-    background: var(--color-ivory, #f7f4ee);
+    background: var(--color-ivory);
     padding: 0.1em 0.35em;
     border-radius: 3px;
     font-size: 0.92em;

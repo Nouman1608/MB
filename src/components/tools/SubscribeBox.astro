@@ -150,17 +150,17 @@ const uid = `sub-${source}`;
           const res = await fetch('/api/subscribe', { method: 'POST', body: fd, headers: { Accept: 'application/json' } });
           const body = await res.json().catch(() => ({}));
           if (res.ok && body.ok) {
-            status.className = 'm-0 rounded-sm border border-[#B9D3C6] bg-[#F1F7F4] p-3 text-small text-success sm:col-span-2';
+            status.className = 'm-0 rounded-sm border border-success-200 bg-success-50 p-3 text-small text-success sm:col-span-2';
             status.textContent = 'Nearly done: check your inbox and click the confirmation link. You are not subscribed until you do.';
             form.reset();
             void renderCourses();
           } else {
             if (body.errors) show(body.errors);
-            status.className = 'm-0 rounded-sm border border-[#E3BDBD] bg-[#FBF2F2] p-3 text-small text-error sm:col-span-2';
+            status.className = 'm-0 rounded-sm border border-error-200 bg-error-50 p-3 text-small text-error sm:col-span-2';
             status.textContent = body.message ?? 'Something went wrong. Please try again later.';
           }
         } catch {
-          status.className = 'm-0 rounded-sm border border-[#E3BDBD] bg-[#FBF2F2] p-3 text-small text-error sm:col-span-2';
+          status.className = 'm-0 rounded-sm border border-error-200 bg-error-50 p-3 text-small text-error sm:col-span-2';
           status.textContent = 'We could not reach the server. Please check your connection.';
         } finally {
           button.disabled = false;

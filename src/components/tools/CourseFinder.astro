@@ -139,7 +139,7 @@ const courseLabel = (e: { bs: string; q: string; b: string; s: string; code?: st
       Choose your qualification, then your exam board, then your subject. You'll see that course's topics, each with its study guides, revision notes and practice questions. Free, no sign-up.
     </p>
 
-    <div data-finder-continue hidden class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 rounded-md border-2 border-gold-500 bg-[#FFF8E6] px-4 py-3">
+    <div data-finder-continue hidden class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 rounded-md border-2 border-gold-500 bg-gold-50 px-4 py-3">
       <span class="text-small text-ink">Your course:</span>
       <a data-finder-continue-link href={routes.resources} class="text-body font-semibold text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">All study resources</a>
       <button type="button" data-finder-change class="min-h-11 text-small text-ink-mute underline decoration-rule underline-offset-2 hover:text-teal-700">Change course</button>
@@ -150,7 +150,7 @@ const courseLabel = (e: { bs: string; q: string; b: string; s: string; code?: st
         <legend class="mb-2.5 p-0 text-small font-semibold text-navy-800">1. Qualification</legend>
         <div class="flex flex-wrap gap-2">
           {qualChips.map((q) => (
-            <label class={chip}><input type="radio" name={`${id}-q`} value={q.slug} class="h-4 w-4 accent-[#0C6964]" />{q.name}</label>
+            <label class={chip}><input type="radio" name={`${id}-q`} value={q.slug} class="h-4 w-4 accent-teal-700" />{q.name}</label>
           ))}
         </div>
       </fieldset>
@@ -159,7 +159,7 @@ const courseLabel = (e: { bs: string; q: string; b: string; s: string; code?: st
         <p data-finder-boards-hint class="m-0 text-small text-ink-mute">Choose a qualification first.</p>
         <div class="flex flex-wrap gap-2">
           {allBoards.map(([bs, b]) => (
-            <label class={chip} data-board-chip data-quals={qualsForBoard(bs)} hidden><input type="radio" name={`${id}-b`} value={bs} class="h-4 w-4 accent-[#0C6964]" />{b}</label>
+            <label class={chip} data-board-chip data-quals={qualsForBoard(bs)} hidden><input type="radio" name={`${id}-b`} value={bs} class="h-4 w-4 accent-teal-700" />{b}</label>
           ))}
         </div>
       </fieldset>
