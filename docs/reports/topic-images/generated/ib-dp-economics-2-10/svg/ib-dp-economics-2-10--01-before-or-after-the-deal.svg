@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 648" width="900" height="648" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="648" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Asymmetric information: before or after the deal</text>
+
+<line x1="60" y1="250" x2="840" y2="250" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="780" y1="250" x2="845" y2="250" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="430" y="215" width="40" height="70" rx="10" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="450" y="312" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">The transaction</text>
+<rect x="50" y="110" width="360" height="90" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="230" y="144" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">Before: adverse selection</text><text x="230" y="173" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Hidden characteristic: quality or risk type</text>
+<rect x="490" y="110" width="360" height="90" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="670" y="144" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">After: moral hazard</text><text x="670" y="173" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Hidden action: effort or care</text>
+<line x1="230" y1="202" x2="230" y2="244" stroke="#8a6d0d" stroke-width="3" marker-end="url(#ahO)"/>
+<line x1="670" y1="202" x2="670" y2="244" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<rect x="50" y="340" width="360" height="110" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="3"/><text x="230" y="372" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">Insurance example</text><text x="230" y="399" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Buyers know their health better than</text><text x="230" y="420" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">the insurer does.</text>
+<rect x="490" y="340" width="360" height="110" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="3"/><text x="670" y="372" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Insurance example</text><text x="670" y="399" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">An insured person takes less care.</text>
+<rect x="50" y="490" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Asymmetric information: one party to a transaction knows more than the other.</text><text x="70" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Adverse selection is about who enters the deal; moral hazard is about what they do after.</text><text x="70" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Either way, prices stop reflecting true quality or risk, so resources are misallocated.</text>
+</svg>

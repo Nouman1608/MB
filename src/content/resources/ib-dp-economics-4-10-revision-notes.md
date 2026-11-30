@@ -66,6 +66,11 @@ These notes condense sub-topic **4.10 Economic growth and/or economic developmen
 
 Barrier first, strategy second: primary dependence → diversification; low human capital → merit goods; weak credit and property rights → microfinance and land titling; debt → relief and export growth; corruption → institutional reform.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-4-10--01-match-strategy-to-barrier.webp" width="900" height="758" alt="Eight rows linking a barrier to the strategies that target it: primary dependence to diversification and export promotion; low human capital to merit goods and development aid; lack of infrastructure to public investment, World Bank lending and FDI; indebtedness to debt relief and IMF support; weak banking and property rights to microfinance and land titling; lack of market access to integration and trade agreements; corruption to institutional change; gender inequality to women’s empowerment." loading="lazy">
+  <figcaption>Choose the strategy by asking which barrier it removes.</figcaption>
+</figure>
+
 ## Methods
 
 **Net gain from FDI** = wages paid locally + local purchases + profit kept in the country - tax incentives given.
@@ -89,6 +94,11 @@ Barrier first, strategy second: primary dependence → diversification; low huma
 ## SDGs
 
 Seventeen goals adopted by the United Nations in 2015 for 2030. To judge progress: compare change per year, allow for starting points, and note what the indicator leaves out (quality, distribution).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-4-10--04-sdg-progress-rates.webp" width="900" height="678" alt="Two dumbbell charts comparing Sundrel and Varkos. Primary school completion: Sundrel 78% to 92%, 1.4 points a year; Varkos 81% to 85%, 0.4 points a year. Safely managed drinking water: Sundrel 40% to 64%, 2.4 points a year; Varkos 62% to 70%, 0.8 points a year." loading="lazy">
+  <figcaption>Sundrel is improving faster than Varkos on both indicators, from lower starting points.</figcaption>
+</figure>
 
 ## Exam traps
 

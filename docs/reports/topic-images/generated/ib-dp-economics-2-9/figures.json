@@ -1,0 +1,29 @@
+[
+ {
+  "file": "ib-dp-economics-2-9--01-public-goods-grid.webp",
+  "width": 900,
+  "height": 683,
+  "after": "## The two tests",
+  "alt": "Two by two grid. Rivalrous and excludable: private goods such as a bicycle or a meal. Rivalrous and non-excludable: common pool resources such as an open fishery or groundwater. Non-rivalrous and excludable: goods with a charge but no crowding, such as a streaming subscription. Non-rivalrous and non-excludable: public goods such as national defence, a flood barrier or a lighthouse beam.",
+  "caption": "Using both tests, rivalry and excludability, to classify goods.",
+  "bytes": 101130
+ },
+ {
+  "file": "ib-dp-economics-2-9--02-flood-siren-valuations.webp",
+  "width": 900,
+  "height": 708,
+  "after": "## The free rider problem in numbers",
+  "alt": "Bar chart. Three farms value a flood siren at 450, 350 and 300 kels a year, each below the cost of 900 kels. A stacked bar shows the sum of 1,100 kels, which exceeds the cost, so the siren is worth providing, but no single farm will buy it.",
+  "caption": "The siren is worth 1,100 kels to society and costs 900, yet no single farm will pay for it.",
+  "bytes": 97372
+ },
+ {
+  "file": "ib-dp-economics-2-9--03-contracting-out-costs.webp",
+  "width": 900,
+  "height": 618,
+  "after": "### Contracting out to the private sector",
+  "alt": "Bar chart of street lighting costs in Kelmoor. In-house cost is 4.2 million kels. Contracting out costs a 3.6 million bid plus 0.3 million monitoring, a total of 3.9 million, a saving of 0.3 million or about 7.1%.",
+  "caption": "Contracting out saves 0.3 million kels only once monitoring costs are counted.",
+  "bytes": 74800
+ }
+]
