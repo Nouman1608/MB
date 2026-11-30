@@ -1,0 +1,38 @@
+[
+ {
+  "file": "aqa-a-level-mathematics-7357-b2-surds--01-compare-surds.webp",
+  "width": 900,
+  "height": 662,
+  "after": "## Comparing surds without a calculator",
+  "alt": "Number line showing 3 root 5 written as root 45 and 4 root 3 written as root 48, so 4 root 3 is larger.",
+  "caption": "Moving coefficients inside the root turns 3√5 and 4√3 into √45 and √48, so 4√3 is larger.",
+  "bytes": 78330
+ },
+ {
+  "file": "aqa-a-level-mathematics-7357-b2-surds--02-two-surd-denominator.webp",
+  "width": 900,
+  "height": 657,
+  "after": "## Denominators with two surds",
+  "alt": "Working that multiplies top and bottom of (root 6 + root 2)/(root 6 − root 2) by the conjugate to get 2 + root 3.",
+  "caption": "Multiplying by the conjugate gives a numerator of 8 + 4√3 over a denominator of 4, so the result is 2 + √3.",
+  "bytes": 83738
+ },
+ {
+  "file": "aqa-a-level-mathematics-7357-b2-surds--03-equate-parts.webp",
+  "width": 900,
+  "height": 657,
+  "after": "## Equating rational and irrational parts",
+  "alt": "Flow showing (a + b root 3) squared expanded, rational and surd parts equated, giving a = 5 and b = −1.",
+  "caption": "Equating rational and surd parts gives a = 5 and b = −1, so √(28 − 10√3) = 5 − √3.",
+  "bytes": 85702
+ },
+ {
+  "file": "aqa-a-level-mathematics-7357-b2-surds--04-rectangle-context.webp",
+  "width": 900,
+  "height": 642,
+  "after": "## Surds in context",
+  "alt": "Rectangle with sides 2 + root 3 and 2 − root 3 centimetres and its diagonal, with area 1 square centimetre and diagonal root 14 centimetres.",
+  "caption": "A rectangle with conjugate sides has area 1 cm² and diagonal √14 cm, both found exactly.",
+  "bytes": 66544
+ }
+]

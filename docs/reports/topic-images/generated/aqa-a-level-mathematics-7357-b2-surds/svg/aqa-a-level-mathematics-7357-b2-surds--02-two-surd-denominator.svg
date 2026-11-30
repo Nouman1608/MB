@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 657" width="900" height="657" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="657" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Rationalising a denominator with two surds</text>
+
+<text x="450" y="108" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Simplify (√6 + √2)/(√6 − √2) in the form p + √q</text>
+<rect x="250" y="130" width="400" height="56" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="164" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Multiply top and bottom by (√6 + √2)</text>
+<line x1="350" y1="190" x2="240" y2="232" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="550" y1="190" x2="660" y2="232" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="40" y="236" width="400" height="110" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="240" y="271" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Numerator</text><text x="240" y="297" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">(√6 + √2)² = 6 + 2√12 + 2</text><text x="240" y="323" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">= 8 + 4√3   (√12 = 2√3)</text>
+<rect x="460" y="236" width="400" height="110" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="660" y="271" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Denominator</text><text x="660" y="297" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">(√6 − √2)(√6 + √2) = 6 − 2</text><text x="660" y="323" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">= 4</text>
+<line x1="240" y1="350" x2="400" y2="388" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="660" y1="350" x2="500" y2="388" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="250" y="392" width="400" height="70" rx="12" fill="#d4b02e" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="420" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">(8 + 4√3)/4</text><text x="450" y="446" font-size="22" font-weight="400" fill="#4a5568" text-anchor="middle">= 2 + √3</text>
+<rect x="60" y="495" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="531" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The conjugate of √a + √b is √a − √b, and their product is a − b.</text><text x="80" y="561" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">When one term has a coefficient, square it too: (2√3)² − (√2)² = 12 − 2 = 10.</text><text x="80" y="591" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Simplify every surd in the working, such as √12, before the last step.</text>
+</svg>

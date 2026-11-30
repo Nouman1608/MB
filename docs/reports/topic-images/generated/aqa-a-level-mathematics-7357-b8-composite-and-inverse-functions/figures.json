@@ -1,0 +1,38 @@
+[
+ {
+  "file": "aqa-a-level-mathematics-7357-b8-composite-and-inverse-functions--01-one-one-many-one.webp",
+  "width": 900,
+  "height": 637,
+  "after": "## The language you need",
+  "alt": "Two graphs: y = x squared, where a horizontal line meets the curve twice, and y = 2x + 1, where it meets once.",
+  "caption": "Only a one-one function has an inverse: a horizontal line meets a many-one graph such as y = x² more than once.",
+  "bytes": 72776
+ },
+ {
+  "file": "aqa-a-level-mathematics-7357-b8-composite-and-inverse-functions--02-inverse-of-composite.webp",
+  "width": 900,
+  "height": 624,
+  "after": "## The inverse of a composite",
+  "alt": "Flow diagram showing gf as f then g, and the inverse undoing g first then f, for f(x) = 2x + 1 and g(x) = x cubed.",
+  "caption": "To undo gf, undo g first and then f: (gf)⁻¹(x) = f⁻¹(g⁻¹(x)) = (∛x − 1)/2 in worked example 5.",
+  "bytes": 65246
+ },
+ {
+  "file": "aqa-a-level-mathematics-7357-b8-composite-and-inverse-functions--03-f-meets-inverse.webp",
+  "width": 900,
+  "height": 692,
+  "after": "## Inverse graphs: where f meets f⁻¹",
+  "alt": "Graph of f(x) = x squared − 6x + 11 for x at least 3, its inverse, and the line y = x, with the graphs meeting once on y = x.",
+  "caption": "f and f⁻¹ are reflections in y = x; because f is increasing they meet only on that line, at ((7 + √5)/2, (7 + √5)/2).",
+  "bytes": 83140
+ },
+ {
+  "file": "aqa-a-level-mathematics-7357-b8-composite-and-inverse-functions--04-self-inverse.webp",
+  "width": 900,
+  "height": 682,
+  "after": "## Self-inverse functions",
+  "alt": "Graph of f(x) = (2x + 3)/(x − 2) with asymptotes x = 2 and y = 2 and the line y = x, showing the curve is symmetric in y = x.",
+  "caption": "f(x) = (2x + 3)/(x − 2) is self-inverse, so its graph is symmetric in y = x and its asymptotes swap under reflection.",
+  "bytes": 71222
+ }
+]
