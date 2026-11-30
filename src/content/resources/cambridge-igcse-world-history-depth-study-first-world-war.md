@@ -27,7 +27,7 @@ featured: false
 ---
 
 This guide covers **Depth Study A: The First World War, 1914-18**, one of five Depth Study options within
-Cambridge IGCSE World History (0470). It is distinct from the site's existing guides to
+Cambridge IGCSE World History (0470). It is distinct from our guides to
 [The Nineteenth Century, 1848-1914](/resources/igcse-world-history-nineteenth-century-1848-1914/) and
 [The Twentieth Century, 1919-1989](/resources/igcse-world-history-twentieth-century-1919-1989/), which
 cover the two Core Content options (every candidate studies one of the two) -- Depth Studies are a separate

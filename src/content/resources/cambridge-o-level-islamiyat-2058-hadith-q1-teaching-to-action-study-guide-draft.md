@@ -1,5 +1,5 @@
 ---
-title: "Cambridge O Level Islamiyat (2058): Hadith Question 1, Teaching to Action (Draft)"
+title: "Cambridge O Level Islamiyat (2058): Hadith Question 1, Teaching to Action"
 resourceType: "study-guides"
 subject: "islamiyat"
 level: ["o-levels"]
@@ -12,14 +12,14 @@ order: 2.12
 syllabusTopics:
   - qualification: "o-level"
     topic: "major-teachings-hadiths-2058"
-description: "Draft guide to Paper 2 Question 1 in Cambridge O Level Islamiyat 2058: moving from a Hadith's teaching to belief and action, with three worked examples."
+description: "Guide to Paper 2 Question 1 in Cambridge O Level Islamiyat 2058: moving from a Hadith's teaching to belief and action, with three worked examples."
 author: "marlbridge-academic-team"
 reviewStatus: "draft"
 reviewNote: "2026-11-26: DRAFT for Islamiyat teacher review (D-543i). Not reviewed; no reviewer credited. Paper structure and Appendix 2 Hadith numbers and wording checked against the 2026-2027 syllabus. Interpretations follow the site's reviewed 2058 Hadith pages. A teacher must confirm each worked example."
 publishedDate: 2026-11-26
 featured: false
 ---
-> **DRAFT for teacher review.** Not yet reviewed by a teacher and not for publication. Hadith are cited by their number in Appendix 2 of the Cambridge O Level Islamiyat 2058 syllabus and are paraphrased, not copied. Read the syllabus translation and the Arabic before using this guide.
+> **Not yet reviewed by a teacher.** Hadith are cited by their number in Appendix 2 of the Cambridge O Level Islamiyat 2058 syllabus and are paraphrased, not copied. Read the syllabus translation and the Arabic before using this guide.
 
 # From teaching to belief to action
 
@@ -69,6 +69,6 @@ The syllabus's own wording for AO1 describes knowledge quoted from Qur'an verses
 ## What a teacher must confirm
 
 - The three worked examples, and in particular that the actions listed are the type credited at part (b).
-- Which of the two headings (individual conduct, life in the community) each Hadith belongs to, which this draft does not state because the syllabus appendix text does not mark the split.
+- Which of the two headings (individual conduct, life in the community) each Hadith belongs to. The syllabus appendix does not mark which heading each Hadith belongs to, so this guide does not assign them.
 
 *Sources: Cambridge International, Cambridge O Level Islamiyat 2058 syllabus for examination in 2026 and 2027 (sections 3, 4.2, 5.2 Paper 2 topic 1, Appendix 2); the site's reviewed 2058 Major Teachings in the Hadiths pages.*

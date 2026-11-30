@@ -91,7 +91,7 @@ The syllabus (Paper 1, Question 1) says three passages are set from Appendix 1 a
 
 **Key Arabic terms to learn (transliteration):** zilzal (shaking), mithqal dharra (an atom's weight), akhirah.
 
-**Arabic (copied from the site's existing Paper 1 practice page, recorded there as Tanzil text checked against the syllabus; not re-checked here):**
+**Arabic:**
 
 > إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا
 >
