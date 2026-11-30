@@ -67,6 +67,11 @@ In Asch's line-judgement studies, a naïve participant judged which of three com
 - Limitation: Perrin and Spencer (1980) repeated the study with UK engineering students and found far less conformity, suggesting the original findings reflected 1950s American culture ("a child of its time").
 - Limitation: participants were deceived about the confederates and may have felt real stress, raising ethical issues.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-social-influence--01-asch-variables.webp" width="900" height="482" alt="Bar chart of conformity in Asch's variations: about 31.8 percent with a group of three confederates and about 5.5 percent when one dissenter gave the right answer." loading="lazy">
+  <figcaption>Asch: group size and a dissenter.</figcaption>
+</figure>
+
 ## Obedience
 
 ### Situational explanations
@@ -95,6 +100,11 @@ Outside Milgram's work, **Bickman (1974)** found people in a New York street wer
 - Validity: Orne and Holland (1968) argued participants may not have believed the shocks were real. Sheridan and King (1972), using real shocks to a puppy, still found high obedience, which supports Milgram.
 - Ethics: deception and distress, with the right to withdraw made difficult by the prods.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-social-influence--02-milgram-variations.webp" width="900" height="682" alt="Bar chart of obedience to 450 volts: baseline 65 percent, new location 47.5, learner in same room 40, touch proximity 30, telephone orders 20.5, ordinary member of the public 20, and 10 percent when two confederates refused." loading="lazy">
+  <figcaption>Obedience in Milgram's baseline and variations.</figcaption>
+</figure>
+
 ## The dispositional explanation
 
 **Adorno et al. (1950)** proposed that obedience reflects an **Authoritarian Personality**, developed through a harsh, strict upbringing with conditional love. The child's hostility to the parents is displaced onto weaker groups, while deference to authority is learned. The **F-scale** measures traits such as respect for authority, rigid moral views and contempt for those of lower status.
@@ -107,6 +117,11 @@ Outside Milgram's work, **Bickman (1974)** found people in a New York street wer
 
 **Locus of control** (Rotter, 1966). People with an **internal** locus believe outcomes depend on their own actions; those with an **external** locus believe outcomes depend on luck or powerful others. Internals are more likely to resist pressure because they take personal responsibility and rely less on others' approval. Holland (1967) found 37% of internals refused to continue to the highest shock level in a Milgram-type procedure, compared with 23% of externals.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-social-influence--03-resistance.webp" width="900" height="482" alt="Bar chart from Holland (1967): 37 percent of people with an internal locus of control refused to continue to the highest shock level, compared with 23 percent of those with an external locus." loading="lazy">
+  <figcaption>Locus of control and refusal in a Milgram-type procedure.</figcaption>
+</figure>
+
 ## Minority influence
 
 A minority can change a majority's view, usually through internalisation.
@@ -116,6 +131,11 @@ A minority can change a majority's view, usually through internalisation.
 - **Flexibility**: Nemeth argued that rigid repetition can seem dogmatic; a minority that compromises appropriately while keeping its core position is more persuasive.
 
 **Evaluation.** Moscovici's task, naming slide colours, is artificial, and the effect was small in absolute terms. Real minorities, such as campaigners, face hostility and power differences that the laboratory cannot reproduce.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-social-influence--04-minority-influence.webp" width="900" height="542" alt="Bar chart from Moscovici: a consistent minority produced green answers on 8.42 percent of trials against 1.25 percent for an inconsistent minority, with the three features of minority influence: consistency, commitment and flexibility." loading="lazy">
+  <figcaption>Consistency makes a minority more influential.</figcaption>
+</figure>
 
 ## Applied model answer
 
