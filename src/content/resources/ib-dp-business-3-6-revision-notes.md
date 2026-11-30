@@ -1,5 +1,5 @@
 ---
-title: "IB DP Business Management (DP Business Management): Efficiency ratio analysis (HL only) -- Revision Notes"
+title: "IB DP Business Management (DP Business Management): Debt/equity ratio analysis (HL only) -- Revision Notes"
 resourceType: "revision-notes"
 subject: "business"
 level: ["ib"]
@@ -23,7 +23,7 @@ publishedDate: 2026-11-18
 featured: false
 ---
 
-These notes condense section 3.6 (Efficiency ratio analysis) of the IB *Business management guide*, first assessment 2024. The whole section is HL only. For a two-year analysis and costed strategies, read the [3.6 study guide](/resources/ib-dp-business-3-6/). Test yourself with the [3.6 practice questions](/resources/ib-dp-business-3-6-practice/). The wider [3.5 and 3.6 revision notes](/resources/ib-dp-business-management-profitability-and-liquidity-ratio-analysis-and-efficiency-ratio-revision-notes/) cover profitability and liquidity too.
+These notes condense section 3.6 (Debt/equity ratio analysis) of the IB *Business management guide*, first assessment 2024. The whole section is HL only. For a two-year analysis and costed strategies, read the [3.6 study guide](/resources/ib-dp-business-3-6/). Test yourself with the [3.6 practice questions](/resources/ib-dp-business-3-6-practice/). The wider [3.5 and 3.6 revision notes](/resources/ib-dp-business-management-profitability-and-liquidity-ratio-analysis-and-efficiency-ratio-revision-notes/) cover profitability and liquidity too.
 
 ## Formulae
 
@@ -131,7 +131,7 @@ Comment: customers pay in about the same time Rowanbank takes to pay suppliers, 
 
 ## Frequently asked questions
 
-**Is efficiency ratio analysis SL or HL?**
+**Is debt/equity ratio analysis SL or HL?**
 Section 3.6, including stock turnover, debtor days, creditor days, gearing and insolvency versus bankruptcy, is HL only in the IB DP Business Management guide, first assessment 2024.
 
 **Is a high gearing ratio always bad?**
@@ -139,4 +139,4 @@ No. It raises risk because interest must be paid whatever profits are, but it ca
 
 ## Official syllabus
 
-International Baccalaureate Organization, *Business management guide*, first assessment 2024, section 3.6 Efficiency ratio analysis (HL only).
+International Baccalaureate Organization, *Business management guide*, first assessment 2024, section 3.6 Debt/equity ratio analysis (HL only).

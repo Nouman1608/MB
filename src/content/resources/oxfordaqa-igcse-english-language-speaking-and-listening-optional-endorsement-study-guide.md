@@ -71,7 +71,7 @@ When you reply, refer to what was said: "You mentioned that..., but I would add 
 
 ## Taking part in discussion
 
-In a group or paired discussion, your contribution is judged by how well you take part, not by how long you speak. Good discussion skills include:
+The endorsement itself is assessed through one prepared presentation followed by questions; the discussion skills below are general practice that will help you to handle the question-and-answer part. In a group or paired discussion, your contribution is judged by how well you take part, not by how long you speak. Good discussion skills include:
 
 - **Making points** that are relevant and developed with a reason or example.
 - **Responding** to others by agreeing, adding to or politely challenging them.

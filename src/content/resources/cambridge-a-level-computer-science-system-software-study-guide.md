@@ -92,7 +92,7 @@ A user presses a key while a word processor is running. The sequence is:
 
 1. The keyboard sends an **interrupt** signal to the processor.
 2. The processor finishes the instruction it is executing, then checks for interrupts at the end of the cycle.
-3. It compares the **priority** of the interrupt with the program it is running. A keypress outranks routine work, so the processor continues.
+3. It compares the **priority** of the interrupt with the program it is running. A keypress has a higher priority than the current task, so the processor goes on to service the interrupt.
 4. The contents of its registers are saved so the program can be resumed.
 5. The OS runs the **interrupt service routine (ISR)** for the keyboard, which reads the key code and places it in a buffer.
 6. The saved registers are restored and the word processor carries on from where it stopped.

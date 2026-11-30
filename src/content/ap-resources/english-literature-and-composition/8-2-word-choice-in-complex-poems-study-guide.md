@@ -144,7 +144,7 @@ Further on: "We slowly drove, he knew no haste", "For his civility", and a stop 
 
 **Ambiguity.** *Reading A:* the courtesy is genuine, and the speaker is at peace with death. *Reading B:* the courtesy is a disguise, since a polite caller who "stopped for me" has made it impossible for her to decline. Several words carry both sides: "kindly" could be gentle or condescending; "civility" could be respect or mere form. The grave appears as "a swelling of the ground", a euphemism that makes a tomb sound like a gentle hill, but the roof is "scarcely visible". The poem's final verb, "surmised", suggests a guess made too late, not a clear knowledge.
 
-**Tension and revised claim.** If we read only the courtesy, the poem is a calm acceptance of death. The ambiguity shows that the speaker's calm contains a late, quiet shock: she realises only "since then" where the journey was heading. The tone that seems untroubled is part of what the poem is exploring, because the politeness is how death makes itself acceptable.
+**Tension and revised claim.** If we read only the courtesy, the poem is a calm acceptance of death. The ambiguity shows that the speaker's calm contains a late, quiet shock: she "first surmised" where the journey was heading only on the day itself, a day that still feels longer than the centuries "since then". The tone that seems untroubled is part of what the poem is exploring, because the politeness is how death makes itself acceptable.
 
 ## Weak and strong versions side by side
 

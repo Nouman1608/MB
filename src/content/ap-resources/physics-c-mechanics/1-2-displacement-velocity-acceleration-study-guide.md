@@ -35,7 +35,7 @@ faqs:
   - question: "How is this different from the Physics 1 version of Topic 1.2?"
     answer: "They are separate courses. Physics 1 is algebra-based: it finds instantaneous values by shrinking intervals and drawing tangents, and does not calculate with changing acceleration. Physics C: Mechanics is calculus-based: it uses derivatives and integrals and expects you to handle acceleration that changes with time."
   - question: "Can I always use v_x² = v_x0² + 2a_x(x − x₀)?"
-    answer: "Only when a_x is constant. The derivation below integrates a constant a_x; if a_x changes, the result is not valid."
+    answer: "Only when a_x is constant. The derivation above integrates a constant a_x; if a_x changes, the result is not valid."
 version: "1.0"
 publishedDate: 2026-10-05
 updatedDate: 2026-10-05

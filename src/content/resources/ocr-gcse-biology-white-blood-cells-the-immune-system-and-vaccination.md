@@ -14,7 +14,7 @@ syllabusTopics:
   - qualification: "gcse"
     topic: "global-challenges-ocr-gcse-biology"
     subtopic: "monitoring-and-maintaining-health-ocr-gcse-biology"
-description: "Study guide to white blood cells, platelets, non-specific defences, antibodies, vaccines antibiotics, antivirals and antiseptics for OCR GCSE Biology A."
+description: "Study guide to white blood cells, platelets, non-specific defences, antibodies, vaccines, antibiotics, antivirals and antiseptics for OCR GCSE Biology A."
 author: "marlbridge-academic-team"
 reviewer: "hina-mogul"
 reviewStatus: "reviewed"

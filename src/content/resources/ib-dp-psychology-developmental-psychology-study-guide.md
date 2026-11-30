@@ -35,7 +35,7 @@ Human development is one of the four contexts of IB Diploma Programme Psychology
 
 ### Piaget
 
-Jean Piaget saw children as active learners who build understanding through experience. A **schema** is a mental structure organising knowledge. **Assimilation** fits new information into an existing schema, **accommodation** changes the schema when new information does not fit, and **equilibrium** is the balance that drives learning. He proposed four stages:
+Jean Piaget saw children as active learners who build understanding through experience. A **schema** is a mental structure organising knowledge. **Assimilation** fits new information into an existing schema, **accommodation** changes the schema when new information does not fit, and **equilibration** is the process of restoring balance (equilibrium) when new information causes disequilibrium, and this drives learning. He proposed four stages:
 
 | Stage | Approximate age | Key features |
 |---|---|---|

@@ -34,7 +34,7 @@ reviewedDate: 2026-11-08
 
 In Topic 1.12 you declared a variable such as `Box b;` and saw that this creates no object. So where do objects come from? From the class itself. A class contains **constructors**, which are **called to create objects**. A constructor has the **same name as the class**, and, unlike a method, it has **no return type**.
 
-An object is typically created with the keyword **`new`** followed by a call to one of the class's constructors. Here is a class `Box` that the examples will use. It has two attributes (`width` and `height`) and **three constructors**. (Methods in a class are called instance methods, Topic 1.14; for now notice only the constructors.)
+An object is typically created with the keyword **`new`** followed by a call to one of the class's constructors. Here is a class `Box` that the examples will use. It has two attributes (`width` and `height`) and **three constructors**. (The methods `area` and `describe` are instance methods, Topic 1.14; for now notice only the constructors.)
 
 ```java
 class Box {

@@ -50,7 +50,7 @@ reviewedDate: 2026-11-08
 
 ## Why do parts fail, and what do we do about it?
 
-Every real system has parts that can fail: a cable is cut, a router overheats, a power supply stops. Failures are not rare in a large system, they happen **at unexpected times, often in groups**. A system that stops completely whenever one part fails would be useless at the scale of the Internet.
+Every real system has parts that can fail: a cable is cut, a router overheats, a power supply stops. Failures are not rare in a large system: they happen **at unexpected times, often in groups**. A system that stops completely whenever one part fails would be useless at the scale of the Internet.
 
 A system is **fault-tolerant** when it can **support failures and still continue to function**. For a network, fault tolerance means users can still send and receive data when a device or connection stops working.
 

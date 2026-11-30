@@ -189,7 +189,7 @@ The impulse of the net external force equals the change in momentum. Two consequ
 <text x="410" y="196" font-size="12" fill="#1d2b44" font-weight="600" text-anchor="middle">Δp (dashed) = (2.36, 0) N·s</text>
 <text x="410" y="214" font-size="12" fill="#1d2b44" text-anchor="middle">perpendicular to the wall</text>
 </svg>
-<figcaption>Figure 2. Worked example 2. Left: the path, with equal 35° angles on each side of the normal. Right: Δp = p_f + (−p_i), drawn tip to tail at 60 pixels per kg·m/s. The components along the wall cancel, so the impulse, and the wall's average force, point straight out from the wall.</figcaption>
+<figcaption>Figure 2. Worked example 2. Left: the path, with equal 35° angles on each side of the normal. Right: Δp = p_f + (−p_i), drawn tip to tail to scale. The components along the wall cancel, so the impulse, and the wall's average force, point straight out from the wall.</figcaption>
 </figure>
 
 **Interpretation.** The impulse points the way of the net force (the wall's push), not the way the ball moves. The ball's momentum along the wall never changes, because no force acts along the wall.

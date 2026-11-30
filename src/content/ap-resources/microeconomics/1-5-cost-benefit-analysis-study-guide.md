@@ -86,7 +86,7 @@ An accountant usually records only the explicit costs. An economist adds the imp
 Two more rules help you decide what belongs in the cost of a decision:
 
 1. **Count only costs that the decision changes.** Lunch you would buy whether or not you take a course is not a cost of the course.
-2. **Ignore money already spent that you cannot get back.** It is lost whichever option you choose, so it gives up nothing now. (Economists call this a **sunk cost**; this is background, and the term is not tested here.)
+2. **Ignore money already spent that you cannot get back.** It is lost whichever option you choose, so it gives up nothing now. (Economists call this a **sunk cost**. You will use the idea again in Topic 1.6.)
 
 ## Total benefit, total cost and net benefit
 

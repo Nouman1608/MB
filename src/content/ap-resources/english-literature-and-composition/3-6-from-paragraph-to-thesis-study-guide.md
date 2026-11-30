@@ -121,7 +121,7 @@ The second names a movement (from expected grief to private freedom, then to a t
 
 Prompt: *Explain how Jane Austen shows Elizabeth Bennet's change in understanding in* Pride and Prejudice.
 
-In Chapter 36, after reading Mr. Darcy's letter, Elizabeth reflects. The narrator reports: "She grew absolutely ashamed of herself. Of neither Darcy nor Wickham could she think, without feeling that she had been blind, partial, prejudiced, absurd." She exclaims: "I, who have prided myself on my discernment! … Till this moment, I never knew myself."
+In Chapter 36, after reading Mr. Darcy's letter, Elizabeth reflects. The narrator reports: "She grew absolutely ashamed of herself. Of neither Darcy nor Wickham could she think, without feeling that she had been blind, partial, prejudiced, absurd." She exclaims: "I, who have prided myself on my discernment! … But vanity, not love, has been my folly. … Till this moment, I never knew myself."
 
 **Step 1: Observation.** Elizabeth calls herself "blind, partial, prejudiced, absurd" and says she "never knew" herself.
 
@@ -129,7 +129,7 @@ In Chapter 36, after reading Mr. Darcy's letter, Elizabeth reflects. The narrato
 
 **Step 3: So what?** The novel's title words ("pride" and "prejudice") are turned on the character who, early on, was confident of her own discernment. The change is not in her opinion of Darcy only; it is a change in how she understands herself.
 
-**Step 4: Draft thesis.** *Austen shows that Elizabeth's change is a change of self-knowledge: the heroine who "prided" herself on her "discernment" must recognise that her own prejudice has been the "folly", and so the novel treats insight into oneself as the condition for judging others fairly.*
+**Step 4: Draft thesis.** *Austen shows that Elizabeth's change is a change of self-knowledge: the heroine who "prided" herself on her "discernment" must recognise that her own vanity has been her "folly" and her judgement "prejudiced", and so the novel treats insight into oneself as the condition for judging others fairly.*
 
 **Step 5: Test it.**
 

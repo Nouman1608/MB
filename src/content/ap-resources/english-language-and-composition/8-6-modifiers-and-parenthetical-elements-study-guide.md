@@ -146,7 +146,7 @@ The subject is "the brave men", and the main verb is "have consecrated". Two int
 
 **Step 2: revise.**
 1. "In the hall, the headteacher announced the new homework policy that parents had asked for."
-2. "The janitor found the football, covered in mud." (or "Covered in mud, the football was found by the janitor.")
+2. "The janitor found the football covered in mud." (or "Covered in mud, the football was found by the janitor.")
 3. "Almost none of the pupils finished the test." (if the meaning is that nearly all failed to finish) or "Not quite all of the pupils finished." (if the meaning is that most did).
 
 **Step 3: explain.** In each case the revised modifier sits next to what it describes, so the reader cannot attach it to the wrong thing. In 3, rewriting the sentence removes an ambiguity that moving a word would not fix, because the writer must first decide which meaning is intended.

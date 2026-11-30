@@ -110,7 +110,7 @@ The statement `count ← count + 1` runs **n** times in the first and **n × n**
 | 1,000 | 1,000 | 1,000,000 | 1,000 times more |
 | 1,000,000 | 1,000,000 | 1,000,000,000,000 | a million times more |
 
-Doubling *n* doubles Segment 1's work but **quadruples** Segment 2's. The values for 3, 10 and 20 were confirmed by running both segments; the larger rows follow from the pattern.
+Doubling *n* doubles Segment 1's work but **quadruples** Segment 2's. The values for 10 and 20 were confirmed by running both segments; the larger rows follow from the pattern.
 
 ## Reasonable and unreasonable time
 

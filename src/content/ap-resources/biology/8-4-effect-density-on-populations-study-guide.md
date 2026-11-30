@@ -55,7 +55,7 @@ The link runs both ways:
 - **Resources determine density.** A habitat with more food or space can hold more individuals. The supply of the scarcest resource sets the upper limit.
 - **Density affects resources.** When more individuals share the same supply, each one gets less. Less food means less energy for reproduction and a higher chance of starving. So as density rises, the per capita birth rate tends to fall and the per capita death rate tends to rise.
 
-In the previous topic, the per capita growth rate stayed at its maximum, rₘₐₓ, because resources were unlimited. This topic is about what happens when they are not.
+In the previous topic's exponential model, the per capita growth rate stayed constant; under ideal, unlimited conditions it can approach its maximum, rₘₐₓ. This topic is about what happens when resources are limited.
 
 ## Carrying capacity
 

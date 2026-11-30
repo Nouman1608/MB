@@ -30,7 +30,7 @@ keyPoints:
   - "A reaction cannot go faster than its slowest elementary step. That step is the rate-limiting (rate-determining) step."
   - "When the first step is the slow step, the rate law of the whole reaction is the rate law of that step: each reactant in it is raised to its coefficient in the step."
   - "The rate law comes from the slow step, not from the overall equation, so reactants used only in later fast steps do not appear in it."
-  - "An experimentally determined rate law can contain an intermediate concentration; when deriving a predictive law from a mechanism, eliminate unmeasured intermediate concentrations using justified kinetic assumptions. A catalyst can appear if it takes part in a rate-controlling step."
+  - "A rate law that is compared with experiment contains only reactants (and sometimes a catalyst), never an intermediate. A catalyst can appear if it takes part in the slow step."
   - "A mechanism that adds up correctly and predicts the experimental rate law is consistent with the evidence, but it is not proven."
 faqs:
   - question: "Why can I use the coefficients of the slow step but not those of the overall equation?"
@@ -67,7 +67,7 @@ In this topic the first elementary step is explicitly identified as rate-limitin
 Three consequences follow.
 
 1. **The rate law can differ from the overall equation.** If a reactant appears only in a fast step after the slow step, its concentration does not appear in the rate law: the reaction is **zero order** in that reactant.
-2. **An intermediate may appear in an experimentally determined rate law.** A measured rate law can depend on any species whose concentration affects the measured rate, including an intermediate. When deriving an overall rate law from a mechanism, however, short-lived intermediate concentrations are usually eliminated using a justified approximation or steady-state relation. In the first-slow-step cases in this topic, the first step contains only species present at the start.
+2. **Intermediates do not appear in the final rate law.** In the first-slow-step cases in this topic, the slow step contains only species present at the start, so its rate law can be used directly. If the slow step contains an intermediate, it must be replaced using the pre-equilibrium approximation (Topic 5.9).
 3. **A catalyst can appear in the rate law.** If the catalyst reacts in the slow step, the rate depends on its concentration, even though it is not in the overall equation.
 
 **Quick example (catalyst).** For the fictional mechanism Step 1 (slow): G + Y → GY, Step 2 (fast): GY + Y → G + Y₂, the overall equation is 2Y → Y₂. The rate law is **rate = k[G][Y]**. G is a catalyst (used, then given back), yet doubling [G] doubles the rate, because G is in the slow step.

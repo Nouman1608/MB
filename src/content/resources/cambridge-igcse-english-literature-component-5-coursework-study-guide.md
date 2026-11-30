@@ -146,7 +146,7 @@ syllabus warns that work significantly over or under this guidance may be disadv
 
 **How is Component 5 marked?**
 Your teacher marks each assignment out of 25 against the syllabus criteria, and Cambridge moderates a
-sample. The component is worth 25 marks and 25% of the qualification.
+sample. The component is worth 50 marks in total and 25% of the qualification.
 
 **Can both assignments be on set texts?**
 No. The assignments must be on different texts, and only one of them may be on a text set for Papers

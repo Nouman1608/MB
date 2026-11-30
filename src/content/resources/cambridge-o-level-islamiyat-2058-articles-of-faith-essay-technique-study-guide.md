@@ -46,7 +46,7 @@ A typical pairing is "(a) Describe ... (b) Explain the importance of ... for Mus
 
 ## Outline 1: Fasting (sawm)
 
-*(a) Facts:* fasting in Ramadan from dawn to sunset, abstaining from food, drink and marital relations and from bad words and deeds; those who are exempt: the sick, travellers, the elderly, children, pregnant and nursing women and menstruating women, who make up days later or pay fidya where they cannot. *(b) Significance:* self-control, gratitude, empathy for the poor and increased worship, especially on Laylat al-Qadr. (All from the site's reviewed page.)
+*(a) Facts:* fasting in Ramadan from dawn to sunset, abstaining from food, drink and marital relations and from bad words and deeds; those who are exempt: children, who are not yet required to fast; and the sick, travellers, the elderly, pregnant and nursing women and menstruating women, who make up days later or pay fidya where they cannot. *(b) Significance:* self-control, gratitude, empathy for the poor and increased worship, especially on Laylat al-Qadr. (All from the site's reviewed page.)
 
 ## Outline 2: Belief in angels
 

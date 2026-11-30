@@ -58,7 +58,7 @@ A program is correct only if it behaves as the requirements say, for **every** i
 | **Syntax error** | A mistake where the rules of the programming language are not followed | The program will not start, or the environment points at the line | A missing closing bracket for a block |
 | **Logic error** | A mistake in the algorithm or program that makes it behave incorrectly or unexpectedly | Runs to the end but gives wrong results | Using `>` where `>=` was needed |
 | **Run-time error** | A mistake that occurs *during execution*; each language defines its own | The program stops or fails part-way | Dividing by zero; reading past the end of a list |
-| **Overflow error** | The computer tries to handle a number outside the defined range of values | Wrong or impossible values | Adding 1 to the largest integer a fixed number of bits can hold |
+| **Overflow error** | The computer tries to handle a number outside the defined range of values | The program stops, or gives wrong or impossible values | Adding 1 to the largest integer a fixed number of bits can hold |
 
 Figure 1 turns this into a quick decision path.
 
@@ -96,7 +96,7 @@ Figure 1 turns this into a quick decision path.
 <text x="540" y="238">if the output is wrong</text>
 </g>
 </svg>
-<figcaption>Figure 1. Starting from the symptom: a program that cannot start has a syntax error; one that stops during execution has a run-time (or overflow) error; one that finishes with a wrong answer has a logic error.</figcaption>
+<figcaption>Figure 1. Starting from the symptom: a program that cannot start has a syntax error; one that stops during execution has a run-time error; one that finishes with a wrong answer has a logic error. An overflow error may stop the program or give impossible values, depending on the language.</figcaption>
 </figure>
 
 Two further notes. First, **overflow** appears because many languages store integers using a **fixed number of bits**, which limits the range of values. Adding to the largest value gives a result that cannot be represented. (The language in the exam reference sheet lets integers grow only as far as memory allows, but the course still expects you to understand overflow in general.) Second, real numbers are stored with a fixed number of bits too, which can cause **round-off** errors: some values are stored only as approximations.

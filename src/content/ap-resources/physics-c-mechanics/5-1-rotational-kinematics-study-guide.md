@@ -33,7 +33,7 @@ keyPoints:
   - "Same signs of ω and α: spinning faster. Opposite signs: spinning slower."
 faqs:
   - question: "Do I need to give the direction of the angular velocity vector?"
-    answer: "No. You must handle signs correctly, but directions are only described as clockwise or counterclockwise about the stated axis. Vector directions along the axis are not assessed in this course."
+    answer: "No. You must handle signs correctly, but in this topic directions are described as clockwise or counterclockwise about the stated axis. The vector description along the axis, found with the right-hand rule, is introduced for torque in Topic 5.3 and for angular momentum in Topic 6.3."
   - question: "Can I work in degrees or revolutions?"
     answer: "You can convert at the end, but do the calculus in radians. Later, s = rθ and v = rω (Topic 5.2) only work with θ in radians."
 version: "1.0"

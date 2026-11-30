@@ -70,7 +70,7 @@ In Topic 1.6 you met 0/0 limits and removed the problem with algebra: factoring,
 - lim (x → 0) (eˣ − 1)/x
 - lim (x → 1) (ln x)/(x − 1)
 
-In both, the top and the bottom tend to 0. But there is no factor to cancel. eˣ − 1 is not x times anything simple. Algebra cannot finish the job. (Both limits equal 1, as you will see.)
+In both, the top and the bottom tend to 0. But there is no factor to cancel. eˣ − 1 is not x times anything simple. Algebra cannot finish the job. (L'Hospital's Rule shows that both limits equal 1.)
 
 In Topic 1.15 you also met limits at infinity where the top and the bottom both grow without bound, such as (ln x)/√x as x → ∞. There you used the growth order of logs, powers and exponentials as a known fact.
 

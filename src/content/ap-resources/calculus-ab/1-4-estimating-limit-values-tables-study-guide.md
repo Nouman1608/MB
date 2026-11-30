@@ -9,7 +9,7 @@ topics: ["1.4"]
 resourceType: "study-guide"
 calculusScope: "ab-and-bc"
 prerequisites:
-  - "Limit notation, including one-sided limits (Topic 1.2)"
+  - "Limit notation, including one-sided limits (Topics 1.2 and 1.3)"
   - "Estimating limits from a graph (Topic 1.3)"
   - "Using a calculator table or evaluating a function at a given x value"
 prerequisiteResources: ["mb-ap-calcab-1.3-study-guide"]
