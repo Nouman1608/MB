@@ -49,6 +49,11 @@ Quick recall for section 2.1, Physical quantities and units, of the OCR Advanced
 
 Charge (C = A s) and energy (J) are derived. The kilogram is the base unit despite its prefix.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-physical-quantities-and-units--01-base-units.webp" width="900" height="672" alt="The six S.I. base quantities and units: mass in kilograms, length in metres, time in seconds, current in amperes, temperature in kelvin and amount of substance in moles. Two traps are flagged: charge is derived (1 C = 1 A s) and temperatures must be in kelvin, T/K = θ/°C + 273." loading="lazy">
+  <figcaption>Six base units; charge is derived, and temperatures go into equations in kelvin.</figcaption>
+</figure>
+
 ## Derived units to know in base form
 
 | Quantity | Unit | Base units |
@@ -68,6 +73,11 @@ Charge (C = A s) and energy (J) are derived. The kilogram is the base unit despi
 | frequency | Hz | s⁻¹ |
 | gravitational constant G | N m² kg⁻² | m³ kg⁻¹ s⁻² |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-physical-quantities-and-units--02-derived-unit-chain.webp" width="900" height="572" alt="A chain of derived units with their defining equations and base units: newton kg m s⁻² from F = ma, joule kg m² s⁻² from W = Fx, watt kg m² s⁻³ from P = W/t, volt kg m² s⁻³ A⁻¹ from V = W/Q and ohm kg m² s⁻³ A⁻² from R = V/I. The worked example finds the units of G as m³ kg⁻¹ s⁻²." loading="lazy">
+  <figcaption>Each derived unit follows from a defining equation written in base units.</figcaption>
+</figure>
+
 ## Method: base units of any quantity
 
 1. Pick the simplest equation containing the quantity.
@@ -82,6 +92,11 @@ Charge (C = A s) and energy (J) are derived. The kilogram is the base unit despi
 3. Compare: all terms on both sides must match.
 4. Conclusion: "not homogeneous, so wrong" or "homogeneous, so it may be correct". Numbers such as ½ and 2π cannot be checked.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-physical-quantities-and-units--03-homogeneity-check.webp" width="900" height="612" alt="Two homogeneity checks of the energy stored in a spring. E = kx has base units kg m s⁻², which is a force, so it is not homogeneous and is wrong. E = ½kx² has base units kg m² s⁻², matching energy, so it is homogeneous; the check cannot confirm the ½." loading="lazy">
+  <figcaption>An equation must be homogeneous, but homogeneity alone does not prove it correct.</figcaption>
+</figure>
+
 ## Prefixes
 
 | p | n | μ | m | c | d | k | M | G | T |
@@ -89,6 +104,11 @@ Charge (C = A s) and energy (J) are derived. The kilogram is the base unit despi
 | 10⁻¹² | 10⁻⁹ | 10⁻⁶ | 10⁻³ | 10⁻² | 10⁻¹ | 10³ | 10⁶ | 10⁹ | 10¹² |
 
 Powers apply to prefixes: 1 cm² = 10⁻⁴ m², 1 mm³ = 10⁻⁹ m³, 1 dm³ = 10⁻³ m³.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-physical-quantities-and-units--04-prefix-ladder.webp" width="900" height="557" alt="The ten S.I. prefixes in order of size: pico 10⁻¹², nano 10⁻⁹, micro 10⁻⁶, milli 10⁻³, centi 10⁻², deci 10⁻¹, kilo 10³, mega 10⁶, giga 10⁹ and tera 10¹². Worked conversions show that a power on the unit applies to the prefix as well, such as 0.20 mm² = 2.0 × 10⁻⁷ m²." loading="lazy">
+  <figcaption>A prefix belongs to its unit, so a power on the unit applies to the prefix too.</figcaption>
+</figure>
 
 ## Worked reminders
 
