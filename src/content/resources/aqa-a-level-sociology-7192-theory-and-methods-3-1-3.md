@@ -91,6 +91,16 @@ an unrepresentative sample however carefully the sample is then chosen.
 **generalisation** (claiming the findings apply beyond the sample). Positivists treat both as
 essential. Interpretivists accept smaller, unrepresentative samples in exchange for depth.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-sociology-7192-theory-and-methods-3-1-3--02-sampling-techniques.webp" width="900" height="810" alt="A table of six sampling techniques (simple random, systematic, stratified random, quota, snowball and opportunity), each with how it works and its main issue." loading="lazy">
+  <figcaption>Each sampling technique has a characteristic weakness to name in an answer.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-sociology-7192-theory-and-methods-3-1-3--01-research-design-flow.webp" width="900" height="1276" alt="A seven-step flow: choose a topic, review existing work, form a hypothesis or research question, operationalise concepts, sample, pilot, then collect, analyse and report." loading="lazy">
+  <figcaption>Research design links a research question to the data collected.</figcaption>
+</figure>
+
 ## The methods in more depth
 
 ### Questionnaires
@@ -131,6 +141,11 @@ recording data difficult. Laud Humphreys' covert study *Tearoom Trade* (1970) re
 example of the ethical dispute this creates. Researchers must also manage **getting in, staying in
 and getting out** of a group, and the risk of over-identifying with it ("going native").
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-sociology-7192-theory-and-methods-3-1-3--03-observation-types.webp" width="900" height="540" alt="A two-by-two grid of observation: participant or non-participant against overt or covert, with an example in each of the first row and a typical situation in the second." loading="lazy">
+  <figcaption>Participant or not, and overt or covert, are two separate dimensions.</figcaption>
+</figure>
+
 ### Experiments
 
 **Laboratory experiments** control variables to establish cause and effect, but the setting is
@@ -169,6 +184,11 @@ Use the three headings to explain any choice of method:
 These factors interact. A topic such as domestic abuse is sensitive (ethical), hard to access
 (practical) and needs valid, in-depth data (theoretical), which pushes the researcher towards
 carefully conducted unstructured interviews despite their cost.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-sociology-7192-theory-and-methods-3-1-3--04-pet-factors.webp" width="900" height="595" alt="Three columns: practical factors (time, cost, funding, access, researcher characteristics, skills), ethical factors (BSA guidance on consent, confidentiality, harm, vulnerable groups) and theoretical factors (reliability, validity, representativeness, perspective)." loading="lazy">
+  <figcaption>Use the three PET headings to explain any choice of method, and say which way they push it.</figcaption>
+</figure>
 
 ## Social facts, positivism and interpretivism
 
