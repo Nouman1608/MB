@@ -70,6 +70,11 @@ The guide's glossary defines each factor.
 
 Pick one main factor that really fits the issue and, if it helps, link it to another. Do not list all seven with one line each. Depth is better than breadth.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-d-reflecting-on-the-impacts-of-science--01-seven-factors.webp" width="900" height="642" alt="Seven cards, one for each Criterion D factor, with the question to ask: moral (does this fit what the society thinks is right), ethical (can the actions be justified by reasoning), social (who gains, who loses, who is treated fairly), economic (what does it cost and who pays or earns), political (what laws, policies or decisions are involved), cultural (how does it affect traditions and values) and environmental (what effect does it have on air, water, land and living things). An eighth card advises picking one main factor and developing it." loading="lazy">
+  <figcaption>One question for each of the seven factors; develop one or two in depth.</figcaption>
+</figure>
+
 ## Strand i: explaining how science is applied
 
 Name the problem, identify the science, and **explain how** the science addresses the problem. Use the science from your course.
@@ -81,6 +86,11 @@ Name the problem, identify the science, and **explain how** the science addresse
 - **How it is applied**: in reverse osmosis, a pump raises the pressure on the seawater above its osmotic pressure. This forces water molecules through a partially permeable membrane in the opposite direction to natural osmosis. Water passes through, while most salt ions are held back. The fresh water is collected, and the remaining water, now more concentrated, is a waste stream called brine.
 
 Explain, don't just name. "Reverse osmosis cleans the water" is an outline. The three bullets above explain.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-d-reflecting-on-the-impacts-of-science--02-reverse-osmosis.webp" width="900" height="692" alt="Diagram of reverse osmosis. A pump pushes on a chamber of concentrated seawater, which is separated by a partially permeable membrane from a chamber of fresh water. Water molecules pass through the membrane to the fresh water side while salt ions are held back. A brine waste stream leaves from the seawater side and fresh water is collected from the other side." loading="lazy">
+  <figcaption>Pressure above the osmotic pressure forces water through the membrane, leaving brine behind.</figcaption>
+</figure>
 
 ## Strand ii: discussing and evaluating implications
 
@@ -96,6 +106,11 @@ Choose the factor (or factors) and **develop** each implication: a cause, an eff
 What makes it top band: each implication has a cause and an effect; there are both benefits and harms; there is a comparison with alternatives; the final judgment follows from the weighing and states a condition.
 
 **A useful structure.** For each implication use *point, evidence, so what*. Then compare, and conclude.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-d-reflecting-on-the-impacts-of-science--03-weighing-up.webp" width="900" height="777" alt="Evaluation of a desalination plant. Benefits: a reliable supply for the whole city and a secure supply that protects businesses and jobs. Harms: brine raising salinity near the outlet, fossil-fuel energy raising carbon dioxide emissions, and costs that could raise water bills. Ways to reduce the harms: dilute brine through diffusers far from the shore and use renewable energy. Alternatives: repairing leaks, recycling water and reducing demand. Judgment: justified if combined with renewable energy, a well-designed brine outlet, leak repair and conservation." loading="lazy">
+  <figcaption>Weigh benefits against harms and alternatives, then reach a judgment with a condition.</figcaption>
+</figure>
 
 ## Strand iii: scientific language
 

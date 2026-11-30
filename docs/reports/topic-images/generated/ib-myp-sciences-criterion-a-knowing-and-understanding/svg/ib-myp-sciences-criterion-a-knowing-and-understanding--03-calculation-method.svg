@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 702" width="900" height="702" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="702" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Strand ii: a calculation method</text>
+
+<rect x="60" y="110" width="170" height="60" rx="14" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="145" y="137" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">1. Write the</text>
+<text x="145" y="159" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">relationship</text>
+<line x1="234" y1="140" x2="256" y2="140" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="260" y="110" width="170" height="60" rx="14" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="345" y="137" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">2. Substitute</text>
+<text x="345" y="159" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">with units</text>
+<line x1="434" y1="140" x2="456" y2="140" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="460" y="110" width="170" height="60" rx="14" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="545" y="146" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">3. Calculate</text>
+<text x="545" y="168" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle"></text>
+<line x1="634" y1="140" x2="656" y2="140" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="660" y="110" width="170" height="60" rx="14" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="745" y="137" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">4. Answer</text>
+<text x="745" y="159" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">with a unit</text>
+<text x="60" y="210" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Worked example 1: density of a 54.0 g block, 2.0 cm by 3.0 cm by 4.0 cm</text>
+<rect x="60" y="224" width="170" height="112" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="72" y="252" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">V = 2.0 × 3.0 × 4.0</text>
+<text x="72" y="273" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">= 24.0 cm³</text>
+<text x="72" y="294" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">density = mass</text>
+<text x="72" y="315" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">÷ volume</text>
+<rect x="260" y="224" width="170" height="112" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="272" y="252" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">54.0 g ÷ 24.0 cm³</text>
+<rect x="460" y="224" width="170" height="112" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="472" y="252" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">= 2.25</text>
+<rect x="660" y="224" width="170" height="112" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="672" y="252" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">2.25 g/cm³</text>
+<text x="672" y="273" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">(3 significant</text>
+<text x="672" y="294" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">figures)</text>
+<text x="60" y="360" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Worked example 2: final speed after 8.0 s at 1.5 m/s², starting at 12 m/s</text>
+<rect x="60" y="374" width="170" height="112" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="72" y="402" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">v = u + at</text>
+<rect x="260" y="374" width="170" height="112" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="272" y="402" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">v = 12 + (1.5 × 8.0)</text>
+<text x="272" y="423" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">= 12 + 12</text>
+<rect x="460" y="374" width="170" height="112" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="472" y="402" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">= 24</text>
+<rect x="660" y="374" width="170" height="112" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="672" y="402" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">24 m/s</text>
+<rect x="60" y="510" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="546" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Write each equation on its own line with numbers substituted: credit for working.</text><text x="80" y="576" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Final answers: normally three significant figures, and values usually carry units.</text><text x="80" y="606" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A common slip is dividing volume by mass: check the unit reads g/cm³.</text><text x="80" y="636" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The same motion example gives distance s = ut + ½at² = 96 + 48 = 144 m.</text>
+</svg>
