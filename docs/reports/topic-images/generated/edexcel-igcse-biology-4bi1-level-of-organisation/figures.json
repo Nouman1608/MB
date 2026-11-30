@@ -1,0 +1,38 @@
+[
+ {
+  "file": "edexcel-igcse-biology-4bi1-level-of-organisation--01-five-levels.webp",
+  "width": 900,
+  "height": 712,
+  "after": "## The five levels, defined precisely",
+  "alt": "Ladder of five levels from organelle at the bottom to system at the top, each with its definition and key word.",
+  "caption": "The five levels of organisation, with the exact definitions and key words.",
+  "bytes": 126380
+ },
+ {
+  "file": "edexcel-igcse-biology-4bi1-level-of-organisation--02-small-intestine.webp",
+  "width": 900,
+  "height": 712,
+  "after": "## Taking an animal organ apart: the small intestine",
+  "alt": "Ladder showing mitochondria, epithelial cell, three tissues, the small intestine and the digestive system.",
+  "caption": "The small intestine taken apart level by level.",
+  "bytes": 101854
+ },
+ {
+  "file": "edexcel-igcse-biology-4bi1-level-of-organisation--03-leaf-tissues.webp",
+  "width": 900,
+  "height": 682,
+  "after": "## Taking a plant organ apart: the leaf",
+  "alt": "Cross-section of a leaf labelling upper epidermis, palisade mesophyll, spongy mesophyll, xylem, phloem, lower epidermis and a stoma with guard cells.",
+  "caption": "The tissues that make the leaf an organ.",
+  "bytes": 120050
+ },
+ {
+  "file": "edexcel-igcse-biology-4bi1-level-of-organisation--04-which-level.webp",
+  "width": 900,
+  "height": 722,
+  "after": "## Structures students most often misplace",
+  "alt": "Chain of five questions that sorts a structure into organelle, cell, tissue, organ or system, with examples.",
+  "caption": "Five questions, in order, to place any structure at its level.",
+  "bytes": 110120
+ }
+]

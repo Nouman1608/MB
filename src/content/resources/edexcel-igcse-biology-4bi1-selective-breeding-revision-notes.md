@@ -46,6 +46,11 @@ For full explanations and worked examples, read the [selective breeding study gu
 3. **Breed** them together.
 4. **Select** the best offspring and breed again. **Repeat** for many generations.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-selective-breeding--01-four-steps.webp" width="900" height="522" alt="Four steps: decide the characteristic, select parents, breed them, select the best offspring and repeat for many generations." loading="lazy">
+  <figcaption>The four steps of selective breeding, repeated over many generations.</figcaption>
+</figure>
+
 ## 5.10 Plants
 
 | Aim | Example |
@@ -82,12 +87,22 @@ For full explanations and worked examples, read the [selective breeding study gu
 | Simple, no special equipment | Inbreeding can bring out harmful recessive alleles |
 | | Selecting one feature can weaken another |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-selective-breeding--04-pros-cons.webp" width="900" height="627" alt="Two columns listing the advantages and disadvantages of selective breeding, with an evaluation of growing one wheat variety." loading="lazy">
+  <figcaption>Advantages and disadvantages of selective breeding, with the one-variety wheat evaluation.</figcaption>
+</figure>
+
 ## Selective breeding vs natural selection
 
 | | Natural selection | Selective breeding |
 |---|---|---|
 | Selected by | The environment | Humans |
 | Favours | Survival and reproduction | Characteristics useful to humans |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-selective-breeding--02-why-it-works.webp" width="900" height="642" alt="Variation, genes and breeding the best, then a comparison of natural selection decided by the environment and selective breeding decided by humans." loading="lazy">
+  <figcaption>Why selective breeding works, and who decides in natural selection and in selective breeding.</figcaption>
+</figure>
 
 ## Two calculations to know
 
@@ -96,6 +111,11 @@ Example: yield rising from 5000 to 5960 litres gives 960 ÷ 5000 × 100 = 19.2%.
 
 **Mean change per generation** = total change ÷ number of generations.
 Example: 960 ÷ 3 = 320 litres per generation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-selective-breeding--03-milk-yield.webp" width="900" height="642" alt="Bar chart of mean milk yield rising from 5000 litres to 5300, 5620 and 5960 litres over three generations." loading="lazy">
+  <figcaption>Mean milk yield over three generations: a 19.2% increase, 320 litres per generation on average.</figcaption>
+</figure>
 
 ## Method in steps: describing selective breeding in a new organism
 

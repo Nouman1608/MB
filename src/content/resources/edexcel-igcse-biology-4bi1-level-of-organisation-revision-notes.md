@@ -39,6 +39,11 @@ Condensed notes for sub-topic 2(a) **Level of organisation**, point **2.1**, of 
 | Organ | Several different tissues working together for a function | Can you name two or more tissues in it? |
 | System | Group of organs working together for a function | Is it a set of organs? |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-level-of-organisation--01-five-levels.webp" width="900" height="712" alt="Ladder of five levels from organelle at the bottom to system at the top, each with its definition and key word." loading="lazy">
+  <figcaption>The five levels of organisation, with the exact definitions and key words.</figcaption>
+</figure>
+
 ## Ladders for named organs
 
 **Heart (circulatory system)**
@@ -73,6 +78,16 @@ Condensed notes for sub-topic 2(a) **Level of organisation**, point **2.1**, of 
 - Organ: leaf
 - System: shoot system (leaves and stem)
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-level-of-organisation--02-small-intestine.webp" width="900" height="712" alt="Ladder showing mitochondria, epithelial cell, three tissues, the small intestine and the digestive system." loading="lazy">
+  <figcaption>The small intestine taken apart level by level.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-level-of-organisation--03-leaf-tissues.webp" width="900" height="682" alt="Cross-section of a leaf labelling upper epidermis, palisade mesophyll, spongy mesophyll, xylem, phloem, lower epidermis and a stoma with guard cells." loading="lazy">
+  <figcaption>The tissues that make the leaf an organ.</figcaption>
+</figure>
+
 ## Sorting table
 
 | Organelles | Cells | Tissues | Organs | Systems |
@@ -84,6 +99,11 @@ Condensed notes for sub-topic 2(a) **Level of organisation**, point **2.1**, of 
 | Vacuole | Egg cell | Xylem | Kidney | Urinary |
 | | Guard cell | Phloem | Skin | Reproductive |
 | | Root hair cell | Palisade mesophyll | Leaf, root, stem | Shoot system |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-level-of-organisation--04-which-level.webp" width="900" height="722" alt="Chain of five questions that sorts a structure into organelle, cell, tissue, organ or system, with examples." loading="lazy">
+  <figcaption>Five questions, in order, to place any structure at its level.</figcaption>
+</figure>
 
 ## Why the levels exist
 
