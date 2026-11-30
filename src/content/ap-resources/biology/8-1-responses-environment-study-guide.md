@@ -234,7 +234,7 @@ Cooperation can affect direct fitness (offspring produced by the actor), indirec
 
 **(b) Pups per adult.** 1.0 ÷ 2 = **0.50**; 3.2 ÷ 4 = **0.80**; 4.4 ÷ 6 ≈ **0.73**; 4.8 ÷ 8 = **0.60**.
 
-**(c) Interpretation.** Moving from 2 to 4 adults raises modeled food per adult by 25% (30 to 37.5 kg) and pups surviving per adult from 0.50 to 0.80. Pups per adult is a group-level proxy, not proof that each adult produces more of its own offspring; parentage, reproductive skew and relatedness are unknown. The fictional data are consistent with a benefit under these conditions, while costs, territory quality and who reproduces could change direct or inclusive fitness. Above 4 to 6 adults, food per adult falls in this model even though total pups increase.
+**(c) Interpretation.** Moving from 2 to 4 adults raises modeled food per adult by 25% (30 to 37.5 kg) and pups surviving per adult from 0.50 to 0.80. Pups per adult is a group-level proxy, not proof that each adult produces more of its own offspring; parentage, reproductive skew and relatedness are unknown. The fictional data are consistent with a benefit under these conditions, while costs, territory quality and who reproduces could change direct or inclusive fitness. Above 4 adults, food per adult and pups per adult both fall in this model, even though total pups per pack keep increasing.
 
 **Limitation.** This is an observational study. Larger packs might also hold better territories with more prey, a confounding variable. The data show a correlation between pack size and success, which supports, but does not prove, that cooperation causes it.
 

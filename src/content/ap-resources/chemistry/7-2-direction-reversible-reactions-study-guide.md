@@ -35,7 +35,7 @@ faqs:
   - question: "Can a reaction go 'backwards' on its own?"
     answer: "Yes. If a mixture has more product than the equilibrium amount, the reverse rate is greater than the forward rate, so there is a net change from products to reactants. 'Forward' and 'reverse' only describe the direction relative to how the equation is written."
   - question: "Do I always need rate constants to predict the direction?"
-    answer: "No. In this topic you compare rates. In Topic 7.3 you will meet a shortcut: compare the reaction quotient Q with the equilibrium constant K, which gives the same answer without any rate data."
+    answer: "No. In this topic you compare rates. Topic 7.3 introduces the reaction quotient Q and the equilibrium constant K, and Topics 7.7 and 7.10 give a shortcut: compare Q with K, which gives the same answer without any rate data."
 version: "1.0"
 publishedDate: 2026-10-05
 updatedDate: 2026-10-05
@@ -251,4 +251,4 @@ The rate rule also explains what happens when you disturb a system at equilibriu
 
 ## Where this leads
 
-Next, Topic 7.3 introduces the [reaction quotient Q and the equilibrium constant K](/advanced-course-resources/chemistry/7-3-reaction-quotient-equilibrium-constant-study-guide/). Comparing Q with K gives the direction of net change straight from concentrations, with no rate constants needed. It is a shortcut for the reasoning on this page. Look back at [Topic 7.1](/advanced-course-resources/chemistry/7-1-introduction-equilibrium-study-guide/) if the signs of equilibrium are not secure. Try the [practice questions](/advanced-course-resources/chemistry/7-2-direction-reversible-reactions-practice/) now, then use the [revision notes](/advanced-course-resources/chemistry/7-2-direction-reversible-reactions-revision-notes/) and the [checklist](/advanced-course-resources/chemistry/7-2-direction-reversible-reactions-checklist/) to consolidate.
+Next, Topic 7.3 introduces the [reaction quotient Q and the equilibrium constant K](/advanced-course-resources/chemistry/7-3-reaction-quotient-equilibrium-constant-study-guide/). In Topics 7.7 and 7.10, comparing Q with K gives the direction of net change straight from concentrations, with no rate constants needed. It is a shortcut for the reasoning on this page. Look back at [Topic 7.1](/advanced-course-resources/chemistry/7-1-introduction-equilibrium-study-guide/) if the signs of equilibrium are not secure. Try the [practice questions](/advanced-course-resources/chemistry/7-2-direction-reversible-reactions-practice/) now, then use the [revision notes](/advanced-course-resources/chemistry/7-2-direction-reversible-reactions-revision-notes/) and the [checklist](/advanced-course-resources/chemistry/7-2-direction-reversible-reactions-checklist/) to consolidate.

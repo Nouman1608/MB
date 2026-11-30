@@ -268,7 +268,7 @@ The modern picture of the membrane is called the **fluid mosaic model**.
 <ellipse cx="420" cy="284" rx="34" ry="16" fill="url(#fm-hatch)" stroke="#1d2b44" stroke-width="2.5"/>
 <line x1="668" y1="160" x2="668" y2="248" stroke="#1d2b44" stroke-width="1.5"/>
 <text x="20" y="56" font-size="13" fill="#1d2b44">Glycolipid: carbohydrate</text>
-<text x="20" y="72" font-size="13" fill="#1d2b44">chain on a phospholipid</text>
+<text x="20" y="72" font-size="13" fill="#1d2b44">chain on a lipid</text>
 <line x1="70" y1="77" x2="80" y2="92" stroke="#1d2b44" stroke-width="1"/>
 <text x="565" y="56" font-size="13" fill="#1d2b44">Glycoprotein:</text>
 <text x="565" y="72" font-size="13" fill="#1d2b44">carbohydrate chain</text>

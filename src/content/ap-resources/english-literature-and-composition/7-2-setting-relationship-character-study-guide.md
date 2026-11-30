@@ -107,7 +107,7 @@ The course notes that **the way characters behave in or describe their surroundi
 
 ## Public-domain examples to learn from
 
-**The Open Boat (Stephen Crane, 1897).** The first sentence is "None of them knew the colour of the sky." The sentence establishes the setting, the sea and a dinghy, and suggests that the men are absorbed in survival, looking at the waves and not at the heavens. The setting is indifferent to their effort, and the values it conveys are about the smallness of the men against nature.
+**The Open Boat (Stephen Crane, 1897).** The first sentence is "None of them knew the color of the sky." The sentence establishes the setting, the sea and a dinghy, and suggests that the men are absorbed in survival, looking at the waves and not at the heavens. The setting is indifferent to their effort, and the values it conveys are about the smallness of the men against nature.
 
 **To Build a Fire (Jack London, 1908).** The story opens on a bitterly cold, grey Yukon morning, and the setting dominates before the man has done anything. The cold is a place that does not allow error. The man's behaviour in it, confident and unwilling to heed warning, reveals his attitude to the place and shapes what happens to him.
 

@@ -95,7 +95,7 @@ Edgar Allan Poe's "The Tell-Tale Heart" (1843) is narrated by a man who insists 
 1. The narrator opens by claiming calm: "why will you say that I am mad?" and "how healthily—how calmly I can tell you the whole story."
 2. He gives his motive: "I loved the old man. He had never wronged me" and "I think it was his eye!"
 3. He recounts the seven nights of watching and the eighth night of the killing.
-4. He hides the body and receives three police officers "with perfect suavity".
+4. He hides the body and welcomes three police officers, who introduce themselves "with perfect suavity"; he is "singularly at ease".
 5. A sound grows until, shrieking "tear up the planks!", he confesses.
 
 **Step 1, sequence.** Claim of calm → motive → nights → killing → concealment → officers → rising noise → confession.

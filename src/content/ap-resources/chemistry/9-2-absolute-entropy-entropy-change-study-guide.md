@@ -28,7 +28,7 @@ framework: { schoolYear: "2026-27", examSeries: "May 2027" }
 sources: ["ced-chemistry", "page-chemistry"]
 keyPoints:
   - "A standard molar entropy, S°, is the absolute entropy of 1 mol of a substance at standard pressure, usually listed at 298 K, in J K⁻¹ mol⁻¹."
-  - "Every substance has a positive S° at 298 K. Elements in their standard states are not zero, unlike their enthalpies of formation."
+  - "Every pure substance has a positive S° at 298 K (tabulated values for aqueous ions are measured relative to H⁺(aq) and can be negative). Elements in their standard states are not zero, unlike their enthalpies of formation."
   - "ΔS°reaction = ΣnS°(products) − ΣnS°(reactants), where n is each coefficient in the balanced equation."
   - "Entropies are in joules, enthalpies in kilojoules. Divide ΔS° by 1000 before combining it with ΔH° in Topic 9.3."
   - "Always check the sign of your answer against the moles-of-gas prediction from Topic 9.1."
@@ -180,7 +180,7 @@ CO(g) + 2 H₂(g) → CH₃OH(l)
 
 ## Common misconceptions
 
-- **"Elements have S° = 0."** That rule belongs to ΔH°f. Every substance, element or compound, has a positive S° at 298 K. Leaving out O₂ is the single most common error in combustion questions.
+- **"Elements have S° = 0."** That rule belongs to ΔH°f. Every pure substance, element or compound, has a positive S° at 298 K. Leaving out O₂ is the single most common error in combustion questions.
 - **Forgetting coefficients.** In Worked example 1, 5 O₂ contributes 5 × 205.2 = 1026.0, not 205.2.
 - **Reactants minus products.** Always products minus reactants. Your sign check from moles of gas will catch this.
 - **Using the wrong state.** H₂O(l) and H₂O(g) differ by almost 119 J K⁻¹ mol⁻¹. One wrong state can flip the sign.

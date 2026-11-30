@@ -165,7 +165,7 @@ Write the relationship as a proportion first, then find the factor. It is quicke
 2. **a_x–t graph.** Three flat lines: +0.50, 0 and −1.0 m/s². Check the areas: +0.50 × 4.0 = +2.0 m/s and −1.0 × 2.0 = −2.0 m/s. They cancel, so the robot ends at rest, as stated.
 3. **v_x–t graph.** A straight rise from 0 to 2.0 m/s, a flat line, then a straight fall to 0. Each slope equals the a_x value of that stage.
 4. **Displacement from areas.** Stage 1: ½ × 4.0 × 2.0 = **4.0 m**. Stage 2: 2.0 × 6.0 = **12 m**. Stage 3: ½ × 2.0 × 2.0 = **2.0 m**. Total: **18 m**.
-5. **x–t graph.** It curves upward from 0 to 4.0 m (a_x > 0), is a straight line from 4.0 m to 16 m (a_x = 0), then curves downward and levels off at 18 m (a_x < 0). There are no corners, because the velocity changes smoothly.
+5. **x–t graph.** It curves upward from 0 to 4.0 m (a_x > 0), is a straight line from 4.0 m to 16 m (a_x = 0), then curves downward and levels off at 18 m (a_x < 0). There are no corners, because the velocity never jumps: it changes continuously, even though the v_x–t graph has corners.
 
 <figure>
 <svg viewBox="0 0 560 520" role="img" aria-labelledby="pcm13-trio-title pcm13-trio-desc" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif">

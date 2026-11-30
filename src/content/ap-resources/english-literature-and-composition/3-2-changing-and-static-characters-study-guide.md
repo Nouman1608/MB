@@ -144,7 +144,8 @@ Late in the play, as the enemy approaches, Macbeth says:
 > The time has been, my senses would have cool'd  
 > To hear a night-shriek …  
 > I have supp'd full with horrors;  
-> Direness, familiar to my slaughterous thoughts,
+> Direness, familiar to my slaughterous thoughts,  
+> Cannot once start me.
 
 **Step 1: The earlier detail.** "Brave Macbeth" is praised for violence done in a lawful cause. "Valour's minion" presents him as favoured by courage.
 

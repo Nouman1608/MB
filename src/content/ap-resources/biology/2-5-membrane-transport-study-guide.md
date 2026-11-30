@@ -256,7 +256,7 @@ This is the kind of reasoning the course asks for when it asks you to propose a 
 - **"Molecules move to low concentration because they want more space."** Net movement comes from random motion and unequal numbers on each side.
 - **"Passive transport never involves proteins."** Facilitated diffusion uses channel and carrier proteins and is still passive.
 - **"Passive transport uses no energy at all."** It uses no **metabolic** energy from the cell. The molecules' own kinetic energy drives it.
-- **"Active transport means moving against the gradient."** The defining feature is the direct input of energy. Moving low → high is the usual reason for it.
+- **"Active transport means moving against the gradient."** The defining feature is that movement is coupled to an energy source: directly (primary, usually ATP) or through an ion gradient (secondary). Moving low → high is the usual reason for it.
 - **"Endocytosis carries molecules through the bilayer."** The cargo stays inside a vesicle and never crosses the hydrophobic interior.
 - **"Cells take in glucose by endocytosis because it is large."** Glucose is moved by membrane proteins. Endocytosis is for much larger particles or bulk fluid.
 - **"A cell tries to get rid of its gradients."** Cells spend energy to keep gradients; losing them is a sign of failure, for example when ATP runs out.

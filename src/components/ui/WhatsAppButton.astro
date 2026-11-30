@@ -106,7 +106,7 @@ const href = whatsappHref(phone, { interest, about: about || undefined, from: pa
   </svg>
 </a>
 <style is:global>
-  /* D-554: on a page with a hero that opts out, start hidden so the button does
+  /* D-559: on a page with a hero that opts out, start hidden so the button does
      not flash over the hero before the script below has measured it. The script
      sets data-fab-ready once it has decided. */
   body:has([data-whatsapp-fab-hide]) [data-whatsapp-button]:not([data-fab-ready]) {
@@ -116,7 +116,7 @@ const href = whatsappHref(phone, { interest, about: about || undefined, from: pa
 </style>
 <script>
   /**
-   * D-554 -- where the floating button sits.
+   * D-559 -- where the floating button sits.
    *
    * 1. Hidden while a section marked data-whatsapp-fab-hide (the homepage
    *    hero) is behind it. On a 390px phone it covered the hero's last proof

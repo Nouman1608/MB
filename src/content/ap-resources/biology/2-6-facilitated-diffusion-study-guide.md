@@ -34,7 +34,7 @@ keyPoints:
   - "Aquaporins are water channels that move large amounts of water quickly. Because each protein can only work so fast, the rate of facilitated diffusion levels off at high concentration."
 faqs:
   - question: "If a protein is involved, why is facilitated diffusion not active transport?"
-    answer: "Because the cell supplies no energy and the substance only moves down its gradient. The protein provides a route, not a push. Active transport needs a direct energy input and can move substances from low to high concentration."
+    answer: "Because the cell supplies no energy and the substance only moves down its gradient. The protein provides a route, not a push. Active transport is coupled to an energy source (directly, or through an ion gradient) and can move substances from low to high concentration."
   - question: "Can water cross a membrane without aquaporins?"
     answer: "Yes. Water is small and uncharged, so some crosses the bilayer directly (Topic 2.4), but it is polar, so this is slow. Aquaporins let much more water cross much faster."
 version: "1.0"

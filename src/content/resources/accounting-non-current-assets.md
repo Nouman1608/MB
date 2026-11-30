@@ -16,7 +16,7 @@ syllabusTopics:
   - qualification: "a-level"
     topic: "financial-accounting"
     subtopic: "accounting-for-non-current-assets"
-description: "Capital versus revenue spending, why assets depreciate depreciation methods, cost and revaluation models and disposals, for Cambridge 9706 Accounting topic 1.3."
+description: "Capital versus revenue spending, why assets depreciate, depreciation methods, cost and revaluation models and disposals, for Cambridge 9706 Accounting topic 1.3."
 author: "marlbridge-academic-team"
 reviewer: "javaid-iqbal-sabri"
 reviewStatus: "reviewed"

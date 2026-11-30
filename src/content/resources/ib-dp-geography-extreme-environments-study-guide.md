@@ -75,7 +75,7 @@ In deserts, thermal stress and salt weathering are important, with large tempera
 
 ### Cold environment processes
 
-Glaciers erode by plucking and abrasion and form corries (cirques), arretes, pyramidal peaks, glacial troughs, hanging valleys and moraines. Understand the glacier as a system with accumulation, ablation and mass balance. Where ice is absent but ground remains frozen, periglacial processes apply: permafrost, the active layer that thaws in summer, frost heave, solifluction and landforms such as patterned ground and pingos. You should be able to explain how each landform forms through a sequence of steps.
+Glaciers erode by plucking and abrasion and form corries (cirques), arêtes, pyramidal peaks, glacial troughs, hanging valleys and moraines. Understand the glacier as a system with accumulation, ablation and mass balance. Where ice is absent but ground remains frozen, periglacial processes apply: permafrost, the active layer that thaws in summer, frost heave, solifluction and landforms such as patterned ground and pingos. You should be able to explain how each landform forms through a sequence of steps.
 
 ### Arid environment processes
 

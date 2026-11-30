@@ -127,10 +127,10 @@ Sources may be written or visual, such as cartoons, posters and photographs.
 
 *How useful are Sources B and C to an historian studying the Cuban Missile Crisis?* **[12]**
 
-For each source: **content** (what it shows -- for example, an invented practice source: a US cartoon showing Kennedy and Khrushchev arm-wrestling over nuclear buttons), **provenance** (who made it, when, why -- a Western cartoonist in October 1962, writing for a public afraid of war), and **context** (your own knowledge -- the blockade, the secret deal over Turkey). Useful answers show what each source reveals *because of* who made it, not just despite it.
+For each source: **content** (what it shows -- for example, a British cartoon by Leslie Illingworth in the Daily Mail, 29 October 1962, showing Kennedy and Khrushchev arm-wrestling over nuclear buttons), **provenance** (who made it, when, why -- a British cartoonist in October 1962, writing for a public afraid of war), and **context** (your own knowledge -- the blockade, the secret deal over Turkey). Useful answers show what each source reveals *because of* who made it, not just despite it.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/gcse-history-wider-world-depth-studies-study-guide--09-wd-usefulness.webp" width="900" height="765" alt="A practice source, an invented cartoon, shows Kennedy and Khrushchev arm-wrestling over nuclear buttons. Three arrows lead from it to the three things to judge for a usefulness question. Content: what it shows. Provenance: who made it, when and why; here a Western cartoonist in October 1962 writing for a public afraid of war. Context: your own knowledge, such as the blockade and the secret deal over Turkey. The best answers show what the source reveals because of who made it." loading="lazy">
+  <img src="https://img.marlbridge.com/gcse-history-wider-world-depth-studies-study-guide--09-wd-usefulness.webp" width="900" height="765" alt="A practice source, a cartoon, shows Kennedy and Khrushchev arm-wrestling over nuclear buttons. Three arrows lead from it to the three things to judge for a usefulness question. Content: what it shows. Provenance: who made it, when and why; here a British cartoonist in October 1962 writing for a public afraid of war. Context: your own knowledge, such as the blockade and the secret deal over Turkey. The best answers show what the source reveals because of who made it." loading="lazy">
   <figcaption>Judge a source by its content, provenance and context.</figcaption>
 </figure>
 

@@ -123,7 +123,7 @@ No one may be deprived of liberty except in listed cases and by a lawful procedu
 
 ### Article 8: private and family life
 
-Article 8 protects private life, family life, home and correspondence. In Dudgeon v United Kingdom (1981) the criminalisation of private homosexual acts in Northern Ireland breached Article 8. In Campbell v MGN (2004) the House of Lords found that publishing details of a model's treatment for addiction infringed her privacy,. Interference under Article 8(2) must be lawful, pursue a legitimate aim such as public safety or the rights of others, and be necessary.
+Article 8 protects private life, family life, home and correspondence. In Dudgeon v United Kingdom (1981) the criminalisation of private homosexual acts in Northern Ireland breached Article 8. In Campbell v MGN (2004) the House of Lords found that publishing details of a model's treatment for addiction infringed her privacy. Interference under Article 8(2) must be lawful, pursue a legitimate aim such as public safety or the rights of others, and be necessary.
 
 ### Article 10: freedom of expression
 

@@ -176,7 +176,7 @@ Draft:
 | "She leaves it, where he left it, the page stop…" | Misplaced comma and a comma splice; "stop" does not agree |
 | "which show" | Agreement; the subject of "show" is the page stopping |
 | "Its a small detail but it matter" | "Its" for "It is"; missing comma before "but"; "matter" does not agree |
-| "This is a small detail" is vague | The paragraph needs the claim in clearer words |
+| "a small detail but it matter" is vague | The paragraph needs the claim in clearer words |
 
 **Step 3: Edit.**
 

@@ -72,7 +72,7 @@ A **cookie** is a small text file stored on the user's device by a website. A **
 
 ## Digital currency
 
-A **digital currency** exists only in electronic form and has no physical coins or notes. Most digital currencies are **cryptocurrencies**, which use encryption to secure transactions and are not issued by a central bank. They are tracked using a **blockchain**.
+A **digital currency** exists only in electronic form and has no physical coins or notes. **Cryptocurrencies** are one type of digital currency. They use encryption to secure transactions and are not issued by a central bank. They are tracked using a **blockchain**.
 
 A **blockchain** is a digital ledger of transactions held as a chain of **blocks**. Each block holds a group of transactions, a **timestamp** and a **hash** of the previous block, and its own hash is calculated from its contents. Because every block contains the hash of the one before it, changing any past transaction changes that block's hash and breaks the link in all later blocks, so tampering is easy to detect. A copy of the blockchain is shared across many computers rather than stored centrally. A new block is added only when the network agrees that the transactions are valid. Uses extend beyond digital currency, to tracking goods in a supply chain and keeping records that must not be changed.
 

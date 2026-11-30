@@ -225,7 +225,7 @@ This method makes **two** recursive calls. Let `C(n)` be the number of calls mad
 | 4 | 3 | 1 + 5 + 3 | 9 |
 | 5 | 5 | 1 + 9 + 5 | 15 |
 
-So `fib(4)` makes 9 calls and `fib(5)` makes 15, which matches the counter in the run (`3 calls=9` and `5 calls=15`). Notice how fast the count grows: the same sub-problems (for example `fib(2)`) are recomputed many times. That is a reason to be careful with this style of recursion; the loop version is much faster.
+So `fib(4)` makes 9 calls and `fib(5)` makes 15, which matches a call counter added to the method and run. Notice how fast the count grows: the same sub-problems (for example `fib(2)`) are recomputed many times. That is a reason to be careful with this style of recursion; the loop version is much faster.
 
 **A missing base case.** Consider
 

@@ -209,7 +209,7 @@ Two uses follow. The **sign** of ΔV_H (which edge is higher) tells you whether 
 
 ## Common misconceptions
 
-- **"The magnetic force speeds particles up."** It is always perpendicular to v, so it does no work. Only an electric field can change the speed.
+- **"The magnetic force speeds particles up."** It is always perpendicular to v, so it does no work. Only other forces, such as an electric force, can change the speed.
 - **"F_B points along B."** It is perpendicular to B (and to v), unlike the electric force, which is along E.
 - **Forgetting the sign of q.** For an electron, find v × B and then reverse it.
 - **"A faster particle takes longer to go round."** It travels a bigger circle at a higher speed; the period 2πm/(|q|B) is the same.
