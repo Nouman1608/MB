@@ -1,0 +1,38 @@
+[
+ {
+  "file": "oxfordaqa-igcse-economics-9214-resource-allocation--01-price-allocates.webp",
+  "width": 900,
+  "height": 602,
+  "after": "### Worked example 1: resources move between uses",
+  "alt": "The price of an electric bicycle rises from 800 to 920, a 15 percent rise. Price acts as a signal that buyers want more, an incentive for producers to move resources into making it, and a way of rationing limited supply to those most willing and able to pay.",
+  "caption": "Price signals, gives an incentive, and rations.",
+  "bytes": 103744
+ },
+ {
+  "file": "oxfordaqa-igcse-economics-9214-resource-allocation--02-product-and-factor-markets.webp",
+  "width": 900,
+  "height": 602,
+  "after": "### Factor markets and product markets",
+  "alt": "Households and firms linked by two markets. In the product market firms supply goods and services and households pay the price of the product. In the factor market households supply land, labour, capital and enterprise and firms pay rent, wages, interest and profit.",
+  "caption": "Income earned in factor markets is spent in product markets.",
+  "bytes": 73750
+ },
+ {
+  "file": "oxfordaqa-igcse-economics-9214-resource-allocation--03-sector-shares.webp",
+  "width": 900,
+  "height": 562,
+  "after": "### Worked example 3: reading sector data by output",
+  "alt": "Two stacked bars of output by sector. In year 1, output of 200 billion is 30 percent primary, 35 percent secondary and 35 percent tertiary. In year 25, output of 500 billion is 10 percent primary, 30 percent secondary and 60 percent tertiary.",
+  "caption": "The tertiary share grows: check whether a question asks about size or share.",
+  "bytes": 75658
+ },
+ {
+  "file": "oxfordaqa-igcse-economics-9214-resource-allocation--04-specialisation-output.webp",
+  "width": 900,
+  "height": 682,
+  "after": "### Worked example 4: how specialisation leads to exchange",
+  "alt": "Bar chart of total output of two villages. Without specialisation they make 50 fish and 40 baskets; with specialisation, Coast fishing and Hill weaving, they make 80 fish and 60 baskets. Because each village then lacks the other good, they must exchange.",
+  "caption": "Specialisation raises output of both goods and leads to exchange.",
+  "bytes": 74052
+ }
+]

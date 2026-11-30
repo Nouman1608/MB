@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The four factors of production and their rewards</text>
+
+<rect x="50" y="110" width="390" height="170" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="74" y="156" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="start">Land</text>
+<text x="74" y="190" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">natural resources</text>
+<text x="74" y="218" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">e.g. a lake used to farm fish</text>
+<rect x="74" y="234" width="150" height="34" rx="17" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="149" y="258" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">reward: Rent</text>
+<rect x="460" y="110" width="390" height="170" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="484" y="156" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="start">Labour</text>
+<text x="484" y="190" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">human effort</text>
+<text x="484" y="218" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">e.g. a chef employed in a restaurant</text>
+<rect x="484" y="234" width="150" height="34" rx="17" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="559" y="258" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">reward: Wages</text>
+<rect x="50" y="300" width="390" height="170" rx="16" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3.5"/>
+<text x="74" y="346" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="start">Capital</text>
+<text x="74" y="380" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">man-made aids to production</text>
+<text x="74" y="408" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">e.g. a delivery van; accounting software</text>
+<rect x="74" y="424" width="150" height="34" rx="17" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="149" y="448" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">reward: Interest</text>
+<rect x="460" y="300" width="390" height="170" rx="16" fill="#f3d9c8" stroke="#b5602e" stroke-width="3.5"/>
+<text x="484" y="346" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="start">Enterprise</text>
+<text x="484" y="380" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">organises the others, bears the risk</text>
+<text x="484" y="408" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">e.g. an owner opening a second branch</text>
+<rect x="484" y="424" width="150" height="34" rx="17" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="559" y="448" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">reward: Profit</text>
+<rect x="50" y="500" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">An economic resource is limited in supply and has alternative uses.</text><text x="70" y="566" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Money saved in a bank is not a factor: it is a means of paying for resources.</text><text x="70" y="596" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A self-employed plumber supplies labour (wages) and enterprise (profit).</text>
+</svg>

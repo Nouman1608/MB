@@ -57,6 +57,11 @@ Percentage rise = (920 - 800) / 800 x 100 = 15%
 
 No government plan ordered these changes; millions of separate decisions by buyers and sellers moved resources from scooters to electric bicycles. That is the role of markets in allocating scarce resources. An evaluation can add that this process takes time and leaves out people who cannot afford the higher price, which links forward to market failure in 3.1.6.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-economics-9214-resource-allocation--01-price-allocates.webp" width="900" height="602" alt="The price of an electric bicycle rises from 800 to 920, a 15 percent rise. Price acts as a signal that buyers want more, an incentive for producers to move resources into making it, and a way of rationing limited supply to those most willing and able to pay." loading="lazy">
+  <figcaption>Price signals, gives an incentive, and rations.</figcaption>
+</figure>
+
 ### Factor markets and product markets
 
 | | Product market | Factor market |
@@ -65,6 +70,11 @@ No government plan ordered these changes; millions of separate decisions by buye
 | Usual buyer | Households (consumers) | Firms (producers) |
 | Usual seller | Firms | Households, which own the factors |
 | Name of the price | The price of the product | Rent, wages, interest |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-economics-9214-resource-allocation--02-product-and-factor-markets.webp" width="900" height="602" alt="Households and firms linked by two markets. In the product market firms supply goods and services and households pay the price of the product. In the factor market households supply land, labour, capital and enterprise and firms pay rent, wages, interest and profit." loading="lazy">
+  <figcaption>Income earned in factor markets is spent in product markets.</figcaption>
+</figure>
 
 ### Worked example 2: one firm, both markets
 
@@ -103,6 +113,11 @@ Primary output change   = (50 - 60) / 60 x 100 = -16.7%
 ```
 
 The secondary sector more than doubled its output but its share still fell, because the tertiary sector grew even faster. Always check whether a question asks about the **size** of a sector or its **share**. Common reasons for a shift towards the tertiary sector include rising incomes (people spend more on services such as holidays and healthcare), machinery replacing farm workers, and cheaper imports of manufactured goods.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-economics-9214-resource-allocation--03-sector-shares.webp" width="900" height="562" alt="Two stacked bars of output by sector. In year 1, output of 200 billion is 30 percent primary, 35 percent secondary and 35 percent tertiary. In year 25, output of 500 billion is 10 percent primary, 30 percent secondary and 60 percent tertiary." loading="lazy">
+  <figcaption>The tertiary share grows: check whether a question asks about size or share.</figcaption>
+</figure>
 
 ### Goods and services
 
@@ -148,6 +163,11 @@ Specialisation (Coast fishes, Hill weaves):
 ```
 
 Total output of both goods rises. But Coast now has no baskets and Hill no fish, so they **must exchange**. That is why the specification says specialisation "naturally leads to exchange". Exchange is usually made easier by using money rather than swapping goods directly.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-economics-9214-resource-allocation--04-specialisation-output.webp" width="900" height="682" alt="Bar chart of total output of two villages. Without specialisation they make 50 fish and 40 baskets; with specialisation, Coast fishing and Hill weaving, they make 80 fish and 60 baskets. Because each village then lacks the other good, they must exchange." loading="lazy">
+  <figcaption>Specialisation raises output of both goods and leads to exchange.</figcaption>
+</figure>
 
 ### Countries that specialise in a narrow range
 

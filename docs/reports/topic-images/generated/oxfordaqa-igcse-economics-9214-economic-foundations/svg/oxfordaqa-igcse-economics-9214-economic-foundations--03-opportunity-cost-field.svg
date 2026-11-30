@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 582" width="900" height="582" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="582" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Opportunity cost: weighing up Rahel’s options</text>
+
+<text x="60" y="110" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Net benefit of each use of one field (revenue − costs)</text>
+<text x="60" y="164" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Grow vegetables</text>
+<text x="60" y="186" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">9,000 − 5,500</text>
+<rect x="300" y="140" width="297.5" height="56" rx="8" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="611.5" y="176" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">3,500</text>
+<text x="312" y="176" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">best: net benefit 3,500</text>
+<text x="60" y="254" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Summer campsite</text>
+<text x="60" y="276" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">12,000 − 9,800</text>
+<rect x="300" y="230" width="187" height="56" rx="8" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="314" y="266" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="start">2,200</text>
+<text x="60" y="344" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Rent to a neighbour</text>
+<text x="60" y="366" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">2,800 − 0</text>
+<rect x="300" y="320" width="238.00000000000003" height="56" rx="8" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="552" y="356" font-size="22" font-weight="700" fill="#b5602e" text-anchor="start">2,800</text>
+<text x="312" y="356" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">next best: 2,800</text>
+<line x1="538" y1="128" x2="538" y2="392" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="546" y="126" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">opportunity cost of growing vegetables = 2,800</text>
+<rect x="60" y="420" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="456" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Opportunity cost is the single next best alternative, measured in what is given up.</text><text x="80" y="486" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The campsite has the highest revenue but not the highest net benefit: subtract costs first.</text><text x="80" y="516" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Evaluate: vegetables depend on weather and prices, rent is fixed, so a cautious farmer may rent.</text>
+</svg>

@@ -79,6 +79,11 @@ The government of Country K cuts the tax on household incomes. Follow the chain:
 
 An answer that follows a change through all three groups shows the interaction the specification describes, rather than treating each group separately.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-economics-9214-economic-foundations--01-economic-groups.webp" width="900" height="622" alt="Diagram of consumers, producers and government. Consumers send spending and labour to producers, who send goods and services and income back. Producers and consumers pay taxes to the government. The government provides spending and rules to producers and public services, benefits and pensions to consumers." loading="lazy">
+  <figcaption>Money, goods, taxes and services flow in both directions between the three groups.</figcaption>
+</figure>
+
 ## 3.1.1.2 The nature of an economic resource
 
 An **economic resource** is any input used to produce goods and services that is **limited in supply** and has **alternative uses**. Because it could be used in another way, using it has an opportunity cost. Sunlight is used by farmers but is not usually treated as scarce; fertile land is.
@@ -95,6 +100,11 @@ An **economic resource** is any input used to produce goods and services that is
 | Money saved in a bank account | Not a factor | (Interest is paid on it, but it produces nothing until it buys capital) | Money is a means of paying for resources |
 
 A self-employed plumber supplies both labour (doing the work) and enterprise (running the business and taking the risk), so their income includes both wages and profit. Saying so in an answer shows understanding, not confusion.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-economics-9214-economic-foundations--02-factors-of-production.webp" width="900" height="662" alt="Four cards for the factors of production with an example and reward each: land earns rent, labour earns wages, capital earns interest and enterprise earns profit. Money saved in a bank is not a factor of production." loading="lazy">
+  <figcaption>Land, labour, capital and enterprise earn rent, wages, interest and profit.</figcaption>
+</figure>
 
 ## 3.1.1.3 Making choices
 
@@ -122,6 +132,11 @@ Opportunity cost of growing vegetables = 2,800, the benefit of renting
 ```
 
 The campsite has the highest revenue but not the highest net benefit, which is why you subtract costs before choosing. Evaluation: the vegetable figure depends on the weather and on prices, while rent is fixed, so a cautious farmer might prefer renting. Wider costs and benefits matter too: the campsite might bring trade to the village but also traffic and litter. The specification encourages you to consider moral, ethical and sustainability issues like these.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-economics-9214-economic-foundations--03-opportunity-cost-field.webp" width="900" height="582" alt="Bar chart of the net benefit of three uses of one field: growing vegetables 3,500, running a summer campsite 2,200 and renting the field 2,800. Vegetables are best, and the opportunity cost of growing them is the next best alternative, renting, at 2,800." loading="lazy">
+  <figcaption>The opportunity cost of the best option is the next best alternative: 2,800.</figcaption>
+</figure>
 
 ### Opportunity cost in different contexts
 
