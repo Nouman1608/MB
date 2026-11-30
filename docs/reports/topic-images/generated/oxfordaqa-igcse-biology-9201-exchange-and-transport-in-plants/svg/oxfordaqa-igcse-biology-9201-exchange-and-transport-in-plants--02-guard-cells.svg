@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 618" width="900" height="618" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="618" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Guard cells open and close the stoma</text>
+
+<rect x="40" y="112" width="390" height="320" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="235" y="146" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Plenty of water</text>
+<text x="235" y="170" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Guard cells swell: stoma opens</text>
+<path d="M221,214 C187,234 187,306 221,326 C209,300 209,240 221,214 Z" fill="#6f9a52" stroke="#2e6b62" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M249,214 C283,234 283,306 249,326 C261,300 261,240 249,214 Z" fill="#6f9a52" stroke="#2e6b62" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="235" y="360" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle" font-style="italic">schematic view from above</text>
+<line x1="157" y1="200" x2="217" y2="250" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<text x="151" y="196" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="end">CO₂ in</text>
+<line x1="253" y1="250" x2="313" y2="200" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text x="319" y="190" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">O₂, water</text>
+<text x="319" y="208" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">vapour out</text>
+<text x="235" y="396" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Photosynthesis proceeds;</text><text x="235" y="416" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">some water is lost</text>
+<rect x="470" y="112" width="390" height="320" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3.5"/>
+<text x="665" y="146" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">Water lost faster than replaced</text>
+<text x="665" y="170" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Guard cells lose water: stoma closes</text>
+<path d="M663.5,214 C629.5,234 629.5,306 663.5,326 C663.5,300 663.5,240 663.5,214 Z" fill="#6f9a52" stroke="#2e6b62" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M666.5,214 C700.5,234 700.5,306 666.5,326 C666.5,300 666.5,240 666.5,214 Z" fill="#6f9a52" stroke="#2e6b62" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="665" y="360" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle" font-style="italic">schematic view from above</text>
+<text x="665" y="396" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Prevents wilting; less CO₂ enters,</text><text x="665" y="416" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">so photosynthesis slows</text>
+<rect x="40" y="456" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="492" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The stoma is the pore; the guard cells surround it and control its size.</text><text x="60" y="522" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Stomata let CO₂ in and O₂ out for photosynthesis, and they help control water loss.</text><text x="60" y="552" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The cost of closing: carbon dioxide can no longer enter freely.</text>
+</svg>

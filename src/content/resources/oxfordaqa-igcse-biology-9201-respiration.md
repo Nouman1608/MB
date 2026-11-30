@@ -78,6 +78,11 @@ Interpretation: living seeds respire, and some of the energy transferred heats t
 **control**: it shows the rise is caused by living seeds, not by the flask or the room. The disinfectant makes sure
 the heat is from the seeds, not from microorganisms respiring on them.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-respiration--02-seeds-warm-up.webp" width="900" height="632" alt="Line graph of temperature over 3 days: flask A with germinating seeds rises from 20.0 to 24.5 degrees Celsius while flask B with boiled seeds stays near 20." loading="lazy">
+  <figcaption>Germinating seeds warm a flask; boiled seeds do not (the lesson’s invented data).</figcaption>
+</figure>
+
 ## Respiration in plants: light and dark
 
 Plants respire all the time, but in light they also photosynthesise. What you measure is the **net** effect.
@@ -110,6 +115,11 @@ Exercise increases the demand for energy in the muscles. The body reacts with th
 
 Together these **increase the supply of glucose and oxygen** to the muscles and **increase the rate of removal of
 carbon dioxide** from them.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-respiration--03-body-during-exercise.webp" width="900" height="610" alt="Exercise increases demand for energy; heart rate, breathing and conversion of muscle glycogen to glucose all increase, raising the supply of glucose and oxygen and the removal of carbon dioxide." loading="lazy">
+  <figcaption>How the body responds to exercise.</figcaption>
+</figure>
 
 ## Anaerobic respiration in muscle
 
@@ -158,6 +168,11 @@ damaged and the plant grows poorly. Yeast, a microorganism, respires in the same
 | Breakdown of glucose | Complete | Incomplete | Incomplete |
 | Energy transferred | Much more | Much less | Much less |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-respiration--01-aerobic-vs-anaerobic.webp" width="900" height="662" alt="Table comparing aerobic respiration, anaerobic respiration in muscle, and anaerobic respiration in plants and some microorganisms: equation, oxygen needed, breakdown of glucose and energy transferred." loading="lazy">
+  <figcaption>Aerobic and anaerobic respiration compared.</figcaption>
+</figure>
+
 ## Required practical: effects of exercise
 
 The required practical is to **investigate the effects of exercise on the human body**. You can be asked to design
@@ -180,6 +195,11 @@ fall in first minute = 136 − 118 = 18; fall from 5 to 6 minutes = 2
 The pulse falls fastest just after exercise and more slowly as it nears the resting rate. A fitter person usually
 has a shorter recovery time, so the same test can compare people, provided the exercise, the time and the method
 of measuring are kept the same.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-respiration--04-recovery-curve.webp" width="900" height="632" alt="Line graph of pulse falling from 136 to 70 beats per minute over 6 minutes after exercise, reaching the resting pulse of 70." loading="lazy">
+  <figcaption>A recovery curve: pulse returns to its resting value after 6 minutes (the lesson’s invented data).</figcaption>
+</figure>
 
 ## Common mistakes
 

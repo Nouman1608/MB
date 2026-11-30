@@ -49,6 +49,11 @@ carbon dioxide + water → glucose + oxygen
 
 - **Chlorophyll** is a green substance in **chloroplasts**, found in **some plant cells and in algae**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-photosynthesis--01-equation.webp" width="900" height="596" alt="Carbon dioxide from the air and water from the soil, with light as the energy source, make glucose and oxygen; the symbol equation 6CO2 + 6H2O gives C6H12O6 + 6O2." loading="lazy">
+  <figcaption>Photosynthesis: sources of the raw materials, light over the arrow, and the products.</figcaption>
+</figure>
+
 ## Limiting factors
 
 The rate may be limited by:
@@ -78,6 +83,11 @@ two lines, one higher → the factor that differs between them was limiting the 
 | Midday | Carbon dioxide | Bright and warm, but CO₂ used up by photosynthesis |
 | Dusk | Light | Light falls again |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-photosynthesis--02-greenhouse-day.webp" width="900" height="684" alt="Three small graphs of light, carbon dioxide and temperature at 06:00, 09:00, 12:00, 15:00 and 18:00 in a closed greenhouse, with light limiting at 06:00 and 18:00 and carbon dioxide at 12:00." loading="lazy">
+  <figcaption>A day in a closed greenhouse: the limiting factor changes (the lesson’s invented data).</figcaption>
+</figure>
+
 ## Greenhouse economics
 
 | Factor | How growers enhance it | Notes |
@@ -100,6 +110,11 @@ Extra income = 30 × 1.50 = £45; net = 45 − 40 = **+£5 per week**, so it is 
 - Used to produce **cellulose**, which strengthens the cell wall.
 - Used to produce **proteins**, with **nitrate ions** absorbed from the soil.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-photosynthesis--03-uses-of-glucose.webp" width="900" height="618" alt="Glucose leading to five uses: respiration, insoluble starch for storage, fat or oil, cellulose and proteins." loading="lazy">
+  <figcaption>The uses of glucose in a plant.</figcaption>
+</figure>
+
 ## Required practical: rate of photosynthesis
 
 - Change: light (lamp distance), CO₂ (sodium hydrogencarbonate concentration) or temperature (water bath).
@@ -107,6 +122,11 @@ Extra income = 30 × 1.50 = £45; net = 45 − 40 = **+£5 per week**, so it is 
 - Control: the other two factors, same plant, same time for each reading.
 - Repeat and calculate a mean; identify and leave out anomalies.
 - Rate = volume of oxygen ÷ time (cm³ per minute).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-photosynthesis--04-gas-syringe-rate.webp" width="900" height="622" alt="Line graph of oxygen volume against time rising steadily from 0.0 to 2.4 cm³ in 8 minutes, giving a rate of 0.30 cm³ per minute." loading="lazy">
+  <figcaption>Oxygen collected in a gas syringe: a constant rate of 0.30 cm³ per minute.</figcaption>
+</figure>
 
 ## Key terms
 

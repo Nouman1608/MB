@@ -56,6 +56,11 @@ anaerobic (plants, some microorganisms):  glucose → ethanol + carbon dioxide
 | Glucose breakdown | Complete | Incomplete | Incomplete |
 | Energy transferred | Much more | Much less | Much less |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-respiration--01-aerobic-vs-anaerobic.webp" width="900" height="662" alt="Table comparing aerobic respiration, anaerobic respiration in muscle, and anaerobic respiration in plants and some microorganisms: equation, oxygen needed, breakdown of glucose and energy transferred." loading="lazy">
+  <figcaption>Aerobic and anaerobic respiration compared.</figcaption>
+</figure>
+
 ## Uses of the energy
 
 1. Building larger molecules from smaller ones.
@@ -72,6 +77,11 @@ anaerobic (plants, some microorganisms):  glucose → ethanol + carbon dioxide
 | Muscle glycogen converted back to glucose | More glucose available for respiration |
 
 **Overall**: more glucose and oxygen supplied to the muscles; carbon dioxide removed faster.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-respiration--03-body-during-exercise.webp" width="900" height="610" alt="Exercise increases demand for energy; heart rate, breathing and conversion of muscle glycogen to glucose all increase, raising the supply of glucose and oxygen and the removal of carbon dioxide." loading="lazy">
+  <figcaption>How the body responds to exercise.</figcaption>
+</figure>
 
 ## Oxygen debt and fatigue
 
@@ -108,6 +118,11 @@ Worked reminder: resting pulse 64, after exercise 112. Increase = 48; percentage
 
 Germinating seeds in a vacuum flask warm up; boiled (dead) seeds in a second flask do not. The dead seeds are the
 **control**, and disinfecting both sets stops microorganisms on the seeds adding heat of their own.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-respiration--02-seeds-warm-up.webp" width="900" height="632" alt="Line graph of temperature over 3 days: flask A with germinating seeds rises from 20.0 to 24.5 degrees Celsius while flask B with boiled seeds stays near 20." loading="lazy">
+  <figcaption>Germinating seeds warm a flask; boiled seeds do not (the lesson’s invented data).</figcaption>
+</figure>
 
 ## Model answers to learn
 
