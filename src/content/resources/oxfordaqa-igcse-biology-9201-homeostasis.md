@@ -79,6 +79,11 @@ stimulus → receptor → coordination centre → effector → response
 
 The chain is useful for any situation, including those you have not met before.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-homeostasis--01-control-chain.webp" width="900" height="600" alt="Two rows of five linked boxes: stimulus, receptor, coordination centre, effector and response, with a runner on a hot day as the worked example." loading="lazy">
+  <figcaption>The control chain, with a runner on a hot day as the worked example.</figcaption>
+</figure>
+
 ## Where receptors are found
 
 The specification lists receptors in many organs. Learn the organ and what it detects as a pair.
@@ -97,6 +102,11 @@ Two points that are often tested.
 1. Receptors in the **brain** monitor the **blood**. This is not the same as receptors in the skin, which detect the
    temperature at the surface of the body.
 2. The **pancreas** contains receptors for blood glucose concentration and is also a coordination centre (see below).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-homeostasis--02-receptors.webp" width="900" height="670" alt="Six organs each linked to what their receptors detect: eyes light, ears sound and balance, tongue and nose chemicals, skin touch pressure pain and temperature, brain blood temperature and water, pancreas blood glucose." loading="lazy">
+  <figcaption>Where receptors are found and what they detect.</figcaption>
+</figure>
 
 ## Coordination centres
 
@@ -146,6 +156,11 @@ Invented stimulus. "After a meal, the concentration of glucose in the blood rise
 Notice that in this example the same organ is both the receptor and the coordination centre. That is why the
 specification lists the pancreas in both places.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-homeostasis--04-controlled-conditions.webp" width="900" height="640" alt="Four cards for the controlled conditions: temperature, water content, ion content and blood glucose level, with a reason each matters." loading="lazy">
+  <figcaption>The four conditions kept relatively constant by homeostasis.</figcaption>
+</figure>
+
 ## Reading data on a control system
 
 Control systems keep a condition close to a normal value, so data show small variation around it.
@@ -183,6 +198,11 @@ total rise = 38.3 − 37.0 = 1.3 °C
 The temperature rises quickly at first, because the muscles release energy faster than it is lost. Then it levels off
 at 38.3 °C, because the cooling responses (such as sweating) increase until heat loss equals heat gain. A control
 system limits changes but does not remove them entirely, which is why homeostasis is "relatively" constant.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-homeostasis--03-temperature-readings.webp" width="900" height="650" alt="Two line graphs of core temperature: at rest it varies between 36.8 and 37.3 degrees Celsius around a mean of 37.05, and during exercise it rises from 37.0 to 38.3 then levels off." loading="lazy">
+  <figcaption>Core temperature at rest and during exercise (the lesson’s invented data).</figcaption>
+</figure>
 
 ## Common mistakes
 

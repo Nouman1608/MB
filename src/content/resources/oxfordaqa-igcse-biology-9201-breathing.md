@@ -84,6 +84,11 @@ EXHALE: intercostals relax → ribcage moves down
 A full-mark answer always runs in this order: **muscles → volume → pressure → air movement**. Missing out the
 pressure step is the most common reason for losing a mark.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-breathing--01-inhale-exhale-chain.webp" width="900" height="682" alt="Two columns of five linked boxes: inhaling (muscles contract, thorax volume increases, pressure falls, air enters) and exhaling (muscles relax, volume decreases, pressure rises, air leaves)." loading="lazy">
+  <figcaption>The order for describing breathing: muscles, volume, pressure, air movement.</figcaption>
+</figure>
+
 ## The bell-jar model
 
 Teachers often demonstrate breathing with a model: a glass bell jar (the thorax) with a Y-shaped tube (trachea and
@@ -104,6 +109,11 @@ bronchi) leading to two balloons (lungs), and a rubber sheet stretched across th
 >    real diaphragm is dome-shaped at rest, not flat.)
 
 Evaluation questions on models want **what the model shows correctly** and **what it leaves out**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-breathing--02-bell-jar.webp" width="900" height="647" alt="Schematic bell jar with a Y-shaped tube, two balloons and a rubber sheet pulled down, labelled as thorax, trachea and bronchi, lungs and diaphragm." loading="lazy">
+  <figcaption>The bell-jar model and what each part represents.</figcaption>
+</figure>
 
 ## Alveoli: surface area and blood supply
 
@@ -126,6 +136,11 @@ a vast number of tiny alveoli, so the area for diffusion is very large.
 The rich capillary network matters because blood **carries oxygen away** from the alveoli and **brings carbon
 dioxide to them** all the time. That keeps the concentration of oxygen in the alveolar air higher than in the
 blood, and carbon dioxide lower, so diffusion continues.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-breathing--03-alveoli-surface-area.webp" width="900" height="648" alt="One sphere of radius 1 cm beside 1000 spheres of radius 0.1 cm with the same total volume, and bars showing surface areas of 12.6 and 126 square centimetres." loading="lazy">
+  <figcaption>Many small sacs give about ten times the surface area (the lesson’s worked example).</figcaption>
+</figure>
 
 ## What exhaled air tells you
 
@@ -162,6 +177,11 @@ and then the patient can be helped to breathe by a **mechanical ventilator**. Th
 
 In both types, air still moves from higher to lower pressure. When a negative pressure ventilator returns the
 chamber to atmospheric pressure, the chest falls back and air leaves the lungs.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-breathing--04-ventilators.webp" width="900" height="662" alt="Comparison of negative and positive pressure ventilators: what each does, where the pressure changes and whether it resembles normal breathing." loading="lazy">
+  <figcaption>Negative and positive pressure ventilators compared.</figcaption>
+</figure>
 
 ## Common mistakes
 

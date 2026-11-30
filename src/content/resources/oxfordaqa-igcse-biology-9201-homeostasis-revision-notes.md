@@ -57,6 +57,11 @@ stimulus → receptor → coordination centre → effector → response
 
 The structure and function of sense organs such as the eye and ear are **not required**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-homeostasis--02-receptors.webp" width="900" height="670" alt="Six organs each linked to what their receptors detect: eyes light, ears sound and balance, tongue and nose chemicals, skin touch pressure pain and temperature, brain blood temperature and water, pancreas blood glucose." loading="lazy">
+  <figcaption>Where receptors are found and what they detect.</figcaption>
+</figure>
+
 ## Conditions that are controlled
 
 | Condition | Where covered |
@@ -65,6 +70,11 @@ The structure and function of sense organs such as the eye and ear are **not req
 | Water content of the body | 3.4.3 |
 | Ion content of the body | 3.4.3 |
 | Blood glucose levels | 3.4.5 |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-homeostasis--04-controlled-conditions.webp" width="900" height="640" alt="Four cards for the controlled conditions: temperature, water content, ion content and blood glucose level, with a reason each matters." loading="lazy">
+  <figcaption>The four conditions kept relatively constant by homeostasis.</figcaption>
+</figure>
 
 ## Why "relatively" constant
 
@@ -80,6 +90,11 @@ The structure and function of sense organs such as the eye and ear are **not req
 | Hot day | Blood temperature rises | Brain (and skin) | Brain | Sweat glands | Sweating |
 | Meal eaten | Blood glucose rises | Pancreas | Pancreas | Cells acted on by a hormone | Glucose level falls (see 3.4.5) |
 | Light touch on the hand | Pressure | Skin | Brain and spinal cord | Muscle | Movement |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-homeostasis--01-control-chain.webp" width="900" height="600" alt="Two rows of five linked boxes: stimulus, receptor, coordination centre, effector and response, with a runner on a hot day as the worked example." loading="lazy">
+  <figcaption>The control chain, with a runner on a hot day as the worked example.</figcaption>
+</figure>
 
 ## Rate from data
 

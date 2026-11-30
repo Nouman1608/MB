@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 692" width="900" height="692" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="692" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Xylem and phloem compared</text>
+
+<text x="300" y="110" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">Xylem</text>
+<text x="690" y="110" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">Phloem</text>
+<text x="40" y="140" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Carries</text>
+<rect x="40" y="148" width="420" height="66" rx="14" fill="#dbe6f3" stroke="#2b5a9a" stroke-width="3"/><text x="250" y="186" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Water and mineral ions</text>
+<rect x="480" y="148" width="380" height="66" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="670" y="186" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Dissolved sugars</text>
+<text x="40" y="236" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Direction</text>
+<rect x="40" y="244" width="420" height="66" rx="14" fill="#dbe6f3" stroke="#2b5a9a" stroke-width="3"/><text x="250" y="272.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Roots to stem and leaves (transpiration</text><text x="250" y="291.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">stream)</text>
+<rect x="480" y="244" width="380" height="66" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="670" y="272.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Leaves to growing regions and storage</text><text x="670" y="291.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">organs; up or down (translocation)</text>
+<text x="40" y="332" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Cells</text>
+<rect x="40" y="340" width="420" height="66" rx="14" fill="#dbe6f3" stroke="#2b5a9a" stroke-width="3"/><text x="250" y="368.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Long hollow tubes of dead cells, no end walls,</text><text x="250" y="387.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">lignin in the walls</text>
+<rect x="480" y="340" width="380" height="66" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="670" y="368.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Living cells with sieve plates (pores in</text><text x="670" y="387.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">end walls), companion cells alongside</text>
+<text x="40" y="428" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Why it suits the job</text>
+<rect x="40" y="436" width="420" height="66" rx="14" fill="#dbe6f3" stroke="#2b5a9a" stroke-width="3"/><text x="250" y="464.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Water flows through without obstruction;</text><text x="250" y="483.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">strong walls do not collapse</text>
+<rect x="480" y="436" width="380" height="66" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="670" y="464.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Sugar solution passes from cell to cell;</text><text x="670" y="483.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">can move in either direction</text>
+<rect x="40" y="530" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="566" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Flowering plants have separate transport systems: xylem for water, phloem for sugar.</text><text x="60" y="596" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Only translocation can move material both up and down the plant.</text><text x="60" y="626" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Do not mix up the cargo: xylem carries water and mineral ions; phloem carries sugars.</text>
+</svg>

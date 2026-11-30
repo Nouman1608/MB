@@ -1,0 +1,38 @@
+[
+ {
+  "file": "oxfordaqa-igcse-biology-9201-breathing--01-inhale-exhale-chain.webp",
+  "width": 900,
+  "height": 682,
+  "after": "## Volume and pressure: the core idea",
+  "alt": "Two columns of five linked boxes: inhaling (muscles contract, thorax volume increases, pressure falls, air enters) and exhaling (muscles relax, volume decreases, pressure rises, air leaves).",
+  "caption": "The order for describing breathing: muscles, volume, pressure, air movement.",
+  "bytes": 111112
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-breathing--02-bell-jar.webp",
+  "width": 900,
+  "height": 647,
+  "after": "## The bell-jar model",
+  "alt": "Schematic bell jar with a Y-shaped tube, two balloons and a rubber sheet pulled down, labelled as thorax, trachea and bronchi, lungs and diaphragm.",
+  "caption": "The bell-jar model and what each part represents.",
+  "bytes": 91048
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-breathing--03-alveoli-surface-area.webp",
+  "width": 900,
+  "height": 648,
+  "after": "## Alveoli: surface area and blood supply",
+  "alt": "One sphere of radius 1 cm beside 1000 spheres of radius 0.1 cm with the same total volume, and bars showing surface areas of 12.6 and 126 square centimetres.",
+  "caption": "Many small sacs give about ten times the surface area (the lesson’s worked example).",
+  "bytes": 104482
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-breathing--04-ventilators.webp",
+  "width": 900,
+  "height": 662,
+  "after": "## Mechanical ventilators (B)",
+  "alt": "Comparison of negative and positive pressure ventilators: what each does, where the pressure changes and whether it resembles normal breathing.",
+  "caption": "Negative and positive pressure ventilators compared.",
+  "bytes": 109708
+ }
+]

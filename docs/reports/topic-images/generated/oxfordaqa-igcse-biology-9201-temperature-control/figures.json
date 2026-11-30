@@ -1,0 +1,38 @@
+[
+ {
+  "file": "oxfordaqa-igcse-biology-9201-temperature-control--01-detecting-and-controlling.webp",
+  "width": 900,
+  "height": 624,
+  "after": "## What 3.4.4 asks you to know",
+  "alt": "Receptors in the brain and skin send information to the thermoregulatory centre in the brain, which coordinates the effectors: sweat glands, muscle in skin blood vessel walls and skeletal muscles.",
+  "caption": "Receptors, the thermoregulatory centre and the effectors.",
+  "bytes": 111340
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-temperature-control--02-core-and-skin.webp",
+  "width": 900,
+  "height": 646,
+  "after": "### Worked example 1: core and skin temperature in different surroundings",
+  "alt": "Paired bar chart of core and skin temperature at room temperatures of 10, 20 and 35 degrees Celsius: core 36.9, 37.0 and 37.2; skin 24.5, 31.0 and 34.5.",
+  "caption": "Core and skin temperature at three room temperatures (the lesson’s invented data).",
+  "bytes": 73400
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-temperature-control--03-hot-and-cold-skin.webp",
+  "width": 900,
+  "height": 656,
+  "after": "## Summary of the responses",
+  "alt": "Two schematic skin sections: wide skin blood vessels and much energy transferred when too hot, narrow vessels and little energy transferred when too cold.",
+  "caption": "Skin blood vessels dilate when too hot and constrict when too cold (schematic).",
+  "bytes": 107648
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-temperature-control--04-hand-in-cold-water.webp",
+  "width": 900,
+  "height": 632,
+  "after": "### Worked example 3: skin temperature of a hand in cold water",
+  "alt": "Line graph of finger skin temperature falling from 31.0 to 20.5 degrees Celsius over 15 minutes in ice-cold water, fastest in the first 5 minutes.",
+  "caption": "Skin temperature of a hand in ice-cold water (the lesson’s invented data).",
+  "bytes": 80996
+ }
+]

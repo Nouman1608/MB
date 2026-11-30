@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Aerobic and anaerobic respiration compared</text>
+
+<rect x="190" y="112" width="215" height="58" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="297.5" y="146" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Aerobic</text>
+<rect x="415" y="112" width="215" height="58" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="522.5" y="146" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">Anaerobic (muscle)</text>
+<rect x="640" y="112" width="215" height="58" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="747.5" y="136.5" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Anaerobic (plants,</text><text x="747.5" y="155.5" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">some microorganisms)</text>
+<text x="40" y="222" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Equation</text>
+<rect x="190" y="184" width="215" height="66" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/><text x="297.5" y="212.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">glucose + oxygen →</text><text x="297.5" y="231.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">carbon dioxide + water</text>
+<rect x="415" y="184" width="215" height="66" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="3"/><text x="522.5" y="222" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">glucose → lactic acid</text>
+<rect x="640" y="184" width="215" height="66" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="3"/><text x="747.5" y="212.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">glucose → ethanol +</text><text x="747.5" y="231.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">carbon dioxide</text>
+<text x="40" y="298" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Oxygen needed?</text>
+<rect x="190" y="260" width="215" height="66" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/><text x="297.5" y="298" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Yes</text>
+<rect x="415" y="260" width="215" height="66" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="3"/><text x="522.5" y="298" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">No</text>
+<rect x="640" y="260" width="215" height="66" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="3"/><text x="747.5" y="298" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">No</text>
+<text x="40" y="374" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Glucose breakdown</text>
+<rect x="190" y="336" width="215" height="66" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/><text x="297.5" y="374" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Complete</text>
+<rect x="415" y="336" width="215" height="66" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="3"/><text x="522.5" y="374" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Incomplete</text>
+<rect x="640" y="336" width="215" height="66" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="3"/><text x="747.5" y="374" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Incomplete</text>
+<text x="40" y="450" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Energy transferred</text>
+<rect x="190" y="412" width="215" height="66" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/><text x="297.5" y="450" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Much more</text>
+<rect x="415" y="412" width="215" height="66" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="3"/><text x="522.5" y="450" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Much less</text>
+<rect x="640" y="412" width="215" height="66" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="3"/><text x="747.5" y="450" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Much less</text>
+<rect x="40" y="500" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Anaerobic respiration transfers much less energy, not none.</text><text x="60" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Muscle makes lactic acid; plants and yeast make ethanol and carbon dioxide.</text><text x="60" y="596" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Never give lactic acid as a product in plants or yeast.</text>
+</svg>

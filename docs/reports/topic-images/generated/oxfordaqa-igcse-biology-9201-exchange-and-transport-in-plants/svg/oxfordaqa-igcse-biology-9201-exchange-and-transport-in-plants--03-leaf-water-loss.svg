@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 622" width="900" height="622" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="622" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Where is water lost? A leaf experiment</text>
+
+<line x1="110" y1="370" x2="830" y2="370" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="370" x2="110" y2="90" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="826" y="410" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end"></text><text x="96" y="78" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Mass lost in 24 hours / %</text>
+<line x1="104" y1="370" x2="110" y2="370" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><text x="98" y="375" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">0</text>
+<line x1="104" y1="305" x2="110" y2="305" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><text x="98" y="310" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">10</text>
+<line x1="104" y1="240" x2="110" y2="240" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><text x="98" y="245" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">20</text>
+<line x1="104" y1="175" x2="110" y2="175" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><text x="98" y="180" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">30</text>
+<rect x="160" y="142.5" width="100" height="227.5" rx="3" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="210" y="132.5" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">35 %</text>
+<text x="210" y="394" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Leaf A</text>
+<text x="210" y="414" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">No jelly</text>
+<rect x="330" y="162" width="100" height="208" rx="3" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="380" y="152" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">32 %</text>
+<text x="380" y="394" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Leaf B</text>
+<text x="380" y="414" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Upper surface</text><text x="380" y="432" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">covered</text>
+<rect x="500" y="332.95" width="100" height="37.050000000000004" rx="3" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="550" y="322.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">5.7 %</text>
+<text x="550" y="394" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Leaf C</text>
+<text x="550" y="414" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Lower surface</text><text x="550" y="432" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">covered</text>
+<rect x="670" y="361.55" width="100" height="8.450000000000001" rx="3" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="720" y="351.55" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">1.3 %</text>
+<text x="720" y="394" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Leaf D</text>
+<text x="720" y="414" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Both surfaces</text><text x="720" y="432" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">covered</text>
+<rect x="40" y="460" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="496" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Petroleum jelly is waterproof. Compare percentage loss, as the leaves start at different masses.</text><text x="60" y="526" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Covering the lower surface (C) cut water loss far more than the upper (B).</text><text x="60" y="556" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The lower surface has most stomata here, so most water vapour leaves through stomata.</text>
+</svg>
