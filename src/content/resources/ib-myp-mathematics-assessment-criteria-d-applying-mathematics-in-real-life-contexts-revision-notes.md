@@ -37,6 +37,11 @@ These notes condense Criterion D (applying mathematics in real-life contexts) fr
 
 Maximum 8. All five strands apply in Years 1, 3 and 5. The verbs in strands iv and v rise from describe or explain (Years 1 and 3) to justify (Year 5).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-d-applying-mathematics-in-real-life-contexts--01-real-life-routine.webp" width="900" height="632" alt="Six numbered stages for a real-life task: understand the situation, state assumptions, choose a strategy, carry it out, check accuracy and judge the answer, each with the question to ask and the Criterion D strand it evidences." loading="lazy">
+  <figcaption>The six stages of a real-life task, mapped to strands i to v.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
@@ -63,6 +68,11 @@ Maximum 8. All five strands apply in Years 1, 3 and 5. The verbs in strands iv a
 | Speed, rates, time | distance = speed × time, with matching units |
 | Variation in data | Mean, median, range, graphs |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-d-applying-mathematics-in-real-life-contexts--02-car-hire-break-even.webp" width="900" height="682" alt="Graph of cost against distance for two car hire companies. Company A is 135 plus 0.20d and Company B is 90 plus 0.35d. The lines cross at 300 kilometres. At 250 kilometres A costs 185 and B costs 177.50, so B is cheaper." loading="lazy">
+  <figcaption>Company B is cheaper below the 300 km break-even distance; Company A is cheaper above it.</figcaption>
+</figure>
+
 ## Accuracy checklist
 
 - Round in the way the context needs: money to the cent, counts to whole numbers.
@@ -75,6 +85,11 @@ Worked reminder: an angle of 38° to the nearest degree lies between 37.5° and 
 
 Worked reminder: a length of 4.2 m to the nearest 0.1 m lies between 4.15 m and 4.25 m.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-d-applying-mathematics-in-real-life-contexts--03-paint-accuracy-range.webp" width="900" height="662" alt="Number line of tins needed between 2 and 3. Smallest measurements give 2.28 tins, the measured values 2.36 tins and the largest measurements 2.45 tins. All three round up to 3 tins." loading="lazy">
+  <figcaption>Across the whole measurement range the answer rounds up to 3 tins.</figcaption>
+</figure>
+
 ## Making sense: three checks
 
 1. **Size**: is the value believable for the situation?
@@ -82,6 +97,11 @@ Worked reminder: a length of 4.2 m to the nearest 0.1 m lies between 4.15 m and 
 3. **Model limits**: which assumptions might fail, and how would that change the answer?
 
 Worked reminder: a seedling 8 cm tall grows 2.5 cm a week. The linear model predicts 138 cm after a year, but growth rarely stays constant, so the model should be limited to the period over which steady growth was measured.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-d-applying-mathematics-in-real-life-contexts--04-medicine-decay-model.webp" width="900" height="682" alt="Graph of the amount of medicine in the body, A equals 200 times 0.8 to the power n milligrams, against time in hours. It is 52.4 mg at 6 hours, above the 50 mg line, and 41.9 mg at 7 hours, below it." loading="lazy">
+  <figcaption>The amount first falls below 50 mg after 7 hours; the real crossing lies between 6 and 7 hours.</figcaption>
+</figure>
 
 ## Exam traps
 
