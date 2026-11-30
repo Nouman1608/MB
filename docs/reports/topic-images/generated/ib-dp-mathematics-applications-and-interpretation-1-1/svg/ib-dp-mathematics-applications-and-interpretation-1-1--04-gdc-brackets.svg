@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 622" width="900" height="622" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="622" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Using the GDC: brackets matter</text>
+
+<rect x="40" y="120" width="380" height="270" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="230" y="158" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">Typed without brackets</text>
+<text x="64" y="206" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">6 × 10^5 ÷ 3 × 10^2</text>
+<text x="64" y="244" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">is read as</text>
+<text x="64" y="278" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">(6 × 10⁵ ÷ 3) × 10²</text>
+<rect x="64" y="306" width="332" height="54" rx="8" fill="#f6e4dc" stroke="#b5602e" stroke-width="2.5"/>
+<text x="230" y="342" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">= 2 × 10⁷  (wrong)</text>
+<rect x="480" y="120" width="380" height="270" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="670" y="158" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Bracket each number</text>
+<text x="504" y="206" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">(6 × 10^5) ÷ (3 × 10^2)</text>
+<text x="504" y="244" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">or use the exponent key (EE or ×10ˣ)</text>
+<text x="504" y="278" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">so 6 × 10⁵ is one number</text>
+<rect x="504" y="306" width="332" height="54" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="670" y="342" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">= 2 × 10³  (intended)</text>
+<line x1="450" y1="130" x2="450" y2="380" stroke="#c9d6d4" stroke-width="2" stroke-linecap="round"/>
+<rect x="60" y="430" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="466" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Do a quick magnitude check by hand on the powers of 10 before trusting the screen.</text><text x="80" y="496" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Scientific mode shows every result in exponent form, but the display still needs rewriting.</text><text x="80" y="526" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Copying a display such as 4.23E4 loses the mark: write 4.23 × 10⁴.</text><text x="80" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Show the expression you entered: it earns method credit even if mis-keyed.</text>
+</svg>

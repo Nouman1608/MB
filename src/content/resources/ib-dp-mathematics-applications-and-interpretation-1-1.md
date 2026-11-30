@@ -63,6 +63,11 @@ The form makes the **size** of a number visible at a glance: k tells you the ord
 
 Check: making a smaller (dividing by 10) must make k larger by 1, and the reverse.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-applications-and-interpretation-1-1--01-moving-the-point.webp" width="900" height="822" alt="Digit boxes show 3 840 000 with the decimal point moving six places left to give 3.84 times 10 to the 6, and 0.000 405 with the point moving four places right to give 4.05 times 10 to the minus 4. A third row tidies 47.3 times 10 to the 5 into 4.73 times 10 to the 6 by dividing a by 10 and adding 1 to k." loading="lazy">
+  <figcaption>Count how far the decimal point moves: left for large numbers, right for small ones.</figcaption>
+</figure>
+
 ## Calculating by hand
 
 The laws of exponents (section 1.5) do the work.
@@ -89,12 +94,22 @@ Adding the a-values and the powers separately (giving 14.42 × 10¹⁵) is the m
 √(1.6 × 10^9)  = √(16 × 10^8) = 4 × 10^4
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-applications-and-interpretation-1-1--02-add-versus-multiply.webp" width="900" height="652" alt="Two panels. Adding: 4.82 times 10 to the 8 plus 9.6 times 10 to the 7 is rewritten with matching powers as 4.82 plus 0.96, giving 5.78 times 10 to the 8. Multiplying: 6 times 10 to the 4 times 7 times 10 to the minus 9 gives 42 times 10 to the minus 5, tidied to 4.2 times 10 to the minus 4." loading="lazy">
+  <figcaption>Match the powers to add; split a and the power of ten to multiply.</figcaption>
+</figure>
+
 ## Using the GDC
 
 - Enter numbers with the calculator's exponent key (often labelled EE or ×10ˣ). This keeps 3.2 × 10⁶ as one number.
 - If you type "× 10^" instead, use **brackets** round each number in a division. Typed in a line without brackets, 6 × 10⁵ ÷ 3 × 10² is evaluated as (6 × 10⁵ ÷ 3) × 10² = 2 × 10⁷, not the intended 2 × 10³.
 - Setting the GDC to scientific mode shows every result in exponent form, but the display still needs rewriting in proper notation.
 - Do a quick magnitude check by hand on the powers of 10 before trusting the screen.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-applications-and-interpretation-1-1--04-gdc-brackets.webp" width="900" height="622" alt="Comparison of keying 6 times 10 to the 5 divided by 3 times 10 squared without brackets, which the calculator reads as 2 times 10 to the 7, with bracketing each number or using the exponent key, which gives the intended 2 times 10 cubed." loading="lazy">
+  <figcaption>Without brackets, a typed division is evaluated in the wrong order.</figcaption>
+</figure>
 
 ## Worked example 1: astronomy
 
@@ -137,6 +152,11 @@ A type of cell has a diameter taken as 7.5 × 10⁻⁶ m. How many cells, placed
 ```
 
 The units must match before dividing. Leaving 1.2 in centimetres gives an answer 100 times too large.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-applications-and-interpretation-1-1--03-worked-examples.webp" width="900" height="772" alt="Three flow rows for the lesson worked examples: light from the Sun taking 500 seconds, or 8 minutes 20 seconds; debt per person of 4.23 times 10 to the 4 dollars and 4.65 times larger than a second country; and 1600 cells fitting along 1.2 centimetres after converting units." loading="lazy">
+  <figcaption>Each example moves from the data through a division to a stated answer.</figcaption>
+</figure>
 
 ## Accuracy
 
