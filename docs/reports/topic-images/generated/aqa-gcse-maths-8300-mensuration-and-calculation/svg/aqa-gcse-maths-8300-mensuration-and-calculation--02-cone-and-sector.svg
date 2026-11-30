@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A cone and a sector: worked values</text>
+
+<ellipse cx="230" cy="380" rx="120" ry="28" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<path d="M110 380 L230 220 L350 380" fill="none" stroke="#2e6b62" stroke-width="3.5"/>
+<line x1="230" y1="220" x2="230" y2="380" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="230" y1="380" x2="350" y2="380" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<text x="240" y="332" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">h = 4</text>
+<text x="270" y="370" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">r = 3</text>
+<text x="322" y="284" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">l = 5</text>
+<text x="230" y="118" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Cone: r = 3 cm, h = 4 cm</text>
+<text x="230" y="440" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">l = √(3² + 4²) = 5 cm</text>
+<text x="230" y="466" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">V = ⅓πr²h = 12π = 37.7 cm³</text>
+<text x="230" y="492" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Curved area = πrl = 15π = 47.1 cm²</text>
+<path d="M650 380 L527.9 234.5 A190 190 0 0 1 772.1 234.5 Z" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<path d="M617.9 341.7 A50 50 0 0 1 682.1 341.7" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="650" y="318" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">80°</text>
+<text x="572" y="310" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">r = 9</text>
+<text x="650" y="118" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Sector: r = 9 cm, angle 80°</text>
+<text x="650" y="440" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Arc = 80/360 × 2π × 9 = 4π = 12.6 cm</text>
+<text x="650" y="466" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Area = 80/360 × π × 81 = 18π = 56.5 cm²</text>
+<rect x="60" y="530" width="780" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="566" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Cone: use Pythagoras to link r, h and the slant height l.</text><text x="80" y="596" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Sector: arc length and area are the fraction θ ÷ 360 of the circle’s circumference and area.</text>
+</svg>

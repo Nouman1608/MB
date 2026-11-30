@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 712" width="900" height="712" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="712" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A vector proof: the midpoint theorem</text>
+
+<polygon points="200,420 640,420 350,150" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<line x1="420" y1="420" x2="275" y2="285" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<line x1="210" y1="444" x2="626" y2="444" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<line x1="174" y1="414" x2="328" y2="168" stroke="#8a6d0d" stroke-width="3" marker-end="url(#ahO)"/>
+<circle cx="200" cy="420" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="640" cy="420" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="350" cy="150" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="420" cy="420" r="7" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="275" cy="285" r="7" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="174" y="454" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">O</text>
+<text x="652" y="448" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">A</text>
+<text x="360" y="138" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">B</text>
+<text x="426" y="404" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">M</text>
+<text x="289" y="275" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">N</text>
+<text x="420" y="478" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">OA = a</text>
+<text x="160" y="305" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="end">OB = b</text>
+<text x="345" y="345" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">MN = ½(b − a)</text>
+<text x="480" y="240" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">AB = b − a</text>
+<rect x="60" y="520" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">M and N are midpoints of OA and OB. Show MN is parallel to AB and half its length.</text><text x="80" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">MN = MO + ON = −½a + ½b = ½(b − a).   AB = b − a.</text><text x="80" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">So MN = ½AB: a scalar multiple, hence parallel, and half the length.</text><text x="80" y="646" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">End with a sentence in words: “so the lines are parallel”.</text>
+</svg>

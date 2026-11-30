@@ -1,0 +1,29 @@
+[
+ {
+  "file": "aqa-gcse-maths-8300-mensuration-and-calculation--01-bearings.webp",
+  "width": 900,
+  "height": 642,
+  "after": "## Bearings and scale (G15)",
+  "alt": "Diagram of points A and B with north lines at each. The bearing of B from A is 065 degrees, measured clockwise from north at A. The bearing of A from B is 065 plus 180, which is 245 degrees, measured clockwise from north at B.",
+  "caption": "Bearings are clockwise from north; the back bearing differs by 180°.",
+  "bytes": 63294
+ },
+ {
+  "file": "aqa-gcse-maths-8300-mensuration-and-calculation--02-cone-and-sector.webp",
+  "width": 900,
+  "height": 662,
+  "after": "## Circles, sectors and solids (G17, G18)",
+  "alt": "Two worked diagrams. A cone of radius 3 cm and height 4 cm has slant height 5 cm, volume 12 pi or 37.7 cubic centimetres, and curved surface area 15 pi or 47.1 square centimetres. A sector of radius 9 cm and angle 80 degrees has arc length 4 pi or 12.6 centimetres and area 18 pi or 56.5 square centimetres.",
+  "caption": "Cone and sector: the lesson’s worked values.",
+  "bytes": 82076
+ },
+ {
+  "file": "aqa-gcse-maths-8300-mensuration-and-calculation--03-soh-cah-toa.webp",
+  "width": 900,
+  "height": 652,
+  "after": "## Pythagoras and trigonometry (G20, G21)",
+  "alt": "A right-angled triangle with angle theta marked, and its sides labelled opposite, adjacent and hypotenuse. SOH CAH TOA gives sin as opposite over hypotenuse, cos as adjacent over hypotenuse and tan as opposite over adjacent. A 10 metre ladder at 35 degrees reaches 5.74 metres.",
+  "caption": "Label the sides from the angle, then choose the ratio.",
+  "bytes": 75556
+ }
+]

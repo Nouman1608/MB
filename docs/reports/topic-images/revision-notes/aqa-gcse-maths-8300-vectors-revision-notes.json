@@ -1,0 +1,6 @@
+{ "page": "aqa-gcse-maths-8300-vectors-revision-notes", "placements": [
+ { "src": "https://img.marlbridge.com/aqa-gcse-maths-8300-vectors--01-translation-vector.webp", "after": "## Key ideas" },
+ { "src": "https://img.marlbridge.com/aqa-gcse-maths-8300-vectors--02-triangle-law.webp", "after": "## Key ideas" },
+ { "src": "https://img.marlbridge.com/aqa-gcse-maths-8300-vectors--03-parallelogram-vectors.webp", "after": "## Standard results (parallelogram ABCD with AB = **p**, AD = **q**)" },
+ { "src": "https://img.marlbridge.com/aqa-gcse-maths-8300-vectors--04-midpoint-theorem.webp", "after": "## Higher tier only: proof checklist" }
+] }

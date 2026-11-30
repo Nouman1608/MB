@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 652" width="900" height="652" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="652" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Constructing the perpendicular bisector of AB</text>
+
+<line x1="220" y1="300" x2="680" y2="300" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<path d="M411.5 460.7 A250 250 0 0 0 411.5 139.3" fill="none" stroke="#2e6b62" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M488.5 139.3 A250 250 0 0 0 488.5 460.7" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="450" y1="178.02041028867288" x2="450" y2="421.9795897113271" stroke="#2b5a9a" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="450" y="276" width="24" height="24" rx="0" fill="none" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="220" cy="300" r="10" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="680" cy="300" r="10" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="450" cy="300" r="7" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="206" y="334" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">A</text>
+<text x="684" y="334" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">B</text>
+<text x="400" y="336" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="end">midpoint of AB</text>
+<text x="424" y="266" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">90°</text>
+<text x="240" y="160" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">arcs centred on A</text>
+<text x="660" y="160" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">arcs centred on B</text>
+<rect x="60" y="490" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Set the compasses to more than half of AB and keep the same width for both centres.</text><text x="80" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Join the two crossing points: the line cuts AB in half at 90°.</text><text x="80" y="586" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Never rub out your arcs: they are the evidence for the method marks.</text>
+</svg>
