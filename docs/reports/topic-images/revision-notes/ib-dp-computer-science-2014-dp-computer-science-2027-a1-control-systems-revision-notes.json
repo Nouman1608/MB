@@ -1,0 +1,21 @@
+{
+  "page": "ib-dp-computer-science-2014-dp-computer-science-2027-a1-control-systems-revision-notes",
+  "placements": [
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-control-systems--01-closed-loop.webp",
+      "after": "## The control cycle in five steps"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-control-systems--02-adc-dac-path.webp",
+      "after": "## The control cycle in five steps"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-control-systems--03-tolerance-band.webp",
+      "after": "## Design choices to explain"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-control-systems--04-greenhouse.webp",
+      "after": "## Matching sensors and actuators"
+    }
+  ]
+}

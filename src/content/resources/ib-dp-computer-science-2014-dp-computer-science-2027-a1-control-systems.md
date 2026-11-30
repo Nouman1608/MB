@@ -55,6 +55,11 @@ a binary value the processor can use. Some actuators need an analogue signal, so
 back to A.1's data representation: a sensor reading is stored as a binary number, and the number of
 bits limits how precisely it can be recorded.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-control-systems--02-adc-dac-path.webp" width="900" height="522" alt="Signal path from sensor to actuator: the sensor produces an analogue signal, an ADC converts it to binary, the controller processes it, a DAC converts it back to analogue where the actuator needs that, and the actuator produces physical action." loading="lazy">
+  <figcaption>An ADC sits between an analogue sensor and the processor; a DAC may be needed on the output side.</figcaption>
+</figure>
+
 ## Open-loop and closed-loop control
 
 **Open-loop control** sends outputs without measuring their effect. A simple toaster or a washing
@@ -77,6 +82,11 @@ again.
 
 Closed-loop systems keep a process stable despite disturbances (an open window, a hill under a car)
 but need sensors and more complex logic.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-control-systems--01-closed-loop.webp" width="900" height="652" alt="Block diagram of a closed-loop control system. A set point feeds a controller; the sensor sends its measurement to the controller, which decides and sends a signal to the actuator, which acts on the physical process. A feedback path returns from the process to the sensor so the result of the output is measured again." loading="lazy">
+  <figcaption>In closed-loop control the sensor measures the result of the output and the loop repeats.</figcaption>
+</figure>
 
 ## The control loop as an algorithm
 
@@ -106,6 +116,11 @@ Three design choices in this short algorithm are worth explaining in an exam:
    changes very quickly.
 3. **The infinite loop.** A control system never "finishes"; it runs for as long as it is powered.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-control-systems--03-tolerance-band.webp" width="900" height="552" alt="Number line of temperature with a set point of 21 degrees Celsius and a tolerance band from 20.5 to 21.5 degrees. Below 20.5 the heater is switched on, above 21.5 it is switched off, and inside the band no change is made." loading="lazy">
+  <figcaption>The tolerance band stops rapid switching of the heater around the set point.</figcaption>
+</figure>
+
 ## Worked example: a greenhouse
 
 A greenhouse must keep soil moist and the air below 30 °C.
@@ -124,6 +139,11 @@ An annotated model answer to "Explain how feedback is used in the greenhouse sys
 > pump stays off **[1: adjustment of output]**. In this way the output continuously affects the next
 > input, keeping the moisture close to the set point despite evaporation on hot days **[1: purpose of
 > the loop, linked to the scenario]**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-control-systems--04-greenhouse.webp" width="900" height="602" alt="Greenhouse control system: a soil-moisture sensor and a temperature sensor feed a controller, which drives a water pump and a vent motor. A feedback line returns from the outputs to the sensors so the result is measured again." loading="lazy">
+  <figcaption>The greenhouse controller reads both sensors, switches the pump or vent motor, and reads again.</figcaption>
+</figure>
 
 ## Worked example: traffic lights at a junction
 
