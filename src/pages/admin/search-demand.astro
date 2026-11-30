@@ -48,13 +48,13 @@ import Container from '../../components/layout/Container.astro';
 >
   <Section>
     <Container>
-      <p class="mb-2 text-sm font-medium uppercase tracking-wide text-ink-mute">Internal — not linked from the site</p>
+      <p class="mb-2 text-small font-medium uppercase tracking-wide text-ink-mute leading-[1.43]">Internal — not linked from the site</p>
       <div class="mb-3 flex flex-wrap items-center justify-between gap-3">
-        <h1 class="m-0 text-[28px] font-semibold text-navy-900">Search demand dashboard</h1>
+        <h1 class="m-0 text-headline font-semibold text-navy-900">Search demand dashboard</h1>
         <button
           id="sd-refresh-btn"
           type="button"
-          class="rounded-lg border border-rule bg-navy-900 px-4 py-2 text-sm font-medium text-white hover:bg-navy-700 disabled:cursor-not-allowed disabled:opacity-60"
+          class="rounded-lg border border-rule bg-navy-900 px-4 py-2 text-small font-medium text-white hover:bg-navy-700 disabled:cursor-not-allowed disabled:opacity-60 leading-[1.43]"
         >
           Refresh now
         </button>
@@ -69,37 +69,37 @@ import Container from '../../components/layout/Container.astro';
 
       <form id="sd-key-form" class="mb-6 flex max-w-[68ch] flex-wrap items-end gap-3" autocomplete="off">
         <div>
-          <label for="sd-key" class="mb-1 block text-sm font-medium text-navy-900">Admin key</label>
-          <input id="sd-key" type="password" class="rounded-lg border border-rule px-3 py-2 text-sm" aria-describedby="sd-key-help" />
+          <label for="sd-key" class="mb-1 block text-small font-medium text-navy-900 leading-[1.43]">Admin key</label>
+          <input id="sd-key" type="password" class="rounded-lg border border-rule px-3 py-2 text-small leading-[1.43]" aria-describedby="sd-key-help" />
         </div>
-        <button type="submit" class="rounded-lg border border-rule px-4 py-2 text-sm font-medium text-navy-900">Unlock</button>
-        <p id="sd-key-help" class="w-full text-xs text-ink-mute">The key is the ADMIN_API_KEY secret on the mb Worker. It is kept only for this browser tab.</p>
+        <button type="submit" class="rounded-lg border border-rule px-4 py-2 text-small font-medium text-navy-900 leading-[1.43]">Unlock</button>
+        <p id="sd-key-help" class="w-full text-label text-ink-mute leading-[1.333]">The key is the ADMIN_API_KEY secret on the mb Worker. It is kept only for this browser tab.</p>
       </form>
 
-      <div id="sd-status" role="status" class="mb-8 max-w-[68ch] rounded-lg border border-rule bg-ivory p-4 text-sm text-ink-mute">
+      <div id="sd-status" role="status" class="mb-8 max-w-[68ch] rounded-lg border border-rule bg-ivory p-4 text-small text-ink-mute leading-[1.43]">
         Loading…
       </div>
 
       <div id="sd-content" hidden>
         <div class="mb-10 grid grid-cols-1 gap-4 sm:grid-cols-3">
           <div class="rounded-lg border border-rule bg-ivory p-4">
-            <p id="sd-stat-clicks" class="m-0 text-2xl font-semibold text-navy-900">—</p>
-            <p class="m-0 text-sm text-ink-mute">clicks, last 28 days</p>
+            <p id="sd-stat-clicks" class="m-0 text-title font-semibold text-navy-900 leading-[1.333]">—</p>
+            <p class="m-0 text-small text-ink-mute leading-[1.43]">clicks, last 28 days</p>
           </div>
           <div class="rounded-lg border border-rule bg-ivory p-4">
-            <p id="sd-stat-impressions" class="m-0 text-2xl font-semibold text-navy-900">—</p>
-            <p class="m-0 text-sm text-ink-mute">impressions, last 28 days</p>
+            <p id="sd-stat-impressions" class="m-0 text-title font-semibold text-navy-900 leading-[1.333]">—</p>
+            <p class="m-0 text-small text-ink-mute leading-[1.43]">impressions, last 28 days</p>
           </div>
           <div class="rounded-lg border border-rule bg-ivory p-4">
-            <p id="sd-stat-days" class="m-0 text-2xl font-semibold text-navy-900">—</p>
-            <p class="m-0 text-sm text-ink-mute">distinct days of stored data</p>
+            <p id="sd-stat-days" class="m-0 text-title font-semibold text-navy-900 leading-[1.333]">—</p>
+            <p class="m-0 text-small text-ink-mute leading-[1.43]">distinct days of stored data</p>
           </div>
         </div>
 
         <div class="mb-12 border-t border-rule pt-8">
-          <h2 class="m-0 mb-4 text-xl font-semibold text-navy-900">Clicks &amp; impressions over time</h2>
+          <h2 class="m-0 mb-4 text-large font-semibold text-navy-900 leading-[1.4]">Clicks &amp; impressions over time</h2>
           <div id="sd-chart" class="overflow-x-auto"></div>
-          <p id="sd-chart-empty" class="text-sm text-ink-mute" hidden>
+          <p id="sd-chart-empty" class="text-small text-ink-mute leading-[1.43]" hidden>
             No stored snapshots yet for this window — click "Refresh now" above, or wait for tomorrow's
             automatic refresh.
           </p>
@@ -107,11 +107,11 @@ import Container from '../../components/layout/Container.astro';
 
         <div class="mb-12 border-t border-rule pt-8">
           <div class="mb-4 flex flex-wrap items-baseline justify-between gap-2">
-            <h2 class="m-0 text-xl font-semibold text-navy-900">Query opportunities</h2>
-            <p id="sd-opp-count" class="m-0 text-sm text-ink-mute"></p>
+            <h2 class="m-0 text-large font-semibold text-navy-900 leading-[1.4]">Query opportunities</h2>
+            <p id="sd-opp-count" class="m-0 text-small text-ink-mute leading-[1.43]"></p>
           </div>
           <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
-            <table class="w-full min-w-[640px] border-collapse text-sm">
+            <table class="w-full min-w-[640px] border-collapse text-small leading-[1.43]">
               <thead>
                 <tr class="border-b border-rule text-left text-ink-mute">
                   <th class="py-1.5 pr-4 font-medium">Query</th>
@@ -130,9 +130,9 @@ import Container from '../../components/layout/Container.astro';
         </div>
 
         <div class="mb-12 border-t border-rule pt-8">
-          <h2 class="m-0 mb-4 text-xl font-semibold text-navy-900">Page performance</h2>
+          <h2 class="m-0 mb-4 text-large font-semibold text-navy-900 leading-[1.4]">Page performance</h2>
           <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
-            <table class="w-full min-w-[480px] border-collapse text-sm">
+            <table class="w-full min-w-[480px] border-collapse text-small leading-[1.43]">
               <thead>
                 <tr class="border-b border-rule text-left text-ink-mute">
                   <th class="py-1.5 pr-4 font-medium">Page</th>
@@ -148,9 +148,9 @@ import Container from '../../components/layout/Container.astro';
         </div>
 
         <div class="border-t border-rule pt-8">
-          <h2 class="m-0 mb-4 text-xl font-semibold text-navy-900">Refresh log</h2>
+          <h2 class="m-0 mb-4 text-large font-semibold text-navy-900 leading-[1.4]">Refresh log</h2>
           <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
-            <table class="w-full min-w-[480px] border-collapse text-sm">
+            <table class="w-full min-w-[480px] border-collapse text-small leading-[1.43]">
               <thead>
                 <tr class="border-b border-rule text-left text-ink-mute">
                   <th class="py-1.5 pr-4 font-medium">Run at</th>
@@ -166,7 +166,7 @@ import Container from '../../components/layout/Container.astro';
         </div>
       </div>
 
-      <p class="mt-8 max-w-[68ch] text-xs text-ink-mute">
+      <p class="mt-8 max-w-[68ch] text-label text-ink-mute leading-[1.333]">
         Row caps and window sizes (per-run: last 7 days re-fetched, up to 1,000 rows/day/dimension) are
         documented in <code>functions/_lib/gsc-refresh.ts</code>. This is a real cap, not a claim of
         exhaustive coverage — see that file for why the caps were set where they are.
@@ -251,7 +251,7 @@ import Container from '../../components/layout/Container.astro';
       <path d="${clicksPath}" fill="none" stroke="#1f3a5f" stroke-width="2" />
       ${labels}
     </svg>
-    <div class="mt-2 flex gap-4 text-xs text-ink-mute">
+    <div class="mt-2 flex gap-4 text-label text-ink-mute leading-[1.333]">
       <span><span style="display:inline-block;width:10px;height:10px;background:#1f3a5f;margin-right:4px;"></span>Clicks</span>
       <span><span style="display:inline-block;width:10px;height:10px;background:#9aa5b1;margin-right:4px;"></span>Impressions</span>
     </div>`;

@@ -92,7 +92,7 @@ const unitLevel = resources.filter((r) => r.data.unit === u.number && r.data.top
       <ApDraftBanner />
       <FlashcardStudy code={apDeckStorageId(c.slug)} scope="unit" groupNoun="topic" groups={groups} cards={cards} />
       {inherited > 0 && deck.inheritsFrom && (
-        <p class="m-0 mt-6 max-w-[75ch] text-[14px] text-ink-mute">{inherited === unitCards.length ? 'Every card in this unit is' : `${inherited} of these cards are`} shared with the {apVisibleName(apCourse(deck.inheritsFrom))} flashcards, because the two courses share these topics.</p>
+        <p class="m-0 mt-6 max-w-[75ch] text-small text-ink-mute">{inherited === unitCards.length ? 'Every card in this unit is' : `${inherited} of these cards are`} shared with the {apVisibleName(apCourse(deck.inheritsFrom))} flashcards, because the two courses share these topics.</p>
       )}
     </Container>
   </Section>
@@ -104,20 +104,20 @@ const unitLevel = resources.filter((r) => r.data.unit === u.number && r.data.top
         <ul class="m-0 list-none divide-y divide-rule rounded-sm border border-rule bg-white p-0">
           {study.map(({ topic, links }) => (
             <li class="m-0 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2 px-4 py-3">
-              <span class="text-[15px]"><span class="font-mono text-[13px] text-ink-mute">{topic.number}</span> {topic.title}</span>
-              <span class="flex flex-wrap gap-2">{links.map((l) => <a href={l.href} class="rounded-sm border border-gold-500 px-2 py-0.5 text-[13px] text-navy-800 no-underline hover:bg-ivory">{l.label}<span class="sr-only">: {topic.number} {topic.title}</span></a>)}</span>
+              <span class="text-small"><span class="font-mono text-label text-ink-mute">{topic.number}</span> {topic.title}</span>
+              <span class="flex flex-wrap gap-2">{links.map((l) => <a href={l.href} class="rounded-sm border border-gold-500 px-2 py-0.5 text-label text-navy-800 no-underline hover:bg-ivory">{l.label}<span class="sr-only">: {topic.number} {topic.title}</span></a>)}</span>
             </li>
           ))}
         </ul>
       ) : (
-        <p class="m-0 text-[15px] text-ink-mute">No Marlbridge study guides for this unit yet.</p>
+        <p class="m-0 text-small text-ink-mute">No Marlbridge study guides for this unit yet.</p>
       )}
       {unitLevel.length > 0 && (
-        <ul class="m-0 mt-4 list-disc space-y-1 ps-5 text-[15px]">
+        <ul class="m-0 mt-4 list-disc space-y-1 ps-5 text-small">
           {unitLevel.map((r) => <li><a href={apUrls.resource(r)} class="underline decoration-teal-500 underline-offset-2">{r.data.title}</a></li>)}
         </ul>
       )}
-      <nav aria-label="Other units" class="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-[14.5px]">
+      <nav aria-label="Other units" class="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-small">
         {prev && <a href={apFlashcardsPath(c.slug, prev.number)} class="underline decoration-teal-500 underline-offset-2">← Unit {prev.number}: {prev.title}</a>}
         {next && <a href={apFlashcardsPath(c.slug, next.number)} class="underline decoration-teal-500 underline-offset-2">Unit {next.number}: {next.title} →</a>}
         <a href={hubPath} class="underline decoration-teal-500 underline-offset-2">All {c.name} flashcards</a>

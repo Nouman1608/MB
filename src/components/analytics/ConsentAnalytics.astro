@@ -195,19 +195,19 @@ const gaId = site.analytics.ga4MeasurementId;
           one paragraph with one wording that is true in both regions. Consent
           behaviour is unchanged. */}
       <div class="mx-auto flex max-w-[var(--container-site)] flex-wrap items-center justify-between gap-2 sm:gap-4">
-        <p data-consent-copy class="m-0 max-w-[62ch] text-[14px] leading-snug text-on-navy max-sm:pe-16 sm:text-[14.5px] sm:leading-relaxed">
+        <p data-consent-copy class="m-0 max-w-[62ch] text-small leading-snug text-on-navy max-sm:pe-16 sm:text-small sm:leading-relaxed">
           {b.message} {b.seePrefix} <a href={policyHref} class="underline decoration-teal-500 underline-offset-2 text-on-navy">{b.policyLink}</a>{b.seeSuffix}
         </p>
         <div class="flex gap-2 sm:gap-3">
           <button
             type="button"
             data-consent-reject
-            class="inline-flex min-h-11 items-center justify-center rounded-sm border border-[#3A4A63] px-4 py-2 text-[14.5px] font-medium text-on-navy hover:bg-navy-800 sm:px-5 sm:py-2.5"
+            class="inline-flex min-h-11 items-center justify-center rounded-sm border border-[#3A4A63] px-4 py-2 text-small font-medium text-on-navy hover:bg-navy-800 sm:px-5 sm:py-2.5"
           >{b.reject}</button>
           <button
             type="button"
             data-consent-accept
-            class="inline-flex min-h-11 items-center justify-center rounded-sm bg-gold-500 px-4 py-2 text-[14.5px] font-medium text-navy-900 hover:opacity-90 sm:px-5 sm:py-2.5"
+            class="inline-flex min-h-11 items-center justify-center rounded-sm bg-gold-500 px-4 py-2 text-small font-medium text-navy-900 hover:opacity-90 sm:px-5 sm:py-2.5"
           >{b.accept}</button>
         </div>
       </div>

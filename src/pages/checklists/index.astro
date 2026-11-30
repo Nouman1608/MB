@@ -44,8 +44,8 @@ const rows = SYLLABUS_VERSIONS
 <BaseLayout translationKey="checklists" title="Printable syllabus checklists" description="Printable, topic-by-topic revision checklists sourced directly from the official awarding-body syllabus for each board, qualification and subject Marlbridge teaches." path="/checklists/">
   <Section>
     <Container>
-      <h1 class="m-0 mb-3 text-[32px] font-semibold text-navy-900">Printable syllabus checklists</h1>
-      <p class="m-0 mb-8 max-w-[65ch] text-[16px] leading-relaxed text-ink-mute">
+      <h1 class="m-0 mb-3 text-headline font-semibold text-navy-900">Printable syllabus checklists</h1>
+      <p class="m-0 mb-8 max-w-[65ch] text-body leading-relaxed text-ink-mute">
         Each checklist below lists the topics Marlbridge records for that syllabus, taken from the official
         document named at the top of the checklist. For most syllabuses these are the document's own content
         headings. Two kinds are built differently: IB Middle Years Programme subjects have no numbered content
@@ -57,8 +57,8 @@ const rows = SYLLABUS_VERSIONS
       <ul class="m-0 grid list-none gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
         {rows.map((r) => (
           <li class="rounded-sm border border-navy-rule p-4">
-            <a href={r.href} class="text-[15px] font-medium text-navy-900 hover:underline">{r.board} {r.qualification} {r.subject}</a>
-            <p class="m-0 mt-1 text-[13px] text-ink-mute">Syllabus {r.syllabusCode}</p>
+            <a href={r.href} class="text-small font-medium text-navy-900 hover:underline">{r.board} {r.qualification} {r.subject}</a>
+            <p class="m-0 mt-1 text-label text-ink-mute">Syllabus {r.syllabusCode}</p>
           </li>
         ))}
       </ul>

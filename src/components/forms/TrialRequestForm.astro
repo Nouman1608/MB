@@ -104,8 +104,8 @@ const countryByDial = Object.fromEntries(DIAL_CODES
 const WA_FROM = 'Free trial class page';
 const data = JSON.stringify({ courses, teachers, programToQual: PROGRAM_TO_QUAL, sources: TRIAL_SOURCES, dialByCountry, countryByDial, wa: { number: site.whatsapp.number, from: WA_FROM } }).replace(/</g, '\\u003c');
 const waHref = whatsappHref(site.whatsapp.number, { about: 'about a free trial class', from: WA_FROM });
-const field = 'min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-[15.5px] text-ink aria-[invalid=true]:border-error';
-const labelCls = 'text-[14.5px] font-medium text-ink';
+const field = 'min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-small text-ink aria-[invalid=true]:border-error';
+const labelCls = 'text-small font-medium text-ink';
 ---
 <form data-enquiry-form data-kind="trial" data-trial-form method="post" action="/api/enquiry" novalidate class="grid max-w-[72ch] gap-8">
   <script type="application/json" data-trial-data set:html={data} />
@@ -119,125 +119,125 @@ const labelCls = 'text-[14.5px] font-medium text-ink';
     <label for="trial-website">Website</label><input type="text" id="trial-website" name="website" tabindex={-1} autocomplete="off" />
   </div>
 
-  <p data-trial-context hidden class="m-0 rounded-sm border border-gold-500 bg-ivory px-4 py-3 text-[15px] text-navy-800"></p>
+  <p data-trial-context hidden class="m-0 rounded-sm border border-gold-500 bg-ivory px-4 py-3 text-small text-navy-800"></p>
 
   {/* D-407 -- GA4: 3 of 15 visitors who left this form went to WhatsApp from
       the link at its foot. The same option is offered before the fields. */}
-  <p class="m-0 text-[15px] text-ink-mute">
+  <p class="m-0 text-small text-ink-mute">
     Takes about a minute. Fields marked <span class="text-error">*</span> are required. Prefer to talk first?{' '}
     <a href={waHref} target="_blank" rel="noopener noreferrer" data-trial-whatsapp data-wa-position="top" class="font-medium text-navy-800 underline decoration-[#25D366] underline-offset-4">Message us on WhatsApp</a>.
   </p>
 
   {/* D-330: a teacher preference from ?teacher= is shown and can be removed.
       It stays a preference: availability is only confirmed by a person. */}
-  <div data-trial-teacher-pref hidden class="m-0 flex flex-wrap items-center gap-x-4 gap-y-2 rounded-sm border border-rule bg-white px-4 py-3 text-[15px]">
+  <div data-trial-teacher-pref hidden class="m-0 flex flex-wrap items-center gap-x-4 gap-y-2 rounded-sm border border-rule bg-white px-4 py-3 text-small">
     <p class="m-0">Teacher preference: <strong data-trial-teacher-name class="font-semibold text-navy-800"></strong>. <span class="text-ink-mute">We will tell you honestly whether they have room at your level and time.</span></p>
-    <button type="button" data-trial-teacher-clear class="min-h-11 rounded-sm border border-rule px-3 text-[14.5px] font-medium text-navy-800 hover:bg-ivory">Remove this preference</button>
+    <button type="button" data-trial-teacher-clear class="min-h-11 rounded-sm border border-rule px-3 text-small font-medium text-navy-800 hover:bg-ivory">Remove this preference</button>
   </div>
 
   <fieldset class="m-0 grid gap-4 border-0 p-0 sm:grid-cols-2">
-    <legend class="mb-3 p-0 text-[19px] font-semibold text-navy-800">1. What would you like help with?</legend>
+    <legend class="mb-3 p-0 text-large font-semibold text-navy-800">1. What would you like help with?</legend>
     {/* D2 (audit round 3): IELTS has no exam board or subject list, so choosing it skips both questions. */}
     <fieldset id="trial-programme" class="m-0 border-0 p-0 sm:col-span-2">
       <legend class={`mb-2 p-0 ${labelCls}`}>What is the trial class for?</legend>
       <div class="flex flex-wrap gap-2">
         {[['subjects', 'School subjects'], ['ielts', 'IELTS']].map(([v, l]) => (
-          <label class="flex min-h-11 cursor-pointer items-center gap-2 rounded-sm border border-rule px-3 text-[14.5px] has-[:checked]:border-navy-800 has-[:checked]:bg-ivory">
+          <label class="flex min-h-11 cursor-pointer items-center gap-2 rounded-sm border border-rule px-3 text-small has-[:checked]:border-navy-800 has-[:checked]:bg-ivory">
             <input type="radio" name="programme" value={v} checked={v === 'subjects'} data-trial-programme class="h-4 w-4" />{l}
           </label>
         ))}
       </div>
-      <p data-trial-ielts-note hidden class="m-0 mt-1.5 text-[13.5px] text-ink-mute">IELTS has no exam board or subject to choose, so those questions are skipped.</p>
+      <p data-trial-ielts-note hidden class="m-0 mt-1.5 text-label text-ink-mute">IELTS has no exam board or subject to choose, so those questions are skipped.</p>
     </fieldset>
     <div class="grid gap-1.5" data-trial-school-only>
       <label for="trial-subject" class={labelCls}>Subjects<span data-req-mark aria-hidden="true" class="text-error"> *</span></label>
-      <textarea id="trial-subject" name="subject" required maxlength="300" rows="3" class="min-h-24 w-full resize-y rounded-sm border border-rule bg-white px-3 py-2.5 text-[15.5px] leading-snug text-ink aria-[invalid=true]:border-error" placeholder="e.g. A Level Maths, IGCSE Chemistry" aria-describedby="trial-subject-err"></textarea>
-      <p id="trial-subject-err" data-error-for="subject" hidden class="m-0 text-[13.5px] text-error"></p>
+      <textarea id="trial-subject" name="subject" required maxlength="300" rows="3" class="min-h-24 w-full resize-y rounded-sm border border-rule bg-white px-3 py-2.5 text-small leading-snug text-ink aria-[invalid=true]:border-error" placeholder="e.g. A Level Maths, IGCSE Chemistry" aria-describedby="trial-subject-err"></textarea>
+      <p id="trial-subject-err" data-error-for="subject" hidden class="m-0 text-label text-error"></p>
     </div>
     <div class="grid gap-1.5" data-trial-school-only>
       <label for="trial-board" class={labelCls}>Exam board</label>
       <select id="trial-board" name="board" class={field} aria-describedby="trial-board-err">
         {BOARDS.map((b) => <option value={b.value} selected={b.value === 'not-sure'}>{b.label}</option>)}
       </select>
-      <p id="trial-board-err" data-error-for="board" hidden class="m-0 text-[13.5px] text-error"></p>
+      <p id="trial-board-err" data-error-for="board" hidden class="m-0 text-label text-error"></p>
     </div>
     <fieldset id="trial-format" tabindex="-1" class="m-0 border-0 p-0 sm:col-span-2" aria-describedby="trial-format-err">
       <legend class={`mb-2 p-0 ${labelCls}`}>Group classes or one-to-one?</legend>
       <div class="flex flex-wrap gap-2">
         {[['help-me-decide', 'Help me decide'], ['group', `Group (up to ${PRICING_TERMS.maxGroupSize}, fee per month)`], ['one-to-one', 'One-to-one (fee per class)']].map(([v, l]) => (
-          <label class="flex min-h-11 cursor-pointer items-center gap-2 rounded-sm border border-rule px-3 text-[14.5px] has-[:checked]:border-navy-800 has-[:checked]:bg-ivory">
+          <label class="flex min-h-11 cursor-pointer items-center gap-2 rounded-sm border border-rule px-3 text-small has-[:checked]:border-navy-800 has-[:checked]:bg-ivory">
             <input type="radio" name="format" value={v} checked={v === 'help-me-decide'} class="h-4 w-4" />{l}
           </label>
         ))}
       </div>
-      <p class="m-0 mt-1.5 text-[13px] text-ink-mute">Group fees are per subject, per month; one-to-one fees are per class. <a href="/pricing/" class="underline decoration-teal-500 underline-offset-2">See fees</a>.</p>
-      <p id="trial-format-err" data-error-for="format" hidden class="m-0 mt-1.5 text-[13.5px] text-error"></p>
+      <p class="m-0 mt-1.5 text-label text-ink-mute">Group fees are per subject, per month; one-to-one fees are per class. <a href="/pricing/" class="underline decoration-teal-500 underline-offset-2">See fees</a>.</p>
+      <p id="trial-format-err" data-error-for="format" hidden class="m-0 mt-1.5 text-label text-error"></p>
     </fieldset>
   </fieldset>
 
   <fieldset class="m-0 grid gap-4 border-0 p-0 sm:grid-cols-2">
-    <legend class="mb-3 p-0 text-[19px] font-semibold text-navy-800">2. Your details</legend>
+    <legend class="mb-3 p-0 text-large font-semibold text-navy-800">2. Your details</legend>
     <div class="grid gap-1.5">
       <label for="trial-name" class={labelCls}>Full name<span data-req-mark aria-hidden="true" class="text-error"> *</span></label>
       <input id="trial-name" name="name" required autocomplete="name" class={field} aria-describedby="trial-name-err" />
-      <p id="trial-name-err" data-error-for="name" hidden class="m-0 text-[13.5px] text-error"></p>
+      <p id="trial-name-err" data-error-for="name" hidden class="m-0 text-label text-error"></p>
     </div>
     <div class="grid gap-1.5">
       <label for="trial-email" class={labelCls}>Email <span class="font-normal text-ink-mute">(optional)</span></label>
       <input id="trial-email" name="email" type="email" autocomplete="email" inputmode="email" class={field} aria-describedby="trial-email-err" />
-      <p id="trial-email-err" data-error-for="email" hidden class="m-0 text-[13.5px] text-error"></p>
+      <p id="trial-email-err" data-error-for="email" hidden class="m-0 text-label text-error"></p>
     </div>
     <div class="grid gap-1.5">
       <label for="trial-phone" class={labelCls}>Phone or WhatsApp<span data-req-mark aria-hidden="true" class="text-error"> *</span></label>
       <div class="flex gap-2">
         <label for="trial-phone-country" class="sr-only">Country code</label>
-        <select id="trial-phone-country" name="phoneCountry" autocomplete="tel-country-code" data-trial-phone-country class="min-h-11 w-[8.5rem] shrink-0 rounded-sm border border-rule bg-white px-2 text-[15px] text-ink">
+        <select id="trial-phone-country" name="phoneCountry" autocomplete="tel-country-code" data-trial-phone-country class="min-h-11 w-[8.5rem] shrink-0 rounded-sm border border-rule bg-white px-2 text-small text-ink">
           {DIAL_CODES.map((d) => <option value={d.id} selected={d.id === 'PK'}>{`${d.name} ${d.dial}`}</option>)}
           <option value={DIAL_OTHER}>Other (type the code)</option>
         </select>
         <input id="trial-phone" name="phone" type="tel" required autocomplete="tel-national" inputmode="tel" maxlength="30" class={field} placeholder="e.g. 300 1234567" aria-describedby="trial-phone-hint trial-phone-err" />
       </div>
-      <p id="trial-phone-hint" class="m-0 text-[13.5px] text-ink-mute">Choose your country code, then type your number.</p>
-      <p id="trial-phone-err" data-error-for="phone" hidden class="m-0 text-[13.5px] text-error"></p>
+      <p id="trial-phone-hint" class="m-0 text-label text-ink-mute">Choose your country code, then type your number.</p>
+      <p id="trial-phone-err" data-error-for="phone" hidden class="m-0 text-label text-error"></p>
     </div>
     <div class="grid gap-1.5">
       <label for="trial-country" class={labelCls}>Country<span data-req-mark aria-hidden="true" class="text-error"> *</span></label>
       <input id="trial-country" name="country" required autocomplete="country-name" list="trial-countries" class={field} aria-describedby="trial-country-err" />
       <datalist id="trial-countries">{countries.map((c) => <option value={c} />)}</datalist>
-      <p id="trial-country-err" data-error-for="country" hidden class="m-0 text-[13.5px] text-error"></p>
+      <p id="trial-country-err" data-error-for="country" hidden class="m-0 text-label text-error"></p>
     </div>
     <details class="sm:col-span-2" data-availability>
-      <summary class="min-h-11 cursor-pointer py-2 text-[14.5px] font-medium text-navy-800">Add preferred times (optional)</summary>
+      <summary class="min-h-11 cursor-pointer py-2 text-small font-medium text-navy-800">Add preferred times (optional)</summary>
       <div class="mt-2 grid gap-2 sm:grid-cols-3">
         {slots.map(([v, l]) => (
-          <label class="flex min-h-11 items-center gap-2 text-[14.5px]"><input type="checkbox" value={v} data-slot class="h-4 w-4" />{l}</label>
+          <label class="flex min-h-11 items-center gap-2 text-small"><input type="checkbox" value={v} data-slot class="h-4 w-4" />{l}</label>
         ))}
       </div>
     </details>
     <details class="sm:col-span-2" data-message>
-      <summary class="min-h-11 cursor-pointer py-2 text-[14.5px] font-medium text-navy-800">Add a message (optional)</summary>
+      <summary class="min-h-11 cursor-pointer py-2 text-small font-medium text-navy-800">Add a message (optional)</summary>
       <label for="trial-message" class="sr-only">Message</label>
-      <textarea id="trial-message" name="message" rows="4" maxlength="5000" class="mt-2 w-full rounded-sm border border-rule px-3 py-2 text-[15.5px]" placeholder="Anything that helps: level, topics you find hard, exam date, a teacher you'd like."></textarea>
+      <textarea id="trial-message" name="message" rows="4" maxlength="5000" class="mt-2 w-full rounded-sm border border-rule px-3 py-2 text-small" placeholder="Anything that helps: level, topics you find hard, exam date, a teacher you'd like."></textarea>
     </details>
   </fieldset>
 
   {site.turnstile.siteKey && <div class="cf-turnstile" data-sitekey={site.turnstile.siteKey} data-theme="light"></div>}
 
   <div class="grid gap-3">
-    <p class="m-0 text-[14px] text-ink-mute">We match you with a specialist teacher and confirm a time with you. We set the time in the time zone of the country you enter above; if your country has more than one time zone, tell us which in the message. By sending, you agree to our <a href="/legal/privacy/" class="underline decoration-teal-500 underline-offset-2">Privacy Policy</a>; we use your details only to respond.</p>
+    <p class="m-0 text-small text-ink-mute">We match you with a specialist teacher and confirm a time with you. We set the time in the time zone of the country you enter above; if your country has more than one time zone, tell us which in the message. By sending, you agree to our <a href="/legal/privacy/" class="underline decoration-teal-500 underline-offset-2">Privacy Policy</a>; we use your details only to respond.</p>
     <div class="flex flex-wrap items-center gap-4">
-      <button type="submit" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-[15px] font-medium text-ivory transition-colors hover:bg-navy-700 disabled:opacity-60">Request my free trial class</button>
-      <a href={waHref} target="_blank" rel="noopener noreferrer" data-trial-whatsapp class="inline-flex min-h-11 items-center gap-2 text-[15px] font-medium text-navy-800 underline decoration-[#25D366] underline-offset-4">Prefer WhatsApp? Message us</a>
+      <button type="submit" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-small font-medium text-ivory transition-colors hover:bg-navy-700 disabled:opacity-60">Request my free trial class</button>
+      <a href={waHref} target="_blank" rel="noopener noreferrer" data-trial-whatsapp class="inline-flex min-h-11 items-center gap-2 text-small font-medium text-navy-800 underline decoration-[#25D366] underline-offset-4">Prefer WhatsApp? Message us</a>
     </div>
-    <p class="m-0 text-[13.5px] text-ink-mute">Or email <a href={`mailto:${FALLBACK_EMAIL}`} class="underline decoration-teal-500 underline-offset-2">{FALLBACK_EMAIL}</a>. The WhatsApp message names only this page (and the course, if you came from a course page); add your details in the chat if you wish.</p>
+    <p class="m-0 text-label text-ink-mute">Or email <a href={`mailto:${FALLBACK_EMAIL}`} class="underline decoration-teal-500 underline-offset-2">{FALLBACK_EMAIL}</a>. The WhatsApp message names only this page (and the course, if you came from a course page); add your details in the chat if you wish.</p>
   </div>
   <div data-form-status role="status" aria-live="polite"></div>
   {/* D-330: shown only after the server has accepted the request (result.ok). */}
-  <section data-trial-success hidden tabindex="-1" aria-labelledby="trial-success-heading" class="rounded-sm border border-[#B9D3C6] bg-[#F1F7F4] p-[clamp(18px,2.4vw,28px)] text-[15.5px] leading-relaxed text-ink">
-    <h2 id="trial-success-heading" class="m-0 text-[21px] font-semibold text-navy-800">Request received</h2>
+  <section data-trial-success hidden tabindex="-1" aria-labelledby="trial-success-heading" class="rounded-sm border border-[#B9D3C6] bg-[#F1F7F4] p-[clamp(18px,2.4vw,28px)] text-small leading-relaxed text-ink">
+    <h2 id="trial-success-heading" class="m-0 text-large font-semibold text-navy-800">Request received</h2>
     <p class="m-0 mt-2"><strong>Thank you — we're on it.</strong> {PRICING_TERMS.enquiryResponse.summary}</p>
     <dl data-trial-summary class="m-0 mt-4 grid gap-2 sm:grid-cols-[minmax(170px,auto)_1fr] sm:gap-x-4"></dl>
-    <h3 class="m-0 mt-5 text-[16px] font-semibold text-navy-800">What happens next</h3>
+    <h3 class="m-0 mt-5 text-body font-semibold text-navy-800">What happens next</h3>
     <ol class="m-0 mt-2 grid gap-1.5 ps-5">
       <li>We propose a teacher and a time, with the date and time in the time zone of the country you entered.</li>
       <li>Once you agree, we confirm the class and send the joining details.</li>
@@ -363,7 +363,7 @@ const labelCls = 'text-[14.5px] font-medium text-ink';
     form.querySelector<HTMLButtonElement>('[data-trial-teacher-clear]')?.addEventListener('click', () => {
       teacherIn.value = '';
       prefBox.hidden = true;
-      status.className = 'text-[14px] text-ink-mute';
+      status.className = 'text-small text-ink-mute';
       status.textContent = 'Teacher preference removed. We will suggest a teacher for you.';
       subject.focus();
     });
@@ -484,7 +484,7 @@ const labelCls = 'text-[14.5px] font-medium text-ink';
       }
       availIn.value = [...form.querySelectorAll<HTMLInputElement>('[data-slot]:checked')].map((x) => x.value).join(',');
       button.disabled = true;
-      status.className = 'text-[15px] text-ink-mute';
+      status.className = 'text-small text-ink-mute';
       status.textContent = 'Sending…';
       const result = await submitEnquiry('trial', new FormData(form));
       if (result.ok) {
@@ -538,7 +538,7 @@ const labelCls = 'text-[14.5px] font-medium text-ink';
       button.disabled = false;
       track('trial_form_error', { stage: 'server', fields: result.errors ? Object.keys(result.errors).join(',') : 'send_failed' });
       if (result.errors) for (const [k, m] of Object.entries(result.errors)) setError(k, m);
-      status.className = 'rounded-sm border border-[#E3BDBD] bg-[#FBF2F2] p-4 text-[15px] text-error';
+      status.className = 'rounded-sm border border-[#E3BDBD] bg-[#FBF2F2] p-4 text-small text-error';
       status.textContent = `${result.message ?? 'Your request could not be sent.'} Everything you typed is still here. You can also email ${'hello@marlbridge.com'} or use WhatsApp.`;
       // D-330: a Turnstile token is single-use, so a retry needs a fresh one.
       try { (window as unknown as { turnstile?: { reset: () => void } }).turnstile?.reset(); } catch { /* widget not loaded */ }

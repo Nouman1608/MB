@@ -86,13 +86,13 @@ const searchTitle = flashcardSearchTitle({ topicName: topic.name, stageLabel, su
       {study.length > 0 ? (
         <ul class="m-0 grid list-none gap-3 p-0 sm:grid-cols-3">
           {study.map((s) => (
-            <li class="m-0"><a href={s.href} class="block h-full rounded-sm border border-rule bg-white p-4 no-underline hover:border-teal-500"><span class="mb-label text-teal-700">{s.kind}</span><span class="mt-1 block text-[15px] font-medium text-navy-800">{s.title}</span></a></li>
+            <li class="m-0"><a href={s.href} class="block h-full rounded-sm border border-rule bg-white p-4 no-underline hover:border-teal-500"><span class="mb-label text-teal-700">{s.kind}</span><span class="mt-1 block text-small font-medium text-navy-800">{s.title}</span></a></li>
           ))}
         </ul>
       ) : (
-        <p class="m-0 text-[15px] text-ink-mute">No Marlbridge notes for this topic yet.</p>
+        <p class="m-0 text-small text-ink-mute">No Marlbridge notes for this topic yet.</p>
       )}
-      <nav aria-label="Other topics" class="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-[14.5px]">
+      <nav aria-label="Other topics" class="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-small">
         {prev && <a href={flashcardsPath(deck, prev.slug)} class="underline decoration-teal-500 underline-offset-2">← Topic {prev.number}: {prev.name}</a>}
         {next && <a href={flashcardsPath(deck, next.slug)} class="underline decoration-teal-500 underline-offset-2">Topic {next.number}: {next.name} →</a>}
         <a href={coursePath} class="underline decoration-teal-500 underline-offset-2">All {codeWord} flashcards</a>

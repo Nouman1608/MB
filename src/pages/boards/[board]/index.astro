@@ -89,7 +89,7 @@ const faq = faqNode(faqs);
 >
   <Section surface="white">
     <Container>
-      <p class="m-0 mb-[clamp(32px,4vw,56px)] max-w-[68ch] text-[17px] leading-[1.7] text-ink-mute">{board.about}</p>
+      <p class="m-0 mb-[clamp(32px,4vw,56px)] max-w-[68ch] text-body leading-[1.7] text-ink-mute">{board.about}</p>
       {groups.map((g) => (
         <div class="mb-[clamp(32px,4vw,56px)] last:mb-0">
           <h2 class="m-0 mb-4 border-b-2 border-navy-800 pb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">{g.qualification}</h2>
@@ -97,9 +97,9 @@ const faq = faqNode(faqs);
             {g.items.map((c) => (
               <li class="m-0 bg-white">
                 <a href={academicHubPath(c)} class="group flex h-full flex-col justify-between gap-2 p-5">
-                  <span class="font-display text-xl tracking-[-0.01em] text-navy-800 group-hover:text-gold-600 font-semibold">{tileSubjectName(c)}</span>
-                  {c.qualificationCode && <span class="font-mono text-[12px] text-ink-mute">Specification {c.qualificationCode}</span>}
-                  {pairedCodeNote(c) && <span class="text-[13px] leading-snug text-ink-mute" data-paired-code-note>{pairedCodeNote(c)}</span>}
+                  <span class="font-display text-large tracking-[-0.01em] text-navy-800 group-hover:text-gold-600 font-semibold leading-[1.4]">{tileSubjectName(c)}</span>
+                  {c.qualificationCode && <span class="font-mono text-label text-ink-mute">Specification {c.qualificationCode}</span>}
+                  {pairedCodeNote(c) && <span class="text-label leading-snug text-ink-mute" data-paired-code-note>{pairedCodeNote(c)}</span>}
                   {offersClasses(c) && <span class="mb-label text-teal-700" data-classes-offered>Classes offered</span>}
                 </a>
               </li>

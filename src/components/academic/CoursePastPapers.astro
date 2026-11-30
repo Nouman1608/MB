@@ -47,12 +47,12 @@ const more = grid.rows.length > maxRows;
 {(grid.rows.length > 0 || hasSupporting) && (
   <section aria-labelledby="hub-past-papers-heading" class="scroll-mt-24" id="past-papers" data-hub-past-paper-section>
     <h2 id="hub-past-papers-heading" class="m-0 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Past papers</h2>
-    <p class="m-0 mt-3 max-w-[68ch] text-[15.5px] leading-[1.6] text-ink-mute">
+    <p class="m-0 mt-3 max-w-[68ch] text-small leading-[1.6] text-ink-mute">
       Documents published by {board} for this course: {countText}, {years}. Marlbridge hosts the files and did not write them.
       {more ? ' The newest series are below; every series is in the full library.' : ''}
     </p>
     <PastPaperGrid grid={grid} caption={`${courseName} question papers and mark schemes by series and paper`} maxRows={maxRows} />
-    <p class="m-0 mt-5 flex flex-wrap gap-x-6 gap-y-1 text-[15px]">
+    <p class="m-0 mt-5 flex flex-wrap gap-x-6 gap-y-1 text-small">
       <a href={href} data-cta="hub-past-papers-all" class="inline-flex min-h-11 items-center font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">Past-paper library for this course ({countText})</a>
       {hasSupporting && <a href={`${href}#supporting-heading`} class="inline-flex min-h-11 items-center text-ink-mute underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{supportingLabel}</a>}
     </p>

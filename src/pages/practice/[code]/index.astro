@@ -125,11 +125,11 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
     <Container>
       <noscript>
         <div class="rounded-sm border border-rule bg-ivory p-6">
-          <p class="m-0 text-[15px] text-ink">
+          <p class="m-0 text-small text-ink">
             This interactive practice session needs JavaScript. Without it, you can still work
             through the same {clientQuestions.length} questions directly in the {new Set(clientQuestions.map((q) => q.resourceSlug)).size} source resources below, each with its worked answers:
           </p>
-          <ul class="m-0 mt-3 list-disc pl-5 text-[14.5px] text-ink-mute">
+          <ul class="m-0 mt-3 list-disc pl-5 text-small text-ink-mute">
             {[...new Set(clientQuestions.map((q) => q.resourceSlug))].map((slug) => (
               <li><a href={`/resources/${slug}/`} class="underline decoration-teal-500 underline-offset-2">{clientQuestions.find((q) => q.resourceSlug === slug)?.resourceTitle}</a> ({clientQuestions.filter((q) => q.resourceSlug === slug).length} questions)</li>
             ))}
@@ -139,21 +139,21 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
 
       {diagnosticSets.length > 0 && (
         <div class="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-sm border border-gold-500 bg-ivory p-4">
-          <p class="m-0 text-[15px] text-ink"><strong class="text-navy-800">New to this syllabus, or not sure where to start?</strong> Take a 10-minute diagnostic first. It shows which topics to practise, and your results appear in the weak-topic list below.</p>
+          <p class="m-0 text-small text-ink"><strong class="text-navy-800">New to this syllabus, or not sure where to start?</strong> Take a 10-minute diagnostic first. It shows which topics to practise, and your results appear in the weak-topic list below.</p>
           <div class="flex flex-wrap gap-2">
             {diagnosticSets.map((d) => (
-              <a href={diagnosticPath(d)} class="inline-flex min-h-11 items-center rounded-sm bg-navy-800 px-4 text-[14.5px] font-medium text-ivory hover:bg-navy-700">{diagnosticSets.length > 1 ? d.scopeLabel.replace(/ \(.*\)$/, '') : 'Start the 10-minute diagnostic'}</a>
+              <a href={diagnosticPath(d)} class="inline-flex min-h-11 items-center rounded-sm bg-navy-800 px-4 text-small font-medium text-ivory hover:bg-navy-700">{diagnosticSets.length > 1 ? d.scopeLabel.replace(/ \(.*\)$/, '') : 'Start the 10-minute diagnostic'}</a>
             ))}
           </div>
         </div>
       )}
       <div id="mb-practice-app" data-storage-key={storageKey} data-hub-path={hubPath} class="hidden">
-        <div id="mb-practice-toolbar" class="mb-6 flex flex-wrap items-center gap-x-6 gap-y-3 rounded-sm border border-rule bg-ivory p-4 text-[13.5px]">
+        <div id="mb-practice-toolbar" class="mb-6 flex flex-wrap items-center gap-x-6 gap-y-3 rounded-sm border border-rule bg-ivory p-4 text-label">
           <span id="mb-practice-progress" class="font-medium text-navy-800">0 / {clientQuestions.length} attempted</span>
           <span id="mb-practice-score" class="text-ink-mute"></span>
           <label class="ml-auto flex items-center gap-2 text-ink-mute">
             <span>Show:</span>
-            <select id="mb-practice-filter" class="rounded-sm border border-rule bg-white px-2 py-1 text-[13.5px]">
+            <select id="mb-practice-filter" class="rounded-sm border border-rule bg-white px-2 py-1 text-label">
               <option value="all">All questions</option>
               <option value="unattempted">Unattempted only</option>
               <option value="wrong">Previously wrong only</option>
@@ -161,7 +161,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
           </label>
           <label class="flex items-center gap-2 text-ink-mute">
             <span>Mode:</span>
-            <select id="mb-practice-mode" class="rounded-sm border border-rule bg-white px-2 py-1 text-[13.5px]">
+            <select id="mb-practice-mode" class="rounded-sm border border-rule bg-white px-2 py-1 text-label">
               <option value="standard">Standard practice</option>
               <option value="mixed">Mixed revision (20, balanced by topic)</option>
               {diagnosticSets.length === 0 && <option value="diagnostic">Diagnostic check (one-time, broad coverage)</option>}
@@ -175,7 +175,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
         </div>
 
         <div aria-live="polite">
-          <div id="mb-practice-topic-banner" tabindex="-1" class="mb-6 flex flex-wrap items-center gap-x-4 gap-y-2 rounded-sm border border-gold-500 bg-ivory px-4 py-3 text-[14.5px]" hidden>
+          <div id="mb-practice-topic-banner" tabindex="-1" class="mb-6 flex flex-wrap items-center gap-x-4 gap-y-2 rounded-sm border border-gold-500 bg-ivory px-4 py-3 text-small" hidden>
             <p class="m-0 text-ink">Showing questions on: <strong id="mb-practice-topic-label" class="text-navy-800"></strong> <span id="mb-practice-topic-count" class="text-ink-mute"></span></p>
             <a id="mb-practice-topic-clear" href={path} class="inline-flex min-h-6 items-center font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">Show all questions</a>
           </div>
@@ -184,13 +184,13 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
         {tiered && (
           <div id="mb-practice-tier-gate" class="mb-6 rounded-sm border border-rule bg-white p-[clamp(22px,3vw,36px)]" hidden>
             <h2 class="m-0 mb-2 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Which tier are you preparing for?</h2>
-            <p class="m-0 mb-5 text-[14.5px] text-ink-mute">{subjectTitle} is tiered: {tierNames?.upper} candidates cover {tierNames?.lower} content plus more. This decides which questions you'll be asked.</p>
+            <p class="m-0 mb-5 text-small text-ink-mute">{subjectTitle} is tiered: {tierNames?.upper} candidates cover {tierNames?.lower} content plus more. This decides which questions you'll be asked.</p>
             <div class="flex flex-wrap gap-3">
-              <button type="button" data-tier-choice="core" class="rounded-sm bg-navy-800 px-5 py-2.5 text-[14px] font-medium text-white transition-colors hover:bg-navy-700">{tierNames?.lower}</button>
-              <button type="button" data-tier-choice="extended" class="rounded-sm bg-navy-800 px-5 py-2.5 text-[14px] font-medium text-white transition-colors hover:bg-navy-700">{tierNames?.upper}</button>
-              <button type="button" data-tier-choice="unsure" class="rounded-sm border border-rule bg-white px-5 py-2.5 text-[14px] font-medium text-ink transition-colors hover:border-teal-500">Not sure</button>
+              <button type="button" data-tier-choice="core" class="rounded-sm bg-navy-800 px-5 py-2.5 text-small font-medium text-white transition-colors hover:bg-navy-700">{tierNames?.lower}</button>
+              <button type="button" data-tier-choice="extended" class="rounded-sm bg-navy-800 px-5 py-2.5 text-small font-medium text-white transition-colors hover:bg-navy-700">{tierNames?.upper}</button>
+              <button type="button" data-tier-choice="unsure" class="rounded-sm border border-rule bg-white px-5 py-2.5 text-small font-medium text-ink transition-colors hover:border-teal-500">Not sure</button>
             </div>
-            <p class="m-0 mt-4 text-[13px] text-ink-mute">Not sure includes some {tierNames?.upper}-only content — skip anything your course doesn't cover.</p>
+            <p class="m-0 mt-4 text-label text-ink-mute">Not sure includes some {tierNames?.upper}-only content — skip anything your course doesn't cover.</p>
           </div>
         )}
 
@@ -199,61 +199,61 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
             <span id="mb-practice-qnum">Question 1 of {clientQuestions.length}</span>
             <span id="mb-practice-marks"></span>
           </div>
-          <div id="mb-practice-question" class="prose-question text-[16.5px] leading-[1.65] text-ink"></div>
+          <div id="mb-practice-question" class="prose-question text-body leading-[1.65] text-ink"></div>
           <div id="mb-practice-answer-wrap" hidden>
             <hr class="my-5 border-rule" />
             <p class="m-0 mb-2 mb-label text-teal-700">Worked answer</p>
-            <div id="mb-practice-answer" class="prose-question text-[16px] leading-[1.65] text-ink"></div>
+            <div id="mb-practice-answer" class="prose-question text-body leading-[1.65] text-ink"></div>
           </div>
           <div class="mt-6 flex flex-wrap items-center gap-3">
-            <button id="mb-practice-reveal" type="button" class="rounded-sm bg-navy-800 px-5 py-2.5 text-[14px] font-medium text-white transition-colors hover:bg-navy-700">Reveal answer</button>
-            <button id="mb-practice-right" type="button" hidden class="rounded-sm border border-rule bg-white px-5 py-2.5 text-[14px] font-medium text-ink transition-colors hover:border-teal-500">I got this right</button>
-            <button id="mb-practice-wrong" type="button" hidden class="rounded-sm border border-rule bg-white px-5 py-2.5 text-[14px] font-medium text-ink transition-colors hover:border-teal-500">I got this wrong</button>
-            <button id="mb-practice-next" type="button" hidden class="ml-auto rounded-sm px-5 py-2.5 text-[14px] font-medium text-teal-700 transition-colors hover:text-gold-700">Next question →</button>
+            <button id="mb-practice-reveal" type="button" class="rounded-sm bg-navy-800 px-5 py-2.5 text-small font-medium text-white transition-colors hover:bg-navy-700">Reveal answer</button>
+            <button id="mb-practice-right" type="button" hidden class="rounded-sm border border-rule bg-white px-5 py-2.5 text-small font-medium text-ink transition-colors hover:border-teal-500">I got this right</button>
+            <button id="mb-practice-wrong" type="button" hidden class="rounded-sm border border-rule bg-white px-5 py-2.5 text-small font-medium text-ink transition-colors hover:border-teal-500">I got this wrong</button>
+            <button id="mb-practice-next" type="button" hidden class="ml-auto rounded-sm px-5 py-2.5 text-small font-medium text-teal-700 transition-colors hover:text-gold-700">Next question →</button>
           </div>
         </div>
-        <p id="mb-practice-empty" class="m-0 mt-6 rounded-sm border border-dashed border-rule bg-ivory p-6 text-[14.5px] text-ink-mute" hidden></p>
+        <p id="mb-practice-empty" class="m-0 mt-6 rounded-sm border border-dashed border-rule bg-ivory p-6 text-small text-ink-mute" hidden></p>
 
         <div id="mb-practice-diagnostic-results" class="mt-6 rounded-sm border border-rule bg-white p-[clamp(22px,3vw,36px)]" hidden>
           <h2 class="m-0 mb-1 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Diagnostic results</h2>
-          <p id="mb-practice-diag-score" class="m-0 mb-6 text-[14.5px] text-ink-mute"></p>
+          <p id="mb-practice-diag-score" class="m-0 mb-6 text-small text-ink-mute"></p>
           <div class="grid gap-6 sm:grid-cols-2">
             <div>
               <h3 class="m-0 mb-2 mb-label text-teal-700">Strengths</h3>
-              <ul id="mb-practice-diag-strengths" class="m-0 list-none p-0 text-[14px] leading-[1.7] text-ink"></ul>
+              <ul id="mb-practice-diag-strengths" class="m-0 list-none p-0 text-small leading-[1.7] text-ink"></ul>
             </div>
             <div>
               <h3 class="m-0 mb-2 mb-label text-teal-700">Weak areas</h3>
-              <ul id="mb-practice-diag-weak" class="m-0 list-none p-0 text-[14px] leading-[1.7] text-ink"></ul>
+              <ul id="mb-practice-diag-weak" class="m-0 list-none p-0 text-small leading-[1.7] text-ink"></ul>
             </div>
           </div>
-          <p class="m-0 mt-6 text-[13px] text-ink-mute">A simple, deterministic check based on the questions you were just given, spread across the syllabus topics this bank covers — not a validated diagnostic assessment, and not a prediction of exam performance.</p>
+          <p class="m-0 mt-6 text-label text-ink-mute">A simple, deterministic check based on the questions you were just given, spread across the syllabus topics this bank covers — not a validated diagnostic assessment, and not a prediction of exam performance.</p>
           <div class="mt-5 flex flex-wrap items-center gap-3">
-            <a href={hubPath} class="rounded-sm border border-rule bg-white px-5 py-2.5 text-[14px] font-medium text-ink transition-colors hover:border-teal-500">Review the syllabus hub</a>
-            <a href={trialHref} id="mb-practice-teacher-support" class="rounded-sm bg-navy-800 px-5 py-2.5 text-[14px] font-medium text-white transition-colors hover:bg-navy-700">Get teacher support</a>
-            <button type="button" id="mb-practice-diag-restart" class="ml-auto rounded-sm px-5 py-2.5 text-[14px] font-medium text-teal-700 transition-colors hover:text-gold-700">Back to standard practice</button>
+            <a href={hubPath} class="rounded-sm border border-rule bg-white px-5 py-2.5 text-small font-medium text-ink transition-colors hover:border-teal-500">Review the syllabus hub</a>
+            <a href={trialHref} id="mb-practice-teacher-support" class="rounded-sm bg-navy-800 px-5 py-2.5 text-small font-medium text-white transition-colors hover:bg-navy-700">Get teacher support</a>
+            <button type="button" id="mb-practice-diag-restart" class="ml-auto rounded-sm px-5 py-2.5 text-small font-medium text-teal-700 transition-colors hover:text-gold-700">Back to standard practice</button>
           </div>
         </div>
 
         <div id="mb-practice-weak" class="mt-10" hidden>
           <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Your weak topics</h2>
-          <p class="m-0 mb-4 text-[14.5px] text-ink-mute">Based on questions you've marked wrong, ranked by how often they come up.</p>
+          <p class="m-0 mb-4 text-small text-ink-mute">Based on questions you've marked wrong, ranked by how often they come up.</p>
           <ul id="mb-practice-weak-list" class="m-0 grid list-none gap-3 p-0 sm:grid-cols-2"></ul>
         </div>
 
         <div id="mb-practice-notebook" class="mt-10" hidden>
           <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Error notebook</h2>
-          <p class="m-0 mb-4 text-[14.5px] text-ink-mute">Every question you've marked wrong, in one place — jump straight back to it.</p>
+          <p class="m-0 mb-4 text-small text-ink-mute">Every question you've marked wrong, in one place — jump straight back to it.</p>
           <ul id="mb-practice-notebook-list" class="m-0 grid list-none gap-2 p-0"></ul>
         </div>
 
         <div id="mb-practice-mastery" class="mt-10" hidden>
           <h2 class="m-0 mb-1 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Your topic mastery</h2>
-          <p class="m-0 mb-3 text-[14.5px] text-ink-mute">
+          <p class="m-0 mb-3 text-small text-ink-mute">
             A simple, deterministic signal from your attempts on this page — not a validated diagnostic.
             {' '}<button type="button" id="mb-practice-mastery-info" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">How this is worked out</button>
           </p>
-          <div id="mb-practice-mastery-explain" class="m-0 mb-4 rounded-sm border border-dashed border-rule bg-ivory p-4 text-[13px] leading-[1.6] text-ink-mute" hidden>
+          <div id="mb-practice-mastery-explain" class="m-0 mb-4 rounded-sm border border-dashed border-rule bg-ivory p-4 text-label leading-[1.6] text-ink-mute" hidden>
             <strong class="text-ink">Not started</strong> — no attempts yet on any question in this topic.{' '}
             <strong class="text-ink">Needs review</strong> — your most recent attempt in this topic was marked wrong, or fewer than half your attempts were correct.{' '}
             <strong class="text-ink">Developing</strong> — your most recent attempt was correct and at least half your attempts were correct, but the topic is not yet secure: either you have made only one attempt, or at least one attempt was wrong.{' '}
@@ -264,11 +264,11 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
 
         <div id="mb-practice-spaced" class="mt-10" hidden>
           <h2 class="m-0 mb-1 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Ready to retry</h2>
-          <p class="m-0 mb-4 text-[14.5px] text-ink-mute">Questions you got wrong a while ago — worth another attempt now they're not fresh in memory.</p>
+          <p class="m-0 mb-4 text-small text-ink-mute">Questions you got wrong a while ago — worth another attempt now they're not fresh in memory.</p>
           <ul id="mb-practice-spaced-list" class="m-0 grid list-none gap-2 p-0"></ul>
         </div>
 
-        <p class="m-0 mt-8 text-[12.5px] text-ink-mute">
+        <p class="m-0 mt-8 text-label text-ink-mute">
           Your progress is saved only in this browser (localStorage), on this device. Clearing your
           browser data will reset it. It is not stored on a Marlbridge server, but practice activity (including
           each question you mark, whether you marked it correct, and your diagnostic score) is sent to Google
@@ -626,11 +626,11 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
           const li = document.createElement('li');
           li.className = 'flex items-center justify-between gap-3 rounded-sm border border-rule bg-ivory px-4 py-3';
           const label = document.createElement('span');
-          label.className = 'text-[14px] text-ink';
+          label.className = 'text-small text-ink';
           label.textContent = info.label;
           const badge = document.createElement('a');
           badge.href = hubPath + '#topics-heading';
-          badge.className = 'shrink-0 rounded-sm bg-white px-2.5 py-1 text-[12px] font-medium text-teal-700 underline decoration-teal-500 underline-offset-2 hover:text-gold-700';
+          badge.className = 'shrink-0 rounded-sm bg-white px-2.5 py-1 text-label font-medium text-teal-700 underline decoration-teal-500 underline-offset-2 hover:text-gold-700';
           badge.textContent = info.count + ' wrong · study this topic';
           badge.addEventListener('click', () => {
             track('weak_topic_click', { topic: info.label, wrong_count: info.count });
@@ -644,7 +644,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
             links.className = 'flex shrink-0 flex-wrap items-center justify-end gap-2';
             const retest = document.createElement('a');
             retest.href = retestHref(key, retestCoreHere);
-            retest.className = 'rounded-sm bg-white px-2.5 py-1 text-[12px] font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700';
+            retest.className = 'rounded-sm bg-white px-2.5 py-1 text-label font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700';
             retest.textContent = 'Retest';
             const retestSr = document.createElement('span');
             retestSr.className = 'sr-only';
@@ -678,7 +678,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
           li.className = 'rounded-sm border border-rule bg-white px-4 py-3';
           const btn = document.createElement('button');
           btn.type = 'button';
-          btn.className = 'w-full text-left text-[14px] text-ink hover:text-teal-700';
+          btn.className = 'w-full text-left text-small text-ink hover:text-teal-700';
           const plain = q.qHtml.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
           btn.textContent = plain.length > 140 ? plain.slice(0, 140) + '…' : plain;
           btn.addEventListener('click', () => {
@@ -706,10 +706,10 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
           const li = document.createElement('li');
           li.className = 'flex items-center justify-between gap-3 rounded-sm border border-rule bg-white px-4 py-3';
           const span = document.createElement('span');
-          span.className = 'text-[14px] text-ink';
+          span.className = 'text-small text-ink';
           span.textContent = label;
           const badge = document.createElement('span');
-          badge.className = 'shrink-0 rounded-sm px-2.5 py-1 text-[12px] font-medium ' + MASTERY_CLASS[level];
+          badge.className = 'shrink-0 rounded-sm px-2.5 py-1 text-label font-medium ' + MASTERY_CLASS[level];
           badge.textContent = MASTERY_LABEL[level] + (attempts.length ? ' · ' + attempts.length + ' attempted' : '');
           li.appendChild(span);
           li.appendChild(badge);
@@ -747,12 +747,12 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
           li.className = 'rounded-sm border border-rule bg-white px-4 py-3';
           const btn = document.createElement('button');
           btn.type = 'button';
-          btn.className = 'flex w-full items-center justify-between gap-3 text-left text-[14px] text-ink hover:text-teal-700';
+          btn.className = 'flex w-full items-center justify-between gap-3 text-left text-small text-ink hover:text-teal-700';
           const plain = q.qHtml.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
           const textSpan = document.createElement('span');
           textSpan.textContent = plain.length > 120 ? plain.slice(0, 120) + '…' : plain;
           const whenSpan = document.createElement('span');
-          whenSpan.className = 'shrink-0 text-[12px] text-ink-mute';
+          whenSpan.className = 'shrink-0 text-label text-ink-mute';
           whenSpan.textContent = 'missed ' + fmtDaysAgo(state.attempts[q.id].ts);
           btn.appendChild(textSpan);
           btn.appendChild(whenSpan);
@@ -848,7 +848,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
           if (n >= 2) {
             const a = document.createElement('a');
             a.href = retestHref(key, retestCore);
-            a.className = 'ml-2 inline-flex min-h-6 items-center text-[13px] font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700';
+            a.className = 'ml-2 inline-flex min-h-6 items-center text-label font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700';
             a.textContent = 'Retest this topic (' + n + ' questions)';
             const aSr = document.createElement('span');
             aSr.className = 'sr-only';

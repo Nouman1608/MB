@@ -51,8 +51,8 @@ const title = context ? shortTitle(fullTitle, context) : entry.data.title;
 ---
 <a href={resourceUrl(entry)} class={`group flex h-full flex-col gap-2.5 rounded-md border border-rule bg-white p-[clamp(20px,2.2vw,28px)] transition-colors duration-150 ${mode.hoverBorder} hover:text-navy-800`}>
   <p class={`m-0 inline-flex w-fit items-center gap-1.5 rounded-full px-2.5 py-0.5 mb-label ${mode.tint} ${mode.text}`}><ModeIcon kind={kind} size={16} />{typeLabel}</p>
-  <Heading class="m-0 line-clamp-4 text-[19px] font-bold leading-snug tracking-[-0.01em] text-navy-800" title={fullTitle !== title ? fullTitle : undefined}>{title}</Heading>
-  <p class="m-0 line-clamp-4 text-[15.5px] leading-relaxed text-ink-mute">{entry.data.description}</p>
-  <p class="m-0 mt-auto pt-2 text-[13px] text-ink-mute">{[subjectTitle, boardLabel, levels].filter(Boolean).join(' · ')}</p>
-  <span class={`text-[14.5px] font-semibold underline decoration-transparent decoration-2 underline-offset-4 transition-colors group-hover:decoration-current ${mode.text}`}>{ACTION[entry.data.resourceType] ?? 'Open'}</span>
+  <Heading class="m-0 line-clamp-4 text-large font-bold leading-snug tracking-[-0.01em] text-navy-800" title={fullTitle !== title ? fullTitle : undefined}>{title}</Heading>
+  <p class="m-0 line-clamp-4 text-small leading-relaxed text-ink-mute">{entry.data.description}</p>
+  <p class="m-0 mt-auto pt-2 text-label text-ink-mute">{[subjectTitle, boardLabel, levels].filter(Boolean).join(' · ')}</p>
+  <span class={`text-small font-semibold underline decoration-transparent decoration-2 underline-offset-4 transition-colors group-hover:decoration-current ${mode.text}`}>{ACTION[entry.data.resourceType] ?? 'Open'}</span>
 </a>

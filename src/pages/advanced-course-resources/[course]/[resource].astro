@@ -96,11 +96,11 @@ const h2 = 'm-0 mb-4 text-[length:var(--text-h2)] font-semibold leading-[1.16] t
         <article class="min-w-0">
           <aside aria-label="Key points" class="mb-8 rounded-sm border-s-4 border-gold-500 bg-ivory p-[clamp(16px,2vw,24px)]">
             <p class="m-0 mb-2 mb-label text-teal-700">In short</p>
-            <ul class="m-0 list-disc space-y-1.5 ps-5 text-[16px] leading-[1.6]">
+            <ul class="m-0 list-disc space-y-1.5 ps-5 text-body leading-[1.6]">
               {d.keyPoints.map((k) => <li set:html={chemText(k)} />)}
             </ul>
           </aside>
-          <div class="ap-body text-[17px] leading-[1.75] [&_h2]:mt-12 [&_h2]:text-[24px] [&_h2]:font-semibold [&_h2]:text-navy-800 [&_h3]:mt-8 [&_h3]:text-[19px] [&_h3]:font-semibold [&_h3]:text-navy-800 [&_p]:mt-4 [&_ul]:mt-4 [&_ul]:list-disc [&_ul]:ps-6 [&_ol]:mt-4 [&_ol]:list-decimal [&_ol]:ps-6 [&_li]:mt-1 [&_a]:underline [&_a]:decoration-gold-500 [&_a]:underline-offset-2 [&_table]:mt-5 [&_table]:w-full [&_table]:border-collapse [&_table]:text-[15px] [&_th]:border-b [&_th]:border-rule [&_th]:py-2 [&_th]:pe-3 [&_th]:text-left [&_td]:border-b [&_td]:border-rule [&_td]:py-2 [&_td]:pe-3 [&_td]:align-top [&_blockquote]:mt-5 [&_blockquote]:border-s-4 [&_blockquote]:border-rule [&_blockquote]:ps-4 [&_blockquote]:text-ink-mute [&_figure]:my-8 [&_figure_svg]:h-auto [&_figure_svg]:w-full [&_figure_svg]:max-w-[640px] [&_figcaption]:mt-2 [&_figcaption]:text-[14px] [&_figcaption]:text-ink-mute [&_details]:mt-4 [&_details]:rounded-sm [&_details]:border [&_details]:border-rule [&_details]:p-4 [&_summary]:cursor-pointer [&_summary]:font-semibold [&_summary]:text-navy-800 [&_code]:font-mono [&_code]:text-[0.92em]">
+          <div class="ap-body text-body leading-[1.75] [&_h2]:mt-12 [&_h2]:text-title [&_h2]:font-semibold [&_h2]:text-navy-800 [&_h3]:mt-8 [&_h3]:text-large [&_h3]:font-semibold [&_h3]:text-navy-800 [&_p]:mt-4 [&_ul]:mt-4 [&_ul]:list-disc [&_ul]:ps-6 [&_ol]:mt-4 [&_ol]:list-decimal [&_ol]:ps-6 [&_li]:mt-1 [&_a]:underline [&_a]:decoration-gold-500 [&_a]:underline-offset-2 [&_table]:mt-5 [&_table]:w-full [&_table]:border-collapse [&_table]:text-small [&_th]:border-b [&_th]:border-rule [&_th]:py-2 [&_th]:pe-3 [&_th]:text-left [&_td]:border-b [&_td]:border-rule [&_td]:py-2 [&_td]:pe-3 [&_td]:align-top [&_blockquote]:mt-5 [&_blockquote]:border-s-4 [&_blockquote]:border-rule [&_blockquote]:ps-4 [&_blockquote]:text-ink-mute [&_figure]:my-8 [&_figure_svg]:h-auto [&_figure_svg]:w-full [&_figure_svg]:max-w-[640px] [&_figcaption]:mt-2 [&_figcaption]:text-small [&_figcaption]:text-ink-mute [&_details]:mt-4 [&_details]:rounded-sm [&_details]:border [&_details]:border-rule [&_details]:p-4 [&_summary]:cursor-pointer [&_summary]:font-semibold [&_summary]:text-navy-800 [&_code]:font-mono [&_code]:text-[0.92em]">
             <Content />
           </div>
 
@@ -112,8 +112,8 @@ const h2 = 'm-0 mb-4 text-[length:var(--text-h2)] font-semibold leading-[1.16] t
           )}
 
           <nav aria-label="Next steps" class="mt-14 rounded-sm border border-rule p-[clamp(18px,2.2vw,28px)]">
-            <h2 class="m-0 mb-3 text-[20px] font-semibold text-navy-800">Next steps</h2>
-            <ul class="m-0 list-none space-y-2 p-0 text-[15.5px]">
+            <h2 class="m-0 mb-3 text-large font-semibold text-navy-800">Next steps</h2>
+            <ul class="m-0 list-none space-y-2 p-0 text-small">
               {next && <li><span class="text-ink-mute">Next:</span> <a href={apUrls.resource(next)} class="font-medium underline decoration-teal-500 underline-offset-2">{next.data.title}</a></li>}
               {[...related, ...sameTopic].slice(0, 6).map((r) => <li><span class="text-ink-mute">{apTypeLabel[r.data.resourceType]}:</span> <a href={apUrls.resource(r)} class="underline decoration-teal-500 underline-offset-2">{r.data.title}</a></li>)}
               <li><span class="text-ink-mute">Course:</span> <a href={`${apUrls.course(c.slug)}#roadmap`} class="underline decoration-teal-500 underline-offset-2">{visible} unit roadmap</a></li>
@@ -121,7 +121,7 @@ const h2 = 'm-0 mb-4 text-[length:var(--text-h2)] font-semibold leading-[1.16] t
           </nav>
         </article>
 
-        <aside aria-label="About this resource" class="rounded-sm border border-rule bg-white p-[clamp(18px,2vw,24px)] text-[14.5px] leading-[1.55] lg:sticky lg:top-6">
+        <aside aria-label="About this resource" class="rounded-sm border border-rule bg-white p-[clamp(18px,2vw,24px)] text-small leading-[1.55] lg:sticky lg:top-6">
           <dl class="m-0 space-y-3">
             <div><dt class="font-semibold text-navy-800">Course</dt><dd class="m-0">{visible}</dd></div>
             <div><dt class="font-semibold text-navy-800">{courseWide ? 'Scope' : 'Unit'}</dt><dd class="m-0">{courseWide ? 'Whole course (all units)' : `Unit ${d.unit}: ${unit?.title}`}</dd></div>
@@ -147,10 +147,10 @@ const h2 = 'm-0 mb-4 text-[length:var(--text-h2)] font-semibold leading-[1.16] t
                 ? <div><dt class="font-semibold text-navy-800">Checked by</dt><dd class="m-0">{checker.data.name}, against the 2026–27 course framework, {formatDay(d.checkedDate)} (<a href="/legal/editorial-policy/#specification-check" class="underline decoration-teal-500 underline-offset-2">what this means</a>)</dd></div>
                 : <div><dt class="font-semibold text-navy-800">Status</dt><dd class="m-0">{apStatusLabel[d.editorialStatus]}</dd></div>}
             <div><dt class="font-semibold text-navy-800">Version</dt><dd class="m-0">{d.version}, updated {formatDay(d.updatedDate)}</dd></div>
-            <div><dt class="font-semibold text-navy-800">Reference</dt><dd class="m-0 font-mono text-[12.5px]">{d.resourceId}</dd></div>
+            <div><dt class="font-semibold text-navy-800">Reference</dt><dd class="m-0 font-mono text-label">{d.resourceId}</dd></div>
           </dl>
-          <p class="m-0 mt-4 border-t border-rule pt-4 text-[13.5px] text-ink-mute">Checked against: {sources.map((s, i) => <>{i > 0 && '; '}<a href={s.url} rel="noopener" class="underline decoration-rule underline-offset-2">{s.title}</a></>)}.</p>
-          <p class="m-0 mt-3 text-[13.5px]"><a href={correctionHref} class="underline decoration-teal-500 underline-offset-2">Report a mistake on this page</a></p>
+          <p class="m-0 mt-4 border-t border-rule pt-4 text-label text-ink-mute">Checked against: {sources.map((s, i) => <>{i > 0 && '; '}<a href={s.url} rel="noopener" class="underline decoration-rule underline-offset-2">{s.title}</a></>)}.</p>
+          <p class="m-0 mt-3 text-label"><a href={correctionHref} class="underline decoration-teal-500 underline-offset-2">Report a mistake on this page</a></p>
         </aside>
       </div>
     </Container>
