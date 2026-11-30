@@ -1,22 +1,38 @@
 ---
 import { primaryNav } from '../../data/navigation';
+
+const path = Astro.url.pathname;
+const isCurrent = (href: string) => path === href || path.startsWith(href);
 ---
-<div id="mobile-menu" hidden class="border-b border-navy-rule bg-navy-800 lg:hidden">
+{/* Scrolls inside the sticky header on short screens (small phones,
+    landscape): 8 rows plus two buttons is taller than the viewport there,
+    and the CTAs at the bottom were otherwise unreachable. 4rem = the h-16
+    header bar. Visible below xl only, matching the header's breakpoint. */}
+<div id="mobile-menu" hidden class="max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain border-b border-navy-rule bg-navy-800 xl:hidden">
   <nav aria-label="Mobile" class="flex flex-col px-[var(--spacing-gutter)] pb-8 pt-2">
     {primaryNav.map((item) => (
-      <a href={item.href} class="border-b border-navy-rule py-3.5 font-display text-2xl text-ivory">{item.label}</a>
+      <a
+        href={item.href}
+        aria-current={isCurrent(item.href) ? 'page' : undefined}
+        class:list={[
+          'border-b border-navy-rule py-3.5 font-display text-2xl',
+          isCurrent(item.href) ? 'text-gold-500' : 'text-ivory',
+        ]}
+      >{item.label}</a>
     ))}
-    {/* Conversion & trust round (2026-09-07, D-150) -- "Explore Programs"
-        removed here too, matching the header. Programs is the first link in
-        the list above, so this button only ever duplicated it. */}
+    {/* D-150: Programs is already the first link above, so there is no
+        separate "Explore Programs" button here. */}
     <div class="mt-7 flex flex-col gap-3">
-      {/* v1.x CLOSURE follow-up -- relabelled/restyled from the plain
-          "Contact" ghost button to match the new gold "Free Trial Class"
-          header CTA (same /contact/ destination -- "Contact" is not in
-          primaryNav, so this was the only mobile-menu link to that page;
-          relabelling it keeps that reachable rather than adding a third,
-          duplicate-destination button). */}
+      {/* Gold trial CTA, matching the header (/trial/). Contact is not in
+          primaryNav; it stays reachable from the footer. */}
       <a href="/trial/" class="rounded-sm bg-gold-500 py-4 text-center text-[15px] font-semibold text-navy-800">Free Trial Class</a>
+      {/* D-284: same portal link as the header. There is room here for a
+          plain-language subline saying who it is for and that it is a
+          separate site. */}
+      <a href="https://learnerspreschool.cloud/login" class="rounded-sm border border-on-navy-mute/60 px-4 py-3 text-center text-ivory">
+        <span class="block text-[15px] font-semibold">Portal Login</span>
+        <span class="mt-0.5 block text-[13px] text-on-navy-mute">For students, teachers and school admins · opens learnerspreschool.cloud</span>
+      </a>
     </div>
   </nav>
 </div>
@@ -42,6 +58,6 @@ import { primaryNav } from '../../data/navigation';
       if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); btn.focus(); }
     });
-    window.addEventListener('resize', () => { if (window.innerWidth >= 1024) setOpen(false); });
+    window.addEventListener('resize', () => { if (window.innerWidth >= 1280) setOpen(false); });
   }
 </script>

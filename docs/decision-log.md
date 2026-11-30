@@ -13288,3 +13288,15 @@ The rocks and energy study guides' sentence "use the 0680 Natural Resources guid
 **Result at build.** 1,094 of 1,645 resource pages show teachers: Chemistry (Nouman Ahmed), Physics (3), Mathematics (3), Biology (4), Economics, Business, Accounting (2), English, Urdu Language, Law, Islamiyat and Pakistan Studies. Profiles for the uncovered subjects would extend this automatically.
 
 **Validation.** `npm run build` passes; `npm run audit:all` 24 passed, 0 failed (2,141 pages).
+
+## D-284 - "Portal Login" link in the site header (2026-09-27)
+
+**Why.** The owner runs a school management portal (enrolments, fees, results, attendance) at learnerspreschool.cloud and wants admins, teachers and students to reach it from the public sites, marlbridge.com and learnersacademy.com.pk, without remembering a separate address.
+
+**Decision.** One outlined "Portal Login" link in the desktop header, beside the gold "Free Trial Class" CTA, and the same link as a ghost button under the trial button in the mobile menu. It points at `https://learnerspreschool.cloud/login`. One link, not three: the portal has a single sign-in page and routes each user by role afterwards, so separate admin/teacher/student buttons would all open the same page. Outlined rather than filled so the trial CTA remains the single highlighted action (D-150).
+
+**Scope.** English chrome only (`Header.astro`, `MobileMenu.astro`). The translated /ar/, /ur/ and /bn/ landing pages do not carry it: the portal itself is English-only, and those pages are commercial landing pages for prospective families, not existing students.
+
+**Validation.** `npm run build` passes; the built homepage contains the link.
+
+**Follow-up (design critique).** The full desktop nav now appears from 1280px (`xl`) instead of 1024px, because 8 links plus two buttons did not fit at `lg`; below that the menu button shows. The mobile menu scrolls inside the sticky header on short screens. Outlined buttons use a lighter rule (`on-navy-mute/60`) for boundary contrast. Portal Login says where it goes (tooltip and screen-reader text on desktop, a visible subline on mobile). Nav links carry `aria-current="page"` and a gold active state. Not yet checked in a rendered browser at 1024, 1280 and 390px.
