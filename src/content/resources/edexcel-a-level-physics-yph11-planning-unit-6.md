@@ -79,6 +79,16 @@ In each case, state the instrument's resolution as well: a stopwatch reading to 
 
 **Use of the data.** Plot T² against m for the known masses and draw the line of best fit. Calculate T² for the unknown mass and read its value from the line. The gradient is 4π²/k, so k = 4π² ÷ gradient. For example, with a gradient of 1.58 s² kg⁻¹, k = 25.0 N m⁻¹; if the unknown mass gives 20 oscillations in 14.6 s, T² = 0.533 s² and m = 0.533 ÷ 1.58 = 0.337 kg. Reading the unknown from the graph, rather than calculating from one equation, also allows for the spring's own mass, which shifts the line slightly so it does not pass exactly through the origin.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-planning-unit-6--01-spring-oscillation-setup.webp" width="900" height="752" alt="Apparatus diagram: a steel spring hangs from a clamp-stand arm, with a hanger and slotted masses. A fiducial marker on a separate stand sits level with the equilibrium position. The mass is pulled down about 2 centimetres and released, and 20 oscillations are timed from the marker." loading="lazy">
+  <figcaption>Time 20 oscillations, starting and stopping at the fiducial marker.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-planning-unit-6--02-t-squared-graph.webp" width="900" height="792" alt="Graph of T squared against mass m for six known masses from 0.1 to 0.6 kilograms, lying on a straight best-fit line with gradient 1.58 seconds squared per kilogram. Dashed lines read off an unknown mass of 0.337 kilograms from a T squared of 0.533." loading="lazy">
+  <figcaption>Read the unknown mass from its T² on the line: 0.337 kg.</figcaption>
+</figure>
+
 ## Full plan 2: absorption of gamma radiation by lead
 
 **Task.** Plan how to investigate the absorption of gamma radiation by lead, a Unit 5 core practical.
@@ -100,6 +110,11 @@ In each case, state the instrument's resolution as well: a stopwatch reading to 
 **Safety.** Hazard: exposure to ionising radiation. Precautions: handle the source only with tongs, holding it at arm's length and pointing away from people; keep exposure time short; return the source to its lead-lined box as soon as the experiment ends. Lead is toxic, so wash hands after handling the sheets.
 
 **Use of the data.** Calculate the corrected count rate C for each thickness. If absorption is exponential, C = C₀e^(−μx), so ln C = ln C₀ − μx. Plot ln C against x: a straight line confirms the exponential relationship, and the magnitude of the gradient gives μ.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-planning-unit-6--03-gamma-absorption-setup.webp" width="900" height="632" alt="Apparatus diagram: a gamma source in a holder, a stack of lead sheets of total thickness x, and a Geiger-Muller tube connected to a counter, all on a bench with the source-to-tube distance fixed at 5.0 centimetres. Notes list the background count, repeats and the plot of ln C against x." loading="lazy">
+  <figcaption>Fix the distance, add lead, subtract background, and plot ln C against x.</figcaption>
+</figure>
 
 ## Common mistakes
 

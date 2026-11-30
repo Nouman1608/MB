@@ -1,0 +1,29 @@
+[
+ {
+  "file": "edexcel-a-level-physics-yph11-planning-unit-6--01-spring-oscillation-setup.webp",
+  "width": 900,
+  "height": 752,
+  "after": "## Full plan 1: finding an unknown mass from oscillations",
+  "alt": "Apparatus diagram: a steel spring hangs from a clamp-stand arm, with a hanger and slotted masses. A fiducial marker on a separate stand sits level with the equilibrium position. The mass is pulled down about 2 centimetres and released, and 20 oscillations are timed from the marker.",
+  "caption": "Time 20 oscillations, starting and stopping at the fiducial marker.",
+  "bytes": 93862
+ },
+ {
+  "file": "edexcel-a-level-physics-yph11-planning-unit-6--02-t-squared-graph.webp",
+  "width": 900,
+  "height": 792,
+  "after": "## Full plan 1: finding an unknown mass from oscillations",
+  "alt": "Graph of T squared against mass m for six known masses from 0.1 to 0.6 kilograms, lying on a straight best-fit line with gradient 1.58 seconds squared per kilogram. Dashed lines read off an unknown mass of 0.337 kilograms from a T squared of 0.533.",
+  "caption": "Read the unknown mass from its T² on the line: 0.337 kg.",
+  "bytes": 84368
+ },
+ {
+  "file": "edexcel-a-level-physics-yph11-planning-unit-6--03-gamma-absorption-setup.webp",
+  "width": 900,
+  "height": 632,
+  "after": "## Full plan 2: absorption of gamma radiation by lead",
+  "alt": "Apparatus diagram: a gamma source in a holder, a stack of lead sheets of total thickness x, and a Geiger-Muller tube connected to a counter, all on a bench with the source-to-tube distance fixed at 5.0 centimetres. Notes list the background count, repeats and the plot of ln C against x.",
+  "caption": "Fix the distance, add lead, subtract background, and plot ln C against x.",
+  "bytes": 102188
+ }
+]

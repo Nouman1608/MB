@@ -62,6 +62,16 @@ Not on the 6.3 list (unlike Unit 3): implications and context; sources of uncert
 | 15 Absorption of gamma radiation by lead | Fixed source-to-tube distance; same source and tube | Ionising radiation: tongs, distance, short exposure, return to lead box; wash hands after lead |
 | 16 Unknown mass from oscillations | Same spring; same small amplitude; vertical motion | Falling masses or toppling stand: G-clamp, soft mat |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-planning-unit-6--01-spring-oscillation-setup.webp" width="900" height="752" alt="Apparatus diagram: a steel spring hangs from a clamp-stand arm, with a hanger and slotted masses. A fiducial marker on a separate stand sits level with the equilibrium position. The mass is pulled down about 2 centimetres and released, and 20 oscillations are timed from the marker." loading="lazy">
+  <figcaption>Time 20 oscillations, starting and stopping at the fiducial marker.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-planning-unit-6--03-gamma-absorption-setup.webp" width="900" height="632" alt="Apparatus diagram: a gamma source in a holder, a stack of lead sheets of total thickness x, and a Geiger-Muller tube connected to a counter, all on a bench with the source-to-tube distance fixed at 5.0 centimetres. Notes list the background count, repeats and the plot of ln C against x." loading="lazy">
+  <figcaption>Fix the distance, add lead, subtract background, and plot ln C against x.</figcaption>
+</figure>
+
 ## Repeats
 
 | Situation | Repeats appropriate? | Why |
@@ -84,6 +94,11 @@ Not on the 6.3 list (unlike Unit 3): implications and context; sources of uncert
 | ΔE = mcΔθ (heater) | Δθ against t | P/mc | Zero |
 
 Write the log form in the plan; it shows the examiner exactly what you will calculate.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-planning-unit-6--02-t-squared-graph.webp" width="900" height="792" alt="Graph of T squared against mass m for six known masses from 0.1 to 0.6 kilograms, lying on a straight best-fit line with gradient 1.58 seconds squared per kilogram. Dashed lines read off an unknown mass of 0.337 kilograms from a T squared of 0.533." loading="lazy">
+  <figcaption>Read the unknown mass from its T² on the line: 0.337 kg.</figcaption>
+</figure>
 
 ## Key terms
 

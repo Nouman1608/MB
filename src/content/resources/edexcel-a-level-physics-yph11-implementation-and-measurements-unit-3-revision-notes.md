@@ -49,6 +49,11 @@ Details of an experiment carried out by an **inexperienced student**, sometimes 
 
 **Mini example.** Spring loads 1, 2, 3, 4, 5 N; extensions 15, 30, 45, 66, 75 mm. Ratio: 15, 15, 15, 16.5, 15 mm/N. At 4 N the expected extension is 60 mm; 66 mm is 6 mm (10%) high. Repeat it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-implementation-and-measurements-unit-3--02-spot-the-odd-result.webp" width="900" height="662" alt="Bar chart of v divided by d squared for four steel balls of diameter 2, 3, 4 and 5 millimetres: 0.0120, 0.0119, 0.0128 and 0.0120. The 4 millimetre bar is about 6 percent above the others and is flagged as the inconsistent reading to repeat, not delete." loading="lazy">
+  <figcaption>If v ∝ d², v ÷ d² is constant: the 4 mm result stands out.</figcaption>
+</figure>
+
 ## Significant figures rules
 
 - Raw readings: to the instrument's resolution, so a constant number of decimal places in each column.
@@ -71,6 +76,11 @@ Reading = sleeve millimetres + 0.5 mm (if the half-mark shows) + thimble divisio
 
 A negative zero error is **added** back: the instrument reads too low.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-implementation-and-measurements-unit-3--01-micrometer-reading.webp" width="900" height="642" alt="Diagram of a micrometer sleeve and thimble. The sleeve shows the 3 millimetre mark and the half-millimetre mark beyond it; the thimble reads 41. The reading is 3 plus 0.5 plus 0.41, which is 3.91 millimetres. Missing the half-millimetre mark would give the wrong value 3.41 millimetres." loading="lazy">
+  <figcaption>Sleeve 3 mm + half-mm 0.5 + thimble 0.41 = 3.91 mm.</figcaption>
+</figure>
+
 ## Improvements bank
 
 | If the method shows... | Suggest... | Because... |
@@ -83,6 +93,11 @@ A negative zero error is **added** back: the instrument reads too low.
 | Current left on during readings | Switch off between readings | Avoids heating changing resistance |
 | Readings only while increasing a variable | Also take readings while decreasing | Reveals hysteresis or lag |
 | Single readings | Repeat three times and average | Reduces effect of random error |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-implementation-and-measurements-unit-3--03-falling-ball-improved.webp" width="900" height="752" alt="Diagram of a tall tube of oil with a ball falling between two bands. The upper band is at least 10 centimetres below the oil surface so the ball reaches terminal velocity before timing; the gap between bands is longer, with light gates as an option. A thermometer keeps the oil at constant temperature and the bands are viewed at eye level." loading="lazy">
+  <figcaption>Upper band well below the surface, a longer timed gap, and a thermometer.</figcaption>
+</figure>
 
 ## Key terms
 

@@ -60,6 +60,11 @@ The last row is the one that separates Unit 3 from Unit 6 planning: only the Uni
 
 Vernier calipers are the sensible choice: they give a percentage uncertainty well under 1%, they grip a sphere across its widest point, and a ruler cannot be lined up with the edges of a curved object at all. Mention the **range** as well as the resolution when it matters: a micrometer with a range of 0–25 mm can measure the marble, but not a 40 mm ball. For a 0.30 mm wire, the same table would point to the micrometer, because 0.05 mm on Vernier calipers is about 17% of the diameter.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-planning-unit-3--01-choose-instrument.webp" width="900" height="692" alt="Bar chart on a log scale of the percentage uncertainty when measuring a 16 mm glass marble: ruler 3.1 percent, Vernier calipers 0.31 percent (chosen), micrometer 0.031 percent. The Vernier calipers are chosen because they are under 1 percent and grip a sphere across its widest point." loading="lazy">
+  <figcaption>The best instrument gives the smallest percentage uncertainty that still fits the object.</figcaption>
+</figure>
+
 ## Calibration and systematic error
 
 Calibration in 3.3 means checking an instrument against a known reference before trusting it:
@@ -70,6 +75,11 @@ Calibration in 3.3 means checking an instrument against a known reference before
 - A thermometer is checked in melting ice (0 °C).
 
 Each of these removes a **systematic error**, one that shifts every reading by the same amount or in the same direction. Repeating readings cannot remove a systematic error; only calibration or a correction can. Random errors, by contrast, are reduced by repeats and by plotting a graph.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-planning-unit-3--02-systematic-random-error.webp" width="900" height="732" alt="Two number lines with a dashed true value. In the first, all readings sit to the right of the true value, a systematic zero error that repeating cannot remove. In the second, readings scatter on both sides of the true value, a random error reduced by repeats. A panel lists calibration checks for a micrometer, newton-meter, thermometer and signal generator." loading="lazy">
+  <figcaption>Calibration removes a systematic error; repeats reduce a random one.</figcaption>
+</figure>
 
 ## A full plan: frequency of a vibrating wire against tension
 
@@ -99,6 +109,11 @@ Each of these removes a **systematic error**, one that shifts every reading by t
 **Uncertainties.** The largest source is judging resonance, reduced by approaching from both sides and repeating. The length has an uncertainty of 0.5 mm in 600 mm (0.08%) from the rule, but positioning the bridges matters more, so mark their positions with tape. A systematic error in frequency is removed by the oscilloscope check.
 
 **Implications and context.** The same relationship governs how stringed instruments are tuned: increasing tension raises the pitch. A risk of high tension is that a wire can snap; instrument makers choose wire diameter and material so that the working tension is well below the breaking stress.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-planning-unit-3--03-vibrating-wire-setup.webp" width="900" height="762" alt="Apparatus diagram: a steel wire clamped at the left, passing over two bridges 0.600 metres apart and over a pulley to a hanger with slotted masses above a sand tray. A vibration generator under the wire is driven by a signal generator, and the wire vibrates in one loop between the bridges." loading="lazy">
+  <figcaption>Vibrating-wire set-up: one loop between the bridges, tension set by the masses.</figcaption>
+</figure>
 
 ## Annotated answer: what earns the mark
 
