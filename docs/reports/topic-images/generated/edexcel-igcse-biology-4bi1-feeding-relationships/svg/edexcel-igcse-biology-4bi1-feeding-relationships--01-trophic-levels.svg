@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 567" width="900" height="567" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="567" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A food chain and its trophic levels</text>
+
+<text x="450" y="112" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle">Arrows point from the food to the feeder: the direction energy moves</text>
+<rect x="40" y="130" width="140" height="120" rx="14" fill="#e2efd5" stroke="#3f6b2a" stroke-width="3.5"/>
+<text x="110" y="180" font-size="18" font-weight="700" fill="#3f6b2a" text-anchor="middle">Grass</text>
+<text x="110" y="212" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Producer</text>
+<line x1="183" y1="190" x2="207" y2="190" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="110" y1="254" x2="110" y2="306" stroke="#4a5568" stroke-width="2.5" marker-end="url(#ah)" stroke-dasharray="6 5"/>
+<rect x="210" y="130" width="140" height="120" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="280" y="180" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">Grasshopper</text>
+<text x="280" y="212" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Primary</text><text x="280" y="230" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">consumer</text>
+<line x1="353" y1="190" x2="377" y2="190" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="280" y1="254" x2="280" y2="306" stroke="#4a5568" stroke-width="2.5" marker-end="url(#ah)" stroke-dasharray="6 5"/>
+<rect x="380" y="130" width="140" height="120" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="450" y="180" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Frog</text>
+<text x="450" y="212" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Secondary</text><text x="450" y="230" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">consumer</text>
+<line x1="523" y1="190" x2="547" y2="190" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="450" y1="254" x2="450" y2="306" stroke="#4a5568" stroke-width="2.5" marker-end="url(#ah)" stroke-dasharray="6 5"/>
+<rect x="550" y="130" width="140" height="120" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3.5"/>
+<text x="620" y="180" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">Snake</text>
+<text x="620" y="212" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Tertiary</text><text x="620" y="230" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">consumer</text>
+<line x1="693" y1="190" x2="717" y2="190" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="620" y1="254" x2="620" y2="306" stroke="#4a5568" stroke-width="2.5" marker-end="url(#ah)" stroke-dasharray="6 5"/>
+<rect x="720" y="130" width="140" height="120" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3.5"/>
+<text x="790" y="180" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Hawk</text>
+<text x="790" y="212" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Quaternary</text><text x="790" y="230" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">consumer</text>
+<line x1="790" y1="254" x2="790" y2="306" stroke="#4a5568" stroke-width="2.5" marker-end="url(#ah)" stroke-dasharray="6 5"/>
+<rect x="40" y="310" width="820" height="64" rx="14" fill="#e7ecd6" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="450" y="340" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Decomposers: bacteria and fungi</text>
+<text x="450" y="362" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">feed on the dead organisms and waste of every level, returning nutrients</text><rect x="40" y="405" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="441" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Producers are the first level: they bring in energy from sunlight, absorbed by chlorophyll.</text><text x="60" y="471" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Every other level depends on producers for food.</text><text x="60" y="501" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">An omnivore eats plants and animals, so it can sit at more than one level.</text>
+</svg>

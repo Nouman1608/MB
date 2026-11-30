@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 642" width="900" height="642" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="642" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Yeast anaerobic respiration at four temperatures</text>
+
+<line x1="100" y1="400" x2="600" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="100" y1="400" x2="100" y2="100" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="596" y="440" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end"></text><text x="86" y="88" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Bubbles per minute</text>
+<text x="350" y="456" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Temperature / °C</text>
+<text x="90" y="405" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">0</text>
+<text x="90" y="345" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">10</text>
+<text x="90" y="285" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">20</text>
+<text x="90" y="225" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">30</text>
+<text x="90" y="165" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">40</text>
+<text x="90" y="105" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">50</text>
+<rect x="135" y="352" width="80" height="48" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="175" y="342" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">8</text>
+<text x="175" y="426" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">15</text>
+<rect x="255" y="280" width="80" height="120" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="295" y="270" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">20</text>
+<text x="295" y="426" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">25</text>
+<rect x="375" y="124" width="80" height="276" rx="4" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="415" y="114" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">46</text>
+<text x="415" y="426" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">35</text>
+<rect x="495" y="328" width="80" height="72" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="535" y="318" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">12</text>
+<text x="535" y="426" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">45</text>
+<rect x="640" y="130" width="220" height="110" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="750" y="160" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">15 °C to 25 °C</text>
+<text x="750" y="190" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">(20 − 8) ÷ 8 × 100</text>
+<text x="750" y="220" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">= 150% increase</text>
+<rect x="640" y="260" width="220" height="130" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="750" y="290" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Rises to a peak near</text><text x="750" y="311" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">35 °C: enzymes work faster.</text><text x="750" y="332" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Falls at 45 °C: enzymes</text><text x="750" y="353" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">begin to denature.</text><rect x="40" y="480" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="516" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Yeast respires anaerobically: glucose → ethanol + carbon dioxide + a little energy.</text><text x="60" y="546" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A layer of oil keeps oxygen out; count bubbles, or use limewater to show the gas is CO₂.</text><text x="60" y="576" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Only four temperatures: the peak is near 35 °C but the exact optimum is not shown.</text>
+</svg>
