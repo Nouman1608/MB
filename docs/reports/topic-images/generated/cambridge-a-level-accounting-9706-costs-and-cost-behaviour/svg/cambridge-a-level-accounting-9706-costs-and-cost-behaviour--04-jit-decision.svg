@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 692" width="900" height="692" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="692" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Just in time: weighing the savings and the costs</text>
+
+<text x="450" y="100" font-size="18" font-weight="700" fill="#4a5568" text-anchor="middle">Should Ardley adopt JIT? Effect on profit each year ($)</text>
+<line x1="60" y1="290" x2="840" y2="290" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="100" y="185" width="120" height="105" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="160" y="175" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">+6,300</text>
+<text x="160" y="500" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Holding cost saved</text>
+<rect x="280" y="185" width="120" height="200" rx="4" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="340" y="409" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">−12,000</text>
+<text x="340" y="500" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Bulk discount lost</text>
+<rect x="460" y="385" width="120" height="50" rx="4" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="520" y="459" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">−3,000</text>
+<text x="520" y="500" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Extra delivery</text>
+<rect x="640" y="290" width="120" height="145" rx="4" fill="#e8b896" stroke="#b5602e" stroke-width="3.5"/>
+<text x="700" y="461" font-size="21" font-weight="700" fill="#b5602e" text-anchor="middle">−8,700</text>
+<text x="700" y="500" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Net effect</text>
+<text x="70" y="282" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">0</text>
+<rect x="50" y="530" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="566" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Holding cost: 8,000 × 5.00 × 18% = 7,200 now; 1,000 × 5.00 × 18% = 900 under JIT.</text><text x="70" y="596" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Lost discount: 120,000 × 5.00 × 2% = 12,000. Net: 6,300 − 12,000 − 3,000 = 8,700 worse.</text><text x="70" y="626" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">On these figures do not adopt JIT, then weigh space, obsolete stock and supplier reliability.</text>
+</svg>

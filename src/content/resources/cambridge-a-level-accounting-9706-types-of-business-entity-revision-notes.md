@@ -62,6 +62,16 @@ Condensed for revision. For explanations and worked examples, use the [types of 
 | Main advantage | Full control and all the profit | More capital, skills and shared workload | Limited liability; easier to raise large sums |
 | Main drawback | Unlimited liability; limited capital | Shared profit; disputes; liability for partners' decisions | Formation costs, regulation, loss of control for founders |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-types-of-business-entity--01-three-entities.webp" width="900" height="712" alt="Three panels comparing a sole trader, a partnership and a limited company on ownership, legal form, liability and continuity. Sole traders and partnerships are not separate from their owners in law and have unlimited liability; a limited company is a separate legal entity with liability limited to the amount agreed for shares." loading="lazy">
+  <figcaption>Only a limited company is separate in law; its owners have limited liability.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-types-of-business-entity--02-who-pays-on-failure.webp" width="900" height="662" alt="A business owes creditors 120,000 but its assets raise only 75,000, leaving a shortfall of 45,000. In a partnership the creditors can claim the 45,000 from the partners’ private assets; in a limited company the shareholders lose only their investment and the creditors bear the loss." loading="lazy">
+  <figcaption>Unlimited liability puts the shortfall on the partners; limited liability puts it on creditors.</figcaption>
+</figure>
+
 ## Condensed recall
 
 - The business entity concept separates business and owner in the accounts, but only a company is separate in law.
@@ -80,6 +90,11 @@ Condensed for revision. For explanations and worked examples, use the [types of 
 | Large expansion for a company | Share issue, rights issue or debentures |
 
 Questions to ask in any finance decision: How long is the money needed? What does it cost? Is there an asset to offer as security? Who keeps ownership and control?
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-types-of-business-entity--03-matching-finance.webp" width="900" height="632" alt="Ravi needs 6,000 for four months for inventory: an overdraft costs 240 interest while a three-year loan costs 1,440. For a 20,000 delivery van lasting five years, a secured loan or payment by instalments matches the life of the asset, and leasing is an alternative." loading="lazy">
+  <figcaption>Short-term needs suit short-term finance; long-term assets suit long-term finance.</figcaption>
+</figure>
 
 ## Exam traps
 
