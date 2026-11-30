@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 722" width="900" height="722" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="722" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Which level of organisation is it?</text>
+
+<rect x="40" y="110" width="340" height="62" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="210" y="136" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Could it exist inside a single</text><text x="210" y="156" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">cell?</text>
+<line x1="384" y1="141" x2="436" y2="141" stroke="#3f6b2a" stroke-width="3" marker-end="url(#ahT)"/>
+<text x="410" y="132" font-size="13" font-weight="700" fill="#4a5568" text-anchor="middle">yes</text>
+<rect x="440" y="110" width="420" height="62" rx="12" fill="#e2efd5" stroke="#3f6b2a" stroke-width="3"/>
+<text x="455" y="137" font-size="19" font-weight="700" fill="#3f6b2a" text-anchor="start">Organelle</text>
+<text x="455" y="160" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">nucleus, ribosome, mitochondrion, chloroplast, vacuole</text>
+<line x1="210" y1="174" x2="210" y2="196" stroke="#4a5568" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="222" y="192" font-size="13" font-weight="700" fill="#4a5568" text-anchor="start">no</text>
+<rect x="40" y="198" width="340" height="62" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="210" y="234" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Is it one cell?</text>
+<line x1="384" y1="229" x2="436" y2="229" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<text x="410" y="220" font-size="13" font-weight="700" fill="#4a5568" text-anchor="middle">yes</text>
+<rect x="440" y="198" width="420" height="62" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="455" y="225" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Cell</text>
+<text x="455" y="248" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">red blood cell, sperm cell, root hair cell, guard cell</text>
+<line x1="210" y1="262" x2="210" y2="284" stroke="#4a5568" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="222" y="280" font-size="13" font-weight="700" fill="#4a5568" text-anchor="start">no</text>
+<rect x="40" y="286" width="340" height="62" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="210" y="322" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Is it many cells of one type?</text>
+<line x1="384" y1="317" x2="436" y2="317" stroke="#8a6d0d" stroke-width="3" marker-end="url(#ahO)"/>
+<text x="410" y="308" font-size="13" font-weight="700" fill="#4a5568" text-anchor="middle">yes</text>
+<rect x="440" y="286" width="420" height="62" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="455" y="313" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="start">Tissue</text>
+<text x="455" y="336" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">blood, xylem, phloem, muscle, epithelium</text>
+<line x1="210" y1="350" x2="210" y2="372" stroke="#4a5568" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="222" y="368" font-size="13" font-weight="700" fill="#4a5568" text-anchor="start">no</text>
+<rect x="40" y="374" width="340" height="62" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="210" y="400" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Can you name two or more tissues</text><text x="210" y="420" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">in it?</text>
+<line x1="384" y1="405" x2="436" y2="405" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<text x="410" y="396" font-size="13" font-weight="700" fill="#4a5568" text-anchor="middle">yes</text>
+<rect x="440" y="374" width="420" height="62" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="455" y="401" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Organ</text>
+<text x="455" y="424" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">skin, heart, eye, leaf, stem, root, flower</text>
+<line x1="210" y1="438" x2="210" y2="460" stroke="#4a5568" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="222" y="456" font-size="13" font-weight="700" fill="#4a5568" text-anchor="start">no</text>
+<rect x="40" y="462" width="340" height="62" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="210" y="498" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Is it a set of organs?</text>
+<line x1="384" y1="493" x2="436" y2="493" stroke="#b5602e" stroke-width="3" marker-end="url(#ahT)"/>
+<text x="410" y="484" font-size="13" font-weight="700" fill="#4a5568" text-anchor="middle">yes</text>
+<rect x="440" y="462" width="420" height="62" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="455" y="489" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">System</text>
+<text x="455" y="512" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">circulatory, nervous, digestive, breathing</text><rect x="40" y="560" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="596" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Ask the questions in order, starting with the smallest level.</text><text x="60" y="626" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Skin, heart, eye and the leaf are organs: each holds several different tissues.</text><text x="60" y="656" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Blood is a tissue; xylem and phloem are tissues; a single red blood cell is a cell.</text>
+</svg>

@@ -1,0 +1,38 @@
+[
+ {
+  "file": "edexcel-igcse-biology-4bi1-cycles-within-ecosystems--01-carbon-cycle.webp",
+  "width": 900,
+  "height": 692,
+  "after": "## 4.10 The carbon cycle",
+  "alt": "Carbon cycle: carbon dioxide in the air taken in by photosynthesis, passed to animals by feeding, and returned by respiration, decomposition and combustion.",
+  "caption": "The carbon cycle: one process removes carbon dioxide and three add it.",
+  "bytes": 111468
+ },
+ {
+  "file": "edexcel-igcse-biology-4bi1-cycles-within-ecosystems--02-carbon-budget.webp",
+  "width": 900,
+  "height": 612,
+  "after": "### Worked example 2: a carbon budget",
+  "alt": "Bar of 900 carbon units split into 380 released by respiration and 520 net uptake, which is 57.8 percent.",
+  "caption": "The woodland carbon budget: 900 taken in, 380 respired, 520 kept.",
+  "bytes": 79146
+ },
+ {
+  "file": "edexcel-igcse-biology-4bi1-cycles-within-ecosystems--03-nitrogen-cycle.webp",
+  "width": 900,
+  "height": 707,
+  "after": "### The route of nitrogen through the cycle",
+  "alt": "Nitrogen cycle: fixing bacteria turn nitrogen gas into ammonium compounds, nitrifying bacteria make nitrates, plants and animals use them, decomposers return ammonium and denitrifying bacteria return nitrogen gas.",
+  "caption": "The nitrogen cycle, showing where each group of bacteria and the decomposers act.",
+  "bytes": 112830
+ },
+ {
+  "file": "edexcel-igcse-biology-4bi1-cycles-within-ecosystems--04-nitrogen-examples.webp",
+  "width": 900,
+  "height": 662,
+  "after": "### Worked example 5: waterlogged soil",
+  "alt": "Two chains: peas then wheat showing nitrogen fixing and nitrification, and a flooded field showing denitrification.",
+  "caption": "Applying the nitrogen cycle: crop rotation and waterlogged soil.",
+  "bytes": 140344
+ }
+]

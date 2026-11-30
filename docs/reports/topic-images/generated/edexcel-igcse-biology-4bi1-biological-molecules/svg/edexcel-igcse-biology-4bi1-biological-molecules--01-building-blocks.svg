@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 652" width="900" height="652" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="652" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Large molecules and their building blocks</text>
+
+<text x="115" y="108" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">Molecule</text>
+<text x="330" y="108" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">Elements</text>
+<text x="555" y="108" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">Built from</text>
+<text x="772.5" y="108" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">Examples</text>
+<rect x="40" y="122" width="150" height="98" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="115" y="176" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Carbohydrate</text>
+<rect x="235" y="122" width="190" height="98" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="330" y="165.5" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Carbon, hydrogen,</text><text x="330" y="186.5" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">oxygen</text>
+<rect x="470" y="122" width="170" height="98" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="555" y="176" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Simple sugars</text>
+<rect x="685" y="122" width="175" height="98" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="772" y="156" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Starch (plants) and</text><text x="772" y="176" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">glycogen (animals),</text><text x="772" y="196" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">from glucose</text>
+<line x1="192" y1="171" x2="233" y2="171" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="427" y1="171" x2="468" y2="171" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="642" y1="171" x2="683" y2="171" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="40" y="240" width="150" height="98" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="115" y="294" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Protein</text>
+<rect x="235" y="240" width="190" height="98" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="330" y="273" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Carbon, hydrogen,</text><text x="330" y="294" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">oxygen, nitrogen</text><text x="330" y="315" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">(some also sulfur)</text>
+<rect x="470" y="240" width="170" height="98" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="555" y="294" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Amino acids</text>
+<rect x="685" y="240" width="175" height="98" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="772" y="284" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Enzymes, haemoglobin,</text><text x="772" y="304" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">muscle protein</text>
+<line x1="192" y1="289" x2="233" y2="289" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="427" y1="289" x2="468" y2="289" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="642" y1="289" x2="683" y2="289" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="40" y="358" width="150" height="98" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3.5"/>
+<text x="115" y="400" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Lipid (fat</text><text x="115" y="424" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">or oil)</text>
+<rect x="235" y="358" width="190" height="98" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="330" y="401.5" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Carbon, hydrogen,</text><text x="330" y="422.5" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">oxygen</text>
+<rect x="470" y="358" width="170" height="98" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="555" y="401.5" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Fatty acids and</text><text x="555" y="422.5" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">glycerol</text>
+<rect x="685" y="358" width="175" height="98" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="772" y="402" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Fats in adipose</text><text x="772" y="422" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">tissue, oils in seeds</text>
+<line x1="192" y1="407" x2="233" y2="407" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="427" y1="407" x2="468" y2="407" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="642" y1="407" x2="683" y2="407" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="40" y="490" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Nitrogen is the element that marks out a protein.</text><text x="60" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Starch and glycogen are both made of many glucose units: same building block.</text><text x="60" y="586" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Large molecules store well: less soluble, so no osmosis problem for the cell.</text>
+</svg>
