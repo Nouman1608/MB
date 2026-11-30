@@ -53,6 +53,11 @@ Calculate questions carry 4 marks at Unit 2 tariff: formula, working and answer 
 - **Labour-intensive:** people do most of the work; flexible, but wages rise with output.
 - **Capital-intensive:** machines do most of the work; high fixed cost, low variable cost per unit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-resource-management--01-methods-of-production.webp" width="900" height="642" alt="Four cards: job production (one item to order; slow, high unit cost), batch (groups of identical items; machines idle between batches), flow (continuous standard product; high capital cost, inflexible) and cell (small teams making a complete part; needs multi-skilled staff)." loading="lazy">
+  <figcaption>The four methods of production and where each fits.</figcaption>
+</figure>
+
 ## Productivity and efficiency
 
 - **Productivity** is physical: output per unit of input per time period.
@@ -63,6 +68,11 @@ Calculate questions carry 4 marks at Unit 2 tariff: formula, working and answer 
 - **Link to competitiveness:** higher productivity lowers unit labour cost, allowing lower prices or higher margins than rivals.
 - **Short lead-in time:** reaching the market before rivals, with scope for a premium price.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-resource-management--02-productivity-efficiency.webp" width="900" height="582" alt="Bar chart of changes from March to April at Ardfield Plastics. Output up 16.7 percent, labour hours up 6.7 percent, productivity up 9.4 percent from 30 to 32.8 units per hour, and average cost down 5 percent from 5.00 to 4.75 dollars." loading="lazy">
+  <figcaption>Output grew faster than hours, so productivity rose and average cost fell.</figcaption>
+</figure>
+
 ## Capacity utilisation
 
 | Situation | Effects | Responses |
@@ -71,6 +81,11 @@ Calculate questions carry 4 marks at Unit 2 tariff: formula, working and answer 
 | Over-utilised | Overtime cost; breakdowns; falling quality; late orders; no spare capacity | Extra shifts; new equipment or site; outsourcing; raise prices |
 
 Fixed cost per unit falls as output rises towards capacity, which is why high utilisation lifts profit margins. Beyond about full capacity, extra output costs more per unit.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-resource-management--03-capacity-utilisation.webp" width="900" height="562" alt="Two bars against a maximum output of 25,000 units. Output of 20,000 is 80 percent utilisation with fixed cost of 2.50 dollars per unit; output of 24,500 is 98 percent with fixed cost of 2.04 dollars per unit." loading="lazy">
+  <figcaption>Higher utilisation spreads fixed costs over more units.</figcaption>
+</figure>
 
 ## Inventory control
 
@@ -88,6 +103,11 @@ On the diagram the line falls at the usage rate, an order is placed at the reord
 - **JIT:** materials arrive as needed. Gains: lower storage cost, less cash tied up, less waste. Risks: supplier failure, no bulk discounts, frequent delivery costs.
 - **Waste minimisation:** remove overproduction, waiting, movement, defects and excess stock.
 - **Lean production:** JIT plus waste minimisation plus continuous improvement; more output from fewer resources.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-resource-management--04-inventory-control-diagram.webp" width="900" height="632" alt="Inventory control diagram for a bakery. Flour falls from the 600 kg maximum at 50 kg a day, an order is placed at the 350 kg reorder level on day 5, the delivery arrives on day 9 as stock reaches the 150 kg buffer, and stock jumps back to 600 kg." loading="lazy">
+  <figcaption>Reorder level 350 kg, buffer 150 kg, maximum 600 kg.</figcaption>
+</figure>
 
 ## Quality management
 
