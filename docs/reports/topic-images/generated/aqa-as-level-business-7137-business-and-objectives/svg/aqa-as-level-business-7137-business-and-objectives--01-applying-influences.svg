@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 672" width="900" height="672" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="672" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Applying the influences: shop or oven?</text>
+
+<text x="450" y="100" font-size="20" font-weight="700" fill="#4a5568" text-anchor="middle">Ottoline has £45,000 in savings</text>
+<rect x="50" y="120" width="390" height="100" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="245" y="156" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="middle">Second shop</text>
+<text x="245" y="184" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Cost £60,000</text>
+<text x="245" y="208" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Extra profit £18,000 a year</text>
+<rect x="50" y="236" width="390" height="56" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="64" y="258" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Reward</text>
+<text x="64" y="280" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">£18,000 a year</text>
+<rect x="50" y="302" width="390" height="56" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="64" y="324" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Risk</text>
+<text x="64" y="346" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">depends on a new location attracting customers</text>
+<rect x="50" y="368" width="390" height="56" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="64" y="390" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Resources</text>
+<text x="64" y="412" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">£15,000 more than savings, so she must borrow</text>
+<rect x="50" y="434" width="390" height="56" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="64" y="456" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Opportunity cost</text>
+<text x="64" y="478" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">gives up the oven’s £7,000 a year</text>
+<rect x="460" y="120" width="390" height="100" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="655" y="156" font-size="24" font-weight="700" fill="#8a6d0d" text-anchor="middle">Larger oven</text>
+<text x="655" y="184" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Cost £20,000</text>
+<text x="655" y="208" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Extra profit £7,000 a year</text>
+<rect x="460" y="236" width="390" height="56" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="474" y="258" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="start">Reward</text>
+<text x="474" y="280" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">£7,000 a year</text>
+<rect x="460" y="302" width="390" height="56" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="474" y="324" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="start">Risk</text>
+<text x="474" y="346" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">lower, builds on existing customers</text>
+<rect x="460" y="368" width="390" height="56" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="474" y="390" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="start">Resources</text>
+<text x="474" y="412" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">can be paid from savings</text>
+<rect x="460" y="434" width="390" height="56" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="474" y="456" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="start">Opportunity cost</text>
+<text x="474" y="478" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">gives up the chance of a larger return</text>
+<rect x="50" y="510" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="546" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Objectives: she wants growth, which the second shop serves more fully.</text><text x="70" y="576" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Market conditions: two new cafés nearby raise demand for wholesale bread.</text><text x="70" y="606" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The marks come from using the influences, not from the choice itself.</text>
+</svg>

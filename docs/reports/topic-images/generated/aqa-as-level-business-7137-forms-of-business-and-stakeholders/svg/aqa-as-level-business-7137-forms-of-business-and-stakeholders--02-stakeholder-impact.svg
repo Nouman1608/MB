@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">One decision, many stakeholders</text>
+
+<rect x="300" y="100" width="300" height="56" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="450" y="124" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Penwith Packaging</text>
+<text x="450" y="146" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">automates its warehouse</text>
+<text x="185" y="196" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">INTERNAL</text>
+<rect x="50" y="212" width="250" height="78" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="62" y="234" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Shareholders</text>
+<text x="62" y="254" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Lower costs may raise profit and</text>
+<text x="62" y="272" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">dividends</text>
+<rect x="50" y="300" width="250" height="78" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="62" y="322" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Employees</text>
+<text x="62" y="342" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Some jobs lost; others may be</text>
+<text x="62" y="360" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">retrained</text>
+<text x="590" y="196" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">EXTERNAL</text>
+<rect x="330" y="212" width="255" height="78" rx="10" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="342" y="234" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">Customers</text>
+<text x="342" y="254" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Faster, more accurate deliveries,</text>
+<text x="342" y="272" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">perhaps lower prices</text>
+<rect x="595" y="212" width="255" height="78" rx="10" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="607" y="234" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">Suppliers</text>
+<text x="607" y="254" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">The machine supplier gains an order;</text>
+<text x="607" y="272" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">others are unaffected</text>
+<rect x="330" y="300" width="255" height="78" rx="10" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="342" y="322" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">Bank (creditor)</text>
+<text x="342" y="342" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Gains interest if it lends for the</text>
+<text x="342" y="360" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">machines, but takes on risk</text>
+<rect x="595" y="300" width="255" height="78" rx="10" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="607" y="322" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">Community</text>
+<text x="607" y="342" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Fewer local jobs, less spending in</text>
+<text x="607" y="360" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">local shops</text>
+<rect x="330" y="388" width="255" height="78" rx="10" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="342" y="410" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">Government</text>
+<text x="342" y="430" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Possibly more tax from profits;</text>
+<text x="342" y="448" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">possibly extra spending on support</text>
+<line x1="310" y1="190" x2="310" y2="480" stroke="#c9d6d4" stroke-width="2" stroke-linecap="round"/>
+<rect x="50" y="500" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Shareholders are internal stakeholders in the specification, not external.</text><text x="70" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Pick the two most affected groups (here shareholders and employees), explain the conflict,</text><text x="70" y="596" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">then say how to reduce the harm, for example through retraining or redeployment.</text>
+</svg>

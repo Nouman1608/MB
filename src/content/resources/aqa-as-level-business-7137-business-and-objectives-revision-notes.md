@@ -55,6 +55,11 @@ Condensed notes on section **3.1.1 Business and objectives** of AQA AS Business 
 
 **Changing role:** doing everything → managing and delegating → leading and setting strategy → possibly stepping back. The risk is failing to delegate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-business-7137-business-and-objectives--02-entrepreneur-role.webp" width="900" height="532" alt="Four stages: at start-up the entrepreneur does almost everything; then moves from doing to managing by recruiting and delegating; then from managing to leading by setting direction; possibly then steps back by appointing professional managers or selling." loading="lazy">
+  <figcaption>The entrepreneur’s role moves from doing to managing to leading.</figcaption>
+</figure>
+
 ## Business plans
 
 - **Purpose:** test the idea; persuade lenders and investors; set objectives and a benchmark.
@@ -83,6 +88,11 @@ Condensed notes on section **3.1.1 Business and objectives** of AQA AS Business 
 
 **Profit versus ethics:** ethical choices may raise short-term costs but protect reputation, loyalty and legal standing.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-business-7137-business-and-objectives--01-applying-influences.webp" width="900" height="672" alt="Two options for Ottoline, who has £45,000 in savings, compared on reward, risk, resources and opportunity cost. A second shop costs £60,000 and adds £18,000 a year but needs £15,000 of borrowing. A larger oven costs £20,000, adds £7,000 a year, is lower risk and can be paid from savings." loading="lazy">
+  <figcaption>Ottoline’s choice, judged against the influences on decisions.</figcaption>
+</figure>
+
 ## SMART objectives
 
 | Letter | Meaning | Check |
@@ -94,6 +104,11 @@ Condensed notes on section **3.1.1 Business and objectives** of AQA AS Business 
 | T | Time specific | Is there a deadline? |
 
 **Value of objectives:** direction, coordination, motivation, measurement of performance, a basis for decisions.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-business-7137-business-and-objectives--03-smart-objective.webp" width="900" height="722" alt="The vague aim “we want to sell more” becomes a SMART objective: the sales manager will increase online revenue from £40,000 to £50,000 a month by the end of next June. Checked as Specific, Measurable (a 25 percent rise), Accountable (the sales manager), Realistic and Time specific." loading="lazy">
+  <figcaption>A SMART objective: the A stands for Accountable.</figcaption>
+</figure>
 
 ## Command words and tariffs (AS)
 

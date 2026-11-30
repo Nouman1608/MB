@@ -63,6 +63,11 @@ A social enterprise trades like a business but exists mainly to achieve a social
 
 Limited liability encourages investment and risk-taking. Its drawback for others is that suppliers and lenders bear more of the risk, so they may ask for personal guarantees from the owners of small companies.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-business-7137-forms-of-business-and-stakeholders--03-liability-and-profits.webp" width="900" height="652" alt="Table comparing five forms of business. Sole trader: unlimited liability, all profit to the owner. Ltd and plc: limited liability, dividends to shareholders. Co-operative: usually limited, profits shared among members. Social enterprise: usually limited if incorporated, profits mainly reinvested in the social aim." loading="lazy">
+  <figcaption>Liability and profit distribution for the five forms of business.</figcaption>
+</figure>
+
 ## Shares: why buy, and what moves the price
 
 **Reasons to buy shares:** dividend income; capital growth if the share price rises; a say in the company through voting; personal or ethical reasons such as supporting a business whose aims the investor shares.
@@ -94,6 +99,11 @@ The share price then falls to 250p after weak results, while the dividend stays 
 
 **Interpretation.** The yield has risen, but not because Ardmore is paying more: the price has fallen. A high yield can signal that investors doubt the dividend will last. Comparing the yield with the interest available on savings, and with similar companies, helps an investor judge whether the share is good value. Existing shareholders have lost £17.5 million of value in total, and the lower market capitalisation leaves Ardmore more exposed to a takeover.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-business-7137-forms-of-business-and-stakeholders--01-yield-and-market-cap.webp" width="900" height="592" alt="Ardmore Retail plc has 25 million shares and an 8p dividend. At 320p the dividend yield is 2.5 percent and market capitalisation is 80 million pounds. After the price falls to 250p the yield is 3.2 percent and market capitalisation 62.5 million pounds, a loss of 17.5 million pounds." loading="lazy">
+  <figcaption>A falling share price raises the yield but lowers market capitalisation.</figcaption>
+</figure>
+
 ## Stakeholders
 
 A stakeholder is any individual or group with an interest in, or affected by, the activities of a business.
@@ -123,6 +133,11 @@ Business decisions can help some stakeholders and harm others. The skill is to t
 | Government | Possible higher tax from profits; possible extra spending if redundant staff claim support |
 
 An analysis answer would pick the two most affected groups (here shareholders and employees), explain the conflict and say how the business could reduce the harm, for example through retraining or redeployment.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-business-7137-forms-of-business-and-stakeholders--02-stakeholder-impact.webp" width="900" height="662" alt="Penwith Packaging automates its warehouse. Internal stakeholders: shareholders may gain higher profit and dividends; some employees lose jobs while others are retrained. External: customers get faster deliveries, the machine supplier gains an order, the bank gains interest but takes risk, the community loses local jobs, the government may gain tax or spend more on support." loading="lazy">
+  <figcaption>One decision traced through internal and external stakeholders.</figcaption>
+</figure>
 
 ### Ethical responsibilities to stakeholders
 

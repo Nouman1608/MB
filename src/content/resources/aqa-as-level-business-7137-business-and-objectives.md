@@ -76,6 +76,11 @@ At the start the entrepreneur does almost everything: making, selling, buying an
 
 The challenge is letting go. An entrepreneur who insists on approving every decision becomes a bottleneck that slows growth.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-business-7137-business-and-objectives--02-entrepreneur-role.webp" width="900" height="532" alt="Four stages: at start-up the entrepreneur does almost everything; then moves from doing to managing by recruiting and delegating; then from managing to leading by setting direction; possibly then steps back by appointing professional managers or selling." loading="lazy">
+  <figcaption>The entrepreneur’s role moves from doing to managing to leading.</figcaption>
+</figure>
+
 ## Business planning and decisions
 
 ### Purpose and value of a business plan
@@ -119,6 +124,11 @@ Ottoline runs one bakery and has £45,000 in savings. She can either open a seco
 
 A reasoned conclusion might be that the oven suits her current resources and risk, and its profits could help fund the shop later. Another student could justify the shop. The marks come from using the influences, not from the choice itself.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-business-7137-business-and-objectives--01-applying-influences.webp" width="900" height="672" alt="Two options for Ottoline, who has £45,000 in savings, compared on reward, risk, resources and opportunity cost. A second shop costs £60,000 and adds £18,000 a year but needs £15,000 of borrowing. A larger oven costs £20,000, adds £7,000 a year, is lower risk and can be paid from savings." loading="lazy">
+  <figcaption>Ottoline’s choice, judged against the influences on decisions.</figcaption>
+</figure>
+
 ### Risks and rewards
 
 Higher potential rewards usually come with higher risk. Decision makers differ in how much risk they will accept, which depends on their personality, the finance at stake and the consequences of failure. A business owner with personal savings at stake may avoid a risky project that a large company with many products would accept.
@@ -144,6 +154,11 @@ AQA's specification defines SMART as **Specific, Measurable, Accountable, Realis
 - Accountable: the sales manager.
 - Realistic: depends on the market; a 25% rise in about a year may be achievable for a growing website.
 - Time specific: by the end of next June.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-business-7137-business-and-objectives--03-smart-objective.webp" width="900" height="722" alt="The vague aim “we want to sell more” becomes a SMART objective: the sales manager will increase online revenue from £40,000 to £50,000 a month by the end of next June. Checked as Specific, Measurable (a 25 percent rise), Accountable (the sales manager), Realistic and Time specific." loading="lazy">
+  <figcaption>A SMART objective: the A stands for Accountable.</figcaption>
+</figure>
 
 ## Exam technique: AQA's command words
 
