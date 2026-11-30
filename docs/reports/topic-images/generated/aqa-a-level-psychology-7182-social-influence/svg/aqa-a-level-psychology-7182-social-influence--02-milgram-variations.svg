@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Milgram’s variations and social support</text>
+
+<text x="450" y="108" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">Percentage of participants obeying to 450 V</text>
+<text x="50" y="152" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Baseline study (1963)</text>
+<text x="50" y="170" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">40 male participants</text>
+<rect x="340" y="132" width="487.5" height="40" rx="5" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="839.5" y="160" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">65%</text>
+<text x="50" y="206" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Location: run-down office</text>
+<text x="50" y="224" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">Bridgeport, not Yale</text>
+<rect x="340" y="186" width="356.25" height="40" rx="5" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="708.25" y="214" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">47.5%</text>
+<text x="50" y="267" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Proximity: learner in same room</text>
+<rect x="340" y="240" width="300" height="40" rx="5" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="652" y="268" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">40%</text>
+<text x="50" y="314" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Touch proximity</text>
+<text x="50" y="332" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">participant forced learner’s hand</text>
+<rect x="340" y="294" width="225" height="40" rx="5" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="577" y="322" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">30%</text>
+<text x="50" y="375" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Orders by telephone</text>
+<rect x="340" y="348" width="153.75" height="40" rx="5" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="505.75" y="376" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">20.5%</text>
+<text x="50" y="422" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Uniform: member of the public</text>
+<text x="50" y="440" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">no lab coat</text>
+<rect x="340" y="402" width="150" height="40" rx="5" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="502" y="430" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">20%</text>
+<text x="50" y="476" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Two confederates refuse</text>
+<text x="50" y="494" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">social support</text>
+<rect x="340" y="456" width="75" height="40" rx="5" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="427" y="484" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">10%</text>
+<rect x="50" y="520" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Obedience falls when authority seems less legitimate or the victim feels closer.</text><text x="70" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Support: Hofling et al. (1966): 21 of 22 nurses prepared to follow a telephoned order.</text><text x="70" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Evaluate: deception and distress; were the shocks believed (Orne and Holland)?</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 642" width="900" height="642" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="642" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Ainsworth’s three attachment types</text>
+
+<text x="50" y="118" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">Share of Ainsworth’s sample (bar length to scale)</text>
+<text x="50" y="172" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Secure</text>
+<rect x="250" y="140" width="320" height="50" rx="6" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="584" y="173" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">about two-thirds</text>
+<text x="250" y="218" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Explores using caregiver as a secure base; moderate distress; comforted quickly at reunion</text>
+<text x="50" y="282" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">Insecure-avoidant</text>
+<rect x="250" y="250" width="96" height="50" rx="6" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="360" y="283" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">about a fifth</text>
+<text x="250" y="328" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Explores freely; little separation or stranger anxiety; little response at reunion</text>
+<text x="50" y="392" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">Insecure-resistant</text>
+<rect x="250" y="360" width="60" height="50" rx="6" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="324" y="393" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">about an eighth</text>
+<text x="250" y="438" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Explores little; strong anxiety; seeks and resists contact at reunion</text>
+<rect x="50" y="480" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="516" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Infants aged roughly 12 to 18 months; eight episodes of about three minutes.</text><text x="70" y="546" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Observers record proximity seeking, secure base, stranger and separation anxiety, and reunion.</text><text x="70" y="576" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Call it a controlled observation, not an experiment.</text>
+</svg>
