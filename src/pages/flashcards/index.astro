@@ -91,7 +91,7 @@ const grand = total + apCards;
       {apDecks.length > 0 && (
         <section id="advanced-courses" class="mb-12 scroll-mt-24" aria-labelledby="advanced-courses-heading">
           <h2 id="advanced-courses-heading" class="m-0 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Advanced courses (US curriculum) <span class="text-body font-normal text-ink-mute">{apDecks.reduce((n, d) => n + d.cards, 0).toLocaleString('en-GB')} cards</span></h2>
-          <p class="m-0 mt-2 max-w-[70ch] text-small leading-[1.6] text-ink-mute">Written to the 2026–27 course frameworks for the May 2027 exams, one set per unit.</p>
+          <p class="m-0 mt-2 max-w-measure text-small leading-[1.6] text-ink-mute">Written to the 2026–27 course frameworks for the May 2027 exams, one set per unit.</p>
           <ul class="m-0 mt-5 grid list-none gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
             {apDecks.map(({ c, cards, units }) => (
               <li class="m-0">
@@ -105,7 +105,7 @@ const grand = total + apCards;
           </ul>
         </section>
       )}
-      <p class="m-0 mt-4 max-w-[70ch] text-small leading-[1.6] text-ink-mute">For a course without flashcards, the <a href="/checklists/" class="underline decoration-teal-500 underline-offset-2">printable topic checklists</a> and <a href="/practice/" class="underline decoration-teal-500 underline-offset-2">self-check practice questions</a> cover the same syllabus.</p>
+      <p class="m-0 mt-4 max-w-measure text-small leading-[1.6] text-ink-mute">For a course without flashcards, the <a href="/checklists/" class="underline decoration-teal-500 underline-offset-2">printable topic checklists</a> and <a href="/practice/" class="underline decoration-teal-500 underline-offset-2">self-check practice questions</a> cover the same syllabus.</p>
     </Container>
   </Section>
 </PageLayout>

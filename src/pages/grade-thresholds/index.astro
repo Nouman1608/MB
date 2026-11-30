@@ -139,7 +139,7 @@ const PAST_PAPER_GUIDES = (await getCollection('resources'))
 
             )}
 
-            {g.note && <p class="m-0 mt-4 max-w-[70ch] text-label text-ink-mute">{g.note}</p>}
+            {g.note && <p class="m-0 mt-4 max-w-measure text-label text-ink-mute">{g.note}</p>}
 
             <p class="m-0 mt-3 text-label text-ink-mute">
               {g.sourceDocument
@@ -157,7 +157,7 @@ const PAST_PAPER_GUIDES = (await getCollection('resources'))
   <Section surface="ivory" border>
     <Container>
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Why grade thresholds change every series</h2>
-      <p class="m-0 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
+      <p class="m-0 max-w-measure text-small leading-[1.65] text-ink-mute">
         Cambridge and Pearson Edexcel set grade thresholds independently for every exam series, based on how that specific paper performed —
         not on a fixed percentage. This is deliberate: it accounts for small variations in how demanding a particular
         paper turned out to be, so a grade means the same standard of achievement across different series even when
@@ -171,7 +171,7 @@ const PAST_PAPER_GUIDES = (await getCollection('resources'))
   <Section surface="ivory" border>
     <Container>
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Earlier series: thresholds and examiner-report notes</h2>
-      <p class="m-0 mb-4 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
+      <p class="m-0 mb-4 max-w-measure text-small leading-[1.65] text-ink-mute">
         Our past-papers guides list the grade thresholds for every earlier series we hold (from 2020 onwards for some
         syllabuses), copied from the board's own grade-threshold documents, with a note of what each series' examiner report said.
       </p>
