@@ -28,7 +28,9 @@ export interface ShortTitleContext {
 }
 
 const COURSE_WORDS = /\b(Cambridge|Pearson|Edexcel|AQA|OxfordAQA|OCR|IB|IGCSE|GCSE|O Level|A[ -]Level|AS[ -]Level|AS|IAL|International A Level|International|DP|MYP)\b/i;
-const TYPE_SUFFIX = /\s*(?:--|[-–—:|])?\s*\(?(?:study guide|revision notes?|practice questions?|practice set|practice|exam preparation|notes)\)?\s*$/i;
+// Study-guide audit (D-554): "(?<!\bin\s*)" keeps a real "... in Practice" ending
+// ("The Four Assessment Criteria in Practice") from being read as a type suffix.
+const TYPE_SUFFIX = /\s*(?:--|[-–—:|])?\s*\(?(?<!\bin\s*)(?:study guide|revision notes?|practice questions?|practice set|practice|exam preparation|notes)\)?\s*$/i;
 
 const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
@@ -51,9 +53,14 @@ function prefixIsOnlyCourse(prefix: string, ctx: ShortTitleContext): boolean {
 
 export function shortTitle(title: string, ctx: ShortTitleContext = {}): string {
   let t = title.trim();
-  const colon = t.search(/:\s/);
+  let colon = t.search(/:\s/);
+  // Study-guide audit (D-554): in "IB DP ESS -- HL lenses: environmental law ...", the
+  // course name ends at " -- ", not at the first ": ". Cutting at the colon dropped
+  // "HL lenses" and left a lower-case fragment, so cut at the " -- " instead.
+  const dash = t.indexOf(' -- ');
+  if (dash > 0 && colon > dash) colon = dash + 2;
   if (colon > 0) {
-    const prefix = t.slice(0, colon);
+    const prefix = t.slice(0, colon).replace(/\s*--$/, '');
     const names = [ctx.board, ctx.qualification, ctx.subject, ctx.code].filter((x): x is string => !!x && x.length > 1);
     const namesCourse = names.some((n) => new RegExp(`\\b${escape(n)}\\b`, 'i').test(prefix));
     if (namesCourse || (COURSE_WORDS.test(prefix) && prefix.split(/\s+/).length <= 7)) {

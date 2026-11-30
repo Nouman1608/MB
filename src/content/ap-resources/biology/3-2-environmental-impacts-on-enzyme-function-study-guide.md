@@ -30,7 +30,7 @@ keyPoints:
   - "Raising the temperature speeds molecules up and increases collisions, so the rate rises until the optimum. Above the optimum, the enzyme denatures and the rate falls."
   - "pH outside the optimum changes the charges on R groups, which disrupts the fold and the charge pattern of the active site."
   - "Denaturation stops catalysis. Sometimes it is reversible and the enzyme regains activity when normal conditions return; often, after strong heating, it is not."
-  - "The relative amounts of substrate and product set how efficiently a reaction runs. Competitive inhibitors block the active site; noncompetitive inhibitors bind an allosteric site and change the active site's shape."
+  - "The relative amounts of substrate and product set how efficiently a reaction runs. Competitive inhibitors block the active site; noncompetitive inhibitors bind away from the active site (often an allosteric site), lowering the maximum rate; extra substrate does not overcome them."
 faqs:
   - question: "Does cold denature enzymes?"
     answer: "Usually not. At low temperatures molecules move slowly, so collisions are less frequent and the rate is low, but the enzyme's shape is normally kept. When the temperature rises again, activity returns."
@@ -220,7 +220,7 @@ An **inhibitor** is a molecule that binds to an enzyme and reduces its activity.
 <text x="560" y="282" text-anchor="middle" font-size="12" font-weight="600" fill="#1d2b44">3. Noncompetitive inhibitor</text>
 <text x="560" y="298" text-anchor="middle" font-size="12" fill="#1d2b44">binds an allosteric site</text>
 </svg>
-<figcaption>Figure 3. Substrates (S, white) and inhibitors (I, dark and labelled). A competitive inhibitor resembles the substrate and occupies the active site. The allosteric inhibitory model binds elsewhere and changes enzyme function. A binding cartoon alone does not establish pure noncompetitive kinetics: that case lowers Vmax without changing apparent Km. The illustrated interactions are reversible.</figcaption>
+<figcaption>Figure 3. Substrates (S, white) and inhibitors (I, dark and labelled). A competitive inhibitor resembles the substrate and occupies the active site. In the allosteric model, the inhibitor binds elsewhere and changes enzyme function. A binding cartoon alone does not establish pure noncompetitive kinetics: that case lowers Vmax without changing apparent Km. The illustrated interactions are reversible.</figcaption>
 </figure>
 
 **Competitive inhibitors**

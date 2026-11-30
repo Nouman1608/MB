@@ -143,8 +143,8 @@ A school must tell people that the Year 7 trip to the science museum is cancelle
 
 **Task.** Explain two ways in which the audience shapes each version.
 
-1. **Diction and tone.** A uses plain, friendly language ("fallen through", "off") and a direct apology, speaking as one would to young people. B uses formal phrasing ("regret to inform", "following the withdrawal of") appropriate to a letter to adults who expect a professional tone.
-2. **What each audience needs.** Students want to know what happens instead and whether they lose out, so A leads with the compensation (a lab afternoon). Parents need to know the **financial** and **organisational** consequences (no payments will be taken, they will be contacted), so B covers these.
+1. **Diction and tone.** A uses plain, friendly language ("fallen through", "off") and a direct apology, speaking as one would to young people. B uses formal phrasing ("regret to inform", "following the coach operator's withdrawal of the booking") appropriate to a letter to adults who expect a professional tone.
+2. **What each audience needs.** Students want to know what happens instead and whether they lose out, so A moves quickly from the apology to the compensation (a lab afternoon and a new date). Parents need to know the **financial** and **organisational** consequences (no payments will be taken, they will be contacted), so B covers these.
 
 **Check.** Each point names a feature of the text and ties it to a belief or need of the audience. Writing "A is simpler and B is more complicated" would not tie choices to the readers, so it would earn little.
 

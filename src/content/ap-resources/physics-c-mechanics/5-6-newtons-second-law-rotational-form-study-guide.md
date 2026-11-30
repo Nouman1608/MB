@@ -38,7 +38,7 @@ faqs:
   - question: "How is this different from the Physics 1 version of Topic 5.6?"
     answer: "They are separate courses with the same topic title. Physics 1 uses α = Στ/I with constant torques and algebra. Physics C: Mechanics derives the equation, handles torques that change with time by integration, and uses the parallel axis theorem and symbolic derivations."
   - question: "Is Στ = Iα true about any point?"
-    answer: "For this course, use it about a fixed axle or about an axis through the center of mass. The derivation below covers a fixed axle; the center-of-mass case is the other one this course uses."
+    answer: "For this course, use it about a fixed axle or about an axis through the center of mass. The derivation above covers a fixed axle; the center-of-mass case is the other one this course uses."
 version: "1.0"
 publishedDate: 2026-10-05
 updatedDate: 2026-10-05

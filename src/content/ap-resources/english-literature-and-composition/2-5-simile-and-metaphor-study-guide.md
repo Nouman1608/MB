@@ -113,7 +113,7 @@ Robert Burns's "A Red, Red Rose" (1794) begins (text as in the Project Gutenberg
 
 **Step 3: List and choose.**
 
-- *Rose.* Associations include beauty, colour, scent, delicacy, thorns, a short life. The context adds "newly sprung in June": the rose has just come into bloom in the warmest month. The traits that transfer are therefore **freshness, new beauty and the warmth of early summer**. Thorns and brevity are not supported by the context.
+- *Rose.* Associations include beauty, colour, scent, delicacy, thorns, a short life. The context adds "newly sprung in June": the rose has just come into bloom at the start of summer. The traits that transfer are therefore **freshness, new beauty and the warmth of early summer**. Thorns and brevity are not supported by the context.
 - *Melody.* A melody suggests harmony, pleasure and, if "sweetly play'd in tune", a performance that is correct and satisfying. The traits that transfer are **harmony and sweetness**.
 
 **Step 4: Say what the figures show.** Together, the two similes link love to what is fresh and what is harmonious: one is seen and the other is heard. The repetition of "O my Luve's like" is the pattern of a song, and the speaker's love is made as pleasing and lively as June and music.

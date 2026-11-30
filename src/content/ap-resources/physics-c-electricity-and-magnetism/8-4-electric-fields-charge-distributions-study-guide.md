@@ -283,7 +283,7 @@ For **part of an arc**, change the limits. A quarter circle from θ = 0 to π/2 
 | Finite rod, length L, charge Q | On its line, distance d from the near end | kQ / [d(d + L)] | Along the line, away from the rod |
 | Finite rod, length L, charge Q | On its perpendicular bisector, distance x | kQ / [x√(x² + L²/4)] | Perpendicular to the rod, away from it |
 | Infinite line or long cylinder, λ | Distance r from the axis | λ/(2πε₀r) = 2kλ/r | Radially away from the axis |
-| Ring, radius a, charge Q | On its axis, distance z from centre | k\|Qz\| / (z² + a²)^(3/2) | Along the axis, away from the ring for z > 0 and toward the ring for z < 0 (for Q > 0) |
+| Ring, radius a, charge Q | On its axis, distance z from centre | k\|Qz\| / (z² + a²)^(3/2) | Along the axis, away from the ring on both sides (for Q > 0): the +z direction for z > 0 and the −z direction for z < 0 |
 | Semicircle, radius R, λ | At its centre | 2kλ/R | Along the symmetry line, away from the arc |
 
 The course expects you to integrate only for these shapes and locations. For any other shape (for example, a point off the axis of a ring) the integral is not expected.

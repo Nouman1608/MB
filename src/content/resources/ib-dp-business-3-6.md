@@ -1,5 +1,5 @@
 ---
-title: "IB DP Business Management (DP Business Management): Efficiency ratio analysis (HL only)"
+title: "IB DP Business Management (DP Business Management): Debt/equity ratio analysis (HL only)"
 resourceType: "study-guides"
 subject: "business"
 level: ["ib"]
@@ -23,7 +23,7 @@ publishedDate: 2026-11-18
 featured: false
 ---
 
-This guide goes deeper into section 3.6 (Efficiency ratio analysis) of the IB *Business management guide*, first assessment 2024. The whole section is HL only. You must calculate four efficiency ratios (stock turnover in times or days), interpret them, judge strategies to improve them, and distinguish insolvency from bankruptcy.
+This guide goes deeper into section 3.6 (Debt/equity ratio analysis) of the IB *Business management guide*, first assessment 2024. The whole section is HL only. You must calculate four efficiency ratios (stock turnover in times or days), interpret them, judge strategies to improve them, and distinguish insolvency from bankruptcy.
 
 The broader [3.5 and 3.6 study guide](/resources/ib-dp-business-management-profitability-and-liquidity-ratio-analysis-and-efficiency-ratio/) sets out the formulae with a one-year example. This page compares two years, shows how the day-counts combine into a picture of cash, costs each strategy in money terms and links the ratios to insolvency. Companion pages: the [3.6 revision notes](/resources/ib-dp-business-3-6-revision-notes/) and the [3.6 practice questions](/resources/ib-dp-business-3-6-practice/). The SL and HL ratios are in the [3.5 study guide](/resources/ib-dp-business-3-5/).
 
@@ -156,4 +156,4 @@ Practise with the [3.6 practice questions](/resources/ib-dp-business-3-6-practic
 
 ## Official syllabus
 
-International Baccalaureate Organization, *Business management guide*, first assessment 2024, section 3.6 Efficiency ratio analysis (HL only), and the appendix on formulae for ratio analysis.
+International Baccalaureate Organization, *Business management guide*, first assessment 2024, section 3.6 Debt/equity ratio analysis (HL only), and the appendix on formulae for ratio analysis.

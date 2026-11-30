@@ -34,7 +34,7 @@ faqs:
   - question: "What is an ambiguous referent?"
     answer: "A referent is ambiguous when it could refer to more than one antecedent. In 'Anna told Lucia she had lost it', 'she' could mean Anna or Lucia. A writer can use this on purpose, and your task is to say what the ambiguity does."
   - question: "Does alliteration need the same letter?"
-    answer: "It is the repetition of the same sound, usually at the start of words, not only the same letter. 'Close' and 'crag' alliterate on a hard c sound; 'knee' and 'nose' do not."
+    answer: "It is the repetition of the same sound, usually at the start of words, not only the same letter. 'Close' and 'crag' alliterate on a hard c sound; 'knee' and 'nose' alliterate on an n sound, but 'knee' and 'kite' do not."
   - question: "Can I say that a sound 'sounds harsh' or 'sounds soft'?"
     answer: "Only with care. Tie any claim about sound to the meaning of the words around it and to the context. Say what the sound reinforces, and avoid claims that a sound has meaning on its own."
 version: "1.0"
@@ -59,7 +59,7 @@ For each, the analysis has the same shape: **notice** the feature, **name** it p
 
 ## Antecedents and referents
 
-A **referent** is the thing a word points to. The **antecedent** is the word, phrase or clause that comes before the referent. Pronouns (he, she, it, they, this) are the usual examples: in "Anna lost her key", "her" refers to Anna, and "Anna" is the antecedent.
+A **referent** is a word, often a pronoun, that refers back to something earlier. The **antecedent** is the word, phrase or clause that comes before the referent and that the referent stands for. Pronouns (he, she, it, they, this) are the usual examples: in "Anna lost her key", "her" refers to Anna, and "Anna" is the antecedent.
 
 In poems the antecedent may be a noun in the line above, a whole clause or even the **title**. Tennyson's short poem "The Eagle" begins "He clasps the crag with crooked hands"; the "He" has no antecedent in the lines themselves, so the reader goes back to the title, which supplies it. That use of the title is a choice, and it affects the opening: the poem starts mid-action, as if we have glanced up and seen the bird already gripping the rock.
 
@@ -172,7 +172,7 @@ Alfred, Lord Tennyson's "The Eagle" (1851) in full:
 | "The poet uses alliteration." | Names the device only | "The *k* sounds of 'clasps', 'crag' and 'crooked' reinforce the picture of a tight grip." |
 | "The word 'crawls' is a good word." | Evaluates; no effect | "'Crawls' gives the sea the movement of a small creature, which shows how far below the eagle it is." |
 | "The pronoun is unclear." | Notes a problem; no interpretation | "The unclear 'she' leaves it open whether Anna or Lucia has lost 'it', which keeps the loss shared and unspoken." |
-| "The repetition emphasises the idea." | Generic | "The repeated 'for no one' makes the ringing phone an image of loneliness that does not stop." |
+| "The repetition emphasises the idea." | Generic | "The repeated 'lost it' in 'Lost' keeps the unnamed loss at the centre of the conversation." |
 
 ## Checking your inference
 

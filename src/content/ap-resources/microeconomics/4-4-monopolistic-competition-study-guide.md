@@ -252,7 +252,7 @@ The best Tidewell can do is **30 haircuts at $21**, with a **loss of $90 per day
 
 **(b)** At 30 haircuts, variable cost = 720 − 450 = $270, so AVC = 270 ÷ 30 = **$9**. Price ($21) is above AVC, so Tidewell covers its variable costs and has $360 left towards its $450 of fixed costs. Staying open loses $90; shutting down would lose all $450 of fixed costs. **It should stay open in the short run.**
 
-**(c)** Barbers in the city are making losses, so in the long run some of them **leave** the market. Their customers move to the barbers that remain. Tidewell's demand shifts **right** and becomes less elastic, until price equals ATC at the profit-maximising output. For example, if Tidewell's demand became P = 36 − 0.4Q, it would cut 30 haircuts at **$24**, and its ATC at 30 haircuts is 720 ÷ 30 = **$24**, so economic profit would be zero. Its output of 30 would still be below the output that minimises ATC (about 67 haircuts per day), so excess capacity remains.
+**(c)** Barbers in the city are making losses, so in the long run some of them **leave** the market. Their customers move to the barbers that remain. Tidewell's demand shifts **right** and becomes less elastic, until price equals ATC at the profit-maximising output. For example, if Tidewell's demand became P = 36 − 0.4Q, it would sell 30 haircuts at **$24**, and its ATC at 30 haircuts is 720 ÷ 30 = **$24**, so economic profit would be zero. Its output of 30 would still be below the output that minimises ATC (about 67 haircuts per day), so excess capacity remains.
 
 ## Common misconceptions
 

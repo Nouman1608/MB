@@ -66,7 +66,7 @@ Try each question before opening its answer.
 
 ## Question 1 (constructed response · 1.1, 1.2, 1.4, 1.5)
 
-Thomas Paine began *The American Crisis* (1776) with: "These are the times that try men's souls. The summer soldier and the sunshine patriot will, in this crisis, shrink from the service of their country; but he that stands it now, deserves the love and thanks of man and woman." (a) Identify the exigence and the purpose. (b) State the claim in the second sentence. (c) Identify the kind of evidence Paine offers in the phrases "the summer soldier and the sunshine patriot" and say what it does.
+Thomas Paine began *The American Crisis* (1776) with: "These are the times that try men's souls. The summer soldier and the sunshine patriot will, in this crisis, shrink from the service of their country; but he that stands by it now, deserves the love and thanks of man and woman." (a) Identify the exigence and the purpose. (b) State the claim in the second sentence. (c) Identify the kind of evidence Paine offers in the phrases "the summer soldier and the sunshine patriot" and say what it does.
 
 <details>
 <summary>Answer and explanation</summary>

@@ -112,8 +112,9 @@ A **trace table** records the value of each variable (and any output) as an algo
 | Type | Purpose | Example |
 |---|---|---|
 | Normal | Valid data that should be accepted | 5 |
-| Boundary (extreme) | Values at the edge of the valid range, and the first value outside it | 1 and 10 accepted; 0 and 11 rejected |
-| Abnormal (erroneous) | Data of the wrong type that should be rejected | "ten" |
+| Extreme | The largest and smallest values that should be accepted | 1 and 10 |
+| Boundary | The values on each side of a limit: one accepted and one rejected | 0 and 1; 10 and 11 |
+| Abnormal (erroneous) | Data that should be rejected, because it is the wrong type or out of range | "ten" or 50 |
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-algorithm-design-and-problem-solving-study-guide--19-ad-valver.webp" width="900" height="1050" alt="The form says 17 but 71 is typed. A range check from 0 to 120 accepts 71. Double entry compares 71 with a second entry of 17 and finds a mismatch. The validation checks named in the lesson are listed below." loading="lazy">
@@ -191,7 +192,7 @@ An algorithm should output the highest of five marks but starts with `Highest â†
 1. Define abstraction and give an example. *Removing unnecessary detail to focus on what matters, such as a tube map that shows station order but not real distances.*
 2. What is the difference between decomposition and pattern recognition? *Decomposition splits a problem into smaller parts; pattern recognition finds similarities or repeats that can be reused.*
 3. Which flowchart symbol is used for a decision? *A diamond.*
-4. A rule accepts ages from 11 to 16 inclusive. Give one normal, two boundary and one abnormal test value. *Normal: 13. Boundary: 11 and 16 (and 10 and 17 as the first values outside). Abnormal: "abc".*
+4. A rule accepts ages from 11 to 16 inclusive. Give one normal, two extreme, two boundary and one abnormal test value. *Normal: 13. Extreme: 11 and 16. Boundary: 10 and 11, or 16 and 17. Abnormal: "abc".*
 5. Explain why double entry is verification rather than validation. *It checks that the data was copied accurately by comparing two entries, not that the value is reasonable or allowed.*
 6. After pass 2 of a bubble sort on 14, 9, 21, 3, 17, what is the list? *9, 3, 14, 17, 21.*
 7. Why does bubble sort need a temporary variable? *To hold one value during the swap so it is not overwritten.*

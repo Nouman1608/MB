@@ -37,7 +37,7 @@ faqs:
   - question: "Is momentum conserved when friction acts?"
     answer: "Momentum is always conserved overall, but a system's momentum is constant only if the net external force on it is zero. If friction from the floor is external to your system, the system's momentum changes and the floor (with Earth) gains an equal and opposite change. During a very short collision, friction's impulse is usually small enough to ignore."
   - question: "Do I need to solve simultaneous equations for two-dimensional collisions?"
-    answer: "No. In this course you set up the x and y momentum equations correctly and reason with them, for example about how a larger mass or angle changes a speed. Full two-dimensional solutions belong to the Physics 2 course."
+    answer: "No. In this course you set up the x and y momentum equations correctly and reason with them, for example about how a larger mass or angle changes a speed. Full two-dimensional solutions, with simultaneous equations, are beyond the scope of this course."
 version: "1.0"
 publishedDate: 2026-10-05
 updatedDate: 2026-10-05

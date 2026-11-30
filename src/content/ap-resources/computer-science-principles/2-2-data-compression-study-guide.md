@@ -54,7 +54,7 @@ Data take space to store and time to send. A photograph, a song and a video are 
 
 Two points are easy to miss.
 
-- **Fewer bits does not necessarily mean less information.** A good method removes *redundancy* (repetition) while keeping everything that matters. The text "ten dashes: ----------" can be described in a few bits without losing any information.
+- **Fewer bits does not necessarily mean less information.** A good method removes *redundancy* (repetition) while keeping everything that matters. The text "ten dashes: `----------`" can be described in a few bits without losing any information.
 - **How much is saved depends on two things:** the amount of **redundancy** in the original data, and the **algorithm** used. A picture of a plain blue sky has a lot of repetition and compresses a great deal; a picture full of random-looking noise does not.
 
 ## Lossless compression

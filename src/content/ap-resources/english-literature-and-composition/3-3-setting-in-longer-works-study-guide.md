@@ -141,7 +141,7 @@ Later she says that, instead, she "slipped" into the breakfast-room and sat in a
 
 **Step 4: Contrast.** Warm drawing-room against the cold weather outside and Jane's retreat; family closeness against Jane's separateness. The contrasts are made by arrangements of place.
 
-**Step 5: Effect on character and conflict.** The setting shows Jane's position before she says anything about her feelings. It also places her in conflict with the household: she is excluded for being "a questioner". The window-seat, a place of retreat, becomes where she reads and where the events of the chapter begin.
+**Step 5: Effect on character and conflict.** The setting shows Jane's position before she says anything about her feelings. It also places her in conflict with the household: she is excluded because Mrs. Reed does not like "cavillers or questioners". The window-seat, a place of retreat, becomes where she reads and where the events of the chapter begin.
 
 **Step 6: Value conveyed.** The household values obedience, a "sociable and childlike disposition", and favours those who fit it. A child who asks "What does Bessie say I have done?" is treated as forbidding.
 
@@ -152,7 +152,7 @@ Later she says that, instead, she "slipped" into the breakfast-room and sat in a
 | Weak | Why it is weak | Stronger |
 |---|---|---|
 | "The book is set in a big house." | States the place; no analysis | "The arrangement of drawing-room and window-seat shows a household in which favour decides who is included." |
-| "The weather is gloomy." | Describes; no function | "The 'penetrating' rain keeps the children indoors, which puts Jane in the same room as the people who exclude her." |
+| "The weather is gloomy." | Describes; no function | "The 'penetrating' rain keeps the children indoors, which confines Jane to the same house as the people who exclude her." |
 | "Verona is where the play happens." | Names the place | "'Fair Verona' contrasts with the 'ancient grudge' that makes the city a place of inherited hostility." |
 
 ## Checking your inference

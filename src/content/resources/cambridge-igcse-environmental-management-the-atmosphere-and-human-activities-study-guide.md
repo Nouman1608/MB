@@ -90,14 +90,14 @@ Strategies fall into two groups. Mitigation reduces the cause: switching to rene
 </figure>
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/cambridge-igcse-environmental-management-the-atmosphere-and-human-activities-study-guide--05-atm-acid-rain-journey.webp" width="900" height="880" alt="A factory emits sulfur dioxide and a car emits nitrogen oxides, which form weak acids in cloud. Wind carries the cloud over a border where acid rain harms a lake, trees and a limestone building. Gold tags mark fixes: scrubber, catalytic converter and liming the lake." loading="lazy">
+  <img src="https://img.marlbridge.com/cambridge-igcse-environmental-management-the-atmosphere-and-human-activities-study-guide--05-atm-acid-rain-journey.webp" width="900" height="880" alt="A factory emits sulfur dioxide and a car emits nitrogen oxides, which form acids in cloud. Wind carries the cloud over a border where acid rain harms a lake, trees and a limestone building. Gold tags mark fixes: scrubber, catalytic converter and liming the lake." loading="lazy">
   <figcaption>Acid rain can fall far from the source, so it becomes an international problem.</figcaption>
 </figure>
 
 
 ## Acid rain
 
-Natural rain is slightly acidic, with a pH of about 5.6 because carbon dioxide dissolves in it. Acid rain has a lower pH than this. It forms when sulfur dioxide, released mainly by burning fossil fuels containing sulfur and by smelting metal ores, and nitrogen oxides, formed in vehicle engines and power stations at high temperature, dissolve in water droplets to make weak acids.
+Natural rain is slightly acidic, with a pH of about 5.6 because carbon dioxide dissolves in it. Acid rain has a lower pH than this. It forms when sulfur dioxide, released mainly by burning fossil fuels containing sulfur and by smelting metal ores, and nitrogen oxides, formed in vehicle engines and power stations at high temperature, dissolve in water droplets to form dilute sulfuric and nitric acids.
 
 ### Impacts
 
