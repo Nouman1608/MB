@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 667" width="900" height="667" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="667" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">An electrochemical cell: salt bridge and voltmeter</text>
+
+<rect x="130" y="300" width="180" height="140" fill="#dce9e7" stroke="none"/>
+<path d="M130 250 L130 440 L310 440 L310 250" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="220" y="470" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">half-cell 1</text>
+<rect x="210" y="200" width="20" height="200" rx="0" fill="#c3ccd1" stroke="#1e2a44" stroke-width="3"/>
+<line x1="220" y1="200" x2="220" y2="160" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<rect x="590" y="300" width="180" height="140" fill="#dce9e7" stroke="none"/>
+<path d="M590 250 L590 440 L770 440 L770 250" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="680" y="470" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">half-cell 2</text>
+<rect x="670" y="200" width="20" height="200" rx="0" fill="#c3ccd1" stroke="#1e2a44" stroke-width="3"/>
+<line x1="680" y1="200" x2="680" y2="160" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<path d="M220 160 L220 130 L400 130" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M680 160 L680 130 L500 130" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="450" cy="130" r="38" fill="#ffffff" stroke="#1e2a44" stroke-width="3.5"/>
+<text x="450" y="143" font-size="36" font-weight="700" fill="#1e2a44" text-anchor="middle">V</text>
+<path d="M270 330 L270 262 L630 262 L630 330" fill="none" stroke="#9c8f6e" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M270 330 L270 262 L630 262 L630 330" fill="none" stroke="#f2e7b8" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+<text x="450" y="238" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">salt bridge</text>
+<text x="450" y="202" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">high-resistance voltmeter</text>
+<rect x="60" y="505" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="541" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The salt bridge lets ions move to complete the circuit; a wire would add extra reactions.</text><text x="80" y="571" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A high-resistance voltmeter draws almost no current, so its reading is the cell potential.</text><text x="80" y="601" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Clean the metal electrodes with emery paper first.</text>
+</svg>

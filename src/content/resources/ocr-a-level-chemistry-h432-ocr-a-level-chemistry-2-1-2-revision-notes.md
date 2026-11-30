@@ -125,6 +125,11 @@ Carbon: 2 = 2. Hydrogen: 6 = 6. Oxygen: 1 + 6 = 4 + 3 = 7.
 - **Carbonate solution with acid:** CO₃²⁻(aq) + 2H⁺(aq) → CO₂(g) + H₂O(l).
 - **Insoluble oxide with acid:** CuO(s) + 2H⁺(aq) → Cu²⁺(aq) + H₂O(l). CuO stays whole because it is a solid.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/a-level-aqa-chemistry-relative-mass-and-the-mole--09-spectator-ions.webp" width="900" height="930" alt="Two beakers show silver, chloride, sodium and nitrate ions before mixing. After reaction, solid silver chloride lies at the bottom and only sodium and nitrate ions remain dissolved. They are spectators, leaving Ag+(aq) + Cl-(aq) -&gt; AgCl(s)." loading="lazy">
+  <figcaption>Spectator ions are unchanged and are cancelled to give the ionic equation.</figcaption>
+</figure>
+
 ## Unfamiliar reactions
 
 Questions may describe a reaction you have not met. Read the names, convert each to a formula using the charges given, then balance as usual.

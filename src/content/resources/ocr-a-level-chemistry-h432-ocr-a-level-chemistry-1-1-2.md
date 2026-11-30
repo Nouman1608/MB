@@ -51,6 +51,11 @@ Written questions test correct use by asking you to read a scale, record a value
 
 A titre is final reading minus initial reading. With an initial reading of 0.85 cm³ and a final reading of 23.45 cm³, the titre is **22.60 cm³**: keep the final zero.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-2--01-burette-reading.webp" width="900" height="637" alt="A magnified burette scale with marks at 23.3, 23.4, 23.5 and 23.6 cubic centimetres, reading downwards. The bottom of the meniscus sits halfway between 23.4 and 23.5, so the reading is 23.45 cm cubed. A titre is the final reading minus the initial: 23.45 minus 0.85 is 22.60 cm cubed." loading="lazy">
+  <figcaption>Read the bottom of the meniscus to two decimal places ending in 0 or 5.</figcaption>
+</figure>
+
 ### Pipette and volumetric flask
 
 These have one graduation mark. Fill until the bottom of the meniscus sits on the mark at eye level. Record the volume the apparatus is made for, to the precision printed on it, such as 25.0 cm³ or 250.0 cm³.
@@ -106,6 +111,11 @@ feasible when ΔG = ΔH − TΔS < 0, so T > ΔH ÷ ΔS
 T = 178 ÷ 0.161 = 1106 K (to 4 significant figures)
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-2--02-unit-conversions.webp" width="900" height="607" alt="Three conversions feed the ideal gas equation: 101 kPa becomes 101 000 Pa, 62.5 cm cubed becomes 62.5 times 10 to the minus 6 m cubed, and 100 degrees Celsius becomes 373 K. Then n = pV over RT = 2.04 times 10 to the minus 3 mol and the relative molecular mass is 73.7." loading="lazy">
+  <figcaption>Convert to Pa, m³ and K before using R = 8.314 J mol⁻¹ K⁻¹.</figcaption>
+</figure>
+
 ### Units of Kc and rate constants
 
 Work these out from the expression every time.
@@ -144,6 +154,11 @@ units = mol dm⁻³ s⁻¹ ÷ (mol dm⁻³)³ = mol⁻² dm⁶ s⁻¹
 
 All readings to two decimal places; the rough titre is shown but left out of the mean. The concordant titres 22.60, 22.65 and 22.60 give a mean titre of 22.62 cm³.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-2--03-titration-table.webp" width="900" height="607" alt="A titration results table with columns for the rough titre and runs 1 to 3 showing final burette reading, initial burette reading and titre, all to two decimal places. The rough titre is greyed out and left out of the mean; the concordant titres 22.60, 22.65 and 22.60 give a mean of 22.62 cm cubed." loading="lazy">
+  <figcaption>Units go in the headings, readings keep two decimal places, and the rough titre is left out of the mean.</figcaption>
+</figure>
+
 ### Qualitative observations
 
 An observation records what you see, hear, feel or smell, not what you conclude. Use precise terms.
@@ -157,6 +172,11 @@ An observation records what you see, hear, feel or smell, not what you conclude.
 | "It dissolved" | "The solid dissolved to give a colourless solution" |
 
 For a colour change, give the starting colour and the final colour. For a precipitate, give its colour and say that it is a precipitate. In tests with "a few drops" and "excess", record both results.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-2--04-vague-vs-precise.webp" width="900" height="652" alt="Five pairs of observations, each turning a vague phrase into a precise one: cloudy becomes a white precipitate formed, reacted becomes effervescence with the gas turning limewater milky, went green becomes orange to green, got hot becomes a temperature rise from 20.5 to 27.0 degrees Celsius, and dissolved becomes a colourless solution." loading="lazy">
+  <figcaption>Record what you see, with colours and values, not what you conclude.</figcaption>
+</figure>
 
 ## Common mistakes
 

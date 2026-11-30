@@ -63,6 +63,11 @@ The explanations and worked examples are in the [1.2.2 study guide](/resources/o
 
 A titre of 12.50 cm³ has 0.10 ÷ 12.50 × 100 = **0.80%** uncertainty. Doubling the concentration of the solution in the flask would double the titre to 25.00 cm³ and halve the percentage to **0.40%**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-2-2--01-apparatus-uncertainty.webp" width="900" height="607" alt="Three bars of percentage uncertainty: mass of 0.20 g by difference on a two-decimal-place balance is 5.0 per cent; a 6.0 degree temperature change on a thermometer with 1 degree divisions is 16.7 per cent; the same change on a thermometer reading to 0.1 degrees is 1.7 per cent. The temperature change dominates." loading="lazy">
+  <figcaption>The measurement with the largest percentage uncertainty is the one to improve.</figcaption>
+</figure>
+
 ## Statements (b) and (c): heating and pH
 
 | Heat source | Use it when | Avoid it when |
@@ -94,6 +99,11 @@ Learn each line as fault → effect on titre → effect on calculated result.
 
 **Indicator (f).** Strong acid–weak base: methyl orange. Weak acid–strong base: phenolphthalein. Weak–weak: no sharp end point.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-2-2--02-titration-step-effects.webp" width="900" height="710" alt="A table of seven titration and standard-solution steps, the reason for each, and the effect if it is missed: rinsing the burette with water makes the titre too large, an unrinsed pipette makes it too small, rinsing the conical flask with analyte makes it too large, drips and bubbles change the reading, parallax gives a systematic error, lost washings make the standard too dilute, and not inverting gives non-concordant titres." loading="lazy">
+  <figcaption>Know the reason for each step and which way its omission moves the titre.</figcaption>
+</figure>
+
 ## Statements (d)(ii)–(iv), (g)–(i): preparation and purification
 
 - **Reflux**: condenser vertical, open top, water in at the bottom; never heat a closed system.
@@ -112,6 +122,16 @@ Learn each line as fault → effect on titre → effect on calculated result.
 - **Cell**: two half-cells, salt bridge (ions carry charge), high-resistance voltmeter (no current drawn), clean electrodes.
 - **Hazards (k)**: corrosive, irritant, flammable, toxic. Name the hazard, then a matching control.
 - **Rates (l)**: at least two methods. Initial rate, e.g. clock reaction (rate ∝ 1/t). Continuous monitoring: gas volume, mass loss or colour against time in one run.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-2-2--03-electrochemical-cell.webp" width="900" height="667" alt="Two half-cells, each a metal electrode in a beaker of solution, joined by a salt bridge shown as an inverted U dipping into both solutions. The electrodes are connected by wires through a high-resistance voltmeter at the top." loading="lazy">
+  <figcaption>A salt bridge completes the circuit and a high-resistance voltmeter reads the cell potential.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-2-2--04-mass-loss-rate.webp" width="900" height="632" alt="Graph of the mass of a flask against time falling from 152.40 g at 0 s to 152.16 g at 30 s, 151.98 g at 60 s and 151.84 g at 90 s. The first 30 s lose 0.24 g, a rate of 0.0080 g per second; from 60 to 90 s the flask loses 0.14 g, a rate of 0.0047 g per second, so the rate falls." loading="lazy">
+  <figcaption>The curve flattens as the acid is used up, so the rate falls.</figcaption>
+</figure>
 
 ## Exam traps
 
