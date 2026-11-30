@@ -41,6 +41,11 @@ Condensed notes for **2.1 Costs and cost behaviour** (2.1.1 Materials and labour
 - Indirect examples: factory supervisor, lubricants and cleaning materials, factory rent and insurance.
 - Finished goods inventory is valued at **production cost**, never total cost.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-costs-and-cost-behaviour--01-cost-ladder.webp" width="900" height="710" alt="Cost build-up for a Fenwick Lamps desk lamp: direct materials 9.50, direct labour 12.00 and direct expense 1.50 make prime cost 23.00; production overhead 6.00 gives production cost 29.00; non-production overheads 4.50 give total cost 33.50; a 20 percent mark-up of 6.70 gives a selling price of 40.20." loading="lazy">
+  <figcaption>Prime cost, production cost and total cost build up in layers.</figcaption>
+</figure>
+
 ## Cost behaviour
 
 | Type | Total cost | Per unit | Example |
@@ -60,6 +65,11 @@ Condensed notes for **2.1 Costs and cost behaviour** (2.1.1 Materials and labour
 Mini check: 500 units cost 3,900 and 900 units cost 5,500. Variable = 1,600 ÷ 400 = 4.00; fixed = 3,900 − 2,000 = 1,900; at 700 units, 1,900 + 2,800 = 4,700.
 
 **Stepped cost rule:** steps needed = output ÷ capacity per step, **rounded up**. 2,100 units with one supervisor per 800 units needs 3 supervisors.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-costs-and-cost-behaviour--02-high-low.webp" width="900" height="632" alt="Scatter graph of machine hours against maintenance cost for four months. A line through February (2,600 hours, 12,180) and March (1,200 hours, 8,260) gives variable cost of 2.80 an hour and fixed cost of 4,900. January lies on the line; April, at 12,400, lies above it because of a one-off repair." loading="lazy">
+  <figcaption>High-low uses the highest and lowest activity, not the highest and lowest cost.</figcaption>
+</figure>
 
 ## Labour
 
@@ -82,6 +92,11 @@ Mini check: 500 units cost 3,900 and 900 units cost 5,500. Variable = 1,600 ÷ 4
 - Cost of issues = opening inventory + purchases − closing inventory. Use it to check any record.
 - Over the life of the business total profit is the same; only the split between periods changes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-costs-and-cost-behaviour--03-fifo-avco.webp" width="900" height="627" alt="Bar chart comparing inventory methods when prices fall. Closing inventory is 960 under FIFO, 991.50 under perpetual AVCO and 1,016 under periodic AVCO; gross profit is 3,430, 3,461.50 and 3,486 respectively." loading="lazy">
+  <figcaption>With falling prices, FIFO gives the lowest closing inventory and profit.</figcaption>
+</figure>
+
 ## Just in time
 
 Principles: materials arrive as production needs them; small, frequent deliveries; few, reliable suppliers; production pulled by demand; strong quality control.
@@ -94,6 +109,11 @@ Principles: materials arrive as production needs them; small, frequent deliverie
 | Space freed for production | Heavy reliance on suppliers and accurate forecasts |
 
 Decision method: holding cost saved − discounts lost − extra ordering or delivery costs, then non-financial factors, then a recommendation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-costs-and-cost-behaviour--04-jit-decision.webp" width="900" height="692" alt="Waterfall chart of the yearly effect of adopting just in time: holding cost saved 6,300, bulk discount lost 12,000 and extra delivery 3,000, giving a net effect of 8,700 worse each year." loading="lazy">
+  <figcaption>The holding-cost saving does not cover the lost discount and extra delivery.</figcaption>
+</figure>
 
 ## Key terms
 
