@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 787" width="900" height="787" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="787" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Which boundary diagram answers the question</text>
+
+<rect x="40" y="110" width="400" height="235" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="240" y="136" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Choosing more of one good</text>
+<line x1="90" y1="315" x2="390" y2="315" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="90" y1="315" x2="90" y2="165" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="390" y="333" font-size="13" font-weight="700" fill="#4a5568" text-anchor="end">Food</text>
+<text x="84" y="159" font-size="13" font-weight="700" fill="#4a5568" text-anchor="start">Machines</text>
+<path d="M90,190 C213.5,190 280,233.75 280,315" fill="none" stroke="#2b5a9a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="150" cy="195" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="240" cy="229" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="156" y1="196" x2="232" y2="227" stroke="#b5602e" stroke-width="2.5" marker-end="url(#ahR)"/>
+<text x="300" y="215" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">More food,</text>
+<text x="300" y="233" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">fewer machines</text>
+<rect x="460" y="110" width="400" height="235" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="660" y="136" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">A recession</text>
+<line x1="510" y1="315" x2="810" y2="315" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="510" y1="315" x2="510" y2="165" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="810" y="333" font-size="13" font-weight="700" fill="#4a5568" text-anchor="end">Food</text>
+<text x="504" y="159" font-size="13" font-weight="700" fill="#4a5568" text-anchor="start">Machines</text>
+<path d="M510,190 C633.5,190 700,233.75 700,315" fill="none" stroke="#2b5a9a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="580" cy="255" r="7" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="592" y1="245" x2="638" y2="212" stroke="#1e2a44" stroke-width="2" marker-end="url(#ah)" stroke-dasharray="5 4"/>
+<text x="520" y="285" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">Recession: point inside,</text>
+<text x="520" y="303" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">boundary unchanged</text>
+<rect x="40" y="365" width="400" height="235" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="240" y="391" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Better technology in machine making only</text>
+<line x1="90" y1="570" x2="390" y2="570" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="90" y1="570" x2="90" y2="420" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="390" y="588" font-size="13" font-weight="700" fill="#4a5568" text-anchor="end">Food</text>
+<text x="84" y="414" font-size="13" font-weight="700" fill="#4a5568" text-anchor="start">Machines</text>
+<path d="M90,445 C213.5,445 280,488.75 280,570" fill="none" stroke="#2b5a9a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M90,420 C213.5,420 280,470 280,570" fill="none" stroke="#2e6b62" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="72" y1="451" x2="72" y2="424" stroke="#b5602e" stroke-width="2.5" marker-end="url(#ahR)"/>
+<text x="295" y="470" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">Food intercept</text>
+<text x="295" y="488" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">stays put</text>
+<rect x="460" y="365" width="400" height="235" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="660" y="391" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Net investment or a larger labour force</text>
+<line x1="510" y1="570" x2="810" y2="570" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="510" y1="570" x2="510" y2="420" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="810" y="588" font-size="13" font-weight="700" fill="#4a5568" text-anchor="end">Food</text>
+<text x="504" y="414" font-size="13" font-weight="700" fill="#4a5568" text-anchor="start">Machines</text>
+<path d="M510,445 C633.5,445 700,488.75 700,570" fill="none" stroke="#2b5a9a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M510,420.5 C670.55,420.5 757,472.825 757,570" fill="none" stroke="#2e6b62" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="630" y1="470" x2="670" y2="442" stroke="#b5602e" stroke-width="2.5" marker-end="url(#ahR)"/>
+<text x="520" y="540" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">Whole boundary</text>
+<text x="520" y="558" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">moves outward</text>
+<rect x="50" y="625" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="661" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Match the movement to the event; label axes, units, and the original and new boundary.</text><text x="70" y="691" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Along the boundary: label the forgone quantity. Inside: no shift. Outward: growth.</text><text x="70" y="721" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A natural disaster destroying capital shifts the whole boundary inward.</text>
+</svg>

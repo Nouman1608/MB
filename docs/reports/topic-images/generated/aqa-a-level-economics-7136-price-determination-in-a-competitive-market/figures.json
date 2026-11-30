@@ -1,0 +1,38 @@
+[
+ {
+  "file": "aqa-a-level-economics-7136-price-determination-in-a-competitive-market--01-excess-demand.webp",
+  "width": 900,
+  "height": 682,
+  "after": "## The adjustment process in words",
+  "alt": "Supply and demand diagram for the invented helmet market in Country H. Demand and supply meet at a price of 10 and a quantity of 700 helmets a week. At a price of 8, quantity demanded is 800 and quantity supplied is 500, an excess demand of 300 helmets, so the price would be bid up.",
+  "caption": "At a price below equilibrium there is excess demand, which pushes the price up.",
+  "bytes": 87640
+ },
+ {
+  "file": "aqa-a-level-economics-7136-price-determination-in-a-competitive-market--02-two-shifts.webp",
+  "width": 900,
+  "height": 622,
+  "after": "## Worked example: equilibrium algebra with two shifts (invented)",
+  "alt": "Three small supply and demand diagrams for the helmet market starting from a price of 10 and quantity of 700. When demand rises, price rises to 12 and quantity to 900. When supply rises, price falls to 8 and quantity rises to 800. When both shift right together, price stays at 10 and quantity rises to 1,000.",
+  "caption": "A demand shift, a supply shift and both together in the helmet market.",
+  "bytes": 111294
+ },
+ {
+  "file": "aqa-a-level-economics-7136-price-determination-in-a-competitive-market--03-elasticity-and-shifts.webp",
+  "width": 900,
+  "height": 587,
+  "after": "## Elasticity decides how a shift shows up",
+  "alt": "Two diagrams of the same rightward demand shift. With inelastic, steep supply the shift mainly raises price. With elastic, flat supply it mainly raises quantity.",
+  "caption": "The same demand shift mainly raises price if supply is inelastic, and quantity if it is elastic.",
+  "bytes": 98044
+ },
+ {
+  "file": "aqa-a-level-economics-7136-price-determination-in-a-competitive-market--04-yed-and-xed-values.webp",
+  "width": 900,
+  "height": 667,
+  "after": "### Interpreting income and cross elasticity values (invented data)",
+  "alt": "Two number lines. Income elasticity of demand: bus travel at minus 0.4 is an inferior good, while bread at plus 0.3 and restaurant meals at plus 1.8 are normal goods. Cross elasticity of demand: games consoles and games at minus 1.3 are strong complements, umbrellas and bread at 0 are unrelated, and tea and coffee at plus 0.6 are substitutes but not close ones.",
+  "caption": "The sign of YED and XED identifies the type of good or relationship.",
+  "bytes": 99410
+ }
+]

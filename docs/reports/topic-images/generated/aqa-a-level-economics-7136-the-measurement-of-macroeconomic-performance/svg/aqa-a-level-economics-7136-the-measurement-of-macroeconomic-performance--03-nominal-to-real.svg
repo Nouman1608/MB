@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Country G: nominal and real GDP</text>
+
+<line x1="60" y1="420" x2="840" y2="420" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="110" y="180" width="150" height="240" rx="0" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="185" y="170" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2,400</text>
+<text x="185" y="444" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Year 1</text>
+<text x="185" y="464" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">nominal = real</text>
+<rect x="370" y="155" width="150" height="265" rx="0" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="445" y="145" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2,650</text>
+<text x="445" y="444" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Year 2</text>
+<text x="445" y="464" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">nominal</text>
+<rect x="630" y="170" width="150" height="250" rx="0" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="705" y="160" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2,500</text>
+<text x="705" y="444" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Year 2</text>
+<text x="705" y="464" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">real, at Year 1 prices</text>
+<line x1="528" y1="195" x2="626" y2="210" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="578" y="171" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">÷ 1.06</text>
+<text x="578" y="189" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">price index 106</text>
+<text x="60" y="118" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">Nominal growth 10.4%</text>
+<text x="60" y="144" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Real growth 4.2%</text>
+<text x="450" y="498" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">GDP in billion; price index Year 1 = 100</text>
+<rect x="50" y="520" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Real GDP in Year 2 = 2,650 ÷ 1.06 = 2,500 billion, at Year 1 prices.</text><text x="70" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Real growth = (2,500 − 2,400) ÷ 2,400 × 100 = 4.2%, while nominal growth was 10.4%.</text><text x="70" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Population rises from 50 to 50.5 million: real GDP per capita grows 3.1%, more slowly than real GDP.</text>
+</svg>
