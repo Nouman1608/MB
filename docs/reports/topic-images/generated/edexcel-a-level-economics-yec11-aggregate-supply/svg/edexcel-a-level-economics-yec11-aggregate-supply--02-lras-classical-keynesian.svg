@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 820" width="900" height="820" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="820" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Two shapes of long-run aggregate supply</text>
+
+<line x1="60" y1="520" x2="400" y2="520" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="60" y1="520" x2="60" y2="140" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="396" y="554" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Real output</text><text x="46" y="130" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price level</text>
+<path d="M270 520 L270 150" fill="none" stroke="#2b5a9a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="284" y="170" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">LRAS</text>
+<text x="270" y="554" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Y<tspan font-size="13" dy="4">fe</tspan></text>
+<text x="270" y="120" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Classical</text>
+<text x="80" y="360" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Vertical at full</text>
+<text x="80" y="382" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">employment output</text>
+<line x1="500" y1="520" x2="840" y2="520" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="500" y1="520" x2="500" y2="140" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="836" y="554" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Real output</text><text x="486" y="130" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price level</text>
+<path d="M520 450 L630 450 L765 270 L765 150" fill="none" stroke="#2b5a9a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="780" y="170" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">LRAS</text>
+<text x="710" y="120" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Keynesian</text>
+<text x="540" y="436" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">1</text>
+<text x="670" y="362" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">2</text>
+<text x="785" y="330" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">3</text>
+<rect x="40" y="580" width="820" height="190" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="616" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Classical: wages and prices adjust, so output returns to full employment.</text>
+<text x="60" y="644" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">More AD raises only the price level in the long run.</text>
+<text x="60" y="680" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Keynesian: wages and prices are slow to fall, so spare capacity can persist.</text>
+<text x="60" y="708" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">1 Horizontal: spare capacity, output rises with no price rise.</text>
+<text x="60" y="734" font-size="17" font-weight="400" fill="#8a6d0d" text-anchor="start">2 Upward sloping: bottlenecks push up costs and prices.</text>
+<text x="60" y="760" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">3 Vertical: full capacity, extra AD only raises prices.</text>
+<text x="450" y="800" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle" font-style="italic">Illustrative, shape only</text>
+</svg>
