@@ -66,6 +66,11 @@ echo: distance to reflector = vt/2
 | Displacement–position | λ, A, instantaneous shape | T, f |
 | Displacement–time | T, f, A | λ |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-physics-c-2--01-two-graphs.webp" width="900" height="612" alt="Two wave graphs side by side. The displacement-position snapshot has crests at 0.20, 0.80 and 1.40 metres, so the wavelength is 0.60 metres and the amplitude 4.0 millimetres. The displacement-time graph for one particle has maxima at 0.010 and 0.035 seconds, so the period is 0.025 seconds and the frequency 40 hertz. Wave speed is 24 metres per second." loading="lazy">
+  <figcaption>Wavelength comes from the position graph, period from the time graph.</figcaption>
+</figure>
+
 ## Particle motion
 
 - Particles oscillate about fixed equilibrium positions; no net movement.
@@ -73,6 +78,11 @@ echo: distance to reflector = vt/2
 - At equilibrium: particle moving **fastest**; v_max = 2πfA (from SHM).
 - Wave moving right: points ahead of a crest move up; points behind it move down.
 - Longitudinal: compression centres and rarefaction centres are at points of **zero displacement**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-physics-c-2--02-particle-vs-wave-speed.webp" width="900" height="602" alt="A snapshot of a wave moving right with arrows on particles showing their velocity. Particles at crests and troughs are momentarily at rest. Particles passing through equilibrium move fastest, up just in front of a crest and down just behind it. Maximum particle speed is about 1.0 metres per second while the wave moves at 24 metres per second." loading="lazy">
+  <figcaption>Particles move fastest at equilibrium; the pattern travels at a constant speed.</figcaption>
+</figure>
 
 ## Changing medium
 
@@ -83,6 +93,11 @@ echo: distance to reflector = vt/2
 | Wavelength | Yes, λ = v/f | Follows speed |
 
 *Worked reminder:* 680 Hz sound, air 340 m s⁻¹ → λ = 0.50 m; in steel at 5100 m s⁻¹ → λ = 7.5 m.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-physics-c-2--03-new-medium.webp" width="900" height="622" alt="A 500 hertz sound wave crossing from air into water. In air the speed is 340 metres per second and the wavelength 0.68 metres. In water the speed is 1500 metres per second and the wavelength 3.0 metres. The frequency is unchanged." loading="lazy">
+  <figcaption>At a boundary f is fixed and λ changes in proportion to v.</figcaption>
+</figure>
 
 ## Sound and EM waves
 
@@ -99,6 +114,11 @@ echo: distance to reflector = vt/2
 | Ultraviolet | 10⁻⁸–10⁻⁷ m |
 | X-ray | 10⁻¹¹–10⁻⁸ m |
 | Gamma | ≤ 10⁻¹² m |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-physics-c-2--04-em-spectrum.webp" width="900" height="592" alt="The electromagnetic spectrum on a logarithmic wavelength scale from gamma rays and X-rays through ultraviolet, visible light, infrared and microwaves to radio waves. Two worked examples are marked: a wavelength of 0.030 metres is a microwave, and 3.0 times 10 to the minus 10 metres is an X-ray." loading="lazy">
+  <figcaption>Use λ = c ÷ f, then place the wavelength in the spectrum.</figcaption>
+</figure>
 
 ## Must-know distinctions
 
