@@ -41,6 +41,11 @@ These notes condense outcomes 1.1.8 to 1.1.10 of the Pearson Edexcel Internation
 | Business entity | Business and owner are separate | Is this the owner's private transaction? |
 | Net realisable value | Selling price less costs to complete and sell | Is inventory worth less than it cost? |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-accounting-concepts-and-conventions--01-nine-concepts.webp" width="900" height="847" alt="Nine cards, one for each concept or convention: going concern, prudence, accruals, consistency, historic cost, materiality, money measurement, realisation and business entity. Each shows a one-line rule and a typical breach, such as capitalising a 40 dollar calculator for materiality." loading="lazy">
+  <figcaption>The nine concepts: one rule and one typical breach each.</figcaption>
+</figure>
+
 ## Effect of correcting common breaches
 
 | Breach | Correction | Profit | Statement of financial position |
@@ -65,6 +70,11 @@ Advertising owing (accruals)            −450
 Corrected profit                      24,550
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-accounting-concepts-and-conventions--02-draft-profit-bridge.webp" width="900" height="751" alt="Bridge from a draft profit of 38,400 dollars to a corrected profit of 36,660 dollars. Private insurance adds 1,100, the sale or return error takes off 1,000, rent received in advance takes off 900, the calculator takes off 40 and damaged inventory takes off 900." loading="lazy">
+  <figcaption>Five breaches turn a draft profit of 38,400 into a corrected 36,660.</figcaption>
+</figure>
+
 ## Concepts in conflict
 
 | Pair | Tension | Usual resolution |
@@ -73,6 +83,11 @@ Corrected profit                      24,550
 | Prudence vs consistency | Keep a method, or change to one that gives a fairer view? | Change only with good reason; disclose the effect |
 | Historic cost vs relevance | Objective old cost or useful current value? | Historic cost, with users aware of its limits |
 | Prudence vs neutrality | Caution, or deliberate understatement? | Caution only; no hidden reserves |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-accounting-concepts-and-conventions--03-concepts-conflict.webp" width="900" height="677" alt="Five pairs of concepts that conflict: prudence and accruals, prudence and consistency, historic cost and relevance, prudence and neutrality, and materiality and completeness, each with how the tension is usually resolved." loading="lazy">
+  <figcaption>Five conflicts between concepts and how each is resolved.</figcaption>
+</figure>
 
 ## IAS links
 
@@ -86,6 +101,11 @@ Corrected profit                      24,550
 Benefits: comparability, trust, less scope to flatter results. Limits: choices and estimates remain; compliance cost; standards change.
 
 Use IAS terms in answers: trade receivables, trade payables, inventory, non-current assets, statement of financial position.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-accounting-concepts-and-conventions--04-ias-links.webp" width="900" height="677" alt="Four standards with what they cover and the concepts they put into practice: IAS 1 presentation of financial statements, IAS 2 inventories, IAS 8 accounting policies and errors, and IAS 16 property, plant and equipment." loading="lazy">
+  <figcaption>Four standards and the concepts each puts into practice.</figcaption>
+</figure>
 
 ## Exam traps
 

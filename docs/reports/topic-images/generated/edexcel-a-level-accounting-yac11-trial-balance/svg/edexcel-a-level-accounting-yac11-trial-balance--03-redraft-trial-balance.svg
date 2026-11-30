@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 707" width="900" height="707" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="707" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Redrafting a trial balance</text>
+
+<text x="40" y="100" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Harlow Cycle Repairs, 31 December 2025: six items were wrong</text>
+<text x="470" y="134" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Drafted in</text>
+<text x="630" y="134" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Correct place</text>
+<rect x="40" y="144" width="820" height="38" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="54" y="169" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="start">Inventory at 31 December 2025</text>
+<text x="392" y="169" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="end">5,100</text>
+<text x="470" y="169" font-size="15.5" font-weight="700" fill="#b5602e" text-anchor="start">Debit</text>
+<line x1="540" y1="163" x2="600" y2="163" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="630" y="169" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">Not in the trial balance (a note)</text>
+<rect x="40" y="190" width="820" height="38" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="54" y="215" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="start">Sales returns</text>
+<text x="392" y="215" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="end">1,300</text>
+<text x="470" y="215" font-size="15.5" font-weight="700" fill="#b5602e" text-anchor="start">Credit</text>
+<line x1="540" y1="209" x2="600" y2="209" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="630" y="215" font-size="15.5" font-weight="700" fill="#2e6b62" text-anchor="start">Debit</text>
+<rect x="40" y="236" width="820" height="38" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="54" y="261" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="start">Purchases returns</text>
+<text x="392" y="261" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="end">900</text>
+<text x="470" y="261" font-size="15.5" font-weight="700" fill="#b5602e" text-anchor="start">Debit</text>
+<line x1="540" y1="255" x2="600" y2="255" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="630" y="261" font-size="15.5" font-weight="700" fill="#2e6b62" text-anchor="start">Credit</text>
+<rect x="40" y="282" width="820" height="38" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="54" y="307" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="start">Allowance for irrecoverable debts</text>
+<text x="392" y="307" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="end">400</text>
+<text x="470" y="307" font-size="15.5" font-weight="700" fill="#b5602e" text-anchor="start">Debit</text>
+<line x1="540" y1="301" x2="600" y2="301" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="630" y="307" font-size="15.5" font-weight="700" fill="#2e6b62" text-anchor="start">Credit</text>
+<rect x="40" y="328" width="820" height="38" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="54" y="353" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="start">Bank overdraft</text>
+<text x="392" y="353" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="end">1,750</text>
+<text x="470" y="353" font-size="15.5" font-weight="700" fill="#b5602e" text-anchor="start">Debit</text>
+<line x1="540" y1="347" x2="600" y2="347" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="630" y="353" font-size="15.5" font-weight="700" fill="#2e6b62" text-anchor="start">Credit</text>
+<rect x="40" y="374" width="820" height="38" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="54" y="399" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="start">Discount received</text>
+<text x="392" y="399" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="end">280</text>
+<text x="470" y="399" font-size="15.5" font-weight="700" fill="#b5602e" text-anchor="start">Debit</text>
+<line x1="540" y1="393" x2="600" y2="393" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="630" y="399" font-size="15.5" font-weight="700" fill="#2e6b62" text-anchor="start">Credit</text>
+<rect x="40" y="434" width="400" height="92" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="240" y="462" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">Draft did not agree</text>
+<text x="240" y="496" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Dr 185,760   Cr 176,600</text>
+<line x1="444" y1="480" x2="456" y2="480" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="460" y="434" width="400" height="92" rx="12" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="660" y="462" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Corrected trial balance</text>
+<text x="660" y="496" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Dr 178,630   Cr 178,630</text>
+<rect x="40" y="550" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="586" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Moving a balance to the other column changes the difference between the totals by twice it.</text><text x="60" y="616" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">That is why one misplaced item of 400 creates a gap of 800.</text><text x="60" y="646" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Show the check: 185,760 − 8,430 + 1,300 = 178,630 on the debit side.</text>
+</svg>

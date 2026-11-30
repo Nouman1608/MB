@@ -49,6 +49,11 @@ The test is **purpose, not size**.
 | Capitalise | Debit spending to a non-current asset account |
 | Capitalisation threshold | A minimum value below which long-lasting items are expensed (materiality) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-capital-and-revenue-expenditure--01-capital-vs-revenue.webp" width="900" height="693" alt="Two panels. Capital expenditure acquires or improves a non-current asset: debited to a non-current asset account, shown in the statement of financial position, written off by depreciation. Revenue expenditure is day-to-day running: debited to an expense account and charged in full in the statement of profit or loss. Below, the test is purpose." loading="lazy">
+  <figcaption>Capital and revenue expenditure: where each is recorded and how it is charged.</figcaption>
+</figure>
+
 ## Part of the asset's cost?
 
 | Capital | Revenue |
@@ -62,6 +67,11 @@ The test is **purpose, not size**.
 | Legal fees on buying property | |
 | Own wages and materials used to build the asset | |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-capital-and-revenue-expenditure--02-oven-cost.webp" width="900" height="673" alt="Larch Bakery oven payments: list price less 10 percent trade discount 27,000, delivery 600, installation 1,400 and test bake 250 are capital, giving an oven cost of 29,250 dollars. Training 750 and advertising 1,200 are revenue, 1,950 charged to profit." loading="lazy">
+  <figcaption>Capital items make up the oven’s cost; training and advertising are revenue.</figcaption>
+</figure>
+
 ## Mini examples
 
 | Item | Classification | Reason |
@@ -73,6 +83,11 @@ The test is **purpose, not size**.
 | Legal fees on purchasing a shop | Capital | Part of the cost of the property |
 | Repainting a delivery van in company colours when bought | Capital | Getting it ready for intended use |
 | Repainting the same van five years later | Revenue | Maintenance |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-capital-and-revenue-expenditure--03-improvement-or-repair.webp" width="900" height="673" alt="Improvement is capital if it extends useful life, increases capacity, improves quality or cuts running costs; restoring an asset to how it was is a repair and revenue. A 12,000 dollar builder’s bill splits into 4,500 revenue for roof repair and 7,500 capital for a storage loft." loading="lazy">
+  <figcaption>Improvement or repair, and how to split one invoice.</figcaption>
+</figure>
 
 ## Misclassification effects (straight line depreciation, 20% of cost, full year in year of purchase)
 
@@ -91,6 +106,11 @@ Years 2–5: profit overstated by 3,000 each year
 ```
 
 Always give both effects: profit and the statement of financial position.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-capital-and-revenue-expenditure--04-misclassification-years.webp" width="900" height="669" alt="Two bar charts of profit effects over five years. Error A, a 6,000 repair capitalised: profit overstated by 4,800 in year 1 and understated by 1,200 in each of years 2 to 5. Error B, a 15,000 machine expensed: profit understated by 12,000 in year 1 and overstated by 3,000 in each of years 2 to 5." loading="lazy">
+  <figcaption>Misclassification errors reverse over the asset’s life but distort every year.</figcaption>
+</figure>
 
 ## Correcting journals
 
