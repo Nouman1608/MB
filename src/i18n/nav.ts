@@ -82,7 +82,7 @@ export interface NavCopy {
   dir: 'rtl' | 'ltr';
   reviewBanner: string;
   skipToContent: string;
-  /** D-553 -- accessible names for the phone/tablet menu button in LocaleLayout. */
+  /** D-558 -- accessible names for the phone/tablet menu button in LocaleLayout. */
   menuOpenLabel: string;
   menuCloseLabel: string;
   languageLabel: string;

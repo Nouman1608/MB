@@ -20,7 +20,7 @@
  */
 import '../styles/global.css';
 import '../styles/fonts.css';
-// D-553 -- Nastaliq face and Urdu line heights, scoped to html[lang="ur"].
+// D-558 -- Nastaliq face and Urdu line heights, scoped to html[lang="ur"].
 import '../styles/urdu.css';
 import ConsentAnalytics from '../components/analytics/ConsentAnalytics.astro';
 import { site } from '../data/site';
@@ -71,7 +71,7 @@ const switcherLinks: { code: string; label: string; href: string }[] = [
 ];
 
 /**
- * D-553 -- where the inline desktop nav takes over from the menu button.
+ * D-558 -- where the inline desktop nav takes over from the menu button.
  * Nastaliq words are wider and need taller lines, so the eight Urdu links
  * wrap onto two rows inside the 80px header at 1024px; they fit on one row
  * from 1280px. Arabic and Bengali keep 1024px. Full class names, so Tailwind
@@ -124,7 +124,7 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
     <meta name="twitter:image" content={absoluteUrl(site.ogImage)} />
     <meta name="twitter:image:alt" content={site.name} />
     <link rel="preload" href="/fonts/public-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin />
-    {/* D-553 -- nearly every word on an Urdu page is set in this face, so it is fetched early. */}
+    {/* D-558 -- nearly every word on an Urdu page is set in this face, so it is fetched early. */}
     {locale === 'ur' && <link rel="preload" href="/fonts/noto-nastaliq-urdu-arabic-var.woff2" as="font" type="font/woff2" crossorigin />}
     <script type="application/ld+json" is:inline set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': jsonLd })} />
   </head>
@@ -134,7 +134,7 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
     {/* D-443 -- the sticky header is one 64px row: logo and the trial button. Before, the trial
         button was hidden below 640px, and the 8 menu links wrapped into the sticky area (129px
         tall on a phone). The button reuses nav.ctaTrial, so no new wording.
-        D-553 -- below 1024px (1280px for Urdu, see desktopNav) the menu links (and, on phones, the language switcher) now open
+        D-558 -- below 1024px (1280px for Urdu, see desktopNav) the menu links (and, on phones, the language switcher) now open
         from a menu button in that row, as on the English site, instead of a row of small
         wrapping links under the header. The sticky row stays one 64px line. */}
     <header class="sticky top-0 z-50 border-b border-navy-rule bg-navy-800">
@@ -256,7 +256,7 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
     </footer>
     {/* Audit 3 item 17/19 -- banner text and cookie-policy link in this page's language. */}
     <ConsentAnalytics locale={locale} />
-    {/* D-553 -- same behaviour as the English menu (MobileMenu.astro): Escape closes and
+    {/* D-558 -- same behaviour as the English menu (MobileMenu.astro): Escape closes and
         returns focus to the button, Tab from the last link comes back to the button, and
         the menu closes when the window widens to the desktop nav. Labels come from
         NAV_COPY so screen readers hear them in the page's language. */}
