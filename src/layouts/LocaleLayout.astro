@@ -114,7 +114,7 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
     <script type="application/ld+json" is:inline set:html={JSON.stringify({ '@context': 'https://schema.org', '@graph': jsonLd })} />
   </head>
   <body class="bg-ivory text-ink">
-    <a href="#main" class="absolute left-4 top-[-60px] z-[100] rounded-sm bg-navy-800 px-5 py-3 text-sm font-medium text-ivory focus:top-4">{nav.skipToContent}</a>
+    <a href="#main" class="absolute left-4 top-[-60px] z-[100] rounded-sm bg-navy-800 px-5 py-3 text-small font-medium text-ivory focus:top-4 leading-[1.43]">{nav.skipToContent}</a>
 
     {/* D-443 -- the sticky header is one 64px row: logo and the trial button. Before, the trial
         button was hidden below 640px, and the 8 menu links wrapped into the sticky area (129px
@@ -123,17 +123,17 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
     <header class="sticky top-0 z-50 border-b border-navy-rule bg-navy-800">
       <div class="mx-auto flex h-16 items-center justify-between gap-3 px-[var(--spacing-gutter)] max-w-[var(--container-site)] sm:gap-4 lg:h-20">
         {/* D-461: 44px touch height for the home link (it was 28px); the 64px row is unchanged. */}
-        <a href={path} class="inline-flex min-h-11 shrink-0 items-center text-[17px] font-semibold text-ivory">Marlbridge</a>
-        <nav aria-label="Primary" class="hidden flex-wrap items-center gap-x-5 gap-y-1 text-[14.5px] lg:flex">
+        <a href={path} class="inline-flex min-h-11 shrink-0 items-center text-body font-semibold text-ivory">Marlbridge</a>
+        <nav aria-label="Primary" class="hidden flex-wrap items-center gap-x-5 gap-y-1 text-small lg:flex">
           {nav.primaryNav.map((item) => (
             <a href={localePath(locale, item.key)} class="border-b border-transparent py-1 text-ivory hover:border-teal-500 hover:text-white">{item.label}</a>
           ))}
         </nav>
         <div class="flex shrink-0 items-center gap-3">
-          <a href={localePath(locale, 'trial')} class="inline-flex min-h-11 items-center whitespace-nowrap rounded-sm bg-gold-500 px-3 text-[13.5px] font-semibold text-navy-800 hover:bg-gold-600 sm:min-h-0 sm:px-4 sm:py-2.5">{nav.ctaTrial}</a>
+          <a href={localePath(locale, 'trial')} class="inline-flex min-h-11 items-center whitespace-nowrap rounded-sm bg-gold-500 px-3 text-label font-semibold text-navy-800 hover:bg-gold-600 sm:min-h-0 sm:px-4 sm:py-2.5">{nav.ctaTrial}</a>
           {/* D-349 (audit R-09) -- each link at least 24x24 px (WCAG 2.5.8). From 640px up the
               switcher stays in the header; on phones it moves to the row below. */}
-          <nav aria-label={nav.languageLabel} class="hidden gap-2 text-[13.5px] sm:flex">
+          <nav aria-label={nav.languageLabel} class="hidden gap-2 text-label sm:flex">
             {switcherLinks.map((l) => (
               <a href={l.href} class={`inline-flex min-h-6 min-w-6 items-center justify-center px-1 ${l.href === path ? 'font-semibold text-white' : 'text-ivory/70 hover:text-white'}`}>{l.label}</a>
             ))}
@@ -144,19 +144,19 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
     {/* Compact menu row for phones and tablets (the desktop <nav> above is hidden below lg).
         Outside the sticky header on purpose, so it scrolls away. */}
     <div class="border-b border-navy-rule bg-navy-800 px-[var(--spacing-gutter)] py-2 lg:hidden">
-      <nav aria-label="Primary" class="flex flex-wrap gap-x-4 gap-y-1 text-[13px]">
+      <nav aria-label="Primary" class="flex flex-wrap gap-x-4 gap-y-1 text-label">
         {nav.primaryNav.map((item) => (
           <a href={localePath(locale, item.key)} class="text-ivory/80 hover:text-white">{item.label}</a>
         ))}
       </nav>
-      <nav aria-label={nav.languageLabel} class="mt-2 flex flex-wrap gap-x-3 gap-y-1 border-t border-navy-rule pt-2 text-[13.5px] sm:hidden">
+      <nav aria-label={nav.languageLabel} class="mt-2 flex flex-wrap gap-x-3 gap-y-1 border-t border-navy-rule pt-2 text-label sm:hidden">
         {switcherLinks.map((l) => (
           <a href={l.href} class={`inline-flex min-h-8 items-center px-1 ${l.href === path ? 'font-semibold text-white' : 'text-ivory/70 hover:text-white'}`}>{l.label}</a>
         ))}
       </nav>
     </div>
 
-    <div role="note" class="border-b border-[#E3BDBD] bg-[#FBF2F2] px-[var(--spacing-gutter)] py-3 text-center text-[13.5px] text-[#7A3B3B]">
+    <div role="note" class="border-b border-error-200 bg-error-50 px-[var(--spacing-gutter)] py-3 text-center text-label text-error">
       {nav.reviewBanner}
     </div>
 
@@ -165,7 +165,7 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
         <div class="mx-auto max-w-[var(--container-site)]">
           {eyebrow && <p class="m-0 mb-3 mb-label text-teal-700">{eyebrow}</p>}
           {heading && <h1 class="m-0 mb-4 max-w-[26ch] text-[clamp(26px,3.6vw,40px)] font-semibold leading-[1.16] text-navy-900">{heading}</h1>}
-          {lead && <p class="m-0 max-w-[62ch] text-[16.5px] leading-[1.65] text-ink-mute">{lead}</p>}
+          {lead && <p class="m-0 max-w-[62ch] text-body leading-[1.65] text-ink-mute">{lead}</p>}
         </div>
       </section>
     )}
@@ -180,7 +180,7 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
       <div class="mx-auto grid max-w-[var(--container-site)] gap-8 sm:grid-cols-3">
         <div>
           <h2 class="m-0 mb-3 mb-label text-gold-500">{nav.footerExploreHeading}</h2>
-          <ul class="m-0 flex list-none flex-col gap-1.5 p-0 text-[14px]">
+          <ul class="m-0 flex list-none flex-col gap-1.5 p-0 text-small">
             {nav.footerExplore.map((item) => (
               <li><a href={localePath(locale, item.key)} class="text-on-navy-mute hover:text-white">{item.label}</a></li>
             ))}
@@ -188,7 +188,7 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
         </div>
         <div>
           <h2 class="m-0 mb-3 mb-label text-gold-500">{nav.footerResourcesHeading}</h2>
-          <ul class="m-0 flex list-none flex-col gap-1.5 p-0 text-[14px]">
+          <ul class="m-0 flex list-none flex-col gap-1.5 p-0 text-small">
             {nav.footerResources.map((item) => (
               <li><a href={localePath(locale, item.key)} class="text-on-navy-mute hover:text-white">{item.label}</a></li>
             ))}
@@ -196,15 +196,15 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
         </div>
         <div>
           <h2 class="m-0 mb-3 mb-label text-gold-500">{nav.footerCompanyHeading}</h2>
-          <ul class="m-0 flex list-none flex-col gap-1.5 p-0 text-[14px]">
+          <ul class="m-0 flex list-none flex-col gap-1.5 p-0 text-small">
             {nav.footerCompany.map((item) => (
               <li><a href={localePath(locale, item.key)} class="text-on-navy-mute hover:text-white">{item.label}</a></li>
             ))}
           </ul>
         </div>
       </div>
-      <div class="mx-auto mt-8 flex max-w-[var(--container-site)] flex-wrap items-center justify-between gap-4 border-t border-[#22314B] pt-6">
-        <a href={enUrl} class="text-[13.5px] underline decoration-teal-500 underline-offset-2 text-on-navy-mute hover:text-white">{nav.backToEnglish}</a>
+      <div class="mx-auto mt-8 flex max-w-[var(--container-site)] flex-wrap items-center justify-between gap-4 border-t border-navy-rule pt-6">
+        <a href={enUrl} class="text-label underline decoration-teal-500 underline-offset-2 text-on-navy-mute hover:text-white">{nav.backToEnglish}</a>
         <div class="flex flex-wrap items-center gap-4">
           {/* Same "Cookie Settings" control as the English footer
               (Footer.astro); this layout keeps its own footer markup (see file
@@ -213,9 +213,9 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
           <button
             type="button"
             data-open-cookie-settings
-            class="m-0 cursor-pointer border-0 bg-transparent p-0 text-[13.5px] text-on-navy-mute underline decoration-teal-500 underline-offset-2 hover:text-white"
+            class="m-0 cursor-pointer border-0 bg-transparent p-0 text-label text-on-navy-mute underline decoration-teal-500 underline-offset-2 hover:text-white"
           >{nav.cookieSettingsLabel}</button>
-          <p class="m-0 text-[13px] text-on-navy-mute">{nav.copyright}</p>
+          <p class="m-0 text-label text-on-navy-mute">{nav.copyright}</p>
         </div>
       </div>
     </footer>

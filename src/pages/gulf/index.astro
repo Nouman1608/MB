@@ -113,7 +113,7 @@ const TIME_ZONES: Record<string, string> = {
 >
   <Section surface="ivory">
     <Container>
-      <p class="m-0 max-w-[70ch] text-[14.5px] leading-[1.65] text-ink">
+      <p class="m-0 max-w-[70ch] text-small leading-[1.65] text-ink">
         This page covers families in {coveredList}. The UAE, Qatar and Oman also have their own pages:
         {Object.entries(COUNTRY_PAGES).map(([r, href], i, all) => (
           <>{' '}<a href={href} class="font-semibold text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{r === 'United Arab Emirates' ? 'the UAE' : r}</a>{i < all.length - 1 ? ',' : '.'}</>
@@ -128,7 +128,7 @@ const TIME_ZONES: Record<string, string> = {
   <Section surface="white">
     <Container>
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Boards and qualifications taught</h2>
-      <p class="m-0 mb-6 max-w-[70ch] text-[14.5px] leading-[1.65] text-ink-mute">
+      <p class="m-0 mb-6 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
         Students in the Gulf get the same catalogue as anywhere else, taught live online: classes are offered in {taught} of the {published}
         published board, qualification and subject combinations, and the rest have free study resources only. Each board's page lists its
         qualifications, subjects and syllabus codes, and each syllabus page says whether classes are offered.
@@ -136,7 +136,7 @@ const TIME_ZONES: Record<string, string> = {
       <ul class="m-0 grid gap-3 p-0 sm:grid-cols-2" style="list-style: none;">
         {offeredBoards.map((b) => (
           <li class="rounded-sm border border-rule bg-ivory p-4">
-            <a href={`/boards/${b.slug}/`} class="text-[15.5px] font-semibold text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{b.name}</a>
+            <a href={`/boards/${b.slug}/`} class="text-small font-semibold text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{b.name}</a>
           </li>
         ))}
       </ul>
@@ -146,13 +146,13 @@ const TIME_ZONES: Record<string, string> = {
   <Section surface="ivory" border>
     <Container>
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Time zones — why live online classes work from Pakistan</h2>
-      <p class="m-0 mb-6 max-w-[70ch] text-[14.5px] leading-[1.65] text-ink-mute">
+      <p class="m-0 mb-6 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
         Pakistan sits only one hour ahead of the UAE and Oman, and two hours ahead of Saudi Arabia, Qatar, Kuwait and Bahrain --
         close enough that a class held in the evening, Pakistan time, still lands at a reasonable after-school hour for a
         student in the Gulf. This is orientation only. {PRICING_TERMS.groupClassTimes} One-to-one class times are agreed with you before the first class.
       </p>
       <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
-        <table class="w-full min-w-[420px] border-collapse text-[14px]">
+        <table class="w-full min-w-[420px] border-collapse text-small">
           <thead>
             <tr class="border-b border-rule text-left">
               <th scope="col" class="py-2 pr-4 mb-label text-teal-700">Country</th>
@@ -179,7 +179,7 @@ const TIME_ZONES: Record<string, string> = {
   <Section surface="white" border>
     <Container>
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Pricing for the Gulf</h2>
-      <p class="m-0 mb-6 max-w-[70ch] text-[14.5px] leading-[1.65] text-ink-mute">
+      <p class="m-0 mb-6 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
         Group classes are priced per subject, per month; one-to-one classes are priced per class. The group rates below
         are set for each of these six countries. The one-to-one rates are different: they are currency conversions of the
         Pakistan one-to-one rate (see the note below), not separately set regional rates. Full terms, discounts and every other region are on the
@@ -187,7 +187,7 @@ const TIME_ZONES: Record<string, string> = {
       </p>
 
       <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
-        <table class="w-full min-w-[680px] border-collapse text-[15px]">
+        <table class="w-full min-w-[680px] border-collapse text-small">
           <thead>
             <tr class="border-b border-rule text-left">
               <th scope="col" class="py-3 pr-4 mb-label text-teal-700">Country</th>
@@ -203,10 +203,10 @@ const TIME_ZONES: Record<string, string> = {
               return (
                 <tr class="border-b border-rule">
                   <td class="py-3 pr-4 text-ink">{COUNTRY_PAGES[g.region] ? <a href={COUNTRY_PAGES[g.region]} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{g.region}</a> : g.region}</td>
-                  <td class="py-3 pr-4 text-ink-mute">{formatFee(g.igcse, g.currency)} {g.currency} <span class="text-[13px]">/mo</span></td>
-                  <td class="py-3 pr-4 text-ink-mute">{formatFee(g.aLevel, g.currency)} {g.currency} <span class="text-[13px]">/mo</span></td>
-                  <td class="py-3 pr-4 text-ink-mute">{formatFee(o.igcse, o.currency)}–{formatFee(o.aLevel, o.currency)} {o.currency} <span class="text-[12px]">(indicative)</span></td>
-                  <td class="py-3 text-ink-mute">{(() => { const ib = ibConversionFor(g.region); return ib ? <>{formatFee(ib.perClass, ib.currency)} {ib.currency} <span class="text-[12px]">(indicative)</span></> : 'On enquiry'; })()}</td>
+                  <td class="py-3 pr-4 text-ink-mute">{formatFee(g.igcse, g.currency)} {g.currency} <span class="text-label">/mo</span></td>
+                  <td class="py-3 pr-4 text-ink-mute">{formatFee(g.aLevel, g.currency)} {g.currency} <span class="text-label">/mo</span></td>
+                  <td class="py-3 pr-4 text-ink-mute">{formatFee(o.igcse, o.currency)}–{formatFee(o.aLevel, o.currency)} {o.currency} <span class="text-label">(indicative)</span></td>
+                  <td class="py-3 text-ink-mute">{(() => { const ib = ibConversionFor(g.region); return ib ? <>{formatFee(ib.perClass, ib.currency)} {ib.currency} <span class="text-label">(indicative)</span></> : 'On enquiry'; })()}</td>
                 </tr>
               );
             })}
@@ -214,7 +214,7 @@ const TIME_ZONES: Record<string, string> = {
         </table>
       </div>
 
-      <p class="m-0 mt-6 text-[13px] text-ink-mute">
+      <p class="m-0 mt-6 text-label text-ink-mute">
         Group fees are {PRICE_STATUS_INLINE.confirmed} for each country and are not currency conversions. One-to-one and IB rates: {INDICATIVE_NOTE} {ONE_TO_ONE_TERMS.conversionNote} {ONE_TO_ONE_RATE_NOTE} {PRICING_TERMS.freeTrial} {PRICING_TERMS.notPermanentNote} Group fees last confirmed
         {' '}{PRICING_VERIFIED_DATE}; Pakistan one-to-one fee last confirmed {ONE_TO_ONE_TERMS.verifiedDate}.
       </p>

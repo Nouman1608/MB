@@ -34,16 +34,16 @@ const data = JSON.stringify(REGION_FEE_CARDS).replace(/</g, '\\u003c');
 const flag = 'rounded-sm border border-gold-500 px-1.5 py-0.5 mb-label text-teal-700';
 const blockHead = 'm-0 flex flex-wrap items-center gap-2';
 const row = 'flex items-baseline justify-between gap-4';
-const term = 'm-0 text-[14.5px] text-ink-mute';
-const amount = 'm-0 whitespace-nowrap text-[17px] tabular-nums text-ink';
-const small = 'm-0 text-[13px] leading-relaxed text-ink-mute';
+const term = 'm-0 text-small text-ink-mute';
+const amount = 'm-0 whitespace-nowrap text-body tabular-nums text-ink';
+const small = 'm-0 text-label leading-relaxed text-ink-mute';
 const link = 'underline decoration-teal-500 underline-offset-2 hover:text-teal-700';
 ---
 <div data-region-fees class="mb-12">
   <h2 id="region-fees-heading" class="m-0 mb-4 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Fees for your region</h2>
   <div class="grid max-w-[460px] gap-1.5">
-    <label for="rf-region" class="text-[14.5px] font-medium text-ink">Show fees for</label>
-    <select id="rf-region" data-rf-select disabled class="min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-[15.5px] text-ink">
+    <label for="rf-region" class="text-small font-medium text-ink">Show fees for</label>
+    <select id="rf-region" data-rf-select disabled class="min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-small text-ink">
       {REGION_FEE_CARDS.map((c) => <option value={c.region}>{c.optionLabel}</option>)}
     </select>
     <p data-rf-guess hidden class={small}>Chosen from your device's time zone and language settings. You can pick another region.</p>
@@ -51,7 +51,7 @@ const link = 'underline decoration-teal-500 underline-offset-2 hover:text-teal-7
   </div>
 
   <div data-rf-card data-rf-region={first.region} aria-live="polite" aria-atomic="true" class="mt-4 max-w-[460px] rounded-sm border border-rule bg-white p-5">
-    <h3 data-rf="label" class="m-0 text-[17px] font-semibold leading-snug text-navy-800">{first.label}</h3>
+    <h3 data-rf="label" class="m-0 text-body font-semibold leading-snug text-navy-800">{first.label}</h3>
 
     <div class="mt-4">
       <p class={blockHead}>
@@ -81,7 +81,7 @@ const link = 'underline decoration-teal-500 underline-offset-2 hover:text-teal-7
         {first.oneToOneSamples.map((x, i) => (
           <div class="grid gap-0.5">
             <dt class={term}>{x.classes} classes a month</dt>
-            <dd class="m-0 text-[14.5px] tabular-nums text-ink"><span data-rf={`sample-${i}-igcse`}>{x.igcse}</span> <span class="text-ink-mute">({FEE_TIER_HEADING.igcse.rate})</span> · <span data-rf={`sample-${i}-alevel`}>{x.aLevel}</span> <span class="text-ink-mute">({FEE_TIER_HEADING['a-level'].rate})</span></dd>
+            <dd class="m-0 text-small tabular-nums text-ink"><span data-rf={`sample-${i}-igcse`}>{x.igcse}</span> <span class="text-ink-mute">({FEE_TIER_HEADING.igcse.rate})</span> · <span data-rf={`sample-${i}-alevel`}>{x.aLevel}</span> <span class="text-ink-mute">({FEE_TIER_HEADING['a-level'].rate})</span></dd>
           </div>
         ))}
       </dl>

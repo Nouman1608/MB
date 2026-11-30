@@ -384,7 +384,7 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
   whatsappInterest={whatsappInterest}
 >
   {coursePlans.length > 0 && (
-    <nav slot="hero-extra" aria-label="Course" data-course-bar class="mt-6 max-w-[72ch] rounded-sm border border-rule bg-white px-4 py-3 text-[14.5px]">
+    <nav slot="hero-extra" aria-label="Course" data-course-bar class="mt-6 max-w-[72ch] rounded-sm border border-rule bg-white px-4 py-3 text-small">
       {coursePlans.map((p, i) => (
         <div data-course-option={p.id} hidden={i > 0}
           data-course-label={p.label} data-course-hub={p.hubHref} data-course-code={p.code}
@@ -407,7 +407,7 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
         </div>
       ))}
       {coursePlans.length > 1 && (
-        <p class="m-0 mt-1.5 text-[13.5px] text-ink-mute" data-course-also>
+        <p class="m-0 mt-1.5 text-label text-ink-mute" data-course-also>
           Also written for:{' '}
           {coursePlans.map((p, i) => (
             <a href={p.hubHref} data-course-also-link={p.id} hidden={i === 0} class="me-2 underline decoration-rule underline-offset-2 hover:text-teal-700">{p.label}</a>
@@ -420,7 +420,7 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
   {(coursePlans.length > 0 ? onThisTopicOptions : [{ id: '', links: onThisTopic }]).some((o) => o.links.length > 0) && (
     <div slot="hero-extra" data-testid="on-this-topic" class="mt-4">
       {(coursePlans.length > 0 ? onThisTopicOptions : [{ id: '', links: onThisTopic }]).map((o, i) => (
-        <nav aria-labelledby={`on-this-topic-label-${i}`} data-course-option={o.id || undefined} hidden={i > 0} class="flex flex-wrap items-center gap-x-3 gap-y-1 text-[14.5px]">
+        <nav aria-labelledby={`on-this-topic-label-${i}`} data-course-option={o.id || undefined} hidden={i > 0} class="flex flex-wrap items-center gap-x-3 gap-y-1 text-small">
           <span id={`on-this-topic-label-${i}`} class="mb-label text-teal-700">On this topic:</span>
           {o.links.length > 0 ? (
             <ul class="m-0 flex list-none flex-wrap items-center gap-x-2 gap-y-1 p-0">
@@ -437,7 +437,7 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
     </div>
   )}
 
-  <dl slot="hero-extra" class="m-0 mt-7 flex flex-wrap gap-x-8 gap-y-3 text-[14px]">
+  <dl slot="hero-extra" class="m-0 mt-7 flex flex-wrap gap-x-8 gap-y-3 text-small">
     <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Subject </dt><dd class="m-0 inline"><a href={routes.subject(d.subject.id)} data-pagefind-filter="Subject" class="underline decoration-rule underline-offset-2">{subject?.data.title}</a></dd></div>
     <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Level </dt><dd class="m-0 inline text-ink-mute" data-pagefind-filter="Level">{levels}</dd></div>
     {d.curriculum && <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Curriculum </dt><dd class="m-0 inline text-ink-mute">{d.curriculum}</dd></div>}
@@ -445,10 +445,10 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
     {author && <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Author </dt><dd class="m-0 inline text-ink-mute"><a href={routes.author(author.id)} class="underline decoration-rule underline-offset-2">{author.data.name}</a></dd></div>}
     <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Updated </dt><dd class="m-0 inline text-ink-mute"><time datetime={(d.updatedDate ?? d.publishedDate).toISOString()}>{formatDate(d.updatedDate ?? d.publishedDate)}</time></dd></div>
     {specCheckEntry && (
-      <div class="m-0" data-spec-check={d.specCheck!.scope}><dt class="m-0 inline mb-label text-teal-700">Checked by </dt><dd class="m-0 inline text-ink-mute"><a href={routes.author(specCheckEntry.id)} class="underline decoration-rule underline-offset-2">{specCheckEntry.data.name}</a>, against {d.specCheck!.scope === 'official-specification' ? 'the official specification' : "the board's public course documents"}, <time datetime={d.specCheck!.date.toISOString()}>{formatDate(d.specCheck!.date)}</time> <a href="/legal/editorial-policy/#specification-check" class="text-[12.5px] underline decoration-rule underline-offset-2">(what this means)</a></dd></div>
+      <div class="m-0" data-spec-check={d.specCheck!.scope}><dt class="m-0 inline mb-label text-teal-700">Checked by </dt><dd class="m-0 inline text-ink-mute"><a href={routes.author(specCheckEntry.id)} class="underline decoration-rule underline-offset-2">{specCheckEntry.data.name}</a>, against {d.specCheck!.scope === 'official-specification' ? 'the official specification' : "the board's public course documents"}, <time datetime={d.specCheck!.date.toISOString()}>{formatDate(d.specCheck!.date)}</time> <a href="/legal/editorial-policy/#specification-check" class="text-label underline decoration-rule underline-offset-2">(what this means)</a></dd></div>
     )}
     {genuinelyReviewed && (
-      <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Reviewed by </dt><dd class="m-0 inline text-ink-mute"><a href={routes.author(reviewerEntry!.id)} class="underline decoration-rule underline-offset-2">{reviewerEntry!.data.name}</a> <a href="/legal/editorial-policy/#academic-review-policy" class="text-[12.5px] underline decoration-rule underline-offset-2">(what this means)</a></dd></div>
+      <div class="m-0"><dt class="m-0 inline mb-label text-teal-700">Reviewed by </dt><dd class="m-0 inline text-ink-mute"><a href={routes.author(reviewerEntry!.id)} class="underline decoration-rule underline-offset-2">{reviewerEntry!.data.name}</a> <a href="/legal/editorial-policy/#academic-review-policy" class="text-label underline decoration-rule underline-offset-2">(what this means)</a></dd></div>
     )}
   </dl>
 
@@ -461,7 +461,7 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
       reviewedByTeachers in src/content.config.ts. No blanket or non-attributed
       review claim is made; this block is independent of the "Reviewed by"
       line above, which names the accountable subject teacher (D-379). */}
-  <div slot="hero-extra" data-testid="resource-provenance" class="mt-6 max-w-[62ch] rounded-sm border border-rule bg-ivory px-5 py-4 text-[14px] leading-relaxed text-ink-mute">
+  <div slot="hero-extra" data-testid="resource-provenance" class="mt-6 max-w-[62ch] rounded-sm border border-rule bg-ivory px-5 py-4 text-small leading-relaxed text-ink-mute">
     <p class="m-0">
       {alignedToText}{officialSyllabuses.map((s) => (
         <>
@@ -522,7 +522,7 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
 
   <Section surface="white">
     <Container>
-      <div class="resource-content max-w-[68ch] text-[17.5px] leading-[1.75] [&>h2]:mt-10 [&>h2]:text-[24px] [&>h2]:font-semibold [&>h2]:text-navy-800 [&>h3]:mt-8 [&>h3]:text-[19px] [&>h3]:font-semibold [&>p]:mt-5 [&>ul]:mt-5 [&>ul]:ps-5 [&>ol]:mt-5 [&>ol]:ps-5 [&_a]:underline [&_a]:decoration-gold-500 [&_a]:underline-offset-2">
+      <div class="resource-content max-w-[68ch] text-body leading-[1.75] [&>h2]:mt-10 [&>h2]:text-title [&>h2]:font-semibold [&>h2]:text-navy-800 [&>h3]:mt-8 [&>h3]:text-large [&>h3]:font-semibold [&>p]:mt-5 [&>ul]:mt-5 [&>ul]:ps-5 [&>ol]:mt-5 [&>ol]:ps-5 [&_a]:underline [&_a]:decoration-gold-500 [&_a]:underline-offset-2">
         <DedupeLinks covered={chromeHrefs}><Content /></DedupeLinks>
       </div>
 
@@ -533,13 +533,13 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
           {siblings.prev && (
             <a href={resourceUrl(siblings.prev)} class="rounded-sm border border-rule p-5 hover:border-teal-500">
               <span class="block mb-label text-ink-mute">Previous</span>
-              <span class="mt-1 block text-[17px] font-semibold text-navy-800">{siblings.prev.data.title}</span>
+              <span class="mt-1 block text-body font-semibold text-navy-800">{siblings.prev.data.title}</span>
             </a>
           )}
           {siblings.next && (
             <a href={resourceUrl(siblings.next)} class="rounded-sm border border-rule p-5 text-end hover:border-teal-500 sm:col-start-2">
               <span class="block mb-label text-ink-mute">Next</span>
-              <span class="mt-1 block text-[17px] font-semibold text-navy-800">{siblings.next.data.title}</span>
+              <span class="mt-1 block text-body font-semibold text-navy-800">{siblings.next.data.title}</span>
             </a>
           )}
         </nav>
@@ -572,7 +572,7 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
         {!classesAvailable && (
           <>
             <h2 class="m-0 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">{subject?.data.title ? `Studying ${subject.data.title}?` : 'Studying this subject?'}</h2>
-            <p class="m-0 mt-4 max-w-[62ch] text-[16.5px] leading-[1.65] text-ink-mute">
+            <p class="m-0 mt-4 max-w-[62ch] text-body leading-[1.65] text-ink-mute">
               This page is free and stays free. Marlbridge is not offering {subject?.data.title ?? 'this subject'} classes
               at the moment, so there is no tuition to book for it. The free study resources stay open to everyone.
             </p>
@@ -593,9 +593,9 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
                         <span aria-hidden="true" class="h-10 w-10 shrink-0 rounded-full border border-rule bg-ivory"></span>
                       )}
                       <span class="min-w-0">
-                        <span class="block text-[15px] font-semibold leading-snug text-navy-800">{t.data.name}</span>
+                        <span class="block text-small font-semibold leading-snug text-navy-800">{t.data.name}</span>
                         {t.data.yearsExperience !== undefined && (
-                          <span class="block text-[13px] text-ink-mute">{t.data.yearsExperience} years teaching</span>
+                          <span class="block text-label text-ink-mute">{t.data.yearsExperience} years teaching</span>
                         )}
                       </span>
                     </a>
@@ -605,7 +605,7 @@ const tuitionBlockProps: Record<string, unknown> = classesAvailable
             </div>
           )}
         {!classesAvailable && (
-          <p class="m-0 mt-5"><a href={routes.resources} class="inline-flex min-h-11 items-center justify-center rounded-sm border border-navy-800 px-6 py-3 text-[15px] font-medium text-navy-800 hover:bg-white">Browse free resources</a></p>
+          <p class="m-0 mt-5"><a href={routes.resources} class="inline-flex min-h-11 items-center justify-center rounded-sm border border-navy-800 px-6 py-3 text-small font-medium text-navy-800 hover:bg-white">Browse free resources</a></p>
         )}
       </TuitionBlock>
     </Container>

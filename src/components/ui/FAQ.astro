@@ -14,10 +14,10 @@ const { items, id = 'faqs', format } = Astro.props;
   <div id={id} class="border-t border-rule">
     {items.map((item) => (
       <details class="group border-b border-rule">
-        <summary class="faq-summary flex cursor-pointer list-none items-baseline justify-between gap-4 py-5 text-[17.5px] font-semibold text-navy-800 marker:hidden">
+        <summary class="faq-summary flex cursor-pointer list-none items-baseline justify-between gap-4 py-5 text-body font-semibold text-navy-800 marker:hidden">
           {format ? <Fragment set:html={format(item.question)} /> : item.question}
         </summary>
-        <p class="m-0 max-w-[68ch] pb-6 text-[16.5px] leading-[1.7] text-ink-mute">{format ? <Fragment set:html={format(item.answer)} /> : item.answer}</p>
+        <p class="m-0 max-w-[68ch] pb-6 text-body leading-[1.7] text-ink-mute">{format ? <Fragment set:html={format(item.answer)} /> : item.answer}</p>
       </details>
     ))}
   </div>
@@ -29,7 +29,7 @@ const { items, id = 'faqs', format } = Astro.props;
     flex-shrink: 0;
     font-family: var(--font-mono, monospace);
     font-size: 1.125rem;
-    color: var(--color-teal-700, #0f766e);
+    color: var(--color-teal-700);
   }
   details[open] > .faq-summary::after {
     content: '−';

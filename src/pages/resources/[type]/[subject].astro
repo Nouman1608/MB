@@ -84,10 +84,10 @@ const searchTitle = resourceListingTitle(subjectTitle, meta.title, courseGroups.
       {courseGroups.map((g) => (
         <section aria-labelledby={`course-${g.c.boardSlug}-${g.c.qualificationSlug}`} class="mb-[clamp(40px,5vw,64px)]">
           <div class="mb-5 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-b-2 border-navy-800 pb-2.5">
-            <h2 id={`course-${g.c.boardSlug}-${g.c.qualificationSlug}`} class="m-0 text-[22px] font-semibold tracking-[-0.01em] text-navy-800">
-              {g.label}{g.code && <span class="ms-2 font-mono text-[14px] font-normal text-ink-mute">{g.code}</span>}
+            <h2 id={`course-${g.c.boardSlug}-${g.c.qualificationSlug}`} class="m-0 text-title font-semibold tracking-[-0.01em] text-navy-800">
+              {g.label}{g.code && <span class="ms-2 font-mono text-small font-normal text-ink-mute">{g.code}</span>}
             </h2>
-            <a href={`${academicHubPath(g.c)}#topics`} class="text-[14.5px] font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">All topics for this course</a>
+            <a href={`${academicHubPath(g.c)}#topics`} class="text-small font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">All topics for this course</a>
           </div>
           <ul class="m-0 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
             {g.items.map((entry) => (
@@ -98,7 +98,7 @@ const searchTitle = resourceListingTitle(subjectTitle, meta.title, courseGroups.
       ))}
       {general.length > 0 && (
         <section aria-labelledby="course-general" class="mb-[clamp(40px,5vw,64px)]">
-          <h2 id="course-general" class="m-0 mb-5 border-b-2 border-navy-800 pb-2.5 text-[22px] font-semibold tracking-[-0.01em] text-navy-800">Not tied to one course</h2>
+          <h2 id="course-general" class="m-0 mb-5 border-b-2 border-navy-800 pb-2.5 text-title font-semibold tracking-[-0.01em] text-navy-800">Not tied to one course</h2>
           <ul class="m-0 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
             {general.map((entry) => (
               <li class="m-0"><ResourceCard entry={entry} subjectTitle={subjectTitle} /></li>
@@ -106,7 +106,7 @@ const searchTitle = resourceListingTitle(subjectTitle, meta.title, courseGroups.
           </ul>
         </section>
       )}
-      <p class="m-0 mt-10 text-[15px] text-ink-mute">
+      <p class="m-0 mt-10 text-small text-ink-mute">
         <a href={routes.resourceTypeAnchor(type)} class="underline decoration-teal-500 underline-offset-2">All subjects and resource types</a>
         {' · '}
         <a href={routes.subject(subject.id)} class="underline decoration-teal-500 underline-offset-2">{subjectTitle} subject page</a>

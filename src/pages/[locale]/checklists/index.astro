@@ -33,12 +33,12 @@ const rows = SYLLABUS_VERSIONS
 ---
 <LocaleLayout locale={locale} translationKey="checklists" title={copy.title} description={copy.description} eyebrow={copy.eyebrow} heading={copy.heading} lead={copy.lead}>
   <div class="mx-auto max-w-[var(--container-site)] px-[var(--spacing-gutter)] py-[clamp(28px,3.5vw,48px)]">
-    <p class="m-0 mb-6 text-[13.5px] text-ink-mute">{copy.englishNote}</p>
+    <p class="m-0 mb-6 text-label text-ink-mute">{copy.englishNote}</p>
     <ul class="m-0 grid list-none gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
       {rows.map((r) => (
         <li class="rounded-sm border border-navy-rule p-4">
-          <a href={r.href} class="text-[15px] font-medium text-navy-900 hover:underline">{r.board} {r.qualification} {r.subject}</a>
-          <p class="m-0 mt-1 text-[13px] text-ink-mute">{r.syllabusCode}</p>
+          <a href={r.href} class="text-small font-medium text-navy-900 hover:underline">{r.board} {r.qualification} {r.subject}</a>
+          <p class="m-0 mt-1 text-label text-ink-mute">{r.syllabusCode}</p>
         </li>
       ))}
     </ul>
