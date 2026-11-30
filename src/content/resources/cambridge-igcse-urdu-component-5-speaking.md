@@ -13,7 +13,7 @@ order: 3
 syllabusTopics:
   - qualification: "igcse"
     topic: "component-5-speaking-0539"
-description: "Presentation, discussion and general conversation -- the optional, separately-endorsed Speaking component, distinct from the site's existing guides to the written Paper 1 (Reading and Writing) and Paper 2 (Listening) components."
+description: "Presentation, discussion and general conversation -- the optional, separately endorsed Speaking component of Cambridge IGCSE Urdu (0539)."
 author: "marlbridge-academic-team"
 reviewer: "farheen-zehra"
 reviewStatus: "reviewed"
@@ -23,7 +23,7 @@ featured: false
 ---
 
 This guide covers **Component 5: Speaking**, the optional component of Cambridge IGCSE Urdu as a Second
-Language (0539). It is distinct from the site's existing guides to
+Language (0539). It is distinct from our guides to
 [Paper 1: Reading and Writing](/resources/igcse-cambridge-urdu-paper-1-reading-writing/) and
 [Paper 2: Listening](/resources/igcse-cambridge-urdu-paper-2-listening/), both compulsory written and
 audio components -- Speaking is assessed separately, conducted and marked in Urdu by the candidate's own

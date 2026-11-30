@@ -22,8 +22,8 @@ publishedDate: 2026-09-09
 featured: false
 ---
 
-This guide covers **Topic 3: Globalisation of trade** in Cambridge O Level Commerce (7100), following the
-site's existing guides to [Commerce and Production](/resources/o-level-cambridge-commerce-commerce-and-production/)
+This guide covers **Topic 3: Globalisation of trade** in Cambridge O Level Commerce (7100), following our
+guides to [Commerce and Production](/resources/o-level-cambridge-commerce-commerce-and-production/)
 and [Commercial Operations](/resources/o-level-cambridge-commerce-commercial-operations/). Where those two
 topics establish what commerce is and how commercial operations function, Topic 3 widens the lens to
 international trade and the global supply chains that carry it.

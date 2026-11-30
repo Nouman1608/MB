@@ -59,7 +59,7 @@ The syllabus (Paper 1, Question 1) says three passages are set from Appendix 1 a
 
 **Key Arabic terms to learn (transliteration):** Ibrahim, afala (set), muqin (certainty), shirk.
 
-**Arabic (copied from the site's existing Paper 1 practice page, recorded there as Tanzil text checked against the syllabus; not re-checked here):**
+**Arabic:**
 
 > وَكَذَٰلِكَ نُرِي إِبْرَاهِيمَ مَلَكُوتَ السَّمَاوَاتِ وَالْأَرْضِ وَلِيَكُونَ مِنَ الْمُوقِنِينَ
 >

@@ -80,8 +80,8 @@ The model predicts 2.47 s, but the measured time is longer. That fits an assumpt
 
 <!-- marlbridge-diagram:math-final-415-vector-position-velocity-acceleration -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/images/learning/mathematics/math-final-415-vector-position-velocity-acceleration.svg" aria-label="Open full-size diagram: math-final-415-vector-position-velocity-acceleration"><img src="/images/learning/mathematics/math-final-415-vector-position-velocity-acceleration.svg" width="1528" height="940" alt="Position vector flows through first and second derivatives to velocity and acceleration, with the source example evaluated at t=5." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
-  <figcaption>Position vector flows through first and second derivatives to velocity and acceleration, with the source example evaluated at t=5.</figcaption>
+  <a href="/images/learning/mathematics/math-final-415-vector-position-velocity-acceleration.svg" aria-label="Open full-size diagram: math-final-415-vector-position-velocity-acceleration"><img src="/images/learning/mathematics/math-final-415-vector-position-velocity-acceleration.svg" width="1528" height="940" alt="Position vector flows through first and second derivatives to velocity and acceleration, with the worked example evaluated at t=5." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <figcaption>Position vector flows through first and second derivatives to velocity and acceleration, with the worked example evaluated at t=5.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-final-415-vector-position-velocity-acceleration -->
 

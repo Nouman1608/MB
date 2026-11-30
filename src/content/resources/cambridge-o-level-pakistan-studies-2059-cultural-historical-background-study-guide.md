@@ -33,7 +33,7 @@ author: "marlbridge-academic-team"
 reviewer: "azam-siddique"
 reviewStatus: "reviewed"
 reviewedDate: 2026-11-26
-reviewNote: "Reviewed and approved by Sir Azam Siddique, owner-reported 26 November 2026; no corrections supplied."
+reviewNote: "Reviewed and approved by Sir Azam Siddique, owner-reported 26 November 2026; no corrections supplied. 2026-11-30 (D-553, owner request): KQ3 course, reasons for failure and immediate consequences of 1857, and KQ4 Two-Nation Theory and Hindi-Urdu Controversy, and KQ5 why Urdu was chosen, its advantages and the promotion of regional languages, added after that review to replace drafting notes; not yet teacher-reviewed."
 publishedDate: 2026-11-25
 featured: false
 ---
@@ -122,7 +122,25 @@ The specified content is the immediate and underlying causes of the War and the 
 
 ### Focus points: why was independence not achieved, and what were the immediate consequences?
 
-The syllabus lists the course of the War, with particular reference to the roles of the Muslim rulers and populations of what is now Pakistan, the reasons for failure, the short-term impact of the War on Muslims, and British reaction during and immediately after the War, including the major constitutional, educational and administrative reforms that followed. This guide gives only one of these points, because it is the only one the existing pages state: after 1857 the British blamed the Muslims for the War. Use the syllabus and your class notes for the rest.
+The syllabus lists the course of the War, with particular reference to the roles of the Muslim rulers and populations of what is now Pakistan, the reasons for failure, the short-term impact of the War on Muslims, and British reaction during and immediately after the War, including the major constitutional, educational and administrative reforms that followed.
+
+**Course of the War.** The Meerut sepoys reached Delhi in May 1857 and proclaimed the elderly Mughal emperor, Bahadur Shah Zafar, as their leader. The fighting spread across northern and central India, to Lucknow, Kanpur, Jhansi and the countryside of Awadh. The British recaptured Delhi in September 1857 and Lucknow in March 1858, and the last major resistance was crushed during 1858. In the areas now in Pakistan there was little fighting: the Punjab, Sindh and the frontier stayed largely quiet, suspect regiments in the Punjab were disarmed, and troops raised in the Punjab, including Sikhs, Punjabi Muslims and Pathans, helped the British retake Delhi.
+
+**Why independence was not achieved.**
+- Lack of unity: the War was largely confined to northern and central India. Bengal, the south, the Punjab and Sindh mostly stayed out, and many rulers, such as the Nizam of Hyderabad and the Sikh princes, supported the British.
+- No single leader or common aim: Bahadur Shah Zafar was old and had little real power, and leaders such as Nana Sahib, the Rani of Jhansi and Tantia Tope fought in separate areas without a shared plan.
+- British strengths: disciplined troops, better weapons and supplies, the telegraph to pass on orders, control of the sea, and the money and reinforcements to fight a long war.
+- Loyal Indian troops: Sikh, Gurkha and Punjabi regiments fought for the British.
+
+**Immediate consequences.**
+- **End of Company rule.** The Government of India Act 1858 transferred the government of India from the East India Company to the British Crown. A Secretary of State for India in London took charge, and the Governor-General also became the Viceroy.
+- **End of the Mughal Empire.** Bahadur Shah Zafar was tried and exiled to Rangoon in Burma, where he died in 1862.
+- **Queen Victoria's Proclamation (1858).** No more annexations, which ended the Doctrine of Lapse; no interference in religion or custom; and government posts open to Indians whatever their race or religion.
+- **Army reform.** The proportion of British to Indian soldiers was increased, the artillery was kept in British hands, and more soldiers were recruited from groups that had stayed loyal, such as Sikhs, Gurkhas and Punjabi Muslims.
+- **Impact on Muslims.** The British blamed the Muslims most of all, because the War had been fought in the name of the Mughal emperor. Muslims lost land, posts and influence, and many in Delhi were killed or driven out of the city. This left Muslims behind Hindus in education and government employment, the position Sir Syed Ahmad Khan set out to change (Key Question 4).
+- **Constitutional reform.** The Indian Councils Act of 1861 added a small number of Indian members to the Viceroy's legislative council.
+
+**Judgement plan: "Lack of unity among the Indians was the most important reason why the War of Independence failed. How far do you agree?"** For: the War was confined to the north and centre, and many rulers and regions stayed loyal to the British. Against: no single leader or plan, British discipline, weapons and resources, and the loyal Sikh, Gurkha and Punjabi troops. Judgement: disunity let the British defeat each centre of resistance in turn, but that was only possible because they had the troops and resources to do it.
 
 **Judgement plan: "The introduction of the greased cartridges was the most important cause of the War of Independence of 1857-58. How far do you agree?"** Explain the cartridges and Meerut, then the political, economic, social and religious, and military grievances. Without an explained counter-argument the answer cannot go above Level 3. Judgement: the cartridges were the immediate trigger, but the long-term grievances explain why a mutiny at Meerut turned into a widespread war.
 
@@ -140,7 +158,15 @@ The syllabus lists the reasons for the foundation of Aligarh College. Sir Syed f
 
 ### Focus points: the Two-Nation Theory and the Hindi-Urdu Controversy
 
-The syllabus requires the meaning and origin of the "Two-Nation" Theory and of the Hindi-Urdu Controversy, and asks how important the Theory was. This guide does not explain either of them; use your class notes and the syllabus for those.
+The syllabus requires the meaning and origin of the "Two-Nation" Theory and of the Hindi-Urdu Controversy, and asks how important the Theory was.
+
+**The Hindi-Urdu Controversy.** Urdu, written in the Persian script, was the language of the courts and administration in much of northern India, used by educated Muslims and many Hindus. In 1867 a group of Hindus in Benares began a campaign to replace Urdu with Hindi, written in the Devanagari script, as the official language. Muslims saw Urdu as part of their culture and of their Mughal and Islamic heritage, so they saw the campaign as an attack on them. In 1900 the Lieutenant-Governor of the North-Western Provinces, Sir Antony MacDonnell, allowed Hindi in the Devanagari script to be used officially alongside Urdu, and Muslims led by Nawab Mohsin-ul-Mulk formed the Urdu Defence Association to protect the language.
+
+**The Two-Nation Theory.** This is the idea that the Muslims and the Hindus of the subcontinent were two separate nations, with different religions, cultures, histories, customs and languages, so the Muslims needed their own political rights. Sir Syed is usually seen as its first clear spokesman. The Hindi-Urdu Controversy convinced him that the two communities would not progress together, and in 1867 he told Mr Shakespeare, the Commissioner of Benares, that he now believed Hindus and Muslims could not become one nation. He also argued that in elections decided by a majority the Hindus would always outvote the Muslims, which is why he advised Muslims not to join the Indian National Congress, founded in 1885.
+
+**How important was the Theory?** It gave Muslims a reason to organise separately, and it became the ideological basis of the Pakistan Movement: the demand for separate electorates, Allama Iqbal's Allahabad Address (1930) and the Lahore Resolution (1940) all built on the belief that the Muslims were a separate nation. In an evaluation, note that Sir Syed had earlier described Hindus and Muslims as the two eyes of one bride, so his views changed over time, and that he wanted Muslims protected within British India rather than a separate state.
+
+**Judgement plan: "The Hindi-Urdu Controversy was the most important reason why Sir Syed Ahmad Khan believed Muslims needed separate political rights. How far do you agree?"** For: the Benares campaign of 1867 and his words to Mr Shakespeare. Against: the effect of 1857 on the Muslims, his fear that majority-rule elections would leave them outvoted, and the growth of Congress. Judgement: the controversy showed him that Hindus and Muslims had different interests, but the Muslims' weak position after 1857 and his concern about elections explain why he turned that belief into a political argument.
 
 ## Key Question 5: Urdu and regional languages
 
@@ -148,7 +174,20 @@ The syllabus requires the meaning and origin of the "Two-Nation" Theory and of t
 
 The specified content is the importance of Urdu and the reasons for its choice as the national language of Pakistan, the advantages and disadvantages of Urdu as the national language, and the promotion of the provincial languages (Balochi, Punjabi, Pushto, Sindhi).
 
+**Why Urdu was chosen.** Urdu had become a symbol of Muslim identity during the Pakistan Movement, especially after the Hindi-Urdu Controversy (Key Question 4). It is written in the Persian-Arabic script and takes much of its vocabulary from Arabic and Persian, which linked it to Islam and to the Mughal past. It had a rich literature, including the poetry of Ghalib and Allama Iqbal and the writings of Sir Syed Ahmad Khan. It was not the language of any one province, so choosing it did not favour one region over another, and it was already understood across much of West Pakistan as a link language. In Dhaka in March 1948 Quaid-e-Azam declared that Urdu, and no other language, would be the state language of Pakistan.
+
+**Advantages of Urdu as the national language.** A shared language could unite people from different provinces and help to build one national identity. It gave government, education and the media a common language that most educated people could understand, and it carried the cultural and religious heritage of the Pakistan Movement.
+
 **Disadvantages of Urdu as the national language.** Urdu was the first language of only a small proportion of Pakistan's population; most people spoke Bengali, Punjabi, Sindhi, Pushto, Balochi or other languages. In East Pakistan, where Bengali was the majority language, the decision caused resentment and the language movement, and protesters were killed in Dhaka in February 1952. Speakers of regional languages felt their own cultures were being treated as less important. In Sindh, tension between Urdu speakers and Sindhi speakers led to language riots in 1972. English remained the language of much of government, the law and higher education, so Urdu did not fully replace it.
+
+**Promotion of regional languages since 1947.**
+- **Sindhi.** Sindhi has a long written tradition, including the poetry of Shah Abdul Latif Bhitai. The Sindhi Adabi Board publishes Sindhi literature and research, Sindhi is taught in schools in Sindh, and the Sindh Language Bill of 1972 made it an official language of the province alongside Urdu.
+- **Pushto.** The Pushto Academy was set up at the University of Peshawar in 1955 to research and publish Pushto literature, such as the poetry of Rahman Baba and Khushal Khan Khattak.
+- **Balochi.** The Balochi Academy in Quetta, founded in 1961, publishes Balochi literature and works on the language.
+- **Punjabi.** Punjabi has the most speakers of any language in Pakistan and a rich tradition of Sufi poetry, such as that of Waris Shah and Bulleh Shah. It is taught at university level and used in literature, film and broadcasting, but it has received less official support than the other provincial languages, partly because many Punjabis use Urdu in education and public life.
+- **All languages.** Radio Pakistan and PTV broadcast programmes in the regional languages, newspapers and magazines are published in them, and the Pakistan Academy of Letters, founded in 1976, promotes literature in all of Pakistan's languages. The 1973 Constitution keeps Urdu as the national language but allows a provincial assembly to promote a provincial language alongside it.
+
+**Judgement plan: "Urdu has done more than the regional languages to unite Pakistan since 1947. How far do you agree?"** For: Urdu as a link language and a symbol of national identity across the provinces. Against: the language movement in East Pakistan and the 1972 riots in Sindh, where the imposition of one language divided people, and the way promoting the regional languages has helped each province feel its culture is respected. Judgement: Urdu has given Pakistan a common language, but national unity has been strongest when Urdu sits alongside respected regional languages rather than replacing them.
 
 **Link to Section 3.** The 1956 Constitution made Urdu and Bengali national languages, and the language movement is one of the long-term causes of the creation of Bangladesh (see the [Nationhood, 1947-99 study guide](/resources/o-level-pakistan-studies-nationhood-1947-99/)).
 
