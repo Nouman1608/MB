@@ -58,6 +58,11 @@ Condensed notes on section **3.1.2 Forms of business and stakeholders** of AQA A
 | Profits go to | Owner | Shareholders | Shareholders | Members, often by use or work | Mostly reinvested |
 | Liability | Unlimited | Limited | Limited | Usually limited if registered | Usually limited if incorporated |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-business-7137-forms-of-business-and-stakeholders--03-liability-and-profits.webp" width="900" height="652" alt="Table comparing five forms of business. Sole trader: unlimited liability, all profit to the owner. Ltd and plc: limited liability, dividends to shareholders. Co-operative: usually limited, profits shared among members. Social enterprise: usually limited if incorporated, profits mainly reinvested in the social aim." loading="lazy">
+  <figcaption>Liability and profit distribution for the five forms of business.</figcaption>
+</figure>
+
 ## Co-operatives in one line each
 
 - **Worker:** staff own it, share decisions and surplus; motivation high, decisions slower.
@@ -83,6 +88,11 @@ Dividend yield (%)    = dividend per share (pence) x 100 / share price (pence)
 
 Interpretation: if the price falls and the dividend is unchanged, the yield rises. A very high yield can mean investors doubt the dividend will last.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-business-7137-forms-of-business-and-stakeholders--01-yield-and-market-cap.webp" width="900" height="592" alt="Ardmore Retail plc has 25 million shares and an 8p dividend. At 320p the dividend yield is 2.5 percent and market capitalisation is 80 million pounds. After the price falls to 250p the yield is 3.2 percent and market capitalisation 62.5 million pounds, a loss of 17.5 million pounds." loading="lazy">
+  <figcaption>A falling share price raises the yield but lowers market capitalisation.</figcaption>
+</figure>
+
 ## Stakeholder analysis method
 
 1. Identify the decision.
@@ -92,6 +102,11 @@ Interpretation: if the price falls and the dividend is unchanged, the yield rise
 5. Suggest how the business might reduce harm, or which group it is likely to prioritise and why.
 
 **Ethical responsibilities:** fair treatment of staff; honesty with customers; paying suppliers and creditors on time; limiting harm to the community; paying taxes properly.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-business-7137-forms-of-business-and-stakeholders--02-stakeholder-impact.webp" width="900" height="662" alt="Penwith Packaging automates its warehouse. Internal stakeholders: shareholders may gain higher profit and dividends; some employees lose jobs while others are retrained. External: customers get faster deliveries, the machine supplier gains an order, the bank gains interest but takes risk, the community loses local jobs, the government may gain tax or spend more on support." loading="lazy">
+  <figcaption>One decision traced through internal and external stakeholders.</figcaption>
+</figure>
 
 ## Exam traps
 
