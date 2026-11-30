@@ -72,6 +72,11 @@ The specification accepts both forms of notation: m/s and m s⁻¹ mean the same
 
 **Moment (A Level only).** The moment of a force about a point is the force multiplied by the perpendicular distance from the point to its line of action. Newtons times metres gives N m. Write the unit as N m, with a space or a dot between the symbols, so that it cannot be misread as mN (millinewtons).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-mathematics-h240-quantities-and-units-in-mechanics--01-base-and-derived-units.webp" width="900" height="722" alt="Three independent base quantities: length in metres, time in seconds and mass in kilograms. A table shows velocity as m s to the minus 1, acceleration as m s to the minus 2, force and weight in newtons as kg m s to the minus 2, and moment in N m as kg m squared s to the minus 2." loading="lazy">
+  <figcaption>Every derived unit is a product of powers of m, s and kg.</figcaption>
+</figure>
+
 ## Adding the appropriate unit to a given quantity
 
 The specification says learners should be able to add the appropriate unit to a given quantity. In practice this means two things.
@@ -104,6 +109,11 @@ F = ma    = 1200 × 1.25 = 1500 N
 
 The acceleration is 1.25 m s⁻² and the resultant force is 1500 N. Substituting 18 and 54 directly would give a = 4.5, which is in km h⁻¹ per second, a mixed unit that cannot go into F = ma.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-mathematics-h240-quantities-and-units-in-mechanics--02-convert-first.webp" width="900" height="682" alt="Worked example: a 1.2 tonne car speeds up from 18 to 54 kilometres per hour in 8 seconds. Convert first: 1.2 tonnes is 1200 kilograms, and 18 and 54 kilometres per hour divided by 3.6 are 5 and 15 metres per second. Then acceleration is 1.25 metres per second squared and force is 1500 newtons." loading="lazy">
+  <figcaption>Convert every input to S.I. units before substituting.</figcaption>
+</figure>
+
 ### Worked example 2: weight from a mass in grams
 
 Find the weight of a 450 g bag of flour, using g = 9.8 m s⁻².
@@ -131,6 +141,11 @@ d = v ÷ (2a)  : (m s⁻¹) ÷ (m s⁻²)  = s                      not a length
 ```
 
 The second must be wrong. The first passes the check. The check does not prove it right, because numbers such as 2 or ½ have no unit and a wrong numerical factor would still pass.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-mathematics-h240-quantities-and-units-in-mechanics--03-unit-check.webp" width="900" height="612" alt="Two candidate formulae for stopping distance. d equals v squared over 2a has units of metres and is consistent. d equals v over 2a has units of seconds, which is not a length, so it must be wrong. A unit check cannot detect a missing numerical factor." loading="lazy">
+  <figcaption>A formula whose units do not match must be wrong.</figcaption>
+</figure>
 
 ### Worked example 5: a model with a constant
 

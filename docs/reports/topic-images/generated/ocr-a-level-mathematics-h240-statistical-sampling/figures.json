@@ -1,0 +1,38 @@
+[
+ {
+  "file": "ocr-a-level-mathematics-h240-statistical-sampling--01-population-frame-sample.webp",
+  "width": 900,
+  "height": 707,
+  "after": "## The vocabulary, used precisely",
+  "alt": "A large oval labelled population, all adults who used the town buses last month, containing a dashed rectangle labelled sampling frame, the registered travel-card holders. Some people sit outside the frame and cannot be sampled. Highlighted dots inside the frame are the 200 bus users interviewed, the sample.",
+  "caption": "The sample comes from the frame, which may not cover the whole population.",
+  "bytes": 119236
+ },
+ {
+  "file": "ocr-a-level-mathematics-h240-statistical-sampling--02-variability-vs-bias.webp",
+  "width": 900,
+  "height": 752,
+  "after": "### Bias is not the same as variability",
+  "alt": "Three number lines of estimated mean spend with a dashed true mean. Random samples of 50 scatter widely around it; random samples of 500 cluster close to it; a biased lunchtime-only sample of 500 is tightly grouped but consistently too high. A larger sample reduces variability but does not remove bias.",
+  "caption": "A larger sample reduces variability, not bias.",
+  "bytes": 101548
+ },
+ {
+  "file": "ocr-a-level-mathematics-h240-statistical-sampling--03-simple-random-sample.webp",
+  "width": 900,
+  "height": 602,
+  "after": "### Simple random sampling",
+  "alt": "Four steps for a simple random sample: number the sampling frame, generate random numbers, reject out-of-range numbers and repeats, and continue until the sample size is reached. An example draw from a gym of 1200 members keeps 0457, rejects 1893 as out of range, keeps 0731, rejects the repeat 0457, and keeps 1102.",
+  "caption": "Number the frame, draw random numbers, reject out-of-range values and repeats.",
+  "bytes": 105290
+ },
+ {
+  "file": "ocr-a-level-mathematics-h240-statistical-sampling--04-methods-to-critique.webp",
+  "width": 900,
+  "height": 680,
+  "after": "## Methods to critique (not carry out)",
+  "alt": "Four panels of dots representing a population. Systematic sampling picks every fifth member, and a pattern in the list can line up with the step. Stratified sampling takes a random sample from each group. Cluster sampling picks whole clusters at random, which may not be typical. Quota sampling lets the interviewer fill set numbers, which is not random.",
+  "caption": "Systematic, stratified, cluster and quota sampling: know the critique point for each.",
+  "bytes": 113556
+ }
+]

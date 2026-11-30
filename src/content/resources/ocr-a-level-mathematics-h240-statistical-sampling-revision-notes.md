@@ -56,12 +56,22 @@ These notes condense specification section **2.01 Statistical sampling** (2.01a 
 | Impossible if testing destroys items | Leaves stock to sell |
 | Hard for large or unlisted populations | Practical |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-mathematics-h240-statistical-sampling--01-population-frame-sample.webp" width="900" height="707" alt="A large oval labelled population, all adults who used the town buses last month, containing a dashed rectangle labelled sampling frame, the registered travel-card holders. Some people sit outside the frame and cannot be sampled. Highlighted dots inside the frame are the 200 bus users interviewed, the sample." loading="lazy">
+  <figcaption>The sample comes from the frame, which may not cover the whole population.</figcaption>
+</figure>
+
 ## Bias versus variability
 
 - **Variability:** estimates scatter by chance; **larger samples reduce it**.
 - **Bias:** estimates consistently off in one direction; **only a better method removes it**.
 
 Model sentence: "A larger sample would make the estimate more reliable, but would not remove the bias caused by sampling only weekday shoppers."
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-mathematics-h240-statistical-sampling--02-variability-vs-bias.webp" width="900" height="752" alt="Three number lines of estimated mean spend with a dashed true mean. Random samples of 50 scatter widely around it; random samples of 500 cluster close to it; a biased lunchtime-only sample of 500 is tightly grouped but consistently too high. A larger sample reduces variability but does not remove bias." loading="lazy">
+  <figcaption>A larger sample reduces variability, not bias.</figcaption>
+</figure>
 
 ## Informal inference in steps
 
@@ -82,6 +92,11 @@ Model sentence: "A larger sample would make the estimate more reliable, but woul
 
 Property: every possible sample of size n is equally likely, so every member is equally likely to be chosen.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-mathematics-h240-statistical-sampling--03-simple-random-sample.webp" width="900" height="602" alt="Four steps for a simple random sample: number the sampling frame, generate random numbers, reject out-of-range numbers and repeats, and continue until the sample size is reached. An example draw from a gym of 1200 members keeps 0457, rejects 1893 as out of range, keeps 0731, rejects the repeat 0457, and keeps 1102." loading="lazy">
+  <figcaption>Number the frame, draw random numbers, reject out-of-range values and repeats.</figcaption>
+</figure>
+
 ## Opportunity sampling
 
 Take whoever is available and willing. Quick, cheap, no frame; **not random**, likely biased towards people present at that time and place.
@@ -94,6 +109,11 @@ Take whoever is available and willing. Quick, cheap, no frame; **not random**, l
 | Stratified (random from each group, in proportion) | Every group represented | Needs group information for the whole frame |
 | Cluster (whole groups chosen at random) | Cheap for spread-out populations | Clusters may be unrepresentative |
 | Quota (interviewer fills group numbers) | Quick, no frame | Interviewer's choice not random |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-mathematics-h240-statistical-sampling--04-methods-to-critique.webp" width="900" height="680" alt="Four panels of dots representing a population. Systematic sampling picks every fifth member, and a pattern in the list can line up with the step. Stratified sampling takes a random sample from each group. Cluster sampling picks whole clusters at random, which may not be typical. Quota sampling lets the interviewer fill set numbers, which is not random." loading="lazy">
+  <figcaption>Systematic, stratified, cluster and quota sampling: know the critique point for each.</figcaption>
+</figure>
 
 ## Critique checklist
 
