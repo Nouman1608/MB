@@ -41,6 +41,11 @@ Condensed recall for syllabus section 1.1 of IB DP Mathematics: Applications and
 | Power | (a × 10ᵐ)ⁿ = aⁿ × 10ᵐⁿ | (4 × 10⁻²)³ = 64 × 10⁻⁶ = 6.4 × 10⁻⁵ |
 | Square root | Make the power of 10 even first | √(9 × 10⁷) = √(90 × 10⁶) = 9.49 × 10³ (3 s.f.) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-applications-and-interpretation-1-1--02-add-versus-multiply.webp" width="900" height="652" alt="Two panels. Adding: 4.82 times 10 to the 8 plus 9.6 times 10 to the 7 is rewritten with matching powers as 4.82 plus 0.96, giving 5.78 times 10 to the 8. Multiplying: 6 times 10 to the 4 times 7 times 10 to the minus 9 gives 42 times 10 to the minus 5, tidied to 4.2 times 10 to the minus 4." loading="lazy">
+  <figcaption>Match the powers to add; split a and the power of ten to multiply.</figcaption>
+</figure>
+
 ## Method in steps
 
 ### Ordinary number to a × 10ᵏ
@@ -63,6 +68,11 @@ a too small (e.g. 0.36): multiply a by 10, subtract 1 from k -> 3.6 × 10^8
 
 Move the point k places: right if k > 0, left if k < 0, filling with zeros. 3.07 × 10⁻³ = 0.003 07; 3.07 × 10⁵ = 307 000.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-applications-and-interpretation-1-1--01-moving-the-point.webp" width="900" height="822" alt="Digit boxes show 3 840 000 with the decimal point moving six places left to give 3.84 times 10 to the 6, and 0.000 405 with the point moving four places right to give 4.05 times 10 to the minus 4. A third row tidies 47.3 times 10 to the 5 into 4.73 times 10 to the 6 by dividing a by 10 and adding 1 to k." loading="lazy">
+  <figcaption>Count how far the decimal point moves: left for large numbers, right for small ones.</figcaption>
+</figure>
+
 ## Small worked reminders
 
 ```
@@ -77,6 +87,11 @@ Order: 9.9 × 10^-4, 1.1 × 10^-3, 4.2 × 10^-3
 6 × 10^9 ÷ (1.5 × 10^6) = 4 × 10^3 = 4000 times
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-applications-and-interpretation-1-1--03-worked-examples.webp" width="900" height="772" alt="Three flow rows for the lesson worked examples: light from the Sun taking 500 seconds, or 8 minutes 20 seconds; debt per person of 4.23 times 10 to the 4 dollars and 4.65 times larger than a second country; and 1600 cells fitting along 1.2 centimetres after converting units." loading="lazy">
+  <figcaption>Each example moves from the data through a division to a stated answer.</figcaption>
+</figure>
+
 ## Using your GDC
 
 - Use the exponent key (EE or ×10ˣ) so each number is entered as a single value.
@@ -84,6 +99,11 @@ Order: 9.9 × 10^-4, 1.1 × 10^-3, 4.2 × 10^-3
 - Scientific display mode shows results as a value and an exponent, but you must still write the answer with "× 10".
 - Store unrounded answers for later parts.
 - Estimate the power of 10 mentally to catch keying errors.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-mathematics-applications-and-interpretation-1-1--04-gdc-brackets.webp" width="900" height="622" alt="Comparison of keying 6 times 10 to the 5 divided by 3 times 10 squared without brackets, which the calculator reads as 2 times 10 to the 7, with bracketing each number or using the exponent key, which gives the intended 2 times 10 cubed." loading="lazy">
+  <figcaption>Without brackets, a typed division is evaluated in the wrong order.</figcaption>
+</figure>
 
 ## Must-know distinctions
 
