@@ -2,7 +2,10 @@
 import { primaryNav, isCurrentSection } from '../../data/navigation';
 const here = Astro.url.pathname;
 ---
-<div id="mobile-menu" hidden class="border-b border-navy-rule bg-navy-800 lg:hidden">
+{/* Scrolls inside the sticky header on short screens (small phones,
+    landscape): 8 rows plus the portal button is taller than the viewport
+    there, so the bottom button was unreachable. 4rem = the h-16 header bar. */}
+<div id="mobile-menu" hidden class="max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain border-b border-navy-rule bg-navy-800 lg:hidden">
   <nav aria-label="Mobile" class="flex flex-col px-[var(--spacing-gutter)] pb-8 pt-2">
     {primaryNav.map((item, i) => (
       <a href={item.href} aria-current={isCurrentSection(item.href, here) ? 'true' : undefined} class={`border-b border-navy-rule py-3.5 font-display text-title text-ivory ${i === 0 ? 'text-white' : ''} font-semibold leading-[1.333]`}>{item.label}{i === 0 && <span aria-hidden="true" class="ms-2 align-middle font-sans text-label text-on-navy-mute">free, by course</span>}</a>
@@ -17,7 +20,13 @@ const here = Astro.url.pathname;
           so with the menu open there were two trial buttons on screen. The
           header keeps the one. */}
       {/* D-342 -- portal login, matching the header. */}
-      <a href="https://portal.marlbridge.com/login" class="rounded-sm border border-navy-rule py-4 text-center text-small font-semibold text-ivory">Portal Login</a>
+      {/* The subline says who the portal is for; a first-time visitor otherwise
+          cannot tell whose "portal" this is. Border is lighter than navy-rule
+          (about 1.5:1 on the navy) so the button reads as a button. */}
+      <a href="https://portal.marlbridge.com/login" class="rounded-sm border border-on-navy-mute/60 px-4 py-3 text-center text-ivory">
+        <span class="block text-small font-semibold">Portal Login</span>
+        <span class="mt-0.5 block text-label text-on-navy-mute">For students, teachers and school admins</span>
+      </a>
     </div>
   </nav>
 </div>
