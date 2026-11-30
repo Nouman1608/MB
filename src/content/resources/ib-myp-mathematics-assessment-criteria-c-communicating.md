@@ -86,6 +86,16 @@ A farmer has 40 m of fencing to make a rectangular pen against a long wall. The 
 
 Each step carries the same information in a new form, and the last step returns to the context. Saying *why* x = 10 (the symmetry of the table and graph) is what shows you understand the link, not just that you can draw each form.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-c-communicating--01-pen-words-to-expression.webp" width="900" height="632" alt="A rectangular pen against a long wall with 40 metres of fencing on the other three sides. The two sides at right angles to the wall are x metres and the side parallel to the wall is 40 minus 2x metres, so the area is A equals x times 40 minus 2x, which is 40x minus 2x squared." loading="lazy">
+  <figcaption>Words to diagram to expression: A = x(40 − 2x) = 40x − 2x².</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-c-communicating--02-pen-table-to-graph.webp" width="900" height="662" alt="Table of x from 0 to 20 in steps of 5 with areas 0, 150, 200, 150 and 0 square metres, and the graph of A against x, a parabola symmetrical about x equals 10 with maximum area 200 square metres." loading="lazy">
+  <figcaption>The graph is symmetrical about x = 10: the pen is 10 m by 20 m with area 200 m².</figcaption>
+</figure>
+
 ## Strand iv: lines of reasoning (worked example 2)
 
 Reasoning is **complete** when no needed step is missing, **coherent** when each step follows from the previous one, and **concise** when nothing unnecessary is included. Geometric reasoning tests this well, because each step needs a reason.
@@ -106,6 +116,11 @@ Check: 3(35) + 10 = 115° and 2(35) − 5 = 65°, and 115° + 65° = 180°.
 
 The weak version reaches the right value, but the reader cannot see why the angles add to 180°. One line naming the fact turns it into reasoning. Connecting words such as *so*, *because*, *therefore* and *which means* show how each step follows.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-c-communicating--03-co-interior-reasoning.webp" width="900" height="612" alt="Two parallel lines cut by a transversal. The co-interior angles are 3y plus 10 and 2y minus 5 degrees and add up to 180 degrees, so y is 35 and the angles are 115 and 65 degrees." loading="lazy">
+  <figcaption>Naming the fact that co-interior angles add to 180° turns an answer into reasoning.</figcaption>
+</figure>
+
 ## Strand v: logical structure
 
 A logically structured piece of work lets a reader find anything quickly. For a written task, use this order:
@@ -117,6 +132,11 @@ A logically structured piece of work lets a reader find anything quickly. For a 
 5. **Conclusion**: a sentence that answers the aim, with units and a sensible degree of accuracy.
 
 Headings, numbered steps and labelled diagrams referred to in the text ("see Table 1") all help. Long blocks of calculation with no words between them do not.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-c-communicating--04-logical-structure.webp" width="900" height="672" alt="Five numbered steps in order: aim, information and assumptions, method, results and conclusion, each with a short description of what to write." loading="lazy">
+  <figcaption>Aim, information and assumptions, method, results, conclusion.</figcaption>
+</figure>
 
 ## Before and after: an annotated rewrite
 

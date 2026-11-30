@@ -68,6 +68,16 @@ Worked reminder: 5, 15, 45, 135. Ratio 3 each time, first term 5, so the rule is
 
 Worked reminder: 1/3, 2/5, 3/7, 4/9. Numerators n, denominators 2n + 1, so the rule is **n/(2n + 1)**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-b-investigating-patterns--01-squares-on-a-grid.webp" width="900" height="682" alt="A 3 by 3 grid with the whole grid and one 2 by 2 square outlined, counting nine 1 by 1, four 2 by 2 and one 3 by 3 square for a total of 14. A table of differences for n from 1 to 5 gives S as 1, 5, 14, 30, 55 with constant third differences of 2, so S equals n times n plus 1 times 2n plus 1, over 6." loading="lazy">
+  <figcaption>Counting by size and taking differences: constant third differences mean a cubic rule.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-b-investigating-patterns--02-folding-paper.webp" width="900" height="662" alt="Bar chart of paper layers after 0 to 4 folds: 1, 2, 4, 8 and 16, with each bar twice the one before. The ratio is always 2, so L equals 2 to the power n." loading="lazy">
+  <figcaption>Layers double with every fold, so L = 2ⁿ.</figcaption>
+</figure>
+
 ## The investigation routine
 
 1. Simplify: start with the smallest cases.
@@ -79,6 +89,11 @@ Worked reminder: 1/3, 2/5, 3/7, 4/9. Numerators n, denominators 2n + 1, so the r
 7. Justify from the structure, or prove with algebra.
 8. State the domain and any limits.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-b-investigating-patterns--04-verify-justify-prove.webp" width="900" height="612" alt="Three steps of increasing strength. Verify tests the rule on a new case. Justify explains why the structure produces the rule. Prove gives an argument that works for every n." loading="lazy">
+  <figcaption>Verify, justify and prove give increasingly strong evidence for a rule.</figcaption>
+</figure>
+
 ## Proof patterns worth knowing
 
 - **Even and odd**: write an even number as 2k and an odd number as 2k + 1.
@@ -88,6 +103,11 @@ Worked reminder: 1/3, 2/5, 3/7, 4/9. Numerators n, denominators 2n + 1, so the r
 - **Difference of terms**: subtract the nth term from the (n + 1)th to show what is added each time.
 
 Worked reminder: prove that the sum of two consecutive odd numbers is a multiple of 4. (2k + 1) + (2k + 3) = 4k + 4 = 4(k + 1), and k + 1 is a whole number.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-b-investigating-patterns--03-telescoping-proof.webp" width="900" height="662" alt="The sum of 1 over k times k plus 1 written as differences, 1 minus a half, plus a half minus a third and so on. Neighbouring terms cancel, leaving 1 minus 1 over n plus 1, which equals n over n plus 1." loading="lazy">
+  <figcaption>Each middle term cancels, so S(n) = n/(n + 1) for every n.</figcaption>
+</figure>
 
 ## Exam traps
 

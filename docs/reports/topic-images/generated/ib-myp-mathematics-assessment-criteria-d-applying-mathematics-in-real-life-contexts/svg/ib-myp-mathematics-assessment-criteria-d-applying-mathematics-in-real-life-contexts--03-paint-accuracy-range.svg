@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Justifying the accuracy: paint for a room</text>
+
+<rect x="40" y="110" width="230" height="100" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="56" y="142" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Smallest lengths</text>
+<text x="56" y="168" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">4.15, 3.55, 2.45 m</text>
+<text x="56" y="194" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">68.3 m²: 2.28 tins</text>
+<line x1="155" y1="212" x2="284.79999999999984" y2="326" stroke="#4a5568" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="335" y="110" width="230" height="100" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="351" y="142" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">As measured</text>
+<text x="351" y="168" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">4.2, 3.6, 2.5 m</text>
+<text x="351" y="194" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">70.8 m²: 2.36 tins</text>
+<line x1="450" y1="212" x2="337.5999999999999" y2="326" stroke="#4a5568" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="630" y="110" width="230" height="100" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="646" y="142" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Largest lengths</text>
+<text x="646" y="168" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">4.25, 3.65, 2.55 m</text>
+<text x="646" y="194" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">73.4 m²: 2.45 tins</text>
+<line x1="745" y1="212" x2="397.0000000000001" y2="326" stroke="#4a5568" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="284.79999999999984" y="326" width="112.20000000000027" height="28" rx="0" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<line x1="80" y1="340" x2="800" y2="340" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="100" y1="328" x2="100" y2="352" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="100" y="376" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">2 tins</text>
+<line x1="760" y1="328" x2="760" y2="352" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="760" y="376" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">3 tins</text>
+<circle cx="284.79999999999984" cy="340" r="7" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="337.5999999999999" cy="340" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="397.0000000000001" cy="340" r="7" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="411.0000000000001" y1="402" x2="752" y2="402" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="578.5" y="390" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">round up</text>
+<text x="100" y="406" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">Two tins would leave part of the wall unpainted.</text>
+<text x="423.0000000000001" y="438" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Both extremes round up to 3 tins.</text>
+<rect x="60" y="500" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Each length could be up to 0.05 m out (measured to the nearest 0.1 m).</text><text x="80" y="566" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The answer stays at 3 tins across the whole range, so the accuracy is justified.</text><text x="80" y="596" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Rounding up is required: tins and buses round up, full days round down.</text>
+</svg>
