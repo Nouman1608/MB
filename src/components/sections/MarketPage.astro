@@ -141,14 +141,14 @@ const summary = `Marlbridge teaches ${m.name}-based students live online, one-to
   <Section surface="white">
     <Container>
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">What we teach for students in {m.name === 'United Arab Emirates' ? 'the UAE' : m.name}</h2>
-      <p class="m-0 mb-6 max-w-[70ch] text-[15.5px] leading-[1.65] text-ink-mute">
+      <p class="m-0 mb-6 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
         {hasSearchEvidence
           ? `These are the boards most relevant to ${m.name === 'United Arab Emirates' ? 'UAE' : m.name} families, with the number of subjects Marlbridge currently teaches for each.`
           : 'These are the boards Marlbridge teaches, with the number of subjects it currently teaches for each.'}
         The counts come from the same data that builds every board page, so they only include subjects with classes; subjects with free resources only are not counted.
       </p>
       <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
-        <table class="w-full min-w-[520px] border-collapse text-[15px]">
+        <table class="w-full min-w-[520px] border-collapse text-small">
           <caption class="sr-only">Boards and qualifications taught for students in {m.name}</caption>
           <thead>
             <tr class="border-b border-rule text-left">
@@ -171,13 +171,13 @@ const summary = `Marlbridge teaches ${m.name}-based students live online, one-to
 
       {hasSearchEvidence && (
         <>
-          <h3 class="m-0 mt-10 mb-3 text-[20px] font-semibold text-navy-800">Syllabus pages searchers in {m.name === 'United Arab Emirates' ? 'the UAE' : m.name} look for most</h3>
-          <p class="m-0 mb-4 max-w-[70ch] text-[14.5px] leading-[1.65] text-ink-mute">
+          <h3 class="m-0 mt-10 mb-3 text-large font-semibold text-navy-800">Syllabus pages searchers in {m.name === 'United Arab Emirates' ? 'the UAE' : m.name} look for most</h3>
+          <p class="m-0 mb-4 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
             {m.searchedHubsNote ?? `From Marlbridge's own Google Search Console data for searches made in ${m.name === 'United Arab Emirates' ? 'the UAE' : m.name} (last three months, checked 23 September 2026). Each page gives the official syllabus or specification, how it is assessed, and free study material.`}
           </p>
           <ul class="m-0 grid list-none gap-3 p-0 sm:grid-cols-2">
             {m.searchedHubs.map((h) => (
-              <li class="m-0"><a href={h.path} class="block rounded-sm border border-rule bg-ivory p-4 text-[15px] font-semibold text-navy-800 hover:border-teal-500">{h.label}{hubIsTaught(h.path) ? '' : <span class="font-normal text-ink-mute">{RESOURCES_ONLY_SUFFIX}</span>}</a></li>
+              <li class="m-0"><a href={h.path} class="block rounded-sm border border-rule bg-ivory p-4 text-small font-semibold text-navy-800 hover:border-teal-500">{h.label}{hubIsTaught(h.path) ? '' : <span class="font-normal text-ink-mute">{RESOURCES_ONLY_SUFFIX}</span>}</a></li>
             ))}
           </ul>
         </>
@@ -198,12 +198,12 @@ const summary = `Marlbridge teaches ${m.name}-based students live online, one-to
       {zoneRows.length > 0 ? (
         <>
           <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Class times: {place} and Lahore time</h2>
-          <p class="m-0 mb-6 max-w-[70ch] text-[15.5px] leading-[1.65] text-ink-mute">
+          <p class="m-0 mb-6 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
             Every class is taught live from Lahore (UTC+5), which keeps the same time all year. {place} is {diffText}: {m.timeZoneLabel}.
             The table shows where a 5:00 pm class falls in Lahore in each time zone. {PRICING_TERMS.groupClassTimes} The actual time is agreed with you before the first class.
           </p>
           <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
-            <table class="w-full min-w-[640px] border-collapse text-[15px]">
+            <table class="w-full min-w-[640px] border-collapse text-small">
               <caption class="sr-only">A 5:00 pm class in each {place} time zone converted to Lahore time</caption>
               <thead>
                 <tr class="border-b border-rule text-left">
@@ -229,12 +229,12 @@ const summary = `Marlbridge teaches ${m.name}-based students live online, one-to
       ) : (
         <>
           <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Class times: {m.name === 'United Arab Emirates' ? 'UAE' : m.name} time and Lahore time</h2>
-          <p class="m-0 mb-6 max-w-[70ch] text-[15.5px] leading-[1.65] text-ink-mute">
+          <p class="m-0 mb-6 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
             Every class is taught live from Lahore (UTC+5). {m.name === 'United Arab Emirates' ? 'The UAE' : m.name} is on {m.timeZoneLabel}, {diffText}.
             The table shows where common after-school times fall in Lahore. {PRICING_TERMS.groupClassTimes} The actual time is agreed with you before the first class.
           </p>
           <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
-            <table class="w-full min-w-[360px] max-w-[520px] border-collapse text-[15px]">
+            <table class="w-full min-w-[360px] max-w-[520px] border-collapse text-small">
               <caption class="sr-only">{m.name} after-school times converted to Lahore time</caption>
               <thead>
                 <tr class="border-b border-rule text-left">
@@ -260,13 +260,13 @@ const summary = `Marlbridge teaches ${m.name}-based students live online, one-to
   <Section surface="white" border>
     <Container>
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Fees for {m.name === 'United Arab Emirates' ? 'the UAE' : m.name}</h2>
-      <p class="m-0 mb-6 max-w-[70ch] text-[15.5px] leading-[1.65] text-ink-mute">
+      <p class="m-0 mb-6 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
         Group classes are charged per subject per month ({PRICING_TERMS.classFormat.group.replace(/\.$/, '')}); one-to-one classes are charged per class ({PRICING_TERMS.classFormat.oneToOne.replace(/\.$/, '')}).
         Full terms, discounts and other regions are on the <a href={routes.pricing} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">pricing page</a>.
       </p>
       {group && oneToOne ? (
         <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
-          <table class="w-full min-w-[520px] border-collapse text-[15px]">
+          <table class="w-full min-w-[520px] border-collapse text-small">
             <caption class="sr-only">Tuition fees for {m.name} in {group.currency}</caption>
             <thead>
               <tr class="border-b border-rule text-left">
@@ -305,9 +305,9 @@ const summary = `Marlbridge teaches ${m.name}-based students live online, one-to
           </table>
         </div>
       ) : (
-        <p class="m-0 text-[15.5px] text-ink-mute">{PRICING_TERMS.unsupportedRegionNote}</p>
+        <p class="m-0 text-small text-ink-mute">{PRICING_TERMS.unsupportedRegionNote}</p>
       )}
-      <p class="m-0 mt-4 max-w-[70ch] text-[13px] text-ink-mute">
+      <p class="m-0 mt-4 max-w-[70ch] text-label text-ink-mute">
         {oneToOneOnly ? `${ONE_TO_ONE_ONLY_NOTE} ` : ''}{ibUsd ? `${m.name} has no separate price; these are the US dollar prices for countries without their own fee. "${PRICE_STATUS_LABEL.confirmed}" fees are fixed in US dollars and are not currency conversions. ` : group && oneToOne && anyConfirmed ? `"${PRICE_STATUS_LABEL.confirmed}" fees are fixed for ${m.name} and are not currency conversions. ` : ''}{anyIndicative ? `${INDICATIVE_NOTE} ` : ''}{ibLine} {PRICING_TERMS.notPermanentNote} {datesLine}
       </p>
     </Container>
@@ -320,13 +320,13 @@ const summary = `Marlbridge teaches ${m.name}-based students live online, one-to
         {TRIAL_STEPS.map((step, i) => (
           <li class="m-0 rounded-sm border border-rule bg-white p-5">
             <p class="m-0 mb-label text-teal-700">Step {i + 1}</p>
-            <p class="m-0 mt-1 text-[16px] font-semibold text-navy-800">{step.title}</p>
-            <p class="m-0 mt-2 text-[14.5px] leading-[1.6] text-ink-mute">{step.body}</p>
+            <p class="m-0 mt-1 text-body font-semibold text-navy-800">{step.title}</p>
+            <p class="m-0 mt-2 text-small leading-[1.6] text-ink-mute">{step.body}</p>
           </li>
         ))}
       </ol>
       {/* D7 (owner, audit round 3) -- the real reply hours, in place of the old "24 hours a day, 7 days a week" sentence. */}
-      <p class="m-0 mt-6 max-w-[70ch] text-[15.5px] leading-[1.65] text-ink-mute">{PRICING_TERMS.enquiryResponse.summary}</p>
+      <p class="m-0 mt-6 max-w-[70ch] text-small leading-[1.65] text-ink-mute">{PRICING_TERMS.enquiryResponse.summary}</p>
     </Container>
   </Section>
 
@@ -336,13 +336,13 @@ const summary = `Marlbridge teaches ${m.name}-based students live online, one-to
         <h2 class="m-0 mb-6 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">{m.localFacts.heading}</h2>
         {m.localFacts.groups.map((g) => (
           <>
-            <h3 class="m-0 mb-3 mt-6 text-[20px] font-semibold text-navy-800">{g.heading}</h3>
+            <h3 class="m-0 mb-3 mt-6 text-large font-semibold text-navy-800">{g.heading}</h3>
             {g.paragraphs.map((t) => (
-              <p class="m-0 mb-3 max-w-[70ch] text-[15.5px] leading-[1.65] text-ink-mute">{t}</p>
+              <p class="m-0 mb-3 max-w-[70ch] text-small leading-[1.65] text-ink-mute">{t}</p>
             ))}
           </>
         ))}
-        <p class="m-0 mt-6 max-w-[70ch] text-[13px] leading-[1.6] text-ink-mute">
+        <p class="m-0 mt-6 max-w-[70ch] text-label leading-[1.6] text-ink-mute">
           Sources, read {m.localFacts.readOn}:{' '}
           {m.localFacts.sources.map((s, i) => (
             <>{i > 0 ? '; ' : ''}<a href={s.url} rel="nofollow noopener" class="underline decoration-rule underline-offset-2 hover:text-teal-700">{s.label}</a></>
@@ -355,11 +355,11 @@ const summary = `Marlbridge teaches ${m.name}-based students live online, one-to
   <Section surface="white" border>
     <Container>
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">What we do not teach</h2>
-      <p class="m-0 max-w-[70ch] text-[15.5px] leading-[1.65] text-ink-mute">{m.notOffered}</p>
+      <p class="m-0 max-w-[70ch] text-small leading-[1.65] text-ink-mute">{m.notOffered}</p>
       {(m.notOfferedExtra ?? []).map((t) => (
-        <p class="m-0 mt-4 max-w-[70ch] text-[15.5px] leading-[1.65] text-ink-mute">{t}</p>
+        <p class="m-0 mt-4 max-w-[70ch] text-small leading-[1.65] text-ink-mute">{t}</p>
       ))}
-      <p class="m-0 mt-4 max-w-[70ch] text-[15.5px] leading-[1.65] text-ink-mute">
+      <p class="m-0 mt-4 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
         Marlbridge is the international branch of Learners Academy. Its only in-person teaching location is {site.about.address}.
       </p>
     </Container>

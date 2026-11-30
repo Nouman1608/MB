@@ -53,26 +53,26 @@ const programs = await getPrograms();
       <ul class="m-0 grid list-none gap-5 p-0 sm:grid-cols-2">
         {tutoringModes.map((mode) => (
           <li class="m-0 rounded-sm border border-rule p-[clamp(22px,2.2vw,30px)]">
-            <h2 class="m-0 mb-2.5 text-[19px] font-semibold tracking-[-0.01em] text-navy-800">{mode.title}</h2>
-            <p class="m-0 text-[16px] leading-relaxed text-ink-mute">{mode.description}</p>
+            <h2 class="m-0 mb-2.5 text-large font-semibold tracking-[-0.01em] text-navy-800">{mode.title}</h2>
+            <p class="m-0 text-body leading-relaxed text-ink-mute">{mode.description}</p>
           </li>
         ))}
       </ul>
 
       <nav aria-labelledby="tutoring-programmes" class="mt-[clamp(32px,4vw,48px)]">
-        <h2 id="tutoring-programmes" class="m-0 mb-3 text-[19px] font-semibold tracking-[-0.01em] text-navy-800">Tuition by qualification</h2>
+        <h2 id="tutoring-programmes" class="m-0 mb-3 text-large font-semibold tracking-[-0.01em] text-navy-800">Tuition by qualification</h2>
         <ul class="m-0 flex list-none flex-wrap gap-2 p-0">
           {programs.map((p) => (
-            <li class="m-0"><a href={routes.program(p.id)} class="inline-flex min-h-11 items-center rounded-sm border border-rule bg-white px-4 text-[15px] font-medium text-navy-800 hover:border-teal-500">{p.data.title}</a></li>
+            <li class="m-0"><a href={routes.program(p.id)} class="inline-flex min-h-11 items-center rounded-sm border border-rule bg-white px-4 text-small font-medium text-navy-800 hover:border-teal-500">{p.data.title}</a></li>
           ))}
         </ul>
-        <p class="m-0 mt-3 text-[14.5px] text-ink-mute">Looking for free notes and practice questions instead? <a href={routes.resources} class="underline decoration-teal-500 underline-offset-2">Find study resources for your course</a>. They are free whether or not you take classes.</p>
+        <p class="m-0 mt-3 text-small text-ink-mute">Looking for free notes and practice questions instead? <a href={routes.resources} class="underline decoration-teal-500 underline-offset-2">Find study resources for your course</a>. They are free whether or not you take classes.</p>
       </nav>
 
       {teachers.length > 0 && (
         <section aria-labelledby="tutoring-teachers" class="mt-[clamp(48px,6vw,80px)] border-t border-rule pt-10">
           <h2 id="tutoring-teachers" class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Meet the teachers</h2>
-          <p class="m-0 mb-8 max-w-[62ch] text-[17px] text-ink-mute">Every class is taught by a named subject specialist, not a generalist tutor.</p>
+          <p class="m-0 mb-8 max-w-[62ch] text-body text-ink-mute">Every class is taught by a named subject specialist, not a generalist tutor.</p>
           <ul class="m-0 grid list-none gap-5 p-0 sm:grid-cols-2 lg:grid-cols-3">
             {teachers.map((t) => (
               <li class="m-0">
@@ -82,11 +82,11 @@ const programs = await getPrograms();
                       <img src={t.data.image} alt={`Photograph of ${t.data.name}`} width="56" height="56" class="h-14 w-14 shrink-0 rounded-full object-cover" loading="lazy" decoding="async" />
                     </TeacherPicture>
                   ) : (
-                    <span aria-hidden="true" class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-rule bg-ivory text-[17px] font-semibold text-ink-mute">{initials(t.data.name)}</span>
+                    <span aria-hidden="true" class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border border-rule bg-ivory text-body font-semibold text-ink-mute">{initials(t.data.name)}</span>
                   )}
                   <span>
-                    <span class="block text-[16px] font-semibold text-navy-800">{t.data.name}</span>
-                    <span class="block text-[14px] text-ink-mute">{t.data.role}</span>
+                    <span class="block text-body font-semibold text-navy-800">{t.data.name}</span>
+                    <span class="block text-small text-ink-mute">{t.data.role}</span>
                     {t.data.yearsExperience !== undefined && (
                       <span class="mt-1 block mb-label text-teal-700">{t.data.yearsExperience} years teaching</span>
                     )}
@@ -117,10 +117,10 @@ const programs = await getPrograms();
       */}
       <section aria-labelledby="tutoring-trial" class="mt-[clamp(48px,6vw,80px)] border-t border-rule pt-10">
         <h2 id="tutoring-trial" class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Try a class first</h2>
-        <p class="m-0 mb-6 max-w-[62ch] text-[17px] leading-relaxed text-ink-mute">
+        <p class="m-0 mb-6 max-w-[62ch] text-body leading-relaxed text-ink-mute">
           {PRICING_TERMS.freeTrial} {PRICING_TERMS.trialFormat.summary} {PRICING_TERMS.enquiryResponse.summary}
         </p>
-        <p class="m-0 mb-6 max-w-[62ch] text-[15.5px] leading-relaxed text-ink-mute">
+        <p class="m-0 mb-6 max-w-[62ch] text-small leading-relaxed text-ink-mute">
           Studying outside Pakistan? Every class is taught live online from Lahore; see
           {' '}<a href="/international-tutoring/" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">international online tutoring</a>
           {' '}for class times in your time zone and the fees for your country.
@@ -138,7 +138,7 @@ const programs = await getPrograms();
 
       <section aria-labelledby="tutoring-enquiry" class="mt-[clamp(48px,6vw,80px)] border-t border-rule pt-10">
         <h2 id="tutoring-enquiry" class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Find Learning Support</h2>
-        <p class="m-0 mb-8 max-w-[62ch] text-[17px] text-ink-mute">
+        <p class="m-0 mb-8 max-w-[62ch] text-body text-ink-mute">
           Tell us the subject and level the learner needs help with, and we will match it against what we teach.
         </p>
         <EnquiryForm kind="tutoring" />

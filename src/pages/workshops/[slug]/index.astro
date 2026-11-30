@@ -64,11 +64,11 @@ const event = !isDraft(w) && d.status !== 'cancelled' ? [{
 >
   <Section surface="white" spacing="md">
     <Container>
-      {isDraft(w) && <p class="m-0 mb-6 rounded-sm bg-[#fff4d6] p-3 text-[14px] font-medium text-[#6b4b00]">DRAFT — not published. This page is only built for review (MB_PREVIEW_DRAFTS=1) and is not indexed.</p>}
-      {d.status === 'cancelled' && <p class="m-0 mb-6 rounded-sm border border-[#E3BDBD] bg-[#FBF2F2] p-3 text-[15px] text-error">This workshop has been cancelled.</p>}
+      {isDraft(w) && <p class="m-0 mb-6 rounded-sm bg-gold-100 p-3 text-small font-medium text-gold-600">DRAFT — not published. This page is only built for review (MB_PREVIEW_DRAFTS=1) and is not indexed.</p>}
+      {d.status === 'cancelled' && <p class="m-0 mb-6 rounded-sm border border-error-200 bg-error-50 p-3 text-small text-error">This workshop has been cancelled.</p>}
       <div class="grid gap-10 lg:grid-cols-[1.3fr_1fr]">
         <div>
-          <dl class="m-0 grid gap-x-8 gap-y-4 rounded-sm border border-rule bg-ivory p-5 text-[15px] sm:grid-cols-2">
+          <dl class="m-0 grid gap-x-8 gap-y-4 rounded-sm border border-rule bg-ivory p-5 text-small sm:grid-cols-2">
             <div><dt class="mb-label text-teal-700">Topic</dt><dd class="m-0 mt-1">{d.topic}</dd></div>
             <div><dt class="mb-label text-teal-700">Course</dt><dd class="m-0 mt-1">{subject?.data.title} · syllabus {d.syllabusCodes.join(', ')}</dd></div>
             <div><dt class="mb-label text-teal-700">Teacher</dt><dd class="m-0 mt-1">{teacher && <a href={routes.author(teacher.id)} class="underline decoration-teal-500 underline-offset-2">{teacher.data.name}</a>}</dd></div>
@@ -82,32 +82,32 @@ const event = !isDraft(w) && d.status !== 'cancelled' ? [{
             </div>
             <div class="sm:col-span-2"><dt class="mb-label text-teal-700">Who it is for</dt><dd class="m-0 mt-1">{d.audience}</dd></div>
           </dl>
-          <div class="mt-6 max-w-[68ch] text-[16.5px] leading-[1.7]"><Content /></div>
+          <div class="mt-6 max-w-[68ch] text-body leading-[1.7]"><Content /></div>
           {canRegister && (
-            <a data-ics data-title={d.title} data-start={d.startsAt} data-end={end} data-url={`${site.url}${path}`} data-uid={w.id} download={`${w.id}.ics`} href="#" class="mt-4 inline-flex min-h-11 items-center text-[14.5px] font-medium text-navy-800 underline decoration-teal-500 underline-offset-2">Add to my calendar (.ics)</a>
+            <a data-ics data-title={d.title} data-start={d.startsAt} data-end={end} data-url={`${site.url}${path}`} data-uid={w.id} download={`${w.id}.ics`} href="#" class="mt-4 inline-flex min-h-11 items-center text-small font-medium text-navy-800 underline decoration-teal-500 underline-offset-2">Add to my calendar (.ics)</a>
           )}
         </div>
         <div>
           {canRegister ? (
             <section aria-labelledby="reg-h" class="rounded-sm border border-rule bg-white p-5" data-register-wrap data-starts={d.startsAt}>
-              <h2 id="reg-h" class="m-0 text-[19px] font-semibold text-navy-800">Register — free</h2>
-              <p class="m-0 mt-1 text-[14px] text-ink-mute">We'll email a confirmation now and the joining link before the start.{d.registration.capacity ? ` Places are limited to ${d.registration.capacity}.` : ''}</p>
+              <h2 id="reg-h" class="m-0 text-large font-semibold text-navy-800">Register — free</h2>
+              <p class="m-0 mt-1 text-small text-ink-mute">We'll email a confirmation now and the joining link before the start.{d.registration.capacity ? ` Places are limited to ${d.registration.capacity}.` : ''}</p>
               <form class="mt-4 grid gap-4" novalidate data-register-form>
                 <div aria-hidden="true" class="pointer-events-none absolute start-0 top-0 h-px w-px overflow-hidden whitespace-nowrap opacity-0 [clip-path:inset(50%)]"><label for="reg-web">Website</label><input id="reg-web" name="website" tabindex={-1} autocomplete="off" /></div>
                 <input type="hidden" name="workshop" value={w.id} />
-                <div class="grid gap-1.5"><label for="reg-name" class="text-[14px] font-medium">Name</label><input id="reg-name" name="name" required autocomplete="name" class="min-h-11 rounded-sm border border-rule px-3" /><p class="m-0 text-[13.5px] text-error" hidden data-err="name"></p></div>
-                <div class="grid gap-1.5"><label for="reg-email" class="text-[14px] font-medium">Email</label><input id="reg-email" name="email" type="email" required autocomplete="email" class="min-h-11 rounded-sm border border-rule px-3" /><p class="m-0 text-[13.5px] text-error" hidden data-err="email"></p></div>
-                <div class="grid gap-1.5"><label for="reg-country" class="text-[14px] font-medium">Country</label><input id="reg-country" name="country" required autocomplete="country-name" class="min-h-11 rounded-sm border border-rule px-3" /><p class="m-0 text-[13.5px] text-error" hidden data-err="country"></p></div>
-                <div class="grid gap-1.5"><label for="reg-role" class="text-[14px] font-medium">I am a</label>
+                <div class="grid gap-1.5"><label for="reg-name" class="text-small font-medium">Name</label><input id="reg-name" name="name" required autocomplete="name" class="min-h-11 rounded-sm border border-rule px-3" /><p class="m-0 text-label text-error" hidden data-err="name"></p></div>
+                <div class="grid gap-1.5"><label for="reg-email" class="text-small font-medium">Email</label><input id="reg-email" name="email" type="email" required autocomplete="email" class="min-h-11 rounded-sm border border-rule px-3" /><p class="m-0 text-label text-error" hidden data-err="email"></p></div>
+                <div class="grid gap-1.5"><label for="reg-country" class="text-small font-medium">Country</label><input id="reg-country" name="country" required autocomplete="country-name" class="min-h-11 rounded-sm border border-rule px-3" /><p class="m-0 text-label text-error" hidden data-err="country"></p></div>
+                <div class="grid gap-1.5"><label for="reg-role" class="text-small font-medium">I am a</label>
                   <select id="reg-role" name="role" class="min-h-11 rounded-sm border border-rule bg-white px-3"><option value="student">Student</option><option value="parent">Parent</option><option value="teacher">Teacher</option><option value="other">Other</option></select></div>
                 {site.turnstile.siteKey && <div class="cf-turnstile" data-sitekey={site.turnstile.siteKey}></div>}
-                <p class="m-0 text-[13px] text-ink-mute">We use these details only to run this workshop. See the <a href="/legal/privacy/" class="underline decoration-teal-500 underline-offset-2">Privacy Policy</a>.</p>
-                <button type="submit" class="min-h-11 rounded-sm bg-navy-800 px-6 text-[15px] font-medium text-ivory hover:bg-navy-700 disabled:opacity-60">Register</button>
-                <p role="status" aria-live="polite" class="m-0 text-[14.5px]" data-register-status></p>
+                <p class="m-0 text-label text-ink-mute">We use these details only to run this workshop. See the <a href="/legal/privacy/" class="underline decoration-teal-500 underline-offset-2">Privacy Policy</a>.</p>
+                <button type="submit" class="min-h-11 rounded-sm bg-navy-800 px-6 text-small font-medium text-ivory hover:bg-navy-700 disabled:opacity-60">Register</button>
+                <p role="status" aria-live="polite" class="m-0 text-small" data-register-status></p>
               </form>
             </section>
           ) : (
-            <p class="m-0 rounded-sm border border-rule bg-ivory p-5 text-[15px] text-ink-mute">{d.status === 'cancelled' ? 'Registration is closed: this workshop was cancelled.' : upcomingAtBuild ? (d.registration.status === 'full' ? 'This workshop is full.' : 'Registration is not open.') : 'This workshop has taken place.'}</p>
+            <p class="m-0 rounded-sm border border-rule bg-ivory p-5 text-small text-ink-mute">{d.status === 'cancelled' ? 'Registration is closed: this workshop was cancelled.' : upcomingAtBuild ? (d.registration.status === 'full' ? 'This workshop is full.' : 'Registration is not open.') : 'This workshop has taken place.'}</p>
           )}
         </div>
       </div>
@@ -140,7 +140,7 @@ const event = !isDraft(w) && d.status !== 'cancelled' ? [{
   });
   const wrap = document.querySelector<HTMLElement>('[data-register-wrap]');
   if (wrap && Date.parse(wrap.dataset.starts ?? '') < Date.now()) {
-    wrap.replaceChildren(Object.assign(document.createElement('p'), { className: 'm-0 text-[15px] text-ink-mute', textContent: 'Registration has closed: this workshop has started.' }));
+    wrap.replaceChildren(Object.assign(document.createElement('p'), { className: 'm-0 text-small text-ink-mute', textContent: 'Registration has closed: this workshop has started.' }));
   }
   const form = document.querySelector<HTMLFormElement>('[data-register-form]');
   if (form) {
@@ -159,24 +159,24 @@ const event = !isDraft(w) && d.status !== 'cancelled' ? [{
       const show = (m: Record<string, string>) => Object.entries(m).forEach(([k, v]) => { const p = form.querySelector<HTMLElement>(`[data-err="${k}"]`); if (p) { p.textContent = v; p.hidden = false; } });
       if (Object.keys(errs).length) { show(errs); (form.querySelector(`[name="${Object.keys(errs)[0]}"]`) as HTMLElement | null)?.focus(); return; }
       button.disabled = true;
-      status.className = 'm-0 text-[14.5px] text-ink-mute';
+      status.className = 'm-0 text-small text-ink-mute';
       status.textContent = 'Registering…';
       try {
         const res = await fetch('/api/workshop-register', { method: 'POST', body: fd, headers: { Accept: 'application/json' } });
         const body = await res.json().catch(() => ({}));
         if (res.ok && body.ok) {
           done = true;
-          status.className = 'm-0 rounded-sm border border-[#B9D3C6] bg-[#F1F7F4] p-3 text-[14.5px] text-success';
+          status.className = 'm-0 rounded-sm border border-success-200 bg-success-50 p-3 text-small text-success';
           status.textContent = body.message ?? 'You are registered. Check your email for the confirmation.';
           form.querySelectorAll<HTMLInputElement>('input, select').forEach((i) => { i.disabled = true; });
           try { (window as unknown as { mbTrack?: (n: string, p: Record<string, unknown>) => void }).mbTrack?.('workshop_registration_success', { workshop: String(fd.get('workshop')) }); } catch { /* ignore */ }
           return;
         }
         if (body.errors) show(body.errors);
-        status.className = 'm-0 rounded-sm border border-[#E3BDBD] bg-[#FBF2F2] p-3 text-[14.5px] text-error';
+        status.className = 'm-0 rounded-sm border border-error-200 bg-error-50 p-3 text-small text-error';
         status.textContent = body.message ?? 'Registration failed. Please try again.';
       } catch {
-        status.className = 'm-0 rounded-sm border border-[#E3BDBD] bg-[#FBF2F2] p-3 text-[14.5px] text-error';
+        status.className = 'm-0 rounded-sm border border-error-200 bg-error-50 p-3 text-small text-error';
         status.textContent = 'We could not reach the server. Please check your connection and try again.';
       }
       if (!done) button.disabled = false;

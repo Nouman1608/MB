@@ -73,7 +73,7 @@ const TYPE_TAG: Record<string, string> = { 'subject-guides': 'Course guide', 'le
 // is a 44px touch height; buttons whose title wraps to two lines were already 42px. From
 // 640px up the buttons look as before.
 const tap = "relative after:absolute after:inset-x-0 after:-inset-y-1 after:content-[''] max-sm:inline-flex max-sm:min-h-9 max-sm:items-center";
-const pill = `${tap} inline-block max-w-full whitespace-normal break-words text-left leading-snug rounded-sm border border-gold-500 px-2 py-0.5 text-[13px] text-navy-800 no-underline hover:bg-ivory`;
+const pill = `${tap} inline-block max-w-full whitespace-normal break-words text-left leading-snug rounded-sm border border-gold-500 px-2 py-0.5 text-label text-navy-800 no-underline hover:bg-ivory`;
 const searchText = (...parts: (string | undefined)[]) => parts.filter(Boolean).join(' ').toLowerCase();
 // Course-label fix (29 Nov 2026): a resource shared with a sibling course (0620 and 5070, AQA AS
 // 7135 and A-level 7136) is shown under this course's name: a title written for the other course
@@ -96,19 +96,19 @@ const placeholder = exampleTerms.length ? `e.g. ${exampleTerms.join(', ')}` : 'a
       {data.total} free {data.total === 1 ? 'resource' : 'resources'}{record && <>, {covered} of {record.topics.length} {papersAsTopics ? (record.topics.length === 1 ? 'paper' : 'papers') : (record.topics.length === 1 ? 'topic' : 'topics')} covered</>}{listedMoreThanOnce > 0 && <> ({listedMoreThanOnce} {listedMoreThanOnce === 1 ? 'is' : 'are'} listed under more than one topic, so {linkCount} links appear below)</>}
     </p>
   </div>
-  <p class="m-0 mt-3 max-w-[70ch] text-[16px] leading-[1.6] text-ink-mute">
+  <p class="m-0 mt-3 max-w-[70ch] text-body leading-[1.6] text-ink-mute">
     {record
       ? <>Each topic below is {isMyp ? <>a heading from Marlbridge's summary of the IB's <a href={record.sourceUrl} rel="nofollow noopener" class="underline decoration-teal-500 underline-offset-2">subject brief</a></> : <>from the <a href={record.sourceUrl} rel="nofollow noopener" class="underline decoration-teal-500 underline-offset-2">official {board} document</a> for {officialTitle}</>}, with its study guides, revision notes and practice questions together. Everything here is for <strong class="font-semibold text-navy-800">{courseLabel}</strong> only.</>
       : <>The free study guides, revision notes and practice questions for <strong class="font-semibold text-navy-800">{courseLabel}</strong>. Topic-by-topic listing appears once the syllabus topics are confirmed against the awarding body's document.</>}
   </p>
-  {sharedNotes.map((n) => <p class="m-0 mt-2 max-w-[70ch] text-[14.5px] leading-[1.6] text-ink-mute" data-shared-resources set:html={n} />)}
-  <ul class="m-0 mt-4 flex list-none flex-wrap gap-x-5 gap-y-2 p-0 text-[14.5px]" aria-label="How resources are grouped">
+  {sharedNotes.map((n) => <p class="m-0 mt-2 max-w-[70ch] text-small leading-[1.6] text-ink-mute" data-shared-resources set:html={n} />)}
+  <ul class="m-0 mt-4 flex list-none flex-wrap gap-x-5 gap-y-2 p-0 text-small" aria-label="How resources are grouped">
     {(['learn', 'review', 'practice'] as const).map((k) => (
       <li class={`m-0 flex items-center gap-1.5 font-semibold ${MODE[k].text}`}><ModeIcon kind={k} size={18} /><span>{MODE[k].mode}<span class="font-normal text-ink-mute"> with {MODE[k].label.toLowerCase()}</span></span></li>
     ))}
   </ul>
   {record?.subtopicsCaveat && (
-    <p class="m-0 mt-3 max-w-[70ch] rounded-sm border-l-2 border-gold-500 pl-3 text-[15px] leading-[1.6] text-ink-mute" data-subtopics-caveat>{record.subtopicsCaveat}</p>
+    <p class="m-0 mt-3 max-w-[70ch] rounded-sm border-l-2 border-gold-500 pl-3 text-small leading-[1.6] text-ink-mute" data-subtopics-caveat>{record.subtopicsCaveat}</p>
   )}
 
   {tools.length > 0 && (
@@ -116,8 +116,8 @@ const placeholder = exampleTerms.length ? `e.g. ${exampleTerms.join(', ')}` : 'a
       {tools.map((t) => (
         <li class="m-0">
           <a href={t.href} data-cta={t.cta} class="flex min-h-11 flex-col justify-center rounded-sm border border-teal-100 bg-teal-50 px-4 py-2 transition-colors hover:border-teal-700 active:bg-teal-100">
-            <span class="text-[14.5px] font-semibold text-teal-800">{t.label}</span>
-            <span class="text-[12.5px] text-ink-mute">{t.detail}</span>
+            <span class="text-small font-semibold text-teal-800">{t.label}</span>
+            <span class="text-label text-ink-mute">{t.detail}</span>
           </a>
         </li>
       ))}
@@ -126,7 +126,7 @@ const placeholder = exampleTerms.length ? `e.g. ${exampleTerms.join(', ')}` : 'a
 
   {data.total > 0 && (
     <div data-course-search hidden class="mt-6 max-w-[560px]">
-      <label for="course-search-input" class="mb-1.5 block text-[14px] font-medium text-ink">Search {searchLabel} resources</label>
+      <label for="course-search-input" class="mb-1.5 block text-small font-medium text-ink">Search {searchLabel} resources</label>
       <div class="flex gap-2">
         <input
           id="course-search-input"
@@ -135,22 +135,22 @@ const placeholder = exampleTerms.length ? `e.g. ${exampleTerms.join(', ')}` : 'a
           spellcheck="false"
           placeholder={placeholder}
           aria-describedby="course-search-status"
-          class="min-h-11 w-full rounded-sm border-2 border-rule bg-white px-3 text-[15.5px] text-ink placeholder:text-ink-mute hover:border-teal-500 focus:border-teal-700"
+          class="min-h-11 w-full rounded-sm border-2 border-rule bg-white px-3 text-small text-ink placeholder:text-ink-mute hover:border-teal-500 focus:border-teal-700"
         />
-        <button type="button" data-course-search-clear hidden class="min-h-11 shrink-0 rounded-sm border border-rule bg-white px-4 text-[14px] font-medium text-navy-800 hover:border-teal-500">Clear</button>
+        <button type="button" data-course-search-clear hidden class="min-h-11 shrink-0 rounded-sm border border-rule bg-white px-4 text-small font-medium text-navy-800 hover:border-teal-500">Clear</button>
       </div>
-      <p id="course-search-status" role="status" aria-live="polite" class="m-0 mt-2 min-h-[1.5em] text-[14px] text-ink-mute">Searches topic names and resource titles for this course only.</p>
+      <p id="course-search-status" role="status" aria-live="polite" class="m-0 mt-2 min-h-[1.5em] text-small text-ink-mute">Searches topic names and resource titles for this course only.</p>
     </div>
   )}
 
   <div data-course-search-empty hidden class="mt-6 max-w-[60ch] rounded-md border border-rule bg-ivory p-[clamp(20px,2.6vw,32px)]">
-    <p class="m-0 text-[18px] font-semibold text-navy-800">No {searchLabel} resources match “<span data-course-search-term></span>”.</p>
-    <ul class="m-0 mt-3 list-disc ps-5 text-[15px] leading-[1.6] text-ink-mute">
+    <p class="m-0 text-body font-semibold text-navy-800">No {searchLabel} resources match “<span data-course-search-term></span>”.</p>
+    <ul class="m-0 mt-3 list-disc ps-5 text-small leading-[1.6] text-ink-mute">
       <li>Try one shorter word, or check the spelling.</li>
       <li>Try the wording the syllabus uses for the topic, as listed below once you clear the search.</li>
       <li>Some topics have no Marlbridge resource yet; they are still listed.</li>
     </ul>
-    <p class="m-0 mt-4 text-[15px]">
+    <p class="m-0 mt-4 text-small">
       <button type="button" data-course-search-reset class="border-b-2 border-teal-500 pb-0.5 font-semibold text-navy-800 hover:text-teal-700">Show all topics</button>
       <span class="text-ink-mute"> · </span>
       <a data-course-search-site href="/search/" class="border-b border-rule pb-0.5 text-ink-mute hover:text-teal-700">Search the whole site instead</a>
@@ -163,8 +163,8 @@ const placeholder = exampleTerms.length ? `e.g. ${exampleTerms.join(', ')}` : 'a
         <section class={g.label ? 'mt-[clamp(32px,4vw,48px)] first:mt-0' : ''} aria-label={g.label || undefined} data-topic-group>
           {g.label && (
             <div class="mb-2 rounded-md bg-navy-800 px-5 py-4 text-white">
-              <h3 class="m-0 text-[21px] font-bold tracking-[-0.015em] text-white">{g.label}</h3>
-              <p class="m-0 mt-1 text-[15px] text-on-navy">{g.note}</p>
+              <h3 class="m-0 text-large font-bold tracking-[-0.015em] text-white">{g.label}</h3>
+              <p class="m-0 mt-1 text-small text-on-navy">{g.note}</p>
             </div>
           )}
           <ol class="m-0 list-none border-y border-rule p-0">
@@ -177,7 +177,7 @@ const placeholder = exampleTerms.length ? `e.g. ${exampleTerms.join(', ')}` : 'a
               return (
                 <li id={topicAnchor(t.slug)} class="m-0 scroll-mt-24 border-t border-rule px-1 py-3 first:border-t-0" data-topic data-search={searchText(String(t.number), t.name, ...t.subtopics.map((s) => s.name))}>
                   <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
-                    <span class="text-[16px] leading-snug text-navy-800"><span class="font-mono text-[13px] text-ink-mute">{t.number}</span> {lang ? <bdi dir="rtl" lang={lang}>{t.name}</bdi> : t.name}</span>
+                    <span class="text-body leading-snug text-navy-800"><span class="font-mono text-label text-ink-mute">{t.number}</span> {lang ? <bdi dir="rtl" lang={lang}>{t.name}</bdi> : t.name}</span>
                     <span class="flex flex-wrap items-center gap-2">
                       {!multi && KIND_ORDER.map((k) => entry.groups[k].length > 0 && (
                         <span data-kind-group={k} class="contents">
@@ -186,15 +186,15 @@ const placeholder = exampleTerms.length ? `e.g. ${exampleTerms.join(', ')}` : 'a
                           ))}
                         </span>
                       ))}
-                      {fc && <a href={fc.href} data-cta="hub-topic-flashcards" class={`${tap} rounded-sm border border-teal-500 px-2 py-0.5 text-[13px] text-navy-800 no-underline hover:bg-ivory`}>Flashcards ({fc.count})</a>}
-                      {entry.count === 0 && <span class="text-[13px] text-ink-mute">No resources yet</span>}
+                      {fc && <a href={fc.href} data-cta="hub-topic-flashcards" class={`${tap} rounded-sm border border-teal-500 px-2 py-0.5 text-label text-navy-800 no-underline hover:bg-ivory`}>Flashcards ({fc.count})</a>}
+                      {entry.count === 0 && <span class="text-label text-ink-mute">No resources yet</span>}
                     </span>
                   </div>
                   {multi && (
                     <div class="mt-2 grid gap-y-1.5 ps-5">
                       {KIND_ORDER.map((k) => entry.groups[k].length > 0 && (
                         <div data-kind-group={k} class="flex flex-wrap items-center gap-x-2 gap-y-1.5 sm:flex-nowrap">
-                          <span class="w-[8.5rem] shrink-0 text-[13px] font-medium text-ink-mute">{entry.groups[k].length > 1 ? MODE[k].label : MODE[k].singular}</span>
+                          <span class="w-[8.5rem] shrink-0 text-label font-medium text-ink-mute">{entry.groups[k].length > 1 ? MODE[k].label : MODE[k].singular}</span>
                           <span class="flex min-w-0 flex-wrap gap-2">
                             {entry.groups[k].map((r) => (
                               <a href={routes.resource(r.id)} data-res data-course-resource={k} data-combined={r.combined ? '' : undefined} title={tip(r)} data-search={searchText(fullTitle(r), r.description, MODE[k].label, TYPE_TAG[r.resourceType])} class={pill}>{entry.groups[k].length > 1 ? shortTitle(fullTitle(r), context) : MODE[k].singular}</a>
@@ -217,11 +217,11 @@ const placeholder = exampleTerms.length ? `e.g. ${exampleTerms.join(', ')}` : 'a
     <section aria-labelledby="whole-course-heading" class="mt-[clamp(32px,4vw,48px)]" data-topic-group>
       <div data-topic data-search="whole course general all topics" class="rounded-md border border-rule bg-ivory px-[clamp(16px,2.4vw,28px)] py-[clamp(20px,2.6vw,28px)]">
         <h3 id="whole-course-heading" class="m-0 text-[length:var(--text-h3)] font-bold leading-[1.15] tracking-[-0.015em] text-navy-800">{record ? 'Covering more than one topic' : 'All resources for this course'}</h3>
-        {record && <p class="m-0 mt-1.5 text-[15px] text-ink-mute">Course guides, exam preparation and pages that span several topics.</p>}
+        {record && <p class="m-0 mt-1.5 text-small text-ink-mute">Course guides, exam preparation and pages that span several topics.</p>}
         <ul class="m-0 mt-4 flex list-none flex-wrap gap-2 p-0">
           {KIND_ORDER.flatMap((k) => data.wholeCourse[k].map((r) => (
             <li class="m-0" data-res data-search={searchText(fullTitle(r), r.description, MODE[k].label, TYPE_TAG[r.resourceType])}>
-              <a href={routes.resource(r.id)} data-course-resource={k} title={fullTitle(r)} class={`${tap} inline-block max-w-full whitespace-normal break-words text-left leading-snug rounded-sm border border-gold-500 bg-white px-2.5 py-1 text-[14px] text-navy-800 no-underline hover:bg-ivory`}>{shortTitle(fullTitle(r), context)}</a>
+              <a href={routes.resource(r.id)} data-course-resource={k} title={fullTitle(r)} class={`${tap} inline-block max-w-full whitespace-normal break-words text-left leading-snug rounded-sm border border-gold-500 bg-white px-2.5 py-1 text-small text-navy-800 no-underline hover:bg-ivory`}>{shortTitle(fullTitle(r), context)}</a>
             </li>
           )))}
         </ul>
@@ -231,14 +231,14 @@ const placeholder = exampleTerms.length ? `e.g. ${exampleTerms.join(', ')}` : 'a
 
   {data.total === 0 && (
     <div class="mt-8 max-w-[60ch] rounded-md border border-rule bg-ivory p-[clamp(20px,2.6vw,32px)]">
-      <p class="m-0 text-[18px] font-semibold text-navy-800">No Marlbridge resources for this course yet</p>
-      <p class="m-0 mt-2 text-[15.5px] leading-[1.6] text-ink-mute">The topics are listed {record ? 'above' : 'here once confirmed'} so you can plan with the official syllabus. Past papers are available from {board} directly.</p>
-      <p class="m-0 mt-3 text-[15px]"><a href={routes.resources} class="border-b-2 border-teal-500 pb-0.5 font-semibold text-navy-800 hover:text-teal-700">Change course</a></p>
+      <p class="m-0 text-body font-semibold text-navy-800">No Marlbridge resources for this course yet</p>
+      <p class="m-0 mt-2 text-small leading-[1.6] text-ink-mute">The topics are listed {record ? 'above' : 'here once confirmed'} so you can plan with the official syllabus. Past papers are available from {board} directly.</p>
+      <p class="m-0 mt-3 text-small"><a href={routes.resources} class="border-b-2 border-teal-500 pb-0.5 font-semibold text-navy-800 hover:text-teal-700">Change course</a></p>
     </div>
   )}
 
   {record && (
-    <p class="m-0 mt-6 text-[14px] text-ink-mute">
+    <p class="m-0 mt-6 text-small text-ink-mute">
       Source: {record.source} — {/^\d/.test(record.syllabusSeries) ? `${record.syllabusSeries} series` : record.syllabusSeries}.
       {/* 29 Nov 2026: the date this topic list was checked is no longer shown here; the
           course page shows one "Last updated" date (the latest of its checks) at the top. */}

@@ -32,7 +32,7 @@ const NOSCRIPT: Record<LocaleCode, string> = {
 ---
 <LocaleLayout locale={locale} translationKey="search" title={SEARCH_TITLE[locale]} description={SEARCH_DESC[locale]} noindex={true}>
   <div class="mx-auto max-w-[var(--container-site)] px-[var(--spacing-gutter)] py-[clamp(28px,3.5vw,48px)]">
-    <h1 class="m-0 mb-6 text-[28px] font-semibold text-navy-900">{SEARCH_TITLE[locale]}</h1>
+    <h1 class="m-0 mb-6 text-headline font-semibold text-navy-900">{SEARCH_TITLE[locale]}</h1>
     <div id="pagefind-search"></div>
     <noscript><p>{NOSCRIPT[locale]}</p></noscript>
   </div>

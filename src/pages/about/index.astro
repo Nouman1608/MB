@@ -60,7 +60,7 @@ const groups = [
     <Container>
       <div class="grid items-start gap-8 lg:grid-cols-[minmax(280px,0.8fr)_1.6fr] lg:gap-[clamp(32px,5vw,88px)]">
         <h2 class="m-0 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">What we are building</h2>
-        <div class="flex max-w-[68ch] flex-col gap-[22px] text-[17.5px] leading-[1.7]">
+        <div class="flex max-w-[68ch] flex-col gap-[22px] text-body leading-[1.7]">
           <p class="m-0">
             We are building two things in parallel: teaching that adapts to the individual learner, and an open library of study material that anyone preparing for an examination can use. The first is delivered in person from our academy in Pakistan and live online to learners studying elsewhere; the second is published here, free to read.
           </p>
@@ -86,15 +86,15 @@ const groups = [
           <h2 id="academy-heading" class="m-0 mb-6 font-display text-[clamp(1.875rem,1.4rem+1.9vw,2.875rem)] font-bold leading-[1.08] tracking-[-0.025em] text-navy-800">
             Marlbridge is the international branch of Learners Academy.
           </h2>
-          <p class="m-0 mb-5 max-w-[54ch] text-[18px] leading-[1.7]">
+          <p class="m-0 mb-5 max-w-[54ch] text-body leading-[1.7]">
             Marlbridge grew out of classroom teaching, not a business plan. Learners Academy operates Marlbridge as its branch for students around the world, and its teachers teach under the Marlbridge name, in person in Lahore and online.
           </p>
 
           {hasFoundingDetail && (
-            <div class="mb-5 max-w-[54ch] text-[17px] leading-[1.7] text-ink-mute">
+            <div class="mb-5 max-w-[54ch] text-body leading-[1.7] text-ink-mute">
               {about.story && <p class="m-0">{about.story}</p>}
               {(about.foundingYear || about.city) && (
-                <dl class="m-0 mt-4 flex flex-wrap gap-x-10 gap-y-2 text-[15.5px]">
+                <dl class="m-0 mt-4 flex flex-wrap gap-x-10 gap-y-2 text-small">
                   {about.foundingYear && (
                     <div class="m-0">
                       <dt class="m-0 inline mb-label text-teal-700">Founded </dt>
@@ -120,11 +120,11 @@ const groups = [
 
           <div class="flex max-w-[46ch] items-center gap-4 border-t border-rule pt-5">
             <span
-              class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-[13px] font-semibold tracking-[0.02em] text-white"
+              class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-label font-semibold tracking-[0.02em] text-white"
               style="background-color: #3F548D;"
               aria-hidden="true"
             >LA</span>
-            <p class="m-0 text-[15.5px] leading-snug text-ink-mute">
+            <p class="m-0 text-small leading-snug text-ink-mute">
               <span class="block font-semibold text-navy-800">Learners Academy</span>
               Operates Marlbridge &middot;{' '}
               <a href="https://learnersacademy.com.pk" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700" rel="noopener" target="_blank">learnersacademy.com.pk</a>
@@ -144,7 +144,7 @@ const groups = [
             loading="lazy"
           />
           {!photo.image && (
-            <figcaption class="mt-3 text-[13px] leading-normal text-ink-mute">
+            <figcaption class="mt-3 text-label leading-normal text-ink-mute">
               A photograph of teaching at Learners Academy will appear here once one is available.
             </figcaption>
           )}
@@ -157,11 +157,11 @@ const groups = [
     <Container>
       <div class="grid items-start gap-8 lg:grid-cols-[minmax(280px,0.8fr)_1.6fr] lg:gap-[clamp(32px,5vw,88px)]">
         <h2 id="where-heading" class="m-0 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Where we operate</h2>
-        <div class="flex max-w-[68ch] flex-col gap-[22px] text-[17.5px] leading-[1.7]">
+        <div class="flex max-w-[68ch] flex-col gap-[22px] text-body leading-[1.7]">
           <p class="m-0">
             Our teachers are based at our academy in Lahore, Pakistan. They teach in person there and live online to students anywhere. The resource library is written for the international curricula studied across the Middle East, South Asia, the United Kingdom and beyond, and is open to anyone, anywhere.
           </p>
-          <p class="m-0 border-s-2 border-gold-500 ps-4 text-[16.5px] text-ink-mute">
+          <p class="m-0 border-s-2 border-gold-500 ps-4 text-body text-ink-mute">
             We describe only the teaching that actually runs. Anything we have not yet built is left off this page rather than announced early.
           </p>
         </div>
@@ -172,7 +172,7 @@ const groups = [
   <Section surface="ivory" labelledby="teach-heading" border>
     <Container>
       <h2 id="teach-heading" class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">What we offer today</h2>
-      <p class="m-0 mb-[clamp(28px,3.5vw,44px)] max-w-[62ch] text-[17px] leading-[1.65] text-ink-mute">
+      <p class="m-0 mb-[clamp(28px,3.5vw,44px)] max-w-[62ch] text-body leading-[1.65] text-ink-mute">
         This list reflects what is currently taught and what is currently published — nothing more.
       </p>
 
@@ -180,11 +180,11 @@ const groups = [
         {groups.map((group) => (
           <section class="border-t border-rule pt-5">
             <h3 class="m-0 mb-1.5 mb-label text-teal-700">{group.label}</h3>
-            <p class="m-0 mb-4 text-[14.5px] leading-snug text-ink-mute">{group.note}</p>
+            <p class="m-0 mb-4 text-small leading-snug text-ink-mute">{group.note}</p>
             <ul class="m-0 list-none p-0">
               {group.entries.map((program) => (
                 <li class="m-0 border-b border-rule last:border-b-0">
-                  <a href={routes.program(program.id)} class="block py-3 text-[16.5px] text-ink hover:text-teal-700">{program.data.title}</a>
+                  <a href={routes.program(program.id)} class="block py-3 text-body text-ink hover:text-teal-700">{program.data.title}</a>
                 </li>
               ))}
             </ul>
@@ -200,8 +200,8 @@ const groups = [
       <ul class="m-0 grid list-none gap-px border border-rule bg-rule p-0 sm:grid-cols-2 lg:grid-cols-4">
         {pillars.map((pillar) => (
           <li class="m-0 bg-white p-[clamp(24px,2.4vw,34px)]">
-            <h3 class="m-0 mb-2.5 text-[18px] font-semibold tracking-[-0.01em] text-navy-800">{pillar.title}</h3>
-            <p class="m-0 text-[15.5px] leading-relaxed text-ink-mute">{pillar.description}</p>
+            <h3 class="m-0 mb-2.5 text-body font-semibold tracking-[-0.01em] text-navy-800">{pillar.title}</h3>
+            <p class="m-0 text-small leading-relaxed text-ink-mute">{pillar.description}</p>
           </li>
         ))}
       </ul>
@@ -212,13 +212,13 @@ const groups = [
     <Container>
       <div class="grid items-start gap-8 lg:grid-cols-[minmax(280px,0.8fr)_1.6fr] lg:gap-[clamp(32px,5vw,88px)]">
         <h2 id="people-heading" class="m-0 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">The people who teach and write</h2>
-        <div class="max-w-[68ch] text-[17.5px] leading-[1.7]">
+        <div class="max-w-[68ch] text-body leading-[1.7]">
           <p class="m-0">
             Most study material published on Marlbridge ({teamBylineCount.toLocaleString('en-US')} of {resourceTotal.toLocaleString('en-US')} resources) is credited to the
             <a href={routes.author('marlbridge-academic-team')} class="underline decoration-teal-500 underline-offset-2">Marlbridge Academic Team</a>
             — an organisational byline, not a person. The other {namedBylineCount.toLocaleString('en-US')} resources carry a real, named author from the Marlbridge teaching team, credited on the resource page and linked to their own profile.
           </p>
-          <p class="m-0 mt-5 text-[16.5px] text-ink-mute">
+          <p class="m-0 mt-5 text-body text-ink-mute">
             Authorship and review are separate roles: a "Reviewed by" line names the subject teacher accountable for a page's accuracy, who is never its author; it is not a record of a dated, line-by-line check. See our <a href="/legal/editorial-policy/" class="underline decoration-teal-500 underline-offset-2">editorial and trust policy</a> for how content is written, reviewed and corrected.
           </p>
         </div>

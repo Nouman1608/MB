@@ -46,22 +46,22 @@ const inDevelopment: Record<LocaleCode, string> = { ar: 'قيد التطوير �
 ---
 <LocaleLayout locale={locale} translationKey="resources" title={copy.title} description={copy.description} eyebrow={copy.eyebrow} heading={copy.heading} lead={copy.lead}>
   <div class="mx-auto max-w-[var(--container-site)] px-[var(--spacing-gutter)] py-[clamp(28px,3.5vw,48px)]">
-    <p class="m-0 mb-8 text-[13.5px] text-ink-mute">{copy.englishNote}</p>
+    <p class="m-0 mb-8 text-label text-ink-mute">{copy.englishNote}</p>
 
     {types.map(([slug]) => (
       <section id={slug} class="mb-[clamp(40px,5vw,64px)] scroll-mt-24 border-t border-rule pt-8">
-        <h2 class="m-0 mb-1.5 text-[20px] font-semibold text-navy-800">{labels[slug]}</h2>
-        <p class="m-0 mb-5 text-[13.5px] text-ink-mute">{byType[slug].length}</p>
+        <h2 class="m-0 mb-1.5 text-large font-semibold text-navy-800">{labels[slug]}</h2>
+        <p class="m-0 mb-5 text-label text-ink-mute">{byType[slug].length}</p>
         {byType[slug].length > 0 ? (
           <ul class="m-0 grid list-none gap-3 p-0 sm:grid-cols-2 lg:grid-cols-3">
             {subjectsByType[slug].map(({ subject, count }) => (
               <li class="m-0 rounded-sm border border-rule bg-white p-4">
-                <a href={routes.resourceBrowse(slug, subject.id)} class="flex items-baseline justify-between gap-3 text-[15px] font-medium text-navy-800 hover:underline"><span lang="en" dir="ltr">{subject.data.title}</span><span class="font-mono text-[12px] text-ink-mute">{count}</span></a>
+                <a href={routes.resourceBrowse(slug, subject.id)} class="flex items-baseline justify-between gap-3 text-small font-medium text-navy-800 hover:underline"><span lang="en" dir="ltr">{subject.data.title}</span><span class="font-mono text-label text-ink-mute">{count}</span></a>
               </li>
             ))}
           </ul>
         ) : (
-          <p class="m-0 text-[14.5px] text-ink-mute">{inDevelopment[locale]}</p>
+          <p class="m-0 text-small text-ink-mute">{inDevelopment[locale]}</p>
         )}
       </section>
     ))}
