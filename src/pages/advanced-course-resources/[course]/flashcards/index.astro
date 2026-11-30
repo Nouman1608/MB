@@ -77,8 +77,8 @@ const h2 = 'm-0 mb-4 text-[length:var(--text-h2)] font-semibold leading-[1.16] t
           const inner = (
             <>
               <span class="mb-label text-teal-700">Unit {u.number}{u.bcOnly && c.slug === 'calculus-bc' ? ' · BC only' : ''}</span>
-              <span class="mt-1 block text-[16px] font-semibold text-navy-800">{u.title}</span>
-              <span class="mt-1 block text-[14px] text-ink-mute">{n > 0 ? `${n} card${n === 1 ? '' : 's'}` : 'No cards yet'} · {u.topics.length} topic{u.topics.length === 1 ? '' : 's'} · {u.weighting} of multiple choice</span>
+              <span class="mt-1 block text-body font-semibold text-navy-800">{u.title}</span>
+              <span class="mt-1 block text-small text-ink-mute">{n > 0 ? `${n} card${n === 1 ? '' : 's'}` : 'No cards yet'} · {u.topics.length} topic{u.topics.length === 1 ? '' : 's'} · {u.weighting} of multiple choice</span>
             </>
           );
           return (
@@ -95,7 +95,7 @@ const h2 = 'm-0 mb-4 text-[length:var(--text-h2)] font-semibold leading-[1.16] t
 
   <Section surface="ivory" spacing="md" border>
     <Container>
-      <div class="max-w-[75ch] text-[14.5px] leading-[1.6] text-ink-mute">
+      <div class="max-w-[75ch] text-small leading-[1.6] text-ink-mute">
         <p class="m-0">Written to the 2026–27 course framework for {visible} (May 2027 exam), with every card placed on one numbered topic.{parent && inheritedCount > 0 && ` The ${inheritedCount} cards on topics shared with ${apVisibleName(parent)} are the same cards as on the ${parent.name} flashcards; the rest cover the topics only this course has.`}</p>
         <p class="m-0 mt-3">Cards by the <a href={routes.author(deck.author)} class="underline decoration-teal-500 underline-offset-2">Marlbridge Academic Team</a>{fromResources > 0 && `; ${fromResources} restate points from the Marlbridge study resources for the same topic`}. Updated {formatDay(new Date(`${updated}T00:00:00Z`))}. These cards have not yet been reviewed by a named teacher.
           {' '}<a href={routes.reportCorrection} class="underline decoration-teal-500 underline-offset-2">Report an error</a>.</p>

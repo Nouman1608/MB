@@ -122,12 +122,12 @@ const tutorCourses = tutorCoursesFor(['aqa', 'edexcel', 'ocr', 'cambridge'], 14,
   <Section surface="white">
     <Container>
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Boards and qualifications for UK students</h2>
-      <p class="m-0 mb-6 max-w-[70ch] text-[14.5px] leading-[1.65] text-ink-mute">
+      <p class="m-0 mb-6 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
         The counts below are the subject combinations currently active in Marlbridge's catalogue for each board, computed from
         the same data that builds every board and subject page. Follow a board to see the subjects and specification codes.
       </p>
       <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
-        <table class="w-full min-w-[520px] border-collapse text-[15px]">
+        <table class="w-full min-w-[520px] border-collapse text-small">
           <thead>
             <tr class="border-b border-rule text-left">
               <th scope="col" class="py-3 pr-4 mb-label text-teal-700">Board</th>
@@ -148,7 +148,7 @@ const tutorCourses = tutorCoursesFor(['aqa', 'edexcel', 'ocr', 'cambridge'], 14,
           </tbody>
         </table>
       </div>
-      <p class="m-0 mt-4 max-w-[70ch] text-[13px] text-ink-mute">
+      <p class="m-0 mt-4 max-w-[70ch] text-label text-ink-mute">
         Pearson Edexcel is offered as International GCSE and International A Level, plus the UK A Level in Urdu (9UR0); domestic Edexcel GCSE is not currently in the catalogue.
       </p>
     </Container>
@@ -165,7 +165,7 @@ const tutorCourses = tutorCoursesFor(['aqa', 'edexcel', 'ocr', 'cambridge'], 14,
   <Section surface="ivory" border>
     <Container>
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Where the teaching happens, and what is not taught</h2>
-      <p class="m-0 max-w-[70ch] text-[14.5px] leading-[1.65] text-ink-mute">
+      <p class="m-0 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
         Marlbridge has no office, centre or teacher based in the UK. Every class is taught live online by a named subject
         teacher from our academy in Lahore, Pakistan. Marlbridge does not teach Scottish Nationals or Highers, WJEC or
         Eduqas, CCEA, BTEC or T Levels. Families in other countries: see
@@ -177,14 +177,14 @@ const tutorCourses = tutorCoursesFor(['aqa', 'edexcel', 'ocr', 'cambridge'], 14,
   <Section surface="white" border>
     <Container>
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Specification pages UK students look up most</h2>
-      <p class="m-0 mb-4 max-w-[70ch] text-[14.5px] leading-[1.65] text-ink-mute">
+      <p class="m-0 mb-4 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
         From Marlbridge's own Google Search Console data for searches made in the UK over the last three months. Each page
         gives the official specification, how it is assessed, and free study material. Some have free resources only, with
         no classes at the moment; the page says so.
       </p>
       <ul class="m-0 grid gap-2 p-0 sm:grid-cols-2" style="list-style: none;">
         {UK_SEARCHED_HUBS.map((h) => (
-          <li><a href={h.path} class="text-[15px] text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{h.label}</a>{hubIsTaught(h.path) ? '' : <span class="text-[13px] text-ink-mute">{RESOURCES_ONLY_SUFFIX}</span>}</li>
+          <li><a href={h.path} class="text-small text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{h.label}</a>{hubIsTaught(h.path) ? '' : <span class="text-label text-ink-mute">{RESOURCES_ONLY_SUFFIX}</span>}</li>
         ))}
       </ul>
     </Container>
@@ -193,14 +193,14 @@ const tutorCourses = tutorCoursesFor(['aqa', 'edexcel', 'ocr', 'cambridge'], 14,
   <Section surface="ivory" border>
     <Container>
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Time zones</h2>
-      <p class="m-0 mb-6 max-w-[70ch] text-[14.5px] leading-[1.65] text-ink-mute">
+      <p class="m-0 mb-6 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
         All Marlbridge teaching is delivered live from Pakistan (UTC+5). The UK is on GMT (UTC+0) in winter and British Summer
         Time (UTC+1) from late March to late October — four to five hours behind. A 4:30 pm after-school slot in London is
         therefore 8:30 or 9:30 pm in Lahore. {PRICING_TERMS.groupClassTimes} The exact class time is agreed with the teacher
         before the first class.
       </p>
       <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
-        <table class="w-full min-w-[420px] border-collapse text-[14px]">
+        <table class="w-full min-w-[420px] border-collapse text-small">
           <thead>
             <tr class="border-b border-rule text-left">
               <th scope="col" class="py-2 pr-4 mb-label text-teal-700">Where</th>
@@ -229,14 +229,14 @@ const tutorCourses = tutorCoursesFor(['aqa', 'edexcel', 'ocr', 'cambridge'], 14,
   <Section surface="white" border>
     <Container>
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Pricing for the UK</h2>
-      <p class="m-0 mb-6 max-w-[70ch] text-[14.5px] leading-[1.65] text-ink-mute">
+      <p class="m-0 mb-6 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
         Group classes are priced per subject, per month; one-to-one classes per class. The group fee is {statusInline(uk)}
         in pounds, as on the pricing page. The one-to-one figures are {statusInline(ukOneToOne)}: a currency conversion of the Pakistan one-to-one rate (see the note below), not a
         separately published UK price. Full terms, discounts and every other region are on the
         {' '}<a href={routes.pricing} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">pricing page</a>.
       </p>
       <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
-        <table class="w-full min-w-[520px] border-collapse text-[15px]">
+        <table class="w-full min-w-[520px] border-collapse text-small">
           <thead>
             <tr class="border-b border-rule text-left">
               <th scope="col" class="py-3 pr-4 mb-label text-teal-700">Format</th>
@@ -246,27 +246,27 @@ const tutorCourses = tutorCoursesFor(['aqa', 'edexcel', 'ocr', 'cambridge'], 14,
           </thead>
           <tbody>
             <tr class="border-b border-rule">
-              <td class="py-3 pr-4 text-ink">Group class, per subject per month <span class="text-[12px] text-ink-mute">({statusInline(uk)})</span></td>
+              <td class="py-3 pr-4 text-ink">Group class, per subject per month <span class="text-label text-ink-mute">({statusInline(uk)})</span></td>
               <td class="py-3 pr-4 text-ink-mute">{formatFee(uk.igcse, uk.currency)} {uk.currency}</td>
               <td class="py-3 text-ink-mute">{formatFee(uk.aLevel, uk.currency)} {uk.currency}</td>
             </tr>
             <tr class="border-b border-rule">
-              <td class="py-3 pr-4 text-ink">One-to-one, per class <span class="text-[12px] text-ink-mute">({statusInline(ukOneToOne)})</span></td>
+              <td class="py-3 pr-4 text-ink">One-to-one, per class <span class="text-label text-ink-mute">({statusInline(ukOneToOne)})</span></td>
               <td class="py-3 pr-4 text-ink-mute">{formatFee(ukOneToOne.igcse, ukOneToOne.currency)} {ukOneToOne.currency}</td>
               <td class="py-3 text-ink-mute">{formatFee(ukOneToOne.aLevel, ukOneToOne.currency)} {ukOneToOne.currency}</td>
             </tr>
             <tr class="border-b border-rule">
-              <td class="py-3 pr-4 text-ink">IB, one-to-one, per 1-hour class <span class="text-[12px] text-ink-mute">({statusInline(ibConversionFor('United Kingdom')!)})</span></td>
+              <td class="py-3 pr-4 text-ink">IB, one-to-one, per 1-hour class <span class="text-label text-ink-mute">({statusInline(ibConversionFor('United Kingdom')!)})</span></td>
               <td class="py-3 text-ink-mute" colspan="2">{formatFee(ibConversionFor('United Kingdom')!.perClass, 'GBP')} GBP</td>
             </tr>
             <tr class="border-b border-rule">
-              <td class="py-3 pr-4 text-ink">OCR courses, one-to-one only, per class <span class="text-[12px] text-ink-mute">({statusInline(oneToOneOnlyConversionFor('United Kingdom')!)})</span></td>
+              <td class="py-3 pr-4 text-ink">OCR courses, one-to-one only, per class <span class="text-label text-ink-mute">({statusInline(oneToOneOnlyConversionFor('United Kingdom')!)})</span></td>
               <td class="py-3 text-ink-mute" colspan="2">{formatFee(oneToOneOnlyConversionFor('United Kingdom')!.perClass, 'GBP')} GBP</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p class="m-0 mt-6 text-[13px] text-ink-mute">
+      <p class="m-0 mt-6 text-label text-ink-mute">
         {ONE_TO_ONE_ONLY_NOTE} The group fee is {statusInline(uk)} in pounds and is not a currency conversion. One-to-one, IB and OCR rates: {INDICATIVE_NOTE} {ONE_TO_ONE_TERMS.conversionNote} {ONE_TO_ONE_RATE_NOTE} {PRICING_TERMS.freeTrial} {PRICING_TERMS.notPermanentNote} Group fee last confirmed
         {' '}{PRICING_VERIFIED_DATE}; Pakistan one-to-one fee last confirmed {ONE_TO_ONE_TERMS.verifiedDate}.
       </p>

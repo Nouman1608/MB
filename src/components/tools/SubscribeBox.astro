@@ -30,40 +30,40 @@ const uid = `sub-${source}`;
 ---
 {NEWSLETTER.enabled && (
   <section aria-labelledby={`${uid}-h`} class="rounded-sm border border-rule bg-ivory p-[clamp(18px,2.4vw,28px)]" data-subscribe-box data-preset-course={preset?.courseId ?? ''}>
-    <h2 id={`${uid}-h`} class="m-0 text-[18px] font-semibold text-navy-800">Get free revision emails (optional)</h2>
-    <p class="m-0 mt-1 max-w-[62ch] text-[14.5px] text-ink-mute">{NEWSLETTER.promise} The free tools on this site never need an email.</p>
-    <noscript><p class="m-0 mt-3 max-w-[62ch] text-[14.5px] text-ink">This sign-up needs JavaScript. Without it, you can ask for revision emails by writing to us on the <a href="/contact/" class="underline decoration-teal-500 underline-offset-2">contact page</a>.</p></noscript>
+    <h2 id={`${uid}-h`} class="m-0 text-body font-semibold text-navy-800">Get free revision emails (optional)</h2>
+    <p class="m-0 mt-1 max-w-[62ch] text-small text-ink-mute">{NEWSLETTER.promise} The free tools on this site never need an email.</p>
+    <noscript><p class="m-0 mt-3 max-w-[62ch] text-small text-ink">This sign-up needs JavaScript. Without it, you can ask for revision emails by writing to us on the <a href="/contact/" class="underline decoration-teal-500 underline-offset-2">contact page</a>.</p></noscript>
     <form class="mt-4 grid gap-4 sm:grid-cols-2" novalidate method="post" action="/api/subscribe" data-subscribe-form hidden>
       <div aria-hidden="true" class="pointer-events-none absolute start-0 top-0 h-px w-px overflow-hidden whitespace-nowrap opacity-0 [clip-path:inset(50%)]"><label for={`${uid}-web`}>Website</label><input id={`${uid}-web`} name="website" tabindex={-1} autocomplete="off" /></div>
       <input type="hidden" name="source" value={source} />
       <div class="grid gap-1.5">
-        <label for={`${uid}-email`} class="text-[14px] font-medium">Email</label>
-        <input id={`${uid}-email`} name="email" type="email" required autocomplete="email" class="min-h-11 rounded-sm border border-rule bg-white px-3 text-[15px]" aria-describedby={`${uid}-email-err`} />
-        <p id={`${uid}-email-err`} class="m-0 text-[13.5px] text-error" hidden data-err="email"></p>
+        <label for={`${uid}-email`} class="text-small font-medium">Email</label>
+        <input id={`${uid}-email`} name="email" type="email" required autocomplete="email" class="min-h-11 rounded-sm border border-rule bg-white px-3 text-small" aria-describedby={`${uid}-email-err`} />
+        <p id={`${uid}-email-err`} class="m-0 text-label text-error" hidden data-err="email"></p>
       </div>
       <div class="grid gap-1.5">
-        <label for={`${uid}-q`} class="text-[14px] font-medium">Your qualification</label>
-        <select id={`${uid}-q`} name="qualification" required class="min-h-11 rounded-sm border border-rule bg-white px-3 text-[15px]" aria-describedby={`${uid}-q-hint ${uid}-q-err`}>
+        <label for={`${uid}-q`} class="text-small font-medium">Your qualification</label>
+        <select id={`${uid}-q`} name="qualification" required class="min-h-11 rounded-sm border border-rule bg-white px-3 text-small" aria-describedby={`${uid}-q-hint ${uid}-q-err`}>
           <option value="">Select your qualification</option>
           {QUALIFICATIONS.map((q) => <option value={q.slug} selected={preset?.qualification === q.slug}>{q.name}</option>)}
         </select>
-        <p id={`${uid}-q-hint`} class="m-0 text-[13.5px] text-ink-mute">Pick one to choose your subjects.</p>
-        <p id={`${uid}-q-err`} class="m-0 text-[13.5px] text-error" hidden data-err="qualification"></p>
+        <p id={`${uid}-q-hint`} class="m-0 text-label text-ink-mute">Pick one to choose your subjects.</p>
+        <p id={`${uid}-q-err`} class="m-0 text-label text-error" hidden data-err="qualification"></p>
       </div>
       <fieldset class="m-0 border-0 p-0 sm:col-span-2" data-subscribe-subjects hidden>
-        <legend class="mb-1.5 p-0 text-[14px] font-medium">Subjects <span class="font-normal text-ink-mute">(optional, up to 6)</span></legend>
+        <legend class="mb-1.5 p-0 text-small font-medium">Subjects <span class="font-normal text-ink-mute">(optional, up to 6)</span></legend>
         <div class="grid gap-1.5 sm:grid-cols-2" data-subscribe-courses></div>
       </fieldset>
-      <label class="flex items-start gap-2.5 text-[14px] sm:col-span-2">
+      <label class="flex items-start gap-2.5 text-small sm:col-span-2">
         <input type="checkbox" name="consent" value="yes" required class="mt-0.5 h-5 w-5 shrink-0" aria-describedby={`${uid}-c-err`} />
         <span>I agree to receive Marlbridge revision emails. I can unsubscribe at any time. See the <a href="/legal/privacy/" class="underline decoration-teal-500 underline-offset-2">Privacy Policy</a>.</span>
       </label>
-      <p id={`${uid}-c-err`} class="m-0 -mt-2 text-[13.5px] text-error sm:col-span-2" hidden data-err="consent"></p>
+      <p id={`${uid}-c-err`} class="m-0 -mt-2 text-label text-error sm:col-span-2" hidden data-err="consent"></p>
       {site.turnstile.siteKey && <div class="sm:col-span-2"><div class="cf-turnstile" data-sitekey={site.turnstile.siteKey}></div></div>}
       <div class="sm:col-span-2">
-        <button type="submit" class="min-h-11 rounded-sm bg-navy-800 px-6 text-[15px] font-medium text-ivory hover:bg-navy-700 disabled:opacity-60">Send me a confirmation email</button>
+        <button type="submit" class="min-h-11 rounded-sm bg-navy-800 px-6 text-small font-medium text-ivory hover:bg-navy-700 disabled:opacity-60">Send me a confirmation email</button>
       </div>
-      <p role="status" aria-live="polite" class="m-0 text-[14.5px] sm:col-span-2" data-subscribe-status></p>
+      <p role="status" aria-live="polite" class="m-0 text-small sm:col-span-2" data-subscribe-status></p>
     </form>
   </section>
 )}
@@ -100,7 +100,7 @@ const uid = `sub-${source}`;
         const list = catalogue.filter((e) => e.qs === q.value);
         const item = (e: (typeof list)[number], checked: boolean) => {
           const lab = document.createElement('label');
-          lab.className = 'flex min-h-9 items-center gap-2 text-[14px]';
+          lab.className = 'flex min-h-9 items-center gap-2 text-small';
           const cb = document.createElement('input');
           cb.type = 'checkbox'; cb.name = 'courses'; cb.value = e.id; cb.className = 'h-4 w-4';
           cb.checked = checked; cb.defaultChecked = checked;
@@ -115,7 +115,7 @@ const uid = `sub-${source}`;
           const more = document.createElement('details');
           more.className = 'sm:col-span-2';
           const sum = document.createElement('summary');
-          sum.className = 'min-h-9 cursor-pointer py-1.5 text-[14px] font-medium text-navy-800';
+          sum.className = 'min-h-9 cursor-pointer py-1.5 text-small font-medium text-navy-800';
           sum.textContent = picked.length ? `Add other subjects (${rest.length})` : `Choose subjects (${rest.length})`;
           const grid = document.createElement('div');
           grid.className = 'mt-1 grid gap-1.5 sm:grid-cols-2';
@@ -144,23 +144,23 @@ const uid = `sub-${source}`;
         };
         if (Object.keys(errs).length) { show(errs); return; }
         button.disabled = true;
-        status.className = 'm-0 text-[14.5px] text-ink-mute sm:col-span-2';
+        status.className = 'm-0 text-small text-ink-mute sm:col-span-2';
         status.textContent = 'Sending…';
         try {
           const res = await fetch('/api/subscribe', { method: 'POST', body: fd, headers: { Accept: 'application/json' } });
           const body = await res.json().catch(() => ({}));
           if (res.ok && body.ok) {
-            status.className = 'm-0 rounded-sm border border-[#B9D3C6] bg-[#F1F7F4] p-3 text-[14.5px] text-success sm:col-span-2';
+            status.className = 'm-0 rounded-sm border border-success-200 bg-success-50 p-3 text-small text-success sm:col-span-2';
             status.textContent = 'Nearly done: check your inbox and click the confirmation link. You are not subscribed until you do.';
             form.reset();
             void renderCourses();
           } else {
             if (body.errors) show(body.errors);
-            status.className = 'm-0 rounded-sm border border-[#E3BDBD] bg-[#FBF2F2] p-3 text-[14.5px] text-error sm:col-span-2';
+            status.className = 'm-0 rounded-sm border border-error-200 bg-error-50 p-3 text-small text-error sm:col-span-2';
             status.textContent = body.message ?? 'Something went wrong. Please try again later.';
           }
         } catch {
-          status.className = 'm-0 rounded-sm border border-[#E3BDBD] bg-[#FBF2F2] p-3 text-[14.5px] text-error sm:col-span-2';
+          status.className = 'm-0 rounded-sm border border-error-200 bg-error-50 p-3 text-small text-error sm:col-span-2';
           status.textContent = 'We could not reach the server. Please check your connection.';
         } finally {
           button.disabled = false;

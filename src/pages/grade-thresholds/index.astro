@@ -53,7 +53,7 @@ const PAST_PAPER_GUIDES = (await getCollection('resources'))
     <Container>
       <div class="mx-auto max-w-[360px]">
         <label for="mb-gt-select" class="m-0 mb-2 block mb-label text-ink-mute">Choose a specification</label>
-        <select id="mb-gt-select" class="w-full rounded-sm border border-rule bg-white px-4 py-3 text-[16px] text-navy-800 outline-none transition-colors duration-150 focus:border-gold-500">
+        <select id="mb-gt-select" class="w-full rounded-sm border border-rule bg-white px-4 py-3 text-body text-navy-800 outline-none transition-colors duration-150 focus:border-gold-500">
           {BOARD_GROUPS.map((b) => (
             <optgroup label={b.board}>
               {b.groups.map((g) => (
@@ -64,7 +64,7 @@ const PAST_PAPER_GUIDES = (await getCollection('resources'))
         </select>
       </div>
 
-      <p class="mx-auto mt-6 max-w-[520px] rounded-sm border border-dashed border-rule bg-ivory p-4 text-center text-[13.5px] leading-[1.6] text-ink-mute">
+      <p class="mx-auto mt-6 max-w-[520px] rounded-sm border border-dashed border-rule bg-ivory p-4 text-center text-label leading-[1.6] text-ink-mute">
         <strong class="text-ink">Historical grade thresholds do not predict future thresholds.</strong> Exam boards
         set each series' thresholds independently based on how that specific paper performed -- use the table
         below to understand a past series, not to estimate a future one.
@@ -73,17 +73,17 @@ const PAST_PAPER_GUIDES = (await getCollection('resources'))
       <div class="mt-10 flex flex-col gap-14">
         {BY_CODE.map((group) => (
           <div class="mb-gt-panel" data-code={group.code}>
-            <h2 class="m-0 mb-1 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">{group.board === 'Pearson Edexcel' ? 'Edexcel ' : ''}{group.qualificationLabel} {group.subjectLabel} <span class="font-mono text-[16px] font-normal text-ink-mute">({group.code})</span></h2>
+            <h2 class="m-0 mb-1 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">{group.board === 'Pearson Edexcel' ? 'Edexcel ' : ''}{group.qualificationLabel} {group.subjectLabel} <span class="font-mono text-body font-normal text-ink-mute">({group.code})</span></h2>
             {group.records.map((g, ri) => { const gradeOrder = GRADE_SCALES[scaleOf(g)]; return (<div class={ri > 0 ? 'mt-10' : ''} data-series={g.series}>
-            <p class="m-0 mb-6 text-[13.5px] text-ink-mute">{g.board} · {g.series} series</p>
+            <p class="m-0 mb-6 text-label text-ink-mute">{g.board} · {g.series} series</p>
 
             {g.units ? (
               <div class="flex flex-col gap-8">
                 {(['AS', 'A2'] as const).map((level) => { const units = (g.units ?? []).filter((u) => u.level === level); const cols = level === 'A2' ? GRADE_SCALES['edexcel-ial'] : IAL_AS_GRADES; return units.length > 0 && (
                   <div>
-                    <h3 class="m-0 mb-3 text-[15px] font-semibold text-navy-800">International {level === 'AS' ? 'AS' : 'A2'} units</h3>
+                    <h3 class="m-0 mb-3 text-small font-semibold text-navy-800">International {level === 'AS' ? 'AS' : 'A2'} units</h3>
                     <div class="overflow-x-auto rounded-sm border border-rule">
-                      <table class="w-full min-w-[620px] border-collapse text-[13.5px]">
+                      <table class="w-full min-w-[620px] border-collapse text-label">
                         <thead>
                           <tr class="border-b border-rule bg-ivory">
                             <th class="px-4 py-3 text-left font-medium text-navy-800">Unit</th>
@@ -97,7 +97,7 @@ const PAST_PAPER_GUIDES = (await getCollection('resources'))
                         <tbody>
                           {units.map((u, i) => (
                             <tr class={i % 2 === 1 ? 'bg-ivory/50' : ''}>
-                              <td class="px-4 py-3 text-ink-mute"><span class="font-mono text-[12.5px]">{u.unit}</span> {u.label}</td>
+                              <td class="px-4 py-3 text-ink-mute"><span class="font-mono text-label">{u.unit}</span> {u.label}</td>
                               <td class="px-3 py-3 text-right font-medium text-navy-800">{u.maxRaw}</td>
                               <td class="px-3 py-3 text-right text-ink-mute">{u.maxUms}</td>
                               {cols.map((grade) => (
@@ -113,7 +113,7 @@ const PAST_PAPER_GUIDES = (await getCollection('resources'))
               </div>
             ) : (
             <div class="overflow-x-auto rounded-sm border border-rule">
-              <table class="w-full min-w-[520px] border-collapse text-[13.5px]">
+              <table class="w-full min-w-[520px] border-collapse text-label">
                 <thead>
                   <tr class="border-b border-rule bg-ivory">
                     <th class="px-4 py-3 text-left font-medium text-navy-800">Route</th>
@@ -139,9 +139,9 @@ const PAST_PAPER_GUIDES = (await getCollection('resources'))
 
             )}
 
-            {g.note && <p class="m-0 mt-4 max-w-[70ch] text-[13px] text-ink-mute">{g.note}</p>}
+            {g.note && <p class="m-0 mt-4 max-w-[70ch] text-label text-ink-mute">{g.note}</p>}
 
-            <p class="m-0 mt-3 text-[13px] text-ink-mute">
+            <p class="m-0 mt-3 text-label text-ink-mute">
               {g.sourceDocument
                 ? <>Source: {g.board}, "{g.sourceDocument}", {g.series} series, PDF page {g.sourcePage}; verified {g.verifiedOn}.</>
                 : <>Sourced directly from {g.board}'s official grade-threshold document for {g.code}, {g.series}, verified {g.verifiedOn}.</>}
@@ -157,7 +157,7 @@ const PAST_PAPER_GUIDES = (await getCollection('resources'))
   <Section surface="ivory" border>
     <Container>
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Why grade thresholds change every series</h2>
-      <p class="m-0 max-w-[70ch] text-[14.5px] leading-[1.65] text-ink-mute">
+      <p class="m-0 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
         Cambridge and Pearson Edexcel set grade thresholds independently for every exam series, based on how that specific paper performed —
         not on a fixed percentage. This is deliberate: it accounts for small variations in how demanding a particular
         paper turned out to be, so a grade means the same standard of achievement across different series even when
@@ -171,11 +171,11 @@ const PAST_PAPER_GUIDES = (await getCollection('resources'))
   <Section surface="ivory" border>
     <Container>
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Earlier series: thresholds and examiner-report notes</h2>
-      <p class="m-0 mb-4 max-w-[70ch] text-[14.5px] leading-[1.65] text-ink-mute">
+      <p class="m-0 mb-4 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
         Our past-papers guides list the grade thresholds for every earlier series we hold (from 2020 onwards for some
         syllabuses), copied from the board's own grade-threshold documents, with a note of what each series' examiner report said.
       </p>
-      <ul class="m-0 grid list-none gap-2 p-0 text-[14.5px] sm:grid-cols-2">
+      <ul class="m-0 grid list-none gap-2 p-0 text-small sm:grid-cols-2">
         {PAST_PAPER_GUIDES.map((g) => (
           <li><a class="text-navy-800 underline decoration-teal-500 underline-offset-2" href={`/resources/${g.slug}/`}>{g.label}</a></li>
         ))}

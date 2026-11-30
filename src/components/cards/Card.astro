@@ -13,9 +13,9 @@ const shell = variant === 'grid'
 ---
 <a href={href} class={`flex h-full flex-col gap-2.5 transition-colors duration-150 ${shell} ${className}`}>
   <div class="flex items-center justify-between gap-3">
-    <h3 class="m-0 text-[20px] font-semibold leading-snug tracking-[-0.01em] text-navy-800">{title}</h3>
+    <h3 class="m-0 text-large font-semibold leading-snug tracking-[-0.01em] text-navy-800">{title}</h3>
     <slot name="badge" />
   </div>
-  {description && <p class="m-0 text-[15.5px] leading-relaxed text-ink-mute">{description}</p>}
+  {description && <p class="m-0 text-small leading-relaxed text-ink-mute">{description}</p>}
   <slot />
 </a>

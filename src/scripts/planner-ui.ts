@@ -218,8 +218,8 @@ function init(): void {
     state.subjects.forEach((s, idx) => {
       const li = el('li', 'm-0 rounded-sm border border-rule bg-white p-[clamp(16px,2vw,24px)]');
       const head = el('div', 'flex flex-wrap items-start justify-between gap-3');
-      head.append(el('h3', 'm-0 text-[18px] font-semibold tracking-[-0.01em] text-navy-800', s.label));
-      const rm = el('button', 'min-h-11 rounded-sm px-3 text-[14px] text-error underline underline-offset-2', 'Remove');
+      head.append(el('h3', 'm-0 text-body font-semibold tracking-[-0.01em] text-navy-800', s.label));
+      const rm = el('button', 'min-h-11 rounded-sm px-3 text-small text-error underline underline-offset-2', 'Remove');
       rm.type = 'button';
       rm.setAttribute('aria-label', `Remove ${s.label}`);
       rm.addEventListener('click', () => { state.subjects.splice(idx, 1); renderSubjects(); persist(); });
@@ -229,16 +229,16 @@ function init(): void {
       const dateRow = el('div', 'mt-3 flex flex-wrap items-end gap-x-6 gap-y-3');
       const dWrap = el('div', 'grid gap-1.5');
       const dId = `pl-exam-${idx}`;
-      const dl = el('label', 'text-[13.5px] font-medium', 'Exam date (first paper)');
+      const dl = el('label', 'text-label font-medium', 'Exam date (first paper)');
       dl.htmlFor = dId;
-      const di = el('input', 'min-h-11 rounded-sm border border-rule bg-white px-3 text-[15px] disabled:bg-ivory');
+      const di = el('input', 'min-h-11 rounded-sm border border-rule bg-white px-3 text-small disabled:bg-ivory');
       di.type = 'date';
       di.id = dId;
       di.value = s.examDate ?? '';
       di.disabled = s.unknownDate;
       di.addEventListener('change', () => { s.examDate = di.value || null; persist(); });
       dWrap.append(dl, di);
-      const uWrap = el('label', 'flex min-h-11 items-center gap-2 text-[14.5px]');
+      const uWrap = el('label', 'flex min-h-11 items-center gap-2 text-small');
       const ui = el('input', 'h-5 w-5');
       ui.type = 'checkbox';
       ui.checked = s.unknownDate;
@@ -253,16 +253,16 @@ function init(): void {
       li.append(dateRow);
 
       if (s.topics.length === 0) {
-        li.append(el('p', 'm-0 mt-3 text-[14px] text-ink-mute', 'Marlbridge does not hold a topic list for this course yet, so the plan uses whole-course sessions linked to its free material.'));
+        li.append(el('p', 'm-0 mt-3 text-small text-ink-mute', 'Marlbridge does not hold a topic list for this course yet, so the plan uses whole-course sessions linked to its free material.'));
       } else {
         const det = el('details', 'mt-4');
         det.open = s.topics.length <= 12;
-        const sum = el('summary', 'min-h-11 cursor-pointer py-2 text-[15px] font-medium text-navy-800', `Rate your ${s.topics.length} topics`);
+        const sum = el('summary', 'min-h-11 cursor-pointer py-2 text-small font-medium text-navy-800', `Rate your ${s.topics.length} topics`);
         det.append(sum);
-        const hint = el('p', 'm-0 mb-3 text-[13.5px] text-ink-mute', 'Leave a topic as "Not rated" if you are unsure; it is treated as 3.');
+        const hint = el('p', 'm-0 mb-3 text-label text-ink-mute', 'Leave a topic as "Not rated" if you are unsure; it is treated as 3.');
         det.append(hint);
         if (s.code && diagnosticRatings(s.code).size > 0) {
-          const imp = el('button', 'mb-3 min-h-11 rounded-sm border border-gold-500 bg-ivory px-4 text-[14px] font-medium', 'Use my diagnostic results');
+          const imp = el('button', 'mb-3 min-h-11 rounded-sm border border-gold-500 bg-ivory px-4 text-small font-medium', 'Use my diagnostic results');
           imp.type = 'button';
           imp.addEventListener('click', () => {
             const r = diagnosticRatings(s.code);
@@ -276,15 +276,15 @@ function init(): void {
         s.topics.forEach((t, ti) => {
           const row = el('li', 'm-0 grid items-center gap-2 border-t border-rule pt-2 sm:grid-cols-[1fr_auto_auto] sm:gap-4');
           const id = `pl-t-${idx}-${ti}`;
-          const lab = el('label', 'text-[14.5px] text-ink', t.name);
+          const lab = el('label', 'text-small text-ink', t.name);
           lab.htmlFor = id;
-          const sel = el('select', 'min-h-11 rounded-sm border border-rule bg-white px-2 text-[14.5px]');
+          const sel = el('select', 'min-h-11 rounded-sm border border-rule bg-white px-2 text-small');
           sel.id = id;
           [['', 'Not rated'], ['1', '1 — very weak'], ['2', '2 — weak'], ['3', '3 — OK'], ['4', '4 — good'], ['5', '5 — confident']]
             .forEach(([v, l]) => sel.append(new Option(l, v)));
           sel.value = t.confidence ? String(t.confidence) : '';
           sel.addEventListener('change', () => { t.confidence = sel.value ? Number(sel.value) : null; persist(); });
-          const dLab = el('label', 'flex min-h-11 items-center gap-2 text-[14px]');
+          const dLab = el('label', 'flex min-h-11 items-center gap-2 text-small');
           const dCb = el('input', 'h-5 w-5');
           dCb.type = 'checkbox';
           dCb.checked = t.difficult;
@@ -353,10 +353,10 @@ function init(): void {
   /* ---------- rendering the plan ---------- */
 
   const KIND_CLASS: Record<string, string> = {
-    learn: 'bg-[#E8EEF7] text-navy-800',
-    practice: 'bg-[#fff4d6] text-[#6b4b00]',
-    review: 'bg-[#e6f4ea] text-[#1e5b33]',
-    mixed: 'bg-[#f3e8f7] text-[#5b2a6b]',
+    learn: 'bg-navy-50 text-navy-800',
+    practice: 'bg-gold-100 text-gold-600',
+    review: 'bg-success-100 text-success',
+    mixed: 'bg-practise-50 text-practise-700',
     catchup: 'bg-ivory text-ink-mute',
   };
 
@@ -372,11 +372,11 @@ function init(): void {
     warningsBox.classList.toggle('hidden', plan.warnings.length === 0);
     if (plan.warnings.length) {
       warningsBox.append(el('p', 'm-0 mb-2 font-semibold text-navy-800', plan.fits ? 'Please check' : 'Not everything fits in the time you have'));
-      const ul = el('ul', 'm-0 grid gap-1.5 pl-5 text-[14.5px] text-ink');
+      const ul = el('ul', 'm-0 grid gap-1.5 pl-5 text-small text-ink');
       plan.warnings.forEach((w) => ul.append(el('li', '', w)));
       warningsBox.append(ul);
       for (const s of plan.subjects.filter((x) => x.unscheduled.length)) {
-        const det = el('details', 'mt-3 text-[14px]');
+        const det = el('details', 'mt-3 text-small');
         det.append(el('summary', 'cursor-pointer font-medium text-navy-800', `${s.label}: ${s.unscheduled.length} sessions not scheduled`));
         const ul2 = el('ul', 'm-0 mt-2 grid gap-1 pl-5 text-ink-mute');
         s.unscheduled.forEach((u) => ul2.append(el('li', '', u)));
@@ -391,14 +391,14 @@ function init(): void {
       if (sessions === 0) return;
       const done = w.days.reduce((n, d) => n + d.sessions.filter((s) => s.done).length, 0);
       const sec = el('section', 'pl-week rounded-sm border border-rule bg-white');
-      const h = el('h3', 'm-0 border-b border-rule px-5 py-3 text-[16px] font-semibold text-navy-800', `Week ${wi + 1} · from ${prettyDate(w.start, { day: 'numeric', month: 'short' })}`);
-      h.append(el('span', 'ml-2 text-[13px] font-normal text-ink-mute', `${done}/${sessions} done`));
+      const h = el('h3', 'm-0 border-b border-rule px-5 py-3 text-body font-semibold text-navy-800', `Week ${wi + 1} · from ${prettyDate(w.start, { day: 'numeric', month: 'short' })}`);
+      h.append(el('span', 'ml-2 text-label font-normal text-ink-mute', `${done}/${sessions} done`));
       sec.append(h);
       const dl = el('div', 'divide-y divide-rule');
       w.days.forEach((d) => {
         if (d.sessions.length === 0) return;
         const day = el('div', 'pl-day grid gap-2 px-5 py-3 sm:grid-cols-[9rem_1fr]');
-        day.append(el('p', 'm-0 text-[14px] font-medium text-ink', prettyDate(d.date)));
+        day.append(el('p', 'm-0 text-small font-medium text-ink', prettyDate(d.date)));
         const ul = el('ul', 'm-0 grid list-none gap-2 p-0');
         d.sessions.forEach((s) => ul.append(sessionRow(s, d.sessions)));
         day.append(ul);
@@ -417,13 +417,13 @@ function init(): void {
     cb.setAttribute('aria-label', `Mark done: ${s.note ?? s.title}`);
     cb.addEventListener('change', () => { s.done = cb.checked; persist(); renderPlan(); });
     const body = el('div', 'min-w-0 flex-1');
-    const line = el('p', `m-0 text-[14.5px] ${s.done ? 'text-ink-mute line-through' : 'text-ink'}`);
+    const line = el('p', `m-0 text-small ${s.done ? 'text-ink-mute line-through' : 'text-ink'}`);
     line.append(el('span', `mr-2 inline-block rounded-sm px-1.5 py-0.5 mb-label ${KIND_CLASS[s.kind] ?? ''}`, kindLabel(s.kind)));
     if (s.subjectLabel) line.append(el('span', 'font-medium', `${s.subjectLabel} — `));
     line.append(document.createTextNode(s.note ?? s.title.replace(/^[^:]+:\s*/, '')));
     body.append(line);
     if (s.links.length && !s.note) {
-      const links = el('p', 'm-0 mt-0.5 text-[13.5px]');
+      const links = el('p', 'm-0 mt-0.5 text-label');
       s.links.forEach((l, i) => {
         if (i) links.append(document.createTextNode(' · '));
         const a = el('a', 'underline decoration-teal-500 underline-offset-2 hover:text-teal-700', l.t);
@@ -434,16 +434,16 @@ function init(): void {
       body.append(links);
     }
     const actions = el('div', 'pl-session-actions flex gap-2');
-    const edit = el('button', 'min-h-9 rounded-sm px-2 text-[13px] text-navy-800 underline underline-offset-2', 'Edit');
+    const edit = el('button', 'min-h-9 rounded-sm px-2 text-label text-navy-800 underline underline-offset-2', 'Edit');
     edit.type = 'button';
     edit.setAttribute('aria-label', `Edit session: ${s.note ?? s.title}`);
     edit.addEventListener('click', () => {
-      const input = el('input', 'min-h-11 w-full rounded-sm border border-rule px-3 text-[14.5px]');
+      const input = el('input', 'min-h-11 w-full rounded-sm border border-rule px-3 text-small');
       input.type = 'text';
       input.maxLength = 140;
       input.value = s.note ?? s.title;
       input.setAttribute('aria-label', 'Session description');
-      const ok = el('button', 'min-h-11 rounded-sm bg-navy-800 px-4 text-[14px] text-ivory', 'Save');
+      const ok = el('button', 'min-h-11 rounded-sm bg-navy-800 px-4 text-small text-ivory', 'Save');
       ok.type = 'button';
       const finish = () => { const v = input.value.trim(); s.note = v && v !== s.title ? v : undefined; persist(); renderPlan(); };
       ok.addEventListener('click', finish);
@@ -452,7 +452,7 @@ function init(): void {
       body.className = 'flex min-w-0 flex-1 flex-wrap gap-2';
       input.focus();
     });
-    const del = el('button', 'min-h-9 rounded-sm px-2 text-[13px] text-error underline underline-offset-2', 'Remove');
+    const del = el('button', 'min-h-9 rounded-sm px-2 text-label text-error underline underline-offset-2', 'Remove');
     del.type = 'button';
     del.setAttribute('aria-label', `Remove session: ${s.note ?? s.title}`);
     del.addEventListener('click', () => { siblings.splice(siblings.indexOf(s), 1); persist(); renderPlan(); });

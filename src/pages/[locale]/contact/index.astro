@@ -63,9 +63,9 @@ const faqs = FAQS[locale];
 ---
 <LocaleLayout locale={locale} translationKey="contact" title={copy.title} description={copy.description} eyebrow={copy.eyebrow} heading={copy.heading} lead={copy.lead}>
   <div class="mx-auto max-w-[72ch] px-[var(--spacing-gutter)] pt-[clamp(32px,4vw,56px)]">
-    <p class="m-0 text-[15.5px] leading-relaxed text-ink-mute">{replyHours}</p>
+    <p class="m-0 text-small leading-relaxed text-ink-mute">{replyHours}</p>
     {whatsapp && (
-      <p class="m-0 mt-3 text-[15.5px]">
+      <p class="m-0 mt-3 text-small">
         {WHATSAPP_LABEL[locale]}: <a href={`https://wa.me/${whatsapp.number}`} target="_blank" rel="noopener noreferrer" class="font-semibold text-navy-800 underline decoration-teal-500 underline-offset-2"><bdi dir="ltr">{whatsapp.display}</bdi></a>
       </p>
     )}
@@ -74,7 +74,7 @@ const faqs = FAQS[locale];
     <EnquiryForm kind="student" labels={nav.form} />
   </div>
   <div class="mx-auto max-w-[72ch] px-[var(--spacing-gutter)] pb-[clamp(40px,5vw,72px)]">
-    <h2 class="m-0 mb-6 text-[24px] font-semibold text-navy-800">{nav.questionsHeading}</h2>
+    <h2 class="m-0 mb-6 text-title font-semibold text-navy-800">{nav.questionsHeading}</h2>
     <FAQ items={faqs} id="contact-faqs" />
   </div>
 </LocaleLayout>
