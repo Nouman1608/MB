@@ -100,7 +100,7 @@ Techniques for embedding:
 
 - **Use a short phrase as part of your own grammar.** "...his call for 'malice toward none'..."
 - **Use a signal phrase and a comma or colon.** "As Lincoln urges, 'let us strive on to finish the work we are in.'"
-- **Integrate the quotation as the object of a verb.** "Lincoln asks the country to act 'with firmness in the right'."
+- **Integrate the quotation as the object of a verb.** "Lincoln urges 'charity for all'."
 - **Change nothing inside the quotation marks** except with brackets or ellipses to adapt grammar or omit words, and never in a way that alters the meaning.
 
 Punctuation notes: a full-sentence quotation after a signal phrase takes a comma or colon; a phrase worked into your own sentence needs no extra punctuation; a short quotation ends with your sentence's end punctuation unless the original's own mark (a question mark, for example) must remain.
@@ -144,7 +144,7 @@ The verb you choose to introduce evidence carries meaning. "Says" is neutral; "u
 **Why it works.**
 
 1. The first sentence is a **claim**, stated in the writer's own words.
-2. The first quotation is **embedded** as the object of "proceed", so the grammar is smooth.
+2. The first quotation is **embedded** as a phrase that completes the verb "proceed", so the grammar is smooth.
 3. The second quotation is introduced after a colon and extends the point.
 4. The **commentary** zooms in on single words ("work", "strive") and explains what they do for the claim.
 5. No evidence is left unexplained.

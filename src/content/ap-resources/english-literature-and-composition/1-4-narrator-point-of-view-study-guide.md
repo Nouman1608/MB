@@ -123,22 +123,22 @@ Notice that the model does not say "Austen thinks". It names the narrator's tech
 
 **Step 1: Identify the narrator and point of view.** "I" and "my mother" mark a first-person narrator who is a character: a child in the past, telling the story. The phrase "I was eleven the summer" suggests an older voice looking back, but the passage gives few signs of the older voice's judgement, so the voice stays close to the child's view.
 
-**Step 2: What can this narrator provide?** What she saw: the argument, the bowl, the shut door. She can also report her own conclusions ("I decided he did not like pears").
+**Step 2: What can this narrator provide?** What the child saw: the argument, the bowl, the shut door. The narrator can also report the child's own conclusions ("I decided he did not like pears").
 
-**Step 3: What can she not provide?** The reason for the argument (she says only that it was "over the pear tree"), what Uncle Teodor feels behind the door, and why her mother keeps going. The narrator does not know, or does not yet understand.
+**Step 3: What can the narrator not provide?** The reason for the argument (the narrator says only that it was "over the pear tree"), what Uncle Teodor feels behind the door, and why the mother keeps going. The narrator does not know, or does not yet understand.
 
 **Step 4: What does the reader infer?** A reader reads the same details differently. A mother who carries fruit across the road every evening and does not give up is offering something: an apology, a peace offering, or a refusal to let a quarrel stand. The child's explanation ("he did not like pears") is plainly inadequate. The gap between what the narrator concludes and what the details suggest is the point of the passage.
 
 **Step 5: State the function.** The first-person, child's-eye perspective controls what we get. Because the narrator sees only the surface of the quarrel, the reader must infer the emotion beneath it, and the repeated image of the bowl becomes a quiet sign of the mother's persistence.
 
-*Model paragraph opening:* "The first-person narrator, whose perspective is that of a child, reports the visible details of the quarrel (the bowl, the shut door) but misreads them ('he did not like pears'), so the reader is invited to see more than she does: that her mother is repeatedly offering reconciliation."
+*Model paragraph opening:* "The first-person narrator, whose perspective is that of a child, reports the visible details of the quarrel (the bowl, the shut door) but misreads them ('he did not like pears'), so the reader is invited to see more than the child does: that the mother is repeatedly offering reconciliation."
 
 ## Strong and weak statements about narrators
 
 | Weak | Why it is weak | Stronger |
 |---|---|---|
-| "The narrator is the author." | Confuses created voice with writer | "The narrator is a child recalling the summer; her limited understanding shapes the account." |
-| "It is first person so it is personal." | Names the point of view with no effect | "Because the narrator is first person and a child, the reader receives only what she saw and must infer her mother's motive." |
+| "The narrator is the author." | Confuses created voice with writer | "The narrator is a child recalling the summer; the child's limited understanding shapes the account." |
+| "It is first person so it is personal." | Names the point of view with no effect | "Because the narrator is first person and a child, the reader receives only what the child saw and must infer the mother's motive." |
 | "The narrator is biased." | A label with no evidence | "The narrator's explanation ('he did not like pears') shows a perspective that cannot yet read adult conflict." |
 
 ## Checking your inference

@@ -157,7 +157,7 @@ The weeks add up to 1 + 2 + 1 + 2 + 1 + 1 + 1 + 1 = 10. To keep to a 1,000-word 
 A project in which you research a topic and produce a written task with a specified audience, purpose and form, plus a commentary.
 
 **How much is it worth?**
-60 marks and 40% of the International GCSE, teacher assessed and moderated by AQA.
+60 marks and 40% of the International GCSE, teacher assessed and moderated by OxfordAQA.
 
 **Does it replace an exam?**
 Yes. It is the alternative to Paper 2; Paper 1 is still compulsory.

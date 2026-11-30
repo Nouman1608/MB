@@ -107,7 +107,7 @@ In one dimension, "vector sum" means you add the signed values. Momenta in oppos
 <figure>
 <svg viewBox="0 0 560 310" role="img" aria-labelledby="p4-1a-title p4-1a-desc" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif">
 <title id="p4-1a-title">Momentum arrows for two carts and for the system</title>
-<desc id="p4-1a-desc">Two carts on a straight track with +x to the right. Cart A, mass 1.2 kg, moves right at 0.50 m/s. Cart B, mass 0.80 kg, moves left at 1.5 m/s. Below the track, momentum arrows are drawn to a scale of 100 pixels per 1 kg·m/s. The arrow for cart A points right with length 0.60 kg·m/s. Starting at its tip, the arrow for cart B points left with length 1.2 kg·m/s. A thick dashed arrow from the start of A's arrow to the tip of B's arrow shows the system momentum: 0.60 kg·m/s to the left.</desc>
+<desc id="p4-1a-desc">Two carts on a straight track with +x to the right. Cart A, mass 1.2 kg, moves right at 0.50 m/s. Cart B, mass 0.80 kg, moves left at 1.5 m/s. Below the track, momentum arrows are drawn to scale. The arrow for cart A points right with length 0.60 kg·m/s. Starting at its tip, the arrow for cart B points left with length 1.2 kg·m/s. A thick dashed arrow from the start of A's arrow to the tip of B's arrow shows the system momentum: 0.60 kg·m/s to the left.</desc>
 <defs>
 <marker id="p41-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1d2b44"/></marker>
 </defs>

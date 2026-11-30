@@ -38,7 +38,7 @@ Writing code is only one stage in producing software that works and keeps workin
 
 ## Where this fits in the specification
 
-Topic 12 is AS Level and is mainly assessed on Paper 1, with testing and design ideas also used when you write programs on Paper 2. It builds on algorithm design (Topic 9), where flowcharts and pseudocode come from, and on programming (Topic 11).
+Topic 12 is AS Level and is assessed on Paper 2, alongside algorithm design and programming. It builds on algorithm design (Topic 9), where flowcharts and pseudocode come from, and on programming (Topic 11).
 
 ## The program development life cycle
 
@@ -193,7 +193,7 @@ For the hospital, a **waterfall** approach with detailed specification, document
 Cambridge names the stages as analysis, design, coding, testing and maintenance.
 
 **What is the difference between boundary and abnormal test data?**
-Boundary data is at the edge of the allowed range, such as 13 and 19 for ages 13 to 19. Abnormal data is invalid and should be rejected, including the first values just outside each limit and data of the wrong type.
+Boundary data tests each side of a limit: the last value accepted and the first value rejected, such as 12 and 13, and 19 and 20, for ages 13 to 19. Abnormal data is clearly invalid and should be rejected, such as -5, 30 or "ten". The smallest and largest accepted values (13 and 19) are extreme data.
 
 **What is stub testing?**
 In stub testing, a simple dummy module returns a fixed answer so that the modules that call it can be tested before the real module exists. It is not the same as integration testing.

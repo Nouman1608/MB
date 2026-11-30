@@ -107,7 +107,7 @@ In Shakespeare's *Macbeth* (about 1606), Lady Macbeth begins as the more resolut
 
 **Meaning.** The change is a reversal of her original belief. She who invoked cruelty cannot keep it. The contrast between "A little water clears us" and "will these hands ne'er be clean?" shows her values were more complex than her boast: a conscience she thought she could remove has reasserted itself, and it destroys her when the waking will that suppressed it is gone.
 
-**Whole.** Her change affects how the play must be read. If conscience can be "unsexed" the play would be a story of ambition succeeding; instead the work argues that guilt cannot be stopped by will. It also sets her against Macbeth: as she breaks down, he hardens ("I have almost forgot the taste of fears"), so the pair exchange positions. The play places both changes side by side to make a moral point about the cost of crime.
+**Whole.** Her change affects how the play must be read. If conscience could be "stop[ped] up" as she asks, the play would be a story of ambition succeeding; instead the work argues that guilt cannot be stopped by will. It also sets her against Macbeth: as she breaks down, he hardens ("I have almost forgot the taste of fears"), so the pair exchange positions. The play places both changes side by side to make a moral point about the cost of crime.
 
 *Model commentary:* "Lady Macbeth's movement from 'A little water clears us of this deed' to 'will these hands ne'er be clean?' shows that the conscience she once tried to 'stop up' was never removed, only postponed, so her collapse turns the play's treatment of ambition into an argument about the unconquerable nature of guilt."
 

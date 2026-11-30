@@ -133,7 +133,7 @@ Walt Whitman's "A Noiseless Patient Spider", published in the nineteenth century
 
 **Step 3, relationship.** The stanzas are **parallel** (both describe a lonely figure launching threads into space) and the second is a **building application** of the first: what the spider does literally, the soul does figuratively. The repeated "till" gives the second stanza an anxious, open-ended momentum that the first does not have: the spider's work is observed; the soul's is still unfinished.
 
-**Step 4, effect.** The open form has no rhyme to close it, and the poem ends on the unresolved word "somewhere", so the structure enacts what it describes: a thread flung out and not yet caught. The reader is invited to feel the soul's persistence and uncertainty, not to receive a neat conclusion.
+**Step 4, effect.** The open form has no rhyme to close it, and the poem's last clause leaves the thread to "catch somewhere", unresolved, before closing on the repeated address "O my soul", so the structure enacts what it describes: a thread flung out and not yet caught. The reader is invited to feel the soul's persistence and uncertainty, not to receive a neat conclusion.
 
 **A model sentence.** Whitman matches two five-line stanzas, one about a spider and one about the soul, so that the repeated "till" of the second stanza turns observation into an unfinished effort that mirrors the spider's launching of "filament, filament, filament".
 

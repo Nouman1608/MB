@@ -152,7 +152,7 @@ A contract can end by **performance**, which must usually be complete and precis
 
 ## Remedies
 
-- **Damages** aim to put the claimant in the position they would have been in had the contract been performed (expectation loss). Loss must not be too remote (Hadley v Baxendale, 1854; Victoria Laundry v Newman Industries, 1949), the claimant must mitigate the loss; damages for distress are possible in some cases (Jarvis v Swans Tours, 1973).
+- **Damages** aim to put the claimant in the position they would have been in had the contract been performed (expectation loss). Loss must not be too remote (Hadley v Baxendale, 1854; Victoria Laundry v Newman Industries, 1949), and the claimant must mitigate the loss; damages for distress are possible in some cases (Jarvis v Swans Tours, 1973).
 - **Liquidated damages** are a pre-agreed sum, valid unless a penalty (Cavendish Square Holding v Makdessi, 2015).
 - **Specific performance** orders the contract to be carried out, only where damages are inadequate, and never for personal service contracts.
 - **Injunctions** restrain a breach (Warner Brothers v Nelson, 1937); **rescission** and **restitution** return the parties to their original positions.
@@ -165,7 +165,7 @@ A contract can end by **performance**, which must usually be complete and precis
 
 ## Worked example
 
-Facts: Zara agrees to buy a printing machine from Dalton Ltd for 12,500 pounds, delivery on 1 March. Dalton cancels without excuse on 20 February, saying the price has risen. Zara buys a similar machine on 25 February from another seller for 14,200 pounds.
+Facts: Zara orders a printing machine from Dalton Ltd's catalogue for 12,500 pounds, delivery on 1 March, and Dalton confirms the order in writing. Dalton cancels without excuse on 20 February, saying the price has risen. Zara buys a similar machine on 25 February from another seller for 14,200 pounds.
 
 1. Contract: Dalton's catalogue entry was an invitation to treat, Zara's order was the offer and Dalton's written confirmation was acceptance. There is consideration (price for machine) and commercial intention is presumed.
 2. Breach: refusal to deliver before the date is an anticipatory breach, so Zara may treat the contract as ended.

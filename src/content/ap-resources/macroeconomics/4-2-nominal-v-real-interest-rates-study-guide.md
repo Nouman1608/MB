@@ -177,7 +177,7 @@ A Valdorian bank sets the nominal rate on one-year savings deposits at the start
 - 2024: 4.5 − 3.00 = **1.50%**
 - 2025: 3.0 − (−1.00) = 3.0 + 1.00 = **4.00%**
 
-**(c)** **2025**, even though it had the **lowest** nominal rate. Prices fell, so every valda of savings, and of interest, bought more at the end of the year. In 2023 the highest-looking year was the worst: the real rate was negative, so savers ended the year able to buy less than when they started.
+**(c)** **2025**, even though it had the **lowest** nominal rate. Prices fell, so every valda of savings, and of interest, bought more at the end of the year. In 2023 savers did worst, even though the nominal rate (4.0%) was higher than in 2025: the real rate was negative, so savers ended the year able to buy less than when they started.
 
 **(d)** Expected real rate = 4.0% − 1.5% = **2.5%**. The actual real rate was −2.00%, far below that, because inflation (6.00%) was much higher than expected. The **bank, as the borrower** of savers' money, gained; the **savers, as lenders**, lost.
 

@@ -142,7 +142,7 @@ A school canteen manager builds a simulation of the lunch queue to decide whethe
 | Time to pay differs by student | No (fixed 1 minute) | Real service is slower for some students, so waiting is **under-estimated** |
 | Server breaks | No | Real capacity is lower for short periods |
 
-**Step 2. Draw a conclusion.** Two of the omissions push the real queue to be *longer* than modelled and one pushes it to be *shorter*. Overall the model probably under-estimates the peak queue, so using it alone could lead to the wrong decision about hiring.
+**Step 2. Draw a conclusion.** Three of the omissions (the rush, varying payment times and server breaks) push the real queue to be *longer* than modelled, and one (students leaving) pushes it to be *shorter*. Overall the model probably under-estimates the peak queue, so using it alone could lead to the wrong decision about hiring.
 
 **Step 3. Improve the model.** Make arrival probability higher for the first 10 minutes, add a random service time, let students leave above a queue length, then **compare the output with real counts** collected on a few days. If they disagree, refine the model again.
 

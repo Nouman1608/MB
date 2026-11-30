@@ -126,7 +126,7 @@ Facts: Kessler Builders agrees in writing to buy 2,000 roof tiles from Orlov Sup
 1. Valid contract: written agreement, price as consideration, and commercial intention is presumed.
 2. Breach: failure to deliver on the due date is a breach. Time was probably of the essence for a building programme, so Kessler could end the contract and buy substitutes. It acted reasonably in mitigating.
 3. Cost of cover: the contract price was 2,000 x 1.80 = 3,600 pounds. The replacement cost was 2,000 x 2.15 = 4,300 pounds. The extra cost is 4,300 - 3,600 = 700 pounds.
-4. Liquidated damages: the clause covers delay up to the point the contract ended, which is 10 days x 40 = 400 pounds. If it is a genuine pre-estimate of loss it is enforceable and not a penalty.
+4. Liquidated damages: the clause covers delay up to the point the contract ended, which is 10 days x 40 = 400 pounds. If the 40 pounds a day protects Kessler's legitimate interest in timely delivery and is not out of all proportion to it (Cavendish v Makdessi), it is enforceable and not a penalty.
 5. Total possible claim: 700 + 400 = 1,100 pounds, provided Kessler does not recover twice for the same loss.
 6. Specific performance is not suitable because substitutes are easily bought.
 

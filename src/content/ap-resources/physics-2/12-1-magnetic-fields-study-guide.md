@@ -184,8 +184,8 @@ All materials respond to a magnetic field in some way. What they do depends on t
 
 <!-- marlbridge-diagram:physcem-b18-earth-dipole-compass -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/images/learning/physics/physcem-b18-earth-dipole-compass.svg" aria-label="Open full-size diagram: physcem-b18-earth-dipole-compass"><img src="/images/learning/physics/physcem-b18-earth-dipole-compass.svg" width="1600" height="1050" alt="Earth's magnetic dipole axis is currently tilted about 11 degrees from the rotation axis; the tilt and magnetic-pole locations change over time. Its magnetic south pole lies near geographic North. A northern-hemisphere compass follows only the horizontal field component." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
-  <figcaption>Earth's magnetic dipole axis is currently tilted about 11 degrees from the rotation axis; the tilt and magnetic-pole locations change over time. Its magnetic south pole lies near geographic North. A northern-hemisphere compass follows only the horizontal field component. Select the image to enlarge it.</figcaption>
+  <a href="/images/learning/physics/physcem-b18-earth-dipole-compass.svg" aria-label="Open full-size diagram: physcem-b18-earth-dipole-compass"><img src="/images/learning/physics/physcem-b18-earth-dipole-compass.svg" width="1600" height="1050" alt="Earth's magnetic dipole axis is tilted about 11 degrees from the rotation axis; the tilt and magnetic-pole locations change over time. Its magnetic south pole lies near geographic North. A northern-hemisphere compass follows only the horizontal field component." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <figcaption>Earth's magnetic dipole axis is tilted about 11 degrees from the rotation axis; the tilt and magnetic-pole locations change over time. Its magnetic south pole lies near geographic North. A northern-hemisphere compass follows only the horizontal field component. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:physcem-b18-earth-dipole-compass -->
 
@@ -238,7 +238,7 @@ A useful way to compare is the ratio μ/μ₀ (often called the relative permeab
 2. **W.** μ is just above μ₀, so W's dipoles line up slightly with the field and strengthen it a little. Nothing remains when the coil is off. W is **paramagnetic**.
 3. **X.** μ is just below μ₀, so X's response is a weak alignment opposite to the field. X is **diamagnetic**.
 4. **Y.** μ = 400μ₀ = 400 × 4π × 10⁻⁷ T·m/A = 5.03 × 10⁻⁴ T·m/A. The field inside is hundreds of times bigger than the coil's own field, and some magnetism remains after the coil is off. Y is **ferromagnetic**: its domains lined up and many stayed lined up.
-5. **Doubling the applied field.** The field inside Y need not double. The single measurement at an applied field of 1.60 T does not show whether the material is near saturation or predict its response to a larger applied field. That requires a material-specific magnetisation curve over the relevant field range.
+5. **Doubling the applied field.** The field inside Y need not double. The single measurement at an applied field of 4.00 mT (giving 1.60 T inside the rod) does not show whether the material is near saturation or predict its response to a larger applied field. That requires a material-specific magnetisation curve over the relevant field range.
 
 **Answer.** (a) W 1.00002, X 0.99999, Y 400. (b) W paramagnetic, X diamagnetic, Y ferromagnetic. (c) The field inside Y need not double; one measurement does not determine its magnetisation curve.
 

@@ -119,11 +119,11 @@ His **purpose** is not to honour the holiday. It is to make an audience who cele
 
 ## Worked example 1: separating cause and goal in a wartime essay
 
-**Task.** In December 1776, Thomas Paine published *The American Crisis*, which begins: "These are the times that try men's souls. The summer soldier and the sunshine patriot will, in this crisis, shrink from the service of their country; but he that stands it now, deserves the love and thanks of man and woman." Identify the exigence and purpose.
+**Task.** In December 1776, Thomas Paine published *The American Crisis*, which begins: "These are the times that try men's souls. The summer soldier and the sunshine patriot will, in this crisis, shrink from the service of their country; but he that stands by it now, deserves the love and thanks of man and woman." Identify the exigence and purpose.
 
 **Step 1: Look for the trigger.** The text says "in this crisis". Historical context supplies the detail: the American army had suffered defeats and retreats in 1776, many enlistments were about to expire, and morale was low. The crisis the text names is the exigence. The text itself signals it ("these are the times", "in this crisis").
 
-**Step 2: Look for the action the writer wants.** The words "shrink from the service" and "stands it now" show that Paine wants soldiers and citizens to **keep serving** instead of giving up.
+**Step 2: Look for the action the writer wants.** The words "shrink from the service" and "stands by it now" show that Paine wants soldiers and citizens to **keep serving** instead of giving up.
 
 **Step 3: Write the exigence.** "The military crisis of late 1776: defeats and expiring enlistments that tempted people to abandon the cause."
 

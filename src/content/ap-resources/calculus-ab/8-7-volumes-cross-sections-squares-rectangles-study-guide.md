@@ -203,7 +203,7 @@ Read the question carefully for the height of a rectangle. "Height equal to half
 
 ## Common misconceptions
 
-- **Squaring each function separately.** The side is f − g; the area is (f − g)². Writing f² − g² is the washer pattern from Topic 8.10, and it gives the wrong number here (64/15 instead of 16/15 in Worked example 1).
+- **Squaring each function separately.** The side is f − g; the area is (f − g)². Writing f² − g² is the washer pattern from Topic 8.11, and it gives the wrong number here (64/15 instead of 16/15 in Worked example 1).
 - **Forgetting to square.** ∫ s(x) dx is the area of the base, not the volume.
 - **Adding π.** Square and rectangular slices have no π in their areas.
 - **Mixing variables.** Slices perpendicular to the y-axis need s in terms of y, y-limits and dy. Do not leave an x inside a dy integral.

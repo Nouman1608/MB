@@ -29,7 +29,7 @@ keyPoints:
   - "A membrane is selectively permeable because its interior is hydrophobic: the fatty acid tails block ions and polar molecules."
   - "Small nonpolar molecules (N₂, O₂, CO₂) cross freely. Small polar, uncharged molecules (H₂O, NH₃) cross in small amounts. Ions and large polar molecules need channel or transport proteins."
   - "Where present, cell walls give cells shape, act as porous barriers and resist osmotic swelling; some organisms and cell types lack a wall."
-  - "To evaluate a hypothesis, state a null hypothesis of no difference. If the mean ± 2 SE error bars do not overlap, reject it; if they overlap, fail to reject it."
+  - "To evaluate a hypothesis, state a null hypothesis of no difference. Mean ± 2 SE error bars are a visual guide: bars that do not overlap suggest a real difference, but a formal decision to reject H₀ needs a suitable statistical test."
 faqs:
   - question: "If water is polar, how does it cross the membrane at all?"
     answer: "Water molecules are very small and have no overall charge, so a few slip through the bilayer. The amount is small. Many cells also have channel proteins for water, which you will meet later in this unit."
@@ -442,7 +442,7 @@ Note the wording. You never "prove" or "accept" a hypothesis from one experiment
 <figcaption>Figure 2. Fictional data from Worked example 2. Bars show means; error bars show mean ± 2 SE. Bar fills (plain, hatched, dotted) distinguish the three treatments.</figcaption>
 </figure>
 
-**(c) Interpretation.** The descriptive mean ± 2 SE intervals (1.6–4.4% and 86.7–93.3%) are far apart, showing a large treatment difference consistent with protection by the wall. These plotted intervals are not a universal hypothesis test; a formal reject/fail-to-reject decision requires a statistical comparison appropriate to the replicate design and its assumptions.
+**(c) Interpretation.** The descriptive mean ± 2 SE intervals (1.6–4.4% and 86.7–93.3%) are far apart, showing a large treatment difference consistent with protection by the wall, so reject H₀. These plotted intervals are not a universal hypothesis test; a statistical comparison appropriate to the replicate design should confirm the decision, and a difference this large (87 percentage points, with standard errors of 0.71% and 1.64%) easily passes one.
 
 **Role of sorbitol.** Removing the wall might itself damage cells. Wall-removed cells in sorbitol burst only 5.0% of the time, versus 90.0% in distilled water, supporting an osmotic contribution rather than treatment damage alone. Their descriptive ±2SE interval (3.6–6.4%) overlaps that of intact cells (1.6–4.4%), but overlap alone cannot establish a formal fail-to-reject decision or rule out enzyme effects. A suitable comparison and additional controls would strengthen the inference.
 

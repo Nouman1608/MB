@@ -170,18 +170,18 @@ The sentences all touch on cycling but do not work together. The reader cannot t
 
 Thomas Paine opens *The American Crisis* (1776) with these lines:
 
-> These are the times that try men's souls. The summer soldier and the sunshine patriot will, in this crisis, shrink from the service of their country; but he that stands it now, deserves the love and thanks of man and woman. Tyranny, like hell, is not easily conquered; yet we have this consolation with us, that the harder the conflict, the more glorious the triumph.
+> These are the times that try men's souls. The summer soldier and the sunshine patriot will, in this crisis, shrink from the service of their country; but he that stands by it now, deserves the love and thanks of man and woman. Tyranny, like hell, is not easily conquered; yet we have this consolation with us, that the harder the conflict, the more glorious the triumph.
 
-**Step 1: Within sentences (clause to clause).** In the second sentence, the semicolon and "but" turn the clause about those who "shrink" into a clause about the one who "stands it now". The contrast between two kinds of people is built into a single sentence. In the third sentence, "yet" turns the admission that tyranny is hard to conquer into a consolation.
+**Step 1: Within sentences (clause to clause).** In the second sentence, the semicolon and "but" turn the clause about those who "shrink" into a clause about the one who "stands by it now". The contrast between two kinds of people is built into a single sentence. In the third sentence, "yet" turns the admission that tyranny is hard to conquer into a consolation.
 
 **Step 2: Between sentences.** "These are the times that try men's souls" states the situation. The second sentence says who fails and who passes the trial ("in this crisis"). The third gives reasons to continue despite difficulty. Each sentence builds on the last: crisis, then the test of character, then the reward.
 
-**Step 3: Repeated and related terms.** "Times", "crisis", "stands it", "conflict" form a chain of words related to difficulty; "triumph" and "glorious" form a chain related to reward. The parallel "the harder the conflict, the more glorious the triumph" links the two chains.
+**Step 3: Repeated and related terms.** "Times", "crisis", "stands by it", "conflict" form a chain of words related to difficulty; "triumph" and "glorious" form a chain related to reward. The parallel "the harder the conflict, the more glorious the triumph" links the two chains.
 
 **Step 4: Write the analysis sentence.** *Paine achieves coherence by moving from the crisis, to the test it poses, to the reward for passing it, and by linking the sentences with "but" and "yet", so that his audience hears difficulty and glory as parts of the same idea.*
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/ap-english-language-and-composition-5-2-unity-coherence-study-guide--06-paine-word-chains.webp" width="900" height="464" alt="Paine’s opening moves from the crisis, to the test of character, to the reward. Two word chains run through it: difficulty (times, crisis, stands it, conflict) and reward (glorious, triumph), joined by the parallel “the harder the conflict, the more glorious the triumph”." loading="lazy">
+  <img src="https://img.marlbridge.com/ap-english-language-and-composition-5-2-unity-coherence-study-guide--06-paine-word-chains.webp" width="900" height="464" alt="Paine’s opening moves from the crisis, to the test of character, to the reward. Two word chains run through it: difficulty (times, crisis, stands by it, conflict) and reward (glorious, triumph), joined by the parallel “the harder the conflict, the more glorious the triumph”." loading="lazy">
   <figcaption>Crisis, test, reward: linked by “but”, “yet” and two chains of related words.</figcaption>
 </figure>
 

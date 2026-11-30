@@ -112,7 +112,7 @@ The same design in natural language reads: "A `Screening` knows its film title, 
 
 **Step 4: decide the signature of the interesting method.** `sellTickets` needs to know how many tickets (an `int` parameter) and should tell the caller whether the sale succeeded (a `boolean` result).
 
-**Step 5: implement to test the design.** The class compiled and run with this code:
+**Step 5: implement to test the design.** The class was compiled and run with this code:
 
 ```java
 class Screening

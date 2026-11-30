@@ -148,6 +148,8 @@ A club membership code is two capital letters followed by exactly three digits, 
 
 Regular expression: `[A-Z][A-Z][0-9][0-9][0-9]`
 
+Here `[A-Z]` is shorthand for `(A|B|...|Z)` and `[0-9]` for `(0|1|...|9)`. These ranges are not part of the AQA notation above, so in the exam write them out with `|` or state what the shorthand means.
+
 BNF:
 
 ```

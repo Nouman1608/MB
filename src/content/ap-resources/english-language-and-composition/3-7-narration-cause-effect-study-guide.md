@@ -105,7 +105,7 @@ Cause-effect reasoning explains how one thing leads to another. The framework na
 | Shape | Description | Example (invented for practice) |
 |---|---|---|
 | **A cause with asserted effects** | One cause, one or more effects. | "The closure of the bridge forced longer bus routes and reduced weekday visits to the clinic." |
-| **A cause with consequences** (a chain) | Cause leads to effect, which becomes a cause of a further effect. | "Later closing times reduced homework-club attendance; with less support, coursework marks fell; fewer pupils then qualified for the next course." |
+| **A cause with consequences** (a chain) | Cause leads to effect, which becomes a cause of a further effect. | "Earlier closing times reduced homework-club attendance; with less support, coursework marks fell; fewer pupils then qualified for the next course." |
 | **A series of causes with a subsequent effect** | Several causes combine to produce an outcome. | "Rising rents, falling footfall and the loss of the market together emptied the high street." |
 
 ### Making cause-effect convincing

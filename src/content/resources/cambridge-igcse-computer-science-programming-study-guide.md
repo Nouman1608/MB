@@ -31,7 +31,7 @@ This topic follows [Algorithm design and problem-solving](/resources/cambridge-i
 
 ## Variables, constants and data types
 
-A **variable** is a named memory location whose value can change while the program runs. A **constant** is a named value that is fixed for the whole run, such as `VATRate ← 0.2`. Using constants makes a program easier to maintain, because the value is changed in one place only.
+A **variable** is a named memory location whose value can change while the program runs. A **constant** is a named value that is fixed for the whole run, such as `CONSTANT VATRate ← 0.2`. Using constants makes a program easier to maintain, because the value is changed in one place only.
 
 Every variable has a **data type**:
 

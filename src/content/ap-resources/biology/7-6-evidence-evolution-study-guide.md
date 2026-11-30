@@ -132,7 +132,7 @@ If each limb had been built separately for its job, there is no reason for a win
 
 ## Molecular evidence: comparing sequences
 
-All living things use DNA, and related species carry related versions of the same genes. When two populations split, each lineage gains its own mutations. Over time, differences often accumulate, but rates vary among genes and lineages; multiple substitutions at the same site can also hide older changes. A short sequence comparison can therefore support, but does not prove or precisely date, a branching history. Gene trees may differ from species histories. In this simplified comparison, assuming comparable rates and no strong saturation:
+All living things use DNA, and related species carry related versions of the same genes. When two populations split, each lineage gains its own mutations. Over time, differences often accumulate, but rates vary among genes and lineages; multiple substitutions at the same site can also hide older changes. A short sequence comparison can therefore support, but does not prove or precisely date, a branching history. Gene trees may differ from species histories.
 
 **Under comparable rates and a suitable model, fewer differences in homologous DNA or protein sequences can support a more recent common ancestor.** This is an inference, not a proof: unequal rates, repeated substitutions, gene-tree/species-tree differences and sampling uncertainty can change the result.
 

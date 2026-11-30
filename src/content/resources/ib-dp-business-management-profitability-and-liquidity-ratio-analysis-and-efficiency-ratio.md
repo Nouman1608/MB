@@ -1,5 +1,5 @@
 ---
-title: "IB DP Business Management: Profitability and liquidity ratio analysis and Efficiency ratio analysis (HL only)"
+title: "IB DP Business Management: Profitability and liquidity ratio analysis and Debt/equity ratio analysis (HL only)"
 seoTitle: "IB DP Business 3.5-3.6 Ratio Analysis Study Guide"
 resourceType: "study-guides"
 subject: "business"
@@ -17,7 +17,7 @@ syllabusTopics:
   - qualification: "ib-dp"
     topic: "ib-dp-business-unit-3"
     subtopic: "ib-dp-business-3-6"
-description: "IB DP Business Management study guide to profitability, liquidity and HL efficiency ratios, with worked examples, strategies and insolvency."
+description: "IB DP Business Management study guide to profitability, liquidity and HL debt/equity ratios, with worked examples, strategies and insolvency."
 author: "marlbridge-academic-team"
 reviewer: "salman-ahmad"
 reviewStatus: "reviewed"
@@ -27,7 +27,7 @@ featured: false
 reviewNote: "2026-11-08: credited to salman-ahmad (accountable teacher, D-379)."
 ---
 
-This guide covers sections 3.5 (Profitability and liquidity ratio analysis) and 3.6 (Efficiency ratio analysis, HL only) of the IB *Business management guide*, first assessment 2024. Section 3.5 applies at SL and HL. Section 3.6 carries the HL only label. The guide lists these skills at AO2 and AO4 for the calculations and AO3 for the strategies, so you need to calculate, interpret and recommend.
+This guide covers sections 3.5 (Profitability and liquidity ratio analysis) and 3.6 (Debt/equity ratio analysis, HL only) of the IB *Business management guide*, first assessment 2024. Section 3.5 applies at SL and HL. Section 3.6 carries the HL only label. The guide lists these skills at AO2 and AO4 for the calculations and AO3 for the strategies, so you need to calculate, interpret and recommend.
 
 All money figures in the examples are in dollars. The businesses are invented. For the rest of the unit, use the [Unit 3 overview](/resources/ib-dp-business-management-finance-accounts/) and the [Unit 3 revision notes](/resources/ib-dp-business-management-finance-accounts-revision-notes/). For the course map, see the [Business Management hub](/boards/ib/ib-dp/business/) and the [printable checklist](/checklists/ib/ib-dp/business/). When you have finished, use the [revision notes](/resources/ib-dp-business-management-profitability-and-liquidity-ratio-analysis-and-efficiency-ratio-revision-notes/), the [practice set](/resources/ib-dp-business-management-profitability-and-liquidity-ratio-analysis-and-efficiency-ratio-practice/) and the free [diagnostics](/diagnostics/).
 
@@ -282,4 +282,4 @@ No. A high current ratio can mean large idle stock or cash that is not working f
 
 ## Official syllabus
 
-International Baccalaureate Organization, *Business management guide*, first assessment 2024: section 3.5 (Profitability and liquidity ratio analysis), section 3.6 (Efficiency ratio analysis, HL only), the appendix on formulae for ratio analysis and the glossary of command terms.
+International Baccalaureate Organization, *Business management guide*, first assessment 2024: section 3.5 (Profitability and liquidity ratio analysis), section 3.6 (Debt/equity ratio analysis, HL only), the appendix on formulae for ratio analysis and the glossary of command terms.

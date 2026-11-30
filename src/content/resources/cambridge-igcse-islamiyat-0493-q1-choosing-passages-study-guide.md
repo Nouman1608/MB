@@ -23,7 +23,7 @@ featured: false
 
 # Question 1: choosing and planning your two passages
 
-**Paper 1 of Cambridge IGCSE Islamiyat 0493 has five questions. You must answer Question 1, Question 2 and two others, and the paper totals 50 marks.** Question 1 (major themes of the Qur'an) is worth 8 marks. Three passages are set from Appendix 1 and you may choose any two. For each, the syllabus asks you to explore the major theme or themes and their importance in the lives of Muslims today. The other questions on the paper are Question 2 (history and importance of the Qur'an, 14 marks), Question 3 (life and importance of the Prophet (pbuh), 14 marks) and Question 4 (the first Islamic community, 14 marks), with one or two questions set on each of Questions 3 and 4.
+**Paper 1 of Cambridge IGCSE Islamiyat 0493 has five questions. You must answer Question 1, Question 2 and two others, and the paper totals 50 marks.** Question 1 (major themes of the Qur'an) is worth 8 marks. Three passages are set from Appendix 1 and you may choose any two. For each, the syllabus asks you to explore the major theme or themes and their importance in the lives of Muslims today. The other questions on the paper are Question 2 (history and importance of the Qur'an, 14 marks) and Questions 3 to 5, which are set on syllabus topics 3 (life and importance of the Prophet (pbuh)) and 4 (the first Islamic community), with one or two questions on each topic; each is worth 14 marks.
 
 Related: [Major Themes of the Qur'an revision notes](/resources/cambridge-igcse-islamiyat-major-themes-of-the-quran-revision-notes/).
 
@@ -48,7 +48,7 @@ Choose the two passages for which you can state a theme **and** a modern applica
 | Evidence | A verse number or Arabic word from the printed passage | The statement that He does not beget and is not begotten |
 | Importance today | An action and the reason | Worship and trust directed to Allah alone |
 
-A full plan takes about two minutes. The paper has 50 marks, so a rough guide of one and a half to two minutes per mark gives Question 1 about 12 to 16 minutes in all. (This pacing is Marlbridge's own arithmetic, not a Cambridge instruction; see the note below.)
+A full plan takes about two minutes. The paper has 50 marks in 1 hour 30 minutes, about 1.8 minutes per mark, so Question 1 deserves about 14 minutes in all. (This pacing is Marlbridge's own arithmetic, not a Cambridge instruction; see the note below.)
 
 ## Step 3: know what each part is marked for
 

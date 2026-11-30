@@ -35,7 +35,7 @@ keyPoints:
   - "A window of length k can start at indexes 0 to length() - k; going one further throws StringIndexOutOfBoundsException."
 faqs:
   - question: "How do I get one character of a String?"
-    answer: "Use substring(i, i + 1), which returns a String of length 1. Compare it with another String using equals. This course's Java Quick Reference gives substring, length, indexOf, equals and compareTo as the String methods."
+    answer: "Use substring(i, i + 1), which returns a String of length 1. Compare it with another String using equals. This course's Java Quick Reference gives substring, length, indexOf, equals, compareTo and split as the String methods."
   - question: "What is a StringIndexOutOfBoundsException?"
     answer: "The error thrown when an index or range is outside the String. For a String of length n, indexes must be between 0 and n - 1, and substring(a, b) needs 0 <= a <= b <= n."
   - question: "Why does s.substring(1); not change s?"
@@ -53,7 +53,7 @@ reviewedDate: 2026-11-08
 
 ## Strings as sequences you can loop over
 
-A `String` is an ordered sequence of characters, and you have already used methods to ask about it. Now you will combine those methods with loops to write real algorithms. The four methods you need are all in the Java Quick Reference:
+A `String` is an ordered sequence of characters, and you have already used methods to ask about it. Now you will combine those methods with loops to write real algorithms. The methods you need are all in the Java Quick Reference:
 
 | Method | What it returns |
 |---|---|
@@ -350,7 +350,7 @@ public class CountSub {
 
 ## How this appears in exam questions
 
-String algorithms in an exam use only the methods in the Java Quick Reference: `length`, `substring` (both forms), `indexOf`, `equals` and `compareTo`. To look at one character you write `substring(i, i + 1)`, and to compare it you use `equals`. Two habits protect you from the most common lost marks. First, check the **last** index you use: for single characters the loop stops at `length() - 1`, and for a window of `k` characters it stops at `length() - k`. An index outside the String throws a `StringIndexOutOfBoundsException`, which an examiner will treat as a bug. Second, remember that a String cannot be changed: if the task says to produce a modified String, build a new one in a variable and return that variable. When a question gives you a precondition about the input, such as words separated by single spaces, you can rely on it.
+String algorithms in an exam use only the methods in the Java Quick Reference: `length`, `substring` (both forms), `indexOf`, `equals`, `compareTo` and `split`. To look at one character you write `substring(i, i + 1)`, and to compare it you use `equals`. Two habits protect you from the most common lost marks. First, check the **last** index you use: for single characters the loop stops at `length() - 1`, and for a window of `k` characters it stops at `length() - k`. An index outside the String throws a `StringIndexOutOfBoundsException`, which an examiner will treat as a bug. Second, remember that a String cannot be changed: if the task says to produce a modified String, build a new one in a variable and return that variable. When a question gives you a precondition about the input, such as words separated by single spaces, you can rely on it.
 
 ## Common misconceptions
 

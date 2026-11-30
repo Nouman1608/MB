@@ -122,13 +122,13 @@ Using all four keeps the line of reasoning visible from beginning to end.
 
 ## A public-domain example: Douglass's commentary on an occasion (1852)
 
-When Frederick Douglass spoke in Rochester on 5 July 1852, he did not simply quote the glories of the Fourth of July. He **commented on his own audience's celebration** and used the commentary to advance his claim. He says: "This Fourth [of] July is yours, not mine. You may rejoice, I must mourn." A few sentences later he adds: "The rich inheritance of justice, liberty, prosperity and independence, bequeathed by your fathers, is shared by you, not by me. The sunlight that brought life and healing to you, has brought stripes and death to me."
+When Frederick Douglass spoke in Rochester on 5 July 1852, he did not simply quote the glories of the Fourth of July. He **commented on his own audience's celebration** and used the commentary to advance his claim. He says: "The rich inheritance of justice, liberty, prosperity and independence, bequeathed by your fathers, is shared by you, not by me. The sunlight that brought life and healing to you, has brought stripes and death to me." He then concludes: "This Fourth [of] July is yours, not mine. You may rejoice, I must mourn."
 
 Consider what each sentence does in the **line of reasoning** of the speech.
 
+- The images of sunlight and "stripes and death" set up the comparison and make it concrete.
 - "This Fourth July is yours, not mine." The pronoun contrast (*yours, not mine*) makes a claim about **relevance**: the holiday does not include him.
 - "You may rejoice, I must mourn." The parallel structure shows the **significance**: the same day has opposite meanings for different people, which prepares his larger argument that the nation's professed ideals contradict its practice.
-- The images of sunlight and "stripes and death" extend the comparison and make it concrete.
 
 Douglass's commentary does more than explain a quotation. It **keeps linking each observation to the question that drives the speech**: what, to the slave, is the Fourth of July? Each sentence answers that question a little more fully.
 

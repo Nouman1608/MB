@@ -106,7 +106,7 @@ Robert Burns's "A Red, Red Rose" (1794) contains these stanzas:
 
 ## Worked example 2: understatement and plain speech
 
-William Shakespeare's Sonnet 130 (1609) refuses the conventional exaggerations of love poetry. Its opening line is "My mistress' eyes are nothing like the sun". The last four lines read:
+William Shakespeare's Sonnet 130 (1609) refuses the conventional exaggerations of love poetry. Its opening line is "My mistress' eyes are nothing like the sun". The last six lines read:
 
 > I love to hear her speak, yet well I know
 > That music hath a far more pleasing sound:
