@@ -35,7 +35,7 @@ const maxCount = Math.max(...E.grades.map((g) => g.count));
       <SectionHeading id="academy-results-heading" eyebrow={`Results from ${E.sourceName}`} scale="lg" font="display">
         The grades students actually got.
       </SectionHeading>
-      <p class="m-0 mt-5 text-[17px] leading-[1.65] text-ink-mute">
+      <p class="m-0 mt-5 text-body leading-[1.65] text-ink-mute">
         These are <strong class="font-semibold text-navy-800">{E.sourceName}</strong>'s results from {E.season}, not Marlbridge's own —
         Marlbridge is the international branch of {E.sourceName}, and the same teachers teach under the Marlbridge name.
         {E.studentsReporting} students shared {E.totalGrades} grades. The full spread is below, including the B's and the one C.
@@ -48,17 +48,17 @@ const maxCount = Math.max(...E.grades.map((g) => g.count));
         <ul class="m-0 mt-5 grid list-none gap-3 p-0">
           {E.grades.map((g) => (
             <li class="m-0 flex items-center gap-3.5">
-              <span class="w-7 shrink-0 text-[16px] font-semibold text-navy-800">{g.grade}</span>
+              <span class="w-7 shrink-0 text-body font-semibold text-navy-800">{g.grade}</span>
               <span aria-hidden="true" class="h-2.5 rounded-sm bg-gold-500" style={`width: ${Math.round((g.count / maxCount) * 100)}%; max-width: 100%;`}></span>
-              <span class="shrink-0 text-[15px] text-ink-mute">{g.count}</span>
+              <span class="shrink-0 text-small text-ink-mute">{g.count}</span>
             </li>
           ))}
         </ul>
-        <p class="m-0 mt-6 text-[15.5px] leading-[1.6] text-ink">
+        <p class="m-0 mt-6 text-small leading-[1.6] text-ink">
           <strong class="font-semibold text-navy-800">{E.topGradePercent}%</strong> were A* or A.
         </p>
-        <p class="m-0 mt-4 text-[13.5px] leading-[1.6] text-ink-mute">{E.subjectNote}</p>
-        <p class="m-0 mt-3 text-[13.5px] leading-[1.6] text-ink-mute">{E.verificationNote}</p>
+        <p class="m-0 mt-4 text-label leading-[1.6] text-ink-mute">{E.subjectNote}</p>
+        <p class="m-0 mt-3 text-label leading-[1.6] text-ink-mute">{E.verificationNote}</p>
       </div>
 
       <div>
@@ -67,8 +67,8 @@ const maxCount = Math.max(...E.grades.map((g) => g.count));
           {E.testimonials.map((t, i) => (
             <li class:list={['m-0', mobileTestimonials !== undefined && i >= mobileTestimonials && 'max-sm:hidden']}>
               <figure class="m-0 flex h-full flex-col rounded-sm border border-rule p-5">
-                <blockquote class="m-0 text-[15.5px] leading-[1.65] text-ink">&ldquo;{t.quote}&rdquo;</blockquote>
-                <figcaption class="mt-4 text-[13.5px] text-ink-mute">
+                <blockquote class="m-0 text-small leading-[1.65] text-ink">&ldquo;{t.quote}&rdquo;</blockquote>
+                <figcaption class="mt-4 text-label text-ink-mute">
                   <span class="block font-semibold text-navy-800">{t.attribution}</span>
                   <span class="block">{t.result}</span>
                 </figcaption>
@@ -76,13 +76,13 @@ const maxCount = Math.max(...E.grades.map((g) => g.count));
             </li>
           ))}
         </ul>
-        <p class="m-0 mt-5 text-[14px] leading-[1.6] text-ink-mute">
+        <p class="m-0 mt-5 text-small leading-[1.6] text-ink-mute">
           {E.sourceName} also holds {E.googleRating.score} out of 5 from {E.googleRating.reviewCount} Google reviews. {E.googleRating.note}
         </p>
       </div>
     </div>
 
-    <p class="m-0 mt-[clamp(28px,3.5vw,44px)] border-t border-rule pt-5 text-[13px] leading-relaxed text-ink-mute">
+    <p class="m-0 mt-[clamp(28px,3.5vw,44px)] border-t border-rule pt-5 text-label leading-relaxed text-ink-mute">
       Published by {E.sourceName} at <a href={E.sourceUrl} rel="noopener" target="_blank" class="underline decoration-teal-500 underline-offset-2">{E.sourceUrl.replace('https://', '')}</a>, read on {E.verifiedOn}.
       Students are shown by first name and initial because some are minors. Grades are a record of what these students achieved and are not a prediction of any other student's result.
     </p>

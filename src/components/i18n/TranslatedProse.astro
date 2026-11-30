@@ -12,7 +12,7 @@ interface Section { heading?: string; paragraphs: readonly string[]; list?: read
 interface Props { sections: readonly Section[]; dir: 'rtl' | 'ltr' }
 const { sections } = Astro.props;
 ---
-<div class="mx-auto max-w-[72ch] px-[var(--spacing-gutter)] py-[clamp(32px,4vw,56px)] text-[17px] leading-[1.75] text-ink [&>section>h2]:mt-10 [&>section>h2]:mb-3 [&>section>h2]:text-[24px] [&>section>h2]:font-semibold [&>section>h2]:text-navy-800 [&>section:first-child>h2]:mt-0 [&_p]:mt-4 [&_ul]:mt-4 [&_ul]:ps-5 [&_li]:mt-1.5">
+<div class="mx-auto max-w-[72ch] px-[var(--spacing-gutter)] py-[clamp(32px,4vw,56px)] text-body leading-[1.75] text-ink [&>section>h2]:mt-10 [&>section>h2]:mb-3 [&>section>h2]:text-title [&>section>h2]:font-semibold [&>section>h2]:text-navy-800 [&>section:first-child>h2]:mt-0 [&_p]:mt-4 [&_ul]:mt-4 [&_ul]:ps-5 [&_li]:mt-1.5">
   {sections.map((section) => (
     <section>
       {section.heading && <h2>{section.heading}</h2>}
