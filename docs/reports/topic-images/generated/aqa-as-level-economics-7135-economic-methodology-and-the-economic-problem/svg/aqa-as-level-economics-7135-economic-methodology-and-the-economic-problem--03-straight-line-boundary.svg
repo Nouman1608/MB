@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Country Z: a straight-line boundary</text>
+
+<line x1="110" y1="440" x2="810" y2="440" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="440" x2="110" y2="105" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="806" y="480" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Cotton (thousand tonnes)</text><text x="96" y="93" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Rice (thousand tonnes)</text>
+<text x="102" y="335" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">200</text>
+<text x="102" y="390" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">100</text>
+<text x="550" y="462" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">200</text>
+<text x="660" y="462" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">250</text>
+<text x="770" y="462" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">300</text>
+<path d="M110,110 L770,440" fill="none" stroke="#2b5a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="110" y1="330" x2="550" y2="330" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="550" y1="330" x2="550" y2="440" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="110" y1="385" x2="660" y2="385" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="660" y1="385" x2="660" y2="440" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<circle cx="110" cy="110" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="770" cy="440" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="550" cy="330" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="660" cy="385" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="126" y="114" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">All rice: 600</text>
+<text x="788" y="410" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">All cotton:</text>
+<text x="788" y="428" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">300</text>
+<text x="680" y="359" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">+50 cotton costs</text>
+<text x="680" y="377" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">100 rice</text>
+<line x1="560" y1="336" x2="652" y2="379" stroke="#b5602e" stroke-width="2.5" marker-end="url(#ahR)"/>
+<rect x="50" y="500" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Giving up all the rice gains 300 cotton, so 1 tonne of cotton costs 2 tonnes of rice (600 ÷ 300).</text><text x="70" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">1 tonne of rice costs 0.5 tonnes of cotton. Farmland makes 600 rice or 300 cotton (thousand tonnes).</text><text x="70" y="596" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Opportunity cost is constant: every unit of land is equally good at both crops.</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 612" width="900" height="612" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="612" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Inflation falls from 4% to 3%</text>
+
+<line x1="60" y1="400" x2="480" y2="400" stroke="#1e2a44" stroke-width="3"/>
+<rect x="110" y="180" width="130" height="220" rx="0" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="175" y="168" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Before: 4%</text>
+<rect x="320" y="235" width="130" height="165" rx="0" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="385" y="223" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">After: 3%</text>
+<text x="270" y="430" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Inflation rate</text>
+<rect x="520" y="140" width="330" height="100" rx="12" fill="#f2e7b8" stroke="#d4b02e" stroke-width="2.5"/><text x="685" y="173.66666666666666" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">A fall of 1 percentage point</text><text x="685" y="195.66666666666666" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">that is a fall of 25% in the</text><text x="685" y="217.66666666666666" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">inflation rate</text>
+<rect x="520" y="270" width="330" height="100" rx="12" fill="#dce9e7" stroke="#b5d3cf" stroke-width="2.5"/><text x="685" y="314.6666666666667" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Prices are still rising,</text><text x="685" y="336.6666666666667" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">only more slowly</text>
+<rect x="50" y="450" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="486" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Writing “prices fell” here is one of the most common errors in Paper 2 data answers.</text><text x="70" y="516" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Falling inflation does not mean falling prices.</text><text x="70" y="546" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A fall in the growth rate (3% to 1%) is still growth.</text>
+</svg>

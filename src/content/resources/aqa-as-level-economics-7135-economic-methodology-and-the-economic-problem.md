@@ -71,6 +71,11 @@ never take the bus should not have to pay for it."
 When you quote, copy the exact words and give the reason: "This is positive because it can be checked against
 passenger data."
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-economic-methodology-and-the-economic-problem--01-positive-and-normative.webp" width="900" height="602" alt="Two columns sorting statements from an invented extract about bus fares in Westford. Positive statements, which can be tested against evidence: bus use rose by 6 percent, and car journeys into the centre fell slightly. Normative statements, which contain a value judgement: the subsidy is money well spent, and taxpayers who never take the bus should not have to pay for it." loading="lazy">
+  <figcaption>Sorting the Westford extract into positive and normative statements.</figcaption>
+</figure>
+
 ### Value judgements in decisions and policy
 
 The specification says people's views on the best option depend on "the positive consequences of different
@@ -106,6 +111,11 @@ underground supply. If it is pumped faster than rainfall refills it, the water t
 less. Using the environment for one purpose reduces what is left for others, so it is scarce like any other
 resource.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-economic-methodology-and-the-economic-problem--02-factors-in-a-cafe.webp" width="900" height="562" alt="Four cards applying the factors of production to a seaside cafe. Land: the seafront site and the water and energy it draws on. Labour: baristas, cooks and cleaners. Capital: coffee machines, ovens, tables and the delivery bike. Enterprise: the owner, who organised the other factors and risked savings." loading="lazy">
+  <figcaption>The four factors of production applied to a seaside café.</figcaption>
+</figure>
+
 ## 3.1.1.4 Scarcity, choice and opportunity cost
 
 The **fundamental economic problem** is scarcity: limited resources and unlimited wants. Scarcity means choices must
@@ -132,6 +142,11 @@ tonnes of cotton, or any combination on the straight line between.
 A straight-line boundary means the opportunity cost is **constant**: every unit of land is equally good at both
 crops.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-economic-methodology-and-the-economic-problem--03-straight-line-boundary.webp" width="900" height="662" alt="A straight-line production possibility boundary for Country Z with rice in thousand tonnes on the vertical axis and cotton on the horizontal axis. The line runs from 600 of rice at the top to 300 of cotton on the axis. Moving from 200 to 250 of cotton costs 100 of rice, so one tonne of cotton costs two tonnes of rice." loading="lazy">
+  <figcaption>A straight boundary means constant opportunity cost: 1 tonne of cotton costs 2 tonnes of rice.</figcaption>
+</figure>
+
 ### A curved boundary: rising opportunity cost
 
 Now suppose Country Z has wet lowland that suits rice and dry upland that suits cotton. Switching the first land to
@@ -148,6 +163,11 @@ Most boundaries in examination questions are drawn this way.
 | New irrigation lets all land produce more of both | An outward shift of the whole boundary |
 | A new cotton seed raises cotton yields only | A pivot outwards on the cotton axis |
 | Flooding permanently ruins some farmland | An inward shift |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-economic-methodology-and-the-economic-problem--04-movements-on-the-boundary.webp" width="900" height="692" alt="Six small production possibility diagrams. Switching land between crops is a movement along the boundary. A drought is a point inside the boundary. New irrigation is an outward shift of the whole boundary. A new cotton seed pivots the boundary outwards on the cotton axis. Permanent flooding is an inward shift. A curved boundary shows the opportunity cost of cotton rising." loading="lazy">
+  <figcaption>Which movement to show on a production possibility diagram.</figcaption>
+</figure>
 
 ### Efficiency on the boundary
 
