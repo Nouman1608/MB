@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">E-bike market: a positive consumption externality</text>
+
+<line x1="110" y1="440" x2="810" y2="440" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="440" x2="110" y2="105" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="806" y="480" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity (thousand e-bikes a year)</text><text x="96" y="93" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price (cu)</text>
+<text x="102" y="275" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">1,000</text>
+<text x="102" y="261.4" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">1,080</text>
+<text x="510" y="462" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">500</text>
+<text x="558" y="462" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">560</text>
+<polygon points="510,270 510,235.99999999999997 558,256.4" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="110" y1="256.4" x2="558" y2="256.4" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="558" y1="256.4" x2="558" y2="440" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="510" y1="270" x2="510" y2="440" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<path d="M110,100 L750,372" fill="none" stroke="#2b5a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M190,100 L750,338" fill="none" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M110,383.3333333333333 L750,201.99999999999997" fill="none" stroke="#b5602e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="510" cy="270" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="558" cy="256.4" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="756" y="392" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">MPB</text>
+<text x="756" y="343" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">MSB</text>
+<text x="756" y="206.99999999999997" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">S = MSC</text>
+<text x="498" y="298" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">Market</text>
+<text x="570" y="376.4" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Social optimum</text>
+<line x1="505" y1="188" x2="520" y2="242" stroke="#b5602e" stroke-width="2.5" marker-end="url(#ahR)"/>
+<text x="440" y="178" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Welfare loss</text>
+<rect x="50" y="500" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Marginal external benefit of 200 cu per e-bike: MSB = MPB + 200.</text><text x="70" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The market produces 500 thousand; the social optimum is 560 thousand at 1,080 cu.</text><text x="70" y="596" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Welfare loss = ½ × 60 × 200 = 6 million cu (under-consumption).</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 656" width="900" height="656" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="656" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Did the incentive work?</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">A city adds a 0.20 cu refundable deposit to each plastic bottle</text>
+<rect x="30" y="120" width="265" height="350" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="162" y="148" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Return rate</text>
+<text x="162" y="172" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">of plastic bottles</text>
+<rect x="65" y="276.25" width="85" height="123.75" rx="4" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="107" y="268.25" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">55%</text>
+<rect x="175" y="220" width="85" height="180" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="217" y="212" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">80%</text>
+<line x1="50" y1="400" x2="275" y2="400" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="107" y="422" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Before</text>
+<text x="217" y="422" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">After</text>
+<text x="162" y="450" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">+25 percentage points</text>
+<rect x="315" y="120" width="265" height="350" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="447" y="148" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Bottles returned</text>
+<text x="447" y="172" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">of 10 million a year</text>
+<rect x="350" y="276.25" width="85" height="123.75" rx="4" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="392" y="268.25" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">5.5 million</text>
+<rect x="460" y="220" width="85" height="180" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="502" y="212" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">8.0 million</text>
+<line x1="335" y1="400" x2="560" y2="400" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="392" y="422" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Before</text>
+<text x="502" y="422" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">After</text>
+<text x="447" y="450" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">an extra 2.5 million</text>
+<rect x="600" y="120" width="265" height="350" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="732" y="148" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Unreturned deposits</text>
+<text x="732" y="172" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">million cu</text>
+<rect x="635" y="220" width="85" height="180" rx="4" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="677" y="212" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">0.9</text>
+<rect x="745" y="320" width="85" height="80" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="787" y="312" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">0.4</text>
+<line x1="620" y1="400" x2="845" y2="400" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="677" y="422" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Before</text>
+<text x="787" y="422" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">After</text>
+<text x="732" y="450" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">unclaimed deposits fall</text>
+<rect x="50" y="494" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="530" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Return rate: 80 − 55 = 25 percentage points.</text><text x="70" y="560" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Unreturned: 4.5 million × 0.20 = 0.9 million cu; 2.0 million × 0.20 = 0.4.</text><text x="70" y="590" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Effective: the reward was clear, immediate and large for the effort.</text>
+</svg>

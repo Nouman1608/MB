@@ -39,6 +39,11 @@ These notes condense **Introduction to microeconomics** (topics 1.1 The economic
 | Evaluate incentives and allocation in different systems | Size, information, time, side effects; efficiency versus equity |
 | Opportunity cost, trade-off and the PPC | Next best alternative forgone; movements and shifts of the PPC |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-introduction-to-microeconomics--01-council-capital-choices.webp" width="900" height="642" alt="Four bars comparing capital spending combinations for a town council with a 6.0 million cu budget. Library plus sports hall costs 6.0 and fits. Flood barrier plus sports hall costs 5.5 and fits with 0.5 unused. Library plus flood barrier costs 7.5 and does not fit. All three cost 9.5 and do not fit." loading="lazy">
+  <figcaption>Scarcity forces a choice: the library and sports hall mean the flood barrier is forgone.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
@@ -90,6 +95,11 @@ These notes condense **Introduction to microeconomics** (topics 1.1 The economic
 - Useful: reveals hidden costs, frames choice as comparison, explains specialisation and the PPC.
 - Limits: next best option hard to identify and value; subjective; often ignored.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-introduction-to-microeconomics--02-bottle-deposit-incentive.webp" width="900" height="656" alt="Three before and after bar pairs for a 0.20 cu bottle deposit. The return rate rises from 55 to 80 percent. Bottles returned out of 10 million a year rise from 5.5 million to 8.0 million. Unreturned deposits fall from 0.9 million cu to 0.4 million cu." loading="lazy">
+  <figcaption>A clear, immediate, large incentive raised the return rate by 25 percentage points.</figcaption>
+</figure>
+
 ## PPC reminders
 
 - On the curve: productively efficient. Inside: unemployed or misused resources. Outside: unattainable now.
@@ -97,6 +107,16 @@ These notes condense **Introduction to microeconomics** (topics 1.1 The economic
 - Outward shift: more or better resources, or better technology. Inward shift: loss of resources, such as a natural disaster.
 
 **Opportunity cost from a PPC (invented).** An economy moves from 40 units of food and 30 units of clothing to 34 food and 33 clothing. The 3 extra units of clothing cost 6 units of food: **2 food per unit of clothing**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-introduction-to-microeconomics--03-ppc-efficiency.webp" width="900" height="652" alt="A production possibility curve for Good A and Good B with three points. Point X is on the curve with much of Good A, so productively efficient but allocatively inefficient if A is valued little. Point Y is on the curve with a mix that matches what society wants. Point Z is inside the curve and is not productively efficient." loading="lazy">
+  <figcaption>On the PPC is productively efficient; only the right mix is also allocatively efficient.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-introduction-to-microeconomics--04-opportunity-cost-car-park.webp" width="900" height="632" alt="Two bars for a firm's staff car park. The accounting records show a cost of 0. The opportunity cost, the rent forgone from a developer, is 50,000 cu a year. If staff value the parking at less than that, the firm gains by renting the land and paying a travel allowance." loading="lazy">
+  <figcaption>Opportunity cost reveals a cost the accounts do not record.</figcaption>
+</figure>
 
 ## Exam traps
 
