@@ -59,9 +59,19 @@ Condensed notes on section **3.4.2 Mensuration and calculation** of the AQA GCSE
 | Arc length | θ/360 × 2πr |
 | Sector area | θ/360 × πr² |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-maths-8300-mensuration-and-calculation--02-cone-and-sector.webp" width="900" height="662" alt="Two worked diagrams. A cone of radius 3 cm and height 4 cm has slant height 5 cm, volume 12 pi or 37.7 cubic centimetres, and curved surface area 15 pi or 47.1 square centimetres. A sector of radius 9 cm and angle 80 degrees has arc length 4 pi or 12.6 centimetres and area 18 pi or 56.5 square centimetres." loading="lazy">
+  <figcaption>Cone and sector: the lesson’s worked values.</figcaption>
+</figure>
+
 ## Bearings
 
 Three figures; clockwise from north. Back bearing: ± 180°. Scale 1 : n means 1 cm on the drawing is n cm in real life.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-maths-8300-mensuration-and-calculation--01-bearings.webp" width="900" height="642" alt="Diagram of points A and B with north lines at each. The bearing of B from A is 065 degrees, measured clockwise from north at A. The bearing of A from B is 065 plus 180, which is 245 degrees, measured clockwise from north at B." loading="lazy">
+  <figcaption>Bearings are clockwise from north; the back bearing differs by 180°.</figcaption>
+</figure>
 
 ## Similar shapes
 
@@ -82,6 +92,11 @@ Three figures; clockwise from north. Back bearing: ± 180°. Scale 1 : n means 1
 | sin θ | 0 | 1/2 | √2/2 | √3/2 | 1 |
 | cos θ | 1 | √3/2 | √2/2 | 1/2 | 0 |
 | tan θ | 0 | √3/3 | 1 | √3 | undefined |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-maths-8300-mensuration-and-calculation--03-soh-cah-toa.webp" width="900" height="652" alt="A right-angled triangle with angle theta marked, and its sides labelled opposite, adjacent and hypotenuse. SOH CAH TOA gives sin as opposite over hypotenuse, cos as adjacent over hypotenuse and tan as opposite over adjacent. A 10 metre ladder at 35 degrees reaches 5.74 metres." loading="lazy">
+  <figcaption>Label the sides from the angle, then choose the ratio.</figcaption>
+</figure>
 
 ## Higher tier only: any triangle
 
