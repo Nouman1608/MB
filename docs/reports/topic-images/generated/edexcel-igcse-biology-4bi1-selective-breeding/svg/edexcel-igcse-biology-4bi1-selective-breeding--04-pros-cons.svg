@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 627" width="900" height="627" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="627" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Selective breeding: advantages and disadvantages</text>
+
+<rect x="40" y="105" width="400" height="250" rx="14" fill="#e2efd5" stroke="#3f6b2a" stroke-width="3.5"/>
+<text x="240" y="140" font-size="21" font-weight="700" fill="#3f6b2a" text-anchor="middle">Advantages</text>
+<circle cx="64" cy="171" r="5" fill="#3f6b2a"/>
+<text x="80" y="176" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Higher yield from the same area or number</text><text x="80" y="194" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">of animals</text>
+<circle cx="64" cy="219" r="5" fill="#3f6b2a"/>
+<text x="80" y="224" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Better quality: tender meat, flavour, more</text><text x="80" y="242" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">nutritious crops</text>
+<circle cx="64" cy="267" r="5" fill="#3f6b2a"/>
+<text x="80" y="272" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Disease resistance: lower losses, fewer</text><text x="80" y="290" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">chemicals</text>
+<circle cx="64" cy="315" r="5" fill="#3f6b2a"/>
+<text x="80" y="320" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">No special equipment: simply choose the</text><text x="80" y="338" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">parents</text>
+<rect x="460" y="105" width="400" height="250" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3.5"/>
+<text x="660" y="140" font-size="21" font-weight="700" fill="#b5602e" text-anchor="middle">Disadvantages</text>
+<circle cx="484" cy="171" r="5" fill="#b5602e"/>
+<text x="500" y="176" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Slow: it takes many generations</text>
+<circle cx="484" cy="201" r="5" fill="#b5602e"/>
+<text x="500" y="206" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Less genetic variation: fewer different</text><text x="500" y="224" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">alleles</text>
+<circle cx="484" cy="249" r="5" fill="#b5602e"/>
+<text x="500" y="254" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Inbreeding can bring out harmful recessive</text><text x="500" y="272" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">alleles</text>
+<circle cx="484" cy="297" r="5" fill="#b5602e"/>
+<text x="500" y="302" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Choosing one trait can reduce another, for</text><text x="500" y="320" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">example illness with very high milk yield</text>
+<rect x="40" y="375" width="820" height="100" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="403" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Evaluate: planting only one high-yield wheat variety</text>
+<text x="60" y="432" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Benefit: the greatest harvest in a normal year.</text>
+<text x="60" y="456" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Risk: the plants are genetically similar, so a new disease could destroy the whole crop.</text><rect x="40" y="495" width="820" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="531" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Conclusion: good for yield in the short term, but risky.</text><text x="60" y="561" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Growing more than one variety, or keeping some variation, would reduce the risk.</text>
+</svg>

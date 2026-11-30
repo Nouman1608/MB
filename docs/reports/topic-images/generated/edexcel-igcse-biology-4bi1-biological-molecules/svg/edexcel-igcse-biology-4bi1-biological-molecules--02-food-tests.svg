@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 707" width="900" height="707" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="707" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The four food tests and what you see</text>
+
+<text x="60" y="110" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">Test for</text>
+<text x="210" y="110" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">Method</text>
+<text x="590" y="110" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">Positive</text>
+<text x="760" y="110" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">Negative</text>
+<rect x="40" y="122" width="820" height="62" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="160" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Glucose</text>
+<text x="210" y="150" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Benedict’s solution, heat in water</text><text x="210" y="169" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">bath (about 80 °C)</text>
+<rect x="534" y="130" width="28" height="26" rx="3" fill="#6aa84f" stroke="#1e2a44" stroke-width="2"/>
+<rect x="562" y="130" width="28" height="26" rx="3" fill="#e3c93a" stroke="#1e2a44" stroke-width="2"/>
+<rect x="590" y="130" width="28" height="26" rx="3" fill="#e08a2e" stroke="#1e2a44" stroke-width="2"/>
+<rect x="618" y="130" width="28" height="26" rx="3" fill="#b0391f" stroke="#1e2a44" stroke-width="2"/>
+<text x="590" y="176" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">green to brick-red</text>
+<rect x="720" y="130" width="80" height="26" rx="3" fill="#3b78c9" stroke="#1e2a44" stroke-width="2"/>
+<text x="760" y="176" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">stays blue</text>
+<rect x="40" y="196" width="820" height="62" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="234" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Starch</text>
+<text x="210" y="224" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">A few drops of iodine solution</text>
+<rect x="576" y="204" width="28" height="26" rx="3" fill="#1b2240" stroke="#1e2a44" stroke-width="2"/>
+<text x="590" y="250" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">blue-black</text>
+<rect x="720" y="204" width="80" height="26" rx="3" fill="#c47a2c" stroke="#1e2a44" stroke-width="2"/>
+<text x="760" y="250" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">stays orange-brown</text>
+<rect x="40" y="270" width="820" height="62" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="308" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Protein</text>
+<text x="210" y="298" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Biuret solution</text>
+<rect x="576" y="278" width="28" height="26" rx="3" fill="#8a5ea8" stroke="#1e2a44" stroke-width="2"/>
+<text x="590" y="324" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">purple (lilac)</text>
+<rect x="720" y="278" width="80" height="26" rx="3" fill="#3b78c9" stroke="#1e2a44" stroke-width="2"/>
+<text x="760" y="324" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">stays blue</text>
+<rect x="40" y="344" width="820" height="62" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="382" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Fat</text>
+<text x="210" y="372" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Shake with ethanol, pour into</text><text x="210" y="391" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">water</text>
+<rect x="576" y="352" width="28" height="26" rx="3" fill="#f4f1e6" stroke="#1e2a44" stroke-width="2"/>
+<text x="590" y="398" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">cloudy white emulsion</text>
+<rect x="720" y="352" width="80" height="26" rx="3" fill="#e7f1f3" stroke="#1e2a44" stroke-width="2"/>
+<text x="760" y="398" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">stays clear</text>
+<text x="450" y="448" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Benedict’s colour after heating: the more glucose, the further along</text>
+<rect x="70" y="462" width="130" height="38" rx="6" fill="#3b78c9" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="135" y="522" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">blue (none)</text>
+<line x1="204" y1="481" x2="226" y2="481" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="230" y="462" width="130" height="38" rx="6" fill="#6aa84f" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="295" y="522" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">green (trace)</text>
+<line x1="364" y1="481" x2="386" y2="481" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="390" y="462" width="130" height="38" rx="6" fill="#e3c93a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="455" y="522" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">yellow</text>
+<line x1="524" y1="481" x2="546" y2="481" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="550" y="462" width="130" height="38" rx="6" fill="#e08a2e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="615" y="522" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">orange</text>
+<line x1="684" y1="481" x2="706" y2="481" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="710" y="462" width="130" height="38" rx="6" fill="#b0391f" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="775" y="522" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">brick-red (most)</text>
+<rect x="40" y="545" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="581" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Three juices heated for 5 minutes: A yellow, B brick-red, C green.</text><text x="60" y="611" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Glucose, highest first: B, A, C. Keep volumes, temperature and time the same.</text><text x="60" y="641" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Heat tubes in a water bath, not a flame, and keep ethanol away from flames.</text>
+</svg>

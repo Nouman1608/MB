@@ -39,6 +39,11 @@ Condensed notes for sub-topic 2(c) **Biological molecules**, points **2.7–2.14
 - Starch and glycogen: both chains of glucose.
 - Large molecules are good stores: insoluble or less soluble, so they do not draw water into cells by osmosis.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-biological-molecules--01-building-blocks.webp" width="900" height="652" alt="Three rows showing carbohydrate, protein and lipid with their elements, building blocks and examples." loading="lazy">
+  <figcaption>Elements, building blocks and examples of the three large molecules.</figcaption>
+</figure>
+
 ## Food tests (2.9)
 
 | Food | Reagent | Method point | Positive | Negative |
@@ -52,6 +57,11 @@ Fair comparison between samples: same volume of sample, same volume of reagent, 
 
 Safety: ethanol is flammable (no flames); heat Benedict's in a water bath; eye protection for biuret (contains alkali).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-biological-molecules--02-food-tests.webp" width="900" height="707" alt="Table of four food tests with positive and negative colours, plus a Benedict’s colour scale from blue to brick-red." loading="lazy">
+  <figcaption>The four food tests, and the Benedict’s colour scale for glucose.</figcaption>
+</figure>
+
 ## Enzymes (2.10)
 
 - **Catalyst**: speeds up a reaction without being used up.
@@ -60,6 +70,11 @@ Safety: ethanol is flammable (no flames); heat Benedict's in a water bath; eye p
 - **Specific**: only a substrate with a complementary shape fits.
 - Enzyme + substrate → enzyme–substrate complex → enzyme + products.
 - Enzymes catalyse breakdown (digestion, respiration) and synthesis (starch from glucose, proteins from amino acids).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-biological-molecules--03-active-site.webp" width="900" height="562" alt="Four panels: substrate meets enzyme, complex forms, products leave, and a denatured enzyme whose active site no longer fits." loading="lazy">
+  <figcaption>The active site: a complementary substrate fits, and a changed shape does not.</figcaption>
+</figure>
 
 ## Temperature (2.11–2.12)
 
@@ -78,6 +93,11 @@ Safety: ethanol is flammable (no flames); heat Benedict's in a water bath; eye p
 5. Calculate rate = 1 ÷ time.
 6. Repeat each temperature three times and find the mean.
 7. Control: concentration and volume of enzyme and substrate, pH (buffer).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-biological-molecules--04-trypsin-temperature.webp" width="900" height="632" alt="Line graph of trypsin reaction rate against temperature rising from 3.3 at 20 °C to 10.5 at 40 °C then falling to 1.7 at 60 °C." loading="lazy">
+  <figcaption>Trypsin rate against temperature, using the worked example data.</figcaption>
+</figure>
 
 ## pH (2.13 and 2.14B)
 

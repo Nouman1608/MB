@@ -55,6 +55,11 @@ Producers are the first trophic level because they bring energy into the living 
 
 An **omnivore** eats both plants and animals. It can sit at more than one trophic level. A **carnivore** eats animals and a **herbivore** eats plants.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-feeding-relationships--01-trophic-levels.webp" width="900" height="567" alt="Food chain of grass, grasshopper, frog, snake and hawk labelled with trophic levels, with decomposers acting on every level." loading="lazy">
+  <figcaption>A food chain labelled with trophic levels; arrows point from food to feeder.</figcaption>
+</figure>
+
 ## 4.7 Food chains, food webs and pyramids
 
 ### Food chains
@@ -108,6 +113,11 @@ Pyramids show the feeding levels as stacked bars. Each bar is one trophic level,
 
 When bars are drawn to scale, a ratio of 8000 : 800 : 40 means the bottom bar is 200 times as wide as the top.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-feeding-relationships--02-biomass-pyramid.webp" width="900" height="592" alt="Pyramid of biomass with grass 8000 kg at the base, rabbits 800 kg and foxes 40 kg at the top." loading="lazy">
+  <figcaption>A pyramid of biomass for the meadow example.</figcaption>
+</figure>
+
 ## 4.8 Transfer of substances and energy
 
 Two different things move along a food chain.
@@ -156,6 +166,11 @@ frog (10% of 2 000)         =     200 kJ
 
 The frog (secondary consumer) receives **200 kJ**. Show each stage, because marks are given for the method.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-feeding-relationships--03-ten-percent-rule.webp" width="900" height="594" alt="Energy falls from 20 000 kJ in grass to 2000 kJ in the grasshopper and 200 kJ in the frog, with about 90 percent lost at each step." loading="lazy">
+  <figcaption>The 10% rule applied along grass, grasshopper and frog, with the reasons for the loss.</figcaption>
+</figure>
+
 ### Worked example 5: where did the energy go?
 
 *A calf is fed 100 units of energy in food. 40 units are lost in faeces, 45 units are released in respiration, and 5 units are lost in urine. How much remains for growth?*
@@ -166,6 +181,11 @@ The frog (secondary consumer) receives **200 kJ**. Show each stage, because mark
 ```
 
 This 10 units of energy in the calf's growth is the energy available to the next feeder, which is why the 10% figure appears again.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-feeding-relationships--04-calf-energy.webp" width="900" height="562" alt="Bar of 100 energy units split into 40 lost in faeces, 45 in respiration, 5 in urine and 10 for growth." loading="lazy">
+  <figcaption>The calf energy budget: 10 of 100 units remain for growth.</figcaption>
+</figure>
 
 ## Why humans eat low in the food chain
 

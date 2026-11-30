@@ -51,6 +51,11 @@ For full explanations and worked examples, read the [food production study guide
 | More carbon dioxide | Faster photosynthesis, more growth | Stops helping when light or temperature limits |
 | Higher temperature | Faster enzyme activity up to the optimum | Enzymes denature above the optimum |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-food-production--01-glasshouse-cost.webp" width="900" height="640" alt="Bars comparing 3.2 kg and 4.8 kg of tomatoes per plant, and extra income of 1920 pounds, extra cost of 600 pounds and net gain of 1320 pounds." loading="lazy">
+  <figcaption>The glasshouse worked example: extra yield, extra income and net gain.</figcaption>
+</figure>
+
 ## 5.3 Fertiliser
 
 - Harvest removes minerals from soil.
@@ -76,6 +81,11 @@ Examples of biological control: ladybirds against aphids; a parasitic wasp again
 - Control variables: mass of yeast, volume and concentration of glucose, time.
 - Result: rate rises to an optimum, then falls as enzymes denature.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-food-production--02-yeast-bubbles.webp" width="900" height="642" alt="Bar chart of yeast bubbles per minute: 8 at 15 degrees, 20 at 25, 46 at 35 and 12 at 45." loading="lazy">
+  <figcaption>Bubbles per minute for yeast at four temperatures, peaking near 35 °C.</figcaption>
+</figure>
+
 ## 5.7 Yoghurt
 
 1. Heat milk to kill unwanted microorganisms.
@@ -83,6 +93,11 @@ Examples of biological control: ladybirds against aphids; a parasitic wasp again
 3. Add *Lactobacillus*.
 4. Keep warm. Bacteria turn lactose into **lactic acid**.
 5. Acid lowers the pH, milk proteins clump, and the milk thickens.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-food-production--03-yoghurt-steps.webp" width="900" height="642" alt="Six-step flow from heating milk to adding Lactobacillus, lactic acid lowering the pH and the milk thickening into yoghurt." loading="lazy">
+  <figcaption>How Lactobacillus turns milk into yoghurt.</figcaption>
+</figure>
 
 ## 5.8 Fermenter conditions
 
@@ -94,6 +109,11 @@ Examples of biological control: ladybirds against aphids; a parasitic wasp again
 | Optimum pH | Enzymes work best at their optimum pH |
 | Oxygenation | Aerobic respiration |
 | Agitation | Mixes contents evenly |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-food-production--04-fermenter.webp" width="900" height="642" alt="Diagram of an industrial fermenter with stirring paddles, sterile air inlet, cooling water jacket and labels for nutrients, pH and temperature." loading="lazy">
+  <figcaption>An industrial fermenter and why each condition is controlled.</figcaption>
+</figure>
 
 ## 5.9B Fish farming (Paper 2 only)
 
