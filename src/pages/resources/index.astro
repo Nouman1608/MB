@@ -71,20 +71,20 @@ const rows = subjects
       <div class="grid gap-[clamp(28px,4vw,56px)] lg:grid-cols-2">
         <div>
           <form action="/search/" method="get" role="search" class="max-w-[520px]">
-            <label for="library-search" class="mb-1.5 block text-[15px] font-semibold text-navy-800">Search the whole library</label>
-            <p id="library-search-hint" class="m-0 mb-2.5 text-[14px] text-ink-mute">Searches every course. To search one course only, choose it above and use the search box on its page.</p>
+            <label for="library-search" class="mb-1.5 block text-small font-semibold text-navy-800">Search the whole library</label>
+            <p id="library-search-hint" class="m-0 mb-2.5 text-small text-ink-mute">Searches every course. To search one course only, choose it above and use the search box on its page.</p>
             <div class="flex gap-2">
-              <input id="library-search" name="q" type="search" autocomplete="off" aria-describedby="library-search-hint" placeholder="e.g. electrolysis, 9709, supply and demand" class="min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-[15.5px] text-ink placeholder:text-ink-mute" />
-              <button type="submit" class="min-h-11 shrink-0 rounded-sm bg-navy-800 px-5 text-[14.5px] font-semibold text-white hover:bg-navy-700">Search</button>
+              <input id="library-search" name="q" type="search" autocomplete="off" aria-describedby="library-search-hint" placeholder="e.g. electrolysis, 9709, supply and demand" class="min-h-11 w-full rounded-sm border border-rule bg-white px-3 text-small text-ink placeholder:text-ink-mute" />
+              <button type="submit" class="min-h-11 shrink-0 rounded-sm bg-navy-800 px-5 text-small font-semibold text-white hover:bg-navy-700">Search</button>
             </div>
           </form>
         </div>
         <ul class="m-0 grid list-none gap-3 p-0 sm:grid-cols-2">
-          <li class="m-0"><a href="/diagnostics/" class="flex h-full flex-col gap-1 rounded-sm border border-rule bg-white px-4 py-3 hover:border-teal-500"><span class="text-[15.5px] font-semibold text-navy-800">10-minute diagnostics</span>{' '}<span class="text-[13.5px] text-ink-mute">Find your weakest topics first</span></a></li>
-          <li class="m-0"><a href="/practice/" class="flex h-full flex-col gap-1 rounded-sm border border-rule bg-white px-4 py-3 hover:border-teal-500"><span class="text-[15.5px] font-semibold text-navy-800">Self-check practice</span>{' '}<span class="text-[13.5px] text-ink-mute">Questions with worked answers</span></a></li>
-          <li class="m-0"><a href="/flashcards/" class="flex h-full flex-col gap-1 rounded-sm border border-rule bg-white px-4 py-3 hover:border-teal-500"><span class="text-[15.5px] font-semibold text-navy-800">Flashcards</span>{' '}<span class="text-[13.5px] text-ink-mute">Cards for every topic and subtopic</span></a></li>
-          <li class="m-0"><a href="/revision-planner/" class="flex h-full flex-col gap-1 rounded-sm border border-rule bg-white px-4 py-3 hover:border-teal-500"><span class="text-[15.5px] font-semibold text-navy-800">Revision planner</span>{' '}<span class="text-[13.5px] text-ink-mute">A weekly plan that fits your time</span></a></li>
-          <li class="m-0"><a href={routes.checklists} class="flex h-full flex-col gap-1 rounded-sm border border-rule bg-white px-4 py-3 hover:border-teal-500"><span class="text-[15.5px] font-semibold text-navy-800">Printable checklists</span>{' '}<span class="text-[13.5px] text-ink-mute">Every syllabus topic, ready to tick off</span></a></li>
+          <li class="m-0"><a href="/diagnostics/" class="flex h-full flex-col gap-1 rounded-sm border border-rule bg-white px-4 py-3 hover:border-teal-500"><span class="text-small font-semibold text-navy-800">10-minute diagnostics</span>{' '}<span class="text-label text-ink-mute">Find your weakest topics first</span></a></li>
+          <li class="m-0"><a href="/practice/" class="flex h-full flex-col gap-1 rounded-sm border border-rule bg-white px-4 py-3 hover:border-teal-500"><span class="text-small font-semibold text-navy-800">Self-check practice</span>{' '}<span class="text-label text-ink-mute">Questions with worked answers</span></a></li>
+          <li class="m-0"><a href="/flashcards/" class="flex h-full flex-col gap-1 rounded-sm border border-rule bg-white px-4 py-3 hover:border-teal-500"><span class="text-small font-semibold text-navy-800">Flashcards</span>{' '}<span class="text-label text-ink-mute">Cards for every topic and subtopic</span></a></li>
+          <li class="m-0"><a href="/revision-planner/" class="flex h-full flex-col gap-1 rounded-sm border border-rule bg-white px-4 py-3 hover:border-teal-500"><span class="text-small font-semibold text-navy-800">Revision planner</span>{' '}<span class="text-label text-ink-mute">A weekly plan that fits your time</span></a></li>
+          <li class="m-0"><a href={routes.checklists} class="flex h-full flex-col gap-1 rounded-sm border border-rule bg-white px-4 py-3 hover:border-teal-500"><span class="text-small font-semibold text-navy-800">Printable checklists</span>{' '}<span class="text-label text-ink-mute">Every syllabus topic, ready to tick off</span></a></li>
         </ul>
       </div>
     </Container>
@@ -93,11 +93,11 @@ const rows = subjects
   <Section surface="white" spacing="md" border labelledby="by-type">
     <Container>
       <h2 id="by-type" class="m-0 mb-2 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Browse by subject and resource type</h2>
-      <p class="m-0 mb-6 max-w-[68ch] text-[15.5px] leading-[1.6] text-ink-mute">
+      <p class="m-0 mb-6 max-w-[68ch] text-small leading-[1.6] text-ink-mute">
         Each number links to every resource of that type in that subject, grouped by course. If you know your course, choosing it above is quicker.
       </p>
       <div class="overflow-x-auto rounded-sm border border-rule" tabindex="0" role="region" aria-labelledby="by-type">
-        <table class="w-full min-w-[640px] border-collapse text-[14.5px]">
+        <table class="w-full min-w-[640px] border-collapse text-small">
           <caption class="sr-only">Published resources by subject and type</caption>
           <thead class="bg-ivory">
             <tr>
@@ -105,7 +105,7 @@ const rows = subjects
               {shownTypes.map((t) => (
                 <th scope="col" id={t} class="scroll-mt-24 border-b border-rule px-3 py-2.5 text-end font-semibold text-navy-800">
                   {resourceCategoryMeta[t].title}
-                  <span class="block font-mono text-[10.5px] font-normal text-ink-mute">{typeTotals[t]}</span>
+                  <span class="block font-mono text-label font-normal text-ink-mute">{typeTotals[t]}</span>
                 </th>
               ))}
             </tr>
@@ -115,7 +115,7 @@ const rows = subjects
               <tr class="border-b border-rule last:border-b-0">
                 <th scope="row" class="px-3 py-2 text-start font-medium"><a href={routes.subject(subject.id)} class="text-navy-800 underline decoration-rule underline-offset-2 hover:text-teal-700">{subject.data.title}</a></th>
                 {shownTypes.map((t) => (
-                  <td class="px-3 py-2 text-end font-mono text-[13px]">
+                  <td class="px-3 py-2 text-end font-mono text-label">
                     {counts[t] > 0
                       ? <a href={routes.resourceBrowse(t, subject.id)} aria-label={`${counts[t]} ${subject.data.title} ${resourceCategoryMeta[t].title.toLowerCase()}`} class="inline-flex min-h-8 min-w-8 items-center justify-end text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">{counts[t]}</a>
                       : <span class="text-ink-mute"><span aria-hidden="true">–</span><span class="sr-only">none</span></span>}
@@ -127,19 +127,19 @@ const rows = subjects
         </table>
       </div>
       {emptyTypes.length > 0 && (
-        <p class="m-0 mt-4 text-[14px] text-ink-mute">
+        <p class="m-0 mt-4 text-small text-ink-mute">
           {emptyTypes.map((t, i) => <><span id={t} class="scroll-mt-24">{resourceCategoryMeta[t].title}</span>{i < emptyTypes.length - 1 ? ', ' : ''}</>)}: none published yet. Marlbridge is writing these; nothing is published as a placeholder.
         </p>
       )}
       {articlesLiveInJournal && (
-        <p class="m-0 mt-4 text-[14px] text-ink-mute">
+        <p class="m-0 mt-4 text-small text-ink-mute">
           <span id="learning-articles" class="scroll-mt-24">{resourceCategoryMeta['learning-articles'].title}</span> are published in the <a href={routes.articles} class="underline decoration-teal-500 underline-offset-2">Learning Journal</a> ({journalCount} {journalCount === 1 ? 'article' : 'articles'}).
         </p>
       )}
 
       <section aria-labelledby="site-guide" class="mt-[clamp(40px,5vw,64px)] max-w-[72ch] border-t border-rule pt-8">
-        <h2 id="site-guide" class="m-0 mb-4 text-[22px] font-semibold text-navy-800">Study resources, subjects and tuition: what's the difference?</h2>
-        <dl class="m-0 grid gap-4 text-[16px] leading-[1.65]">
+        <h2 id="site-guide" class="m-0 mb-4 text-title font-semibold text-navy-800">Study resources, subjects and tuition: what's the difference?</h2>
+        <dl class="m-0 grid gap-4 text-body leading-[1.65]">
           <div><dt class="font-semibold text-navy-800">Study resources (this page)</dt><dd class="m-0 text-ink-mute">Free notes, guides and practice for one exact course, such as Cambridge IGCSE Chemistry 0620. Choose your course and you only see material for it.</dd></div>
           <div><dt class="font-semibold text-navy-800"><a href={routes.subjects} class="underline decoration-teal-500 underline-offset-2">Subjects</a></dt><dd class="m-0 text-ink-mute">One page per subject, listing every course Marlbridge publishes in it. Useful if you know your subject but not your exam board.</dd></div>
           <div><dt class="font-semibold text-navy-800"><a href={routes.tutoring} class="underline decoration-teal-500 underline-offset-2">Tuition</a></dt><dd class="m-0 text-ink-mute">Paid online classes with Marlbridge teachers, one-to-one or in small groups, by qualification. The study resources stay free whether or not you take classes.</dd></div>
@@ -149,11 +149,11 @@ const rows = subjects
       {/* D-390 -- advanced-course (AP) library, shown only when it is built (src/data/ap/config.ts). */}
       {apLibraryBuilt() && (
         <section aria-labelledby="advanced-courses" class="mt-[clamp(40px,5vw,64px)] max-w-[72ch]">
-          <h2 id="advanced-courses" class="m-0 mb-3 text-[22px] font-semibold text-navy-800">Advanced courses (US curriculum)</h2>
-          <p class="m-0 text-[17px] leading-[1.7] text-ink-mute">
+          <h2 id="advanced-courses" class="m-0 mb-3 text-title font-semibold text-navy-800">Advanced courses (US curriculum)</h2>
+          <p class="m-0 text-body leading-[1.7] text-ink-mute">
             Study guides, revision notes, practice and checklists for fifteen AP® courses in chemistry, biology, physics, calculus, statistics, computer science, English and economics, written to the 2026–27 course frameworks: <a href={apUrls.index} class="underline decoration-teal-500 underline-offset-2">Marlbridge guide to AP® courses</a>.
           </p>
-          <p class="m-0 mt-3 text-[13px] leading-[1.6] text-ink-mute">{AP_TRADEMARK_ATTRIBUTION}</p>
+          <p class="m-0 mt-3 text-label leading-[1.6] text-ink-mute">{AP_TRADEMARK_ATTRIBUTION}</p>
         </section>
       )}
     </Container>

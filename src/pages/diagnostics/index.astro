@@ -107,25 +107,25 @@ const jsonLd = {
       <div class="mb-10 grid gap-4 sm:grid-cols-3">
         <div class="rounded-sm border border-rule bg-ivory p-5">
           <p class="m-0 font-semibold text-navy-800">1. Answer</p>
-          <p class="m-0 mt-1 text-[14.5px] leading-[1.6] text-ink-mute">Four to six questions from different topics. Work on paper; about 10 minutes.</p>
+          <p class="m-0 mt-1 text-small leading-[1.6] text-ink-mute">Four to six questions from different topics. Work on paper; about 10 minutes.</p>
         </div>
         <div class="rounded-sm border border-rule bg-ivory p-5">
           <p class="m-0 font-semibold text-navy-800">2. Mark</p>
-          <p class="m-0 mt-1 text-[14.5px] leading-[1.6] text-ink-mute">Compare your answers with the worked answers and give yourself the marks you honestly earned.</p>
+          <p class="m-0 mt-1 text-small leading-[1.6] text-ink-mute">Compare your answers with the worked answers and give yourself the marks you honestly earned.</p>
         </div>
         <div class="rounded-sm border border-rule bg-ivory p-5">
           <p class="m-0 font-semibold text-navy-800">3. Plan</p>
-          <p class="m-0 mt-1 text-[14.5px] leading-[1.6] text-ink-mute">See your weakest topics first, with links to practise them. A study check, not a predicted grade.</p>
+          <p class="m-0 mt-1 text-small leading-[1.6] text-ink-mute">See your weakest topics first, with links to practise them. A study check, not a predicted grade.</p>
         </div>
       </div>
 
-      <p class="m-0 mb-8 max-w-[70ch] text-[15px] leading-[1.6] text-ink-mute">
+      <p class="m-0 mb-8 max-w-[70ch] text-small leading-[1.6] text-ink-mute">
         All questions are original, written by the Marlbridge Academic Team. Many are modelled on skills tested in recent Cambridge and Edexcel papers, and most answers point you to the real past-paper question to try next. No exam-board questions are reproduced.
       </p>
 
       <nav aria-label="Jump to a qualification" class="mb-10 flex flex-wrap gap-2">
         {groups.map((g) => (
-          <a href={`#${g.slug}`} class="rounded-sm border border-rule px-3 py-1.5 text-[14px] font-medium text-navy-800 hover:border-teal-500">{g.heading}</a>
+          <a href={`#${g.slug}`} class="rounded-sm border border-rule px-3 py-1.5 text-small font-medium text-navy-800 hover:border-teal-500">{g.heading}</a>
         ))}
       </nav>
 
@@ -137,20 +137,20 @@ const jsonLd = {
               <li class="m-0 flex flex-col gap-3 rounded-sm border border-rule bg-white p-[clamp(18px,2vw,24px)]">
                 <div>
                   <p class="m-0 mb-label text-teal-700">{s.board} {s.qualification} · {s.code}</p>
-                  <h3 class="m-0 mt-1 text-[19px] font-semibold tracking-[-0.01em] text-navy-800">{s.subject}</h3>
+                  <h3 class="m-0 mt-1 text-large font-semibold tracking-[-0.01em] text-navy-800">{s.subject}</h3>
                 </div>
                 <ul class="m-0 flex list-none flex-col gap-2 p-0">
                   {s.sets.map((d) => (
                     <li class="m-0">
                       <a href={d.href} data-diagnostic-link={s.code} class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5 rounded-sm border border-gold-500 bg-ivory px-4 py-3 transition-colors hover:bg-white">
                         <span class="font-medium text-navy-800">{d.label} <span aria-hidden="true" class="text-teal-700">→</span></span>
-                        <span class="text-[13.5px] text-ink-mute">{d.size} · about {d.minutes} min</span>
-                        <span class="w-full text-[13.5px] text-ink-mute">{d.scope}</span>
+                        <span class="text-label text-ink-mute">{d.size} · about {d.minutes} min</span>
+                        <span class="w-full text-label text-ink-mute">{d.scope}</span>
                       </a>
                     </li>
                   ))}
                 </ul>
-                <p class="m-0 text-[13.5px] text-ink-mute">
+                <p class="m-0 text-label text-ink-mute">
                   <a href={s.practice} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">More practice questions</a>
                   {' · '}
                   <a href={s.hub} class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">Notes and syllabus</a>
@@ -166,7 +166,7 @@ const jsonLd = {
   <Section surface="ivory" border>
     <Container>
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">After your diagnostic</h2>
-      <p class="m-0 max-w-[68ch] text-[15px] leading-[1.6] text-ink-mute">
+      <p class="m-0 max-w-[68ch] text-small leading-[1.6] text-ink-mute">
         Turn your weak topics into a weekly timetable with the free <a href="/revision-planner/" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">revision planner</a>, or keep going with the <a href="/practice/" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">self-check practice questions</a>. If you would like a teacher to work through them with you, <a href={`${routes.trial}?source=diagnostic`} data-cta="diagnostics-hub-trial" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">request a free trial class</a>.
       </p>
     </Container>

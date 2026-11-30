@@ -101,7 +101,7 @@ const faq = faqNode(faqs);
       <div class="grid items-start gap-10 lg:grid-cols-[minmax(0,72ch)_minmax(260px,1fr)]">
         <TrialRequestForm />
         {/* D-330: the four things a family needs to know before asking, from the approved PRICING_TERMS wording. */}
-        <ul class="m-0 grid list-none gap-3 p-0 text-[15px] leading-relaxed sm:grid-cols-2 lg:grid-cols-1" aria-label="About the free trial class">
+        <ul class="m-0 grid list-none gap-3 p-0 text-small leading-relaxed sm:grid-cols-2 lg:grid-cols-1" aria-label="About the free trial class">
           <li class="m-0 rounded-sm border border-rule bg-ivory p-4"><strong class="text-navy-800">Free, no obligation.</strong> {PRICING_TERMS.freeTrial} You decide afterwards whether to continue.</li>
           <li class="m-0 rounded-sm border border-rule bg-ivory p-4"><strong class="text-navy-800">A real class.</strong> Group: {PRICING_TERMS.classFormat.group.split(',')[0]}. One-to-one: {PRICING_TERMS.classFormat.oneToOne.split('.')[0]}.</li>
           <li class="m-0 rounded-sm border border-rule bg-ivory p-4"><strong class="text-navy-800">Matched to a specialist.</strong> We propose a teacher and a time in the time zone of the country you enter, and you confirm it.</li>
@@ -117,7 +117,7 @@ const faq = faqNode(faqs);
     <Container>
       <h2 class="m-0 mb-6 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Questions</h2>
       <FAQ items={faqs} id="trial-faqs" />
-      <p class="m-0 mt-8 text-[15.5px]">
+      <p class="m-0 mt-8 text-small">
         Have a different question first? <a href={routes.contact} class="underline decoration-teal-500 underline-offset-2">Send a general enquiry</a> instead.
       </p>
     </Container>

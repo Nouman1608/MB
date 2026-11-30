@@ -108,9 +108,9 @@ const faqs = faqTemplates[locale]();
 ---
 <LocaleLayout locale={locale} translationKey="pricing" title={copy.title} description={copy.description} eyebrow={copy.eyebrow} heading={copy.heading} lead={copy.lead}>
   <div class="mx-auto max-w-[var(--container-site)] px-[var(--spacing-gutter)] py-[clamp(28px,3.5vw,48px)]">
-    <p class="m-0 mb-5 max-w-[62ch] text-[14.5px] text-ink-mute">{L.statusExplainer}</p>
+    <p class="m-0 mb-5 max-w-[62ch] text-small text-ink-mute">{L.statusExplainer}</p>
     <div class="overflow-x-auto" tabindex="0">
-      <table class="w-full min-w-[520px] border-collapse text-[14.5px]">
+      <table class="w-full min-w-[520px] border-collapse text-small">
         <thead>
           <tr class="border-b border-navy-rule text-start">
             <th class="px-3 py-2 text-start font-semibold text-navy-900">{T.tableRegion}</th>
@@ -121,28 +121,28 @@ const faqs = faqTemplates[locale]();
         </thead>
         <tbody>
           {REGION_PRICING.map((r) => (
-            <tr class="border-b border-[#E7E1D4]">
+            <tr class="border-b border-rule">
               <td class="px-3 py-2 text-ink">{rn(r.region)}</td>
-              <td class="px-3 py-2 text-ink-mute">{formatFee(r.igcse, r.currency)} {r.currency} <span class="text-[13px]">{T.perSubjectMonth}</span></td>
-              <td class="px-3 py-2 text-ink-mute">{formatFee(r.aLevel, r.currency)} {r.currency} <span class="text-[13px]">{T.perSubjectMonth}</span></td>
+              <td class="px-3 py-2 text-ink-mute">{formatFee(r.igcse, r.currency)} {r.currency} <span class="text-label">{T.perSubjectMonth}</span></td>
+              <td class="px-3 py-2 text-ink-mute">{formatFee(r.aLevel, r.currency)} {r.currency} <span class="text-label">{T.perSubjectMonth}</span></td>
               <td class="px-3 py-2 text-ink-mute">{L.statusLabel[priceStatus(r)]}</td>
             </tr>
           ))}
         </tbody>
       </table>
     </div>
-    {REGION_PRICING.some(isIndicative) && <p class="m-0 mt-4 text-[13px] text-ink-mute">{L.indicativeNote}</p>}
+    {REGION_PRICING.some(isIndicative) && <p class="m-0 mt-4 text-label text-ink-mute">{L.indicativeNote}</p>}
     {/* Audit 3 item 17 -- was PRICING_TERMS.unsupportedRegionNote, the English sentence. */}
-    <p class="m-0 mt-4 text-[13px] text-ink-mute">{T.unsupportedPrefix}{L.unsupportedRegionNote}</p>
-    {L.bangladeshNote && <p class="m-0 mt-2 text-[13px] text-ink-mute">{L.bangladeshNote}</p>}
-    <p class="m-0 mt-2 text-[13px] text-ink-mute">{T.lastVerified}: {PRICING_LAST_VERIFIED}. {T.groupConfirmed}: {PRICING_VERIFIED_DATE}.</p>
+    <p class="m-0 mt-4 text-label text-ink-mute">{T.unsupportedPrefix}{L.unsupportedRegionNote}</p>
+    {L.bangladeshNote && <p class="m-0 mt-2 text-label text-ink-mute">{L.bangladeshNote}</p>}
+    <p class="m-0 mt-2 text-label text-ink-mute">{T.lastVerified}: {PRICING_LAST_VERIFIED}. {T.groupConfirmed}: {PRICING_VERIFIED_DATE}.</p>
   </div>
 
   <div class="mx-auto max-w-[var(--container-site)] border-t border-navy-rule px-[var(--spacing-gutter)] py-[clamp(28px,3.5vw,48px)]">
-    <h2 class="m-0 mb-3 text-[22px] font-semibold text-navy-800">{T.oneToOneHeading}</h2>
-    <p class="m-0 mb-5 max-w-[62ch] text-[14.5px] text-ink-mute">{T.oneToOneNote}</p>
+    <h2 class="m-0 mb-3 text-title font-semibold text-navy-800">{T.oneToOneHeading}</h2>
+    <p class="m-0 mb-5 max-w-[62ch] text-small text-ink-mute">{T.oneToOneNote}</p>
     <div class="overflow-x-auto" tabindex="0">
-      <table class="w-full min-w-[520px] border-collapse text-[14.5px]">
+      <table class="w-full min-w-[520px] border-collapse text-small">
         <thead>
           <tr class="border-b border-navy-rule text-start">
             <th class="px-3 py-2 text-start font-semibold text-navy-900">{T.tableRegion}</th>
@@ -153,10 +153,10 @@ const faqs = faqTemplates[locale]();
         </thead>
         <tbody>
           {ONE_TO_ONE_PRICING.map((r) => (
-            <tr class="border-b border-[#E7E1D4]">
+            <tr class="border-b border-rule">
               <td class="px-3 py-2 text-ink">{rn(r.region)}</td>
-              <td class="px-3 py-2 text-ink-mute">{formatFee(r.igcse, r.currency)} {r.currency} <span class="text-[13px]">{T.perClass}</span></td>
-              <td class="px-3 py-2 text-ink-mute">{formatFee(r.aLevel, r.currency)} {r.currency} <span class="text-[13px]">{T.perClass}</span></td>
+              <td class="px-3 py-2 text-ink-mute">{formatFee(r.igcse, r.currency)} {r.currency} <span class="text-label">{T.perClass}</span></td>
+              <td class="px-3 py-2 text-ink-mute">{formatFee(r.aLevel, r.currency)} {r.currency} <span class="text-label">{T.perClass}</span></td>
               <td class="px-3 py-2 text-ink-mute">{L.statusLabel[priceStatus(r)]}</td>
             </tr>
           ))}
@@ -164,46 +164,46 @@ const faqs = faqTemplates[locale]();
       </table>
     </div>
     {/* D-297 (audit A3) -- the converted rows were shown here with no label. */}
-    <p class="m-0 mt-4 text-[13px] text-ink-mute">{L.indicativeNote}</p>
-    <p class="m-0 mt-2 text-[13px] text-ink-mute">{T.lastConverted}: {ONE_TO_ONE_TERMS.verifiedDate}. {T.usdSet}: {ONE_TO_ONE_TERMS.usdVerifiedDate}.</p>
+    <p class="m-0 mt-4 text-label text-ink-mute">{L.indicativeNote}</p>
+    <p class="m-0 mt-2 text-label text-ink-mute">{T.lastConverted}: {ONE_TO_ONE_TERMS.verifiedDate}. {T.usdSet}: {ONE_TO_ONE_TERMS.usdVerifiedDate}.</p>
   </div>
 
   <div class="mx-auto max-w-[var(--container-site)] border-t border-navy-rule px-[var(--spacing-gutter)] py-[clamp(28px,3.5vw,48px)]">
-    <h2 class="m-0 mb-3 text-[22px] font-semibold text-navy-800">{T.ibHeading}</h2>
-    <p class="m-0 mb-5 max-w-[62ch] text-[14.5px] text-ink-mute">{T.ibNote}</p>
+    <h2 class="m-0 mb-3 text-title font-semibold text-navy-800">{T.ibHeading}</h2>
+    <p class="m-0 mb-5 max-w-[62ch] text-small text-ink-mute">{T.ibNote}</p>
     <div class="max-w-[380px] rounded-sm border border-rule bg-white p-6">
       <p class="m-0 mb-2 mb-label text-teal-700">{rn(IB_PRICING.region)}</p>
-      <p class="m-0 text-[17px] text-ink">{IB_PRICING.perClass.toLocaleString('en-US')} {IB_PRICING.currency} <span class="text-[13px] text-ink-mute">{T.perClass}</span></p>
-      <p class="m-0 mt-2 text-[13px] text-ink-mute">{L.statusLabel.confirmed}</p>
+      <p class="m-0 text-body text-ink">{IB_PRICING.perClass.toLocaleString('en-US')} {IB_PRICING.currency} <span class="text-label text-ink-mute">{T.perClass}</span></p>
+      <p class="m-0 mt-2 text-label text-ink-mute">{L.statusLabel.confirmed}</p>
     </div>
-    <p class="m-0 mt-4 text-[13px] text-ink-mute">{T.ibConfirmed}: {IB_PRICING.verifiedDate}.</p>
+    <p class="m-0 mt-4 text-label text-ink-mute">{T.ibConfirmed}: {IB_PRICING.verifiedDate}.</p>
   </div>
 
   <div class="mx-auto max-w-[var(--container-site)] border-t border-navy-rule px-[var(--spacing-gutter)] py-[clamp(28px,3.5vw,48px)]">
-    <h2 class="m-0 mb-5 text-[22px] font-semibold text-navy-800">{T.discountsHeading}</h2>
+    <h2 class="m-0 mb-5 text-title font-semibold text-navy-800">{T.discountsHeading}</h2>
     <ul class="m-0 grid list-none gap-4 p-0 sm:grid-cols-3">
       <li class="m-0 rounded-sm border border-rule bg-white p-5">
         <p class="m-0 mb-2 mb-label text-teal-700">{T.multiSubject}</p>
-        <p class="m-0 text-[15.5px] text-ink">{T.multiSubjectBody(PRICING_TERMS.multiSubjectDiscount.minSubjects, PRICING_TERMS.multiSubjectDiscount.percentOff)}</p>
+        <p class="m-0 text-small text-ink">{T.multiSubjectBody(PRICING_TERMS.multiSubjectDiscount.minSubjects, PRICING_TERMS.multiSubjectDiscount.percentOff)}</p>
       </li>
       <li class="m-0 rounded-sm border border-rule bg-white p-5">
         <p class="m-0 mb-2 mb-label text-teal-700">{T.sibling}</p>
-        <p class="m-0 text-[15.5px] text-ink">{T.siblingBody(PRICING_TERMS.siblingDiscount.percentOff)}</p>
+        <p class="m-0 text-small text-ink">{T.siblingBody(PRICING_TERMS.siblingDiscount.percentOff)}</p>
       </li>
       <li class="m-0 rounded-sm border border-rule bg-white p-5">
         <p class="m-0 mb-2 mb-label text-teal-700">{T.trialLabel}</p>
-        <p class="m-0 text-[15.5px] text-ink">{T.trialBody}</p>
+        <p class="m-0 text-small text-ink">{T.trialBody}</p>
       </li>
     </ul>
-    <p class="m-0 mt-5 max-w-[62ch] text-[14.5px] leading-relaxed text-ink-mute">
+    <p class="m-0 mt-5 max-w-[62ch] text-small leading-relaxed text-ink-mute">
       {T.combinedBody(PRICING_TERMS.multiSubjectDiscount.percentOff, PRICING_TERMS.siblingDiscount.percentOff, combinedPercent)} {T.workedExample(example.subjectCount, rn(example.region), example.perSubject, example.currency, example.beforeDiscount, combinedPercent, example.afterDiscount)}
     </p>
   </div>
 
   <div class="mx-auto max-w-[72ch] border-t border-navy-rule px-[var(--spacing-gutter)] py-[clamp(28px,3.5vw,48px)]">
-    <h2 class="m-0 mb-6 text-[22px] font-semibold text-navy-800">{T.faqHeading}</h2>
+    <h2 class="m-0 mb-6 text-title font-semibold text-navy-800">{T.faqHeading}</h2>
     <FAQ items={faqs} />
-    <p class="m-0 mt-8 text-[15.5px]">
+    <p class="m-0 mt-8 text-small">
       {T.readyNote} <a href={localePath(locale, 'tutoring')} class="underline decoration-teal-500 underline-offset-2">{nav.primaryNav.find((i) => i.key === 'tutoring')?.label}</a>
     </p>
   </div>

@@ -22,7 +22,7 @@ const footerSocial = site.social.filter((s) => s.footer !== false);
     <div class="grid grid-cols-2 gap-x-6 gap-y-10 border-b border-navy-rule pb-[clamp(40px,5vw,64px)] sm:grid-cols-3 lg:grid-cols-[1.4fr_1fr_1fr_1fr_0.8fr]">
       <div class="col-span-2 flex max-w-[34ch] flex-col gap-4 sm:col-span-1">
         <Logo height={28} />
-        <p class="m-0 font-display text-[19px] leading-snug text-ivory font-semibold">{site.tagline}</p>
+        <p class="m-0 font-display text-large leading-snug text-ivory font-semibold">{site.tagline}</p>
       </div>
 
       {columns.map((col) => (
@@ -30,7 +30,7 @@ const footerSocial = site.social.filter((s) => s.footer !== false);
           <h2 class="mb-4 mb-label text-gold-500">{col.heading}</h2>
           <ul class="m-0 flex list-none flex-col gap-0.5 p-0">
             {col.items.map((item) => (
-              <li><a href={item.href} class="block py-2 text-[15px] text-on-navy hover:text-white">{item.label}</a></li>
+              <li><a href={item.href} class="block py-2 text-small text-on-navy hover:text-white">{item.label}</a></li>
             ))}
           </ul>
         </div>
@@ -42,10 +42,10 @@ const footerSocial = site.social.filter((s) => s.footer !== false);
           {locales.map((l) => (
             <li>
               {l.code === 'en'
-                ? <span aria-current="true" class="block py-2 text-[15px] text-white">{l.label}</span>
+                ? <span aria-current="true" class="block py-2 text-small text-white">{l.label}</span>
                 : l.enabled
-                  ? <a href={l.href} class="block py-2 text-[15px] text-on-navy hover:text-white">{l.label}</a>
-                  : <span class="block py-2 text-[15px] text-on-navy-mute">{l.label} — not yet available</span>}
+                  ? <a href={l.href} class="block py-2 text-small text-on-navy hover:text-white">{l.label}</a>
+                  : <span class="block py-2 text-small text-on-navy-mute">{l.label} — not yet available</span>}
             </li>
           ))}
         </ul>
@@ -57,14 +57,14 @@ const footerSocial = site.social.filter((s) => s.footer !== false);
         <h2 class="m-0 mb-label text-gold-500">Follow Marlbridge</h2>
         <ul class="m-0 flex list-none flex-wrap gap-x-5 gap-y-1 p-0">
           {footerSocial.map((s) => (
-            <li><a href={s.href} rel="me noopener" target="_blank" class="block py-2 text-[15px] text-on-navy hover:text-white">{s.label}<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href={s.href} rel="me noopener" target="_blank" class="block py-2 text-small text-on-navy hover:text-white">{s.label}<span class="sr-only"> (opens in a new tab)</span></a></li>
           ))}
         </ul>
       </nav>
     )}
 
     <div class="flex flex-wrap items-center justify-between gap-4 pt-6">
-      <p class="m-0 text-[13.5px] text-on-navy-mute">© 2026 Marlbridge. All rights reserved.</p>
+      <p class="m-0 text-label text-on-navy-mute">© 2026 Marlbridge. All rights reserved.</p>
       <div class="flex flex-wrap items-center gap-4">
         {/* D-081, retained after Zaraz removal in D-091 -- reopens this
             site's own consent banner so a visitor who already chose can
@@ -76,9 +76,9 @@ const footerSocial = site.social.filter((s) => s.footer !== false);
         <button
           type="button"
           data-open-cookie-settings
-          class="mx-0 -my-[11px] cursor-pointer border-0 bg-transparent px-0 py-[11px] text-[13.5px] text-on-navy-mute underline decoration-teal-500 underline-offset-2 hover:text-white"
+          class="mx-0 -my-[11px] cursor-pointer border-0 bg-transparent px-0 py-[11px] text-label text-on-navy-mute underline decoration-teal-500 underline-offset-2 hover:text-white"
         >Cookie Settings</button>
-        <p class="m-0 text-[13.5px] text-on-navy-mute">{site.founding}</p>
+        <p class="m-0 text-label text-on-navy-mute">{site.founding}</p>
       </div>
     </div>
   </div>

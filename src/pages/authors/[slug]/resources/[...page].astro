@@ -53,7 +53,7 @@ const suffix = page.lastPage > 1 ? ` (page ${page.currentPage} of ${page.lastPag
         {page.data.map((r) => <li class="m-0"><ResourceCard entry={r} /></li>)}
       </ul>
       {page.lastPage > 1 && (
-        <nav aria-label="Pages" class="mt-10 flex flex-wrap items-center gap-2 text-[15px]">
+        <nav aria-label="Pages" class="mt-10 flex flex-wrap items-center gap-2 text-small">
           {page.currentPage > 1 && <a href={routes.authorResources(author.id, page.currentPage - 1)} rel="prev" class="rounded-sm border border-rule px-3 py-1.5 hover:border-teal-500">Previous</a>}
           {Array.from({ length: page.lastPage }, (_, i) => i + 1).map((n) => (
             n === page.currentPage

@@ -178,22 +178,22 @@ const jsonLd = [
 >
   <div slot="hero-extra" class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
     <Badge label={availabilityLabel[d.marlbridgeTeaches]} tone={availabilityTone[d.marlbridgeTeaches]} />
-    {d.curriculum && <span class="text-[14px] text-ink-mute">Curriculum: {d.curriculum}</span>}
-    {d.ageRange && <span class="text-[14px] text-ink-mute">Typical ages: {d.ageRange}</span>}
+    {d.curriculum && <span class="text-small text-ink-mute">Curriculum: {d.curriculum}</span>}
+    {d.ageRange && <span class="text-small text-ink-mute">Typical ages: {d.ageRange}</span>}
     {d.marlbridgeTeaches === 'teaching' && hasGroupTuition && (
-      <span class="text-[14px] text-ink-mute">Groups capped at {PRICING_TERMS.maxGroupSize} &middot; one-to-one also available</span>
+      <span class="text-small text-ink-mute">Groups capped at {PRICING_TERMS.maxGroupSize} &middot; one-to-one also available</span>
     )}
     {d.marlbridgeTeaches === 'teaching' && hasGroupTuition && oneToOneOnlyHere && (
-      <span class="text-[14px] text-ink-mute">{oneToOneOnlyHere}: one-to-one only &middot; {ONE_TO_ONE_ONLY_PRICING.perClass.toLocaleString('en-US')} {ONE_TO_ONE_ONLY_PRICING.currency} per class in {ONE_TO_ONE_ONLY_PRICING.region} (<a href="/pricing/#one-to-one-only" class="underline decoration-teal-500 underline-offset-2">other currencies</a>)</span>
+      <span class="text-small text-ink-mute">{oneToOneOnlyHere}: one-to-one only &middot; {ONE_TO_ONE_ONLY_PRICING.perClass.toLocaleString('en-US')} {ONE_TO_ONE_ONLY_PRICING.currency} per class in {ONE_TO_ONE_ONLY_PRICING.region} (<a href="/pricing/#one-to-one-only" class="underline decoration-teal-500 underline-offset-2">other currencies</a>)</span>
     )}
     {d.marlbridgeTeaches === 'teaching' && isIb && (
-      <span class="text-[14px] text-ink-mute">One-to-one only &middot; {IB_PRICING.perClass.toLocaleString('en-US')} {IB_PRICING.currency} per 1-hour class in {IB_PRICING.region}</span>
+      <span class="text-small text-ink-mute">One-to-one only &middot; {IB_PRICING.perClass.toLocaleString('en-US')} {IB_PRICING.currency} per 1-hour class in {IB_PRICING.region}</span>
     )}
     {d.marlbridgeTeaches === 'teaching' && isAp && (
-      <span class="text-[14px] text-ink-mute">One-to-one only &middot; {apFeeLine} (<a href="/pricing/#one-to-one-only" class="underline decoration-teal-500 underline-offset-2">other currencies</a>)</span>
+      <span class="text-small text-ink-mute">One-to-one only &middot; {apFeeLine} (<a href="/pricing/#one-to-one-only" class="underline decoration-teal-500 underline-offset-2">other currencies</a>)</span>
     )}
     {d.marlbridgeTeaches === 'teaching' && feeOnEnquiry && (
-      <span class="text-[14px] text-ink-mute">Fee confirmed on enquiry</span>
+      <span class="text-small text-ink-mute">Fee confirmed on enquiry</span>
     )}
   </div>
 
@@ -201,8 +201,8 @@ const jsonLd = [
     <Container>
       <div class="grid items-start gap-8 lg:grid-cols-[minmax(280px,0.8fr)_1.6fr] lg:gap-[clamp(32px,5vw,88px)]">
         <h2 class="m-0 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Program overview</h2>
-        <div class="max-w-[68ch] text-[17.5px] leading-[1.7] [&>h2]:mt-8 [&>h2]:text-[22px] [&>h2]:font-semibold [&>h2]:text-navy-800 [&>p]:mt-5 [&>ul]:mt-5 [&>ul]:list-disc [&>ul]:ps-5 [&_a]:underline [&_a]:decoration-gold-500 [&_a]:underline-offset-2">
-          <p class="m-0 mb-5 border-s-2 border-gold-500 ps-4 text-[17px] text-ink-mute">{availabilityCopy}</p>
+        <div class="max-w-[68ch] text-body leading-[1.7] [&>h2]:mt-8 [&>h2]:text-title [&>h2]:font-semibold [&>h2]:text-navy-800 [&>p]:mt-5 [&>ul]:mt-5 [&>ul]:list-disc [&>ul]:ps-5 [&_a]:underline [&_a]:decoration-gold-500 [&_a]:underline-offset-2">
+          <p class="m-0 mb-5 border-s-2 border-gold-500 ps-4 text-body text-ink-mute">{availabilityCopy}</p>
           <Content />
         </div>
       </div>
@@ -216,7 +216,7 @@ const jsonLd = [
           ))}
         </RelatedGrid>
       )}
-      <p class="m-0 mt-5 text-[15.5px] text-ink-mute">
+      <p class="m-0 mt-5 text-small text-ink-mute">
         Free study resources: <a href={resourcesStart} class="font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">choose your exam board and subject</a> to see each course's topics, notes and practice questions.
       </p>
 
@@ -225,7 +225,7 @@ const jsonLd = [
       {d.marlbridgeTeaches === 'teaching' && (
         <section aria-labelledby="program-trial" class="mt-[clamp(48px,6vw,80px)] border-t border-rule pt-10">
           <h2 id="program-trial" class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Try {programArticle} {d.title} class first</h2>
-          <p class="m-0 mb-6 max-w-[62ch] text-[17px] leading-relaxed text-ink-mute">
+          <p class="m-0 mb-6 max-w-[62ch] text-body leading-relaxed text-ink-mute">
             {PRICING_TERMS.freeTrial} {hasGroupTuition ? PRICING_TERMS.trialFormat.summary : isIb || isAp ? `${isAp ? 'AP' : 'IB'} tuition is one-to-one only, so the trial is an individual class with the teacher.` : ''} {PRICING_TERMS.enquiryResponse.summary}
           </p>
           <div class="flex flex-wrap items-center gap-4">
