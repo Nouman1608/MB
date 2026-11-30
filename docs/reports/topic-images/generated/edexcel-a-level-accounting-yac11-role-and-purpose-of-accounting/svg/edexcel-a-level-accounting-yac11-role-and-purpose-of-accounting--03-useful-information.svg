@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 647" width="900" height="647" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="647" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">What makes accounting information useful</text>
+
+<rect x="40" y="105" width="154" height="168" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="117" y="138" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Relevant</text>
+<text x="117" y="170" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Helps the user’s</text><text x="117" y="189" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">decision</text>
+<rect x="206" y="105" width="154" height="168" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="283" y="138" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Reliable</text>
+<text x="283" y="170" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Free from</text><text x="283" y="189" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">material error</text><text x="283" y="208" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">and bias;</text><text x="283" y="227" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">checkable to</text><text x="283" y="246" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">documents</text>
+<rect x="372" y="105" width="154" height="168" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="449" y="138" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">Comparable</text>
+<text x="449" y="170" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Same basis over</text><text x="449" y="189" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">time and between</text><text x="449" y="208" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">businesses</text>
+<rect x="538" y="105" width="154" height="168" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="615" y="138" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Understandable</text>
+<text x="615" y="170" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Clear, using</text><text x="615" y="189" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">standard terms</text>
+<rect x="704" y="105" width="154" height="168" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="781" y="138" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Timely</text>
+<text x="781" y="170" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Available while</text><text x="781" y="189" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">it can still</text><text x="781" y="208" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">influence the</text><text x="781" y="227" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">decision</text>
+<text x="450" y="308" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">These qualities can pull against each other</text>
+<rect x="40" y="328" width="130" height="56" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="105" y="362" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Timely</text>
+<text x="190" y="364" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">↔</text>
+<rect x="210" y="328" width="130" height="56" rx="10" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="275" y="362" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Reliable</text>
+<text x="362" y="352" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Figures produced quickly may contain more estimates.</text>
+<rect x="40" y="404" width="130" height="56" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="105" y="438" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Reliable</text>
+<text x="190" y="440" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">↔</text>
+<rect x="210" y="404" width="130" height="56" rx="10" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="275" y="438" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Relevant</text>
+<text x="362" y="428" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Historic cost figures come from invoices, but may be</text><text x="362" y="449" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">less relevant when prices have changed.</text>
+<rect x="40" y="490" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Recognising trade-offs between qualities is a source of evaluation marks.</text><text x="60" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Link each quality to the user’s decision in the scenario.</text><text x="60" y="586" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Information that arrives too late, or cannot be checked, helps no one.</text>
+</svg>

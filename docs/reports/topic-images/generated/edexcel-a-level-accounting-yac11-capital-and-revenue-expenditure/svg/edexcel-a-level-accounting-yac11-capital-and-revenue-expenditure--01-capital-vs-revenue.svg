@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 693" width="900" height="693" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="693" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Capital and revenue expenditure</text>
+
+<rect x="40" y="105" width="400" height="330" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="240" y="142" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Capital expenditure</text>
+<text x="60" y="176" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Spending to acquire a non-current asset, or</text><text x="60" y="197" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">to improve one so that it gives greater</text><text x="60" y="218" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">benefits than before.</text>
+<rect x="70" y="262" width="340" height="40" rx="8" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="240" y="288" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Debited to a non-current asset account</text>
+<line x1="240" y1="304" x2="240" y2="318" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="70" y="318" width="340" height="40" rx="8" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="240" y="344" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Shown in the statement of financial position</text>
+<line x1="240" y1="360" x2="240" y2="374" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="70" y="374" width="340" height="40" rx="8" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="240" y="400" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Written off over its life by depreciation</text>
+<rect x="460" y="105" width="400" height="330" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="660" y="142" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">Revenue expenditure</text>
+<text x="480" y="176" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Spending on the day-to-day running of the</text><text x="480" y="197" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">business, including keeping assets in their</text><text x="480" y="218" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">present condition.</text>
+<rect x="490" y="262" width="340" height="40" rx="8" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="660" y="288" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Debited to an expense account</text>
+<line x1="660" y1="304" x2="660" y2="318" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="490" y="318" width="340" height="40" rx="8" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="660" y="344" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Charged in the statement of profit or loss</text>
+<line x1="660" y1="360" x2="660" y2="374" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="490" y="374" width="340" height="40" rx="8" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="660" y="400" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Charged in full in the period</text>
+<rect x="40" y="452" width="820" height="64" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="450" y="481" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">The question is always about purpose:</text>
+<text x="450" y="504" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">does it create or improve a long-term resource, or use up a benefit in the current period?</text>
+<rect x="40" y="536" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="572" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Capital items are spread over the years that benefit; revenue items hit this year only.</text><text x="60" y="602" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Classify by purpose, not by size.</text><text x="60" y="632" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A capital item is not charged in full when bought; it is depreciated.</text>
+</svg>
