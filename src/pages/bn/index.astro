@@ -11,7 +11,7 @@ const contactHref = localePath('bn', 'contact');
     <div class="mx-auto max-w-[var(--container-site)] text-center">
       <p class="m-0 mb-3 mb-label text-teal-700">{copy.eyebrow}</p>
       <h1 class="m-0 mb-5 text-[clamp(28px,4vw,44px)] font-semibold leading-[1.15] text-navy-900">{copy.h1}</h1>
-      <p class="mx-auto m-0 mb-8 max-w-[62ch] text-body leading-relaxed text-ink-mute">{copy.subhead}</p>
+      <p class="mx-auto m-0 mb-8 max-w-measure text-body leading-relaxed text-ink-mute">{copy.subhead}</p>
       <a href={contactHref} class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-small font-medium text-ivory hover:bg-navy-700">{copy.ctaContact}</a>
     </div>
   </section>
@@ -25,7 +25,7 @@ const contactHref = localePath('bn', 'contact');
         </div>
       ))}
     </div>
-    <p class="mx-auto mt-10 max-w-[62ch] text-center text-small leading-relaxed text-ink-mute">{copy.locationNote}</p>
+    <p class="mx-auto mt-10 max-w-measure text-center text-small leading-relaxed text-ink-mute">{copy.locationNote}</p>
   </section>
 
   <section class="border-t border-navy-rule bg-ivory px-[var(--spacing-gutter)] py-14">

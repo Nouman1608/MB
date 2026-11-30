@@ -59,7 +59,7 @@ const h3 = 'm-0 mb-3 text-body font-semibold tracking-[-0.01em] text-navy-800';
   <div class="mx-auto max-w-[var(--container-site)] px-[var(--spacing-gutter)]">
     <p class="m-0 mb-3 mb-eyebrow text-teal-700">Tuition</p>
     <h2 id="tuition-heading" class="m-0 max-w-[30ch] font-display text-[clamp(1.75rem,1.35rem+1.5vw,2.5rem)] font-bold leading-[1.08] tracking-[-0.025em] text-navy-800">Online tuition for {courseLabel}</h2>
-    <p class="m-0 mt-4 max-w-[68ch] text-body leading-[1.65] text-ink-mute">{page.audience}</p>
+    <p class="m-0 mt-4 max-w-measure text-body leading-[1.65] text-ink-mute">{page.audience}</p>
     <div class="mt-6 flex flex-wrap items-center gap-4">
       <a href={trialHref} data-cta="tuition-page-trial" class="inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-6 py-3 text-small font-medium text-ivory hover:bg-navy-700">Request a free trial class</a>
       <span class="text-small text-ink-mute">{PRICING_TERMS.enquiryResponse.short}</span>
@@ -99,7 +99,7 @@ const h3 = 'm-0 mb-3 text-body font-semibold tracking-[-0.01em] text-navy-800';
 
     <div class="mt-12">
       <h3 class={h3}>Fees</h3>
-      <p class="m-0 mb-4 max-w-[70ch] text-small text-ink-mute"><strong class="text-ink">Group fees are per subject, per month. One-to-one fees are per class.</strong> {PRICING_TERMS.freeTrial} {PRICING_TERMS.billing}</p>
+      <p class="m-0 mb-4 max-w-measure text-small text-ink-mute"><strong class="text-ink">Group fees are per subject, per month. One-to-one fees are per class.</strong> {PRICING_TERMS.freeTrial} {PRICING_TERMS.billing}</p>
       <div class="overflow-x-auto">
         <table class="w-full min-w-[520px] border-collapse text-left text-small">
           <caption class="sr-only">{courseLabel} tuition fees by region</caption>
@@ -157,7 +157,7 @@ const h3 = 'm-0 mb-3 text-body font-semibold tracking-[-0.01em] text-navy-800';
     {testimonials.length > 0 && (
       <div class="mt-12 rounded-sm border border-rule bg-ivory p-[clamp(18px,2.4vw,28px)]">
         <h3 class={h3}>{LA_EVIDENCE.sourceName} results in {subjectWord}</h3>
-        <p class="m-0 mb-4 max-w-[70ch] text-small leading-[1.6] text-ink-mute">These are {LA_EVIDENCE.sourceName}'s results from {LA_EVIDENCE.season}, not Marlbridge's own. Marlbridge is the international branch of {LA_EVIDENCE.sourceName}, and the same teachers teach under the Marlbridge name. {LA_EVIDENCE.subjectNote} The source does not record the exam board for each grade.</p>
+        <p class="m-0 mb-4 max-w-measure text-small leading-[1.6] text-ink-mute">These are {LA_EVIDENCE.sourceName}'s results from {LA_EVIDENCE.season}, not Marlbridge's own. Marlbridge is the international branch of {LA_EVIDENCE.sourceName}, and the same teachers teach under the Marlbridge name. {LA_EVIDENCE.subjectNote} The source does not record the exam board for each grade.</p>
         <ul class="m-0 grid list-none gap-4 p-0 md:grid-cols-2">
           {testimonials.map((t) => (
             <li class="m-0">

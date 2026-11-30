@@ -189,7 +189,7 @@ const flagshipInTransition = [...future, ...legacy].some((r) => flagshipCodes.ha
       {future.length > 0 && (
         <div class="mb-12">
           <h2 class="m-0 mb-1 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Upcoming specifications</h2>
-          <p class="m-0 mb-6 max-w-[70ch] text-small leading-[1.6] text-ink-mute">Announced, but teaching has not begun yet (a specification is recorded as current once its first teaching has begun, even before its first exams). Learners who start the course on or after the first-teaching date shown follow the new specification. Learners already partway through a specification it replaces finish that one (its final exam series, where Marlbridge records one, is on its card on this page). Where no first-teaching date is shown, check the board's own page for when teaching begins.</p>
+          <p class="m-0 mb-6 max-w-measure text-small leading-[1.6] text-ink-mute">Announced, but teaching has not begun yet (a specification is recorded as current once its first teaching has begun, even before its first exams). Learners who start the course on or after the first-teaching date shown follow the new specification. Learners already partway through a specification it replaces finish that one (its final exam series, where Marlbridge records one, is on its card on this page). Where no first-teaching date is shown, check the board's own page for when teaching begins.</p>
           <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {future.map((r) => (
               <div class="flex h-full flex-col gap-2 rounded-sm border border-rule bg-white p-[clamp(20px,2vw,26px)]">
@@ -234,7 +234,7 @@ const flagshipInTransition = [...future, ...legacy].some((r) => flagshipCodes.ha
       {changeover.length > 0 && (
         <div class="mb-12">
           <h2 class="m-0 mb-1 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Current, but partway through a changeover</h2>
-          <p class="m-0 mb-6 max-w-[70ch] text-small leading-[1.6] text-ink-mute">Recorded as current, and paired with another specification for the same subject: either a successor that is announced or already being taught, or an older specification it replaces, which may still be examined for learners already partway through it. Check the dates on each card, and the subject hub, for which one applies to you.</p>
+          <p class="m-0 mb-6 max-w-measure text-small leading-[1.6] text-ink-mute">Recorded as current, and paired with another specification for the same subject: either a successor that is announced or already being taught, or an older specification it replaces, which may still be examined for learners already partway through it. Check the dates on each card, and the subject hub, for which one applies to you.</p>
           <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {changeover.map((r) => (
               <div class="flex h-full flex-col gap-2 rounded-sm border border-rule bg-white p-[clamp(20px,2vw,26px)]">
@@ -284,7 +284,7 @@ const flagshipInTransition = [...future, ...legacy].some((r) => flagshipCodes.ha
   <Section surface="white" border>
     <Container>
       <h2 class="m-0 mb-1 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Old vs new: assessment structure</h2>
-      <p class="m-0 mb-2 max-w-[70ch] text-small leading-[1.6] text-ink-mute">
+      <p class="m-0 mb-2 max-w-measure text-small leading-[1.6] text-ink-mute">
         For every specification pair above where Marlbridge has an assessment record for
         <em>both</em> the outgoing and incoming specification, here is how the paper structure
         compares. The totals are added up from the component figures in those records, the same ones
@@ -375,7 +375,7 @@ const flagshipInTransition = [...future, ...legacy].some((r) => flagshipCodes.ha
       </div>
 
       <h3 class="m-0 mb-2 mt-10 text-body font-semibold text-navy-800">How this list is kept accurate</h3>
-      <p class="m-0 max-w-[70ch] text-small leading-[1.65] text-ink-mute">
+      <p class="m-0 max-w-measure text-small leading-[1.65] text-ink-mute">
         The statuses and dates above come from the assessment records behind each subject hub, and each record cites
         the board's own syllabus, specification or subject page.
         {marksExceptions.length > 0 && <> Not every mark total in the comparison comes from a board document: the exceptions ({marksExceptions.join(', ')}) carry a note saying where their marks came from.</>}
