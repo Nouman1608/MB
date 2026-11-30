@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 602" width="900" height="602" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="602" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Variables in a thiosulfate rate experiment</text>
+
+<rect x="70" y="330" width="170" height="20" rx="2" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="130" y1="336" x2="180" y2="344" stroke="#1e2a44" stroke-width="5" stroke-linecap="round"/>
+<line x1="180" y1="336" x2="130" y2="344" stroke="#1e2a44" stroke-width="5" stroke-linecap="round"/>
+<path d="M120 190 L120 240 L70 322 Q62 330 74 330 L236 330 Q248 330 240 322 L190 240 L190 190 Z" fill="#dce9e7" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M85 300 L225 300 L240 322 Q248 330 236 330 L74 330 Q62 330 70 322 Z" fill="#f2e7b8" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<text x="155" y="322" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">S(s)</text>
+<line x1="300" y1="150" x2="300" y2="218" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="300" y="140" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">look down</text>
+<text x="155" y="372" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">flask standing on a cross</text>
+<rect x="380" y="120" width="480" height="84" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="396" y="148" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Independent</text>
+<text x="396" y="172" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Temperature</text>
+<text x="396" y="194" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">water bath; record the temperature of the mixture itself</text>
+<rect x="380" y="220" width="480" height="84" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="396" y="248" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">Dependent</text>
+<text x="396" y="272" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Time for the cross to disappear</text>
+<text x="396" y="294" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">stopwatch, started as the acid is added</text>
+<rect x="380" y="320" width="480" height="84" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="396" y="348" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Controlled</text>
+<text x="396" y="372" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Concentration and volume of both</text>
+<text x="396" y="394" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">solutions; same flask; same cross; same observer</text>
+<rect x="60" y="440" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="476" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Na₂S₂O₃(aq) + 2HCl(aq) → 2NaCl(aq) + S(s) + SO₂(g) + H₂O(l); 1/time measures rate.</text><text x="80" y="506" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Use at least five temperatures, about 20 °C to 60 °C in roughly 10 °C steps.</text><text x="80" y="536" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Repeat each temperature. SO₂ is toxic: ventilate, do not inhale, take care with asthma.</text>
+</svg>

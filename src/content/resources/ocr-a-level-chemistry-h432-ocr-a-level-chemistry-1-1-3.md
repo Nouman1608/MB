@@ -93,6 +93,11 @@ c(NaOH) = 2.245 × 10⁻³ ÷ 0.0250 = 0.0898 mol dm⁻³
 
 The data have 3, 4 and 3 significant figures, so the answer is given to 3: **0.0898 mol dm⁻³**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-3--01-significant-figures.webp" width="900" height="622" alt="Three values feed one calculation: 0.100 mol per dm cubed (3 significant figures), 22.45 cm cubed (4) and 25.0 cm cubed (3). The sodium hydroxide concentration is 2.245 times 10 to the minus 3 divided by 0.0250, which is 0.0898 mol per dm cubed, quoted to 3 significant figures, the smallest number in the data." loading="lazy">
+  <figcaption>Give the answer to the smallest number of significant figures in the data.</figcaption>
+</figure>
+
 ## 1.1.3(d)(i): axes and scales
 
 - The **independent variable** goes on the x-axis.
@@ -121,11 +126,21 @@ initial rate = 5.0 × 10⁻⁵ mol dm⁻³ s⁻¹
 
 The gradient is negative because iodine is used up; the rate is quoted as a positive value. Draw the tangent long, so the two points you read are far apart.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-3--02-tangent-initial-rate.webp" width="900" height="624" alt="Graph of iodine concentration against time falling as a curve from 0.0080 mol per dm cubed at 0 s. A tangent drawn at t = 0 passes through (0 s, 0.0080) and (160 s, 0.0000), giving a gradient of minus 5.0 times 10 to the minus 5 mol per dm cubed per second, so the initial rate is 5.0 times 10 to the minus 5." loading="lazy">
+  <figcaption>The initial rate is the size of the gradient of the tangent at t = 0.</figcaption>
+</figure>
+
 ### Half-life from a graph
 
 On a concentration–time graph, read the time for the concentration to halve, then halve again.
 
 **Worked example 4.** [A] falls from 0.080 to 0.040 mol dm⁻³ between 0 s and 45 s, and from 0.040 to 0.020 mol dm⁻³ between 45 s and 90 s. Both half-lives are 45 s. A constant half-life shows the reaction is first order with respect to A.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-3--03-constant-half-life.webp" width="900" height="612" alt="Graph of concentration of A against time. The concentration falls from 0.080 to 0.040 mol per dm cubed in 45 seconds and from 0.040 to 0.020 in the next 45 seconds. The half-life is constant at 45 seconds, which shows the reaction is first order with respect to A." loading="lazy">
+  <figcaption>A constant half-life shows first order.</figcaption>
+</figure>
 
 ### Intercepts
 
@@ -142,6 +157,11 @@ A calibration curve is plotted from standards of known concentration and used to
 | Absorbance | 0.12 | 0.24 | 0.36 | 0.48 | 0.60 |
 
 The points lie on a straight line through the origin with gradient 0.60 ÷ 0.050 = 12 dm³ mol⁻¹. An unknown solution gives an absorbance of 0.42, so its concentration is 0.42 ÷ 12 = **0.035 mol dm⁻³**. Read the value from your drawn line, and use the curve only within the range of the standards.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-3--04-calibration-curve.webp" width="900" height="624" alt="Calibration graph of absorbance against copper(II) concentration. Five standards from 0.010 to 0.050 mol per dm cubed, absorbance 0.12 to 0.60, lie on a straight line through the origin with gradient 12. An unknown with absorbance 0.42 is read across to the line and down to a concentration of 0.035 mol per dm cubed." loading="lazy">
+  <figcaption>Read the unknown from the line, within the range of the standards.</figcaption>
+</figure>
 
 ## Common mistakes
 
