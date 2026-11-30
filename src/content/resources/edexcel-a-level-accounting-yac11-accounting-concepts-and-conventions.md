@@ -42,6 +42,11 @@ Each concept is defined with a short example in the [role, purpose and concepts 
 | Realisation | Recognise revenue when goods or services are provided and the right to payment arises | Recording goods on sale or return as sales |
 | Business entity | Record only the business's transactions | Paying the owner's private bills as business expenses |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-accounting-concepts-and-conventions--01-nine-concepts.webp" width="900" height="847" alt="Nine cards, one for each concept or convention: going concern, prudence, accruals, consistency, historic cost, materiality, money measurement, realisation and business entity. Each shows a one-line rule and a typical breach, such as capitalising a 40 dollar calculator for materiality." loading="lazy">
+  <figcaption>The nine concepts: one rule and one typical breach each.</figcaption>
+</figure>
+
 ## Concepts behind treatments across Unit 1
 
 Questions often ask which concept "underlies" or "justifies" a treatment from another part of the specification.
@@ -87,6 +92,11 @@ Notes on the method:
 
 Show each adjustment with its sign and name the concept beside it; the concept names often carry marks of their own.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-accounting-concepts-and-conventions--02-draft-profit-bridge.webp" width="900" height="751" alt="Bridge from a draft profit of 38,400 dollars to a corrected profit of 36,660 dollars. Private insurance adds 1,100, the sale or return error takes off 1,000, rent received in advance takes off 900, the calculator takes off 40 and damaged inventory takes off 900." loading="lazy">
+  <figcaption>Five breaches turn a draft profit of 38,400 into a corrected 36,660.</figcaption>
+</figure>
+
 ## When concepts conflict
 
 Concepts sometimes point in different directions. Explaining the tension is good analysis.
@@ -96,6 +106,11 @@ Concepts sometimes point in different directions. Explaining the tension is good
 - **Historic cost and relevance.** Land bought decades ago is shown at its original cost, which is objective but may be far below today's value, so the statement of financial position becomes less useful to a lender.
 - **Prudence and neutrality.** Prudence does not allow deliberate understatement. Creating excessive allowances to reduce profit this year would let profit be released later, so it misleads users as much as overstatement does.
 - **Materiality and completeness.** Expensing small items keeps the records simple but means some long-lasting items are not shown as assets. Judgement depends on the size of the business.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-accounting-concepts-and-conventions--03-concepts-conflict.webp" width="900" height="677" alt="Five pairs of concepts that conflict: prudence and accruals, prudence and consistency, historic cost and relevance, prudence and neutrality, and materiality and completeness, each with how the tension is usually resolved." loading="lazy">
+  <figcaption>Five conflicts between concepts and how each is resolved.</figcaption>
+</figure>
 
 ## 1.1.10 International Accounting Standards
 
@@ -113,6 +128,11 @@ The specification also states that examiners use IAS terminology, such as "trade
 **Benefits of IAS** to users: comparability between businesses and countries; greater confidence that statements follow recognised rules; less room for choosing treatments to flatter results.
 
 **Limitations**: standards still allow choices and estimates (for example, the depreciation method and useful life), so comparability is not complete; small businesses may find compliance costly; standards change, which affects comparisons over time.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-accounting-concepts-and-conventions--04-ias-links.webp" width="900" height="677" alt="Four standards with what they cover and the concepts they put into practice: IAS 1 presentation of financial statements, IAS 2 inventories, IAS 8 accounting policies and errors, and IAS 16 property, plant and equipment." loading="lazy">
+  <figcaption>Four standards and the concepts each puts into practice.</figcaption>
+</figure>
 
 ## Common mistakes
 

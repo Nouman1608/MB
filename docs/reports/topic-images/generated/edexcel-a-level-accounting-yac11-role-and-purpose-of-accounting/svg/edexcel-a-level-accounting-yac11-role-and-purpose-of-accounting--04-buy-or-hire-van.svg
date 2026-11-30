@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 651" width="900" height="651" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="651" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A decision supported by accounting information</text>
+
+<rect x="40" y="100" width="820" height="56" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="450" y="124" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Kestrel Crafts: hire a van for $7,200 a year, or buy one for $24,000?</text>
+<text x="450" y="146" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Expected life 4 years, residual value $4,000, running costs the same either way</text>
+<text x="60" y="196" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Annual hire charge</text>
+<rect x="60" y="206" width="420" height="32" rx="4" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="492" y="230" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">$7,200</text>
+<text x="60" y="272" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Annual depreciation if bought: (24,000 − 4,000) ÷ 4</text>
+<rect x="60" y="282" width="291.6666666666667" height="32" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="363.6666666666667" y="306" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">$5,000</text>
+<rect x="640" y="196" width="220" height="122" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="750" y="226" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Buying improves</text>
+<text x="750" y="252" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="middle">annual profit by</text>
+<text x="750" y="292" font-size="30" font-weight="700" fill="#2e6b62" text-anchor="middle">$2,200</text>
+<rect x="40" y="340" width="820" height="130" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="370" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">What the figures do not settle</text>
+<text x="76" y="400" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">•  Buying uses $24,000 of cash at once, which might be needed for inventory.</text>
+<text x="76" y="426" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">•  The business takes the risk of breakdowns and of the van being worth less than $4,000.</text>
+<text x="76" y="452" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">•  Hiring allows a larger van at short notice.</text>
+<rect x="40" y="494" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="530" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Managers use accounting information to plan, control and decide.</text><text x="60" y="560" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A manager combines the figures with non-financial points before deciding.</text><text x="60" y="590" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">An answer that shows both the figures and their limits is what “evaluate” requires.</text>
+</svg>

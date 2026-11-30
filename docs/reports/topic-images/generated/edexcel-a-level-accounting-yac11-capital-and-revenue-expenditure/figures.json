@@ -1,0 +1,38 @@
+[
+ {
+  "file": "edexcel-a-level-accounting-yac11-capital-and-revenue-expenditure--01-capital-vs-revenue.webp",
+  "width": 900,
+  "height": 693,
+  "after": "## The two definitions",
+  "alt": "Two panels. Capital expenditure acquires or improves a non-current asset: debited to a non-current asset account, shown in the statement of financial position, written off by depreciation. Revenue expenditure is day-to-day running: debited to an expense account and charged in full in the statement of profit or loss. Below, the test is purpose.",
+  "caption": "Capital and revenue expenditure: where each is recorded and how it is charged.",
+  "bytes": 132378
+ },
+ {
+  "file": "edexcel-a-level-accounting-yac11-capital-and-revenue-expenditure--02-oven-cost.webp",
+  "width": 900,
+  "height": 673,
+  "after": "### Worked example 1: analysing a purchase",
+  "alt": "Larch Bakery oven payments: list price less 10 percent trade discount 27,000, delivery 600, installation 1,400 and test bake 250 are capital, giving an oven cost of 29,250 dollars. Training 750 and advertising 1,200 are revenue, 1,950 charged to profit.",
+  "caption": "Capital items make up the oven’s cost; training and advertising are revenue.",
+  "bytes": 112598
+ },
+ {
+  "file": "edexcel-a-level-accounting-yac11-capital-and-revenue-expenditure--03-improvement-or-repair.webp",
+  "width": 900,
+  "height": 673,
+  "after": "## Improvement or repair?",
+  "alt": "Improvement is capital if it extends useful life, increases capacity, improves quality or cuts running costs; restoring an asset to how it was is a repair and revenue. A 12,000 dollar builder’s bill splits into 4,500 revenue for roof repair and 7,500 capital for a storage loft.",
+  "caption": "Improvement or repair, and how to split one invoice.",
+  "bytes": 115778
+ },
+ {
+  "file": "edexcel-a-level-accounting-yac11-capital-and-revenue-expenditure--04-misclassification-years.webp",
+  "width": 900,
+  "height": 669,
+  "after": "## Worked example 2: errors across several years",
+  "alt": "Two bar charts of profit effects over five years. Error A, a 6,000 repair capitalised: profit overstated by 4,800 in year 1 and understated by 1,200 in each of years 2 to 5. Error B, a 15,000 machine expensed: profit understated by 12,000 in year 1 and overstated by 3,000 in each of years 2 to 5.",
+  "caption": "Misclassification errors reverse over the asset’s life but distort every year.",
+  "bytes": 101186
+ }
+]

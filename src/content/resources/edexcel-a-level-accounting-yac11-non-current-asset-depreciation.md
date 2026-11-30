@@ -63,6 +63,11 @@ Reducing balance at 25%, by months
 
 Under reducing balance the residual value is not used in the calculation; the rate is chosen so that the carrying amount approaches it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-non-current-asset-depreciation--01-part-year-policy.webp" width="900" height="665" alt="Bar chart for a machine bought on 1 April for 18,000 dollars with residual value 2,000 and life 8 years. Straight line annual charge 2,000; Year 1 by months 1,500; Year 1 full-year policy 2,000; reducing balance 25 percent Year 1 by months 3,375 and Year 2 3,656." loading="lazy">
+  <figcaption>The part-year policy changes the Year 1 charge.</figcaption>
+</figure>
+
 ## The revaluation method
 
 The revaluation method suits groups of small, similar items, such as loose tools, crockery or containers, where recording each item is impractical. The items are valued at the end of each year.
@@ -88,6 +93,11 @@ Depreciation = 3,800 + 1,450 − 3,950 = **$1,300**.
 
 There is no provision for depreciation account; the asset account itself carries the valuation. The method is simple but subjective, because the valuation is a judgement, and depreciation can vary sharply from year to year.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-non-current-asset-depreciation--02-revaluation-method.webp" width="900" height="597" alt="Revaluation method formula: depreciation equals opening valuation plus purchases less closing valuation, 3,800 plus 1,450 less 3,950 equals 1,300 dollars. The loose tools account shows balance b/d 3,800 and bank 1,450 on the debit side, and depreciation 1,300 and balance c/d 3,950 on the credit side, each totalling 5,250." loading="lazy">
+  <figcaption>Revaluation method: depreciation is the fall in valuation.</figcaption>
+</figure>
+
 ## Effect on profit of the choice of method (1.1.17)
 
 | Method | Pattern of charge | Effect on profit |
@@ -112,6 +122,11 @@ Year 3 (if unchanged): 19,600 × 30% = 5,880
 ```
 
 Profit for Year 3 is **$1,880 higher** than it would have been without the change, and the charge is $4,000 in each of Years 3 to 6. Earlier years are not restated: the new method is applied to the carrying amount from the date of the change. Because the change breaks consistency, the reason and the effect on profit should be disclosed.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-non-current-asset-depreciation--03-change-of-method.webp" width="900" height="647" alt="Bar chart of Pell Joinery equipment depreciation: Year 1 12,000 and Year 2 8,400 under reducing balance at 30 percent; Year 3 4,000 under straight line, against 5,880 if the method were unchanged. Year 3 profit is 1,880 dollars higher with the change." loading="lazy">
+  <figcaption>Changing method lowers the Year 3 charge and raises profit by $1,880.</figcaption>
+</figure>
 
 ## Disposal by part exchange (1.1.19)
 
@@ -144,6 +159,11 @@ Carrying amount 30,000 − 18,000 = 12,000; allowance 8,000; loss **$4,000**.
 The new van is recorded at its **full price of $36,000**, not just the $28,000 paid in cash. Recording only the cash understates the asset and the later depreciation.
 
 A large loss on disposal suggests the old van was under-depreciated; a large profit suggests over-depreciation. Either way, the profit or loss on disposal is really an adjustment to the depreciation charged in earlier years.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-non-current-asset-depreciation--04-part-exchange-disposal.webp" width="900" height="577" alt="Disposal account for the old van: debit cost 30,000; credits provision for depreciation 18,000, part-exchange allowance 8,000 and loss on disposal 4,000, totalling 30,000. The new van is recorded at its full price of 36,000, made up of the allowance 8,000 and 28,000 paid from the bank." loading="lazy">
+  <figcaption>A part exchange: loss on disposal of $4,000 and a new van recorded at $36,000.</figcaption>
+</figure>
 
 ## The schedule of non-current assets (1.1.20)
 
