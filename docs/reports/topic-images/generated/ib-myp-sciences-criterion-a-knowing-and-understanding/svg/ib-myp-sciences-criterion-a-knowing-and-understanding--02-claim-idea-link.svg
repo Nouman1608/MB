@@ -26,8 +26,8 @@
 <circle cx="106" cy="490" r="5.5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
 <circle cx="152" cy="515" r="5.5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
 <text x="230" y="460" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Before:</text>
-<text x="230" y="484" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">particles spread out,</text>
-<text x="230" y="508" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">moving slowly</text>
+<text x="230" y="484" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">particles spread out</text>
+<text x="230" y="508" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">in the full barrel</text>
 <path d="M500 420 L500 540 L620 540 L620 420" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
 <rect x="504" y="490" width="112" height="10" rx="2" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2.5"/>
 <line x1="560" y1="490" x2="560" y2="456" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>

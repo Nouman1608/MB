@@ -62,7 +62,7 @@ function claimIdeaLink() {
     label.forEach((s, i) => o.push(t(x + 140, 460 + i * 24, s, { size: 16, weight: i === 0 ? 700 : 400 })));
   };
   pump(90, 430, [[20, 460], [58, 490], [92, 456], [34, 520], [82, 528], [100, 495], [16, 490], [62, 515]],
-    ['Before:', 'particles spread out,', 'moving slowly']);
+    ['Before:', 'particles spread out', 'in the full barrel']);
   pump(500, 490, [[18, 515], [42, 528], [66, 514], [90, 528], [30, 506], [54, 506], [78, 506], [102, 514]],
     ['Piston pushed in:', 'particles closer', 'and faster']);
   const n = note(60, 565, 780, [
