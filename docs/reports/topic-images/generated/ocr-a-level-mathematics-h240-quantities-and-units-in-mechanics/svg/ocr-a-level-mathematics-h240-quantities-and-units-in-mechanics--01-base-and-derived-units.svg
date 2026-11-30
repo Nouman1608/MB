@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 722" width="900" height="722" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="722" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Base units build every derived unit</text>
+
+<rect x="130" y="110" width="160" height="76" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="210" y="142" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Length</text>
+<text x="210" y="170" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">metre, m</text>
+<rect x="370" y="110" width="160" height="76" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="450" y="142" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Time</text>
+<text x="450" y="170" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">second, s</text>
+<rect x="610" y="110" width="160" height="76" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="690" y="142" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Mass</text>
+<text x="690" y="170" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">kilogram, kg</text>
+<text x="450" y="100" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle">Three independent base quantities</text>
+<text x="60" y="232" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Quantity</text>
+<text x="290" y="232" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Defined from</text>
+<text x="470" y="232" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">In base units</text>
+<text x="690" y="232" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Unit name</text>
+<rect x="50" y="250" width="800" height="48" rx="8" fill="#eef3f2" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="60" y="281" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Velocity</text>
+<text x="290" y="281" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">displacement ÷ time</text>
+<rect x="470" y="257" width="31" height="34" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="485.5" y="281" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">m</text>
+<rect x="509" y="257" width="57" height="34" rx="8" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/><text x="537.5" y="281" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">s⁻¹</text>
+<text x="690" y="281" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">m s⁻¹</text>
+<rect x="50" y="308" width="800" height="48" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="60" y="339" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Acceleration</text>
+<text x="290" y="339" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Δvelocity ÷ time</text>
+<rect x="470" y="315" width="31" height="34" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="485.5" y="339" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">m</text>
+<rect x="509" y="315" width="57" height="34" rx="8" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/><text x="537.5" y="339" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">s⁻²</text>
+<text x="690" y="339" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">m s⁻²</text>
+<rect x="50" y="366" width="800" height="48" rx="8" fill="#eef3f2" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="60" y="397" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Force</text>
+<text x="290" y="397" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">F = ma</text>
+<rect x="470" y="373" width="44" height="34" rx="8" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/><text x="492" y="397" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">kg</text>
+<rect x="522" y="373" width="31" height="34" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="537.5" y="397" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">m</text>
+<rect x="561" y="373" width="57" height="34" rx="8" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/><text x="589.5" y="397" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">s⁻²</text>
+<text x="690" y="397" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">newton, N</text>
+<rect x="50" y="424" width="800" height="48" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="60" y="455" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Weight</text>
+<text x="290" y="455" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">W = mg</text>
+<rect x="470" y="431" width="44" height="34" rx="8" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/><text x="492" y="455" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">kg</text>
+<rect x="522" y="431" width="31" height="34" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="537.5" y="455" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">m</text>
+<rect x="561" y="431" width="57" height="34" rx="8" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/><text x="589.5" y="455" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">s⁻²</text>
+<text x="690" y="455" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">N (a force)</text>
+<rect x="50" y="482" width="800" height="48" rx="8" fill="#eef3f2" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="60" y="513" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Moment (A Level)</text>
+<text x="290" y="513" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">force × distance</text>
+<rect x="470" y="489" width="44" height="34" rx="8" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/><text x="492" y="513" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">kg</text>
+<rect x="522" y="489" width="44" height="34" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="544" y="513" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">m²</text>
+<rect x="574" y="489" width="57" height="34" rx="8" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/><text x="602.5" y="513" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">s⁻²</text>
+<text x="690" y="513" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">N m</text>
+<rect x="50" y="560" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="596" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Every other unit is a product of powers of m, s and kg, and in only one way.</text><text x="70" y="626" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The base unit of mass is the kilogram: convert grams and tonnes before using F = ma.</text><text x="70" y="656" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Weight is a force, so it is measured in newtons, never in kilograms.</text>
+</svg>

@@ -50,6 +50,11 @@ The population must match the question being asked: if the council wants the vie
 
 **Why sample instead of using a census?** A census can be too expensive or slow, the population may be too large or hard to list, and some tests destroy the item (testing the breaking strain of every cable leaves none to sell). A census, when possible, gives the true value with no sampling variability, but it can still contain measurement errors.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-mathematics-h240-statistical-sampling--01-population-frame-sample.webp" width="900" height="707" alt="A large oval labelled population, all adults who used the town buses last month, containing a dashed rectangle labelled sampling frame, the registered travel-card holders. Some people sit outside the frame and cannot be sampled. Highlighted dots inside the frame are the 200 bus users interviewed, the sample." loading="lazy">
+  <figcaption>The sample comes from the frame, which may not cover the whole population.</figcaption>
+</figure>
+
 ## Informal inference: what a sample can and cannot tell you
 
 A **statistic** calculated from a sample, such as a sample mean or proportion, is used as an estimate of the corresponding population value. The inference is *informal*: you say what is likely, without a formal test or confidence level.
@@ -72,6 +77,11 @@ A café owner wants to know the mean amount spent per customer. She records spen
 
 **Worked example 2.** If the café owner had recorded only customers at lunchtime, when people buy meals, every sample would tend to overestimate the mean spend. Taking 500 lunchtime customers instead of 50 would make the estimate *more consistent* but would not remove the overestimate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-mathematics-h240-statistical-sampling--02-variability-vs-bias.webp" width="900" height="752" alt="Three number lines of estimated mean spend with a dashed true mean. Random samples of 50 scatter widely around it; random samples of 500 cluster close to it; a biased lunchtime-only sample of 500 is tightly grouped but consistently too high. A larger sample reduces variability but does not remove bias." loading="lazy">
+  <figcaption>A larger sample reduces variability, not bias.</figcaption>
+</figure>
+
 ## The two methods you must carry out
 
 ### Simple random sampling
@@ -87,6 +97,11 @@ A café owner wants to know the mean amount spent per customer. She records spen
 
 **Strengths:** free from selection bias; every member equally likely; the basis for the statistical theory used later in the course.
 **Weaknesses:** needs a complete, up-to-date frame; can be slow or costly if members are spread out; a small sample may, by chance, miss a small subgroup.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-mathematics-h240-statistical-sampling--03-simple-random-sample.webp" width="900" height="602" alt="Four steps for a simple random sample: number the sampling frame, generate random numbers, reject out-of-range numbers and repeats, and continue until the sample size is reached. An example draw from a gym of 1200 members keeps 0457, rejects 1893 as out of range, keeps 0731, rejects the repeat 0457, and keeps 1102." loading="lazy">
+  <figcaption>Number the frame, draw random numbers, reject out-of-range values and repeats.</figcaption>
+</figure>
 
 ### Opportunity (convenience) sampling
 
@@ -105,6 +120,11 @@ An opportunity sample is a poor choice when the quantity studied is likely to de
 | Stratified | Divide the population into groups (strata) and take a random sample from each, in proportion to size | Represents each group, but needs a frame with every member's group known |
 | Cluster | Divide into clusters (such as schools or streets), choose some clusters at random and survey everyone in them | Cheap for spread-out populations, but chosen clusters may not be typical |
 | Quota | Interviewer chooses people to fill a set number in each group | No frame needed, but the interviewer's choice is not random and can introduce bias |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-mathematics-h240-statistical-sampling--04-methods-to-critique.webp" width="900" height="680" alt="Four panels of dots representing a population. Systematic sampling picks every fifth member, and a pattern in the list can line up with the step. Stratified sampling takes a random sample from each group. Cluster sampling picks whole clusters at random, which may not be typical. Quota sampling lets the interviewer fill set numbers, which is not random." loading="lazy">
+  <figcaption>Systematic, stratified, cluster and quota sampling: know the critique point for each.</figcaption>
+</figure>
 
 ## Critiquing in context: a five-question checklist
 

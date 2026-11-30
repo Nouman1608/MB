@@ -57,6 +57,11 @@ These notes condense section 3.01, Quantities and Units in Mechanics, of OCR A L
 | Force, weight, tension, friction, reaction | N | kg m s⁻² |
 | Moment (A Level only) | N m | kg m² s⁻² |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-mathematics-h240-quantities-and-units-in-mechanics--01-base-and-derived-units.webp" width="900" height="722" alt="Three independent base quantities: length in metres, time in seconds and mass in kilograms. A table shows velocity as m s to the minus 1, acceleration as m s to the minus 2, force and weight in newtons as kg m s to the minus 2, and moment in N m as kg m squared s to the minus 2." loading="lazy">
+  <figcaption>Every derived unit is a product of powers of m, s and kg.</figcaption>
+</figure>
+
 ## Conversions to know
 
 | Change | Multiply by |
@@ -73,6 +78,11 @@ These notes condense section 3.01, Quantities and Units in Mechanics, of OCR A L
 
 Squared and cubed units take the square or cube of the factor: 1 cm³ = 10⁻⁶ m³.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-mathematics-h240-quantities-and-units-in-mechanics--02-convert-first.webp" width="900" height="682" alt="Worked example: a 1.2 tonne car speeds up from 18 to 54 kilometres per hour in 8 seconds. Convert first: 1.2 tonnes is 1200 kilograms, and 18 and 54 kilometres per hour divided by 3.6 are 5 and 15 metres per second. Then acceleration is 1.25 metres per second squared and force is 1500 newtons." loading="lazy">
+  <figcaption>Convert every input to S.I. units before substituting.</figcaption>
+</figure>
+
 ## Method: any calculation with units
 
 1. Write each given quantity in S.I. units on its own line.
@@ -87,6 +97,11 @@ Squared and cubed units take the square or cube of the factor: 1 cm³ = 10⁻⁶
 2. Simplify each term to powers of m, s and kg.
 3. Every term that is added, subtracted or equated must give the same result.
 4. Pure numbers (2, ½, π) have no unit and cannot be checked this way.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-mathematics-h240-quantities-and-units-in-mechanics--03-unit-check.webp" width="900" height="612" alt="Two candidate formulae for stopping distance. d equals v squared over 2a has units of metres and is consistent. d equals v over 2a has units of seconds, which is not a length, so it must be wrong. A unit check cannot detect a missing numerical factor." loading="lazy">
+  <figcaption>A formula whose units do not match must be wrong.</figcaption>
+</figure>
 
 ## Worked reminders
 
