@@ -66,6 +66,11 @@ Otherwise divide the numerator by the denominator with short division.
 
 Percentages that are not whole numbers convert the same way: 0.4% = 0.4/100 = 4/1000 = 1/250, and 12.5% = 0.125 = 1/8.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-mathematics-9260-fractions-decimal-and-percentages--01-equivalents-line.webp" width="900" height="622" alt="Number line from 0 to 1 marking 1/8, 1/4, 3/8, 1/2 and 3/4 with their decimals 0.125, 0.25, 0.375, 0.5 and 0.75 and percentages 12.5%, 25%, 37.5%, 50% and 75%. Below it, worked conversions of 7/25, 3/40 and 11/20." loading="lazy">
+  <figcaption>A fraction, a decimal and a percentage are three names for one value.</figcaption>
+</figure>
+
 ## 2. Comparing and ordering
 
 To order a mixture of forms, convert everything to decimals, written to the same number of places.
@@ -81,6 +86,11 @@ Order:  5/8, 62.6%, 0.63, 7/11
 ```
 
 Write the final answer in the original forms, not as decimals. A common slip is to compare 0.63 with 0.626 by counting digits: 0.626 has more digits but is smaller.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-mathematics-9260-fractions-decimal-and-percentages--02-ordering-mixed-forms.webp" width="900" height="692" alt="Zoomed number line from 0.620 to 0.640 placing 5/8 (0.6250), 62.6% (0.6260), 0.63 (0.6300) and 7/11 (0.6363...) in order from smallest to largest." loading="lazy">
+  <figcaption>Convert to decimals to compare: 5/8, 62.6%, 0.63, 7/11.</figcaption>
+</figure>
 
 ## 3. Recurring decimals (Extension only)
 
@@ -123,6 +133,11 @@ x      = 15/90 = 1/6
 
 Here only the 6 repeats, so use two multiples (10x and 100x) whose recurring tails are identical. In a "show that" question the answer is given, so every line of working must be visible.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-mathematics-9260-fractions-decimal-and-percentages--03-recurring-to-fraction.webp" width="900" height="652" alt="Working to write 0.454545... as a fraction: x equals 0.454545..., 100x equals 45.454545..., subtracting gives 99x equals 45, so x equals 45 over 99, which simplifies to 5 over 11." loading="lazy">
+  <figcaption>Two repeating digits: multiply by 100 and subtract, so x = 45/99 = 5/11.</figcaption>
+</figure>
+
 ## 4. Fractions, decimals and percentages as operators (N13)
 
 An operator acts on a quantity: "of" means multiply. Choose the form that suits the calculation.
@@ -146,6 +161,11 @@ The "of what is left" wording means the second operator acts on 0.65 of the tank
 **Worked example 5.** Find 40% of 15% of 2,000.
 
 0.4 × 0.15 × 2,000 = 0.06 × 2,000 = 120. Note that 40% of 15% is 6%, not 55% or 25%.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-mathematics-9260-fractions-decimal-and-percentages--04-single-multiplier-tank.webp" width="900" height="642" alt="Three bars for a 1,200 litre water tank. After Monday 35% is used and 0.65 remains, which is 780 litres. After Tuesday 3/5 of the remainder is used, leaving 0.26 of the tank, which is 312 litres." loading="lazy">
+  <figcaption>Operators multiply: 0.65 × 2/5 = 0.26, so 0.26 × 1,200 = 312 litres remain.</figcaption>
+</figure>
 
 ## 5. One quantity as a fraction or percentage of another (N14)
 

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 652" width="900" height="652" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="652" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Recurring decimal to fraction</text>
+
+<rect x="60" y="120" width="500" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="84" y="160" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Write 0.454545… as a fraction</text>
+<text x="100" y="215" font-size="26" font-weight="700" fill="#1e2a44">x</text><text x="430" y="215" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="end" xml:space="preserve"><tspan>= 0.</tspan><tspan fill="#b5602e">454545…</tspan></text>
+<text x="100" y="265" font-size="26" font-weight="700" fill="#1e2a44">100x</text><text x="430" y="265" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="end" xml:space="preserve"><tspan>= 45.</tspan><tspan fill="#b5602e">454545…</tspan></text>
+<line x1="100" y1="285" x2="430" y2="285" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="100" y="322" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">subtract</text>
+<text x="100" y="360" font-size="26" font-weight="700" fill="#1e2a44">99x</text><text x="430" y="360" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="end" xml:space="preserve"><tspan>= 45</tspan><tspan fill="#b5602e"></tspan></text>
+<text x="100" y="408" font-size="26" font-weight="700" fill="#1e2a44">x</text><text x="430" y="408" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="end" xml:space="preserve"><tspan>= 45/99 = </tspan><tspan fill="#b5602e">5/11</tspan></text>
+<rect x="600" y="120" width="240" height="330" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="620" y="160" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Choose the multiplier</text>
+<text x="620" y="202" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">1 digit repeats: × 10</text>
+<text x="620" y="232" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">2 digits repeat: × 100</text>
+<text x="620" y="262" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">3 digits repeat: × 1,000</text>
+<text x="620" y="306" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">The recurring tails are</text>
+<text x="620" y="330" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">identical, so they cancel</text>
+<text x="620" y="354" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">when you subtract.</text>
+<rect x="60" y="490" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Multiply by a power of 10 so the recurring parts line up, then subtract.</text><text x="80" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Two digits repeat, so multiply by 100: 100x − x = 99x = 45, giving x = 45/99 = 5/11.</text><text x="80" y="586" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">In a “show that” question every line of working must be visible.</text>
+</svg>
