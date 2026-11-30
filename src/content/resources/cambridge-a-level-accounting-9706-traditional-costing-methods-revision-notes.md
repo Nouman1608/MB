@@ -40,6 +40,11 @@ Condensed notes for **2.2 Traditional costing methods** (2.2.1 to 2.2.4), Cambri
 - **Mark-up** = profit as a % of cost. **Margin** = profit as a % of selling price.
 - Cost 80 with 25% mark-up: price 100. Cost 80 with 25% margin: price 80 ÷ 0.75 = 106.67.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-traditional-costing-methods--01-job-cost-build-up.webp" width="900" height="632" alt="Stacked bar for Halden Design Job 214: direct labour 1,040, direct expenses 240 and overheads absorbed 960 make a total cost of 2,240; a 40 percent mark-up of 896 gives a price of 3,136." loading="lazy">
+  <figcaption>A service job is costed like a product: direct costs, overheads, then profit.</figcaption>
+</figure>
+
 ## Absorption costing (2.2.2)
 
 **Sequence:** allocate → apportion → reapportion service centres → calculate OAR → absorb into cost units → compare absorbed with actual.
@@ -95,6 +100,11 @@ Condensed notes for **2.2 Traditional costing methods** (2.2.1 to 2.2.4), Cambri
 | Falling | Marginal |
 | Unchanged | Same |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-traditional-costing-methods--02-profit-reconciliation.webp" width="900" height="682" alt="Waterfall chart reconciling Kelsall Boards profit: marginal costing profit of 163,000, plus 10,500 of fixed overhead in closing inventory, less 22,500 in opening inventory, gives absorption costing profit of 151,000." loading="lazy">
+  <figcaption>Adjust marginal profit only for fixed overhead in opening and closing inventory.</figcaption>
+</figure>
+
 ## Decision rules
 
 | Decision | Relevant comparison |
@@ -108,6 +118,11 @@ Condensed notes for **2.2 Traditional costing methods** (2.2.1 to 2.2.4), Cambri
 
 Non-financial factors to weigh: quality and reliability of an outside supplier, reaction of existing customers to a lower price, staff morale and redundancies, reputation, loss of skills, links between products (complementary sales).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-traditional-costing-methods--04-special-orders-and-closure.webp" width="900" height="632" alt="Three decisions judged by contribution: a special order of 1,500 kettles with spare capacity adds 3,750 to profit, so accept; a 3,000 kettle order at full capacity reduces profit by 4,500, so reject; closing the Glenmoor garden department reduces profit by 27,000, so keep it open." loading="lazy">
+  <figcaption>Judge special orders and closures by the contribution that changes.</figcaption>
+</figure>
+
 ## Cost–volume–profit analysis (2.2.4)
 
 | Advantages | Limitations |
@@ -116,6 +131,11 @@ Non-financial factors to weigh: quality and reliability of an outside supplier, 
 | Shows the effect of price, cost or volume changes | Assumes fixed costs stay fixed at all outputs |
 | Supports target-profit planning and risk (margin of safety) | Assumes a single product or constant sales mix |
 | | Assumes sales equal production; ignores non-financial factors |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-traditional-costing-methods--03-break-even-chart.webp" width="900" height="662" alt="Break-even chart for Brantwood Kettles with revenue, total cost and fixed cost of 96,000. The lines meet at 8,000 units. At planned sales of 10,000 units the margin of safety is 2,000 units and the profit is 24,000." loading="lazy">
+  <figcaption>Break-even at 8,000 units; margin of safety 2,000 units at planned sales.</figcaption>
+</figure>
 
 ## Key terms
 

@@ -67,6 +67,11 @@ Traceability sorts each cost into **direct** (traced to a cost unit) or **indire
 
 The royalty is a **direct expense**: traceable to each lamp, though neither material nor labour. Closing inventory of lamps is valued at production cost (29.00), not total cost, because selling and administration costs do not belong to unsold goods.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-costs-and-cost-behaviour--01-cost-ladder.webp" width="900" height="710" alt="Cost build-up for a Fenwick Lamps desk lamp: direct materials 9.50, direct labour 12.00 and direct expense 1.50 make prime cost 23.00; production overhead 6.00 gives production cost 29.00; non-production overheads 4.50 give total cost 33.50; a 20 percent mark-up of 6.70 gives a selling price of 40.20." loading="lazy">
+  <figcaption>Prime cost, production cost and total cost build up in layers.</figcaption>
+</figure>
+
 ## 2. Cost behaviour and the high-low method
 
 Behaviour sorts costs by how they respond to a change in activity, within a **relevant range** of output:
@@ -98,6 +103,11 @@ April has the highest **cost**, because of a one-off repair, but February has th
 January fits the line (9,940), but April does not (the line predicts 11,060), confirming the repair as unusual. Because the method uses only two points, one unusual month at either extreme would distort it.
 
 **Stepped costs in a decision.** Ardley needs one inspector, paid 2,600 a month, per 1,500 units or part of 1,500. At 4,000 units three cost 7,800. An order taking output to 4,600 needs a fourth, so the extra 600 units carry 2,600 more inspection cost, about 4.33 a unit, which a price must cover.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-costs-and-cost-behaviour--02-high-low.webp" width="900" height="632" alt="Scatter graph of machine hours against maintenance cost for four months. A line through February (2,600 hours, 12,180) and March (1,200 hours, 8,260) gives variable cost of 2.80 an hour and fixed cost of 4,900. January lies on the line; April, at 12,400, lies above it because of a one-off repair." loading="lazy">
+  <figcaption>High-low uses the highest and lowest activity, not the highest and lowest cost.</figcaption>
+</figure>
 
 ## 3. Accounting for labour
 
@@ -138,6 +148,11 @@ If the 630 units issued were sold for 8,820, gross profit is 3,430 under FIFO, 3
 
 **Evaluating the choice.** FIFO puts closing inventory at recent prices but charges issues at older prices, which can mislead when quoting. AVCO smooths price changes and suits identical items mixed in storage, such as liquids, but perpetual AVCO needs a new calculation after every receipt.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-costs-and-cost-behaviour--03-fifo-avco.webp" width="900" height="627" alt="Bar chart comparing inventory methods when prices fall. Closing inventory is 960 under FIFO, 991.50 under perpetual AVCO and 1,016 under periodic AVCO; gross profit is 3,430, 3,461.50 and 3,486 respectively." loading="lazy">
+  <figcaption>With falling prices, FIFO gives the lowest closing inventory and profit.</figcaption>
+</figure>
+
 ## 5. Just in time (JIT)
 
 JIT aims to receive materials only as production needs them, so inventory is close to zero. Its principles include small, frequent deliveries from a few reliable suppliers, production pulled by actual demand, and a focus on quality, because there is no buffer to cover faulty goods.
@@ -149,6 +164,11 @@ JIT aims to receive materials only as production needs them, so inventory is clo
 - Net effect: 6,300 − 12,000 − 3,000 = **8,700 worse** each year
 
 On these figures Ardley should not adopt JIT. A good answer then weighs factors the numbers miss: less space and less risk of obsolete stock favour JIT; a single late delivery stopping the factory, and dependence on supplier reliability, count against it. The recommendation should follow from both.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-costs-and-cost-behaviour--04-jit-decision.webp" width="900" height="692" alt="Waterfall chart of the yearly effect of adopting just in time: holding cost saved 6,300, bulk discount lost 12,000 and extra delivery 3,000, giving a net effect of 8,700 worse each year." loading="lazy">
+  <figcaption>The holding-cost saving does not cover the lost discount and extra delivery.</figcaption>
+</figure>
 
 ## Common mistakes
 

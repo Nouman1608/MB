@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 647" width="900" height="647" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="647" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Amira’s bank account and trial balance</text>
+
+<rect x="40" y="100" width="430" height="350" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="255" y="134" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Bank account</text>
+<line x1="255" y1="148" x2="255" y2="410" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="52" y1="148" x2="458" y2="148" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="60" y="172" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">Dr</text>
+<text x="265" y="172" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">Cr</text>
+<text x="60" y="208" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Capital</text>
+<text x="238" y="208" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="end">10,000</text>
+<text x="60" y="244" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Sales</text>
+<text x="238" y="244" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="end">900</text>
+<text x="60" y="280" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Kim</text>
+<text x="238" y="280" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="end">1,000</text>
+<text x="268" y="208" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Equipment</text>
+<text x="450" y="208" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="end">3,000</text>
+<text x="268" y="244" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Lee</text>
+<text x="450" y="244" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="end">2,200</text>
+<text x="268" y="280" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Balance c/d</text>
+<text x="450" y="280" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">6,700</text>
+<line x1="52" y1="318" x2="458" y2="318" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="238" y="346" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">11,900</text>
+<text x="450" y="346" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">11,900</text>
+<text x="60" y="394" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Balance b/d</text>
+<text x="238" y="394" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="end">6,700</text>
+<rect x="490" y="100" width="370" height="350" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="675" y="134" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Trial balance, 31 March</text>
+<text x="740" y="170" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="end">Debit</text>
+<text x="835" y="170" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">Credit</text>
+<text x="505" y="200" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Bank</text>
+<text x="740" y="200" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">6,700</text>
+<text x="505" y="230" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Equipment</text>
+<text x="740" y="230" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">3,000</text>
+<text x="505" y="260" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Purchases</text>
+<text x="740" y="260" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">2,400</text>
+<text x="505" y="290" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Kim</text>
+<text x="740" y="290" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">800</text>
+<text x="505" y="320" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Capital</text>
+<text x="835" y="320" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">10,000</text>
+<text x="505" y="350" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Sales</text>
+<text x="835" y="350" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">2,700</text>
+<text x="505" y="380" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Purchases returns</text>
+<text x="835" y="380" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">200</text>
+<line x1="505" y1="394" x2="845" y2="394" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="505" y="420" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Total</text>
+<text x="740" y="420" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="end">12,900</text>
+<text x="835" y="420" font-size="17" font-weight="700" fill="#b5602e" text-anchor="end">12,900</text>
+<line x1="470" y1="260" x2="490" y2="260" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="50" y="485" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="521" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The bank balance 6,700 carries into the trial balance; debits and credits both total 12,900.</text><text x="70" y="551" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Equation check: assets 6,700 + 3,000 + 800 = 10,500; capital 10,000 + 2,700 + 200 − 2,400 = 10,500.</text><text x="70" y="581" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">An agreeing trial balance checks the arithmetic; it does not prove the records are correct.</text>
+</svg>

@@ -51,6 +51,11 @@ Mark-up is a percentage of **cost**. Had Halden wanted a 40% **margin** (on sell
 
 Batch costing applies the same build-up to a group of identical items made together, such as 2,500 printed leaflets, then divides the total by the number of items. One-off set-up costs make the cost per item fall as the group gets larger.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-traditional-costing-methods--01-job-cost-build-up.webp" width="900" height="632" alt="Stacked bar for Halden Design Job 214: direct labour 1,040, direct expenses 240 and overheads absorbed 960 make a total cost of 2,240; a 40 percent mark-up of 896 gives a price of 3,136." loading="lazy">
+  <figcaption>A service job is costed like a product: direct costs, overheads, then profit.</figcaption>
+</figure>
+
 ## 2. Absorption costing: choosing the basis
 
 An **overhead absorption rate (OAR)** is budgeted overhead ÷ budgeted activity. The syllabus asks for "an appropriate basis", and the choice changes product costs.
@@ -93,6 +98,11 @@ Production was 1,000 units below normal output, so absorption costing needs an u
 
 Inventory fell by 800 units, so absorption profit is 800 × 15 = 12,000 lower: fixed overhead from last year, carried in the opening inventory, is released into this year's cost of sales.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-traditional-costing-methods--02-profit-reconciliation.webp" width="900" height="682" alt="Waterfall chart reconciling Kelsall Boards profit: marginal costing profit of 163,000, plus 10,500 of fixed overhead in closing inventory, less 22,500 in opening inventory, gives absorption costing profit of 151,000." loading="lazy">
+  <figcaption>Adjust marginal profit only for fixed overhead in opening and closing inventory.</figcaption>
+</figure>
+
 ## 4. Cost–volume–profit analysis and price changes
 
 Brantwood Kettles sells at 30.00 with variable cost 18.00 and fixed costs 96,000; budgeted sales are 10,000 units. Contribution is 12.00, the C/S ratio 40%, break-even 8,000 units, margin of safety 2,000 units (20%) and profit 24,000.
@@ -109,6 +119,11 @@ The cut lowers profit and raises risk, since the business must sell more just to
 
 CVP assumes a constant selling price and variable cost per unit, fixed costs that stay fixed, and sales equal to production. The 13,000 forecast itself is uncertain, which is the main limitation to raise when evaluating this proposal.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-traditional-costing-methods--03-break-even-chart.webp" width="900" height="662" alt="Break-even chart for Brantwood Kettles with revenue, total cost and fixed cost of 96,000. The lines meet at 8,000 units. At planned sales of 10,000 units the margin of safety is 2,000 units and the profit is 24,000." loading="lazy">
+  <figcaption>Break-even at 8,000 units; margin of safety 2,000 units at planned sales.</figcaption>
+</figure>
+
 ## 5. Special orders and closure
 
 **Special order with spare capacity.** Brantwood can make 12,000 kettles and expects to sell 10,000. A retailer offers to buy 1,500 at 21.00 each, needing special packaging at 0.50 a unit. Fixed costs do not change. Contribution per kettle = 21.00 − 18.00 − 0.50 = 2.50, so profit rises by **3,750**: accept on financial grounds.
@@ -118,6 +133,11 @@ CVP assumes a constant selling price and variable cost per unit, fixed costs tha
 **Closure of a business unit.** Glenmoor Stores' garden department has revenue 140,000, variable costs 98,000 and apportioned fixed costs 50,000, showing a "loss" of 8,000. Only 15,000 of those fixed costs (the department manager's salary) would be saved by closure. Closing it loses 42,000 contribution and saves 15,000, so profit falls by **27,000**. The department should stay open, because the rest of the apportioned costs would continue and be borne by other departments.
 
 **Non-financial factors** for these decisions include: whether existing customers will demand the lower special price; the reliability of the new customer; staff morale and redundancies on closure; the reputation effect of dropping a product range; and whether a garden department draws customers who also buy elsewhere in the store.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-traditional-costing-methods--04-special-orders-and-closure.webp" width="900" height="632" alt="Three decisions judged by contribution: a special order of 1,500 kettles with spare capacity adds 3,750 to profit, so accept; a 3,000 kettle order at full capacity reduces profit by 4,500, so reject; closing the Glenmoor garden department reduces profit by 27,000, so keep it open." loading="lazy">
+  <figcaption>Judge special orders and closures by the contribution that changes.</figcaption>
+</figure>
 
 ## Common mistakes
 

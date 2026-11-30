@@ -39,6 +39,11 @@ Condensed for revision. For the full worked example from source documents to tri
 
 Memory aid: debit the account that **receives** value, credit the account that **gives** value.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-the-accounting-system--02-debit-credit-equation.webp" width="900" height="640" alt="Two panels: assets, expenses and drawings are increased by a debit; liabilities, capital and income are increased by a credit. Below, the accounting equation: assets equal liabilities plus capital, and in a period assets equal liabilities plus opening capital plus income less expenses less drawings." loading="lazy">
+  <figcaption>Which side increases which account, and the equation that always balances.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
@@ -65,6 +70,11 @@ Memory aid: debit the account that **receives** value, credit the account that *
 | Cash book | All cash and bank receipts and payments | Credit transactions |
 | General journal | Opening entries, credit purchases or sales of non-current assets, corrections, year-end adjustments | Routine trading |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-the-accounting-system--01-source-to-trial-balance.webp" width="900" height="612" alt="Flow from source documents to books of prime entry, ledger accounts, trial balance and financial statements. Amira’s transactions are sorted into the cash book (items 1, 2, 5, 7 and 8), the sales journal (item 4, 1,800), the purchases journal (item 3, 2,400) and the purchases returns journal (item 6, 200)." loading="lazy">
+  <figcaption>Transactions pass through books of prime entry before reaching the ledger.</figcaption>
+</figure>
+
 ## Common double entries
 
 | Transaction | Debit | Credit |
@@ -84,6 +94,11 @@ Memory aid: debit the account that **receives** value, credit the account that *
 **Purpose:** checks the arithmetic of the double entry; summarises balances for preparing financial statements.
 
 **Limitation:** agreement does not prove there are no errors (covered in 1.4).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-the-accounting-system--03-bank-and-trial-balance.webp" width="900" height="647" alt="Amira’s bank account balanced at 6,700 and her trial balance at 31 March, with debits of 6,700, 3,000, 2,400 and 800 and credits of 10,000, 2,700 and 200, each side totalling 12,900." loading="lazy">
+  <figcaption>The trial balance totals agree at 12,900.</figcaption>
+</figure>
 
 ## Accounting concepts
 
