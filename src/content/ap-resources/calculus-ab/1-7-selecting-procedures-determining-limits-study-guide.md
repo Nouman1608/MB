@@ -72,7 +72,7 @@ Here is your toolkit so far:
 | Estimate from a graph | Topic 1.3 | You are given a graph and no formula |
 | Estimate from a table | Topic 1.4 | You are given values of f(x) near a |
 | Direct substitution | Topic 1.5 | The formula is defined and well behaved at a |
-| One-sided limits | Topics 1.2 to 1.5 | A piecewise rule changes at a, or an absolute value of (x − a) appears |
+| One-sided limits | Topics 1.3 to 1.5 | A piecewise rule changes at a, or an absolute value of (x − a) appears |
 | Factor and cancel | Topic 1.6 | Polynomial over polynomial gives 0/0 |
 | Multiply by a conjugate | Topic 1.6 | A square root in a sum or difference gives 0/0 |
 | Combine fractions | Topic 1.6 | A fraction inside a fraction gives 0/0 |

@@ -42,7 +42,7 @@ Writers also use evidence for a purpose. Evidence can be used to:
 | Clarify | Makes a difficult idea clear | His answer "I am exact" clarifies how he understands exactness |
 | Associate | Links the subject to another idea | The simile of "two quarrelling nations" associates his work with diplomacy |
 | Amplify | Increases or extends the force of a point | "as gently as a sleeping child" amplifies the tenderness of his care |
-| Qualify | Limits or complicates a claim | "sorry when it is wrong" qualifies his claim never to be wrong |
+| Qualify | Limits or complicates a claim | "sorry when it is wrong" qualifies the narrator's report that he had "never once been wrong" |
 
 You do not need all six in an essay. The point is to ask of every quotation: **What is this evidence doing for my claim?** If you cannot answer, either cut it or find the claim it really supports.
 
@@ -118,7 +118,7 @@ Use the weighing-house passage from [Topic 4.6](/advanced-course-resources/engli
 
 **Sufficiency.** One quotation (just "is sorry when it is wrong") would show the idea but not the contrast with the machine. Two or three phrases that work together are enough: the machine's "exact", his "I am exact", and his "sorry". More would crowd out your commentary.
 
-**Draft sentence using the evidence.** Nell's promise that the machine "will be exact" sets accuracy against Bartholomew's answer that what it "will not be... is sorry when it is wrong", a phrase that quietly qualifies his own claim never to be wrong and moves the passage from the question of precision to the question of responsibility.
+**Draft sentence using the evidence.** Nell's promise that the machine "will be exact" sets accuracy against Bartholomew's answer that what it "will not be... is sorry when it is wrong", a phrase that quietly qualifies the narrator's report that he had "never once been wrong" and his own "I am exact", and moves the passage from the question of precision to the question of responsibility.
 
 Notice the purposes: the first phrase illustrates, the second qualifies, and the commentary links them.
 

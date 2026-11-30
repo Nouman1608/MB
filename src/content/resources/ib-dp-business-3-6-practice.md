@@ -1,5 +1,5 @@
 ---
-title: "IB DP Business Management (DP Business Management): Efficiency ratio analysis (HL only) -- Practice Questions"
+title: "IB DP Business Management (DP Business Management): Debt/equity ratio analysis (HL only) -- Practice Questions"
 resourceType: "practice-questions"
 subject: "business"
 level: ["ib"]
@@ -29,7 +29,7 @@ featured: false
 > mark tariffs -- the IB holds copyright in its own papers. Use these alongside
 > the official past papers available through your school or the IB store.
 
-These questions cover section 3.6 (Efficiency ratio analysis) of the IB *Business management guide*, first assessment 2024. The whole section is HL only. Learn the method from the [3.6 study guide](/resources/ib-dp-business-3-6/) and the [3.6 revision notes](/resources/ib-dp-business-3-6-revision-notes/). All businesses and figures are invented, and money is in dollars. Give days and percentages to one decimal place.
+These questions cover section 3.6 (Debt/equity ratio analysis) of the IB *Business management guide*, first assessment 2024. The whole section is HL only. Learn the method from the [3.6 study guide](/resources/ib-dp-business-3-6/) and the [3.6 revision notes](/resources/ib-dp-business-3-6-revision-notes/). All businesses and figures are invented, and money is in dollars. Give days and percentages to one decimal place.
 
 ## Questions
 
@@ -145,4 +145,4 @@ In Year 2 Thornbury offered longer credit to win builder customers from a rival.
 
 ## Official syllabus
 
-International Baccalaureate Organization, *Business management guide*, first assessment 2024, section 3.6 Efficiency ratio analysis (HL only).
+International Baccalaureate Organization, *Business management guide*, first assessment 2024, section 3.6 Debt/equity ratio analysis (HL only).

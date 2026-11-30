@@ -55,7 +55,7 @@ Text is data too. Names, messages, passwords, search terms and web addresses are
 
 ## What a string is
 
-A **string** is an ordered sequence of **characters**. Characters include letters, digits, spaces and punctuation. Strings are written between double quotes: `"hello"`, `"Room 12"`, `"  "` (two spaces) and `""` (the empty string, with no characters). Because the characters are *ordered*, position matters: `"tea"` and `"eat"` contain the same letters but are different strings.
+A **string** is an ordered sequence of **characters**. Characters include letters, digits, spaces and punctuation. Strings are written between double quotes: `"hello"`, `"Room 12"`, <code>"&nbsp;&nbsp;"</code> (two spaces) and `""` (the empty string, with no characters). Because the characters are *ordered*, position matters: `"tea"` and `"eat"` contain the same letters but are different strings.
 
 A digit inside quotes is a character, not a number. `"7"` is a string, `7` is a number. You can add numbers but you cannot do arithmetic on `"7"`; joining `"7"` and `"7"` gives `"77"`, not 14.
 
@@ -148,7 +148,7 @@ Output: `MOkafor11`
 | concat(initial, last) | "MOkafor" | initial first, then the surname |
 | username | "MOkafor11" | that joined to yearEnd |
 
-**Check.** Four values were used, so three joins would be needed in general; nesting two `concat` calls joined three strings. The username has 1 + 6 + 2 = 9 characters ✓.
+**Check.** Three strings were joined (`initial`, `last` and `yearEnd`), so two joins were needed; nesting two `concat` calls does this. The username has 1 + 6 + 2 = 9 characters ✓.
 
 **Repeating a join.** Strings are often built a piece at a time inside a loop. The variable starts as the empty string and grows:
 

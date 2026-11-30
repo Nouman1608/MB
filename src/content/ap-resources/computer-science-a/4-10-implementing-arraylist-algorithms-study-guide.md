@@ -106,7 +106,7 @@ public static double average(ArrayList<Integer> list)
 }
 ```
 
-**Why the first element, not 0.** Suppose the list is `[-5, -2, -9]` and `max` starts at 0. No element beats 0, so the method returns 0, a value that is not in the list. Starting from `list.get(0)` returns -2, which is correct. (both versions were run: 0 and -2) The loop starts at index 1 because index 0 is already in `max`.
+**Why the first element, not 0.** Suppose the list is `[-5, -2, -9]` and `max` starts at 0. No element beats 0, so the method returns 0, a value that is not in the list. Starting from `list.get(0)` returns -2, which is correct (both versions were run: they returned 0 and -2). The loop starts at index 1 because index 0 is already in `max`.
 
 **Why the cast.** `sum / list.size()` divides two `int`s. For `[4, 9, 2, 9, 7]` the sum is 31 and the size is 5. The version without the cast returned `6.0`; the version with `(double) sum` returned `6.2`. The cast must be applied to `sum` (or the size) **before** the division, not to the quotient.
 

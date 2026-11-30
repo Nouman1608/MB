@@ -159,8 +159,8 @@ The mass cancels. The normal reaction (mg cos 30°) does not appear in the equat
 
 <!-- marlbridge-diagram:math-b67-weight-resistance-falling-ball -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/public/images/learning/mathematics/math-b67-weight-resistance-falling-ball.svg" aria-label="Open full-size diagram: math-b67-weight-resistance-falling-ball"><img src="/public/images/learning/mathematics/math-b67-weight-resistance-falling-ball.svg" width="1528" height="940" alt="Source example: W=0.4×9.8=3.92 N down, resistance 1.2 N up; resultant 2.72 N gives a=6.8 m s⁻² downward." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
-  <figcaption>Source example: W=0.4×9.8=3.92 N down, resistance 1.2 N up; resultant 2.72 N gives a=6.8 m s⁻² downward. Select the image to enlarge it.</figcaption>
+  <a href="/public/images/learning/mathematics/math-b67-weight-resistance-falling-ball.svg" aria-label="Open full-size diagram: math-b67-weight-resistance-falling-ball"><img src="/public/images/learning/mathematics/math-b67-weight-resistance-falling-ball.svg" width="1528" height="940" alt="Worked example: W=0.4×9.8=3.92 N down, resistance 1.2 N up; resultant 2.72 N gives a=6.8 m s⁻² downward." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <figcaption>Worked example: W=0.4×9.8=3.92 N down, resistance 1.2 N up; resultant 2.72 N gives a=6.8 m s⁻² downward. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:math-b67-weight-resistance-falling-ball -->
 

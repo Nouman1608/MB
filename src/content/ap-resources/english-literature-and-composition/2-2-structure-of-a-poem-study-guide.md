@@ -31,7 +31,7 @@ faqs:
   - question: "What is the difference between structure and form?"
     answer: "Form is the type of poem, such as a sonnet or a poem in quatrains. Structure is how the parts of a particular poem are arranged and related. Naming the form is a starting point; explaining what the arrangement does is the analysis."
   - question: "What is enjambment?"
-    answer: "Enjambment is when a sentence or phrase continues over the end of a line without a pause. It pushes the reader on quickly. An end-stopped line ends with a pause, usually marked by punctuation."
+    answer: "Enjambment is when a sentence or phrase continues over the end of a line without a pause. It often pushes the reader on, though it can also delay or isolate a word; the effect depends on the content. An end-stopped line ends with a pause, usually marked by punctuation."
   - question: "Do I need to count syllables or name metres?"
     answer: "Not for this topic. Focus on what you can see and explain: where lines and stanzas end, how sentences fit the lines, and how ideas are ordered."
   - question: "What should I say about a stanza break?"

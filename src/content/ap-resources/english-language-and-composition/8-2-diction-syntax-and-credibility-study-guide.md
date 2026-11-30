@@ -146,7 +146,7 @@ The sentences are short and balanced, with the same shape on each side of the co
 
 **Step 1: describe the syntax of A.** Short, plain sentences; a repeated structure ("We lost. We lost badly."); a final compound sentence in which a refusal ("I will not offer one") is placed at the end.
 
-**Step 2: describe the syntax of B.** One long complex sentence with a concessive opening, modal verbs ("may have", "might have been"), a hedging phrase ("on balance"), and a double negative ("not what it might have been").
+**Step 2: describe the syntax of B.** One long complex sentence with a concessive opening, modal verbs ("may have", "might have been"), a hedging phrase ("on balance"), and an understated negative ("not what it might have been").
 
 **Step 3: infer the impression.** A suggests a speaker who takes responsibility directly and speaks with authority. B suggests a speaker who distances himself or herself from the result and avoids a clear statement.
 

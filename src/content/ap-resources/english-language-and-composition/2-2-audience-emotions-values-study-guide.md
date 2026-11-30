@@ -115,7 +115,7 @@ On 5 October 1877, at Bear Paw in Montana, the Nez Perce leader known as Chief J
 
 The audience included his own people and the army officers, and the account was soon read by a wider American public. Notice how the passage relates to emotion and values:
 
-- **Direct address and imperative** ("Hear me, my chiefs!") establishes authority and asks for attention.
+- **Direct address and imperative** ("Hear me, my chiefs!") establish authority and ask for attention.
 - **Plain statements of feeling** ("I am tired; my heart is sick and sad") are unadorned. The simplicity makes them credible and moving.
 - **Imagery of the sun** ("From where the sun now stands") sets the moment of surrender in a natural, timeless frame.
 - **The finality of "no more forever"** closes a long struggle with a sense of dignity, not of triumph or defeat alone.

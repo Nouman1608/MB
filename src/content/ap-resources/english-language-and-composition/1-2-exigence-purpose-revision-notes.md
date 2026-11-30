@@ -50,7 +50,7 @@ reviewedDate: 2026-11-08
 
 ## Worked mini-example
 
-Paine, *The American Crisis* (1776). Exigence: the military crisis of late 1776, with defeats and expiring enlistments. Purpose: to rally discouraged soldiers and citizens to keep serving, by shaming those who shrink and honouring those who stand. Evidence in the text: "in this crisis"; "shrink from the service of their country"; "he that stands it now, deserves the love and thanks of man and woman".
+Paine, *The American Crisis* (1776). Exigence: the military crisis of late 1776, with defeats and expiring enlistments. Purpose: to rally discouraged soldiers and citizens to keep serving, by shaming those who shrink and honouring those who stand. Evidence in the text: "in this crisis"; "shrink from the service of their country"; "he that stands by it now, deserves the love and thanks of man and woman".
 
 Douglass, "What to the Slave Is the Fourth of July?" (5 July 1852). Exigence: an invitation to speak at a gathering for the national holiday. Purpose: to make an audience celebrating liberty face the existence of slavery and be moved against it.
 

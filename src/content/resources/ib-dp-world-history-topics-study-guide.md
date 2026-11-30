@@ -75,10 +75,10 @@ These topics are assessed in Paper 2, which asks for essays on topics you have s
 
 The topics fall into time blocks, which helps you see links between them.
 
-### Medieval and early modern, 750 to 1700
+### Medieval and early modern, 750 to 1789
 
 1. **Society and economy (750-1400).** Agriculture, trade, towns, social hierarchy, religion and the roles of women and peasants. Examples might compare feudal Europe with other regions.
-2. **Causes and effects of wars (750-1500).** Why wars were fought, how they were fought, and their political, economic and social results. The Crusades and the Mongol conquests are typical.
+2. **Causes and effects of medieval wars (750-1500).** Why wars were fought, how they were fought, and their political, economic and social results. The Crusades and the Mongol conquests are typical.
 3. **Dynasties and rulers (750-1500).** How rulers gained, held and lost power, and the structures of government, such as dynasties in China, the Islamic world or Europe.
 4. **Societies in transition (1400-1700).** Change in thought, culture, economy and religion, including the Renaissance, the Reformation, exploration and the movement of goods and people.
 5. **Early Modern states (1450-1789).** The growth of centralised states, absolutism and bureaucracy, and the limits on rulers.

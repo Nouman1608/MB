@@ -179,8 +179,8 @@ The curve plots **percentage saturation of haemoglobin** against the **partial p
 
 <!-- marlbridge-diagram:bio-b17-oxygen-dissociation-bohr-shift -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/images/learning/biology/bio-b17-oxygen-dissociation-bohr-shift.svg" aria-label="Open full-size diagram: Oxygen dissociation curve: the Bohr shift"><img src="/images/learning/biology/bio-b17-oxygen-dissociation-bohr-shift.svg" width="1600" height="1000" alt="Shows the sigmoid oxygen dissociation curve shifting right at high carbon dioxide, with the source example’s 45% versus 30% saturation and oxygen-unloading calculation." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
-  <figcaption>Shows the sigmoid oxygen dissociation curve shifting right at high carbon dioxide, with the source example’s 45% versus 30% saturation and oxygen-unloading calculation. Select the image to enlarge it.</figcaption>
+  <a href="/images/learning/biology/bio-b17-oxygen-dissociation-bohr-shift.svg" aria-label="Open full-size diagram: Oxygen dissociation curve: the Bohr shift"><img src="/images/learning/biology/bio-b17-oxygen-dissociation-bohr-shift.svg" width="1600" height="1000" alt="Shows the sigmoid oxygen dissociation curve shifting right at high carbon dioxide, with the worked example’s 45% versus 30% saturation and oxygen-unloading calculation." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <figcaption>Shows the sigmoid oxygen dissociation curve shifting right at high carbon dioxide, with the worked example’s 45% versus 30% saturation and oxygen-unloading calculation. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:bio-b17-oxygen-dissociation-bohr-shift -->
 

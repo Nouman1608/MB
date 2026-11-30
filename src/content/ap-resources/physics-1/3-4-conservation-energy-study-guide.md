@@ -72,8 +72,8 @@ Here K = ½mv² for each moving object, and U is the total of all the potential 
 
 <!-- marlbridge-diagram:physics-ap-energy-system-boundary-transfers -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/images/learning/physics/physics-ap-energy-system-boundary-transfers.svg" aria-label="Open full-size diagram: physics-ap-energy-system-boundary-transfers"><img src="/images/learning/physics/physics-ap-energy-system-boundary-transfers.svg" width="1600" height="1050" alt="Energy can convert inside a system or cross its boundary by work, heat or matter flow; the source equation requires work to be the only transfer." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
-  <figcaption>Energy can convert inside a system or cross its boundary by work, heat or matter flow; the source equation requires work to be the only transfer. Select the image to enlarge it.</figcaption>
+  <a href="/images/learning/physics/physics-ap-energy-system-boundary-transfers.svg" aria-label="Open full-size diagram: physics-ap-energy-system-boundary-transfers"><img src="/images/learning/physics/physics-ap-energy-system-boundary-transfers.svg" width="1600" height="1050" alt="Energy can convert inside a system or cross its boundary by work, heat or matter flow; the equation ΔE_system = W applies only when work is the only transfer." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <figcaption>Energy can convert inside a system or cross its boundary by work, heat or matter flow; the equation ΔE_system = W applies only when work is the only transfer. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:physics-ap-energy-system-boundary-transfers -->
 

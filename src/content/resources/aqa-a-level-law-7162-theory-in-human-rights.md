@@ -89,7 +89,7 @@ choose, and some rights, such as freedom from torture, cannot be waived.
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/aqa-a-level-law-7162-theory-in-human-rights--01-where-rights-come-from.webp" width="900" height="598" alt="Three theories of where rights come from. Natural rights exist because people are human (Locke, Paine, the UDHR’s inherent dignity): a standard to criticise unjust law, but with no agreed list. Positivism says rights come from law (Bentham; Hart’s minimum content of natural law): enforceable, but removable by the state. Dworkin’s rights as trumps override collective goals and protect minorities, but give judges a large role." loading="lazy">
-  <figcaption>Natural rights, positivism and trumps each answer the source question differently.</figcaption>
+  <figcaption>Natural rights, positivism and trumps each give a different answer to where rights come from.</figcaption>
 </figure>
 
 <figure class="topic-figure">

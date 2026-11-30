@@ -169,7 +169,7 @@ Q = 3.33 < K = 4.00, so the net reaction goes **forward**, even though a product
 
 - **"Adding a reactant changes K."** K depends only on temperature (for a given reaction). Adding a reactant lowers Q; the system then reacts until Q is back to the same K.
 - **"Q > K means the reaction goes forward because Q is bigger."** It is the reverse. A large Q means too many products, so the system makes reactants.
-- **"Heating changes Q."** In a rigid container, heating leaves concentrations unchanged at that instant. It is K that moves.
+- **"Heating changes Qc."** In a rigid container, heating leaves concentrations, and so Qc, unchanged at that instant. It is K that moves. (Qp can change if the gas coefficients differ; compare Qp with the new Kp.)
 - **"At the new equilibrium, every concentration is back to its old value."** Only the ratio in Q returns to K. The individual concentrations are different (Worked example 1).
 - **"Doubling the pressure doubles Q."** Q changes by s^Δn, which depends on the coefficients. If Δn = 0, Q does not change at all.
 - **"Raising the temperature always increases K."** Only for an endothermic reaction. For an exothermic reaction K decreases.

@@ -144,6 +144,8 @@ public class Greet {
 }
 ```
 
+The user types `Ada Lovelace`, `36` and `1.65`, each followed by the Enter key.
+
 ```text
 Ada Lovelace is 36 and 1.65 m tall
 Next year: 37
@@ -169,6 +171,8 @@ public class Pitfall {
     }
 }
 ```
+
+The user types `5` and then `hello`, each followed by the Enter key.
 
 ```text
 []

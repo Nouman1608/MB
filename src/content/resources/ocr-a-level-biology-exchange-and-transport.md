@@ -31,8 +31,8 @@ featured: false
 reviewNote: "2026-11-08: FAQ section added; please re-review; previously reviewed by hina-mogul on 2026-09-29; 2026-11-08: credited to hina-mogul (accountable teacher, D-379)."
 ---
 
-This guide covers **Module 3: Exchange and Transport** in OCR A Level Biology A (H420), following the
-site's existing guides to [Foundations in Biology](/resources/ocr-a-level-biology-foundations-in-biology/)
+This guide covers **Module 3: Exchange and Transport** in OCR A Level Biology A (H420), following our
+guides to [Foundations in Biology](/resources/ocr-a-level-biology-foundations-in-biology/)
 and [Development of Practical Skills](/resources/ocr-a-level-biology-development-of-practical-skills/).
 Module 3 applies the cell biology and biochemistry foundations from Module 2 to the systems organisms use
 to exchange substances with their environment and transport them internally.

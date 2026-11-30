@@ -168,8 +168,8 @@ For **explain** questions on the limits of a spell checker, always give a real e
 3. Why should you read a printed copy as well as the screen? *Some layout and spacing errors are easier to see on paper or in print preview.*
 4. Distinguish between validation and verification. *Validation checks data is reasonable using rules; verification checks data was copied exactly as in the source.*
 5. Give two methods of verification. *Visual checking against the source, and double data entry.*
-6. A date of birth of 31/04/2010 is typed. What kind of check would reject it? *A date or format check that knows April has 30 days.*
-7. Why might correct data still fail to be detected by validation? *Data can be reasonable but wrong, such as a mark of 86 typed in place of 68.*
+6. A date of birth of 31/04/2010 is typed. What kind of check would reject it? *A date validity check that knows April has only 30 days. A format check alone would accept it, because it matches the dd/mm/yyyy pattern.*
+7. Why might incorrect data still pass validation? *Data can be reasonable but wrong, such as a mark of 86 typed in place of 68.*
 8. State two things to check for consistency in a document. *Same font and size for headings and body text, and the same spelling and punctuation throughout.*
 
 ## Frequently asked questions

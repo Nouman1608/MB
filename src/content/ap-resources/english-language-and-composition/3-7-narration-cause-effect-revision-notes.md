@@ -53,7 +53,7 @@ Use narration to open, to illustrate midway or to close by returning with new un
 | Shape | Example |
 |---|---|
 | One cause, effects | The bridge closure forced longer routes and fewer clinic visits |
-| Chain | Later closing, less homework-club, lower marks, fewer qualified |
+| Chain | Earlier closing, less homework-club, lower marks, fewer qualified |
 | Several causes, one effect | Rents, footfall and the lost market emptied the high street |
 
 Test each link: is there evidence, a rival cause, proportion, and a degree of certainty matched by the wording ("caused" or "may have contributed to")?

@@ -56,7 +56,7 @@ Reading poetry well means moving from a general sense of a poem to a precise acc
 4. **Find the turn.** Many poems change direction or attitude; identify where and how the writer signals it.
 5. **Explain the effect.** What does each choice make the reader see, feel or question?
 
-When you have studied a collection, think about **patterns across poems**: recurring themes, speakers or techniques. Being able to bring in a second poem briefly to support a point shows breadth, but only if it genuinely adds to the argument.
+In Section A the poem is **unseen**: you meet it for the first time in the exam. Read it at least twice before you plan, and build your answer on what this poem does, not on other poems you know.
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/edexcel-a-level-english-literature-unit-3-poetry-and-prose-study-guide--03-poem-five-moves.webp" width="900" height="830" alt="A schematic poem page with three stanzas has five numbered features. 1: the speaker in a speech bubble at the title, for the situation: who speaks, to whom. 2: ticks at the line ends, for form: pattern, line breaks and punctuation. 3: highlighted words, for language: imagery, diction, sound and tone. 4: a turning arrow between stanzas, for the turn where direction changes. 5: an eye at the foot, for the effect on the reader." loading="lazy">
@@ -143,7 +143,7 @@ Read the question twice and underline the key terms. Make sure that you answer t
 ## Frequently asked questions
 
 **How long is YET01 Unit 3?**
-2 hours for 50 marks, open book, and 25% of the International A Level.
+2 hours for 50 marks, and 25% of the International A Level. It is open book for the prose texts in Section B; the Section A poem is printed on the paper.
 
 **Why are the sections uneven?**
 Section A Poetry is worth 20 marks (AO1 and AO2) and Section B Prose 30 marks (AO1, AO2, AO3 and AO4).

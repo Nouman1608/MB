@@ -14,7 +14,7 @@ syllabusTopics:
   - qualification: "a-level"
     topic: "bonding-7405"
     subtopic: "nature-of-covalent-and-dative-covalent-bonds-7405"
-description: "AQA 7405 covalent and dative covalent bonds in depth: shared pairs, multiple bonds, drawing dot-and-cross and displayed formulae, dative bonds in NH4+, H3O+ and AlCl3."
+description: "AQA 7405 covalent and dative covalent bonds in depth: shared pairs, multiple bonds, drawing dot-and-cross and displayed formulae, dative bonds in NH4+, H3O+ and Al2Cl6."
 author: "marlbridge-academic-team"
 reviewer: "nouman-ahmed"
 reviewStatus: "reviewed"

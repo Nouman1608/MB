@@ -24,7 +24,7 @@ reviewNote: "2026-11-08: FAQ section added; please re-review; previously reviewe
 ---
 
 This guide covers the content area **Marketing and marketing strategies** in OCR A Level Business (H431), following
-the site's existing guides to
+our guides to
 [Business Objectives and Strategic Decisions](/resources/ocr-a-level-business-objectives-and-strategic-decisions/)
 and [External Influences Facing Businesses](/resources/ocr-a-level-business-external-influences/). Where
 those two content areas establish a business's overall direction and the environment it operates in,
