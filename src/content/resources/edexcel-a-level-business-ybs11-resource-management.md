@@ -51,6 +51,11 @@ Unit 2 is a two-hour paper with 80 marks, built from short and extended response
 
 The choice depends on demand and variety. Flow production gives the lowest unit cost but needs high, steady demand. Job production gives the highest price per item but little scale. **Cell production** is a halfway house that raises flexibility and staff involvement, because each team owns its output and can spot problems early.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-resource-management--01-methods-of-production.webp" width="900" height="642" alt="Four cards: job production (one item to order; slow, high unit cost), batch (groups of identical items; machines idle between batches), flow (continuous standard product; high capital cost, inflexible) and cell (small teams making a complete part; needs multi-skilled staff)." loading="lazy">
+  <figcaption>The four methods of production and where each fits.</figcaption>
+</figure>
+
 ## Productivity
 
 **Productivity** measures output per unit of input per time period. The most common form is labour productivity:
@@ -80,6 +85,11 @@ Output rose by 16.7% but hours rose by only 6.7%, so each hour became more produ
 
 Average cost fell by 5%, so the firm became more efficient. Efficiency can be improved by cutting waste, negotiating cheaper materials, using machinery fully and spreading fixed costs over more units. Be careful with the trade-offs: cheaper materials may cut quality, and heavy cost-cutting may damage morale and productivity.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-resource-management--02-productivity-efficiency.webp" width="900" height="582" alt="Bar chart of changes from March to April at Ardfield Plastics. Output up 16.7 percent, labour hours up 6.7 percent, productivity up 9.4 percent from 30 to 32.8 units per hour, and average cost down 5 percent from 5.00 to 4.75 dollars." loading="lazy">
+  <figcaption>Output grew faster than hours, so productivity rose and average cost fell.</figcaption>
+</figure>
+
 ## Labour-intensive and capital-intensive production
 
 A **labour-intensive** business relies mainly on people (a hair salon, a consultancy, a hand-finished furniture workshop). A **capital-intensive** business relies mainly on machinery (a car plant, a bottling line). Labour-intensive production is flexible and suits differentiated, personal products, but wage costs rise with output. Capital-intensive production has high fixed costs and low variable costs per unit, so it needs high volumes to pay off. Rising wages and falling machine prices push many businesses towards automation, though the loss of jobs and the cost of finance are risks.
@@ -108,6 +118,11 @@ Spreading the fixed costs saved $0.46 a unit.
 
 **Under-utilisation** means spare capacity: higher unit costs, wasted resources and possible job losses, but there is room to meet an extra order. Ways to improve it include finding new customers or markets, cutting prices, rationalising (closing a plant or selling equipment), renting out spare capacity or subcontracting work in. **Over-utilisation** (running at or near 100%) brings overtime costs, machine breakdowns, tired staff, falling quality and late deliveries, and no room for a surge in demand. Ways to relieve it include extra shifts, new equipment or premises, outsourcing or raising prices to slow demand.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-resource-management--03-capacity-utilisation.webp" width="900" height="562" alt="Two bars against a maximum output of 25,000 units. Output of 20,000 is 80 percent utilisation with fixed cost of 2.50 dollars per unit; output of 24,500 is 98 percent with fixed cost of 2.04 dollars per unit." loading="lazy">
+  <figcaption>Higher utilisation spreads fixed costs over more units.</figcaption>
+</figure>
+
 ## Inventory control
 
 A business holds **inventory** (raw materials, work in progress and finished goods) so that it does not run out. Holding too much ties up cash, needs storage and risks damage or obsolescence. Holding too little risks stock-outs, idle production and lost customers.
@@ -127,6 +142,11 @@ An **inventory control diagram** plots inventory level against time. Four values
 - Time between orders = 450 / 50 = **9 days**.
 
 On the diagram, inventory slopes down steadily at 50 kg a day, drops to 350 kg on day 5 of each cycle (when the order is placed), reaches 150 kg when the order arrives, and jumps back to 600 kg. If usage rises, the line is steeper and the buffer is reached sooner than planned. **Poor inventory control** causes stock-outs, lost sales, rushed and costly ordering, high storage costs, waste and tied-up cash.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-resource-management--04-inventory-control-diagram.webp" width="900" height="632" alt="Inventory control diagram for a bakery. Flour falls from the 600 kg maximum at 50 kg a day, an order is placed at the 350 kg reorder level on day 5, the delivery arrives on day 9 as stock reaches the 150 kg buffer, and stock jumps back to 600 kg." loading="lazy">
+  <figcaption>Reorder level 350 kg, buffer 150 kg, maximum 600 kg.</figcaption>
+</figure>
 
 ## Just in time and lean production
 

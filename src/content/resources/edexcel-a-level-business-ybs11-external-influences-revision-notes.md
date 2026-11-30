@@ -42,6 +42,11 @@ Percentage change in demand = YED x percentage change in income
 Tax payable           = profit x tax rate
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-external-influences--01-inflation-profit.webp" width="900" height="512" alt="Bar diagram. Brannock Joinery spends 240,000 dollars a year on timber and timber prices rise 6 percent, adding 14,400 dollars. Profit of 60,000 falls to 45,600, a fall of 24 percent." loading="lazy">
+  <figcaption>A 6% rise in timber costs removes 24% of profit.</figcaption>
+</figure>
+
 ## Economic influences at a glance
 
 | Influence | Main effect on business | Possible responses |
@@ -57,12 +62,22 @@ Tax payable           = profit x tax rate
 
 **Income elasticity:** a positive YED above 1 means a luxury product (sales rise faster than income); between 0 and 1 a necessity; negative means an inferior good (sales fall when incomes rise).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-external-influences--03-interest-and-tax.webp" width="900" height="592" alt="Left: interest on a 200,000 dollar loan is 8,000 dollars at 4 percent and 12,000 dollars at 6 percent. Right: tax on 80,000 dollars of profit takes 20,000 at 25 percent, leaving 60,000, and 22,400 at 28 percent, leaving 57,600." loading="lazy">
+  <figcaption>Higher interest rates and tax rates both cut what the firm keeps.</figcaption>
+</figure>
+
 ## Exchange rates in one line each
 
 - **Appreciation:** the currency buys more foreign currency. Foreign buyers pay more for your exports. Your imports cost less.
 - **Depreciation:** the currency buys less. Exports are cheaper abroad. Imports cost more.
 - A business that both exports and imports may be partly protected.
 - Responses: invoice in the home currency, forward contracts, local sourcing, production in the market sold to.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-external-influences--02-exchange-rates.webp" width="900" height="652" alt="Two bar charts for a dollar depreciating from 0.90 to 0.80 euros per dollar. An exporter selling a cabinet for 120 euros receives 133.33 dollars then 150 dollars. An importer paying 60,000 euros for fittings pays 66,667 dollars then 75,000 dollars." loading="lazy">
+  <figcaption>Depreciation lifts export receipts and raises import costs.</figcaption>
+</figure>
 
 ## Legislation
 
@@ -89,6 +104,11 @@ Tax payable           = profit x tax rate
 | Behaviour | Price wars, heavy promotion, takeovers | Stable pricing, little promotion |
 
 **Ways for a small business to compete:** niche focus, personal service, quality or design differentiation, local reputation, flexibility and speed, low-cost online selling, partnerships or buying groups.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-external-influences--04-market-shares.webp" width="900" height="482" alt="A bar split into five market shares of a 10 million dollar market: 30, 24, 18, 14 and 14 percent, worth 3.0, 2.4, 1.8, 1.4 and 1.4 million dollars. The leader is more than twice the size of either smallest rival." loading="lazy">
+  <figcaption>The leader is over twice the size of the smallest rivals.</figcaption>
+</figure>
 
 ## Key terms
 
