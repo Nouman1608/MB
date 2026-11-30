@@ -57,6 +57,11 @@ Notice three things. First, "state" is the smallest step: a name, a value, a sho
 
 Earlier years use the same pattern with gentler wording. In Year 3, band 7-8 asks you to describe scientific knowledge and analyse information. Ask your teacher which year's descriptors your school uses for each task.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-a-knowing-and-understanding--01-year-5-band-ladder.webp" width="900" height="682" alt="Table of Criterion A bands. Band 1-2: state, suggest solutions in familiar situations, interpret information. Band 3-4: outline, solve problems in familiar situations, interpret to make scientifically supported judgments. Band 5-6: describe, solve familiar problems and suggest solutions in unfamiliar situations, analyse information. Band 7-8: explain, solve in familiar and unfamiliar situations, analyse and evaluate information. An arrow shows the bands climbing." loading="lazy">
+  <figcaption>The strands stay the same; the command word and the situation get harder in each band.</figcaption>
+</figure>
+
 ## Command terms you must be able to act on
 
 The guide has a list of MYP command terms. These are the ones that matter most for Criterion A.
@@ -91,6 +96,11 @@ An explanation links an observation to a scientific idea through a cause. A usef
 
 A band 3-4 answer might only say "the air is squashed so it gets hot", which outlines the knowledge. The answer above explains it, because it gives the cause at particle level.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-a-knowing-and-understanding--02-claim-idea-link.webp" width="900" height="727" alt="Three boxes joined by arrows: Claim (the barrel of a pump warms up), Idea (compressing a gas does work on it, raising the kinetic energy of its particles) and Link (the piston pushes particles closer and makes them faster, so they hit the walls with more energy and warm the metal). Below, two pump barrels show eight particles spread out before and crowded closer after the piston is pushed in." loading="lazy">
+  <figcaption>Claim, idea, link turns a bare statement into a full explanation.</figcaption>
+</figure>
+
 ## Strand ii: applying knowledge to solve problems
 
 Problems come in two forms: calculation problems and reasoning problems. Both need the right idea from the right topic.
@@ -111,6 +121,11 @@ The answer has three significant figures. A common slip is to divide volume by m
 2. Distance: s = ut + ½at² = (12 × 8.0) + (0.5 × 1.5 × 8.0²) = 96 + 48 = 144 m.
 
 Write each equation on its own line with the numbers substituted. This earns credit for working even if you slip on the arithmetic.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-a-knowing-and-understanding--03-calculation-method.webp" width="900" height="702" alt="Four-step calculation flow: write the relationship, substitute with units, calculate, answer with a unit. Worked example 1 finds a density of 2.25 grams per cubic centimetre from 54.0 g and 24.0 cubic centimetres. Worked example 2 finds a final speed of 24 metres per second from 12 + 1.5 times 8.0." loading="lazy">
+  <figcaption>Relationship, substitution, calculation, answer with a unit.</figcaption>
+</figure>
 
 ## Applying knowledge in unfamiliar situations
 
@@ -149,6 +164,11 @@ This strand is what separates the top band. The sources may be a media claim, a 
 - Interpret: activity is highest at pH 7 among those tested and lower on either side.
 - Explain: pH changes the shape of the active site, so the substrate fits less well. At pH 9 the enzyme may start to denature, which is permanent.
 - Judge: the optimum is near pH 7, but it could be anywhere between pH 5 and pH 9. More readings between those values are needed to locate it.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-a-knowing-and-understanding--04-judging-a-claim.webp" width="900" height="752" alt="Five numbered steps for judging a claim, with the plants-in-the-bedroom example beside each: identify the claim, identify the scientific idea, test the claim against the idea, weigh up support and weaknesses, and state a judgment that the claim is not supported by the science." loading="lazy">
+  <figcaption>Five steps from claim to judgment, shown on the plants-at-night example.</figcaption>
+</figure>
 
 ## Using scientific language
 

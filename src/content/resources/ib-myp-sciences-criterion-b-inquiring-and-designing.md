@@ -82,6 +82,11 @@ A testable hypothesis states a relationship between the independent and dependen
 
 What makes it good: it is testable (you can measure time), it names the direction of change and it is explained through particles. "Hot water is better" is not testable and has no reason.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-b-inquiring-and-designing--01-hypothesis-template.webp" width="900" height="692" alt="Three rows pairing the hypothesis template with the worked example. If the independent variable changes in a stated way: the water temperature is raised from 10 to 50 degrees Celsius. Then the dependent variable changes in a stated way: the time for the tablet to dissolve will decrease. Because of a scientific reason: water particles have more kinetic energy, so they collide with the tablet more often and with more energy." loading="lazy">
+  <figcaption>If, then, because: what you expect, and the scientific reason why.</figcaption>
+</figure>
+
 ## Strand iii: variables and data collection
 
 State all three kinds of variable and **how** you will handle each.
@@ -100,6 +105,11 @@ Data collection needs numbers and a plan.
 - **Units and precision**: record the temperature to the nearest 1 °C and the time to the nearest 1 s.
 
 "Sufficient" data means a range of values wide enough to show the trend and repeated measures that let you trust it. "Relevant" means you do not record things you will not use, such as the colour of the beaker.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-b-inquiring-and-designing--02-variables-and-data.webp" width="900" height="622" alt="Three cards. Independent variable: water temperature at 10, 20, 30, 40 and 50 degrees Celsius. Dependent variable: time for the tablet to dissolve completely, measured with a stopwatch in seconds. Controlled variables: 100 cubic centimetres of water, same tablet type and size, same beaker, no stirring and the same person timing every run. A panel lists the data collection plan: three trials, a table drawn first, and recorded precision." loading="lazy">
+  <figcaption>Change one variable, measure one, and control the rest.</figcaption>
+</figure>
 
 ## Strand iv: designing the method
 
@@ -121,6 +131,11 @@ A top-band method is **logical** (steps in order), **complete** (someone else co
 **Safety.** Water at 50 °C or lower is unlikely to scald, but pour carefully. Fizzing can splash, so wear eye protection. Do not eat or drink anything in the laboratory. Wash hands afterwards.
 
 **Why the order matters.** Reaching a temperature before adding the tablet means the tablet always starts in water at the right temperature. If you timed from pouring and not from dropping the tablet, you would add random delays.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-b-inquiring-and-designing--03-method-steps.webp" width="900" height="664" alt="Eight numbered method steps in two rows: put on eye protection; prepare water at each target temperature; measure 100 cubic centimetres into a clean beaker and check the temperature; drop in one tablet and start the stopwatch; stop when no solid remains and record the time; repeat steps 3 to 5 twice more; repeat steps 2 to 6 for 20, 30 and 40 degrees Celsius; clear up and wipe spills." loading="lazy">
+  <figcaption>A logical, complete and safe method for the tablet investigation.</figcaption>
+</figure>
 
 ## Open-ended tasks
 

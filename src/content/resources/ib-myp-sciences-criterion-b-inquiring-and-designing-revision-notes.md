@@ -68,6 +68,11 @@ Check it three ways.
 
 Example: if the angle of a ramp is increased, then a trolley will reach a greater speed at the bottom, because more of its gravitational potential energy is transferred to kinetic energy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-b-inquiring-and-designing--01-hypothesis-template.webp" width="900" height="692" alt="Three rows pairing the hypothesis template with the worked example. If the independent variable changes in a stated way: the water temperature is raised from 10 to 50 degrees Celsius. Then the dependent variable changes in a stated way: the time for the tablet to dissolve will decrease. Because of a scientific reason: water particles have more kinetic energy, so they collide with the tablet more often and with more energy." loading="lazy">
+  <figcaption>If, then, because: what you expect, and the scientific reason why.</figcaption>
+</figure>
+
 ## Variables in a table
 
 | Type | Question to ask | Example (dissolving a tablet) |
@@ -77,6 +82,11 @@ Example: if the angle of a ramp is increased, then a trolley will reach a greate
 | Controlled | What must stay the same? | volume of water, tablet type, beaker, no stirring, same timer |
 
 For every controlled variable, say **how** you keep it the same. "Keep the volume the same" is incomplete. "Measure 100 cm³ in a measuring cylinder each time" is complete.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-b-inquiring-and-designing--02-variables-and-data.webp" width="900" height="622" alt="Three cards. Independent variable: water temperature at 10, 20, 30, 40 and 50 degrees Celsius. Dependent variable: time for the tablet to dissolve completely, measured with a stopwatch in seconds. Controlled variables: 100 cubic centimetres of water, same tablet type and size, same beaker, no stirring and the same person timing every run. A panel lists the data collection plan: three trials, a table drawn first, and recorded precision." loading="lazy">
+  <figcaption>Change one variable, measure one, and control the rest.</figcaption>
+</figure>
 
 ## Method checklist
 
@@ -91,6 +101,11 @@ Tick each item.
 - A results table planned with headings and units.
 - A safety step linked to this investigation (for example eye protection for fizzing).
 - No irrelevant detail.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-b-inquiring-and-designing--03-method-steps.webp" width="900" height="664" alt="Eight numbered method steps in two rows: put on eye protection; prepare water at each target temperature; measure 100 cubic centimetres into a clean beaker and check the temperature; drop in one tablet and start the stopwatch; stop when no solid remains and record the time; repeat steps 3 to 5 twice more; repeat steps 2 to 6 for 20, 30 and 40 degrees Celsius; clear up and wipe spills." loading="lazy">
+  <figcaption>A logical, complete and safe method for the tablet investigation.</figcaption>
+</figure>
 
 ## Why repeats and range matter
 
