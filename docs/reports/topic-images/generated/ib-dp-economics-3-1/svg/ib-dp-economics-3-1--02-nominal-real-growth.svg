@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 693" width="900" height="693" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="693" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Rendova: nominal and real growth</text>
+
+<rect x="50" y="105" width="262" height="100" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="181" y="136" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Step 1: GDP, Year 1</text><text x="181" y="162" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">320 + 90 + 110 + (150 - 170) = 500</text>
+<rect x="326" y="105" width="262" height="100" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="457" y="136" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Step 2: GNI, Year 1</text><text x="457" y="162" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">500 + (-12) = 488</text>
+<rect x="602" y="105" width="262" height="100" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="733" y="136" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Step 3: real GDP, Year 2</text><text x="733" y="162" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">560 ÷ 108 × 100 = 518.5</text>
+<text x="50" y="250" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Growth from Year 1 to Year 2 (billions of rends; per cent)</text>
+<text x="50" y="311" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Nominal GDP</text>
+<rect x="260" y="281" width="480" height="48" rx="0" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="754" y="315" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">12.0%</text>
+<text x="50" y="381" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Real GDP</text>
+<rect x="260" y="351" width="148" height="48" rx="0" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="422" y="385" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">3.7%</text>
+<text x="50" y="451" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Real GDP per capita</text>
+<rect x="260" y="421" width="48" height="48" rx="0" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="322" y="455" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">about 1.2%</text>
+<rect x="50" y="505" width="800" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="541" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Nominal growth = (560 - 500) ÷ 500 × 100 = 12.0%.</text><text x="70" y="571" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Real growth = (518.5 - 500) ÷ 500 × 100 = 3.7%.</text><text x="70" y="601" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Most of the nominal rise was inflation; output itself grew by 3.7%.</text><text x="70" y="631" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Real GDP per capita: 25,000 rends to about 25,294, about 1.2%, as population grew 2.5%.</text>
+</svg>

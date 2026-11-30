@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 688" width="900" height="688" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="688" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Brenmar: solving an AD-AS equilibrium from data</text>
+
+<line x1="110" y1="440" x2="760" y2="440" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="440" x2="110" y2="110" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="756" y="480" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Real output (billions of brens)</text><text x="96" y="98" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price level</text>
+<line x1="434" y1="440" x2="434" y2="150" stroke="#1e2a44" stroke-width="4.5" stroke-linecap="round"/>
+<text x="444" y="138" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">LRAS (potential output 520)</text>
+<polyline points="506,414 218,154" fill="none" stroke="#2b5a9a" stroke-width="4.5" stroke-linecap="round"/>
+<polyline points="146,414 578,154" fill="none" stroke="#b5602e" stroke-width="4.5" stroke-linecap="round"/>
+<polyline points="686,414 398,154" fill="none" stroke="#2e6b62" stroke-width="4.5" stroke-linecap="round"/>
+<text x="210" y="159" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="end">AD1</text>
+<text x="586" y="159" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">SRAS</text>
+<text x="388" y="159" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="end">AD2</text>
+<line x1="110" y1="284" x2="362" y2="284" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="362" y1="284" x2="362" y2="440" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="362" cy="284" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="98" y="289" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">110</text>
+<line x1="110" y1="219" x2="470" y2="219" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="470" y1="219" x2="470" y2="440" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="470" cy="219" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="98" y="224" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">115</text>
+<text x="354" y="462" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">500</text>
+<text x="474" y="462" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">530</text>
+<text x="434" y="462" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">520</text>
+<text x="336" y="272" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end" stroke="#f4f6f6" stroke-width="5" paint-order="stroke">E1</text>
+<text x="486" y="207" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start" stroke="#f4f6f6" stroke-width="5" paint-order="stroke">E2</text>
+<line x1="362" y1="362" x2="434" y2="362" stroke="#b5602e" stroke-width="3.5"/>
+<text x="398" y="384" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle" stroke="#f4f6f6" stroke-width="5" paint-order="stroke">Gap 20</text>
+<line x1="434" y1="362" x2="470" y2="362" stroke="#2e6b62" stroke-width="3.5" opacity="0"/>
+<rect x="50" y="530" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="566" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Initial equilibrium E1: price level 110, output 500, below potential 520: recessionary gap of 20.</text><text x="70" y="596" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Spending rises by 50 at every price level (AD2): E2 at price level 115, output 530.</text><text x="70" y="626" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Output is now 10 above potential: an inflationary gap, and prices are up about 4.5%.</text>
+</svg>

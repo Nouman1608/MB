@@ -1,0 +1,38 @@
+[
+ {
+  "file": "ib-dp-economics-3-1--01-value-added-double-counting.webp",
+  "width": 900,
+  "height": 668,
+  "after": "### Avoiding double counting",
+  "alt": "A farm sells wheat for 40 rends, a mill sells flour for 70 and a bakery sells bread for 120. Value added is 40, then 70 minus 40 equals 30, then 120 minus 70 equals 50, totalling 120, the final sale. Adding all sales gives 230, which counts the wheat three times.",
+  "caption": "Value added at each stage sums to the final sale of 120 rends; adding all sales would give 230.",
+  "bytes": 94204
+ },
+ {
+  "file": "ib-dp-economics-3-1--02-nominal-real-growth.webp",
+  "width": 900,
+  "height": 693,
+  "after": "## A full data set, start to finish",
+  "alt": "Three calculation steps for Rendova: GDP in Year 1 is 500, GNI is 488, and real GDP in Year 2 is 518.5 billion rends. A bar chart compares nominal GDP growth of 12.0%, real GDP growth of 3.7% and real GDP per capita growth of about 1.2%.",
+  "caption": "Most of the 12.0% nominal rise was inflation; real GDP per capita grew by only about 1.2%.",
+  "bytes": 93862
+ },
+ {
+  "file": "ib-dp-economics-3-1--03-business-cycle-quarters.webp",
+  "width": 900,
+  "height": 683,
+  "after": "## Reading the business cycle from data",
+  "alt": "Line chart of Rendova’s real GDP over seven quarters: 200, 204, 207, 205, 202, 203 and 208 billion rends. Quarters 1 to 3 are an expansion ending in a peak at 207. Quarters 4 and 5 are a contraction ending in a trough at 202. Quarters 6 and 7 are a recovery and expansion.",
+  "caption": "Rendova’s quarterly real GDP shows an expansion, a peak, a contraction, a trough and a recovery.",
+  "bytes": 85716
+ },
+ {
+  "file": "ib-dp-economics-3-1--04-gdp-well-being-limits.webp",
+  "width": 900,
+  "height": 648,
+  "after": "## GDP and GNI as measures of well-being",
+  "alt": "Six boxes listing limitations of GDP and GNI as measures of well-being: inaccurate or incomplete data, informal and unrecorded activity, quality of life, composition of output, environmental costs and distribution of income.",
+  "caption": "Six limitations of GDP and GNI as measures of well-being.",
+  "bytes": 111654
+ }
+]

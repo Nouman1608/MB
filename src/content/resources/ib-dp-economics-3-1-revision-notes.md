@@ -71,6 +71,11 @@ All of the rise was inflation. With a population of 12 million, real GDP per cap
 - **Expenditure:** C + I + G + (X - M).
 - Equal in principle, because spending on output becomes income; they differ in practice through measurement error.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-1--01-value-added-double-counting.webp" width="900" height="668" alt="A farm sells wheat for 40 rends, a mill sells flour for 70 and a bakery sells bread for 120. Value added is 40, then 70 minus 40 equals 30, then 120 minus 70 equals 50, totalling 120, the final sale. Adding all sales gives 230, which counts the wheat three times." loading="lazy">
+  <figcaption>Value added at each stage sums to the final sale of 120 rends; adding all sales would give 230.</figcaption>
+</figure>
+
 ## PPP in one line
 
 GDP per capita at PPP = GDP per capita at market rates × (price of the basket in the reference country ÷ price of the same basket in the country, converted at market rates). Use PPP to compare living standards.
@@ -86,6 +91,11 @@ GDP per capita at PPP = GDP per capita at market rates × (price of the basket i
 
 Diagram: real GDP (vertical axis) against time (horizontal axis), a rising trend line, a wave around it, phases labelled.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-1--03-business-cycle-quarters.webp" width="900" height="683" alt="Line chart of Rendova’s real GDP over seven quarters: 200, 204, 207, 205, 202, 203 and 208 billion rends. Quarters 1 to 3 are an expansion ending in a peak at 207. Quarters 4 and 5 are a contraction ending in a trough at 202. Quarters 6 and 7 are a recovery and expansion." loading="lazy">
+  <figcaption>Rendova’s quarterly real GDP shows an expansion, a peak, a contraction, a trough and a recovery.</figcaption>
+</figure>
+
 ## GDP and well-being
 
 | Weakness | One-line reason |
@@ -98,6 +108,11 @@ Diagram: real GDP (vertical axis) against time (horizontal axis), a rising trend
 | Distribution ignored | Average hides inequality |
 
 **Alternatives:** OECD Better Life Index (many weighted dimensions); happiness measures based on life-satisfaction surveys; Happy Planet Index (well-being and life expectancy relative to ecological footprint). They add breadth but involve choices about weights and rely on survey responses.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-1--04-gdp-well-being-limits.webp" width="900" height="648" alt="Six boxes listing limitations of GDP and GNI as measures of well-being: inaccurate or incomplete data, informal and unrecorded activity, quality of life, composition of output, environmental costs and distribution of income." loading="lazy">
+  <figcaption>Six limitations of GDP and GNI as measures of well-being.</figcaption>
+</figure>
 
 ## Exam traps
 
