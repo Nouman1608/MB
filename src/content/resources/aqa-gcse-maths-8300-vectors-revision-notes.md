@@ -51,6 +51,16 @@ Condensed notes on section **3.4.3 Vectors** of the AQA GCSE Mathematics (8300) 
 | Inverse translation | Opposite vector |
 | Two translations in a row | Add the vectors |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-maths-8300-vectors--01-translation-vector.webp" width="900" height="662" alt="Coordinate grid showing point A at (2, 1) translated to point B at (7, minus 3). The move is 5 right and 4 down, so the translation vector is the column vector (5, minus 4)." loading="lazy">
+  <figcaption>The vector from A to B is B − A = (5, −4).</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-maths-8300-vectors--02-triangle-law.webp" width="900" height="662" alt="Three points A, B and C with AB equal to (4, 1) and BC equal to (minus 1, 5). The direct journey AC equals AB plus BC, which is (3, 6). The reverse vector CA is (minus 3, minus 6)." loading="lazy">
+  <figcaption>The triangle law: AB + BC = AC.</figcaption>
+</figure>
+
 ## Notation
 
 Bold letters **a**, **b** (underline when handwriting), or AB for the journey from A to B. Always show column vectors in brackets.
@@ -72,6 +82,11 @@ Bold letters **a**, **b** (underline when handwriting), or AB for the journey fr
 | BC | **q** |
 | CA | −**p** − **q** |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-maths-8300-vectors--03-parallelogram-vectors.webp" width="900" height="662" alt="Parallelogram ABCD with AB equal to p and AD equal to q. The diagonal AC equals p plus q, the diagonal BD equals q minus p, DC equals p and BC equals q." loading="lazy">
+  <figcaption>In a parallelogram AC = p + q, BD = q − p, DC = p and BC = q.</figcaption>
+</figure>
+
 ## Higher tier only: proof checklist
 
 | To show | Method |
@@ -83,6 +98,11 @@ Bold letters **a**, **b** (underline when handwriting), or AB for the journey fr
 | Lines bisect | Show the same point is halfway along each line |
 
 Always end with a conclusion in words.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-maths-8300-vectors--04-midpoint-theorem.webp" width="900" height="712" alt="Triangle OAB with OA equal to a and OB equal to b. M is the midpoint of OA and N is the midpoint of OB. MN equals a half of b minus a, which is half of AB, so MN is parallel to AB and half its length." loading="lazy">
+  <figcaption>The midpoint theorem: MN = ½AB, so MN is parallel to AB.</figcaption>
+</figure>
 
 ## Worked mini-examples
 

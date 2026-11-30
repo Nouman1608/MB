@@ -55,6 +55,11 @@ A **bearing** is measured clockwise from north and written with three figures (f
 
 On a scale drawing, a scale of 1 : 50 000 means 1 cm on the map is 50 000 cm = 500 m on the ground. So 6.4 cm on the map is 6.4 × 0.5 = **3.2 km**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-maths-8300-mensuration-and-calculation--01-bearings.webp" width="900" height="642" alt="Diagram of points A and B with north lines at each. The bearing of B from A is 065 degrees, measured clockwise from north at A. The bearing of A from B is 065 plus 180, which is 245 degrees, measured clockwise from north at B." loading="lazy">
+  <figcaption>Bearings are clockwise from north; the back bearing differs by 180°.</figcaption>
+</figure>
+
 ## Areas and volumes of standard shapes (G16)
 
 | Shape | Area |
@@ -89,6 +94,11 @@ On a scale drawing, a scale of 1 : 50 000 means 1 cm on the map is 50 000 cm = 5
 **Example 6.** A sector has radius 9 cm and angle 80°. Arc length = 80/360 × 2π × 9 = 4π = **12.6 cm**. Area = 80/360 × π × 81 = 18π = **56.5 cm²**.
 
 For composite shapes, split into standard parts, find each area or volume, then add or subtract.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-maths-8300-mensuration-and-calculation--02-cone-and-sector.webp" width="900" height="662" alt="Two worked diagrams. A cone of radius 3 cm and height 4 cm has slant height 5 cm, volume 12 pi or 37.7 cubic centimetres, and curved surface area 15 pi or 47.1 square centimetres. A sector of radius 9 cm and angle 80 degrees has arc length 4 pi or 12.6 centimetres and area 18 pi or 56.5 square centimetres." loading="lazy">
+  <figcaption>Cone and sector: the lesson’s worked values.</figcaption>
+</figure>
 
 ## Similar shapes (G19)
 
@@ -125,6 +135,11 @@ Use SOH CAH TOA to choose the ratio. Put the calculator in degrees.
 Break a 3D problem into right-angled triangles, draw each separately and apply Pythagoras or trigonometry.
 
 **Example 10 (Higher tier only).** A cuboid measures 6 cm by 8 cm by 10 cm high. The diagonal of the base is √(6² + 8²) = 10 cm. The space diagonal is √(10² + 10²) = √200 = **14.1 cm**. The angle between the space diagonal and the base satisfies tan θ = 10 ÷ 10 = 1, so θ = **45°**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-maths-8300-mensuration-and-calculation--03-soh-cah-toa.webp" width="900" height="652" alt="A right-angled triangle with angle theta marked, and its sides labelled opposite, adjacent and hypotenuse. SOH CAH TOA gives sin as opposite over hypotenuse, cos as adjacent over hypotenuse and tan as opposite over adjacent. A 10 metre ladder at 35 degrees reaches 5.74 metres." loading="lazy">
+  <figcaption>Label the sides from the angle, then choose the ratio.</figcaption>
+</figure>
 
 ## Sine rule, cosine rule and area (G22, G23: Higher tier only)
 

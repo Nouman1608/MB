@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 652" width="900" height="652" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="652" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Choosing a trigonometric ratio</text>
+
+<polygon points="90,420 384.89473594403705,420 384.89473594403705,213.51248291362342" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<rect x="362.89473594403705" y="398" width="22" height="22" rx="0" fill="none" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M147.3 379.8 A70 70 0 0 1 160.0 420.0" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="182" y="406" font-size="22" font-weight="700" fill="#b5602e" text-anchor="start">θ</text>
+<text x="398.89473594403705" y="322.7562414568117" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">opposite</text>
+<text x="237.44736797201853" y="448" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">adjacent</text>
+<text transform="translate(223.44736797201853 304.7562414568117) rotate(-35)" text-anchor="middle" font-size="17" font-weight="700" fill="#2e6b62">hypotenuse</text>
+<rect x="580" y="150" width="280" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="596" y="180" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">SOH</text>
+<text x="596" y="206" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">sin θ = opposite ÷ hypotenuse</text>
+<rect x="580" y="236" width="280" height="70" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="596" y="266" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="start">CAH</text>
+<text x="596" y="292" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">cos θ = adjacent ÷ hypotenuse</text>
+<rect x="580" y="322" width="280" height="70" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="596" y="352" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="start">TOA</text>
+<text x="596" y="378" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">tan θ = opposite ÷ adjacent</text>
+<text x="720" y="130" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">Choose the ratio</text>
+<rect x="60" y="490" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Label the sides from the angle you are using, then pick the ratio with SOH CAH TOA.</text><text x="80" y="556" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Ladder 10 m long at 35° to the ground: height = 10 × sin 35° = 5.74 m.</text><text x="80" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Finding an angle: 7 ÷ 10 = 0.7, so θ = sin⁻¹(0.7) = 44.4°. Calculator in degrees.</text>
+</svg>
