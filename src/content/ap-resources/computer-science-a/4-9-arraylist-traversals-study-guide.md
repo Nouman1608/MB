@@ -156,7 +156,7 @@ Three safe patterns:
 2. **Do not advance after a removal.** Use a `while` loop, and add one to `i` only when nothing was removed. (Or, in a `for` loop, write `i--` after the removal so the loop's `i++` cancels it.)
 3. **Build a new list** of the elements to keep, and use that instead.
 
-For enhanced `for` loops, the course's advice is blunt: **do not add or remove elements while traversing with one**. Changing the size of an `ArrayList` during an enhanced `for` traversal can throw a `ConcurrentModificationException`. Calling `t.remove(x)` inside `for (String x : t)` on the list `[a, b, c]`; the exception was thrown.
+For enhanced `for` loops, the course's advice is blunt: **do not add or remove elements while traversing with one**. Changing the size of an `ArrayList` during an enhanced `for` traversal can throw a `ConcurrentModificationException`. Calling `t.remove(x)` inside `for (String x : t)` on the list `[a, b, c]` threw the exception.
 
 ## Worked example 1: removing negatives, three ways
 

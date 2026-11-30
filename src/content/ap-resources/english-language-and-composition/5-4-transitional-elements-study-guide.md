@@ -183,15 +183,15 @@ The sentences are placed side by side; the reader must guess the relationships.
 - Sentence 5 supports the objection (addition to the objection).
 - Sentence 6 answers the objection (contrast with it, or a solution).
 
-**Step 2: Choose transitions.** "Because", "so", "However", "Moreover", "Even so".
+**Step 2: Choose transitions.** "Because", "so", "However", "and", "Even so".
 
 **Step 3: Draft.**
 
 > Libraries should open later in the evening because many people work until six and so cannot visit before closing time. A later opening would, however, cost money, and the council has a small budget. Even so, the cost need not be high: volunteers could cover the extra hours.
 
-**Step 4: Check each relationship.** "Because" names the reason. "So" names the result. "However" turns to the objection. "Even so" turns back to the writer's position after conceding the objection, and the colon introduces the explanation of the solution.
+**Step 4: Check each relationship.** "Because" names the reason. "So" names the result. "However" turns to the objection. "And" adds the budget point to the objection. "Even so" turns back to the writer's position after conceding the objection, and the colon introduces the explanation of the solution.
 
-**Step 5: Check for overuse.** Four transitions in three sentences is plenty; no more are needed.
+**Step 5: Check for overuse.** Five transitions in three sentences is plenty; no more are needed.
 
 ## Worked example 2: transitions in a published passage
 

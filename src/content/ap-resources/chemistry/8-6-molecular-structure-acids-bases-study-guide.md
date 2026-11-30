@@ -28,7 +28,7 @@ framework: { schoolYear: "2026-27", examSeries: "May 2027" }
 sources: ["ced-chemistry", "page-chemistry"]
 keyPoints:
   - "An acid is strong when its conjugate base is very stable (very weak). Ask: how well can A⁻ hold the negative charge?"
-  - "Acidic hydrogens are usually bonded to an electronegative atom such as O or a halogen; C–H hydrogens are not acidic in water."
+  - "Acidic hydrogens are usually bonded to an electronegative atom such as O or a halogen; the C–H hydrogens of acetic acid are not acidic in water."
   - "Strong acids to know: HCl, HBr, HI, HClO₄, H₂SO₄, HNO₃. Strong bases: group 1 and heavier group 2 hydroxides."
   - "Electronegative atoms near the acidic O–H pull electron density away (inductive effect) and make the acid stronger."
   - "Resonance that spreads the negative charge over several atoms stabilises A⁻: that is why carboxylic acids are acids and alcohols barely are."
@@ -190,7 +190,7 @@ Resonance also explains the strong oxoacids in the table above: NO₃⁻ shares 
 
 ## Common misconceptions
 
-- **"Every hydrogen in an acid's formula is acidic."** Only hydrogens on electronegative atoms (usually O or a halogen) are. Acetic acid has four H atoms and one acidic proton.
+- **"Every hydrogen in an acid's formula is acidic."** Usually only hydrogens on an electronegative atom such as O or a halogen are. Acetic acid has four H atoms and one acidic proton.
 - **"Strong acid means concentrated acid."** Strength is about the extent of ionisation, which is fixed by structure. A dilute HCl solution is still a strong acid.
 - **"The more electronegative the halogen, the stronger the hydrohalic acid."** Down group 17 the order is reversed: HF is weak, HI is the strongest. Ion size and bond strength win there.
 - **"A strong acid has a strong conjugate base."** The opposite: the stronger the acid, the weaker its conjugate base. Cl⁻ has essentially no basic behaviour in water.

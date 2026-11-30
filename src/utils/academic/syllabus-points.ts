@@ -128,7 +128,9 @@ export function syllabusPointsFor(input: {
         if (m.subtopic) {
           const s = t.subtopics.find((x) => x.slug === m.subtopic);
           if (!s) continue;
-          if (points.some((p) => p.number === s.number)) continue;
+          // D-554: compare the name too -- some syllabuses (Cambridge 0417 topics 3, 12, 14,
+          // 16, 17, 19) leave subtopics unnumbered, and a number-only check dropped all but the first.
+          if (points.some((p) => p.number === s.number && p.name === s.name)) continue;
           points.push({ number: s.number, name: s.name, level: 'subtopic', tier: v.tiered && s.tier && s.tierVerified ? TIER[s.tier] : undefined });
           continue;
         }
@@ -159,8 +161,11 @@ export function syllabusPointsFor(input: {
 
 /** Reader-facing context line for a parent topic, e.g. "3 of the 7 subtopics in topic 2, Atoms, elements and compounds". */
 export function topicContextText(c: TopicContext): string {
+  const all = c.recorded === 1
+    ? (c.recordComplete ? 'the only subtopic' : 'the only subtopic recorded here')
+    : (c.recordComplete ? `all ${c.recorded} subtopics` : `all ${c.recorded} subtopics recorded here`);
   const of = c.listed >= c.recorded
-    ? (c.recordComplete ? `all ${c.recorded} subtopics` : `all ${c.recorded} subtopics recorded here`)
+    ? all
     : `${c.listed} of the ${c.recorded} subtopics${c.recordComplete ? '' : ' recorded here'}`;
   return `${of} in topic ${c.number}, ${c.name}`;
 }

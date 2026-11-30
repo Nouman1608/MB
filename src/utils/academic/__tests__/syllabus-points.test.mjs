@@ -121,3 +121,15 @@ test('AQA 7405 AS-stage points say "AS content of the A Level"; Cambridge 9701 k
   const [cam] = syllabusPointsFor({ boards: ['cambridge'], subject: 'chemistry', syllabusCodes: ['9701'], syllabusTopics: [{ qualification: 'a-level', topic: 'as-atomic-structure' }] });
   assert.equal(cam.stage, 'AS Level');
 });
+
+test('D-554: a topic with one recorded subtopic reads "the only subtopic", not "all 1 subtopics"', () => {
+  assert.equal(topicContextText({ number: '16', name: 'Graphs and charts', listed: 1, recorded: 1, recordComplete: true }), 'the only subtopic in topic 16, Graphs and charts');
+});
+
+test('D-554: unnumbered subtopics of one topic are all listed, not deduplicated to the first', () => {
+  // Cambridge 0417 topic 3 has no numbered subtopics: both rows carry number ''.
+  const [g] = syllabusPointsFor({ boards: ['cambridge'], subject: 'ict', syllabusCodes: ['0417'], syllabusTopics: [
+    ig('storage-devices-and-media', 'storage-devices-0417'), ig('storage-devices-and-media', 'storage-media-0417'),
+  ] });
+  assert.deepEqual(g.points.map((p) => p.name), ['Storage devices', 'Storage media']);
+});

@@ -63,7 +63,7 @@ methods and the appropriateness of each
 - **3.5 Profitability and liquidity ratio analysis** — profitability
 ratios (gross profit margin, net profit margin, return on capital
 employed) and liquidity ratios (current ratio, acid-test ratio)
-- **3.6 Efficiency ratio analysis** (HL only) — stock turnover, debtor
+- **3.6 Debt/equity ratio analysis** (HL only) — stock turnover, debtor
 days and creditor days (how efficiently a business manages stock and
 trade credit); the gearing ratio and the risk-return trade-off of a
 highly geared capital structure; and the distinction between

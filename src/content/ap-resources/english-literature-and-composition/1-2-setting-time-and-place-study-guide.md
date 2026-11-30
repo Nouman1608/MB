@@ -108,7 +108,7 @@ Edgar Allan Poe begins "The Fall of the House of Usher" (1839) with a sentence t
 
 **Step 2: Which details create mood?** The three adjectives "dull, dark, and soundless" are close together and all point to deadness. "Soundless" removes even natural noise. "Oppressively low" gives the clouds weight, as if they press down on the traveller.
 
-**Step 3: What do they convey?** A mood of heaviness and isolation. The narrator is "alone", the landscape is "dreary", and the sky "oppressive". The setting prepares the reader for a story of confinement and dread.
+**Step 3: What do they convey?** A mood of heaviness and isolation. The narrator is "alone", the landscape is "dreary", and the clouds hang "oppressively low". The setting prepares the reader for a story of confinement and dread.
 
 **Step 4: Whose perspective colours the setting?** The words "singularly dreary" are the narrator's judgement. The landscape is presented through his mood. That means the setting is also a clue to the narrator's perspective, a link you will meet again in Topic 1.4.
 
@@ -131,7 +131,7 @@ Edgar Allan Poe begins "The Fall of the House of Usher" (1839) with a sentence t
 
 **Step 4: Link to character.** The setting limits Sandeep's choices. He may stay, but he cannot choose a better place without breaking the unwritten rule. The final phrase, "a welcome withheld", is the narrator's summary: the place shows its attitude through what it does not say.
 
-*Model paragraph opening:* "The arrangement of Dunmere market conveys a community that values inheritance over merit. The Hallorans and Pikes hold the fountain and the church wall 'as they had always' done, while Sandeep is placed 'where the cobbles gave way to mud', so the physical edge of the square becomes a social edge."
+*Model paragraph opening:* "The arrangement of Dunmere market conveys a community that values inheritance over merit. The Hallorans and Pikes hold the fountain and the church wall 'in the order their families had always used', while Sandeep is placed 'where the cobbles gave way to mud', so the physical edge of the square becomes a social edge."
 
 ## Strong and weak statements about setting
 

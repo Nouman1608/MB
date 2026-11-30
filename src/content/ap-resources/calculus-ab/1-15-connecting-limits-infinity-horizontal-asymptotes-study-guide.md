@@ -98,7 +98,7 @@ Limits at infinity describe the **end behaviour** of a function: what the graph 
 
 Each end can give at most one horizontal asymptote, so a graph has **at most two**. They can be the same line or different lines. For example, arctan x approaches π/2 as x → ∞ and −π/2 as x → −∞, so its graph has two horizontal asymptotes, y = π/2 and y = −π/2.
 
-A horizontal asymptote says nothing about the middle of the graph. The graph may cross it. The function (sin x)/x is a good example. For x > 0, −1/x ≤ (sin x)/x ≤ 1/x, and both outer functions approach 0, so by the squeeze theorem (Topic 1.8) lim (x → ∞) (sin x)/x = 0. The line y = 0 is a horizontal asymptote, yet the graph crosses it at every multiple of π.
+A horizontal asymptote says nothing about the middle of the graph. The graph may cross it. The function (sin x)/x is a good example. For x > 0, −1/x ≤ (sin x)/x ≤ 1/x, and both outer functions approach 0, so by the squeeze theorem (Topic 1.8) lim (x → ∞) (sin x)/x = 0. The line y = 0 is a horizontal asymptote, yet the graph crosses it at every nonzero multiple of π.
 
 ## Rational functions: divide by the highest power
 
