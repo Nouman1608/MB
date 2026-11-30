@@ -321,7 +321,7 @@ const dialByCountry = JSON.stringify(Object.fromEntries(DIAL_CODES.flatMap((d) =
 
       if (result.ok) {
         status.textContent = strings.success;
-        status.className = 'sm:col-span-2 mt-2 rounded-sm border border-[#B9D3C6] bg-[#F1F7F4] p-4 text-small text-success';
+        status.className = 'sm:col-span-2 mt-2 rounded-sm border border-success-200 bg-success-50 p-4 text-small text-success';
         // GA4 key event -- see docs/decision-log.md D-003 (consent-gated gtag defined in
         // ConsentAnalytics.astro). Only fires downstream once the visitor has granted
         // analytics consent; gtag queues safely if window.gtag is undefined.
@@ -331,7 +331,7 @@ const dialByCountry = JSON.stringify(Object.fromEntries(DIAL_CODES.flatMap((d) =
         form.reset();
       } else {
         status.textContent = result.message ?? strings.genericError;
-        status.className = 'sm:col-span-2 mt-2 rounded-sm border border-[#E3BDBD] bg-[#FBF2F2] p-4 text-small text-error';
+        status.className = 'sm:col-span-2 mt-2 rounded-sm border border-error-200 bg-error-50 p-4 text-small text-error';
       }
     });
   });

@@ -24,7 +24,7 @@ const { Content } = await render(video);
 const hasTranscript = (video.body ?? '').trim().length > 0;
 ---
 <article class="rounded-sm border border-rule bg-white" data-teaching-video>
-  {isDraft(video) && <p class="m-0 border-b border-rule bg-[#fff4d6] px-4 py-2 text-label font-medium text-[#6b4b00]">DRAFT — not published</p>}
+  {isDraft(video) && <p class="m-0 border-b border-rule bg-gold-100 px-4 py-2 text-label font-medium text-gold-600">DRAFT — not published</p>}
   <div class="relative aspect-video w-full overflow-hidden bg-navy-800" data-video-frame>
     {d.youtubeId ? (
       <button

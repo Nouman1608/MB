@@ -64,8 +64,8 @@ const event = !isDraft(w) && d.status !== 'cancelled' ? [{
 >
   <Section surface="white" spacing="md">
     <Container>
-      {isDraft(w) && <p class="m-0 mb-6 rounded-sm bg-[#fff4d6] p-3 text-small font-medium text-[#6b4b00]">DRAFT — not published. This page is only built for review (MB_PREVIEW_DRAFTS=1) and is not indexed.</p>}
-      {d.status === 'cancelled' && <p class="m-0 mb-6 rounded-sm border border-[#E3BDBD] bg-[#FBF2F2] p-3 text-small text-error">This workshop has been cancelled.</p>}
+      {isDraft(w) && <p class="m-0 mb-6 rounded-sm bg-gold-100 p-3 text-small font-medium text-gold-600">DRAFT — not published. This page is only built for review (MB_PREVIEW_DRAFTS=1) and is not indexed.</p>}
+      {d.status === 'cancelled' && <p class="m-0 mb-6 rounded-sm border border-error-200 bg-error-50 p-3 text-small text-error">This workshop has been cancelled.</p>}
       <div class="grid gap-10 lg:grid-cols-[1.3fr_1fr]">
         <div>
           <dl class="m-0 grid gap-x-8 gap-y-4 rounded-sm border border-rule bg-ivory p-5 text-small sm:grid-cols-2">
@@ -166,17 +166,17 @@ const event = !isDraft(w) && d.status !== 'cancelled' ? [{
         const body = await res.json().catch(() => ({}));
         if (res.ok && body.ok) {
           done = true;
-          status.className = 'm-0 rounded-sm border border-[#B9D3C6] bg-[#F1F7F4] p-3 text-small text-success';
+          status.className = 'm-0 rounded-sm border border-success-200 bg-success-50 p-3 text-small text-success';
           status.textContent = body.message ?? 'You are registered. Check your email for the confirmation.';
           form.querySelectorAll<HTMLInputElement>('input, select').forEach((i) => { i.disabled = true; });
           try { (window as unknown as { mbTrack?: (n: string, p: Record<string, unknown>) => void }).mbTrack?.('workshop_registration_success', { workshop: String(fd.get('workshop')) }); } catch { /* ignore */ }
           return;
         }
         if (body.errors) show(body.errors);
-        status.className = 'm-0 rounded-sm border border-[#E3BDBD] bg-[#FBF2F2] p-3 text-small text-error';
+        status.className = 'm-0 rounded-sm border border-error-200 bg-error-50 p-3 text-small text-error';
         status.textContent = body.message ?? 'Registration failed. Please try again.';
       } catch {
-        status.className = 'm-0 rounded-sm border border-[#E3BDBD] bg-[#FBF2F2] p-3 text-small text-error';
+        status.className = 'm-0 rounded-sm border border-error-200 bg-error-50 p-3 text-small text-error';
         status.textContent = 'We could not reach the server. Please check your connection and try again.';
       }
       if (!done) button.disabled = false;

@@ -58,7 +58,7 @@ const onTrialPage = Astro.url.pathname.startsWith('/trial');
           (a desktop "Free Trial Class" and a phone "Free trial", data-cta "header-trial-mobile"), one hidden by CSS at each
           size, so the HTML carried two header trial buttons. Below 360px the padding and gap tighten so the longer label
           still fits beside the logo and the menu icon at 320px. On /trial/ it is shown on large screens only, as before. */}
-      <a href="/trial/?source=header" data-cta="header-trial" class={`${onTrialPage ? 'hidden lg:inline-flex' : 'inline-flex'} h-11 items-center whitespace-nowrap rounded-sm bg-gold-500 px-3.5 text-small font-bold text-navy-800 hover:bg-gold-400 hover:text-navy-800 active:bg-[#C99A1F] max-[359px]:px-2.5 lg:h-auto lg:px-5 lg:py-3 lg:text-small lg:leading-[1.43]`}>Free trial class</a>
+      <a href="/trial/?source=header" data-cta="header-trial" class={`${onTrialPage ? 'hidden lg:inline-flex' : 'inline-flex'} h-11 items-center whitespace-nowrap rounded-sm bg-gold-500 px-3.5 text-small font-bold text-navy-800 hover:bg-gold-400 hover:text-navy-800 active:brightness-90 max-[359px]:px-2.5 lg:h-auto lg:px-5 lg:py-3 lg:text-small lg:leading-[1.43]`}>Free trial class</a>
       <button
         type="button"
         id="menu-toggle"
