@@ -80,7 +80,7 @@ function defs() {
 function routes() {
   return build('Two routes from a factor to illness', [
     R([['Risk or protective factor', 'For example chronic stress, or social support.', MUST]], { tw: 400, x0: 250 }),
-    30,
+    (y) => ({ svg: arrow(400, y + 4, 260, y + 44, { w: 3 }) + arrow(500, y + 4, 640, y + 44, { w: 3 }), h: 50 }),
     R([
       ['Behavioural pathway', 'The factor changes what people do. Stress may lead to smoking, drinking or poor sleep; a supportive partner may encourage seeing a doctor or taking medication.', BLUE],
       ['Physiological pathway', 'The factor changes the body directly. Chronic stress keeps the HPA axis active, and prolonged high cortisol can suppress parts of the immune response.', RUST],

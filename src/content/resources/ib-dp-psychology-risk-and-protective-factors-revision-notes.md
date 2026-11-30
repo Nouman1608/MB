@@ -56,7 +56,7 @@ These notes cover **risk and protective factors in health** for the Health and w
 </figure>
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/ib-dp-psychology-risk-and-protective-factors--02-two-routes.webp" width="900" height="572" alt="A risk or protective factor can affect health through a behavioural pathway, changing what people do, or a physiological pathway, changing the body directly, such as chronic stress keeping the HPA axis active and high cortisol suppressing parts of the immune response." loading="lazy">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-risk-and-protective-factors--02-two-routes.webp" width="900" height="592" alt="A risk or protective factor can affect health through a behavioural pathway, changing what people do, or a physiological pathway, changing the body directly, such as chronic stress keeping the HPA axis active and high cortisol suppressing parts of the immune response." loading="lazy">
   <figcaption>Say which pathway a study supports.</figcaption>
 </figure>
 
