@@ -57,6 +57,11 @@ n = (−19 + √(361 + 4000))/2 = 23.5 (taking the positive root)
 
 **Interpret (OT2.3).** n must be a whole number. S₂₃ = 23 × 42 = 966 < 1000 and S₂₄ = 24 × 43 = 1032 ≥ 1000. So **24 rows** are needed, with the last row partly filled. Writing "23.5 rows" loses the final mark.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-ot2-mathematical-problem-solving--02-recognising-structure.webp" width="900" height="637" alt="Clues for recognising structure beside a bar chart showing S23 = 966 and S24 = 1032 against a target of 1000 people." loading="lazy">
+  <figcaption>Spotting an arithmetic series gives 23.5 rows, and the whole-number interpretation gives 24 rows because S₂₃ = 966 is below 1000.</figcaption>
+</figure>
+
 ## OT2.2 Extended arguments for unstructured problems
 
 An unstructured question gives a goal but no parts (a), (b), (c) to guide you. Before calculating, write a plan in one or two lines: which quantity you will find first and which result you will use.
@@ -101,6 +106,11 @@ Interpret: pen 15 m by 30 m, area 450 m²
 
 This is OT2.6 in action: interpreting the first answer against reality showed a constraint had been missed, and the cycle was repeated.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-ot2-mathematical-problem-solving--01-problem-solving-cycle.webp" width="900" height="677" alt="Four-stage problem-solving cycle applied to a pen against a wall, with a first answer of 450 square metres and a corrected answer of 400 square metres." loading="lazy">
+  <figcaption>Worked example 3 follows the cycle twice: the first pass gives 450 m², interpreting it shows the 20 m wall was missed, and the second pass gives 400 m².</figcaption>
+</figure>
+
 ## OT2.4 Numerical methods when algebra fails
 
 The equation cos x = x (x in radians) cannot be solved by algebra. Newton–Raphson finds the root to any accuracy you need.
@@ -136,6 +146,11 @@ Area ≈ (0.25/2)[1 + 2.7183 + 2(1.0645 + 1.2840 + 1.7551)] = 1.491
 
 **Reasoned estimates.** Before trusting any calculator output, estimate it. The integrand runs from 1 to 2.72, so the area must lie between 1 and 2.72; an answer of 14.9 would signal a slip.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-ot2-mathematical-problem-solving--03-trapezium-overestimate.webp" width="900" height="637" alt="Graph of y = e to the power x squared from 0 to 1 with four trapezia whose top edges lie above the curve." loading="lazy">
+  <figcaption>The curve is convex, so the four trapezia lie above it and the estimate of 1.491 is an overestimate.</figcaption>
+</figure>
+
 ## OT2.7 Diagrams, including in mechanics
 
 ### Worked example 6: a velocity–time diagram
@@ -152,6 +167,11 @@ A car starts from rest, accelerates uniformly to 15 m s⁻¹ in 6 s, travels at 
 ```
 
 Or use the trapezium area directly: ½ × (30 + 20) × 15 = 375 m. Reading the gradient of each section gives the accelerations: 2.5 m s⁻² and −3.75 m s⁻².
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-ot2-mathematical-problem-solving--04-velocity-time-diagram.webp" width="900" height="612" alt="Velocity–time graph rising to 15 metres per second in 6 seconds, constant for 20 seconds, then falling to rest in 4 seconds, with areas 45, 300 and 30." loading="lazy">
+  <figcaption>The distance travelled is the area under the graph: 45 + 300 + 30 = 375 m.</figcaption>
+</figure>
 
 ## Common mistakes
 

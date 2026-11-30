@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Model 3: germinating seeds</text>
+
+<rect x="250" y="100" width="400" height="70" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="128" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Formulate</text><text x="450" y="154" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">X ~ B(20, 0.85): X seeds germinate out of 20</text>
+<line x1="450" y1="174" x2="450" y2="208" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="30" y="212" width="200" height="92" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="130" y="248" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">a fixed number of trials</text>
+<text x="130" y="272" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">(20 seeds)</text>
+<rect x="243" y="212" width="200" height="92" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="343" y="248" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">each seed germinates</text>
+<text x="343" y="272" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">or does not</text>
+<rect x="456" y="212" width="200" height="92" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="556" y="248" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">same probability, 0.85,</text>
+<text x="556" y="272" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">for every seed</text>
+<rect x="669" y="212" width="200" height="92" rx="12" fill="#efdfd2" stroke="#b5602e" stroke-width="2.5"/>
+<text x="769" y="248" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">seeds germinate</text>
+<text x="769" y="272" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">independently</text>
+<text x="450" y="330" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">the four assumptions of the binomial model</text>
+<line x1="450" y1="342" x2="450" y2="372" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="40" y="372" width="390" height="96" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="235" y="400" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Use and interpret</text><text x="235" y="426" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">P(X ≥ 18) = 0.405:</text><text x="235" y="452" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">roughly a 40% chance</text>
+<rect x="470" y="372" width="390" height="96" rx="12" fill="#efdfd2" stroke="#c9d6d4" stroke-width="2.5"/><text x="665" y="400" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Evaluate</text><text x="665" y="426" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">seeds in one tray share soil, water</text><text x="665" y="452" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">and temperature: independence is doubtful</text>
+<rect x="60" y="500" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The gardener should not rely on getting 18 seedlings from 20 seeds.</text><text x="80" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">If conditions are poor, many seeds fail together, so real variation is larger than the model suggests.</text><text x="80" y="596" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Sowing seeds in several trays in different places makes independence more reasonable.</text>
+</svg>

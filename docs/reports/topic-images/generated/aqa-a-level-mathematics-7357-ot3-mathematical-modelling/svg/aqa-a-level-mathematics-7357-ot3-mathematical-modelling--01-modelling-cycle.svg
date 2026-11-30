@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The modelling cycle</text>
+
+<rect x="60" y="120" width="350" height="140" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="235" y="158" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">1  Formulate</text>
+<text x="235" y="184" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">OT3.1, OT3.5</text>
+<text x="235" y="216" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">choose variables, state</text>
+<text x="235" y="240" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">assumptions, write equations</text>
+<rect x="490" y="120" width="350" height="140" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="665" y="158" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">2  Solve and use</text>
+<text x="665" y="184" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">OT3.2</text>
+<text x="665" y="216" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">find parameters from data;</text>
+<text x="665" y="240" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">use sensible inputs</text>
+<rect x="490" y="320" width="350" height="140" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="665" y="358" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">3  Interpret</text>
+<text x="665" y="384" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">OT3.3</text>
+<text x="665" y="416" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">turn outputs into statements</text>
+<text x="665" y="440" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">about the situation, with units</text>
+<rect x="60" y="320" width="350" height="140" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="235" y="358" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">4  Evaluate and refine</text>
+<text x="235" y="384" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">OT3.4</text>
+<text x="235" y="416" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">compare with reality; change the</text>
+<text x="235" y="440" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">weakest assumption and repeat</text>
+<line x1="414" y1="190" x2="486" y2="190" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="665" y1="264" x2="665" y2="316" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="486" y1="390" x2="414" y2="390" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="235" y1="316" x2="235" y2="264" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)" stroke-dasharray="10 7"/>
+<text x="225" y="296" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">repeat</text>
+<rect x="60" y="500" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Name the assumption most responsible for any mismatch, change it and repeat.</text><text x="80" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Interpret outputs with units and context, for example “the tea reaches 45 °C after about 9 minutes”.</text><text x="80" y="596" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">OT3.2 and OT3.3 apply to a model you are given and to one you construct or select.</text>
+</svg>

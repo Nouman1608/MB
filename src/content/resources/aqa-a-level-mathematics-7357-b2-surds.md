@@ -53,6 +53,11 @@ Move every coefficient back inside the root, using k√n = √(k²n), and compar
 
 Since 48 > 45, **4√3 is larger**. This also lets you order a list: 2√11 = √44 sits between them.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b2-surds--01-compare-surds.webp" width="900" height="662" alt="Number line showing 3 root 5 written as root 45 and 4 root 3 written as root 48, so 4 root 3 is larger." loading="lazy">
+  <figcaption>Moving coefficients inside the root turns 3√5 and 4√3 into √45 and √48, so 4√3 is larger.</figcaption>
+</figure>
+
 ## Solving equations with surd coefficients
 
 Treat each surd as a number. Collect the x terms, factorise out x, then divide, which usually leaves a surd in the denominator to rationalise.
@@ -92,6 +97,11 @@ Result: (8 + 4√3)/4 = 2 + √3
 
 When one term has a coefficient, square the coefficient too: the conjugate of 2√3 − √2 is 2√3 + √2, and (2√3)² − (√2)² = 12 − 2 = 10.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b2-surds--02-two-surd-denominator.webp" width="900" height="657" alt="Working that multiplies top and bottom of (root 6 + root 2)/(root 6 − root 2) by the conjugate to get 2 + root 3." loading="lazy">
+  <figcaption>Multiplying by the conjugate gives a numerator of 8 + 4√3 over a denominator of 4, so the result is 2 + √3.</figcaption>
+</figure>
+
 ## Equating rational and irrational parts
 
 If a, b, c and d are rational and a + b√2 = c + d√2, then a = c and b = d. This holds because √2 is irrational: if b ≠ d, √2 would equal (c − a)/(b − d), a fraction. You can use this to find unknown integers.
@@ -107,6 +117,11 @@ Surd parts:       2ab = −10, so ab = −5
 Try factor pairs of −5. a = 5, b = −1 gives 25 + 3 = 28. So (5 − √3)² = 28 − 10√3.
 
 Since 5 − √3 is positive, **√(28 − 10√3) = 5 − √3**. The other pair, a = −5 and b = 1, gives −5 + √3, which is negative, so it cannot be a principal square root. Saying why you choose the positive one earns the final mark in a "show that".
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b2-surds--03-equate-parts.webp" width="900" height="657" alt="Flow showing (a + b root 3) squared expanded, rational and surd parts equated, giving a = 5 and b = −1." loading="lazy">
+  <figcaption>Equating rational and surd parts gives a = 5 and b = −1, so √(28 − 10√3) = 5 − √3.</figcaption>
+</figure>
 
 ## Exact answers from the quadratic formula
 
@@ -136,6 +151,11 @@ Diagonal = √14 cm
 ```
 
 The surd terms cancel in both results. When a question uses conjugate lengths, expect simple answers, and treat an untidy result as a sign to check your expansion.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b2-surds--04-rectangle-context.webp" width="900" height="642" alt="Rectangle with sides 2 + root 3 and 2 − root 3 centimetres and its diagonal, with area 1 square centimetre and diagonal root 14 centimetres." loading="lazy">
+  <figcaption>A rectangle with conjugate sides has area 1 cm² and diagonal √14 cm, both found exactly.</figcaption>
+</figure>
 
 ## Links with indices
 
