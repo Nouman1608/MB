@@ -29,7 +29,7 @@ featured: false
 
 This guide covers the four principal economic objectives at the centre of **3.2.2 Government
 objectives**, in 3.2 How the Economy Works of AQA GCSE Economics (8136); 3.2.2.6 Distribution of income
-is not covered here. It is distinct from the site's existing guide to
+is not covered here. It is distinct from our guide to
 [Interest Rates and Government Income and Expenditure](/resources/gcse-aqa-economics-interest-rates-and-government-finances/),
 which covers 3.2.1.1 and 3.2.1.2, the two parts of 3.2.1 Introduction to the National Economy -- this
 guide covers the next section: the government's own economic goals and the trade-offs between them.

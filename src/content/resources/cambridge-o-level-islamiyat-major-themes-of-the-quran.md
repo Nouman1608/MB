@@ -24,7 +24,7 @@ featured: false
 ---
 
 This guide expands on **Subtopic 1.1: Major Themes of the Qur'an**, part of Paper 1 in Cambridge O Level
-Islamiyat (2058). The site's existing guide to [Paper 1](/resources/o-level-islamiyat-paper-1/) covers all
+Islamiyat (2058). Our guide to [Paper 1](/resources/o-level-islamiyat-paper-1/) covers all
 four Paper 1 subtopics, but develops 1.1 in only a single summary bullet before moving on to focus on 1.2's
 compilation history and the connected timeline of 1.3 and 1.4 -- this guide develops 1.1 specifically.
 

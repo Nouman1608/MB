@@ -24,7 +24,7 @@ featured: false
 reviewNote: "2026-11-08: credited to sajawal-zahid (accountable teacher, D-379)."
 ---
 
-This guide is aligned to the Cambridge O Level Statistics syllabus (4040) for examination in 2025, 2026 and 2027. It covers section 1.4, general ideas of surveys, which the syllabus says includes the use of closed and open questions in questionnaires. The syllabus is not tiered, so everything here is for every candidate. Existing pages cover sampling and bias in [Data and Its Collection](/resources/o-level-cambridge-statistics-data-and-its-collection/); this guide goes further on question design.
+This guide is aligned to the Cambridge O Level Statistics syllabus (4040) for examination in 2025, 2026 and 2027. It covers section 1.4, general ideas of surveys, which the syllabus says includes the use of closed and open questions in questionnaires. The syllabus is not tiered, so everything here is for every candidate. Other pages cover sampling and bias in [Data and Its Collection](/resources/o-level-cambridge-statistics-data-and-its-collection/); this guide goes further on question design.
 
 Other pages for this unit: [revision notes](/resources/cambridge-o-level-statistics-surveys-and-questionnaire-design-open-and-closed-revision-notes/) and [practice questions](/resources/cambridge-o-level-statistics-surveys-and-questionnaire-design-open-and-closed-practice/). See also the [course hub](/boards/cambridge/o-level/statistics/), the [printable checklist](/checklists/cambridge/o-level/statistics/) and the [free diagnostics](/diagnostics/).
 

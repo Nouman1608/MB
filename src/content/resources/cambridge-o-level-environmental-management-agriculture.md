@@ -24,7 +24,7 @@ featured: false
 ---
 
 This guide covers **Topic 3: Agriculture and the environment** in the **outgoing 2025-2026 edition** of
-Cambridge O Level Environmental Management (5014), following the site's existing guides to
+Cambridge O Level Environmental Management (5014), following our guides to
 [Rocks and Minerals and Their Exploitation](/resources/o-level-cambridge-environmental-management-rocks-and-minerals/)
 and [Energy and the Environment](/resources/o-level-cambridge-environmental-management-energy-and-the-environment/).
 Agriculture is the third of nine topics in this outgoing syllabus and, like the two before it, examines

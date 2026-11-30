@@ -202,8 +202,8 @@ The curve is a ∪-shape cutting the line at x = 0 and x = 2, so it is below the
 
 <!-- marlbridge-diagram:maths-aqa-rational-inequality-sign-chart -->
 <figure class="lesson-diagram" style="margin: 2rem 0;">
-  <a href="/images/learning/mathematics/maths-aqa-rational-inequality-sign-chart.svg" aria-label="Open full-size diagram: maths-aqa-rational-inequality-sign-chart"><img src="/images/learning/mathematics/maths-aqa-rational-inequality-sign-chart.svg" width="1600" height="1050" alt="The source example 5/(x−2)&gt;3 reduces to (11−3x)/(x−2)&gt;0; critical values 2 and 11/3 yield solution 2&lt;x&lt;11/3." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
-  <figcaption>The source example 5/(x−2)&gt;3 reduces to (11−3x)/(x−2)&gt;0; critical values 2 and 11/3 yield solution 2&lt;x&lt;11/3. Select the image to enlarge it.</figcaption>
+  <a href="/images/learning/mathematics/maths-aqa-rational-inequality-sign-chart.svg" aria-label="Open full-size diagram: maths-aqa-rational-inequality-sign-chart"><img src="/images/learning/mathematics/maths-aqa-rational-inequality-sign-chart.svg" width="1600" height="1050" alt="The worked example 5/(x−2)&gt;3 reduces to (11−3x)/(x−2)&gt;0; critical values 2 and 11/3 yield solution 2&lt;x&lt;11/3." loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;" /></a>
+  <figcaption>The worked example 5/(x−2)&gt;3 reduces to (11−3x)/(x−2)&gt;0; critical values 2 and 11/3 yield solution 2&lt;x&lt;11/3. Select the image to enlarge it.</figcaption>
 </figure>
 <!-- /marlbridge-diagram:maths-aqa-rational-inequality-sign-chart -->
 

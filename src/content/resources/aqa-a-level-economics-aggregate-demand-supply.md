@@ -29,7 +29,7 @@ featured: false
 This guide covers **Section 3.2.2 How the macroeconomy works: the circular flow of income, aggregate
 demand/aggregate supply analysis and related concepts**, part of Topic 2 (The National and International
 Economy) in AQA A-level Economics (7136). It is a distinct section from 3.2.1 The measurement of
-macroeconomic performance, already covered by the site's existing guide -- 3.2.1 covers the objectives of
+macroeconomic performance, already covered by our guide -- 3.2.1 covers the objectives of
 policy and how economic performance is measured, while 3.2.2 covers the circular flow and AD/AS models
 used to explain changes in that performance. These notes
 complement the site's guide to
