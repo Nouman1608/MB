@@ -129,6 +129,11 @@ A household has a mortgage of 150,000. Interest rises from 4% to 6% a year.
 
 Businesses selling goods often bought on credit, such as cars, furniture and holidays, notice these changes most. Sellers of everyday food notice least.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-government-objectives-and-policies--01-policy-channels.webp" width="900" height="680" alt="Diagram linking government policy to its effect on a business. Policy: 1.6.1 public services, taxation and constraints on public spending; 1.6.2 infrastructure provision, legislation and trade policy including trading blocs and tariffs; 1.6.3 interest rates and their effect on businesses and consumer spending. An arrow leads to four channels through which a business is affected: costs, revenue or demand, prices, and plans such as investment, location and hiring." loading="lazy">
+  <figcaption>Government policies in 1.6 reach a business through its costs, its revenue or demand, its prices or its plans.</figcaption>
+</figure>
+
 ## 7. Annotated model answers
 
 **Analyse the effect of a rise in interest rates on a furniture retailer with a large overdraft** (Paper 1 style).

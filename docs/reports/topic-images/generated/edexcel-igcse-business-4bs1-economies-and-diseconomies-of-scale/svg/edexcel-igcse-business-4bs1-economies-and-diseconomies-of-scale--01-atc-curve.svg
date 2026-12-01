@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" width="900" height="690" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="690" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Economies and diseconomies of scale</text>
+
+<line x1="70" y1="470" x2="540" y2="470" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="70" y1="470" x2="70" y2="140" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="536" y="510" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Output</text><text x="56" y="128" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Average total cost (ATC)</text>
+<path d="M100,190 C170,350 250,400 310,400 C380,400 440,330 500,210" fill="none" stroke="#2b5a9a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="150" y="160" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Economies of scale:</text>
+<text x="150" y="184" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">ATC falls as output rises</text>
+<text x="330" y="250" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">Diseconomies:</text>
+<text x="330" y="274" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">ATC rises</text>
+<line x1="310" y1="400" x2="310" y2="470" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="570" y="120" width="300" height="340" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="588" y="154" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Causes of diseconomies</text><text x="588" y="184" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Communication</text><text x="588" y="209" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">More layers slow messages</text><text x="588" y="234" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start"></text><text x="588" y="259" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Co-ordination and</text><text x="588" y="284" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">control</text><text x="588" y="309" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Many sites and departments</text><text x="588" y="334" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start"></text><text x="588" y="359" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Motivation</text><text x="588" y="384" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Staff feel distant</text>
+<rect x="30" y="530" width="840" height="130" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="48" y="564" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Average total cost = total cost ÷ output</text><text x="48" y="594" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Internal economies: ATC falls as the business’s own output increases.</text><text x="48" y="622" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">External economies: ATC falls due to factors outside the business.</text>
+</svg>

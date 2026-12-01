@@ -143,6 +143,11 @@ Interpretation:
 
 A decision this supports: before taking on a large new contract, Tovey should check it can pay for extra materials, because its current cash is low.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-financial-documents--01-statement-shapes.webp" width="900" height="640" alt="Two stacked layouts. Statement of comprehensive income, covering a period: sales (revenue), minus cost of sales, equals gross profit, minus other operating expenses, equals operating profit. Statement of financial position, on one date: non-current assets, plus current assets, minus current liabilities, equals capital employed, which also equals equity plus non-current liabilities. Each profit figure is what is left after one more layer of cost." loading="lazy">
+  <figcaption>The two statements in 3.4: income over a period, and assets, liabilities and capital employed on one date.</figcaption>
+</figure>
+
 ## Annotated model answer
 
 *Analyse how the statement of comprehensive income could help Merrow Pharmacy decide whether to open longer hours next year.*

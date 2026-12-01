@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="610" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Market share: firm growth against market growth</text>
+
+<rect x="30" y="120" width="840" height="76" rx="14" fill="#dbe6f4" stroke="#2b5a9a" stroke-width="3"/><text x="48" y="166" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Market share (%) = business sales ÷ total market sales × 100</text>
+<text x="30" y="245" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Compare the firm’s growth rate with the market’s growth rate:</text>
+<rect x="30" y="285" width="400" height="80" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="48" y="332" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Firm grows faster than the market</text>
+<line x1="434" y1="325" x2="470" y2="325" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="475" y="285" width="395" height="80" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="493" y="332" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Market share rises</text>
+<rect x="30" y="385" width="400" height="80" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="48" y="432" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Firm grows at the same rate</text>
+<line x1="434" y1="425" x2="470" y2="425" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="475" y="385" width="395" height="80" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="493" y="432" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Market share is unchanged</text>
+<rect x="30" y="485" width="400" height="80" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="48" y="532" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Firm grows slower than the market</text>
+<line x1="434" y1="525" x2="470" y2="525" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="475" y="485" width="395" height="80" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="493" y="532" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Share falls, even though sales rose</text>
+</svg>

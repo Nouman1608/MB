@@ -63,6 +63,11 @@ Quick recall for section 5.2 Production of Pearson Edexcel International GCSE in
 
 **Cost per unit with set-up costs:** cost per unit = variable cost per unit + (set-up or fixed cost ÷ number of units). A big fixed cost only becomes cheap per unit at high volume.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-production--01-job-batch-flow.webp" width="900" height="560" alt="Three columns comparing production processes. Job production: one-off items made to order; lowest volume, highest variety, highest cost per unit. Batch production: groups of identical items, then switch; medium volume, some variety, middle cost per unit. Flow production: a continuous stream of identical items; highest volume, least variety, lowest cost per unit at high volume. The deciding factor is demand." loading="lazy">
+  <figcaption>Job, batch and flow production compared on volume, variety and cost per unit.</figcaption>
+</figure>
+
 ## 4. Productivity
 
 - **Labour productivity = output ÷ number of workers** (or ÷ worker-hours). Standard form; the specification gives no formula.

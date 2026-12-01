@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="580" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The recruitment and selection process</text>
+
+<rect x="30" y="135" width="195" height="130" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="48" y="167" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="start">1</text>
+<text x="128" y="201" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Identify</text>
+<text x="128" y="225" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">the vacancy</text>
+<line x1="227" y1="200" x2="243" y2="200" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="245" y="135" width="195" height="130" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="263" y="167" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="start">2</text>
+<text x="343" y="201" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Decide the type</text>
+<text x="343" y="225" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">of employment</text>
+<line x1="442" y1="200" x2="458" y2="200" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="460" y="135" width="195" height="130" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="478" y="167" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="start">3</text>
+<text x="558" y="189" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Job description</text>
+<text x="558" y="213" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">and person</text>
+<text x="558" y="237" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">specification</text>
+<line x1="657" y1="200" x2="673" y2="200" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="675" y="135" width="195" height="130" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="693" y="167" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="start">4</text>
+<text x="773" y="189" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Internal or external</text>
+<text x="773" y="213" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">recruitment, then</text>
+<text x="773" y="237" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">advertisement</text>
+<rect x="30" y="325" width="195" height="130" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="48" y="357" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="start">5</text>
+<text x="128" y="391" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Receive</text>
+<text x="128" y="415" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">applications</text>
+<line x1="227" y1="390" x2="243" y2="390" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="245" y="325" width="195" height="130" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="263" y="357" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="start">6</text>
+<text x="343" y="403" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Shortlist</text>
+<line x1="442" y1="390" x2="458" y2="390" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="460" y="325" width="195" height="130" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="478" y="357" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="start">7</text>
+<text x="558" y="391" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Interview</text>
+<text x="558" y="415" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">and any tests</text>
+<line x1="657" y1="390" x2="673" y2="390" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="675" y="325" width="195" height="130" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="693" y="357" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="start">8</text>
+<text x="773" y="403" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Appoint</text>
+<line x1="772" y1="267" x2="772" y2="300" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="772" y1="300" x2="127" y2="300" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="127" y1="300" x2="127" y2="333" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="30" y="530" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">Recruitment means attracting applicants; selection means choosing between them.</text><text x="30" y="557" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">Equal opportunities law applies at every step.</text>
+</svg>
