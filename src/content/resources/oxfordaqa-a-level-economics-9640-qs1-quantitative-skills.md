@@ -109,6 +109,11 @@ Multiplier = 1 / (MPS + MPT + MPM) = 1 / 0.5 = 2
 
 The fraction 1/0.5 is the reciprocal of the share of each extra unit of income that leaks out of the circular flow. The bigger the leakage fraction, the smaller the multiplier.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-economics-9640-qs1-quantitative-skills--01-multiplier-ratio.webp" width="900" height="540" alt="Two worked multiplier calculations. In a closed economy with no government, MPC is 0.8 and MPS is 0.2, so the multiplier is 1 divided by 0.2, which is 5, and an injection of 40 cu million raises income by 200 cu million. In an open economy, a bar for one extra unit of income shows leakages MPS 0.15, MPT 0.25 and MPM 0.1, totalling 0.5, so the multiplier is 1 divided by 0.5, which is 2." loading="lazy">
+  <figcaption>The multiplier is 1 divided by the fraction of each extra unit of income that leaks out.</figcaption>
+</figure>
+
 ## 4. Productivity as a ratio
 
 Section 3.1.3.1 covers the meaning of productivity, including labour productivity. Labour productivity is output per worker (or per hour worked):

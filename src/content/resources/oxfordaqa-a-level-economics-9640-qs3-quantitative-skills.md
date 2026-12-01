@@ -129,6 +129,11 @@ Country Z's households are split into fifths (quintiles) from poorest to richest
 - The richest fifth receives 46/6 ≈ 7.7 times the share of the poorest fifth.
 - Plotting the cumulative pairs gives the Lorenz curve. The further it sags below the 45° line of equality, the higher the Gini coefficient. A Gini coefficient of 0 means perfect equality and 1 means one household receives all income.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-economics-9640-qs3-quantitative-skills--01-lorenz-from-quintiles.webp" width="900" height="560" alt="Lorenz curve for Country Z. Quintile income shares of 6, 10, 15, 23 and 46 per cent give cumulative points (20, 6), (40, 16), (60, 31), (80, 54) and (100, 100), plotted below the straight line of equality. A larger gap between the curve and the line means more inequality and a higher Gini coefficient." loading="lazy">
+  <figcaption>Cumulative income shares plotted against cumulative household shares give the Lorenz curve.</figcaption>
+</figure>
+
 ## 6. How the measures respond to change
 
 | Change | Mean | Median | 90:10 ratio |
