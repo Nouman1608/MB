@@ -154,6 +154,11 @@ Communication is the passing of information, ideas and instructions.
 
 **Worked example 2: time for a message.** In a tall structure with 5 levels, a message from the director takes one day to pass from each level to the next: 4 days. In a flat structure with 3 levels, the same message takes 2 days. A decision to change a product's price may need to be made within a day, so the delay in the tall structure could cost sales.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-organisational-structures--01-message-time-tall-vs-flat.webp" width="900" height="760" alt="A message from the director takes one day to pass between levels. In a tall structure with 5 levels it takes 4 days to reach the bottom. In a flat structure with 3 levels it takes 2 days." loading="lazy">
+  <figcaption>Each extra level adds a day, so tall structures communicate more slowly than flat ones.</figcaption>
+</figure>
+
 ## Which structure is appropriate?
 
 | Situation | More suitable structure | Reason |

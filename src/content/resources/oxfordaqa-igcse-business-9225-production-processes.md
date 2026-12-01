@@ -122,6 +122,11 @@ Cell production is appropriate when a business wants to combine reasonable volum
 | Flow | Very large | Standard | Lowest | Soft drink bottling |
 | Cell | Medium | Moderate | Medium | Team assembling a computer |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-production-processes--01-four-production-methods.webp" width="900" height="672" alt="Four columns. Job production: one item, unique, highest cost per item, for example a wedding dress. Batch production: groups, several similar products, medium cost, for example a bakery. Flow production: very large quantities, standard product, lowest cost, for example soft drinks. Cell production: medium quantity, moderate variety, medium cost, for example computer assembly." loading="lazy">
+  <figcaption>Choose the production method that fits the quantity and variety the customers want.</figcaption>
+</figure>
+
 ## Making production more efficient
 
 **Efficiency** means making as much as possible from the resources available, with less waste. Two methods appear in the specification.

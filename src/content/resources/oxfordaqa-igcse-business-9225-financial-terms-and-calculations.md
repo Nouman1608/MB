@@ -126,6 +126,11 @@ Sales could fall by 700 units, or about 32%, before the business starts making a
 
 Break-even analysis is a useful planning tool, especially for new products and start-ups, but it should be used with market research, not on its own.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-financial-terms-and-calculations--01-break-even-chart.webp" width="900" height="712" alt="Break-even chart with output in units on the horizontal axis and money on the vertical axis. The fixed costs line is flat at $18,000, the total costs line starts at $18,000 and rises, and the revenue line starts at zero and rises more steeply. They cross at the break-even point of 1,500 units and $30,000. Left of it is a loss and right of it is a profit. At expected sales of 2,200 units the margin of safety is 700 units and profit is $8,400." loading="lazy">
+  <figcaption>Read break-even output where revenue crosses total costs; the margin of safety is the gap to expected output.</figcaption>
+</figure>
+
 ## Investment projects and payback period
 
 Businesses invest in **projects** to increase future income. The main types named in the specification are:

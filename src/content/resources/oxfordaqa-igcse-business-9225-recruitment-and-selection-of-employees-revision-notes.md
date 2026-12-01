@@ -85,6 +85,11 @@ Condensed recall for section 3.4.2 of OxfordAQA International GCSE Business (922
 8. **Offer** the job and contract.
 9. **Induction.**
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-recruitment-and-selection-of-employees--01-nine-stages.webp" width="900" height="726" alt="Nine numbered stages: 1 identify the vacancy; 2 prepare the job description and person specification; 3 advertise internally, externally or both; 4 receive applications (CV, letter or application form); 5 shortlist against the person specification; 6 select by interview, tests, presentation or work trial; 7 take up references and check qualifications; 8 offer the job and a contract; 9 induction." loading="lazy">
+  <figcaption>Recruitment attracts applicants and selection chooses between them, ending with induction.</figcaption>
+</figure>
+
 ## Selection methods
 
 | Method | Strength | Weakness |

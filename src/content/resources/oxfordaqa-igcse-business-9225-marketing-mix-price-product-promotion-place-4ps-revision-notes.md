@@ -77,6 +77,11 @@ Cost-plus example: $8.00 + 40% x $8.00 = $11.20.
 
 **Extension strategies:** new flavours or features, new packaging, new markets, new uses, price cuts or promotions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-marketing-mix-price-product-promotion-place-4ps--01-product-life-cycle.webp" width="900" height="761" alt="A sales curve over time in four stages. Introduction: low sales, with heavy promotion and limited distribution. Growth: sales rising quickly, build the brand and widen distribution. Maturity: sales highest and levelling off, defend share and use an extension strategy. Decline: sales falling, cut costs, withdraw or extend." loading="lazy">
+  <figcaption>The right marketing action depends on the stage of the product life cycle.</figcaption>
+</figure>
+
 ## Product portfolio and new products
 
 - A balanced portfolio has products at different life cycle stages; mature products fund new ones.
