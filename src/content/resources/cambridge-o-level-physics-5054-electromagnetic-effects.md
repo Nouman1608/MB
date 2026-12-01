@@ -221,6 +221,11 @@ Ten times the voltage gives one-hundredth of the power loss. Step-up
 transformers raise the voltage for transmission; step-down transformers
 lower it for consumers.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-electromagnetic-effects--01-transformer.webp" width="900" height="572" alt="A transformer: an a.c. source drives a primary coil on one side of a soft-iron core, with a changing magnetic field running round the core, and a secondary coil with fewer turns on the other side lights a lamp. The turns ratio gives Vp over Vs equals Np over Ns. A step-up transformer has more secondary turns, a step-down fewer, and it does not work on steady d.c." loading="lazy">
+  <figcaption>Transformer: Vp ÷ Vs = Np ÷ Ns; it needs a changing (a.c.) input.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Saying an e.m.f. is induced when a magnet is held still in a coil. The

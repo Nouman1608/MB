@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="580" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Resultant of two perpendicular vectors</text>
+
+<rect x="40" y="100" width="480" height="440" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<polyline points="358,430 358,408 380,408" fill="none" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="110" y1="430" x2="376" y2="430" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<line x1="380" y1="430" x2="380" y2="244" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/>
+<line x1="110" y1="430" x2="374" y2="246" stroke="#2e6b62" stroke-width="6" marker-end="url(#ahT)"/>
+<text x="245" y="464" font-size="24" font-weight="700" fill="#b5602e" text-anchor="middle" font-style="italic">a</text>
+<text x="402" y="343" font-size="24" font-weight="700" fill="#2b5a9a" text-anchor="start" font-style="italic">b</text>
+<text x="219" y="321" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="end" font-style="italic">R</text>
+<path d="M170 430 A60 60 0 0 0 159.068385158046 395.4703956295232" fill="none" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="188" y="418" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start" font-style="italic">θ</text>
+<text x="280" y="140" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Two vectors at right angles</text>
+<rect x="550" y="100" width="310" height="440" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="570" y="140" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Calculation</text>
+<text x="570" y="165" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">magnitude:</text>
+<text x="570" y="190" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">R = √(a² + b²)</text>
+<text x="570" y="215" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">direction:</text>
+<text x="570" y="240" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">tan θ = opposite ÷ adjacent</text>
+<text x="570" y="265" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">= b ÷ a</text>
+<text x="570" y="290" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">State the reference direction.</text>
+<text x="570" y="315" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start"></text>
+<text x="570" y="340" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Scale drawing</text>
+<text x="570" y="365" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">1  choose and state a scale</text>
+<text x="570" y="390" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">2  draw the first arrow</text>
+<text x="570" y="415" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">3  draw the second from its tip,</text>
+<text x="570" y="440" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">    at 90°</text>
+<text x="570" y="465" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">4  join tail of first to tip of</text>
+<text x="570" y="490" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">    second; measure length, angle</text>
+</svg>

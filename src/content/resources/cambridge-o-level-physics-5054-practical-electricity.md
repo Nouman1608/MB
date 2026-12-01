@@ -185,6 +185,11 @@ For the same reason, **fuses and circuit breakers** go in the live wire:
 when they break the circuit, the appliance is isolated from the live
 supply, not left connected to it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-practical-electricity--01-live-neutral-earth.webp" width="900" height="638" alt="Wiring diagram of an appliance with a metal case. The live wire runs through a fuse and a switch to the heating element, the neutral wire completes the circuit, and the earth wire connects to the metal case. A panel explains that the switch and fuse belong in the live wire, and that if the live wire touches the case a very large current flows to earth, the fuse melts and the case is no longer live." loading="lazy">
+  <figcaption>Fuse and switch in the live wire; the earth wire protects the metal case.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Using kW with seconds, or W with hours, in energy calculations. Pair kW

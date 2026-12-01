@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 678" width="900" height="678" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="678" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Magnetic field of a bar magnet</text>
+
+<path d="M340 262 C306 262 350 236 450 236 C550 236 594 262 560 262" fill="none" stroke="#2b5a9a" stroke-width="3"/>
+<line x1="440" y1="236" x2="460" y2="236" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<path d="M340 276 C266 276 350 188 450 188 C550 188 634 276 560 276" fill="none" stroke="#2b5a9a" stroke-width="3"/>
+<line x1="440" y1="188" x2="460" y2="188" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<path d="M340 290 C218 290 350 128 450 128 C550 128 682 290 560 290" fill="none" stroke="#2b5a9a" stroke-width="3"/>
+<line x1="440" y1="128" x2="460" y2="128" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<path d="M340 338 C306 338 350 364 450 364 C550 364 594 338 560 338" fill="none" stroke="#2b5a9a" stroke-width="3"/>
+<line x1="440" y1="364" x2="460" y2="364" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<path d="M340 324 C266 324 350 412 450 412 C550 412 634 324 560 324" fill="none" stroke="#2b5a9a" stroke-width="3"/>
+<line x1="440" y1="412" x2="460" y2="412" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<path d="M340 310 C218 310 350 472 450 472 C550 472 682 310 560 310" fill="none" stroke="#2b5a9a" stroke-width="3"/>
+<line x1="440" y1="472" x2="460" y2="472" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="340" y="258" width="110" height="84" rx="0" fill="#e8a8a0" stroke="#1e2a44" stroke-width="3"/>
+<rect x="450" y="258" width="110" height="84" rx="0" fill="#a9c4e6" stroke="#1e2a44" stroke-width="3"/>
+<text x="395" y="311" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">N</text>
+<text x="505" y="311" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">S</text>
+<text x="450" y="96" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">lines leave N and enter S</text>
+<text x="300" y="292" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="end">lines crowd</text>
+<text x="300" y="312" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="end">at the poles</text>
+<text x="700" y="410" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">spread out further</text>
+<text x="700" y="430" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">from the poles</text>
+<rect x="60" y="520" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Field direction at a point: the direction of the force on an N pole there.</text><text x="80" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Closer lines mean a stronger field (strongest at the poles). Lines never cross.</text><text x="80" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Draw smooth curves with an arrow on every line, pointing away from N.</text>
+</svg>

@@ -112,6 +112,11 @@ sinks on the far side and returns along the bottom, tracing the convection curre
 **Experiment: convection in air.** Hold a smouldering splint or a strip of light paper above a
 lit candle or a heater: the smoke or paper rises in the warm current of air above it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-transfer-of-thermal-energy--01-convection-current.webp" width="900" height="658" alt="A beaker of liquid heated at the bottom centre. The warmed fluid expands, becomes less dense and rises up the middle, spreads across the top, and the cooler, denser fluid sinks down both sides and returns along the bottom, forming convection currents. Convection cannot happen in solids because the particles cannot move from place to place." loading="lazy">
+  <figcaption>Convection: warmer, less dense fluid rises and cooler, denser fluid sinks.</figcaption>
+</figure>
+
 ## Infrared radiation
 
 All objects emit **infrared radiation**, a part of the electromagnetic spectrum. Unlike conduction

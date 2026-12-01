@@ -121,6 +121,11 @@ For better precision, measure **several cycles** and divide: if four
 cycles span 8.0 divisions at 1.0 ms/div, T = 8.0 × 1.0 ms ÷ 4 = 2.0 ms and
 f = 500 Hz.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-uses-of-an-oscilloscope--01-oscilloscope-screen.webp" width="900" height="678" alt="An oscilloscope screen with a grid of divisions and an alternating trace either side of the zero line. One cycle spans four divisions, giving the period as divisions times the timebase. The peak is measured in divisions from the centre line. A panel explains that p.d. equals divisions times the Y-gain, time equals divisions times the timebase, and frequency equals one over the period." loading="lazy">
+  <figcaption>p.d. = divisions × Y-gain; time = divisions × timebase; f = 1 ÷ T.</figcaption>
+</figure>
+
 ## Measuring short intervals of time
 
 The oscilloscope is valuable because it can time events far too close
