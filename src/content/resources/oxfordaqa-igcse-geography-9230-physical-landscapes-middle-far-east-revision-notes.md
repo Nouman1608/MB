@@ -109,6 +109,11 @@ These notes cover section 3.1.3.1, Physical landscapes in Middle and Far East, o
 
 **Pattern:** many Asian rivers rise on the Tibetan Plateau and flow out in different directions. Middle East rivers rise in Turkey and Iran and flow through dry land.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-physical-landscapes-middle-far-east--01-river-lengths.webp" width="900" height="690" alt="Horizontal bar chart of approximate river lengths: Yangtze 6 300 km, Yellow River 5 460 km, Mekong 4 350 km, Euphrates 2 800 km and Tigris 1 850 km, with where each rises." loading="lazy">
+  <figcaption>Approximate lengths of five rivers from the lesson, and where they rise.</figcaption>
+</figure>
+
 ## Describing a landscape (method)
 
 1. **Location** with compass direction and a landmark.

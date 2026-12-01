@@ -100,6 +100,11 @@ Pebble lengths (mm), 12 values: 12, 15, 15, 18, 20, 22, 25, 25, 25, 31, 34, 45.
 - Median at n ÷ 2 = 25: about 26.1 mm. LQ at n ÷ 4 = 12.5: about 18.5 mm. UQ at 3n ÷ 4 = 37.5: about 34.6 mm. IQR about 16.1 mm.
 - 90th percentile at 45: about 41.7 mm.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-statistical-skills--01-cumulative-frequency.webp" width="900" height="707" alt="Cumulative frequency graph of 50 pebbles with points at 10, 20, 30, 40 and 50 mm, and dashed readings: lower quartile 18.5 mm, median 26.1 mm, upper quartile 34.6 mm, giving an inter-quartile range of 16.1 mm." loading="lazy">
+  <figcaption>The lesson’s worked cumulative frequency example, with median and quartiles read off.</figcaption>
+</figure>
+
 ## Percentage change
 
 - Always divide by the **old** value.

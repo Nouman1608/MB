@@ -1,0 +1,20 @@
+[
+ {
+  "file": "oxfordaqa-igcse-geography-9230-river-landscapes--01-long-and-cross-profiles.webp",
+  "width": 900,
+  "height": 782,
+  "after": "## Long profile and cross profile",
+  "alt": "A river long profile curve from source to mouth, steep in the upper course and very gentle in the lower course, with three valley cross profiles: a narrow V-shape, a wider valley and a very wide flat floodplain.",
+  "caption": "Long profile and valley cross profiles from the lesson (schematic, not to scale).",
+  "bytes": 100376
+ },
+ {
+  "file": "oxfordaqa-igcse-geography-9230-river-landscapes--02-storm-hydrograph.webp",
+  "width": 900,
+  "height": 697,
+  "after": "## Hydrographs",
+  "alt": "Storm hydrograph with peak rainfall marked and two discharge curves: a flashy one with a short lag time, steep rising limb and high peak, and a flatter one with a long lag time and lower peak.",
+  "caption": "Hydrograph features and the two shapes in the lesson (schematic, no values).",
+  "bytes": 85468
+ }
+]

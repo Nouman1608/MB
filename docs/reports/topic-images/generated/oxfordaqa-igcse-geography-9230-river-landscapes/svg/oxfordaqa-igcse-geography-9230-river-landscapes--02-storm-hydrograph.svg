@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 697" width="900" height="697" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="697" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Storm hydrograph: flashy and flatter</text>
+
+<line x1="100" y1="440" x2="830" y2="440" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="100" y1="440" x2="100" y2="110" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="826" y="480" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Time</text><text x="86" y="98" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Discharge (cumecs)</text>
+<line x1="300" y1="120" x2="300" y2="440" stroke="#2b5a9a" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="310" y="135" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">Peak rainfall</text>
+<path d="M100,405 L270,405 C380,405 420,300 480,300 C560,300 620,405 800,405" fill="none" stroke="#2e6b62" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M100,405 L265,405 C300,405 320,170 365,170 C420,170 470,405 560,405 L800,405" fill="none" stroke="#b5602e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="365" cy="170" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="480" cy="300" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="375" y="160" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Peak discharge</text>
+<text x="200" y="392" font-size="15" font-weight="700" fill="#4a5568" text-anchor="middle">Base flow</text>
+<text x="286" y="330" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">Rising limb</text>
+<text x="470" y="255" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Falling limb</text>
+<line x1="365" y1="180" x2="365" y2="520" stroke="#b5602e" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="480" y1="310" x2="480" y2="520" stroke="#2e6b62" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="300" y1="500" x2="365" y2="500" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text x="292" y="505" font-size="13" font-weight="700" fill="#b5602e" text-anchor="end">Lag time</text>
+<line x1="300" y1="520" x2="480" y2="520" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<text x="292" y="525" font-size="13" font-weight="700" fill="#2e6b62" text-anchor="end">Lag time (flatter)</text>
+<text x="560" y="215" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Flashy: short lag time, steep</text>
+<text x="560" y="236" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">rising limb, high peak</text>
+<text x="590" y="296" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Flatter: long lag time,</text>
+<text x="590" y="317" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">lower peak</text>
+<rect x="50" y="565" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="601" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Flashy: typical of steep, impermeable, urban or deforested catchments after heavy rain.</text><text x="70" y="631" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Flatter: typical of gentle, permeable, vegetated catchments.</text>
+</svg>

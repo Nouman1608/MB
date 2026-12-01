@@ -71,6 +71,11 @@ These notes cover section 3.1.1.2, Tectonic hazards, of the OxfordAQA Internatio
 
 Why earthquakes happen: plates stick, **pressure builds**, then they **jerk free**, sending out shock waves from the focus.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-tectonic-hazards--01-three-plate-margins.webp" width="900" height="702" alt="Three schematic panels: constructive margin with plates moving apart and a shield volcano, destructive margin with an oceanic plate sinking beneath a continental plate and a composite volcano, and conservative margin with plates sliding past each other and no volcanoes. Below each: earthquakes, volcanoes and examples." loading="lazy">
+  <figcaption>The three margins, their earthquakes and volcanoes, and the lesson’s examples (schematic).</figcaption>
+</figure>
+
 ## Effects
 
 | | Primary | Secondary |
