@@ -68,6 +68,11 @@ A substitution affects at most one codon. A deletion shifts the reading frame, c
 
 **From sequence to function.** A change in amino acid sequence changes the primary structure of the protein. This may change the way the chain folds, and so its tertiary structure. If the protein is an enzyme, the shape of its active site may change so that the substrate no longer fits, and the enzyme stops working. Whether one amino acid change matters depends on where it is and how different the new R group is.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-mutation-and-cancer--01-predicting-mutations.webp" width="900" height="787" alt="The original mRNA AUG UUC GGA CAU UGG AAA UAA codes Met-Phe-Gly-His-Trp-Lys. Four mutations are traced. Substituting GGA with GGU still codes Gly, so there is no change. Substituting CAU with CGU gives Arg instead of His, so one amino acid changes. Substituting UGG with UGA gives a stop codon, so the chain ends early as Met-Phe-Gly-His. Deleting the fourth base shifts the reading frame so every amino acid after Met changes, giving Met-Ser-Asp-Ile-Gly-Asn. A panel says a substitution affects at most one codon while a deletion shifts the reading frame." loading="lazy">
+  <figcaption>Substitutions change at most one codon; a deletion shifts the reading frame and changes everything after it.</figcaption>
+</figure>
+
 ## Benign and malignant tumours
 
 A tumour is a mass of cells produced by uncontrolled cell division.

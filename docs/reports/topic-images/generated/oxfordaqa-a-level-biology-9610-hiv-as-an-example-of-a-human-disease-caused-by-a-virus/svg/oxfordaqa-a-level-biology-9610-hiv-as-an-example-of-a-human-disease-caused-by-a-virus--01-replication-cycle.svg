@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 782" width="900" height="782" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="782" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">HIV replication in seven steps</text>
+
+<rect x="40" y="100" width="190" height="169" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="135" y="157" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">1 Binding</text>
+<text x="135" y="184" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Glycoproteins bind to</text>
+<text x="135" y="203" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">CD4 receptors on a</text>
+<text x="135" y="223" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">helper T-cell</text>
+<text x="135" y="307" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="middle">Glycoproteins</text>
+<line x1="231" y1="190" x2="249" y2="190" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="250" y="100" width="190" height="169" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="345" y="147" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">2 Entry</text>
+<text x="345" y="174" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Envelope fuses with</text>
+<text x="345" y="194" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">the cell membrane;</text>
+<text x="345" y="213" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">RNA and enzymes</text>
+<text x="345" y="233" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">released</text>
+<text x="345" y="307" font-size="14" font-weight="700" fill="#8a6d0d" text-anchor="middle">Envelope</text>
+<line x1="441" y1="190" x2="459" y2="190" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="460" y="100" width="190" height="169" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="555" y="143" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">3 Reverse</text>
+<text x="555" y="170" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">transcription</text>
+<text x="555" y="198" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Viral RNA used as a</text>
+<text x="555" y="217" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">template to make</text>
+<text x="555" y="237" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">double-strand DNA</text>
+<text x="555" y="307" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="middle">Reverse transcriptase</text>
+<line x1="651" y1="190" x2="669" y2="190" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="670" y="100" width="190" height="169" rx="12" fill="#f6e3d6" stroke="#b5602e" stroke-width="3"/>
+<text x="765" y="157" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">4 Integration</text>
+<text x="765" y="184" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Viral DNA inserted</text>
+<text x="765" y="203" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">into a host</text>
+<text x="765" y="223" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">chromosome</text>
+<text x="765" y="307" font-size="14" font-weight="700" fill="#b5602e" text-anchor="middle">Integrase</text>
+<rect x="40" y="365" width="190" height="169" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="135" y="422" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">5 Transcription</text>
+<text x="135" y="449" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Viral DNA may be</text>
+<text x="135" y="468" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">transcribed to give</text>
+<text x="135" y="488" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">viral RNA</text>
+<text x="135" y="572" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="middle">Host enzymes</text>
+<line x1="231" y1="455" x2="249" y2="455" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="250" y="365" width="190" height="169" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="345" y="412" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">6 Translation</text>
+<text x="345" y="439" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Viral proteins made</text>
+<text x="345" y="459" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">on host ribosomes;</text>
+<text x="345" y="478" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">long chains cut to</text>
+<text x="345" y="498" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">size</text>
+<text x="345" y="554" font-size="14" font-weight="700" fill="#8a6d0d" text-anchor="middle">Host ribosomes;</text>
+<text x="345" y="572" font-size="14" font-weight="700" fill="#8a6d0d" text-anchor="middle">protease</text>
+<line x1="441" y1="455" x2="459" y2="455" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="460" y="365" width="190" height="169" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="555" y="388" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">7 Assembly</text>
+<text x="555" y="416" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">and release</text>
+<text x="555" y="443" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">RNA, enzymes and</text>
+<text x="555" y="463" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">proteins packaged;</text>
+<text x="555" y="482" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">particles leave with</text>
+<text x="555" y="502" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">host membrane as</text>
+<text x="555" y="521" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">envelope</text>
+<text x="555" y="554" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="middle">Capsid proteins;</text>
+<text x="555" y="572" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="middle">host membrane</text>
+<rect x="40" y="620" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="656" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Why the order matters</text><text x="60" y="686" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Only DNA can be integrated and transcribed by the host, so RNA is reverse-transcribed first.</text><text x="60" y="716" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Integrated DNA is copied with the host chromosomes and can stay unexpressed.</text>
+</svg>

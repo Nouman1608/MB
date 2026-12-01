@@ -114,6 +114,11 @@ The lesson for the examination: **do not compare samples using the mean alone**.
 
 When two sample means differ, ask whether the difference could be due to chance. If the ranges of one standard deviation either side of the two means overlap greatly, the difference is probably not significant. If the ranges are well separated, the difference is more likely to be real. The specification asks only for this level of interpretation, not for a statistical test, though you should be able to say that more data and a statistical test would increase confidence.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-living-organisms-vary--01-same-mean-different-spread.webp" width="900" height="632" alt="Two bell-shaped normal distribution curves of leaf length in millimetres, both centred on a mean of 45.0 mm. Sample A is tall and narrow with a standard deviation of about 1.8 mm and a range of 42 to 48 mm. Sample B is low and wide with a standard deviation of about 5.8 mm and a range of 36 to 54 mm. A panel says to comment on spread as well as the mean, that about 68 percent of values lie within one standard deviation and about 95 percent within two, and that for B the mean plus or minus two standard deviations gives about 33 to 57 mm." loading="lazy">
+  <figcaption>Two samples with the same mean can have very different spread.</figcaption>
+</figure>
+
 ## Worked example 2: interpreting interspecific and intraspecific data
 
 **Data:** the mean wing length of two bird species and the standard deviation of each: species P has a mean of 62 mm (SD 2 mm); species Q has a mean of 70 mm (SD 3 mm).
