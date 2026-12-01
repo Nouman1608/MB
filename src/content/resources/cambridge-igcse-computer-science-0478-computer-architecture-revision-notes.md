@@ -73,6 +73,11 @@ Condensed notes for syllabus section 3.1, Computer architecture. For the full ex
 
 Memory hook for the fetch order: **P**lease **M**ake **M**ore **C**offee (PC, MAR, MDR, CIR), then **increment**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-computer-architecture--01-fetch-stage.webp" width="900" height="540" alt="Diagram of the fetch stage. 1: the address in the PC is copied to the MAR. 2: the address is sent along the address bus to RAM, with a read signal on the control bus. 3: the instruction returns along the data bus into the MDR. 4: it is copied from the MDR into the CIR. 5: the PC is incremented by 1." loading="lazy">
+  <figcaption>The fetch stage: PC to MAR, address bus to RAM, data bus back to the MDR, MDR to CIR, then the PC is incremented.</figcaption>
+</figure>
+
 ## Mini trace to memorise
 
 Program at address 30; address 60 holds 9 and address 61 holds 4.

@@ -59,6 +59,11 @@ Example: `A4:5B:7C:01:9D:2F`
 - 12 hex digits × 4 bits = **48 bits**.
 - Hex is used because it is shorter and easier for people to read than binary.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-network-hardware--01-mac-address.webp" width="900" height="580" alt="The MAC address A4:5B:7C:01:9D:2F split into six pairs of hex digits. The first six hex digits, A4:5B:7C, are the manufacturer code. The last six, 01:9D:2F, are the serial code. Twelve hex digits times 4 bits each makes 48 bits." loading="lazy">
+  <figcaption>A MAC address: a manufacturer code followed by a serial code, 12 hex digits or 48 bits in all.</figcaption>
+</figure>
+
 ## IPv4 versus IPv6
 
 | | IPv4 | IPv6 |

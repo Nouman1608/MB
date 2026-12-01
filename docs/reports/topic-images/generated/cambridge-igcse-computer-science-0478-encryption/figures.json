@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-computer-science-0478-encryption--01-symmetric-vs-asymmetric.webp",
+  "width": 900,
+  "height": 740,
+  "after": "## Comparing the two methods",
+  "alt": "Two columns of steps. Symmetric encryption: one secret key is shared by sender and receiver, the sender encrypts the plaintext with the key, the ciphertext is sent and the receiver decrypts with the same key. Its weakness is that the key must be sent first and could be intercepted. Asymmetric encryption: the receiver creates a key pair, shares the public key with the sender, the sender encrypts with the receiver's public key, the ciphertext is sent and the receiver decrypts with their own private key, which never travels.",
+  "caption": "Symmetric encryption uses one shared key; asymmetric encryption uses a public key to encrypt and the receiver's private key to decrypt.",
+  "bytes": 142962
+ }
+]

@@ -96,6 +96,11 @@ Multiply each digit by its place value: 2FA = (2 × 256) + (15 × 16) + (10 × 1
 To go from denary to hex, either divide by 16 repeatedly or convert to binary first and then group into nibbles.
 The binary route is slower but much less error-prone.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-number-systems--01-denary-binary-hex.webp" width="900" height="590" alt="Denary 300 equals 256 plus 32 plus 8 plus 4. In 16-bit binary it is 0000 0001 0010 1100, with 1s under the place values 256, 32, 8 and 4. Splitting into nibbles from the right gives 0001, 0010 and 1100, which are the hex digits 1, 2 and C, so denary 300 is hexadecimal 12C." loading="lazy">
+  <figcaption>Denary 300 as 16-bit binary, then grouped into nibbles to give hexadecimal 12C.</figcaption>
+</figure>
+
 ## Why hexadecimal is used
 
 Computers do not store hex; they store binary. Hex is for **people**:

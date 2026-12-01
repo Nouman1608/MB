@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-computer-science-0478-digital-currency--01-blockchain-chain.webp",
+  "width": 900,
+  "height": 560,
+  "after": "## Blockchain",
+  "alt": "Three blocks joined in a chain. Each block holds transactions, a time stamp, its own hash and the hash of the previous block. Block 1 is shown altered. Changing a block changes its hash, the next block still holds the old hash so the mismatch shows the change, and a cheat would have to recalculate every later block while many computers hold copies.",
+  "caption": "Each block stores the hash of the one before it, so altering a block breaks the link to the next.",
+  "bytes": 102444
+ }
+]
