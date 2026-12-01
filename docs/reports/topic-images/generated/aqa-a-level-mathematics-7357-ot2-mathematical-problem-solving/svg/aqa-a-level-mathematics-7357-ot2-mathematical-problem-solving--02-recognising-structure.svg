@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 637" width="900" height="637" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="637" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Recognising structure: an arithmetic series</text>
+
+<rect x="30" y="100" width="400" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="50" y="138" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">What is changing, and by how much?</text>
+<text x="50" y="184" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Equal additions</text>
+<text x="50" y="208" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">→ arithmetic sequence</text>
+<text x="50" y="246" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Equal multiplications</text>
+<text x="50" y="270" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">→ geometric sequence</text>
+<text x="50" y="308" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Rate of change proportional</text>
+<text x="50" y="332" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">→ to amount: exponential</text>
+<text x="50" y="370" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Maximum or minimum</text>
+<text x="50" y="394" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">→ derivative or completing the square</text>
+<text x="680" y="134" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Theatre: 20 seats in row 1, 2 more each row</text>
+<line x1="520" y1="400" x2="860" y2="400" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<rect x="560" y="206.79999999999998" width="100" height="193.20000000000002" rx="4" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="610" y="240.79999999999998" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">966</text>
+<text x="610" y="428" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">S₂₃ = 23 × 42</text>
+<rect x="700" y="193.6" width="100" height="206.4" rx="4" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="750" y="227.6" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">1032</text>
+<text x="750" y="428" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">S₂₄ = 24 × 43</text>
+<line x1="520" y1="200" x2="860" y2="200" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="520" y="190" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">1000 people</text>
+<rect x="60" y="475" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="511" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Sₙ = n(n + 19); n(n + 19) = 1000 gives 23.5 rows, but n must be a whole number.</text><text x="80" y="541" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">S₂₃ = 966 &lt; 1000 and S₂₄ = 1032 ≥ 1000, so 24 rows are needed, the last partly filled.</text><text x="80" y="571" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Writing “23.5 rows” loses the final mark.</text>
+</svg>

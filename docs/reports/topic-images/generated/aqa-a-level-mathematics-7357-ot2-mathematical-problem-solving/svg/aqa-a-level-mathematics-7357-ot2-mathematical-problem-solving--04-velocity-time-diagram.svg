@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 612" width="900" height="612" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="612" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A velocity–time diagram</text>
+
+<line x1="88" y1="390" x2="814" y2="390" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="110" y1="406" x2="110" y2="110" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="814" y="430" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">t (s)</text>
+<text x="122" y="114" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">v (m s⁻¹)</text>
+<polygon points="110,390 242,150 242,390" fill="#dce9e7"/>
+<polygon points="242,390 242,150 682,150 682,390" fill="#f2e7b8"/>
+<polygon points="682,390 682,150 770,390" fill="#efdfd2"/>
+<polyline points="110,390 242,150 682,150 770,390" fill="none" stroke="#b5602e" stroke-width="4.5" stroke-linejoin="round"/>
+<line x1="242" y1="150" x2="242" y2="390" stroke="#1e2a44" stroke-width="1.8" stroke-dasharray="6 6"/>
+<line x1="682" y1="150" x2="682" y2="390" stroke="#1e2a44" stroke-width="1.8" stroke-dasharray="6 6"/>
+<circle cx="110" cy="390" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="242" cy="150" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="682" cy="150" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="770" cy="390" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="110" y="418" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">0</text>
+<text x="242" y="418" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">6</text>
+<text x="682" y="418" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">26</text>
+<text x="770" y="418" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">30</text>
+<text x="102" y="155" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">15</text>
+<text x="189.2" y="326" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">½ × 6 × 15</text>
+<text x="189.2" y="346" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">= 45</text>
+<text x="462" y="278" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">20 × 15 = 300</text>
+<text x="759" y="246" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">½ × 4 × 15</text>
+<text x="759" y="266" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">= 30</text>
+<text x="145.2" y="136" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">gradient 2.5 m s⁻²</text>
+<text x="759" y="156" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">gradient</text>
+<text x="759" y="176" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">−3.75 m s⁻²</text>
+<text x="462" y="136" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">15 m s⁻¹ for 20 s</text>
+<rect x="250" y="190" width="230" height="56" rx="12" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="365" y="226" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Total = 375 m</text>
+<rect x="60" y="450" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="486" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Distance is the area under the velocity–time graph: 45 + 300 + 30 = 375 m.</text><text x="80" y="516" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Or use the trapezium area directly: ½ × (30 + 20) × 15 = 375 m.</text><text x="80" y="546" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Label the quantities used in the calculation when you construct a diagram.</text>
+</svg>

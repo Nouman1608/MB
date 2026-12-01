@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 652" width="900" height="652" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="652" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Factorising the denominator first</text>
+
+<text x="70" y="120" font-size="18" font-weight="700" fill="#4a5568" text-anchor="start">Denominator</text>
+<text x="450" y="120" font-size="18" font-weight="700" fill="#4a5568" text-anchor="start">Factorised</text>
+<rect x="40" y="136" width="340" height="52" rx="10" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="210" y="170" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">4x² − 9</text>
+<line x1="384" y1="162" x2="436" y2="162" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="440" y="136" width="420" height="52" rx="10" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="650" y="162" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">(2x − 3)(2x + 3)</text>
+<text x="650" y="181" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">difference of two squares</text>
+<rect x="40" y="202" width="340" height="52" rx="10" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="210" y="236" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">x³ − 6x² + 9x</text>
+<line x1="384" y1="228" x2="436" y2="228" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="440" y="202" width="420" height="52" rx="10" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="650" y="228" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">x(x − 3)²</text>
+<text x="650" y="247" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">after taking out x</text>
+<rect x="40" y="268" width="340" height="52" rx="10" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="210" y="302" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">x³ − 4x</text>
+<line x1="384" y1="294" x2="436" y2="294" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="440" y="268" width="420" height="52" rx="10" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="650" y="302" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">x(x − 2)(x + 2)</text>
+<rect x="40" y="334" width="340" height="52" rx="10" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="210" y="368" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">2 − x − x²</text>
+<line x1="384" y1="360" x2="436" y2="360" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="440" y="334" width="420" height="52" rx="10" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="650" y="360" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">(1 − x)(2 + x)</text>
+<text x="650" y="379" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">leave (1 − x) as it is</text>
+<rect x="40" y="400" width="340" height="52" rx="10" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="210" y="434" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">6x² + x − 2</text>
+<line x1="384" y1="426" x2="436" y2="426" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="440" y="400" width="420" height="52" rx="10" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="650" y="434" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">(2x − 1)(3x + 2)</text>
+<rect x="60" y="490" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Many errors start with the factorising, so look for these patterns.</text><text x="80" y="556" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Always expand your factors again to check before going on.</text><text x="80" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Not fully factorised: x³ − 4x left as x(x² − 4) is a common mistake.</text>
+</svg>

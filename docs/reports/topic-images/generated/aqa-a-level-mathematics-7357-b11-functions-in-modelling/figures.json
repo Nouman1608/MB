@@ -1,0 +1,38 @@
+[
+ {
+  "file": "aqa-a-level-mathematics-7357-b11-functions-in-modelling--01-quadratic-fit.webp",
+  "width": 900,
+  "height": 624,
+  "after": "## Choosing a function family from data",
+  "alt": "Graph of h = 2 + 8.1t − t² through five data points up to t = 4, continuing as a dashed curve that falls back to zero at about t = 8.3.",
+  "caption": "The quadratic fits the sunflower data exactly but predicts the plant shrinking after week 4, so it is valid only for roughly 0 ≤ t ≤ 4.",
+  "bytes": 80814
+ },
+ {
+  "file": "aqa-a-level-mathematics-7357-b11-functions-in-modelling--02-reciprocal-cost.webp",
+  "width": 900,
+  "height": 612,
+  "after": "## Finding the constants of a given model",
+  "alt": "Graph of C = 4 + 100/n through the points (10, 14) and (50, 6), approaching 4 as n increases.",
+  "caption": "Worked example 2: C = 4 + 100/n, a fixed cost of £100 plus £4 per item, with C approaching £4 for large n.",
+  "bytes": 80500
+ },
+ {
+  "file": "aqa-a-level-mathematics-7357-b11-functions-in-modelling--03-two-models.webp",
+  "width": 900,
+  "height": 622,
+  "after": "## Comparing two models",
+  "alt": "Graph comparing a straight line model and a quadratic model against four population data points, diverging to 170 and 310 at x = 20.",
+  "caption": "Model B matches all four data points, but the two models give 170 and 310 hundred at x = 20, so extrapolation is unreliable.",
+  "bytes": 80516
+ },
+ {
+  "file": "aqa-a-level-mathematics-7357-b11-functions-in-modelling--04-modulus-runner.webp",
+  "width": 900,
+  "height": 602,
+  "after": "## A modulus model",
+  "alt": "V-shaped graph of d = |120 − 4t| reaching zero at t = 30 and equal to 40 at t = 20 and t = 40.",
+  "caption": "The runner passes the post at t = 30 and is within 40 m of it between t = 20 and t = 40, a period of 20 seconds.",
+  "bytes": 80176
+ }
+]
