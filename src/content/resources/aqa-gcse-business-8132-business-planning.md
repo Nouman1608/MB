@@ -70,6 +70,11 @@ A plan states targets, such as a level of sales, a number of customers or a prof
 
 A business has four functional areas: operations, human resources, marketing and finance. The plan sets out how each will work and who is responsible. In a one-person business the owner does all four, and the plan shows where outside help, such as an accountant, is needed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-business-planning--01-reasons-and-formulas.webp" width="900" height="597" alt="Four reasons businesses plan: setting up a new business, raising finance, setting objectives, and organising the functions. Below, the formulas: revenue is price times quantity sold; total variable costs are variable cost per unit times quantity; total costs are fixed costs plus total variable costs; profit or loss is revenue minus total costs." loading="lazy">
+  <figcaption>The specification's four reasons for business planning and the four formulas used in the financial forecasts of a plan.</figcaption>
+</figure>
+
 ## The main sections of a plan
 
 The specification does not give a fixed list. Most plans include:

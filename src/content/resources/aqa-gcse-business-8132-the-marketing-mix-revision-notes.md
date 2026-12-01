@@ -98,6 +98,11 @@ More steps in a channel = more businesses taking a margin, less control for the 
 
 All four Ps must fit the target market and each other. The mix changes over the life cycle: heavy informative promotion at introduction, competitive pricing in maturity, reduced price and dropped channels in decline.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-the-marketing-mix--01-four-ps.webp" width="900" height="595" alt="Four columns for price, product, promotion and place. Price: skimming, penetration, competitive, loss leader and cost-plus. Product: the life cycle stages of research and development, introduction, growth, maturity and decline. Promotion: advertising, PR, sales promotion, sponsorship and social media. Place: retailers, wholesalers, telesales, e-commerce and m-commerce." loading="lazy">
+  <figcaption>The four Ps with the pricing methods, life cycle stages, promotion methods and distribution channels in the specification.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Definition |

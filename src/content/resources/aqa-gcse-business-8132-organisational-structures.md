@@ -86,6 +86,11 @@ A **tall** structure has many levels of hierarchy, a long chain of command and n
 | Staff responsibility | Less, as decisions are made higher up | More, which can motivate skilled staff |
 | Manager workload | Manageable, with few direct reports | Heavy, with many direct reports |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-organisational-structures--01-tall-flat.webp" width="900" height="781" alt="Two organisation charts. A tall structure has many levels, with each manager having a narrow span of control. A flat structure has few levels and a wide span of control. A table compares them: tall has a long chain of command, narrow span, slow decisions, high management cost and many promotion steps; flat has a short chain of command, wide span, fast decisions, low management cost and few promotion steps." loading="lazy">
+  <figcaption>Tall and flat structures drawn side by side and compared on chain of command, span of control, decisions, cost and promotion steps.</figcaption>
+</figure>
+
 ## How structure affects communication
 
 Communication in a business can be:

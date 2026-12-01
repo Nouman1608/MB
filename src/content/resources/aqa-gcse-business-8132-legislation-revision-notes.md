@@ -68,6 +68,11 @@ Fewer accidents and less absence; better motivation and productivity; lower staf
 - Consumer law: retailers and manufacturers making claims about products.
 - Equality Act: every employer, especially those recruiting often.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-legislation--01-impact-grid.webp" width="900" height="594" alt="A grid of four laws: minimum wage, the Equality Act, health and safety, and consumer law. For each, it shows the cost to the business, the training needs and the consequences of failure to comply." loading="lazy">
+  <figcaption>The impact of four laws on a business: cost, training needs and the consequences of failing to comply.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
