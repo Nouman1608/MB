@@ -67,6 +67,11 @@ The enzymes are carried inside the particle because the host cell does not suppl
 
 **Assembly and release.** New RNA, enzymes and capsid proteins are packaged together. The particles leave the cell, taking part of the host cell surface membrane, with viral glycoproteins inserted in it, as their envelope.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-hiv-as-an-example-of-a-human-disease-caused-by-a-virus--01-replication-cycle.webp" width="900" height="782" alt="Seven numbered boxes show HIV replication, each with the enzyme or part involved. 1 Binding: glycoproteins bind to CD4 receptors on a helper T-cell. 2 Entry: the envelope fuses with the cell membrane and the RNA and enzymes are released. 3 Reverse transcription: reverse transcriptase makes double-strand DNA from viral RNA. 4 Integration: integrase inserts the viral DNA into a host chromosome. 5 Transcription: host enzymes may transcribe the viral DNA to viral RNA. 6 Translation: host ribosomes make viral proteins and protease cuts long chains to size. 7 Assembly and release: particles leave taking host membrane as their envelope. A panel says only DNA can be integrated and transcribed by the host, so RNA is reverse-transcribed first." loading="lazy">
+  <figcaption>The seven steps of HIV replication, with the enzyme or part that carries out each one.</figcaption>
+</figure>
+
 ## The consequence: from HIV to AIDS
 
 Helper T-cells initiate the body's response to infections. Each cycle of HIV replication damages or destroys infected helper T-cells, and their number falls over time. With too few helper T-cells, the immune system responds poorly to other pathogens, and the person develops infections that a healthy immune system would control. This stage is AIDS (acquired immune deficiency syndrome). HIV itself does not directly cause the fatal illnesses; the weakened immune response allows other infections to do so.

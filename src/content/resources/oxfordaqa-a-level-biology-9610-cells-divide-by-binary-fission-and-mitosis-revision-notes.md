@@ -71,6 +71,11 @@ Then the cytoplasm divides: two genetically identical cells.
 
 DNA doubles in S phase; chromosome number in the cell doubles at anaphase; DNA per cell halves when the cytoplasm divides.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-cells-divide-by-binary-fission-and-mitosis--01-dna-through-the-cycle.webp" width="900" height="612" alt="Graph of DNA per cell against time through the cell cycle. The line is flat at x in G1, climbs steadily during S phase to 2x, stays at 2x through G2 and mitosis, then drops back to x as the cytoplasm divides. A panel gives the counting rules for a cell with 2n chromosomes: G1 has 2n chromosomes and DNA x, G2 to metaphase has 4n chromatids and DNA 2x, and each daughter cell has 2n chromosomes and DNA x." loading="lazy">
+  <figcaption>DNA doubles in S phase and halves only when the cytoplasm divides.</figcaption>
+</figure>
+
 ## Identifying stages from photographs
 
 - Nucleus visible, no chromosomes: interphase.
