@@ -49,6 +49,11 @@ Before any working, write down which direction is positive. For example, with "r
 
 Total momentum is the signed sum. Two bodies with momenta +6 N s and −6 N s have total momentum zero, even though both are moving.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-momentum-and-impulse--01-momentum-signs.webp" width="900" height="622" alt="With right taken as positive, a 1200 kg car moving right at 15 metres per second has momentum plus 18 000 newton seconds, and a 0.16 kg ball moving left at 30 metres per second has momentum minus 4.8 newton seconds." loading="lazy">
+  <figcaption>Momentum carries a sign: right positive gives +18 000 N s for the car and −4.8 N s for the ball.</figcaption>
+</figure>
+
 ## 2. Conservation of momentum for two particles
 
 When two particles collide, each pushes on the other with an equal and opposite force for the same short time. So the impulses on them are equal and opposite, and the total momentum along the line does not change, provided no external impulse acts along the line during the impact:
@@ -99,6 +104,11 @@ On B: 2(3) − 2(−5) = +16 N s   (16 N s to the right)
 
 The impulses are equal in size and opposite in direction, as Newton's third law requires. This is a fast check on any conservation answer.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-momentum-and-impulse--02-collision-before-after.webp" width="900" height="602" alt="Before and after diagrams of a collision between particle A of 4 kg and particle B of 2 kg. Before: A moves right at 3 metres per second and B moves left at 5 metres per second, total momentum 2. After: A moves left at 1 metre per second and B moves right at 3 metres per second, total momentum 2. Impulses are minus 16 and plus 16 newton seconds." loading="lazy">
+  <figcaption>Worked example 2: total momentum is 2 before and after; the impulses on A and B are −16 N s and +16 N s.</figcaption>
+</figure>
+
 ## 3. Impulse
 
 Impulse is the change in momentum: I = mv − mu. Its unit is N s.
@@ -140,6 +150,11 @@ Impulse = 0.2(5.6) − 0.2(−7) = 0.2 × 12.6 = 2.52 N s, upwards
 ```
 
 This question uses vertical motion under gravity (M1.1) on each side of the bounce and impulse at the bounce itself. Treat the three stages separately: fall, impact, rise.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-momentum-and-impulse--03-bounce-impulse.webp" width="900" height="662" alt="A 0.2 kg ball dropped from rest at a height of 2.5 metres reaches the floor at 7 metres per second, rebounds at 5.6 metres per second to a height of 1.6 metres. The impulse from the floor is 2.52 newton seconds upwards." loading="lazy">
+  <figcaption>Worked example 4: impulse from the floor = 0.2 × (5.6 − (−7)) = 2.52 N s upwards.</figcaption>
+</figure>
 
 ## 5. Multi-stage problems
 

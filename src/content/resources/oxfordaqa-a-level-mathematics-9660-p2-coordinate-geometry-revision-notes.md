@@ -42,6 +42,11 @@ A parametric curve gives x and y separately in terms of a parameter (t or θ). E
 | sin θ ± cos θ | Square both and add | x² + y² = 2 |
 | eᵗ and e²ᵗ | Laws of indices | x = eᵗ, y = e²ᵗ gives y = x², x > 0 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-p2-coordinate-geometry--01-exponential-half-parabola.webp" width="900" height="612" alt="Graph of y equals x squared plus 1 for x greater than 0 only: the parametric curve x equals e to the t, y equals e to the 2t plus 1 is the right-hand half of the parabola, and the vertex at (0, 1) is not reached." loading="lazy">
+  <figcaption>Worked example 3: eᵗ > 0, so the curve is only the half of y = x² + 1 with x > 0.</figcaption>
+</figure>
+
 ## Standard parametric forms to recognise
 
 | Curve | Parametric form |
@@ -63,6 +68,16 @@ Parametric forms are not unique. Check any form you write by eliminating the par
 - **Secant**: x = sec θ forces |x| ≥ 1.
 - **Excluded parameter values**: t ≠ 0 or t ≠ −1 can remove a single point or a line of points.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-p2-coordinate-geometry--02-parameter-range-arc.webp" width="900" height="642" alt="The parabola y equals (x plus 1) squared over 4 with only the arc from (minus 3, 1) at t equals minus 1, through the vertex (minus 1, 0) at t equals 0, to (3, 4) at t equals 2 drawn as part of the curve." loading="lazy">
+  <figcaption>Worked example 4: for −1 ≤ t ≤ 2 the curve is the arc with −3 ≤ x ≤ 3 and 0 ≤ y ≤ 4.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-p2-coordinate-geometry--03-missing-point.webp" width="900" height="612" alt="The line x plus y equals 1 drawn with an open circle at the point (1, 0), which the parametric curve x equals t over (1 plus t), y equals 1 over (1 plus t) never reaches." loading="lazy">
+  <figcaption>Worked example 5: the curve is the line x + y = 1 with the point (1, 0) removed.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
@@ -80,6 +95,11 @@ Parametric forms are not unique. Check any form you write by eliminating the par
 - **Intersection with a curve**: substitute both parametric expressions into the other curve's equation and solve for t.
 - **Self-intersection**: look for two parameter values giving the same x and the same y.
 - **Point with a given x**: solve x(t) = value; there may be more than one t, so more than one point.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-p2-coordinate-geometry--04-self-intersection.webp" width="900" height="642" alt="The curve x equals t squared minus 4, y equals t cubed minus t, with a loop. It meets the axes at (minus 4, 0), (minus 3, 0), (0, 6) and (0, minus 6) and crosses itself at (minus 3, 0), reached when t equals 1 and t equals minus 1." loading="lazy">
+  <figcaption>Worked example 6: t = 1 and t = −1 both give (−3, 0), so the curve crosses itself there.</figcaption>
+</figure>
 
 ## Exam traps
 

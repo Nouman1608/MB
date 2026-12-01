@@ -45,6 +45,11 @@ Coalescing bodies           m₁u₁ + m₂u₂ = (m₁ + m₂)v
 
 u is the velocity before and v the velocity after. Every velocity carries a sign.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-momentum-and-impulse--01-momentum-signs.webp" width="900" height="622" alt="With right taken as positive, a 1200 kg car moving right at 15 metres per second has momentum plus 18 000 newton seconds, and a 0.16 kg ball moving left at 30 metres per second has momentum minus 4.8 newton seconds." loading="lazy">
+  <figcaption>Momentum carries a sign: right positive gives +18 000 N s for the car and −4.8 N s for the ball.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning in M1.4 |
@@ -66,6 +71,11 @@ u is the velocity before and v the velocity after. Every velocity carries a sign
 4. Solve, then interpret the sign of the answer as a direction.
 5. Check: the impulses on the two particles should be equal and opposite.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-momentum-and-impulse--02-collision-before-after.webp" width="900" height="602" alt="Before and after diagrams of a collision between particle A of 4 kg and particle B of 2 kg. Before: A moves right at 3 metres per second and B moves left at 5 metres per second, total momentum 2. After: A moves left at 1 metre per second and B moves right at 3 metres per second, total momentum 2. Impulses are minus 16 and plus 16 newton seconds." loading="lazy">
+  <figcaption>Worked example 2: total momentum is 2 before and after; the impulses on A and B are −16 N s and +16 N s.</figcaption>
+</figure>
+
 ## Method for a fixed surface
 
 1. Do not use conservation: the surface is external.
@@ -73,6 +83,11 @@ u is the velocity before and v the velocity after. Every velocity carries a sign
 3. Impulse on the particle = m × (velocity after) − m × (velocity before).
 4. If the particle falls or rises, use v² = u² + 2as for the speeds before and after the impact.
 5. Average force during contact = impulse ÷ contact time.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-momentum-and-impulse--03-bounce-impulse.webp" width="900" height="662" alt="A 0.2 kg ball dropped from rest at a height of 2.5 metres reaches the floor at 7 metres per second, rebounds at 5.6 metres per second to a height of 1.6 metres. The impulse from the floor is 2.52 newton seconds upwards." loading="lazy">
+  <figcaption>Worked example 4: impulse from the floor = 0.2 × (5.6 − (−7)) = 2.52 N s upwards.</figcaption>
+</figure>
 
 ## Quick worked checks
 

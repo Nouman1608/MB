@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 642" width="900" height="642" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="642" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A circular path: constant speed, acceleration towards O</text>
+
+<circle cx="270" cy="280" r="150" fill="#dce9e7" stroke="#2e6b62" stroke-width="4"/>
+<line x1="263.5721239031346" y1="272.3395555688102" x2="373.4787903709813" y2="179.92141411582935" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<circle cx="270" cy="280" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="256" y="308" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">O</text>
+<line x1="384.9066664678467" y1="183.58185854701912" x2="314.2000294023274" y2="99.31696980393154" stroke="#2e6b62" stroke-width="5" marker-end="url(#ahT)"/>
+<line x1="391.33454256471214" y1="191.2423029782089" x2="330.0509871151939" y2="242.66531175313204" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<circle cx="384.9066664678467" cy="183.58185854701912" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="314.5730973675231" y="213.61493336514454" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">r</text>
+<text x="302.2000294023274" y="87.31696980393154" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="end">v</text>
+<text x="327.6231110183285" y="265.00486732194224" font-size="22" font-weight="700" fill="#b5602e" text-anchor="start">a</text>
+<rect x="520" y="150" width="330" height="250" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="540" y="186" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">r = 5 cos 2t i + 5 sin 2t j</text>
+<text x="540" y="226" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">|r| = 5: circle, radius 5, centre O</text>
+<text x="540" y="262" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">|v| = 10: constant speed</text>
+<text x="540" y="298" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">r · v = 0: v at right angles to r</text>
+<text x="540" y="334" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">a = −4r: towards O</text>
+<text x="540" y="370" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">|a| = 4 × 5 = 20 m s⁻²</text>
+<rect x="60" y="480" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="516" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">|r|² = 25cos²2t + 25sin²2t = 25, and |v|² = 100sin²2t + 100cos²2t = 100.</text><text x="80" y="546" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">v = −10 sin 2t i + 10 cos 2t j and a = −20 cos 2t i − 20 sin 2t j = −4r.</text><text x="80" y="576" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Agrees with uniform circular motion, a = rω² with ω = 2: 5 × 4 = 20.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A stone thrown up from a cliff: displacement against time</text>
+
+<line x1="170" y1="492.5" x2="170" y2="100" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="160" y1="200" x2="820" y2="200" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="186" y="112" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">displacement s (m)</text>
+<text x="820" y="186" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">time (s)</text>
+<polyline points="170,200 176,195.302125 182,190.7635 188,186.384125 194,182.164 200,178.103125 206,174.2015 212,170.459125 218,166.876 224,163.45212500000002 230,160.1875 236,157.08212500000002 242,154.13600000000002 248,151.34912500000002 254,148.7215 260,146.253125 266,143.944 272,141.794125 278,139.8035 284,137.972125 290,136.3 296,134.787125 302,133.43349999999998 308.00000000000006,132.239125 314.00000000000006,131.204 320.00000000000006,130.328125 326.00000000000006,129.61149999999998 332.00000000000006,129.054125 338.00000000000006,128.656 344.0000000000001,128.417125 350.0000000000001,128.33750000000003 356.0000000000001,128.417125 362.0000000000001,128.656 368.0000000000001,129.05412500000003 374.0000000000001,129.61150000000004 380.0000000000001,130.32812500000003 386.0000000000001,131.20400000000006 392.0000000000001,132.23912500000003 398.0000000000001,133.43350000000004 404.0000000000001,134.78712500000006 410.0000000000001,136.3 416.0000000000001,137.97212500000003 422.00000000000006,139.80350000000004 428.00000000000006,141.794125 434,143.94400000000002 440,146.25312500000004 446,148.7215 451.99999999999994,151.349125 457.99999999999994,154.13600000000002 463.9999999999999,157.082125 469.9999999999999,160.18749999999994 475.9999999999999,163.45212499999994 481.99999999999983,166.87599999999998 487.99999999999983,170.45912499999994 493.99999999999983,174.2014999999999 499.9999999999998,178.10312499999992 505.9999999999998,182.16399999999987 511.9999999999998,186.38412499999984 517.9999999999998,190.76349999999982 523.9999999999998,195.30212499999982 529.9999999999997,199.99999999999977 535.9999999999997,204.85712499999977 541.9999999999997,209.87349999999975 547.9999999999995,215.04912499999972 553.9999999999995,220.38399999999965 559.9999999999995,225.8781249999996 565.9999999999995,231.53149999999962 571.9999999999995,237.34412499999956 577.9999999999995,243.31599999999955 583.9999999999995,249.44712499999955 589.9999999999995,255.7374999999995 595.9999999999994,262.1871249999994 601.9999999999994,268.7959999999995 607.9999999999994,275.56412499999936 613.9999999999993,282.4914999999993 619.9999999999993,289.5781249999993 625.9999999999993,296.8239999999993 631.9999999999993,304.2291249999992 637.9999999999993,311.7934999999991 643.9999999999993,319.51712499999917 649.9999999999993,327.399999999999 655.9999999999992,335.442124999999 661.9999999999992,343.6434999999989 667.9999999999992,352.00412499999896 673.9999999999991,360.52399999999886 679.9999999999991,369.2031249999988 685.9999999999991,378.0414999999988 691.9999999999991,387.03912499999876 697.9999999999991,396.19599999999866 703.9999999999991,405.5121249999986 709.9999999999991,414.98749999999853 715.999999999999,424.6221249999985 721.999999999999,434.41599999999835 727.999999999999,444.36912499999835 733.999999999999,454.4814999999982" fill="none" stroke="#2e6b62" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="170" y1="136.3" x2="410" y2="136.3" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="290" y1="136.3" x2="290" y2="200" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="410" y1="136.3" x2="410" y2="200" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="290" cy="136.3" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="410" cy="136.3" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="158" y="141.3" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">9.8</text>
+<text x="158" y="205" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">0</text>
+<text x="290" y="222" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">1</text>
+<text x="410" y="222" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">2</text>
+<line x1="290" y1="238" x2="410" y2="238" stroke="#8a6d0d" stroke-width="4" stroke-linecap="round"/>
+<text x="350" y="262" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">above 9.8 m for 1 s</text>
+<line x1="170" y1="454.8" x2="734" y2="454.8" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="734" cy="454.8" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="158" y="459.8" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">−39.2</text>
+<text x="180" y="480.8" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">sea level</text>
+<text x="748" y="448.8" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">t = 4.70 s</text>
+<text x="748" y="470.8" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">31.4 m s⁻¹ down</text>
+<text x="518" y="135" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">s = 14.7t − 4.9t²</text>
+<text x="518" y="159" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">cliff top is s = 0</text>
+<rect x="60" y="520" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Up positive, a = −9.8, u = 14.7, cliff 39.2 m above the sea, so the sea is at s = −39.2.</text><text x="80" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">−39.2 = 14.7t − 4.9t² gives t² − 3t − 8 = 0, so t = (3 + √41)/2 = 4.70 s (reject the negative root).</text><text x="80" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Two positive roots (t = 1 and t = 2 at 9.8 m) are the up and down times at that height.</text>
+</svg>

@@ -69,6 +69,21 @@ Dynamic friction:       F = μR
 
 **Pulley stages.** Stage 1: two equations, add them for a. When the hanging body lands, the string goes slack: on a smooth table the other body continues at constant speed; on a rough table it decelerates at μg.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-forces-and-newtons-laws--01-crate-vertical-pull.webp" width="900" height="722" alt="Force diagram of a 50 kg crate on a rough floor: weight 490 N down, normal reaction 340 N up, crane cable 150 N up, rope tension 260 N to the right and friction 136 N to the left, giving an acceleration of 2.48 m per second squared." loading="lazy">
+  <figcaption>Worked example 3: the 150 N upward pull reduces R to 340 N, so friction is 136 N, not 196 N.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-forces-and-newtons-laws--02-lift-three-stages.webp" width="900" height="672" alt="Speed-time graph for a lift: accelerating at 0.6 metres per second squared for 3 seconds to 1.8 metres per second, constant speed for 8 seconds, then decelerating at 0.9 metres per second squared. Balance readings are 41.6 newtons, 39.2 newtons and 35.6 newtons. Total distance 18.9 metres." loading="lazy">
+  <figcaption>The balance reading in each stage and the distance from the area under the graph (18.9 m).</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-forces-and-newtons-laws--03-train-tensions.webp" width="900" height="662" alt="An engine of mass 40 000 kg pulling two trucks of mass 15 000 kg each. Driving force 49 000 newtons, resistances 4000, 1500 and 1500 newtons, acceleration 0.6 metres per second squared, coupling tensions 21 000 newtons and 10 500 newtons." loading="lazy">
+  <figcaption>Whole system first for a, then one body at a time from the back to find each tension.</figcaption>
+</figure>
+
 ## Worked checks
 
 - 8 kg box, rough floor μ = 0.3, horizontal pull 40 N: R = 78.4, F = 23.52, a = 2.06 m s⁻².

@@ -1,0 +1,6 @@
+{ "page": "oxfordaqa-a-level-mathematics-9660-s2-exponential-distribution-revision-notes", "placements": [
+ { "src": "https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-s2-exponential-distribution--01-poisson-link.webp", "after": "## The link to the Poisson distribution" },
+ { "src": "https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-s2-exponential-distribution--02-pdf-area.webp", "after": "## Deriving the cdf" },
+ { "src": "https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-s2-exponential-distribution--03-median-quartiles.webp", "after": "## Useful results for every exponential distribution" },
+ { "src": "https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-s2-exponential-distribution--04-no-memory.webp", "after": "## Useful results for every exponential distribution" }
+] }

@@ -38,6 +38,11 @@ These notes condense section P2.5 (Exponentials and logarithms) of the OxfordAQA
 
 The graphs are reflections of each other in y = x, because the functions are inverses.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-p2-exponentials-and-logarithms--01-inverse-graphs.webp" width="900" height="682" alt="Graphs of y equals e to the x and y equals ln x, reflections of each other in the dashed line y equals x. Key points are (0, 1) and (1, e) on e to the x, and (1, 0) and (e, 1) on ln x." loading="lazy">
+  <figcaption>eˣ and ln x are inverses: their graphs are reflections in y = x.</figcaption>
+</figure>
+
 ## Inverse rules
 
 ```
@@ -63,6 +68,16 @@ Laws of logarithms (from PP1.3) apply to ln: ln a + ln b = ln(ab), ln a − ln b
 | y = ln(3x − 6) | x = 2 | (7/3, 0) |
 | y = 2 + ln x | x = 0 | (e⁻², 0) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-p2-exponentials-and-logarithms--02-sketch-3-minus-2e.webp" width="900" height="642" alt="Sketch of y equals 3 minus 2 e to the minus x. It passes through (0, 1) and crosses the x-axis at minus ln 1.5, about minus 0.405, rising towards the horizontal asymptote y equals 3." loading="lazy">
+  <figcaption>Worked example 1: intercepts (0, 1) and (−ln 1.5, 0), asymptote y = 3.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-p2-exponentials-and-logarithms--03-sketch-ln.webp" width="900" height="652" alt="Sketch of y equals ln of (3x minus 6). The domain is x greater than 2, with a vertical asymptote at x equals 2. The curve crosses the x-axis at x equals 7 over 3 and does not cross the y-axis." loading="lazy">
+  <figcaption>Worked example 2: domain x > 2, asymptote x = 2, x-intercept 7/3.</figcaption>
+</figure>
+
 ## Equation types
 
 | Type | Method |
@@ -84,6 +99,11 @@ Laws of logarithms (from PP1.3) apply to ln: ln a + ln b = ln(ab), ln a − ln b
 - Doubling time for Aeᵏᵗ: (ln 2)/k. Half-life for Ae⁻ᵏᵗ: (ln 2)/k.
 - Growth factor per unit time: eᵏ, so the percentage growth per unit time is 100(eᵏ − 1)%.
 - Two readings: divide one equation by the other to eliminate A, then take ln.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-p2-exponentials-and-logarithms--04-cooling-model.webp" width="900" height="662" alt="Graph of theta equals 20 plus 70 e to the minus kt for cooling tea. The temperature starts at 90 degrees Celsius, is 55 degrees after 10 minutes, reaches 30 degrees after about 28.1 minutes and approaches the room temperature of 20 degrees." loading="lazy">
+  <figcaption>Worked example 7: the temperature gap halves every 10 minutes (70, 35, 17.5), approaching 20 °C.</figcaption>
+</figure>
 
 ## Key terms
 
