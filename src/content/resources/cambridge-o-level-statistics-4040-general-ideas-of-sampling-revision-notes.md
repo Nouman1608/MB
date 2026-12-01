@@ -69,6 +69,11 @@ Example: "all households in Northfield on 1 March 2026".
 - A large sample is not automatically representative; where it comes from matters.
 - Random selection methods (section 1.2) help; sources of bias (section 1.3) work against it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-general-ideas-of-sampling--01-representative-sample.webp" width="900" height="673" alt="Three horizontal bars split by year group. The school population of 600 is 240 in Year 9 (40 percent), 210 in Year 10 (35 percent) and 150 in Year 11 (25 percent). The sample of 60 has 35 in Year 9 (58.3 percent), 15 in Year 10 (25 percent) and 10 in Year 11 (16.7 percent). A representative sample of 60 would have 24, 21 and 15." loading="lazy">
+  <figcaption>The sample over-represents Year 9 (58.3% against 40%); a representative sample would match the population percentages.</figcaption>
+</figure>
+
 ## Method in steps
 
 ### Checking whether a sample is representative

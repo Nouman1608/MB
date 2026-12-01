@@ -106,6 +106,11 @@ Sample:      Year 9  35/60 = 58.3%
 
 The sample is not representative of year groups: Year 9 is over-represented (58.3% against 40%), and Years 10 and 11 are under-represented. A representative sample of 60 would contain about 24, 21 and 15 pupils. If homework time differs between year groups, this sample would give a misleading picture of the school.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-general-ideas-of-sampling--01-representative-sample.webp" width="900" height="673" alt="Three horizontal bars split by year group. The school population of 600 is 240 in Year 9 (40 percent), 210 in Year 10 (35 percent) and 150 in Year 11 (25 percent). The sample of 60 has 35 in Year 9 (58.3 percent), 15 in Year 10 (25 percent) and 10 in Year 11 (16.7 percent). A representative sample of 60 would have 24, 21 and 15." loading="lazy">
+  <figcaption>The sample over-represents Year 9 (58.3% against 40%); a representative sample would match the population percentages.</figcaption>
+</figure>
+
 ### Worked example 2: estimating from a sample
 
 A town has 5,000 households. In a representative sample of 200 households, 46 have no car. Estimate the number of households in the town with no car.

@@ -78,6 +78,11 @@ variance = 35 370 / 100 − 18.4² = 353.7 − 338.56 = 15.14
 
 Sense check: the combined mean lies between the smallest and largest group means and is pulled towards Class C, the largest group. The combined variance, 15.14, is larger than the size-weighted average of the three group variances (0.2 × 4 + 0.3 × 9 + 0.5 × 16 = 11.5), because it also includes the spread between the group means of 15, 18 and 20.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-measures-for-combined-sets-of-data--01-combined-groups.webp" width="900" height="738" alt="Number line from 8 to 28 showing a mean marker and a band of one standard deviation either side for each group. Class A: n 20, mean 15, sd 2. Class B: n 30, mean 18, sd 3. Class C: n 50, mean 20, sd 4. The combined set of 100 has mean 18.4 and standard deviation 3.89, from totals n 100, sum of x 1840 and sum of x squared 35370." loading="lazy">
+  <figcaption>Combining three classes: the combined mean is 18.4 and the combined sd is 3.89, found from added totals.</figcaption>
+</figure>
+
 ## Worked example 2: data given as totals
 
 Sometimes the question gives Σx and Σx² directly. Then there is nothing to rebuild.
