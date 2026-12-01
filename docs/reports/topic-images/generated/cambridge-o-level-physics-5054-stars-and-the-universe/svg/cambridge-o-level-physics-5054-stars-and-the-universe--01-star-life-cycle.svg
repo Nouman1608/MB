@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 744" width="900" height="744" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="744" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Life cycle of a star</text>
+
+<rect x="280" y="100" width="340" height="52" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="450" y="121.5" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Interstellar cloud of gas and dust</text>
+<text x="450" y="142.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">(contains hydrogen)</text>
+<line x1="450" y1="152" x2="450" y2="184" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="470" y="174" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">gravity pulls it together: collapses, heats up</text>
+<rect x="280" y="188" width="340" height="40" rx="10" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="450" y="214" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Protostar</text>
+<line x1="450" y1="228" x2="450" y2="262" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="470" y="252" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">inward gravity = outward force from high central temperature</text>
+<rect x="250" y="266" width="400" height="52" rx="10" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="450" y="287.5" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Stable star</text>
+<text x="450" y="308.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">hydrogen fuses into helium</text>
+<text x="450" y="342" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">most central hydrogen converted to helium</text>
+<line x1="300" y1="318" x2="240" y2="366" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="600" y1="318" x2="660" y2="366" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="236" y="352" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="end">most stars</text>
+<text x="662" y="352" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">more massive stars</text>
+<rect x="90" y="370" width="300" height="40" rx="10" fill="#f0d6c8" stroke="#b5602e" stroke-width="3"/>
+<text x="240" y="396" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Red giant</text>
+<rect x="510" y="370" width="300" height="40" rx="10" fill="#f0d6c8" stroke="#b5602e" stroke-width="3"/>
+<text x="660" y="396" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Red supergiant</text>
+<line x1="240" y1="410" x2="240" y2="446" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="660" y1="410" x2="660" y2="446" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="90" y="450" width="300" height="66" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="240" y="478.5" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Planetary nebula</text>
+<text x="240" y="499.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">with a white dwarf at the centre</text>
+<rect x="510" y="450" width="300" height="40" rx="10" fill="#f6e3a0" stroke="#8a6d0d" stroke-width="3"/>
+<text x="660" y="476" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Supernova</text>
+<line x1="660" y1="490" x2="660" y2="526" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="510" y="530" width="300" height="92" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="660" y="561" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Nebula of hydrogen and new</text>
+<text x="660" y="582" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">heavier elements, with a neutron</text>
+<text x="660" y="603" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">star or black hole at the centre</text>
+<line x1="660" y1="622" x2="660" y2="660" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="510" y="664" width="300" height="50" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="660" y="684.5" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Nebula may form new stars</text>
+<text x="660" y="705.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">with orbiting planets</text>
+<rect x="40" y="552" width="340" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="588" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Stability</text><text x="60" y="618" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Inward gravitational attraction is</text><text x="60" y="648" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">balanced by the outward force from</text><text x="60" y="678" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">the high temperature at the centre.</text>
+</svg>

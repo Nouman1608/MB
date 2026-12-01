@@ -125,6 +125,11 @@ constant speed unless the line lies on the time axis.
 **Gradient of a curve.** For a curved distance–time graph, draw a tangent at the point of
 interest and find its gradient using a large triangle. This gives the speed at that instant.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-motion--01-graph-shapes.webp" width="900" height="560" alt="Two graphs. On the distance-time graph a straight slope is constant speed, a horizontal line is at rest and a steepening curve is accelerating; the gradient is the speed. On the speed-time graph a straight slope up is constant acceleration, a horizontal line is constant speed and a straight slope down is constant deceleration; the gradient is the acceleration and the shaded area under the line is the distance." loading="lazy">
+  <figcaption>Distance–time: gradient is speed. Speed–time: gradient is acceleration, area is distance.</figcaption>
+</figure>
+
 ## Worked example: a three-stage train journey
 
 A train starts from rest and accelerates uniformly to 24 m/s in 40 s. It travels at 24 m/s for

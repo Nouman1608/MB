@@ -169,6 +169,11 @@ A straight line through the origin shows that weight is proportional to mass.
 | Changes from place to place? | No | Yes, with g |
 | Measured with | Beam balance (comparison) or electronic balance | Force meter |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-mass-and-weight--01-mass-weight-earth-moon.webp" width="900" height="698" alt="The same mass m hung from a force meter on the Earth and on the Moon. On the Earth g is 9.8 newtons per kilogram and the weight arrow is long. On the Moon g is 1.6 newtons per kilogram and the weight arrow is much shorter. Mass is the same everywhere, weight W equals m times g." loading="lazy">
+  <figcaption>Mass stays the same; weight changes with g (9.8 N/kg on the Earth, 1.6 N/kg on the Moon).</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Giving weight in kilograms. Weight is a force, in newtons.

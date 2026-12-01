@@ -90,6 +90,11 @@ p1 V1 = p2 V2     (fixed mass of gas, constant temperature)
 - **p against 1/V:** straight line through the origin.
 - Check data by multiplying: equal pV values confirm the relationship.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-kinetic-particle-model-of-matter--01-pressure-volume-graphs.webp" width="900" height="626" alt="Two graphs for a fixed mass of gas at constant temperature. Pressure against volume is a smooth downward curve that never touches the axes, with two marked states p1, V1 and p2, V2. Pressure against one over volume is a straight line through the origin. The product pV stays constant, so p1V1 equals p2V2." loading="lazy">
+  <figcaption>At constant temperature p against V is a curve and p against 1/V is a straight line through the origin.</figcaption>
+</figure>
+
 ## p1V1 = p2V2 in exam layout
 
 *A balloon holds 3.0 litres of air at 100 kPa. It is taken under water to where the pressure is

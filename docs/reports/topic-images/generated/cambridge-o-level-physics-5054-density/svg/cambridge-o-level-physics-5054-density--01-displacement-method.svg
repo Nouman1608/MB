@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 624" width="900" height="624" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="624" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Density by displacement</text>
+
+<text x="150" y="130" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1  Mass m (dry)</text>
+<text x="400" y="130" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">2  Read V₁</text>
+<text x="650" y="130" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">3  Lower the stone, read V₂</text>
+<rect x="70" y="340" width="160" height="60" rx="8" fill="#dfe5e8" stroke="#1e2a44" stroke-width="3"/>
+<rect x="96" y="352" width="70" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="131" y="373" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">m</text>
+<rect x="95" y="322" width="110" height="18" rx="3" fill="#c3ccd1" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M120 322 Q118 286 148 280 Q184 276 182 322 Z" fill="#cbbf9f" stroke="#9c8f6e" stroke-width="3"/>
+<text x="150" y="428" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">electronic balance</text>
+<rect x="360" y="300" width="80" height="100" fill="#bcd9ee" stroke="none"/><path d="M360 160 L360 400 L440 400 L440 160" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round"/><line x1="426" y1="180" x2="440" y2="180" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="426" y1="200" x2="440" y2="200" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="426" y1="220" x2="440" y2="220" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="426" y1="240" x2="440" y2="240" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="426" y1="260" x2="440" y2="260" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="426" y1="280" x2="440" y2="280" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="426" y1="300" x2="440" y2="300" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="426" y1="320" x2="440" y2="320" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="426" y1="340" x2="440" y2="340" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="426" y1="360" x2="440" y2="360" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="426" y1="380" x2="440" y2="380" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="360" y1="300" x2="478" y2="300" stroke="#2b5a9a" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="484" y="306" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">V₁</text>
+<text x="400" y="428" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">measuring cylinder</text>
+<rect x="610" y="240" width="80" height="160" fill="#bcd9ee" stroke="none"/><path d="M610 160 L610 400 L690 400 L690 160" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round"/><line x1="676" y1="180" x2="690" y2="180" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="676" y1="200" x2="690" y2="200" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="676" y1="220" x2="690" y2="220" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="676" y1="240" x2="690" y2="240" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="676" y1="260" x2="690" y2="260" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="676" y1="280" x2="690" y2="280" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="676" y1="300" x2="690" y2="300" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="676" y1="320" x2="690" y2="320" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="676" y1="340" x2="690" y2="340" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="676" y1="360" x2="690" y2="360" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><line x1="676" y1="380" x2="690" y2="380" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="650" y1="150" x2="650" y2="338" stroke="#1e2a44" stroke-width="2.5"/><path d="M628 360 Q626 334 650 330 Q676 332 674 360 Q664 378 640 376 Z" fill="#cbbf9f" stroke="#9c8f6e" stroke-width="3"/>
+<line x1="610" y1="300" x2="700" y2="300" stroke="#2b5a9a" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="610" y1="240" x2="748" y2="240" stroke="#2b5a9a" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="754" y="246" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">V₂</text>
+<text x="704" y="306" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">V₁</text>
+<line x1="742" y1="296" x2="742" y2="246" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<text x="758" y="282" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">rise = V</text>
+<rect x="60" y="462" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="498" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Irregular solid that sinks: mass first, then the rise in the liquid level is its volume.</text><text x="80" y="528" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Volume V = V₂ − V₁; density ρ = m ÷ V</text><text x="80" y="558" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The three methods differ only in how V is found.</text>
+</svg>
