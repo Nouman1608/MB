@@ -95,6 +95,11 @@ Balance left -> an error is still undiscovered.
 
 **Small reminder.** Debits 58,240, credits 58,540. Credits are higher by 300, so suspense opens with a **debit** of 300.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-accounting-9215-correcting-errors--01-suspense-opens.webp" width="900" height="622" alt="Two cards showing how a suspense account opens. If the debit total of the trial balance is higher, for example debits 112,630 and credits 111,770, suspense opens as a credit of 860. If the credit total is higher, for example debits 58,240 and credits 58,540, suspense opens as a debit of 300. Errors are corrected through suspense until the balance is nil." loading="lazy">
+  <figcaption>Suspense opens on the side that makes the trial balance agree.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Using suspense for commission, principle, omission, original entry, complete reversal or compensating errors.

@@ -51,6 +51,11 @@ So every error falls into one of three groups.
 
 An error that moves an amount **between** the two parts (for example, carriage inwards treated as carriage outwards) changes gross profit but leaves profit for the year unchanged, because the same amount is still deducted somewhere.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-accounting-9215-the-effect-of-errors-on-profit-calculations--01-which-profit.webp" width="900" height="642" alt="Three rows showing which profit an error affects. Errors in trading items such as sales, purchases, carriage inwards and inventory change gross profit and change profit for the year by the same amount. Errors in other income and expenses leave gross profit unchanged and change profit for the year. Errors in assets, liabilities, capital or drawings only change neither profit. Moving an amount between a trading item and an expense changes gross profit but not profit for the year." loading="lazy">
+  <figcaption>Trading items change both profits; other income and expenses change profit for the year only.</figcaption>
+</figure>
+
 ## Reasoning about direction
 
 Think about whether the error made profit too high or too low, then reverse it.

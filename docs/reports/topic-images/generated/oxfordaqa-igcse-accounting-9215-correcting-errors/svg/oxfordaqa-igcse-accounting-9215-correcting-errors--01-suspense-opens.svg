@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 622" width="900" height="622" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="622" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Opening a suspense account</text>
+
+<rect x="40" y="112" width="400" height="300" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="240" y="154" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Debit total is higher</text>
+<text x="240" y="196" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">Debits exceed credits</text>
+<line x1="240" y1="214" x2="240" y2="258" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="60" y="266" width="360" height="54" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text x="240" y="302" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Suspense opens as a CREDIT</text>
+<text x="240" y="356" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Debits 112,630; credits 111,770</text>
+<text x="240" y="380" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Difference 860: suspense credit 860</text>
+<rect x="460" y="112" width="400" height="300" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="660" y="154" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">Credit total is higher</text>
+<text x="660" y="196" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">Credits exceed debits</text>
+<line x1="660" y1="214" x2="660" y2="258" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="480" y="266" width="360" height="54" rx="12" fill="#ffffff" stroke="#8a6d0d" stroke-width="3"/>
+<text x="660" y="302" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">Suspense opens as a DEBIT</text>
+<text x="660" y="356" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Debits 58,240; credits 58,540</text>
+<text x="660" y="380" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Difference 300: suspense debit 300</text>
+<rect x="40" y="440" width="820" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="476" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Correct each error through the suspense account until its balance is nil.</text><text x="60" y="506" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A balance left over means an error is still undiscovered.</text><text x="60" y="536" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Not every error goes through suspense: commission, principle, omission, original entry,</text><text x="60" y="566" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">complete reversal and compensating errors do not affect the trial balance.</text>
+</svg>
