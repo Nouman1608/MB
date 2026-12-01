@@ -49,6 +49,11 @@ Learning the nine terms as separate definitions is not enough. Questions usually
 
 When a question asks for the effect of delayering, a full answer traces at least two of these links, for example wider spans for the remaining managers and faster communication through a shorter chain.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-2-2--01-tall-and-flat-structures.webp" width="900" height="640" alt="Two schematic organization trees. A tall structure has many levels with narrow spans of control and a longer chain of command. A flat structure has few levels with wide spans of control and a shorter chain of command. Notes say delayering removes levels, decentralization depends on delegation, bureaucracy goes with centralization, and a matrix adds a second reporting line." loading="lazy">
+  <figcaption>Tall and flat structures: levels, span of control and chain of command move together.</figcaption>
+</figure>
+
 ## Reading and calculating from an organization chart (AO4)
 
 ### Worked example: Quenby Software
@@ -129,6 +134,11 @@ Charles Handy described an organisation with three "leaves":
 * **Flexible labour force**: part-time, temporary or seasonal workers who are brought in when demand rises.
 
 How to use it: Quenby Software might keep its developers as the core, contract out payroll to an accounting firm, and hire temporary support staff for a product launch. Benefits include lower fixed labour costs and quick changes in capacity. Limitations include weaker loyalty in the outer leaves, more effort to manage contracts, and possible ethical questions about job security for flexible workers. The model links to the gig economy factor in section 2.1.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-2-2--02-shamrock-organization.webp" width="900" height="535" alt="Handy's Shamrock Organization with three leaves. The core is permanent, highly skilled staff and managers. The contractual fringe is outside firms and specialists paid for results. The flexible labour force is part-time, temporary or seasonal workers. Benefits are lower fixed labour cost and quick changes in capacity; limits are weaker loyalty outside the core, contracts to manage and job-security concerns." loading="lazy">
+  <figcaption>The Shamrock: core, contractual fringe and flexible labour force, with its benefits and limits.</figcaption>
+</figure>
 
 ## Common mistakes
 

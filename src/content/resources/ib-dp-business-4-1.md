@@ -114,6 +114,11 @@ Share alone does not show strength. Read it with market growth.
 
 Quillon sits in the "share falling, market growing" box. Its sales rose, but rivals captured more of the growth. This is a warning sign rather than a crisis.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-4-1--01-share-against-growth.webp" width="900" height="682" alt="Market share and market growth formulae above a two by two grid. Share rising in a growing market is a strong position. Share rising in a shrinking market is mixed: a bigger slice of a smaller market. Share falling in a growing market is mixed: rivals capture more of the growth. Share falling in a shrinking market is a weak position. Value share above volume share means the business charges more than the market average." loading="lazy">
+  <figcaption>Market share read against market growth: strong, mixed or weak.</figcaption>
+</figure>
+
 ## HL only: the importance of market share and market leadership
 
 The market leader is the business with the largest share. The guide asks HL candidates to judge why share and leadership matter, which means weighing benefits against costs and limits.

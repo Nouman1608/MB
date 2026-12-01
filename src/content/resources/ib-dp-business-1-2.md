@@ -50,6 +50,11 @@ Liability is the owners' responsibility for the debts of the business. Showing i
 
 The lesson for analysis: limited liability caps the owner's loss at the amount invested, which is why it makes investors and owners more willing to take risks. The cost is the extra paperwork and disclosure that companies face, and lenders may ask a small company's owners for a personal guarantee anyway, which partly removes the protection.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-1-2--01-liability-test.webp" width="900" height="615" alt="Diagram of the liability money test. Debts minus money raised from selling business assets gives the shortfall. With unlimited liability, as for a sole trader in general, the owner is personally responsible for the shortfall. With limited liability in a company, which is a separate legal entity, the owner loses only the amount invested and creditors bear the rest." loading="lazy">
+  <figcaption>The money test: unlimited liability leaves the shortfall with the owner, limited liability with the creditors.</figcaption>
+</figure>
+
 ## Choosing a form: use criteria, not lists
 
 When a question asks which entity suits an organization, compare two realistic options against criteria drawn from the case.
@@ -91,6 +96,11 @@ A social enterprise trades to achieve a social or environmental aim. The guide's
 | Cooperative | Owned and controlled by members, often one member, one vote | Democratic decisions can be slow; raising large sums is hard |
 
 Cooperatives can be owned by workers, by customers or by producers who sell through them. Equal voting keeps power spread out, but it limits outside investment, because investors cannot buy control.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-1-2--02-social-enterprise-groups.webp" width="900" height="768" alt="Diagram of social enterprises. For-profit: private sector company with a social purpose, public sector company and cooperative, each with a typical tension. Non-profit: the NGO, independent of government, which keeps any surplus for its mission and faces funding uncertainty, accountability and impact measurement challenges." loading="lazy">
+  <figcaption>Social enterprises: three for-profit types and the non-profit NGO, with the typical tension of each.</figcaption>
+</figure>
 
 ## The non-profit social enterprise: NGOs
 

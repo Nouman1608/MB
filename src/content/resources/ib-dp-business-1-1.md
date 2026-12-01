@@ -48,6 +48,11 @@ Four functions inside a business manage this system. They are also the structure
 
 The functions depend on each other. A marketing campaign that doubles demand fails if operations cannot produce enough, or if finance cannot pay for extra materials. Seeing these links is what an analytical answer on "the nature of business" looks like.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-1-1--01-business-system.webp" width="900" height="729" alt="Diagram of a business as a system. Inputs (human, physical and financial resources) feed a process in which resources are combined and transformed, producing outputs of goods or services sold to customers. Four functions manage the system: human resources, finance and accounts, marketing and operations. A reminder states that value added is selling price minus the cost of inputs bought from other firms and is not profit." loading="lazy">
+  <figcaption>Inputs, process and outputs, managed by four functions, with the value added formula.</figcaption>
+</figure>
+
 ## Value added along a chain of production
 
 Most products pass through several businesses in different sectors before reaching the customer. Each one adds value: the difference between the price it charges and the cost of the inputs it buys from other firms.
