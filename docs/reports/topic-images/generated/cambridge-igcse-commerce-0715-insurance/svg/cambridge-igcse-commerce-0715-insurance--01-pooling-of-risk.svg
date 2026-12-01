@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 588" width="900" height="588" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="588" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Pooling of risk and the premium</text>
+
+<rect x="40" y="120" width="230" height="130" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="155" y="164" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Many people or firms</text>
+<text x="155" y="196" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">all pay premiums</text>
+<rect x="335" y="120" width="230" height="130" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="450" y="164" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">One fund</text>
+<text x="450" y="196" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">the premiums are</text>
+<text x="450" y="220" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">paid into it</text>
+<rect x="630" y="120" width="230" height="130" rx="16" fill="#f3d9c8" stroke="#b5602e" stroke-width="3.5"/>
+<text x="745" y="164" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">A few members</text>
+<text x="745" y="196" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">suffer a loss</text>
+<text x="745" y="220" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">in any year</text>
+<line x1="274" y1="185" x2="331" y2="185" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="569" y1="185" x2="626" y2="185" stroke="#8a6d0d" stroke-width="3.5" marker-end="url(#ahO)"/>
+<text x="450" y="282" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">The fund pays the claims, so the cost is shared.</text>
+<rect x="130" y="308" width="640" height="120" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="342" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">A premium must cover</text>
+<rect x="160" y="360" width="180" height="40" rx="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="250" y="387" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">claims</text>
+<rect x="360" y="360" width="180" height="40" rx="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="450" y="387" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">running costs</text>
+<rect x="560" y="360" width="180" height="40" rx="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="650" y="387" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">profit</text>
+<rect x="50" y="456" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="492" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Premium = value insured x rate.</text><text x="70" y="522" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Alarms, sprinklers, good security and no claims lower the premium; past claims raise it.</text>
+</svg>

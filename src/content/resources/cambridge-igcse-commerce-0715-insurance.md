@@ -98,6 +98,11 @@ An **insurance broker** is an independent agent who arranges insurance between c
 
 The broker is usually paid by **commission** from the insurer. A broker saves the customer time and is especially valuable when the cover needed is complicated, but the customer must remember that the broker is paid by a percentage of the premium.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-commerce-0715-insurance--01-pooling-of-risk.webp" width="900" height="588" alt="Diagram of pooling. Many people or firms pay premiums into one fund. Only a few members suffer a loss in any year, and the fund pays their claims so the cost is shared. A premium must cover claims, running costs and profit. Premium equals value insured times rate." loading="lazy">
+  <figcaption>Many pay into one fund; the fund pays the few who claim.</figcaption>
+</figure>
+
 ## Worked example 1: calculating a premium (invented figures)
 
 *A shop owner insures stock worth $60,000. The fire premium rate is 0.5% of the value insured, and the theft rate is 0.8%. The insurer gives a 10% discount on the total because the shop has a burglar alarm.*
