@@ -108,6 +108,11 @@ Thornbury needs 4,000 for new depots expected to add 600 to profit from operatio
 
 **Judgement.** Debt suits Thornbury if its profits are stable and interest rates are unlikely to rise; equity suits it if profits are volatile or more expansion is planned soon.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-finance-and-accounting-strategy--01-debt-or-equity.webp" width="900" height="536" alt="A table comparing financing an investment by loan or by share issue. ROCE is the same either way. A loan raises gearing and interest, lowers profit for the year, usually raises earnings per share and keeps control; a share issue lowers gearing, leaves interest unchanged, raises profit for the year, dilutes earnings per share and dilutes control." loading="lazy">
+  <figcaption>A loan and a share issue move gearing, EPS and control in opposite directions.</figcaption>
+</figure>
+
 ## Dividend strategy and ratio results
 
 Thornbury's current dividend is 630 (6.3 cents a share); the share price is $2.20.

@@ -106,6 +106,11 @@ Exam pattern: a "should we accept the order / expand / automate" question needs 
 
 **Benefits:** minimum time, critical activities, where resources can move. **Limits:** estimated durations, no cost or resource limits shown, complex, needs updating.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-operations-strategy--01-cpa-rules.webp" width="900" height="578" alt="A table of critical path analysis rules: earliest start time is the largest of start plus duration over arrows entering a node, latest finish time is the smallest of end minus duration over arrows leaving it, the critical path has zero total float, and total float and free float formulas." loading="lazy">
+  <figcaption>Forward pass takes the largest value, backward pass the smallest; critical activities have zero total float.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

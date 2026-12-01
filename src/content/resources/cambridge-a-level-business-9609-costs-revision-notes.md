@@ -106,6 +106,11 @@ Track unit costs against targets and past periods. Profit = total revenue − to
 | Fixed costs up | Total cost shifts up | Rises |
 | Variable cost up | Total cost steeper | Rises |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-costs--01-break-even-chart.webp" width="900" height="674" alt="A break-even chart, not to scale. The fixed cost line is flat, the total cost line starts at fixed costs, and the revenue line starts at zero. They cross at the break-even point: to the left is a loss and to the right a profit. A higher price makes the revenue line steeper and lowers break-even; a lower price raises it; higher fixed or variable costs raise it." loading="lazy">
+  <figcaption>Where revenue crosses total costs is break-even; right of it is profit, left of it is loss.</figcaption>
+</figure>
+
 ## Break-even: uses and limitations
 
 - **Uses**: loan applications, targets, "what if" tests, shows risk via margin of safety.

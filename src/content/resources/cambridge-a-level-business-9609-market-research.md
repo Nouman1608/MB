@@ -47,6 +47,11 @@ The [combined guide to the nature of marketing and market research](/resources/c
 
 Starting with secondary research is not a rule, but it is usually sensible: there is no point paying for a survey to find the size of a market if a trade association already publishes it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-market-research--01-research-plan.webp" width="900" height="425" alt="A five-step research plan: set the objective, use secondary data first, use primary methods for the gaps, choose the sample, then analyse the data, judge its reliability and act. Data is analysed by quoting a figure, manipulating it and interpreting it for the decision." loading="lazy">
+  <figcaption>Plan research from the objective, using secondary data before primary methods.</figcaption>
+</figure>
+
 ## Choosing primary methods
 
 | Method | Best for | Main weakness |

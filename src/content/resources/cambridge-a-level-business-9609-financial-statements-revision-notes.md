@@ -36,6 +36,11 @@ All businesses are invented. Figures are in $000 unless stated.
 
 Profit ≠ cash: late-paying customers, inventory build-up and capital spending can leave a profitable business short of cash.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-financial-statements--01-two-statements.webp" width="900" height="751" alt="Two columns. The statement of profit or loss runs from revenue less cost of sales to gross profit, less expenses to profit from operations, less taxation to profit for the year, and less dividends to retained earnings. The statement of financial position adds non-current assets and current assets, subtracts current and non-current liabilities to give net assets, which equal equity (issued shares plus reserves)." loading="lazy">
+  <figcaption>The statement of profit or loss covers a period; the statement of financial position is a snapshot on one date.</figcaption>
+</figure>
+
 ## Statement of profit or loss: order of lines
 
 ```
