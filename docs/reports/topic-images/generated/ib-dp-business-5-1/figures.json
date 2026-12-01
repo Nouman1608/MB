@@ -1,0 +1,20 @@
+[
+ {
+  "file": "ib-dp-business-5-1--01-transformation-process.webp",
+  "width": 900,
+  "height": 626,
+  "after": "## The transformation process, applied",
+  "alt": "Diagram of the transformation process: inputs flow into a transformation process and out as goods or services delivered to customers. Transformed inputs are changed by the process, such as raw materials or customers being served. Transforming inputs do the changing and are reused, such as staff, machines and buildings.",
+  "caption": "Inputs are either transformed by the process or do the transforming and are reused.",
+  "bytes": 84832
+ },
+ {
+  "file": "ib-dp-business-5-1--02-performance-aims.webp",
+  "width": 900,
+  "height": 618,
+  "after": "## Performance aims and their trade-offs",
+  "alt": "The five performance aims of operations: quality, speed, dependability, flexibility and cost. Trade-offs: more flexibility usually raises cost, and faster delivery may need more staff, which raises cost. Operations decides which aims matter most to its target customers.",
+  "caption": "Quality, speed, dependability, flexibility and cost, with the trade-offs between them.",
+  "bytes": 91744
+ }
+]

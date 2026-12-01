@@ -57,6 +57,11 @@ Ideas, screening, concept testing, prototype, test marketing, launch. Most ideas
 
 Mini reminder with new figures: 30 ideas cost 1,500 each to screen (45,000); 6 are concept tested at 20,000 each (120,000); 2 prototypes cost 200,000 each (400,000); 1 is launched. Total = 45,000 + 120,000 + 400,000 = 565,000 for one launch, and 1 in 30 ideas (3.3%) succeeded.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-5-8--01-rd-pipeline.webp" width="900" height="790" alt="Funnel of six stages that narrows from idea generation, through screening, concept testing, prototype development and test marketing, to full launch. Weaker ideas are dropped at each stage. Most ideas fail, so the few launched products must cover the cost of the failures." loading="lazy">
+  <figcaption>The R&amp;D pipeline: six stages, with weaker ideas dropped at each one.</figcaption>
+</figure>
+
 ## Why R&D matters, and its limits
 
 | Benefit | Limit |

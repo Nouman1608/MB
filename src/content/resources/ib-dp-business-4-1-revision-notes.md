@@ -68,6 +68,11 @@ Use the same measure (value or units) and the same period on top and bottom.
 | Share rising | Strong position | Bigger slice of a smaller market |
 | Share falling | Rivals capturing more growth | Weak position |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-4-1--01-share-against-growth.webp" width="900" height="682" alt="Market share and market growth formulae above a two by two grid. Share rising in a growing market is a strong position. Share rising in a shrinking market is mixed: a bigger slice of a smaller market. Share falling in a growing market is mixed: rivals capture more of the growth. Share falling in a shrinking market is a weak position. Value share above volume share means the business charges more than the market average." loading="lazy">
+  <figcaption>Market share read against market growth: strong, mixed or weak.</figcaption>
+</figure>
+
 ## Worked mini-example
 
 Brindley Biscuits (invented): the market fell from 80 million to 72 million; Brindley's sales fell from 12 million to 11.52 million.

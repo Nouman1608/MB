@@ -72,6 +72,11 @@ Tarnwell Veterinary Group is an invented chain of animal clinics, and every figu
 
 Descriptive statistics, which the guide suggests as a tool for this unit, sharpen the audit. If 9 of 48 vets are 60 or over, that is 18.75% of the workforce close to retirement. A plan that looked only at new clinics would underestimate the recruitment need by more than half.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-2-1--01-hr-planning-steps.webp" width="900" height="818" alt="Five numbered steps of human resource planning: workforce audit, forecast demand for labour, forecast supply of labour, identify the gap skill by skill, and act and review. Side panels define demand for labour as the staff the business will need and supply of labour as the staff available from the current workforce and the outside labour market." loading="lazy">
+  <figcaption>Human resource planning: audit, forecast demand, forecast supply, find the gap, act and review.</figcaption>
+</figure>
+
 ## Factors that influence human resource planning
 
 The internal and external factors are listed in the core guide. Here the skill is analysis: each factor changes either the **demand** for labour or the **supply** of labour, and sometimes both.

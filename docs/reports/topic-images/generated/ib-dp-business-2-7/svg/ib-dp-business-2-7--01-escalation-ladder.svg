@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 805" width="900" height="805" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="805" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The escalation ladder (HL): pressure rises</text>
+
+<text x="300" y="106" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Employee approach</text>
+<text x="660" y="106" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">Employer approach</text>
+<circle cx="76" cy="156" r="22" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/><text x="76" y="164" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<rect x="116" y="124" width="360" height="64" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<rect x="486" y="124" width="364" height="64" rx="12" fill="#f7e6da" stroke="#b5602e" stroke-width="3"/>
+<text x="296" y="164" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Collective bargaining</text>
+<text x="668" y="164" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Collective bargaining</text>
+<circle cx="76" cy="234" r="22" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/><text x="76" y="242" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<rect x="116" y="202" width="360" height="64" rx="12" fill="#c7ddd9" stroke="#2e6b62" stroke-width="3"/>
+<rect x="486" y="202" width="364" height="64" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="296" y="242" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Work-to-rule</text>
+<text x="668" y="242" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Changes of contract</text>
+<circle cx="76" cy="312" r="22" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/><text x="76" y="320" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<rect x="116" y="280" width="360" height="64" rx="12" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<rect x="486" y="280" width="364" height="64" rx="12" fill="#eec6ac" stroke="#b5602e" stroke-width="3"/>
+<text x="296" y="320" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Strike action</text>
+<text x="668" y="320" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Threats of redundancies</text>
+<circle cx="76" cy="390" r="22" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/><text x="76" y="398" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<rect x="116" y="358" width="360" height="64" rx="12" fill="#e8e8e8" stroke="#2e6b62" stroke-width="3"/>
+<rect x="486" y="358" width="364" height="64" rx="12" fill="#e8b898" stroke="#b5602e" stroke-width="3"/>
+<text x="296" y="398" font-size="18" font-weight="700" fill="#4a5568" text-anchor="middle">No employee equivalent in the ladder</text>
+<text x="668" y="398" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Lockouts or closure</text>
+<rect x="50" y="462" width="260" height="155" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/><text x="180" y="492" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">Settle a current</text><text x="180" y="513" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">dispute</text><text x="180" y="538" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Conciliation: a neutral third</text><text x="180" y="559" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">party helps the sides agree.</text><text x="180" y="580" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Arbitration: a neutral third</text><text x="180" y="601" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">party rules.</text><rect x="320" y="462" width="260" height="155" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="450" y="492" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Prevent future disputes</text><text x="450" y="517" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Employee participation and</text><text x="450" y="538" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">industrial democracy; a</text><text x="450" y="559" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">no-strike agreement; a</text><text x="450" y="580" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">single-union agreement.</text><rect x="590" y="462" width="260" height="155" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="720" y="492" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">Why not go up the</text><text x="720" y="513" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">ladder?</text><text x="720" y="538" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Each step raises the cost to</text><text x="720" y="559" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">both sides and makes trust</text><text x="720" y="580" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">harder to rebuild.</text>
+<rect x="50" y="647" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="683" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Both sides usually start low and move up only if talks fail.</text><text x="70" y="713" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Conciliation and arbitration settle a dispute that has happened; the rest are mainly</text><text x="70" y="743" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">   preventive.</text>
+</svg>
