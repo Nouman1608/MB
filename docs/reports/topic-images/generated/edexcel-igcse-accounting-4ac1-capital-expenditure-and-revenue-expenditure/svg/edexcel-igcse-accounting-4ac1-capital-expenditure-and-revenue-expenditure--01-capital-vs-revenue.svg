@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="610" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Capital or revenue expenditure</text>
+
+<rect x="40" y="100" width="400" height="270" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/><text x="240" y="138" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Capital expenditure</text>
+<text x="60" y="170" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Ledger</text>
+<text x="60" y="192" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Debit a non-current asset account</text>
+<text x="60" y="220" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Financial statement</text>
+<text x="60" y="242" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Statement of financial position</text>
+<text x="60" y="270" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Periods that benefit</text>
+<text x="60" y="292" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Several</text>
+<text x="60" y="320" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Charged to profit through</text>
+<text x="60" y="342" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Depreciation over the asset’s life</text>
+<rect x="460" y="100" width="400" height="270" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/><text x="660" y="138" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">Revenue expenditure</text>
+<text x="480" y="170" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Ledger</text>
+<text x="480" y="192" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Debit an expense account</text>
+<text x="480" y="220" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Financial statement</text>
+<text x="480" y="242" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Income statement, in full this period</text>
+<text x="480" y="270" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Periods that benefit</text>
+<text x="480" y="292" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">This one</text>
+<text x="480" y="320" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Charged to profit through</text>
+<text x="480" y="342" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The expense itself</text>
+<rect x="40" y="392" width="820" height="198" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="424" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Equipment of 5,000 expensed in Year 1: 5-year straight line, nil residual</text>
+<line x1="520" y1="444" x2="520" y2="536" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="70" y="480" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Year 1</text>
+<rect x="280" y="456" width="240" height="34" rx="4" fill="#e8c4ad" stroke="#b5602e" stroke-width="2.5"/>
+<text x="400" y="480" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">understated by 4,000</text>
+<text x="70" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Years 2 to 5</text>
+<rect x="520" y="502" width="60" height="34" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="592" y="526" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">overstated by 1,000 each year</text>
+<text x="60" y="574" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Profit effect shown; carrying value missing at the end of Year 1: 4,000.</text>
+</svg>

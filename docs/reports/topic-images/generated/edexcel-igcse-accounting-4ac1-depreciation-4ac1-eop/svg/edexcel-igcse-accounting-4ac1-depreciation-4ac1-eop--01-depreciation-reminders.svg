@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 624" width="900" height="624" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="624" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Depreciation reminders</text>
+
+<rect x="40" y="100" width="400" height="410" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/><text x="240" y="138" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Reducing balance at 25%</text>
+<rect x="60" y="152" width="360" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="74" y="181" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Machinery cost</text>
+<text x="406" y="181" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">50,000</text>
+<rect x="60" y="206" width="360" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="74" y="235" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Provision to date</text>
+<text x="406" y="235" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">(18,000)</text>
+<rect x="60" y="260" width="360" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="74" y="289" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Carrying value</text>
+<text x="406" y="289" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">32,000</text>
+<rect x="60" y="314" width="360" height="44" rx="8" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2"/>
+<text x="74" y="343" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Charge: 25% × 32,000</text>
+<text x="406" y="343" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">8,000</text>
+<rect x="60" y="368" width="360" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="74" y="397" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">New provision: 18,000 + 8,000</text>
+<text x="406" y="397" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">26,000</text>
+<rect x="60" y="422" width="360" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="74" y="451" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">New carrying value</text>
+<text x="406" y="451" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">24,000</text>
+<text x="60" y="490" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">The rate is applied to carrying value, not cost.</text>
+<rect x="460" y="100" width="400" height="410" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/><text x="660" y="138" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">Disposal</text>
+<rect x="480" y="152" width="360" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="494" y="181" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Cost</text>
+<text x="826" y="181" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">15,000</text>
+<rect x="480" y="206" width="360" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="494" y="235" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Depreciation to date</text>
+<text x="826" y="235" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">(9,600)</text>
+<rect x="480" y="260" width="360" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="494" y="289" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Carrying value</text>
+<text x="826" y="289" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">5,400</text>
+<rect x="480" y="314" width="360" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="494" y="343" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Sold for</text>
+<text x="826" y="343" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">6,100</text>
+<rect x="480" y="368" width="360" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="494" y="397" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Profit on disposal</text>
+<text x="826" y="397" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">700</text>
+<text x="480" y="454" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Profit = proceeds − carrying value</text>
+<text x="480" y="478" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">6,100 − 5,400 = 700</text>
+<rect x="40" y="530" width="820" height="64" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="559" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Part-year policy: machine costing 9,600 bought 1 May, year end 31 December, 10% on cost.</text>
+<text x="60" y="583" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">8 months owned: 9,600 × 10% × 8/12 = 640</text>
+</svg>

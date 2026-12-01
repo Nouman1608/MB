@@ -61,6 +61,11 @@ Confidentiality means not disclosing information gained through professional wor
 
 Professional behaviour means complying with laws and regulations and avoiding any action that discredits the profession. Examples of breaches are exaggerating qualifications, criticising another accountant's work without grounds, and posting comments about clients online.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-professional-ethics--01-trigger-and-response.webp" width="900" height="654" alt="Table of the five principles. Integrity: asked to invent, hide, backdate or alter an entry; refuse, record the true figure, explain why. Objectivity: a gift, family link, bonus based on profit or pressure from a manager; disclose the interest, refuse the gift, let someone independent decide. Competence and due care: unfamiliar task, deadline pressure, skipped checks; admit the gap, seek training, help or more time, check the work. Confidentiality: a friend, relative or rival asks for work information; do not disclose except with permission or where the law requires. Professional behaviour: online comments about clients, exaggerated qualifications, breaking rules; act lawfully and courteously. Every apply answer has four steps: fact, principle, why, action." loading="lazy">
+  <figcaption>Pick the principle the facts point to, then give the response and the four-step answer.</figcaption>
+</figure>
+
 ## A method for "apply" questions
 
 1. **Find the fact that causes the problem.** Quote or paraphrase the part of the scenario that creates the risk.

@@ -73,6 +73,11 @@ Brindle Hardware records these transactions.
 
 Two traps appear here. The van is bought on credit, but it is not goods for resale, so it does not belong in the purchases day book. The owner's goods involve no cash and no invoice, so only the journal can record them.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-books-of-original-entry--01-which-book.webp" width="900" height="620" alt="Decision chart for books of original entry. Credit sale of goods goes to the sales day book. Credit purchase of goods for resale goes to the purchases day book. Goods returned by a customer go to the sales returns book. Goods returned to a supplier go to the purchases returns book. Any cash or bank receipt or payment goes to the cash book. A small cash expense from the float goes to the petty cash book. A non-current asset on credit, opening entries, goods taken by the owner, write-offs and corrections go to the journal." loading="lazy">
+  <figcaption>Match each transaction to the book where it is first recorded.</figcaption>
+</figure>
+
 ## Posting the day books and returns books
 
 Each line of a day book is posted to a personal account; the total is posted once to a nominal account.
