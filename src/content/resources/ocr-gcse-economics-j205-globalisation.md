@@ -64,6 +64,11 @@ A useful test in an answer: if a product is designed in one country, assembled i
 
 Several factors work together. Cheap transport matters most for bulky goods, while technology has done most to globalise services.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-globalisation--01-driving-factors.webp" width="900" height="556" alt="Table of six driving factors of globalisation (transport, ICT, trade liberalisation, multinationals, capital mobility, emerging economies) and how each one increases integration." loading="lazy">
+  <figcaption>Each driving factor links to globalisation through a step that makes trade or investment easier.</figcaption>
+</figure>
+
 ## Measuring development
 
 Development is a wider idea than income: it is about living standards, health, knowledge and choice. The specification names five indicators.

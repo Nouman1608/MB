@@ -86,6 +86,11 @@ Expressing the deficit as a share of GDP lets you compare countries of different
 
 **Conflicts between objectives.** An expansionary policy that cuts unemployment may push up inflation if the economy is near full capacity, and it widens the deficit. A contractionary policy that cuts inflation may raise unemployment. Fiscal policy can also target specific objectives: spending on training aims at structural unemployment, and progressive taxes aim at a fairer distribution.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-fiscal-policy--01-tools-and-objectives.webp" width="900" height="569" alt="Table matching four economic objectives (growth, low unemployment, price stability, fair distribution) to a fiscal tool and the chain of effects, with a note on the trade-off between expansion and contraction." loading="lazy">
+  <figcaption>Each fiscal tool works through a chain from spending and taxes to the objective.</figcaption>
+</figure>
+
 ## Progressive, proportional and regressive taxes
 
 The **average tax rate** is tax paid ÷ income × 100.

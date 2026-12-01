@@ -86,6 +86,11 @@ The government could subsidise the vaccine by £12 a dose, or provide it free th
 | Firms underprovide something with spillover benefits (training) | Subsidy | Lowers the cost of providing it |
 | People misjudge risks to themselves and others (smoking) | Information provision, often with a tax | Changes behaviour at low cost |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-limitations-of-markets--01-externalities-and-policies.webp" width="900" height="594" alt="Two columns. A negative externality leads to overproduction and is corrected by tax, legislation and regulation or information provision. A positive externality leads to underproduction and is corrected by subsidy, state provision or information provision." loading="lazy">
+  <figcaption>Negative externalities cause overproduction and positive externalities cause underproduction; each policy targets one of them.</figcaption>
+</figure>
+
 ## Worked example 3: the cost of regulation
 
 A new rule requires 500 factories to fit dust filters costing £40,000 each, and the government spends £2m a year on inspections.

@@ -99,6 +99,11 @@ Now see what each household's wealth earns in a year:
 
 Household A's wealth produces income that can be saved and turned into more wealth; Household B's debt drains income. Over many years the gap widens even if both earn the same wages. This is why wealth is usually distributed **more unequally** than income, and why inheritance matters.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-fair-distribution-of-income--01-income-wealth-loop.webp" width="900" height="579" alt="Income is a flow of money over a period and wealth is a stock of assets at a point in time. A loop shows wealth producing rent, interest and dividends, which allow more saving and so more wealth, while debt does the reverse." loading="lazy">
+  <figcaption>Wealth produces income that can be saved into more wealth, while debt drains income.</figcaption>
+</figure>
+
 ## Reading distribution data
 
 Data is often given for tenths or fifths of households. In an invented Country D, households are split into ten equal groups.

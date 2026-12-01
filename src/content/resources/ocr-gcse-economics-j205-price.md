@@ -65,6 +65,11 @@ Because prices reflect what buyers will pay, resources tend to move to the uses 
 - **Above** equilibrium, at £6: 900 are offered but only 600 bought. Unsold stock builds up, so sellers cut prices. Demand extends and supply contracts until the market clears at £5.
 - At £5, spending (and sellers' revenue) is 5 × 700 = £3,500 a week.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-price--01-equilibrium.webp" width="900" height="622" alt="Supply and demand diagram with equilibrium price P1 and quantity Q1. At a price below P1 there is a shortage and price rises; at a price above P1 there is a surplus and price falls." loading="lazy">
+  <figcaption>Market forces push price towards the level where demand equals supply.</figcaption>
+</figure>
+
 ## The price mechanism: three jobs that price does
 
 | Function | What happens | Honey example |

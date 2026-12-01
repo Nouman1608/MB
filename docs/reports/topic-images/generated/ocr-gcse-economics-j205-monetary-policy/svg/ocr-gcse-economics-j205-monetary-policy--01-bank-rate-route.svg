@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 661" width="900" height="661" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="661" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">From Bank Rate to the economy</text>
+
+<rect x="100" y="100" width="700" height="86" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="116" y="134" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Bank Rate changes</text><text x="116" y="164.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Set by the Bank of England; the government sets the inflation target.</text>
+<line x1="450" y1="190" x2="450" y2="216" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="100" y="220" width="700" height="86" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="116" y="254" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Lenders change their rates</text><text x="116" y="284.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Loan, mortgage and savings rates move.</text>
+<line x1="450" y1="310" x2="450" y2="336" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="100" y="340" width="700" height="86" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="116" y="374" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Households and firms respond</text><text x="116" y="404.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Borrowing, saving, spending and investment change.</text>
+<line x1="450" y1="430" x2="450" y2="456" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="100" y="460" width="700" height="57" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="116" y="494" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Total demand changes</text>
+<line x1="450" y1="521" x2="450" y2="547" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="100" y="551" width="700" height="86" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="116" y="585" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Output, jobs and prices respond</text><text x="116" y="615.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A rate rise slows growth and eases inflation; a rate cut does the reverse.</text>
+</svg>

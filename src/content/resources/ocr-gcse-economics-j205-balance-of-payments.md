@@ -51,6 +51,11 @@ The **balance of payments** records all transactions between a country's residen
 
 **Sorting trick.** Ask two questions: is money coming in or going out? Is it payment for a good, a service, income from owning assets or working (primary), or a transfer with nothing in return (secondary)?
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-balance-of-payments--01-four-parts.webp" width="900" height="560" alt="Table sorting the four parts of the current account (goods, services, primary income, secondary income) into credits, where money comes in, and debits, where money goes out, with the definitions of surplus and deficit." loading="lazy">
+  <figcaption>Every current account transaction is a credit or a debit in one of four parts.</figcaption>
+</figure>
+
 ## Balanced, surplus, deficit
 
 - **Balanced**: credits = debits, a balance of zero.
