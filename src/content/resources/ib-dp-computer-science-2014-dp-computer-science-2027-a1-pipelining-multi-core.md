@@ -69,6 +69,11 @@ For large *n* the time per instruction approaches **one cycle**, so the throughp
 times that of an unpipelined core. The time taken by any single instruction (its latency) does not
 improve; the gain is that more instructions finish per second.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-pipelining-multi-core--01-pipeline-overlap.webp" width="900" height="552" alt="Pipeline diagram with three stages (Fetch, Decode, Execute) and eight clock cycles. Instructions A to F each enter one stage per cycle, so while A executes, B is decoded and C is fetched. Six instructions take 8 cycles instead of 18 unpipelined." loading="lazy">
+  <figcaption>A three-stage pipeline finishes six instructions in 8 cycles, against 18 unpipelined.</figcaption>
+</figure>
+
 ## Why real pipelines fall short: hazards
 
 The ideal count assumes every instruction can start one cycle after the last. Three situations
@@ -93,6 +98,11 @@ the outcome and fetching from the predicted address.
 **Structural hazard.** Two stages need the same hardware in the same cycle, for example fetching an
 instruction and loading data from memory at once. One must wait.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-pipelining-multi-core--02-hazards.webp" width="900" height="602" alt="Three cards describing pipeline hazards: a data hazard where an instruction needs a result not yet produced (fixed by stalling or forwarding), a control hazard where a branch changes the PC and fetched instructions must be flushed (reduced by branch prediction), and a structural hazard where two stages need the same hardware in the same cycle." loading="lazy">
+  <figcaption>Data, control and structural hazards stop a pipeline reaching its ideal count.</figcaption>
+</figure>
+
 ## Worked example: counting the cost of a branch
 
 A three-stage pipeline runs instructions A, B and C, where C is a branch that is taken and jumps to
@@ -111,6 +121,11 @@ instruction P, followed by Q. The branch is resolved in the execute stage.
 
 The lesson for exam answers: the deeper the pipeline, the more instructions are flushed by a
 mispredicted branch, which is why branch prediction matters more as pipelines get longer.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-pipelining-multi-core--03-branch-cost.webp" width="900" height="622" alt="Pipeline grid over nine cycles. A, B and C pass through Fetch, Decode and Execute; C is a taken branch. D and E are flushed (shown grey), then P and Q follow, so five useful instructions take 9 cycles instead of an ideal 7." loading="lazy">
+  <figcaption>A taken branch flushes D and E and costs 2 cycles in a three-stage pipeline.</figcaption>
+</figure>
 
 ## Multi-core processors
 
@@ -151,6 +166,11 @@ the other 80 seconds can be split evenly across any number of cores.
 Doubling from 4 to 8 cores saves only 10 seconds, and no number of cores can bring the time below
 20 seconds. This is the clearest way to show in an answer that "more cores" has diminishing returns
 when part of the work is sequential.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-pipelining-multi-core--04-extra-cores.webp" width="900" height="682" alt="Bar chart of run time for a program with 20 seconds of sequential work and 80 seconds of parallel work: 100 seconds on 1 core, 60 on 2 cores, 40 on 4 cores and 30 on 8 cores. The sequential 20 seconds never shrinks." loading="lazy">
+  <figcaption>The sequential 20 seconds never shrinks, so extra cores give diminishing returns.</figcaption>
+</figure>
 
 ## Pipelining versus multi-core: keep them distinct
 

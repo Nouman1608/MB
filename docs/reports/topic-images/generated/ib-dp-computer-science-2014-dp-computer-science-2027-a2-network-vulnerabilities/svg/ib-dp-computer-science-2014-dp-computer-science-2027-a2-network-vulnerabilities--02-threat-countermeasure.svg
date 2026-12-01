@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 754" width="900" height="754" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="754" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Matching threats to countermeasures</text>
+
+<text x="240" y="112" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Threat or weakness</text>
+<text x="680" y="112" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Main countermeasure</text>
+<rect x="30" y="130" width="420" height="44" rx="12" fill="#f6e4dc" stroke="#b5602e" stroke-width="3"/><text x="240" y="157.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Interception, man-in-the-middle</text>
+<line x1="454" y1="152" x2="486" y2="152" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="490" y="130" width="380" height="44" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="680" y="157.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Encryption (TLS/HTTPS, WPA2/WPA3)</text>
+<rect x="30" y="186" width="420" height="44" rx="12" fill="#f6e4dc" stroke="#b5602e" stroke-width="3"/><text x="240" y="213.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Brute force, phishing</text>
+<line x1="454" y1="208" x2="486" y2="208" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="490" y="186" width="380" height="44" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="680" y="213.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Multi-factor authentication</text>
+<rect x="30" y="242" width="420" height="44" rx="12" fill="#f6e4dc" stroke="#b5602e" stroke-width="3"/><text x="240" y="269.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Worms, known flaws</text>
+<line x1="454" y1="264" x2="486" y2="264" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="490" y="242" width="380" height="44" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="680" y="269.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Patching and updates</text>
+<rect x="30" y="298" width="420" height="44" rx="12" fill="#f6e4dc" stroke="#b5602e" stroke-width="3"/><text x="240" y="325.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">SQL injection</text>
+<line x1="454" y1="320" x2="486" y2="320" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="490" y="298" width="380" height="44" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="680" y="325.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Parameterised queries, validation</text>
+<rect x="30" y="354" width="420" height="44" rx="12" fill="#f6e4dc" stroke="#b5602e" stroke-width="3"/><text x="240" y="381.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Ransomware</text>
+<line x1="454" y1="376" x2="486" y2="376" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="490" y="354" width="380" height="44" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="680" y="381.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Backups, one copy kept offline</text>
+<rect x="30" y="410" width="420" height="44" rx="12" fill="#f6e4dc" stroke="#b5602e" stroke-width="3"/><text x="240" y="437.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Insider threats</text>
+<line x1="454" y1="432" x2="486" y2="432" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="490" y="410" width="380" height="44" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="680" y="437.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Access control (least privilege)</text>
+<rect x="30" y="466" width="420" height="44" rx="12" fill="#f6e4dc" stroke="#b5602e" stroke-width="3"/><text x="240" y="493.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Social engineering</text>
+<line x1="454" y1="488" x2="486" y2="488" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="490" y="466" width="380" height="44" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="680" y="493.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">User training</text>
+<rect x="30" y="522" width="420" height="44" rx="12" fill="#f6e4dc" stroke="#b5602e" stroke-width="3"/><text x="240" y="549.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Scanning, DoS</text>
+<line x1="454" y1="544" x2="486" y2="544" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="490" y="522" width="380" height="44" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="680" y="549.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Intrusion detection / prevention</text>
+<rect x="60" y="592" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="628" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">No single countermeasure is enough: combine technical, procedural and human controls.</text><text x="80" y="658" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A firewall does not stop a user typing a password into a fake site.</text><text x="80" y="688" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">In a case study, link each countermeasure to the specific weakness described.</text>
+</svg>

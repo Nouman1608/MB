@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 667" width="900" height="667" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="667" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">CPU and GPU: two different design aims</text>
+
+<rect x="40" y="110" width="390" height="330" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="235" y="148" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">CPU: low latency</text>
+<text x="235" y="174" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">finish one stream of instructions quickly</text>
+<rect x="70" y="194" width="110" height="92" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<rect x="78" y="202" width="94" height="38" rx="6" fill="#e6d48a" stroke="#8a6d0d" stroke-width="2"/>
+<text x="125" y="227" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">control</text>
+<text x="125" y="268" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">ALU</text>
+<rect x="250" y="194" width="110" height="92" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<rect x="258" y="202" width="94" height="38" rx="6" fill="#e6d48a" stroke="#8a6d0d" stroke-width="2"/>
+<text x="305" y="227" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">control</text>
+<text x="305" y="268" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">ALU</text>
+<rect x="70" y="304" width="110" height="92" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<rect x="78" y="312" width="94" height="38" rx="6" fill="#e6d48a" stroke="#8a6d0d" stroke-width="2"/>
+<text x="125" y="337" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">control</text>
+<text x="125" y="378" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">ALU</text>
+<rect x="250" y="304" width="110" height="92" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<rect x="258" y="312" width="94" height="38" rx="6" fill="#e6d48a" stroke="#8a6d0d" stroke-width="2"/>
+<text x="305" y="337" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">control</text>
+<text x="305" y="378" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">ALU</text>
+<text x="235" y="428" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">few cores, each complex</text>
+<rect x="470" y="110" width="390" height="330" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="665" y="148" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">GPU: high throughput</text>
+<text x="665" y="174" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">a huge number of similar operations at once</text>
+<rect x="500" y="192" width="330" height="34" rx="6" fill="#cfe2df" stroke="#2e6b62" stroke-width="2"/>
+<text x="665" y="215" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">one control unit drives the group</text>
+<rect x="502" y="240" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="535" y="240" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="568" y="240" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="601" y="240" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="634" y="240" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="667" y="240" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="700" y="240" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="733" y="240" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="766" y="240" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="799" y="240" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="502" y="273" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="535" y="273" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="568" y="273" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="601" y="273" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="634" y="273" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="667" y="273" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="700" y="273" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="733" y="273" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="766" y="273" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="799" y="273" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="502" y="306" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="535" y="306" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="568" y="306" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="601" y="306" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="634" y="306" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="667" y="306" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="700" y="306" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="733" y="306" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="766" y="306" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="799" y="306" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="502" y="339" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="535" y="339" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="568" y="339" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="601" y="339" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="634" y="339" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="667" y="339" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="700" y="339" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="733" y="339" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="766" y="339" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="799" y="339" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="502" y="372" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="535" y="372" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="568" y="372" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="601" y="372" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="634" y="372" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="667" y="372" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="700" y="372" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="733" y="372" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="766" y="372" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<rect x="799" y="372" width="26" height="26" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<text x="665" y="428" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">many cores, each simple</text>
+<rect x="60" y="475" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="511" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Every other difference follows from these two design aims.</text><text x="80" y="541" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">CPU: few complex cores, higher clock speed; best at sequential, branching tasks.</text><text x="80" y="571" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">GPU: many simple cores, lower clock per core; best at one operation on many items.</text><text x="80" y="601" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The CPU runs the OS and coordinates work; the GPU is an accelerator it feeds.</text>
+</svg>
