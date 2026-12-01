@@ -57,6 +57,11 @@ These notes cover **section 3.2.3.3 Supply-side policies** of the AQA GCSE Econo
 | Privatisation | Efficiency | Profit motive → cut waste, innovate | Private monopoly risk; job losses |
 | Deregulation | Competition | Lower barriers → new entrants → lower prices, better quality | Weaker protection for consumers, workers or the environment |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-supply-side-policies--01-limit-shifts-out.webp" width="900" height="717" alt="Production possibility curve moving outwards, with four supply-side improvements: quantity of labour, quality of labour, capital and efficiency of markets, each with an example policy." loading="lazy">
+  <figcaption>Supply-side policies improve labour, capital and markets, moving the economy's production limit outwards.</figcaption>
+</figure>
+
 ## Links to objectives
 
 - **Growth:** every policy aims to raise capacity, so real GDP can grow in the long run.

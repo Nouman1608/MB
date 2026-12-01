@@ -51,6 +51,11 @@ These notes cover **section 3.2.2.6 Distribution of income** of the AQA GCSE Eco
 | Universal benefit | Paid to everyone in a group, whatever their income |
 | Benefit in kind | A service provided free or below cost rather than cash |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-distribution-of-income--01-income-stages.webp" width="900" height="818" alt="Flow diagram of the five stages of household income: original income, plus cash benefits gives gross income, minus direct taxes gives disposable income, minus indirect taxes gives post-tax income, plus benefits in kind gives final income." loading="lazy">
+  <figcaption>How the ONS traces household income: add cash benefits, take off direct taxes, take off indirect taxes, add benefits in kind.</figcaption>
+</figure>
+
 ## Causes: income versus wealth
 
 | Income inequality | Wealth inequality |

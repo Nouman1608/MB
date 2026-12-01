@@ -84,6 +84,11 @@ An invented country's current account is −12. Its goods balance is −40, its 
 
 −40 + 31 − 5 = −14 so far. To reach −12, secondary income must be **+2**. Set up the sum, then solve for the gap.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-balance-of-payments--01-current-account-parts.webp" width="900" height="720" alt="Diagram of the four parts of the current account: trade in goods and trade in services add to the balance of trade, and with net primary income and net secondary income they give the current account balance. A credit is money coming in and a debit is money going out." loading="lazy">
+  <figcaption>The current account has four parts. Decide for each flow whether money comes into the country (credit) or goes out (debit).</figcaption>
+</figure>
+
 ## Why deficits and surpluses arise
 
 Think in terms of **competitiveness** and **demand**.

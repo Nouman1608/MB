@@ -46,6 +46,11 @@ Every economy has a maximum output it can produce with its resources, shown by t
 
 When capacity grows, real GDP can rise without excess demand pushing up prices. That is why supply-side policies can help several objectives at once.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-supply-side-policies--01-limit-shifts-out.webp" width="900" height="717" alt="Production possibility curve moving outwards, with four supply-side improvements: quantity of labour, quality of labour, capital and efficiency of markets, each with an example policy." loading="lazy">
+  <figcaption>Supply-side policies improve labour, capital and markets, moving the economy's production limit outwards.</figcaption>
+</figure>
+
 ## The named policies, one by one
 
 ### Investment in education and training
