@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 708" width="900" height="708" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="708" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Comparative pie charts: shares and amounts</text>
+
+<circle cx="250" cy="320" r="150" fill="#dce9e7" stroke="#1e2a44" stroke-width="3"/><path d="M250,320 L250.0,170.0 A150,150 0 0 1 397.7,346.0 Z" fill="#d4b02e" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="650" cy="320" r="100" fill="#dce9e7" stroke="#1e2a44" stroke-width="3"/><path d="M650,320 L650.0,220.0 A100,100 0 0 1 708.8,400.9 Z" fill="#d4b02e" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<text x="318.943999880708" y="268.14911512821146" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">flats</text>
+<text x="705.1612779451189" y="308.07701432625305" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">flats</text>
+<text x="190" y="405" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">other homes</text>
+<text x="614" y="366" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">other homes</text>
+<text x="250" y="120" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Town A: 4500 homes</text>
+<text x="250" y="144" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">radius 6 cm, flats sector 100°</text>
+<text x="650" y="120" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Town B: 2000 homes</text>
+<text x="650" y="144" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">radius 4 cm, flats sector 144°</text>
+<text x="250" y="520" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Flats: 100/360 × 4500 = 1250</text>
+<text x="250" y="546" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Share: 100/360 = 27.8%</text>
+<text x="650" y="520" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Flats: 144/360 × 2000 = 800</text>
+<text x="650" y="546" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Share: 144/360 = 40%</text>
+<rect x="50" y="580" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="616" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Total for B = 4500 × (4/6)² = 2000. Radii compare totals through area.</text><text x="70" y="646" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Town B has the higher proportion of flats (40%), but Town A has more flats (1250 against 800).</text>
+</svg>

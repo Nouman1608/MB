@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 818" width="900" height="818" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="818" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Scaling two tests to mean 50 and sd 10</text>
+
+<text x="50" y="123" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">Test A, raw marks</text>
+<text x="240" y="123" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">mean 56, sd 8: mark 64</text>
+<rect x="376.66666666666663" y="155" width="226.66666666666663" height="34" rx="6" fill="#cfd9e8" stroke="#2b5a9a" stroke-width="2.5"/>
+<line x1="490" y1="147" x2="490" y2="197" stroke="#2b5a9a" stroke-width="4" stroke-linecap="round"/>
+<line x1="150" y1="197" x2="830" y2="197" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="150" y1="197" x2="150" y2="205" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="150" y="225" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">32</text>
+<line x1="263.3333333333333" y1="197" x2="263.3333333333333" y2="205" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="263.3333333333333" y="225" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">40</text>
+<line x1="376.66666666666663" y1="197" x2="376.66666666666663" y2="205" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="376.66666666666663" y="225" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">48</text>
+<line x1="490" y1="197" x2="490" y2="205" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="490" y="225" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">56</text>
+<line x1="603.3333333333333" y1="197" x2="603.3333333333333" y2="205" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="603.3333333333333" y="225" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">64</text>
+<line x1="716.6666666666666" y1="197" x2="716.6666666666666" y2="205" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="716.6666666666666" y="225" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">72</text>
+<line x1="830" y1="197" x2="830" y2="205" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="830" y="225" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">80</text>
+<polygon points="603.3333333333333,169 592.3333333333333,139 614.3333333333333,139" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="619.3333333333333" y="129" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">64  (1 sd above the mean)</text>
+<text x="50" y="253" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Test A, scaled</text>
+<text x="240" y="253" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">mean 50, sd 10: mark 60</text>
+<rect x="376.66666666666663" y="285" width="226.66666666666663" height="34" rx="6" fill="#cde3df" stroke="#2e6b62" stroke-width="2.5"/>
+<line x1="490" y1="277" x2="490" y2="327" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<line x1="150" y1="327" x2="830" y2="327" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="150" y1="327" x2="150" y2="335" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="150" y="355" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">20</text>
+<line x1="263.3333333333333" y1="327" x2="263.3333333333333" y2="335" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="263.3333333333333" y="355" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">30</text>
+<line x1="376.66666666666663" y1="327" x2="376.66666666666663" y2="335" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="376.66666666666663" y="355" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">40</text>
+<line x1="490" y1="327" x2="490" y2="335" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="490" y="355" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">50</text>
+<line x1="603.3333333333333" y1="327" x2="603.3333333333333" y2="335" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="603.3333333333333" y="355" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">60</text>
+<line x1="716.6666666666666" y1="327" x2="716.6666666666666" y2="335" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="716.6666666666666" y="355" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">70</text>
+<line x1="830" y1="327" x2="830" y2="335" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="830" y="355" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">80</text>
+<polygon points="603.3333333333333,299 592.3333333333333,269 614.3333333333333,269" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="619.3333333333333" y="259" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">60  (1 sd above the mean)</text>
+<text x="50" y="403" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">Test B, raw marks</text>
+<text x="240" y="403" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">mean 48, sd 12: mark 62</text>
+<rect x="376.66666666666663" y="435" width="226.66666666666663" height="34" rx="6" fill="#e9d8cc" stroke="#b5602e" stroke-width="2.5"/>
+<line x1="490" y1="427" x2="490" y2="477" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<line x1="150" y1="477" x2="830" y2="477" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="150" y1="477" x2="150" y2="485" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="150" y="505" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">12</text>
+<line x1="263.3333333333333" y1="477" x2="263.3333333333333" y2="485" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="263.3333333333333" y="505" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">24</text>
+<line x1="376.66666666666663" y1="477" x2="376.66666666666663" y2="485" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="376.66666666666663" y="505" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">36</text>
+<line x1="490" y1="477" x2="490" y2="485" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="490" y="505" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">48</text>
+<line x1="603.3333333333333" y1="477" x2="603.3333333333333" y2="485" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="603.3333333333333" y="505" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">60</text>
+<line x1="716.6666666666666" y1="477" x2="716.6666666666666" y2="485" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="716.6666666666666" y="505" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">72</text>
+<line x1="830" y1="477" x2="830" y2="485" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="830" y="505" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">84</text>
+<polygon points="622.2222222222222,449 611.2222222222222,419 633.2222222222222,419" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="638.2222222222222" y="409" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">62  (1.17 sd above the mean)</text>
+<text x="50" y="533" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start">Test B, scaled</text>
+<text x="240" y="533" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">mean 50, sd 10: mark 61.7</text>
+<rect x="376.66666666666663" y="565" width="226.66666666666663" height="34" rx="6" fill="#efe5b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<line x1="490" y1="557" x2="490" y2="607" stroke="#8a6d0d" stroke-width="4" stroke-linecap="round"/>
+<line x1="150" y1="607" x2="830" y2="607" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="150" y1="607" x2="150" y2="615" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="150" y="635" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">20</text>
+<line x1="263.3333333333333" y1="607" x2="263.3333333333333" y2="615" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="263.3333333333333" y="635" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">30</text>
+<line x1="376.66666666666663" y1="607" x2="376.66666666666663" y2="615" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="376.66666666666663" y="635" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">40</text>
+<line x1="490" y1="607" x2="490" y2="615" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="490" y="635" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">50</text>
+<line x1="603.3333333333333" y1="607" x2="603.3333333333333" y2="615" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="603.3333333333333" y="635" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">60</text>
+<line x1="716.6666666666666" y1="607" x2="716.6666666666666" y2="615" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="716.6666666666666" y="635" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">70</text>
+<line x1="830" y1="607" x2="830" y2="615" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="830" y="635" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">80</text>
+<polygon points="622.2222222222223,579 611.2222222222223,549 633.2222222222223,549" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="638.2222222222223" y="539" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">61.7  (1.17 sd above the mean)</text>
+<rect x="50" y="690" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="726" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Raw mark higher on Test A (64 against 62), scaled mark higher on Test B (61.7 against 60).</text><text x="70" y="756" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A linear transformation keeps each mark’s distance from the mean in standard deviations.</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 792" width="900" height="792" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="792" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Bias is not sampling variation</text>
+
+<text x="450" y="128" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">true value of the population (dashed)</text>
+<text x="60" y="172" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Random sample, small</text>
+<text x="60" y="196" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">estimates scatter on both sides of the true value</text>
+<line x1="60" y1="252" x2="840" y2="252" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="330" cy="252" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="500" cy="232" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="395" cy="252" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="560" cy="232" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="355" cy="252" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="470" cy="232" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="450" y1="210" x2="450" y2="272" stroke="#1e2a44" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="840" y="294" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="end">Sampling variation (chance)</text>
+<text x="60" y="322" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Random sample, larger</text>
+<text x="60" y="346" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">the scatter shrinks but stays centred on the true value</text>
+<line x1="60" y1="402" x2="840" y2="402" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="412" cy="402" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="430" cy="382" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="448" cy="402" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="490" cy="382" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="478" cy="402" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="460" cy="382" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="450" y1="360" x2="450" y2="422" stroke="#1e2a44" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="840" y="444" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="end">Variation falls as the sample grows</text>
+<text x="60" y="472" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Biased method, larger sample</text>
+<text x="60" y="496" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">tight, but the whole cluster sits away from the truth</text>
+<line x1="60" y1="552" x2="840" y2="552" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="590" cy="552" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="604" cy="532" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="620" cy="552" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="636" cy="532" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="650" cy="552" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="666" cy="532" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="450" y1="510" x2="450" y2="572" stroke="#1e2a44" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="840" y="594" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">Bias: a bigger sample does not move it back</text>
+<text x="450" y="636" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle" font-style="italic">each dot is the result of one survey</text>
+<rect x="60" y="660" width="780" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="696" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Sampling variation is chance. A larger sample shrinks it.</text><text x="80" y="726" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Bias is systematic: the method pushes results one way. Change the method.</text>
+</svg>
