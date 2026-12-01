@@ -72,6 +72,11 @@ A stronger stimulus causes more stretching, more sodium channels open, and the g
 4. At 4 kPa the generator potential is larger (+21 mV), so the action potentials are more frequent.
 5. From 4 kPa to 5 kPa the increase is only +1 mV, so the response is close to a maximum. This is because nearly all of the sodium channels are already open.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-receptors--01-generator-potential.webp" width="900" height="652" alt="Bar chart of the generator potential of a Pacinian corpuscle at five pressures: plus 4 millivolts at 1 kPa, plus 9 at 2 kPa, plus 15 at 3 kPa, plus 21 at 4 kPa and plus 22 at 5 kPa. A dashed line marks the threshold, a depolarisation of plus 15 millivolts, from a resting potential of minus 70 to a threshold of minus 55 millivolts. The first two bars are below threshold so there is no action potential; at 3 kPa the threshold is just reached and at 4 kPa action potentials are more frequent. The rise from 4 to 5 kPa is only 1 millivolt because nearly all the sodium channels are already open." loading="lazy">
+  <figcaption>A larger stimulus gives a larger generator potential; the action potential only starts once the +15 mV threshold is reached.</figcaption>
+</figure>
+
 ## The human retina
 
 The retina is the light-sensitive layer at the back of the eye. It contains two types of photoreceptor: **rods** and **cones**. In the light, a pigment in the photoreceptor absorbs light and breaks down, which changes the membrane potential and, through a **bipolar neurone**, leads to an impulse in a neurone of the **optic nerve**.

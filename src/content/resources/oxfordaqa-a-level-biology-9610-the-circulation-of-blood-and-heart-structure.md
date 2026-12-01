@@ -56,6 +56,11 @@ Mammals have a double circulation: blood passes through the heart twice for each
 
 The cardiac muscle itself is supplied by the coronary arteries, which branch from the aorta.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-the-circulation-of-blood-and-heart-structure--01-double-circulation.webp" width="900" height="632" alt="Two rows of boxes trace blood through the double circulation. The right side takes blood from the body to the lungs: vena cava, right atrium, through the atrioventricular valve to the right ventricle, through the semilunar valve to the pulmonary artery, then the lungs. Blood is oxygenated in the lungs and the left side returns it to the body: pulmonary vein, left atrium, through the atrioventricular valve to the left ventricle, through the semilunar valve to the aorta, then the body. A panel notes the left ventricle wall is thicker than the right because it needs higher pressure, both ventricles pump the same volume per beat, and the coronary arteries branch from the aorta." loading="lazy">
+  <figcaption>Blood passes through the heart twice on each circuit of the body.</figcaption>
+</figure>
+
 ## Vessels: structure, pressure and function
 
 Blood pressure is highest in the aorta and falls continuously through arteries, capillaries and veins. Each vessel's structure matches the pressure it carries.

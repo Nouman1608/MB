@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-biology-9610-cells-divide-by-binary-fission-and-mitosis--01-dna-through-the-cycle.webp",
+  "width": 900,
+  "height": 612,
+  "after": "## Tracking chromosomes, chromatids and DNA",
+  "alt": "Graph of DNA per cell against time through the cell cycle. The line is flat at x in G1, climbs steadily during S phase to 2x, stays at 2x through G2 and mitosis, then drops back to x as the cytoplasm divides. A panel gives the counting rules for a cell with 2n chromosomes: G1 has 2n chromosomes and DNA x, G2 to metaphase has 4n chromatids and DNA 2x, and each daughter cell has 2n chromosomes and DNA x.",
+  "caption": "DNA doubles in S phase and halves only when the cytoplasm divides.",
+  "bytes": 68894
+ }
+]
