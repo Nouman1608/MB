@@ -136,6 +136,11 @@ In a **giant covalent** structure, a very large number of atoms are joined by co
 
 The properties link to uses: diamond's hardness suits cutting tools; graphite's sliding layers suit lubricants and pencils, and its conductivity suits electrodes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-covalent-bonding--01-carbon-allotropes.webp" width="900" height="622" alt="Three cards compare forms of carbon. Diamond: each carbon forms 4 bonds in a rigid 3-D network, so it is very hard with a very high melting point, and with no free electrons it is an insulator. Graphite: each carbon forms 3 bonds in layers of hexagons with weak forces between the layers, so it is soft and slippery; one delocalised electron per carbon lets it conduct along the layers, and it has a very high melting point. C60 fullerene: separate ball-shaped molecules with weak intermolecular forces, so it is soft with a lower melting point and is a poor conductor." loading="lazy">
+  <figcaption>Diamond, graphite and C60 differ in structure, so they differ in properties.</figcaption>
+</figure>
+
 ## Conductivity of covalent substances (1.51)
 
 Covalent compounds do not usually conduct, because they contain no ions and their electrons are held in bonds (or in lone pairs), so there are no charged particles free to move. Graphite is the important exception among covalent substances. The full explanation for compounds is extended in electrolysis (1.55C, Paper 2 only).

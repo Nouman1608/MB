@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 586" width="900" height="586" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="586" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Making and naming an ester</text>
+
+<rect x="35" y="160" width="170" height="100" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="120" y="203.20000000000002" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Ethanoic acid</text>
+<text x="120" y="226.15000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">CH₃COOH</text>
+<text x="222" y="218" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="240" y="160" width="170" height="100" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="325" y="203.20000000000002" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">Ethanol</text>
+<text x="325" y="226.15000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">CH₃CH₂OH</text>
+<text x="460" y="222" font-size="40" font-weight="700" fill="#1e2a44" text-anchor="middle">⇌</text>
+<text x="460" y="124" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">concentrated</text>
+<text x="460" y="144" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">H₂SO₄ catalyst</text>
+<rect x="515" y="160" width="215" height="100" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="622.5" y="203.20000000000002" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Ethyl ethanoate</text>
+<text x="622.5" y="226.15000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">CH₃COOCH₂CH₃</text>
+<text x="748" y="218" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="765" y="160" width="100" height="100" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text x="815" y="203.20000000000002" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Water</text>
+<text x="815" y="226.15000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">H₂O</text>
+<rect x="130" y="310" width="300" height="90" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="280" y="347.8" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">Alcohol gives the first word</text>
+<text x="280" y="372.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">ethyl</text>
+<rect x="470" y="310" width="300" height="90" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="620" y="347.8" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Acid gives the second word</text>
+<text x="620" y="372.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">ethanoate</text>
+<rect x="50" y="424" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="460" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Ethyl ethanoate is C₄H₈O₂ with Mr = 88.</text><text x="70" y="490" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The yield is below 100% because the reaction is reversible and some product is</text><text x="70" y="520" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">lost on separation.</text>
+</svg>

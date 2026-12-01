@@ -123,6 +123,11 @@ Two chlorine atoms are needed because magnesium loses two electrons and each chl
 
 Common marking points: correct number of each ion; correct charges on every ion; eight electrons in each anion's outer shell, with the transferred electron shown as the other symbol.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-ionic-bonding--01-magnesium-chloride-dot-and-cross.webp" width="900" height="796" alt="Dot-and-cross diagram for magnesium chloride. Top row: one magnesium atom, electron arrangement 2,8,2, loses 2 electrons, one to each of two chlorine atoms, each with electron arrangement 2,8,7, which each gain 1 electron. Bottom row: the ions in square brackets, two chloride ions with a minus charge each showing 8 outer electrons, 7 dots from chlorine and 1 cross from magnesium, and a magnesium ion with a 2 plus charge and no outer electrons shown. Magnesium loses 2 electrons and each chlorine gains only 1, so two chlorine atoms are needed, giving MgCl2." loading="lazy">
+  <figcaption>Magnesium gives one electron to each of two chlorine atoms to form MgCl₂.</figcaption>
+</figure>
+
 ## Electrostatic attraction and lattices (1.41, 1.42)
 
 **Ionic bonding** is the strong electrostatic attraction between oppositely charged ions. In a solid the ions form a **giant ionic lattice**: a regular three-dimensional arrangement in which every ion is surrounded by ions of opposite charge and attracted to them in all directions.

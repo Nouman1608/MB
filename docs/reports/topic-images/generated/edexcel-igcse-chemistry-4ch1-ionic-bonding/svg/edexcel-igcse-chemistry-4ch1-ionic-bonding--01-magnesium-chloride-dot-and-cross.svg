@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 796" width="900" height="796" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="796" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Magnesium chloride, MgCl₂</text>
+
+<text x="60" y="126" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Atoms</text>
+<circle cx="200" cy="215" r="45" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="200" y="222" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<circle cx="191" cy="170" r="5" fill="#1e2a44"/><circle cx="191" cy="260" r="5" fill="#1e2a44"/><circle cx="209" cy="170" r="5" fill="#1e2a44"/><circle cx="209" cy="260" r="5" fill="#1e2a44"/><circle cx="155" cy="206" r="5" fill="#1e2a44"/><circle cx="155" cy="224" r="5" fill="#1e2a44"/><circle cx="245" cy="206" r="5" fill="#1e2a44"/>
+<circle cx="700" cy="215" r="45" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="700" y="222" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<circle cx="691" cy="170" r="5" fill="#1e2a44"/><circle cx="691" cy="260" r="5" fill="#1e2a44"/><circle cx="709" cy="170" r="5" fill="#1e2a44"/><circle cx="709" cy="260" r="5" fill="#1e2a44"/><circle cx="745" cy="206" r="5" fill="#1e2a44"/><circle cx="745" cy="224" r="5" fill="#1e2a44"/><circle cx="655" cy="206" r="5" fill="#1e2a44"/>
+<circle cx="450" cy="215" r="45" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="450" y="223" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Mg</text>
+<path d="M400,210 L410,220 M400,220 L410,210" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M490,210 L500,220 M490,220 L500,210" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<line x1="391" y1="215" x2="267" y2="215" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<line x1="509" y1="215" x2="633" y2="215" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="200" y="291" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Cl atom (2,8,7)</text>
+<text x="200" y="313" font-size="16" font-weight="400" fill="#b5602e" text-anchor="middle">gains 1 electron</text>
+<text x="700" y="291" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Cl atom (2,8,7)</text>
+<text x="700" y="313" font-size="16" font-weight="400" fill="#b5602e" text-anchor="middle">gains 1 electron</text>
+<text x="450" y="291" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Mg atom (2,8,2)</text>
+<text x="450" y="313" font-size="16" font-weight="400" fill="#b5602e" text-anchor="middle">loses 2 electrons</text>
+<line x1="450" y1="350" x2="450" y2="388" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="468" y="376" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">forms ions</text>
+<text x="60" y="410" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Ions</text>
+<path d="M149,417 L141,417 L141,523 L149,523 M251,417 L259,417 L259,523 L251,523" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="200" cy="470" r="45" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="200" y="477" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<circle cx="191" cy="425" r="5" fill="#1e2a44"/><circle cx="191" cy="515" r="5" fill="#1e2a44"/><circle cx="209" cy="425" r="5" fill="#1e2a44"/><circle cx="209" cy="515" r="5" fill="#1e2a44"/><circle cx="155" cy="461" r="5" fill="#1e2a44"/><circle cx="155" cy="479" r="5" fill="#1e2a44"/><circle cx="245" cy="461" r="5" fill="#1e2a44"/><path d="M240,474 L250,484 M240,484 L250,474" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<text x="277" y="429" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="start">−</text>
+<text x="200" y="554" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Chloride ion (2,8,8)</text>
+<path d="M649,417 L641,417 L641,523 L649,523 M751,417 L759,417 L759,523 L751,523" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="700" cy="470" r="45" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="700" y="477" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<circle cx="691" cy="425" r="5" fill="#1e2a44"/><circle cx="691" cy="515" r="5" fill="#1e2a44"/><circle cx="709" cy="425" r="5" fill="#1e2a44"/><circle cx="709" cy="515" r="5" fill="#1e2a44"/><circle cx="745" cy="461" r="5" fill="#1e2a44"/><circle cx="745" cy="479" r="5" fill="#1e2a44"/><circle cx="655" cy="461" r="5" fill="#1e2a44"/><path d="M650,474 L660,484 M650,484 L660,474" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<text x="777" y="429" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="start">−</text>
+<text x="700" y="554" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Chloride ion (2,8,8)</text>
+<path d="M399,417 L391,417 L391,523 L399,523 M501,417 L509,417 L509,523 L501,523" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="450" cy="470" r="45" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="450" y="478" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Mg</text>
+<text x="523" y="427" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">2+</text>
+<text x="450" y="554" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Magnesium ion</text>
+<circle cx="80" cy="590" r="5" fill="#1e2a44"/>
+<text x="94" y="596" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">electron from Cl</text>
+<path d="M265,585 L275,595 M265,595 L275,585" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<text x="284" y="596" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">electron from Mg</text>
+<rect x="50" y="634" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="670" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Mg loses 2 electrons and each Cl gains only 1, so two Cl atoms are needed:</text><text x="70" y="700" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">MgCl₂.</text><text x="70" y="730" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Each chloride ion shows 8 outer electrons: 7 dots and 1 cross.</text>
+</svg>

@@ -131,6 +131,11 @@ Write the result as "bromine water is **decolourised**" or "turns from orange (b
 
 **A good test answer:** "Add bromine water to each sample and shake. The alkene decolourises the bromine water (orange to colourless); the alkane does not (it stays orange)."
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-alkenes--01-bromine-water-test.webp" width="900" height="560" alt="Two test tubes of orange-brown bromine water are shaken with a sample. With an alkane the tube stays orange-brown, so there is no change. With an alkene the tube goes from orange-brown to colourless, so the bromine water is decolourised. The equation shows ethene reacting with bromine: CH2=CH2 plus Br2 gives CH2Br-CH2Br, 1,2-dibromoethane. Bromine adds across the C=C, so the colour is lost." loading="lazy">
+  <figcaption>Only the alkene decolourises bromine water, because bromine adds across the double bond.</figcaption>
+</figure>
+
 ## Other points worth knowing
 
 - Alkenes burn with a **smoky, yellow flame**, because they contain a higher percentage of carbon than alkanes, so combustion is more likely to be incomplete.

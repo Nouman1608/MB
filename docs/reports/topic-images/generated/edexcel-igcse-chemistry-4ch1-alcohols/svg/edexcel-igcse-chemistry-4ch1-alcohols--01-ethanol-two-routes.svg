@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 785" width="900" height="785" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="785" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Making ethanol: two routes</text>
+
+<rect x="50" y="100" width="800" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="64" y="127" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start"></text>
+<text x="214" y="127" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Hydration of ethene</text>
+<text x="544" y="127" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Fermentation of glucose</text>
+<rect x="50" y="146" width="800" height="43.8" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="174" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Equation</text>
+<text x="214" y="174" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">C₂H₄ + H₂O ⇌ C₂H₅OH</text>
+<text x="544" y="174" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂</text>
+<rect x="50" y="195.8" width="800" height="43.8" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="223.8" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Catalyst</text>
+<text x="214" y="223.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Phosphoric acid</text>
+<text x="544" y="223.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Enzymes in yeast</text>
+<rect x="50" y="245.60000000000002" width="800" height="43.8" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="273.6" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Temperature</text>
+<text x="214" y="273.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">About 300 °C</text>
+<text x="544" y="273.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">About 30 °C</text>
+<rect x="50" y="295.40000000000003" width="800" height="43.8" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="323.40000000000003" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Pressure</text>
+<text x="214" y="323.40000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">60 to 70 atm</text>
+<text x="544" y="323.40000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Atmospheric</text>
+<rect x="50" y="345.20000000000005" width="800" height="67.6" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="373.20000000000005" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Raw</text>
+<text x="64" y="397.00000000000006" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">material</text>
+<text x="214" y="373.20000000000005" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Ethene from crude oil</text>
+<text x="214" y="397.00000000000006" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">(non-renewable)</text>
+<text x="544" y="373.20000000000005" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Sugar or glucose from plants</text>
+<text x="544" y="397.00000000000006" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">(renewable)</text>
+<rect x="50" y="418.80000000000007" width="800" height="43.8" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="446.80000000000007" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Rate</text>
+<text x="214" y="446.80000000000007" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Fast</text>
+<text x="544" y="446.80000000000007" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Slow</text>
+<rect x="50" y="468.6000000000001" width="800" height="43.8" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="496.6000000000001" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Process</text>
+<text x="214" y="496.6000000000001" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Continuous</text>
+<text x="544" y="496.6000000000001" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Batch</text>
+<rect x="50" y="518.4000000000001" width="800" height="43.8" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="546.4000000000001" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Product</text>
+<text x="214" y="546.4000000000001" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Pure</text>
+<text x="544" y="546.4000000000001" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Dilute; needs distillation</text>
+<rect x="50" y="592.2" width="800" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="628.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Fermentation is done without air, otherwise the ethanol is oxidised to ethanoic</text><text x="70" y="658.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">acid.</text><text x="70" y="688.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Much hotter than about 30 °C and the enzymes denature, so the yeast stops</text><text x="70" y="718.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">working.</text>
+</svg>
