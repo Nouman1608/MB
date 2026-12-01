@@ -61,6 +61,11 @@ Use **percentage points** for the gap between two rates. Use **per cent** for a 
 
 **Revenue.** Price +10% and quantity −15%: 1.10 × 0.85 = 0.935, so revenue falls 6.5%.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-economics-9640-qs2-quantitative-skills--01-price-quantity-multiplier.webp" width="900" height="437" alt="Three boxes: price up 10 per cent is a multiplier of 1.10; quantity down 15 per cent is a multiplier of 0.85; multiplying them gives a revenue multiplier of 0.935, so revenue falls by 6.5 per cent. A note says adding the percentages to get minus 5 per cent is wrong." loading="lazy">
+  <figcaption>Multiply the multipliers: 1.10 × 0.85 = 0.935, a 6.5% fall in revenue.</figcaption>
+</figure>
+
 ## Where QS2 appears in the specification content
 
 | Topic | Typical percentage |

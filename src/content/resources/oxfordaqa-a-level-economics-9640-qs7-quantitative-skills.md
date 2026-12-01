@@ -70,6 +70,11 @@ A state pension rises from 900 a month in year 1 to 1,050 in year 5. Real pensio
 
 Two traps: adding the inflation rates (2.0 + 5.5 + 8.0 + 3.5 = 19.0%) understates the true 20.3% rise in prices, because each year's inflation applies to an already higher price level; and "inflation fell to 3.5% in year 5" does not mean prices fell, only that they rose more slowly.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-economics-9640-qs7-quantitative-skills--01-index-from-inflation.webp" width="900" height="612" alt="Bar chart of a price index with year 1 equal to 100, built by multiplying growth factors: year 2 is 102.00 after 2.0 per cent inflation, year 3 is 107.61 after 5.5 per cent, year 4 is 116.22 after 8.0 per cent and year 5 is 120.29 after 3.5 per cent. A note shows a pension rising from 900 to 1,050 is 872.9 in year 1 prices, a real fall of 3.0 per cent although the money rise is 16.7 per cent." loading="lazy">
+  <figcaption>Multiply the growth factors to build the index, then divide by it to get real values.</figcaption>
+</figure>
+
 ## Worked example 3: the real interest rate
 
 The interest rate quoted by a bank is a money rate. The real interest rate is what a saver gains, or a borrower pays, in purchasing power.
