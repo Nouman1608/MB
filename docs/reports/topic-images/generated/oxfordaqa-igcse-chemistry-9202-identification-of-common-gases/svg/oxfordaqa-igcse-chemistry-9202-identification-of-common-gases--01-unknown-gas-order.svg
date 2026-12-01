@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 704" width="900" height="704" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="704" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Identifying an unknown gas</text>
+
+<rect x="50" y="100" width="270" height="84" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="86" cy="142" r="17" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="86" y="149" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="116" y="149" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Smell?</text>
+<line x1="326" y1="142" x2="366" y2="142" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="372" y="100" width="478" height="84" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="390" y="136" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Sharp, choking: ammonia or chlorine (step 2).</text>
+<text x="390" y="159.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">No smell: go to step 3.</text>
+<rect x="50" y="206" width="270" height="84" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="86" cy="248" r="17" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="86" y="255" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="116" y="255" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Damp litmus</text>
+<line x1="326" y1="248" x2="366" y2="248" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="372" y="206" width="478" height="84" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="390" y="242" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Red litmus turns blue: ammonia.</text>
+<text x="390" y="265.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Blue litmus turns red, then white: chlorine.</text>
+<rect x="50" y="312" width="270" height="64" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="86" cy="344" r="17" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="86" y="351" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="116" y="351" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Lighted splint</text>
+<line x1="326" y1="344" x2="366" y2="344" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="372" y="312" width="478" height="64" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="390" y="350" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A pop: hydrogen.</text>
+<rect x="50" y="398" width="270" height="64" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="86" cy="430" r="17" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="86" y="437" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="116" y="437" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Glowing splint</text>
+<line x1="326" y1="430" x2="366" y2="430" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="372" y="398" width="478" height="64" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="390" y="436" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The splint relights: oxygen.</text>
+<rect x="50" y="484" width="270" height="64" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="86" cy="516" r="17" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="86" y="523" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<text x="116" y="523" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Limewater</text>
+<line x1="326" y1="516" x2="366" y2="516" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="372" y="484" width="478" height="64" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="390" y="522" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Cloudy white: carbon dioxide.</text>
+<rect x="50" y="572" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="608" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A splint going out tells you only what the gas is not (not hydrogen, not</text><text x="70" y="638" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">oxygen). It never confirms carbon dioxide.</text>
+</svg>

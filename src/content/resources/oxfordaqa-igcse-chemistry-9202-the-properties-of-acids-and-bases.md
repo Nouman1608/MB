@@ -136,6 +136,11 @@ Universal indicator gives only an **approximate** pH, read by matching its colou
 
 **Why it scores:** each colour is tied to a change in ions, not just listed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-the-properties-of-acids-and-bases--01-ph-scale-and-ions.webp" width="900" height="728" alt="A pH scale from 0 to 14. Values below 7 are acidic, 7 is neutral and values above 7 are alkaline. More H⁺(aq) means a lower pH and more OH⁻(aq) means a higher pH. Acidic solutions contain more H⁺(aq) than OH⁻(aq); alkaline solutions contain more OH⁻(aq) than H⁺(aq). Neutralisation: H⁺(aq) + OH⁻(aq) → H₂O(l). Diluting an acid raises its pH towards 7 but it stays below 7; diluting an alkali lowers its pH towards 7 but it stays above 7." loading="lazy">
+  <figcaption>More H⁺(aq) means a lower pH; more OH⁻(aq) means a higher pH.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Writing the formula of aluminium sulfate as AlSO₄ or Al₂SO₄₃. Balance the charges and use brackets.

@@ -81,6 +81,11 @@ If a balance needs a half (such as 3½O₂), double every coefficient.
 
 The change in mass equals the mass of gas that left or joined.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-conservation-of-mass-including-the-quantitative--01-measured-mass-changes.webp" width="900" height="666" alt="Three cards show how measured mass behaves. Stays the same, drawn as an equals sign: two solutions forming a precipitate in a beaker, or any reaction in a sealed container, because nothing crosses the boundary. Falls, drawn as a down arrow: a carbonate reacting with acid in an open flask, because a gaseous product escapes into the air. Rises, drawn as an up arrow: a metal heated in air, because a gas from the air joins the product to form an oxide. Atoms are never created or destroyed, and the change in mass equals the mass of gas that left or joined." loading="lazy">
+  <figcaption>Measured mass changes only when a gas escapes or joins in.</figcaption>
+</figure>
+
 ## Reacting-mass method
 
 1. moles = mass ÷ Mᵣ for the substance you know.

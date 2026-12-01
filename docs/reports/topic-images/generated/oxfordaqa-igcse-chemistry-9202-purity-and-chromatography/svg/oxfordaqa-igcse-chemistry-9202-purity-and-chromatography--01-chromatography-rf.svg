@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 706" width="900" height="706" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="706" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Paper chromatography and Rf</text>
+
+<rect x="50" y="100" width="400" height="450" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Paper chromatography</text>
+<rect x="160" y="160" width="160" height="340" rx="2" fill="#faf8ee" stroke="#9c8f6e" stroke-width="2.5"/>
+<line x1="160" y1="200" x2="328" y2="200" stroke="#2b5a9a" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="334" y="205" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">Solvent front</text>
+<line x1="160" y1="440" x2="328" y2="440" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="334" y="445" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Start line</text>
+<text x="334" y="464" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">(in pencil)</text>
+<ellipse cx="200" cy="400" rx="14" ry="10" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<ellipse cx="245" cy="330" rx="14" ry="10" fill="#8a6d0d" stroke="#1e2a44" stroke-width="2"/>
+<ellipse cx="285" cy="262" rx="14" ry="10" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2"/>
+<rect x="130" y="474" width="220" height="48" fill="#b9d3ea" fill-opacity="0.7" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="138" y="507" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">Solvent</text>
+<line x1="122" y1="440" x2="122" y2="332" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<text x="100" y="386" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">a</text>
+<line x1="80" y1="440" x2="80" y2="202" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text x="58" y="330" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">b</text>
+<rect x="470" y="100" width="380" height="450" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="488" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Calculating Rf</text>
+<text x="488" y="176" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Rf = distance moved by substance</text>
+<text x="488" y="199.8" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">÷ distance moved by solvent</text>
+<text x="488" y="227.60000000000002" font-size="16" font-weight="400" fill="#2e6b62" text-anchor="start">On the diagram, for the middle</text>
+<text x="488" y="250.00000000000003" font-size="16" font-weight="400" fill="#2e6b62" text-anchor="start">spot: a ÷ b</text>
+<text x="488" y="284.40000000000003" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Measure both distances from the</text>
+<text x="488" y="306.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">start line</text>
+<text x="488" y="329.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• No units; always less than 1</text>
+<text x="488" y="351.59999999999997" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Same substance in the same</text>
+<text x="488" y="373.99999999999994" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">solvent gives the same Rf</text>
+<text x="488" y="408.3999999999999" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Stationary phase: the paper (does</text>
+<text x="488" y="430.7999999999999" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">not move)</text>
+<text x="488" y="453.1999999999999" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Mobile phase: the solvent (moves)</text>
+<text x="488" y="475.59999999999985" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">A substance more soluble in the</text>
+<text x="488" y="497.99999999999983" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">solvent travels further up the</text>
+<text x="488" y="520.3999999999999" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">paper.</text>
+<rect x="50" y="574" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="610" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">One spot suggests a pure substance; two or more spots show a mixture. Compare</text><text x="70" y="640" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Rf values measured in the same solvent.</text>
+</svg>

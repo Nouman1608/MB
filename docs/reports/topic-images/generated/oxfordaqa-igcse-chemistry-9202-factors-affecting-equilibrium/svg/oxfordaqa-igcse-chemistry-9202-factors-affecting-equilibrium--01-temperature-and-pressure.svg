@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 671" width="900" height="671" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="671" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Temperature and pressure at equilibrium</text>
+
+<rect x="50" y="100" width="800" height="150" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">2NO₂(g) ⇌ N₂O₄(g): the forward reaction is exothermic</text>
+<rect x="90" y="150" width="260" height="76" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="220" y="184" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">NO₂: brown gas</text>
+<text x="220" y="210" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">backward reaction: endothermic</text>
+<rect x="550" y="150" width="260" height="76" rx="12" fill="#eaf1f8" stroke="#2b5a9a" stroke-width="3"/>
+<text x="680" y="184" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">N₂O₄: colourless</text>
+<text x="680" y="210" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">forward reaction: exothermic</text>
+<line x1="365" y1="176" x2="535" y2="176" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="535" y1="202" x2="365" y2="202" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<rect x="50" y="275" width="390" height="240" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="68" y="309" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">Temperature</text>
+<text x="68" y="346" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Heating favours the endothermic</text>
+<text x="68" y="368.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">direction: more brown NO₂, so the</text>
+<text x="68" y="390.79999999999995" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">mixture turns darker brown.</text>
+<text x="68" y="413.19999999999993" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Cooling favours the exothermic</text>
+<text x="68" y="435.5999999999999" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">direction: more colourless N₂O₄, so</text>
+<text x="68" y="457.9999999999999" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">the mixture turns paler.</text>
+<rect x="460" y="275" width="390" height="240" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="478" y="309" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Pressure (gases only)</text>
+<text x="478" y="346" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Higher pressure favours the side</text>
+<text x="478" y="368.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">with fewer gas molecules.</text>
+<text x="478" y="390.79999999999995" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Lower pressure favours the side</text>
+<text x="478" y="413.19999999999993" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">with more gas molecules.</text>
+<text x="478" y="435.5999999999999" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Equal numbers of gas molecules on</text>
+<text x="478" y="457.9999999999999" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">each side: pressure has no effect on</text>
+<text x="478" y="480.39999999999986" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">yield.</text>
+<rect x="50" y="539" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="575" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Find which direction is exothermic first; the other direction is endothermic.</text><text x="70" y="605" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Count gas molecules using the coefficients in the balanced equation.</text>
+</svg>
