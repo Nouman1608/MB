@@ -95,6 +95,11 @@ Anyone who intercepts the contract and also has the public key still cannot decr
 
 If the law firm wants to reply confidentially, it must use **the client's public key**, and the client decrypts with **the client's private key**. Each person who receives confidential messages needs their own key pair.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-encryption--01-asymmetric-encryption.webp" width="900" height="567" alt="Plaintext is encrypted with the receiver's public key, which is shared openly, to give ciphertext that is meaningless if intercepted. The receiver decrypts it with their own private key, which is kept secret and never transmitted, to get the plaintext again. The public key does not decrypt." loading="lazy">
+  <figcaption>Asymmetric encryption: the receiver's public key encrypts and the receiver's private key decrypts.</figcaption>
+</figure>
+
 ## Part 5: putting the two side by side
 
 | Question an examiner might ask | Symmetric | Asymmetric |

@@ -1,0 +1,20 @@
+[
+ {
+  "file": "cambridge-o-level-computer-science-2210-types-and-methods-of-data-transmission--01-packet-structure.webp",
+  "width": 900,
+  "height": 455,
+  "after": "## The structure of a packet",
+  "alt": "A packet drawn as a header, a payload and a trailer. The header holds the destination address, the packet number and the originator's address. The payload is the actual data. The trailer marks the end and can hold error-checking data. The destination address lets routers forward the packet, the packet number lets the receiver reorder packets, and the originator's address tells the receiver who sent it.",
+  "caption": "A packet has a header (destination address, packet number, originator's address), a payload and a trailer.",
+  "bytes": 70974
+ },
+ {
+  "file": "cambridge-o-level-computer-science-2210-types-and-methods-of-data-transmission--02-packet-switching.webp",
+  "width": 900,
+  "height": 490,
+  "after": "## Packet switching",
+  "alt": "A sender splits data into packets. Three possible routes, each through routers, lead to the receiver. Each packet may take a different route controlled by routers, packets may arrive out of order, and when the last packet arrives the receiver reorders them using their packet numbers.",
+  "caption": "In packet switching, packets travel by different routes and are reordered at the destination.",
+  "bytes": 64748
+ }
+]

@@ -117,6 +117,11 @@ When a payment is made:
 
 Anyone can follow the chain to see where a coin came from, which tracks every transaction in the currency. The ledger shows wallet identifiers, not names, so the records can be traced without necessarily showing who owns each wallet.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-digital-currency--01-blockchain-links.webp" width="900" height="534" alt="Three blocks in a row. Each block holds transactions, a time stamp, its own hash and the hash of the previous block. An arrow shows each block hash being stored in the next block. If an old block is altered, its hash changes and no longer matches the hash stored in the next block, so the change is detected, and other copies still hold the original." loading="lazy">
+  <figcaption>Each block stores the hash of the block before it, so changing an old block breaks the chain.</figcaption>
+</figure>
+
 ## Worked example
 
 **Question:** Explain how a blockchain helps to prevent a digital currency transaction from being changed after it has been recorded. [4]

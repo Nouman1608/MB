@@ -63,6 +63,11 @@ Condensed notes for syllabus section 6.2, Robotics. For the full explanations an
 
 All three are needed. A machine with no mechanical structure is only software. A machine with no program is not a robot.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-robotics--01-robot-characteristics.webp" width="900" height="525" alt="A robot has three characteristics: a mechanical structure or framework, electrical components (sensors, microprocessors and actuators) and being programmable. Every robot contains the parts of an automated system, but not every automated system is a robot because a robot also has a mechanical structure." loading="lazy">
+  <figcaption>A robot needs a mechanical structure, electrical components and a program that can be changed.</figcaption>
+</figure>
+
 ## Robot versus automated system
 
 | Automated system | Robot |

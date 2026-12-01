@@ -94,6 +94,11 @@ RAM → pages are transferred back and forth **when needed**.
 - **Drawback:** secondary storage is much slower than RAM, so heavy swapping slows the computer down.
 - **Real fix:** add more RAM.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-data-storage--01-virtual-memory.webp" width="900" height="560" alt="Two boxes. RAM is full of pages. Virtual memory is an area of secondary storage that also holds pages. Pages not in use move out of RAM into virtual memory, and needed pages move back into RAM. It lets more programs run than RAM allows but is slower than RAM." loading="lazy">
+  <figcaption>When RAM is full, the operating system swaps pages between RAM and virtual memory on secondary storage.</figcaption>
+</figure>
+
 ## Cloud storage in brief
 
 - Data stored on **remote physical servers** run by a third party, accessed over the internet.
