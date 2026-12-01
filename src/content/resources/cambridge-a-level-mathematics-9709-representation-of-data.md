@@ -86,6 +86,11 @@ In a histogram, **area** is proportional to frequency, so the height of each bar
 
 To estimate how many times lie between 25 and 40 minutes, take the parts of the bars in that range: (29.5 − 25) × 2.4 + (40 − 29.5) × 0.8 = 10.8 + 8.4 = 19.2, so about **19** times. This assumes values are spread evenly within each class.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-representation-of-data--01-class-boundaries.webp" width="900" height="650" alt="Four class intervals drawn as bars with their true boundaries. Data recorded to the nearest whole unit and written 10 to 14 has boundaries 9.5 to 14.5 and width 5. Nearest 0.1, written 2.0 to 2.4, has boundaries 1.95 to 2.45 and width 0.5. Age in completed years, written 20 to 29, has boundaries 20 to 30 and width 10. Inequality form 10 up to but not including 15 has boundaries 10 to 15 and width 5." loading="lazy">
+  <figcaption>The way the data was recorded decides the true class boundaries, and so the class width.</figcaption>
+</figure>
+
 ## Cumulative frequency graphs
 
 Plot cumulative frequency against the **upper class boundary**, starting from zero at the lowest boundary. For the table above the points are (9.5, 0), (14.5, 12), (19.5, 32), (29.5, 56) and (49.5, 72).

@@ -59,6 +59,11 @@ f⁻¹(x) = ln(2/(x + 1)),  domain x > −1
 
 The domain of f⁻¹ is the range of f. The sketch of f crosses the y-axis at (0, 1), crosses the x-axis where e^(−x) = ½, that is at x = ln 2, and approaches y = −1 as x increases.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-logarithmic-and-exponential-functions-cambridge-3--01-exp-and-ln-graphs.webp" width="900" height="604" alt="Graphs of y equals e to the x and y equals ln x on equal axes, with the dashed line y equals x between them. The exponential passes through (0, 1) with asymptote y equals 0; the logarithm passes through (1, 0) with asymptote x equals 0. Each curve is the reflection of the other in y equals x." loading="lazy">
+  <figcaption>y = ln x is the reflection of y = eˣ in the line y = x.</figcaption>
+</figure>
+
 ## Equations with the unknown in the index
 
 Take natural logarithms of both sides, bring the powers down, then collect the x terms.

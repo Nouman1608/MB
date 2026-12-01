@@ -66,6 +66,11 @@ Car and trailer (system):            D − R_car − R_trailer = (M + m)a
 Car and trailer (trailer only):      T − R_trailer = ma
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-newtons-laws-of-motion--01-connected-particles-pulley.webp" width="900" height="640" alt="Two particles A and B hanging on either side of a smooth pulley, joined by a light string with the same tension T at both ends. A is heavier and accelerates down; B accelerates up, both with acceleration a. The equations are m A g minus T equals m A a for A, and T minus m B g equals m B a for B." loading="lazy">
+  <figcaption>Resolve for each particle in the direction of its acceleration: m_A g − T = m_A a and T − m_B g = m_B a.</figcaption>
+</figure>
+
 ## Two-phase problems
 
 1. While the string is taut, find a and T from the connected-particle equations.

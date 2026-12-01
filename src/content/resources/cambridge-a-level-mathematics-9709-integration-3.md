@@ -144,6 +144,11 @@ If you change the limits, you never need to return to x. If you keep the x limit
 | Product of a polynomial with eˣ, sin or cos; or ln x, tan⁻¹ x | By parts |
 | The question names a substitution | Use it, and change the limits |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-integration-3--01-spot-the-method.webp" width="900" height="700" alt="Five questions each pointing to a method. Numerator is the derivative of the denominator: logarithm. A square of sin, cos or tan: use an identity. A product with a polynomial, or ln x or inverse tan: integration by parts. Denominator factorises into the 3.1 types: partial fractions. Question names a substitution: use it and change the limits." loading="lazy">
+  <figcaption>Ask these five questions in turn to choose the integration method.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Missing the 1/a factor with e^(ax + b), 1/(ax + b) or sin(ax + b).
