@@ -48,6 +48,11 @@ The specification's wording is itself a chain, and exam answers score best when 
 
 Scarcity applies to time as well as goods. A student with three free hours on Saturday faces scarcity just as a government does: wants (study, sport, a part-time job, rest) exceed the hours available. The idea that choices are forced is what links scarcity to opportunity cost.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-economic-problem--01-scarcity-chain.webp" width="900" height="628" alt="A four step chain. Wants are unlimited. Resources are finite. So not every want can be satisfied, which is scarcity. So choices must be made about which wants to meet and which to leave unmet." loading="lazy">
+  <figcaption>Scarcity leads to choice, and choice leads to opportunity cost.</figcaption>
+</figure>
+
 ## Opportunity cost and the three economic agents (point b)
 
 Opportunity cost is the **next best alternative forgone** when a choice is made. The specification asks about its *effect* on agents, so go beyond the definition and show how it shapes decisions.
@@ -69,6 +74,11 @@ Profit from grazing = 50 × 150 =  7 500
 ```
 
 If the farmer plants maize, the opportunity cost is the **beans**, worth 15 000 in profit, not beans plus grazing. Because the opportunity cost (15 000) is larger than the gain from maize (12 000), opportunity cost reasoning suggests switching to beans. This shows how opportunity cost affects producers: it signals where resources earn most.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-economic-problem--04-farmer-opportunity-cost.webp" width="900" height="598" alt="Bars showing the profit from 50 hectares: maize 12 000, beans 15 000 and grazing 7 500. Planting maize has an opportunity cost of the next best alternative, the beans worth 15 000." loading="lazy">
+  <figcaption>The opportunity cost of maize is the beans, the next best alternative.</figcaption>
+</figure>
 
 ### Worked example: a government's choice
 
@@ -111,6 +121,11 @@ A straight-line PPF shows a **constant** opportunity cost; a curve bowed outward
 
 Do not confuse a move from inside the curve to the curve with growth. That is using unemployed resources, not an increase in productive potential.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-economic-problem--02-ppf-country-r.webp" width="900" height="658" alt="Production possibility frontier for Country R with cars on the horizontal axis and wheat on the vertical axis, both in thousands. Points V, W, X, Y and Z on the curve are at 0 cars and 50 wheat, 5 and 45, 10 and 36, 15 and 22, and 20 and 0. A point at 10 cars and 30 wheat is inside the curve, showing unemployed resources. A point at 15 cars and 30 wheat is outside the curve and unobtainable." loading="lazy">
+  <figcaption>Inside the PPF: unemployed resources. Outside: unobtainable.</figcaption>
+</figure>
+
 ## Causes of positive or negative growth (point e)
 
 | Cause | Direction | How it changes the PPF |
@@ -125,6 +140,11 @@ Do not confuse a move from inside the curve to the curve with growth. That is us
 | Depletion of resources | Negative | Less land available |
 
 **A useful exam insight:** choosing more capital goods now has an opportunity cost in consumer goods today, but it can shift the PPF outwards in future. That ties points b, d and e together in one chain.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-economic-problem--03-ppf-shifts.webp" width="900" height="658" alt="A production possibility curve PPF1 with a dashed outer curve PPF2 for positive growth and a dashed inner curve PPF3 for negative growth. Positive causes: investment in capital goods, education and training, new technology, discovery of natural resources and immigration of workers. Negative causes: natural disasters or war, emigration of skilled workers and depletion of resources." loading="lazy">
+  <figcaption>Positive growth shifts the PPF outwards; negative growth shifts it inwards.</figcaption>
+</figure>
 
 ## Annotated model answer
 
