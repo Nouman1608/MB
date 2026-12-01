@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 616" width="900" height="616" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="616" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Smaller particles, larger surface area to volume ratio</text>
+
+<rect x="50" y="100" width="253" height="360" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Side 1 nm</text>
+<polygon points="100,270 113,257 149,257 136,270" fill="#2e6b62" fill-opacity="0.35" stroke="#2e6b62" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="136,270 149,257 149,293 136,306" fill="#2e6b62" fill-opacity="0.55" stroke="#2e6b62" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="100" y="270" width="36" height="36" rx="0" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="70" y="345" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Surface area: 6 nm²</text>
+<text x="70" y="373" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Volume: 1 nm³</text>
+<text x="70" y="407" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">SA : V = 6 per nm</text>
+<rect x="323" y="100" width="253" height="360" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="341" y="134" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">Side 10 nm</text>
+<polygon points="373,242 395,220 459,220 437,242" fill="#8a6d0d" fill-opacity="0.35" stroke="#8a6d0d" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="437,242 459,220 459,284 437,306" fill="#8a6d0d" fill-opacity="0.55" stroke="#8a6d0d" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="373" y="242" width="64" height="64" rx="0" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="343" y="345" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Surface area: 600 nm²</text>
+<text x="343" y="373" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Volume: 1000 nm³</text>
+<text x="343" y="407" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="start">SA : V = 0.6 per nm</text>
+<rect x="596" y="100" width="253" height="360" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="614" y="134" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">Side 100 nm</text>
+<polygon points="646,210 680,176 776,176 742,210" fill="#2b5a9a" fill-opacity="0.35" stroke="#2b5a9a" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="742,210 776,176 776,272 742,306" fill="#2b5a9a" fill-opacity="0.55" stroke="#2b5a9a" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="646" y="210" width="96" height="96" rx="0" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="616" y="345" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Surface area: 60 000 nm²</text>
+<text x="616" y="373" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Volume: 1 000 000 nm³</text>
+<text x="616" y="407" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">SA : V = 0.06 per nm</text>
+<rect x="50" y="484" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="520" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">For a cube of side L: SA = 6L², V = L³, so SA : V = 6 ÷ L. Side ÷ 10 means</text><text x="70" y="550" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">SA : V × 10. Cubes are not drawn to scale.</text>
+</svg>

@@ -92,6 +92,11 @@ reactions involve outer electrons → similar chemical properties
 
 *Why is neon unreactive?* Neon is 2,8: eight outer electrons, a stable arrangement, so it does not gain, lose or share electrons.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-the-periodic-table--01-group-and-period.webp" width="900" height="752" alt="Shell diagrams of magnesium and calcium. Magnesium, electronic structure 2,8,2, has 3 occupied shells so it is in Period 3. Calcium, electronic structure 2,8,8,2, has 4 occupied shells so it is in Period 4. Both have 2 outer electrons, shown highlighted, so both are in Group 2 and have similar chemical properties. The number of outer electrons gives the group number and the number of occupied shells gives the period number." loading="lazy">
+  <figcaption>Magnesium and calcium: same outer electrons, same group; different shells, different periods.</figcaption>
+</figure>
+
 ## Periodic patterns at a glance
 
 | Atomic number | Element | Outer electrons | Group |

@@ -87,6 +87,11 @@ moles = concentration × volume = 0.250 × (18.0 ÷ 1000) = **0.00450 mol** (4.5
 
 **Hazards:** acids and alkalis are irritant or corrosive at higher concentrations; wear eye protection.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-molar-concentrations--01-titration-set-up.webp" width="900" height="676" alt="Titration apparatus and calculation. A burette of acid sits above a conical flask holding 25.0 cm³ of alkali with a few drops of indicator, standing on a white tile. Four calculation steps: moles known = c × V with V in dm³; use the mole ratio from the equation; moles unknown; concentration unknown = moles ÷ V in dm³, times Mᵣ for g/dm³. Mole ratios acid to alkali: HCl with NaOH, or HNO₃ with KOH, is 1 : 1; H₂SO₄ with 2NaOH, or with 2KOH, is 1 : 2. Use the mean of concordant titres within 0.10 cm³, and rinse the pipette with alkali and the burette with acid, not water." loading="lazy">
+  <figcaption>Burette of acid over a flask of alkali with indicator; then the four calculation steps.</figcaption>
+</figure>
+
 ## Titration calculations (3.6.4 c)
 
 Every titration calculation follows four steps:

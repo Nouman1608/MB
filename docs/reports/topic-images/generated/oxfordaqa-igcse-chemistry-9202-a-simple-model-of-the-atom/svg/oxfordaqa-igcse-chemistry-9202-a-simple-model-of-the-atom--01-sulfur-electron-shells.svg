@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 656" width="900" height="656" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="656" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Electron shells of an atom</text>
+
+<rect x="50" y="100" width="380" height="400" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="240" cy="300" r="40" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="240" cy="300" r="76" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="240" cy="300" r="112" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="240" cy="300" r="24" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="240" y="306" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">S</text>
+<circle cx="240" cy="260" r="5" fill="#1e2a44"/>
+<circle cx="240" cy="340" r="5" fill="#1e2a44"/>
+<circle cx="269" cy="230" r="5" fill="#1e2a44"/>
+<circle cx="310" cy="271" r="5" fill="#1e2a44"/>
+<circle cx="310" cy="329" r="5" fill="#1e2a44"/>
+<circle cx="269" cy="370" r="5" fill="#1e2a44"/>
+<circle cx="211" cy="370" r="5" fill="#1e2a44"/>
+<circle cx="170" cy="329" r="5" fill="#1e2a44"/>
+<circle cx="170" cy="271" r="5" fill="#1e2a44"/>
+<circle cx="211" cy="230" r="5" fill="#1e2a44"/>
+<circle cx="240" cy="188" r="5" fill="#1e2a44"/>
+<circle cx="337" cy="244" r="5" fill="#1e2a44"/>
+<circle cx="337" cy="356" r="5" fill="#1e2a44"/>
+<circle cx="240" cy="412" r="5" fill="#1e2a44"/>
+<circle cx="143" cy="356" r="5" fill="#1e2a44"/>
+<circle cx="143" cy="244" r="5" fill="#1e2a44"/>
+<text x="240" y="126" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Sulfur, atomic number 16</text>
+<text x="240" y="478" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Electronic structure 2,8,6</text>
+<rect x="460" y="100" width="390" height="400" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="480" y="136" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">How the shells fill (elements 1 to 20)</text>
+<text x="480" y="172" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Electrons fill the lowest energy</text>
+<text x="480" y="195.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">levels first.</text>
+<text x="480" y="225.60000000000002" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">First shell: up to 2 electrons</text>
+<text x="480" y="249.40000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Second shell: up to 8 electrons</text>
+<text x="480" y="273.20000000000005" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Third shell: 8 electrons before</text>
+<text x="480" y="297.00000000000006" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">the fourth shell starts to fill</text>
+<text x="480" y="320.80000000000007" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">(elements 19 and 20)</text>
+<rect x="480" y="352.6000000000001" width="350" height="94" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="496" y="382.6000000000001" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Check the sulfur diagram</text>
+<text x="496" y="410.6000000000001" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">2 + 8 + 6 = 16</text>
+<text x="496" y="434.6000000000001" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">The numbers add up to the atomic number.</text>
+<rect x="50" y="524" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="560" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Each dot is one electron; the number on each circle matches the comma-separated</text><text x="70" y="590" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">structure.</text>
+</svg>

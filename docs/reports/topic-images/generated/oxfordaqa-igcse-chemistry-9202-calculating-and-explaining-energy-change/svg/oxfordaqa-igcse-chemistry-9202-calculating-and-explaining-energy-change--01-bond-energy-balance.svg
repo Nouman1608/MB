@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 626" width="900" height="626" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="626" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Bond energies and energy change</text>
+
+<line x1="50" y1="440" x2="460" y2="440" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<rect x="70" y="206" width="150" height="234" rx="6" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<rect x="280" y="239" width="150" height="201" rx="6" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="145" y="192" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">732 kJ</text>
+<text x="355" y="275" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">629 kJ</text>
+<text x="145" y="315" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Bonds broken</text>
+<text x="145" y="339" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">2 H–Br</text>
+<text x="355" y="331.5" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Bonds formed</text>
+<text x="355" y="355.5" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">H–H + Br–Br</text>
+<line x1="220" y1="206" x2="450" y2="206" stroke="#b5602e" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="450" y1="206" x2="450" y2="237" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="460" y="229.5" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">+103 kJ</text>
+<rect x="580" y="110" width="270" height="360" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="596" y="146" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">2HBr → H₂ + Br₂</text>
+<text x="596" y="182" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Broken: 2(366) = 732 kJ</text>
+<text x="596" y="205.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Formed: 436 + 193 = 629</text>
+<text x="596" y="229.60000000000002" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">kJ</text>
+<text x="596" y="263.40000000000003" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Energy change = broken</text>
+<text x="596" y="287.20000000000005" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">− formed</text>
+<text x="596" y="311.00000000000006" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">732 − 629 = +103 kJ</text>
+<text x="596" y="344.80000000000007" font-size="16" font-weight="400" fill="#2e6b62" text-anchor="start">Positive, so</text>
+<text x="596" y="367.20000000000005" font-size="16" font-weight="400" fill="#2e6b62" text-anchor="start">endothermic: more energy</text>
+<text x="596" y="389.6" font-size="16" font-weight="400" fill="#2e6b62" text-anchor="start">to break bonds than is</text>
+<text x="596" y="412" font-size="16" font-weight="400" fill="#2e6b62" text-anchor="start">released forming them.</text>
+<rect x="50" y="494" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="530" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Bond energies in kJ/mol: H–Br 366, H–H 436, Br–Br 193. Bars are drawn to the</text><text x="70" y="560" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">same scale.</text>
+</svg>
