@@ -97,6 +97,11 @@ Keep the enzymes' jobs apart. **Helicase** deals with hydrogen bonds between str
 
 Because each new molecule keeps one original strand as a template, the base sequence is copied faithfully. That is what the specification means by **genetic continuity between generations of cells**: daughter cells produced by division (3.2.2) receive the same genetic information.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-nucleic-acids--01-dna-replication.webp" width="900" height="652" alt="Five numbered steps: helicase unwinds the double helix; helicase breaks hydrogen bonds between complementary bases so the strands separate; free DNA nucleotides pair with exposed bases on both template strands; DNA polymerase joins adjacent nucleotides by condensation, forming phosphodiester bonds; two molecules form, each with one original and one new strand. A diagram shows a parent double strand giving two new molecules, each made of one original strand and one new strand." loading="lazy">
+  <figcaption>Replication in order: helicase unwinds, nucleotides pair, DNA polymerase joins; each new molecule keeps one original strand.</figcaption>
+</figure>
+
 ## Worked example 2: predicting bands the other way round
 
 The classic experiment grew bacteria on heavy nitrogen (¹⁵N) and moved them to light nitrogen (¹⁴N). Suppose instead that bacteria grown for many generations on **¹⁴N** (light DNA) are moved to **¹⁵N** and allowed to replicate. DNA is then separated by density in a centrifuge tube.

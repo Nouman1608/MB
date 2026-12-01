@@ -81,6 +81,11 @@ The specification places chloroplasts "in plants and algae", the cell wall "in p
 - **Destroying a pathogen:** engulfed in a vesicle → lysosomes fuse → hydrolytic enzymes digest it.
 - **Energy:** mitochondria → ATP → protein synthesis, active transport, movement.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-structure-of-eukaryotic-cells--01-organelle-chains.webp" width="900" height="681" alt="A secretion chain: nucleus, ribosomes on rough ER, endoplasmic reticulum, vesicle, Golgi apparatus, Golgi vesicle, cell-surface membrane. Below, three boxes count membranes: two for the nucleus, mitochondrion and chloroplast; one for the Golgi apparatus, Golgi vesicles, lysosomes, rough ER, smooth ER and vacuole; none for ribosomes. A note says a pathogen engulfed in a vesicle is digested by hydrolytic enzymes when lysosomes fuse with it." loading="lazy">
+  <figcaption>Secretion runs nucleus to cell-surface membrane; structures have two, one or no membranes.</figcaption>
+</figure>
+
 ## Adaptations: feature, function, need
 
 | Cell | Feature | Reason |

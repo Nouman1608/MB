@@ -57,6 +57,11 @@ If gametes combine at random, the chance of each genotype is the product of the 
 
 Adding the four cells: p² + 2pq + q². Since p + q = 1, (p + q)² = 1, so p² + 2pq + q² = 1. This explains why the heterozygote term is 2pq: there are two ways to be heterozygous.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-populations--01-hardy-weinberg-origin.webp" width="900" height="692" alt="A two by two grid for the random combination of gametes with p and q along each side. The cells give p squared for homozygous dominant, pq twice for heterozygotes and q squared for homozygous recessive, so (p + q) squared equals p squared plus 2pq plus q squared. Below are the two equations: p + q = 1 for allele frequencies and p squared + 2pq + q squared = 1 for genotype frequencies. p is the dominant allele frequency and q the recessive allele frequency; p squared + 2pq is the dominant phenotype and q squared the recessive phenotype." loading="lazy">
+  <figcaption>Random combination of gametes gives (p + q)² = p² + 2pq + q².</figcaption>
+</figure>
+
 ## The conditions, and what each one rules out
 
 | Condition | If it is broken |

@@ -86,6 +86,11 @@ Human birth mass is a standard example of stabilising selection: babies of inter
 
 > The mean has shifted from 8.2 to 9.1 mm, an increase of 0.9 mm (11%), and the whole range has moved upwards: directional selection. Lizards with wider jaws could crack the hard seeds, so they were more likely to survive and reproduce, passing on alleles for wider jaws. The frequency of these alleles rose.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-evolution-may-lead-to-speciation--01-types-of-selection.webp" width="900" height="664" alt="Three small graphs of number of individuals against phenotype, each with a dashed curve before selection and a solid curve after. Stabilising selection, in a stable environment, selects against the extremes and gives a narrower peak with the same centre. Directional selection, in a changing environment, favours one extreme and the peak shifts sideways. Disruptive selection, with two or more niches, favours both extremes and gives two peaks." loading="lazy">
+  <figcaption>Stabilising: narrower peak, same centre. Directional: peak shifts. Disruptive: two peaks.</figcaption>
+</figure>
+
 ## Genetic drift: why population size matters
 
 Genetic drift is a change in allele frequency due to chance: which individuals happen to survive, mate, or pass on which alleles. It has no direction and is not related to advantage.
