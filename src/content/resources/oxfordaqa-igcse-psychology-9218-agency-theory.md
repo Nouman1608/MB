@@ -127,6 +127,11 @@ replication by Kilham and Mann (1974) a lower one. Procedures differed between r
 differences cannot be put down to culture alone, but they show that obedience levels are not fixed
 across societies.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-psychology-9218-agency-theory--01-milgram-variations.webp" width="900" height="656" alt="Horizontal bar chart of the percentage of participants obeying to 450 volts in Milgram variations: baseline 65 percent, run-down office 47.5, learner in the same room 40, touch proximity 30, orders by telephone 20.5, ordinary person giving orders 20." loading="lazy">
+  <figcaption>Obedience to 450 volts fell when the authority seemed less legitimate or more distant, or when the victim was closer.</figcaption>
+</figure>
+
 ## Worked example: applying Agency theory
 
 **Question.** A new factory worker, Leila, is told by her supervisor to skip a safety check to speed up

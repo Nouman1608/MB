@@ -64,6 +64,11 @@ for the basic Asch and Milgram studies, see the
 | **Task difficulty** | Lines made closer in length | Conformity rises | Uncertainty → informational influence |
 | *(Related: unanimity)* | One confederate gives right answer | Conformity falls sharply | Broken agreement reduces pressure |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-psychology-9218-conformity-factors--01-asch-group-size.webp" width="900" height="578" alt="Bar chart of approximate conformity in Asch’s study: about 37 percent in the baseline, 3 percent with one confederate, 13 percent with two and 32 percent with three, with little further rise after three." loading="lazy">
+  <figcaption>Conformity rose with the size of the unanimous majority, with little further increase beyond three.</figcaption>
+</figure>
+
 ## Dispositional factors
 
 **Personality** → more conformity with low self-esteem, high need for approval, external locus of

@@ -65,6 +65,11 @@ Notice → interpret as emergency → accept responsibility → know how to help
 | Similarity to victim | Responsibility; decide | More help for "one of us" |
 | Expertise | Interpret; responsibility; know how | More help, and less risk |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-psychology-9218-bystander-intervention-factors--01-factors-by-step.webp" width="900" height="590" alt="Grid of the four bystander factors against the five decision steps. Presence of others affects interpreting and accepting responsibility; cost of helping affects deciding; similarity to the victim affects accepting responsibility and deciding; expertise affects interpreting, accepting responsibility and knowing how." loading="lazy">
+  <figcaption>Each factor works at particular steps of Latané and Darley’s decision model.</figcaption>
+</figure>
+
 ## Each factor in two lines
 
 **Presence of others.** More witnesses → responsibility diffused and others' calm misread → less and
