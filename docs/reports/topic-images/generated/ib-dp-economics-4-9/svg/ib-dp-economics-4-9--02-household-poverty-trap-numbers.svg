@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 688" width="900" height="688" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="688" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">How barriers combine: one household in Quorvia</text>
+
+<text x="90" y="108" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A Quorvia farming family: income 1,200 quors a year</text>
+<rect x="90" y="120" width="690" height="44" rx="0" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="435" y="149" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Food, rent and school costs: 1,150</text>
+<rect x="780" y="120" width="30" height="44" rx="0" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="795" y="188" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Saving 50</text>
+<text x="450" y="232" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Irrigation pump: costs 400 quors, raises income by 250 a year</text>
+<rect x="50" y="250" width="395" height="140" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="247.5" y="283" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">Saving 50 a year</text><text x="247.5" y="311" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Needs 8 years to afford the pump.</text><text x="247.5" y="335" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">One poor harvest wipes out the savings.</text>
+<rect x="455" y="250" width="395" height="140" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/><text x="652.5" y="283" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="middle">Bank loan at 20% interest</text><text x="652.5" y="311" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Interest 400 × 0.20 = 80 a year.</text><text x="652.5" y="335" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Gain 250 - 80 = 170 a year: repaid within three years.</text>
+<line x1="650" y1="392" x2="650" y2="422" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<rect x="455" y="426" width="395" height="72" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="3"/><text x="652.5" y="458" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">The bank refuses</text><text x="652.5" y="485" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">No registered land title, so no collateral.</text>
+<rect x="50" y="530" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="566" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Several barriers together: low income, weak banking, missing property rights.</text><text x="70" y="596" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Remove the property rights barrier and the loan becomes possible.</text><text x="70" y="626" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Barriers reinforce one another: this is the reasoning examiners want.</text>
+</svg>

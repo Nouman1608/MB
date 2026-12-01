@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 638" width="900" height="638" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="638" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Aggregate demand: why it slopes down, and what shifts it</text>
+
+<line x1="70" y1="380" x2="470" y2="380" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="70" y1="380" x2="70" y2="120" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="466" y="420" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Real output</text><text x="56" y="108" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price level</text>
+<line x1="110" y1="140" x2="350" y2="320" stroke="#2b5a9a" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="190" y1="140" x2="430" y2="320" stroke="#2e6b62" stroke-width="4.5" stroke-linecap="round"/>
+<text x="110" y="130" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">AD1</text>
+<text x="436" y="332" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">AD2</text>
+<line x1="325" y1="300" x2="398" y2="300" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="414" y="306" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Shift right</text>
+<circle cx="206" cy="220" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="278" cy="274" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="206" y1="226" x2="273" y2="281" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text x="150" y="410" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start"></text>
+<text x="262" y="318" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">Movement along</text>
+<rect x="520" y="110" width="330" height="100" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="685" y="142" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Wealth effect</text><text x="685" y="169" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Higher prices cut the real value of</text><text x="685" y="190" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">savings, so consumption falls.</text>
+<rect x="520" y="222" width="330" height="100" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="685" y="254" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">Interest rate effect</text><text x="685" y="281" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Higher prices raise interest rates, so</text><text x="685" y="302" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">investment falls.</text>
+<rect x="520" y="334" width="330" height="100" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/><text x="685" y="366" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">International trade effect</text><text x="685" y="393" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Domestic goods get dearer than foreign</text><text x="685" y="414" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">goods: exports fall, imports rise.</text>
+<rect x="50" y="480" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="516" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">AD = C + I + G + (X - M).</text><text x="70" y="546" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A change in the price level is a movement along AD (downward slope: three effects).</text><text x="70" y="576" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Any other change in spending at a given price level is a shift of the whole curve.</text>
+</svg>

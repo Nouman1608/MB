@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 618" width="900" height="618" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="618" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The poverty trap: a self-reinforcing cycle</text>
+
+<rect x="60" y="120" width="280" height="100" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="200" y="153" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">Low income</text>
+<rect x="560" y="120" width="280" height="100" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="700" y="153" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">Low saving and low tax</text><text x="700" y="177" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">revenue</text>
+<rect x="560" y="320" width="280" height="100" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="700" y="353" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Low investment in</text><text x="700" y="377" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">physical and human</text><text x="700" y="401" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">capital</text>
+<rect x="60" y="320" width="280" height="100" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/><text x="200" y="353" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="middle">Low productivity</text>
+<line x1="344" y1="170" x2="556" y2="170" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="700" y1="224" x2="700" y2="316" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="556" y1="370" x2="344" y2="370" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="200" y1="316" x2="200" y2="224" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text x="450" y="262" font-size="24" font-weight="700" fill="#b5602e" text-anchor="middle">Poverty trap</text>
+<text x="450" y="292" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">or poverty cycle</text>
+<rect x="50" y="460" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="496" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Low income leads to low saving and low tax revenue.</text><text x="70" y="526" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">That leads to low investment in physical and human capital, then low productivity,</text><text x="70" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">and back to low income: the barriers in 4.9 reinforce one another.</text>
+</svg>

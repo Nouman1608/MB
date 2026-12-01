@@ -78,6 +78,16 @@ Every economy answers **what** (and how much) to produce, **how** to produce it,
 
 **Worked reminder (Ostrel).** Ostrel can make 0 tablets and 90 tonnes of wheat, or 30 tablets and 72 tonnes. The opportunity cost of one tablet over this range is (90 - 72) / 30 = **0.6 tonnes of wheat**. If the next 30 tablets cost a further 33 tonnes, the cost rises to 33 / 30 = **1.1 tonnes**, so opportunity cost is increasing and the curve bows outwards.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-1-1--02-ppc-shifts.webp" width="900" height="798" alt="Four small PPC diagrams. An outward shift of the whole curve from more or better resources or technology. A pivot outwards along one axis from better technology in one industry. An inward shift from a loss of resources. A movement from a point inside the curve towards the curve as unemployed workers find jobs." loading="lazy">
+  <figcaption>Shifts and pivots change what an economy can produce; actual growth is a movement towards the curve.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-1-1--01-ppc-from-data.webp" width="900" height="688" alt="Production possibilities curve for Marnova with solar panels in thousands on the horizontal axis and rice in thousand tonnes on the vertical axis. Points A (0, 200), B (20, 190), C (40, 165), D (60, 125), E (80, 70) and F (100, 0) lie on a curve bowed outwards. The point (60, 100) is inside the curve and (40, 180) is outside it." loading="lazy">
+  <figcaption>Marnova: a PPC bowed outwards, with an attainable point inside the curve and an unattainable point outside it.</figcaption>
+</figure>
+
 ## Circular flow method
 
 1. Add saving, taxes and imports to get total leakages.
@@ -86,6 +96,11 @@ Every economy answers **what** (and how much) to produce, **how** to produce it,
 4. Only the totals must match; S need not equal I, and T need not equal G.
 
 **Worked reminder.** Ostrel: S = 30, T = 70, M = 40 (leakages 140); I = 35, G = 60, X = 30 (injections 125). Leakages exceed injections by 15, so income tends to fall.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-1-1--03-circular-flow-leakages-injections.webp" width="900" height="628" alt="Circular flow diagram. Households and firms exchange spending on output and factor incomes. Leakages of saving, taxes and imports leave the flow. Injections of investment, government spending and exports enter it. In the Marnova example leakages are 250 and injections 265, so income tends to grow." loading="lazy">
+  <figcaption>Leakages leave the circular flow and injections enter it; the totals decide whether income grows or shrinks.</figcaption>
+</figure>
 
 ## Exam traps
 

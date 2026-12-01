@@ -55,6 +55,11 @@ The **labour force** is the employed plus the unemployed; it excludes people not
 - **Informal work:** some people counted as unemployed may be working informally.
 - **Averages hide disparities** between regions, age groups, ethnic groups and genders.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-3--01-unemployment-rate-discouraged-workers.webp" width="900" height="628" alt="Bar chart for Sorvik. The official unemployment rate is 1.26 million divided by a labour force of 18.0 million, 7.0%. Including 0.3 million discouraged workers the rate is about 8.5%." loading="lazy">
+  <figcaption>Counting discouraged workers raises Sorvik’s unemployment rate from 7.0% to about 8.5%.</figcaption>
+</figure>
+
 ### Consequences
 
 | Economic | Personal and social |
@@ -67,6 +72,11 @@ The **labour force** is the employed plus the unemployed; it excludes people not
 ### Types and the natural rate
 
 **Frictional** (between jobs), **seasonal** (demand varies with the season), **structural** (mismatch of skills or location after changes in the economy) and **cyclical or demand-deficient** (falling AD in a contraction). The **natural rate of unemployment** is the rate when the economy is at potential output: frictional + seasonal + structural, with no cyclical unemployment. Cyclical unemployment calls for demand-side policy; structural unemployment calls for supply-side measures such as retraining.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-3--02-types-of-unemployment.webp" width="900" height="638" alt="Four boxes: frictional, seasonal, structural and cyclical (demand-deficient) unemployment. The first three together make the natural rate of unemployment. Structural unemployment calls for supply-side measures such as retraining; cyclical unemployment calls for demand-side policy." loading="lazy">
+  <figcaption>The natural rate is frictional, seasonal and structural unemployment; cyclical unemployment is extra.</figcaption>
+</figure>
 
 ## Low and stable inflation
 
@@ -120,6 +130,11 @@ The **long-run Phillips curve (LRPC)** is vertical at the **natural rate of unem
 
 A negative supply shock can produce **stagflation**: rising inflation and rising unemployment together, which a single SRPC cannot show.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-3--03-phillips-curves.webp" width="900" height="638" alt="Phillips curve diagram with unemployment on the horizontal axis and inflation on the vertical axis. A downward-sloping short-run curve SRPC1 and a vertical long-run curve at the natural rate. Pushing unemployment below the natural rate moves the economy up SRPC1 to higher inflation; expectations then shift the curve up to SRPC2, and unemployment returns to the natural rate at higher inflation." loading="lazy">
+  <figcaption>There is no lasting trade-off: unemployment returns to the natural rate at higher inflation.</figcaption>
+</figure>
+
 ## A sustainable level of government debt
 
 **Government debt** is the total amount the government owes, built up from past **budget deficits** (years when spending exceeded revenue). It is usually compared with GDP.
@@ -127,6 +142,11 @@ A negative supply shock can produce **stagflation**: rising inflation and rising
 **Worked example.** Sorvik's debt is 540 billion sors and nominal GDP is 900 billion: a debt-to-GDP ratio of **60%**. Next year the government runs a deficit of 36 billion, so debt rises to 576 billion, while nominal GDP grows 5% to 945 billion. The ratio becomes 576 / 945 × 100 ≈ **61.0%**. With an interest rate of 4%, debt servicing costs 0.04 × 540 = 21.6 billion sors, or **2.4% of GDP**, that cannot be spent on schools or hospitals.
 
 **Costs of high debt:** rising **debt servicing** costs with a large opportunity cost; a risk of a **credit rating downgrade**, raising borrowing costs; and **less room for fiscal policy** in a future recession.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-3--04-debt-to-gdp-and-servicing.webp" width="900" height="608" alt="Two bars for Sorvik. This year debt is 540 billion sors and nominal GDP 900 billion, a ratio of 60%. Next year debt is 576 billion and nominal GDP 945 billion, a ratio of about 61.0%. Debt servicing at 4% costs 21.6 billion sors, or 2.4% of GDP." loading="lazy">
+  <figcaption>A deficit adds to debt, but the ratio also depends on how fast nominal GDP grows.</figcaption>
+</figure>
 
 ## Conflicts between objectives
 
