@@ -91,6 +91,11 @@ A **surplus** means more money flowing in than out. A **deficit** means more flo
 - A retailer importing more foreign goods increases imports and worsens the Balance of Trade.
 - A bank or insurance firm selling services abroad improves the Balance of Payments.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-commerce-7100-international-trade--01-balance-of-payments.webp" width="900" height="640" alt="A bar chart in $ million. Balance of Trade is 340 minus 395, which is minus 55, a deficit. Balance on services is 210 minus 150, which is plus 60. Net income and investment flowing in is plus 20. Balance of Payments is minus 55 plus 60 plus 20, which is plus 25, a surplus." loading="lazy">
+  <figcaption>Add the balance on services and net income to the Balance of Trade to reach the Balance of Payments.</figcaption>
+</figure>
+
 ## 3.1.4 Free trade, trading blocs and restrictions
 
 ### Free trade

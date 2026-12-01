@@ -104,6 +104,11 @@ The extra $90 is the price of spreading payment over a year.
 | Pay a gas bill that changes | Direct debit | Amount can vary |
 | Person wants to avoid debt | Debit card | Money comes from the account, not borrowed |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-commerce-7100-banking--01-hire-purchase-cost.webp" width="900" height="565" alt="Two bars. The cash price is $650. Hire purchase is a $200 deposit plus 12 instalments of $45, which is $540, making $740 in total, which is $90 more than the cash price." loading="lazy">
+  <figcaption>Hire purchase spreads the payments but costs $90 more than the cash price here.</figcaption>
+</figure>
+
 ## 5.2.2 Digital technology in banking
 
 **Digital banking** is the use of the internet and mobile technology to carry out banking.
