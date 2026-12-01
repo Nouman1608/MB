@@ -47,6 +47,11 @@ A **stakeholder** is any person or group with an interest in what a business doe
 
 Other stakeholders can include lenders such as banks, and pressure groups. The specification lists the six above, so know these well.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-stakeholders--01-six-stakeholders.webp" width="900" height="892" alt="Six stakeholders with what they want and how they can influence the business. Owners want high profit and dividends and influence by voting and choosing managers. Employees want high pay, job security and good conditions and can work harder or less, leave or strike. Customers want quality, fair prices and good service and can buy elsewhere. The local community wants low pollution, noise and traffic and jobs and can protest or influence planning permission. Government wants tax, legal compliance and jobs and sets laws, taxes and licences. Suppliers want regular orders, prompt payment and fair prices and can raise prices or refuse supply." loading="lazy">
+  <figcaption>Each stakeholder wants something different and has different ways to influence the business.</figcaption>
+</figure>
+
 ## The impact of business activity on stakeholders
 
 A business decision rarely affects only one group.
@@ -110,6 +115,11 @@ A business cannot please everyone fully. It can:
 Long-term success often depends on keeping the key stakeholders reasonably happy. A business that ignores the community may face protests and delays, and one that ignores staff may lose its best workers.
 
 **Worked example 3: the cost of ignoring a stakeholder.** A bakery uses 30 delivery trips a day through a quiet street. It plans 45 trips, a rise of (45 - 30) / 30 = 50%. Residents complain to the council, which limits deliveries to 35 a day. The bakery must pay for extra drivers on a new route or lose sales. If the bakery had talked to residents first, it could have agreed times that cause little disturbance.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-stakeholders--02-pay-rise-against-dividends.webp" width="900" height="635" alt="A company has a profit of $200,000. A 4% pay rise on a $1,200,000 wage bill costs $48,000, leaving $152,000 for dividends, a 24% fall." loading="lazy">
+  <figcaption>A pay rise for employees is paid for out of the profit that would have gone to the owners.</figcaption>
+</figure>
 
 ## Worked exam-style answer
 

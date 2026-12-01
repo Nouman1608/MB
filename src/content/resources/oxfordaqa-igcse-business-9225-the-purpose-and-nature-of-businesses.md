@@ -98,6 +98,11 @@ The sectors are **interdependent**: each relies on the others.
 
 In an exam, name the stage you are describing and explain the link: "the secondary sector depends on the primary sector for raw materials".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-the-purpose-and-nature-of-businesses--01-three-sectors.webp" width="900" height="615" alt="Three boxes joined by arrows. Primary sector: extracts or grows natural resources, such as farming, mining, fishing and forestry. Secondary sector: makes, processes or builds, such as manufacturing, baking and construction. Tertiary sector: provides services, such as retail, banking, transport and education. Raw materials pass from primary to secondary, and goods pass to the tertiary sector to sell and move. All three use banks, insurers and transport." loading="lazy">
+  <figcaption>The secondary sector needs raw materials from the primary sector, and the tertiary sector sells what the other two produce.</figcaption>
+</figure>
+
 ## Enterprise and entrepreneurs
 
 **Enterprise** is the willingness to take a risk to set up and run a business. An **entrepreneur** is a person who takes that risk, organises the resources and aims to earn a profit. Not every business owner is an entrepreneur in the full sense: someone who runs a business founded by a parent may be more a manager than a risk-taker.

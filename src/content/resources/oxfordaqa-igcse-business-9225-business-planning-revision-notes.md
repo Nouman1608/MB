@@ -93,6 +93,11 @@ Fixed costs $2,400 a month; variable cost $1.20 a loaf; price $3.
 
 Fixed costs stay at $2,400 whatever the sales, so low sales can cause a loss.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-business-planning--01-loaf-profit-or-loss.webp" width="900" height="675" alt="Bar chart of revenue and total costs for a bakery. At 1,000 loaves revenue is $3,000 and total costs $3,600, a loss of $600. At 2,200 loaves revenue is $6,600 and total costs $5,040, a profit of $1,560. At 3,000 loaves revenue is $9,000 and total costs $6,000, a profit of $3,000." loading="lazy">
+  <figcaption>The same fixed costs and price give a loss at low sales and a growing profit as sales rise.</figcaption>
+</figure>
+
 ## Why forecasts matter
 
 - Plans use **forecasts** of sales and costs, which are estimates.
