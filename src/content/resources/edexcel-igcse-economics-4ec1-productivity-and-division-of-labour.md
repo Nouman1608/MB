@@ -63,6 +63,11 @@ After:  per worker = 3 360 ÷ 12 = 280 shirts
 
 Output per worker appears to fall, but output per hour has risen slightly, because the new workers work fewer hours. When workers' hours differ, output per hour is the fairer measure. This kind of interpretation is what data-response questions reward.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-productivity-and-division-of-labour--01-per-worker-or-hour.webp" width="900" height="678" alt="Two pairs of bars for a garment workshop. Output per worker falls from 300 shirts to 280. Output per hour rises from 7.5 shirts to 7.6, because the new part-time workers work fewer hours." loading="lazy">
+  <figcaption>Output per worker fell, but output per hour rose.</figcaption>
+</figure>
+
 ### Why productivity matters to a business
 
 If wages stay the same, higher productivity means a lower **labour cost per unit**.
@@ -77,6 +82,11 @@ Fall = (0.75 − 0.60) ÷ 0.75 × 100 = 20%
 
 Lower unit costs let the firm cut prices to compete, or keep prices and earn more profit. Higher productivity can also support higher wages.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-productivity-and-division-of-labour--03-labour-cost-per-unit.webp" width="900" height="518" alt="A worker paid 18 an hour makes 24 units an hour, a labour cost per unit of 0.75. After training she makes 30 units an hour, a labour cost per unit of 0.60, a fall of 20 percent." loading="lazy">
+  <figcaption>Higher productivity at the same wage cuts the labour cost per unit.</figcaption>
+</figure>
+
 ## What affects productivity (point b)
 
 ### Land
@@ -89,6 +99,11 @@ Lower unit costs let the firm cut prices to compete, or keep prices and earn mor
 | Reclamation | Turns unusable land, such as marsh, desert edge or land from the sea, into productive land |
 
 *Invented example.* A farm of 60 hectares yields 2.5 tonnes of wheat per hectare: 150 tonnes. Adding fertiliser raises the yield by 20%, to 2.5 × 1.2 = 3.0 tonnes per hectare, or 180 tonnes in total. Evaluation: the extra 30 tonnes must be worth more than the cost of the fertiliser, and heavy use can pollute rivers, an external cost.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-productivity-and-division-of-labour--02-land-methods.webp" width="900" height="638" alt="Four ways to raise land productivity: fertiliser adds nutrients so each hectare yields more; drainage removes excess water from waterlogged land; irrigation supplies water in dry periods; reclamation turns unusable land into productive land. A 60 hectare farm yielding 2.5 tonnes per hectare rises to 3.0 tonnes with fertiliser, from 150 to 180 tonnes." loading="lazy">
+  <figcaption>Fertiliser, drainage, irrigation and reclamation each raise output per hectare.</figcaption>
+</figure>
 
 ### Labour
 
@@ -122,6 +137,11 @@ Output = 1 920 ÷ 2.5 = 768 sandwiches a day
 Increase = (768 − 480) ÷ 480 × 100 = 60%
 Output per worker rises from 120 to 192 a day
 ```
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-productivity-and-division-of-labour--04-sandwich-kitchen.webp" width="900" height="550" alt="Two bars for a sandwich kitchen with four workers and 32 hours a day. When each worker makes whole sandwiches the output is 480 a day, 120 per worker. When the tasks are divided the output is 768 a day, 192 per worker, an increase of 60 percent." loading="lazy">
+  <figcaption>Splitting the work into tasks raised output by 60%.</figcaption>
+</figure>
 
 ### Advantages and disadvantages
 

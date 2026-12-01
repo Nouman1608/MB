@@ -55,6 +55,11 @@ When a question asks for a difference, compare like with like in one sentence:
 
 A point stated for one sector only ("private firms want profit") is only half a difference. The word *whereas* forces the comparison.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-mixed-economy--01-private-and-public.webp" width="900" height="670" alt="Comparison of the private and public sector. Ownership: private firms are owned by individuals or shareholders, whereas public organisations are owned by the state on behalf of citizens. Control: private firms are run by owners or appointed managers, whereas public organisations are controlled by ministers, councils or appointed officials. Aims: private firms usually aim for profit, whereas public organisations usually aim to provide a service for the public." loading="lazy">
+  <figcaption>Compare the sectors like with like, using “whereas”.</figcaption>
+</figure>
+
 ## What, how and for whom (point d)
 
 | Problem | Private sector's answer | Public sector's answer |
@@ -95,6 +100,11 @@ A **public good** is both:
 | A school place | Yes: places can be limited | Yes | No |
 | A sandwich | Yes | Yes | No |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-mixed-economy--02-testing-public-goods.webp" width="900" height="692" alt="Table testing six goods. A lighthouse, national defence and a public fireworks display are non-excludable and non-rival, so they are public goods. A ticketed football match is excludable and partly rival, a school place and a sandwich are excludable and rival, so none of these are public goods." loading="lazy">
+  <figcaption>A public good must be both non-excludable and non-rival.</figcaption>
+</figure>
+
 ### Worked example: the free rider problem
 
 *Invented figures.* A town of 5 000 households would enjoy a fireworks display costing 20 000. Each household values it at 6.
@@ -110,6 +120,11 @@ Revenue = 1 200 × 6 = 7 200   → shortfall = 20 000 − 7 200 = 12 800
 ```
 
 No firm will put on the display, although it is worth more than it costs. If the council funds it from local taxes of 20 000 ÷ 5 000 = 4 per household, each household gains 6 − 4 = 2. This is the reason public goods are usually provided by the public sector.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-mixed-economy--03-free-rider-fireworks.webp" width="900" height="608" alt="Bars for a fireworks display in a town of 5 000 households. Total benefit is 30 000 and the cost is 20 000. Voluntary payments from 1 200 households paying 6 each raise only 7 200, a shortfall of 12 800, so no firm provides the display." loading="lazy">
+  <figcaption>Free riders leave a shortfall, so a profit-seeking firm will not supply the good.</figcaption>
+</figure>
 
 ## The roles and relative importance of each sector (points h and i)
 
@@ -152,6 +167,11 @@ Working: 6.3 ÷ 18.0 × 100 = 35%; 1.8 ÷ 24.0 × 100 = 7.5%. Country L's public
 | Government | 600 million raised once; 40 million a year saved; loss of direct control and any future profits | How the proceeds are used |
 
 The key evaluation is that the effects depend on competition: here prices fell because two rivals entered, which would not happen if the firm kept a monopoly.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-mixed-economy--04-privatisation-telephone.webp" width="900" height="648" alt="Before and two years after privatisation of a state telephone company. The monthly line charge falls from 20 to 17, a fall of 15 percent. Employees fall from 12 000 to 9 600, a fall of 20 percent or 2 400 jobs. Rival firms allowed rise from 0 to 2. The government raised 600 million, which equals 15 years of the old 40 million subsidy." loading="lazy">
+  <figcaption>Lower prices followed because rivals entered, at a cost of jobs.</figcaption>
+</figure>
 
 ## Common mistakes
 
