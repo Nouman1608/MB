@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 630" width="900" height="630" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="630" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Drivers of biodiversity loss</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Two layers of cause</text>
+<rect x="20" y="110" width="860" height="110" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="140" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Indirect drivers: the causes behind the causes</text>
+<text x="450" y="176" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">population, consumption, trade, technology, governance, value systems</text>
+<line x1="450" y1="224" x2="450" y2="262" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="470" y="248" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">make the direct drivers happen</text>
+<rect x="20" y="270" width="520" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="280" y="302" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Direct drivers, largest to smallest</text>
+<text x="280" y="324" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">(IPBES 2019, global ranking)</text>
+<rect x="80" y="340" width="440" height="44" rx="12" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/><text x="300" y="368.3" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">Changes in land and sea use</text>
+<circle cx="52" cy="362" r="17" fill="#1e2a44"/><text x="52" y="368.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="80" y="392" width="440" height="44" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="300" y="420.3" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">Direct exploitation of organisms</text>
+<circle cx="52" cy="414" r="17" fill="#1e2a44"/><text x="52" y="420.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="80" y="444" width="440" height="44" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="300" y="472.3" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">Climate change</text>
+<circle cx="52" cy="466" r="17" fill="#1e2a44"/><text x="52" y="472.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<rect x="80" y="496" width="440" height="44" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="300" y="524.3" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">Pollution</text>
+<circle cx="52" cy="518" r="17" fill="#1e2a44"/><text x="52" y="524.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<rect x="80" y="548" width="440" height="44" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="300" y="576.3" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">Invasive alien species</text>
+<circle cx="52" cy="570" r="17" fill="#1e2a44"/><text x="52" y="576.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<rect x="560" y="270" width="320" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="720" y="302" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Remember</text>
+<rect x="580" y="320" width="280" height="78" rx="12" fill="#d5e6c6" stroke="#c9d6d4" stroke-width="2.5"/><text x="720" y="352.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">On land</text><text x="720" y="376.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">land-use change leads</text>
+<rect x="580" y="408" width="280" height="78" rx="12" fill="#cfdcee" stroke="#c9d6d4" stroke-width="2.5"/><text x="720" y="440.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">In the oceans</text><text x="720" y="464.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">direct exploitation leads</text>
+<rect x="580" y="496" width="280" height="94" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="720" y="520.45" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Leakage</text><text x="720" y="539.45" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">protecting one area while</text><text x="720" y="558.45" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">demand stays the same</text><text x="720" y="577.45" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">shifts the damage elsewhere</text>
+</svg>

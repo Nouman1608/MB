@@ -38,6 +38,11 @@ These notes condense subtopic 7.3, Solid waste, from Topic 7 of IB DP Environmen
 - Microplastics form as plastics fragment; floating plastic gathers in ocean gyres.
 - The Basel Convention (1989) controls movement of hazardous waste between countries.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-7-3--01-linear-circular.webp" width="900" height="650" alt="A linear economy runs take, make, use, dispose: raw materials become products that become waste. A circular economy designs waste out: products are made with durable design and used for as long as possible, then repaired, reused, remanufactured or recycled so that waste outputs become inputs again." loading="lazy">
+  <figcaption>A linear economy ends in disposal; a circular economy keeps materials in use and designs waste out.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -71,6 +71,11 @@ Short reminder: 6 extinctions among 2000 species over 100 years gives 6 ÷ 200 0
 - **Brown tree snake on Guam (invasive)**: arrived in cargo around the end of the Second World War; native birds had no defence against snakes; most native forest bird species lost.
 - **Dodo (extinct)**: flightless Mauritius bird; hunting and introduced rats, pigs and monkeys; gone by the late seventeenth century.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-3-2--01-drivers.webp" width="900" height="630" alt="Indirect drivers (population, consumption, trade, technology, governance, value systems) make the direct drivers happen. The five direct drivers, ranked by IPBES in 2019 from largest to smallest: changes in land and sea use, direct exploitation of organisms, climate change, pollution, invasive alien species. Side boxes note that land-use change leads on land, direct exploitation leads in the oceans, and leakage shifts damage elsewhere when demand stays the same." loading="lazy">
+  <figcaption>Indirect drivers cause the five direct drivers, which IPBES ranked in 2019.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -94,6 +94,11 @@ change in peak  = (48 − 30) ÷ 30 × 100 = +60 %
 
 **Interpretation.** Roofs, roads and drains reduced infiltration, so more rain became surface runoff and reached the river faster. The lag time fell by 3.5 hours and the peak rose by 60%, increasing the chance that the channel overflows. Sustainable drainage (green roofs, permeable paving, retention ponds) aims to reverse these changes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-4-1--01-storm-hydrograph.webp" width="900" height="750" alt="A graph of river discharge against time. Discharge starts at the baseflow level, rises along the rising limb after the peak rainfall to the peak discharge, then declines along the falling or recession limb. The lag time is the gap between peak rainfall and peak discharge. Two boxes below list what makes a basin flashier, with a short lag and high peak, or slower, with a long lag and low peak." loading="lazy">
+  <figcaption>A storm hydrograph shows baseflow, the rising limb, peak discharge, lag time and the falling limb.</figcaption>
+</figure>
+
 ## Ocean circulation and heat transport
 
 The oceans store and move vast amounts of heat, so they shape climate on land.

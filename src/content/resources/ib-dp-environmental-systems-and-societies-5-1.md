@@ -82,6 +82,11 @@ Using the widely used USDA texture triangle:
 
 **Interpretation.** Sample P, with a balance of particle sizes, will usually support the highest productivity. Sample Q will drain quickly and lose nutrients by leaching, so it suits crops that tolerate dry conditions or needs organic matter added. Sample R will hold nutrients well but may waterlog and be hard to work when wet. Always check that the three percentages total 100 before reading the triangle.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-5-1--01-texture-triangle.webp" width="900" height="780" alt="A triangle with 100 percent clay at the top, 100 percent sand at the bottom left and 100 percent silt at the bottom right, with grid lines every 20 percent. Three samples are plotted: loam with 40 sand, 40 silt and 20 clay; sandy loam with 70 sand, 15 silt and 15 clay; and clay with 20 sand, 20 silt and 60 clay. The percentages of sand, silt and clay must add up to 100." loading="lazy">
+  <figcaption>A soil texture triangle: the sand, silt and clay percentages (total 100) fix one point, which gives the texture class.</figcaption>
+</figure>
+
 ## Texture versus structure
 
 **Texture** is fixed: it is the proportion of particle sizes inherited from the parent material. **Structure** is the way particles are grouped into aggregates (crumbs, blocks, plates). Good crumb structure, built by humus, fungal threads and earthworm activity, creates pores between aggregates, so even a clay soil can drain and breathe. Structure can be damaged quickly by compaction, by working wet soil and by loss of organic matter, and rebuilt slowly by adding organic matter and reducing tillage. This is why management focuses on structure: farmers cannot change texture, but they can change structure.

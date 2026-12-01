@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 665" width="900" height="665" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="665" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Layers of the atmosphere</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Temperature trend in each layer, and why</text>
+<rect x="30" y="120" width="840" height="92" rx="14" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="52" y="158" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">Thermosphere</text>
+<text x="52" y="182" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">above the mesosphere</text>
+<line x1="358" y1="190" x2="358" y2="142" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<text x="395" y="160" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Temperature rises with height</text>
+<text x="395" y="188" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">absorbs high-energy solar radiation</text>
+<line x1="30" y1="236" x2="870" y2="236" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="850" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">mesopause</text>
+<rect x="30" y="248" width="840" height="92" rx="14" fill="#cfdcee" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="52" y="286" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">Mesosphere</text>
+<text x="52" y="310" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">about 50 to 80–85 km</text>
+<line x1="358" y1="270" x2="358" y2="318" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/>
+<text x="395" y="288" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Temperature falls with height</text>
+<text x="395" y="316" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">little ozone; very thin air</text>
+<line x1="30" y1="364" x2="870" y2="364" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="850" y="358" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">stratopause</text>
+<rect x="30" y="376" width="840" height="92" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="52" y="414" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">Stratosphere</text>
+<text x="52" y="438" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">about 12 to 50 km</text>
+<line x1="358" y1="446" x2="358" y2="398" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<text x="395" y="416" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Temperature rises with height</text>
+<text x="395" y="444" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">ozone absorbs UV</text>
+<line x1="30" y1="492" x2="870" y2="492" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="850" y="486" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">tropopause</text>
+<rect x="30" y="504" width="840" height="92" rx="14" fill="#d5e6c6" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="52" y="542" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">Troposphere</text>
+<text x="52" y="566" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">surface to about 12 km;</text>
+<text x="52" y="586" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">higher at the equator</text>
+<line x1="358" y1="526" x2="358" y2="574" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/>
+<text x="395" y="544" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Temperature falls with height</text>
+<text x="395" y="572" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">heated from the ground; rising air expands and cools</text>
+<text x="450" y="636" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Layers are not drawn to scale. Height increases upwards.</text>
+</svg>

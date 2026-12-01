@@ -70,6 +70,11 @@ Short reminder: withdrawals of 18 km³ from 45 km³ of renewable supply give 18 
 - **Environmental flows**: water deliberately left in rivers for ecosystems.
 - **Managed aquifer recharge**: infiltrating surplus or treated water into aquifers for later use.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-4-2--01-withdrawal-consumption.webp" width="900" height="650" alt="Water is withdrawn from a source (river, lake or aquifer) for a water use. Part is returned to the source, and the part not returned, through evaporation, transpiration or being built into products, is consumption. Cooling water has high withdrawal and low consumption; irrigation has high withdrawal and high consumption." loading="lazy">
+  <figcaption>Withdrawal is water taken from a source; consumption is the part that is not returned.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
