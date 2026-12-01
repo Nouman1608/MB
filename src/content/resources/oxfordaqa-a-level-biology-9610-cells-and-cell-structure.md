@@ -72,6 +72,11 @@ The usual difficulty is units. Convert the image and object to the same unit bef
 
 Resolution depends on wavelength. Electrons have a much shorter wavelength than visible light, so electron microscopes resolve much smaller structures. An **artefact** is something visible on the image that was not in the living cell, caused by preparing the specimen.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-cells-and-cell-structure--01-magnification-calculations.webp" width="900" height="682" alt="Two worked examples of the magnification formula, magnification equals size of image divided by size of object. In the first, a cell at x1,500 measuring 45 mm in a photograph is 0.03 mm, which is 30 micrometres, across. In the second, a 20 mm scale bar labelled 2 micrometres, converted to 0.002 mm, gives a magnification of x10,000. A panel reminds you to convert to the same unit first, with 1 mm equal to 1,000 micrometres." loading="lazy">
+  <figcaption>Convert to the same unit, then apply magnification = size of image / size of object.</figcaption>
+</figure>
+
 ## Cell fractionation and ultracentrifugation
 
 Cell fractionation separates organelles so that each can be studied. There are two stages.

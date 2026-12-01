@@ -57,6 +57,11 @@ These notes condense section 3.4.8 (Control of heart rate) of the OxfordAQA Inte
 **Why the delay?** The atria finish contracting and the ventricles fill with blood before they contract.
 **Why from the bottom?** Blood is forced upwards towards the arteries.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-control-of-heart-rate--01-beat-in-order.webp" width="900" height="556" alt="A left-to-right chain of six boxes showing the path of one heartbeat: the sinoatrial node starts the wave, the atria contract together, the atrioventricular node delays the wave, the bundle of His carries it down the septum, Purkinje tissue spreads it through the ventricle walls, and the ventricles contract. A note says a non-conducting layer between atria and ventricles makes the AVN the only route, and that the delay lets the ventricles fill. It also gives heart rate as 60 divided by the R-R interval, so 0.8 s gives 75 beats per minute." loading="lazy">
+  <figcaption>The wave passes SAN, atria, AVN, bundle of His, Purkinje tissue, ventricles.</figcaption>
+</figure>
+
 ## Control: the loop
 
 | Step | Exercise example |

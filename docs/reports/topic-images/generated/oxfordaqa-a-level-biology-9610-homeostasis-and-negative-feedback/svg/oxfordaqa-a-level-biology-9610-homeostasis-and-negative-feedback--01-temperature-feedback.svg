@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 652" width="900" height="652" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="652" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Negative feedback: core temperature after exercise</text>
+
+<line x1="120" y1="363.9999999999995" x2="800" y2="363.9999999999995" stroke="#c9d6d4" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="108" y="369.9999999999995" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">37.0</text>
+<line x1="120" y1="273.9999999999995" x2="800" y2="273.9999999999995" stroke="#c9d6d4" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="108" y="279.9999999999995" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">37.5</text>
+<line x1="120" y1="183.9999999999995" x2="800" y2="183.9999999999995" stroke="#c9d6d4" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="108" y="189.9999999999995" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">38.0</text>
+<line x1="120" y1="420" x2="820" y2="420" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="120" y1="420" x2="120" y2="150" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="816" y="460" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end"></text><text x="106" y="138" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Core temperature / °C</text>
+<text x="470" y="478" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Time / min</text>
+<text x="140" y="446" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">0</text>
+<text x="250" y="446" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">10</text>
+<text x="360" y="446" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">20</text>
+<text x="470" y="446" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">30</text>
+<text x="580" y="446" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">40</text>
+<text x="690" y="446" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">50</text>
+<text x="800" y="446" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">60</text>
+<polyline points="140,363.9999999999995 250,255.99999999999923 360,147.99999999999898 470,220 580,291.9999999999998 690,345.9999999999992 800,363.9999999999995" fill="none" stroke="#b5602e" stroke-width="4.5" stroke-linejoin="round"/>
+<circle cx="140" cy="363.9999999999995" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="250" cy="255.99999999999923" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="360" cy="147.99999999999898" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="470" cy="220" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="580" cy="291.9999999999998" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="690" cy="345.9999999999992" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="800" cy="363.9999999999995" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="790" y="391.9999999999995" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="end">set point 37.0 °C</text>
+<text x="300" y="298" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Rise: 1.2 °C</text>
+<text x="300" y="320" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">in 20 min</text>
+<text x="300" y="342" font-size="16" font-weight="400" fill="#b5602e" text-anchor="start">0.06 °C per min</text>
+<text x="610" y="241.99999999999977" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">Fall: 1.2 °C in 40 min</text>
+<text x="610" y="263.9999999999998" font-size="16" font-weight="400" fill="#2b5a9a" text-anchor="start">0.03 °C per min</text>
+<rect x="40" y="490" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Reading the graph</text><text x="60" y="556" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The response reverses the change and the temperature returns to the set point: negative feedback.</text><text x="60" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The fall is slower: sweating and vasodilation take time and the body still makes heat.</text>
+</svg>

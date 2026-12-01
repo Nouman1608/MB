@@ -44,6 +44,11 @@ These notes condense section 3.2.6 (The circulation of blood and the structure o
 
 Vena cava → right atrium → AV valve → right ventricle → semilunar valve → pulmonary artery → lungs → pulmonary vein → left atrium → AV valve → left ventricle → semilunar valve → aorta → body. Coronary arteries branch from the aorta to supply cardiac muscle.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-the-circulation-of-blood-and-heart-structure--01-double-circulation.webp" width="900" height="632" alt="Two rows of boxes trace blood through the double circulation. The right side takes blood from the body to the lungs: vena cava, right atrium, through the atrioventricular valve to the right ventricle, through the semilunar valve to the pulmonary artery, then the lungs. Blood is oxygenated in the lungs and the left side returns it to the body: pulmonary vein, left atrium, through the atrioventricular valve to the left ventricle, through the semilunar valve to the aorta, then the body. A panel notes the left ventricle wall is thicker than the right because it needs higher pressure, both ventricles pump the same volume per beat, and the coronary arteries branch from the aorta." loading="lazy">
+  <figcaption>Blood passes through the heart twice on each circuit of the body.</figcaption>
+</figure>
+
 ## Wall thickness
 
 - Ventricles thicker than atria: they pump blood out of the heart, not just into the next chamber.
