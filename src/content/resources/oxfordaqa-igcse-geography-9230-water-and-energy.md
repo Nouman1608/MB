@@ -122,6 +122,11 @@ Kitui is a dry area of eastern Kenya where rivers flow only after rain. Communit
 - **Advantages:** low cost; built and maintained by local people with simple tools; water is available close to home, saving women and children hours of walking; water is cleaner because sand filters it; helps farming and small gardens.
 - **Disadvantages:** needs a suitable river bed; can take years to fill with sand; yields are limited and may not supply a large population.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-water-and-energy--01-sand-dam.webp" width="900" height="690" alt="Cross-section of a sand dam: a small concrete wall across a seasonal river bed, sand collecting behind it with water stored inside the sand, and a well reaching the water in the dry season. Below: advantages and disadvantages." loading="lazy">
+  <figcaption>How a sand dam works in Kitui, Kenya, with its advantages and disadvantages from the lesson (schematic).</figcaption>
+</figure>
+
 ## Energy: surplus and deficit
 
 **Global patterns.** Energy consumption per person is highest in HICs and rising fast in NEEs such as China and India. Producers of fossil fuels are concentrated in a few regions, such as the Middle East, Russia and North America, so many countries have to import energy and are insecure. Hundreds of millions of people still lack access to electricity, mostly in sub-Saharan Africa.

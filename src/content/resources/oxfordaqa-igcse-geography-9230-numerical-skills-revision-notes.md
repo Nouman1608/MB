@@ -106,6 +106,11 @@ Convert to **one unit** before calculating. Write units on every answer.
 - Larger samples are more representative but take more time.
 - Stratified: (group size ÷ total) × sample size.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-numerical-skills--01-stratified-sampling.webp" width="900" height="602" alt="Bar diagram of stratified sampling: zones of 600, 300 and 100 homes give sample sizes of 30, 15 and 5, totalling 50, with a note on systematic sampling (every 30th of 1 200 households for a sample of 40)." loading="lazy">
+  <figcaption>Stratified and systematic sampling, using the lesson’s own numbers.</figcaption>
+</figure>
+
 ## Reliability and accuracy
 
 - **Reliable:** repeat readings, calculate means, use more sites, check anomalies, same method every time.
