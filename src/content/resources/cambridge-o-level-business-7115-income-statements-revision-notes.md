@@ -52,6 +52,11 @@ Revenue → minus cost of sales → **gross profit** → minus expenses → **pr
 
 If you are given any two linked lines, you can find the third. For example, revenue 80,000 and gross profit 30,000 means cost of sales is 50,000.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-income-statements--01-revenue-to-retained-profit.webp" width="900" height="492" alt="Four linked steps: revenue, the value of sales; revenue minus cost of sales equals gross profit; gross profit minus expenses equals profit; profit minus tax and dividends equals retained profit." loading="lazy">
+  <figcaption>Reading an income statement from the top line down to retained profit.</figcaption>
+</figure>
+
 ## Three ways to raise profit, and their catches
 
 | Method | Catch |

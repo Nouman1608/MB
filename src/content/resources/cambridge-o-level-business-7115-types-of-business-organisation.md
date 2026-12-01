@@ -60,6 +60,11 @@ A **limited company** is **incorporated**: it is a separate legal entity. It own
 
 Risk is the chance of losing money. Two different risks matter: the risk that the business fails, and the risk to the owners' personal wealth if it does. Limited liability does not make a business less likely to fail; it limits how much the owners personally lose. That is why suppliers and banks may ask for personal guarantees from the owners of small companies.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-types-of-business-organisation--01-unincorporated-v-limited.webp" width="900" height="534" alt="Two columns compare unincorporated businesses with limited companies. A sole trader or partnership has no separate legal identity and unlimited liability, and a sole trader does not continue as the same business while a partnership usually has to be re-formed. A limited company is a separate legal entity with limited liability and continues when an owner leaves or dies." loading="lazy">
+  <figcaption>Limited liability limits what owners lose, but does not stop the business failing.</figcaption>
+</figure>
+
 ## Ownership and control in a public limited company
 
 In a sole trader business the owner both owns and controls. In a large public limited company, thousands of shareholders own it, but directors and managers run it. This **separation of ownership and control** means:

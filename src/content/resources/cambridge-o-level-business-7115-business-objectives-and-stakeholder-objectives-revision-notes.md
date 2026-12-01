@@ -71,6 +71,11 @@ New business → survival. Established → growth, profit or market share. New c
 | | | Government | Taxes, jobs, legal compliance |
 | | | Local community | Jobs, low pollution |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-business-objectives-and-stakeholder-objectives--01-stakeholder-objectives.webp" width="900" height="554" alt="Internal stakeholders and their objectives: owners and shareholders want profit and dividends, managers want salary, status and growth, employees want pay, security and conditions. External stakeholders: customers want quality, low price and service, suppliers want regular orders and prompt payment, lenders want repayment with interest, government wants taxes, jobs and legal compliance, the local community wants jobs and low pollution." loading="lazy">
+  <figcaption>Each stakeholder group wants something different, which is why conflicts arise.</figcaption>
+</figure>
+
 ## Typical conflicts
 
 - **Shareholders v employees**: higher wages reduce profit.
