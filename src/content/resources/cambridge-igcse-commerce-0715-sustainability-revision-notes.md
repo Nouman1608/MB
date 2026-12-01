@@ -76,6 +76,11 @@ Mnemonic **"My Lorry Prefers Empty Roads; Really, Don't Fix Water"**:
 | Packing and selling | Reduced packaging; eco-friendly products |
 | After sale | Fewer returns; digital resale; free repairs; recycling |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-commerce-0715-sustainability--01-actions-by-stage.webp" width="900" height="576" alt="Table matching stages of the supply chain to sustainable actions. Sourcing and production: sustainable materials, water stewardship and waste reduction. Storage and transport: sustainable logistics. Packing and selling: reduced packaging and eco-friendly products. After sale: fewer returns, digital resale, free repairs and recycling." loading="lazy">
+  <figcaption>Each sustainable action fits a stage of the supply chain.</figcaption>
+</figure>
+
 ## Who gains?
 
 | Party | Gain |

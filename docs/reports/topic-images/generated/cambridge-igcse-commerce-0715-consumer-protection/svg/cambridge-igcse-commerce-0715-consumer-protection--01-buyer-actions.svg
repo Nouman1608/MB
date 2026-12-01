@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 758" width="900" height="758" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="758" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">What buyers can do about a complaint, in order</text>
+
+<rect x="50" y="110" width="800" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="64" y="137" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Step</text>
+<text x="154" y="137" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Buyer action</text>
+<text x="594" y="137" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Purpose</text>
+<rect x="50" y="156" width="800" height="43.8" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="184" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">1</text>
+<text x="154" y="184" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Keep receipts, photographs, messages</text>
+<text x="594" y="184" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Proof</text>
+<rect x="50" y="205.8" width="800" height="43.8" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="233.8" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">2</text>
+<text x="154" y="233.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Contact the seller; state what is wanted</text>
+<text x="594" y="233.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Chance to put it right</text>
+<rect x="50" y="255.60000000000002" width="800" height="43.8" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="283.6" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">3</text>
+<text x="154" y="283.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Complain in writing, with a deadline</text>
+<text x="594" y="283.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Record and pressure</text>
+<rect x="50" y="305.40000000000003" width="800" height="67.6" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="333.40000000000003" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">4</text>
+<text x="154" y="333.40000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Contact a consumer organisation or</text>
+<text x="154" y="357.20000000000005" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">agency</text>
+<text x="594" y="333.40000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Advice and support</text>
+<rect x="50" y="379" width="800" height="67.6" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="407" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">5</text>
+<text x="154" y="407" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Ask the bank or card company for a</text>
+<text x="154" y="430.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">refund</text>
+<text x="594" y="407" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Recover payment</text>
+<rect x="50" y="452.6" width="800" height="43.8" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="480.6" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">6</text>
+<text x="154" y="480.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Mediation or ombudsman</text>
+<text x="594" y="480.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Neutral settlement</text>
+<rect x="50" y="502.40000000000003" width="800" height="43.8" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="530.4000000000001" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">7</text>
+<text x="154" y="530.4000000000001" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Legal action (small claims)</text>
+<text x="594" y="530.4000000000001" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Last resort</text>
+<rect x="50" y="552.2" width="800" height="43.8" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="580.2" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">8</text>
+<text x="154" y="580.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Honest review</text>
+<text x="594" y="580.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Warn others</text>
+<rect x="50" y="626" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="662" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Work through the steps in this order, from proof to legal action.</text><text x="70" y="692" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Legal action such as small claims is a last resort, so it comes after the earlier steps.</text>
+</svg>

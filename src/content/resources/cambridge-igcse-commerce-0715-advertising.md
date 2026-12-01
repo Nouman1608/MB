@@ -55,6 +55,11 @@ Businesses advertise to:
 | Collective | Shared cost between many producers; expands the whole market | Benefits rivals as much as the payer; no single brand is promoted |
 | Competitive | Can win customers from rivals; highlights strengths | May provoke a response from rivals; can break the law if claims are untrue; costly |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-commerce-0715-advertising--01-advertising-types.webp" width="900" height="617" alt="Four cards for the types of advertising. Informative gives facts, with the pro of helping informed choice and the con that it may not persuade. Persuasive changes opinions, building loyalty and image but costly and able to exaggerate. Collective or generic advertising is a group of producers promoting a product type, sharing cost and growing the whole market but rivals benefit too. Competitive challenges rivals and wins customers from them, but may provoke a response and carries legal risk if untrue." loading="lazy">
+  <figcaption>Each type of advertising has a key idea, a pro and a con.</figcaption>
+</figure>
+
 ## Which traditional and digital media can a business use? (5.1.2)
 
 ### Traditional media named in the syllabus
