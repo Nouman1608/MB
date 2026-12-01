@@ -43,6 +43,11 @@ The main parts are the **CPU** (with its ALU, control unit and clock), **main me
 and the **buses** that connect them. Because a program is just data in memory, a computer can be given a different program
 simply by loading it into memory, so one machine can do many jobs.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-systems-architecture--01-von-neumann-architecture.webp" width="900" height="676" alt="Block diagram. The CPU contains the ALU (arithmetic and logic operations), the control unit (decodes instructions and coordinates the other parts) and the clock (regular pulses that synchronise), with cache, a small very fast memory, in or next to it. Main memory holds programs and data in use, with instructions and data held together in binary in the same memory. The address bus carries the memory address from the CPU to memory; the data bus carries data and instructions both ways; the control bus carries signals such as read and write. Input and output devices are also connected to the CPU." loading="lazy">
+  <figcaption>Instructions and data share one main memory; the CPU reaches it over the address, data and control buses.</figcaption>
+</figure>
+
 ## The central processing unit (CPU)
 
 The **CPU** is the part of the computer that carries out the instructions of a program. The specification names three
@@ -113,6 +118,11 @@ every instruction.
 The CPU then moves on to the next instruction, and the cycle repeats billions of times each second. For example, to
 add two numbers that are held in memory, the CPU fetches the "add" instruction, decodes it to see that two values are
 needed, fetches the values, and the ALU adds them in the execute stage, writing the answer back to memory.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-systems-architecture--02-fetch-decode-execute.webp" width="900" height="602" alt="Three stages in a loop. Fetch: the next instruction is fetched from main memory to the CPU, with the address on the address bus and the instruction returning on the data bus. Decode: the control unit works out what the instruction means. Execute: the instruction is carried out, which may use the ALU and may read or write main memory. An arrow returns to Fetch for the next instruction." loading="lazy">
+  <figcaption>Fetch, decode, execute, then repeat for the next instruction.</figcaption>
+</figure>
 
 ## Main memory and secondary storage
 

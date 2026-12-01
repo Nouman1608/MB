@@ -69,6 +69,11 @@ that the amplitude can be one of eight values (0 to 7). The eight samples taken 
 
 The stored data is **011 110 111 100 001 000 010 101**, which is 8 × 3 = 24 bits for two seconds of sound.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-representing-sound--01-sampling-example.webp" width="900" height="612" alt="A sound wave is sampled at regular intervals and eight amplitudes are recorded on a scale of 0 to 7: 3, 6, 7, 4, 1, 0, 2 and 5. Each is stored as a 3-bit binary number: 011, 110, 111, 100, 001, 000, 010 and 101. The stored data is 8 samples times 3 bits, which is 24 bits for two seconds of sound at 4 samples a second. File size in bits is the sampling rate times the sample resolution times the seconds." loading="lazy">
+  <figcaption>Each sample is the amplitude at one point in time, rounded and stored as a binary number.</figcaption>
+</figure>
+
 ## Sampling rate
 
 The **sampling rate** is the number of samples taken **each second**. It is usually measured in **hertz (Hz)**, where

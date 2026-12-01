@@ -124,6 +124,11 @@ enough storage for the files. This is why software packages list their minimum h
 | What it does | Carries out the instructions, stores data, inputs and outputs | Tells the hardware what to do |
 | Without the other | Does nothing useful | Cannot run |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-hardware-and-software--01-hardware-software-relationship.webp" width="900" height="660" alt="Two panels. Hardware is the physical components of a computer system, such as the CPU, RAM and ROM, hard disk and solid state drives, and keyboard, mouse, monitor and speaker. Software is the programs, instructions that tell the hardware what to do, such as the operating system, word processor, web browser, games and utility programs. Hardware runs software and software supplies the instructions. A strip shows a program held in secondary storage, copied to RAM, then fetched and executed by the processor." loading="lazy">
+  <figcaption>Hardware needs software to do anything useful, and software needs hardware to be stored and run.</figcaption>
+</figure>
+
 ## Worked examples
 
 ### Worked example 1: sorting items

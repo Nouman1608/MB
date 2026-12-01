@@ -78,6 +78,11 @@ to a point on the right. In a Boolean expression, A OR B is written **A + B**.
 
 Note that in OR, the row 1, 1 gives 1. OR here is not "one or the other but not both".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-boolean-logic--01-not-and-or-gates.webp" width="900" height="632" alt="Three columns show the NOT, AND and OR gate symbols with their expressions and truth tables. NOT, written with a bar over A, turns 0 into 1 and 1 into 0. AND, written A dot B, gives 1 only for inputs 1 and 1. OR, written A plus B, gives 0 only for inputs 0 and 0, so 1 and 1 gives 1." loading="lazy">
+  <figcaption>NOT reverses its input, AND needs every input to be 1, and OR needs at least one input to be 1.</figcaption>
+</figure>
+
 ## Truth tables
 
 A **truth table** lists every combination of inputs and the output for each. With **n inputs** there are **2ⁿ rows**: 2 rows

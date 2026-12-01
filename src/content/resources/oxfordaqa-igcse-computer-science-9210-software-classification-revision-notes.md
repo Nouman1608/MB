@@ -58,6 +58,11 @@ guide](/resources/oxfordaqa-igcse-computer-science-9210-software-classification/
 
 Quick test: is it for **the user's task** (application) or does it **look after the computer** (system)?
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-software-classification--01-software-classes.webp" width="900" height="726" alt="Software splits into two classes. System software looks after the computer: the operating system, which manages hardware and runs applications; utility programs for maintenance tasks such as anti-virus, backup, defragmenter, file compression, encryption and firewall; and device drivers. Application software does the end user's task: word processor, spreadsheet, web browser, game, media player and photo editor. The quick test asks whether it is for the user's task or looks after the computer." loading="lazy">
+  <figcaption>Utility programs and device drivers are system software; browsers, spreadsheets and games are application software.</figcaption>
+</figure>
+
 ## Why an OS is needed
 
 - Provides a **platform** for application programs.
@@ -76,6 +81,11 @@ Quick test: is it for **the user's task** (application) or does it **look after 
 | Security | User accounts, passwords and access rights; stops programs interfering with each other |
 
 Other commonly accepted functions: providing a **user interface** and managing **files**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-software-classification--02-os-five-areas.webp" width="900" height="626" alt="The operating system manages five areas. Processor: shares processor time between programs, which is multitasking. Memory: allocates RAM, keeps each program's memory separate and frees it. I/O devices: controls devices such as the screen and printer using device drivers. Applications: loads, runs and closes programs and provides services to them. Security: user accounts, passwords and access rights, keeping programs apart." loading="lazy">
+  <figcaption>The operating system manages the processor, memory, I/O devices, applications and security.</figcaption>
+</figure>
 
 ## Utility programs
 
