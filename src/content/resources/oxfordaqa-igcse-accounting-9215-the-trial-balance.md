@@ -78,6 +78,11 @@ The rule comes from the accounting equation and the double entry: **assets, expe
 
 Both carriage accounts are debits. The difference between them matters later, in the income statement, not in the trial balance.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-accounting-9215-the-trial-balance--01-debit-or-credit.webp" width="900" height="687" alt="Two columns for the trial balance. Debit column: assets, expenses, drawings, purchases, sales returns and opening inventory, with discount allowed, carriage inwards and outwards, irrecoverable debts and loan interest paid as awkward ones. Credit column: liabilities, capital, income, sales and purchases returns, with discount received, rent and commission received, accumulated depreciation, loans and bank overdraft as awkward ones. A balance in the wrong column changes the difference by twice its value." loading="lazy">
+  <figcaption>Assets, expenses and drawings are debits; liabilities, capital and income are credits.</figcaption>
+</figure>
+
 ## Step 3: building the trial balance
 
 ### Worked example 2

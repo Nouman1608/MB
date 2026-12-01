@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 687" width="900" height="687" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="687" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Capital or revenue expenditure: four tests</text>
+
+<rect x="50" y="120" width="400" height="76" rx="14" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="86" cy="158" r="20" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="86" y="166" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="122" y="153" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Does it buy or create a</text>
+<text x="122" y="176" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">non-current asset?</text>
+<line x1="455" y1="158" x2="530" y2="158" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="492" y="148" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">yes</text>
+<rect x="535" y="128" width="315" height="60" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="692" y="166" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Capital</text>
+<rect x="50" y="220" width="400" height="76" rx="14" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="86" cy="258" r="20" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="86" y="266" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="122" y="253" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Is it a cost of getting that</text>
+<text x="122" y="276" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">asset ready for use?</text>
+<line x1="455" y1="258" x2="530" y2="258" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="492" y="248" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">yes</text>
+<rect x="535" y="228" width="315" height="60" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="692" y="266" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Capital</text>
+<rect x="50" y="320" width="400" height="76" rx="14" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="86" cy="358" r="20" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="86" y="366" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="122" y="353" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Does it improve the asset,</text>
+<text x="122" y="376" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">or only restore it?</text>
+<line x1="455" y1="358" x2="530" y2="358" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="492" y="348" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">yes</text>
+<rect x="535" y="328" width="315" height="60" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="692" y="357" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Improves: capital</text>
+<text x="692" y="381" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">Restores only: revenue</text>
+<rect x="50" y="420" width="400" height="76" rx="14" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="86" cy="458" r="20" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="86" y="466" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="122" y="453" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Is the benefit used up</text>
+<text x="122" y="476" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">within the period?</text>
+<line x1="455" y1="458" x2="530" y2="458" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="492" y="448" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">yes</text>
+<rect x="535" y="428" width="315" height="60" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="692" y="466" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="middle">Yes: revenue</text>
+<text x="450" y="108" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">Ask in this order and stop at the first test that decides it</text>
+<rect x="50" y="535" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="571" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Judge by what the spending produced, never by the name of the account it was posted to.</text><text x="70" y="601" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Wages for building an extension and carriage on a new machine are capital.</text><text x="70" y="631" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">A repair, replacing a worn part, and training staff to use a new machine are revenue.</text>
+</svg>
