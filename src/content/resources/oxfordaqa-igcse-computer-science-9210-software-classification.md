@@ -50,6 +50,11 @@ A useful question to sort a program is: *Is it for the user's own task, or does 
 program that helps you write a letter is application software. A program that decides which program gets to use the
 processor next is system software.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-software-classification--01-software-classes.webp" width="900" height="726" alt="Software splits into two classes. System software looks after the computer: the operating system, which manages hardware and runs applications; utility programs for maintenance tasks such as anti-virus, backup, defragmenter, file compression, encryption and firewall; and device drivers. Application software does the end user's task: word processor, spreadsheet, web browser, game, media player and photo editor. The quick test asks whether it is for the user's task or looks after the computer." loading="lazy">
+  <figcaption>Utility programs and device drivers are system software; browsers, spreadsheets and games are application software.</figcaption>
+</figure>
+
 ## System software
 
 System software is the software that runs and looks after the computer. The two kinds named in the specification are
@@ -98,6 +103,11 @@ keeps applications apart so that one cannot interfere with another's data.
 
 Many operating systems also provide a **user interface**, such as windows, icons and menus, and manage **files** on
 storage. These are widely accepted as OS functions as well, but the five above are those named in the specification.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-software-classification--02-os-five-areas.webp" width="900" height="626" alt="The operating system manages five areas. Processor: shares processor time between programs, which is multitasking. Memory: allocates RAM, keeps each program's memory separate and frees it. I/O devices: controls devices such as the screen and printer using device drivers. Applications: loads, runs and closes programs and provides services to them. Security: user accounts, passwords and access rights, keeping programs apart." loading="lazy">
+  <figcaption>The operating system manages the processor, memory, I/O devices, applications and security.</figcaption>
+</figure>
 
 ### Utility programs
 

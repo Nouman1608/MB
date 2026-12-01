@@ -138,6 +138,11 @@ The computer does not know which of these it is looking at unless the software t
 formats: the format says how to read the bits. This is the idea the specification wants when it says that a bit
 pattern could represent different types of data including text, image, sound and integer.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-number-bases--01-one-pattern-many-meanings.webp" width="900" height="578" alt="The eight bits 0100 0001 can be interpreted four ways. As an integer it is the whole number 65. As an ASCII character it is the capital letter A. As image data it is one value in a pixel, for example a brightness. As sound data it is one sample's amplitude. A bit pattern has no meaning by itself; the file format or program tells the computer how to read it." loading="lazy">
+  <figcaption>A bit pattern has no meaning on its own; how it is interpreted gives the meaning.</figcaption>
+</figure>
+
 ## Why is hexadecimal often used?
 
 Computers work in binary, but long strings of 1s and 0s are very hard for humans to read, copy and remember.

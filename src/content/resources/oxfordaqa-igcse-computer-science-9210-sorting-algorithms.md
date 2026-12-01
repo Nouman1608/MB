@@ -107,6 +107,11 @@ final place, and after pass 2 the 6 is, and so on. Each pass here makes 4 compar
 - **Disadvantages:** it is slow for long lists, because every pass compares nearly every pair and many passes may be
   needed. A list in reverse order is the worst case.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-sorting-algorithms--01-bubble-sort-passes.webp" width="900" height="744" alt="Flowchart of a bubble sort. Start a pass at the first item and compare an adjacent pair. If the pair is in the wrong order, swap it and note that a swap was made. If more pairs remain in the pass, compare the next pair. When the pass ends, if any swaps were made, start another pass. If no swaps were made, the list is sorted and the sort stops. After each pass the largest unplaced item has bubbled to the end." loading="lazy">
+  <figcaption>Bubble sort compares adjacent pairs and repeats passes until a whole pass makes no swaps.</figcaption>
+</figure>
+
 ## Merge sort
 
 **Merge sort** works by splitting the list into halves again and again, until each part holds just one item, and
@@ -188,6 +193,11 @@ matters more than speed.
 | Speed on a large list | Slow | Much faster |
 | Extra memory | Very little | Needs extra lists |
 | Already-sorted list | Fast, with the flag (one pass) | Still splits and merges |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-sorting-algorithms--02-bubble-v-merge-comparisons.webp" width="900" height="590" alt="Bar chart on a log scale of comparisons needed to sort a list that starts in reverse order. For 100 items bubble sort with a swap flag needs 9,900 comparisons and merge sort needs 356. For 1,000 items bubble sort needs 999,000 and merge sort needs 5,044. Merge sort needs far fewer comparisons on long lists but uses extra memory for sub-lists." loading="lazy">
+  <figcaption>On long lists merge sort needs far fewer comparisons than bubble sort.</figcaption>
+</figure>
 
 ## Common mistakes
 
