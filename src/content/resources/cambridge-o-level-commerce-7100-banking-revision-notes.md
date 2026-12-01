@@ -96,6 +96,11 @@ Impact: branch closures; more digital-only banks; less cash (cashless society).
 
 **Hire purchase.** Deposit $200 + 12 × $45 = $740. Cash price $650. Extra $90.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-commerce-7100-banking--01-hire-purchase-cost.webp" width="900" height="565" alt="Two bars. The cash price is $650. Hire purchase is a $200 deposit plus 12 instalments of $45, which is $540, making $740 in total, which is $90 more than the cash price." loading="lazy">
+  <figcaption>Hire purchase spreads the payments but costs $90 more than the cash price here.</figcaption>
+</figure>
+
 ## Model answers to learn
 
 **Difference between debit card and credit card.** A debit card takes money from the holder's account immediately, so no borrowing is involved. A credit card lets the holder borrow from the card company and repay later, with interest if not repaid on time.

@@ -75,6 +75,11 @@ Risk reduction; compensation; financial protection; business confidence; investm
 | Premium | Sum insured × rate |
 | Discount | Premium × discount % |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-commerce-7100-insurance--01-pooling.webp" width="900" height="530" alt="An insurer covers 1,000 shops that each pay a $300 premium, giving $300,000 into the pool. 12 claims of $20,000 each pay out $240,000. The $60,000 left covers running costs and profit." loading="lazy">
+  <figcaption>Many customers pay small premiums into a fund that pays the few who suffer a loss.</figcaption>
+</figure>
+
 ## Worked examples
 
 **Pooling.** 1,000 shops × $300 = $300,000; 12 claims × $20,000 = $240,000; $60,000 left.

@@ -82,6 +82,11 @@ Effects: customers lose money and trust; competitors lose sales; the business fa
 
 **Misleading advertising cost.** 800 refunds × $25 = $20,000 plus a $15,000 fine = $35,000.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-commerce-7100-ethics--01-fair-trade-price.webp" width="900" height="625" alt="Two bars for 500 kg of coffee. At the market price of $0.80 per kg the farmer receives $400. At the fair trade price of $1.20 per kg the farmer receives $600, which is $200 more, a 50% increase. The fair trade premium is $0.15 per kg times 500 kg, which is $75 for community projects." loading="lazy">
+  <figcaption>Fair trade raises the farmer’s income by 50% in this example, plus a premium for community projects.</figcaption>
+</figure>
+
 ## Ethical or only legal?
 
 | Action | Legal? | Ethical? |
