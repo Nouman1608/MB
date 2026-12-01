@@ -1,0 +1,13 @@
+{
+ "page": "cambridge-o-level-computer-science-2210-types-and-methods-of-data-transmission-revision-notes",
+ "placements": [
+  {
+   "src": "https://img.marlbridge.com/cambridge-o-level-computer-science-2210-types-and-methods-of-data-transmission--01-packet-structure.webp",
+   "after": "## Header contents: three items, three reasons"
+  },
+  {
+   "src": "https://img.marlbridge.com/cambridge-o-level-computer-science-2210-types-and-methods-of-data-transmission--02-packet-switching.webp",
+   "after": "## Packet switching: five steps"
+  }
+ ]
+}

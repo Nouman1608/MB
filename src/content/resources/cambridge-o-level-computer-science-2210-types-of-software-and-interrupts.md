@@ -92,6 +92,11 @@ When the computer is switched on, the RAM is empty, and the operating system is 
 
 If any layer is missing, the stack fails. No firmware means the computer cannot start. No OS means there is nothing to manage the hardware or provide a platform for applications.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-types-of-software-and-interrupts--01-software-stack.webp" width="900" height="535" alt="A stack of four layers: applications run on the operating system, the operating system runs on the firmware (the bootloader), and the bootloader runs on the hardware. At start-up the processor runs the bootloader, the bootloader loads the operating system into RAM, and then applications can be opened." loading="lazy">
+  <figcaption>Applications run on the operating system, which runs on the firmware, which runs on the hardware.</figcaption>
+</figure>
+
 ## Part 4: interrupts
 
 An **interrupt** is a signal sent to the processor to say that something needs its attention immediately. The processor stops what it is doing, deals with the signal and then goes back to the earlier task. Interrupts allow the computer to respond quickly to events without constantly checking for them.
@@ -126,6 +131,11 @@ The result depends on the interrupt.
 - **Two processes accessing the same memory location:** the ISR stops the clash and the operating system decides which process may continue.
 
 Because the saved state is restored, the user does not see the task that was interrupted lose its place.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-types-of-software-and-interrupts--02-interrupt-handling.webp" width="900" height="530" alt="Five steps. 1 An interrupt signal is generated. 2 The processor checks for interrupts, normally after each fetch-decode-execute cycle, and compares the priority with its current task. 3 If it must be handled now, the current state is saved. 4 The interrupt service routine for that interrupt is run. 5 The saved state is restored and the previous task resumes." loading="lazy">
+  <figcaption>How the processor handles an interrupt: signal, check priority, save state, run the ISR, restore and resume.</figcaption>
+</figure>
 
 ## Worked example
 

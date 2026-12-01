@@ -68,6 +68,11 @@ What encryption does **not** do: stop interception, block access to a network, o
 - The private key **never leaves** the receiver, so it cannot be intercepted.
 - Disadvantage: **slower** and more complex than symmetric.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-encryption--01-asymmetric-encryption.webp" width="900" height="567" alt="Plaintext is encrypted with the receiver's public key, which is shared openly, to give ciphertext that is meaningless if intercepted. The receiver decrypts it with their own private key, which is kept secret and never transmitted, to get the plaintext again. The public key does not decrypt." loading="lazy">
+  <figcaption>Asymmetric encryption: the receiver's public key encrypts and the receiver's private key decrypts.</figcaption>
+</figure>
+
 ## Scenario grid: whose key?
 
 | Scenario | Encrypt with | Decrypt with |

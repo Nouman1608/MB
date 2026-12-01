@@ -66,6 +66,11 @@ A file should be opened in **only one mode at a time**. To read a file that was 
 - Always **close** the file when you have finished. Closing makes sure that all the data is saved and releases the file for other programs.
 - Use a variable of a suitable data type to hold each item that is read.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-file-handling--01-file-handling-steps.webp" width="900" height="480" alt="Four steps in order: declare the variables, OPENFILE with a name and a mode, READFILE or WRITEFILE often in a loop, then CLOSEFILE. In READ mode data goes from the file into a variable and the file must already exist. In WRITE mode data goes from a variable into the file, a new file is created and old data is lost." loading="lazy">
+  <figcaption>Open a file with a mode, read or write, then close it. READ needs an existing file; WRITE replaces old data.</figcaption>
+</figure>
+
 ## Part 3: writing to a file
 
 ### Writing single items

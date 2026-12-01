@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-o-level-computer-science-2210-encryption--01-asymmetric-encryption.webp",
+  "width": 900,
+  "height": 567,
+  "after": "## Part 4: asymmetric encryption",
+  "alt": "Plaintext is encrypted with the receiver's public key, which is shared openly, to give ciphertext that is meaningless if intercepted. The receiver decrypts it with their own private key, which is kept secret and never transmitted, to get the plaintext again. The public key does not decrypt.",
+  "caption": "Asymmetric encryption: the receiver's public key encrypts and the receiver's private key decrypts.",
+  "bytes": 97478
+ }
+]

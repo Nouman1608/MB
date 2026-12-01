@@ -31,6 +31,11 @@ The [Hardware study guide](/resources/o-level-computer-science-hardware/) lists 
 
 A computer stores and processes **binary**. People and the physical world do not. Input devices are required to **capture** data (key presses, images, sound, codes, physical measurements) and turn it into binary; output devices are required to **present** the results (light, print, sound, solid objects, movement). Where the real-world signal is analogue, an analogue-to-digital converter is needed on the way in and a digital-to-analogue converter on the way out.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-input-and-output-devices--01-syllabus-device-lists.webp" width="900" height="583" alt="Three lists from the syllabus. Input devices: barcode scanner, digital camera, keyboard, microphone, optical mouse, QR code scanner, resistive, capacitive and infra-red touch screens, 2D and 3D scanners. Output devices: actuator, DLP projector, inkjet printer, laser printer, LED screen, LCD projector, LCD screen, speaker, 3D printer. Sensors: acoustic, accelerometer, flow, gas, humidity, infra-red, level, light, magnetic field, moisture, pH, pressure, proximity, temperature." loading="lazy">
+  <figcaption>The devices and sensors named in the syllabus, grouped by type.</figcaption>
+</figure>
+
 ## Input devices
 
 ### Devices that read codes and images

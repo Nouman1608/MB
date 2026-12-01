@@ -104,6 +104,11 @@ Example: `978186197271` gives products totalling 118; remainder 8; check digit 1
 4. Error: negative acknowledgement; sender resends.
 5. No reply before timeout: sender resends.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-methods-of-error-detection--01-arq-sequence.webp" width="900" height="605" alt="Sequence between a sender and a receiver. The sender transmits data and starts a timer. The receiver checks for errors. With no error it sends a positive acknowledgement. With an error it sends a negative acknowledgement and the sender sends the data again. If no acknowledgement arrives before the timeout, the sender sends the data again." loading="lazy">
+  <figcaption>ARQ: acknowledgements and a timeout make sure data arrives without error.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **Check digit as a transmission method.** It checks data entry. Keep it separate from parity, checksum and echo check.

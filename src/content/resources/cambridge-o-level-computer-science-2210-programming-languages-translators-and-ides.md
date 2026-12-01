@@ -105,6 +105,11 @@ A program has 200 lines, and line 120 contains a spelling mistake in a keyword.
 - A **compiler** reads all 200 lines, reports the mistake on line 120 (and any others) in an error report, and produces no executable file until it is corrected.
 - An **interpreter** runs lines 1 to 119, then **stops at line 120** and shows the error. The earlier lines have already run, so their output may already be on the screen.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-programming-languages-translators-and-ides--01-translators.webp" width="900" height="575" alt="Three rows. An assembler translates assembly language, which uses mnemonics, into machine code. A compiler translates the whole high-level program and produces an executable file. An interpreter translates a high-level program one line at a time and runs each line without producing an executable file." loading="lazy">
+  <figcaption>An assembler, a compiler and an interpreter each translate code in a different way.</figcaption>
+</figure>
+
 ## Part 5: advantages and disadvantages of each translator
 
 | | Compiler | Interpreter |

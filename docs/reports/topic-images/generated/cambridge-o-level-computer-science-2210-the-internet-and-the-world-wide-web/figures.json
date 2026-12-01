@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-o-level-computer-science-2210-the-internet-and-the-world-wide-web--01-locating-a-web-page.webp",
+  "width": 900,
+  "height": 535,
+  "after": "## Part 5: how a web page is located, retrieved and displayed",
+  "alt": "Six numbered steps between a web browser, a DNS and a web server. 1 The user enters the URL. 2 The browser sends the domain name to the DNS. 3 The DNS returns the IP address. 4 The browser sends a request to that IP address. 5 The web server sends the page back as HTML. 6 The browser renders the HTML and displays the page.",
+  "caption": "URL, DNS, IP address, request, web server, HTML, display.",
+  "bytes": 73076
+ }
+]
