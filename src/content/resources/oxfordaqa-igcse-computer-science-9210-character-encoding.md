@@ -85,6 +85,11 @@ The number 7, stored as an integer, is the binary pattern 0000 0111. When you ty
 computer stores the code 55 in binary (011 0111 in 7 bits). This is why a program must convert a string of digits to a number
 before it can do arithmetic.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-character-encoding--01-ascii-code-groups.webp" width="900" height="606" alt="A number line from 0 to 127 marks the ASCII groups to know: space is 32, digits 0 to 9 are 48 to 57, capitals A to Z are 65 to 90 and lower case a to z are 97 to 122. Examples of working out a code in a sequence: G is 65 plus 6 which is 71, the digit character 7 is 48 plus 7 which is 55, and m is 77 plus 32 which is 109. The character 7 has code 55 while the number 7 is stored as 0000 0111." loading="lazy">
+  <figcaption>The groups to know in 7-bit ASCII; one known code in a group gives every other code in it.</figcaption>
+</figure>
+
 ## Using an encoding table
 
 Questions usually give a table or an extract of one, and ask you to carry out one of two conversions.

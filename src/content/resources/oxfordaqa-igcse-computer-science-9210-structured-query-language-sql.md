@@ -188,6 +188,11 @@ AND Product.ProductName = 'Folder';
 
 The output is **PaperHub**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-structured-query-language-sql--01-two-table-query.webp" width="900" height="720" alt="The query SELECT Product.ProductName, Supplier.SupplierName FROM Product, Supplier WHERE Product.SupplierID = Supplier.SupplierID AND Supplier.Town = 'Leeds'; with each line labelled: SELECT gives the fields to show, FROM names the two tables, the first WHERE condition is the matching condition and the AND condition filters the records. Below, the Product table with ProductID, ProductName, Price, Stock and SupplierID (foreign key) is joined by a line to the Supplier table with SupplierID (primary key), SupplierName and Town. Without the matching condition every product is paired with every supplier." loading="lazy">
+  <figcaption>The matching condition links the foreign key to the primary key; the second condition filters the records.</figcaption>
+</figure>
+
 ## Adding a record: INSERT INTO
 
 The form that you need gives **all of the values** of the record, **in the same order as the fields** in the table:

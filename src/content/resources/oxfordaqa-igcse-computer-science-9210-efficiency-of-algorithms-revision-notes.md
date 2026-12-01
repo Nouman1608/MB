@@ -80,6 +80,11 @@ Prime test, counting divisions tested:
 
 Early exit helps only when a divisor exists; for a prime the saving comes from stopping at the square root.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-efficiency-of-algorithms--01-linear-v-binary-steps.webp" width="900" height="722" alt="Bar chart on a log scale of comparisons needed to show a value is not in a sorted list. With 10 items linear search needs 10 and binary search at most 4. With 100 items, 100 and 7. With 1,000 items, 1,000 and 10. With 1,000,000 items, 1,000,000 and 20. Binary search halves the list each time but needs a sorted list." loading="lazy">
+  <figcaption>The gap between the two searches is small for small lists and huge for large lists.</figcaption>
+</figure>
+
 ## Bubble sort and early stopping
 
 For the list 2, 1, 3, 4, 5, 6, 7, 8 a bubble sort with a fixed number of passes makes 28 comparisons. The version that

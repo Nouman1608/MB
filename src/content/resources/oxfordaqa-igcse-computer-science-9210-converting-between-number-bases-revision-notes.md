@@ -78,6 +78,11 @@ the bottom up: 1001 0110.
 
 **Decimal to hex: 237.** 237 ÷ 16 = 14 remainder 13, so E and D, which gives **ED**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-converting-between-number-bases--01-binary-to-hex-nibbles.webp" width="900" height="670" alt="The byte 1110 1101 has its place values 128, 64, 32, 16, 8, 4, 2, 1 written above the bits. It is split into two nibbles. 1110 is 8 plus 4 plus 2, which is 14, hexadecimal E. 1101 is 8 plus 4 plus 1, which is 13, hexadecimal D. The answer is ED, and a decimal check gives 14 times 16 plus 13, which is 237, the same as 128 plus 64 plus 32 plus 8 plus 4 plus 1." loading="lazy">
+  <figcaption>Split a byte into two nibbles and convert each one; ED checks out as 237 in decimal.</figcaption>
+</figure>
+
 ## Quick reference values
 
 | Decimal | Binary | Hex |
