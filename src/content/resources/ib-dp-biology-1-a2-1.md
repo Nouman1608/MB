@@ -62,6 +62,11 @@ The deeper difficulty is that in modern cells these depend on each other. DNA ne
 
 **Testability.** The events happened about four billion years ago, left no direct fossils, and cannot be repeated. Scientists therefore test whether each step is *possible* under plausible conditions, which is weaker than showing that it *did* happen.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-biology-1-a2-1--01-four-requirements.webp" width="900" height="770" alt="Four numbered cards. Catalysis: reactions must run fast enough, addressed by ribozymes and mineral surfaces. Self-replication: information must be copied, addressed by RNA copying by base pairing. Self-assembly: large structures must form from small units without a cell, addressed by fatty acids forming vesicles and polymers forming on surfaces. Compartmentalisation: internal chemistry must be kept separate and concentrated, addressed by vesicles enclosing RNA. A banner notes that in modern cells DNA needs proteins to be copied and proteins need DNA via RNA to be made." loading="lazy">
+  <figcaption>Catalysis, self-replication, self-assembly and compartmentalisation: the checklist for any origin-of-cells hypothesis.</figcaption>
+</figure>
+
 ## A2.1.1 and A2.1.4 Making carbon compounds without life
 
 **Conditions.** Early Earth had little or no free oxygen and no ozone layer, so ultraviolet radiation reaching the surface was intense. Lightning, volcanic heat and ultraviolet light were possible energy sources. Without oxygen, organic molecules formed in this way would not be oxidised and broken down.

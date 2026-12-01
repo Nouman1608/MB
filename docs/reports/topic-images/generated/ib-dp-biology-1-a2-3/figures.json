@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-biology-1-a2-3--01-lytic-lysogenic.webp",
+  "width": 900,
+  "height": 770,
+  "after": "## A2.3.3 and A2.3.4 Lambda's two cycles",
+  "alt": "Flow chart of bacteriophage lambda. Shared stages: attachment of the tail to a receptor, then injection of DNA. Lytic cycle, steps 3 to 6: host enzymes and ribosomes make capsid proteins and viral enzymes, viral DNA is replicated, capsids assemble and DNA is packaged, the cell wall is broken down and the cell lyses releasing many phages; the host is destroyed. Lysogenic cycle, steps 3 to 6: viral DNA is inserted into the bacterial chromosome as a prophage, a repressor keeps lytic genes off, the prophage is copied at each division, and damage such as UV light causes induction and the lytic cycle begins; the host survives.",
+  "caption": "After attachment and injection, lambda DNA either takes over the cell (lytic) or integrates as a prophage (lysogenic).",
+  "bytes": 171186
+ }
+]

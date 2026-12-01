@@ -64,6 +64,11 @@ A single-stranded RNA molecule has 120 nucleotides. A linear double-stranded DNA
 2. The DNA fragment contains 2 × 40 = 80 nucleotides in two strands of 40.
 3. Each strand needs 39 condensations, so the fragment has 2 × 39 = 78 sugar–phosphate links. The two strands are held to each other by hydrogen bonds between bases, not by covalent bonds.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-biology-1-a1-2--01-nucleotide-numbering.webp" width="900" height="630" alt="Two nucleotides drawn with a circle for phosphate, a pentagon for the sugar and a rectangle for the base. In each, the base joins carbon 1 prime and the phosphate joins carbon 5 prime. A covalent bond joins carbon 3 prime of the first sugar to the phosphate of the second nucleotide, releasing water in a condensation reaction. The second nucleotide shows a free hydroxyl on its 3 prime carbon." loading="lazy">
+  <figcaption>The base attaches at 1′, the phosphate at 5′, and the 3′ –OH links to the next phosphate to build the backbone.</figcaption>
+</figure>
+
 ## A1.2.4 and A1.2.5 Bases and RNA
 
 DNA uses adenine, cytosine, guanine and thymine; RNA uses adenine, cytosine, guanine and uracil. The bases are the only part that varies between nucleotides, so the **sequence of bases** is the code. RNA is a polymer formed by condensation of nucleotides in the same way as DNA, and it is usually single-stranded.
