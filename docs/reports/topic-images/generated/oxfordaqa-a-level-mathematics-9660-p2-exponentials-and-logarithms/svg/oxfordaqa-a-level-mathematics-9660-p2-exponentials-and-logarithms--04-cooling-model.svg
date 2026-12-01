@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A model with a long-term value: cooling tea</text>
+
+<line x1="120" y1="410" x2="820" y2="410" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="120" y1="410" x2="120" y2="115" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="816" y="450" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">time t (minutes)</text><text x="106" y="103" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">temperature θ (°C)</text>
+<line x1="120" y1="346" x2="800" y2="346" stroke="#b5602e" stroke-width="3" stroke-dasharray="6 6"/>
+<polyline points="120,122 128.5,129.63026232083456 137,137.00060989575513 145.5,144.11989637517405 154,150.99667382166814 162.5,157.63920298316793 171,164.0554632162032 179.5,170.2531620711278 188,176.23974455083544 196.5,182.02240205408998 205,187.60808101421333 213.5,193.00349124350768 222,198.21511399343584 230.5,203.2492097402426 239,208.11182570536937 247.5,212.80880311969523 256,217.34578424033205 264.5,221.72821912840135 273,225.96137219593516 281.5,230.0503285297657 290,234 298.5,237.81513116041728 307,241.50030494787757 315.5,245.059948187587 324,248.49833691083407 332.5,251.81960149158397 341,255.0277316081016 349.5,258.1265810355639 358,261.1198722754177 366.5,264.011201027045 375,266.80404050710666 383.5,269.5017456217538 392,272.1075569967179 400.5,274.6246048701213 409,277.0559128526847 417.5,279.4044015598476 426,281.672892120166 434.5,283.8641095642007 443,285.9806860979676 451.5,288.02516426488285 460,290 468.5,291.90756558020865 477,293.7501524739388 485.5,295.5299740937935 494,297.249168455417 502.5,298.909800745792 511,300.5138658040508 519.5,302.063290517782 528,303.55993613770886 536.5,305.0056005135225 545,306.40202025355336 553.5,307.7508728108769 562,309.05377849835895 570.5,310.31230243506064 579,311.5279564263423 587.5,312.7022007799238 596,313.836446060083 604.5,314.93205478210035 613,315.9903430489838 621.5,317.0125821324414 630,318 638.5,318.9537827901043 647,319.8750762369694 655.5,320.76498704689675 664,321.6245842277085 672.5,322.45490037289596 681,323.25693290202537 689.5,324.031645258891 698,324.77996806885443 706.5,325.50280025676125 715,326.2010101267767 723.5,326.87543640543845 732,327.5268892491795 740.5,328.15615121753035 749,328.7639782131712 757.5,329.3511003899619 766,329.91822303004153 774.5,330.46602739105015 783,330.99517152449187 791.5,331.5062910662207 800,332" fill="none" stroke="#2e6b62" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="120" cy="122" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="120" y1="122" x2="120" y2="410" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="120" y1="122" x2="120" y2="122" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="108" y="127" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">90</text>
+<circle cx="290" cy="234" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="290" y1="234" x2="290" y2="410" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="120" y1="234" x2="290" y2="234" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="108" y="239" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">55</text>
+<circle cx="597.7" cy="314" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="597.7" y1="314" x2="597.7" y2="410" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="120" y1="314" x2="597.7" y2="314" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="108" y="319" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">30</text>
+<text x="290" y="432" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">10</text>
+<text x="460" y="432" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">20</text>
+<text x="630" y="432" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">30</text>
+<text x="800" y="432" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">40</text>
+<text x="800" y="372" font-size="17" font-weight="700" fill="#b5602e" text-anchor="end">room temperature, 20 °C</text>
+<text x="306" y="216" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">t = 10: 55 °C</text>
+<text x="611.7" y="298" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">30 °C at t ≈ 28.1</text>
+<text x="179.5" y="141.2" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">θ = 20 + 70e⁻ᵏᵗ</text>
+<rect x="60" y="500" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">θ = 20 + be⁻ᵏᵗ: t = 0 gives b = 70. At t = 10, 55 = 20 + 70e^(−10k), so e^(−10k) = 1/2.</text><text x="80" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">k = (ln 2)/10 = 0.0693. The gap above the room temperature halves every 10 minutes: 70, 35, 17.5.</text><text x="80" y="596" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">T = a + be⁻ᵏᵗ decays towards the long-term value a; a + b is the starting value.</text>
+</svg>

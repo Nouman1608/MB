@@ -38,6 +38,11 @@ The [study guide to kinematics in a straight line](/resources/oxfordaqa-a-level-
 
 Going down the chain loses nothing. Going up needs a constant of integration each time, fixed by a condition such as "at t = 0 the particle is at O" or "when t = 1, v = 5".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-motion-variable-acceleration--01-calculus-chain.webp" width="900" height="492" alt="Chain showing displacement s equals t to the fourth minus 8 t cubed plus 18 t squared, differentiated to velocity v equals 4t times (t minus 3) squared, differentiated to acceleration a equals 12 times (t minus 1) times (t minus 3). Integrating goes back up the chain with a constant each time." loading="lazy">
+  <figcaption>Differentiate to go down the chain; integrate, adding a constant, to go up.</figcaption>
+</figure>
+
 ## Linking back to M1.1
 
 If a is constant, integrating gives the suvat equations directly, which shows that M1.1 is a special case of M1.2:
@@ -69,6 +74,11 @@ a = dv/dt = 12t² − 48t + 36 = 12(t − 1)(t − 3)
 
 The lesson: a squared factor in v gives a touching zero, not a crossing. Always test the sign of v either side of each root.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-motion-variable-acceleration--02-repeated-root.webp" width="900" height="702" alt="Velocity-time graph of v equals 4t times (t minus 3) squared for t from 0 to 4. It rises to 16 metres per second at t equals 1, falls to touch the time axis at t equals 3 without crossing it, then rises again." loading="lazy">
+  <figcaption>Worked example 1: v touches zero at t = 3 but never goes negative, so the particle does not turn round.</figcaption>
+</figure>
+
 ## Speeding up and slowing down
 
 The particle is **speeding up** when v and a have the **same sign**, and **slowing down** when they have **opposite signs**. A negative acceleration does not by itself mean slowing down.
@@ -85,6 +95,11 @@ A particle has velocity v = t² − 6t + 8 = (t − 2)(t − 4) m s⁻¹, so a =
 | t > 4 | + | + | Increasing |
 
 Between t = 2 and t = 4 the particle moves in the negative direction; its greatest speed in that interval is at t = 3, where v = 9 − 18 + 8 = −1, a speed of 1 m s⁻¹.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-motion-variable-acceleration--03-speeding-slowing.webp" width="900" height="582" alt="Velocity-time graph of v equals (t minus 2) times (t minus 4) for t from 0 to 5, coloured by whether the speed is decreasing or increasing in each interval. The velocity is minus 1 at t equals 3." loading="lazy">
+  <figcaption>Worked example 2: speed falls on 0 to 2 and 3 to 4 (v and a opposite signs) and rises on 2 to 3 and after 4.</figcaption>
+</figure>
 
 ## Fractional and negative powers of t
 
@@ -133,6 +148,11 @@ Distance = 20 + 4 + 4 = 28 m,  displacement = 20 m
 ```
 
 The discriminant argument is the kind of reasoning a "show that" question expects.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-motion-variable-acceleration--04-displacement-distance.webp" width="900" height="682" alt="Displacement-time graph of s equals t cubed minus 9 t squared plus 24 t for t from 0 to 5. The particle reaches 20 metres at t equals 2, falls back to 16 metres at t equals 4 and returns to 20 metres at t equals 5, so the distance is 28 metres and the displacement is 20 metres." loading="lazy">
+  <figcaption>Worked example 5: split at the sign changes of v; distance 20 + 4 + 4 = 28 m, displacement 20 m.</figcaption>
+</figure>
 
 ## Common mistakes
 

@@ -51,6 +51,11 @@ Eliminate t using t = (v − u)/a:         s = ½(u + v)(v − u)/a  ->  v² = u
 
 If a question says "show that", writing one of these lines of reasoning earns the method marks.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-motion-constant-acceleration--01-vt-graph-derivation.webp" width="900" height="632" alt="Velocity-time graph from (0, u) to (t, v). The gradient is the acceleration a. The area under the line is the displacement s, split into a rectangle ut and a triangle half a t squared, giving s equals ut plus half a t squared." loading="lazy">
+  <figcaption>Gradient gives v = u + at; area gives s = ½(u + v)t = ut + ½at².</figcaption>
+</figure>
+
 ## Sign conventions in practice
 
 Choose one positive direction at the start and mark it on your sketch. Every displacement, velocity and acceleration then carries a sign. Three consequences catch candidates out:
@@ -77,6 +82,11 @@ Positions after t seconds, measured from O:
 
 The key idea in (c) is that the gap grows while P is faster and shrinks once Q is faster, so the gap is greatest when the speeds are equal. This avoids calculus, which M1.1 does not need.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-motion-constant-acceleration--02-two-particles.webp" width="900" height="662" alt="Distance-time graph for car P with s equal to 16t and car Q with s equal to t squared. Q catches P at t equals 16 seconds, 256 metres from O. The gap is greatest at t equals 8 seconds, where it is 64 metres." loading="lazy">
+  <figcaption>Worked example 1: Q catches P at t = 16 s, 256 m from O; the greatest gap is 64 m at t = 8 s.</figcaption>
+</figure>
+
 ## Worked example 2: a journey with an unknown stage
 
 A lift starts from rest and accelerates uniformly at 1.2 m s⁻² until it reaches 2.4 m s⁻¹. It then moves at constant speed and finally decelerates uniformly at 0.8 m s⁻² to rest. The total distance is 36 m. Find the total time.
@@ -90,6 +100,11 @@ Average speed = 36 / 17.5 = 2.06 m s⁻¹
 ```
 
 Sketch the velocity–time graph first: a trapezium with height 2.4 and the three time intervals marked. The area condition (36 m) is what fixes the unknown middle stage.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-motion-constant-acceleration--04-lift-journey.webp" width="900" height="612" alt="Velocity-time trapezium for a lift: accelerating at 1.2 metres per second squared for 2 seconds to 2.4 metres per second, constant speed for 12.5 seconds, decelerating at 0.8 metres per second squared for 3 seconds. Areas 2.4, 30 and 3.6 metres total 36 metres." loading="lazy">
+  <figcaption>Worked example 2: the 36 m total fixes the middle stage at 30 m, so 12.5 s.</figcaption>
+</figure>
 
 ## Worked example 3: three points, constant acceleration
 
@@ -125,6 +140,11 @@ Up positive, a = −9.8, u = 14.7, s measured from the cliff top.
 Part (c) shows why two positive roots are useful: they are the times on the way up and on the way down. The time between them is the time spent above that height.
 
 **Modelling assumptions** you may be asked to state: the stone is a particle; air resistance is negligible; the stone moves in a vertical line; g is constant at 9.8 m s⁻². Including air resistance would make the stone's maximum height lower and its impact speed smaller.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-motion-constant-acceleration--03-cliff-stone.webp" width="900" height="682" alt="Displacement-time graph of a stone thrown upwards at 14.7 metres per second from a cliff top 39.2 metres above the sea. It is above 9.8 metres between t equals 1 and t equals 2 seconds and reaches the sea, at s equal to minus 39.2, at 4.70 seconds." loading="lazy">
+  <figcaption>Worked example 4: s = 14.7t − 4.9t². The sea is at s = −39.2, reached at t = 4.70 s.</figcaption>
+</figure>
 
 ## Interpreting displacement–time graphs
 
