@@ -54,6 +54,11 @@ sector perimeter   arc + 2r
 semicircle perimeter  ½πd + d
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-perimeter-calculations--01-arc-sector-perimeters.webp" width="900" height="580" alt="Three shapes with the curved arc in rust and the straight edges in blue. A sector with angle theta and radius r has perimeter arc plus 2r. A semicircle with diameter d has perimeter half pi d plus d. A quarter circle has perimeter arc plus 2r. Formulae: arc equals theta over 360 times 2 pi r, and circumference equals pi d equals 2 pi r." loading="lazy">
+  <figcaption>A sector or quarter circle has perimeter arc + 2r; a semicircle has ½πd + d. The arc is the fraction θ/360 of the circumference.</figcaption>
+</figure>
+
 ## Rectilinear shapes: the checklist
 
 1. Mark every edge, including unlabelled ones.

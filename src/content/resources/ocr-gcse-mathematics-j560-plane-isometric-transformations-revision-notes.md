@@ -70,6 +70,11 @@ Translation by (a over b)            (x, y) → (x + a, y + b)
 
 Reminder: rotating (5, 3) through 90° clockwise about (1, 1): relative (4, 2) → (2, −4) → add back: (3, −3).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-plane-isometric-transformations--01-reflection-rules.webp" width="900" height="590" alt="A coordinate grid with a point (x, y) and its reflections: in the x-axis (x, −y), in the y-axis (−x, y), in the line y = x (y, x), and in the line y = −x (−y, −x). Beside it, the rules for reflections, and for rotations about the origin: 90 degrees clockwise (y, −x), 90 degrees anticlockwise (−y, x), and 180 degrees (−x, −y)." loading="lazy">
+  <figcaption>Coordinate rules: reflection in y = x swaps the coordinates; a 90° rotation about the origin swaps them and changes one sign.</figcaption>
+</figure>
+
 ## Identifying a transformation
 
 | Clue from object and image | Likely transformation | How to pin it down |

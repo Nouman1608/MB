@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" width="900" height="690" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="690" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Ordering and inequality symbols</text>
+
+<rect x="25" y="125" width="425" height="455" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><path d="M25,169 L25,139 Q25,125 39,125 L436,125 Q450,125 450,139 L450,169 Z" fill="#2e6b62"/><text x="237.5" y="155" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Symbols and words</text>
+<rect x="45" y="195" width="70" height="44" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="227.2" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">&lt;</text>
+<text x="135" y="226" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">less than, under, below</text>
+<rect x="45" y="247" width="70" height="44" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="279.2" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">></text>
+<text x="135" y="278" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">more than, over, above, exceeds</text>
+<rect x="45" y="299" width="70" height="62" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="340.2" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">≤</text>
+<text x="135" y="323" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">at most, no more than,</text>
+<text x="135" y="347" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">maximum, up to and including</text>
+<rect x="45" y="369" width="70" height="44" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="401.2" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">≥</text>
+<text x="135" y="400" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">at least, no fewer than, minimum</text>
+<rect x="45" y="421" width="70" height="44" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="453.2" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">=</text>
+<text x="135" y="452" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">equal to</text>
+<rect x="45" y="473" width="70" height="44" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="505.2" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">≠</text>
+<text x="135" y="504" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">not equal to</text>
+<rect x="470" y="125" width="405" height="455" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><path d="M470,169 L470,139 Q470,125 484,125 L861,125 Q875,125 875,139 L875,169 Z" fill="#2e6b62"/><text x="672.5" y="155" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Method summary</text>
+<circle cx="505" cy="220" r="16" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="505" y="225.76" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="535" y="212" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Convert every value to</text>
+<text x="535" y="234" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">one form (usually decimals).</text>
+<circle cx="505" cy="299" r="16" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="505" y="304.76" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="535" y="280" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Write every decimal to the</text>
+<text x="535" y="302" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">same number of places</text>
+<text x="535" y="324" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">(4 is safe).</text>
+<circle cx="505" cy="389" r="16" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="505" y="394.76" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="535" y="370" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Negatives first; among</text>
+<text x="535" y="392" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">negatives the larger size</text>
+<text x="535" y="414" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">is smaller.</text>
+<circle cx="505" cy="468" r="16" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="505" y="473.76" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="535" y="460" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Compare digit by digit</text>
+<text x="535" y="482" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">from the left.</text>
+<circle cx="505" cy="536" r="16" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="505" y="541.76" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<text x="535" y="528" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Write the list in the</text>
+<text x="535" y="550" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">ORIGINAL forms.</text>
+<rect x="25" y="600" width="850" height="66" rx="14" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="627.42" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">The open side of the symbol faces the larger value.</text><text x="450" y="650.82" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">≤ and ≥ include the end value; &lt; and > do not.</text>
+</svg>

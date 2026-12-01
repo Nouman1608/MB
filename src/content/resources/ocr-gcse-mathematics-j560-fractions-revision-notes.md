@@ -74,6 +74,11 @@ fraction > 1: same method; the answer is bigger than Q
 whole from a part: if a/b of N = P, then N = P ÷ a/b = P × b/a
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-fractions--01-fraction-of-quantity.webp" width="900" height="575" alt="A bar for the quantity Q split into b equal parts, each worth Q divided by b, with a of the parts shaded: a over b of Q equals Q divided by b times a. Three boxes: for of what is left, find what is left first; for a fraction greater than 1 the answer is bigger than Q; to find the whole from a part, N equals P divided by a over b, which is P times b over a." loading="lazy">
+  <figcaption>a/b of Q: divide Q into b equal parts and take a of them. Work backwards from a part P with N = P × b/a.</figcaption>
+</figure>
+
 ## One quantity as a fraction of another
 
 ```

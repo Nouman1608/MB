@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ocr-gcse-mathematics-j560-three-dimensional-shapes--01-faces-edges-vertices.webp",
+  "width": 900,
+  "height": 635,
+  "after": "## What makes each solid what it is",
+  "alt": "A triangular prism with 5 faces, 9 edges and 6 vertices, and a square-based pyramid with 5 faces, 8 edges and 5 vertices; hidden edges are dashed. For a prism with an n-sided cross-section there are n + 2 faces, 3n edges and 2n vertices. For a pyramid with an n-sided base there are n + 1 faces, 2n edges and n + 1 vertices. For solids with flat faces only, faces plus vertices minus edges equals 2.",
+  "caption": "Counting formulae: prism n + 2, 3n, 2n; pyramid n + 1, 2n, n + 1 (faces, edges, vertices). Faces + vertices − edges = 2 for flat-faced solids.",
+  "bytes": 93964
+ }
+]

@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ocr-gcse-mathematics-j560-plane-vector-geometry--01-vector-routes.webp",
+  "width": 900,
+  "height": 590,
+  "after": "## Routes through a diagram",
+  "alt": "A triangle OAB with OA equal to a and OB equal to b. The vector AB is b minus a, found by the route A to O to B: AB equals AO plus OB, which is minus a plus b. M, the midpoint of AB, is half of a plus b. Going against an arrow changes the sign.",
+  "caption": "With OA = a and OB = b, the route A → O → B gives AB = −a + b = b − a. The midpoint of AB is ½(a + b).",
+  "bytes": 48558
+ }
+]

@@ -67,6 +67,11 @@ angle PTU = 3(20) + 10 = 70°
 
 Check: 5(20) − 30 = 70, so both expressions agree.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-angles--01-parallel-line-angles.webp" width="900" height="590" alt="Three diagrams of two parallel lines crossed by a transversal. The shaded alternate angles (Z shape) are equal. The shaded corresponding angles (F shape) are equal. The shaded co-interior angles (C shape) add up to 180 degrees." loading="lazy">
+  <figcaption>Alternate and corresponding angles are equal; co-interior angles add up to 180°. Quote the full fact as the reason.</figcaption>
+</figure>
+
 ## Deriving the triangle angle sum
 
 The specification asks you to derive this, so learn the argument.

@@ -56,6 +56,11 @@ Outside the expression: acts on y, as expected. Inside, on x: the opposite way.
 | y = −x² | Reflection in x-axis | (0, 0), now a maximum |
 | y = −x² + 3 | Reflection in x-axis, then translation (0 over 3) | (0, 3), a maximum |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-transformations-of-curves-and-their-equations--01-four-rules.webp" width="900" height="710" alt="Four panels, each with a dashed original curve and the transformed curve. Adding a to y translates the curve up by a. Replacing x with x plus a translates it left by a. Putting a minus sign in front of the whole expression reflects it in the x-axis. Replacing x with minus x reflects it in the y-axis. Each panel gives the matching rule for a point (p, q)." loading="lazy">
+  <figcaption>Outside the expression the change acts on y as expected; inside, on x the opposite way. (x + a) moves the curve left.</figcaption>
+</figure>
+
 ## Method for a sketch
 
 ```
