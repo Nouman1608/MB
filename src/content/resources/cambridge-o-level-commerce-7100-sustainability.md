@@ -130,6 +130,11 @@ Water stewardship is using water carefully and responsibly in production and sou
 - *Benefit:* protects scarce water; lower water bills.
 - *Cost:* new equipment and training.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-commerce-7100-sustainability--01-sustainability-savings.webp" width="900" height="575" alt="Three before-and-after bar pairs. Sustainable logistics cuts fuel from 1,600 litres to 1,120 litres a week, saving 480 litres or 30%. Water stewardship cuts the water for one T-shirt from 2,000 litres to 1,400 litres, a 30% reduction. Fewer returns cut 800 returns (8%) to 500 (5%) of 10,000 orders, 300 fewer returns saving 300 times $9, which is $2,700." loading="lazy">
+  <figcaption>Each action saves resources or money; the saving is the before value minus the after value.</figcaption>
+</figure>
+
 ## Evaluating the actions
 
 Sustainable actions often have **higher costs now** but **lower costs and better reputation later**. A good answer to an evaluation question compares the costs and benefits and gives a decision.

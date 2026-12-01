@@ -79,6 +79,11 @@ A company needs 10,000 units of a part each year. Home production costs $8.50 pe
 
 The overseas supplier is cheaper on these figures. The business must still weigh the saving against risks such as delay and supplier failure, which is the subject of 3.2.2.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-commerce-7100-global-supply-chain-management--01-chains-and-three-parts.webp" width="900" height="635" alt="A simple chain runs supplier, manufacturer, consumer. A complex chain runs supplier, agent, wholesaler, retailer, consumer; each link adds cost but does a job. Below, three parts: upstream (suppliers and activities before the business), the enterprise (the business itself, turning inputs into products) and downstream (distribution and selling after the business)." loading="lazy">
+  <figcaption>Simple and complex chains, and the three parts of supply chain management.</figcaption>
+</figure>
+
 ## 3.2.2 Global supply chain risks
 
 A global supply chain is longer and has more links than a local one, so there are more things that can go wrong.
