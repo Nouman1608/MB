@@ -44,6 +44,11 @@ Within or between species, compare:
 
 **Gene technology change:** inferring DNA differences from characteristics → replaced by direct investigation of DNA sequences.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-investigating-diversity--01-four-comparison-methods.webp" width="900" height="708" alt="A table of four methods running from indirect to direct. Observable characteristics: easy, cheap and needing no technology, but affected by the environment and many genes, so DNA differences are inferred. Amino acid sequence: closer to the genes, but the degenerate code hides some DNA differences. mRNA base sequence: shows the coding bases actually transcribed, but only for expressed genes with introns removed. DNA base sequence: direct and detects all base differences, but one gene is a small part of the genome." loading="lazy">
+  <figcaption>From characteristics to DNA sequences: each step is more direct, each has a limitation.</figcaption>
+</figure>
+
 ## Sequence comparison routine
 
 1. Line up sequences position by position.

@@ -74,6 +74,11 @@ A sequenced bacterial pathogen is predicted to make 2,000 proteins. Analysis fin
 
 Note the word "potential" in the specification. A predicted protein is only a candidate until it has been shown to trigger a protective immune response.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-using-genome-projects--01-vaccine-antigen-steps.webp" width="900" height="658" alt="Five boxes joined by downward arrows: sequence the pathogen genome; predict the proteome; pick proteins likely to be on the pathogen surface so antibodies can reach them; keep those with the same sequence in all strains; produce the candidates and test them for an immune response. A note explains that the antigens are only potential because a predicted protein may not be made in large amounts, may not be exposed or may not trigger a protective response." loading="lazy">
+  <figcaption>From genome to vaccine candidates: sequence, predict the proteome, select, then test.</figcaption>
+</figure>
+
 ## Why complex genomes are harder
 
 In a complex organism such as a mammal or a flowering plant, knowing the base sequence does not easily give you the proteome, for reasons you can link to other sections:

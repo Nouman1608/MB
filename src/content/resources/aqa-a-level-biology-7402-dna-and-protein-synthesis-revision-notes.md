@@ -82,6 +82,11 @@ Both: ribose; bases A, U, C, G; no thymine.
 **ATP:** energy for attaching amino acids to tRNA and for forming peptide bonds.
 **Ribosome:** holds mRNA and tRNAs in place; site of peptide bond formation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-dna-and-protein-synthesis--01-dna-to-polypeptide.webp" width="900" height="804" alt="Flow from DNA template strand through transcription by RNA polymerase to pre-mRNA in eukaryotes, then splicing (introns removed, exons joined) to mRNA, which leaves the nucleus through a nuclear pore, then translation at the ribosome where tRNA anticodons pair with codons and peptide bonds form to give a polypeptide. In prokaryotes transcription gives mRNA directly. A table shows the base pairing: DNA template A, T, C, G gives mRNA codon U, A, G, C and tRNA anticodon A, U, C, G." loading="lazy">
+  <figcaption>From DNA to polypeptide, with the base-pairing chain: template, codon and anticodon.</figcaption>
+</figure>
+
 ## Conversion checklist
 
 1. Identify which strand or molecule you are given.

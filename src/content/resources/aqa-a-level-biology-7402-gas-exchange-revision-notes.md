@@ -58,6 +58,11 @@ For any gas exchange surface, say which of these it provides:
 - Blood always meets water with a higher oxygen concentration → gradient along the whole lamella.
 - Parallel flow would reach equilibrium partway along, after which no more oxygen diffuses in.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-gas-exchange--01-counter-current.webp" width="900" height="782" alt="Two panels. In the counter-current panel, water flows left to right and blood flows right to left past it, with oxygen diffusing from water to blood along the whole length of the lamella because blood always meets water with a higher oxygen concentration. In the parallel flow panel both flow left to right and oxygen diffuses in only until equilibrium is reached partway along, after which no more oxygen diffuses in." loading="lazy">
+  <figcaption>Counter-current flow keeps a concentration gradient along the whole lamella; parallel flow does not.</figcaption>
+</figure>
+
 ## Leaves
 
 - Stomata (mostly lower epidermis) → air spaces in spongy mesophyll → mesophyll cell surfaces.
