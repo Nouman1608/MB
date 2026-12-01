@@ -107,6 +107,11 @@ oxygen uptake    = (3.20 − 2.40) / 4.0 = 0.20 dm³ min⁻¹
 
 During exercise, tidal volume and breathing rate both rise, so ventilation rate and oxygen uptake rise. Vital capacity is a property of the lungs and does not change during one session of exercise.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-biology-h420-exchange-surfaces--01-spirometer-trace.webp" width="900" height="612" alt="Schematic spirometer trace of repeated breaths sloping downwards over time. The height of one peak to trough is the tidal volume, the number of peaks per minute is the breathing rate, and the fall in the trace divided by time is the oxygen uptake. A worked example gives a ventilation rate of 0.48 times 15, which is 7.2 dm³ per minute, and an oxygen uptake of 3.20 minus 2.40 divided by 4.0, which is 0.20 dm³ per minute." loading="lazy">
+  <figcaption>On a spirometer trace, breath height gives tidal volume and the downward slope gives oxygen uptake.</figcaption>
+</figure>
+
 ## Gas exchange in bony fish and insects (f)
 
 ### Bony fish

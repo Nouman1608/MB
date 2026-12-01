@@ -88,6 +88,11 @@ A plan to test how substrate concentration affects the rate of a catalase reacti
 
 Check: for each row the two volumes add to 10 cm³, and the stock fraction (2/10, 4/10 and so on) gives the stated percentage. The total volume is the same in every tube, so the volume of liquid is controlled as well.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-biology-h420-planning--01-dilution-series.webp" width="900" height="642" alt="Stacked bars for five tubes of 10 cm³ each. The 20 percent tube has 2 cm³ of stock and 8 cm³ of distilled water, 40 percent has 4 and 6, 60 percent has 6 and 4, 80 percent has 8 and 2, and 100 percent has 10 cm³ of stock and no water. The total volume is the same in every tube." loading="lazy">
+  <figcaption>Every tube holds 10 cm³: the stock volume sets the concentration and water makes up the rest.</figcaption>
+</figure>
+
 ## Worked example 2: a complete plan
 
 **Question.** Plan an investigation into the effect of sodium chloride concentration on the mass of potato tissue.

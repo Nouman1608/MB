@@ -72,6 +72,11 @@ These notes condense learning outcomes 3.1.2(a) to (j) of the OCR A Level Biolog
 - Semilunar valves at the bases of the aorta and pulmonary artery; tendinous cords hold the AV valves.
 - Coronary arteries supply the heart muscle.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-biology-h420-transport-in-animals--01-heart-route.webp" width="900" height="707" alt="Two columns separated by the septum. The right side carries deoxygenated blood from the vena cava to the right atrium, through the tricuspid valve to the right ventricle and out through the pulmonary artery. The left side carries oxygenated blood from the pulmonary vein to the left atrium, through the bicuspid valve to the left ventricle and out through the aorta. Notes say the left ventricle wall is thickest and describe the semilunar valves, tendinous cords and coronary arteries." loading="lazy">
+  <figcaption>The right side pumps deoxygenated blood to the lungs; the left side pumps oxygenated blood to the body.</figcaption>
+</figure>
+
 ## Cardiac cycle: 3.1.2(f)
 
 | Event | Pressure condition | Valve |
