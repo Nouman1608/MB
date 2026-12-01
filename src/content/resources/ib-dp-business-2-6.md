@@ -47,6 +47,11 @@ A method such as "team meeting" or "email" can be described along four dimension
 
 So a weekly team huddle is formal, oral, mostly horizontal and two-way. A company newsletter is formal, written, downward and one-way. The grapevine is informal, oral or digital, in any direction and two-way.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-2-6--01-four-dimensions.webp" width="900" height="606" alt="Four dimensions for describing a communication method. Formality: formal or informal. Medium: written, oral, visual or digital. Direction: vertical or horizontal. Flow: one-way or two-way, where two-way lets the receiver reply so understanding can be checked." loading="lazy">
+  <figcaption>Formality, medium, direction and flow describe any communication method.</figcaption>
+</figure>
+
 ## Choosing a method: the AO3 skill
 
 A clear way to justify a choice is to set criteria from the case, then judge each method against them. A simple score of 1 (poor) to 3 (good) makes the comparison visible, although your conclusion must still rest on reasons, not just totals.

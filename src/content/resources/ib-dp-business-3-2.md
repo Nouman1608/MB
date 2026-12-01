@@ -55,6 +55,11 @@ Each source can be placed on two scales at once: where the money comes from (int
 
 The two right-hand columns matter most in evaluation. Debt keeps control but creates fixed payments. Equity removes fixed payments but shares control and future profits.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-3-2--01-sources-of-finance-grid.webp" width="900" height="593" alt="Grid of sources of finance. Internal: personal funds, retained profit and sale of assets. External long term: share capital, loan capital, business angel, crowdfunding and leasing. External short term: overdraft, trade credit and microfinance. Debt keeps control but creates fixed payments; equity removes fixed payments but shares control. The matching principle pairs long-lived assets with long-term finance and temporary gaps with short-term finance." loading="lazy">
+  <figcaption>Sources of finance by origin and term, with the debt versus equity trade-off and the matching principle.</figcaption>
+</figure>
+
 ## Which sources can this business actually use?
 
 Before judging the best source, rule out those the business cannot access.
