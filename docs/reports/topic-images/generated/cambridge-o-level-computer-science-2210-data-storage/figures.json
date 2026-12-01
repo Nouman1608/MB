@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-o-level-computer-science-2210-data-storage--01-virtual-memory.webp",
+  "width": 900,
+  "height": 560,
+  "after": "## Virtual memory",
+  "alt": "Two boxes. RAM is full of pages. Virtual memory is an area of secondary storage that also holds pages. Pages not in use move out of RAM into virtual memory, and needed pages move back into RAM. It lets more programs run than RAM allows but is slower than RAM.",
+  "caption": "When RAM is full, the operating system swaps pages between RAM and virtual memory on secondary storage.",
+  "bytes": 84994
+ }
+]

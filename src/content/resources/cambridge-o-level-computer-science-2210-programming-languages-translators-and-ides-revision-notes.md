@@ -72,6 +72,11 @@ Remember the pairs: ease of reading, ease of debugging, machine independence, di
 | Compiler | High-level language | Whole program | Executable file |
 | Interpreter | High-level language | One line at a time | Runs each line; no executable file |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-programming-languages-translators-and-ides--01-translators.webp" width="900" height="575" alt="Three rows. An assembler translates assembly language, which uses mnemonics, into machine code. A compiler translates the whole high-level program and produces an executable file. An interpreter translates a high-level program one line at a time and runs each line without producing an executable file." loading="lazy">
+  <figcaption>An assembler, a compiler and an interpreter each translate code in a different way.</figcaption>
+</figure>
+
 ## Compiler versus interpreter
 
 | | Compiler | Interpreter |

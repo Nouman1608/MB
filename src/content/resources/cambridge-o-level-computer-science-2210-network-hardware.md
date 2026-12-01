@@ -89,6 +89,11 @@ and convert the pair `9C` to binary. [3]
 
 *Check:* `10011100` = 128 + 16 + 8 + 4 = 156, and `9C` = 9 x 16 + 12 = 156.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-network-hardware--01-mac-address-structure.webp" width="900" height="505" alt="The MAC address 00:1A:2B:3C:4D:5E drawn as six pairs of hexadecimal digits. The first three pairs are the manufacturer code and the last three are the serial code. Twelve hex digits of four bits each make 48 bits. A comparison says a MAC address is given by the manufacturer at manufacture and identifies the device, while an IP address is given by the network when the device connects and identifies where the device is." loading="lazy">
+  <figcaption>A MAC address is 12 hex digits (48 bits): manufacturer code, then serial code.</figcaption>
+</figure>
+
 ## IP addresses
 
 **What it is.** An IP address is a number that identifies a device's location on a network so that data

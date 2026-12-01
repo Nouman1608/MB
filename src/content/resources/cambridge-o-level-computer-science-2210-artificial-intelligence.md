@@ -86,6 +86,11 @@ The more facts and rules the system has, the more accurate it can be. The knowle
 - **Advantages:** available at any time, consistent, and can store far more facts than one person.
 - **Limits:** it only knows what was entered, can be wrong if the facts or rules are wrong, and has no common sense outside its area.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-artificial-intelligence--01-expert-system-components.webp" width="900" height="587" alt="Diagram of an expert system. The user answers questions at the interface, which passes them to the inference engine. The inference engine searches the knowledge base of facts and applies the rule base of IF-THEN rules, then the conclusion goes back through the interface to the user." loading="lazy">
+  <figcaption>An expert system has four parts: interface, inference engine, knowledge base and rule base.</figcaption>
+</figure>
+
 ## Part 4: machine learning
 
 **Machine learning** is when a program has the **ability to automatically adapt its own processes and/or data**. Instead of the programmer writing every rule, the program is given examples and works out patterns itself, and then it improves as it gets more data.

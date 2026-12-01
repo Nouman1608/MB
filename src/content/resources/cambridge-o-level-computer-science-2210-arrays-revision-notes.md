@@ -174,6 +174,11 @@ FOR Row ← 1 TO 3
 NEXT Row
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-arrays--01-2d-array-nested-loops.webp" width="900" height="460" alt="A table with 3 rows and 4 columns whose cells are labelled Sales[row, column] and numbered 1 to 12 in the order the nested loops visit them: row 1 columns 1 to 4 first, then row 2, then row 3. The outer loop is Row from 1 to 3 and the inner loop is Column from 1 to 4, so the body runs 3 × 4 = 12 times." loading="lazy">
+  <figcaption>In a 2D array the outer loop steps through the rows and the inner loop through the columns: 3 × 4 = 12 passes.</figcaption>
+</figure>
+
 ## Worked trace
 
 Array `Data[1:4]` holds 6, 2, 9, 4.

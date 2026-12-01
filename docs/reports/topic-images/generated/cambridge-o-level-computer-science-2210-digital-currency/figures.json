@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-o-level-computer-science-2210-digital-currency--01-blockchain-links.webp",
+  "width": 900,
+  "height": 534,
+  "after": "## Part 4: blockchain",
+  "alt": "Three blocks in a row. Each block holds transactions, a time stamp, its own hash and the hash of the previous block. An arrow shows each block hash being stored in the next block. If an old block is altered, its hash changes and no longer matches the hash stored in the next block, so the change is detected, and other copies still hold the original.",
+  "caption": "Each block stores the hash of the block before it, so changing an old block breaks the chain.",
+  "bytes": 97278
+ }
+]
