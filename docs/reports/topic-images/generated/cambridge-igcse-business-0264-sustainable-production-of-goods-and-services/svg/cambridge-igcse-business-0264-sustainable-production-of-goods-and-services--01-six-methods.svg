@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 659" width="900" height="659" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="659" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Six ways to produce more sustainably</text>
+
+<rect x="50" y="110" width="390" height="117.6" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="70" y="146" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Renewable energy</text>
+<text x="70" y="178" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Power from sources naturally</text>
+<text x="70" y="201.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">replaced, such as sun and wind</text>
+<rect x="460" y="110" width="390" height="117.6" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="480" y="146" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="start">Fewer resources, less waste</text>
+<text x="480" y="178" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Same output with less material,</text>
+<text x="480" y="201.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">energy or water</text>
+<rect x="50" y="247.6" width="390" height="117.6" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="70" y="283.6" font-size="21" font-weight="700" fill="#2b5a9a" text-anchor="start">Reusing</text>
+<text x="70" y="315.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Using an item again as it is</text>
+<rect x="460" y="247.6" width="390" height="117.6" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="480" y="283.6" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">Recycling</text>
+<text x="480" y="315.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Turning waste into material for</text>
+<text x="480" y="339.40000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">new products</text>
+<rect x="50" y="385.2" width="390" height="117.6" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="70" y="421.2" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Friendly products</text>
+<text x="70" y="453.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Do less harm in making, use or</text>
+<text x="70" y="477" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">disposal</text>
+<rect x="460" y="385.2" width="390" height="117.6" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="480" y="421.2" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="start">Friendly packaging</text>
+<text x="480" y="453.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Less packaging, or recyclable,</text>
+<text x="480" y="477" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">compostable or recycled</text>
+<rect x="50" y="526.8" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="562.8" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Memory hook: energy, less, reuse, recycle, product, packaging.</text><text x="70" y="592.8" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Reusing keeps the item whole; recycling breaks it down to make something new.</text>
+</svg>

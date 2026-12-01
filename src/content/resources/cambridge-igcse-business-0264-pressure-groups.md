@@ -62,6 +62,11 @@ Pressure groups have no legal power over a business. They influence it by workin
 
 Groups may also meet managers directly to negotiate. A business that agrees to change can then be praised by the group, which works in its favour.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-pressure-groups--01-three-levers.webp" width="900" height="698" alt="Three levers pressure groups use. Sales: boycotts and asking customers to switch to rivals, giving lower revenue and profit. Reputation: news stories, social media, petitions and peaceful protests, damaging the brand. The law: lobbying government for new laws or rules, so every firm in the industry must change." loading="lazy">
+  <figcaption>Pressure groups have no legal power; they work on sales, reputation and the law.</figcaption>
+</figure>
+
 ## What makes a campaign effective
 
 | Factor | More influence when... | Less influence when... |

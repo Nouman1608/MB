@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 804" width="900" height="804" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="804" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Find the deciding factor first</text>
+
+<rect x="50" y="110" width="800" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="64" y="137" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Business</text>
+<text x="254" y="137" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Deciding factor</text>
+<text x="484" y="137" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Why</text>
+<rect x="50" y="156" width="800" height="87.19999999999999" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="184" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Cement works</text>
+<text x="254" y="184" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Raw materials</text>
+<text x="484" y="184" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Limestone is heavy and much more of</text>
+<text x="484" y="206.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">it goes in than cement comes out, so</text>
+<text x="484" y="228.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">moving it is expensive</text>
+<rect x="50" y="249.2" width="800" height="87.19999999999999" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="277.2" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Bakery making</text>
+<text x="64" y="299.59999999999997" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">fresh bread for</text>
+<text x="64" y="322" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">shops</text>
+<text x="254" y="277.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Market</text>
+<text x="484" y="277.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Bread goes stale quickly and must</text>
+<text x="484" y="299.59999999999997" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">reach shops early each morning</text>
+<rect x="50" y="342.4" width="800" height="64.8" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="370.4" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Steel plant</text>
+<text x="254" y="370.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Raw materials, power</text>
+<text x="254" y="392.79999999999995" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">and transport links</text>
+<text x="484" y="370.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Huge quantities of heavy inputs and</text>
+<text x="484" y="392.79999999999995" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">outputs</text>
+<rect x="50" y="413.2" width="800" height="64.8" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="441.2" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Clothing shop</text>
+<text x="254" y="441.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Customers and</text>
+<text x="254" y="463.59999999999997" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">footfall</text>
+<text x="484" y="441.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Sales depend on people passing and</text>
+<text x="484" y="463.59999999999997" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">coming in</text>
+<rect x="50" y="484" width="800" height="87.19999999999999" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="512" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Software support</text>
+<text x="64" y="534.4" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">centre</text>
+<text x="254" y="512" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Skilled labour and</text>
+<text x="254" y="534.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">communications</text>
+<text x="484" y="512" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">The service travels by phone and</text>
+<text x="484" y="534.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">internet, so customers can be far</text>
+<text x="484" y="556.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">away</text>
+<rect x="50" y="577.2" width="800" height="64.8" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="605.2" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Petrol station</text>
+<text x="254" y="605.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Customers and access</text>
+<text x="484" y="605.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Must be on a busy road, easy to</text>
+<text x="484" y="627.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">drive into</text>
+<rect x="50" y="672" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="708" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Ask: what would make this business fail if it got the location wrong?</text><text x="70" y="738" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Usually one or two factors dominate.</text>
+</svg>

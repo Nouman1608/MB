@@ -62,6 +62,11 @@ All examples are invented. Money is in dollars.
 
 Note: dropping a supplier that uses child labour may not help the children; requiring change can be an ethical alternative.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-business-and-ethical-issues--01-ethical-responses.webp" width="900" height="808" alt="Six numbered responses from doing the minimum to making ethics part of the brand. 1 Obey the law and go no further: cheapest but open to criticism. 2 Write an ethical policy covering wages, suppliers and the environment. 3 Check suppliers through inspections with deadlines for improvement. 4 Change suppliers or materials to ones that meet the policy. 5 Tell customers through labels and promotion, but only what is true. 6 Respond to concerns raised by employees, customers or campaigners." loading="lazy">
+  <figcaption>Responses to an ethical issue range from the legal minimum to making ethics part of the brand.</figcaption>
+</figure>
+
 ## Advantages of being ethical
 
 - Better reputation and brand image.

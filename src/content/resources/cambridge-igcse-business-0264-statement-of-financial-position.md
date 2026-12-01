@@ -54,6 +54,11 @@ Two terms often confuse students:
 - **Trade receivables** are amounts customers owe the business for goods sold on credit. They are an asset, because the business will receive the money.
 - **Trade payables** are amounts the business owes its suppliers for goods bought on credit. They are a liability, because the business must pay.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-statement-of-financial-position--01-four-elements.webp" width="900" height="578" alt="Four cards. Non-current assets are owned and used for more than a year, such as land, buildings and machinery. Current assets are cash or will become cash within a year, such as inventory, trade receivables and cash. Non-current liabilities are owed and due after more than a year, such as bank loans. Current liabilities are owed and due within a year, such as trade payables and an overdraft." loading="lazy">
+  <figcaption>Assets and liabilities are split at one year into current and non-current.</figcaption>
+</figure>
+
 ## Worked example 1: classifying and calculating
 
 Orrell Engineering lists these items on 31 December.
