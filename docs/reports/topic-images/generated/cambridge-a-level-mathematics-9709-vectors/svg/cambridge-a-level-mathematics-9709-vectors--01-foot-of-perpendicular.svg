@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="640" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The point on a line closest to the origin</text>
+
+<line x1="60" y1="520" x2="520" y2="520" stroke="#2b5a9a" stroke-width="5" stroke-linecap="round"/>
+<line x1="390" y1="520" x2="470" y2="520" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/>
+<line x1="270" y1="242.87187078897966" x2="270" y2="520" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<line x1="270" y1="242.87187078897966" x2="383.1370849898476" y2="520" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M270,494 L296,494 L296,520" fill="none" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="270" cy="242.87187078897966" r="10" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="270" cy="520" r="10" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="383.1370849898476" cy="520" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="290" y="248.87187078897966" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">O (origin)</text>
+<text x="252" y="558" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">F = (2, 2, 2)</text>
+<text x="252" y="582" font-size="16" font-weight="400" fill="#b5602e" text-anchor="middle">at t = −1</text>
+<text x="389.1370849898476" y="558" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">(3, 1, 2)</text>
+<text x="389.1370849898476" y="580" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">at t = 0</text>
+<text x="254" y="387.43593539448983" font-size="18" font-weight="700" fill="#b5602e" text-anchor="end">OF = √12 = 2√3</text>
+<text x="70" y="502" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start" font-style="italic">line l</text>
+<text x="480" y="504" font-size="15" font-weight="400" fill="#2b5a9a" text-anchor="middle">direction i − j</text>
+<text x="60" y="610" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Drawn to scale in the plane that contains O and l.</text>
+<rect x="530" y="130" width="340" height="420" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="550" y="166" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">l: r = (3i + j + 2k) + t(i − j)</text>
+<text x="550" y="204" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Closest point = foot of the</text>
+<text x="550" y="228" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">perpendicular from O.</text>
+<text x="550" y="272" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">F = (3 + t, 1 − t, 2)</text>
+<text x="550" y="316" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">OF.(1, −1, 0) = 0:</text>
+<text x="550" y="342" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">3 + t − 1 + t = 2 + 2t = 0</text>
+<text x="550" y="386" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">t = −1</text>
+<text x="550" y="420" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">F = (2, 2, 2)</text>
+<text x="550" y="464" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Distance from O:</text>
+<text x="550" y="490" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">√12 = 2√3</text>
+<text x="550" y="530" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">The same condition works with P at O.</text>
+</svg>

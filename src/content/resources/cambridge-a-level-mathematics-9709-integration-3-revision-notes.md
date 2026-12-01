@@ -105,6 +105,11 @@ In the last line, x²/(1 + x²) is rewritten as 1 − 1/(1 + x²) before integra
 - Does the denominator factorise into the 3.1 types? Then use partial fractions.
 - Does the question name a substitution? Then use it and change the limits.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-integration-3--01-spot-the-method.webp" width="900" height="700" alt="Five questions each pointing to a method. Numerator is the derivative of the denominator: logarithm. A square of sin, cos or tan: use an identity. A product with a polynomial, or ln x or inverse tan: integration by parts. Denominator factorises into the 3.1 types: partial fractions. Question names a substitution: use it and change the limits." loading="lazy">
+  <figcaption>Ask these five questions in turn to choose the integration method.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

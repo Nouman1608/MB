@@ -70,6 +70,11 @@ Smallest sample size: n = 78
 
 Always round **up** for a sample size, even when the decimal part is small, because rounding down would leave the probability just below the target.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-sampling-and-estimation--01-sample-mean-distribution.webp" width="900" height="700" alt="Two bell curves centred on the same mean mu. The wider curve is X, normal with variance sigma squared. The narrower, taller curve is the sample mean, normal with variance sigma squared over n, so its standard deviation sigma over root n is the standard error. The curves are drawn for n equal to 4 only to show the narrowing. Text notes that the result is exact for a normal X, and approximate for large n by the Central Limit Theorem." loading="lazy">
+  <figcaption>The sample mean has the same centre as X but standard deviation σ/√n.</figcaption>
+</figure>
+
 ## Exact result or Central Limit Theorem?
 
 Ask two questions in order. Is the population normal? If so, X̄ is exactly normal for any n and the CLT is not needed. If not (or if the distribution is unknown), is n large? If so, the CLT says X̄ is **approximately** N(μ, σ²/n).

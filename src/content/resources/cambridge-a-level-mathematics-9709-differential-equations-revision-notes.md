@@ -73,6 +73,11 @@ x³ = t + 1,  so  x = ∛(t + 1)
 
 The first condition fixes c and the second fixes k.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-differential-equations--01-two-conditions.webp" width="900" height="570" alt="Graph of x equals the cube root of t plus 1, rising from (0, 1) to (7, 2). Beside it, working for dx/dt equals k over x squared: separating gives x cubed over 3 equals kt plus c; the first condition gives c equal to one third, the second gives k equal to one third, so x cubed equals t plus 1." loading="lazy">
+  <figcaption>The first condition fixes c and the second fixes k, giving x = ∛(t + 1).</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

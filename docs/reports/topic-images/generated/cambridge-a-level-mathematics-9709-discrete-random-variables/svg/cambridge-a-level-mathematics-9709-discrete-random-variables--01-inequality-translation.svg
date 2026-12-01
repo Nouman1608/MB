@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 636" width="900" height="636" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="636" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Translating inequality words into values of X</text>
+
+<text x="60" y="150" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">Words</text>
+<text x="426" y="128" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle">values of X</text>
+<text x="662" y="150" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">Calculation</text>
+<text x="300" y="154" font-size="15" font-weight="700" fill="#4a5568" text-anchor="middle">0</text>
+<text x="336" y="154" font-size="15" font-weight="700" fill="#4a5568" text-anchor="middle">1</text>
+<text x="372" y="154" font-size="15" font-weight="700" fill="#4a5568" text-anchor="middle">2</text>
+<text x="408" y="154" font-size="15" font-weight="700" fill="#4a5568" text-anchor="middle">3</text>
+<text x="444" y="154" font-size="15" font-weight="700" fill="#4a5568" text-anchor="middle">4</text>
+<text x="480" y="154" font-size="15" font-weight="700" fill="#4a5568" text-anchor="middle">5</text>
+<text x="516" y="154" font-size="15" font-weight="700" fill="#4a5568" text-anchor="middle">6</text>
+<text x="552" y="154" font-size="15" font-weight="700" fill="#4a5568" text-anchor="middle">7</text>
+<rect x="40" y="182" width="820" height="62" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="212" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">at most 3</text>
+<text x="60" y="236" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">X ≤ 3</text>
+<circle cx="300" cy="218" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="336" cy="218" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="372" cy="218" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="408" cy="218" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="444" cy="218" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="480" cy="218" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="516" cy="218" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="552" cy="218" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<text x="578" y="226" font-size="22" font-weight="700" fill="#c9d6d4" text-anchor="start">…</text>
+<text x="662" y="224" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">P(0) + P(1) + P(2) + P(3)</text>
+<rect x="40" y="256" width="820" height="62" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="286" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">fewer than 3</text>
+<text x="60" y="310" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">X ≤ 2</text>
+<circle cx="300" cy="292" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="336" cy="292" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="372" cy="292" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="408" cy="292" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="444" cy="292" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="480" cy="292" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="516" cy="292" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="552" cy="292" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<text x="578" y="300" font-size="22" font-weight="700" fill="#c9d6d4" text-anchor="start">…</text>
+<text x="662" y="298" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">P(0) + P(1) + P(2)</text>
+<rect x="40" y="330" width="820" height="62" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="360" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">at least 3</text>
+<text x="60" y="384" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">X ≥ 3</text>
+<circle cx="300" cy="366" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="336" cy="366" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="372" cy="366" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="408" cy="366" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="444" cy="366" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="480" cy="366" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="516" cy="366" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="552" cy="366" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="578" y="374" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">…</text>
+<text x="662" y="372" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">1 − P(X ≤ 2)</text>
+<rect x="40" y="404" width="820" height="62" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="434" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">more than 3</text>
+<text x="60" y="458" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">X ≥ 4</text>
+<circle cx="300" cy="440" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="336" cy="440" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="372" cy="440" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="408" cy="440" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="444" cy="440" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="480" cy="440" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="516" cy="440" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="552" cy="440" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="578" y="448" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">…</text>
+<text x="662" y="446" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">1 − P(X ≤ 3)</text>
+<rect x="40" y="478" width="820" height="62" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="508" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">between 3 and 6 inclusive</text>
+<text x="60" y="532" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">3 ≤ X ≤ 6</text>
+<circle cx="300" cy="514" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="336" cy="514" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="372" cy="514" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="408" cy="514" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="444" cy="514" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="480" cy="514" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="516" cy="514" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="552" cy="514" r="13" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2"/>
+<text x="578" y="522" font-size="22" font-weight="700" fill="#c9d6d4" text-anchor="start">…</text>
+<text x="662" y="520" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">P(3) + P(4) + P(5) + P(6)</text>
+<text x="450" y="582" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Geometric shortcut: P(a ≤ X ≤ b) = q^(a − 1) − q^b</text>
+<text x="450" y="610" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Gold dots are the values of X that count; "at least" and "more than" use the complement.</text>
+</svg>
