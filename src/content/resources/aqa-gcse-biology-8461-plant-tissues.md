@@ -52,6 +52,11 @@ spongy mesophyll (with a vein: xylem and phloem)
 lower epidermis (with stomata, each between two guard cells)
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-plant-tissues--01-leaf-layers.webp" width="900" height="499" alt="Four stacked leaf layers from top to bottom, each with an arrow to its function. Upper epidermis is thin and transparent with a waxy covering, so light reaches the palisade cells and less water is lost. Palisade mesophyll has tall packed cells with many chloroplasts, so it absorbs lots of light for photosynthesis. Spongy mesophyll has loose cells with air spaces, and the vein contains xylem and phloem, so carbon dioxide and oxygen diffuse through the leaf and there is a large surface area for gas exchange. Lower epidermis contains stomata and guard cells, which control gas exchange and water loss." loading="lazy">
+  <figcaption>A leaf from top to bottom: each layer has a structure that suits its function.</figcaption>
+</figure>
+
 ## Structure and function, tissue by tissue
 
 Use the pattern **structure → so → function** for every tissue.

@@ -93,6 +93,11 @@ pattern. Another bed is short with small leaves of normal colour. Suggest the ca
 
 Notice how each answer uses the evidence twice: once to choose the cause, once to rule out alternatives.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-plant-disease--01-ion-deficiencies.webp" width="900" height="544" alt="Two columns of boxes joined by down arrows. Nitrate deficiency: nitrate is needed for protein synthesis and so growth, with no nitrate there are no amino acids, so no proteins and no new cells, and the sign is stunted growth. Magnesium deficiency: magnesium is needed to make chlorophyll, with no magnesium there is less chlorophyll, so less light is absorbed and less photosynthesis happens, and the sign is chlorosis, which is yellow leaves." loading="lazy">
+  <figcaption>Nitrate deficiency stunts growth; magnesium deficiency causes yellow leaves.</figcaption>
+</figure>
+
 ## 4.3.3.1 Detecting and identifying disease (Higher tier only)
 
 **Detection** means noticing that something is wrong. The signs are: stunted growth; spots on leaves; areas of

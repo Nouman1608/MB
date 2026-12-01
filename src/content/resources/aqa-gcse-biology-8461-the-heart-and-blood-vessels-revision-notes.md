@@ -57,6 +57,11 @@ lungs -> pulmonary vein -> left atrium -> left ventricle -> aorta -> body
 - Pulmonary artery: an artery carrying deoxygenated blood. Pulmonary vein: a vein carrying oxygenated blood.
 - Arteries and veins are defined by **direction** (away from or towards the heart).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-the-heart-and-blood-vessels--01-route-of-blood.webp" width="900" height="423" alt="A loop of ten boxes showing the route of blood. On the top row, left to right: vena cava, right atrium, right ventricle, pulmonary artery and lungs, which hold deoxygenated blood on the right side of the heart. An arrow leads down from the lungs to the pulmonary vein. On the bottom row, right to left: pulmonary vein, left atrium, left ventricle, aorta and body, which hold oxygenated blood on the left side of the heart. An arrow leads up from the body to the vena cava." loading="lazy">
+  <figcaption>Blood passes through the heart twice on each circuit: right side deoxygenated, left side oxygenated.</figcaption>
+</figure>
+
 ## One heartbeat
 
 1. Atria fill with blood.

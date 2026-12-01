@@ -55,6 +55,11 @@ These are condensed recall notes for **4.2.2.5 Health issues** of the AQA GCSE B
 
 Applying a chain to a new case: a patient taking drugs that suppress the immune system after a transplant keeps catching chest infections. This is interaction 1: the immune system destroys fewer pathogens.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-health-issues--01-disease-interactions.webp" width="900" height="533" alt="Four rows, each a chain of boxes joined by arrows. Immune defects lead to infections: fewer working white blood cells, pathogens are not destroyed, infection. Viruses lead to cancers: a virus living inside cells changes them, cells divide uncontrollably, tumour. Pathogen-triggered immune reactions lead to allergies: the immune system later over-reacts, skin rashes and asthma. Severe physical ill health leads to mental illness: pain, disability, loss of work or independence, depression." loading="lazy">
+  <figcaption>The four interactions between types of disease, each written as a chain of cause and effect.</figcaption>
+</figure>
+
 ## Data skills
 
 **Rates**

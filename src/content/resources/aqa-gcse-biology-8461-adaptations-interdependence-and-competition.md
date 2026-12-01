@@ -54,6 +54,11 @@ You must describe the levels from the individual organism to the whole ecosystem
 A **habitat** is the place where an organism lives. The key word in the ecosystem definition is
 **interaction**: an ecosystem is not just a list of what is there.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-adaptations-interdependence-and-competition--01-levels-of-organisation.webp" width="900" height="401" alt="Four boxes joined by arrows from left to right: individual, population, community and ecosystem. A population is all the organisms of one species in a habitat, a community is all the populations of different species in a habitat, and an ecosystem is a community interacting with the non-living parts of its environment. A note below defines a habitat as the place where an organism lives." loading="lazy">
+  <figcaption>From one organism to a whole ecosystem: each level contains the one before it.</figcaption>
+</figure>
+
 ## Competition
 
 To survive and reproduce, organisms need materials from their surroundings and from other living organisms.
