@@ -65,6 +65,11 @@ It is funded by local taxes (such as property taxes), charges for services and g
 
 **Why act locally?** Local officials know local conditions: which roads are most congested, where a new clinic is needed. Decisions can be made quickly and residents can hold their council to account. The limits are small budgets, unequal resources between rich and poor areas, and problems that spill over into neighbouring districts.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-the-role-of-government--01-three-levels.webp" width="900" height="658" alt="Three columns for the levels of government. Local government: waste collection, local roads, parks, planning permission and licences; best suited to problems in one area. National government: law and defence, health and education, competition and safety law, taxes and benefits, managing the economy; best suited to problems needing one rule everywhere. International: trade agreements, the World Trade Organization, International Monetary Fund and World Bank, agreements on climate, pollution, fish stocks and disease, and aid; best suited to problems that cross borders." loading="lazy">
+  <figcaption>Match the level of government to the problem; many problems need all three.</figcaption>
+</figure>
+
 ## The role nationally
 
 **National (central) government** acts for the whole country. Typical roles:

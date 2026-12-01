@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 586" width="900" height="586" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="586" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Trade unions: bargaining, and real versus money pay</text>
+
+<text x="450" y="108" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Collective bargaining: wages, working hours, working conditions</text>
+<rect x="40" y="126" width="170" height="56" rx="28" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="125" y="162" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Claim</text>
+<line x1="212" y1="154" x2="251" y2="154" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="255" y="126" width="170" height="56" rx="28" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="340" y="162" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">Offer</text>
+<line x1="427" y1="154" x2="466" y2="154" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="470" y="126" width="170" height="56" rx="28" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3.5"/>
+<text x="555" y="162" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">Negotiation</text>
+<line x1="642" y1="154" x2="681" y2="154" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="685" y="126" width="170" height="56" rx="28" fill="#ffffff" stroke="#1e2a44" stroke-width="3.5"/>
+<text x="770" y="162" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Settlement</text>
+<rect x="470" y="214" width="170" height="40" rx="20" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="555" y="241" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">Industrial action</text>
+<line x1="515" y1="186" x2="515" y2="210" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text x="40" y="244" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">If bargaining fails:</text>
+<text x="40" y="268" font-size="15" font-weight="400" fill="#b5602e" text-anchor="start">overtime ban, work-to-rule, go-slow, strike</text>
+<text x="450" y="318" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Compare a pay rise with price rises before calling it a gain (prices rising 4%)</text>
+<rect x="40" y="334" width="400" height="130" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="56" y="369" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Pay rise of 5%</text><text x="56" y="403" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">1.05 ÷ 1.04 = about 1.0096</text><text x="56" y="431" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">A real rise of about 1%</text>
+<rect x="460" y="334" width="400" height="130" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="476" y="369" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">Pay rise of 3%</text><text x="476" y="403" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">1.03 ÷ 1.04 = about 0.990</text><text x="476" y="431" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">A real cut of about 1%</text>
+<rect x="40" y="488" width="820" height="62" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="524" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The threat of industrial action often matters more than the action itself.</text>
+</svg>

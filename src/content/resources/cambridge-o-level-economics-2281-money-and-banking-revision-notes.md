@@ -55,6 +55,11 @@ Commodity money → coins → banknotes → bank deposits → electronic and mob
 
 Rising prices weaken the store of value first. Very fast price rises can also stop money working as a medium of exchange.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-money-and-banking--01-functions-of-money.webp" width="900" height="636" alt="Four rows linking a problem under barter to the function of money that solves it. The need for a double coincidence of wants is solved by money as a medium of exchange. No common measure of value is solved by unit of account. Goods that perish or cost money to store are solved by store of value. Debts in goods that are hard to define and repay are solved by standard of deferred payment." loading="lazy">
+  <figcaption>Each function of money solves a problem that barter cannot.</figcaption>
+</figure>
+
 ## Characteristics (learn as a checklist)
 
 - **Acceptable**: people trust it and will take it

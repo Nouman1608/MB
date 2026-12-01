@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 676" width="900" height="676" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="676" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Microeconomics and macroeconomics side by side</text>
+
+<rect x="210" y="96" width="325" height="46" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="372.5" y="127" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Microeconomics</text>
+<rect x="540" y="96" width="320" height="46" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="700" y="127" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">Macroeconomics</text>
+<rect x="40" y="152" width="820" height="58" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="54" y="187" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Focus</text>
+<text x="224" y="177" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">One household, worker, firm or</text>
+<text x="224" y="199" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">market</text>
+<text x="554" y="187" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">The whole economy</text>
+<rect x="40" y="216" width="820" height="58" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="54" y="251" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Prices</text>
+<text x="224" y="251" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">The price of one good</text>
+<text x="554" y="241" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">The general price level</text>
+<text x="554" y="263" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">(inflation)</text>
+<rect x="40" y="280" width="820" height="58" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="54" y="315" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Jobs</text>
+<text x="224" y="305" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Wages and jobs in one occupation</text>
+<text x="224" y="327" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">or firm</text>
+<text x="554" y="315" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Total employment and unemployment</text>
+<rect x="40" y="344" width="820" height="58" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="54" y="379" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Output</text>
+<text x="224" y="379" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">One firm or industry</text>
+<text x="554" y="379" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Total output and economic growth</text>
+<rect x="40" y="408" width="820" height="58" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="54" y="443" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Decision makers</text>
+<text x="224" y="433" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Households, workers, firms, trade</text>
+<text x="224" y="455" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">unions, banks</text>
+<text x="554" y="443" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Government, with the central bank</text>
+<rect x="40" y="472" width="820" height="58" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="54" y="507" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Syllabus home</text>
+<text x="224" y="507" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Topics 2 and 3</text>
+<text x="554" y="507" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Topic 4</text>
+<rect x="40" y="548" width="820" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="584" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The test is the scale of the question, not who is acting or how big the firm is.</text><text x="60" y="614" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Micro and macro are two views of the same economy: macro totals are built from micro decisions.</text>
+</svg>
