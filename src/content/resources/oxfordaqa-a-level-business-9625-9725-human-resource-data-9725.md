@@ -57,6 +57,11 @@ They should also understand that measures of human resource performance, such as
 
 **Retention: read the question.** The appendix formula compares end and start headcounts, so new joiners count towards the result and it can exceed 100% when a business is growing. The specification also names a second measure: the **percentage of employees still at the business one year after recruitment** = recruits still employed after a year ÷ number recruited × 100. Use the measure the question asks for, and say which you have used.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-human-resource-data-9725--01-hr-data-formulas.webp" width="900" height="650" alt="Eight formula cards. Labour turnover is leavers in a year divided by average total employees times 100. Employee retention rate is employees at end of period divided by average employees at start of period times 100. Still employed after one year is recruits still employed divided by number recruited times 100. Labour productivity is output divided by average employees. Employee costs as a percentage of turnover is total employee costs divided by total revenue times 100. Labour costs per unit is total labour costs divided by units produced. Sales per employee and profit per employee divide total sales revenue or total profit by average employees. A banner says average employees is start plus end divided by 2." loading="lazy">
+  <figcaption>The HR data formulas from the 9725 appendix, with the unit each answer is given in.</figcaption>
+</figure>
+
 ## Worked example: comparing two depots
 
 Norland Logistics (invented) runs two parcel depots. Figures are for one year.

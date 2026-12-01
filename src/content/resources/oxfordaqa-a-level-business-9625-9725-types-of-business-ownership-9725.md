@@ -70,6 +70,11 @@ The distinction matters because it shapes objectives, finance and accountability
 
 The choice weighs the **issues** the specification lists: how much **control** the owners want to keep, their **objectives**, the **finance** needed, how **profits** will be shared, and the **liability** risk. A business changes form when these change: a sole trader takes on a partner to gain skills and capital; a partnership becomes a Ltd to obtain limited liability as debts grow; a Ltd becomes a plc to fund major expansion.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-types-of-business-ownership-9725--01-five-forms.webp" width="900" height="550" alt="Four boxes in a row joined by arrows: sole trader, partnership, Ltd and plc, each with a key advantage and disadvantage. Sole trader: full control and all profit, but unlimited liability and limited finance. Partnership: more capital and skills, but usually unlimited liability and disagreements. Ltd: limited liability, but published accounts and no public share sales. plc: large sums from public share issues, but loss of control and takeover risk. Labels mark why firms move up: skills and capital, to limit liability, and for major expansion finance. A strip covers social enterprise." loading="lazy">
+  <figcaption>The five forms of business with a key advantage and disadvantage each, and the usual reason for changing form.</figcaption>
+</figure>
+
 ## Family businesses and small businesses
 
 ### Family business

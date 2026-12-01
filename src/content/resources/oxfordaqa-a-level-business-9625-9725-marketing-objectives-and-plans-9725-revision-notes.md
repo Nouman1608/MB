@@ -82,6 +82,11 @@ These notes condense **3.1.2.1 Marketing objectives and plans** from the OxfordA
 | Marketing mix | Decide how to reach the target | Coordinates the 4Ps and informs other functions | Rivals and customers may not respond as planned |
 | Budget | Allocate money | Controls spending; forces priorities; enables return calculations | May be set by what is affordable, not what is needed |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-marketing-objectives-and-plans-9725--01-marketing-plan.webp" width="900" height="535" alt="Three boxes joined by arrows. Marketing objectives: measurable targets such as sales volume, sales value, market share, customer retention and repeat sales, brand loyalty and sales per product, employee, region, store or customer. Marketing mix: decisions on product, price, promotion and place. Marketing budget: the money allocated to marketing activities. Below, return on marketing spending equals profit from marketing activities divided by marketing spend times 100." loading="lazy">
+  <figcaption>A 9725 marketing plan has three elements: objectives, the marketing mix and the budget. Return on marketing spending measures the result.</figcaption>
+</figure>
+
 ## Influences in one line each
 
 - **Growing market**: volume and share targets realistic.

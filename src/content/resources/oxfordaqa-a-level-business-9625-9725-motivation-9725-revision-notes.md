@@ -73,6 +73,11 @@ These notes condense **3.2.2.4 Motivation** from the OxfordAQA International AS 
 | Job enrichment, empowerment | Maslow: self-actualisation; Herzberg: motivators |
 | Job enlargement, rotation | Variety only; little extra responsibility |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-motivation-9725--01-maslow-methods.webp" width="900" height="645" alt="Maslow five levels shown as a stepped pyramid, with the methods that fit each. Self-actualisation: job enrichment and empowerment, which are Herzberg motivators. Esteem: recognition and promotion, also motivators. Social: teamwork. Safety: secure contracts and safe conditions, which are Herzberg hygiene factors. Basic is the bottom level. Notes below say to meet the lowest unmet need first, that pay is a hygiene factor, and that Taylor links to piece rate and commission." loading="lazy">
+  <figcaption>Maslow's five levels with the motivation methods that fit each, and how Herzberg and Taylor connect.</figcaption>
+</figure>
+
 ## Pay calculations
 
 ```
