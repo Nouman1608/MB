@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" width="900" height="590" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="590" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A negative externality of production</text>
+
+<line x1="90" y1="500" x2="560" y2="500" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="90" y1="500" x2="90" y2="140" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="556" y="540" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity</text><text x="76" y="128" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Costs and benefits</text>
+<polygon points="195.6,284.5 234.4,245.6 234.4,315.5" fill="#b5602e" fill-opacity="0.45" stroke="#b5602e" stroke-width="2"/>
+<line x1="110" y1="216" x2="420" y2="464" stroke="#2b5a9a" stroke-width="4.5" stroke-linecap="round"/>
+<text x="424" y="468" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">MPB = MSB</text>
+<line x1="110" y1="440" x2="340" y2="210" stroke="#8a6d0d" stroke-width="4.5" stroke-linecap="round"/>
+<text x="344" y="214" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">MPC</text>
+<line x1="110" y1="370" x2="305" y2="175" stroke="#b5602e" stroke-width="4.5" stroke-linecap="round"/>
+<text x="309" y="179" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">MSC</text>
+<line x1="195.6" y1="284.48" x2="195.6" y2="500" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="234.4" y1="245.6" x2="234.4" y2="500" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="195.6" cy="284.48" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="234.4" cy="315.52" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="195.6" y="526" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Q optimum</text>
+<text x="240.4" y="546" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Q market</text>
+<rect x="640" y="140" width="235" height="330" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="656" y="172" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Negative production</text>
+<text x="656" y="194" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">externality</text>
+<text x="656" y="238" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">The producer counts</text>
+<text x="656" y="260" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">only private costs, so</text>
+<text x="656" y="282" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">MSC lies above MPC.</text>
+<text x="656" y="326" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="start">Market: MPB = MPC.</text>
+<text x="656" y="348" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Optimum: MSB = MSC.</text>
+<text x="656" y="392" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Market output is above</text>
+<text x="656" y="414" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">the optimum. The shaded</text>
+<text x="656" y="436" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">triangle between MSB and</text>
+<text x="656" y="458" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">MSC is the welfare loss.</text>
+</svg>

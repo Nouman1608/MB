@@ -88,6 +88,11 @@ Export-led growth           -> current account better
 
 **Disinflation example:** inflation = expected − 0.8 × (unemployment − 6). Unemployment held at 8.5% cuts inflation by 2 points a year: 8 → 6 → 4 → 2. Credible policy that lowers expectations directly reduces the unemployment cost.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-links-between-macroeconomic-problems--01-phillips-curves.webp" width="900" height="590" alt="Phillips curve diagram with a vertical long-run curve at the natural rate of unemployment and a downward-sloping short-run curve SRPC1. Expansionary policy moves the economy up SRPC1 from A to B, lowering unemployment and raising inflation. Higher expectations then shift the curve up to SRPC2 and unemployment returns to the natural rate at higher inflation, point C." loading="lazy">
+  <figcaption>Expansionary policy moves up the SRPC, then expectations shift it up: no long-run trade-off.</figcaption>
+</figure>
+
 ## What the links depend on
 
 - Spare capacity (growth and inflation).

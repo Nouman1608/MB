@@ -53,6 +53,11 @@ Net primary income from abroad
 - Net primary income **negative** (much foreign ownership at home) -> GNI below GDP.
 - Net primary income **positive** (residents own much overseas) -> GNI above GDP.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-national-income-statistics--01-gdp-to-nni.webp" width="900" height="672" alt="Bridge chart in eight bars, not to scale. GDP at market prices plus net primary income from abroad gives GNI. GNI minus depreciation gives NNI at market prices. Subtracting taxes on products and adding subsidies on products gives NNI at basic prices." loading="lazy">
+  <figcaption>GDP plus net primary income is GNI; less depreciation is NNI; less taxes and plus subsidies on products gives basic prices.</figcaption>
+</figure>
+
 ## Adjustments (4.1.3 and 4.1.4)
 
 ```

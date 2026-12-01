@@ -42,6 +42,11 @@ A rate can rise while employment rises, if the labour force grows faster than jo
 
 **Worked recall (invented).** Labour force 20 million, unemployed 1.0 million: rate 5.0%. Then 0.3 million unemployed people give up looking. Unemployed 0.7 million, labour force 19.7 million: rate 0.7 / 19.7 x 100 = 3.6%. The rate fell by 1.4 percentage points, yet no one found a job. Always ask whether the labour force changed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-unemployment-as--01-labour-force.webp" width="900" height="610" alt="Diagram of the working-age population split into the labour force, made up of employed and unemployed people, and the economically inactive (students, carers, retired, long-term sick). The unemployment rate is unemployed divided by the labour force times 100. If unemployed people give up looking they leave the labour force and the rate falls although no one found a job." loading="lazy">
+  <figcaption>The rate divides the unemployed by the labour force, not by the total population.</figcaption>
+</figure>
+
 ## Measures (4.5.2)
 
 | Labour force survey | Claimant count |

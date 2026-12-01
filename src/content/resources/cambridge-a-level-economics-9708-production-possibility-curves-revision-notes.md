@@ -104,6 +104,11 @@ Rising opportunity cost, so the curve is concave. Reciprocal: between S and T, 1
 
 Moving from inside to the curve is **not** a shift: capacity is unchanged.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-production-possibility-curves--01-ppc-positions.webp" width="900" height="606" alt="Production possibility curve concave to the origin with three points. A point on the curve shows full and efficient use of resources. A point inside the curve shows unemployed or inefficiently used resources. A point outside is unattainable with current resources and technology, but becomes attainable after an outward shift of the curve shown dashed." loading="lazy">
+  <figcaption>On, inside and outside the PPC; moving from inside to the curve is not a shift.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Axes labelled "price" and "quantity".

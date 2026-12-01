@@ -107,6 +107,11 @@ A model is judged by the usefulness of its predictions; unrealistic assumptions 
 - Responses are usually larger in the long run.
 - Costs and benefits may fall in different periods, which affects judgements.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-economic-methodology--01-method-and-time.webp" width="900" height="640" alt="Two rows. The method of a social science: observe, model, predict, test, revise. Below, three time periods defined by what can change: short run (at least one factor of production fixed), long run (all factors variable, technology given) and very long run (technology and the quality of factors can also change). A note states ceteris paribus means all other influences are held constant." loading="lazy">
+  <figcaption>Short run, long run and very long run are defined by what can change, not by a number of months.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Calling a false statement normative.

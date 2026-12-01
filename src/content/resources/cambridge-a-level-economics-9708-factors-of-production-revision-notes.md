@@ -83,6 +83,11 @@ They are often complements: equipment needs skilled operators.
 
 **Quick example.** Revenue 500,000 cu; wages 220,000; rent 45,000; interest 25,000; other firms' supplies 150,000. Profit = **60,000 cu**. A 20% fall in revenue (to 400,000) with costs unchanged gives a **loss of 40,000 cu**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-factors-of-production--01-factors-and-rewards.webp" width="900" height="650" alt="Four rows pairing each factor of production with its reward: land earns rent, labour earns wages, capital earns interest, and enterprise earns profit. Rent, wages and interest are usually contracted in advance; profit is the residual left after other factors are paid and may be negative." loading="lazy">
+  <figcaption>Land earns rent, labour wages, capital interest and enterprise profit, the uncontracted residual.</figcaption>
+</figure>
+
 ## Division of labour and specialisation
 
 | Advantages | Disadvantages |

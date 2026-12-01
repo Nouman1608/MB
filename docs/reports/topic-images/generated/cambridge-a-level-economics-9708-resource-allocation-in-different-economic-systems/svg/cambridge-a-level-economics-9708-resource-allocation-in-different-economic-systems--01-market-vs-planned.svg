@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="600" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">How a change in wants reaches resources</text>
+
+<text x="30" y="136" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Market economy: prices and profit carry the signal</text>
+<rect x="30" y="150" width="150" height="66" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="105" y="178.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Wants</text><text x="105" y="198" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">rise</text>
+<line x1="182" y1="183" x2="200" y2="183" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="202" y="150" width="150" height="66" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="277" y="178.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Price</text><text x="277" y="198" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">rises</text>
+<line x1="354" y1="183" x2="372" y2="183" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="374" y="150" width="150" height="66" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="449" y="178.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Profit</text><text x="449" y="198" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">rises</text>
+<line x1="526" y1="183" x2="544" y2="183" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="546" y="150" width="150" height="66" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="621" y="178.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Firms expand and</text><text x="621" y="198" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">bid for resources</text>
+<line x1="698" y1="183" x2="716" y2="183" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="718" y="150" width="150" height="66" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="793" y="178.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Resources</text><text x="793" y="198" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">move</text>
+<text x="450" y="244" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">No central decision is needed.</text>
+<text x="30" y="306" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">Planned economy: planners must notice and revise the plan</text>
+<rect x="30" y="320" width="150" height="66" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="105" y="348.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Wants</text><text x="105" y="368" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">rise</text>
+<line x1="182" y1="353" x2="200" y2="353" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<rect x="202" y="320" width="150" height="66" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="277" y="348.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Shortage</text><text x="277" y="368" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">and queues</text>
+<line x1="354" y1="353" x2="372" y2="353" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<rect x="374" y="320" width="150" height="66" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="449" y="348.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Planners</text><text x="449" y="368" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">must notice</text>
+<line x1="526" y1="353" x2="544" y2="353" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<rect x="546" y="320" width="150" height="66" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="621" y="348.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Plan revised</text><text x="621" y="368" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">next period</text>
+<line x1="698" y1="353" x2="716" y2="353" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<rect x="718" y="320" width="150" height="66" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="793" y="348.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Resources</text><text x="793" y="368" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">reallocated</text>
+<text x="450" y="414" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">Slow, and it depends on information reaching the planners.</text>
+<rect x="30" y="446" width="840" height="130" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="50" y="478" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Market: consumers and firms decide; co-ordination by prices and profit.</text>
+<text x="50" y="508" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Planned: planners decide; co-ordination by the plan and targets.</text>
+<text x="50" y="538" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Mixed: both decide; prices plus taxes, subsidies, regulation and state provision.</text>
+<text x="50" y="564" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Every real economy is mixed: discuss the degree of intervention.</text>
+</svg>

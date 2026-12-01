@@ -69,6 +69,11 @@ The Topic 1 introduction asks you to assess the systems' strengths and weaknesse
 
 **Quick example.** Planners allocate 300 units of fertiliser to wheat farms and 200 to rice farms. Farmers would actually use 250 on wheat and 250 on rice. Result: 50 units unused on wheat farms and a shortage of 50 on rice farms. In a market, the higher price rice farmers would pay draws the 50 units across.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-resource-allocation-in-different-economic-systems--01-market-vs-planned.webp" width="900" height="600" alt="Two chains. In a market economy rising wants raise the price, profit rises, firms expand and bid for resources, and resources move with no central decision. In a planned economy rising wants cause a shortage and queues, planners must notice, the plan is revised next period and resources are reallocated, which is slow. A summary compares who decides and how each system co-ordinates." loading="lazy">
+  <figcaption>In a market, prices carry the signal; in a planned economy, planners must notice and revise the plan.</figcaption>
+</figure>
+
 ## Strengths and weaknesses
 
 | Market strengths | Market weaknesses |
