@@ -45,6 +45,11 @@ It helps to see the methods as steps.
 
 CAM and 3D printing are both technologies a business might use as it moves up the ladder. CAM means computers control the machines making the product. 3D printing builds an object layer by layer from a digital design, which suits one-off items, replacement parts and prototypes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-technology-and-production-of-goods-and-services--01-production-ladder.webp" width="900" height="762" alt="A three-step ladder. Hand production: people use hand tools, slow, flexible and skilled. Mechanisation: machines do the work but a person operates each machine. Automation: machines or computer systems carry out tasks with little or no human involvement once set up. Below, CAM means computers control the machines that make the product, and 3D printing builds an object layer by layer from a digital design, suiting one-off items, replacement parts and prototypes." loading="lazy">
+  <figcaption>Production methods move from hand production to mechanisation to automation.</figcaption>
+</figure>
+
 ## Worked example: should Strathmore Bottling automate?
 
 Strathmore Bottling fills and labels bottles of spring water. It currently uses a mechanised line: 20 workers operate filling and labelling machines, and output is 48,000 bottles a week. Each worker earns $500 a week.

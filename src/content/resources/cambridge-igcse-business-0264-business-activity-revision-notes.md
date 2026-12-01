@@ -79,6 +79,11 @@ profit               = total added value − other costs (wages, rent, overheads
 
 **Always check the total.** Price 4.20 → 4.90 and inputs 1.55 → 1.85 with sales 3,000 → 2,700: total added value 7,950 → 8,235 (up 285). If sales fell to 2,500 instead: 7,625 (down).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-business-activity--01-added-value-to-profit.webp" width="900" height="732" alt="Four steps for a juice bar. Added value per smoothie is the selling price of 4.20 minus bought-in inputs of 1.55, which is 2.65. Total added value is 2.65 times 3,000 smoothies, which is 7,950. Other costs are wages 3,800, rent 1,900 and other overheads 600, which is 6,300. Profit is 7,950 minus 6,300, which is 1,650." loading="lazy">
+  <figcaption>Added value is the price minus bought-in inputs; other costs come out of it to leave profit.</figcaption>
+</figure>
+
 ## Opportunity cost
 
 **Definition:** the benefit of the next best alternative given up when a choice is made.
