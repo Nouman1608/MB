@@ -110,6 +110,11 @@ When you are given a table or chart:
 
 **Trap.** Job losses caused by new technology are structural, not cyclical, even if they happen during a recession. Ask: will the jobs come back when demand recovers? If not, it is structural.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-low-unemployment--01-four-types.webp" width="900" height="542" alt="Table of the four types of unemployment: cyclical (falling total demand), frictional (short spells between jobs), seasonal (demand changes with the year) and structural (long-term mismatch). A test asks whether the job returns when demand recovers: yes means cyclical, no means structural." loading="lazy">
+  <figcaption>Ask whether the job comes back when demand recovers to tell cyclical from structural unemployment.</figcaption>
+</figure>
+
 ## Consequences
 
 ### Worked example 3: the cost to a region and the government

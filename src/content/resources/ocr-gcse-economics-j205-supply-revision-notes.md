@@ -55,6 +55,11 @@ Own price changed?  YES → movement (extension or contraction)
                     NO  → shift (increase right, decrease left)
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-supply--01-movement-or-shift.webp" width="900" height="690" alt="Supply curve S with points A and B showing a movement along the curve when the good's own price changes, a curve S1 to the right for an increase in supply, and a curve S2 to the left for a decrease in supply, with the conditions of supply that cause each shift." loading="lazy">
+  <figcaption>A change in the good's own price moves along the supply curve; changes in the conditions of supply shift it.</figcaption>
+</figure>
+
 ## Conditions of supply
 
 | Change | Direction | Why |

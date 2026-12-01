@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 542" width="900" height="542" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="542" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The four types of unemployment</text>
+
+<rect x="20" y="100" width="190" height="44.5" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="115" y="128" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Type</text>
+<rect x="218" y="100" width="650" height="44.5" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="543" y="128" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Cause</text>
+<rect x="20" y="152.5" width="190" height="55.760000000000005" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="32" y="184.9" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Cyclical</text>
+<rect x="218" y="152.5" width="650" height="55.760000000000005" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="230" y="184.9" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Falling total demand in a downturn</text>
+<rect x="20" y="216.26" width="190" height="55.760000000000005" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="32" y="248.66" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Frictional</text>
+<rect x="218" y="216.26" width="650" height="55.760000000000005" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="230" y="248.66" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Short spells between jobs</text>
+<rect x="20" y="280.02" width="190" height="55.760000000000005" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="32" y="312.41999999999996" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Seasonal</text>
+<rect x="218" y="280.02" width="650" height="55.760000000000005" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="230" y="312.41999999999996" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Demand changes with the time of year</text>
+<rect x="20" y="343.78" width="190" height="79.52000000000001" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="32" y="376.17999999999995" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Structural</text>
+<rect x="218" y="343.78" width="650" height="79.52000000000001" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="230" y="376.17999999999995" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Long-term mismatch of skills or location after an industry</text>
+<text x="230" y="399.93999999999994" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">declines or technology changes</text><text x="450" y="465.29999999999995" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Test: if demand recovers, will the job return?</text><text x="450" y="495.29999999999995" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">Yes: cyclical.   No: structural.</text><text x="450" y="525.3" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Automation job losses are structural.</text>
+</svg>
