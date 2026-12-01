@@ -41,6 +41,11 @@ These notes condense section 3.2.3.3 Profit and cash of the OxfordAQA Internatio
 | Receivables days | Trade receivables ÷ revenue × 365 |
 | Payables days | Trade payables ÷ cost of sales × 365 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-profit-and-cash-9725--01-profit-levels.webp" width="900" height="650" alt="A step-by-step chain. Revenue, minus cost of sales, gives gross profit. Gross profit, minus operating expenses, gives operating profit. Operating profit, minus interest and taxes, gives net profit. Each profit divided by revenue and multiplied by 100 gives a margin. A banner notes that profit is not cash." loading="lazy">
+  <figcaption>Three levels of profit, each with its own margin (profit ÷ revenue × 100), and the reminder that profit is not the same as cash.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

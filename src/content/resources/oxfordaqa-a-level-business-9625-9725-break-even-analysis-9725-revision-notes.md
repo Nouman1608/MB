@@ -73,6 +73,11 @@ At 650 cases: loss = (800 − 650) × 7.50 = £1,125
 
 The revenue line always starts at the origin; the total-cost line starts at the level of fixed costs.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-break-even-analysis-9725--01-break-even-chart.webp" width="900" height="670" alt="A break-even chart. The revenue line starts at the origin and rises steeply. The total-cost line starts at the fixed-cost level and rises more slowly. They cross at the break-even point. To the left the gap between the lines is a loss; to the right it is a profit. The horizontal gap from break-even output to actual output is the margin of safety." loading="lazy">
+  <figcaption>On a break-even chart, profit or loss is the vertical gap between revenue and total costs, and the margin of safety is the horizontal gap from break-even to actual output.</figcaption>
+</figure>
+
 ## What-if changes (one at a time)
 
 | Change | Line that moves | Break-even | Margin of safety (sales unchanged) |
