@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 692" width="900" height="692" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="692" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Choosing the right movement on the boundary</text>
+
+<rect x="30" y="100" width="270" height="195" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="165" y="124" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Land switched from rice to cotton</text>
+<text x="165" y="143" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Movement along the boundary</text>
+<line x1="70" y1="270" x2="282" y2="270" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="70" y1="270" x2="70" y2="163" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="284" y="286" font-size="12" font-weight="400" fill="#4a5568" text-anchor="end">Cotton</text>
+<text x="64" y="159" font-size="12" font-weight="400" fill="#4a5568" text-anchor="start">Rice</text>
+<path d="M70,184.5 A160,85.5 0 0 1 230,270" fill="none" stroke="#2b5a9a" stroke-width="3.5"/><line x1="157.62995662890546" y1="203.10915336391227" x2="198.63535756926345" y2="217.80415284827404" stroke="#b5602e" stroke-width="2.5" marker-end="url(#ahR)"/><circle cx="153.62995662890546" cy="197.10915336391227" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/><circle cx="204.63535756926345" cy="223.80415284827404" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="315" y="100" width="270" height="195" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="450" y="124" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">A drought leaves fields unplanted</text>
+<text x="450" y="143" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">A point inside the boundary</text>
+<line x1="355" y1="270" x2="567" y2="270" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="355" y1="270" x2="355" y2="163" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="569" y="286" font-size="12" font-weight="400" fill="#4a5568" text-anchor="end">Cotton</text>
+<text x="349" y="159" font-size="12" font-weight="400" fill="#4a5568" text-anchor="start">Rice</text>
+<path d="M355,184.5 A160,85.5 0 0 1 515,270" fill="none" stroke="#2b5a9a" stroke-width="3.5"/><circle cx="425" cy="232" r="8" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/><text x="439" y="237" font-size="13" font-weight="700" fill="#b5602e" text-anchor="start">Drought</text>
+<rect x="600" y="100" width="270" height="195" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="735" y="124" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">New irrigation: more of both</text>
+<text x="735" y="143" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Outward shift of the boundary</text>
+<line x1="640" y1="270" x2="852" y2="270" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="640" y1="270" x2="640" y2="163" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="854" y="286" font-size="12" font-weight="400" fill="#4a5568" text-anchor="end">Cotton</text>
+<text x="634" y="159" font-size="12" font-weight="400" fill="#4a5568" text-anchor="start">Rice</text>
+<path d="M640,198.75 A130,71.25 0 0 1 770,270" fill="none" stroke="#2b5a9a" stroke-width="3" stroke-dasharray="6 5"/><path d="M640,175 A180,95 0 0 1 820,270" fill="none" stroke="#2e6b62" stroke-width="3.5"/><line x1="734.6130388030334" y1="211.86716809274026" x2="754.6949768042001" y2="208.48955745698703" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="30" y="310" width="270" height="195" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="165" y="334" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">A new cotton seed raises</text>
+<text x="165" y="353" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">cotton yields only: a pivot</text>
+<line x1="70" y1="480" x2="282" y2="480" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="70" y1="480" x2="70" y2="373" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="284" y="496" font-size="12" font-weight="400" fill="#4a5568" text-anchor="end">Cotton</text>
+<text x="64" y="369" font-size="12" font-weight="400" fill="#4a5568" text-anchor="start">Rice</text>
+<path d="M70,399.25 A130,80.75 0 0 1 200,480" fill="none" stroke="#2b5a9a" stroke-width="3" stroke-dasharray="6 5"/><path d="M70,399.25 A190,80.75 0 0 1 260,480" fill="none" stroke="#2e6b62" stroke-width="3.5"/><line x1="210" y1="466" x2="256" y2="466" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="315" y="310" width="270" height="195" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="450" y="334" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Flooding ruins farmland for good</text>
+<text x="450" y="353" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Inward shift of the boundary</text>
+<line x1="355" y1="480" x2="567" y2="480" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="355" y1="480" x2="355" y2="373" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="569" y="496" font-size="12" font-weight="400" fill="#4a5568" text-anchor="end">Cotton</text>
+<text x="349" y="369" font-size="12" font-weight="400" fill="#4a5568" text-anchor="start">Rice</text>
+<path d="M355,385 A180,95 0 0 1 535,480" fill="none" stroke="#2b5a9a" stroke-width="3" stroke-dasharray="6 5"/><path d="M355,408.75 A130,71.25 0 0 1 485,480" fill="none" stroke="#b5602e" stroke-width="3.5"/><line x1="471.6949768042001" y1="416.48955745698703" x2="451.6130388030334" y2="419.86716809274026" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="600" y="310" width="270" height="195" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="735" y="334" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Wet lowland for rice, dry upland</text>
+<text x="735" y="353" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">for cotton: a curved boundary</text>
+<line x1="640" y1="480" x2="852" y2="480" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="640" y1="480" x2="640" y2="373" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="854" y="496" font-size="12" font-weight="400" fill="#4a5568" text-anchor="end">Cotton</text>
+<text x="634" y="369" font-size="12" font-weight="400" fill="#4a5568" text-anchor="start">Rice</text>
+<path d="M640,389.75 A180,90.25 0 0 1 820,480" fill="none" stroke="#2b5a9a" stroke-width="3.5"/><text x="656" y="461" font-size="13" font-weight="700" fill="#b5602e" text-anchor="start">Cost of cotton rises</text>
+<rect x="50" y="530" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="566" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Idle land is a point inside the boundary, not an inward shift: a drought is temporary.</text><text x="70" y="596" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Most boundaries in examination questions are drawn curved, so the cost of cotton rises.</text><text x="70" y="626" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Every point on the boundary is productively efficient, but not necessarily the right mix.</text>
+</svg>

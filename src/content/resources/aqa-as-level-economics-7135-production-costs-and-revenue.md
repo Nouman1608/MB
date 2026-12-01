@@ -51,6 +51,11 @@ Productivity rise = 10 / 50 = 20%
 
 Productivity matters because, with the same wage, more output per worker means a lower labour cost per unit. In a data question, check whether output grew because productivity rose or simply because more workers were hired; only the first is a productivity gain.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-production-costs-and-revenue--01-labour-productivity.webp" width="900" height="612" alt="Two bars for a bakery. Before: 8 workers bake 400 loaves an hour, 50 loaves per worker. After new ovens: 8 workers bake 480 loaves an hour, 60 loaves per worker. An arrow shows a rise of 10, which is a productivity rise of 20 percent." loading="lazy">
+  <figcaption>Labour productivity rises from 50 to 60 loaves per worker: a 20% rise.</figcaption>
+</figure>
+
 ## 3.1.3.2 Specialisation, the division of labour and exchange
 
 **Specialisation** means concentrating on a narrow range of tasks or products. The **division of labour** is specialisation by workers within a production process.
@@ -94,6 +99,16 @@ What the table shows:
 - **Profit is greatest at an output of 4** (480 - 340 = 140). At an output of 6, revenue is highest (600) but profit is only 20: maximising revenue and maximising profit are different objectives.
 - At an output of 1, TR (150) is below TC (180), a loss of 30, even though revenue covers the variable cost of 60.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-production-costs-and-revenue--02-average-cost-curves.webp" width="900" height="662" alt="Line chart of the bakery average costs by output in hundreds of loaves. Average fixed cost falls from 120 to 20. Average variable cost is 60, 50, 50, 55, 64 and 76.67. Average total cost is U-shaped: 180, 110, 90, 85, 88 and 96.67, with its lowest point of 85 at an output of 4." loading="lazy">
+  <figcaption>AFC falls throughout while ATC is U-shaped with its minimum of 85 at an output of 4.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-production-costs-and-revenue--03-profit-by-output.webp" width="900" height="657" alt="Bar chart of the bakery profit at each output from 0 to 6 hundred loaves: minus 120, minus 30, 60, 120, 140, 110 and 20 pounds a day, with total revenue and total cost shown under each bar. Profit is greatest at an output of 4, while revenue is highest at 6." loading="lazy">
+  <figcaption>Profit is greatest at an output of 4 (140), not where revenue is highest.</figcaption>
+</figure>
+
 ## 3.1.3.4 Economies and diseconomies of scale
 
 **Internal economies of scale** arise from the growth of the firm itself and lower its long-run average cost.
@@ -112,6 +127,11 @@ What the table shows:
 **Diseconomies of scale** raise long-run average cost as a firm becomes very large: communication becomes slower through many layers of management, coordination of many sites becomes harder, workers can feel remote from decisions and lose motivation, and managers find it harder to control costs.
 
 **The LRAC curve.** Its shape is set by these forces. It falls while economies of scale outweigh diseconomies, can be flat across a range of outputs, and rises once diseconomies dominate. The specification also asks you to be able to use an LRAC curve to show the benefits of economies of scale that may come from monopoly, which links this part to 3.1.4.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-production-costs-and-revenue--04-lrac-curve.webp" width="900" height="722" alt="A long-run average cost curve that falls where economies of scale outweigh diseconomies, is flat across a range of outputs, then rises where diseconomies of scale dominate." loading="lazy">
+  <figcaption>The LRAC curve falls, flattens and then rises as diseconomies take over.</figcaption>
+</figure>
 
 ## Annotated model paragraph
 

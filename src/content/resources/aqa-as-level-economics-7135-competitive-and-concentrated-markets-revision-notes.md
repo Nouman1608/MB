@@ -46,6 +46,11 @@ These notes condense **3.1.4 Competitive and concentrated markets** of AQA AS Ec
 - Classify any market using the three factors: **number of firms, product differentiation, ease of entry**.
 - No theory-of-firm diagrams at AS.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-competitive-and-concentrated-markets--01-market-structures.webp" width="900" height="722" alt="Four cards comparing market structures. Perfect competition: very many firms, identical product, free entry, no price-setting power. Many firms with differentiated products: many firms, differentiated product, fairly easy entry, some price-setting power. A few large firms: few dominate, identical or differentiated product, barriers to entry, considerable power. Pure monopoly: one firm, unique product, very high barriers, greatest power." loading="lazy">
+  <figcaption>Market structures differ by number of firms, product differentiation and ease of entry.</figcaption>
+</figure>
+
 ## 3.1.4.2 Objectives
 
 - Profit is important for most firms. Others: **survival, growth, market share**.
@@ -74,6 +79,16 @@ From sales: top firm sales 480 of a market of 1,600 -> 30% share
 **Costs of monopoly (basic model):** higher prices and profits, lower output, possible inefficiency, so a misallocation of resources compared with a competitive market. Show with a demand curve: a price rise above the competitive level moves up the curve, so quantity falls.
 
 **Potential benefits:** economies of scale (show with an LRAC curve: a large firm sits lower on LRAC than small rivals); profits that fund invention and innovation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-competitive-and-concentrated-markets--03-monopoly-demand-curve.webp" width="900" height="682" alt="A downward-sloping demand curve with price on the vertical axis and quantity on the horizontal axis. At the competitive price of 4 the quantity bought is 1,100. At the higher monopoly price of 6 the quantity falls to 700. The shaded triangle shows buyers who valued the good at between 4 and 6 and no longer buy." loading="lazy">
+  <figcaption>Raising price from 4 to 6 moves the market up its demand curve and cuts quantity from 1,100 to 700.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-competitive-and-concentrated-markets--04-lrac-economies-of-scale.webp" width="900" height="652" alt="A downward-sloping long-run average cost curve. Each of 20 small firms producing 5,000 units has an average cost of 5, higher on the curve. One large firm producing 100,000 units has an average cost of 3, lower on the curve. A dashed line at 4 shows a price the large firm could charge with a margin of 1 that is still below the small firms cost." loading="lazy">
+  <figcaption>One large firm lower down the LRAC curve can price below the small firms’ average cost.</figcaption>
+</figure>
 
 ## 3.1.4.5 The competitive market process
 
