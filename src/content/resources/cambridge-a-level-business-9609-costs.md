@@ -143,6 +143,11 @@ On a break-even chart, a lower price makes the revenue line flatter, so it cross
 
 Break-even is useful for a start-up applying for a loan, for testing "what if" changes and for setting sales targets. Its assumptions are its limitations: it treats price and variable cost per unit as constant, assumes all output is sold, and works best for a single product. In the Brisa example, the 20% sales rise needed after a price cut depends on how customers respond, which break-even cannot predict.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-costs--01-break-even-chart.webp" width="900" height="674" alt="A break-even chart, not to scale. The fixed cost line is flat, the total cost line starts at fixed costs, and the revenue line starts at zero. They cross at the break-even point: to the left is a loss and to the right a profit. A higher price makes the revenue line steeper and lowers break-even; a lower price raises it; higher fixed or variable costs raise it." loading="lazy">
+  <figcaption>Where revenue crosses total costs is break-even; right of it is profit, left of it is loss.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Dropping a product because full costing shows a loss, without checking its contribution.

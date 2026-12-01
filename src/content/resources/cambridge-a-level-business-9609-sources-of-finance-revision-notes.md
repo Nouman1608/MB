@@ -87,6 +87,11 @@ Condensed notes for **5.2 Sources of finance** (Cambridge International AS & A L
 4. **Use**: match the term of the finance to the life of the need.
 5. **Existing debt**: high debt → lenders cautious → equity or internal sources.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-sources-of-finance--01-five-factors.webp" width="900" height="518" alt="Five factors for choosing a source of finance: cost, flexibility, control, use and existing debt, each with the question to ask. Below is the recommendation method: name the need, note the ownership form, rule out unavailable sources, test two options against the factors, choose one, and give one drawback." loading="lazy">
+  <figcaption>Test two options against the five factors before recommending one.</figcaption>
+</figure>
+
 ## Matching need to source
 
 | Need | Likely source |

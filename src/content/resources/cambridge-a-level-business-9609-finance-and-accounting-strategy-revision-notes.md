@@ -67,6 +67,11 @@ Three uses:
 
 **Worked reminder: Elmstead plc.** Needs 2,000; project adds 300 to profit from operations (15% return). Loan at 5% costs 100 a year. Return 15% > cost 5%, so a loan raises EPS more than a share issue would, but raises gearing.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-finance-and-accounting-strategy--01-debt-or-equity.webp" width="900" height="536" alt="A table comparing financing an investment by loan or by share issue. ROCE is the same either way. A loan raises gearing and interest, lowers profit for the year, usually raises earnings per share and keeps control; a share issue lowers gearing, leaves interest unchanged, raises profit for the year, dilutes earnings per share and dilutes control." loading="lazy">
+  <figcaption>A loan and a share issue move gearing, EPS and control in opposite directions.</figcaption>
+</figure>
+
 ## Dividend strategy: effects on ratios
 
 | Change | Dividend cover | Dividend yield | Retained profit and cash | Later effects |

@@ -48,6 +48,11 @@ All businesses are invented. Figures are in $000 unless stated.
 
 Profit is not cash. A business can be profitable yet short of cash if customers pay late or if it has spent heavily on inventory or equipment. This is why both statements are needed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-financial-statements--01-two-statements.webp" width="900" height="751" alt="Two columns. The statement of profit or loss runs from revenue less cost of sales to gross profit, less expenses to profit from operations, less taxation to profit for the year, and less dividends to retained earnings. The statement of financial position adds non-current assets and current assets, subtracts current and non-current liabilities to give net assets, which equal equity (issued shares plus reserves)." loading="lazy">
+  <figcaption>The statement of profit or loss covers a period; the statement of financial position is a snapshot on one date.</figcaption>
+</figure>
+
 ## The reference company: Linwood Kitchens plc
 
 **Statement of profit or loss, year ended 31 March**
