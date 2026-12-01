@@ -88,6 +88,11 @@ used the shoot rule for a root, and lose the second and third marks.
 
 You do not need to know the mechanisms of how gibberellins and ethene work.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-plant-hormones--01-auxin-responses.webp" width="900" height="426" alt="A table of three situations. A shoot lit from one side: auxin collects on the shaded side, which elongates faster, so the shoot bends towards the light. A shoot on its side: auxin collects on the lower side, which grows faster, so the shoot bends upwards. A root on its side: auxin collects on the lower side, which grows more slowly, so the root bends downwards." loading="lazy">
+  <figcaption>Auxin collects on one side of a shoot or root and changes how fast that side grows.</figcaption>
+</figure>
+
 ## Required practical 8
 
 The specification requires you to **investigate the effect of light or gravity on the growth of newly germinated

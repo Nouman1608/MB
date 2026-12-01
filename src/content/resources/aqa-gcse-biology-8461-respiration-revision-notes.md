@@ -65,6 +65,11 @@ Respiration happens **continuously** in **all** living cells.
 
 Recognise: C₆H₁₂O₆, O₂, CO₂, H₂O.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-respiration--01-respiration-equations.webp" width="900" height="426" alt="A table comparing three types of respiration. Aerobic: glucose plus oxygen gives carbon dioxide plus water, needs oxygen, transfers much more energy. Anaerobic in muscles: glucose gives lactic acid, does not need oxygen, transfers much less energy. Anaerobic in plants and yeast: glucose gives ethanol plus carbon dioxide, does not need oxygen, transfers much less energy." loading="lazy">
+  <figcaption>Aerobic respiration needs oxygen and transfers much more energy than anaerobic respiration.</figcaption>
+</figure>
+
 ## The comparison, as paired sentences
 
 - **Oxygen:** aerobic needs it, whereas anaerobic does not.
