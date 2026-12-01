@@ -52,6 +52,11 @@ current flows in coil → core becomes an electromagnet → attracts iron armatu
 Electric bell: armature movement **breaks** the circuit, so the cycle repeats and the hammer vibrates.
 Relay: a small current in one circuit switches a larger current in another.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-the-motor-effect--01-solenoid-electromagnet.webp" width="900" height="555" alt="A solenoid: a coil of wire wound round an iron core. Inside the coil the field is strong and uniform; outside it is shaped like the field of a bar magnet. An electromagnet is a solenoid with an iron core; more current or more turns per length makes it stronger, and it can be switched off." loading="lazy">
+  <figcaption>Electromagnet: a solenoid with an iron core; strong, uniform field inside, bar-magnet field outside.</figcaption>
+</figure>
+
 ## 4.7.2.2 Motor effect (Higher tier only)
 
 - Current-carrying conductor in a magnetic field → magnet and conductor **exert a force on each other**.
@@ -74,6 +79,11 @@ Mini-examples:
 B = 0.40 T, I = 2.5 A, l = 0.20 m  →  F = 0.40 × 2.5 × 0.20 = 0.20 N
 F = 0.090 N, B = 0.30 T, l = 0.10 m →  I = 0.090 / (0.30 × 0.10) = 3.0 A
 ```
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-the-motor-effect--02-fleming-left-hand-rule.webp" width="900" height="585" alt="Fleming’s left-hand rule for a wire carrying current into the page between a north pole on the left and a south pole on the right. The field runs from N to S, to the right; the current is into the page; the force on the wire is downwards. First finger is field, second finger is current, thumb is motion (force). F equals B I l; reversing the current or the field reverses the force, reversing both leaves it unchanged, and a wire parallel to the field feels no force." loading="lazy">
+  <figcaption>Fleming’s left-hand rule: first finger = field (N to S), second finger = current, thumb = force; F = B I l.</figcaption>
+</figure>
 
 ## 4.7.2.3 Electric motors (Higher tier only)
 

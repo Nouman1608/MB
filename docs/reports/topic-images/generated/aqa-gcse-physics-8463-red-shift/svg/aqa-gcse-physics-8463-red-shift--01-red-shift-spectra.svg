@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="640" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Red-shift in a galaxy spectrum</text>
+
+<defs><linearGradient id="spec" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#7a52b8"/><stop offset="0.25" stop-color="#4a8fd0"/><stop offset="0.5" stop-color="#7fbf5a"/><stop offset="0.75" stop-color="#e8b43c"/><stop offset="1" stop-color="#e45b4c"/></linearGradient></defs>
+<text x="184" y="184" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Laboratory</text>
+<rect x="200" y="150" width="600" height="54" fill="url(#spec)" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="350" y1="150" x2="350" y2="204" stroke="#101828" stroke-width="5"/>
+<line x1="500" y1="150" x2="500" y2="204" stroke="#101828" stroke-width="5"/>
+<line x1="630" y1="150" x2="630" y2="204" stroke="#101828" stroke-width="5"/>
+<text x="184" y="284" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="end">Galaxy X</text>
+<rect x="200" y="250" width="600" height="54" fill="url(#spec)" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="386" y1="250" x2="386" y2="304" stroke="#101828" stroke-width="5"/>
+<line x1="536" y1="250" x2="536" y2="304" stroke="#101828" stroke-width="5"/>
+<line x1="666" y1="250" x2="666" y2="304" stroke="#101828" stroke-width="5"/>
+<line x1="350" y1="318" x2="384" y2="318" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<text x="184" y="384" font-size="18" font-weight="700" fill="#b5602e" text-anchor="end">Galaxy Y</text>
+<rect x="200" y="350" width="600" height="54" fill="url(#spec)" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="422" y1="350" x2="422" y2="404" stroke="#101828" stroke-width="5"/>
+<line x1="572" y1="350" x2="572" y2="404" stroke="#101828" stroke-width="5"/>
+<line x1="702" y1="350" x2="702" y2="404" stroke="#101828" stroke-width="5"/>
+<line x1="350" y1="418" x2="420" y2="418" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<line x1="350" y1="204" x2="350" y2="350" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="5 6"/>
+<line x1="500" y1="204" x2="500" y2="350" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="5 6"/>
+<line x1="630" y1="204" x2="630" y2="350" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="5 6"/>
+<text x="200" y="128" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">shorter wavelength</text>
+<text x="800" y="128" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">longer wavelength</text>
+<text x="500" y="128" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">dark absorption lines</text>
+<rect x="40" y="450" width="820" height="160" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="484" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Same pattern of lines, but every line at a longer wavelength: red-shift, so the galaxy is receding.</text>
+<text x="60" y="514" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Increase in wavelength = observed wavelength − laboratory wavelength.</text>
+<text x="60" y="544" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Further away → faster recession → bigger increase in wavelength.</text>
+<text x="60" y="574" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">This is evidence that space is expanding, which supports the Big Bang theory.</text>
+<text x="60" y="598" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">(Galaxy Y shows a bigger red-shift than galaxy X in this diagram.)</text>
+</svg>

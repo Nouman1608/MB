@@ -80,6 +80,11 @@ Massive:     main sequence → red super giant → supernova → neutron star OR
 3. **Heavier than iron → only in a supernova.**
 4. Supernova **distributes** elements through the universe → new stars and planets form from it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-solar-system-orbital-motions-satellites--01-life-cycle-of-a-star.webp" width="900" height="615" alt="Flow chart of the life cycle of a star. Every star starts as a nebula, then a protostar, then the main sequence. A Sun-sized star becomes a red giant, then a white dwarf, then a black dwarf. A massive star becomes a red super giant, then a supernova, then a neutron star or a black hole. Elements heavier than iron form only in a supernova." loading="lazy">
+  <figcaption>Life cycle of a star: the mass decides the path after the main sequence.</figcaption>
+</figure>
+
 ## 4.8.1.3 Orbits and satellites
 
 - **Gravity** provides the force that keeps planets and satellites in circular orbits.

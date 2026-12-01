@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" width="900" height="675" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="675" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Magnetic field of a bar magnet</text>
+
+<path d="M330 292 C 270 217.60000000000002, 630 217.60000000000002, 570 292" fill="none" stroke="#2e6b62" stroke-width="3"/>
+<polygon points="459,236.20000000000002 443,228.20000000000002 443,244.20000000000002" fill="#2e6b62"/>
+<path d="M330 308 C 270 382.4, 630 382.4, 570 308" fill="none" stroke="#2e6b62" stroke-width="3"/>
+<polygon points="459,363.79999999999995 443,355.79999999999995 443,371.79999999999995" fill="#2e6b62"/>
+<path d="M330 284 C 210 135.20000000000002, 690 135.20000000000002, 570 284" fill="none" stroke="#2e6b62" stroke-width="3"/>
+<polygon points="459,172.4 443,164.4 443,180.4" fill="#2e6b62"/>
+<path d="M330 316 C 210 464.79999999999995, 690 464.79999999999995, 570 316" fill="none" stroke="#2e6b62" stroke-width="3"/>
+<polygon points="459,427.59999999999997 443,419.59999999999997 443,435.59999999999997" fill="#2e6b62"/>
+<path d="M330 276 C 150 52.80000000000001, 750 52.80000000000001, 570 276" fill="none" stroke="#2e6b62" stroke-width="3"/>
+<polygon points="459,108.60000000000001 443,100.60000000000001 443,116.60000000000001" fill="#2e6b62"/>
+<path d="M330 324 C 150 547.2, 750 547.2, 570 324" fill="none" stroke="#2e6b62" stroke-width="3"/>
+<polygon points="459,491.40000000000003 443,483.40000000000003 443,499.40000000000003" fill="#2e6b62"/>
+<rect x="330" y="270" width="120" height="60" fill="#b5602e" stroke="#1e2a44" stroke-width="3"/>
+<rect x="450" y="270" width="120" height="60" fill="#2b5a9a" stroke="#1e2a44" stroke-width="3"/>
+<text x="390" y="312" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle">N</text>
+<text x="510" y="312" font-size="34" font-weight="700" fill="#ffffff" text-anchor="middle">S</text>
+<rect x="40" y="520" width="820" height="130" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="554" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Field lines run N → S outside the magnet, crowded at the poles (strongest force).</text>
+<text x="60" y="584" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Like poles repel; unlike poles attract. Field direction = direction of the force on a north pole.</text>
+<text x="60" y="612" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Field lines never cross or touch. Iron filings show the shape; a plotting compass shows the direction too.</text>
+</svg>

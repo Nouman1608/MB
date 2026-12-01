@@ -91,6 +91,11 @@ Eₑ = 0.5 × 40 × 0.049² = **0.048 J**.
 | Area under F–e line | Work done = energy stored |
 | Line does not return to zero when unloading | Inelastic deformation |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-forces-and-elasticity--01-force-extension.webp" width="900" height="490" alt="A force–extension graph with force on the vertical axis and extension on the horizontal axis. A straight line through the origin shows extension proportional to force up to the limit of proportionality, then the graph curves. The gradient of the straight section is the spring constant k, F equals k e, and the area under the line is the work done, equal to the energy stored, Ee equals half k e squared, valid up to the limit of proportionality." loading="lazy">
+  <figcaption>Force–extension: straight to the limit of proportionality; gradient = k; area under the line = energy stored.</figcaption>
+</figure>
+
 ## Required practical 6 summary
 
 ```

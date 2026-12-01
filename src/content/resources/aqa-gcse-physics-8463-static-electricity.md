@@ -72,6 +72,11 @@ The cloth's positive charge is equal in size to the rod's negative charge.
 
 The same reasoning works in reverse: if a rod becomes positive, it has **lost** electrons to the cloth.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-static-electricity--01-charging-by-rubbing.webp" width="900" height="530" alt="Two insulating materials rubbed together. Electrons are rubbed off material A, which is left with an equal positive charge, and on to material B, which becomes negatively charged. Only electrons move; protons stay in the nuclei. The charges are equal in size and opposite in sign. Same types of charge repel and different types attract, both non-contact forces." loading="lazy">
+  <figcaption>Rubbing moves electrons from one insulator to the other: the gainer is negative, the loser equally positive.</figcaption>
+</figure>
+
 ## Forces between charged objects
 
 When two charged objects are brought close together they exert a force on each other.
@@ -111,6 +116,11 @@ closer, each is in a stronger part of the other's field, so the force grows.
   weaker with distance.
 
 Never let field lines cross, start in empty space or curve round the sphere.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-static-electricity--02-sphere-fields.webp" width="900" height="530" alt="Electric field of an isolated charged sphere drawn as straight radial lines. For a positive sphere the arrows point away from the sphere; for a negative sphere they point towards it. The lines are closest together at the surface, showing the field is strongest close to the object." loading="lazy">
+  <figcaption>Field of a charged sphere: radial lines, out for positive, in for negative, closest at the surface.</figcaption>
+</figure>
 
 ## Sparking
 

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 530" width="900" height="530" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="530" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">States of matter and changes of state</text>
+
+<rect x="40" y="110" width="200" height="170" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="140" y="98" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Solid</text>
+<text x="140" y="306" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">touching, regular, fixed positions</text>
+<text x="140" y="328" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">High density</text>
+<rect x="350" y="110" width="200" height="170" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="98" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Liquid</text>
+<text x="450" y="306" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">touching, irregular, moving past</text>
+<text x="450" y="328" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">High density</text>
+<rect x="660" y="110" width="200" height="170" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="760" y="98" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Gas</text>
+<text x="760" y="306" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">far apart, random</text>
+<text x="760" y="328" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Very low density</text>
+<circle cx="68" cy="136" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="97" cy="136" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="126" cy="136" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="155" cy="136" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="184" cy="136" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="213" cy="136" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="68" cy="165" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="97" cy="165" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="126" cy="165" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="155" cy="165" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="184" cy="165" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="213" cy="165" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="68" cy="194" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="97" cy="194" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="126" cy="194" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="155" cy="194" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="184" cy="194" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="213" cy="194" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="68" cy="223" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="97" cy="223" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="126" cy="223" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="155" cy="223" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="184" cy="223" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="213" cy="223" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="68" cy="252" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="97" cy="252" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="126" cy="252" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="155" cy="252" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="184" cy="252" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="213" cy="252" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="375" cy="137.6" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="405" cy="138.4" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="431" cy="134.4" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="465" cy="136.8" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="493" cy="133.6" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="517" cy="139.2" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="377" cy="168.2" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="409" cy="166.6" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="439" cy="167.4" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="465" cy="163.4" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="499" cy="165.8" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="527" cy="162.6" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="377" cy="191.6" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="401" cy="197.2" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="433" cy="195.6" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="463" cy="196.4" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="489" cy="192.4" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="523" cy="194.8" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="383" cy="223.8" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="411" cy="220.6" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="435" cy="226.2" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="467" cy="224.6" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="497" cy="225.4" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="523" cy="221.4" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="373" cy="250.4" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="407" cy="252.8" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="435" cy="249.6" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="459" cy="255.2" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="491" cy="253.6" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="521" cy="254.4" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="690" cy="142" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="760" cy="134" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="825" cy="165" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="715" cy="205" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="785" cy="222" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="830" cy="250" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="700" cy="258" r="11" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<line x1="250" y1="172" x2="340" y2="172" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<line x1="340" y1="222" x2="250" y2="222" stroke="#2b5a9a" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="560" y1="172" x2="650" y2="172" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<line x1="650" y1="222" x2="560" y2="222" stroke="#2b5a9a" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="295" y="154" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Melting</text>
+<text x="295" y="250" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">Freezing</text>
+<text x="605" y="132" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Boiling /</text>
+<text x="605" y="152" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">evaporating</text>
+<text x="605" y="244" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">Condensing</text>
+<path d="M140 344 Q450 470 760 344" fill="none" stroke="#8a6d0d" stroke-width="3.5" marker-end="url(#ahO)"/>
+<text x="450" y="430" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Sublimating: solid → gas directly</text>
+<text x="450" y="466" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Mass is conserved in every change of state: the number of particles does not change.</text>
+</svg>

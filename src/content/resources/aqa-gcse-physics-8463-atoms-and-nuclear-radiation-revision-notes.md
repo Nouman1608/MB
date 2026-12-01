@@ -53,6 +53,11 @@ Practise with the [atoms and nuclear radiation practice questions](/resources/aq
 
 Only penetration, range in air and ionising power are required for alpha, beta and gamma.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-atoms-and-nuclear-radiation--01-penetration.webp" width="900" height="520" alt="Three radiation arrows leave a source. Alpha is stopped by paper, beta passes through paper but is stopped by a few millimetres of aluminium, and gamma passes through aluminium and is only reduced by thick lead or concrete. Alpha is the most strongly ionising and gamma the weakest." loading="lazy">
+  <figcaption>Penetration: alpha is stopped by paper, beta by a few mm of aluminium, gamma only reduced by thick lead or concrete.</figcaption>
+</figure>
+
 ## Changes to the nucleus
 
 - **Alpha:** mass number −4, atomic number −2 (mass and charge both decrease).

@@ -1,0 +1,20 @@
+[
+ {
+  "file": "aqa-gcse-physics-8463-the-motor-effect--01-solenoid-electromagnet.webp",
+  "width": 900,
+  "height": 555,
+  "after": "## 4.7.2.1 Electromagnetism (both tiers)",
+  "alt": "A solenoid: a coil of wire wound round an iron core. Inside the coil the field is strong and uniform; outside it is shaped like the field of a bar magnet. An electromagnet is a solenoid with an iron core; more current or more turns per length makes it stronger, and it can be switched off.",
+  "caption": "Electromagnet: a solenoid with an iron core; strong, uniform field inside, bar-magnet field outside.",
+  "bytes": 87484
+ },
+ {
+  "file": "aqa-gcse-physics-8463-the-motor-effect--02-fleming-left-hand-rule.webp",
+  "width": 900,
+  "height": 585,
+  "after": "## 4.7.2.2 The motor effect and Fleming's left-hand rule (Higher tier only)",
+  "alt": "Fleming’s left-hand rule for a wire carrying current into the page between a north pole on the left and a south pole on the right. The field runs from N to S, to the right; the current is into the page; the force on the wire is downwards. First finger is field, second finger is current, thumb is motion (force). F equals B I l; reversing the current or the field reverses the force, reversing both leaves it unchanged, and a wire parallel to the field feels no force.",
+  "caption": "Fleming’s left-hand rule: first finger = field (N to S), second finger = current, thumb = force; F = B I l.",
+  "bytes": 67008
+ }
+]
