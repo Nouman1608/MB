@@ -45,6 +45,11 @@ Inform; persuade; remind; increase sales; build or protect the brand image.
 | Collective (generic) | Group of producers promotes a product type | Shared cost; grows whole market | Rivals benefit too |
 | Competitive | Challenges rivals | Wins customers from rivals | May provoke response; legal risk if untrue |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-commerce-0715-advertising--01-advertising-types.webp" width="900" height="617" alt="Four cards for the types of advertising. Informative gives facts, with the pro of helping informed choice and the con that it may not persuade. Persuasive changes opinions, building loyalty and image but costly and able to exaggerate. Collective or generic advertising is a group of producers promoting a product type, sharing cost and growing the whole market but rivals benefit too. Competitive challenges rivals and wins customers from them, but may provoke a response and carries legal risk if untrue." loading="lazy">
+  <figcaption>Each type of advertising has a key idea, a pro and a con.</figcaption>
+</figure>
+
 ## Media to recall
 
 **Traditional:** television, radio, cinema, newspapers (local, national), magazines and trade journals, leaflets and flyers, packaging, direct mail, sponsorship, catalogues and brochures, posters, transport vehicles, window displays, point of sale displays, signboards, word of mouth.

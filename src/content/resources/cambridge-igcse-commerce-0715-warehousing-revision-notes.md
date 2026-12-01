@@ -69,6 +69,11 @@ Points to remember:
 - An RDC serves a **region**, not one shop. It sorts goods into the mix each shop needs.
 - Cold storage can also include freezing for long-term storage.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-commerce-0715-warehousing--01-warehouse-types.webp" width="900" height="641" alt="Four cards for the types of warehouse. Bonded: under customs control, import duty delayed until release, for wine, spirits, tobacco and electronics. Cold storage: kept at low temperature, for meat, fish, dairy, fruit and medicines. Cash and carry: self service, trade customers pay at once and collect, for groceries, drinks and catering goods. Regional distribution centre: receives bulk loads and sends mixed loads to shops in a region, for supermarket stock." loading="lazy">
+  <figcaption>Each type of warehouse has a key feature and typical goods.</figcaption>
+</figure>
+
 ## Three uses of automation
 
 | Use | What happens |

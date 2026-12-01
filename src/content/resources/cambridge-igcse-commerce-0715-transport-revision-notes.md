@@ -61,6 +61,11 @@ Short definitions:
 - **Cargo liner:** sails a fixed route on a timetable with mixed cargo.
 - **Ferry:** short sea crossing for vehicles and passengers.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-commerce-0715-transport--01-transport-methods.webp" width="900" height="680" alt="Table of five transport types. Road: delivery vans, trucks and couriers, best for short and medium distances, door to door and small loads. Rail: freight trains, best for heavy bulky goods over long land distances. Air: freight planes, best for urgent, valuable or perishable goods over long distances. Sea: ferry, tanker, container ship and cargo liner, best for very large loads, overseas trade and low cost per tonne. Pipeline: fixed pipes for liquids and gases." loading="lazy">
+  <figcaption>Each type of transport has named methods and goods it suits best.</figcaption>
+</figure>
+
 ## Advantages and disadvantages at a glance
 
 | Method | Advantages | Disadvantages |
