@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-economics-9640-qs5-quantitative-skills--01-rebase-index.webp",
+  "width": 900,
+  "height": 520,
+  "after": "## 2. Comparing series with different base years",
+  "alt": "Two sets of bars. On the left, Country B real GDP index 138 in 2024 with 2015 as base and Country C index 112 in 2024 with 2020 as base, which wrongly suggests a 26-point gap because the base years differ. On the right, Country B rebased to 2020 equals 100 is 138 divided by 120 times 100, which is 115, against 112 for Country C, so B grew 15 per cent and C grew 12 per cent from 2020 to 2024.",
+  "caption": "Rebase one series so both share a base year: 115 against 112 means 15% against 12% growth.",
+  "bytes": 64988
+ }
+]

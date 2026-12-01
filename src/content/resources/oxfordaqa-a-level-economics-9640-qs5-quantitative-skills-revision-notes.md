@@ -80,6 +80,11 @@ An improvement can harm export sales if it reflects a higher exchange rate or hi
 
 **Value split.** Price index 110 and volume index 95 give a value index of 104.5: revenue up 4.5% while quantity fell 5%.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-economics-9640-qs5-quantitative-skills--01-rebase-index.webp" width="900" height="520" alt="Two sets of bars. On the left, Country B real GDP index 138 in 2024 with 2015 as base and Country C index 112 in 2024 with 2020 as base, which wrongly suggests a 26-point gap because the base years differ. On the right, Country B rebased to 2020 equals 100 is 138 divided by 120 times 100, which is 115, against 112 for Country C, so B grew 15 per cent and C grew 12 per cent from 2020 to 2024." loading="lazy">
+  <figcaption>Rebase one series so both share a base year: 115 against 112 means 15% against 12% growth.</figcaption>
+</figure>
+
 ## What an index cannot tell you
 
 - The level of the variable: equal indices in two countries do not mean equal values.

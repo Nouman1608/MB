@@ -59,6 +59,11 @@ A bus operator carries 20,000 passengers a week at a fare of 2.40. It estimates 
 
 **Interpretation.** Demand is price elastic, so the cut raises revenue. But the gain is small, and 4,200 more passengers may need extra buses, so profit could fall. The forecast also assumes the PED estimate still holds at the new fare and that rival operators do not respond.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-economics-9640-qs8-quantitative-skills--01-ped-forecast.webp" width="900" height="552" alt="Worked example for a bus operator with 20,000 passengers a week at a fare of 2.40 and PED of minus 1.4. A 15 per cent fare cut gives a new fare of 2.04 and a 21 per cent rise in passengers to 24,200. Revenue rises from 48,000 to 49,368, an increase of 2.85 per cent, because 0.85 times 1.21 is 1.0285." loading="lazy">
+  <figcaption>A 15% fare cut with PED −1.4 raises passengers by 21% and revenue by 2.85%.</figcaption>
+</figure>
+
 ## Worked example 2: the price change needed to reach a target
 
 A city council wants to cut car-park use by 12% to reduce congestion. It estimates PED for parking at -0.4.
