@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 617" width="900" height="617" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="617" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Atmospheric circulation: three cells</text>
+
+<rect x="60" y="120" width="780" height="240" rx="0" fill="#eaf2f6" stroke="none" stroke-width="0"/>
+<rect x="60" y="360" width="780" height="14" rx="0" fill="#cbbf9f" stroke="#9c8f6e" stroke-width="2"/>
+<line x1="88" y1="175" x2="312" y2="175" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="312" y1="335" x2="88" y2="335" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<line x1="552" y1="175" x2="328" y2="175" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="328" y1="335" x2="552" y2="335" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<line x1="568" y1="175" x2="792" y2="175" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="792" y1="335" x2="568" y2="335" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<line x1="80" y1="315" x2="80" y2="187" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/>
+<line x1="320" y1="187" x2="320" y2="315" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/>
+<line x1="560" y1="315" x2="560" y2="187" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/>
+<line x1="800" y1="187" x2="800" y2="315" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/>
+<text x="90" y="270" font-size="13" font-weight="700" fill="#2b5a9a" text-anchor="start">air rises</text>
+<text x="330" y="270" font-size="13" font-weight="700" fill="#2b5a9a" text-anchor="start">air sinks</text>
+<text x="570" y="270" font-size="13" font-weight="700" fill="#2b5a9a" text-anchor="start">air rises</text>
+<text x="790" y="270" font-size="13" font-weight="700" fill="#2b5a9a" text-anchor="end">air sinks</text>
+<text x="200" y="240" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Hadley cell</text>
+<text x="440" y="240" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Ferrel cell</text>
+<text x="680" y="240" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Polar cell</text>
+<text x="200" y="322" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Trade winds</text>
+<text x="440" y="322" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Westerlies</text>
+<text x="680" y="322" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Polar easterlies</text>
+<text x="70" y="145" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="start">Upper air</text>
+<text x="440" y="142" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Northern hemisphere, equator to pole</text>
+<line x1="80" y1="374" x2="80" y2="386" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="60" y="406" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Equator (0°)</text>
+<text x="60" y="428" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Low pressure</text>
+<text x="60" y="448" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Heavy rain, rainforests</text>
+<line x1="320" y1="374" x2="320" y2="386" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="320" y="406" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">About 30°</text>
+<text x="320" y="428" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">High pressure</text>
+<text x="320" y="448" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Dry, hot deserts</text>
+<line x1="560" y1="374" x2="560" y2="386" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="560" y="406" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">About 60°</text>
+<text x="560" y="428" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Low pressure</text>
+<text x="560" y="448" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Unsettled, changeable</text>
+<line x1="800" y1="374" x2="800" y2="386" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="820" y="406" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">Pole (90°)</text>
+<text x="820" y="428" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="end">High pressure</text>
+<text x="820" y="448" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">Cold, dry</text>
+<rect x="50" y="485" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="521" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Rising air at the equator brings rainforests; sinking air at about 30° brings hot deserts.</text><text x="70" y="551" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Winds are deflected right in the north: trade winds blow from the north-east.</text>
+</svg>
