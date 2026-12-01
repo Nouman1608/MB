@@ -67,6 +67,11 @@ Condensed notes for section 4.3, Exchange rates, of OCR GCSE (9-1) Economics (J2
 
 When both curves shift (an interest rate change), the rate moves strongly but the change in quantity can be small or zero.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-exchange-rates--01-market-for-pounds.webp" width="900" height="661" alt="Supply and demand diagram for pounds with exchange rate on the vertical axis. The demand curve shifts right from D to D1, so the exchange rate rises and the pound appreciates. Side notes give the opposite case, where supply of pounds shifts right and the pound depreciates." loading="lazy">
+  <figcaption>Demand for pounds shifting right raises the exchange rate; supply shifting right lowers it.</figcaption>
+</figure>
+
 ## Conversion method
 
 - **Pounds to foreign currency:** multiply by the rate. At £1 = ¥190, £75 = 75 × 190 = **¥14,250**.

@@ -86,6 +86,11 @@ Recall notes for section 3.4 of OCR GCSE (9-1) Economics (J205, Version 2.0, Jun
 | Imported | A weaker currency raises import prices |
 | Expectations | Pay claims based on expected price rises keep inflation going |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-price-stability--01-causes-of-inflation.webp" width="900" height="488" alt="Table of four causes of inflation and their triggers: demand-pull, cost-push, imported inflation and expectations, with a note on the wage-price spiral." loading="lazy">
+  <figcaption>Inflation can start from demand, costs, import prices or expectations.</figcaption>
+</figure>
+
 ## Consequences: losers and winners
 
 | Group | Lose | May gain |

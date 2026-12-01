@@ -82,6 +82,11 @@ The market curve lies further to the right than any individual curve because it 
 | Population | more potential buyers | A new housing estate near a supermarket |
 | Seasons and weather | conditions favour the product | Sun cream in summer |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-demand--01-movement-or-shift.webp" width="900" height="766" alt="Demand curve D with two points A and B showing a movement along the curve when the good's own price changes, and a second curve D1 to the right showing an increase in demand when another factor changes." loading="lazy">
+  <figcaption>A change in the good's own price moves along the curve; any other factor shifts the whole curve.</figcaption>
+</figure>
+
 ## Consequences in figures
 
 **Worked example: umbrellas in a wet week (invented).** A market stall area's weekly demand and supply:

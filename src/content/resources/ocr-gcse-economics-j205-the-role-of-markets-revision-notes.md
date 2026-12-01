@@ -60,6 +60,11 @@ These notes condense section 2.1, The role of markets, of the OCR GCSE (9-1) Eco
 
 **Worked reminder.** A loaf sells for £1.50. The farmer receives £0.15 for the wheat, the bakery sells the loaf to the shop for £0.90. Value added: primary £0.15 (10%), secondary £0.75 (50%), tertiary £0.60 (40%).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-the-role-of-markets--01-three-sectors.webp" width="900" height="450" alt="Three boxes joined by arrows: the primary sector extracts or grows natural resources, the secondary sector manufactures and constructs, and the tertiary sector provides services. A note says to classify the activity, not the whole firm." loading="lazy">
+  <figcaption>Primary, secondary and tertiary activities are linked in a chain of production.</figcaption>
+</figure>
+
 ## Goods versus services
 
 | Goods | Services |

@@ -73,6 +73,11 @@ Check: profit = (AR − AC) × output
 **Worked reminder.** Fixed cost £900; variable cost £6 a unit; price £15; output 200.
 TC = 900 + 1,200 = £2,100. AC = £10.50. TR = £3,000. Profit = **£900**. Check: (15 − 10.50) × 200 = £900.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-production--01-cost-revenue-profit.webp" width="900" height="624" alt="Step-by-step method: variable cost equals cost per unit times output; total cost equals fixed plus variable cost; average cost equals total cost divided by output; total revenue equals price times quantity; profit equals total revenue minus total cost; check that profit equals average revenue minus average cost, times output." loading="lazy">
+  <figcaption>Work through cost, revenue and profit in this order, then check with (AR - AC) x output.</figcaption>
+</figure>
+
 ## Cost, revenue, profit and supply
 
 | Change | Effect on profit | Effect on supply |
