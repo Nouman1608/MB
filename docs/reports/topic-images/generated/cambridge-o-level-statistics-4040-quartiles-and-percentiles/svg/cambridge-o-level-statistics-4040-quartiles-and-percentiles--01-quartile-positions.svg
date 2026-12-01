@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 628" width="900" height="628" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="628" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Quartiles from an ungrouped frequency table</text>
+
+<rect x="58" y="250" width="29" height="52" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2"/>
+<text x="72.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">1</text>
+<rect x="87" y="250" width="29" height="52" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2"/>
+<text x="101.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">2</text>
+<rect x="116" y="250" width="29" height="52" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2"/>
+<text x="130.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">3</text>
+<rect x="145" y="250" width="29" height="52" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<text x="159.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">4</text>
+<rect x="174" y="250" width="29" height="52" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<text x="188.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">5</text>
+<rect x="203" y="250" width="29" height="52" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<text x="217.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">6</text>
+<rect x="232" y="250" width="29" height="52" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<text x="246.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">7</text>
+<rect x="261" y="250" width="29" height="52" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<text x="275.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">8</text>
+<rect x="290" y="250" width="29" height="52" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<text x="304.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">9</text>
+<rect x="319" y="250" width="29" height="52" rx="0" fill="#efdfa8" stroke="#1e2a44" stroke-width="2"/>
+<text x="333.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">10</text>
+<rect x="348" y="250" width="29" height="52" rx="0" fill="#efdfa8" stroke="#1e2a44" stroke-width="2"/>
+<text x="362.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">11</text>
+<rect x="377" y="250" width="29" height="52" rx="0" fill="#efdfa8" stroke="#1e2a44" stroke-width="2"/>
+<text x="391.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">12</text>
+<rect x="406" y="250" width="29" height="52" rx="0" fill="#efdfa8" stroke="#1e2a44" stroke-width="2"/>
+<text x="420.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">13</text>
+<rect x="435" y="250" width="29" height="52" rx="0" fill="#efdfa8" stroke="#1e2a44" stroke-width="2"/>
+<text x="449.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">14</text>
+<rect x="464" y="250" width="29" height="52" rx="0" fill="#efdfa8" stroke="#1e2a44" stroke-width="2"/>
+<text x="478.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">15</text>
+<rect x="493" y="250" width="29" height="52" rx="0" fill="#efdfa8" stroke="#1e2a44" stroke-width="2"/>
+<text x="507.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">16</text>
+<rect x="522" y="250" width="29" height="52" rx="0" fill="#efdfa8" stroke="#1e2a44" stroke-width="2"/>
+<text x="536.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">17</text>
+<rect x="551" y="250" width="29" height="52" rx="0" fill="#f0c4ae" stroke="#1e2a44" stroke-width="2"/>
+<text x="565.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">18</text>
+<rect x="580" y="250" width="29" height="52" rx="0" fill="#f0c4ae" stroke="#1e2a44" stroke-width="2"/>
+<text x="594.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">19</text>
+<rect x="609" y="250" width="29" height="52" rx="0" fill="#f0c4ae" stroke="#1e2a44" stroke-width="2"/>
+<text x="623.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">20</text>
+<rect x="638" y="250" width="29" height="52" rx="0" fill="#f0c4ae" stroke="#1e2a44" stroke-width="2"/>
+<text x="652.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">21</text>
+<rect x="667" y="250" width="29" height="52" rx="0" fill="#f0c4ae" stroke="#1e2a44" stroke-width="2"/>
+<text x="681.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">22</text>
+<rect x="696" y="250" width="29" height="52" rx="0" fill="#c9d6ea" stroke="#1e2a44" stroke-width="2"/>
+<text x="710.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">23</text>
+<rect x="725" y="250" width="29" height="52" rx="0" fill="#c9d6ea" stroke="#1e2a44" stroke-width="2"/>
+<text x="739.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">24</text>
+<rect x="754" y="250" width="29" height="52" rx="0" fill="#c9d6ea" stroke="#1e2a44" stroke-width="2"/>
+<text x="768.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">25</text>
+<rect x="783" y="250" width="29" height="52" rx="0" fill="#e3d2ea" stroke="#1e2a44" stroke-width="2"/>
+<text x="797.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">26</text>
+<rect x="812" y="250" width="29" height="52" rx="0" fill="#e3d2ea" stroke="#1e2a44" stroke-width="2"/>
+<text x="826.5" y="283" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">27</text>
+<text x="450" y="128" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">The 27 pupils in order, by number of books read (position 1 to 27)</text>
+<line x1="61" y1="318" x2="142" y2="318" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="101.5" y="344" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">0 books</text>
+<text x="101.5" y="364" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">3 pupils</text>
+<line x1="148" y1="318" x2="316" y2="318" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="232" y="344" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">1 book</text>
+<text x="232" y="364" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">6 pupils</text>
+<line x1="322" y1="318" x2="548" y2="318" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="435" y="344" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">2 books</text>
+<text x="435" y="364" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">8 pupils</text>
+<line x1="554" y1="318" x2="693" y2="318" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="623.5" y="344" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">3 books</text>
+<text x="623.5" y="364" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">5 pupils</text>
+<line x1="699" y1="318" x2="780" y2="318" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="739.5" y="344" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">4 books</text>
+<text x="739.5" y="364" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">3 pupils</text>
+<line x1="786" y1="318" x2="838" y2="318" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="812" y="344" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">5 books</text>
+<text x="812" y="364" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">2 pupils</text>
+<polygon points="246.5,246 235.5,222 257.5,222" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="246.5" y="188" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="middle">Q1 = 1</text>
+<text x="246.5" y="210" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">7th value</text>
+<polygon points="449.5,246 438.5,222 460.5,222" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="449.5" y="188" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">median = 2</text>
+<text x="449.5" y="210" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">14th value</text>
+<polygon points="652.5,246 641.5,222 663.5,222" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="652.5" y="188" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Q3 = 3</text>
+<text x="652.5" y="210" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">21st value</text>
+<line x1="61" y1="440" x2="432" y2="440" stroke="#2b5a9a" stroke-width="3" stroke-linecap="round"/>
+<text x="246.5" y="466" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">lower half: values 1 to 13</text>
+<line x1="467" y1="440" x2="838" y2="440" stroke="#2e6b62" stroke-width="3" stroke-linecap="round"/>
+<text x="652.5" y="466" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">upper half: values 15 to 27</text>
+<text x="449.5" y="444" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle"></text>
+<rect x="58" y="500" width="784" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="78" y="536" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">n = 27: median is the 14th value; Q1 and Q3 are the 7th and 21st (median left out of both halves).</text><text x="78" y="566" font-size="16" font-weight="400" fill="#2e6b62" text-anchor="start">Cumulative frequencies 3, 9, 17, 22, 25, 27 show which value sits at each position. IQR = 3 − 1 = 2 books.</text>
+</svg>

@@ -112,6 +112,11 @@ If the target sd equals the original sd, b = 1 and the rule is a pure shift, y =
 - **Relative standing** is what scaled marks compare. A candidate with a lower raw mark on a harder or more spread-out test can have the higher scaled mark.
 - **Impossible values** can appear. If a scaled mark exceeds the maximum of the scale or goes below zero, say so and say why the target standard deviation is too large.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-linear-transformation-to-given-mean-and-sd--01-two-tests-scaled.webp" width="900" height="818" alt="Four number lines. Test A raw marks have mean 56 and standard deviation 8, and Amina’s mark of 64 is 1 standard deviation above the mean. Test A scaled to mean 50 and standard deviation 10 gives her 60. Test B raw marks have mean 48 and standard deviation 12, and her mark of 62 is 1.17 standard deviations above the mean. Test B scaled gives her 61.7. Her scaled mark is higher on Test B." loading="lazy">
+  <figcaption>After scaling to mean 50 and sd 10, Amina’s 64 on Test A becomes 60 and her 62 on Test B becomes 61.7: she did relatively better on Test B.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Finding a before b.

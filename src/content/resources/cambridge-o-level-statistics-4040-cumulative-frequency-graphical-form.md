@@ -103,6 +103,11 @@ Interpretation: Factory Y's polygon lies to the right of (below) Factory X's at 
 
 **Rule of thumb.** For the same cumulative percentage, the graph further to the right has the larger values.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-cumulative-frequency-graphical-form--01-two-polygons.webp" width="900" height="728" alt="Two cumulative percentage polygons on one grid, lifetime in hours from 200 to 1200 against cumulative percentage failed. Factory X passes through 10 percent at 400 hours, 35 at 600, 70 at 800, 95 at 1000 and 100 at 1200. Factory Y passes through 5, 20, 50, 85 and 100 at the same times. Guide lines at 700 hours read 52.5 percent for X and 35 percent for Y, so Y is to the right of X." loading="lazy">
+  <figcaption>At 700 hours 52.5% of Factory X bulbs but only 35% of Factory Y bulbs have failed, so Y lasts longer.</figcaption>
+</figure>
+
 ## Readings that need care
 
 **Worked example 2.** A cumulative frequency polygon for 120 commuters passes through (0, 0), (10, 14), (20, 50), (30, 86), (45, 108) and (60, 120), where the horizontal axis is journey time in minutes.

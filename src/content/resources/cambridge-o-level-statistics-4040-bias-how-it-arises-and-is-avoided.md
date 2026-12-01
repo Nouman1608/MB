@@ -42,6 +42,11 @@ The topic overview is in [Data and its collection](/resources/o-level-cambridge-
 
 A useful test: imagine repeating the survey many times in exactly the same way. If the results would cluster around the true value, the method is unbiased, even though any one result may miss. If they would cluster around the wrong value, it is biased.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-bias-how-it-arises-and-is-avoided--01-bias-versus-variation.webp" width="900" height="792" alt="Three number lines with a dashed vertical line marking the true value. Small random samples give results scattered widely on both sides of the true value. Larger random samples give results scattered less, still centred on the true value. A biased method with a large sample gives a tight cluster of results that sits well to the right of the true value." loading="lazy">
+  <figcaption>Chance variation shrinks as the sample grows; bias does not, because the method pushes every result the same way.</figcaption>
+</figure>
+
 ## How bias arises
 
 Bias can enter at four stages. Naming the stage helps you find the cause in a long question.

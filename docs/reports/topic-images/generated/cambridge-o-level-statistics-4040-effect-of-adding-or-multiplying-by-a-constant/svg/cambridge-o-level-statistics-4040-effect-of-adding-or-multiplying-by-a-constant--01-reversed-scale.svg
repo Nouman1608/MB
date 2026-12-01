@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 688" width="900" height="688" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="688" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Reversing a scale: the mean moves, the spread stays</text>
+
+<text x="60" y="148" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Original ratings x</text>
+<text x="60" y="174" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">mean 6.3, standard deviation 1.8 (shaded band is the mean ± 1 sd)</text>
+<rect x="370" y="222" width="288" height="36" rx="6" fill="#cfd9e8" stroke="#2b5a9a" stroke-width="2.5"/>
+<line x1="90" y1="280" x2="810" y2="280" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="90" y1="280" x2="90" y2="288" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="90" y="310" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">1</text>
+<line x1="170" y1="280" x2="170" y2="288" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="170" y="310" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">2</text>
+<line x1="250" y1="280" x2="250" y2="288" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="250" y="310" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">3</text>
+<line x1="330" y1="280" x2="330" y2="288" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="330" y="310" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">4</text>
+<line x1="410" y1="280" x2="410" y2="288" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="410" y="310" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">5</text>
+<line x1="490" y1="280" x2="490" y2="288" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="490" y="310" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">6</text>
+<line x1="570" y1="280" x2="570" y2="288" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="570" y="310" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">7</text>
+<line x1="650" y1="280" x2="650" y2="288" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="650" y="310" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">8</text>
+<line x1="730" y1="280" x2="730" y2="288" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="730" y="310" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">9</text>
+<line x1="810" y1="280" x2="810" y2="288" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="810" y="310" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">10</text>
+<line x1="514" y1="210" x2="514" y2="280" stroke="#2b5a9a" stroke-width="4" stroke-linecap="round"/>
+<text x="514" y="202" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">mean 6.3</text>
+<text x="441.99999999999994" y="246" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">−1.8</text>
+<text x="586" y="246" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">+1.8</text>
+<text x="60" y="348" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Reversed ratings y = 11 − x</text>
+<text x="60" y="374" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">new mean 11 − 6.3 = 4.7, standard deviation |−1| × 1.8 = 1.8</text>
+<rect x="242.00000000000003" y="422" width="288" height="36" rx="6" fill="#e9d8cc" stroke="#b5602e" stroke-width="2.5"/>
+<line x1="90" y1="480" x2="810" y2="480" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="90" y1="480" x2="90" y2="488" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="90" y="510" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">1</text>
+<line x1="170" y1="480" x2="170" y2="488" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="170" y="510" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">2</text>
+<line x1="250" y1="480" x2="250" y2="488" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="250" y="510" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">3</text>
+<line x1="330" y1="480" x2="330" y2="488" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="330" y="510" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">4</text>
+<line x1="410" y1="480" x2="410" y2="488" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="410" y="510" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">5</text>
+<line x1="490" y1="480" x2="490" y2="488" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="490" y="510" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">6</text>
+<line x1="570" y1="480" x2="570" y2="488" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="570" y="510" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">7</text>
+<line x1="650" y1="480" x2="650" y2="488" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="650" y="510" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">8</text>
+<line x1="730" y1="480" x2="730" y2="488" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="730" y="510" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">9</text>
+<line x1="810" y1="480" x2="810" y2="488" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="810" y="510" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">10</text>
+<line x1="386" y1="410" x2="386" y2="480" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<text x="386" y="402" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">mean 4.7</text>
+<text x="314" y="446" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">−1.8</text>
+<text x="458.00000000000006" y="446" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">+1.8</text>
+<rect x="60" y="560" width="780" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="596" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The mean is reflected about the middle of the scale: it moves from 6.3 to 4.7.</text><text x="80" y="626" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The spread is unchanged: reversing the order keeps the distances between scores.</text>
+</svg>
