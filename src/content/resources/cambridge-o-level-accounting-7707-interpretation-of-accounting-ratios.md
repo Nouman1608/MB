@@ -59,6 +59,11 @@ The syllabus names these two margins as the indicators of profitability. Read th
 
 A useful rule: if the gross profit margin is steady and the profit margin falls, look at expenses and other income. If both fall by similar amounts, look at the trading section.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-interpretation-of-accounting-ratios--01-comment-and-margins.webp" width="900" height="548" alt="Interpreting ratios. The comment formula for each ratio has four parts: direction and size, meaning, likely cause from the case, and consequence. Reading the margins together: if the gross profit margin falls and the profit margin falls by about the same, look at the trading section, meaning selling prices, purchase prices and inventory. If the gross profit margin is steady and the profit margin falls, look at expenses rising or other income falling. If the gross profit margin falls and the profit margin is steady, expenses or other income improved enough to offset. If revenue and gross profit rise by the same percentage and the margin is steady, more units were sold at unchanged prices and costs." loading="lazy">
+  <figcaption>The four parts of a ratio comment, and what to look at when the gross profit margin and profit margin move.</figcaption>
+</figure>
+
 ## What changes gross profit
 
 | Cause | Effect on gross profit | Effect on gross profit margin |

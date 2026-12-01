@@ -107,6 +107,11 @@ on 1 January 2027. Tools costing $900 were bought during the year. On 31
 December 2027 they were valued at $2,450. Depreciation = $2,300 + $900 −
 $2,450 = **$750**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-accounting-for-depreciation-and-disposal-of-non-current--01-methods-and-disposal.webp" width="900" height="795" alt="Depreciation methods. Straight-line: cost minus residual value divided by useful life, or cost times a percentage; equal each year. Reducing balance: net book value at the start of the year times a percentage; falls each year. Revaluation: opening value plus additions minus closing value; varies. Journal entries: annual depreciation debits the statement of profit or loss and credits the provision for depreciation. On a sale, transfer the cost by debiting disposal and crediting the asset; transfer accumulated depreciation by debiting the provision for depreciation and crediting disposal; record proceeds by debiting bank or cash and crediting disposal. A loss on disposal debits the statement of profit or loss and credits disposal; a profit debits disposal and credits the statement of profit or loss. Net book value is cost minus accumulated depreciation; profit or loss on disposal is proceeds minus net book value." loading="lazy">
+  <figcaption>The three depreciation methods and the journal entries for depreciation and for selling a non-current asset.</figcaption>
+</figure>
+
 ## Choosing a method for each type of asset
 
 | Asset type | Suitable method | Reason |

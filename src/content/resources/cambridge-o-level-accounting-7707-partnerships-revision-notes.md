@@ -96,6 +96,11 @@ Shared: Partner A (ratio)                        X
 **Partner's loan interest** is an **expense** in the statement of profit or
 loss, not an appropriation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-partnerships--01-appropriation-layout.webp" width="900" height="679" alt="Partnership appropriation account layout. Start with profit for the year after partners’ loan interest. Add interest on drawings for each partner. Less interest on capital for each partner. Less salaries for each partner. The result is the residual profit, which is shared between Partner A and Partner B in the profit-sharing ratio. A partner’s loan interest is an expense in the statement of profit or loss, not an appropriation. If the residual is a loss, it is shared in the profit-sharing ratio and debited to the current accounts. A capital account records a partner’s long-term investment and is usually fixed. A current account records yearly appropriations and drawings: interest on capital and salary are credited; drawings and interest on drawings are debited." loading="lazy">
+  <figcaption>How profit is appropriated between partners, and the difference between capital and current accounts.</figcaption>
+</figure>
+
 ## Current account entries
 
 | Debit side | Credit side |

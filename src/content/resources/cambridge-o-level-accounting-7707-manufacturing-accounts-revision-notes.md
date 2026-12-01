@@ -48,6 +48,11 @@ These notes condense section **5.4 Manufacturing accounts** of the Cambridge O L
 5. Statement of profit or loss: opening finished goods + factory cost of production - closing finished goods = **cost of sales**.
 6. Revenue - cost of sales = gross profit; gross profit - office and selling expenses = profit for the year.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-manufacturing-accounts--01-layout-in-order.webp" width="900" height="671" alt="Manufacturing account layout in order. 1: opening raw materials plus purchases of raw materials plus carriage inwards minus closing raw materials gives the cost of raw materials consumed. 2: add direct labour to give prime cost. 3: add factory overheads. 4: add opening work in progress and deduct closing work in progress to give the factory cost of production. 5: in the statement of profit or loss, opening finished goods plus factory cost of production minus closing finished goods gives cost of sales. 6: revenue minus cost of sales gives gross profit, and minus office and selling expenses gives profit for the year. Manufacturing account costs: raw materials and carriage inwards, production workers’ wages, supervisors’ wages, factory power, rent and insurance, and depreciation of factory machinery. Statement of profit or loss costs: office salaries, rent and depreciation; carriage outwards, advertising and sales staff; irrecoverable debts and allowance changes." loading="lazy">
+  <figcaption>The manufacturing layout step by step, and which costs belong in the manufacturing account or the statement of profit or loss.</figcaption>
+</figure>
+
 ## Which account gets the cost
 
 | Cost | Manufacturing account | Statement of profit or loss |
