@@ -53,6 +53,11 @@ These notes condense **A1.2 Nucleic acids** from the IB DP *Biology guide*, firs
 
 **Counting rule.** A strand of n nucleotides has n − 1 sugar–phosphate links and released n − 1 water molecules when it formed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-biology-1-a1-2--01-nucleotide-numbering.webp" width="900" height="630" alt="Two nucleotides drawn with a circle for phosphate, a pentagon for the sugar and a rectangle for the base. In each, the base joins carbon 1 prime and the phosphate joins carbon 5 prime. A covalent bond joins carbon 3 prime of the first sugar to the phosphate of the second nucleotide, releasing water in a condensation reaction. The second nucleotide shows a free hydroxyl on its 3 prime carbon." loading="lazy">
+  <figcaption>The base attaches at 1′, the phosphate at 5′, and the 3′ –OH links to the next phosphate to build the backbone.</figcaption>
+</figure>
+
 ## A1.2.6 and A1.2.7: DNA compared with RNA
 
 | | DNA | RNA |
