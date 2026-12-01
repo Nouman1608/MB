@@ -86,6 +86,11 @@ Shortcut:         (72 + 76) ÷ 8 = 18.5
 
 Eight quarters give four centred values: two quarters are lost at each end.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-understanding-of-trend--01-centred-moving-averages.webp" width="900" height="738" alt="A line graph of quarterly sales over three years, rising and falling each year with a peak in the third quarter: 42, 58, 66, 50 in Year 1, 46, 62, 71, 53 in Year 2 and 50, 67, 75, 58 in Year 3. Eight centred four-point moving averages, from 54.5 at Year 1 Q3 to 61.875 at Year 3 Q2, form a smooth rising line, the trend." loading="lazy">
+  <figcaption>Centred 4-point moving averages (54.5 to 61.875) remove the seasonal pattern and show a steady upward trend of about $1050 per quarter.</figcaption>
+</figure>
+
 ## How many moving averages?
 
 | Values n, order k | Number of moving averages |

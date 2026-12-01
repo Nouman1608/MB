@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 673" width="900" height="673" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="673" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Is the sample representative of year groups?</text>
+
+<text x="50" y="180" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Population (600)</text>
+<rect x="240" y="150" width="224" height="50" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="352" y="183" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">240 (40%)</text>
+<rect x="464" y="150" width="196" height="50" rx="0" fill="#efdfa8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="562" y="183" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">210 (35%)</text>
+<rect x="660" y="150" width="140" height="50" rx="0" fill="#f0c4ae" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="730" y="183" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">150 (25%)</text>
+<text x="50" y="300" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Sample taken (60)</text>
+<rect x="240" y="270" width="326.6666666666667" height="50" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="403.33333333333337" y="303" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">35 (58.3%)</text>
+<rect x="566.6666666666667" y="270" width="140" height="50" rx="0" fill="#efdfa8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="636.6666666666667" y="303" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">15 (25%)</text>
+<rect x="706.6666666666667" y="270" width="93.33333333333331" height="50" rx="0" fill="#f0c4ae" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="753.3333333333334" y="303" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">10 (16.7%)</text>
+<text x="50" y="420" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Representative (60)</text>
+<rect x="240" y="390" width="224" height="50" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="352" y="423" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">24 (40%)</text>
+<rect x="464" y="390" width="196" height="50" rx="0" fill="#efdfa8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="562" y="423" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">21 (35%)</text>
+<rect x="660" y="390" width="140" height="50" rx="0" fill="#f0c4ae" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="730" y="423" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">15 (25%)</text>
+<rect x="250" y="110" width="22" height="22" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<text x="280" y="128" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Year 9</text>
+<rect x="400" y="110" width="22" height="22" rx="0" fill="#efdfa8" stroke="#1e2a44" stroke-width="2"/>
+<text x="430" y="128" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Year 10</text>
+<rect x="550" y="110" width="22" height="22" rx="0" fill="#f0c4ae" stroke="#1e2a44" stroke-width="2"/>
+<text x="580" y="128" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Year 11</text>
+<text x="520" y="520" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Year 9 is over-represented in the sample (58.3% against 40%).</text>
+<rect x="50" y="545" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="581" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Compare percentages in the sample with percentages in the population.</text><text x="70" y="611" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A sample of 60 that matched the school would hold about 24, 21 and 15 pupils.</text>
+</svg>

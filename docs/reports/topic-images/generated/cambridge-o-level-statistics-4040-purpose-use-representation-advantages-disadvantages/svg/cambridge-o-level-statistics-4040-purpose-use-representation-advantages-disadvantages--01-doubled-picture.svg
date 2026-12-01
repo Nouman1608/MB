@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 668" width="900" height="668" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="668" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A picture doubled in two directions is four times as large</text>
+
+<rect x="40" y="110" width="410" height="400" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="245" y="145" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Misleading: both height and width doubled</text>
+<rect x="100" y="350" width="70" height="100" rx="10" fill="#efdfa8" stroke="#1e2a44" stroke-width="3"/><line x1="106" y1="366" x2="164" y2="366" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><circle cx="135" cy="408" r="14" fill="none" stroke="#1e2a44" stroke-width="2"/>
+<text x="135" y="476" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">before</text>
+<rect x="230" y="250" width="140" height="200" rx="10" fill="#efdfa8" stroke="#1e2a44" stroke-width="3"/><line x1="236" y1="282" x2="364" y2="282" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><circle cx="300" cy="366" r="28" fill="none" stroke="#1e2a44" stroke-width="2"/>
+<line x1="300" y1="250" x2="300" y2="450" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="230" y1="350" x2="370" y2="350" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="300" y="476" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">after: “sales have doubled”</text>
+<text x="245" y="185" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Area is 2 × 2 = 4 times the first picture</text>
+<text x="245" y="210" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">so sales look four times as large</text>
+<rect x="470" y="110" width="390" height="400" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="665" y="145" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Fair: same-size pictures, twice as many</text>
+<rect x="530" y="350" width="70" height="100" rx="10" fill="#efdfa8" stroke="#1e2a44" stroke-width="3"/><line x1="536" y1="366" x2="594" y2="366" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><circle cx="565" cy="408" r="14" fill="none" stroke="#1e2a44" stroke-width="2"/>
+<text x="565" y="476" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">before</text>
+<rect x="680" y="350" width="70" height="100" rx="10" fill="#efdfa8" stroke="#1e2a44" stroke-width="3"/><line x1="686" y1="366" x2="744" y2="366" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><circle cx="715" cy="408" r="14" fill="none" stroke="#1e2a44" stroke-width="2"/>
+<rect x="770" y="350" width="70" height="100" rx="10" fill="#efdfa8" stroke="#1e2a44" stroke-width="3"/><line x1="776" y1="366" x2="834" y2="366" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><circle cx="805" cy="408" r="14" fill="none" stroke="#1e2a44" stroke-width="2"/>
+<text x="775" y="476" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">after</text>
+<text x="665" y="185" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Two symbols against one:</text>
+<text x="665" y="210" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">area matches the doubling</text>
+<rect x="40" y="540" width="820" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="576" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Readers judge a picture by its area, so scaling in two directions exaggerates the change.</text><text x="60" y="606" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Draw equal-size symbols, with a key, or use a bar chart.</text>
+</svg>

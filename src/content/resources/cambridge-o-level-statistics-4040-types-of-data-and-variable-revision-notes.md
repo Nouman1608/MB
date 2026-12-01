@@ -44,6 +44,11 @@ These notes condense section 1.5 of the Cambridge O Level Statistics (4040) syll
    - Yes: **discrete**.
    - No, it is **measured** and any value in a range is possible: **continuous**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-types-of-data-and-variable--01-classify-variables.webp" width="900" height="768" alt="A decision chart. First, the number test: would the mean tell you anything? If no, the data are qualitative: travel method and house number. If yes, the data are quantitative, and the next question is whether they are counted or measured. Counted data are discrete: number of brothers and sisters, and texts sent yesterday. Measured data are continuous: journey time and the mass of a school bag." loading="lazy">
+  <figcaption>Number test, then counted or measured: sorting the six questionnaire variables into qualitative, discrete and continuous.</figcaption>
+</figure>
+
 ## Why the type matters
 
 | Type | Tables | Diagrams | Averages that make sense |

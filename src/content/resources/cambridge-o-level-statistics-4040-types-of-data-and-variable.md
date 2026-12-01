@@ -113,6 +113,11 @@ A survey of Year 11 pupils records: (i) number of brothers and sisters, (ii) met
 
 Note (iii): journey time is continuous even though the answers will be recorded in whole minutes. The rounding happens when recording; the variable itself is continuous.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-types-of-data-and-variable--01-classify-variables.webp" width="900" height="768" alt="A decision chart. First, the number test: would the mean tell you anything? If no, the data are qualitative: travel method and house number. If yes, the data are quantitative, and the next question is whether they are counted or measured. Counted data are discrete: number of brothers and sisters, and texts sent yesterday. Measured data are continuous: journey time and the mass of a school bag." loading="lazy">
+  <figcaption>Number test, then counted or measured: sorting the six questionnaire variables into qualitative, discrete and continuous.</figcaption>
+</figure>
+
 ## Worked example 2: from data type to method
 
 A café owner records, for 60 customers, the drink chosen, the number of items bought and the time spent in the café to the nearest minute. Decide a suitable table and diagram for each.

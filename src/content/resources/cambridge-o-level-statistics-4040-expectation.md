@@ -54,6 +54,11 @@ E(X) = 0 × 0.1 + 1 × 0.3 + 2 × 0.4 + 3 × 0.2
 
 A quick sense check: E(X) must lie between the smallest and largest values of X (0 and 3), and it lies nearer the values with the larger probabilities.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-expectation--01-balance-point.webp" width="900" height="738" alt="A vertical bar chart of a probability distribution: P(X = 0) is 0.1, P(X = 1) is 0.3, P(X = 2) is 0.4 and P(X = 3) is 0.2. A dashed line and a triangle marker at x = 1.7 show the expectation E(X) = 1.7 as the balance point." loading="lazy">
+  <figcaption>E(X) = 1.7 is the balance point of the distribution, though X never takes the value 1.7.</figcaption>
+</figure>
+
 ## Finding an unknown from a given expectation
 
 If a distribution contains two unknowns and E(X) is given, you have two equations: one from Σp = 1 and one from E(X).
