@@ -108,6 +108,11 @@ Look for a trigger in the case. Common triggers:
 
 **Model answer.** *Explain one reason why a business's objectives may change as it grows.* "When a business starts, it has few customers and little cash, so its main objective is survival. Once it is established and making a profit, it can afford to aim for growth, such as opening a second branch, because it is no longer at risk of running out of money."
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-setting-business-aims-and-objectives--01-objectives-by-stage.webp" width="900" height="629" alt="Typical objectives by stage. Start-up: survival. Growing: growth, then market share. Large and established: becoming the dominant business, international expansion, increasing shareholder value, ethical and environmental considerations. An aim is a long-term goal; an objective is a specific, measurable target." loading="lazy">
+  <figcaption>Typical objectives for start-up, growing and large established businesses, with the difference between an aim and an objective.</figcaption>
+</figure>
+
 ## The role of objectives in running a business
 
 Objectives give direction and allow results to be measured; they also guide day-to-day decisions. If the objective is market share, a manager deciding on price might choose a lower price; if the objective is profit maximisation, the same manager might hold the price. Objectives can be broken down into targets for each department, so marketing, operations, finance and human resources all work towards the same end.

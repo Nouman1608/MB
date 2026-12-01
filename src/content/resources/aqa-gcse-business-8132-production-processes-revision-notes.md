@@ -89,6 +89,11 @@ Figures invented: 12 workers make 9,600 items a week. Productivity = 9,600 ÷ 12
 - Human resources: job needs skilled staff; flow needs fewer skills but risks low motivation; lean needs training and staff involvement.
 - Marketing: job supports premium pricing and personalisation; flow supports low prices and wide distribution.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-production-processes--01-job-flow.webp" width="900" height="631" alt="A table comparing job production with flow production. Job: one-off items to individual order, started when an order arrives, skilled varied labour, general purpose tools, high cost per unit, premium price, high flexibility. Flow: large volumes of identical items, continuous production ahead of demand, specialised repetitive tasks, production lines, low cost per unit, competitive price, low flexibility." loading="lazy">
+  <figcaption>Job production and flow production compared, with the kinds of waste that lean production aims to cut.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

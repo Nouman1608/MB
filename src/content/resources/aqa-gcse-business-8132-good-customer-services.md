@@ -49,6 +49,11 @@ The sales process is the series of stages a customer goes through when buying, a
 
 A business that does stages 1 to 4 well but ignores stage 5 may win one sale and lose the customer.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-good-customer-services--01-sales-process-chains.webp" width="900" height="686" alt="The five stages of the sales process: before the sale, finding out needs, helping the customer choose, making the sale, after the sale. Good service leads to satisfaction, then loyalty, then increased spend, then profitability. Poor service leads to dissatisfied customers, then a poor reputation via word of mouth, then a reduction in revenue." loading="lazy">
+  <figcaption>The sales process and the two chains: good service builds satisfaction, loyalty, spend and profitability, poor service loses revenue.</figcaption>
+</figure>
+
 ## Methods of good service
 
 ### Product knowledge

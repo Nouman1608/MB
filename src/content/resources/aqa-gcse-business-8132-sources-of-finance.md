@@ -69,6 +69,11 @@ The reason sets the timescale, and the timescale is the first test of whether a 
 
 **Government grants** are sums given to businesses that meet set conditions, for example creating jobs in a particular area. They often do not need to be repaid, but applying is slow and competitive.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-sources-of-finance--01-sources-of-finance.webp" width="900" height="880" alt="A table of the named sources of finance, showing whether each is internal or external and what it is. Retained profit and selling unwanted assets are internal; family and friends, new share issue, loan, mortgage, overdraft, trade credit, hire purchase and government grants are external." loading="lazy">
+  <figcaption>The sources of finance in the specification, whether each is internal or external, and what each one is.</figcaption>
+</figure>
+
 ## Matching source to need
 
 | Need | Short-term or long-term | Suitable sources |

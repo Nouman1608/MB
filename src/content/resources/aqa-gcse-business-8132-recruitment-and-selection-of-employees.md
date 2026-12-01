@@ -115,6 +115,11 @@ After applications arrive as application forms or CVs with a covering letter, th
 
 Choose methods that test what the job needs. A trial shift suits a barista. A written test suits an accounts assistant. An interview alone suits neither, because talking well is not the same as doing the job well.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-recruitment-and-selection-of-employees--01-vacancy-to-appointment.webp" width="900" height="602" alt="Eight stages in order: identify the vacancy, job analysis, job description, person specification, advertise, shortlist, select, and offer the job and issue a contract. The job description and person specification are highlighted." loading="lazy">
+  <figcaption>The eight stages of recruitment and selection in order, with the job description and person specification highlighted.</figcaption>
+</figure>
+
 ## Why getting it right pays
 
 The specification names three benefits of an effective recruitment process. Link each to a consequence for the business.

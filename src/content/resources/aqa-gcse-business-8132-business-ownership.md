@@ -38,6 +38,11 @@ The content covers sole traders, partnerships, private limited companies (ltd), 
 
 The specification adds that you are not expected to know the legal process of incorporation. Keep your answers on the four issues above; they are the criteria for every comparison.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-business-ownership--01-ownership-grid.webp" width="900" height="566" alt="A grid comparing sole trader, partnership, private limited company and public limited company on control, finance, liability and profits. Sole traders and partnerships have unlimited liability; ltd and plc companies have limited liability." loading="lazy">
+  <figcaption>Four of the legal structures compared on the specification's four issues: control, finance, liability and profits.</figcaption>
+</figure>
+
 ## One business, four structures: a growth story
 
 Following one fictional business through its life shows why structures change.

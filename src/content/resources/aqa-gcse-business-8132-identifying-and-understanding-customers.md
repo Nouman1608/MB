@@ -41,6 +41,11 @@ Students should be able to explain the importance of identifying and satisfying 
 
 This is a short section of the specification, but it is examined through application. You will usually be given a business and asked why understanding its customers matters, or what happens when it fails to.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-identifying-and-understanding-customers--01-five-reasons.webp" width="900" height="745" alt="Five reasons a business identifies and understands its customers, with the chain to write for each: provide a product or service customers will buy, increase sales, select the correct marketing mix, avoid costly mistakes, and be competitive." loading="lazy">
+  <figcaption>The specification's five reasons for identifying and understanding customers, each with the chain of reasoning to write.</figcaption>
+</figure>
+
 ## What are customer needs?
 
 A customer need is what a customer wants from a product or service before they will buy it. Needs are wider than the product itself. Customers commonly look for:
