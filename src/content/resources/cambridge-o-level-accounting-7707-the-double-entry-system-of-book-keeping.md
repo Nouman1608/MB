@@ -105,6 +105,11 @@ The other accounts have one or two entries: Capital credit 10,000; Purchases deb
 
 A balance b/d on the debit side is a **debit balance**; on the credit side, a **credit balance**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-the-double-entry-system-of-book-keeping--01-rule-and-balancing.webp" width="900" height="534" alt="Double entry rule: every transaction has one debit and one credit of the same amount. Assets, expenses and drawings increase on the debit side and decrease on the credit side. Liabilities, capital and income increase on the credit side and decrease on the debit side. Balancing an account in four steps: total each side; write the difference on the smaller side as balance c/d; total both sides on the same line; bring the balance down as balance b/d on the opposite side. A balance b/d on the debit side is a debit balance and on the credit side a credit balance." loading="lazy">
+  <figcaption>Which side increases each type of account, and the four steps for balancing an account.</figcaption>
+</figure>
+
 ## 4. Transfers to the financial statements
 
 At the year end, two kinds of account are treated differently.

@@ -40,6 +40,11 @@ These notes condense section **7.1 Accounting concepts** of the Cambridge O Leve
 | Prudence | Do not overstate profit or assets; recognise expected losses | Allowance for irrecoverable debts, inventory at net realisable value |
 | Realisation | Revenue is recognised when goods or services pass to the customer | Orders, deposits, goods sent after the year end |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-accounting-concepts--01-ten-concepts.webp" width="900" height="747" alt="Table of the ten accounting concepts in Cambridge O Level Accounting 7707 with what each requires and where to spot it. Business entity: separate from the owner. Consistency: same methods each period. Duality: two equal effects. Going concern: the business continues. Historic cost: assets at original cost. Matching or accruals: income and expenses in the period they relate to. Materiality: small items treated simply. Money measurement: only items measurable in money. Prudence: do not overstate profit or assets. Realisation: revenue when goods or services pass to the customer." loading="lazy">
+  <figcaption>The ten concepts, what each one requires and the situations that point to it.</figcaption>
+</figure>
+
 ## Concept behind each procedure
 
 - **Drawings account**: business entity.

@@ -41,6 +41,11 @@ Condensed recall for **2.3 Books of prime entry**, Cambridge O Level Accounting 
 
 **General journal uses:** non-current assets bought on credit; goods taken by the owner; opening entries; correction of errors; writing off irrecoverable debts; year-end transfers.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-books-of-prime-entry--01-seven-books.webp" width="900" height="623" alt="Table of the seven books of prime entry. Sales journal: credit sales net of trade discount; debit each customer, credit sales. Purchases journal: credit purchases of goods for resale; credit each supplier, debit purchases. Sales returns journal: returns from credit customers; credit each customer, debit sales returns. Purchases returns journal: returns to credit suppliers; debit each supplier, credit purchases returns. Cash book: all cash and bank receipts and payments. Petty cash book: small cash payments. General journal: everything else, with a narrative. Trade discount is never recorded; cash discount is recorded as discount allowed or discount received." loading="lazy">
+  <figcaption>The seven books of prime entry, what each one records and how it is posted to the ledger.</figcaption>
+</figure>
+
 ## Discounts
 
 | | Trade discount | Cash discount |

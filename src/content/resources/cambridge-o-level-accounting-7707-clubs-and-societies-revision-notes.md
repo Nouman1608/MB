@@ -62,6 +62,11 @@ These notes condense section **5.5 Clubs and societies** of the Cambridge O Leve
 
 **Closing accumulated fund** = opening accumulated fund + surplus (or - deficit).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-clubs-and-societies--01-club-words-and-workings.webp" width="900" height="551" alt="Club accounts compared with business accounts. Capital becomes the accumulated fund; profit for the year becomes a surplus of income over expenditure; loss for the year becomes a deficit of expenditure over income; the statement of profit or loss becomes the income and expenditure account; the cash book summary becomes the receipts and payments account. Key workings: accumulated fund is total assets minus total liabilities. Subscriptions income is received minus arrears at the start plus advance at the start plus arrears at the end minus advance at the end. Profit on refreshments is sales minus the cost of refreshments sold. Closing accumulated fund is the opening accumulated fund plus the surplus or minus the deficit." loading="lazy">
+  <figcaption>The club word for each business word, and the four workings used in club accounts.</figcaption>
+</figure>
+
 ## What goes where
 
 | Item | Receipts and payments | Income and expenditure | Statement of financial position |

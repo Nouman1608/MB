@@ -71,6 +71,11 @@ then the correct entries; the correcting journal entry is the difference.
 | Complete reversal | Correct **twice** the amount |
 | Compensating | Reverse each error; the two halves are usually different accounts |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-correction-of-errors--01-routine-and-corrections.webp" width="900" height="641" alt="Correcting errors. The routine is done, should have been, correction: write the entries actually made, then the correct entries; the correcting journal entry is the difference. Six corrections that do not use suspense: omission, make the full entry now; commission, cancel the wrong account and post to the right one; principle, move the amount from the wrong class to the right class; original entry, correct the difference only in both accounts; complete reversal, correct twice the amount; compensating, reverse each error. Suspense account: if the debit total of the trial balance is larger the difference goes on the credit side of suspense, and if the credit total is larger it goes on the debit side. When every error is corrected the suspense account has no balance." loading="lazy">
+  <figcaption>The correction routine, how each of the six hidden errors is put right, and which side the suspense account difference goes on.</figcaption>
+</figure>
+
 ## Suspense account rules
 
 - Debit total of the trial balance larger → difference on the **credit**
