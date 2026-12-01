@@ -68,6 +68,11 @@ Faulty or unsafe goods; not as described; late or missing delivery; price differ
 | 7 | Legal action (small claims) | Last resort |
 | 8 | Honest review | Warn others |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-commerce-0715-consumer-protection--01-buyer-actions.webp" width="900" height="758" alt="Table of eight buyer actions in order with their purpose: keep receipts, photographs and messages as proof; contact the seller; complain in writing with a deadline; contact a consumer organisation or agency; ask the bank or card company for a refund; mediation or ombudsman; legal action such as small claims as a last resort; an honest review to warn others." loading="lazy">
+  <figcaption>Buyers move from keeping proof to legal action, which is the last resort.</figcaption>
+</figure>
+
 ## Seller actions
 
 | Action | Purpose |

@@ -70,6 +70,11 @@ Standing orders and direct debits are often confused. In a **standing order** th
 | **Mortgage** | A long-term loan to buy property, secured on the property | Buying a home, shop or factory |
 | **Hire purchase** | The buyer pays a deposit and then instalments, and owns the item after the last payment | Buying vehicles or machinery |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-commerce-0715-banking--01-banking-service-groups.webp" width="900" height="664" alt="Four cards showing the groups of banking service. Accounts: current and deposit or savings. Customer services: ATM, night safe, foreign currency, financial advice and telephone banking. Payments: cash, cheque, credit card, debit card, store card, credit transfer, standing order, direct debit, electronic transfer and documentary credit. Sources of finance: loan, overdraft, mortgage and hire purchase." loading="lazy">
+  <figcaption>The syllabus lists banking services in four groups.</figcaption>
+</figure>
+
 ## How do you choose the right banking service in a given situation?
 
 The syllabus asks for the **appropriateness** of services in given situations. Match the service to the need.

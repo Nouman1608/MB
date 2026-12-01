@@ -76,6 +76,11 @@ When goods arrive from another country, the importer usually pays **import duty*
 
 A supermarket chain does not usually send goods from suppliers straight to each shop. Suppliers deliver large loads to an RDC, which sorts goods and sends mixed loads to the shops. This means shops receive one delivery instead of many, and suppliers make fewer trips.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-commerce-0715-warehousing--01-warehouse-types.webp" width="900" height="641" alt="Four cards for the types of warehouse. Bonded: under customs control, import duty delayed until release, for wine, spirits, tobacco and electronics. Cold storage: kept at low temperature, for meat, fish, dairy, fruit and medicines. Cash and carry: self service, trade customers pay at once and collect, for groceries, drinks and catering goods. Regional distribution centre: receives bulk loads and sends mixed loads to shops in a region, for supermarket stock." loading="lazy">
+  <figcaption>Each type of warehouse has a key feature and typical goods.</figcaption>
+</figure>
+
 ## What is warehouse automation, and where is it used?
 
 **Automation** means using machines and computer systems to do work that people once did by hand. The syllabus lists three uses.

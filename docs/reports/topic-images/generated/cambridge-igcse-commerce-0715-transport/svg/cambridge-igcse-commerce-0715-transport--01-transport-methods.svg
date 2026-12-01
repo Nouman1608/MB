@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" width="900" height="680" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="680" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Types and methods of transport</text>
+
+<rect x="50" y="110" width="800" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="64" y="137" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Type</text>
+<text x="194" y="137" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Methods</text>
+<text x="484" y="137" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Best for</text>
+<rect x="50" y="156" width="800" height="67.6" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="184" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Road</text>
+<text x="194" y="184" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Delivery vans, trucks,</text>
+<text x="194" y="207.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">couriers</text>
+<text x="484" y="184" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Short and medium distances; door</text>
+<text x="484" y="207.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">to door; small loads</text>
+<rect x="50" y="229.6" width="800" height="67.6" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="257.6" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Rail</text>
+<text x="194" y="257.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Freight trains</text>
+<text x="484" y="257.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Heavy, bulky goods over long land</text>
+<text x="484" y="281.40000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">distances</text>
+<rect x="50" y="303.2" width="800" height="67.6" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="331.2" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Air</text>
+<text x="194" y="331.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Freight planes</text>
+<text x="484" y="331.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Urgent, valuable or perishable</text>
+<text x="484" y="355" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">goods over long distances</text>
+<rect x="50" y="376.79999999999995" width="800" height="67.6" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="404.79999999999995" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Sea</text>
+<text x="194" y="404.79999999999995" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Ferry, tanker, container</text>
+<text x="194" y="428.59999999999997" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">ship, cargo liner</text>
+<text x="484" y="404.79999999999995" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Very large loads, overseas trade,</text>
+<text x="484" y="428.59999999999997" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">low cost per tonne</text>
+<rect x="50" y="450.4" width="800" height="67.6" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="478.4" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Pipeline</text>
+<text x="194" y="478.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Fixed pipes</text>
+<text x="484" y="478.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Liquids and gases (oil, gas,</text>
+<text x="484" y="502.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">water)</text>
+<rect x="50" y="548" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="584" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Pick the one or two factors that matter most, then name the method.</text><text x="70" y="614" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Fresh fish overseas: nature of goods and urgency lead, so air freight.</text>
+</svg>

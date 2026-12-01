@@ -53,6 +53,11 @@ A few notes help you avoid muddle:
 - A **tanker** carries liquids such as oil or chemicals in bulk. A **container ship** carries standard metal boxes. A **cargo liner** is a ship that sails a fixed route on a timetable and carries mixed cargo. A **ferry** carries vehicles and passengers over short sea crossings.
 - A **pipeline** moves oil, gas, water or other liquids and gases directly from source to destination.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-commerce-0715-transport--01-transport-methods.webp" width="900" height="680" alt="Table of five transport types. Road: delivery vans, trucks and couriers, best for short and medium distances, door to door and small loads. Rail: freight trains, best for heavy bulky goods over long land distances. Air: freight planes, best for urgent, valuable or perishable goods over long distances. Sea: ferry, tanker, container ship and cargo liner, best for very large loads, overseas trade and low cost per tonne. Pipeline: fixed pipes for liquids and gases." loading="lazy">
+  <figcaption>Each type of transport has named methods and goods it suits best.</figcaption>
+</figure>
+
 ## What are the advantages and disadvantages of each method?
 
 You do not need long paragraphs, but you do need accurate points. Compare each method on cost, speed, flexibility, capacity and risk.
