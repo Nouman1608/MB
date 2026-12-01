@@ -146,6 +146,11 @@ CLOSEFILE "Names.txt"
 
 The file now holds Ali, Bea, Cai, Dev. The first loop runs 3 times (one per name already in the file) and the second runs 4 times (every item must be written again because `WRITE` replaced the old contents).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-file-handling--01-update-a-file.webp" width="900" height="540" alt="Three stages. The file Names.txt holds Ali, Bea and Cai. It is opened in READ mode and a loop of 3 reads copies the items into the array Names, which has room for four. The item Dev is added as Names[4]. The file is then opened in WRITE mode and a loop of 4 writes all four items back, so Names.txt holds Ali, Bea, Cai and Dev." loading="lazy">
+  <figcaption>Because WRITE mode erases the old contents, read the data into an array, add the new item, then write every item back.</figcaption>
+</figure>
+
 ## Variable, array or file?
 
 | Need | Use |

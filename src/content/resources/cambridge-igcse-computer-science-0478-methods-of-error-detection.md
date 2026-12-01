@@ -99,6 +99,11 @@ column 5:       1, 0, 1, 1, 0 → three 1s → odd → error in this column
 The wrong bit is where the odd row meets the odd column: **byte 3, column 5**. Because it is a single bit, the
 receiver could flip it back. Some patterns of several errors can still cancel out and go unnoticed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-methods-of-error-detection--01-parity-bit.webp" width="900" height="650" alt="The seven data bits 1100101 contain four 1s. With even parity the parity bit is 0, giving 01100101, which has four 1s. With odd parity the parity bit is 1, giving 11100101, which has five 1s. The receiver counts the 1s and a wrong total means an error. Two flipped bits are not detected and the check does not show which bit is wrong." loading="lazy">
+  <figcaption>Parity check: the parity bit makes the total number of 1s even or odd, and the receiver counts them.</figcaption>
+</figure>
+
 ## Checksum
 
 A **checksum** is a value **calculated from the data** before it is sent, using an agreed method, and sent with the

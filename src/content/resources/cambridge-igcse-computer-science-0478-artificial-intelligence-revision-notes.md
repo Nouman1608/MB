@@ -65,6 +65,11 @@ Condensed notes for syllabus section 6.3, Artificial intelligence: the meaning o
 
 Flow: user answers (interface) then inference engine searches knowledge base and applies rule base, then conclusion shown (interface).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-artificial-intelligence--01-expert-system.webp" width="900" height="560" alt="Diagram of an expert system. The user gives answers through the interface to the inference engine. The inference engine searches the knowledge base, which holds the facts, and applies the rule base, which holds the IF THEN rules. It sends a conclusion back to the interface, which displays it." loading="lazy">
+  <figcaption>An expert system: the inference engine applies the rule base to the knowledge base and the user's answers, and the interface shows the conclusion.</figcaption>
+</figure>
+
 ## Machine learning in four steps
 
 1. Give the program lots of data.

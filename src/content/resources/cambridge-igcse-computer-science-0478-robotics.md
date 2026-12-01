@@ -58,6 +58,11 @@ The mechanical structure gives the robot a body that can move. The electrical co
 
 The vacuum cleaner senses a wall, the microprocessor decides to turn, and the wheel motors carry out the turn. The loop of sense, process and act from section 6.1 is running inside the robot.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-robotics--01-three-characteristics.webp" width="900" height="600" alt="Three boxes feed into a robot. Mechanical structure: the body or framework, such as an arm, wheels, rotors or body. Electrical components: sensors, microprocessors and actuators, such as a camera, a processor and motors. Programmable: follows instructions that can be written and changed. A note says a greenhouse controller has the electronics and a program but no robotic body, so it is an automated system rather than a robot." loading="lazy">
+  <figcaption>A robot has a mechanical structure, electrical components and a program that can be changed.</figcaption>
+</figure>
+
 ## Roles of robots
 
 | Area | Roles | Examples |
