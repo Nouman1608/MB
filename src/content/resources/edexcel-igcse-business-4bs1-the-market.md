@@ -80,6 +80,11 @@ What the analysis shows:
 
 The lesson: higher sales do not always mean a higher share. Always compare a firm's growth with the market's growth.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-the-market--01-market-share-rule.webp" width="900" height="610" alt="Market share as a percentage equals business sales divided by total market sales times 100. Comparing the firm’s growth rate with the market’s: if the firm grows faster than the market, market share rises; if it grows at the same rate, market share is unchanged; if it grows slower, market share falls even though sales rose." loading="lazy">
+  <figcaption>Market share rises, stays the same or falls depending on whether the firm grows faster than, level with, or slower than the market.</figcaption>
+</figure>
+
 ## Niche and mass marketing
 
 **Niche marketing** targets a small, clearly defined group with specialised needs. **Mass marketing** aims a standard product at most of the market.

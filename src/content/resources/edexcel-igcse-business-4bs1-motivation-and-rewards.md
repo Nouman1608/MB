@@ -71,6 +71,11 @@ Frederick Herzberg divided factors into **hygiene factors** (pay, working condit
 
 The exam use is sequencing. If a case shows complaints about pay *and* boring work, the Herzberg answer is: fix pay first so people stop being dissatisfied, then enrich the job so they become motivated.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-motivation-and-rewards--01-three-theories.webp" width="900" height="620" alt="Three columns. Taylor: workers want money; pay for output, with pay central as the motivator. Maslow’s hierarchy of needs from top to bottom: self-actualisation, esteem, social, safety, physiological. Herzberg: hygiene factors are pay, working conditions, job security, company policy and supervision; motivators are achievement, recognition, responsibility, the work itself and advancement. Hygiene factors cause dissatisfaction if poor but do not motivate if good; motivators in the job itself create motivation." loading="lazy">
+  <figcaption>Taylor, Maslow and Herzberg in one view (specification 2.4.1).</figcaption>
+</figure>
+
 ### Comparing the theories
 
 | | Taylor | Maslow | Herzberg |

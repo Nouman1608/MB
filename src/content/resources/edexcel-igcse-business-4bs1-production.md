@@ -64,6 +64,11 @@ At 2,000 tables, flow is dearer even than job production. At 5,000 it matches ba
 
 Labour-intensive production (more workers relative to machines) is common in job production; capital-intensive production (more machinery relative to workers) is typical of flow. The difference is developed in the [factors of production study guide](/resources/edexcel-igcse-business-4bs1-factors-of-production/).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-production--01-job-batch-flow.webp" width="900" height="560" alt="Three columns comparing production processes. Job production: one-off items made to order; lowest volume, highest variety, highest cost per unit. Batch production: groups of identical items, then switch; medium volume, some variety, middle cost per unit. Flow production: a continuous stream of identical items; highest volume, least variety, lowest cost per unit at high volume. The deciding factor is demand." loading="lazy">
+  <figcaption>Job, batch and flow production compared on volume, variety and cost per unit.</figcaption>
+</figure>
+
 ## Productivity: calculating it properly
 
 The specification asks for the calculation of productivity and the impact of improvements. It gives no formula; the standard form is:

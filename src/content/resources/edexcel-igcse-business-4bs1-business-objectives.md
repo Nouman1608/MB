@@ -100,6 +100,11 @@ Each reason needs a chain: what changed, what it does to the business, and the n
 
 The causes often combine. A business that performs well may move into new markets, which changes the market conditions it faces, which changes its objectives again.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-business-objectives--01-objectives-and-change.webp" width="900" height="600" alt="Diagram. Financial objectives: survival, profit, sales, market share, financial security. Non-financial objectives: social objectives, personal satisfaction, challenge, independence and control. These can change as a business evolves, for five reasons: market conditions, technology, performance, legislation and internal reasons. Each reason needs a chain: what changed, the effect on the business, then the new objective." loading="lazy">
+  <figcaption>The financial and non-financial objectives in 1.1.1, and the five reasons objectives change in 1.1.2.</figcaption>
+</figure>
+
 ## 5. Annotated model answers
 
 The specification's command-word table says "explain" means "a statement of fact, with two further expansion points", with no context; "analyse" is an extended answer placed in context; "evaluate" reaches a supported conclusion.

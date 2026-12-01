@@ -48,6 +48,11 @@ Every business weighs the same factors, but the nature of its activity decides w
 
 In an answer, name the dominant factor for the business in the case and explain why it outweighs the others.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-decisions-on-location--01-location-factors.webp" width="900" height="680" alt="Eight location factors. Market: nearness to customers. Labour: workers with the right skills. Materials: nearness to suppliers of inputs. Competitors: clusters, or away from rivals. Nature of the activity: the site the activity requires. The internet: e-commerce and/or fixed premises. Legal controls: away from restricted areas. Trade blocs: inside the bloc of the main market. The nature of the activity decides which factor matters most." loading="lazy">
+  <figcaption>The factors named in 1.4.1; the nature of the activity decides which one matters most.</figcaption>
+</figure>
+
 ## 2. Materials or market: a transport test
 
 When transport is a large cost, compare what has to be moved.

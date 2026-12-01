@@ -31,6 +31,11 @@ Quick recall for section 1.1, Business objectives, of the Pearson Edexcel Intern
 - 1.1.1 Non-financial aims and objectives: social objectives, personal satisfaction, challenge, independence and control.
 - 1.1.2 Why aims and objectives change as businesses evolve: market conditions, technology, performance, legislation, internal reasons.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-business-objectives--01-objectives-and-change.webp" width="900" height="600" alt="Diagram. Financial objectives: survival, profit, sales, market share, financial security. Non-financial objectives: social objectives, personal satisfaction, challenge, independence and control. These can change as a business evolves, for five reasons: market conditions, technology, performance, legislation and internal reasons. Each reason needs a chain: what changed, the effect on the business, then the new objective." loading="lazy">
+  <figcaption>The financial and non-financial objectives in 1.1.1, and the five reasons objectives change in 1.1.2.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
