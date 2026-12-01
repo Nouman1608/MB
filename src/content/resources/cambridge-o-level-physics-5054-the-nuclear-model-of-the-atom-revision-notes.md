@@ -57,6 +57,11 @@ air).
 Small fraction strongly deflected → only alpha particles passing very close
 to the tiny nucleus are affected → nucleus very small.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-the-nuclear-model-of-the-atom--01-alpha-scattering.webp" width="900" height="693" alt="Alpha particles from a source hit a thin gold foil in a vacuum, with a movable detector. Most pass straight through, a few are deflected through large angles by the small positively charged nucleus, and very few bounce back. A panel explains that this shows the atom is mostly empty space, the nucleus is small and positively charged, and it holds most of the mass." loading="lazy">
+  <figcaption>Alpha scattering: most pass straight through, a few are deflected, very few bounce back.</figcaption>
+</figure>
+
 ## The nucleus
 
 - Made of **protons** and **neutrons** (nucleons).

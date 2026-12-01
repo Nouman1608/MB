@@ -97,6 +97,11 @@ tan θ = 2.5 ÷ 6.0 → θ = **22.6° north of east**.
 **Scale drawing:** choose and state a scale → draw first arrow → draw second from its tip at 90° →
 join tail of first to tip of second → measure length and angle.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-physical-quantities-and-measurement-techniques--01-perpendicular-vectors.webp" width="900" height="580" alt="Two perpendicular vectors a and b drawn tip to tail with the resultant R as the hypotenuse of a right-angled triangle and the angle theta at the start. A panel gives R equals the square root of a squared plus b squared, tan theta equals opposite over adjacent, and the steps of a scale drawing." loading="lazy">
+  <figcaption>Resultant of two perpendicular vectors: R = √(a² + b²), with direction from tan θ.</figcaption>
+</figure>
+
 ## Exam traps
 
 - The thimble scale counts hundredths of a millimetre, not tenths.

@@ -102,6 +102,11 @@ variation), so **no alpha** is emitted. Aluminium removes a large part, so
 aluminium but are stopped by lead show **gamma** is present. The source
 emits beta and gamma.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-radioactivity--01-penetration.webp" width="900" height="628" alt="Three arrows from a radioactive source meet barriers of paper, a few millimetres of aluminium and thick lead. Alpha is stopped by paper or a few centimetres of air. Beta passes the paper but is stopped by a few millimetres of aluminium. Gamma passes both and is only reduced by thick lead or concrete. Alpha is the most strongly ionising and gamma the least." loading="lazy">
+  <figcaption>Alpha is stopped by paper, beta by aluminium, and gamma is only reduced by thick lead.</figcaption>
+</figure>
+
 ## 5.2.3 Radioactive decay and decay equations
 
 Radioactive decay is a **change in an unstable nucleus**, emitting α, β

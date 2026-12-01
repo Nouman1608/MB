@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 572" width="900" height="572" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="572" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The transformer</text>
+
+<rect x="300" y="170" width="300" height="200" fill="#b8c4cb" stroke="#1e2a44" stroke-width="3"/>
+<rect x="360" y="230" width="180" height="80" fill="#f4f6f6" stroke="#1e2a44" stroke-width="3"/>
+<text x="450" y="262" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">soft-iron core</text>
+<text x="450" y="288" font-size="15" font-weight="400" fill="#b5602e" text-anchor="middle">changing field</text>
+<rect x="330" y="200" width="240" height="140" fill="none" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="7 6"/>
+<line x1="430" y1="200" x2="470" y2="200" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<ellipse cx="330" cy="205" rx="40" ry="8" fill="none" stroke="#2b5a9a" stroke-width="4"/>
+<ellipse cx="330" cy="227" rx="40" ry="8" fill="none" stroke="#2b5a9a" stroke-width="4"/>
+<ellipse cx="330" cy="249" rx="40" ry="8" fill="none" stroke="#2b5a9a" stroke-width="4"/>
+<ellipse cx="330" cy="271" rx="40" ry="8" fill="none" stroke="#2b5a9a" stroke-width="4"/>
+<ellipse cx="330" cy="293" rx="40" ry="8" fill="none" stroke="#2b5a9a" stroke-width="4"/>
+<ellipse cx="330" cy="315" rx="40" ry="8" fill="none" stroke="#2b5a9a" stroke-width="4"/>
+<ellipse cx="570" cy="237" rx="40" ry="8" fill="none" stroke="#2e6b62" stroke-width="4"/>
+<ellipse cx="570" cy="259" rx="40" ry="8" fill="none" stroke="#2e6b62" stroke-width="4"/>
+<ellipse cx="570" cy="281" rx="40" ry="8" fill="none" stroke="#2e6b62" stroke-width="4"/>
+<polyline points="290,205 150,205 150,232" fill="none" stroke="#2b5a9a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="290,315 150,315 150,288" fill="none" stroke="#2b5a9a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="150" cy="260" r="28" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<path d="M134 260 Q142 246 150 260 T166 260" fill="none" stroke="#1e2a44" stroke-width="3"/>
+<polyline points="610,237 750,237 750,232" fill="none" stroke="#2e6b62" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="610,281 750,281 750,288" fill="none" stroke="#2e6b62" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="750" cy="260" r="28" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<line x1="738" y1="248" x2="762" y2="272" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="762" y1="248" x2="738" y2="272" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="150" y="330" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">a.c. input</text>
+<text x="150" y="352" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">V<tspan baseline-shift="sub" font-size="14">p</tspan></text>
+<text x="750" y="330" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">output</text>
+<text x="750" y="352" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">V<tspan baseline-shift="sub" font-size="14">s</tspan></text>
+<text x="330" y="150" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">Primary coil (N<tspan baseline-shift="sub" font-size="14">p</tspan> turns)</text>
+<text x="570" y="150" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Secondary coil (N<tspan baseline-shift="sub" font-size="14">s</tspan> turns)</text>
+<rect x="60" y="410" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="446" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">a.c. in the primary → changing field in the core → alternating e.m.f. induced in the secondary</text><text x="80" y="476" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">V<tspan baseline-shift="sub" font-size="14">p</tspan> ÷ V<tspan baseline-shift="sub" font-size="14">s</tspan> = N<tspan baseline-shift="sub" font-size="14">p</tspan> ÷ N<tspan baseline-shift="sub" font-size="14">s</tspan></text><text x="80" y="506" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Step-up: N<tspan baseline-shift="sub" font-size="14">s</tspan> > N<tspan baseline-shift="sub" font-size="14">p</tspan>; step-down: N<tspan baseline-shift="sub" font-size="14">s</tspan> &lt; N<tspan baseline-shift="sub" font-size="14">p</tspan> (drawn here). No output from steady d.c.</text>
+</svg>

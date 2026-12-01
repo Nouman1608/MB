@@ -88,6 +88,11 @@ magnetism.
 - Lines crowded near the poles, spreading out further away.
 - Smooth curves, none crossing, none starting in empty space.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-simple-magnetism-and-magnetic-fields--01-bar-magnet-field.webp" width="900" height="678" alt="Magnetic field lines of a bar magnet. Smooth curved lines with arrows leave the north pole, loop round outside the magnet and enter the south pole. The lines are crowded together near the poles, where the field is strongest, and spread out further away. The lines never cross." loading="lazy">
+  <figcaption>Bar-magnet field: lines leave N and enter S, crowded where the field is strongest.</figcaption>
+</figure>
+
 ## Electromagnets
 
 - Coil of wire carrying a current, usually on a soft-iron core.

@@ -79,6 +79,11 @@ the wavelengths at the limits of human hearing.
 Audible sound spans wavelengths from centimetres to many metres, which is
 why sound diffracts round doorways much more than light does.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-sound--01-longitudinal-wave.webp" width="900" height="658" alt="Rows of particles showing a longitudinal sound wave, with bunched regions labelled compression and spread-out regions labelled rarefaction. The wavelength is marked from one compression to the next. A pressure curve below peaks at each compression. The particles vibrate parallel to the direction in which the wave and its energy travel." loading="lazy">
+  <figcaption>Sound is a longitudinal wave: compressions (high pressure) and rarefactions (low pressure).</figcaption>
+</figure>
+
 ## Why sound needs a medium
 
 Sound is passed on by particles colliding with their neighbours, so where

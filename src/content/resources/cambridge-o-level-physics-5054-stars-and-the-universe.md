@@ -100,6 +100,11 @@ Learn the eight syllabus stages, but understand the **forces** behind them, beca
 5. "The red supergiant explodes as a supernova, forming a nebula containing hydrogen and new heavier elements." (Both components of the nebula.)
 6. "A neutron star or a black hole is left at the centre." (Correct remnant; "white dwarf" would contradict the branch.)
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-stars-and-the-universe--01-star-life-cycle.webp" width="900" height="744" alt="Flow chart of the life cycle of a star. An interstellar cloud of gas and dust collapses under gravity into a protostar, then becomes a stable star fusing hydrogen into helium. Most stars become a red giant, then a planetary nebula with a white dwarf at the centre. More massive stars become a red supergiant, then a supernova, leaving a nebula of hydrogen and heavier elements with a neutron star or black hole at the centre. The nebula may form new stars with orbiting planets." loading="lazy">
+  <figcaption>Life cycle of a star: most stars end as a white dwarf; more massive stars end as a neutron star or black hole.</figcaption>
+</figure>
+
 ## The Universe and redshift (6.2.3)
 
 **Scale.** The Milky Way is one of **many billions of galaxies** that make up the Universe, and its diameter is approximately **100 000 light-years**, about 9.5 × 10²⁰ m. Do not confuse the galaxy with the Universe.
