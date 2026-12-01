@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="640" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Demographic Transition Model and development</text>
+
+<rect x="90" y="115" width="148" height="325" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="1"/>
+<rect x="386" y="115" width="148" height="325" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="1"/>
+<rect x="682" y="115" width="148" height="325" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="1"/>
+<line x1="90" y1="440" x2="850" y2="440" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="90" y1="440" x2="90" y2="110" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="846" y="480" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end"></text><text x="76" y="98" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Rate (level only)</text>
+<text x="78" y="160" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">High</text>
+<text x="78" y="405" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">Low</text>
+<path d="M164,145 L312,150 L460,270 L608,345 L756,405" fill="none" stroke="#2e6b62" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M164,172 L312,300 L460,385 L608,385 L756,365" fill="none" stroke="#b5602e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="164" cy="145" r="7" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="312" cy="150" r="7" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="460" cy="270" r="7" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="608" cy="345" r="7" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="756" cy="405" r="7" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="164" cy="172" r="7" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="312" cy="300" r="7" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="460" cy="385" r="7" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="608" cy="385" r="7" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="756" cy="365" r="7" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="168" y="128" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Birth rate</text>
+<text x="628" y="330" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Birth rate</text>
+<text x="530" y="425" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Death rate</text>
+<text x="250" y="345" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Death rate</text>
+<rect x="94" y="462" width="140" height="118" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="164" y="490" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Stage 1</text>
+<text x="164" y="515" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="middle">Growth: low</text>
+<text x="164" y="543" font-size="13" font-weight="700" fill="#8a6d0d" text-anchor="middle">Pre-industrial (few</text><text x="164" y="559" font-size="13" font-weight="700" fill="#8a6d0d" text-anchor="middle">countries now)</text>
+<rect x="242" y="462" width="140" height="118" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="312" y="490" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Stage 2</text>
+<text x="312" y="515" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="middle">Growth: rapid</text>
+<text x="312" y="543" font-size="13" font-weight="700" fill="#8a6d0d" text-anchor="middle">Many LICs</text>
+<rect x="390" y="462" width="140" height="118" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="460" y="490" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Stage 3</text>
+<text x="460" y="515" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="middle">Growth: still growing</text>
+<text x="460" y="543" font-size="13" font-weight="700" fill="#8a6d0d" text-anchor="middle">NEEs</text>
+<rect x="538" y="462" width="140" height="118" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="608" y="490" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Stage 4</text>
+<text x="608" y="515" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="middle">Growth: slow or stable</text>
+<text x="608" y="543" font-size="13" font-weight="700" fill="#8a6d0d" text-anchor="middle">Many HICs</text>
+<rect x="686" y="462" width="140" height="118" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="756" y="490" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Stage 5</text>
+<text x="756" y="515" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="middle">Growth: falling</text>
+<text x="756" y="543" font-size="13" font-weight="700" fill="#8a6d0d" text-anchor="middle">Some ageing HICs</text>
+<text x="450" y="612" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Death rates fall first (food, water, medicine); birth rates fall later.</text>
+</svg>

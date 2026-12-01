@@ -67,6 +67,11 @@ This guide covers section 3.1.2.2, Tropical rainforests, in Section B (The livin
 
 **Soils.** They are often deep but infertile. Heat and moisture break down dead leaves very quickly, so the nutrients are taken up at once by shallow roots. They are stored in the plants, not the soil. Heavy rain leaches nutrients out of the soil that remains.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-tropical-rainforests--01-rainforest-layers.webp" width="900" height="640" alt="Cross-section of a tropical rainforest with height scale in metres showing the emergent layer at 40 to 60 m, the canopy at about 25 to 40 m, the understorey and the dark forest floor." loading="lazy">
+  <figcaption>The layers of a tropical rainforest, with the lesson’s heights (schematic).</figcaption>
+</figure>
+
 ## The interdependence of climate, water, soils, plants, animals and people
 
 The parts of the rainforest depend on each other.

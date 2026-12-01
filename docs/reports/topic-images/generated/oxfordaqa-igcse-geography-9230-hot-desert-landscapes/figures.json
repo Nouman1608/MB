@@ -1,0 +1,20 @@
+[
+ {
+  "file": "oxfordaqa-igcse-geography-9230-hot-desert-landscapes--01-wind-transport-and-dune.webp",
+  "width": 900,
+  "height": 632,
+  "after": "## Landforms made by the wind",
+  "alt": "Cross-section of a sand dune with wind blowing left to right, showing creep, saltation and suspension, a gentle windward slope, the crest and a steeper slip face, and three cards on how grains move.",
+  "caption": "Surface creep, saltation and suspension, and the parts of a dune (a schematic, not to scale).",
+  "bytes": 94514
+ },
+ {
+  "file": "oxfordaqa-igcse-geography-9230-hot-desert-landscapes--02-alluvial-fan.webp",
+  "width": 900,
+  "height": 692,
+  "after": "## Landforms made by water",
+  "alt": "Plan view of an alluvial fan: a flash flood leaves a wadi at the foot of the mountains, spreads out and drops boulders near the apex and finer material further out.",
+  "caption": "How a flash flood builds an alluvial fan: boulders near the apex, finer material further out (schematic).",
+  "bytes": 83298
+ }
+]

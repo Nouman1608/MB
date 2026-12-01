@@ -97,6 +97,11 @@ For the same data on a bar 10 cm long, each 10% is 1 cm: residential 4.0 cm, com
 
 A histogram shows continuous data in classes of equal width. The bars touch, the horizontal axis is a continuous scale and the vertical axis is frequency. Unlike a bar chart, the order of classes cannot change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-graphical-skills--01-pie-and-divided-bar.webp" width="900" height="747" alt="A pie chart of 120 land plots with angles 144, 90, 72 and 54 degrees for residential, commercial, industrial and open space, and below it a 10 cm divided bar with sections 4.0, 2.5, 2.0 and 1.5 cm." loading="lazy">
+  <figcaption>The lesson’s worked example: 120 plots, 3° each, and the same data as a 10 cm divided bar.</figcaption>
+</figure>
+
 ## Maps that show data
 
 | Map | How it works | Main points |

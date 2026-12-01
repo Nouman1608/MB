@@ -101,6 +101,11 @@ Because sand is constantly moved from windward to leeward side, dunes slowly mig
 
 Common types are **barchans** (crescent-shaped, with horns pointing downwind, formed where sand is limited and the wind is steady), **seif or linear dunes** (long ridges parallel to the wind) and **star dunes** (pyramid-shaped with arms, formed where winds change direction). The Rub' al Khali in southern Arabia has all of these.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-hot-desert-landscapes--01-wind-transport-and-dune.webp" width="900" height="632" alt="Cross-section of a sand dune with wind blowing left to right, showing creep, saltation and suspension, a gentle windward slope, the crest and a steeper slip face, and three cards on how grains move." loading="lazy">
+  <figcaption>Surface creep, saltation and suspension, and the parts of a dune (a schematic, not to scale).</figcaption>
+</figure>
+
 ## Landforms made by water
 
 ### Wadis
@@ -118,6 +123,11 @@ Badlands are dry areas of soft rock or clay with almost no vegetation, cut into 
 ### Salt lakes
 
 Salt lakes (sometimes called playas) form in desert basins where there is no outlet to the sea. After a flood, water collects in the lowest area and forms a temporary lake. The water evaporates quickly and leaves behind a crust of salt and minerals. Examples include the Chott el Djerid in Tunisia and Lake Eyre in Australia. Some salt lakes are mined for minerals.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-hot-desert-landscapes--02-alluvial-fan.webp" width="900" height="692" alt="Plan view of an alluvial fan: a flash flood leaves a wadi at the foot of the mountains, spreads out and drops boulders near the apex and finer material further out." loading="lazy">
+  <figcaption>How a flash flood builds an alluvial fan: boulders near the apex, finer material further out (schematic).</figcaption>
+</figure>
 
 ## Development: opportunities and challenges
 
