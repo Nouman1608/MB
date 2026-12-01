@@ -61,6 +61,11 @@ The method words (demonstration, shadowing, coaching, mentoring) are standard te
 
 **Classification test:** is the person doing their normal job while they learn? Yes means on-the-job. A course in a training room on site is off-the-job.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-training--01-training-types.webp" width="900" height="620" alt="Three columns. Induction, for new starters: settle in quickly and safely; covers the business, its people, rules and safety procedures. On-the-job training: at the workplace while doing the job; teaches the specific skills of this job, often guided by an experienced colleague. Off-the-job training: away from normal work, for example a college, external course or training room; specialist or qualification skills. Test: is the person learning while doing their normal job? Training is judged from two sides, the business and the worker." loading="lazy">
+  <figcaption>Induction, on-the-job and off-the-job training (2.3.1) and the test for telling the last two apart.</figcaption>
+</figure>
+
 ## 4. Health and safety compliance
 
 - The specification names no particular law. You need the principle: a business must follow the health and safety laws of its country and protect people at work.

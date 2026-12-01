@@ -114,6 +114,11 @@ A head office instruction passes through four levels before reaching shop staff.
 
 This is why barriers tend to be greater in a large business, with more levels and more sites, than in a small one where the owner speaks to everyone daily.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-internal-and-external-communication--01-process-and-barriers.webp" width="900" height="660" alt="Five boxes in a chain: sender, message, method, receiver, feedback, with a dashed arrow from feedback back to the sender showing whether the message was understood. Below, barriers grouped by where they arise: sender, jargon or an unclear message; method, wrong method or technology failure; receiver, information overload, not listening or a different first language; organisation, too many levels or staff in different places; attitude, distrust between staff and managers." loading="lazy">
+  <figcaption>The five parts of communication and where barriers arise.</figcaption>
+</figure>
+
 ## 5. Removing barriers
 
 | Barrier | How it can be removed |

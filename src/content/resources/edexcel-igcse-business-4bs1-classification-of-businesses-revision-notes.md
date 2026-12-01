@@ -62,6 +62,11 @@ Example: cotton farm (primary) → spinning mill and garment factory (secondary)
 
 A problem at one stage spreads along the chain: a poor cotton harvest raises the mill's costs, which raises the factory's costs, which raises shop prices or squeezes margins.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-classification-of-businesses--01-sectors-chain.webp" width="900" height="650" alt="Three boxes joined by arrows. Primary: extracting raw materials from the earth; examples farming, fishing, forestry, mining, quarrying, oil drilling. Secondary: converting raw materials into finished or semi-finished goods; examples manufacturing, food processing, construction, refining. Tertiary: provision of a wide variety of services; examples retail, transport, banking, insurance, tourism, education, repairs. Below: classify the activity, not the product. A farm that grows wheat is primary, the bakery that makes bread is secondary, the shop that sells it is tertiary." loading="lazy">
+  <figcaption>Goods usually pass from primary to secondary to tertiary; classify the activity, not the product.</figcaption>
+</figure>
+
 ## What each sector needs and risks
 
 | Sector | Key needs | Key risks |

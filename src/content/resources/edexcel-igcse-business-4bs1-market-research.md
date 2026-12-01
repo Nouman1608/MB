@@ -76,6 +76,11 @@ Selling a product in a limited area or for a limited time before a full launch. 
 
 Secondary research is usually a first step: it is cheaper and faster, and it can show whether primary research is worth paying for.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-market-research--01-research-methods.webp" width="900" height="655" alt="Tree diagram of market research. Primary research, collected first-hand for the business’s own purpose: survey, questionnaire, focus group, observation, test marketing. Secondary research, information that already exists and was collected for another purpose: internet, market reports, government reports. Below, quantitative data is numerical and can be counted or measured; qualitative data is descriptive, about opinions, feelings and reasons." loading="lazy">
+  <figcaption>Primary and secondary research methods in 4.1.2, and the two kinds of data in 4.1.3.</figcaption>
+</figure>
+
 ## Choosing methods: a decision process
 
 1. **What exactly must be found out?** Demand, price, reasons, or the size of the market?

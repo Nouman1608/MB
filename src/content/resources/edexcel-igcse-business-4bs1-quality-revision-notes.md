@@ -103,6 +103,11 @@ Conditions: customers must **notice** the quality, **value** it enough to pay fo
 
 Mini example: a café charges 4.20 for coffee against a rival's 3.50. Premium = 0.70, which is 0.70 ÷ 3.50 × 100 = 20%. If better beans and training add 0.30 per cup, extra profit per cup = 0.40.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-quality--01-quality-chain.webp" width="900" height="640" alt="A five-step chain: higher quality, fewer problems for customers, better reviews and repeat purchases, higher sales or a higher price, more revenue and possibly profit. It works only if customers notice the quality, value it and cannot easily get it from a rival. Below, two approaches. Quality control: checking output against the standard and removing or correcting items that fail, usually by inspectors; it finds faults after they happen. Total quality management: every employee is responsible for quality, faults are prevented at source with an aim of zero defects, and each stage treats the next as its internal customer." loading="lazy">
+  <figcaption>Quality control and TQM, and the chain from higher quality to competitive advantage (5.4.1).</figcaption>
+</figure>
+
 ## 8. Exam traps
 
 - Quality is not luxury: a cheap product can be high quality if it meets expectations.
