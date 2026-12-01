@@ -76,6 +76,11 @@ the observed wavelength with the laboratory wavelength gives the size of the red
 Red-shift is not "light turning red". Every wavelength increases, including those that were already beyond the red
 end and those in other parts of the electromagnetic spectrum.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-red-shift--01-red-shift-spectra.webp" width="900" height="640" alt="Three spectra with the same pattern of dark absorption lines. The laboratory spectrum has the lines at fixed wavelengths; galaxy X has every line shifted to a longer wavelength; galaxy Y has them shifted further. The increase in wavelength is the observed wavelength minus the laboratory wavelength. Further away means faster recession and a bigger increase in wavelength, evidence that space is expanding." loading="lazy">
+  <figcaption>Red-shift: the same absorption-line pattern at longer wavelengths; further galaxies show bigger shifts.</figcaption>
+</figure>
+
 ## Worked example 1: comparing red-shift
 
 These data are invented. A dark line in the laboratory spectrum of hydrogen is at 486 nm. In the light from galaxy C

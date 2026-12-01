@@ -99,6 +99,11 @@ electrons = protons (neutral atom) = 26
 Because an atom has equal numbers of protons and electrons, the positive and negative charges cancel and the atom
 has **no overall charge**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-atoms-and-isotopes-aqa--01-nuclear-notation.webp" width="900" height="450" alt="Nuclear notation for an element X: the mass number A, the number of protons plus neutrons, is written top left, and the atomic number Z, the number of protons, bottom left. Protons equal Z, neutrons equal A minus Z, and a neutral atom has as many electrons as protons. Isotopes have the same Z but a different A." loading="lazy">
+  <figcaption>Nuclear notation: mass number A on top, atomic number Z below; neutrons = A − Z.</figcaption>
+</figure>
+
 ## Isotopes
 
 **Isotopes** are atoms of the same element with **different numbers of neutrons**. They have the same atomic

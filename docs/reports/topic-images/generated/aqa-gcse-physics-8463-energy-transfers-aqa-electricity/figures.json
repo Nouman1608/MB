@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-gcse-physics-8463-energy-transfers-aqa-electricity--01-national-grid.webp",
+  "width": 900,
+  "height": 530,
+  "after": "## The National Grid",
+  "alt": "A chain from power station to step-up transformer, transmission cables at high pd and low current, a step-down transformer, and homes at a safe lower pd. Four links explain the efficiency: step-up transformers raise the pd, a higher pd means a lower current for the same power P equals V I, lower current means much less heating of the cables (I squared R), so less energy is wasted.",
+  "caption": "National Grid: high pd means low current, so less heating (I²R) in the cables.",
+  "bytes": 92748
+ }
+]

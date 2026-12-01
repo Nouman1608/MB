@@ -69,6 +69,11 @@ Rearranged: c = ΔE ÷ (m Δθ); Δθ = ΔE ÷ (m c); m = E ÷ L; L = E ÷ m.
 Cooling graph: the same in reverse; flat parts show condensing and freezing, with energy transferred to the
 surroundings at constant temperature.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-internal-energy-and-energy-transfers--01-heating-graph.webp" width="900" height="520" alt="A temperature against time graph for a substance heated at a steady rate. A sloping part for the solid warming, a first flat part at the melting point, a sloping part for the liquid warming, a longer second flat part at the boiling point, then a final slope for the gas warming. Sloping parts use delta E equals m c delta theta; flat parts, a change of state at constant temperature, use E equals m L. A steeper slope means a smaller specific heat capacity." loading="lazy">
+  <figcaption>Heating graph: slopes use ΔE = m c Δθ; flat parts (change of state) use E = m L.</figcaption>
+</figure>
+
 ## Latent heat of fusion experiment
 
 - Two funnels of crushed ice: one with an immersion heater, one control without.

@@ -1,0 +1,20 @@
+[
+ {
+  "file": "aqa-gcse-physics-8463-waves-in-air-fluids-and-solids--01-transverse-longitudinal.webp",
+  "width": 900,
+  "height": 600,
+  "after": "## 4.6.1.1 Transverse and longitudinal",
+  "alt": "A transverse wave drawn as a sine curve with crest, wavelength and amplitude marked and the oscillations perpendicular to the direction of energy transfer, and a longitudinal wave drawn as columns of particles with compressions and rarefactions, with oscillations parallel to the direction of energy transfer.",
+  "caption": "Transverse waves oscillate perpendicular to the energy transfer; longitudinal waves oscillate parallel to it.",
+  "bytes": 74770
+ },
+ {
+  "file": "aqa-gcse-physics-8463-waves-in-air-fluids-and-solids--02-wave-graphs.webp",
+  "width": 900,
+  "height": 500,
+  "after": "## 4.6.1.2 Describing waves",
+  "alt": "Two wave graphs. A displacement–distance graph shows one wavelength as one full cycle along the distance axis and the amplitude. A displacement–time graph shows the period as one full cycle along the time axis, and the amplitude, with f equal to 1 over T. v equals f lambda.",
+  "caption": "Displacement–distance gives the wavelength; displacement–time gives the period (f = 1/T).",
+  "bytes": 56522
+ }
+]

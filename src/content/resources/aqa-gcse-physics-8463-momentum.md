@@ -120,6 +120,11 @@ before and after the collision (from the length of a card on the trolley divided
 gate). Measure the masses on a balance, calculate the momentum of each trolley before and after, and compare
 the totals. Small differences come from friction, which means the system is not perfectly closed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-momentum--01-conservation.webp" width="900" height="575" alt="Two trolley diagrams for conservation of momentum with right taken as positive. When two objects stick together, m1 u1 plus m2 u2 equals m1 plus m2 times v. When two objects push apart from rest, the total momentum is zero before and after, so m1 v1 equals minus m2 v2 and the objects move off in opposite directions." loading="lazy">
+  <figcaption>Conservation of momentum: stick together, and push apart from rest (total momentum stays zero).</figcaption>
+</figure>
+
 ## 4.5.7.3 Changes in momentum (physics only)
 
 When a force acts on an object that is moving, or able to move, its momentum changes. Combining two
@@ -180,6 +185,11 @@ the **rate of change of momentum** is smaller and the **force** on the person is
 
 "It absorbs the impact" or "it cushions the head" earns nothing on its own: the marks come from the chain
 time → rate of change of momentum → force.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-momentum--02-safety-features.webp" width="900" height="500" alt="A chain of four boxes. A safety feature deforms, so the time taken for the person’s momentum to change increases, so the rate of change of momentum decreases, so the force on the person decreases and there is less injury. Force equals the rate of change of momentum, F equals m delta v over delta t." loading="lazy">
+  <figcaption>Safety features: longer time to change momentum means a smaller force (F = m Δv / Δt).</figcaption>
+</figure>
 
 ## Common mistakes
 
