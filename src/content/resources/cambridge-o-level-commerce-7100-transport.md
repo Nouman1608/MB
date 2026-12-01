@@ -132,6 +132,11 @@ Few international deliveries use a single method. *Invented example:* a factory 
 
 Because the goods stay inside the sealed container throughout, they are not handled again until the customer opens it. This is why containerisation reduces damage, theft and time.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-commerce-7100-transport--01-containerised-journey.webp" width="900" height="630" alt="Five numbered steps: a truck takes the container from the factory to the railway terminal; a freight train carries it to the port; a crane lifts it onto a container ship; at a hub port it may be moved to a smaller ship by transshipment; at the destination port a crane lifts it onto a truck for delivery to the customer. The goods stay sealed in the container throughout." loading="lazy">
+  <figcaption>Containerisation lets goods change between road, rail and sea without being unpacked.</figcaption>
+</figure>
+
 ## Annotated model answer
 
 **Question:** A company in Kenya exports cut flowers to Europe. Explain why air transport is suitable. [4]

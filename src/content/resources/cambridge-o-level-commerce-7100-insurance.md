@@ -115,6 +115,11 @@ A **broker** is an independent agent who arranges insurance between the customer
 
 Benefits: saves the customer time and gives access to many insurers. Drawback: the broker's commission may add to cost, and the broker may favour insurers that pay more.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-commerce-7100-insurance--01-pooling.webp" width="900" height="530" alt="An insurer covers 1,000 shops that each pay a $300 premium, giving $300,000 into the pool. 12 claims of $20,000 each pay out $240,000. The $60,000 left covers running costs and profit." loading="lazy">
+  <figcaption>Many customers pay small premiums into a fund that pays the few who suffer a loss.</figcaption>
+</figure>
+
 ## Worked example: insuring a new café
 
 *Invented example.* Maya opens a café with a rented building, a kitchen, three employees and a delivery scooter.
