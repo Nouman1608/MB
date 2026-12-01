@@ -72,6 +72,11 @@ Interdependence points for "explain" answers:
 - All sectors need tertiary services: transport, banking, insurance, retailing.
 - A problem at one stage spreads along the chain.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-economic-sectors--01-chain-of-production.webp" width="900" height="542" alt="Three linked stages. Primary: a grower harvests cocoa beans worth 2.80 dollars, value added 2.80. Secondary: a maker turns the beans into chocolate bars worth 9.50 dollars, value added 9.50 minus 2.80 equals 6.70. Tertiary: shops sell the bars to the public for 14.00 dollars, value added 14.00 minus 9.50 equals 4.50." loading="lazy">
+  <figcaption>Each sector in the chain of production adds value (Tamberlin Cocoa example).</figcaption>
+</figure>
+
 ## Ownership sectors
 
 | | Private sector | Public sector |

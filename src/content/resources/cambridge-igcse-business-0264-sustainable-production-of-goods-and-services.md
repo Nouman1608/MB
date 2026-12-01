@@ -54,6 +54,11 @@ Two distinctions earn marks.
 - **Reusing** keeps the item in use as it is (a refilled dispenser). **Recycling** breaks it down into material for something new (crushed glass made into new bottles). Reusing usually saves more, because no energy is needed to reprocess the material.
 - **Fewer resources** is about using less in the first place. Recycling deals with waste after it is created. Using fewer resources avoids creating it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-sustainable-production-of-goods-and-services--01-six-methods.webp" width="900" height="659" alt="Six cards for sustainable production methods. Renewable energy: power from sources naturally replaced, such as sun and wind. Fewer resources and less waste: the same output with less material, energy or water. Reusing: using an item again as it is. Recycling: turning waste into material for new products. Environmentally friendly products: do less harm in making, use or disposal. Environmentally friendly packaging: less packaging, or recyclable, compostable or recycled." loading="lazy">
+  <figcaption>The six sustainable production methods named in the syllabus.</figcaption>
+</figure>
+
 ## Worked example: Ellery Hotel compares three options
 
 Ellery Hotel has 60 rooms. The manager has a budget of $50,000 this year to make the hotel more sustainable and has three proposals.

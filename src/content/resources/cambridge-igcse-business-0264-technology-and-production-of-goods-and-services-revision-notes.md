@@ -48,6 +48,11 @@ Key differences:
 - CAM suits making many identical, precise parts.
 - 3D printing suits one-off items, prototypes and small runs, because no mould or special tool is needed for each design.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-technology-and-production-of-goods-and-services--01-production-ladder.webp" width="900" height="762" alt="A three-step ladder. Hand production: people use hand tools, slow, flexible and skilled. Mechanisation: machines do the work but a person operates each machine. Automation: machines or computer systems carry out tasks with little or no human involvement once set up. Below, CAM means computers control the machines that make the product, and 3D printing builds an object layer by layer from a digital design, suiting one-off items, replacement parts and prototypes." loading="lazy">
+  <figcaption>Production methods move from hand production to mechanisation to automation.</figcaption>
+</figure>
+
 ## Productivity
 
 **Labour productivity = output per period / number of employees** (given in the syllabus).
