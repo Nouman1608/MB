@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 622" width="900" height="622" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="622" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Momentum is signed: choose a direction</text>
+
+<line x1="300" y1="120" x2="600" y2="120" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<text x="450" y="104" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">right is positive</text>
+<rect x="130" y="190" width="130" height="60" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="195" y="227" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">1200 kg</text>
+<line x1="260" y1="220" x2="400" y2="220" stroke="#2e6b62" stroke-width="5" marker-end="url(#ahT)"/>
+<text x="330" y="200" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">15 m s⁻¹</text>
+<text x="440" y="227" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">momentum = 1200 × 15 = +18 000 N s</text>
+<rect x="330" y="310" width="100" height="60" rx="8" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="380" y="347" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">0.16 kg</text>
+<line x1="330" y1="340" x2="190" y2="340" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<text x="260" y="320" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">30 m s⁻¹</text>
+<text x="450" y="347" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">momentum = 0.16 × (−30) = −4.8 N s</text>
+<text x="450" y="420" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">Two bodies with momenta +6 N s and −6 N s: total momentum 0</text>
+<rect x="60" y="460" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="496" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Momentum = mass × velocity, unit kg m s⁻¹ (the same as N s), and it has a direction.</text><text x="80" y="526" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">In a straight line, direction is a sign: choose the positive direction before any working.</text><text x="80" y="556" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Total momentum is the signed sum, so two moving bodies can have total momentum zero.</text>
+</svg>

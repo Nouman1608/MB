@@ -49,6 +49,11 @@ In the exam this appears as parts that ask you to state an assumption, explain w
 
 Most exam marks for modelling come from steps 2, 5 and 6, which students often skip because they involve words rather than algebra.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m2-mathematical-modelling--01-modelling-cycle.webp" width="900" height="612" alt="The seven-step modelling cycle: describe the real problem, make assumptions, formulate the mathematics, solve, interpret in context, validate against data or common sense, and refine the model, then repeat. Steps 2, 5 and 6 carry most exam marks." loading="lazy">
+  <figcaption>The modelling cycle: most marks come from assumptions, interpretation and validation.</figcaption>
+</figure>
+
 ## 2. What each modelling word assumes
 
 Each word removes one feature of reality. A good comment names the feature removed and says what effect that has.
@@ -77,6 +82,11 @@ Allowing length:  the front must travel 40 + 16 = 56 m before the back leaves
 ```
 
 The particle model underestimates by more than a second, because the lorry's length is comparable with the bridge. For a 300 km journey, the same 16 m would make no practical difference, and the particle model is entirely suitable.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m2-mathematical-modelling--02-lorry-bridge.webp" width="900" height="642" alt="A lorry 16 metres long crossing a bridge 40 metres long at 15 metres per second. Modelled as a particle it takes 40 divided by 15, which is 2.67 seconds. Allowing for its length the front travels 56 metres, taking 3.73 seconds." loading="lazy">
+  <figcaption>Worked example 1: allowing for the lorry’s length, 56 m rather than 40 m, gives 3.73 s rather than 2.67 s.</figcaption>
+</figure>
 
 ## 3. Saying which way an assumption moves a prediction
 
@@ -117,6 +127,11 @@ The model still treats the rope as horizontal. If the rope is pulled upwards at 
 
 The structure "predict, compare with data, refine one assumption, re-predict" is exactly the cycle in section 1.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m2-mathematical-modelling--03-sledge-refinement.webp" width="900" height="642" alt="Distance-time graph for a sledge pulled with a 45 newton rope. The smooth-snow model predicts 27 metres in 6 seconds, but 18 metres is measured. A refined model with friction of 15 newtons gives a coefficient of friction of 0.0510." loading="lazy">
+  <figcaption>Worked example 3: the model predicts 27 m, the data say 18 m, so friction F = 15 N is added.</figcaption>
+</figure>
+
 ## 5. Connected bodies and the words "light", "inextensible" and "smooth"
 
 **Worked example 4.** Particles A (3 kg) and B (2 kg) hang on either side of a pulley, connected by a light inextensible string passing over the pulley, which is smooth. They are released from rest. Find the acceleration and the tension.
@@ -150,6 +165,11 @@ At t = 10:  s = 200 − 125 = 75 m
 ```
 
 The formula says the car moves backwards after t = 8, which a braking car does not do: once stopped, it stays still. The model is valid for 0 ≤ t ≤ 8 only. Stating such a restriction is part of interpreting a model.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m2-mathematical-modelling--04-model-validity.webp" width="900" height="682" alt="Displacement-time graph of s equals 20t minus 1.25 t squared for a braking car. The car stops at t equals 8 seconds after 80 metres. The formula then gives 75 metres at t equals 10, as if the car were reversing, so the model is valid only for t from 0 to 8." loading="lazy">
+  <figcaption>Worked example 5: the formula is valid for 0 ≤ t ≤ 8 only, because a braking car does not reverse.</figcaption>
+</figure>
 
 ## Common mistakes
 
