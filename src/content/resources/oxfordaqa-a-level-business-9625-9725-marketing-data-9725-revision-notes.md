@@ -35,6 +35,11 @@ These notes condense **3.1.2.2 Marketing data** from the OxfordAQA International
 - **Influences on choice:** cost, time required, reliability of findings.
 - **Interpretation:** use data in decisions and planning; read the sign and size of a correlation value; understand confidence levels and intervals (for example 95%).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-marketing-data-9725--01-research-methods.webp" width="900" height="580" alt="Two panels and a row of three boxes. Primary research, new data collected first-hand: surveys or questionnaires, interviews, focus groups, observations. Secondary research, data that already exists: websites and social media, academic journals, government publications, media articles. The boxes below name the data types (qualitative and quantitative), the samples (random, stratified and quota) and what the choice depends on (cost, time required and reliability)." loading="lazy">
+  <figcaption>The primary and secondary research methods named in the specification, with data types, samples and the influences on choice.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

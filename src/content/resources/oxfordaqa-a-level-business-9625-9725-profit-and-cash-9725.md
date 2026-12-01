@@ -56,6 +56,11 @@ Ashcombe Garden Centre:
 
 Revenue grew by 20% and gross profit grew by £17,600, so a quick reading says Ashcombe did well. The margins say otherwise. Operating expenses were 28% of revenue in **both** years (112,000 ÷ 400,000 and 134,400 ÷ 480,000), so overheads did not cause the fall. The whole three-point drop in operating margin comes from the gross margin. Ashcombe is earning less on each pound of sales, perhaps because it cut prices to win the extra sales or because its plant suppliers raised their prices. A strong answer names the level where the problem starts and suggests a cause that fits the case.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-profit-and-cash-9725--01-profit-levels.webp" width="900" height="650" alt="A step-by-step chain. Revenue, minus cost of sales, gives gross profit. Gross profit, minus operating expenses, gives operating profit. Operating profit, minus interest and taxes, gives net profit. Each profit divided by revenue and multiplied by 100 gives a margin. A banner notes that profit is not cash." loading="lazy">
+  <figcaption>Three levels of profit, each with its own margin (profit ÷ revenue × 100), and the reminder that profit is not the same as cash.</figcaption>
+</figure>
+
 ## Profit versus profitability
 
 **Profit** is an amount of money. **Profitability** is profit measured against revenue, as a margin. Ashcombe's revenue rose, but its profitability fell from 12% to 9%. Comparing businesses of different sizes by profit alone misleads: a large supermarket can make far more profit than a small deli on a much lower margin.
