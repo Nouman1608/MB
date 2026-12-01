@@ -29,6 +29,11 @@ Condensed recall for subtopic **1.1 Business activity**. For full explanations a
 
 Unlimited wants + limited resources = **scarcity** → every choice has an **opportunity cost** → businesses **specialise** to use resources efficiently → they combine factors of production to make goods and services that satisfy needs and wants → the difference between what customers pay and what bought-in inputs cost is the **added value**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-business-activity--01-core-chain.webp" width="900" height="628" alt="Six linked steps: unlimited wants plus limited resources equal scarcity; every choice has an opportunity cost; businesses specialise to use resources efficiently; they combine land, labour, capital and enterprise; goods and services satisfy needs and wants; added value equals selling price minus the cost of bought-in materials and components." loading="lazy">
+  <figcaption>The core chain of business activity, from scarcity to added value.</figcaption>
+</figure>
+
 ## Needs, wants and scarcity
 
 - A **need** is essential for survival: food, water, shelter, basic clothing.

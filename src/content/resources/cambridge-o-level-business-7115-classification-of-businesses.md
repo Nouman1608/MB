@@ -67,6 +67,11 @@ Classify the **activity** in the question, not the business name.
 | A software developer selling apps | Tertiary | It provides a service, even though it is "high-tech" |
 | A farmer selling vegetables at her own roadside stall | Primary and tertiary | Growing is primary; selling to the public is tertiary |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-classification-of-businesses--01-chain-of-production.webp" width="900" height="500" alt="A cotton shirt passes through the sectors. Primary: a cotton farm grows and picks cotton. Secondary: a spinning mill spins cotton into yarn and a garment factory cuts and sews shirts. Tertiary: a lorry firm delivers shirts to shops and a clothing shop sells to customers. A bank, also tertiary, lends to every firm in the chain." loading="lazy">
+  <figcaption>The sectors are interdependent: tertiary services such as banking support every stage.</figcaption>
+</figure>
+
 ## Measuring the importance of each sector
 
 The importance of a sector is usually measured by its share of a country's **employment** or its share of total **output**.

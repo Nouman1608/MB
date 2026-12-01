@@ -73,6 +73,11 @@ So a business can be profitable and still run out of cash, and a business with p
 
 Retained profit links the income statement to the statement of financial position, because it is added to the owners' funds and can be used to finance the business.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-income-statements--01-revenue-to-retained-profit.webp" width="900" height="492" alt="Four linked steps: revenue, the value of sales; revenue minus cost of sales equals gross profit; gross profit minus expenses equals profit; profit minus tax and dividends equals retained profit." loading="lazy">
+  <figcaption>Reading an income statement from the top line down to retained profit.</figcaption>
+</figure>
+
 ## Worked example 1: why did profit fall?
 
 Tarnwell Tiles, income statements for two years ($):

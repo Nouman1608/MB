@@ -41,6 +41,11 @@ Condensed recall for subtopic **1.4 Types of business organisation**. For full e
 - **Unincorporated** (sole trader, partnership): no separate legal identity; owners personally responsible for debts.
 - **Limited company**: separate legal entity; owns assets and signs contracts in its own name; owners have limited liability; the company continues if an owner leaves or dies.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-types-of-business-organisation--01-unincorporated-v-limited.webp" width="900" height="534" alt="Two columns compare unincorporated businesses with limited companies. A sole trader or partnership has no separate legal identity and unlimited liability, and a sole trader does not continue as the same business while a partnership usually has to be re-formed. A limited company is a separate legal entity with limited liability and continues when an owner leaves or dies." loading="lazy">
+  <figcaption>Limited liability limits what owners lose, but does not stop the business failing.</figcaption>
+</figure>
+
 ## Risk, ownership and limited liability
 
 - **Ownership** decides who receives the profit and who has the final say.

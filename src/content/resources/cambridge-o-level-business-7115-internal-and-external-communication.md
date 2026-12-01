@@ -48,6 +48,11 @@ Communication is **effective** when the receiver gets the message, understands i
 
 **Internal communication** is between people within the business, such as a manager instructing a team. **External communication** is between the business and people outside it, such as customers, suppliers, banks or the government.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-internal-and-external-communication--01-communication-process.webp" width="900" height="470" alt="The five parts of communication in order: sender, message, medium, receiver, feedback. In two-way communication the feedback returns to the sender. One-way communication has no feedback, for example notices and most letters. Two-way communication has feedback, for example meetings, phone calls and video calls." loading="lazy">
+  <figcaption>Communication is effective when the message is received, understood and acted on.</figcaption>
+</figure>
+
 ## Why effective communication matters
 
 | Area | Effect of good communication | Effect of poor communication |

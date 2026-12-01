@@ -102,6 +102,11 @@ A **stakeholder** is any person or group with an interest in the activities of a
 | Government | External | Tax revenue, jobs, businesses obeying the law |
 | Local community | External | Jobs, little pollution or noise, support for local projects |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-business-objectives-and-stakeholder-objectives--01-stakeholder-objectives.webp" width="900" height="554" alt="Internal stakeholders and their objectives: owners and shareholders want profit and dividends, managers want salary, status and growth, employees want pay, security and conditions. External stakeholders: customers want quality, low price and service, suppliers want regular orders and prompt payment, lenders want repayment with interest, government wants taxes, jobs and legal compliance, the local community wants jobs and low pollution." loading="lazy">
+  <figcaption>Each stakeholder group wants something different, which is why conflicts arise.</figcaption>
+</figure>
+
 ## Analysing stakeholder conflict
 
 Naming two groups is not enough. Explain what the business plans to do, what each group wants, and why one gains while the other loses.
