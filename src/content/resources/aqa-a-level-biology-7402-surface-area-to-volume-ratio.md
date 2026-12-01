@@ -53,6 +53,11 @@ For a cube, SA:V simplifies to 6 ÷ side. For a sphere it is 3 ÷ radius. Both s
 
 Why it matters: the volume of a cell or organism sets how much oxygen it uses and how much carbon dioxide and waste it makes, but the surface sets how fast those substances can be exchanged. Diffusion is also only fast over very short distances. In a single-celled organism, the large surface relative to volume and the short distance to the centre mean diffusion across the body surface meets its needs. In a large organism, the surface is too small for its volume and most cells are too far from the surface.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-surface-area-to-volume-ratio--01-sav-falls-with-size.webp" width="900" height="660" alt="A graph of surface area to volume ratio against the radius of a sphere. A falling curve shows SA:V = 3 divided by r: small spheres have a high ratio and large spheres a low ratio, and ten times the radius gives one-tenth of the ratio. Notes say the need for exchange depends on volume while the rate of exchange depends on surface area and diffusion distance, and that larger organisms solve the problem with body shape, exchange surfaces and mass transport systems." loading="lazy">
+  <figcaption>As size increases the surface area to volume ratio decreases (for a sphere, SA:V = 3 ÷ r).</figcaption>
+</figure>
+
 ## Worked example 1: a cylinder
 
 A filament of cells is modelled as a cylinder of radius 1 mm and length 10 mm (invented dimensions). Surface area of a cylinder = 2πr² + 2πrh; volume = πr²h.

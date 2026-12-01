@@ -65,6 +65,11 @@ Condensed notes for AQA AS and A-level Biology (7401/7402) section **3.4.1 DNA, 
 - **Introns**: non-coding sequences within a gene, separating exons.
 - Prokaryotic genes have no introns.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-dna-genes-and-chromosomes--01-exons-introns-repeats.webp" width="900" height="564" alt="A bar representing eukaryotic DNA. A gene at a fixed position, its locus, contains three exons separated by two introns. Non-coding multiple repeats lie between genes on either side. Exons code for amino acid sequences, introns are non-coding sequences within a gene, prokaryotic genes have no introns, and introns are removed from pre-mRNA, not from DNA." loading="lazy">
+  <figcaption>Within a gene, exons code and introns do not; non-coding repeats lie between genes.</figcaption>
+</figure>
+
 ## Useful counts
 
 | Question | Method |

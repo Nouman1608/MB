@@ -105,6 +105,11 @@ A phospholipid has a hydrophilic phosphate head and two hydrophobic fatty acid t
 
 The bilayer is the basis of cell-surface membranes and organelle membranes. Its hydrophobic core is a barrier to water-soluble molecules and ions, which is why cells need proteins to transport them (3.2.3).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-lipids--01-phospholipid-arrangements.webp" width="900" height="628" alt="Three panels showing phospholipids, each with a hydrophilic phosphate-containing head and two hydrophobic fatty acid tails. At an air-water surface they form a monolayer with the heads in the water and the tails up into the air. In water they form a micelle, with the heads facing outwards and the tails together in the centre. With water on both sides they form a bilayer, with the heads facing the water on each side and the tails inside." loading="lazy">
+  <figcaption>Phospholipids form a monolayer at a surface, a micelle in water, and a bilayer with water on both sides.</figcaption>
+</figure>
+
 ## Comparing the two groups
 
 The specification asks you to explain the different properties of triglycerides and phospholipids. A comparison answer should link each property to a structural difference.

@@ -78,6 +78,11 @@ Worked reminder: 20 molecules after 10 cycles = 20 × 2¹⁰ = 20 × 1,024 = **2
 | The sample is tiny (forensics) | Large amounts are needed over time |
 | No living cells are wanted | Long fragments need copying |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-gene-technologies--01-in-vivo-amplification.webp" width="900" height="648" alt="Six numbered boxes in two rows following the order of the process: add a promoter and terminator to the fragment; cut the plasmid with the same restriction endonuclease so the sticky ends are complementary; mix and let ligase join the fragment into the plasmid; transform host cells with the recombinant plasmid; use marker genes to identify transformed cells; culture them so the plasmid is copied each division and the gene can be expressed to make the protein. A note explains how a marker gene interrupted by the inserted gene separates recombinant from empty plasmids, and that PCR is the in vitro alternative." loading="lazy">
+  <figcaption>In vivo amplification: the recombinant plasmid is copied each time the host cell divides.</figcaption>
+</figure>
+
 ## Marker genes in one paragraph
 
 Only some cells take up a plasmid. A marker gene (for example, one giving antibiotic resistance or fluorescence) shows which did. If the wanted gene is inserted inside a marker gene, that marker stops working, so cells with a recombinant plasmid can be told apart from cells with an empty plasmid. You will not be asked to recall specific marker genes.
