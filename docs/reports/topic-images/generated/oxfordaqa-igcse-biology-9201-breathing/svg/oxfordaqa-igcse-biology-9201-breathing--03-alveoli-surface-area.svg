@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 648" width="900" height="648" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="648" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Why many small alveoli beat one large sac</text>
+
+<text x="230" y="112" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">One sphere</text>
+<circle cx="230" cy="215" r="70" fill="#dce9e7" stroke="#2e6b62" stroke-width="4"/>
+<text x="230" y="220" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">radius 1 cm</text>
+<text x="670" y="112" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1000 tiny spheres</text>
+<circle cx="560" cy="160" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="615" cy="160" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="670" cy="160" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="725" cy="160" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="780" cy="160" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="574" cy="200" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="629" cy="200" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="684" cy="200" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="739" cy="200" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="794" cy="200" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="560" cy="240" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="615" cy="240" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="670" cy="240" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="725" cy="240" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="780" cy="240" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="574" cy="280" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="629" cy="280" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="684" cy="280" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="739" cy="280" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="794" cy="280" r="18" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="670" y="324" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">each radius 0.1 cm (a few drawn)</text>
+<text x="450" y="215" font-size="36" font-weight="700" fill="#1e2a44" text-anchor="middle">=</text>
+<text x="450" y="240" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">same volume</text>
+<text x="450" y="366" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Surface area for diffusion (area of a sphere = 4πr²)</text>
+<text x="40" y="404" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">One large</text>
+<rect x="150" y="384" width="63" height="28" rx="4" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="225" y="405" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">12.6 cm²</text>
+<text x="40" y="450" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">1000 small</text>
+<rect x="150" y="430" width="630" height="28" rx="4" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="792" y="451" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">126 cm²</text>
+<rect x="40" y="486" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="522" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Dividing the same volume into many small sacs gives about ten times the surface area.</text><text x="60" y="552" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The lungs contain a vast number of tiny alveoli, so the area for diffusion is very large.</text><text x="60" y="582" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A rich capillary network keeps oxygen lower and carbon dioxide higher in the blood.</text>
+</svg>

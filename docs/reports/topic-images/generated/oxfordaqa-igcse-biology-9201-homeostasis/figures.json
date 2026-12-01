@@ -1,0 +1,38 @@
+[
+ {
+  "file": "oxfordaqa-igcse-biology-9201-homeostasis--01-control-chain.webp",
+  "width": 900,
+  "height": 600,
+  "after": "## The parts of a control system",
+  "alt": "Two rows of five linked boxes: stimulus, receptor, coordination centre, effector and response, with a runner on a hot day as the worked example.",
+  "caption": "The control chain, with a runner on a hot day as the worked example.",
+  "bytes": 101710
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-homeostasis--02-receptors.webp",
+  "width": 900,
+  "height": 670,
+  "after": "## Where receptors are found",
+  "alt": "Six organs each linked to what their receptors detect: eyes light, ears sound and balance, tongue and nose chemicals, skin touch pressure pain and temperature, brain blood temperature and water, pancreas blood glucose.",
+  "caption": "Where receptors are found and what they detect.",
+  "bytes": 102872
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-homeostasis--03-temperature-readings.webp",
+  "width": 900,
+  "height": 650,
+  "after": "## Reading data on a control system",
+  "alt": "Two line graphs of core temperature: at rest it varies between 36.8 and 37.3 degrees Celsius around a mean of 37.05, and during exercise it rises from 37.0 to 38.3 then levels off.",
+  "caption": "Core temperature at rest and during exercise (the lesson’s invented data).",
+  "bytes": 102418
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-homeostasis--04-controlled-conditions.webp",
+  "width": 900,
+  "height": 640,
+  "after": "## Conditions that are controlled",
+  "alt": "Four cards for the controlled conditions: temperature, water content, ion content and blood glucose level, with a reason each matters.",
+  "caption": "The four conditions kept relatively constant by homeostasis.",
+  "bytes": 96608
+ }
+]

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Breathing in and breathing out: the chain of events</text>
+
+<text x="235" y="112" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Inhaling</text>
+<rect x="40" y="126" width="390" height="56" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="235" y="159" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Intercostal muscles contract: ribcage up and out</text>
+<line x1="235" y1="184" x2="235" y2="200" stroke="#2e6b62" stroke-width="2.5" marker-end="url(#ahT)"/>
+<rect x="40" y="202" width="390" height="56" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="235" y="235" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Diaphragm muscles contract: diaphragm flattens</text>
+<line x1="235" y1="260" x2="235" y2="276" stroke="#2e6b62" stroke-width="2.5" marker-end="url(#ahT)"/>
+<rect x="40" y="278" width="390" height="56" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="235" y="311" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Thorax volume increases</text>
+<line x1="235" y1="336" x2="235" y2="352" stroke="#2e6b62" stroke-width="2.5" marker-end="url(#ahT)"/>
+<rect x="40" y="354" width="390" height="56" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="235" y="387" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Pressure falls below atmospheric</text>
+<line x1="235" y1="412" x2="235" y2="428" stroke="#2e6b62" stroke-width="2.5" marker-end="url(#ahT)"/>
+<rect x="40" y="430" width="390" height="56" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="235" y="463" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Air enters the lungs</text>
+<text x="665" y="112" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">Exhaling</text>
+<rect x="470" y="126" width="390" height="56" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="665" y="159" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Intercostal muscles relax: ribcage moves down</text>
+<line x1="665" y1="184" x2="665" y2="200" stroke="#b5602e" stroke-width="2.5" marker-end="url(#ahR)"/>
+<rect x="470" y="202" width="390" height="56" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="665" y="235" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Diaphragm muscles relax: returns to a dome</text>
+<line x1="665" y1="260" x2="665" y2="276" stroke="#b5602e" stroke-width="2.5" marker-end="url(#ahR)"/>
+<rect x="470" y="278" width="390" height="56" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="665" y="311" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Thorax volume decreases</text>
+<line x1="665" y1="336" x2="665" y2="352" stroke="#b5602e" stroke-width="2.5" marker-end="url(#ahR)"/>
+<rect x="470" y="354" width="390" height="56" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="665" y="387" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Pressure rises</text>
+<line x1="665" y1="412" x2="665" y2="428" stroke="#b5602e" stroke-width="2.5" marker-end="url(#ahR)"/>
+<rect x="470" y="430" width="390" height="56" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="665" y="463" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Air leaves the lungs</text>
+<rect x="40" y="520" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Full-mark order: muscles, then volume, then pressure, then air movement.</text><text x="60" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Gases move from higher pressure to lower pressure.</text><text x="60" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Missing out the pressure step is the commonest reason for losing the mark.</text>
+</svg>

@@ -50,6 +50,11 @@ For decay together with human effects on the environment, see the [Decay, the ca
 
 Remove one of these (cold, dry or waterlogged with little oxygen) and decay slows.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-decay-and-the-carbon-cycle--01-conditions-for-decay.webp" width="900" height="592" alt="Three cards for warm, moist and aerobic conditions with the reason each speeds decay, all leading to faster digestion of dead material by microorganisms." loading="lazy">
+  <figcaption>Warm, moist and aerobic conditions speed up decay.</figcaption>
+</figure>
+
 ## The carbon cycle
 
 | Step | Carbon moves from | to |
@@ -66,6 +71,11 @@ Remember the **two forms**: carbon dioxide in the air; carbohydrates, fats and p
 
 By the time microorganisms and detritus feeders have broken down the waste and dead bodies, **all the energy
 originally absorbed by green plants and algae has been transferred**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-decay-and-the-carbon-cycle--03-carbon-cycle.webp" width="900" height="747" alt="Diagram of the carbon cycle: photosynthesis moves carbon dioxide into plants and algae, feeding passes it to animals, death and waste pass it to microorganisms, and respiration and combustion return carbon dioxide to the air." loading="lazy">
+  <figcaption>The carbon cycle: photosynthesis removes carbon dioxide; respiration and combustion return it.</figcaption>
+</figure>
 
 ## Calculations
 

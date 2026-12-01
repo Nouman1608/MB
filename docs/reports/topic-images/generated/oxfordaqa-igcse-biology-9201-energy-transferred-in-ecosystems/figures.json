@@ -1,0 +1,38 @@
+[
+ {
+  "file": "oxfordaqa-igcse-biology-9201-energy-transferred-in-ecosystems--01-energy-down-the-chain.webp",
+  "width": 900,
+  "height": 592,
+  "after": "### Worked example 1: energy stored by producers",
+  "alt": "Five boxes falling in size: 4.5 million kJ of light, 45 000 kJ stored by producers (1 %), then 4 500, 450 and 45 kJ at 10 % per step.",
+  "caption": "Energy along a food chain, using the lesson’s meadow example.",
+  "bytes": 86366
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-energy-transferred-in-ecosystems--02-sheep-energy-budget.webp",
+  "width": 900,
+  "height": 582,
+  "after": "### Worked example 2: an energy budget for a grazing animal",
+  "alt": "A bar splitting 1 000 kJ eaten by a sheep into 350 kJ in waste, 520 kJ in respiration and 130 kJ stored in new body material.",
+  "caption": "Where the energy in grass goes: waste, respiration and growth.",
+  "bytes": 67286
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-energy-transferred-in-ecosystems--03-pyramid-of-biomass.webp",
+  "width": 900,
+  "height": 542,
+  "after": "### Worked example 4: working out bar lengths",
+  "alt": "Pyramid of biomass with bars of 8.0 cm for 4 000 kg of producers, 0.96 cm for 480 kg of primary consumers and 0.104 cm for 52 kg of secondary consumers.",
+  "caption": "Bar lengths at 1 cm per 500 kg: the top bar is about a millimetre.",
+  "bytes": 69468
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-energy-transferred-in-ecosystems--04-crops-or-beef.webp",
+  "width": 900,
+  "height": 572,
+  "after": "### Worked example 5: crops or beef?",
+  "alt": "Fourteen people fed by eating a crop directly compared with one person fed when the same crop is fed to cattle first.",
+  "caption": "Eating the crop directly feeds about ten times as many people from the same land.",
+  "bytes": 76746
+ }
+]

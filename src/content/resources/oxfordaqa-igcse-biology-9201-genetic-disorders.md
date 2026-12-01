@@ -105,6 +105,11 @@ chance that at least one is affected = 1 − 27/64 = 37/64 = 0.58  (2 s.f.)
 Because the three births are independent, we multiply the probabilities. The answer shows that even when the chance for
 one child is only 1/4, it is more likely than not that a family of three contains an affected child (0.58).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-genetic-disorders--02-three-children.webp" width="900" height="572" alt="Three children each with a 3/4 chance of being unaffected, giving 27/64 = 0.42 for none affected and 37/64 = 0.58 for at least one affected." loading="lazy">
+  <figcaption>Two carriers with three children: independent probabilities are multiplied.</figcaption>
+</figure>
+
 ### Worked example 3: working out the inheritance pattern
 
 Invented data from family trees. In a large set of families, children were recorded as affected or unaffected.
@@ -120,6 +125,11 @@ because the child inherited the allele from each parent, who were therefore carr
 have an unaffected child, the allele must be dominant. In this table, affected children appear from unaffected
 parents, so the disorder is caused by a recessive allele. If both parents were affected by a recessive disorder (cc and cc),
 all children would be cc and affected, as the final row shows.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-genetic-disorders--03-inheritance-pattern.webp" width="900" height="674" alt="Table of parent and child outcomes and a small family tree showing two unaffected parents with an affected child, which shows a recessive allele." loading="lazy">
+  <figcaption>Two unaffected parents with an affected child show a recessive allele.</figcaption>
+</figure>
 
 ### Worked example 4: the sickle cell disorder, a carrier and an affected parent
 
@@ -149,6 +159,11 @@ expected affected babies = 36 000 ÷ 2 000 = 18
 This is an expected number from a frequency, and the actual number will differ in any year. Data of this type can be
 used by health services to plan resources.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-genetic-disorders--01-genetic-diagrams.webp" width="900" height="624" alt="Three Punnett squares: polydactyly Dd by dd, cystic fibrosis Cc by Cc and sickle cell anaemia Hh by hh, with affected, carrier and unaffected genotypes coloured and the probabilities 1/2, 1/4 and 1/2." loading="lazy">
+  <figcaption>Genetic diagrams for polydactyly, cystic fibrosis and sickle cell anaemia.</figcaption>
+</figure>
+
 ## Inherited conditions caused by chromosome numbers
 
 Some inherited conditions are caused by the inheritance of **abnormal numbers of chromosomes**. The specification's
@@ -169,6 +184,11 @@ normal body cell = 23 + 23 = 46 chromosomes
 A child with Down's syndrome therefore has 47 chromosomes in the body cells. The condition is not caused by a faulty
 allele on a normal chromosome, but by having a whole extra chromosome. This is why it is described differently from
 cystic fibrosis.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-genetic-disorders--04-chromosome-count.webp" width="900" height="632" alt="Chromosome counts: a gamete of 23 plus 1 equals 24 joined to a normal gamete of 23 gives 47; two normal gametes give 46." loading="lazy">
+  <figcaption>Counting chromosomes: an extra chromosome gives 47 in the body cells.</figcaption>
+</figure>
 
 ### Worked example 7: reading a table of cases
 

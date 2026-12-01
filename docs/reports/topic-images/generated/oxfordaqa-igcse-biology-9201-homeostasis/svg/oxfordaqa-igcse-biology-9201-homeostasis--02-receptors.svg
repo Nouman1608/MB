@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 670" width="900" height="670" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="670" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Where receptors are found</text>
+
+<text x="240" y="110" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle">Organ</text>
+<text x="650" y="110" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle">Receptors are sensitive to</text>
+<rect x="40" y="122" width="200" height="50" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="140" y="152" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Eyes</text>
+<line x1="244" y1="147" x2="278" y2="147" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="282" y="122" width="578" height="50" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="3"/><text x="571" y="152" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Light</text>
+<rect x="40" y="184" width="200" height="50" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="140" y="214" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Ears</text>
+<line x1="244" y1="209" x2="278" y2="209" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="282" y="184" width="578" height="50" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="3"/><text x="571" y="214" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Sound, and changes in position (balance)</text>
+<rect x="40" y="246" width="200" height="50" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="140" y="276" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Tongue and nose</text>
+<line x1="244" y1="271" x2="278" y2="271" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="282" y="246" width="578" height="50" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="3"/><text x="571" y="276" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Chemicals (taste and smell)</text>
+<rect x="40" y="308" width="200" height="50" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="140" y="338" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Skin</text>
+<line x1="244" y1="333" x2="278" y2="333" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="282" y="308" width="578" height="50" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/><text x="571" y="338" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Touch, pressure, pain and changes in temperature</text>
+<rect x="40" y="370" width="200" height="50" rx="14" fill="#dbe6f3" stroke="#2b5a9a" stroke-width="3"/><text x="140" y="400" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Brain</text>
+<line x1="244" y1="395" x2="278" y2="395" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="282" y="370" width="578" height="50" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="3"/><text x="571" y="400" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Blood temperature and the concentration of water in the blood</text>
+<rect x="40" y="432" width="200" height="50" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="140" y="462" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Pancreas</text>
+<line x1="244" y1="457" x2="278" y2="457" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="282" y="432" width="578" height="50" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="3"/><text x="571" y="462" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">The concentration of glucose in the blood</text>
+<rect x="40" y="508" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="544" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Learn the organ and what it detects as a pair.</text><text x="60" y="574" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Receptors in the brain monitor the blood; receptors in the skin detect surface temperature.</text><text x="60" y="604" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The pancreas has glucose receptors and is also a coordination centre.</text>
+</svg>
