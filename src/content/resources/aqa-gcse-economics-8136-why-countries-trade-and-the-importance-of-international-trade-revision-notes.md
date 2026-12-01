@@ -63,6 +63,11 @@ These notes cover **section 3.2.4.1 Why countries trade and the importance of in
 - Without trade (3 workers on each good): C makes 24 bikes and 6 boats; D makes 6 bikes and 12 boats. Total **30 bikes, 18 boats**.
 - With specialisation: C makes 48 bikes; D makes 24 boats. Total **48 bikes, 24 boats**: 18 more bikes and 6 more boats.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-why-countries-trade-and-the-importance-of-international-trade--01-gains-method.webp" width="900" height="626" alt="Four-step method: work out output without trade, work out output with specialisation, compare the totals, then show a swap that leaves both countries better off." loading="lazy">
+  <figcaption>The four steps for showing that specialisation and trade raise output and leave both countries better off.</figcaption>
+</figure>
+
 ## UK trade by type
 
 | UK service exports | UK goods exports | Main UK imports |

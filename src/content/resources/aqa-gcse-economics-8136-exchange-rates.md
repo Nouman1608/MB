@@ -65,6 +65,11 @@ The pound floats: its value is set in the foreign exchange market, where currenc
 
 Two rules help: **anything that makes foreigners want UK things raises demand for pounds**; **anything that makes UK residents want foreign things raises the supply of pounds**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-exchange-rates--01-market-for-pounds.webp" width="900" height="560" alt="Supply and demand diagram for pounds. The demand curve for pounds shifts right when foreign demand for UK whisky and cars rises, so the exchange rate rises and the pound appreciates." loading="lazy">
+  <figcaption>When people abroad want more UK goods, demand for pounds shifts right and the pound appreciates.</figcaption>
+</figure>
+
 ## Effects on consumers
 
 | | Pound appreciates | Pound depreciates |

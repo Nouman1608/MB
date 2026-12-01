@@ -50,6 +50,11 @@ These notes cover **section 3.2.2.5 Balance of payments** of the AQA GCSE Econom
 | Price competitiveness | How cheap a country's goods are compared with rivals' |
 | Non-price competitiveness | Quality, design, reliability and reputation |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-balance-of-payments--01-current-account-parts.webp" width="900" height="720" alt="Diagram of the four parts of the current account: trade in goods and trade in services add to the balance of trade, and with net primary income and net secondary income they give the current account balance. A credit is money coming in and a debit is money going out." loading="lazy">
+  <figcaption>The current account has four parts. Decide for each flow whether money comes into the country (credit) or goes out (debit).</figcaption>
+</figure>
+
 ## Classifying flows: quick checks
 
 | Flow | Part | UK credit or debit |

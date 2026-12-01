@@ -84,6 +84,11 @@ The two measures count different people, so they usually give different totals; 
 
 A useful test in the exam: ask whether the fall in demand for labour is in **one industry for good** (structural), **at the same time every year** (seasonal), **across the whole economy because of a downturn** (cyclical), or whether the worker is **simply between jobs** (frictional).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-employment-and-unemployment--01-four-types.webp" width="900" height="660" alt="Four cards for structural, seasonal, frictional and cyclical unemployment, each with a quick classification test, its cause and the best-fit policy." loading="lazy">
+  <figcaption>Classify the unemployment with the quick test, then match the policy to the type.</figcaption>
+</figure>
+
 ## Consequences of unemployment for different groups
 
 | Group | Possible consequences |

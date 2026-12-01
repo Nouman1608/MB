@@ -70,6 +70,11 @@ Three lessons come from the table:
 2. **Indirect taxes work the other way.** Household L pays £2,500 ÷ £15,500 = 16.1% of its disposable income in indirect taxes; Household H pays £6,000 ÷ £68,500 = 8.8%. Indirect taxes take a larger share of low incomes, so they are **regressive**.
 3. **Benefits in kind matter.** Services such as schools and healthcare are worth more relative to income for poorer households, which narrows the gap further to about 3.2 times.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-distribution-of-income--01-income-stages.webp" width="900" height="818" alt="Flow diagram of the five stages of household income: original income, plus cash benefits gives gross income, minus direct taxes gives disposable income, minus indirect taxes gives post-tax income, plus benefits in kind gives final income." loading="lazy">
+  <figcaption>How the ONS traces household income: add cash benefits, take off direct taxes, take off indirect taxes, add benefits in kind.</figcaption>
+</figure>
+
 ## Why inequality occurs
 
 **Causes of income inequality**

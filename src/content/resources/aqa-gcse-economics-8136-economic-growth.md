@@ -102,6 +102,11 @@ If real GDP grows by 1.5% but the population grows by 2%, real GDP per capita **
 - It does not count **quality of life**: pollution, working hours or health.
 - Output in the **hidden economy** goes unrecorded.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-economic-growth--01-gdp-measures.webp" width="900" height="608" alt="Diagram showing nominal GDP divided by one plus the inflation rate to give real GDP, then divided by population to give real GDP per capita, with the growth rate formula beside it." loading="lazy">
+  <figcaption>Three measures of output: strip out inflation to get real GDP, then divide by population to get real GDP per capita.</figcaption>
+</figure>
+
 ## Causes of economic growth
 
 Growth comes from two directions.
