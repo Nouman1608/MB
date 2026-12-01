@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 572" width="900" height="572" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="572" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Fewer stages feed more people</text>
+
+<text x="40" y="122" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Eat the crop directly</text>
+<text x="40" y="146" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">5.0 × 10⁷ kJ from one hectare per year</text>
+<circle cx="70" cy="170" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/><path d="M60,200 L60,186 Q70,179 80,186 L80,200 Z" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="126" cy="170" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/><path d="M116,200 L116,186 Q126,179 136,186 L136,200 Z" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="182" cy="170" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/><path d="M172,200 L172,186 Q182,179 192,186 L192,200 Z" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="238" cy="170" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/><path d="M228,200 L228,186 Q238,179 248,186 L248,200 Z" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="294" cy="170" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/><path d="M284,200 L284,186 Q294,179 304,186 L304,200 Z" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="350" cy="170" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/><path d="M340,200 L340,186 Q350,179 360,186 L360,200 Z" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="406" cy="170" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/><path d="M396,200 L396,186 Q406,179 416,186 L416,200 Z" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="462" cy="170" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/><path d="M452,200 L452,186 Q462,179 472,186 L472,200 Z" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="518" cy="170" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/><path d="M508,200 L508,186 Q518,179 528,186 L528,200 Z" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="574" cy="170" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/><path d="M564,200 L564,186 Q574,179 584,186 L584,200 Z" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="630" cy="170" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/><path d="M620,200 L620,186 Q630,179 640,186 L640,200 Z" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="686" cy="170" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/><path d="M676,200 L676,186 Q686,179 696,186 L696,200 Z" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="742" cy="170" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/><path d="M732,200 L732,186 Q742,179 752,186 L752,200 Z" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="798" cy="170" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/><path d="M788,200 L788,186 Q798,179 808,186 L808,200 Z" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<text x="40" y="232" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">about 14 people</text>
+<text x="40" y="292" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Feed the crop to cattle first</text>
+<text x="40" y="316" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">10 % reaches the beef: 5.0 × 10⁶ kJ</text>
+<circle cx="70" cy="340" r="7" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/><path d="M60,370 L60,356 Q70,349 80,356 L80,370 Z" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<text x="100" y="366" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">about 1 person</text>
+<rect x="40" y="410" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="446" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">One person needs 1.0 × 10⁴ kJ a day, so 3.65 × 10⁶ kJ in a year.</text><text x="60" y="476" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Crop: 5.0 × 10⁷ ÷ 3.65 × 10⁶ = 13.7. Beef: 5.0 × 10⁶ ÷ 3.65 × 10⁶ = 1.37.</text><text x="60" y="506" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">One fewer stage means the losses at that stage are avoided: about ten times as many people.</text>
+</svg>

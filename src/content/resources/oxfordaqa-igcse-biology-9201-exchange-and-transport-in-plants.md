@@ -63,6 +63,11 @@ stomata.
 The **internal air spaces** matter because gases diffuse much faster through air than through cells, and the
 spaces bring air close to almost every cell. The **flattened shape** means no cell is far from a surface.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-exchange-and-transport-in-plants--01-co2-route-into-leaf.webp" width="900" height="718" alt="Schematic leaf cross-section with a stoma between two guard cells, an arrow for carbon dioxide entering and one for oxygen leaving, and a five-step route from outside air to a chloroplast." loading="lazy">
+  <figcaption>The route of a carbon dioxide molecule into a leaf (schematic).</figcaption>
+</figure>
+
 ## Roots and root hairs
 
 Most of the water and mineral ions a plant needs are absorbed by its roots. **Root hairs** are long, thin
@@ -92,6 +97,11 @@ The size of each stoma is controlled by the two **guard cells** that surround it
 water, the guard cells swell and the stoma opens. If the plant loses water faster than the roots can replace it,
 the guard cells lose water and the stoma **closes**, which prevents **wilting**. The cost is that carbon dioxide
 can no longer enter freely, so photosynthesis slows.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-exchange-and-transport-in-plants--02-guard-cells.webp" width="900" height="618" alt="Two schematic stomata seen from above: open when the plant has plenty of water, closed when water is lost faster than it is replaced." loading="lazy">
+  <figcaption>Guard cells open and close the stoma (schematic).</figcaption>
+</figure>
 
 ## Where is water lost? An experiment
 
@@ -129,6 +139,11 @@ little, showing a small loss through the rest of the surface.
 | Dry air | The concentration gradient of water vapour between the leaf and the air is steeper |
 | Windy | Water vapour is blown away from the leaf surface, keeping the gradient steep |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-exchange-and-transport-in-plants--03-leaf-water-loss.webp" width="900" height="622" alt="Bar chart of percentage mass lost by four leaves in 24 hours: 35 % with no jelly, 32 % upper covered, 5.7 % lower covered, 1.3 % both covered." loading="lazy">
+  <figcaption>Percentage mass lost by four leaves in 24 hours (the lesson’s invented data).</figcaption>
+</figure>
+
 ## Two transport systems
 
 Flowering plants have **separate** transport systems.
@@ -162,6 +177,11 @@ up or down the plant, depending on where it is needed.
 |---|---|---|
 | Xylem | Long hollow tubes of dead cells joined end to end, with no end walls; walls strengthened with lignin | Water flows through without obstruction; strong walls support the plant and do not collapse |
 | Phloem | Columns of living cells with pores in the end walls (sieve plates), with companion cells alongside | Sugar solution passes from cell to cell through the pores; the living cells can move sugars in either direction |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-exchange-and-transport-in-plants--04-xylem-phloem.webp" width="900" height="692" alt="Comparison of xylem and phloem: what each carries, direction, cell structure and how the structure suits the function." loading="lazy">
+  <figcaption>Xylem and phloem compared.</figcaption>
+</figure>
 
 ## Common mistakes
 

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="610" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">How the body responds to exercise</text>
+
+<rect x="310" y="112" width="280" height="56" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="450" y="135.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Exercise: more demand for energy</text><text x="450" y="154.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">in the muscles</text>
+<line x1="450" y1="170" x2="165" y2="218" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="40" y="222" width="250" height="86" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="165" y="260.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Heart rate increases: more</text><text x="165" y="279.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">blood flow to the muscles</text>
+<line x1="165" y1="310" x2="165" y2="330" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="450" y1="170" x2="455" y2="218" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="330" y="222" width="250" height="86" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="455" y="260.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Rate and depth of breathing</text><text x="455" y="279.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">increase</text>
+<line x1="455" y1="310" x2="455" y2="330" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="450" y1="170" x2="745" y2="218" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="620" y="222" width="250" height="86" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="745" y="251" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Glycogen stored in the</text><text x="745" y="270" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">muscles is converted back to</text><text x="745" y="289" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">glucose</text>
+<line x1="745" y1="310" x2="745" y2="330" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="165" y1="330" x2="745" y2="330" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="230" y1="330" x2="230" y2="352" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="670" y1="330" x2="670" y2="352" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="40" y="354" width="380" height="70" rx="14" fill="#dbe6f3" stroke="#2b5a9a" stroke-width="3"/><text x="230" y="384.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Increased supply of glucose and oxygen</text><text x="230" y="403.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">to the muscles</text>
+<rect x="480" y="354" width="380" height="70" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="670" y="384.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Increased rate of removal of carbon</text><text x="670" y="403.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">dioxide from the muscles</text>
+<rect x="40" y="448" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="484" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Name the change, then link it to oxygen, glucose or carbon dioxide.</text><text x="60" y="514" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">If insufficient oxygen reaches the muscles, they respire anaerobically and lactic acid builds up.</text><text x="60" y="544" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">An oxygen debt is repaid to oxidise the lactic acid to carbon dioxide and water.</text>
+</svg>

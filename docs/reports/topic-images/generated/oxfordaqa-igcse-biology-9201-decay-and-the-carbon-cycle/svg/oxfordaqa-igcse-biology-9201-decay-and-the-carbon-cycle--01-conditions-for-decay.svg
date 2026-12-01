@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 592" width="900" height="592" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="592" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Three conditions that speed up decay</text>
+
+<rect x="40" y="112" width="250" height="190" rx="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="165" y="148" font-size="24" font-weight="700" fill="#8a6d0d" text-anchor="middle">Warm</text>
+<text x="165" y="182" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Enzymes work faster;</text><text x="165" y="204" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">microorganisms grow and</text><text x="165" y="226" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">reproduce faster. Too hot</text><text x="165" y="248" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">and enzymes are damaged.</text>
+<line x1="165" y1="306" x2="165" y2="346" stroke="#8a6d0d" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="325" y="112" width="250" height="190" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="450" y="148" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="middle">Moist</text>
+<text x="450" y="182" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Microorganisms need water</text><text x="450" y="204" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">to be active and to absorb</text><text x="450" y="226" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">the soluble products.</text>
+<line x1="450" y1="306" x2="450" y2="346" stroke="#2e6b62" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="610" y="112" width="250" height="190" rx="14" fill="#dbe6f3" stroke="#2b5a9a" stroke-width="3.5"/>
+<text x="735" y="148" font-size="24" font-weight="700" fill="#2b5a9a" text-anchor="middle">Aerobic</text>
+<text x="735" y="182" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Oxygen is needed for the</text><text x="735" y="204" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">aerobic respiration that</text><text x="735" y="226" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">supplies energy for growth</text><text x="735" y="248" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">and reproduction.</text>
+<line x1="735" y1="306" x2="735" y2="346" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="160" y="350" width="580" height="56" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/><text x="450" y="383" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Microorganisms digest the dead material faster: faster decay</text>
+<rect x="40" y="430" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="466" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Decay is fastest in warm, moist, aerobic conditions. Remove any one and it slows.</text><text x="60" y="496" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Frozen, dry or waterlogged surroundings preserve dead material for a long time.</text><text x="60" y="526" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Peat bogs are waterlogged and acidic with little oxygen: decay is very slow.</text>
+</svg>
