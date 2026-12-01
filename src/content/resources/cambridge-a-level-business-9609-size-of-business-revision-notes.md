@@ -88,6 +88,11 @@ Condensed notes for **1.3 Size of business** in Cambridge International AS & A L
 
 **Premium and payback.** Target valued at $8m, bid $10m: premium $2m, or 2 ÷ 8 × 100 = **25%**. Savings of $0.5m a year recover the premium in 2 ÷ 0.5 = **4 years**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-size-of-business--01-external-growth.webp" width="900" height="521" alt="A table of four external growth routes, horizontal, vertical backward, vertical forward and conglomerate, with what each means and the motive for it." loading="lazy">
+  <figcaption>Each growth route joins a different kind of firm for a different motive.</figcaption>
+</figure>
+
 ## Why deals succeed or fail
 
 | Succeed | Fail |

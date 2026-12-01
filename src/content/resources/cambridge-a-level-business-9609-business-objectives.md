@@ -91,6 +91,11 @@ The syllabus asks for the *relationship* between the five terms, not just defini
 
 If a night-shift scheme fails, the tactic changes but the objective stays. If funding is cut, the strategy may change and the objective may need a longer deadline. The mission should rarely change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-business-objectives--01-mission-to-tactics.webp" width="900" height="536" alt="A flow from mission statement to aim, objective, strategy and tactic, with a one-line definition of each. Tactics change often, strategy changes if resources or the market shift, objectives change when the situation changes, and the mission should rarely change." loading="lazy">
+  <figcaption>The hierarchy from mission to tactic: the lower the level, the more often it changes.</figcaption>
+</figure>
+
 ## Objectives in the stages of decision-making
 
 A standard set of stages is: set objectives; gather information; identify options; evaluate options against the objective; choose and implement; review against the objective. The objective appears at the start, in the middle and at the end.

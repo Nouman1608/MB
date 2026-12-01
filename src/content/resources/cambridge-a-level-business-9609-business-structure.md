@@ -121,6 +121,11 @@ A franchise is appropriate when a business wants a proven brand and system. Comp
 
 The franchise earns only $1 000 a year more, despite $80 000 of extra revenue, because fees absorb most of the gain. The judgement then depends on risk: the franchise's revenue forecast rests on a known brand and so may be more reliable, while the independent café keeps freedom over the menu and avoids being harmed if the brand's reputation suffers elsewhere.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-business-structure--01-eight-forms.webp" width="900" height="764" alt="A table of the eight forms of ownership: sole trader, partnership, private limited company, public limited company, franchise, co-operative, joint venture and social enterprise, with the liability, control and best-suited use of each." loading="lazy">
+  <figcaption>Eight forms of ownership compared on liability, control and what each suits best.</figcaption>
+</figure>
+
 ## Changing from one form to another
 
 | Change | Advantages | Disadvantages |

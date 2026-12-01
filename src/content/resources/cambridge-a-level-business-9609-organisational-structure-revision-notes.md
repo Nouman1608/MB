@@ -72,6 +72,11 @@ Flexibility · meets the needs of the business · allows growth and development 
 
 **Grouping**: function (one main range), product (distinct ranges), geographical area (regional differences). Often combined.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-organisational-structure--01-types-of-structure.webp" width="900" height="521" alt="A table comparing four organisational structures, functional, tall, flat and matrix, with the advantages and disadvantages of each. For a given workforce, wider spans mean fewer levels." loading="lazy">
+  <figcaption>Each structure has a benefit and a cost: choose by what the business needs.</figcaption>
+</figure>
+
 ## Span and levels
 
 For a given workforce, **wider spans → fewer levels**. Spans are often wider lower down where work is routine.

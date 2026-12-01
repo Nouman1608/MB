@@ -144,6 +144,11 @@ A well-argued recommendation might be: choose S if Westerby can borrow at around
 
 All three rely on forecast cash flows, which are least reliable for distant years.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-investment-appraisal--01-methods-compared.webp" width="900" height="518" alt="A table comparing payback, ARR and NPV. Payback does not use all cash flows and gives a time; ARR uses all cash flows but ignores timing and gives a percentage; NPV uses all cash flows, allows for timing, gives a dollar value and depends on the chosen discount rate." loading="lazy">
+  <figcaption>Payback, ARR and NPV answer different questions and have different limitations.</figcaption>
+</figure>
+
 ## Annotated model answer
 
 *Recommend which project Westerby Hotel should choose.*

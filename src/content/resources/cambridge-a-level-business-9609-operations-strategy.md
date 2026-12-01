@@ -145,6 +145,11 @@ Node 7: 17 + 2 = 19
 
 **Benefits of CPA:** shows the minimum duration, the activities that must not slip, and where resources can be moved; supports just-in-time ordering of materials for each activity. **Limitations:** durations are estimates; it ignores cost unless added; resource limits (one crane, two electricians) are not shown; and the network must be redrawn when plans change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-operations-strategy--01-cpa-rules.webp" width="900" height="578" alt="A table of critical path analysis rules: earliest start time is the largest of start plus duration over arrows entering a node, latest finish time is the smallest of end minus duration over arrows leaving it, the critical path has zero total float, and total float and free float formulas." loading="lazy">
+  <figcaption>Forward pass takes the largest value, backward pass the smallest; critical activities have zero total float.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Treating flexibility and lean production as free; both have costs and they can conflict.

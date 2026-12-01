@@ -46,6 +46,11 @@ These notes condense **section 10.2 Analysis of published accounts** of the Camb
 **Capital employed** = issued shares + reserves + non-current liabilities.
 **Average inventory** = (opening + closing) ÷ 2.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-analysis-of-published-accounts--01-ratio-formulas.webp" width="900" height="854" alt="A table of the twelve ratios in section 10.2 with the formula and the unit of each: current ratio, acid test, gross profit margin, profit margin, ROCE, inventory turnover, receivables and payables days, gearing, dividend yield, dividend cover and P/E ratio. Capital employed is issued shares plus reserves plus non-current liabilities." loading="lazy">
+  <figcaption>The twelve ratios: write the formula first, then give the unit.</figcaption>
+</figure>
+
 ## Meaning and importance
 
 | Group | Meaning | Why it matters |
