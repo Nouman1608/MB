@@ -65,6 +65,11 @@ At exactly the critical angle the ray grazes the surface; below it, most light r
 - Medicine: endoscopes let doctors see inside the body without major surgery.
 - Communication: carry large amounts of information over long distances with little energy loss and no electrical interference.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-refraction-and-total-internal-reflection-oxfordaqa--01-critical-angle.webp" width="900" height="600" alt="Three rays inside glass meeting the boundary with air, with the normal dashed. When the angle of incidence i is smaller than the critical angle c the ray refracts out away from the normal, with a weak partial reflection. At exactly c the refracted ray travels along the boundary. When i is greater than c the ray is totally internally reflected." loading="lazy">
+  <figcaption>Total internal reflection needs light going from a denser to a less dense medium at an angle of incidence greater than the critical angle.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

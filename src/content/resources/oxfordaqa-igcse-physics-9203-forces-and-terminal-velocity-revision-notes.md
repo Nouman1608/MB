@@ -74,6 +74,11 @@ a = F / m
 | Second terminal velocity | Zero | Drag = weight | Constant low velocity |
 | Landing | Drops to zero | Ground exerts a large upward force | Stops |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-forces-and-terminal-velocity--01-skydive-graph.webp" width="900" height="720" alt="Velocity-time graph of a skydiver. It rises with a decreasing gradient to a first constant terminal velocity, drops steeply but smoothly to a lower second terminal velocity when the parachute opens, then falls to zero on landing. Five numbered stages are explained below the graph." loading="lazy">
+  <figcaption>The graph levels off twice: where drag equals weight before and after the parachute opens.</figcaption>
+</figure>
+
 ## How to sketch the graph
 
 - Axes: velocity on y, time on x, labelled.

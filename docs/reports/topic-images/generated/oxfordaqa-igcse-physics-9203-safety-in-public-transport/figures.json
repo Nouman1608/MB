@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-igcse-physics-9203-safety-in-public-transport--01-stopping-distance.webp",
+  "width": 900,
+  "height": 620,
+  "after": "## Why braking distance depends on speed squared",
+  "alt": "Two bars compared. At speed v the thinking distance and the braking distance are each one unit long. At twice the speed the thinking distance is twice as long and the braking distance four times as long. The total of the two is the stopping distance.",
+  "caption": "Doubling the speed doubles the thinking distance but makes the braking distance four times longer.",
+  "bytes": 79382
+ }
+]

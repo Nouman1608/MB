@@ -49,6 +49,11 @@ These notes condense section 3.8.3 (Red shift and the expanding universe) of the
 
 **Worked reminder.** A source emits 500 Hz sound; sound travels at 340 m/s. Emitted wavelength = 340 ÷ 500 = 0.680 m. Moving away, an observer hears 470 Hz: observed wavelength = 340 ÷ 470 = 0.723 m, an increase of 0.043 m.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-red-shift-and-the-expanding-universe--01-doppler-wavefronts.webp" width="900" height="590" alt="Circular wavefronts spreading from a source that moves to the right. The wavefronts are bunched together in front of the source, giving a shorter wavelength and higher frequency for an observer there, and spread out behind it, giving a longer wavelength and lower frequency." loading="lazy">
+  <figcaption>A moving source bunches the wavefronts ahead of it and spreads them out behind it.</figcaption>
+</figure>
+
 ## Red shift observations to learn word for word
 
 1. There is an observed increase in the wavelength of light from most distant galaxies.

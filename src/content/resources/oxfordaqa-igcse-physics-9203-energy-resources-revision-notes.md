@@ -92,6 +92,11 @@ Worked check (invented figures): 1.5 kg of a fuel with energy content 42 MJ/kg r
 
 To compare two fuels for the same job, find the mass of each needed for the same energy: mass = energy needed ÷ energy content. The fuel with the higher energy content needs less mass.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-energy-resources--01-fuel-energy-flow.webp" width="900" height="560" alt="Flow diagram. The fuel releases energy equal to the mass of fuel multiplied by its energy content. A heater, engine or boiler with an efficiency passes on useful energy equal to efficiency multiplied by the energy released; the rest heats the surroundings." loading="lazy">
+  <figcaption>Energy released = mass × energy content; useful energy = efficiency × energy released.</figcaption>
+</figure>
+
 ## Extraction, use and disposal: one example each
 
 | Stage | Fossil fuels | Nuclear fuel | Renewables |

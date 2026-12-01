@@ -51,6 +51,11 @@ These notes condense section **3.4.2 Energy transfers and particle motion** (sta
 
 **Expansion (e).** Heated particles move more and spread out, so most substances expand. Particles do not grow.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-energy-transfers-and-particle-motion--01-convection-current.webp" width="900" height="560" alt="A room with a heater near the floor on the left. Warm air rises above the heater, spreads along the ceiling, sinks as cooler denser air on the right and returns along the floor to the heater, forming a convection current." loading="lazy">
+  <figcaption>Heated fluid expands, becomes less dense and rises; cooler, denser fluid sinks, setting up a convection current.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

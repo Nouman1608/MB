@@ -69,6 +69,11 @@ If the objects stick together, use their combined mass with one shared velocity.
 - Size of Δp = m × (speed before + speed after).
 - Example: 0.20 kg ball, 8.0 m/s in, 6.0 m/s out: Δp = 0.20 × 14 = 2.8 kg m/s.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-momentum--01-rebound.webp" width="900" height="580" alt="A ball moves towards a wall with positive velocity and rebounds with negative velocity. Because the velocity reverses, the final momentum has the opposite sign, and the size of the change in momentum is the mass times the sum of the speed before and the speed after." loading="lazy">
+  <figcaption>In a rebound the velocity reverses, so the change in momentum is found by adding the two speeds.</figcaption>
+</figure>
+
 ## Safety features (explain qualitatively)
 
 The four-link chain: momentum must change by a fixed amount → the feature **increases the time** of the change → the **rate of change of momentum** is smaller → the **force** on the person is smaller.

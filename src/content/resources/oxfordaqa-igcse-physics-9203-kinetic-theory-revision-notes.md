@@ -74,6 +74,11 @@ These notes condense section **3.4.1 Kinetic theory** (statements a to e) of the
 - Boiling plateau is longer than melting plateau because L_V is larger than L_F.
 - Energy during a plateau = power × time on the flat section.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-kinetic-theory--01-heating-curve.webp" width="900" height="780" alt="Temperature-time graph for a substance heated at constant power. It rises as a solid, is flat at the melting point, rises as a liquid with a gentler slope, is flat for longer at the boiling point, then rises as a gas. Five numbered sections are described below the graph." loading="lazy">
+  <figcaption>The flat sections are changes of state, where energy overcomes forces between particles and the temperature stays constant.</figcaption>
+</figure>
+
 ## Stearic acid cooling curve
 
 - Melt the acid in hot water, then record its temperature every 30 s as it cools.

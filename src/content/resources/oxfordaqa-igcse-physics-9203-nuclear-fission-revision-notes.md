@@ -70,6 +70,11 @@ These notes condense section **3.7.3 Nuclear fission** (statements a to e) of th
 
 If each fission releases 3 neutrons, 2 of every 3 must be absorbed or lost for a steady reaction.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-nuclear-fission--01-chain-reaction.webp" width="900" height="600" alt="Left: an uncontrolled chain reaction in which each fission causes two more, giving 1, 2, 4 and 8 fissions in four generations and growing rapidly. Right: a controlled reaction in which one fission causes one more fission in each generation, because control rods absorb the other neutrons, so the energy output is steady." loading="lazy">
+  <figcaption>Control rods absorb neutrons so each fission causes, on average, only one more.</figcaption>
+</figure>
+
 ## Labelled diagram checklist
 
 - An incoming neutron.

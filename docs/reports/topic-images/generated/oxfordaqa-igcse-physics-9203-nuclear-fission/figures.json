@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-igcse-physics-9203-nuclear-fission--01-chain-reaction.webp",
+  "width": 900,
+  "height": 600,
+  "after": "## Chain reactions (statement d)",
+  "alt": "Left: an uncontrolled chain reaction in which each fission causes two more, giving 1, 2, 4 and 8 fissions in four generations and growing rapidly. Right: a controlled reaction in which one fission causes one more fission in each generation, because control rods absorb the other neutrons, so the energy output is steady.",
+  "caption": "Control rods absorb neutrons so each fission causes, on average, only one more.",
+  "bytes": 107574
+ }
+]

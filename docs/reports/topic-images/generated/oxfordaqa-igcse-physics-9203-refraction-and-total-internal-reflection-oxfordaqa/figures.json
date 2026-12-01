@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-igcse-physics-9203-refraction-and-total-internal-reflection-oxfordaqa--01-critical-angle.webp",
+  "width": 900,
+  "height": 600,
+  "after": "## Critical angle and total internal reflection",
+  "alt": "Three rays inside glass meeting the boundary with air, with the normal dashed. When the angle of incidence i is smaller than the critical angle c the ray refracts out away from the normal, with a weak partial reflection. At exactly c the refracted ray travels along the boundary. When i is greater than c the ray is totally internally reflected.",
+  "caption": "Total internal reflection needs light going from a denser to a less dense medium at an angle of incidence greater than the critical angle.",
+  "bytes": 73992
+ }
+]

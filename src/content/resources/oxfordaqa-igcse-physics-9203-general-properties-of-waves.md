@@ -89,6 +89,11 @@ period T = 1 / 25 = 0.040 s
 
 Count complete waves (crest to crest or one full up-down cycle), not crests alone: five crests can span only four wavelengths if the graph starts on a crest.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-general-properties-of-waves--01-transverse-longitudinal.webp" width="900" height="580" alt="Left: a transverse wave drawn as a sine curve with wavelength between adjacent crests and amplitude from the rest line to a crest; the oscillations are at right angles to the direction of energy transfer. Right: a longitudinal wave drawn as particles bunched into compressions and spread apart in rarefactions, with the oscillations along the direction of energy transfer." loading="lazy">
+  <figcaption>In a transverse wave the oscillations are perpendicular to the energy transfer; in a longitudinal wave they are parallel to it.</figcaption>
+</figure>
+
 ## The wave equation and units
 
 ```

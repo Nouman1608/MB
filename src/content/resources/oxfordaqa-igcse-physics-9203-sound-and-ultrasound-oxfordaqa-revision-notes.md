@@ -108,6 +108,11 @@ These are comparable to doorways and rooms, which is why audible sound diffracts
 4. Distance to the boundary = total path ÷ 2.
 5. Thickness of a layer = deeper boundary depth − shallower boundary depth.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-sound-and-ultrasound-oxfordaqa--01-echo-ranging.webp" width="900" height="690" alt="A source and detector sends a pulse to a boundary and receives the echo. Below, a trace shows the transmitted pulse and the later, smaller echo, with the echo time marked between them. The distance to the boundary is the speed multiplied by the echo time, divided by two." loading="lazy">
+  <figcaption>The echo travels to the boundary and back, so the distance is speed × echo time ÷ 2.</figcaption>
+</figure>
+
 ## Comparing two traces
 
 - Check the time base and vertical settings are the same for both traces.

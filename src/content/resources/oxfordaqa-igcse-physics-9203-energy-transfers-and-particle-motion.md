@@ -58,6 +58,11 @@ Convection happens only in **fluids** (liquids and gases), because the particles
 
 Typical applications: a heater placed low in a room, the freezing compartment placed at the top of a fridge, and sea breezes. Note the particles themselves do not expand; the spaces between them grow.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-energy-transfers-and-particle-motion--01-convection-current.webp" width="900" height="560" alt="A room with a heater near the floor on the left. Warm air rises above the heater, spreads along the ceiling, sinks as cooler denser air on the right and returns along the floor to the heater, forming a convection current." loading="lazy">
+  <figcaption>Heated fluid expands, becomes less dense and rises; cooler, denser fluid sinks, setting up a convection current.</figcaption>
+</figure>
+
 ## Evaporation and condensation (statement b)
 
 Particles in a liquid have a range of speeds. **Evaporation** happens when the fastest particles near the surface have enough energy to escape the attractive forces and leave as a gas. It happens at any temperature, not only at the boiling point.
