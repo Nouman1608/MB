@@ -162,6 +162,11 @@ More pixels means more detail, and the image stays sharp when it is enlarged. Fe
 
 **Summary of the trade-off:** increasing resolution or colour depth improves image quality and increases file size.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-text-sound-and-images--01-colour-depth.webp" width="900" height="650" alt="Bars for colour depths: 1-bit gives 2 colours, 4-bit gives 16, 8-bit gives 256, 16-bit gives 65 536 and 24-bit gives 16 777 216. n bits per pixel give 2 to the power n colours. For 50 colours, 5 bits give only 32 but 6 bits give 64, so at least 6 bits are needed." loading="lazy">
+  <figcaption>Colour depth: n bits per pixel give 2ⁿ colours, so 50 colours need at least 6 bits.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Defining a character set as "the keyboard". It is the set of characters a computer can represent, each with a

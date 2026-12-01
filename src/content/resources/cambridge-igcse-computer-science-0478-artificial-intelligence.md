@@ -87,6 +87,11 @@ The knowledge base holds the facts about plants and soil that the rules refer to
 - **Advantages:** available at any time; gives consistent answers; holds more knowledge than one person; allows non-experts to get specialist advice; can explain the rules used.
 - **Limitations:** only as good as the knowledge and rules put in; does not understand new situations; expensive to build; cannot use common sense; needs updating when knowledge changes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-artificial-intelligence--01-expert-system.webp" width="900" height="560" alt="Diagram of an expert system. The user gives answers through the interface to the inference engine. The inference engine searches the knowledge base, which holds the facts, and applies the rule base, which holds the IF THEN rules. It sends a conclusion back to the interface, which displays it." loading="lazy">
+  <figcaption>An expert system: the inference engine applies the rule base to the knowledge base and the user's answers, and the interface shows the conclusion.</figcaption>
+</figure>
+
 ## Machine learning
 
 **Machine learning** is when a program has the **ability to automatically adapt its own processes and/or data**. Rather than relying only on rules written by a programmer, the program uses examples to improve.

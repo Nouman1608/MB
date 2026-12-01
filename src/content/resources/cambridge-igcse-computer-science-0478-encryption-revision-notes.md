@@ -96,6 +96,11 @@ A letter-shift cipher with key 5 turns HELP into MJQU (H→M, E→J, L→Q, P→
 | Speed | Faster | Slower |
 | Risk | Key intercepted in transit | Private key lost or stolen from its owner |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-encryption--01-symmetric-vs-asymmetric.webp" width="900" height="740" alt="Two columns of steps. Symmetric encryption: one secret key is shared by sender and receiver, the sender encrypts the plaintext with the key, the ciphertext is sent and the receiver decrypts with the same key. Its weakness is that the key must be sent first and could be intercepted. Asymmetric encryption: the receiver creates a key pair, shares the public key with the sender, the sender encrypts with the receiver's public key, the ciphertext is sent and the receiver decrypts with their own private key, which never travels." loading="lazy">
+  <figcaption>Symmetric encryption uses one shared key; asymmetric encryption uses a public key to encrypt and the receiver's private key to decrypt.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **"Encryption stops hackers."** It does not stop access or interception; it stops the data being understood.
