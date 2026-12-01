@@ -49,6 +49,11 @@ Note the sign swap in cos(A ± B): the plus form has a minus in the middle.
 | Period | 360° (2π) | 360° (2π) | 180° (π) |
 | Turning points | (0°, 1), (180°, −1), … | (90°, 1), (270°, −1), … | none |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-trigonometry-3--01-sec-and-cosec-graphs.webp" width="900" height="690" alt="Two graphs from 0 to 360 degrees. y equals sec theta has asymptotes at 90 and 270 degrees and turning points at (0, 1), (180, -1) and (360, 1). y equals cosec theta has an asymptote at 180 degrees and turning points at (90, 1) and (270, -1). A note lists where sec, cosec and cot are undefined, their ranges and their periods." loading="lazy">
+  <figcaption>sec θ and cosec θ have period 360° and ranges ≤ −1 or ≥ 1; cot θ has period 180° and no turning points.</figcaption>
+</figure>
+
 ## R-form recipe
 
 1. Expand the form asked for, for example R sin(θ − α) = R sin θ cos α − R cos θ sin α.

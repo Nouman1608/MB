@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="560" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Resolving the weight on a slope</text>
+
+<polygon points="90,500 574.9742261192857,220.00000000000006 574.9742261192857,500" fill="#e9e2c8" stroke="#9c8f6e" stroke-width="4" stroke-linejoin="round"/>
+<path d="M180,500 A90,90 0 0 0 167.94228634059948,455" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="194" y="488" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">α</text>
+<g transform="rotate(-30 306.82685902179844 335.5551362713291)"><rect x="251.82685902179844" y="301.5551362713291" width="110" height="68" rx="6" fill="#efdfa8" stroke="#1e2a44" stroke-width="3"/></g>
+<line x1="306.82685902179844" y1="335.5551362713291" x2="306.82685902179844" y2="485.5551362713291" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/>
+<line x1="306.82685902179844" y1="335.5551362713291" x2="241.87495373796554" y2="373.0551362713291" stroke="#4a5568" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="306.82685902179844" y1="335.5551362713291" x2="371.77876430563134" y2="448.0551362713291" stroke="#4a5568" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="241.87495373796554" y1="373.0551362713291" x2="306.82685902179844" y2="485.5551362713291" stroke="#9fb5b0" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="371.77876430563134" y1="448.0551362713291" x2="306.82685902179844" y2="485.5551362713291" stroke="#9fb5b0" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="306.82685902179844" y1="335.5551362713291" x2="241.87495373796554" y2="223.0551362713291" stroke="#2e6b62" stroke-width="5" marker-end="url(#ahT)"/>
+<line x1="306.82685902179844" y1="335.5551362713291" x2="371.77876430563134" y2="298.0551362713291" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<text x="316.82685902179844" y="491.5551362713291" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">mg</text>
+<text x="231.87495373796554" y="399.0551362713291" font-size="16" font-weight="700" fill="#4a5568" text-anchor="end">mg sin α</text>
+<text x="385.77876430563134" y="470.0551362713291" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">mg cos α</text>
+<text x="233.87495373796554" y="213.0551362713291" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="end">R</text>
+<text x="383.77876430563134" y="294.0551362713291" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">F</text>
+<rect x="600" y="130" width="260" height="400" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="618" y="164" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Weight on a plane</text>
+<text x="618" y="186" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">inclined at α</text>
+<text x="618" y="224" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">along the slope:</text>
+<text x="618" y="246" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">mg sin α, down the slope</text>
+<text x="618" y="284" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">perpendicular:</text>
+<text x="618" y="306" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">mg cos α, into the slope</text>
+<text x="618" y="348" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Friction acts the opposite way</text>
+<text x="618" y="370" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">to the motion without friction.</text>
+<text x="618" y="412" font-size="15" font-weight="400" fill="#2e6b62" text-anchor="start">With no other force the</text>
+<text x="618" y="434" font-size="15" font-weight="400" fill="#2e6b62" text-anchor="start">particle stays at rest if</text>
+<text x="618" y="456" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">μ ≥ tan α, because then</text>
+<text x="618" y="478" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">μmg cos α ≥ mg sin α.</text>
+</svg>

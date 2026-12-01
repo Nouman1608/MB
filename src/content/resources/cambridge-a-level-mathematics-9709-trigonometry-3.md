@@ -48,6 +48,11 @@ sec θ = 1/cos θ      cosec θ = 1/sin θ      cot θ = 1/tan θ = cos θ/sin �
 
 Each sec and cosec graph is a set of U-shaped branches touching y = 1 or y = −1 where the cosine or sine graph has a maximum or minimum. The range explains a quick rejection rule: an equation such as cosec θ = 1/3 has **no** solutions, because |cosec θ| ≥ 1.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-trigonometry-3--01-sec-and-cosec-graphs.webp" width="900" height="690" alt="Two graphs from 0 to 360 degrees. y equals sec theta has asymptotes at 90 and 270 degrees and turning points at (0, 1), (180, -1) and (360, 1). y equals cosec theta has an asymptote at 180 degrees and turning points at (90, 1) and (270, -1). A note lists where sec, cosec and cot are undefined, their ranges and their periods." loading="lazy">
+  <figcaption>sec θ and cosec θ have period 360° and ranges ≤ −1 or ≥ 1; cot θ has period 180° and no turning points.</figcaption>
+</figure>
+
 ## Exact values from compound angles
 
 *Worked example 1.* Find the exact value of tan 75°.

@@ -68,6 +68,11 @@ P(55 < X < 70) = P(−1.25 < Z < 0.625)
 
 For an "expected number" question, multiply the probability by the number in the sample and round sensibly at the end only.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-the-normal-distribution--01-probability-between.webp" width="900" height="690" alt="A bell curve for X distributed N(12, 3 squared), with the region between 10 and 15 shaded. The z-values are minus 0.667 at 10 and 1 at 15, and the shaded probability is about 0.589. Working shows the standardisation and that a sample of 300 is expected to contain about 177 such values." loading="lazy">
+  <figcaption>For X ~ N(12, 3²), P(10 &lt; X &lt; 15) ≈ 0.589, from z = −0.667 and z = 1.</figcaption>
+</figure>
+
 ## Type 2: finding a value from a probability
 
 Here the table is used in reverse: find the z-value with a given area, then un-standardise.

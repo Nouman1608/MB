@@ -53,6 +53,11 @@ Condensed recall for section **6.5 Hypothesis tests** of Paper 6. For full expla
 | 2% | 2.054 | 2.326 |
 | 1% | 2.326 | 2.576 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-hypothesis-tests--01-critical-z-values.webp" width="900" height="656" alt="Two normal curves. The first shades the upper 5 percent tail beyond z equals 1.645 for a one-tailed test at 5 percent. The second shades 2.5 percent in each tail, beyond minus 1.960 and 1.960, for a two-tailed test at 5 percent. A table gives the one-tailed and two-tailed critical values at 10, 5, 2 and 1 percent: 1.282 and 1.645, 1.645 and 1.960, 2.054 and 2.326, 2.326 and 2.576." loading="lazy">
+  <figcaption>Critical z values: at 5% the one-tailed value is 1.645 and the two-tailed value is 1.960.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -80,6 +80,11 @@ Implicit:   d/dx[f(y)] = f′(y) dy/dx;   d/dx(xy) = y + x dy/dx
 
 **Implicit curve with a vertical tangent.** For y² + xy = 12, dy/dx = −y/(2y + x). The tangent is vertical where 2y + x = 0, so x = −2y; then y² − 2y² = 12 has no real solution, so the curve has no vertical tangent.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-differentiation-3--01-parametric-tangent.webp" width="900" height="660" alt="Graph of the parametric curve x equals 2t squared, y equals 4t, a parabola opening to the right. At t equals 1 the point is (2, 4) and the gradient dy/dx equals 4 over 4t, which is 1. The tangent line y equals x plus 2 touches the curve at that point." loading="lazy">
+  <figcaption>For x = 2t², y = 4t, dy/dx = 1/t, so at t = 1 the tangent at (2, 4) is y = x + 2.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

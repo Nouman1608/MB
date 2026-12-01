@@ -44,6 +44,11 @@ These notes condense section **3.2 Logarithmic and exponential functions** of Pu
 
 y = ln x is the reflection of y = eˣ in y = x.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-logarithmic-and-exponential-functions-cambridge-3--01-exp-and-ln-graphs.webp" width="900" height="604" alt="Graphs of y equals e to the x and y equals ln x on equal axes, with the dashed line y equals x between them. The exponential passes through (0, 1) with asymptote y equals 0; the logarithm passes through (1, 0) with asymptote x equals 0. Each curve is the reflection of the other in y equals x." loading="lazy">
+  <figcaption>y = ln x is the reflection of y = eˣ in the line y = x.</figcaption>
+</figure>
+
 ## Solving with the unknown in the index
 
 1. **One power each side.** Take ln of both sides, bring the powers down as whole brackets, collect x terms.

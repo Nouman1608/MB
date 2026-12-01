@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="600" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Greatest and least |z| on a circle</text>
+
+<line x1="70" y1="484" x2="574" y2="484" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="126" y1="540" x2="126" y2="92" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="574" y="518" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Re</text><text x="140" y="96" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Im</text>
+<circle cx="294" cy="260" r="112" fill="#dce9e7" fill-opacity="0.7" stroke="#2e6b62" stroke-width="4"/>
+<line x1="126" y1="484" x2="361.20000000000005" y2="170.40000000000003" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="126" y1="484" x2="226.8" y2="349.6" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<circle cx="126" cy="484" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="294" cy="260" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="226.8" cy="349.6" r="8" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="361.20000000000005" cy="170.40000000000003" r="8" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="112" y="510" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="end">O</text>
+<text x="308" y="288" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">C = 3 + 4i</text>
+<text x="254.79999999999998" y="402.79999999999995" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">nearest to O</text>
+<text x="375.20000000000005" y="162.40000000000003" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">furthest from O</text>
+<text transform="rotate(-53 180 350)" x="180" y="350" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">|OC| = 5</text>
+<rect x="600" y="130" width="270" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="620" y="168" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">|z − 3 − 4i| = 2</text>
+<text x="620" y="198" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">circle, centre 3 + 4i,</text>
+<text x="620" y="220" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">radius 2</text>
+<text x="620" y="262" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">On a circle, |z| is</text>
+<text x="620" y="284" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">greatest or least along</text>
+<text x="620" y="306" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">the line through O and C:</text>
+<text x="620" y="348" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">least |z| = |OC| − k</text>
+<text x="620" y="374" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">= 5 − 2 = 3</text>
+<text x="620" y="416" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">greatest |z| = |OC| + k</text>
+<text x="620" y="442" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">= 5 + 2 = 7</text>
+</svg>

@@ -108,6 +108,11 @@ dy/dx = (sin t + cos t)/(cos t − sin t)
 
 For a tangent parallel to the x-axis set dy/dt = 0; for one parallel to the y-axis set dx/dt = 0.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-differentiation-3--01-parametric-tangent.webp" width="900" height="660" alt="Graph of the parametric curve x equals 2t squared, y equals 4t, a parabola opening to the right. At t equals 1 the point is (2, 4) and the gradient dy/dx equals 4 over 4t, which is 1. The tangent line y equals x plus 2 touches the curve at that point." loading="lazy">
+  <figcaption>For x = 2t², y = 4t, dy/dx = 1/t, so at t = 1 the tangent at (2, 4) is y = x + 2.</figcaption>
+</figure>
+
 ## Implicit differentiation
 
 Differentiate every term with respect to x. A function of y picks up a factor dy/dx: d/dx(y³) = 3y² dy/dx. A product such as xy needs the product rule: d/dx(xy) = y + x dy/dx.

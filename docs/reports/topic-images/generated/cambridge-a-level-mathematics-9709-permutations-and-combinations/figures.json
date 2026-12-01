@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-mathematics-9709-permutations-and-combinations--01-restriction-toolkit.webp",
+  "width": 900,
+  "height": 670,
+  "after": "## Restrictions: apart",
+  "alt": "Three panels. Must be together: glue two objects into one block, arrange the blocks, then multiply by the internal arrangements. No two adjacent: arrange the other objects first, then choose gaps; k objects in a line create k plus 1 gaps including both ends, shown with four objects and five gaps. Add or multiply: multiply for successive stages that happen together, add for mutually exclusive cases.",
+  "caption": "Glue for \"together\", use the k + 1 gaps for \"not adjacent\", multiply for stages and add for exclusive cases.",
+  "bytes": 114472
+ }
+]
