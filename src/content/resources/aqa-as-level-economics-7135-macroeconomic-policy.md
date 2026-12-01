@@ -66,6 +66,11 @@ The lags matter: the full effect on inflation takes a considerable time, so the 
 
 The final row connects to price elasticity, as the specification notes: the more price elastic the demand for exports and imports, the more the current account improves.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-macroeconomic-policy--01-bank-rate-transmission.webp" width="900" height="707" alt="Flow chart of how a rise in bank rate works. Bank rate rises, so commercial banks raise loan and mortgage rates, so borrowing is dearer and saving more rewarding. This lowers consumption and investment, and also tends to raise the exchange rate so exports are dearer, imports cheaper and net exports fall. Aggregate demand shifts left, demand-pull pressure eases and inflation falls back towards the target." loading="lazy">
+  <figcaption>The transmission chain from a rise in bank rate to lower inflation.</figcaption>
+</figure>
+
 ## 3.2.4.2 Fiscal policy
 
 Fiscal policy is the manipulation of **government spending, taxation and the budget balance**. It has **macroeconomic functions** (influencing AD, growth, unemployment and inflation) and **microeconomic functions** (correcting market failures, changing incentives and redistributing income).
@@ -94,6 +99,11 @@ The **average rate rises with income**, so the tax is **progressive**. A **propo
 
 **Budget balance and national debt.** The budget balance is a flow for one year; the national debt is the stock of accumulated government borrowing. A deficit of 50 bn added to a debt of 1,200 bn raises the debt to 1,250 bn; a surplus would reduce it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-macroeconomic-policy--02-progressive-income-tax.webp" width="900" height="622" alt="Two bars showing Country U income tax. Income of 20,000 has the first 10,000 untaxed and 20 percent on the next 10,000, a tax of 2,000 and an average rate of 10.0 percent. Income of 60,000 pays 6,000 on the band from 10,000 to 40,000 and 8,000 on the 20,000 above that, a tax of 14,000 and an average rate of 23.3 percent. The average rate rises with income, so the tax is progressive." loading="lazy">
+  <figcaption>Average tax rates of 10.0% and 23.3% show a progressive tax.</figcaption>
+</figure>
+
 ## 3.2.4.3 Supply-side policies
 
 **Supply-side policies** are government measures designed to raise the economy's productive potential. **Supply-side improvements** are the resulting increases in capacity, and the specification stresses that improvements often come from the **private sector** independently of government, through productivity gains, innovation and investment.
@@ -109,6 +119,11 @@ The **average rate rises with income**, so the tax is **progressive**. A **propo
 | Industrial policy | Support for particular sectors, research or infrastructure |
 
 **Effects.** By shifting LRAS right, successful supply-side policies can lower unemployment (especially structural), ease the rate of increase in prices (more capacity relieves cost pressure), and improve the current account (higher productivity makes exports more competitive). Their weaknesses are time lags, uncertain effects on behaviour, and costs to the government.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-macroeconomic-policy--03-supply-side-policies.webp" width="900" height="662" alt="A diagram with a vertical long-run aggregate supply curve shifting right from LRAS0 to LRAS1, labelled potential output rises, beside a list of five supply-side policies and their intended routes: education and training, income tax cuts, corporation tax cuts, welfare reform and industrial policy." loading="lazy">
+  <figcaption>Supply-side policies aim to shift LRAS to the right.</figcaption>
+</figure>
 
 ## Annotated model paragraph
 

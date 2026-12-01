@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 657" width="900" height="657" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="657" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Profit at each output</text>
+
+<line x1="60" y1="260" x2="850" y2="260" stroke="#1e2a44" stroke-width="3"/>
+<rect x="95" y="260" width="80" height="108" rx="0" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="135" y="390" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">−120</text>
+<text x="135" y="416" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Output 0</text>
+<text x="135" y="440" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">TR 0</text>
+<text x="135" y="460" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">TC 120</text>
+<rect x="203" y="260" width="80" height="27" rx="0" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="243" y="309" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">−30</text>
+<text x="243" y="416" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Output 1</text>
+<text x="243" y="440" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">TR 150</text>
+<text x="243" y="460" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">TC 180</text>
+<rect x="311" y="206" width="80" height="54" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="351" y="196" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">60</text>
+<text x="351" y="416" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Output 2</text>
+<text x="351" y="440" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">TR 280</text>
+<text x="351" y="460" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">TC 220</text>
+<rect x="419" y="152" width="80" height="108" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="459" y="142" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">120</text>
+<text x="459" y="416" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Output 3</text>
+<text x="459" y="440" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">TR 390</text>
+<text x="459" y="460" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">TC 270</text>
+<rect x="527" y="134" width="80" height="126" rx="0" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="567" y="124" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">140</text>
+<text x="567" y="416" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Output 4</text>
+<text x="567" y="440" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">TR 480</text>
+<text x="567" y="460" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">TC 340</text>
+<rect x="635" y="161" width="80" height="99" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="675" y="151" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">110</text>
+<text x="675" y="416" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Output 5</text>
+<text x="675" y="440" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">TR 550</text>
+<text x="675" y="460" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">TC 440</text>
+<rect x="743" y="242" width="80" height="18" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="783" y="232" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">20</text>
+<text x="783" y="416" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Output 6</text>
+<text x="783" y="440" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">TR 600</text>
+<text x="783" y="460" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">TC 580</text>
+<text x="60" y="112" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Profit = TR − TC (£ a day); output in hundreds of loaves</text>
+<rect x="50" y="495" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="531" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Profit is greatest at an output of 4: 480 − 340 = 140.</text><text x="70" y="561" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Revenue is highest at an output of 6 (600), but profit is only 20.</text><text x="70" y="591" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Maximising revenue and maximising profit are different objectives; at AS compare profit at each output.</text>
+</svg>

@@ -89,6 +89,11 @@ Demand is price inelastic here, so a price cut lowers revenue, as the rule predi
 
 **Step 6, linked markets (3.1.2.6).** Oat drinks and dairy milk are substitutes. A positive XED means the higher price of oat drinks raises demand for dairy milk, so the dairy demand curve shifts right. Oats themselves face **derived demand**: the demand for oats rises because demand for the final product rose. Oats also have **composite demand**, since they are wanted for porridge, animal feed and drinks; more oats used for drinks leaves fewer for other uses, so the price of oats for porridge makers may rise and their supply curve shifts left.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-price-determination-in-a-competitive-market--01-oat-drinks-demand-rise.webp" width="900" height="662" alt="Supply and demand diagram for Country N oat drinks, with price in N dollars and quantity in thousand litres a week. Demand D0 and supply S meet at a price of 18 and quantity of 156. Demand rises by 40 at every price to D1, giving a new equilibrium at a price of 20 and quantity of 180. At the old price of 18 there is excess demand of 40." loading="lazy">
+  <figcaption>A rise in demand for oat drinks: excess demand at the old price pushes price from 18 to 20.</figcaption>
+</figure>
+
 ## The five linkages in 3.1.2.6
 
 | Linkage | Meaning | Chain to learn |
@@ -100,6 +105,11 @@ Demand is price inelastic here, so a price cut lowers revenue, as the rule predi
 | Joint supply | Producing one good automatically produces another | More beef produced, more hides supplied, so the price of leather falls |
 
 Joint supply is the linkage most often confused with joint demand. In joint supply the link runs through **producers**; in joint demand it runs through **consumers**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-price-determination-in-a-competitive-market--02-five-linkages.webp" width="900" height="662" alt="Five rows each showing a chain between markets: joint demand (printer price falls, demand for ink cartridges rises), substitutes (rail fares rise, demand for coach travel rises), composite demand (more land for housing, farm rents rise), derived demand (demand for new homes rises, demand for bricklayers and bricks rises) and joint supply (more beef, more hides supplied, leather price falls)." loading="lazy">
+  <figcaption>The five linkages between markets, each with its chain from the lesson.</figcaption>
+</figure>
 
 ## Annotated model paragraph
 
@@ -121,6 +131,11 @@ When both curves shift, one of price or quantity is certain and the other depend
 | Falls | Falls | Uncertain | Falls |
 
 In a data question, use the figures given to decide which shift was larger rather than leaving the answer as "uncertain".
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-price-determination-in-a-competitive-market--03-simultaneous-shifts.webp" width="900" height="657" alt="Two supply and demand diagrams. In the first, demand and supply both shift right, so quantity rises while the price change is uncertain. In the second, demand shifts right and supply shifts left, so price rises while the change in quantity is uncertain." loading="lazy">
+  <figcaption>When demand and supply both shift, one of price and quantity is certain and the other is not.</figcaption>
+</figure>
 
 ## Common mistakes
 
