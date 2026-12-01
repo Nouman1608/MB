@@ -78,6 +78,11 @@ Ansoff's Matrix links growth strategies to the risk of moving into new markets o
 
 The strategy a business selects should depend on its resources, its attitude to risk and the state of the existing market. A business in a saturated market may be forced to develop new products or markets, while a business with spare capacity may prefer penetration.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-business-objectives-and-strategy--01-ansoff-matrix.webp" width="900" height="652" alt="Ansoff's Matrix as a two by two grid. Existing products and existing markets: market penetration, lowest risk, for example a discount fare on existing routes. New products in existing markets: product development, medium risk, for example a night bus or an app. Existing products in new markets: market development, medium risk, for example extending into neighbouring towns. New products in new markets: diversification, highest risk, for example a coach-tour holiday business." loading="lazy">
+  <figcaption>Ansoff's Matrix: risk is lowest with existing products and markets, and highest with new products and new markets.</figcaption>
+</figure>
+
 ## Porter's Strategic Matrix
 
 Porter's Strategic Matrix (generic strategies) shows how a business can gain competitive advantage by combining the **source of advantage** (low cost or differentiation) with the **scope of the market** (broad or narrow).

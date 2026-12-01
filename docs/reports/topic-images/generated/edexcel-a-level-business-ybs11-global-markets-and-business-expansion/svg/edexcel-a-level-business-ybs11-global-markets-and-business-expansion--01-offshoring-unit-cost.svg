@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 612" width="900" height="612" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="612" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Off-shoring: cost per unit at home and overseas</text>
+
+<rect x="200" y="100" width="22" height="22" rx="3" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="232" y="118" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Labour</text>
+<rect x="390" y="100" width="22" height="22" rx="3" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="422" y="118" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Materials</text>
+<rect x="580" y="100" width="22" height="22" rx="3" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="612" y="118" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Transport</text>
+<text x="154" y="206" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="end">Home country</text>
+<text x="154" y="228" font-size="13" font-weight="400" fill="#4a5568" text-anchor="end">$12/hr, 3 hrs per unit</text>
+<rect x="170" y="170" width="244.79999999999998" height="80" rx="0" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="292.4" y="218" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">$36</text>
+<rect x="414.79999999999995" y="170" width="272" height="80" rx="0" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="550.8" y="218" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">$40</text>
+<rect x="686.8" y="170" width="27.2" height="80" rx="0" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="700.4" y="218" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">$4</text>
+<text x="728" y="218" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">$80 per unit</text>
+<text x="154" y="326" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="end">Overseas</text>
+<text x="154" y="348" font-size="13" font-weight="400" fill="#4a5568" text-anchor="end">$4/hr, 5 hrs per unit</text>
+<rect x="170" y="290" width="136" height="80" rx="0" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="238" y="338" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">$20</text>
+<rect x="306" y="290" width="272" height="80" rx="0" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="442" y="338" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">$40</text>
+<rect x="578" y="290" width="95.2" height="80" rx="0" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="625.6" y="338" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">$14</text>
+<text x="687.2" y="338" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">$74 per unit</text>
+<rect x="50" y="420" width="800" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="456" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Furniture maker: materials cost $40 per unit in both places.</text><text x="70" y="486" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Saving = $6 per unit; for 100,000 units = $600,000 a year.</text><text x="70" y="516" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">The wage is 67% lower, but the saving is only 7.5% of the home cost.</text><text x="70" y="546" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Lower productivity and dearer transport eat most of the advantage.</text>
+</svg>

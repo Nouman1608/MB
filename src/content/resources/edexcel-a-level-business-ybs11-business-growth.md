@@ -64,6 +64,11 @@ Average cost falls by $2 from 10,000 to 25,000 units, then rises by $3 by 60,000
 - **Market share and brand recognition:** a well-known brand attracts customers and makes new products easier to launch.
 - **Profitability:** higher revenue and lower unit costs can mean higher profit, although profit does not always rise automatically.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-business-growth--01-calder-average-cost.webp" width="900" height="692" alt="Bar chart of Calder Foods average cost per unit. At 10,000 units, total cost 120,000 dollars, average cost is 12.00 dollars. At 25,000 units, total cost 250,000 dollars, it is 10.00 dollars. At 60,000 units, total cost 780,000 dollars, it is 13.00 dollars. Average cost falls by 2.00 dollars then rises by 3.00 dollars." loading="lazy">
+  <figcaption>Calder Foods: average cost falls from $12.00 to $10.00 with growth, then rises to $13.00 as diseconomies of scale set in.</figcaption>
+</figure>
+
 ## Organic and inorganic growth
 
 **Organic (internal) growth** comes from the business's own resources: selling more, launching new products, opening new branches, or entering new markets. **Inorganic (external) growth** comes from joining with another business, by merger or takeover.
