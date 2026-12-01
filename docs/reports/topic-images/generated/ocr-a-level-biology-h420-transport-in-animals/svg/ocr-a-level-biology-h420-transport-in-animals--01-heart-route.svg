@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 707" width="900" height="707" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="707" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The route of blood through the mammalian heart</text>
+
+<text x="190" y="118" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">Right side</text>
+<text x="190" y="142" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">deoxygenated blood</text>
+<rect x="60" y="160" width="260" height="52" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3.5"/>
+<text x="190" y="193" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Vena cava</text>
+<line x1="190" y1="214" x2="190" y2="234" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="60" y="236" width="260" height="52" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3.5"/>
+<text x="190" y="269" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Right atrium</text>
+<line x1="190" y1="290" x2="190" y2="310" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="60" y="312" width="260" height="52" rx="26" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="190" y="345" font-size="19" font-weight="400" fill="#4a5568" text-anchor="middle">Tricuspid valve</text>
+<line x1="190" y1="366" x2="190" y2="386" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="60" y="388" width="260" height="52" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3.5"/>
+<text x="190" y="421" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Right ventricle</text>
+<line x1="190" y1="442" x2="190" y2="462" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="60" y="464" width="260" height="52" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3.5"/>
+<text x="190" y="497" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Pulmonary artery</text>
+<text x="710" y="118" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">Left side</text>
+<text x="710" y="142" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">oxygenated blood</text>
+<rect x="580" y="160" width="260" height="52" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3.5"/>
+<text x="710" y="193" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Pulmonary vein</text>
+<line x1="710" y1="214" x2="710" y2="234" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<rect x="580" y="236" width="260" height="52" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3.5"/>
+<text x="710" y="269" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Left atrium</text>
+<line x1="710" y1="290" x2="710" y2="310" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<rect x="580" y="312" width="260" height="52" rx="26" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="710" y="345" font-size="19" font-weight="400" fill="#4a5568" text-anchor="middle">Bicuspid valve</text>
+<line x1="710" y1="366" x2="710" y2="386" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<rect x="580" y="388" width="260" height="52" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3.5"/>
+<text x="710" y="421" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Left ventricle</text>
+<line x1="710" y1="442" x2="710" y2="462" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<rect x="580" y="464" width="260" height="52" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3.5"/>
+<text x="710" y="497" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Aorta</text>
+<rect x="442" y="130" width="16" height="360" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text transform="translate(432 310) rotate(-90)" font-size="17" font-weight="700" text-anchor="middle" fill="#4a5568">septum</text>
+<rect x="40" y="545" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="581" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The left ventricle wall is the thickest: it pumps blood to the whole body.</text><text x="60" y="611" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Semilunar valves sit at the bases of the aorta and pulmonary artery.</text><text x="60" y="641" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Tendinous cords hold the atrioventricular valves; coronary arteries supply the heart muscle.</text>
+</svg>

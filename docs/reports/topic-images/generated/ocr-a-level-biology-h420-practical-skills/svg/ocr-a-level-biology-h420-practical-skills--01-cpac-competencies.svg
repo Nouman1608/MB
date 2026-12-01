@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 842" width="900" height="842" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="842" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The five CPAC competencies</text>
+
+<text x="100" y="116" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">Competency</text>
+<text x="460" y="116" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">What it asks of you</text>
+<rect x="40" y="130" width="820" height="96" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="76" cy="178" r="18" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/><text x="76" y="184.48" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="108" y="166" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Follows written procedures</text>
+<text x="460" y="166" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Correctly follows instructions to carry out</text>
+<text x="460" y="187" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">techniques or procedures.</text>
+<rect x="40" y="238" width="820" height="126" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="76" cy="301" r="18" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/><text x="76" y="307.48" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="108" y="274" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Applies investigative approaches</text>
+<text x="108" y="296" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">when using instruments and equipment</text>
+<text x="460" y="274" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Uses apparatus correctly with minimal prompting;</text>
+<text x="460" y="295" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">works methodically; controls significant</text>
+<text x="460" y="316" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">variables; selects suitable measurement</text>
+<text x="460" y="337" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">strategies.</text>
+<rect x="40" y="376" width="820" height="96" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<circle cx="76" cy="424" r="18" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/><text x="76" y="430.48" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="108" y="412" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Safely uses a range of equipment and</text>
+<text x="108" y="434" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">materials</text>
+<text x="460" y="412" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Identifies hazards, assesses risks, makes safety</text>
+<text x="460" y="433" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">adjustments, uses safety equipment.</text>
+<rect x="40" y="484" width="820" height="96" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<circle cx="76" cy="532" r="18" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/><text x="76" y="538.48" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="108" y="520" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Makes and records observations</text>
+<text x="460" y="520" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Obtains accurate, precise and sufficient data;</text>
+<text x="460" y="541" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">records it methodically with units and</text>
+<text x="460" y="562" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">conventions.</text>
+<rect x="40" y="592" width="820" height="96" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="76" cy="640" r="18" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/><text x="76" y="646.48" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<text x="108" y="628" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Researches, references and reports</text>
+<text x="460" y="628" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Uses software to process data and report findings;</text>
+<text x="460" y="649" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">cites sources of information.</text>
+<rect x="40" y="710" width="820" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="746" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The Practical Endorsement: at least 12 practical activities (PAG1 to PAG12).</text><text x="60" y="776" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The teacher assesses you against CPAC; the result is a Pass or not, reported separately.</text>
+</svg>
