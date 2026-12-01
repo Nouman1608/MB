@@ -131,6 +131,11 @@ No single approach works for every case, which is why the guide stresses the nee
 3. In situ work is still needed so there is somewhere to release frogs: controlling the disease and protecting the stream.
 4. Conclusion: combine both, which is the point of A4.2.7.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-biology-1-a4-2--01-conservation-approaches.webp" width="900" height="670" alt="Three columns compare conservation approaches. In situ: nature reserves, rewilding and restoring degraded habitat; best when the habitat can be protected and the species can live wild; limited by needing large areas and enforcement. Ex situ: zoos, botanic gardens and captive breeding; best when the wild population is tiny or the habitat is gone; small captive populations lose genetic diversity and animals may not survive release. Storage of germ plasm: seed banks and frozen sperm, eggs or tissue; insurance against extinction; does not protect the ecosystem or behaviour." loading="lazy">
+  <figcaption>In situ, ex situ and germ plasm storage each suit different cases and each has a limitation.</figcaption>
+</figure>
+
 ## A4.2.8 Prioritising with EDGE
 
 The **EDGE of Existence** programme ranks species by two measures: how **evolutionarily distinct** they are (how few close relatives they have, so how much unique evolutionary history they carry) and how **globally endangered** they are. A species scoring highly on both is a priority, because losing it would remove a long branch of the tree of life.

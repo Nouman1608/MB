@@ -52,6 +52,11 @@ Each property in A1.1 follows from the same chain. Learn the chain once and reus
 
 A useful exam habit is to name the step in the chain that a property depends on. Cohesion depends on step 4 between water molecules. Adhesion and solvent action depend on step 3, attraction between polar water and *other* polar or charged substances.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-biology-1-a1-1--01-polarity-chain.webp" width="900" height="850" alt="Two water molecules drawn as a bent arrangement of one oxygen and two hydrogen atoms. Oxygen is marked slightly negative and each hydrogen slightly positive. A dashed line between a hydrogen of one molecule and the oxygen of the other is labelled hydrogen bond. Below, five numbered steps lead from unequal sharing of electrons to many weak bonds that are strong together." loading="lazy">
+  <figcaption>Polar covalent bonds make water polar, and hydrogen bonds form between its molecules.</figcaption>
+</figure>
+
 ## A1.1.1 Water as the medium for life
 
 The first cells are thought to have originated in water, and water is still the medium in which most of their chemistry happens. Cytoplasm, blood plasma, tissue fluid, xylem sap and phloem sap are all aqueous. When asked why water is "the medium for life", link it to the solvent properties in A1.1.5: reactants must be dissolved to collide and to reach enzymes.

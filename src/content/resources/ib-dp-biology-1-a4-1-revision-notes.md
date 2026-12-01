@@ -86,6 +86,11 @@ Named example: bonobos (south of the Congo River) and common chimpanzees (north)
 
 Speciation increases species number; extinction decreases it. Change within one lineage alone is not speciation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-biology-1-a4-1--01-speciation-steps.webp" width="900" height="690" alt="Four numbered steps: reproductive isolation, where gene flow stops often because of a geographical barrier; variation, where each part has its own mutations and allele frequencies; differential selection, where different alleles are favoured on each side; and divergence, where gene pools become so different the populations could not produce fertile offspring even if the barrier disappeared. A side panel shows an ancestral population split by the Congo River into two species, bonobos and common chimpanzees." loading="lazy">
+  <figcaption>Isolation, variation, differential selection and divergence turn one species into two.</figcaption>
+</figure>
+
 ## A4.1.8 to A4.1.11 (HL only)
 
 **Allopatric versus sympatric**

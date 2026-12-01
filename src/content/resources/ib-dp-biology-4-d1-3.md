@@ -116,6 +116,11 @@ In 2023 the UK medicines regulator authorised a CRISPR-based treatment for sickl
 
 **Nature of science.** Editing body cells of a consenting patient raises different questions from editing embryos, where changes would be inherited by future generations who cannot consent. In 2018 the announcement that children had been born from edited embryos was widely condemned by scientists. Because countries regulate gene editing differently, there are international efforts to agree common rules.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-biology-4-d1-3--01-crispr-cas9-steps.webp" width="900" height="750" alt="A schematic shows Cas9 on a DNA double helix drawn as two parallel lines, with a guide RNA of about 20 bases paired to the target site and a dashed line where Cas9 cuts both strands. Four numbered steps follow: design a guide RNA complementary to the target; the guide RNA binds Cas9 and leads it to the matching sequence by base pairing; Cas9 cuts both strands; the cell repairs the cut. Two outcomes: simple rejoining of the ends often inserts or deletes a few bases causing a frameshift that knocks the gene out, or, if a DNA template with the desired sequence is supplied, the cell copies it into the gap for a precise change." loading="lazy">
+  <figcaption>A guide RNA leads Cas9 to its target, Cas9 cuts both strands, and the cell repair either knocks the gene out or makes a precise change.</figcaption>
+</figure>
+
 ## HL only: conserved sequences (D1.3.10)
 
 **Conserved sequences** are identical or similar across a species or a group of species; **highly conserved** sequences have stayed similar over long periods of evolution. Histone proteins are a classic example: histone H4 differs very little between plants and animals.
