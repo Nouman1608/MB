@@ -105,6 +105,11 @@ Net gain = extra profit - cost of adapting.
 
 Example: $12,000 cost; 3,200 units x $4 = $12,800; net gain $800.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-identifying-and-understanding-customers--01-adapting-for-a-new-market.webp" width="900" height="472" alt="Extra profit of $12,800 (3,200 extra units at $4 each) minus the $12,000 cost of adapting, translating labels and creating a new flavour, gives a net gain of $800." loading="lazy">
+  <figcaption>Compare the extra profit from a new market with the cost of adapting the product for it.</figcaption>
+</figure>
+
 ## Satisfying needs
 
 - Right features, quality and price.

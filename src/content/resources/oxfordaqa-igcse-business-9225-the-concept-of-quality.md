@@ -97,6 +97,11 @@ Cost of defects = 5,400 x $18 = $97,200 a year
 
 At 1% the cost would be 1,800 x $18 = $32,400, so cutting the defect rate by 2 percentage points saves $64,800 a year.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-the-concept-of-quality--01-cost-of-defects.webp" width="900" height="652" alt="A factory makes 180,000 units a year with a 3% defect rate. That is 3 faulty units in every 100, or 5,400 faulty units. At $18 each, the cost is $97,200 a year." loading="lazy">
+  <figcaption>Work from the defect rate to the number of faulty units and then to the cost.</figcaption>
+</figure>
+
 ## Methods of maintaining consistent quality
 
 ### Quality control

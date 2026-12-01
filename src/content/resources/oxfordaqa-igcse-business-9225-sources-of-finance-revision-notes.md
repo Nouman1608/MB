@@ -90,6 +90,11 @@ Condensed recall for section 3.6.1 of OxfordAQA International GCSE Business (922
 - Retained profit = percentage kept x profit.
 - Ownership after a share issue = old shares / total shares x 100. 100,000 / 140,000 = 71.4%.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-sources-of-finance--01-loan-cost.webp" width="900" height="542" alt="A $30,000 loan at 9% simple interest over 3 years. Total interest is $30,000 times 9% times 3, which is $8,100. Total to repay is $30,000 plus $8,100, which is $38,100. Monthly repayment over 36 months is $38,100 divided by 36, which is $1,058.33." loading="lazy">
+  <figcaption>Add the interest to the loan to find the total repaid, then divide by the number of months.</figcaption>
+</figure>
+
 ## Factors in choosing
 
 1. **Amount** and **time** needed.

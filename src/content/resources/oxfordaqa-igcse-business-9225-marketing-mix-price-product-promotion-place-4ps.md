@@ -112,6 +112,11 @@ Growth from introduction = (9,000 - 2,000) / 2,000 x 100 = 350%
 
 At maturity the business uses an **extension strategy**, such as a new flavour, new packaging or a new market. Suppose this increases sales by 20%: 15,000 x 1.20 = 18,000 units. Extension strategies are worth using when the product still has a loyal market, and the cost is less than the extra profit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-marketing-mix-price-product-promotion-place-4ps--01-product-life-cycle.webp" width="900" height="761" alt="A sales curve over time in four stages. Introduction: low sales, with heavy promotion and limited distribution. Growth: sales rising quickly, build the brand and widen distribution. Maturity: sales highest and levelling off, defend share and use an extension strategy. Decline: sales falling, cut costs, withdraw or extend." loading="lazy">
+  <figcaption>The right marketing action depends on the stage of the product life cycle.</figcaption>
+</figure>
+
 ### Product portfolio
 
 A **product portfolio** is the range of products a business sells. A balanced portfolio includes products at different stages of the life cycle, so that profits from mature products pay for developing new ones, and the business is not dependent on a single product. Broadening the range spreads risk, but may spread resources thinly.

@@ -154,6 +154,11 @@ Local = 24%, National = 60%, International = 16%
 
 The company relies on its national market for 60% of its sales, which suggests it understands those customers best. It might aim to grow its international share, but would first need to research those customers' needs.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-identifying-and-understanding-customers--01-adapting-for-a-new-market.webp" width="900" height="472" alt="Extra profit of $12,800 (3,200 extra units at $4 each) minus the $12,000 cost of adapting, translating labels and creating a new flavour, gives a net gain of $800." loading="lazy">
+  <figcaption>Compare the extra profit from a new market with the cost of adapting the product for it.</figcaption>
+</figure>
+
 ## Satisfying customer needs
 
 Understanding customers is only useful if the business acts on it. A business satisfies customers by:
