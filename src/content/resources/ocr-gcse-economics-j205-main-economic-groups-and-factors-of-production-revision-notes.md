@@ -68,6 +68,11 @@ Run the chain the other way too: the government may respond with retraining or s
 | Capital | Ovens, mixers, delivery van | Interest |
 | Enterprise | The owner who risks savings | Profit |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-main-economic-groups-and-factors-of-production--01-four-factors.webp" width="900" height="506" alt="Table of the four factors of production: land (rent), labour (wages), capital (interest) and enterprise (profit), with a definition of each and a note that money is not a factor." loading="lazy">
+  <figcaption>Each factor of production earns its own reward.</figcaption>
+</figure>
+
 ## Classification traps
 
 | Item | Factor |

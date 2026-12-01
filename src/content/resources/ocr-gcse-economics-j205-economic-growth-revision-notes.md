@@ -87,6 +87,11 @@ Remember: rising population means GDP per capita grows **more slowly** than GDP.
 
 Determinants that raise **output per worker** (investment, technology, education) lift GDP per capita. A larger workforce mainly raises total GDP.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-economic-growth--01-six-determinants.webp" width="900" height="378" alt="Two-column table sorting the six determinants of economic growth: more resources (investment in capital, larger workforce, natural resources found) and better use of resources (changes in technology, education and training, government policies)." loading="lazy">
+  <figcaption>Determinants of growth either add resources or help an economy use them better.</figcaption>
+</figure>
+
 ## Sustainability in three questions
 
 | Type | Question to ask | Example of unsustainable growth |

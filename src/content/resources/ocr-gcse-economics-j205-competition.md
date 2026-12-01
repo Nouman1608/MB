@@ -145,6 +145,11 @@ Firms in an oligopoly might be tempted to agree prices with each other rather th
 | Main form of competition | Price | Non-price | Little competition |
 | Likely price for consumers | Lowest | Middle | Highest, unless large economies of scale |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-competition--01-market-structures.webp" width="900" height="486" alt="Table comparing competitive markets, oligopoly and monopoly on number of firms, control over price, ease of entry and type of competition." loading="lazy">
+  <figcaption>The more concentrated the market, the more control over price and the harder entry becomes.</figcaption>
+</figure>
+
 ## Evaluating the impact of competition
 
 **On consumers:**

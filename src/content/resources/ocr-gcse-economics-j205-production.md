@@ -127,6 +127,11 @@ C. Price rises to £44 with costs unchanged
 
 Profit rewards the entrepreneur's risk, pays for investment in new equipment, and shows whether the business is worth continuing. Revenue alone can mislead: a firm can increase sales and still make a loss if costs rise faster. Average cost shows whether the firm can compete on price; a firm whose AC is above the market price cannot survive for long.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-production--01-cost-revenue-profit.webp" width="900" height="624" alt="Step-by-step method: variable cost equals cost per unit times output; total cost equals fixed plus variable cost; average cost equals total cost divided by output; total revenue equals price times quantity; profit equals total revenue minus total cost; check that profit equals average revenue minus average cost, times output." loading="lazy">
+  <figcaption>Work through cost, revenue and profit in this order, then check with (AR - AC) x output.</figcaption>
+</figure>
+
 ## Economies of scale
 
 **Economies of scale** are the reductions in average cost that a firm gains by increasing its scale of production: becoming a bigger operation with larger premises, more machinery or more branches.
