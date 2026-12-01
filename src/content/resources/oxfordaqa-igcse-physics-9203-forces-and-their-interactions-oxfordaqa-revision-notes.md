@@ -77,6 +77,11 @@ Condensed recall for **3.1.1 Forces and their interactions** in OxfordAQA Intern
 - Force-extension graph: a straight line through the origin while Hooke's law holds; gradient = k when force is on the y-axis.
 - Beyond the limit the line curves and F ÷ e is no longer constant.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-forces-and-their-interactions-oxfordaqa--01-force-extension.webp" width="900" height="600" alt="Graph of force against extension for a spring. A straight line through the origin shows F = k × e, with gradient k, up to the limit of proportionality; beyond that point the line curves and force divided by extension is no longer constant." loading="lazy">
+  <figcaption>The graph is straight while Hooke’s law holds; the gradient is the spring constant k.</figcaption>
+</figure>
+
 ## Required practical in brief
 
 Investigate the relationship between force and extension for a spring.

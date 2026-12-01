@@ -78,6 +78,11 @@ size of force on the ball = 2.03 / 0.0040 = 507.5 N, about 510 N, away from the 
 
 By Newton's Third Law the ball pushes on the wall with the same size of force, towards the wall. Subtracting 15 from 20 to get 0.29 kg m/s is the classic error: it treats the rebound as if the ball had only slowed down.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-momentum--01-rebound.webp" width="900" height="580" alt="A ball moves towards a wall with positive velocity and rebounds with negative velocity. Because the velocity reverses, the final momentum has the opposite sign, and the size of the change in momentum is the mass times the sum of the speed before and the speed after." loading="lazy">
+  <figcaption>In a rebound the velocity reverses, so the change in momentum is found by adding the two speeds.</figcaption>
+</figure>
+
 ## Recoil and explosions
 
 When two objects start at rest and push apart, the total momentum before is zero, so afterwards the two momenta are equal in size and opposite in direction. The lighter object moves faster.

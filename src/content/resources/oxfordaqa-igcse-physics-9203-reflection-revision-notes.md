@@ -68,6 +68,11 @@ These notes condense section **3.3.4 Reflection** (statements a to c) of the Oxf
 
 **Rough and smooth surfaces.** On a smooth surface all normals are parallel, so a parallel beam stays parallel and an image forms. On a rough surface the normals point in many directions, so reflected rays scatter. Each ray still obeys *i* = *r*.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-reflection--01-reflection.webp" width="900" height="600" alt="Left: a ray reflects from a plane mirror, with the angle of incidence i equal to the angle of reflection r, both measured from the normal. Right: the image I of an object O lies the same distance d behind the mirror as O is in front; dashed lines behind the mirror locate where the reflected ray appears to come from." loading="lazy">
+  <figcaption>Measure angles from the normal; the image is as far behind the mirror as the object is in front.</figcaption>
+</figure>
+
 ## Ray diagram rules
 
 1. Ruler for every line.

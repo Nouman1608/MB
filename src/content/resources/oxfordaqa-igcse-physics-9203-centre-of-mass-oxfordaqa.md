@@ -93,6 +93,11 @@ If the three lines do not meet at a single point, they form a small triangle. Th
 
 **Worked example 3: interpreting results.** A student's three lines form a triangle about 3 mm across on a lamina 20 cm wide. The best estimate of the centre of mass is the middle of the triangle. Because the triangle is small compared with the lamina, the method was precise; a larger triangle would suggest the lamina did not hang freely.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-centre-of-mass-oxfordaqa--01-lamina-method.webp" width="900" height="620" alt="Left: an irregular lamina hangs freely from a pin through one hole, with a plumb line from the same pin passing through the centre of mass. Right: the lines drawn for three holes, A, B and C, cross at one point, the centre of mass." loading="lazy">
+  <figcaption>Hang the lamina from each hole in turn and draw the plumb line; the lines cross at the centre of mass.</figcaption>
+</figure>
+
 ## Centre of mass and stability
 
 An object rests safely while the vertical line through its centre of mass falls **inside** its base. If the object is tilted, it falls back to its original position as long as that line still lies inside the base. Once the line passes outside the edge of the base, the weight produces a moment that turns the object further over, and it topples (statement 3.1.8 c).
