@@ -59,6 +59,11 @@ Links: [exothermic and endothermic practice questions](/resources/oxfordaqa-igcs
 | Specification examples | Combustion, many oxidations, neutralisation | Thermal decompositions |
 | Everyday uses | Self-heating cans, hand warmers | Some sports injury packs |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-exothermic-and-endothermic-reactions--01-exothermic-endothermic.webp" width="900" height="736" alt="Two energy diagrams side by side. Exothermic: the products sit lower than the reactants, a downward arrow shows energy going from the system to the surroundings, the temperature of the surroundings rises, ΔH is negative, and examples are combustion, many oxidations and neutralisation. Endothermic: the products sit higher than the reactants, energy flows from the surroundings to the system, the temperature of the surroundings falls, ΔH is positive, and an example is thermal decomposition." loading="lazy">
+  <figcaption>Exothermic: products lower, ΔH negative. Endothermic: products higher, ΔH positive.</figcaption>
+</figure>
+
 ## Classifying from evidence
 
 - Thermometer rises → exothermic → ΔH negative.

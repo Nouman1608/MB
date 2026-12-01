@@ -118,6 +118,11 @@ Gas-test questions are often set inside other topics. You are told what reaction
 
 **Answer:** X is probably carbon dioxide. Bubble X through limewater: the limewater turns **cloudy white**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-identification-of-common-gases--01-unknown-gas-order.webp" width="900" height="704" alt="Five numbered steps for an unknown gas. Step 1, smell: sharp and choking means ammonia or chlorine, go to step 2; no smell, go to step 3. Step 2, damp litmus: red litmus turns blue for ammonia; blue litmus turns red then white for chlorine. Step 3, lighted splint: a pop means hydrogen. Step 4, glowing splint: it relights for oxygen. Step 5, limewater: cloudy white means carbon dioxide. A splint going out only shows what the gas is not and never confirms carbon dioxide." loading="lazy">
+  <figcaption>Work through the tests in order; each result names one gas.</figcaption>
+</figure>
+
 ## Worked example 3: one strip of litmus, two gases
 
 *A student has only damp red litmus paper. Explain how it can still tell ammonia from chlorine.* **[3]**

@@ -148,6 +148,11 @@ H₂ + Cl₂ → 2HCl, energy change = −185 kJ/mol. Find the H–Cl bond energ
 - Broken: 436 + 243 = 679 kJ. Formed: 2 × (H–Cl).
 - 679 − 2(H–Cl) = −185, so 2(H–Cl) = 864 and **H–Cl = 432 kJ/mol**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-calculating-and-explaining-energy-change--01-bond-energy-balance.webp" width="900" height="626" alt="Two bars compare energy for the reaction 2HBr → H₂ + Br₂. Bonds broken, 2 H–Br, take in 2(366) = 732 kJ. Bonds formed, H–H plus Br–Br, release 436 + 193 = 629 kJ. Energy change = broken minus formed = 732 − 629 = +103 kJ, which is positive, so the reaction is endothermic because more energy is needed to break bonds than is released forming them." loading="lazy">
+  <figcaption>Energy change = energy to break bonds − energy released forming bonds.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Using the mass of fuel, not water, in Q = mcΔT.

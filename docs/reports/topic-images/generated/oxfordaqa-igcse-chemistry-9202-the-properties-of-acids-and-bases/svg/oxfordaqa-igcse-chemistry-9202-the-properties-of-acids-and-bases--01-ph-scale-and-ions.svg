@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 728" width="900" height="728" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="728" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">pH and the ions in a solution</text>
+
+<rect x="70" y="160" width="54" height="56" rx="0" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2"/>
+<text x="97" y="244" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="124" y="160" width="54" height="56" rx="0" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2"/>
+<text x="151" y="244" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">1</text>
+<rect x="178" y="160" width="54" height="56" rx="0" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2"/>
+<text x="205" y="244" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">2</text>
+<rect x="232" y="160" width="54" height="56" rx="0" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2"/>
+<text x="259" y="244" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">3</text>
+<rect x="286" y="160" width="54" height="56" rx="0" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2"/>
+<text x="313" y="244" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">4</text>
+<rect x="340" y="160" width="54" height="56" rx="0" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2"/>
+<text x="367" y="244" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">5</text>
+<rect x="394" y="160" width="54" height="56" rx="0" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2"/>
+<text x="421" y="244" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">6</text>
+<rect x="448" y="160" width="54" height="56" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2"/>
+<text x="475" y="244" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">7</text>
+<rect x="502" y="160" width="54" height="56" rx="0" fill="#dfe9f6" stroke="#1e2a44" stroke-width="2"/>
+<text x="529" y="244" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">8</text>
+<rect x="556" y="160" width="54" height="56" rx="0" fill="#dfe9f6" stroke="#1e2a44" stroke-width="2"/>
+<text x="583" y="244" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">9</text>
+<rect x="610" y="160" width="54" height="56" rx="0" fill="#dfe9f6" stroke="#1e2a44" stroke-width="2"/>
+<text x="637" y="244" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">10</text>
+<rect x="664" y="160" width="54" height="56" rx="0" fill="#dfe9f6" stroke="#1e2a44" stroke-width="2"/>
+<text x="691" y="244" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">11</text>
+<rect x="718" y="160" width="54" height="56" rx="0" fill="#dfe9f6" stroke="#1e2a44" stroke-width="2"/>
+<text x="745" y="244" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">12</text>
+<rect x="772" y="160" width="54" height="56" rx="0" fill="#dfe9f6" stroke="#1e2a44" stroke-width="2"/>
+<text x="799" y="244" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">13</text>
+<rect x="826" y="160" width="54" height="56" rx="0" fill="#dfe9f6" stroke="#1e2a44" stroke-width="2"/>
+<text x="853" y="244" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">14</text>
+<text x="259" y="144" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">Acidic</text>
+<text x="475" y="144" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Neutral</text>
+<text x="664" y="144" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">Alkaline</text>
+<text x="450" y="278" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">pH</text>
+<line x1="435" y1="300" x2="90" y2="300" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="262.5" y="336" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">more H⁺(aq): lower pH</text>
+<line x1="515" y1="300" x2="860" y2="300" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<text x="687.5" y="336" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">more OH⁻(aq): higher pH</text>
+<rect x="50" y="370" width="390" height="86" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="68" y="402" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Acidic solutions</text>
+<text x="68" y="425.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">More H⁺(aq) than OH⁻(aq)</text>
+<rect x="460" y="370" width="390" height="86" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="478" y="402" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Alkaline solutions</text>
+<text x="478" y="425.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">More OH⁻(aq) than H⁺(aq)</text>
+<rect x="50" y="476" width="800" height="126" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="70" y="512" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Neutralisation: H⁺(aq) + OH⁻(aq) → H₂O(l)</text>
+<text x="70" y="548" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Diluting an acid: pH rises towards 7 but stays below 7.</text>
+<text x="70" y="578" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Diluting an alkali: pH falls towards 7 but stays above 7.</text>
+<rect x="50" y="626" width="800" height="62" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="662" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Neutral solutions, pH 7, have no excess of either ion.</text>
+</svg>

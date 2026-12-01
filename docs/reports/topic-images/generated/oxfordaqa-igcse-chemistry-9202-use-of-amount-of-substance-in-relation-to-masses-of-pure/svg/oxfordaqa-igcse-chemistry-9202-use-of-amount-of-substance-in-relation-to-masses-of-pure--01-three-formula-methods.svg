@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 738" width="900" height="738" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="738" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Calculating with formulae</text>
+
+<rect x="50" y="100" width="253" height="290" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Relative formula mass</text>
+<text x="68" y="172" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Mᵣ = sum of the Aᵣ of</text>
+<text x="68" y="195.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">all the atoms in the</text>
+<text x="68" y="218.39999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">formula.</text>
+<text x="68" y="241.59999999999997" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Brackets multiply</text>
+<text x="68" y="264.79999999999995" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">everything inside</text>
+<text x="68" y="287.99999999999994" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">them.</text>
+<text x="68" y="311.19999999999993" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Mᵣ has no units.</text>
+<rect x="323" y="100" width="253" height="290" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="341" y="134" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">Percentage by mass</text>
+<text x="341" y="172" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">% of an element =</text>
+<text x="341" y="195.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">(Aᵣ × number of its</text>
+<text x="341" y="218.39999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">atoms) ÷ Mᵣ × 100</text>
+<rect x="596" y="100" width="253" height="290" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="614" y="134" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">Empirical formula</text>
+<text x="614" y="172" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">1. Divide each mass</text>
+<text x="614" y="195.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">(or %) by Aᵣ.</text>
+<text x="614" y="218.39999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">2. Divide by the</text>
+<text x="614" y="241.59999999999997" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">smallest answer.</text>
+<text x="614" y="264.79999999999995" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">3. Make whole numbers.</text>
+<text x="614" y="287.99999999999994" font-size="16" font-weight="400" fill="#2b5a9a" text-anchor="start">Molecular formula =</text>
+<text x="614" y="311.19999999999993" font-size="16" font-weight="400" fill="#2b5a9a" text-anchor="start">empirical formula ×</text>
+<text x="614" y="334.3999999999999" font-size="16" font-weight="400" fill="#2b5a9a" text-anchor="start">(Mᵣ ÷ empirical</text>
+<text x="614" y="357.5999999999999" font-size="16" font-weight="400" fill="#2b5a9a" text-anchor="start">formula mass)</text>
+<rect x="50" y="410" width="800" height="172" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="70" y="448" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="start">Worked example: percentage of nitrogen in NH₄NO₃</text>
+<text x="70" y="486" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Mᵣ of NH₄NO₃ = 80</text>
+<text x="70" y="518" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">There are 2 nitrogen atoms, so the nitrogen contributes 28.</text>
+<text x="70" y="550" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">28 ÷ 80 × 100 = 35.0%</text>
+<rect x="50" y="606" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="642" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Count every atom of the element in the formula, including atoms inside</text><text x="70" y="672" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">brackets.</text>
+</svg>

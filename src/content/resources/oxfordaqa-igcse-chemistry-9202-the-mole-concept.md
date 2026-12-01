@@ -63,6 +63,11 @@ mass (g) ⇄ (÷ or × Mᵣ) ⇄ **moles** ⇄ (× or ÷ 6.02 × 10²³) ⇄ num
 
 Always pass through moles. There is no direct step from mass to particles.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-the-mole-concept--01-mass-moles-particles.webp" width="900" height="632" alt="Three boxes in a row: mass in grams, moles, and particles. Arrows above run left to right: divide by Mᵣ to go from mass to moles, and multiply by 6.02 × 10²³ to go from moles to particles. Arrows below run right to left: divide by 6.02 × 10²³ to go from particles to moles, and multiply by Mᵣ to go from moles to mass. One mole of a substance has a mass equal to its Mᵣ in grams, for example 32 g of O₂, and contains 6.02 × 10²³ particles, Avogadro constant." loading="lazy">
+  <figcaption>Mass to moles to particles, and back, using Mᵣ and 6.02 × 10²³.</figcaption>
+</figure>
+
 ## Worked example 1: mass to moles to particles
 
 *How many water molecules are in 9.0 g of water? How many atoms is that?* (Aᵣ: H = 1, O = 16)

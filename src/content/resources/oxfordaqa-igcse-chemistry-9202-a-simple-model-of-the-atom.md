@@ -103,6 +103,11 @@ Electrons occupy energy levels (shells). Each electron is at a particular energy
 
 The structure is written as numbers separated by commas, such as sodium 2,8,1, or drawn as a diagram with the symbol in the centre and electrons as dots or crosses on circles. You may answer in terms of shells or energy levels.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-a-simple-model-of-the-atom--01-sulfur-electron-shells.webp" width="900" height="656" alt="Shell diagram of a sulfur atom, atomic number 16, with 2 electrons on the first circle, 8 on the second and 6 on the third, giving the electronic structure 2,8,6. Beside it, the filling rule: lowest energy levels first, up to 2 in the first shell and up to 8 in the second, and 8 in the third before the fourth starts to fill. The check 2 + 8 + 6 = 16 shows the numbers add up to the atomic number." loading="lazy">
+  <figcaption>Sulfur, 2,8,6: the electrons on the shells add up to the atomic number.</figcaption>
+</figure>
+
 ## Worked example 3: electronic structures
 
 | Element | Atomic number | Electronic structure |

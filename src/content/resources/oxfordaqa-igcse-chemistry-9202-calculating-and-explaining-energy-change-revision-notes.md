@@ -92,6 +92,11 @@ Method: draw or picture each displayed formula, count every bond, multiply by co
 
 (Bond energies in kJ/mol: H–H 436, O=O 498, O–H 464, N≡N 945, N–H 391, H–Br 366, Br–Br 193.)
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-calculating-and-explaining-energy-change--01-bond-energy-balance.webp" width="900" height="626" alt="Two bars compare energy for the reaction 2HBr → H₂ + Br₂. Bonds broken, 2 H–Br, take in 2(366) = 732 kJ. Bonds formed, H–H plus Br–Br, release 436 + 193 = 629 kJ. Energy change = broken minus formed = 732 − 629 = +103 kJ, which is positive, so the reaction is endothermic because more energy is needed to break bonds than is released forming them." loading="lazy">
+  <figcaption>Energy change = energy to break bonds − energy released forming bonds.</figcaption>
+</figure>
+
 ## Catalysts (3.9.2 h)
 
 - Different reaction pathway.

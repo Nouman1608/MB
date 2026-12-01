@@ -77,6 +77,11 @@ Ammonium nitrate supplies more nitrogen per kilogram. This kind of comparison li
 
 Percentage by mass also works for water in a hydrated salt: in MgSO₄·7H₂O, water is 126 ÷ 246 × 100 = 51.2% of the mass.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-use-of-amount-of-substance-in-relation-to-masses-of-pure--01-three-formula-methods.webp" width="900" height="738" alt="Three cards and a worked example. Relative formula mass: Mᵣ is the sum of the Aᵣ of all atoms in the formula, brackets multiply everything inside them, and Mᵣ has no units. Percentage by mass: the percentage of an element is its Aᵣ times the number of its atoms, divided by Mᵣ, times 100. Empirical formula: divide each mass or percentage by Aᵣ, divide by the smallest answer, and make whole numbers; the molecular formula is the empirical formula times Mᵣ divided by the empirical formula mass. Worked example: in NH₄NO₃, Mᵣ is 80 and the 2 nitrogen atoms contribute 28, so the percentage of nitrogen is 28 ÷ 80 × 100 = 35.0%." loading="lazy">
+  <figcaption>Mᵣ, percentage by mass and empirical formula, with nitrogen in NH₄NO₃ worked through.</figcaption>
+</figure>
+
 ## Empirical and molecular formulae (3.6.2 c)
 
 The **empirical formula** is the simplest whole-number ratio of atoms of each element in a compound. The **molecular formula** is the actual number of atoms of each element in one molecule; it is a whole-number multiple of the empirical formula.
