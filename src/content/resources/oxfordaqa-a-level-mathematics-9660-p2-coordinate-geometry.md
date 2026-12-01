@@ -82,6 +82,11 @@ Find the Cartesian equation of x = eᵗ, y = e²ᵗ + 1, and state the set of va
 
 Since e²ᵗ = (eᵗ)² = x², the equation is y = x² + 1. But eᵗ > 0 for every t, so x > 0 and y > 1. The parametric curve is only the right-hand half of the parabola, without its vertex.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-p2-coordinate-geometry--01-exponential-half-parabola.webp" width="900" height="612" alt="Graph of y equals x squared plus 1 for x greater than 0 only: the parametric curve x equals e to the t, y equals e to the 2t plus 1 is the right-hand half of the parabola, and the vertex at (0, 1) is not reached." loading="lazy">
+  <figcaption>Worked example 3: eᵗ > 0, so the curve is only the half of y = x² + 1 with x > 0.</figcaption>
+</figure>
+
 ## 2. Restrictions from the parameter
 
 The Cartesian equation often describes more points than the parametric curve does. You must state the restriction when the question asks for "the Cartesian equation of the curve", and it is good practice to state it every time.
@@ -103,6 +108,11 @@ y = (x + 1)²/4
 
 As t runs from −1 to 2, x = 2t − 1 runs from −3 to 3. For y, do not just substitute the end points: t = −1 gives y = 1 and t = 2 gives y = 4, but t = 0 lies in the range and gives y = 0. So the curve is the part of y = (x + 1)²/4 with −3 ≤ x ≤ 3 and 0 ≤ y ≤ 4. It is a finite arc, not the whole parabola.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-p2-coordinate-geometry--02-parameter-range-arc.webp" width="900" height="642" alt="The parabola y equals (x plus 1) squared over 4 with only the arc from (minus 3, 1) at t equals minus 1, through the vertex (minus 1, 0) at t equals 0, to (3, 4) at t equals 2 drawn as part of the curve." loading="lazy">
+  <figcaption>Worked example 4: for −1 ≤ t ≤ 2 the curve is the arc with −3 ≤ x ≤ 3 and 0 ≤ y ≤ 4.</figcaption>
+</figure>
+
 ### Worked example 5: a missing point
 
 A curve has x = t/(1 + t), y = 1/(1 + t), for t ≠ −1. Show that every point of the curve lies on the line x + y = 1, and find the one point of that line which is not on the curve.
@@ -112,6 +122,11 @@ x + y = t/(1 + t) + 1/(1 + t) = (t + 1)/(1 + t) = 1
 ```
 
 The value y = 1/(1 + t) can never be 0, so the point with y = 0 on the line, (1, 0), is never reached. Every other point is reached, because t = 1/y − 1 gives the right t for any y ≠ 0. The curve is the line x + y = 1 with the point (1, 0) removed.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-p2-coordinate-geometry--03-missing-point.webp" width="900" height="612" alt="The line x plus y equals 1 drawn with an open circle at the point (1, 0), which the parametric curve x equals t over (1 plus t), y equals 1 over (1 plus t) never reaches." loading="lazy">
+  <figcaption>Worked example 5: the curve is the line x + y = 1 with the point (1, 0) removed.</figcaption>
+</figure>
 
 ## 3. Converting from Cartesian to parametric form
 
@@ -144,6 +159,11 @@ y² = (x + 4)(x + 3)²,   for x ≥ −4
 ```
 
 The restriction x ≥ −4 comes from t² ≥ 0.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-p2-coordinate-geometry--04-self-intersection.webp" width="900" height="642" alt="The curve x equals t squared minus 4, y equals t cubed minus t, with a loop. It meets the axes at (minus 4, 0), (minus 3, 0), (0, 6) and (0, minus 6) and crosses itself at (minus 3, 0), reached when t equals 1 and t equals minus 1." loading="lazy">
+  <figcaption>Worked example 6: t = 1 and t = −1 both give (−3, 0), so the curve crosses itself there.</figcaption>
+</figure>
 
 ### Worked example 7: meeting another curve
 

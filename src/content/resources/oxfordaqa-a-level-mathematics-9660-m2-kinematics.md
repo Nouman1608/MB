@@ -54,6 +54,11 @@ t = 4:  s = 24 + 12e⁻² − 12 = 13.6 m (3 s.f.)
 
 The constant of integration is not zero here, even though the particle starts at O, because the exponential term is 12, not 0, at t = 0. Always find c from the stated starting condition.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m2-kinematics--01-limiting-speed.webp" width="900" height="632" alt="Velocity-time graph of v equals 6 minus 6 e to the power minus 0.5 t. The curve starts at zero with gradient 3 metres per second squared and approaches the horizontal line v equals 6 metres per second. The area under the curve up to t equals 4 is the displacement, 13.6 metres." loading="lazy">
+  <figcaption>Worked example 1: v approaches 6 m s⁻¹, the initial gradient is 3 m s⁻², and s(4) = 13.6 m.</figcaption>
+</figure>
+
 ### Worked example 2: distance when the direction changes
 
 A particle moves in a straight line with velocity v = 8 − 2e^(0.5t) m s⁻¹, starting at O. Find the total distance travelled in the first 4 seconds.
@@ -73,6 +78,11 @@ s(4)      = 32 − 4e² + 4 ≈ 6.44 m
 ```
 
 The particle goes out 10.18 m, then comes back 10.18 − 6.44 = 3.74 m. The total distance is 10.18 + 3.74 = 13.9 m (3 s.f.), while the final displacement is only 6.44 m. Integrating from 0 to 4 in one step gives the displacement, not the distance.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m2-kinematics--02-distance-reversal.webp" width="900" height="642" alt="Displacement-time graph of s equals 8t minus 4 e to the power 0.5t plus 4 for t from 0 to 4. The particle reaches a maximum of about 10.18 metres at t equals 2 ln 4, about 2.77 seconds, then returns to about 6.44 metres at t equals 4. The total distance is 13.9 metres." loading="lazy">
+  <figcaption>Worked example 2: the particle reverses at t = 2 ln 4, so distance (13.9 m) differs from displacement (6.44 m).</figcaption>
+</figure>
 
 ## 2. Direction of motion
 
@@ -97,6 +107,11 @@ v · a = 2t(2) + (4 − 2t)(−2) = 8t − 8 = 0,  so t = 1
 
 **Why this matters.** Speed² = v · v, so d(speed²)/dt = 2 v · a. The speed is stationary exactly when v and a are perpendicular. Here that happens at t = 1, where speed² = 4 + 4 = 8, so the least speed is 2√2 ≈ 2.83 m s⁻¹. This gives a quick check on any least-speed answer found by completing the square.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m2-kinematics--03-direction-and-least-speed.webp" width="900" height="632" alt="Path of a particle with position vector r equals (t squared plus 1) i plus (4t minus t squared) j. At t equals 1 the velocity is 2i plus 2j, at 45 degrees above the i direction, and the acceleration is 2i minus 2j. They are perpendicular, so the speed is stationary: the least speed is 2 root 2." loading="lazy">
+  <figcaption>Worked example 3: at t = 1, v and a are perpendicular, so the speed is least (2√2 m s⁻¹).</figcaption>
+</figure>
+
 ## 3. Circular paths
 
 Trigonometric position vectors often describe a circle.
@@ -115,6 +130,11 @@ a = −20 cos 2t i − 20 sin 2t j = −4r
 ```
 
 The acceleration is always directed towards O, with magnitude 4 × 5 = 20 m s⁻². Also r · v = −50 sin 2t cos 2t + 50 sin 2t cos 2t = 0, so the velocity is always at right angles to the radius. These results agree with the uniform circular motion of section M2.7, where a = rω² with ω = 2: 5 × 4 = 20.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m2-kinematics--04-circular-path.webp" width="900" height="642" alt="A particle with position vector 5 cos 2t i plus 5 sin 2t j moves on a circle of radius 5 centred on O. The velocity is tangent to the circle with constant speed 10 metres per second and the acceleration is minus 4r, directed towards O with magnitude 20 metres per second squared." loading="lazy">
+  <figcaption>Worked example 4: constant speed 10 m s⁻¹, velocity perpendicular to r, acceleration −4r towards O.</figcaption>
+</figure>
 
 ## 4. Integrating with exponentials
 

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 672" width="900" height="672" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="672" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A lift in three stages</text>
+
+<line x1="120" y1="400" x2="820" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="120" y1="400" x2="120" y2="100" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="816" y="440" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">time (s)</text><text x="106" y="88" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">speed (m s⁻¹)</text>
+<polygon points="120,400 270,202 670,202 770,400" fill="#dce9e7" stroke="none"/>
+<polyline points="120,400 270,202 670,202 770,400" fill="none" stroke="#2e6b62" stroke-width="5" stroke-linejoin="round"/>
+<line x1="270" y1="202" x2="270" y2="400" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="670" y1="202" x2="670" y2="400" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="120" y1="202" x2="270" y2="202" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="270" y="422" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">3</text>
+<text x="670" y="422" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">11</text>
+<text x="770" y="422" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">13</text>
+<text x="108" y="207" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">1.8</text>
+<text x="210" y="386" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Stage 1</text>
+<text x="470" y="386" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Stage 2: constant speed, 8 s</text>
+<text x="710" y="386" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Stage 3</text>
+<text x="185" y="142" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">T = 41.6 N</text>
+<text x="470" y="188" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">T = 39.2 N (= weight)</text>
+<text x="710" y="142" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">T = 35.6 N</text>
+<line x1="185" y1="154" x2="185" y2="192" stroke="#b5602e" stroke-width="2.5" marker-end="url(#ahR)"/>
+<line x1="710" y1="154" x2="710" y2="192" stroke="#b5602e" stroke-width="2.5" marker-end="url(#ahR)"/>
+<rect x="60" y="480" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="516" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">4 kg parcel on a spring balance: the reading is the tension T, with up positive.</text><text x="80" y="546" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Stage 1 (0.6 m s⁻² up): T = 4(9.8 + 0.6) = 41.6 N.   Stage 2: 39.2 N.   Stage 3 (0.9 m s⁻² down): 35.6 N.</text><text x="80" y="576" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Total distance = area under the graph = 2.7 + 14.4 + 1.8 = 18.9 m.</text><text x="80" y="606" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The reading depends on the direction of the acceleration, not of the velocity.</text>
+</svg>

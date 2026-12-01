@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A ball bouncing on a fixed floor</text>
+
+<line x1="100" y1="440" x2="800" y2="440" stroke="#1e2a44" stroke-width="5" stroke-linecap="round"/>
+<rect x="100" y="440" width="700" height="14" fill="#d5dedc"/>
+<text x="450" y="478" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">fixed floor</text>
+<circle cx="240" cy="190" r="14" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="264" y="196" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">dropped from rest</text>
+<line x1="240" y1="212" x2="240" y2="434" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<text x="252" y="350" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">just before impact:</text>
+<text x="252" y="372" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">v = 7 m s⁻¹ down</text>
+<line x1="120" y1="190" x2="226" y2="190" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="120" y1="280" x2="686" y2="280" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="120" y1="315" x2="120" y2="194" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="120" y1="315" x2="120" y2="436" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="112" y="321" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">2.5 m</text>
+<text x="112" y="400" font-size="1" font-weight="400" fill="#1e2a44" text-anchor="start"></text>
+<line x1="700" y1="434" x2="700" y2="302" stroke="#2e6b62" stroke-width="5" marker-end="url(#ahT)"/>
+<circle cx="700" cy="280" r="14" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="724" y="286" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">rebounds to 1.6 m</text>
+<text x="712" y="350" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">just after impact:</text>
+<text x="712" y="372" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">u = 5.6 m s⁻¹ up</text>
+<circle cx="480" cy="440" r="8" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="480" y1="426" x2="480" y2="310" stroke="#8a6d0d" stroke-width="5" marker-end="url(#ahO)"/>
+<text x="494" y="370" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">impulse from floor</text>
+<text x="494" y="392" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">2.52 N s upwards</text>
+<rect x="60" y="500" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Ball of mass 0.2 kg, up positive. Before: velocity −7. After: velocity +5.6.</text><text x="80" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Impulse = 0.2(5.6) − 0.2(−7) = 0.2 × 12.6 = 2.52 N s, upwards.</text><text x="80" y="596" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Treat three stages separately: fall, impact, rise. Do not use conservation with a fixed floor.</text>
+</svg>
