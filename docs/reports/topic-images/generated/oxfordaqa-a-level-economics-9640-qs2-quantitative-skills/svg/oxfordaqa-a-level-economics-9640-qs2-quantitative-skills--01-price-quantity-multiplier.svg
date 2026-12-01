@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 437" width="900" height="437" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="437" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Combining a price change and a quantity change</text>
+
+<rect x="50" y="110" width="220" height="120" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="160" y="162" font-size="34" font-weight="700" fill="#8a6d0d" text-anchor="middle">+10%</text>
+<text x="160" y="196" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">price: × 1.10</text>
+<rect x="340" y="110" width="220" height="120" rx="16" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3.5"/>
+<text x="450" y="162" font-size="34" font-weight="700" fill="#2b5a9a" text-anchor="middle">−15%</text>
+<text x="450" y="196" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">quantity: × 0.85</text>
+<rect x="630" y="110" width="220" height="120" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="740" y="162" font-size="34" font-weight="700" fill="#2e6b62" text-anchor="middle">× 0.935</text>
+<text x="740" y="196" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">revenue multiplier</text>
+<text x="305" y="182" font-size="40" font-weight="700" fill="#1e2a44" text-anchor="middle">×</text>
+<text x="595" y="182" font-size="40" font-weight="700" fill="#1e2a44" text-anchor="middle">=</text>
+<text x="450" y="270" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">1.10 × 0.85 = 0.935, so revenue falls by 1 − 0.935 = 6.5%</text>
+<rect x="50" y="305" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="341" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Multiply the multipliers; do not add the percentages.</text><text x="70" y="371" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Adding +10% and −15% would give −5%, which is wrong: the right answer is −6.5%.</text>
+</svg>

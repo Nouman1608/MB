@@ -74,6 +74,11 @@ These notes condense quantitative skill QS1, "calculate, use and understand rati
 
 **Working backwards.** An injection of 25 cu million raises income by 100 cu million. The multiplier is 4, so MPW = 1/4 = 0.25.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-economics-9640-qs1-quantitative-skills--01-multiplier-ratio.webp" width="900" height="540" alt="Two worked multiplier calculations. In a closed economy with no government, MPC is 0.8 and MPS is 0.2, so the multiplier is 1 divided by 0.2, which is 5, and an injection of 40 cu million raises income by 200 cu million. In an open economy, a bar for one extra unit of income shows leakages MPS 0.15, MPT 0.25 and MPM 0.1, totalling 0.5, so the multiplier is 1 divided by 0.5, which is 2." loading="lazy">
+  <figcaption>The multiplier is 1 divided by the fraction of each extra unit of income that leaks out.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **Wrong whole.** Exports : imports = 2 : 3 does not mean exports are 2/3 of trade; they are 2/5.

@@ -99,6 +99,11 @@ Plotted with Y on the horizontal axis, the points lie on a straight line. Its gr
 
 To find a gradient from a drawn straight line, choose two points far apart, read their coordinates, and divide the vertical change by the horizontal change, keeping units.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-economics-9640-qs4-quantitative-skills--01-consumption-gradient.webp" width="900" height="520" alt="Graph of national income against consumption for Country C, in cu billion. Points (0, 40), (100, 120), (200, 200), (300, 280) and (400, 360) lie on a straight line. A gradient triangle shows a rise of 80 for a run of 100, so the gradient is 0.8, the marginal propensity to consume. The line cuts the vertical axis at 40 and crosses the 45 degree line, where consumption equals income, at income 200." loading="lazy">
+  <figcaption>The gradient of the consumption function, 80 / 100 = 0.8, is the marginal propensity to consume.</figcaption>
+</figure>
+
 ## 4. Aggregate demand and supply diagrams
 
 Section 3.2.2.2 uses AD/AS analysis throughout. Construct the diagram in this order:

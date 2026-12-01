@@ -88,6 +88,11 @@ Diagrams in a question are information too. Suppose a diagram shows demand and a
 
 Writing the coordinates down first turns a picture into numbers you can use. Always state what the diagram does not show, for example how long the adjustment takes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-economics-9640-qs9-quantitative-skills--01-diagram-to-numbers.webp" width="900" height="530" alt="A diagram marking an original equilibrium at price 40 and quantity 300 and a new equilibrium at price 46 and quantity 260 after supply shifts left. Derived figures: price up 15 per cent, quantity down 13.3 per cent, consumer spending 12,000 before and 11,960 after, and a rough price elasticity of demand of minus 0.89, just inelastic." loading="lazy">
+  <figcaption>Two equilibrium points give percentage changes, spending and a rough PED.</figcaption>
+</figure>
+
 ## Judging how strong the evidence is
 
 | Question to ask | Why it matters |

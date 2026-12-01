@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="560" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">From quintile shares to a Lorenz curve</text>
+
+<line x1="110" y1="480" x2="530" y2="480" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="480" x2="110" y2="90" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="526" y="520" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Cumulative % of households</text><text x="96" y="78" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Cumulative % of income</text>
+<text x="110" y="499" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">0</text>
+<text x="186" y="499" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">20</text>
+<text x="98" y="409" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">20</text>
+<text x="262" y="499" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">40</text>
+<text x="98" y="333" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">40</text>
+<text x="338" y="499" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">60</text>
+<text x="98" y="257" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">60</text>
+<text x="414" y="499" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">80</text>
+<text x="98" y="181" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">80</text>
+<text x="490" y="499" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">100</text>
+<text x="98" y="105" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">100</text>
+<line x1="110" y1="480" x2="490" y2="100" stroke="#4a5568" stroke-width="2.5" stroke-linecap="round"/>
+<text x="125.2" y="305.20000000000005" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">line of equality</text>
+<polyline points="110,480 186,457.2 262,419.2 338,362.2 414,274.8 490,100" fill="none" stroke="#b5602e" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="186" cy="457.2" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="262" cy="419.2" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="338" cy="362.2" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="414" cy="274.8" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="490" cy="100" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="200" y="473.2" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">(20, 6)</text>
+<text x="266" y="449.2" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">(40, 16)</text>
+<text x="342" y="392.2" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">(60, 31)</text>
+<text x="418" y="304.8" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">(80, 54)</text>
+<text x="474" y="105" font-size="16" font-weight="700" fill="#b5602e" text-anchor="end">(100, 100)</text>
+<rect x="560" y="130" width="300" height="242" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="580" y="166" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Country Z income shares</text><text x="580" y="196" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Poorest fifth: 6%</text><text x="580" y="226" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Second fifth: 10%</text><text x="580" y="256" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Third fifth: 15%</text><text x="580" y="286" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Fourth fifth: 23%</text><text x="580" y="316" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Richest fifth: 46%</text><text x="580" y="346" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Cumulative: 6, 16, 31, 54, 100</text>
+<text x="560" y="406" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">The bigger the gap between the</text>
+<text x="560" y="430" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">curve and the line of equality,</text>
+<text x="560" y="454" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">the higher the Gini coefficient.</text>
+</svg>

@@ -77,6 +77,11 @@ Sixty workers earn: under 300 cu (12), 300 to under 500 (24), 500 to under 900 (
 
 Shares of 6%, 10%, 15%, 23% and 46% give cumulative shares of 6%, 16%, 31%, 54% and 100% at 20%, 40%, 60%, 80% and 100% of households. Plot these points; the line of equality runs from (0, 0) to (100, 100). The bigger the gap between the curve and that line, the more unequal the distribution and the higher the Gini coefficient.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-economics-9640-qs3-quantitative-skills--01-lorenz-from-quintiles.webp" width="900" height="560" alt="Lorenz curve for Country Z. Quintile income shares of 6, 10, 15, 23 and 46 per cent give cumulative points (20, 6), (40, 16), (60, 31), (80, 54) and (100, 100), plotted below the straight line of equality. A larger gap between the curve and the line means more inequality and a higher Gini coefficient." loading="lazy">
+  <figcaption>Cumulative income shares plotted against cumulative household shares give the Lorenz curve.</figcaption>
+</figure>
+
 ## Effect of changes
 
 - A **percentage rise for everyone** raises the mean and median by that percentage and leaves ratios unchanged.
