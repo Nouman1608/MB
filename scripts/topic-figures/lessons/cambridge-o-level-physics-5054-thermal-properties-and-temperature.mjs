@@ -18,17 +18,18 @@ function heating() {
   o.push(t(ox - 10, y0 + 6, '0 °C', { size: 18, weight: 700, anchor: 'end' }));
   o.push(t(ox - 10, y100 + 6, '100 °C', { size: 18, weight: 700, anchor: 'end' }));
   // heating curve: slope, flat, slope, flat, slope
-  const P = [[ox, 410], [ox + 120, y0], [ox + 250, y0], [ox + 380, y100], [ox + 520, y100], [ox + 620, 150]];
+  // Slopes follow the specific heat capacities at constant power: ice and steam heat about twice as fast as liquid water.
+  const P = [[ox, 410], [ox + 70, y0], [ox + 150, y0], [ox + 390, y100], [ox + 560, y100], [ox + 630, 150]];
   const segCol = [C.blue, C.rust, C.blue, C.rust, C.blue];
   for (let i = 0; i < 5; i++) o.push(line(P[i][0], P[i][1], P[i + 1][0], P[i + 1][1], segCol[i], 6));
   // labels
   o.push(t(ox + 14, 322, 'solid warms', { size: 16, weight: 700, fill: C.blue }));
-  o.push(t(ox + 185, y0 + 30, 'melting', { size: 17, weight: 700, fill: C.rust, anchor: 'middle' }));
-  o.push(t(ox + 185, y0 + 50, 'solid and liquid', { size: 15, fill: C.muted, anchor: 'middle' }));
-  o.push(t(ox + 300, 312, 'liquid warms', { size: 16, weight: 700, fill: C.blue, anchor: 'start' }));
-  o.push(t(ox + 450, y100 + 30, 'boiling', { size: 17, weight: 700, fill: C.rust, anchor: 'middle' }));
-  o.push(t(ox + 450, y100 + 50, 'liquid and gas', { size: 15, fill: C.muted, anchor: 'middle' }));
-  o.push(t(ox + 550, 252, 'gas warms', { size: 16, weight: 700, fill: C.blue, anchor: 'start' }));
+  o.push(t(ox + 110, y0 + 30, 'melting', { size: 17, weight: 700, fill: C.rust, anchor: 'middle' }));
+  o.push(t(ox + 110, y0 + 50, 'solid and liquid', { size: 15, fill: C.muted, anchor: 'middle' }));
+  o.push(t(ox + 270, 318, 'liquid warms', { size: 16, weight: 700, fill: C.blue, anchor: 'start' }));
+  o.push(t(ox + 475, y100 + 30, 'boiling', { size: 17, weight: 700, fill: C.rust, anchor: 'middle' }));
+  o.push(t(ox + 475, y100 + 50, 'liquid and gas', { size: 15, fill: C.muted, anchor: 'middle' }));
+  o.push(t(ox + 545, 255, 'gas warms', { size: 16, weight: 700, fill: C.blue, anchor: 'start' }));
   const n = note(60, 500, 780, [
     'Melting and boiling happen at constant temperature.',
     'The energy (latent heat) works against the forces between particles and separates them,',
