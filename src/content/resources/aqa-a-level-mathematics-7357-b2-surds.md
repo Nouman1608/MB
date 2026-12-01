@@ -51,7 +51,7 @@ Move every coefficient back inside the root, using k√n = √(k²n), and compar
 4√3 = √(16 × 3) = √48
 ```
 
-Since 48 > 45, **4√3 is larger**. This also lets you order a list: 2√11 = √44 sits between them.
+Since 48 > 45, **4√3 is larger**. This also lets you order a list: 2√11 = √44, which is smaller than both, so the order from smallest is 2√11, 3√5, 4√3.
 
 <figure class="topic-figure">
   <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b2-surds--01-compare-surds.webp" width="900" height="662" alt="Number line showing 3 root 5 written as root 45 and 4 root 3 written as root 48, so 4 root 3 is larger." loading="lazy">
