@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 790" width="900" height="790" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="790" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The R&amp;D pipeline narrows ideas</text>
+
+<rect x="50" y="104" width="800" height="62" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="450" y="131" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">1. Idea generation</text>
+<text x="450" y="154" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Staff, customers, research teams, observation</text>
+<rect x="100" y="176" width="700" height="62" rx="12" fill="#d5e3df" stroke="#2e6b62" stroke-width="3"/>
+<text x="450" y="203" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">2. Screening</text>
+<text x="450" y="226" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Against objectives, budget and capability</text>
+<rect x="150" y="248" width="600" height="62" rx="12" fill="#cde0db" stroke="#2e6b62" stroke-width="3"/>
+<text x="450" y="275" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">3. Concept testing</text>
+<text x="450" y="298" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">With potential customers</text>
+<rect x="200" y="320" width="500" height="62" rx="12" fill="#c5dcd6" stroke="#2e6b62" stroke-width="3"/>
+<text x="450" y="347" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">4. Prototype</text>
+<text x="450" y="370" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Development of a working prototype</text>
+<rect x="250" y="392" width="400" height="62" rx="12" fill="#bdd8d1" stroke="#2e6b62" stroke-width="3"/>
+<text x="450" y="419" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">5. Test marketing</text>
+<text x="450" y="442" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">In a limited area or group</text>
+<rect x="300" y="464" width="300" height="62" rx="12" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="450" y="491" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">6. Launch</text>
+<text x="450" y="514" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Full launch</text>
+<text x="450" y="550" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Weaker ideas are dropped at each stage</text>
+<rect x="50" y="572" width="800" height="182" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="608" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Most ideas fail at some stage, so the few launched products must cover the cost of</text><text x="70" y="638" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">   the failures.</text><text x="70" y="668" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">That is why R&amp;D spending is certain but the return is uncertain.</text><text x="70" y="698" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Research discovers knowledge; development makes it usable; innovation is commercial</text><text x="70" y="728" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">   success.</text>
+</svg>

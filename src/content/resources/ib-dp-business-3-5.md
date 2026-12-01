@@ -48,6 +48,11 @@ The broader [3.5 and 3.6 study guide](/resources/ib-dp-business-management-profi
 
 Capital employed = non-current liabilities + equity. According to the guide's appendix, candidates receive a copy of the formulae for the examination; knowing them well still saves time.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-3-5--01-ratio-formulae.webp" width="900" height="534" alt="The five formulae. Profitability: gross profit margin is gross profit divided by sales revenue times 100; profit margin is profit before interest and tax divided by sales revenue times 100; ROCE is profit before interest and tax divided by capital employed times 100. Liquidity: current ratio is current assets divided by current liabilities; acid test ratio is current assets minus stock, divided by current liabilities. Capital employed equals non-current liabilities plus equity." loading="lazy">
+  <figcaption>Profitability and liquidity formulae, with the definition of capital employed.</figcaption>
+</figure>
+
 ## A two-year analysis
 
 ### Data: Pinecrest Kitchens

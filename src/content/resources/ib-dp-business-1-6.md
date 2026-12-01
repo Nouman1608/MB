@@ -93,6 +93,11 @@ Each year about 54.4m is spent or kept in Marendia, against 13.6m that leaves. T
 
 What the numbers leave out: whether the 15% tax rate is lower than local firms pay, whether the jobs are skilled, and the environmental cost of the plant. These belong in the evaluation alongside the figures.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-1-6--01-following-the-money.webp" width="900" height="632" alt="Flow diagram of an MNC's profit in a host country. Profit minus tax gives after-tax profit, equal to profit times one minus the tax rate. Tax, wages, local purchases and reinvested profit stay in the host country. Repatriated profit, equal to after-tax profit times the share sent home, and payments for imported inputs leave it." loading="lazy">
+  <figcaption>What stays in the host country (wages, local purchases, tax, reinvested profit) and what leaves (repatriated profit, imports).</figcaption>
+</figure>
+
 ## The time horizon changes the answer
 
 | Short run | Long run |

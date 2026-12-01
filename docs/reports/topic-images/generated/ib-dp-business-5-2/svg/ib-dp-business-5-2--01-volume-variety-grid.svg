@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 676" width="900" height="676" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="676" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Placing each method: volume and variety</text>
+
+<text x="365" y="134" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Low variety</text>
+<text x="685" y="134" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">High variety</text>
+<text x="196" y="204" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">High volume</text>
+<text x="196" y="310" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Medium volume</text>
+<text x="196" y="416" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Low volume</text>
+<rect x="210" y="150" width="310" height="96" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="365" y="182" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Mass/flow production</text><text x="365" y="207" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Continuous output of a standardized</text><text x="365" y="228" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">product.</text>
+<rect x="530" y="150" width="310" height="96" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/><text x="685" y="182" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">Mass customization</text><text x="685" y="207" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Standard modules combined into a</text><text x="685" y="228" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">personalized version.</text>
+<rect x="210" y="256" width="630" height="96" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="525" y="288" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">Batch production</text><text x="525" y="313" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">A group of identical items made together, then equipment is reset.</text>
+<rect x="210" y="362" width="310" height="96" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="365" y="394" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Small batches</text><text x="365" y="419" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">of a standard item</text>
+<rect x="530" y="362" width="310" height="96" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="685" y="394" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Job production</text><text x="685" y="419" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">One unique item made to a customer's</text><text x="685" y="440" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">specification.</text>
+<rect x="50" y="488" width="800" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="524" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">As volume rises, equipment and set-up costs are spread over more units.</text><text x="70" y="554" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">As variety rises, the business needs flexibility: skilled labour, adaptable machines</text><text x="70" y="584" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">   or modular design.</text><text x="70" y="614" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Mass customization tries to have both volume (standard modules) and variety.</text>
+</svg>

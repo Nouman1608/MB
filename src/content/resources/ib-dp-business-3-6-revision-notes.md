@@ -39,6 +39,11 @@ These notes condense section 3.6 (Debt/equity ratio analysis) of the IB *Busines
 * Capital employed = non-current liabilities + equity.
 * Sales revenue goes with debtors; cost of sales goes with stock and creditors.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-3-6--01-efficiency-ratio-formulae.webp" width="900" height="605" alt="The efficiency and gearing formulae. Stock turnover in times is cost of sales divided by average stock. Stock turnover in days is average stock divided by cost of sales times 365. Debtor days is debtors divided by total sales revenue times 365. Creditor days is creditors divided by cost of sales times 365. Gearing ratio is non-current liabilities divided by capital employed times 100." loading="lazy">
+  <figcaption>The five efficiency and gearing formulae: which figure goes on the bottom.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
@@ -62,6 +67,11 @@ These notes condense section 3.6 (Debt/equity ratio analysis) of the IB *Busines
 | Gearing | Lower if risk is the concern | Borrowing can raise owners' returns if it funds profitable assets |
 
 **Combining the day-counts:** stock days + debtor days − creditor days gives a rough idea of how long the business funds its own trading before cash returns. A rising figure signals growing pressure on cash.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-3-6--02-cash-gap-day-counts.webp" width="900" height="498" alt="Schematic timeline. A long bar shows stock days followed by debtor days. A shorter bar below shows creditor days. The gap between the end of creditor days and the end of debtor days is the number of days the business funds its own trading, equal to stock days plus debtor days minus creditor days. Bar lengths are illustrative, not data." loading="lazy">
+  <figcaption>Stock days plus debtor days minus creditor days gives the rough days the business funds its own trading.</figcaption>
+</figure>
 
 ## Strategies
 

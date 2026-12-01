@@ -48,6 +48,11 @@ Operations management plans, organises and controls the process that turns **inp
 
 Some inputs are themselves transformed (wax becomes a candle; a patient becomes healthier). Others do the transforming and are reused (moulds, staff, buildings). Recognising both kinds shows a precise understanding of the process.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-5-1--01-transformation-process.webp" width="900" height="626" alt="Diagram of the transformation process: inputs flow into a transformation process and out as goods or services delivered to customers. Transformed inputs are changed by the process, such as raw materials or customers being served. Transforming inputs do the changing and are reused, such as staff, machines and buildings." loading="lazy">
+  <figcaption>Inputs are either transformed by the process or do the transforming and are reused.</figcaption>
+</figure>
+
 ## Value added
 
 Value added is the difference between the price customers pay and the cost of the bought-in inputs. Raising value added is a central purpose of operations.
@@ -97,6 +102,11 @@ A practical way to describe what operations must achieve is through five aims th
 | Cost | Producing at low cost per unit | Less waste, efficient use of labour |
 
 The aims often conflict. Copperleaf could offer custom scents (flexibility), but each change of fragrance means cleaning equipment, which slows output and raises cost. An online retailer promising next-day delivery (speed) may need more staff on standby, raising cost. The role of operations management is to decide which aims matter most for the organisation's customers and objectives, and to accept the trade-offs that follow.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-5-1--02-performance-aims.webp" width="900" height="618" alt="The five performance aims of operations: quality, speed, dependability, flexibility and cost. Trade-offs: more flexibility usually raises cost, and faster delivery may need more staff, which raises cost. Operations decides which aims matter most to its target customers." loading="lazy">
+  <figcaption>Quality, speed, dependability, flexibility and cost, with the trade-offs between them.</figcaption>
+</figure>
 
 ## Links to other business functions
 
