@@ -30,6 +30,11 @@ Condensed notes for syllabus section 3.3, Data storage. The full explanations an
 - **Primary**: directly accessed by the CPU (RAM, ROM).
 - **Secondary**: not directly accessed by the CPU; needed for more permanent storage (HDD, CD, DVD, Blu-ray, SSD, SD card, USB drive).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-data-storage--01-primary-secondary.webp" width="900" height="580" alt="A tree diagram of computer storage. Primary storage is directly accessed by the CPU and contains RAM, which is volatile and read and write, and ROM, which is non-volatile and read only. Secondary storage is not directly accessed by the CPU and is used for more permanent storage: magnetic (HDD), optical (CD, DVD, Blu-ray) and solid-state (SSD, SD card, USB drive)." loading="lazy">
+  <figcaption>Primary storage is directly accessed by the CPU; secondary storage is needed for more permanent storage.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Definition |

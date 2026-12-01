@@ -67,6 +67,11 @@ Memory aid: for ease of reading, debugging and independence, high-level wins. Fo
 | Assembly language | Assembler | Machine code |
 | Machine code | None needed | Executed directly |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-languages-translators-and-ides--01-translation-chain.webp" width="900" height="570" alt="Three rows. High-level language is translated by a compiler or an interpreter into machine code; a compiler translates the whole program at once and an interpreter one line at a time. Assembly language is translated by an assembler into machine code. Machine code needs no translator and is executed directly. Machine code is binary instructions that the processor can execute directly." loading="lazy">
+  <figcaption>High-level code needs a compiler or interpreter, assembly language needs an assembler, and machine code is executed directly.</figcaption>
+</figure>
+
 ## Compiler versus interpreter
 
 | | Compiler | Interpreter |

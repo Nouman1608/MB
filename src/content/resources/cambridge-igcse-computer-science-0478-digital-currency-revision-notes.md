@@ -82,6 +82,11 @@ Condensed notes for syllabus section 5.2, Digital currency: the idea of a curren
 - A cheat would have to recalculate every later block.
 - Many computers hold copies, so a cheat would have to change most of them at once.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-digital-currency--01-blockchain-chain.webp" width="900" height="560" alt="Three blocks joined in a chain. Each block holds transactions, a time stamp, its own hash and the hash of the previous block. Block 1 is shown altered. Changing a block changes its hash, the next block still holds the old hash so the mismatch shows the change, and a cheat would have to recalculate every later block while many computers hold copies." loading="lazy">
+  <figcaption>Each block stores the hash of the one before it, so altering a block breaks the link to the next.</figcaption>
+</figure>
+
 ## Worked example: spotting tampering
 
 A chain has three blocks. Block 2 stores the hash `4F2A` of block 1. Someone changes a payment in block 1, and the hash of block 1 now works out as `9C71`. Block 2 still says `4F2A`. The mismatch shows that block 1 has been altered, and the other copies of the chain would still show the original block 1.

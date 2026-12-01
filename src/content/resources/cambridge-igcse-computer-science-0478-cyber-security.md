@@ -118,6 +118,11 @@ Authentication checks that a user is who they claim to be.
 
 A firewall can be hardware or software. It examines each packet and compares its source, destination and type with a set of rules. It blocks packets that break the rules. It can also stop programs on the inside of the network from connecting to unsafe places on the outside.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-cyber-security--01-threats-and-solutions.webp" width="900" height="650" alt="Seven threats each linked to solutions. Brute-force: strong passwords, two-step verification and limited attempts. Data interception: SSL. DDoS: firewall and proxy server. Hacking: firewall, authentication, access levels and automatic updates. Malware: anti-malware and automatic updates. Phishing: check the URL of a link and check spelling and tone. Pharming: check the URL of a link." loading="lazy">
+  <figcaption>Matching each cyber security threat to the solutions that help against it.</figcaption>
+</figure>
+
 ## Worked example: choosing solutions
 
 A school wants to protect its student records. The records are held on a server. Staff log in from home.

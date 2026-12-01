@@ -149,6 +149,11 @@ ENDIF
 
 Searching for 9 finds it at position 3, after checking positions 1, 2 and 3. Searching for 7 checks all five positions and outputs "Not found". The loop stops early when the value is found, which saves time.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-arrays--01-highest-trace.webp" width="900" height="520" alt="An array Marks with five elements, 12, 18, 9, 20 and 15, indexed 1 to 5. A second row shows the value of Highest as the loop goes along: 12, then 18, 18, 20 and 20. Highest is replaced at 18 and at 20, and the final answer is 20." loading="lazy">
+  <figcaption>Finding the highest value: start with Marks[1] and replace Highest whenever a bigger value is found.</figcaption>
+</figure>
+
 ## Two-dimensional arrays
 
 A 2D array is like a table with rows and columns. It needs two indexes. It is declared with two ranges:

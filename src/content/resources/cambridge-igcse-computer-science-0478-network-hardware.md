@@ -50,6 +50,11 @@ Because each manufacturer has its own code and never reuses a serial code, no tw
 
 Each hex digit represents exactly four bits, so 48 bits fit into 12 hex digits instead of 48 binary digits. That makes the address shorter to write and easier for a person to read and check. (The conversions are covered in Topic 1, Data representation.)
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-network-hardware--01-mac-address.webp" width="900" height="580" alt="The MAC address A4:5B:7C:01:9D:2F split into six pairs of hex digits. The first six hex digits, A4:5B:7C, are the manufacturer code. The last six, 01:9D:2F, are the serial code. Twelve hex digits times 4 bits each makes 48 bits." loading="lazy">
+  <figcaption>A MAC address: a manufacturer code followed by a serial code, 12 hex digits or 48 bits in all.</figcaption>
+</figure>
+
 ## The IP address
 
 ### Purpose
