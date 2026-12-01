@@ -147,6 +147,11 @@ C6H12O6 → 2C2H5OH + 2CO2        (yeast, about 30 °C, no air)
 
 The choice depends on the cost of the raw materials, the energy needed, the purity required and whether the oil or the farmland is plentiful.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-alcohols--01-ethanol-two-routes.webp" width="900" height="785" alt="A table comparing two ways to make ethanol. Hydration of ethene: C2H4 plus H2O in equilibrium with C2H5OH, phosphoric acid catalyst, about 300 degrees Celsius, 60 to 70 atmospheres, non-renewable ethene from crude oil, fast, continuous, pure product. Fermentation of glucose: C6H12O6 forms 2 C2H5OH plus 2 CO2, enzymes in yeast, about 30 degrees Celsius, atmospheric pressure, renewable sugar from plants, slow, batch process, dilute product that needs distillation." loading="lazy">
+  <figcaption>Hydration of ethene and fermentation of glucose compared.</figcaption>
+</figure>
+
 ## Trends and a comparison of the routes in numbers
 
 **Boiling points.** The boiling point rises as the chain gets longer, because the intermolecular forces get stronger.

@@ -57,6 +57,11 @@ Marking points to include:
 
 No negative ions anywhere in the diagram.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-metallic-bonding--01-metallic-lattice.webp" width="900" height="560" alt="A 2-D diagram of a metallic lattice: twelve equal circles in regular rows, each marked plus for a positive sodium ion, with twelve small circles for delocalised electrons between the ions. Beside it, properties: the metal conducts electricity because delocalised electrons move and carry charge; it is malleable because layers of ions slide while the electrons keep attracting the ions; it has a high melting point because many strong attractions between ions and electrons need a lot of energy to overcome." loading="lazy">
+  <figcaption>Positive ions in regular rows with delocalised electrons between them.</figcaption>
+</figure>
+
 ## Properties and explanations (1.54C)
 
 | Property | Explanation |

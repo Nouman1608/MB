@@ -49,6 +49,11 @@ CH3COOH + CH3CH2OH  ⇌  CH3COOCH2CH3 + H2O
 - Displayed formula: a C=O carbon bonded to a CH₃ group and to an oxygen; that oxygen bonded to a CH₂CH₃ group.
 - Every carbon has four bonds; each oxygen has two.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-esters--01-esterification.webp" width="900" height="586" alt="The esterification equation: ethanoic acid, CH3COOH, plus ethanol, CH3CH2OH, in equilibrium with ethyl ethanoate, CH3COOCH2CH3, plus water, H2O, with a concentrated sulfuric acid catalyst. The alcohol gives the first word of the name, ethyl, and the acid gives the second word, ethanoate. Ethyl ethanoate is C4H8O2 with Mr 88. The yield is below 100 percent because the reaction is reversible and some product is lost on separation." loading="lazy">
+  <figcaption>Ethanoic acid and ethanol form ethyl ethanoate and water.</figcaption>
+</figure>
+
 ## Naming and working backwards
 
 | Part of ester | Comes from | Name rule |

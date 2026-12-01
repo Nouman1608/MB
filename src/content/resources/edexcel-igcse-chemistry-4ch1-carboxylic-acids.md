@@ -118,6 +118,11 @@ Observations: the carbonate dissolves and the mixture **fizzes** because carbon 
 3. Mr of calcium ethanoate = 40 + 2 x 59 = 158; mass formed = 0.010 x 158 = **1.58 g**.
 4. The acid needed: the equation shows 2 mol of CH₃COOH per mole of CaCO₃, so 0.020 mol, a mass of 0.020 x 60 = **1.2 g** of pure ethanoic acid.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-carboxylic-acids--01-acid-reactions.webp" width="900" height="656" alt="Ethanoic acid, CH3COOH, a weak acid, reacts in two ways. With a metal such as magnesium or zinc it makes a salt (an ethanoate) and hydrogen: Mg plus 2 CH3COOH gives (CH3COO)2Mg plus H2; the metal dissolves, bubbles form and a lit splint gives a squeaky pop. With a metal carbonate it makes a salt, water and carbon dioxide: CaCO3 plus 2 CH3COOH gives (CH3COO)2Ca plus H2O plus CO2, with fizzing and limewater turning milky." loading="lazy">
+  <figcaption>Ethanoic acid reacts with a metal and with a metal carbonate.</figcaption>
+</figure>
+
 ## Vinegar (4.37C)
 
 **Vinegar** is an **aqueous solution containing ethanoic acid**, usually about 4 to 8% by mass. It is used in cooking, to preserve food (pickles) and as a flavouring. It is made when ethanol in wine or cider is oxidised by bacteria in air.

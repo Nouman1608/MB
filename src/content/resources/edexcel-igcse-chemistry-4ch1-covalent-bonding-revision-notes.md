@@ -80,6 +80,11 @@ Graphite: each C -> 3 bonds; layers of hexagons; weak forces between layers -> s
 C60:      separate ball-shaped molecules; weak intermolecular forces -> soft, lower mp; poor conductor
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-covalent-bonding--01-carbon-allotropes.webp" width="900" height="622" alt="Three cards compare forms of carbon. Diamond: each carbon forms 4 bonds in a rigid 3-D network, so it is very hard with a very high melting point, and with no free electrons it is an insulator. Graphite: each carbon forms 3 bonds in layers of hexagons with weak forces between the layers, so it is soft and slippery; one delocalised electron per carbon lets it conduct along the layers, and it has a very high melting point. C60 fullerene: separate ball-shaped molecules with weak intermolecular forces, so it is soft with a lower melting point and is a poor conductor." loading="lazy">
+  <figcaption>Diamond, graphite and C60 differ in structure, so they differ in properties.</figcaption>
+</figure>
+
 ## Answer frames
 
 - **Low boiling point (simple molecular):** "Weak intermolecular forces between molecules; little energy needed to overcome them; covalent bonds are not broken."

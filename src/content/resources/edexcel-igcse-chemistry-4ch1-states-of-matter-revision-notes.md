@@ -36,6 +36,11 @@ These notes condense sub-topic 1(a) States of matter (points 1.1 to 1.7C) of the
 | Shape and volume | Fixed shape and volume | Takes container's shape; fixed volume | Fills the container |
 | Compressible? | No | No | Yes: large spaces between particles |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-states-of-matter--01-particle-model.webp" width="900" height="756" alt="Particle diagrams for solid, liquid and gas with the changes between them. Solid: particles touching in a regular arrangement in fixed positions, vibrating about those positions, strongest forces, fixed shape and volume. Liquid: particles touching but irregular, sliding past one another, weaker forces, takes the container shape with fixed volume. Gas: particles far apart and random, moving fast in all directions, very weak forces, fills the container. Arrows show melting by heating and freezing by cooling between solid and liquid, and boiling by heating and condensing by cooling between liquid and gas. Solid to gas directly is sublimation." loading="lazy">
+  <figcaption>Particle arrangement in the three states and the changes of state between them.</figcaption>
+</figure>
+
 ## Changes of state (1.2)
 
 | Change | Name | Achieved by | Particle change |

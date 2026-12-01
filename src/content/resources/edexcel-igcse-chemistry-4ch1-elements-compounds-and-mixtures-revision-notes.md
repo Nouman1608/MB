@@ -83,6 +83,11 @@ identify dyes in a mixture         -> paper chromatography
 
 For a mixture of an insoluble and a soluble solid: dissolve, filter, then crystallise the filtrate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-elements-compounds-and-mixtures--01-choosing-a-separation-method.webp" width="900" height="662" alt="Five situations lead to five separation methods. A solid and liquid where the solid is insoluble: filtration, the residue stays on the paper and the filtrate passes through. Want the dissolved solid: crystallisation, do not evaporate to dryness. Want the liquid from a solution: simple distillation, the solute stays in the flask. Two liquids that mix: fractional distillation, the lowest boiling point liquid is collected first. Identify dyes in a mixture: paper chromatography, with a pencil baseline and the solvent front marked. For an insoluble and a soluble solid together, dissolve, filter, then crystallise the filtrate." loading="lazy">
+  <figcaption>Match each mixture to its separation method.</figcaption>
+</figure>
+
 ## Chromatograms and Rf (1.11, 1.12, 1.13)
 
 - Number of spots = **minimum** number of substances.
