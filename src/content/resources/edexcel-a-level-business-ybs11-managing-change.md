@@ -103,6 +103,11 @@ A **risk assessment** identifies possible events, judges how likely each is and 
 
 The flood is the most expensive event but the least likely. The IT failure has the highest expected loss. A backup system costing $12,000 a year would cut the cost of an IT failure from $250,000 to $50,000 (the chance stays at 10%), leaving an expected loss of 10% x 50,000 = **$5,000**. That saves 25,000 - 5,000 = 20,000 a year, so after the $12,000 cost the net benefit is **$8,000** a year. The figures show why firms usually spend money on reducing risks that are likely and costly, and consider insurance for rare but severe ones.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-managing-change--01-calder-risk-assessment.webp" width="900" height="612" alt="Bar chart of expected yearly loss for Calder Logistics. IT systems failure: 10 percent chance of a 250,000 dollar cost, expected loss 25,000 dollars. Loss of a key manager: 20 percent chance of 120,000 dollars, expected loss 24,000 dollars. Flood at the depot: 2 percent chance of 900,000 dollars, expected loss 18,000 dollars. Total 67,000 dollars." loading="lazy">
+  <figcaption>Calder Logistics: expected loss is chance multiplied by cost, and IT failure ranks highest at $25,000 a year.</figcaption>
+</figure>
+
 ### Planning for risk mitigation
 
 **Business continuity planning** sets out how the business will keep operating, or restart quickly, after a disruption. It covers: backup data and systems held off-site or in the cloud; a second site or agreements with partners to use their premises; alternative suppliers; insurance; emergency communication with staff and customers; and a tested recovery plan with named responsibilities. Plans must be **tested and updated** regularly, or they fail when needed. The cost of preparation is justified by the cost of downtime avoided.

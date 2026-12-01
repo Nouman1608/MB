@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Critical path analysis: worked example 4</text>
+
+<rect x="30" y="240" width="140" height="120" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="4"/>
+<text x="100" y="276" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">A: 3 weeks</text>
+<text x="100" y="306" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">EST 0, LFT 3</text>
+<text x="100" y="336" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">float 0</text>
+<rect x="250" y="130" width="150" height="120" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="4"/>
+<text x="325" y="166" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">B: 4 weeks</text>
+<text x="325" y="196" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">EST 3, LFT 7</text>
+<text x="325" y="226" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">float 0</text>
+<rect x="250" y="350" width="150" height="120" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="325" y="386" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">C: 2 weeks</text>
+<text x="325" y="416" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">EST 3, LFT 9</text>
+<text x="325" y="446" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">float 4</text>
+<rect x="480" y="130" width="150" height="120" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="4"/>
+<text x="555" y="166" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">D: 5 weeks</text>
+<text x="555" y="196" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">EST 7, LFT 12</text>
+<text x="555" y="226" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">float 0</text>
+<rect x="480" y="350" width="150" height="120" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="555" y="386" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">E: 3 weeks</text>
+<text x="555" y="416" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">EST 5, LFT 12</text>
+<text x="555" y="446" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">float 4</text>
+<rect x="710" y="240" width="160" height="120" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="4"/>
+<text x="790" y="276" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">F: 2 weeks</text>
+<text x="790" y="306" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">EST 12, LFT 14</text>
+<text x="790" y="336" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">float 0</text>
+<line x1="172" y1="285" x2="246" y2="205" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<line x1="172" y1="315" x2="246" y2="395" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="402" y1="190" x2="476" y2="190" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<line x1="402" y1="410" x2="476" y2="410" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="632" y1="205" x2="706" y2="275" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<line x1="632" y1="395" x2="706" y2="325" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="450" y="108" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Critical path (zero float) in red</text>
+<rect x="60" y="500" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Critical path A, B, D, F: 3 + 4 + 5 + 2 = 14 weeks.</text><text x="80" y="566" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">A delay to any of these activities delays the whole project.</text><text x="80" y="596" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">C and E each have 4 weeks of float, so resources can be moved from them.</text>
+</svg>

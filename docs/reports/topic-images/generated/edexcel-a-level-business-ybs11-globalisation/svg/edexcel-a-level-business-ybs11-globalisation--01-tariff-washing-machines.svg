@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 692" width="900" height="692" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="692" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">How a tariff changes the price of an import</text>
+
+<line x1="60" y1="460" x2="850" y2="460" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="70" y1="161" x2="840" y2="161" stroke="#2b5a9a" stroke-width="2.5" stroke-dasharray="6 6"/>
+<rect x="130" y="161" width="150" height="299" rx="4" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="205" y="149" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">$230</text>
+<text x="205" y="488" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Local machine</text>
+<rect x="380" y="200" width="150" height="260" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="455" y="188" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">$200</text>
+<text x="455" y="488" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Import before tariff</text>
+<rect x="630" y="200" width="150" height="260" rx="0" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<rect x="630" y="148" width="150" height="52" rx="0" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="705" y="136" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">$240</text>
+<text x="705" y="230" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">$200</text>
+<text x="705" y="181" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">+ $40 tariff</text>
+<text x="705" y="488" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Import after 20% tariff</text>
+<text x="790" y="153" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">local $230</text>
+<rect x="60" y="530" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="566" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Washing machines: a 20% tariff on a $200 import adds $40.</text><text x="80" y="596" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Before the tariff the import was $30 cheaper; after it, the local machine is $10 cheaper.</text><text x="80" y="626" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">If 50,000 machines are still imported, the government raises 50,000 x $40 = $2,000,000.</text>
+</svg>
