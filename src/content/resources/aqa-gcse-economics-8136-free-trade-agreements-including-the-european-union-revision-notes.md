@@ -34,6 +34,11 @@ These notes cover **section 3.2.4.3 Free-trade agreements including the European
 - The **EU** is a customs union and single market of 27 states, and as a whole the UK's largest trading partner.
 - UK timeline: joined the EEC on 1 January 1973; referendum on 23 June 2016; left on 31 January 2020; Trade and Cooperation Agreement from 1 January 2021.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-free-trade-agreements-including-the-european-union--01-agreement-levels.webp" width="900" height="772" alt="Three stacked boxes of increasing width: a free-trade agreement removes tariffs and quotas between members; a customs union adds a common external tariff; a single market adds common rules and free movement of goods, services, capital and people." loading="lazy">
+  <figcaption>Each level of agreement includes the one before it: free-trade area, then customs union, then single market.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

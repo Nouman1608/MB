@@ -55,6 +55,11 @@ These notes condense **section 3.2.5.1 The role of money** of the AQA GCSE Econo
 
 **Linking idea:** deferred payment depends on store of value. People only agree to be repaid later if money will still be worth something.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-the-role-of-money--01-barter-to-money.webp" width="900" height="674" alt="Four rows pairing a problem with barter with the function of money that solves it: double coincidence of wants and medium of exchange, too many exchange rates and unit of account, goods that rot and store of value, debts in goods and means of deferred payment." loading="lazy">
+  <figcaption>Each function of money solves a problem that barter creates.</figcaption>
+</figure>
+
 ## Why it matters for the economy
 
 - A medium of exchange lets workers **specialise**, which raises productivity and output.

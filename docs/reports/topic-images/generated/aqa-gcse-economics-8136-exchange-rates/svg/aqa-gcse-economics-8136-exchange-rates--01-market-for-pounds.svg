@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="560" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The market for pounds: demand rises</text>
+
+<line x1="100" y1="440" x2="580" y2="440" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="100" y1="440" x2="100" y2="110" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="576" y="480" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity of pounds</text><text x="86" y="98" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Exchange rate ($ per £)</text>
+<line x1="150" y1="400" x2="540" y2="149.99999999999997" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<line x1="150" y1="150" x2="540" y2="400" stroke="#2b5a9a" stroke-width="4" stroke-linecap="round"/>
+<line x1="250" y1="150" x2="570" y2="355.12820512820514" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<line x1="100" y1="275" x2="345" y2="275" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="345" y1="275" x2="345" y2="440" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="100" y1="242.94871794871793" x2="395" y2="242.94871794871793" stroke="#b5602e" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="395" y1="242.94871794871793" x2="395" y2="440" stroke="#b5602e" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="345" cy="275" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="395" cy="242.94871794871793" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="90" y="293" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">old rate</text>
+<text x="90" y="238.94871794871793" font-size="14" font-weight="700" fill="#b5602e" text-anchor="end">new rate</text>
+<text x="548" y="145.99999999999997" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">S</text>
+<text x="548" y="408" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">D</text>
+<text x="578" y="361.12820512820514" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">D1</text>
+<line x1="212" y1="193.74358974358975" x2="292" y2="193.74358974358975" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<rect x="640" y="110" width="240" height="193" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="656" y="142.2" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Foreign demand for</text><text x="656" y="164.7" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">UK whisky and cars</text><text x="656" y="187.2" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">rises</text><text x="656" y="214.7" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Demand for pounds shifts</text><text x="656" y="234.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">right (D to D1).</text><text x="656" y="262.3" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">The exchange rate rises:</text><text x="656" y="282.1" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">the pound appreciates.</text>
+<rect x="640" y="323" width="240" height="208" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="656" y="355.2" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Two rules</text><text x="656" y="382.7" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Anything that makes</text><text x="656" y="402.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">foreigners want UK things</text><text x="656" y="422.3" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">raises demand for pounds.</text><text x="656" y="450.1" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Anything that makes UK</text><text x="656" y="469.90000000000003" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">residents want foreign</text><text x="656" y="489.70000000000005" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">things raises the supply</text><text x="656" y="509.50000000000006" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">of pounds.</text>
+</svg>

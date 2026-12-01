@@ -97,6 +97,11 @@ Ask five questions about the case:
 4. **Who pays?** Indirect taxes take a larger share of poorer households' income. Subsidies cost taxpayers and may mostly help people who would have bought anyway.
 5. **Can it be enforced?** Regulations need inspectors; charges need monitoring systems; both cost money to run.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-policies-to-correct-positive-and-negative-externalities--01-policy-matrix.webp" width="900" height="571" alt="Two columns: for a negative externality (over-production) policies change the price, the rules or the information, such as indirect tax, limits and bans, and warnings; for a positive externality (under-consumption) they include subsidy, state provision and promotion campaigns." loading="lazy">
+  <figcaption>Every policy makes the decision-maker face the social value: change the price, change the rules or change the information.</figcaption>
+</figure>
+
 ## Unintended consequences
 
 Policies can create new problems:

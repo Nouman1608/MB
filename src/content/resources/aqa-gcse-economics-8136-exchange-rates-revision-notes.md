@@ -61,6 +61,11 @@ These notes cover **section 3.2.4.2 Exchange rates** of the AQA GCSE Economics (
 | UK interest rates rise relative to abroad | Demand right | Appreciation |
 | Traders expect the pound to fall and sell pounds | Supply right | Depreciation |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-exchange-rates--01-market-for-pounds.webp" width="900" height="560" alt="Supply and demand diagram for pounds. The demand curve for pounds shifts right when foreign demand for UK whisky and cars rises, so the exchange rate rises and the pound appreciates." loading="lazy">
+  <figcaption>When people abroad want more UK goods, demand for pounds shifts right and the pound appreciates.</figcaption>
+</figure>
+
 ## Effects on different groups
 
 | Group | Appreciation | Depreciation |

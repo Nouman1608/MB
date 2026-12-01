@@ -76,6 +76,11 @@ When evaluating, notice that most arguments against free trade protect **produce
 
 **Why customs unions need fewer checks.** In a free-trade area, members charge different tariffs on outsiders. Suppose member A charges 5% on bicycles from outside and member B charges 20%. Without controls, an outside producer could ship bicycles to A and then on to B tariff-free, avoiding B's tariff. So free-trade agreements use **rules of origin**: only goods made mainly within the members trade tariff-free, and firms must prove where their goods come from. A customs union, with one common external tariff, does not need these checks between members.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-free-trade-agreements-including-the-european-union--01-agreement-levels.webp" width="900" height="772" alt="Three stacked boxes of increasing width: a free-trade agreement removes tariffs and quotas between members; a customs union adds a common external tariff; a single market adds common rules and free movement of goods, services, capital and people." loading="lazy">
+  <figcaption>Each level of agreement includes the one before it: free-trade area, then customs union, then single market.</figcaption>
+</figure>
+
 ## The European Union and the UK
 
 The **European Union** is a customs union and a single market of 27 member states. Goods, services, capital and people move freely between members, product rules are shared, and goods from outside face a common external tariff.
