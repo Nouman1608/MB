@@ -71,6 +71,11 @@ charges commission".
 delivery costs 2 each. NRV = 60 − 9 − 2 = 49, lower than cost.
 Value = 40 × 49 = **1,960**; write-down = 40 × 6 = **240**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-valuation-of-inventory--01-nrv-and-errors.webp" width="900" height="450" alt="Worked reminder: 40 coats cost 55 each and can be sold for 60 after alterations costing 9, with delivery of 2 each. Net realisable value is 60 minus 9 minus 2, which is 49, lower than cost. Value is 40 times 49, which is 1,960, and the write-down is 40 times 6, which is 240. Table of error effects. Closing inventory overstated: cost of sales down, gross profit and profit up, inventory asset up, equity up. Closing understated: cost of sales up, profit down, inventory asset down, equity down. Opening overstated: cost of sales up, profit down, no effect on the asset or equity. Opening understated: cost of sales down, profit up, no effect on the asset or equity." loading="lazy">
+  <figcaption>Value inventory at the lower of cost and net realisable value; an error in inventory moves cost of sales and profit.</figcaption>
+</figure>
+
 ## Where the write-down goes
 
 The lower closing inventory goes into the cost of sales calculation:

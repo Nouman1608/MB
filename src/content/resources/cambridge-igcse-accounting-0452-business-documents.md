@@ -70,6 +70,11 @@ The same document gives rise to different entries for the two parties.
 
 Two documents are **checking documents** rather than sources of new entries in the usual way. The **statement of account** repeats transactions already recorded, so the buyer compares it with its own records and investigates differences. The **bank statement** is compared with the cash book; only items the business did not know about, such as bank charges, are then entered from it (see [bank reconciliation](/resources/cambridge-igcse-accounting-0452-bank-reconciliation/)).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-business-documents--01-who-sends-what.webp" width="900" height="468" alt="Table of who sends what. Seller to buyer: invoice, credit note, statement of account and receipt. Buyer to seller: debit note and payment by cheque or transfer. Kept by the business itself: cheque counterfoil and paying-in slip counterfoil. Bank to business: bank statement. Below, a discount example: list price 900 less trade discount of 20 percent (180) gives an invoice of 720, which is what the sales journal shows; a cash discount of 5 percent (36) for payment within 7 days makes a prompt payment of 684." loading="lazy">
+  <figcaption>Which party sends which document, and how trade and cash discounts change the amounts.</figcaption>
+</figure>
+
 ## 4. Worked example 1: an invoice, a credit note and a statement
 
 On 4 March 2027 Corvo Kitchenware supplies Linden Café with 40 frying pans at a list price of 28 each and 25 knife sets at 16 each. Linden is allowed 15% trade discount. The invoice states "Terms: 2.5% cash discount if paid within 14 days".

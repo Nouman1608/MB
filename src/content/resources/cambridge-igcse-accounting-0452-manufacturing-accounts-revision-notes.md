@@ -70,6 +70,11 @@ Cost of sales          = opening finished goods + factory cost of production
                          − closing finished goods
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-manufacturing-accounts--01-formula-chain.webp" width="900" height="570" alt="The chain of manufacturing formulas. Raw materials consumed equals opening raw materials plus purchases plus carriage inwards minus purchases returns minus closing raw materials; for example 3,500 plus 27,200 plus 400 minus 600 minus 4,100 gives 26,400. Prime cost equals raw materials consumed plus direct labour. Total production cost equals prime cost plus factory overheads. Factory cost of production equals total production cost plus opening work in progress minus closing work in progress. Cost of sales equals opening finished goods plus factory cost of production, plus purchases of finished goods if any, minus closing finished goods." loading="lazy">
+  <figcaption>Each line of the manufacturing account builds on the one before, ending with cost of sales.</figcaption>
+</figure>
+
 ## Manufacturing account skeleton
 
 ```
