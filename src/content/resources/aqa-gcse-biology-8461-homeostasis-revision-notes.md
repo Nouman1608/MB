@@ -74,6 +74,11 @@ stimulus → receptor → coordination centre → effector → response → opti
 - The response **restores** the optimum, acting against the change. In Higher tier content later in the topic,
   this is called **negative feedback**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-homeostasis--01-control-system.webp" width="900" height="272" alt="Five boxes joined by arrows from left to right: stimulus, receptor, coordination centre, effector and response. The stimulus is a change in the environment inside or outside the body. The receptor is a cell that detects it. The coordination centre, such as the brain, spinal cord or pancreas, receives and processes information. The effector is a muscle or gland. The response restores the optimum level." loading="lazy">
+  <figcaption>Every control system links a stimulus to a response that restores the optimum.</figcaption>
+</figure>
+
 ## Nervous or chemical?
 
 | Feature | Nervous | Chemical (hormonal) |

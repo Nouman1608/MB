@@ -78,6 +78,11 @@ Explain how this change happened by natural selection. [4]*
 The marks follow the three steps above plus "many generations". An answer that says the snails "turned dark to
 hide" describes change during a lifetime, which is Lamarck's idea, and scores nothing for the mechanism.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-the-development-of-understanding-of-genetics-and-evolution--01-natural-selection-links.webp" width="900" height="618" alt="A downward flow chart of five links. One, variation, some of which comes from mutation. Two, a selection pressure such as a predator, disease or climate. Three, the best-suited individuals survive and breed. Four, their alleles are passed on. Five, over many generations the allele becomes more common." loading="lazy">
+  <figcaption>Natural selection: variation and a selection pressure lead, over many generations, to a more common allele.</figcaption>
+</figure>
+
 ## Why acceptance was gradual
 
 Darwin published *On the Origin of Species* in **1859**. The specification gives three reasons it was slow to be

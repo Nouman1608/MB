@@ -64,6 +64,11 @@ cell -> tissue -> organ -> organ system -> organism
 | Organ system | Digestive, circulatory | Roots, stem and leaves (transport system) |
 | Organism | Human | Sunflower |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-principles-of-organisation--01-levels-of-organisation.webp" width="900" height="266" alt="Five boxes joined by arrows from left to right: cell, tissue, organ, organ system and organism. A cell is the basic building block of living organisms, for example a muscle cell or a palisade cell. A tissue is a group of cells with a similar structure and function, for example muscular tissue or xylem. An organ is tissues performing a specific function, for example the stomach or a leaf. An organ system is organs working together, for example the digestive system. An organism is organ systems working together, for example a human or a sunflower." loading="lazy">
+  <figcaption>Cells form tissues, tissues form organs, organs form organ systems, and organ systems form an organism.</figcaption>
+</figure>
+
 ## The stomach as a model organ
 
 - Muscular tissue: contracts to churn food.

@@ -80,6 +80,11 @@ Each sentence carries one idea in the right order. Answers lose marks by writing
 mouse" (the fusion happens outside the mouse), by leaving out the word **hybridoma**, or by skipping the
 **single** cell that is cloned.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-monoclonal-antibodies--01-production-steps.webp" width="900" height="642" alt="A downward flow chart of five steps. One, stimulate mouse lymphocytes to make a particular antibody. Two, combine the lymphocytes with a particular kind of tumour cell. Three, this makes a hybridoma cell, which can both divide and make the antibody. Four, clone a single hybridoma cell to give many identical cells all making the same antibody. Five, collect and purify a large amount of the antibody." loading="lazy">
+  <figcaption>Monoclonal antibody production: a hybridoma cell is cloned, then the antibody is collected and purified.</figcaption>
+</figure>
+
 ## 4.3.2.2 Uses of monoclonal antibodies
 
 In every use, the antibody does one job: it **binds to one specific target**. What makes each use different is
