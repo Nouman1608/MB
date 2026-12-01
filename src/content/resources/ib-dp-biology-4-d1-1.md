@@ -63,6 +63,11 @@ The general rule: after *n* rounds there are 2ⁿ molecules, and the two origina
 
 A strong answer names which observation rules out which model.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-biology-4-d1-1--01-meselson-stahl-bands.webp" width="900" height="700" alt="Centrifuge tubes show DNA bands for three models and the observed result. After one round: conservative predicts a heavy and a light band; semi-conservative and dispersive both predict one intermediate band; the observed result is one intermediate band, which rules out conservative. After two rounds: conservative predicts heavy and light bands in the ratio 1 to 3; semi-conservative predicts intermediate and light bands in the ratio 1 to 1; dispersive predicts one band between intermediate and light; the observed result is intermediate and light bands of equal intensity, which rules out dispersive and fits only semi-conservative." loading="lazy">
+  <figcaption>One round rules out conservative replication and two rounds rule out dispersive replication, leaving semi-conservative.</figcaption>
+</figure>
+
 ## Helicase and DNA polymerase (D1.1.3)
 
 Keep your SL description to two roles:

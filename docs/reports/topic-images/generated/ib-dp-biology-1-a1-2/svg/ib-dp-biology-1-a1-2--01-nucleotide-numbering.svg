@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 630" width="900" height="630" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="630" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Inside a nucleotide</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Carbon numbering and the sugar–phosphate backbone</text>
+<rect x="30" y="110" width="840" height="480" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<polygon points="330.0,188.0 389.0,230.8 366.4,300.2 293.6,300.2 271.0,230.8" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<line x1="388.9655040102995" y1="230.84094634875325" x2="430" y2="230.84094634875325" stroke="#1e2a44" stroke-width="4"/>
+<rect x="430" y="203.84094634875325" width="120" height="54" rx="6" fill="#b5d3cf" stroke="#1e2a44" stroke-width="3"/><text x="490" y="237.84094634875325" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">base</text>
+<line x1="271.0344959897005" y1="230.84094634875325" x2="236" y2="230.84094634875325" stroke="#1e2a44" stroke-width="4"/>
+<circle cx="209" cy="230.84094634875325" r="27" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="209" y="238.84094634875325" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">P</text>
+<text x="246" y="218.84094634875325" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">5′</text>
+<text x="398.9655040102995" y="216.84094634875325" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">1′</text>
+<text x="374.4426856421333" y="324.1590536512467" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">2′</text>
+<text x="265.0344959897005" y="258.8409463487533" font-size="17" font-weight="400" fill="#4a5568" text-anchor="end">4′</text>
+<text x="263.5573143578667" y="308.1590536512467" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="end">3′</text>
+<text x="330" y="256" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">pentose</text>
+<text x="330" y="274" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">sugar</text>
+<text x="150" y="152" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">nucleotide 1</text>
+<line x1="293.5573143578667" y1="300.1590536512467" x2="293.5573143578667" y2="378" stroke="#b5602e" stroke-width="5"/>
+<circle cx="293.5573143578667" cy="405" r="27" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="293.5573143578667" y="413" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">P</text>
+<text x="253.5573143578667" y="352" font-size="17" font-weight="700" fill="#b5602e" text-anchor="end">covalent bond from</text>
+<text x="253.5573143578667" y="373" font-size="17" font-weight="700" fill="#b5602e" text-anchor="end">3′ carbon to the next</text>
+<text x="253.5573143578667" y="394" font-size="17" font-weight="700" fill="#b5602e" text-anchor="end">phosphate (condensation,</text>
+<text x="253.5573143578667" y="415" font-size="17" font-weight="700" fill="#b5602e" text-anchor="end">water released)</text>
+<polygon points="470.0,348.0 529.0,390.8 506.4,460.2 433.6,460.2 411.0,390.8" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<line x1="320.5573143578667" y1="405" x2="411.0344959897005" y2="390.8409463487532" stroke="#1e2a44" stroke-width="4"/>
+<text x="365.7959051737836" y="391" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">5′</text>
+<line x1="528.9655040102995" y1="390.8409463487533" x2="570" y2="390.8409463487533" stroke="#1e2a44" stroke-width="4"/>
+<rect x="570" y="363.8409463487533" width="120" height="54" rx="6" fill="#b5d3cf" stroke="#1e2a44" stroke-width="3"/><text x="630" y="397.8409463487533" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">base</text>
+<text x="538.9655040102995" y="376.8409463487533" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">1′</text>
+<line x1="433.5573143578667" y1="460.1590536512467" x2="433.5573143578667" y2="496.1590536512467" stroke="#1e2a44" stroke-width="4"/>
+<text x="433.5573143578667" y="522.1590536512467" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">–OH on 3′: free until</text>
+<text x="433.5573143578667" y="543.1590536512467" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">the next nucleotide joins</text>
+<text x="150" y="505" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">nucleotide 2</text>
+<rect x="640" y="150" width="215" height="190" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="652" y="184" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Base on carbon 1′</text>
+<text x="652" y="212" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Phosphate on carbon 5′</text>
+<text x="652" y="240" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">–OH on carbon 3′ links to</text>
+<text x="652" y="268" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">the next phosphate</text>
+<text x="652" y="296" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Bases sit to the side,</text>
+<text x="652" y="324" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">outside the backbone</text>
+</svg>

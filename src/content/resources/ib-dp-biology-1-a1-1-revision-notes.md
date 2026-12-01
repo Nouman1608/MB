@@ -49,6 +49,11 @@ Unequal sharing in O–H bonds → δ− oxygen, δ+ hydrogens → bent shape, s
 
 In a diagram: δ− on O, δ+ on each H, dashed lines *between* molecules.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-biology-1-a1-1--01-polarity-chain.webp" width="900" height="850" alt="Two water molecules drawn as a bent arrangement of one oxygen and two hydrogen atoms. Oxygen is marked slightly negative and each hydrogen slightly positive. A dashed line between a hydrogen of one molecule and the oxygen of the other is labelled hydrogen bond. Below, five numbered steps lead from unequal sharing of electrons to many weak bonds that are strong together." loading="lazy">
+  <figcaption>Polar covalent bonds make water polar, and hydrogen bonds form between its molecules.</figcaption>
+</figure>
+
 ## A1.1.1 Medium for life
 
 - First cells probably arose in water.
