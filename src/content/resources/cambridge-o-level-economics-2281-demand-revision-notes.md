@@ -59,6 +59,11 @@ These are condensed notes for section 2.3, *Demand* (2.3.1 to 2.3.4), of the Cam
 - Yes → movement along the curve → extension (price falls) or contraction (price rises).
 - No, something else changed → shift → increase (right) or decrease (left).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-demand--01-movement-or-shift.webp" width="900" height="628" alt="Demand diagram with price on the vertical axis and quantity demanded on the horizontal axis. Curve D1 slopes down. A movement from point A to point B along D1 is an extension caused by a fall in the good’s own price. A parallel curve D2 to the right of D1 shows an increase in demand caused by a change in a condition of demand." loading="lazy">
+  <figcaption>An own-price change moves along the curve; any other change shifts it.</figcaption>
+</figure>
+
 ## Worked reminders
 
 **Reading the curve (invented): cinema tickets in Darrow, per week.**

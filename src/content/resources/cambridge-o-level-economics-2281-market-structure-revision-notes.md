@@ -60,6 +60,11 @@ Quick recall for section 3.8 **Market structure** of the Cambridge O Level Econo
 - Price maker
 - High profit can last in the long run
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-market-structure--01-competition-and-monopoly.webp" width="900" height="530" alt="Two columns. In a competitive market there are many firms with small shares, price is low, quality is high, choice is wide and profit is low in the long run because entry competes it away. In a monopoly there is one seller or one dominant seller, no close substitutes, barriers to entry, the firm is a price maker and high profit can last. A panel lists barriers to entry: legal, high start-up costs, economies of scale, control of resources or outlets, and brand loyalty and advertising." loading="lazy">
+  <figcaption>Competition keeps price and profit down; barriers to entry let a monopoly keep both up.</figcaption>
+</figure>
+
 ## Barriers to entry
 
 | Barrier | Example |

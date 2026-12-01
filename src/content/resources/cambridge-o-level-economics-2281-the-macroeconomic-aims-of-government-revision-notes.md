@@ -77,6 +77,11 @@ Likely when growth is led by consumer spending; less likely when growth is expor
 More people in work → more spending → more imports → deficit widens.
 Likely when much extra income is spent on imports; less likely when new jobs are in export industries.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-the-macroeconomic-aims-of-government--01-aims-and-conflicts.webp" width="900" height="652" alt="Four of the five macroeconomic aims arranged in a square: economic growth, stable prices, full employment and balance of payments stability, each with its measure. Three rust lines mark the named conflicts: full employment versus stable prices, economic growth versus balance of payments stability, and full employment versus balance of payments stability. Teal lines link aims that support each other: growth and employment, and low inflation and the balance of payments. Redistribution of income, the fifth aim, is shown separately." loading="lazy">
+  <figcaption>Three named conflicts between aims; some aims support each other.</figcaption>
+</figure>
+
 ## Aims that support each other
 
 - Growth and employment: more output needs more workers.

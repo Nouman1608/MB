@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 636" width="900" height="636" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="636" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Functions of money: the barter problem each solves</text>
+
+<text x="60" y="112" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Problem under barter</text>
+<text x="840" y="112" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="end">Function of money that solves it</text>
+<rect x="40" y="128" width="410" height="76" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="58" y="160" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Each trader must want what the other offers,</text>
+<text x="58" y="184" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">at the same time (double coincidence of wants)</text>
+<line x1="456" y1="166" x2="504" y2="166" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<rect x="510" y="128" width="350" height="76" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="685" y="174" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Medium of exchange</text>
+<rect x="40" y="220" width="410" height="76" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="58" y="264" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">No common measure of value</text>
+<line x1="456" y1="258" x2="504" y2="258" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<rect x="510" y="220" width="350" height="76" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="685" y="266" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Unit of account</text>
+<rect x="40" y="312" width="410" height="76" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="58" y="356" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Goods perish or cost money to store</text>
+<line x1="456" y1="350" x2="504" y2="350" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<rect x="510" y="312" width="350" height="76" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="685" y="358" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Store of value</text>
+<rect x="40" y="404" width="410" height="76" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="58" y="448" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Debts in goods are hard to define and repay</text>
+<line x1="456" y1="442" x2="504" y2="442" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<rect x="510" y="404" width="350" height="76" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="685" y="450" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Standard of deferred payment</text>
+<rect x="40" y="508" width="820" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="544" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Rising prices weaken the store of value first.</text><text x="60" y="574" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Very fast price rises can also stop money working as a medium of exchange.</text>
+</svg>

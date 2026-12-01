@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="640" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Households: one interest rate rise, two households</text>
+
+<rect x="250" y="96" width="400" height="52" rx="26" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="450" y="130" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Interest rates rise from 4% to 6%</text>
+<line x1="380" y1="150" x2="220" y2="192" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="520" y1="150" x2="680" y2="192" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="40" y="196" width="400" height="190" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="56" y="229" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Borrower</text><text x="56" y="257" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Variable-rate debt of $60,000</text><text x="56" y="279" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">At 4%: $200 a month</text><text x="56" y="301" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">At 6%: $300 a month</text><text x="56" y="323" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Repayments rise, so less is left</text><text x="56" y="345" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">to spend</text>
+<rect x="460" y="196" width="400" height="190" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="476" y="229" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Saver</text><text x="476" y="257" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Savings of $20,000</text><text x="476" y="279" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">At 4%: $800 a year</text><text x="476" y="301" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">At 6%: $1,200 a year</text><text x="476" y="323" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">More interest income, which</text><text x="476" y="345" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">the saver may spend</text>
+<rect x="160" y="400" width="580" height="42" rx="21" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text x="450" y="428" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">The change moves income from borrowers to savers</text>
+<text x="450" y="480" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Two more influences on spending, saving and borrowing</text>
+<rect x="40" y="496" width="400" height="112" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/><text x="56" y="529" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Income</text><text x="56" y="557" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Higher income means more spending and</text><text x="56" y="579" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">saving; the share saved usually rises</text>
+<rect x="460" y="496" width="400" height="112" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="476" y="529" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="start">Confidence</text><text x="476" y="557" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Low confidence means precautionary</text><text x="476" y="579" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">saving and delayed big purchases</text>
+</svg>

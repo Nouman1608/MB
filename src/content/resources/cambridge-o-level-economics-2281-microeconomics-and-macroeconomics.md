@@ -89,6 +89,11 @@ The main macroeconomic decision maker is the **government**, which tries to achi
 
 Topics 5 (economic development) and 6 (international trade and globalisation) draw on both. For example, a multinational company's choice of location is a micro decision, while the effect of many such choices on a country's growth is a macro issue.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-microeconomics-and-macroeconomics--01-micro-and-macro.webp" width="900" height="676" alt="Table comparing microeconomics and macroeconomics. Focus: one household, worker, firm or market versus the whole economy. Prices: the price of one good versus the general price level. Jobs: wages and jobs in one occupation or firm versus total employment and unemployment. Output: one firm or industry versus total output and economic growth. Decision makers: households, workers, firms, trade unions and banks versus government with the central bank. Syllabus home: Topics 2 and 3 versus Topic 4." loading="lazy">
+  <figcaption>Micro looks at one decision maker or market; macro looks at the whole economy.</figcaption>
+</figure>
+
 ## How the two connect
 
 Micro and macro are two views of the same economy, not separate economies.

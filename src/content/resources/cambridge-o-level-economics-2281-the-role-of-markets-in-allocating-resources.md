@@ -117,6 +117,11 @@ The price mechanism answers all three questions without central planning and adj
 - Prices reflect only what buyers are willing and able to pay, so some goods may be under-provided or over-provided (market failure, section 2.10).
 - Adjustment can take time: a farmer cannot grow more mangoes overnight.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-the-role-of-markets-in-allocating-resources--01-three-questions-and-price-jobs.webp" width="900" height="604" alt="Three questions and how the price mechanism answers each. What to produce: goods with rising demand rise in price and profit, so firms make more and resources leave goods with falling demand. How to produce: firms choose the lowest-cost method at current factor prices. For whom: those willing and able to pay, so income decides ability to pay. Below, the three jobs of price: signalling, incentive and rationing." loading="lazy">
+  <figcaption>Prices signal, give incentives and ration, which answers what, how and for whom.</figcaption>
+</figure>
+
 ## Common errors
 
 - Saying equilibrium means "everyone gets what they want". It means quantity demanded equals quantity supplied.

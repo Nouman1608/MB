@@ -56,6 +56,11 @@ Price alone does not tell a firm which factor is cheaper. What matters is cost *
 
 Workers in Country B earn five times as much, yet labour cost per shirt is lower, because each worker uses better machinery and produces eight times as much. High wages do not always mean high costs; low productivity can make cheap labour expensive.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-firms-and-production--01-wage-and-productivity.webp" width="900" height="606" alt="Labour cost per unit equals wage per hour divided by output per hour. A wage of 4 dollars an hour with 5 units an hour gives 80 cents per unit. A wage of 20 dollars an hour with 40 units an hour gives 50 cents per unit. Bars show the higher-wage, higher-productivity case has the lower cost per unit." loading="lazy">
+  <figcaption>A higher wage can still give a lower labour cost per unit when productivity is higher.</figcaption>
+</figure>
+
 ## 3.6.2 Labour-intensive and capital-intensive production
 
 **Labour-intensive production** uses a high proportion of labour relative to capital: hand-made crafts, hairdressing, tea picking, many personal services. **Capital-intensive production** uses a high proportion of capital (machinery and equipment) relative to labour: oil refining, car assembly, electricity generation, automated bottling.
