@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 578" width="900" height="578" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="578" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Asch: group size and other variations</text>
+
+<text x="450" y="112" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">Approximate conformity on critical trials in Asch’s study</text>
+<text x="50" y="152" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Asch baseline study</text>
+<text x="50" y="170" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">about 37% of critical trials</text>
+<rect x="380" y="132" width="444" height="40" rx="5" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="836" y="160" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">37%</text>
+<text x="50" y="212" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Variation: 1 confederate</text>
+<text x="50" y="230" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">majority of one</text>
+<rect x="380" y="192" width="36" height="40" rx="5" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="428" y="220" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">3%</text>
+<text x="50" y="272" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Variation: 2 confederates</text>
+<text x="50" y="290" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">majority of two</text>
+<rect x="380" y="252" width="156" height="40" rx="5" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="548" y="280" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">13%</text>
+<text x="50" y="332" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Variation: 3 confederates</text>
+<text x="50" y="350" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">little further increase after 3</text>
+<rect x="380" y="312" width="384" height="40" rx="5" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="776" y="340" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">32%</text>
+<rect x="50" y="386" width="800" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="422" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Why group size matters: a bigger unanimous majority raises normative pressure.</text><text x="70" y="452" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Unanimity: one confederate giving the right answer cut conformity sharply.</text><text x="70" y="482" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Anonymity: writing the answer privately cut conformity to about an eighth of trials.</text><text x="70" y="512" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Task difficulty: closer line lengths raised conformity (informational influence).</text>
+</svg>

@@ -95,6 +95,11 @@ harsh parents but cannot express it, because doing so would bring punishment. In
 
 The adult who results obeys those above them and is harsh towards those below.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-psychology-9218-authoritarian-personality--01-how-it-develops.webp" width="900" height="656" alt="Five-step flow: strict harsh parenting, hidden hostility towards parents, identification with the powerful parent, hostility displaced onto weaker groups, leading to an authoritarian personality that obeys those above and is harsh to those below." loading="lazy">
+  <figcaption>Adorno’s explanation: harsh parenting leads, through identification and displacement, to an authoritarian personality.</figcaption>
+</figure>
+
 ## How the theory explains obedience
 
 An authoritarian person:
