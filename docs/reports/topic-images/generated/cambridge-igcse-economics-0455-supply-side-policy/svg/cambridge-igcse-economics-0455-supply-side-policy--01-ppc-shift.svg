@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 638" width="900" height="638" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="638" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Supply-side policy: shifting the PPC outwards</text>
+
+<line x1="110" y1="450" x2="540" y2="450" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="450" x2="110" y2="160" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="536" y="490" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Output of good X</text><text x="96" y="148" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Output of good Y</text>
+<path d="M110,281.8 A249.39999999999998,168.2 0 0 1 359.4,450" fill="none" stroke="#4a5568" stroke-width="5" stroke-linecap="round"/>
+<path d="M110,174.5 A408.5,275.5 0 0 1 518.5,450" fill="none" stroke="#2e6b62" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 8"/>
+<line x1="294.35243122792497" y1="323.0646394044227" x2="388.85312011470467" y2="265.1920817831061" stroke="#2e6b62" stroke-width="4.5" marker-end="url(#ahT)"/>
+<text x="234.7" y="290.3388" font-size="21" font-weight="700" fill="#4a5568" text-anchor="middle">PPC1</text>
+<text x="363.1" y="211.6" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">PPC2</text>
+<rect x="570" y="150" width="300" height="300" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="586" y="181" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Six supply-side measures</text><text x="586" y="206" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Education and training</text><text x="586" y="234" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Labour market reforms</text><text x="586" y="262" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Lower direct taxes</text><text x="586" y="290" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Deregulation</text><text x="586" y="318" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Incentives to work and invest</text><text x="586" y="346" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Privatisation</text><text x="586" y="374" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start"></text><text x="586" y="402" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Success shifts the PPC outwards.</text>
+<rect x="50" y="510" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="546" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Supply-side policy works on productive capacity (quantity, quality, efficiency of factors).</text><text x="70" y="576" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Demand-side policy (fiscal, monetary) works on total spending.</text>
+</svg>

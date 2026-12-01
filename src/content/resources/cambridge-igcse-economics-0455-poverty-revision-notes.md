@@ -49,6 +49,11 @@ Median = (7,000 + 9,000) / 2 = 8,000
 Line at 60% = 4,800 -> one household of six is below -> 16.7%
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-poverty--01-absolute-and-relative.webp" width="900" height="793" alt="Schematic bar chart of six households ranked by income with three lines: a fixed absolute poverty line set by the cost of basic necessities, the median income line, and a relative poverty line set at a percentage of median income. Below, two boxes define absolute poverty and relative poverty." loading="lazy">
+  <figcaption>Absolute poverty is judged against basic necessities; relative poverty against median income.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

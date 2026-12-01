@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 668" width="900" height="668" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="668" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Demand: movement along the curve or a shift</text>
+
+<line x1="110" y1="450" x2="560" y2="450" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="450" x2="110" y2="160" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="556" y="490" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity demanded</text><text x="96" y="148" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price</text>
+<line x1="209" y1="194.8" x2="434" y2="409.4" stroke="#1e2a44" stroke-width="5" stroke-linecap="round"/>
+<line x1="285.5" y1="194.8" x2="510.5" y2="409.4" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<line x1="132.5" y1="194.8" x2="357.5" y2="409.4" stroke="#2b5a9a" stroke-width="5" stroke-linecap="round"/>
+<text x="438" y="435.4" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">D1</text>
+<text x="514.5" y="435.4" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">D2</text>
+<text x="361.5" y="435.4" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">D3</text>
+<line x1="310.6" y1="270.2" x2="389.6" y2="345.6" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<circle cx="288.1" cy="270.2" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="367.1" cy="345.6" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="270.1" y="276.2" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">A</text>
+<text x="349.1" y="351.6" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">B</text>
+<line x1="240.5" y1="218" x2="303.5" y2="218" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<line x1="227" y1="218" x2="164" y2="218" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="590" y="150" width="280" height="314" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="606" y="184" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Movement along D1</text><text x="606" y="206" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Own price falls: extension in</text><text x="606" y="228" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">demand (A to B, down the curve)</text><text x="606" y="250" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Own price rises: contraction in</text><text x="606" y="272" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">demand (B to A, up the curve)</text><text x="606" y="304" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Shift of the curve</text><text x="606" y="326" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">D1 to D2: increase in demand</text><text x="606" y="348" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">(right)</text><text x="606" y="370" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">D1 to D3: decrease in demand</text><text x="606" y="392" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">(left)</text><text x="606" y="414" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Caused by a condition of demand,</text><text x="606" y="436" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">not the own price</text>
+<rect x="50" y="510" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="546" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The movement or shift test</text><text x="70" y="576" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Did the product’s own price change? Movement: extension or contraction.</text><text x="70" y="606" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Did anything else change? Shift: increase (right) or decrease (left).</text>
+</svg>

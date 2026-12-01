@@ -89,6 +89,11 @@ Extra income = 150 a month, which they may spend
 
 The same change cuts G's spending and may raise H's. Overall, spending in the economy usually falls when rates rise, because borrowers tend to spend most of any change in their income, but this example shows why an answer should not claim every household spends less.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-households--01-interest-rate-three-groups.webp" width="900" height="610" alt="The equation disposable income equals spending plus saving above three columns showing a higher rate of interest. New borrowers face dearer loans, so fewer loans and less spending. Borrowers on variable rates pay more on current debts, leaving less income to spend. Savers earn more, so more saving, though savers living on interest have more income to spend." loading="lazy">
+  <figcaption>A higher rate of interest affects new borrowers, borrowers on variable rates and savers differently.</figcaption>
+</figure>
+
 ## Influence 3: confidence
 
 **Consumer confidence** is how optimistic households feel about their future jobs, incomes and the economy.

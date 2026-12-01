@@ -112,6 +112,11 @@ A **national minimum wage** affects regions differently. Suppose (invented) the 
 
 Governments also influence wages as the largest employer in many countries (setting public-sector pay), through training schemes that raise the supply of skilled labour, and through laws on equal pay.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-workers--01-labour-market.webp" width="900" height="698" alt="Labour market diagram with wage rate on the vertical axis and quantity of labour on the horizontal axis. Demand D slopes down and supply S slopes up, crossing at wage W and quantity Q. A rise in demand shifts D right to D1, raising the wage to W1 and employment to Q1." loading="lazy">
+  <figcaption>A rise in demand for labour raises both the wage and employment.</figcaption>
+</figure>
+
 ## 3.3.3 Reasons for differences in earnings
 
 The syllabus names four causes: changes in demand and supply, relative bargaining strengths, discrimination and government policy. Match the strongest causes to each comparison.

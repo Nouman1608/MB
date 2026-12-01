@@ -52,6 +52,11 @@ External benefit = social benefit - private benefit
 
 Worked reminder: social cost 140, private cost 112, so external cost = 28, which is 28 / 140 x 100 = 20% of social cost.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-market-failure--01-private-social-and-direction.webp" width="900" height="618" alt="Two equation rows: private cost plus external cost equals social cost, and private benefit plus external benefit equals social benefit. Below are four boxes on the direction of misallocation: demerit goods and goods with external costs are over-consumed, merit goods and goods with external benefits are under-consumed, public goods are not provided, and a monopoly restricts output and charges a high price." loading="lazy">
+  <figcaption>Social cost and benefit equal private plus external, and market failure misallocates resources in a predictable direction.</figcaption>
+</figure>
+
 ## Causes (2.10.2): what goes wrong in each area
 
 | Area | What goes wrong |
