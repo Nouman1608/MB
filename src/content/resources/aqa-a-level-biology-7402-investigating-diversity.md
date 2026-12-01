@@ -48,6 +48,11 @@ Knowledge of gene technologies is not tested here, and you will not be asked to 
 
 **Why gene technology changed the method.** Before DNA could be sequenced, scientists measured characteristics and *inferred* genetic differences. Now they can read DNA directly. This avoids the environmental effects on characteristics, detects differences that do not change the phenotype, and gives large amounts of data.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-investigating-diversity--01-four-comparison-methods.webp" width="900" height="708" alt="A table of four methods running from indirect to direct. Observable characteristics: easy, cheap and needing no technology, but affected by the environment and many genes, so DNA differences are inferred. Amino acid sequence: closer to the genes, but the degenerate code hides some DNA differences. mRNA base sequence: shows the coding bases actually transcribed, but only for expressed genes with introns removed. DNA base sequence: direct and detects all base differences, but one gene is a small part of the genome." loading="lazy">
+  <figcaption>From characteristics to DNA sequences: each step is more direct, each has a limitation.</figcaption>
+</figure>
+
 ## Worked example 1: comparing amino acid sequences (invented data)
 
 The same 10 amino acid section of a protein was sequenced in four species.

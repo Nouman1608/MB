@@ -47,6 +47,11 @@ The [water and inorganic ions study guide](/resources/aqa-a-level-biology-water-
 
 Linking role to property is what separates an explanation from a list.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-inorganic-ions--01-four-ions.webp" width="900" height="760" alt="Four panels. Hydrogen ions determine pH and affect protein shape, with lower pH meaning higher hydrogen ion concentration. Iron ions are part of the haem group of haemoglobin and each haem binds one oxygen molecule. Sodium ions have a concentration gradient that drives co-transport of glucose and amino acids. Phosphate ions are a component of nucleotides and ATP, and phospholipids have a phosphate-containing head." loading="lazy">
+  <figcaption>Four ions, four roles: pH, oxygen binding in haemoglobin, co-transport and phosphate in nucleotides and ATP.</figcaption>
+</figure>
+
 ## Hydrogen ions and pH
 
 ### pH is a logarithmic scale
