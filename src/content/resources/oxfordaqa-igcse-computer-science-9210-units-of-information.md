@@ -106,6 +106,11 @@ A film is **4.7 GB**. GB to MB is one step down: 4.7 × 1,000 = **4,700 MB**.
 
 A drive holds **750 GB**. GB to TB is one step up: 750 ÷ 1,000 = **0.75 TB**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-units-of-information--01-conversion-ladder.webp" width="900" height="686" alt="A ladder of units: byte (B), kilobyte (kB, 1,000 B), megabyte (MB, 1,000 kB), gigabyte (GB, 1,000 MB) and terabyte (TB, 1,000 GB). Going down to a smaller unit, multiply by 1,000 for each step; going up to a bigger unit, divide by 1,000 for each step. Bytes to bits is times 8 and bits to bytes is divided by 8. Examples: 3.5 MB is 3,500 kB; 6,000 bits is 750 B; 12 kB is 12,000 B, which is 96,000 bits." loading="lazy">
+  <figcaption>Each step on the ladder is a factor of 1,000; a byte is 8 bits.</figcaption>
+</figure>
+
 ## Converting between bits and bytes
 
 Convert to bytes first, then multiply by 8, to get bits.

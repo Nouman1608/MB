@@ -65,6 +65,11 @@ Order of working: **brackets, then NOT, then AND, then OR**. Always use brackets
 - **AND** gives 1 only when all inputs are 1.
 - **OR** gives 1 when at least one input is 1 (including both).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-boolean-logic--01-not-and-or-gates.webp" width="900" height="632" alt="Three columns show the NOT, AND and OR gate symbols with their expressions and truth tables. NOT, written with a bar over A, turns 0 into 1 and 1 into 0. AND, written A dot B, gives 1 only for inputs 1 and 1. OR, written A plus B, gives 0 only for inputs 0 and 0, so 1 and 1 gives 1." loading="lazy">
+  <figcaption>NOT reverses its input, AND needs every input to be 1, and OR needs at least one input to be 1.</figcaption>
+</figure>
+
 ## Truth table method
 
 1. Number of rows is 2 to the power n (2 inputs: 4 rows; 3 inputs: 8 rows).
