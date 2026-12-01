@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 812" width="900" height="812" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="812" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Ladder of production methods</text>
+
+<rect x="40" y="290" width="260" height="170" rx="14" fill="#ffffff" stroke="#4a5568" stroke-width="3"/>
+<text x="170" y="332" font-size="23" font-weight="700" fill="#4a5568" text-anchor="middle">Hand production</text>
+<text x="170" y="368" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">People use hand</text>
+<text x="170" y="391" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">tools; slow,</text>
+<text x="170" y="414" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">flexible, skilled</text>
+<text x="170" y="280" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle">Step 1</text>
+<rect x="330" y="240" width="260" height="220" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="460" y="282" font-size="23" font-weight="700" fill="#8a6d0d" text-anchor="middle">Mechanisation</text>
+<text x="460" y="318" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Machines do the work,</text>
+<text x="460" y="341" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">but a person operates</text>
+<text x="460" y="364" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">each machine</text>
+<text x="460" y="230" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle">Step 2</text>
+<rect x="620" y="190" width="260" height="270" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="750" y="232" font-size="23" font-weight="700" fill="#2e6b62" text-anchor="middle">Automation</text>
+<text x="750" y="268" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Machines or computer</text>
+<text x="750" y="291" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">systems carry out</text>
+<text x="750" y="314" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">tasks with little or</text>
+<text x="750" y="337" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">no human involvement</text>
+<text x="750" y="360" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">once set up</text>
+<text x="750" y="180" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle">Step 3</text>
+<line x1="300" y1="395" x2="328" y2="395" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="590" y1="395" x2="618" y2="395" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="40" y="490" width="400" height="190" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="60" y="528" font-size="21" font-weight="700" fill="#2b5a9a" text-anchor="start">CAM (Computer-Aided Manufacture)</text>
+<text x="60" y="562" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Computers control the machines that</text>
+<text x="60" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">make the product.</text>
+<rect x="460" y="490" width="400" height="190" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="480" y="528" font-size="21" font-weight="700" fill="#2b5a9a" text-anchor="start">3D printing</text>
+<text x="480" y="562" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Builds an object layer by layer</text>
+<text x="480" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">from a digital design; suits</text>
+<text x="480" y="610" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">one-off items, replacement parts</text>
+<text x="480" y="634" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">and prototypes.</text>
+<rect x="40" y="710" width="820" height="62" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="746" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">CAM and 3D printing are technologies a business might use as it moves up the ladder.</text>
+</svg>

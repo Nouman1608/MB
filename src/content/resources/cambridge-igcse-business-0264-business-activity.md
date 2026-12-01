@@ -122,6 +122,11 @@ The change looks worthwhile, but it rests on the sales forecast. If sales fell t
 
 If a product is sold for less than its bought-in inputs, added value is negative. A clearance sale of smoothies at 1.20 when inputs cost 1.55 gives −0.35 each. A business might still do this to clear stock that would otherwise be wasted, since the inputs have already been paid for.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-business-activity--01-added-value-to-profit.webp" width="900" height="732" alt="Four steps for a juice bar. Added value per smoothie is the selling price of 4.20 minus bought-in inputs of 1.55, which is 2.65. Total added value is 2.65 times 3,000 smoothies, which is 7,950. Other costs are wages 3,800, rent 1,900 and other overheads 600, which is 6,300. Profit is 7,950 minus 6,300, which is 1,650." loading="lazy">
+  <figcaption>Added value is the price minus bought-in inputs; other costs come out of it to leave profit.</figcaption>
+</figure>
+
 ## Opportunity cost in depth
 
 Opportunity cost is the benefit of the next best alternative given up when a choice is made. It exists because resources (money, land, time, workers) are limited.

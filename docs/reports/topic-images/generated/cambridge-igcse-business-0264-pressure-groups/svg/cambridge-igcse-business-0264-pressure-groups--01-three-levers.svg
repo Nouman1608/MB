@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 668" width="900" height="668" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="668" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">How pressure groups influence business</text>
+
+<rect x="50" y="110" width="800" height="120.4" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="70" y="146" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">1 Sales</text>
+<text x="70" y="178" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Boycotts; asking customers to switch to rivals</text>
+<text x="70" y="203.2" font-size="18" font-weight="400" fill="#b5602e" text-anchor="start">Effect: lower revenue and profit</text>
+<rect x="50" y="250.4" width="800" height="120.4" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="70" y="286.4" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="start">2 Reputation</text>
+<text x="70" y="318.4" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">News stories, social media, petitions, peaceful protests</text>
+<text x="70" y="343.59999999999997" font-size="18" font-weight="400" fill="#b5602e" text-anchor="start">Effect: damaged brand; customers, staff and investors put off</text>
+<rect x="50" y="390.8" width="800" height="120.4" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="70" y="426.8" font-size="21" font-weight="700" fill="#2b5a9a" text-anchor="start">3 The law</text>
+<text x="70" y="458.8" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Lobbying government for new laws or rules</text>
+<text x="70" y="484" font-size="18" font-weight="400" fill="#b5602e" text-anchor="start">Effect: every firm in the industry must change</text>
+<rect x="50" y="535.2" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="571.2" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A pressure group has no legal power over a business.</text><text x="70" y="601.2" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">It can only influence; groups may also meet managers directly.</text>
+</svg>
