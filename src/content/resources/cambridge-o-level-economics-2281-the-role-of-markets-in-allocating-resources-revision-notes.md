@@ -75,6 +75,11 @@ Scarcity → every economy must decide:
 | Incentive | Higher prices and profits encourage more supply; lower prices encourage more buying |
 | Rationing | A higher price limits a scarce good to those willing and able to pay |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-the-role-of-markets-in-allocating-resources--01-three-questions-and-price-jobs.webp" width="900" height="604" alt="Three questions and how the price mechanism answers each. What to produce: goods with rising demand rise in price and profit, so firms make more and resources leave goods with falling demand. How to produce: firms choose the lowest-cost method at current factor prices. For whom: those willing and able to pay, so income decides ability to pay. Below, the three jobs of price: signalling, incentive and rationing." loading="lazy">
+  <figcaption>Prices signal, give incentives and ration, which answers what, how and for whom.</figcaption>
+</figure>
+
 ## How the price mechanism answers each question
 
 | Question | The answer in a market system |

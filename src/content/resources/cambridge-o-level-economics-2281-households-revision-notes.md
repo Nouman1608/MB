@@ -60,6 +60,11 @@ A cut in interest rates has the opposite effects. The rate change **transfers in
 
 Example: a $60,000 variable-rate debt costs $200 a month at 4% and $300 a month at 6%. A $20,000 deposit earns $800 a year at 4% and $1,200 at 6%.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-households--01-interest-rate-rise.webp" width="900" height="640" alt="When interest rates rise from 4 percent to 6 percent, a borrower with a variable-rate debt of 60,000 dollars pays 200 dollars a month at 4 percent and 300 dollars a month at 6 percent, leaving less to spend. A saver with 20,000 dollars earns 800 dollars a year at 4 percent and 1,200 dollars a year at 6 percent. The change moves income from borrowers to savers. Income and confidence are two other influences." loading="lazy">
+  <figcaption>A rise in interest rates hurts borrowers and helps savers.</figcaption>
+</figure>
+
 ## Confidence
 
 - High: more spending and borrowing, less saving.

@@ -60,6 +60,11 @@ The union at an invented bus company represents 400 drivers earning $600 a week.
 
 Was this a good result for drivers? The money wage rises to 600 × 1.05 = $630. But prices rose by 4%, so the **real** rise is about 1.05 ÷ 1.04 = 1.0096, roughly 1%. The company's 3% offer would have been a real cut of about 1%, since 1.03 ÷ 1.04 = 0.990. The union turned a fall in living standards into a small gain.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-trade-unions--01-bargaining-and-real-pay.webp" width="900" height="586" alt="Collective bargaining runs from claim to offer to negotiation to settlement; if bargaining fails the union may use industrial action such as an overtime ban, work-to-rule, go-slow or strike. With prices rising 4 percent, a 5 percent pay rise is 1.05 divided by 1.04, about 1.0096, a real rise of about 1 percent. A 3 percent rise is 1.03 divided by 1.04, about 0.990, a real cut of about 1 percent." loading="lazy">
+  <figcaption>With 4% inflation, a 5% rise is a small real gain and a 3% rise is a real cut.</figcaption>
+</figure>
+
 ### Industrial action
 
 If bargaining fails, a union may ask members to take **industrial action** to put pressure on the employer.
