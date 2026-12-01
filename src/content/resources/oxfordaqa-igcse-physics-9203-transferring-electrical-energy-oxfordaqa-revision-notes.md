@@ -79,6 +79,11 @@ You will not be asked to convert kWh to J.
 
 Conversions you will need: kW → W (× 1000); minutes → s (× 60); minutes → h (÷ 60).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-transferring-electrical-energy-oxfordaqa--01-energy-units.webp" width="900" height="610" alt="Two equation tiles, power times time equals energy. With power in watts and time in seconds the energy is in joules; with power in kilowatts and time in hours the energy is in kilowatt-hours. Below are the equations linking power, current and pd, energy, pd and charge, and the cost of mains energy." loading="lazy">
+  <figcaption>Keep the unit pairs together: watts with seconds, kilowatts with hours.</figcaption>
+</figure>
+
 ## Fuse choice method
 
 1. I = P ÷ V (P in watts).

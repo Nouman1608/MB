@@ -71,6 +71,11 @@ Check: 3 + 3 = 4 + 1 + 1 and 2 + 2 = 2 + 1 + 1. Both sides balance.
 
 Notice the coefficient trap in example 1: "2X" means two particles, so divide the leftover numbers by two. Students who forget this give X a mass number of 2.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-nuclear-fusion--01-fusion-equation.webp" width="900" height="600" alt="The fusion of a hydrogen-2 nucleus and a hydrogen-3 nucleus to give a helium-4 nucleus and a neutron, drawn with protons and neutrons. The mass numbers balance, 2 plus 3 equals 4 plus 1, and the atomic numbers balance, 1 plus 1 equals 2 plus 0." loading="lazy">
+  <figcaption>In fusion the mass number and atomic number balance; the small decrease in actual mass becomes energy.</figcaption>
+</figure>
+
 ## Where the energy comes from
 
 Statement 3.7.4 b says that some of the mass of the smaller nuclei is converted into energy. This can look like a contradiction, because the mass numbers balance. The resolution is that mass number and mass are not the same thing.

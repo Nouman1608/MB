@@ -93,6 +93,11 @@ The coil cuts field lines faster, so the peak pd is also larger.
 
 On the new graph the waves are both **taller** and **closer together**. A common exam error is to change only one of these. For a dynamo turning faster, the humps are taller and closer together, and still never go below zero.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-generating-electricity-oxfordaqa--01-alternator-dynamo.webp" width="900" height="560" alt="Two pd-time graphs. The alternator gives an alternating wave that crosses zero, one full cycle for one turn of the coil. The dynamo gives humps that all lie on one side of zero, two humps for one turn of the coil." loading="lazy">
+  <figcaption>An alternator gives ac that crosses zero; a dynamo gives dc humps that never cross zero.</figcaption>
+</figure>
+
 ## Power stations (statement f)
 
 In a power station, turbines turn wire coils between magnets. In fuel-burning and nuclear power stations the chain is:

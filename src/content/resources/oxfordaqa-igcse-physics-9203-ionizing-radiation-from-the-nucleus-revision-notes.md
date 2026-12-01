@@ -60,6 +60,11 @@ These notes condense section **3.7.2 Ionizing radiation from the nucleus** (stat
 
 **Half-life and hazard (j, P).** Very unstable → short half-life → lots of radiation quickly. Least unstable → long half-life → little radiation per second, for a long time.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-ionizing-radiation-from-the-nucleus--01-alpha-beta-gamma.webp" width="900" height="610" alt="Three radiation sources at the left. Alpha is stopped by paper, beta passes paper but is stopped by a few millimetres of aluminium, and gamma passes both and is reduced, not stopped, by thick lead. Below, alpha is a helium nucleus with strongest ionising power, beta a fast electron from the nucleus with moderate ionising power, and gamma electromagnetic radiation with weakest ionising power." loading="lazy">
+  <figcaption>The more strongly ionising the radiation, the less penetrating it is.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
