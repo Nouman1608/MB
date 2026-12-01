@@ -52,6 +52,11 @@ Home cost 60; foreign cost 42; transport 12 -> 54 < 60 -> import
 Transport 21 -> 63 > 60 -> produce at home
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-international-specialisation--01-two-bases-and-specialisms.webp" width="900" height="778" alt="A definition of specialisation at national level above two boxes for its bases: superior resource allocation and cheaper production methods. Below, a table links five abundant resources to typical specialisms: fertile land to crops, mineral deposits to mining, skilled labour to software and medicines, a large lower-wage labour force to clothing and assembly, and natural and historic attractions to tourism." loading="lazy">
+  <figcaption>Countries specialise on two broad bases, and their resources point to typical specialisms.</figcaption>
+</figure>
+
 ## 6.1.2 Advantages and disadvantages
 
 | Group | Advantages | Disadvantages |

@@ -133,6 +133,11 @@ A pyramid shows the percentage of the population in each age group, with males o
 
 Reading: the 15–39 band (25%) is narrower than the 40–64 band (36%), which suggests emigration of young adults or a fall in births 15 to 39 years ago. The 0–14 band (22%) is narrower still, so births are low. 17% are over 65, with more women than men. Expect rising pension and care costs, a shrinking labour force, and possible labour shortages.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-population--01-reading-a-pyramid.webp" width="900" height="653" alt="Two population pyramids. The first has a wide base narrowing quickly, showing a young, fast-growing population with high birth and death rates. The second has a narrow base and a wide middle and top, showing an ageing population with a low birth rate and long life expectancy. Notes explain a narrow base, a bulge and a notch." loading="lazy">
+  <figcaption>The shape of a population pyramid shows the birth rate and age structure.</figcaption>
+</figure>
+
 ## Annotated model answer
 
 **Question (original):** Discuss whether an ageing population is harmful to an economy. **[8]**

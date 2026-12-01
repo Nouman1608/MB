@@ -107,6 +107,11 @@ Country Q (invented) earns most of its income from mineral exports controlled by
 
 Q ranks first on income but second on the HDI. A likely explanation is that Q's high average income is concentrated among a few people and has not been turned into longer lives and more schooling for most. S ranks last on both: when income is very low, health and education usually suffer too. Use the data to say what each indicator shows, then explain the gap.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-living-standards--01-two-indicators.webp" width="900" height="628" alt="Left: three steps to real GDP per head: nominal GDP is output at current prices; real GDP is nominal GDP divided by the price index times 100; real GDP per head is real GDP divided by population. Right: the three components of the Human Development Index, which runs from 0 to 1: health measured by life expectancy at birth, education measured by mean and expected years of schooling, and income measured by gross national income per head adjusted for price differences." loading="lazy">
+  <figcaption>Real GDP per head and the Human Development Index are the two named indicators of living standards.</figcaption>
+</figure>
+
 ## 5.1.2 Differences within a country
 
 An average for the whole country can describe almost nobody.

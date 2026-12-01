@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 543" width="900" height="543" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="543" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The four factors of production and their rewards</text>
+
+<rect x="49" y="130" width="190" height="150" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/><text x="144" y="160" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">Land</text><text x="144" y="184" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">All natural</text><text x="144" y="205" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">resources</text>
+<line x1="144" y1="282" x2="144" y2="322" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="64" y="324" width="160" height="64" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="3"/>
+<text x="144" y="346" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Reward</text>
+<text x="144" y="375" font-size="24" font-weight="700" fill="#2b5a9a" text-anchor="middle">Rent</text>
+<rect x="253" y="130" width="190" height="150" rx="14" fill="#e2efd6" stroke="#4f7a2f" stroke-width="3"/><text x="348" y="160" font-size="18" font-weight="700" fill="#4f7a2f" text-anchor="middle">Labour</text><text x="348" y="184" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Human physical and</text><text x="348" y="205" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">mental effort in</text><text x="348" y="226" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">production</text>
+<line x1="348" y1="282" x2="348" y2="322" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="268" y="324" width="160" height="64" rx="14" fill="#ffffff" stroke="#4f7a2f" stroke-width="3"/>
+<text x="348" y="346" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Reward</text>
+<text x="348" y="375" font-size="24" font-weight="700" fill="#4f7a2f" text-anchor="middle">Wages</text>
+<rect x="457" y="130" width="190" height="150" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="552" y="160" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Capital</text><text x="552" y="184" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Man-made goods</text><text x="552" y="205" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">used to produce</text><text x="552" y="226" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">other goods and</text><text x="552" y="247" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">services</text>
+<line x1="552" y1="282" x2="552" y2="322" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="472" y="324" width="160" height="64" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="3"/>
+<text x="552" y="346" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Reward</text>
+<text x="552" y="375" font-size="24" font-weight="700" fill="#b5602e" text-anchor="middle">Interest</text>
+<rect x="661" y="130" width="190" height="150" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="756" y="160" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">Enterprise</text><text x="756" y="184" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Organising the</text><text x="756" y="205" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">other factors and</text><text x="756" y="226" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">bearing the risk</text>
+<line x1="756" y1="282" x2="756" y2="322" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="676" y="324" width="160" height="64" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="3"/>
+<text x="756" y="346" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Reward</text>
+<text x="756" y="375" font-size="24" font-weight="700" fill="#8a6d0d" text-anchor="middle">Profit</text>
+<rect x="50" y="415" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="451" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Memory aid: Land - Rent, Labour - Wages, Capital - Interest, Enterprise - Profit.</text><text x="70" y="481" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Money is not capital: money buys capital; the machines it buys are the factor.</text>
+</svg>

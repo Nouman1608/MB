@@ -99,6 +99,11 @@ The bridge uses 48 / 8 = 6 clinics' worth of funds
 3. Identify the second-ranked option: that is the opportunity cost.
 4. Choose the first option only if its benefit exceeds that opportunity cost.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-opportunity-cost--01-next-best-alternative.webp" width="900" height="628" alt="Three stacked boxes ranking options by benefit: the first option is the one chosen, the second option is the next best and is the opportunity cost, and other options are not counted. A text box defines opportunity cost as the next best alternative forgone and says to choose the first option only if its benefit is greater." loading="lazy">
+  <figcaption>Opportunity cost is the next best alternative forgone, not the sum of all alternatives.</figcaption>
+</figure>
+
 ## Limits (for "Discuss" answers)
 
 - Non-money benefits (health, leisure, a cleaner environment) are hard to value.

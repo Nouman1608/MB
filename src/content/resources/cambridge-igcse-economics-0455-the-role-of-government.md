@@ -112,6 +112,11 @@ Over-fishing = 135,000 - 90,000 = 45,000 tonnes, or 50% above the sustainable ca
 
 If one country cuts its catch alone, the others may simply catch more, so the fish stock still falls. An international agreement giving each country a quota of 30,000 tonnes protects the stock for all. This is the kind of reasoning that explains why the international level is needed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-the-role-of-government--01-three-levels.webp" width="900" height="515" alt="Three boxes for the levels of government with typical roles. Local: waste collection, local roads, parks, planning permission and licensing. National: defence, courts, national economic policy, welfare benefits and funding for health and education. International: trade agreements, aid, pollution and fishing agreements and disease control. Below are three questions for choosing the level." loading="lazy">
+  <figcaption>Local, national and international government have different typical roles.</figcaption>
+</figure>
+
 ## Deciding which level should act
 
 Use three questions:

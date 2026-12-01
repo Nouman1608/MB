@@ -40,6 +40,11 @@ These notes condense section 4.4, Monetary policy, of the Cambridge IGCSE Econom
 
 **Who:** usually the central bank, sometimes independent of the government.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-monetary-policy--01-three-tools.webp" width="900" height="666" alt="Table of the three tools of monetary policy. Expansionary policy means lower interest rates, more money supply and a lower exchange rate. Contractionary policy means higher interest rates, less money supply and a higher exchange rate." loading="lazy">
+  <figcaption>Monetary policy uses interest rates, the money supply and the exchange rate.</figcaption>
+</figure>
+
 ## Interest rates: five routes (for a rise)
 
 1. New borrowing dearer → less spending on credit.

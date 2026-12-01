@@ -56,6 +56,11 @@ Worked reminder: 5 firms share sales of 50,000 at a profit of 2 per unit, so eac
 
 **Limits:** small firms may miss economies of scale; low profits limit research; cost-cutting may harm quality.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-market-structure--01-competition-four-effects.webp" width="900" height="600" alt="Left: a chain of five steps showing how entry competes profits away: high profits, new firms enter, supply rises and firms compete, price falls, profit per firm falls. Right: the four effects of a high number of firms: lower price, higher or maintained quality, wider choice and lower profit." loading="lazy">
+  <figcaption>A high number of firms lowers price and profit and widens choice.</figcaption>
+</figure>
+
 ## 3.8.2 Monopoly characteristics
 
 - Single seller or dominant firm.

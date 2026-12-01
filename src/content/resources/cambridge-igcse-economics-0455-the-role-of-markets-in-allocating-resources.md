@@ -65,6 +65,11 @@ In the town of Kessan (invented), people switch from petrol scooters to electric
 4. **Factor markets:** bicycle makers want more mechanics and offer higher wages, say 15 an hour instead of 12. Mechanics move from scooter workshops to bicycle workshops. Floor space once used to store scooters is rented to bicycle firms.
 5. **Result:** labour, capital and land have moved from scooters to bicycles. No one ordered the move; price and profit changes caused it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-the-role-of-markets-in-allocating-resources--01-product-and-factor-markets.webp" width="900" height="640" alt="Circular flow diagram. Households on the left and firms on the right are linked through product markets at the top and factor markets at the bottom. Goods and services flow from firms through product markets to households. Labour, land and capital flow from households through factor markets to firms, which pay wages, rent and interest." loading="lazy">
+  <figcaption>Product markets and factor markets link households and firms.</figcaption>
+</figure>
+
 ## 2.2.2 The three key allocation decisions
 
 Because resources are scarce and wants are unlimited, every economy must decide:
