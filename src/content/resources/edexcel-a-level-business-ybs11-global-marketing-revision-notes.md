@@ -67,6 +67,11 @@ Net gain from adapting = extra contribution - extra cost of adapting
 - **Pricing abroad** is rarely the home price converted. Costs are added at each stage.
 - **Standardise** to save cost and protect the brand. **Adapt** to win sales where tastes differ.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-global-marketing--01-overseas-price-build-up.webp" width="900" height="722" alt="Bar chart of how an overseas price builds up. Ex-factory price 20.00 dollars; plus shipping, 22.00 dollars; plus a 10 percent tariff, landed cost 24.20 dollars; plus a 30 percent distributor margin, 31.46 dollars; plus a 40 percent retailer margin, 44.04 dollars. A dashed line marks the local rival price of 38.00 dollars, so the import is 6.04 dollars dearer." loading="lazy">
+  <figcaption>Shipping, a tariff and two margins lift a $20 product to $44.04, above the local rival at $38.</figcaption>
+</figure>
+
 ## Ansoff and Porter applied globally
 
 | Model | Global application |

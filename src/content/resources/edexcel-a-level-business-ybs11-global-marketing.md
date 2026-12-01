@@ -74,6 +74,11 @@ Most large businesses use a mixture. The best approach depends on how different 
 
 A local rival sells a similar product at $38. Customers see the imported product at $44.04, which is $6.04 (16%) dearer. Options: absorb part of the cost, use a shorter distribution chain, assemble locally to avoid the tariff, or stress quality or brand to justify the premium. This shows why price in a global market is not just the home price converted into a different currency.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-global-marketing--01-overseas-price-build-up.webp" width="900" height="722" alt="Bar chart of how an overseas price builds up. Ex-factory price 20.00 dollars; plus shipping, 22.00 dollars; plus a 10 percent tariff, landed cost 24.20 dollars; plus a 30 percent distributor margin, 31.46 dollars; plus a 40 percent retailer margin, 44.04 dollars. A dashed line marks the local rival price of 38.00 dollars, so the import is 6.04 dollars dearer." loading="lazy">
+  <figcaption>Shipping, a tariff and two margins lift a $20 product to $44.04, above the local rival at $38.</figcaption>
+</figure>
+
 ## Ansoff and Porter in global marketing
 
 **Ansoff's matrix** (Unit 3, section 3.3.1) shows the risk of different global strategies: selling more of the same product in countries where the firm already operates is *market penetration*; taking existing products to new countries is *market development* (the most common global strategy); adapting or creating products for overseas customers is *product development*; and new products for new countries is *diversification* (highest risk).

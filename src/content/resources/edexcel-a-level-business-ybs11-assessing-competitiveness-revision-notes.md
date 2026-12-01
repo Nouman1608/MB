@@ -71,6 +71,11 @@ Absenteeism                = days lost / total working days available x 100
 - Compare every ratio with the previous year, rivals and the industry.
 - Then say what caused the change and what the business should do.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-assessing-competitiveness--01-marlow-ratios.webp" width="900" height="682" alt="Grouped bar chart of Marlow Components ratios. Gross profit margin 35.0 percent in Year 1 and 31.8 percent in Year 2. Profit for the year margin 13.5 percent and 9.8 percent. ROCE 21.4 percent and 15.8 percent. Gearing 28.6 percent and 33.3 percent." loading="lazy">
+  <figcaption>Marlow Components: the margins and ROCE fell from Year 1 to Year 2, while gearing rose.</figcaption>
+</figure>
+
 ## Limitations of ratio analysis
 
 - Based on past data; the future may differ.

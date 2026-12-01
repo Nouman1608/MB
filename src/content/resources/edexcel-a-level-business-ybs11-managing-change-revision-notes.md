@@ -86,6 +86,11 @@ The expected-loss calculation is an illustration. The specification asks you to 
 - **Limitations:** costs time and money; untested plans may fail; trained deputies may leave; chosen successors may cause resentment.
 - Justify spending by comparing the cost of the plan with the cost of downtime avoided.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-managing-change--01-calder-risk-assessment.webp" width="900" height="612" alt="Bar chart of expected yearly loss for Calder Logistics. IT systems failure: 10 percent chance of a 250,000 dollar cost, expected loss 25,000 dollars. Loss of a key manager: 20 percent chance of 120,000 dollars, expected loss 24,000 dollars. Flood at the depot: 2 percent chance of 900,000 dollars, expected loss 18,000 dollars. Total 67,000 dollars." loading="lazy">
+  <figcaption>Calder Logistics: expected loss is chance multiplied by cost, and IT failure ranks highest at $25,000 a year.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -50,6 +50,11 @@ Combined market share = share A + share B (horizontal merger)
 
 **Internal economies:** purchasing, technical, financial, managerial, marketing. **External economies:** skilled labour pool, specialist suppliers and transport links near a cluster of firms in the industry.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-business-growth--01-calder-average-cost.webp" width="900" height="692" alt="Bar chart of Calder Foods average cost per unit. At 10,000 units, total cost 120,000 dollars, average cost is 12.00 dollars. At 25,000 units, total cost 250,000 dollars, it is 10.00 dollars. At 60,000 units, total cost 780,000 dollars, it is 13.00 dollars. Average cost falls by 2.00 dollars then rises by 3.00 dollars." loading="lazy">
+  <figcaption>Calder Foods: average cost falls from $12.00 to $10.00 with growth, then rises to $13.00 as diseconomies of scale set in.</figcaption>
+</figure>
+
 ## Organic or inorganic?
 
 | | Organic | Inorganic |

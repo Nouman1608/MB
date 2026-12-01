@@ -93,6 +93,11 @@ Under the stakeholder model, shareholders receive $720,000 less in dividends, wh
 
 **Potential for conflict.** Shareholders may want higher dividends, while employees want higher pay and the community wants lower emissions, and all draw on the same profit. Managers may be pulled between the short-term demands of investors and the long-term needs of other stakeholders. Resolving conflict involves compromise, negotiation, and ranking stakeholders by their power and interest in the decision.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-influences-on-business-decisions--01-haldane-profit-use.webp" width="900" height="652" alt="Two stacked bars of how Haldane Plc uses 2,400,000 dollars of profit. Shareholder model: dividends 1,920,000 dollars and retained for investment 480,000 dollars. Stakeholder model: dividends 1,200,000 dollars, staff training and bonuses 400,000 dollars, community and environmental projects 300,000 dollars, retained for investment 500,000 dollars." loading="lazy">
+  <figcaption>Haldane Plc: the stakeholder model pays 37.5% less in dividends and spends on staff and the community instead.</figcaption>
+</figure>
+
 ## Business ethics
 
 **Ethics** are moral principles about right and wrong in behaviour. Strategic decisions involve a **trade-off** between profit and ethics: choices that raise profit may be less ethical, and ethical choices may raise costs or cut profit.
