@@ -54,6 +54,11 @@ Write f(x) = 0 with everything on one side first. For an equation like x = 2 sin
 
 Pick graphs whose shapes you know exactly; a quick, labelled sketch is enough.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-numerical-solution-of-equations-cambridge-3--01-count-roots-two-graphs.webp" width="900" height="780" alt="Graphs of y equals x cubed and y equals 5x minus 1 meeting at three points, so x cubed minus 5x plus 1 equals 0 has three roots. A shaded band marks the root between 2 and 3, and another root is marked near 0.2016. The iteration x n plus 1 equals x n cubed plus 1 over 5 starting at 2 heads to about 0.2016, a different root." loading="lazy">
+  <figcaption>Sketching y = x³ and y = 5x − 1 shows three roots; the iteration (xₙ³ + 1)/5 from 2 reaches a different root, about 0.2016.</figcaption>
+</figure>
+
 ## Iteration routine
 
 1. Calculator in radians if trigonometry is involved.

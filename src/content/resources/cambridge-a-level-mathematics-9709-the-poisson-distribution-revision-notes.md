@@ -84,6 +84,11 @@ Continuity correction for Po(λ) → N(λ, λ):
 
 **Normal approximation.** X ~ Po(36): P(X > 40) ≈ P(Y > 40.5) with Y ~ N(36, 36); z = 4.5/6 = 0.75, so 1 − Φ(0.75) = 0.227.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-the-poisson-distribution--01-po3-bar-chart.webp" width="900" height="700" alt="Bar chart of P(X = r) for X distributed Poisson with mean 3, for r from 0 to 10. The bar at r equals 0, with height e to the minus 3 which is 0.0498, and the bar at r equals 1, with height 3e to the minus 3 which is 0.149, are highlighted. Working shows a rate of 0.6 faults per metre over 5 metres giving mean 3, and Po(3) as the approximation to B(120, 0.025)." loading="lazy">
+  <figcaption>X ~ Po(3): P(X = 0) = e⁻³ = 0.0498 and P(X = 1) = 3e⁻³ = 0.149.</figcaption>
+</figure>
+
 ## Which approximation?
 
 Ask two questions in order. Is the variable binomial with large n and small np? Use Poisson. Is it Poisson (given or after approximation) with λ > 15? Use the normal with a continuity correction. If neither condition holds, calculate exactly.

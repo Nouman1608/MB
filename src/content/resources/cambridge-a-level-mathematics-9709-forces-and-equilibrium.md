@@ -60,6 +60,11 @@ Direction: tan⁻¹(7.330/5.304) = 54.1° anticlockwise from the 8 N force
 
 Keep the angle measured from one fixed direction for every force; the signs of cos and sin then take care of the quadrants.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-forces-and-equilibrium--01-weight-on-a-slope.webp" width="900" height="560" alt="A block on a plane inclined at angle alpha. The weight mg points straight down and is resolved into mg sin alpha along the slope, down the slope, and mg cos alpha perpendicular to the slope, into the slope. The normal reaction R points out of the slope and friction F points up the slope. A note says the particle stays at rest if mu is at least tan alpha." loading="lazy">
+  <figcaption>On a plane inclined at α, the weight resolves into mg sin α down the slope and mg cos α into the slope.</figcaption>
+</figure>
+
 ## Equilibrium on a rough plane: the range of a force
 
 Friction can act either way, so a force that holds a particle on a rough slope has a least and a greatest value.

@@ -61,6 +61,11 @@ Var(X) = E(X²) − [E(X)]² = 27/28 − 9/16 = 45/112 ≈ 0.402
 
 *Annotation:* finding P(X = 1) by subtraction is quick, but it hides any earlier mistake. A check by direct calculation, 2 × (3/8 × 5/7) = 30/56, confirms the table. X is **not** binomial here: the draws are without replacement, so the probability of red changes between draws.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-discrete-random-variables--01-inequality-translation.webp" width="900" height="636" alt="A table of five phrases with the values of X they include and how to calculate them. At most 3 is X up to 3: P(0) + P(1) + P(2) + P(3). Fewer than 3 is X up to 2. At least 3 is X from 3: 1 minus P(X up to 2). More than 3 is X from 4: 1 minus P(X up to 3). Between 3 and 6 inclusive: P(3) + P(4) + P(5) + P(6)." loading="lazy">
+  <figcaption>Turn each phrase into values of X first, then add or use the complement.</figcaption>
+</figure>
+
 ## Distributions with an unknown constant
 
 If P(X = x) = kx for x = 1, 2, 3, 4, then k(1 + 2 + 3 + 4) = 1, so k = 1/10. Then E(X) = (1 + 4 + 9 + 16)/10 = 3 and E(X²) = (1 + 8 + 27 + 64)/10 = 10, so Var(X) = 10 − 9 = 1. Questions sometimes give two unknown probabilities and a value of E(X); the two equations "probabilities add to 1" and "Σxp = E(X)" then solve together.

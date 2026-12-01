@@ -71,6 +71,11 @@ Two events with non-zero probabilities **cannot be both exclusive and independen
 
 To **test independence**: compute P(A ∩ B) and P(A) × P(B), compare, and write a conclusion. Equivalently, compare P(A | B) with P(A).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-probability--01-exclusive-vs-independent.webp" width="900" height="650" alt="Two Venn diagrams side by side. For exclusive events, circles A and B do not overlap: both cannot happen, P(A and B) is 0, and knowing B makes A impossible. For independent events the circles can overlap: both can happen unless one has probability 0, P(A and B) equals P(A) times P(B), and knowing B leaves P(A) unchanged. Two events with non-zero probabilities cannot be both exclusive and independent." loading="lazy">
+  <figcaption>Exclusive events cannot both happen; independent events leave each other’s probability unchanged.</figcaption>
+</figure>
+
 ## Tree diagram checklist
 
 - First-stage branches add to 1; each set of second-stage branches adds to 1.

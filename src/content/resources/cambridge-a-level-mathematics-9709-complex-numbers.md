@@ -128,6 +128,11 @@ Greatest value of arg z = 2π/3
 
 A sketch is essential. Greatest and least values of |z| on a circle lie on the line through O and the centre; greatest and least values of arg z come from tangents.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-complex-numbers--01-circle-locus-greatest-least.webp" width="900" height="600" alt="Argand diagram with a circle of radius 2 centred at 3 + 4i. A dashed line from the origin O through the centre C has length 5. The point of the circle nearest O is at distance 5 minus 2, which is 3, and the furthest point is at distance 5 plus 2, which is 7." loading="lazy">
+  <figcaption>On the circle |z − 3 − 4i| = 2, the least |z| is |OC| − 2 = 3 and the greatest is |OC| + 2 = 7.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Taking arg z = tan⁻¹(y/x) for a point in the second or third quadrant.

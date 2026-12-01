@@ -53,6 +53,11 @@ Answer: −1 < x < 4
 
 Check each boundary in the original equation before using it. If one case gives a value where x + 6 is negative, that value is not a meeting point and must be discarded.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-algebra-3--01-modulus-inequality-graph.webp" width="900" height="630" alt="Graph of y equals the modulus of x minus 4, a V with its vertex at (4, 0), and the horizontal line y equals 3. They meet at x equals 1 and x equals 7. The part of the V below the line is shaded, showing that the modulus of x minus 4 is less than 3 when x is between 1 and 7." loading="lazy">
+  <figcaption>The V-shaped graph of |x − 4| lies below y = 3 for 1 &lt; x &lt; 7.</figcaption>
+</figure>
+
 ## The factor theorem with two unknowns
 
 Each fact about p(x) gives one equation. A factor (ax + b) gives p(−b/a) = 0; a remainder R on division by (ax + b) gives p(−b/a) = R.
