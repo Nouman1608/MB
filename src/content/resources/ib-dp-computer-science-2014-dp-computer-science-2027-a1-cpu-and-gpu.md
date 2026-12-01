@@ -72,6 +72,11 @@ be split into independent pieces, but wasteful when the cores need to take diffe
 half the group must follow the IF branch and half the ELSE branch, the two halves take turns and
 the group runs at half speed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-cpu-and-gpu--02-branch-divergence.webp" width="900" height="710" alt="Two rows of GPU cores. In the first, all eight cores perform the same instruction on different data at the same time. In the second, half the group follows the IF branch while the other half waits, then the other half follows the ELSE branch while the first half waits, so the group runs at half speed." loading="lazy">
+  <figcaption>When a group of GPU cores must take different branches, the halves take turns.</figcaption>
+</figure>
+
 ### Memory
 
 GPU tasks read and write very large blocks of data, so GPUs use memory with a very high
@@ -79,6 +84,11 @@ GPU tasks read and write very large blocks of data, so GPUs use memory with a ve
 means data must be **copied** from main RAM to the GPU before processing and copied back afterwards.
 An integrated GPU shares main memory with the CPU, which avoids the copy but competes with the CPU
 for memory bandwidth.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-cpu-and-gpu--01-design-aims.webp" width="900" height="667" alt="Side-by-side comparison. A CPU is drawn as a few large, complex cores each with its own control logic, aiming for low latency by finishing one stream of instructions quickly. A GPU is drawn as a large grid of small simple cores driven by one control unit, aiming for high throughput by processing many similar operations at once." loading="lazy">
+  <figcaption>A CPU has few complex cores (low latency); a GPU has many simple cores (high throughput).</figcaption>
+</figure>
 
 ## Which tasks suit which processor?
 
@@ -120,6 +130,11 @@ that pixel has been updated**. The pieces are no longer independent: pixel 2 mus
 and so on. The GPU's cores would sit idle, so a CPU is the better choice. Being able to spot this
 dependency is what separates a top-band answer from a list of features.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-cpu-and-gpu--03-image-filter-steps.webp" width="900" height="567" alt="Bar chart of simplified steps to process 2,073,600 pixels: an 8-core CPU needs 259,200 steps shown as a long bar, while a 2048-core GPU needs 1013 steps shown as a very short bar, roughly 256 times fewer." loading="lazy">
+  <figcaption>In the simplified model the GPU needs roughly 256 times fewer steps.</figcaption>
+</figure>
+
 ## Worked example: an annotated model answer
 
 **Question.** A university trains a neural network on millions of labelled images. Explain why the
@@ -149,6 +164,11 @@ The CPU remains in charge. A typical sequence:
 This is called **offloading**, and the GPU is acting as a **co-processor** or accelerator. Because
 the CPU and GPU can work at the same time, a well-designed program keeps the CPU busy with the next
 round of game logic while the GPU draws the current frame.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-cpu-and-gpu--04-offloading.webp" width="900" height="682" alt="Four-step sequence: the CPU prepares data in main memory; the CPU copies data to GPU memory and sends a kernel; the GPU runs the kernel across its cores in parallel; results are copied back and the CPU continues with the sequential parts." loading="lazy">
+  <figcaption>Offloading: the CPU hands data parallel work to the GPU and takes the results back.</figcaption>
+</figure>
 
 ## Common mistakes
 
