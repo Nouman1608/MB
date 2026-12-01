@@ -50,6 +50,11 @@ These notes condense **2.9 Market failure: public goods** from the IB Diploma Pr
 
 Checks: apply **both** tests; state the conditions (an empty road at night versus a jammed road at rush hour); a fee or gate can make a good excludable.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-2-9--01-public-goods-grid.webp" width="900" height="683" alt="Two by two grid. Rivalrous and excludable: private goods such as a bicycle or a meal. Rivalrous and non-excludable: common pool resources such as an open fishery or groundwater. Non-rivalrous and excludable: goods with a charge but no crowding, such as a streaming subscription. Non-rivalrous and non-excludable: public goods such as national defence, a flood barrier or a lighthouse beam." loading="lazy">
+  <figcaption>Using both tests, rivalry and excludability, to classify goods.</figcaption>
+</figure>
+
 ## The free rider chain
 
 1. The good is non-excludable.
@@ -61,6 +66,11 @@ Checks: apply **both** tests; state the conditions (an empty road at night versu
 **Worked reminder.** Four shops on a high street value a shared security camera at 120, 90, 80 and 60 kels a year (total 350). It costs 300. Total benefit exceeds cost by 50, so it is worth providing, but no single shop values it at 300 or more, and each can benefit if the others pay. Without collective action it is not installed.
 
 **Remember:** for a public good, add the valuations of all users, because they all consume the same unit.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-2-9--02-flood-siren-valuations.webp" width="900" height="708" alt="Bar chart. Three farms value a flood siren at 450, 350 and 300 kels a year, each below the cost of 900 kels. A stacked bar shows the sum of 1,100 kels, which exceeds the cost, so the siren is worth providing, but no single farm will buy it." loading="lazy">
+  <figcaption>The siren is worth 1,100 kels to society and costs 900, yet no single farm will pay for it.</figcaption>
+</figure>
 
 ## Government responses compared
 
@@ -75,6 +85,11 @@ Checks: apply **both** tests; state the conditions (an empty road at night versu
 **Method: comparing costs.** Contracting out cost = contract price + monitoring cost. Saving = in-house cost - contracting out cost. Express as a percentage of the in-house cost.
 
 **Worked reminder.** In-house park maintenance costs 2.5 million kels; a bid is 2.1 million and monitoring 0.15 million. Contracting out costs 2.25 million, a saving of 0.25 million, or 0.25 / 2.5 × 100 = **10%**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-2-9--03-contracting-out-costs.webp" width="900" height="618" alt="Bar chart of street lighting costs in Kelmoor. In-house cost is 4.2 million kels. Contracting out costs a 3.6 million bid plus 0.3 million monitoring, a total of 3.9 million, a saving of 0.3 million or about 7.1%." loading="lazy">
+  <figcaption>Contracting out saves 0.3 million kels only once monitoring costs are counted.</figcaption>
+</figure>
 
 ## Evaluation prompts
 

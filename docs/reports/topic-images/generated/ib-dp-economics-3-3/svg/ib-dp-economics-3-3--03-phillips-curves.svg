@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 638" width="900" height="638" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="638" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The Phillips curves: no lasting trade-off</text>
+
+<line x1="90" y1="400" x2="470" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="90" y1="400" x2="90" y2="110" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="466" y="440" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Unemployment rate</text><text x="76" y="98" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Inflation rate</text>
+<path d="M150,210 C158.33333333333334,220 180,251.66666666666666 200,270 C220,288.3333333333333 235,306.6666666666667 270,320 C305,333.3333333333333 386.6666666666667,345 410,350" fill="none" stroke="#2b5a9a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,140 C158.33333333333334,150 180,181.66666666666666 200,200 C220,218.33333333333334 235,236.66666666666666 270,250 C305,263.3333333333333 386.6666666666667,275 410,280" fill="none" stroke="#2e6b62" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="270" y1="400" x2="270" y2="130" stroke="#1e2a44" stroke-width="4.5" stroke-linecap="round"/>
+<text x="270" y="120" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">LRPC</text>
+<text x="270" y="420" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Natural rate</text>
+<text x="420" y="366" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">SRPC1</text>
+<text x="420" y="296" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">SRPC2</text>
+<circle cx="270" cy="320" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="200" cy="270" r="9" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="270" cy="250" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="282" y="336" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A</text>
+<text x="184" y="266" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">B</text>
+<text x="284" y="244" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">C</text>
+<line x1="264" y1="314" x2="207" y2="275" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<line x1="335" y1="334" x2="335" y2="274" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<text x="345" y="312" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Shift up</text>
+<rect x="510" y="110" width="340" height="100" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="680" y="142" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">A to B</text><text x="680" y="169" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Pushing unemployment below the natural</text><text x="680" y="189" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">rate raises inflation along SRPC1.</text>
+<rect x="510" y="222" width="340" height="100" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="680" y="254" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">B to C</text><text x="680" y="281" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Workers expect higher inflation and</text><text x="680" y="301" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">bargain for higher wages: SRPC shifts up.</text>
+<rect x="510" y="334" width="340" height="100" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="680" y="366" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">At C</text><text x="680" y="393" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Unemployment is back at the natural rate,</text><text x="680" y="413" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">at a higher inflation rate.</text>
+<rect x="50" y="480" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="516" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">SRPC: lower unemployment with higher inflation, as rising AD creates jobs and lifts prices.</text><text x="70" y="546" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">LRPC: vertical at the natural rate of unemployment.</text><text x="70" y="576" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A negative supply shock can give stagflation, which a single SRPC cannot show.</text>
+</svg>

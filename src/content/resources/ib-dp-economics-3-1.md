@@ -49,6 +49,11 @@ In practice the three totals differ slightly because of measurement errors, but 
 
 A Rendova farm sells wheat to a mill for 40 rends; the mill sells flour to a bakery for 70; the bakery sells bread to households for 120. Value added is 40 + (70 - 40) + (120 - 70) = **120 rends**, equal to the final sale. Adding all sales (40 + 70 + 120 = 230) would count the wheat three times.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-1--01-value-added-double-counting.webp" width="900" height="668" alt="A farm sells wheat for 40 rends, a mill sells flour for 70 and a bakery sells bread for 120. Value added is 40, then 70 minus 40 equals 30, then 120 minus 70 equals 50, totalling 120, the final sale. Adding all sales gives 230, which counts the wheat three times." loading="lazy">
+  <figcaption>Value added at each stage sums to the final sale of 120 rends; adding all sales would give 230.</figcaption>
+</figure>
+
 ## A full data set, start to finish
 
 Rendova's figures, in billions of rends:
@@ -90,6 +95,11 @@ Growth = (25,294 - 25,000) / 25,000 x 100 = about 1.2%
 
 Output per person grew far more slowly than total output, because population grew by 2.5%. For living standards, real per capita growth is the figure that matters.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-1--02-nominal-real-growth.webp" width="900" height="693" alt="Three calculation steps for Rendova: GDP in Year 1 is 500, GNI is 488, and real GDP in Year 2 is 518.5 billion rends. A bar chart compares nominal GDP growth of 12.0%, real GDP growth of 3.7% and real GDP per capita growth of about 1.2%." loading="lazy">
+  <figcaption>Most of the 12.0% nominal rise was inflation; real GDP per capita grew by only about 1.2%.</figcaption>
+</figure>
+
 ## Comparing countries: why PPP
 
 Converting GDP per capita at market exchange rates ignores differences in price levels. A haircut, a bus ride or rent is usually much cheaper in a low-income country. **PPP** adjusts for this by using an exchange rate at which the same basket of goods costs the same in both countries.
@@ -115,6 +125,11 @@ Rendova's quarterly real GDP (billions of rends, Year 1 prices):
 
 When actual output is above the trend, there is a positive output gap and pressure on inflation; below it, there is a negative output gap and spare capacity, usually with rising unemployment. Notice that a fall in the growth rate (quarter 3) is **not** a recession: output was still rising.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-1--03-business-cycle-quarters.webp" width="900" height="683" alt="Line chart of Rendova’s real GDP over seven quarters: 200, 204, 207, 205, 202, 203 and 208 billion rends. Quarters 1 to 3 are an expansion ending in a peak at 207. Quarters 4 and 5 are a contraction ending in a trough at 202. Quarters 6 and 7 are a recovery and expansion." loading="lazy">
+  <figcaption>Rendova’s quarterly real GDP shows an expansion, a peak, a contraction, a trough and a recovery.</figcaption>
+</figure>
+
 ## GDP and GNI as measures of well-being
 
 GDP measures the value of market output. Well-being depends on much more. An evaluation should weigh these limitations against the strengths of a measure that is regularly collected and broadly comparable.
@@ -135,6 +150,11 @@ GDP measures the value of market output. Well-being depends on much more. An eva
 - The **Happy Planet Index** combines well-being and life expectancy with the ecological footprint, rewarding countries that achieve good lives with low resource use.
 
 Each still depends on choices about what to include and how to weight it, and survey answers can reflect cultural differences in how people respond. Composite measures are therefore best used alongside GDP, not instead of it.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-1--04-gdp-well-being-limits.webp" width="900" height="648" alt="Six boxes listing limitations of GDP and GNI as measures of well-being: inaccurate or incomplete data, informal and unrecorded activity, quality of life, composition of output, environmental costs and distribution of income." loading="lazy">
+  <figcaption>Six limitations of GDP and GNI as measures of well-being.</figcaption>
+</figure>
 
 ## Common mistakes
 

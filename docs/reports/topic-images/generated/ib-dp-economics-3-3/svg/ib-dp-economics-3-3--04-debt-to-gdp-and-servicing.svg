@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 608" width="900" height="608" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="608" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Government debt: the debt-to-GDP ratio</text>
+
+<text x="70" y="100" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Sorvik (billions of sors); the whole bar is nominal GDP and the shaded part is debt</text>
+<text x="70" y="140" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">This year</text>
+<rect x="70" y="150" width="495.00000000000006" height="50" rx="0" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<rect x="70" y="150" width="297" height="50" rx="0" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="218.5" y="181" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Debt 540</text>
+<text x="579" y="172" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Nominal GDP 900</text>
+<text x="579" y="196" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">ratio 60%</text>
+<text x="70" y="240" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Next year: deficit of 36 adds to debt; nominal GDP grows 5%</text>
+<rect x="70" y="250" width="519.75" height="50" rx="0" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<rect x="70" y="250" width="316.8" height="50" rx="0" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="228.4" y="281" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Debt 576</text>
+<text x="603.75" y="272" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Nominal GDP 945</text>
+<text x="603.75" y="296" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">ratio about 61.0%</text>
+<rect x="70" y="335" width="780" height="90" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="460" y="367" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">Debt servicing at a 4% interest rate</text><text x="460" y="394" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">0.04 × 540 = 21.6 billion sors, or 2.4% of GDP, that cannot be spent on schools or hospitals.</text>
+<rect x="50" y="450" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="486" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Debt-to-GDP = government debt ÷ nominal GDP × 100: 540 ÷ 900 = 60%; 576 ÷ 945 ≈ 61.0%.</text><text x="70" y="516" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Costs of high debt: servicing costs, a credit rating downgrade risk, less room for fiscal policy.</text><text x="70" y="546" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Debt is a stock; a deficit is a yearly flow that adds to it.</text>
+</svg>
