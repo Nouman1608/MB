@@ -84,6 +84,11 @@ The reducing balance carrying value after four years, 7,683.20, is close to the 
 
 Why reducing balance often suits a van: repair costs are low when it is new and rise as it ages. High early depreciation plus low repairs, then low depreciation plus high repairs, gives a fairly even total cost of using the van each year.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-depreciation--01-two-methods.webp" width="900" height="540" alt="Bar chart of the annual depreciation charge for an asset costing 12,000 with residual value 2,000 and a 5-year life. Straight line charges 2,000 in each of Years 1, 2 and 3. Reducing balance at 25 percent of opening carrying value charges 3,000 in Year 1, 2,250 in Year 2 and 1,687.50 in Year 3." loading="lazy">
+  <figcaption>Straight line gives an equal charge; reducing balance gives a falling charge.</figcaption>
+</figure>
+
 ## Depreciation policies for part years
 
 Questions state the policy. Read it before calculating.
@@ -162,6 +167,11 @@ Disposal of machinery
 | | **15,000** | | **15,000** |
 
 Statement of financial position extract at 31 December 2027: machinery at cost 10,000, accumulated depreciation 3,600, carrying value 6,400. Check: mixer B's carrying value is 10,000 − 2,000 − 1,600 = 6,400.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-depreciation--02-disposal-account.webp" width="900" height="424" alt="Disposal account for an asset with cost 6,000 and accumulated depreciation 3,840, sold for 2,500. Debit side: asset at cost 6,000 and profit to the income statement 340. Credit side: provision for depreciation 3,840 and bank 2,500. Both sides total 6,340. Carrying value is 2,160 and the profit is 2,500 less 2,160, which is 340." loading="lazy">
+  <figcaption>The profit on disposal is the balancing figure in the disposal account.</figcaption>
+</figure>
 
 ## Exam technique
 
