@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 752" width="900" height="752" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="752" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Position from electronic structure</text>
+
+<rect x="50" y="100" width="390" height="420" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Magnesium: 2,8,2</text>
+<rect x="460" y="100" width="390" height="420" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="478" y="134" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">Calcium: 2,8,8,2</text>
+<circle cx="245" cy="290" r="30" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="245" cy="290" r="56" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="245" cy="290" r="82" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="245" cy="290" r="20" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="245" y="295.4" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Mg</text>
+<circle cx="245" cy="260" r="5" fill="#1e2a44"/>
+<circle cx="245" cy="320" r="5" fill="#1e2a44"/>
+<circle cx="266" cy="238" r="5" fill="#1e2a44"/>
+<circle cx="297" cy="269" r="5" fill="#1e2a44"/>
+<circle cx="297" cy="311" r="5" fill="#1e2a44"/>
+<circle cx="266" cy="342" r="5" fill="#1e2a44"/>
+<circle cx="224" cy="342" r="5" fill="#1e2a44"/>
+<circle cx="193" cy="311" r="5" fill="#1e2a44"/>
+<circle cx="193" cy="269" r="5" fill="#1e2a44"/>
+<circle cx="224" cy="238" r="5" fill="#1e2a44"/>
+<circle cx="245" cy="208" r="5" fill="#b5602e"/>
+<circle cx="245" cy="372" r="5" fill="#b5602e"/>
+<circle cx="655" cy="290" r="30" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="655" cy="290" r="56" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="655" cy="290" r="82" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="655" cy="290" r="108" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="655" cy="290" r="20" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="655" y="295.4" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Ca</text>
+<circle cx="655" cy="260" r="5" fill="#1e2a44"/>
+<circle cx="655" cy="320" r="5" fill="#1e2a44"/>
+<circle cx="676" cy="238" r="5" fill="#1e2a44"/>
+<circle cx="707" cy="269" r="5" fill="#1e2a44"/>
+<circle cx="707" cy="311" r="5" fill="#1e2a44"/>
+<circle cx="676" cy="342" r="5" fill="#1e2a44"/>
+<circle cx="634" cy="342" r="5" fill="#1e2a44"/>
+<circle cx="603" cy="311" r="5" fill="#1e2a44"/>
+<circle cx="603" cy="269" r="5" fill="#1e2a44"/>
+<circle cx="634" cy="238" r="5" fill="#1e2a44"/>
+<circle cx="655" cy="208" r="5" fill="#1e2a44"/>
+<circle cx="713" cy="232" r="5" fill="#1e2a44"/>
+<circle cx="737" cy="290" r="5" fill="#1e2a44"/>
+<circle cx="713" cy="348" r="5" fill="#1e2a44"/>
+<circle cx="655" cy="372" r="5" fill="#1e2a44"/>
+<circle cx="597" cy="348" r="5" fill="#1e2a44"/>
+<circle cx="573" cy="290" r="5" fill="#1e2a44"/>
+<circle cx="597" cy="232" r="5" fill="#1e2a44"/>
+<circle cx="763" cy="290" r="5" fill="#b5602e"/>
+<circle cx="547" cy="290" r="5" fill="#b5602e"/>
+<text x="245" y="440" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">3 shells: Period 3</text>
+<text x="655" y="440" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">4 shells: Period 4</text>
+<text x="245" y="472" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">2 outer electrons: Group 2</text>
+<text x="655" y="472" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">2 outer electrons: Group 2</text>
+<rect x="50" y="540" width="800" height="56" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="450" y="575" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">Same number of outer electrons, so similar chemical properties.</text>
+<rect x="50" y="620" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="656" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Outer electrons give the group number; the number of occupied shells gives the</text><text x="70" y="686" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">period number. Outer-shell electrons are shown in orange.</text>
+</svg>
