@@ -44,6 +44,11 @@ Paper 1 is set on a small business, where the owner may recruit personally and a
 
 Equal opportunities law applies at every step, and minimum wage laws apply to the pay offered. Recruitment means attracting applicants; selection means choosing between them.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-recruitment-and-selection-process--01-process-steps.webp" width="900" height="580" alt="Eight numbered steps in two rows: 1 identify the vacancy; 2 decide the type of employment; 3 job description and person specification; 4 internal or external recruitment, then advertisement; 5 receive applications; 6 shortlist; 7 interview and any tests; 8 appoint. Recruitment means attracting applicants; selection means choosing between them. Equal opportunities law applies at every step." loading="lazy">
+  <figcaption>The recruitment and selection process in order; equal opportunities law applies at every step.</figcaption>
+</figure>
+
 ## 2. Choosing the type of employment (2.2.1)
 
 The choice depends on when and how much work there is.
