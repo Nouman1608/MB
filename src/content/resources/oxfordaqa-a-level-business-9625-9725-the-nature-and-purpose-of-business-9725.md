@@ -131,6 +131,11 @@ A business plan is a document that sets out what a business intends to do, how i
 - Preparing a detailed plan takes time and may need paid advice.
 - A plan can give false confidence, making the founder slow to react when reality differs.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-the-nature-and-purpose-of-business-9725--01-plan-elements.webp" width="900" height="605" alt="Six numbered cards: ownership, objectives, target market and market analysis, competitor analysis, unique selling point, and financial analysis. A panel below lists three questions for judging a plan: is the market research large enough, is the unique selling point really different from rivals, and are the sales forecasts realistic with a cash-flow forecast for lower sales." loading="lazy">
+  <figcaption>The six key elements of a business plan, and three questions for judging how good a plan is.</figcaption>
+</figure>
+
 ## Competitiveness
 
 Competitiveness is the ability of a business to attract customers away from rivals and keep them. A business can compete on **price**, which depends on keeping costs low, or on **non-price** factors such as quality, design, reliability, service, brand and convenience. Its significance:

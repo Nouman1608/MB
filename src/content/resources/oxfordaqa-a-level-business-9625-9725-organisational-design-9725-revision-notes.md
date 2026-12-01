@@ -64,6 +64,11 @@ Representation rate (%) = employees represented ÷ total employees × 100
 - **Tall**: close supervision and many promotion steps, but slow communication and high management costs.
 - **Flat**: fast communication, lower costs, more responsibility, but overloaded managers and fewer promotion steps.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-organisational-design-9725--01-tall-vs-flat.webp" width="900" height="620" alt="Two organisation charts side by side. The tall structure has four levels and each manager has a narrow span of two. It gives close supervision and many promotion steps, but slow communication and high management costs. The flat structure has two levels and a wide span of eight. It gives fast communication, lower costs and more responsibility, but overloaded managers and fewer promotion steps." loading="lazy">
+  <figcaption>A tall structure has many levels and narrow spans; a flat structure has few levels and wide spans. Each has trade-offs.</figcaption>
+</figure>
+
 ## Influences on structure
 
 Size · nature of the work (routine or complex) · skills of staff · skills of managers · management style and culture · geography (number of sites) · cost of managers · technology.

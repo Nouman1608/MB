@@ -88,6 +88,11 @@ Condensed notes on section **3.1.1.1 The nature and purpose of business** of Oxf
 
 **Judging a plan:** is the market research large enough? Is the USP really different from rivals? Are the sales forecasts realistic, and is there a cash-flow forecast for lower sales?
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-the-nature-and-purpose-of-business-9725--01-plan-elements.webp" width="900" height="605" alt="Six numbered cards: ownership, objectives, target market and market analysis, competitor analysis, unique selling point, and financial analysis. A panel below lists three questions for judging a plan: is the market research large enough, is the unique selling point really different from rivals, and are the sales forecasts realistic with a cash-flow forecast for lower sales." loading="lazy">
+  <figcaption>The six key elements of a business plan, and three questions for judging how good a plan is.</figcaption>
+</figure>
+
 ## Competitiveness
 
 - **Price** competitiveness: low costs allow low prices.

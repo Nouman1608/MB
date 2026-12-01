@@ -82,6 +82,11 @@ The cost is time: involvement slows decisions, and staff become frustrated if th
 
 **Common reasons for conflict:** pay and conditions, job security and redundancies, changes to working practices or hours, health and safety, and how change is communicated.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-employer-employee-relations-9725--01-dispute-chain.webp" width="900" height="550" alt="A six-step chain read left to right on the top row then left to right on the bottom row. No consultation leads to resentment, then industrial action (work to rule, overtime ban, strike). That leads to lost output and late orders, then lost customers and revenue, then pressure to settle. A banner says breaking the chain early by consulting before the change is usually cheapest." loading="lazy">
+  <figcaption>The chain examiners reward: no consultation leads to resentment, industrial action, lost output, lost customers and pressure to settle.</figcaption>
+</figure>
+
 ## The actions employees might take
 
 | Action | What happens | Effect on the business |
