@@ -63,6 +63,11 @@ Two courier businesses each earn profit from operations of 36,000 a year.
 
 Swift Parcels looks twice as efficient. But its vans were bought years ago and are heavily depreciated, so its capital employed is low. Metro Dispatch has just bought new vans. Swift will soon need to replace its fleet at today's prices, which will raise its capital employed and depreciation and lower its ROCE. The ratio compares historic cost figures that were recorded at different times.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-accounting-9215-limitations-of-financial-statements--01-two-distortions.webp" width="900" height="602" alt="Two panels. Receivable days: receivables of 30,000 give 30 days using total revenue of 365,000 but 50 days using credit revenue of 219,000. ROCE: two courier businesses with profit of 36,000 have capital employed of 120,000 for Swift Parcels, giving 30 percent, and 240,000 for Metro Dispatch, giving 15 percent, because Swift has old depreciated vans." loading="lazy">
+  <figcaption>The same figures give different ratios depending on revenue used and asset age.</figcaption>
+</figure>
+
 ## Distortion 3: inflation
 
 Over four years Ardley Books' revenue rose from 200,000 to 220,000, an increase of 10%. Over the same period, assume book prices rose by 15% (an invented figure for illustration).
