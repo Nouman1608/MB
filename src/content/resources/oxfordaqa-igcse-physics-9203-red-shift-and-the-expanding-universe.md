@@ -60,6 +60,11 @@ The specification names light, sound and microwaves as possible wave sources. Th
 
 The listener hears a lower frequency and a longer wavelength, as expected for a source moving away.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-red-shift-and-the-expanding-universe--01-doppler-wavefronts.webp" width="900" height="590" alt="Circular wavefronts spreading from a source that moves to the right. The wavefronts are bunched together in front of the source, giving a shorter wavelength and higher frequency for an observer there, and spread out behind it, giving a longer wavelength and lower frequency." loading="lazy">
+  <figcaption>A moving source bunches the wavefronts ahead of it and spreads them out behind it.</figcaption>
+</figure>
+
 ## Red shift (3.8.3 b)
 
 For light, a longer wavelength means a shift towards the red end of the visible spectrum. That is why an increase in the observed wavelength of light from a receding source is called **red shift**.

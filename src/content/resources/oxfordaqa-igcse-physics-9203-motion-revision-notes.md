@@ -62,6 +62,11 @@ For non-uniform motion, the same form gives the average speed: total distance ÷
 | Gradient of a straight section | The speed in that section |
 | Gradient of a tangent | The speed at that instant |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-motion--01-distance-time.webp" width="900" height="720" alt="A distance-time graph with four sections: a straight rising line, a horizontal line, a steeper rising line and a straight falling line. A gradient triangle on the first section shows the change in distance divided by the change in time gives the speed." loading="lazy">
+  <figcaption>On a distance-time graph the gradient is the speed; a horizontal line means the object is stationary.</figcaption>
+</figure>
+
 ## Method: gradient of a straight section
 
 1. Pick two points far apart on the line itself.

@@ -62,6 +62,11 @@ For a heater or kettle, almost all the energy ends up heating, and that heating 
 
 All three must use the same set of SI units. Remember 1 kW = 1000 W and 1 minute = 60 s.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-transferring-electrical-energy-oxfordaqa--01-energy-units.webp" width="900" height="610" alt="Two equation tiles, power times time equals energy. With power in watts and time in seconds the energy is in joules; with power in kilowatts and time in hours the energy is in kilowatt-hours. Below are the equations linking power, current and pd, energy, pd and charge, and the cost of mains energy." loading="lazy">
+  <figcaption>Keep the unit pairs together: watts with seconds, kilowatts with hours.</figcaption>
+</figure>
+
 ## Worked example 1: current and fuse choice (statement c)
 
 A 2.8 kW kettle runs on a 230 V supply. Fuses of 3 A, 5 A and 13 A are available.

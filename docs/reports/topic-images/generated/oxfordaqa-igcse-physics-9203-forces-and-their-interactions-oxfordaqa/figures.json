@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-igcse-physics-9203-forces-and-their-interactions-oxfordaqa--01-force-extension.webp",
+  "width": 900,
+  "height": 600,
+  "after": "## Springs, stored energy and Hooke's law",
+  "alt": "Graph of force against extension for a spring. A straight line through the origin shows F = k × e, with gradient k, up to the limit of proportionality; beyond that point the line curves and force divided by extension is no longer constant.",
+  "caption": "The graph is straight while Hooke’s law holds; the gradient is the spring constant k.",
+  "bytes": 75254
+ }
+]

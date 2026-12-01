@@ -52,6 +52,11 @@ These notes condense section **3.6.3 Using electricity in the home** (statements
 
 **Unit reminders:** 1 ms = 0.001 s. A period of 20 ms gives 50 Hz; 10 ms gives 100 Hz; 40 ms gives 25 Hz.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-using-electricity-in-the-home-oxfordaqa--01-dc-ac-traces.webp" width="900" height="590" alt="Two oscilloscope traces. Direct current from a cell gives a flat horizontal line with the current always in the same direction. Alternating current gives a wave that crosses the zero line, with the period of one complete cycle and the peak pd measured from the centre line marked." loading="lazy">
+  <figcaption>A dc trace is a flat line; an ac trace is a wave that crosses the centre line.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
