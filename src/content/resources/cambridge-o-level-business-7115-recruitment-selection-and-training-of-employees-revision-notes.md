@@ -36,6 +36,11 @@ Condensed recall for subtopic **2.3 Recruitment, selection and training of emplo
 7. Job offer and **contract of employment**.
 8. **Induction training**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-recruitment-selection-and-training-of-employees--01-recruitment-stages.webp" width="900" height="452" alt="Eight stages of recruitment and selection: vacancy identified; job analysis gives a job description; person specification written; advertise internally and/or externally; applications received and shortlisted against the specification; interviews, tests and references; job offer and contract of employment; induction training." loading="lazy">
+  <figcaption>The recruitment and selection process, from vacancy to induction.</figcaption>
+</figure>
+
 ## Internal versus external recruitment
 
 | | Internal | External |

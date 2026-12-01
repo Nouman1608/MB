@@ -35,6 +35,11 @@ Condensed recall for subtopic **2.4 Internal and external communication**. For w
 - **Internal**: within the business (managers, employees, departments).
 - **External**: with people outside (customers, suppliers, banks, government, the public).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-internal-and-external-communication--01-communication-process.webp" width="900" height="470" alt="The five parts of communication in order: sender, message, medium, receiver, feedback. In two-way communication the feedback returns to the sender. One-way communication has no feedback, for example notices and most letters. Two-way communication has feedback, for example meetings, phone calls and video calls." loading="lazy">
+  <figcaption>Communication is effective when the message is received, understood and acted on.</figcaption>
+</figure>
+
 ## Why it matters
 
 Correct instructions → fewer mistakes. Departments coordinate → right stock, deadlines met. Staff informed → better motivation. Accurate information → better decisions. Customers and suppliers well informed → good reputation, smooth orders. Safety rules understood → fewer accidents.

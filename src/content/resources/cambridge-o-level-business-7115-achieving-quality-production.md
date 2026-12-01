@@ -139,6 +139,11 @@ Most businesses use both: quality assurance to prevent faults, with some final c
 >
 > "This will cost money for training and take time to work, so the factory should keep final sample checks until complaints fall. Because food safety and reputation are at stake, the long-term saving justifies the cost." *(Evaluation: weighs drawback, reaches judgement.)*
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-achieving-quality-production--01-control-v-assurance.webp" width="900" height="500" alt="Two columns compare quality control with quality assurance. Control aims to detect faults, with checks at stages or the end, inspectors responsible, and ongoing inspection plus the cost of faulty items. Assurance aims to prevent faults, throughout the process, with all employees responsible, a higher set-up cost and a lower cost of faults later." loading="lazy">
+  <figcaption>Control finds faults; assurance stops them happening.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Defining quality as "the best" or "expensive"; it means meeting customer expectations consistently.

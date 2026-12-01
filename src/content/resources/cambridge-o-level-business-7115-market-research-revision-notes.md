@@ -46,6 +46,11 @@ Uses of market research information:
 | Benefits | Up to date; specific; not available to rivals | Quick; often cheap; market overview |
 | Limitations | Costly; slow; depends on sample and questions | May be out of date; not specific; rivals have it; reports can be expensive |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-market-research--01-primary-v-secondary.webp" width="900" height="490" alt="Two columns compare primary and secondary research. Primary data is new and collected for the business’s purpose; it is up to date, specific and not available to rivals, but costly, slow and dependent on the sample and questions. Secondary data already exists; it is quick, often cheap and gives a market overview, but may be out of date, not specific, available to rivals and reports can be expensive." loading="lazy">
+  <figcaption>Primary research is new and specific; secondary research already exists.</figcaption>
+</figure>
+
 ## Primary methods
 
 | Method | Plus | Minus |

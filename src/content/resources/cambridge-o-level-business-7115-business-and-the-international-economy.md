@@ -134,6 +134,11 @@ You will not be asked to calculate exchange rate conversions, but you must expla
 
 **Businesses that do both** need extra care. A furniture maker that imports timber and exports chairs faces higher timber costs after a depreciation, but its chairs are more competitive abroad. The overall effect on profit depends on which effect is larger, and on how much customers respond to price changes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-business-and-the-international-economy--01-exchange-rate-effects.webp" width="900" height="414" alt="Two columns compare a home currency depreciation with an appreciation. After depreciation, an exporter is cheaper abroad and more competitive, so sales and profit may rise, while an importer faces dearer imports, so costs rise. After appreciation, an exporter is dearer abroad and sales may fall, while an importer finds imports cheaper, so costs fall." loading="lazy">
+  <figcaption>Depreciation helps exporters and hurts importers; appreciation does the opposite.</figcaption>
+</figure>
+
 ## Exam technique for the 7115 command words
 
 - **Define / State**: precise meaning, for example "a quota limits the quantity of imports".

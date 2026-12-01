@@ -60,6 +60,11 @@ Effects to know:
 - Sell inventory at cost for cash: inventory down, cash up, totals unchanged.
 - Sell inventory **below** cost: cash rises by less than inventory falls; the loss reduces retained profit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-statement-of-financial-position--01-balancing-idea.webp" width="900" height="592" alt="Assets minus liabilities equals equity. Assets: non-current assets are kept and used for more than a year, such as land, buildings, machinery and vehicles; current assets are turned into cash or used up within a year, such as inventories, receivables and cash. Liabilities: current liabilities are due within a year, such as payables, overdraft and tax due; non-current liabilities are due after more than a year, such as a long-term loan or mortgage. Equity is the owners’ stake: share capital plus retained profit." loading="lazy">
+  <figcaption>Everything the business owns was paid for by its owners or by lenders.</figcaption>
+</figure>
+
 ## Classification traps
 
 - An **overdraft** is always a current liability.
