@@ -119,6 +119,11 @@ A short way to remember the chain: **URL, DNS, IP address, request, web server, 
 
 If the DNS cannot find the domain name, the browser shows an error. If the server cannot find the file, the error is about the missing page.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-the-internet-and-the-world-wide-web--01-locating-a-web-page.webp" width="900" height="535" alt="Six numbered steps between a web browser, a DNS and a web server. 1 The user enters the URL. 2 The browser sends the domain name to the DNS. 3 The DNS returns the IP address. 4 The browser sends a request to that IP address. 5 The web server sends the page back as HTML. 6 The browser renders the HTML and displays the page." loading="lazy">
+  <figcaption>URL, DNS, IP address, request, web server, HTML, display.</figcaption>
+</figure>
+
 ## Part 6: cookies
 
 A **cookie** is a small text file that a website stores on the user's device through the web browser. The next time the user visits the site, the browser sends the cookie back, so that the site can recognise the user.

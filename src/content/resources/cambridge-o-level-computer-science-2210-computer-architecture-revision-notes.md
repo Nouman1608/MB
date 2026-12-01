@@ -71,6 +71,11 @@ Condensed notes for syllabus section 3.1, Computer architecture. For a full step
 **Execute**
 - Instruction carried out; any data fetched via MAR and MDR; ALU calculates; result to ACC.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-computer-architecture--01-cpu-registers-and-buses.webp" width="900" height="596" alt="Block diagram of the CPU containing the control unit, the arithmetic logic unit, the accumulator and the program counter, memory address register, memory data register and current instruction register. Three buses join the CPU to main memory: the address bus carries addresses one way from the CPU to memory, and the data bus and control bus work in both directions." loading="lazy">
+  <figcaption>The CPU's registers and the three buses that link it to main memory.</figcaption>
+</figure>
+
 ## Register values: a quick drill
 
 PC = 80. Address 80 holds LOAD 95. Address 95 holds 64.

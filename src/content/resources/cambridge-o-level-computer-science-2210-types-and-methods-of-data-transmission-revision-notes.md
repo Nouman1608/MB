@@ -59,6 +59,11 @@ Condensed notes for syllabus section 2.1, Types and methods of data transmission
 
 **Why packets?** Shared links, only damaged packets resent, routes can avoid congestion.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-types-and-methods-of-data-transmission--02-packet-switching.webp" width="900" height="490" alt="A sender splits data into packets. Three possible routes, each through routers, lead to the receiver. Each packet may take a different route controlled by routers, packets may arrive out of order, and when the last packet arrives the receiver reorders them using their packet numbers." loading="lazy">
+  <figcaption>In packet switching, packets travel by different routes and are reordered at the destination.</figcaption>
+</figure>
+
 ## Header contents: three items, three reasons
 
 | Item | Reason |
@@ -66,6 +71,11 @@ Condensed notes for syllabus section 2.1, Types and methods of data transmission
 | Destination address | Routers can forward the packet to the right place |
 | Packet number | Receiver can put packets back in order |
 | Originator's address | Receiver knows who sent it and where to send a reply or resend request |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-types-and-methods-of-data-transmission--01-packet-structure.webp" width="900" height="455" alt="A packet drawn as a header, a payload and a trailer. The header holds the destination address, the packet number and the originator's address. The payload is the actual data. The trailer marks the end and can hold error-checking data. The destination address lets routers forward the packet, the packet number lets the receiver reorder packets, and the originator's address tells the receiver who sent it." loading="lazy">
+  <figcaption>A packet has a header (destination address, packet number, originator's address), a payload and a trailer.</figcaption>
+</figure>
 
 ## Choosing a method: decision guide
 

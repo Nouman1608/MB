@@ -82,6 +82,11 @@ Reading from the top down:
 
 At start-up: the processor runs the bootloader, the bootloader loads the OS into RAM, and then applications can be opened.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-types-of-software-and-interrupts--01-software-stack.webp" width="900" height="535" alt="A stack of four layers: applications run on the operating system, the operating system runs on the firmware (the bootloader), and the bootloader runs on the hardware. At start-up the processor runs the bootloader, the bootloader loads the operating system into RAM, and then applications can be opened." loading="lazy">
+  <figcaption>Applications run on the operating system, which runs on the firmware, which runs on the hardware.</figcaption>
+</figure>
+
 ## Interrupts at a glance
 
 | | Hardware interrupt | Software interrupt |
@@ -105,6 +110,11 @@ At start-up: the processor runs the bootloader, the bootloader loads the OS into
 | Mouse moved | Pointer position is updated |
 | Division by zero | Instruction stopped; error message shown or program ended |
 | Two processes, same memory location | The clash is stopped and the OS decides which process continues |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-types-of-software-and-interrupts--02-interrupt-handling.webp" width="900" height="530" alt="Five steps. 1 An interrupt signal is generated. 2 The processor checks for interrupts, normally after each fetch-decode-execute cycle, and compares the priority with its current task. 3 If it must be handled now, the current state is saved. 4 The interrupt service routine for that interrupt is run. 5 The saved state is restored and the previous task resumes." loading="lazy">
+  <figcaption>How the processor handles an interrupt: signal, check priority, save state, run the ISR, restore and resume.</figcaption>
+</figure>
 
 ## Answer templates
 

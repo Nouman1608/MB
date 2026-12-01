@@ -230,6 +230,11 @@ NEXT Column
 
 The weekly totals are 9, 14, 19 and 17. Their sum is 59, which agrees with the grand total above.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-arrays--01-2d-array-nested-loops.webp" width="900" height="460" alt="A table with 3 rows and 4 columns whose cells are labelled Sales[row, column] and numbered 1 to 12 in the order the nested loops visit them: row 1 columns 1 to 4 first, then row 2, then row 3. The outer loop is Row from 1 to 3 and the inner loop is Column from 1 to 4, so the body runs 3 × 4 = 12 times." loading="lazy">
+  <figcaption>In a 2D array the outer loop steps through the rows and the inner loop through the columns: 3 × 4 = 12 passes.</figcaption>
+</figure>
+
 ## Part 5: array bounds and the first index
 
 The syllabus allows the first index to be 0 or 1. For an array declared `ARRAY[0:4]` there are still five elements, but the indexes are 0 to 4. Always check the lower bound in the question. A FOR loop that starts at 1 will miss element 0, and one that ends at 5 will go beyond the end.
