@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 612" width="900" height="612" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="612" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Reading a spirometer trace (schematic)</text>
+
+<line x1="80" y1="400" x2="580" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="80" y1="400" x2="80" y2="110" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="576" y="440" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Time</text><text x="66" y="98" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Volume of oxygen in chamber</text>
+<path d="M 110 200 C 126 200 126 158 141 158 C 156 158 156 209 172 209 C 188 209 188 167 203 167 C 218 167 218 218 234 218 C 250 218 250 176 265 176 C 280 176 280 227 296 227 C 312 227 312 185 327 185 C 342 185 342 236 358 236 C 374 236 374 194 389 194 C 404 194 404 245 420 245 C 436 245 436 203 451 203 C 466 203 466 254 482 254 C 498 254 498 212 513 212 C 528 212 528 263 544 263" fill="none" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="265" y1="177" x2="265" y2="217" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<line x1="265" y1="217" x2="265" y2="177" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text x="265" y="162" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">tidal volume</text>
+<text x="300" y="132" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">peaks per minute = breathing rate</text>
+<line x1="110" y1="200" x2="565" y2="200" stroke="#8a6d0d" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="544" y1="263" x2="565" y2="263" stroke="#8a6d0d" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="552" y1="202" x2="552" y2="261" stroke="#8a6d0d" stroke-width="3" marker-end="url(#ahO)"/>
+<text x="300" y="340" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">fall in the trace ÷ time = oxygen uptake</text>
+<rect x="610" y="110" width="250" height="335" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="628" y="146" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="start">Worked example</text>
+<text x="628" y="178" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">15 breaths in 1.0 min;</text>
+<text x="628" y="199" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">mean peak-to-trough height</text>
+<text x="628" y="220" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">0.48 dm³.</text>
+<text x="628" y="245" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">ventilation rate</text>
+<text x="628" y="267" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">= 0.48 × 15</text>
+<text x="628" y="289" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">= 7.2 dm³ min⁻¹</text>
+<text x="628" y="325" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Troughs fall from 3.20 to</text>
+<text x="628" y="346" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">2.40 dm³ in 4.0 min.</text>
+<text x="628" y="371" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">oxygen uptake</text>
+<text x="628" y="393" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">= (3.20 − 2.40) ÷ 4.0</text>
+<text x="628" y="415" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">= 0.20 dm³ min⁻¹</text>
+<rect x="40" y="480" width="820" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="516" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Soda lime absorbs the CO₂ breathed out, so the volume in the chamber falls as oxygen is used.</text><text x="60" y="546" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">During exercise tidal volume and breathing rate rise, so ventilation rate and oxygen uptake rise.</text>
+</svg>

@@ -100,6 +100,11 @@ A series of 10 cm³ samples from a 100 % stock:
 
 The total volume must be the same in every tube. A twofold serial dilution halves the concentration at each step.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-biology-h420-planning--01-dilution-series.webp" width="900" height="642" alt="Stacked bars for five tubes of 10 cm³ each. The 20 percent tube has 2 cm³ of stock and 8 cm³ of distilled water, 40 percent has 4 and 6, 60 percent has 6 and 4, 80 percent has 8 and 2, and 100 percent has 10 cm³ of stock and no water. The total volume is the same in every tube." loading="lazy">
+  <figcaption>Every tube holds 10 cm³: the stock volume sets the concentration and water makes up the rest.</figcaption>
+</figure>
+
 ## Percentage change
 
 percentage change = (final − initial) ÷ initial × 100
