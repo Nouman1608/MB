@@ -84,6 +84,11 @@ These notes condense ESS subtopic 6.3, Climate change -- mitigation and adaptati
 - **Loss and damage** fund agreed at COP27 (2022).
 - Technocentric: removal technologies, geoengineering research. Ecocentric: lower consumption, ecosystem protection, local resilience.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-6-3--01-tax-vs-cap-and-trade.webp" width="900" height="620" alt="Two columns. Carbon tax fixes a price per tonne emitted; the cost to firms is certain and the amount of emissions cut is uncertain. Cap-and-trade fixes the total emissions allowed; the amount cut is certain and the permit price, set by the market, is uncertain. A note lists risks of both: costs falling on poorer households unless revenue is returned, and carbon leakage." loading="lazy">
+  <figcaption>A carbon tax fixes the price and leaves the amount cut uncertain; cap-and-trade fixes the amount and leaves the price uncertain.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

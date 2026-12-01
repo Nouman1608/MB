@@ -71,6 +71,11 @@ learning outcomes, so check the scope with your teacher.
 - Fukushima (2011): nuclear power reconsidered.
 - Paris Agreement (2015): near-universal climate commitment.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-1-1--01-evs-spectrum.webp" width="900" height="670" alt="Top panel: an environmental value system drawn as a system, with inputs (upbringing, religion, culture, education, media, peers, income, experience) leading to a process box labelled values, which leads to outputs (decisions, votes, purchases, lifestyles, arguments). Bottom panel: three columns for ecocentric, anthropocentric and technocentric positions, with deep ecologists and self-reliance soft ecologists under ecocentric, environmental managers under anthropocentric and cornucopians under technocentric." loading="lazy">
+  <figcaption>An environmental value system turns inputs into outputs through values, and its positions run from ecocentric to technocentric.</figcaption>
+</figure>
+
 ## Method in steps: labelling a stakeholder
 
 ```

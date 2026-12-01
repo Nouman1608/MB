@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="580" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Two seres</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Succession over time on sand and in fresh water</text>
+<rect x="20" y="110" width="860" height="235" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="142" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Psammosere: sand dune succession</text>
+<rect x="35" y="160" width="140" height="96" rx="12" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/><text x="105" y="202.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Embryo dunes</text><text x="105" y="224.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">sea couch grass</text>
+<line x1="177" y1="208" x2="203" y2="208" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="205" y="160" width="140" height="96" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="275" y="202.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Yellow dunes</text><text x="275" y="224.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">marram</text>
+<line x1="347" y1="208" x2="373" y2="208" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="375" y="160" width="140" height="96" rx="12" fill="#e6e0cc" stroke="#c9d6d4" stroke-width="2.5"/><text x="445" y="191.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Grey dunes</text><text x="445" y="213.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">mosses, lichens,</text><text x="445" y="235.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">flowering plants</text>
+<line x1="517" y1="208" x2="543" y2="208" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="545" y="160" width="140" height="96" rx="12" fill="#cfdcee" stroke="#c9d6d4" stroke-width="2.5"/><text x="615" y="202.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Dune slacks</text><text x="615" y="224.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">wet hollows</text>
+<line x1="687" y1="208" x2="713" y2="208" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="715" y="160" width="140" height="96" rx="12" fill="#d5e6c6" stroke="#c9d6d4" stroke-width="2.5"/><text x="785" y="202.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Heath or</text><text x="785" y="224.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">woodland</text>
+<line x1="40" y1="284" x2="860" y2="284" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<text x="450" y="314" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Inland: pH falls (carbonate leached, organic acids added) and organic matter rises</text>
+<rect x="20" y="365" width="860" height="190" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="397" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Hydrosere: succession in fresh water</text>
+<rect x="35" y="415" width="140" height="96" rx="12" fill="#cfdcee" stroke="#c9d6d4" stroke-width="2.5"/><text x="105" y="468.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Open water</text>
+<line x1="177" y1="463" x2="203" y2="463" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="205" y="415" width="140" height="96" rx="12" fill="#e6e0cc" stroke="#c9d6d4" stroke-width="2.5"/><text x="275" y="457.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Sediment</text><text x="275" y="479.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">build-up</text>
+<line x1="347" y1="463" x2="373" y2="463" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="375" y="415" width="140" height="96" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="445" y="468.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Reed swamp</text>
+<line x1="517" y1="463" x2="543" y2="463" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="545" y="415" width="140" height="96" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="615" y="468.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Fen or marsh</text>
+<line x1="687" y1="463" x2="713" y2="463" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="715" y="415" width="140" height="96" rx="12" fill="#d5e6c6" stroke="#c9d6d4" stroke-width="2.5"/><text x="785" y="457.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Carr woodland</text><text x="785" y="479.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">alder, willow</text>
+</svg>
