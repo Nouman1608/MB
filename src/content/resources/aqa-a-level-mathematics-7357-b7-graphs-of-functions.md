@@ -61,6 +61,11 @@ Test a point:  x = 1 gives 1 × (−1)³ = −1, so the curve is below the axis 
 
 The curve comes down from the top left, crosses at the origin, dips below the axis, then rises and passes through (2, 0) with a flattened, horizontal crossing, and climbs to the top right.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b7-graphs-of-functions--01-root-multiplicity.webp" width="900" height="627" alt="Three small graphs of a single, squared and cubed factor at a root: crossing, touching and crossing with a flat section." loading="lazy">
+  <figcaption>The power of a factor controls the behaviour at its root: odd powers cross the axis, even powers touch it.</figcaption>
+</figure>
+
 ## Working backwards: an equation from a sketch
 
 Questions often show a sketch with intercepts marked and ask for the equation. Build the factors from the roots, then use one more point to find the scale factor.
@@ -75,6 +80,11 @@ y = 2(x + 2)(x − 1)² = 2x³ − 6x + 4
 ```
 
 Forgetting the constant a, and assuming it is 1, is the commonest error. Always check the y-intercept with your final equation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b7-graphs-of-functions--02-equation-from-sketch.webp" width="900" height="602" alt="Graph of y = 2(x + 2)(x − 1) squared crossing the x-axis at −2, touching it at 1 and meeting the y-axis at 4." loading="lazy">
+  <figcaption>Worked example 2: crossing at −2, touching at 1 and passing through (0, 4) gives y = 2(x + 2)(x − 1)² = 2x³ − 6x + 4.</figcaption>
+</figure>
 
 ## Modulus of a linear function: both sides
 
@@ -96,6 +106,11 @@ For the inequality, squaring is still valid because both sides are non-negative:
 Graphically, the two V-shapes have vertices at (3, 0) and (−1/2, 0). The steeper V, y = |2x + 1|, is above the other except between the crossing points. Sketching both confirms the answer.
 
 Only square when both sides are moduli (or are known to be non-negative). Squaring |x − 3| = 2x − 1 can introduce a false root where 2x − 1 is negative, so check every answer in the original equation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b7-graphs-of-functions--03-modulus-both-sides.webp" width="900" height="607" alt="Graphs of y = |x − 3| and y = |2x + 1| meeting at x = −4 and x = 2/3, with the regions where the first is below the second shaded." loading="lazy">
+  <figcaption>The two V-shapes meet at x = −4 and x = 2/3, so |x − 3| &lt; |2x + 1| for x &lt; −4 or x > 2/3.</figcaption>
+</figure>
 
 ## y = a/x and y = a/x²: counting intersections
 
@@ -124,6 +139,11 @@ x = 1  or  x = −2 (repeated)
 ```
 
 At x = 1 the line crosses the curve at (1, 4). At x = −2 both give y = 1, and because the root is repeated, the line **touches** the curve there instead of crossing it. So the graphs meet at exactly two points, and the line is a tangent at (−2, 1). This is the kind of reasoning "interpret algebraic solution of equations graphically" asks for.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b7-graphs-of-functions--04-tangent-repeated-root.webp" width="900" height="612" alt="Graph of y = 4/x² and the line y = x + 3, crossing at (1, 4) and touching at (−2, 1)." loading="lazy">
+  <figcaption>A repeated root of 4/x² = x + 3 at x = −2 means the line touches the curve at (−2, 1) instead of crossing it.</figcaption>
+</figure>
 
 ## Choosing graphs to solve an equation
 

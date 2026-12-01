@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 657" width="900" height="657" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="657" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Equating rational and irrational parts</text>
+
+<text x="450" y="108" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Find integers a and b with (a + b√3)² = 28 − 10√3</text>
+<rect x="230" y="130" width="440" height="60" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="166" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">(a + b√3)² = a² + 2ab√3 + 3b²</text>
+<line x1="380" y1="194" x2="250" y2="232" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="520" y1="194" x2="650" y2="232" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="40" y="236" width="400" height="90" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="240" y="274" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Rational parts</text><text x="240" y="300" font-size="21" font-weight="400" fill="#4a5568" text-anchor="middle">a² + 3b² = 28</text>
+<rect x="460" y="236" width="400" height="90" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="660" y="274" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Surd parts</text><text x="660" y="300" font-size="21" font-weight="400" fill="#4a5568" text-anchor="middle">2ab = −10, so ab = −5</text>
+<line x1="240" y1="330" x2="380" y2="366" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="660" y1="330" x2="520" y2="366" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="150" y="370" width="600" height="90" rx="12" fill="#d4b02e" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="408" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">a = 5, b = −1 gives 25 + 3 = 28</text><text x="450" y="434" font-size="21" font-weight="400" fill="#4a5568" text-anchor="middle">so √(28 − 10√3) = 5 − √3</text>
+<rect x="60" y="495" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="531" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">If a, b, c, d are rational and a + b√2 = c + d√2, then a = c and b = d.</text><text x="80" y="561" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">5 − √3 is positive, so it is the principal square root; −5 + √3 is negative.</text><text x="80" y="591" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Saying why you choose the positive one earns the final mark in a “show that”.</text>
+</svg>

@@ -42,6 +42,11 @@ The [graphs, composite and inverse functions study guide](/resources/aqa-a-level
 
 An inverse exists only for a one-one function. On a graph, a horizontal line that meets the curve more than once shows the function is many-one.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b8-composite-and-inverse-functions--01-one-one-many-one.webp" width="900" height="637" alt="Two graphs: y = x squared, where a horizontal line meets the curve twice, and y = 2x + 1, where it meets once." loading="lazy">
+  <figcaption>Only a one-one function has an inverse: a horizontal line meets a many-one graph such as y = x² more than once.</figcaption>
+</figure>
+
 ## Finding an unknown function in a composite
 
 Sometimes you are given a composite and one of its parts, and you must find the other. Which method to use depends on which function is missing.
@@ -94,6 +99,11 @@ So f⁻¹(x) = (2x + 3)/(x − 2) = f(x). The asymptotes of f are x = 2 and y = 
 
 Use it: if f is self-inverse, ff(x) = x immediately, which saves a long simplification. For example, ff(5) = 5 here, which you can confirm: f(5) = 13/3, and f(13/3) = (26/3 + 3)/(13/3 − 2) = (35/3)/(7/3) = 5.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b8-composite-and-inverse-functions--04-self-inverse.webp" width="900" height="682" alt="Graph of f(x) = (2x + 3)/(x − 2) with asymptotes x = 2 and y = 2 and the line y = x, showing the curve is symmetric in y = x." loading="lazy">
+  <figcaption>f(x) = (2x + 3)/(x − 2) is self-inverse, so its graph is symmetric in y = x and its asymptotes swap under reflection.</figcaption>
+</figure>
+
 ## The inverse of a composite
 
 To undo "do f, then do g", undo g first, then undo f. So
@@ -109,6 +119,11 @@ The order reverses, just as you take off shoes before socks.
 f⁻¹(x) = (x − 1)/2 and g⁻¹(x) = ∛x. So (gf)⁻¹(x) = f⁻¹(∛x) = **(∛x − 1)/2**.
 
 Check: gf(x) = (2x + 1)³. Setting y = (2x + 1)³ gives ∛y = 2x + 1 and x = (∛y − 1)/2, the same result.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b8-composite-and-inverse-functions--02-inverse-of-composite.webp" width="900" height="624" alt="Flow diagram showing gf as f then g, and the inverse undoing g first then f, for f(x) = 2x + 1 and g(x) = x cubed." loading="lazy">
+  <figcaption>To undo gf, undo g first and then f: (gf)⁻¹(x) = f⁻¹(g⁻¹(x)) = (∛x − 1)/2 in worked example 5.</figcaption>
+</figure>
 
 ## Inverse graphs: where f meets f⁻¹
 
@@ -141,6 +156,11 @@ x = (7 ± √5)/2
 Only values with x ≥ 3 lie in the domain: (7 − √5)/2 ≈ 2.38 is rejected and (7 + √5)/2 ≈ 4.62 is kept. The graphs meet once, at **((7 + √5)/2, (7 + √5)/2)**.
 
 Not every function meets its inverse. If f(x) = x² + 2 for x ≥ 0, then x² − x + 2 = 0 has discriminant 1 − 8 < 0, so the two graphs never meet.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b8-composite-and-inverse-functions--03-f-meets-inverse.webp" width="900" height="692" alt="Graph of f(x) = x squared − 6x + 11 for x at least 3, its inverse, and the line y = x, with the graphs meeting once on y = x." loading="lazy">
+  <figcaption>f and f⁻¹ are reflections in y = x; because f is increasing they meet only on that line, at ((7 + √5)/2, (7 + √5)/2).</figcaption>
+</figure>
 
 ## Asymptotes and key points under inversion
 

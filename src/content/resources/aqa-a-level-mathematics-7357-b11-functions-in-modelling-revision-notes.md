@@ -57,6 +57,11 @@ These notes condense content statement **B11** of AQA A-level Mathematics (7357)
 | x × y constant | Reciprocal y = k/x | (2, 30), (3, 20), (5, 12) |
 | Two linear rules meeting at a point | Piecewise or modulus | Falls at a steady rate, then rises at a steady rate |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b11-functions-in-modelling--04-modulus-runner.webp" width="900" height="602" alt="V-shaped graph of d = |120 − 4t| reaching zero at t = 30 and equal to 40 at t = 20 and t = 40." loading="lazy">
+  <figcaption>The runner passes the post at t = 30 and is within 40 m of it between t = 20 and t = 40, a period of 20 seconds.</figcaption>
+</figure>
+
 ## Finding parameters
 
 - **Two unknowns, two data points:** substitute both and solve simultaneously.
@@ -76,6 +81,11 @@ These notes condense content statement **B11** of AQA A-level Mathematics (7357)
 - Check the input type: whole numbers (people, items) or continuous (time, length).
 - Between two models, say which fits the data better **and** which behaves more sensibly beyond it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b11-functions-in-modelling--03-two-models.webp" width="900" height="622" alt="Graph comparing a straight line model and a quadratic model against four population data points, diverging to 170 and 310 at x = 20." loading="lazy">
+  <figcaption>Model B matches all four data points, but the two models give 170 and 310 hundred at x = 20, so extrapolation is unreliable.</figcaption>
+</figure>
+
 ## Limitation and refinement pairs
 
 | Model behaviour | Limitation | Refinement |
@@ -85,6 +95,11 @@ These notes condense content statement **B11** of AQA A-level Mathematics (7357)
 | Fitted from two points only | Sensitive to measurement error | Fit using more data |
 | Constant rate assumed | Rates change with time or quantity | Use a different rate after a stated value |
 | Continuous variable used for a count | Non-integer predictions | Round sensibly and state the domain as integers |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b11-functions-in-modelling--01-quadratic-fit.webp" width="900" height="624" alt="Graph of h = 2 + 8.1t − t² through five data points up to t = 4, continuing as a dashed curve that falls back to zero at about t = 8.3." loading="lazy">
+  <figcaption>The quadratic fits the sunflower data exactly but predicts the plant shrinking after week 4, so it is valid only for roughly 0 ≤ t ≤ 4.</figcaption>
+</figure>
 
 ## Exam traps
 

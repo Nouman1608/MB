@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 637" width="900" height="637" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="637" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Evaluating a trapezium rule estimate</text>
+
+<line x1="79.6" y1="420" x2="573.5999999999999" y2="420" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="110" y1="430" x2="110" y2="110" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="573.5999999999999" y="454" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="end">x</text>
+<text x="122" y="116" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">y</text>
+<polygon points="110,420 110,320 205,313.55 300,291.6 395,244.48999999999998 490,148.16999999999996 490,420" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<line x1="110" y1="420" x2="110" y2="320" stroke="#8a6d0d" stroke-width="2" stroke-linecap="round"/>
+<line x1="205" y1="420" x2="205" y2="313.55" stroke="#8a6d0d" stroke-width="2" stroke-linecap="round"/>
+<line x1="300" y1="420" x2="300" y2="291.6" stroke="#8a6d0d" stroke-width="2" stroke-linecap="round"/>
+<line x1="395" y1="420" x2="395" y2="244.48999999999998" stroke="#8a6d0d" stroke-width="2" stroke-linecap="round"/>
+<line x1="490" y1="420" x2="490" y2="148.16999999999996" stroke="#8a6d0d" stroke-width="2" stroke-linecap="round"/>
+<path d="M110.0,320.0L113.8,320.0L117.6,320.0L121.4,319.9L125.2,319.8L129.0,319.7L132.8,319.6L136.6,319.5L140.4,319.4L144.2,319.2L148.0,319.0L151.8,318.8L155.6,318.5L159.4,318.3L163.2,318.0L167.0,317.7L170.8,317.4L174.6,317.1L178.4,316.7L182.2,316.3L186.0,315.9L189.8,315.5L193.6,315.0L197.4,314.6L201.2,314.1L205.0,313.6L208.8,313.0L212.6,312.4L216.4,311.8L220.2,311.2L224.0,310.6L227.8,309.9L231.6,309.2L235.4,308.5L239.2,307.7L243.0,307.0L246.8,306.2L250.6,305.3L254.4,304.5L258.2,303.6L262.0,302.6L265.8,301.7L269.6,300.7L273.4,299.7L277.2,298.6L281.0,297.6L284.8,296.4L288.6,295.3L292.4,294.1L296.2,292.9L300.0,291.6L303.8,290.3L307.6,289.0L311.4,287.6L315.2,286.1L319.0,284.7L322.8,283.2L326.6,281.6L330.4,280.0L334.2,278.4L338.0,276.7L341.8,274.9L345.6,273.1L349.4,271.3L353.2,269.4L357.0,267.4L360.8,265.4L364.6,263.3L368.4,261.2L372.2,259.0L376.0,256.8L379.8,254.5L383.6,252.1L387.4,249.6L391.2,247.1L395.0,244.5L398.8,241.8L402.6,239.1L406.4,236.3L410.2,233.3L414.0,230.4L417.8,227.3L421.6,224.1L425.4,220.8L429.2,217.5L433.0,214.0L436.8,210.5L440.6,206.8L444.4,203.1L448.2,199.2L452.0,195.2L455.8,191.1L459.6,186.9L463.4,182.5L467.2,178.0L471.0,173.4L474.8,168.7L478.6,163.8L482.4,158.7L486.2,153.5L490.0,148.2" fill="none" stroke="#b5602e" stroke-width="4"/>
+<circle cx="110" cy="320" r="6" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="205" cy="313.55" r="6" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="300" cy="291.6" r="6" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="395" cy="244.48999999999998" r="6" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="490" cy="148.16999999999996" r="6" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="110" y="444" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">0</text>
+<text x="205" y="444" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">0.25</text>
+<text x="300" y="444" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">0.5</text>
+<text x="395" y="444" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">0.75</text>
+<text x="490" y="444" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">1</text>
+<text x="129" y="170" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">y = e^(x²)</text>
+<rect x="560" y="130" width="300" height="230" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="580" y="166" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">4 strips, h = 0.25</text>
+<text x="580" y="198" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="start">Area ≈ 1.491</text>
+<text x="580" y="238" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">e^(x²) curves upwards (convex),</text>
+<text x="580" y="260" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">so each top edge lies above</text>
+<text x="580" y="282" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">the curve: an overestimate.</text>
+<text x="580" y="318" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">True value about 1.463</text>
+<text x="580" y="340" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">(error roughly 2%)</text>
+<rect x="60" y="475" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="511" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Say over- or underestimate by referring to the shape of the curve (convex or concave).</text><text x="80" y="541" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">More strips reduce the error.</text><text x="80" y="571" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Reasoned estimate: the integrand runs from 1 to 2.72, so the area lies between 1 and 2.72.</text>
+</svg>
