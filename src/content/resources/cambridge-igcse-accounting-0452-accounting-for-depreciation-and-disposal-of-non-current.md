@@ -183,6 +183,11 @@ In the disposal account a balancing figure on the **debit** side is a profit; on
 
 **Statement of financial position extract at 31 December 2027:** equipment at cost 51,000, less accumulated depreciation 23,250, net book value **27,750**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-accounting-for-depreciation-and-disposal-of-non-current--01-formulas-and-disposal.webp" width="900" height="568" alt="Depreciation formulas: straight-line is cost minus residual value divided by useful life, or a percentage of cost, the same each full year; reducing balance is a percentage of the net book value at the start of the year, falling each year; revaluation is opening valuation plus purchases minus closing valuation, varying. Disposal in three steps: accumulated depreciation to the date of sale, net book value is cost minus accumulated depreciation, then compare with proceeds. Proceeds above net book value give a profit on disposal (other income): debit Disposal, credit Statement of profit or loss. Proceeds below give a loss (an expense): debit Statement of profit or loss, credit Disposal." loading="lazy">
+  <figcaption>Pick the formula, then compare the proceeds of a sale with the net book value.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Applying the reducing balance percentage to cost every year.

@@ -49,6 +49,11 @@ Condensed recall for **6.4 Interested parties**: "how accounting information may
 | Club members | Are subscriptions well spent? Raise them? | Surplus or deficit, accumulated fund, receipts and payments |
 | Other parties, e.g. public and environmental bodies | Effect on local jobs, the community and the environment | Survival, profit, spending on obligations where shown |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-interested-parties--01-parties-and-figures.webp" width="900" height="704" alt="Table of ten parties, the question each asks and the figures each uses. Owners: is my return worth the risk, expand, carry on or close, how much can I withdraw; profit for the year, profit margin, ROCE, capital. Managers: which prices, costs and inventory levels should change; gross profit margin, each expense, inventory turnover, receivables days. Employees: is my job safe, can the business afford a pay rise; profit trend, cash, liquidity. Banks: lend or allow an overdraft, can it repay with interest; current and acid test ratios, profit before interest, existing loans, assets for security. Investors: buy, keep or sell shares; profit growth, ROCE, dividends. Lenders: lend long term, will interest be paid and the loan repaid; liquidity, existing borrowing, profit to cover interest, security. Suppliers: supply on credit, how much and for how long; liquidity, trade payables turnover against terms. Customers: will it keep supplying, honour guarantees and supply spare parts; profit and liquidity as signs of survival. Governments and tax authorities: how much tax is due, grants, statistics; profit for the year, revenue. Club members: are subscriptions well spent, raise them; surplus or deficit, accumulated fund, receipts and payments. Answer formula: party plus decision plus figure plus reason." loading="lazy">
+  <figcaption>Each party asks a different question and reads different figures: name the party, the decision, the figure and the reason.</figcaption>
+</figure>
+
 ## Pairs that examiners separate
 
 - **Owners and managers.** Managers have detailed internal records and make day-to-day decisions; owners of a larger business may see only the published statements.

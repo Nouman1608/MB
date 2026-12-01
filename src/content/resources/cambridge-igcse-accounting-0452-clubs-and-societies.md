@@ -64,6 +64,11 @@ A club exists to serve its members, not to make a profit, so "surplus" and
 "deficit" replace "profit" and "loss", and the members' interest is called the
 **accumulated fund** instead of capital.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-clubs-and-societies--01-club-words.webp" width="900" height="502" alt="Table of business words and club words: statement of profit or loss becomes income and expenditure account; profit or loss becomes surplus or deficit; capital becomes accumulated fund; cash book summary becomes receipts and payments account; trading account becomes refreshments account. Below, the accumulated fund: opening fund equals opening assets minus opening liabilities, and closing fund is opening fund plus surplus or minus deficit. Subscription income: received 14,200, arrears at start 300, in advance at start 450, arrears at end 380, in advance at end 500, so income is 14,200 minus 300 plus 380 plus 450 minus 500, which is 14,230." loading="lazy">
+  <figcaption>Business words and their club equivalents, the accumulated fund, and the subscriptions shortcut.</figcaption>
+</figure>
+
 ## Worked example: Riverside Rowing Club
 
 **Step 1: the accumulated fund at the start.** The accumulated fund is the club's

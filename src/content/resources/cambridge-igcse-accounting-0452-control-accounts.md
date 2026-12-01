@@ -63,6 +63,11 @@ The control account is written up from the **totals** in the books of prime entr
 
 **Items that never appear:** cash sales and cash purchases (no customer or supplier account is involved), trade discount, and the allowance for irrecoverable debts (it is a separate account; only debts actually written off go in the control account).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-control-accounts--01-control-account-entries.webp" width="900" height="762" alt="Two control accounts. Sales ledger control, debit side: balance b/d amounts owed by customers; credit sales from the sales journal; dishonoured cheques from the cash book; refunds paid to customers from the cash book; interest charged on overdue accounts from the general journal; balance c/d for credit balances at the end. Credit side: balance b/d credit balances where customers overpaid; sales returns from the sales returns journal; receipts from customers from the cash book; discount allowed from the cash book; irrecoverable debts from the general journal; contra with purchases ledger from the general journal; balance c/d for debit balances at the end. Purchases ledger control, debit side: balance b/d debit balances where suppliers were overpaid; purchases returns; payments to suppliers; discount received; contra with sales ledger; balance c/d credit balances at the end. Credit side: balance b/d amounts owed to suppliers; credit purchases; refunds received from suppliers; interest charged by suppliers; dishonoured cheques paid to suppliers; balance c/d debit balances at the end. Never in a control account: cash sales and cash purchases, trade discount, the allowance for irrecoverable debts or changes in it." loading="lazy">
+  <figcaption>Each control account mirrors the individual customer or supplier accounts it summarises, and each entry comes from a named book.</figcaption>
+</figure>
+
 ## 3. Worked example 1: sales ledger control account
 
 Westbrook Electrical's records for June 2027 show:

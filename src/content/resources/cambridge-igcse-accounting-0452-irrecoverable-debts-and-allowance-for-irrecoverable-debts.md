@@ -161,6 +161,11 @@ Allowance for irrecoverable debts                  460
 The allowance is a credit balance that stays open from year to year. Only the
 movement passes through the statement of profit or loss.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-irrecoverable-debts-and-allowance-for-irrecoverable-debts--01-allowance-steps.webp" width="900" height="642" alt="The allowance for irrecoverable debts in steps. Given: trade receivables of 25,500 include a debt of 500 to be written off; the allowance is 2 percent; the existing allowance is 420. Step 1: remaining trade receivables are 25,500 minus 500, which is 25,000. Step 2: the new allowance is 2 percent of 25,000, which is 500. Step 3: the change is 500 minus 420, an increase of 80, which is an expense. Step 4: in the statement of financial position, deduct the whole new allowance: 25,000 minus 500 gives 24,500. The total charge to profit is 500 written off plus the 80 increase, which is 580." loading="lazy">
+  <figcaption>Write off known debts, apply the percentage to what remains, then charge only the change in the allowance.</figcaption>
+</figure>
+
 ## Into the financial statements
 
 **2028 statement of profit or loss.** Expenses include irrecoverable debts 1,600
