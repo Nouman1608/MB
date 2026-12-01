@@ -98,6 +98,11 @@ Condensed notes for section 1.3, Use of technology in accounting, Topic 1 of the
 
 **Layering:** no method covers every risk; combine hardware and software.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-use-of-technology-in-accounting--01-protection-matrix.webp" width="900" height="496" alt="Matrix of security issues and protection methods. Data loss: hardware backup copies off the premises and an uninterruptible power supply; software automatic scheduled backups including online copies, antivirus and firewall programs. Access: hardware locked rooms and cabinets, keycards and fingerprint scanners; software individual passwords and access levels, closing user accounts when staff leave, antivirus and firewall programs. Confidentiality: hardware locked rooms and cabinets, keycards, fingerprint scanners, screens positioned away from visitors and privacy filters; software individual passwords and access levels, encryption of files and emails, automatic screen locking. No method covers every risk, so combine hardware and software." loading="lazy">
+  <figcaption>Each security issue is covered by a mix of hardware and software protection.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -65,6 +65,11 @@ Control account questions often include items that do not belong. Ask one questi
 
 The same test works for the payables control account: credit purchases (credit), payments, discount received, returns outwards and contras (debit). Cash purchases and purchases of non-current assets stay out.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-control-accounts--01-receivables-control.webp" width="900" height="532" alt="Trade receivables control account. Debit side: opening debit balances 12,000 and credit sales from the sales day book 45,500, total 57,500. Credit side: receipts from customers 41,300, discount allowed 600, returns inwards 900, contra 350, and closing debit balances carried down 14,350 as the balancing figure, total 57,500." loading="lazy">
+  <figcaption>Totals from the books go into the control account; the closing balance is the balancing figure.</figcaption>
+</figure>
+
 ## Credit balances in the receivables ledger
 
 A customer who overpays, or who returns goods after paying, ends up with a **credit balance**: the business owes the customer. A receivables control account can therefore start and end with balances on both sides. Opening debit balances go on the debit side and opening credit balances on the credit side; at the end, the closing debit balance is carried down on the credit side and the closing credit balance on the debit side.

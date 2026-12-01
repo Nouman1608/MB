@@ -115,6 +115,11 @@ The debit balances total 219,800. The credit balances other than capital total 1
 
 Two balances are often misplaced here. Irrecoverable debts (the expense, 410) is a debit; the provision for irrecoverable debts (395) is a credit. They are different accounts and both appear.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-trial-balance--01-columns-and-tests.webp" width="900" height="680" alt="Trial balance summary. Debit column DEAD: expenses, assets, drawings. Credit column CLIC: liabilities, income, capital. A missing capital figure is found by difference: debits 84,600 less credits other than capital 31,950 gives capital of 52,650. Error tests: a balance equal to the difference was omitted; a balance equal to half the difference is in the wrong column; a difference divisible by 9 suggests transposed digits. Worked check: debits 40,600, credits 41,500, difference 900, fixed by adding wages of 900 to the debits." loading="lazy">
+  <figcaption>Which column each balance goes in, finding a missing capital figure, and reading the size of a difference.</figcaption>
+</figure>
+
 ## Limitations
 
 A trial balance that agrees proves only that total debits equal total credits. It does **not** prove that the entries are correct. Errors that leave the totals equal include:
