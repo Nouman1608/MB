@@ -66,6 +66,11 @@ Consider an invented country that has 1,000 thousand tonnes of steel a year to d
 
 **The lesson.** The planner needs to know every user's wants and every producer's costs; in a market, each agent needs to know only its own situation and the prices it faces. This **information problem** is the central weakness of planning. But the market answer depends on **ability to pay**: if steel prices rose sharply, a small farmer who cannot afford a tractor goes without, however great the need.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-resource-allocation-in-different-economic-systems--01-market-vs-planned.webp" width="900" height="600" alt="Two chains. In a market economy rising wants raise the price, profit rises, firms expand and bid for resources, and resources move with no central decision. In a planned economy rising wants cause a shortage and queues, planners must notice, the plan is revised next period and resources are reallocated, which is slow. A summary compares who decides and how each system co-ordinates." loading="lazy">
+  <figcaption>In a market, prices carry the signal; in a planned economy, planners must notice and revise the plan.</figcaption>
+</figure>
+
 ## Assessing the systems
 
 Judge each system against several criteria, not just one.

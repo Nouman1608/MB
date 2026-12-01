@@ -73,6 +73,11 @@ Profit differs from the other rewards. Rent, wages and interest are usually cont
 
 **Worked example 2: dividing revenue.** A small fruit-juice firm has annual revenue of 320,000 cu. It pays 150,000 cu in wages, 30,000 cu in rent for its unit and orchard, 20,000 cu in interest on a loan for its pressing equipment, and 85,000 cu for fruit, bottles and energy bought from other firms. Profit = 320,000 − 150,000 − 30,000 − 20,000 − 85,000 = **35,000 cu**, the reward to enterprise. If revenue fell by 15% to 272,000 cu with costs unchanged, profit would be −13,000 cu: the other factors are still paid, but the entrepreneur makes a loss.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-factors-of-production--01-factors-and-rewards.webp" width="900" height="650" alt="Four rows pairing each factor of production with its reward: land earns rent, labour earns wages, capital earns interest, and enterprise earns profit. Rent, wages and interest are usually contracted in advance; profit is the residual left after other factors are paid and may be negative." loading="lazy">
+  <figcaption>Land earns rent, labour wages, capital interest and enterprise profit, the uncontracted residual.</figcaption>
+</figure>
+
 ## 1.3.4 Division of labour and specialisation
 
 **Specialisation** is concentrating on a narrow range of tasks or products. **Division of labour** is specialisation by workers: a production process is split into separate tasks, each done by a different worker.

@@ -66,6 +66,11 @@ Sustainability means meeting present needs without reducing the ability of futur
 
 The aim is a fairer distribution of income (a flow) and wealth (a stock). What counts as "fair" is a normative judgement, so governments differ in how far they pursue it. Progress can be judged with the Gini coefficient and measures of poverty.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-government-macroeconomic-policy-objectives-a--01-objectives-indicators.webp" width="900" height="700" alt="Table of seven macroeconomic objectives with the indicator to quote and what a strong answer adds: inflation, balance of payments, unemployment, growth, development, sustainability and redistribution. A note contrasts overheating (high inflation, low unemployment, large deficit) with slump (low inflation, high unemployment, weak growth)." loading="lazy">
+  <figcaption>Each of the seven objectives has its own indicator, and a strong answer compares it with a benchmark.</figcaption>
+</figure>
+
 ## Worked example 1: diagnosing priorities from data
 
 Country P, latest year:

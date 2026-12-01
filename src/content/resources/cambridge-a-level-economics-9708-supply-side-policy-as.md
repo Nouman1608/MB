@@ -39,6 +39,11 @@ The syllabus allows two drawings of LRAS:
 
 Keep two kinds of supply shift apart. A change in **costs**, such as a rise in oil prices, shifts short-run aggregate supply (SRAS). A change in **capacity** shifts LRAS. Many supply-side measures do both: a training scheme that raises output per worker lowers unit costs (SRAS shifts right) and raises the maximum the economy can produce (LRAS shifts right).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-supply-side-policy-as--01-lras-shift.webp" width="900" height="560" alt="AD and AS diagram. A vertical LRAS shifts right from full-capacity output Yf1 to Yf2 and SRAS shifts right from SRAS1 to SRAS2. With AD unchanged, equilibrium moves to higher real output Y2 and a lower price level P2." loading="lazy">
+  <figcaption>A supply-side measure shifts LRAS right (Yf1 to Yf2); with SRAS too, output rises and the price level falls.</figcaption>
+</figure>
+
 ## 5.4.2 Objectives: productivity and productive capacity
 
 **Productivity** is output per unit of input. Labour productivity is usually measured as output per worker or output per hour worked. **Productive capacity** is the maximum output the economy can produce with its resources and technology. Higher productivity is one way to raise capacity; a larger or healthier labour force, more capital and better technology are others.

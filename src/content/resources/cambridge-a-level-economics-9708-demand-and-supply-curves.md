@@ -129,6 +129,11 @@ Both describe the same rightward shift. The vertical reading is useful later, wh
 
 A chain of events often contains both. Suppose the cost of rubber rises. Supply of tyres shifts **left** (a cost determinant). The resulting higher price of tyres causes a **contraction** in quantity demanded, a movement along the demand curve. The demand curve for tyres does not shift, because nothing on the demand side has changed. Then, because tyres and cars are complements, the higher price of tyres can shift the **demand for cars** left. Keep each market and each curve separate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-demand-and-supply-curves--01-shift-or-movement.webp" width="900" height="610" alt="Two demand diagrams. On the left, a fall in the good's own price moves the quantity demanded along the same demand curve from Q1 to Q2: an extension. On the right, a rightward shift of the demand curve from D0 to D1 is an increase in demand and a leftward shift to D2 is a decrease. The test is whether the good's own price changed first." loading="lazy">
+  <figcaption>Own price changes move you along the curve; any other determinant shifts it.</figcaption>
+</figure>
+
 ## Annotated model answer
 
 **Question:** Explain the difference between a decrease in demand and a contraction in demand. **[4]**

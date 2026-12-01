@@ -48,6 +48,11 @@ Most errors in this section come from mixing two different tests.
 
 Because the tests are separate, one good can pass both. A course of vaccinations is scarce, excludable and rival, so it is a private good; it is also a merit good because many people underestimate how much it protects them. Saying "a merit good is a type of public good" mixes the tests and loses marks.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-classification-of-goods-and-services--01-sorting-test.webp" width="900" height="730" alt="Flowchart. Test 1: is the good scarce? If not, it is a free good with no opportunity cost. If scarce, test 2 asks whether non-payers can be excluded and whether one person's use reduces what is left. Excludable and rival is a private good; non-excludable and non-rival is a public good; one property only is not a public good. Test 3 is separate: consumers who underestimate the benefit make a merit good, those who underestimate the harm make a demerit good, otherwise there is no information problem." loading="lazy">
+  <figcaption>Sorting test: scarcity, then the two public-good properties, then a separate information test.</figcaption>
+</figure>
+
 ## Free goods and private goods
 
 A **free good** has no opportunity cost. It is so plentiful that one person's use does not mean anything else is given up, and no resources are needed to make it available. Air for breathing in most places, sunlight and sea water at the shore are the usual examples.

@@ -88,6 +88,11 @@ The **size** compares the two percentage changes.
 
 The **sign** is normally **positive**, because a higher price makes supplying more worthwhile, so price and quantity supplied move in the same direction. The positive sign is what separates PES from PED, which is normally negative. If you calculate a negative PES for an ordinary product, check your working first: you may have used the wrong base or swapped the numerator and denominator.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-price-elasticity-of-supply--01-pes-curve-shapes.webp" width="900" height="700" alt="Five supply curves. PES of 0: a vertical line, for example seats at one performance. PES between 0 and 1: a steep line that meets the quantity axis. PES of 1: any straight line through the origin. PES above 1: a shallower line that meets the price axis. PES infinite: a horizontal line." loading="lazy">
+  <figcaption>Vertical for PES = 0, steep when inelastic, through the origin when unitary, shallow when elastic, horizontal when infinite.</figcaption>
+</figure>
+
 ## Factors affecting PES
 
 Each factor works through one question: **how quickly and cheaply can firms change output?**

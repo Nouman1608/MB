@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" width="900" height="590" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="590" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The expectations-augmented Phillips curve</text>
+
+<line x1="90" y1="500" x2="590" y2="500" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="90" y1="500" x2="90" y2="150" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="586" y="540" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Unemployment rate</text><text x="76" y="138" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Inflation rate</text>
+<line x1="340" y1="500" x2="340" y2="170" stroke="#2e6b62" stroke-width="4.5" stroke-linecap="round"/>
+<text x="348" y="190" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">LRPC</text>
+<text x="340" y="524" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Natural rate</text>
+<polyline points="130.0,260.0 136.7,273.8 143.3,285.9 150.0,296.7 156.7,306.3 163.3,315.0 170.0,322.9 176.7,330.0 183.3,336.5 190.0,342.5 196.7,348.0 203.3,353.1 210.0,357.8 216.7,362.1 223.3,366.2 230.0,370.0 236.7,373.5 243.3,376.9 250.0,380.0 256.7,382.9 263.3,385.7 270.0,388.3 276.7,390.8 283.3,393.2 290.0,395.4 296.7,397.5 303.3,399.5 310.0,401.4 316.7,403.3 323.3,405.0 330.0,406.7 336.7,408.3 343.3,409.8 350.0,411.3 356.7,412.7 363.3,414.0 370.0,415.3 376.7,416.5 383.3,417.7 390.0,418.9 396.7,420.0 403.3,421.1 410.0,422.1 416.7,423.1 423.3,424.1 430.0,425.0 436.7,425.9 443.3,426.8 450.0,427.6 456.7,428.4 463.3,429.2 470.0,430.0 476.7,430.7 483.3,431.5 490.0,432.2 496.7,432.9 503.3,433.5 510.0,434.2 516.7,434.8 523.3,435.4 530.0,436.0" fill="none" stroke="#2b5a9a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="534" y="440" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">SRPC1</text>
+<polyline points="150.0,226.7 156.3,235.9 162.7,244.2 169.0,251.7 175.3,258.6 181.7,264.9 188.0,270.8 194.3,276.1 200.7,281.1 207.0,285.7 213.3,290.0 219.7,294.0 226.0,297.8 232.3,301.3 238.7,304.6 245.0,307.7 251.3,310.6 257.7,313.4 264.0,316.0 270.3,318.5 276.7,320.8 283.0,323.0 289.3,325.2 295.7,327.2 302.0,329.1 308.3,331.0 314.7,332.7 321.0,334.4 327.3,336.0 333.7,337.6 340.0,339.0 346.3,340.5 352.7,341.8 359.0,343.1 365.3,344.4 371.7,345.6 378.0,346.8 384.3,347.9 390.7,349.0 397.0,350.1 403.3,351.1 409.7,352.1 416.0,353.0 422.3,353.9 428.7,354.8 435.0,355.7 441.3,356.5 447.7,357.3 454.0,358.1 460.3,358.9 466.7,359.6 473.0,360.3 479.3,361.0 485.7,361.7 492.0,362.4 498.3,363.0 504.7,363.7 511.0,364.3 517.3,364.9 523.7,365.4 530.0,366.0" fill="none" stroke="#b5602e" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 6"/>
+<text x="534" y="370" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">SRPC2</text>
+<circle cx="340" cy="409.0322580645161" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="240" cy="375.23809523809524" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="340" cy="339.0322580645161" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="354" y="431.0322580645161" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">A</text>
+<text x="234" y="349.23809523809524" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">B</text>
+<text x="354" y="331.0322580645161" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">C</text>
+<line x1="326" y1="401.0322580645161" x2="254" y2="381.23809523809524" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="254" y1="363.23809523809524" x2="326" y2="341.0322580645161" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<rect x="620" y="130" width="255" height="350" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="636" y="162" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Expansionary policy</text>
+<text x="636" y="184" font-size="15" font-weight="400" fill="#2e6b62" text-anchor="start">A to B: up SRPC1, lower</text>
+<text x="636" y="206" font-size="15" font-weight="400" fill="#2e6b62" text-anchor="start">unemployment, higher</text>
+<text x="636" y="228" font-size="15" font-weight="400" fill="#2e6b62" text-anchor="start">inflation.</text>
+<text x="636" y="272" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Expectations rise</text>
+<text x="636" y="294" font-size="15" font-weight="400" fill="#b5602e" text-anchor="start">SRPC shifts up to SRPC2.</text>
+<text x="636" y="338" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">B to C: unemployment</text>
+<text x="636" y="360" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">returns to the natural</text>
+<text x="636" y="382" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">rate at higher inflation.</text>
+<text x="636" y="426" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">No long-run trade-off:</text>
+<text x="636" y="448" font-size="15" font-weight="400" fill="#2e6b62" text-anchor="start">LRPC is vertical at the</text>
+<text x="636" y="470" font-size="15" font-weight="400" fill="#2e6b62" text-anchor="start">natural rate.</text>
+<text x="450" y="566" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Disinflation runs the other way: move down the SRPC, expectations fall, the SRPC shifts down.</text>
+</svg>

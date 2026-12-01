@@ -93,6 +93,11 @@ Example: a nightclub's music keeps residents awake (third party), so MSC lies ab
 | Negative | Market output too high | Excess of social cost over social benefit on extra units |
 | Positive | Market output too low | Social benefit lost on units not produced |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-private-costs-externalities-and-social-costs--01-negative-externality.webp" width="900" height="590" alt="Cost and benefit diagram for a negative production externality. MSC lies above MPC. The market output where MPB equals MPC is above the optimum where MSB equals MSC. The deadweight welfare loss is the triangle between MSB and MSC from the optimum quantity to the market quantity." loading="lazy">
+  <figcaption>With MSC above MPC the market produces too much; the welfare loss is the triangle between MSB and MSC.</figcaption>
+</figure>
+
 ## Asymmetric information versus moral hazard
 
 | | Asymmetric information | Moral hazard |

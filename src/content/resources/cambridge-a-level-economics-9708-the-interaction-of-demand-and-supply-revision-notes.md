@@ -36,6 +36,11 @@ These notes condense section **2.4 The interaction of demand and supply** of the
 
 **Solving equations:** set Qd = Qs, solve for P, substitute back for Q. Excess demand or supply at another price = the gap between Qd and Qs at that price.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-the-interaction-of-demand-and-supply--01-equilibrium-disequilibrium.webp" width="900" height="570" alt="Supply and demand diagram with equilibrium price P* and quantity Q*. At a price above equilibrium, quantity supplied exceeds quantity demanded: excess supply, and the price is cut. At a price below equilibrium, quantity demanded exceeds quantity supplied: excess demand, and the price is bid up. The curves do not shift during adjustment." loading="lazy">
+  <figcaption>Above equilibrium there is excess supply, below it excess demand; price adjusts along fixed curves.</figcaption>
+</figure>
+
 ## Shifts (2.4.2)
 
 | Change | Price | Quantity |
