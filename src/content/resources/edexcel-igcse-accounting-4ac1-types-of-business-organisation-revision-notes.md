@@ -65,6 +65,11 @@ Condensed notes for section 1.1, Types of business organisation, Topic 1 of the 
 - Partnership profit 45,000 shared 3 : 2: partners receive 27,000 and 18,000.
 - Debts of 60,000 with business assets of 42,000: shortfall 18,000 falls on the owner (sole trader) or the partners (partnership), from their personal assets.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-types-of-business-organisation--01-sole-trader-v-partnership.webp" width="900" height="616" alt="Comparison table. Owners: sole trader one, partnership two or more. Liability: sole trader unlimited, partners personally responsible for the firm’s debts. Profit: all to the owner for a sole trader, shared in the agreed ratio for a partnership. Continuity: sole trader ends if the owner stops, partnership must be re-formed when a partner leaves or dies. Key document: none for a sole trader, a partnership agreement for a partnership. Example figures: a sole trader profit of 30,000 is kept by the owner; a partnership profit of 45,000 shared 3 to 2 gives 27,000 and 18,000; debts of 60,000 against assets of 42,000 leave a shortfall of 18,000 falling on the owner or the partners." loading="lazy">
+  <figcaption>How sole traders and partnerships differ, with the profit-sharing and liability figures.</figcaption>
+</figure>
+
 ## Stakeholders (1.1 b)
 
 | Stakeholder | Internal or external | Main statement | What they want to know |

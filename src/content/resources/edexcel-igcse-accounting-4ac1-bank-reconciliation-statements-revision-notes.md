@@ -90,6 +90,11 @@ Mini-check: updated cash book 3,140; unpresented cheques 860; uncredited lodgeme
 
 Mini-check: updated overdraft (900); unpresented cheques 400; uncredited lodgement 650. Bank: −900 + 400 − 650 = (1,150) overdrawn.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-bank-reconciliation-statements--01-reconciliation-layout.webp" width="900" height="496" alt="Two bank reconciliation checks. Balance in funds: updated cash book 3,140, add unpresented cheques 860, less uncredited lodgement 1,200, gives a bank statement balance of 2,800. Overdraft: updated cash book overdraft of 900, add unpresented cheques 400, less uncredited lodgement 650, gives a bank statement overdraft of 1,150. Unpresented cheques, uncredited lodgements and bank errors go on the statement; bank charges, direct debits, credit transfers and dishonoured cheques update the cash book first." loading="lazy">
+  <figcaption>Start from the updated cash book, adjust for timing items, and arrive at the bank statement balance.</figcaption>
+</figure>
+
 ## Process in six steps
 
 1. Tick matching items.

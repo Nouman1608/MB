@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 566" width="900" height="566" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="566" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Provision for irrecoverable debts over three years</text>
+
+<rect x="40" y="100" width="262" height="410" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/><text x="171" y="138" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">Year 1 (first provision)</text>
+<text x="60" y="170" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">Receivables after write-offs</text>
+<text x="60" y="198" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">16,000</text>
+<text x="60" y="228" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">Provision at 5%</text>
+<rect x="131" y="283.6842105263158" width="80" height="126.3157894736842" rx="4" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="171" y="273.6842105263158" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">800</text>
+<line x1="70" y1="410" x2="272" y2="410" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="171" y="448" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">Increase 800</text>
+<text x="171" y="476" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Profit reduced by 800</text>
+<rect x="322" y="100" width="262" height="410" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/><text x="453" y="138" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">Year 2</text>
+<text x="342" y="170" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">Receivables after write-offs</text>
+<text x="342" y="198" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">19,000</text>
+<text x="342" y="228" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">Provision at 5%</text>
+<rect x="413" y="260" width="80" height="150" rx="4" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="453" y="250" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">950</text>
+<line x1="352" y1="410" x2="554" y2="410" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="453" y="448" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">Increase 150</text>
+<text x="453" y="476" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Profit reduced by 150</text>
+<rect x="604" y="100" width="262" height="410" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/><text x="735" y="138" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Year 3</text>
+<text x="624" y="170" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">Receivables after write-offs</text>
+<text x="624" y="198" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">17,400</text>
+<text x="624" y="228" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">Provision at 5%</text>
+<rect x="695" y="272.63157894736844" width="80" height="137.36842105263156" rx="4" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="735" y="262.63157894736844" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">870</text>
+<line x1="634" y1="410" x2="836" y2="410" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="735" y="448" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Decrease 80</text>
+<text x="735" y="476" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Profit increased by 80</text>
+<text x="40" y="542" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Write-offs in each year reduce profit separately, in full.</text>
+</svg>

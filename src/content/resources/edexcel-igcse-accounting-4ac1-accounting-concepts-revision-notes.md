@@ -55,6 +55,11 @@ Condensed notes for section 1.2, Accounting concepts, Topic 1 of the Pearson Ede
 - **Consistency.** Moving 1,500 of carriage inwards from cost of sales to expenses raises gross profit by 1,500; profit for the year is unchanged; year-on-year gross profit comparison is distorted.
 - **Materiality.** Policy: capitalise items of 400 or more. A 95 stapler is an expense; a 1,600 printer is a non-current asset.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-accounting-concepts--01-concepts-in-numbers.webp" width="900" height="540" alt="Three cards with worked numbers. Prudence: trade receivables 30,000, less an irrecoverable debt of 2,000 gives 28,000; a provision of 4 percent of 28,000 is 1,120; receivables shown are 26,880 and profit is lower by 3,120. Materiality with a policy of capitalising items of 400 or more: a 95 stapler is an expense and a 1,600 printer is a non-current asset. Accruals: December rent received in January of 700 is an other receivable; December wages unpaid of 1,300 are an other payable." loading="lazy">
+  <figcaption>Prudence, materiality and accruals applied to figures.</figcaption>
+</figure>
+
 ## When concepts conflict
 
 | Pair | The tension |

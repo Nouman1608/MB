@@ -87,6 +87,11 @@ The transfer to the income statement is the balancing figure: on the credit side
 - Insurance: 1,800 paid 1 September for 12 months; year end 31 December. 150 a month; 4 months used, expense 600; other receivable 1,200.
 - Rent received: 9,600 received, includes 800 for next year. Income 8,800; other payable 800.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-other-receivables-and-other-payables-4ac1-eop--01-three-reminders.webp" width="900" height="614" alt="Three adjustments and a grouping example. Electricity: paid 4,200, opening owing 350, closing owing 410, so the expense is 4,200 less 350 plus 410, which is 4,260, and the closing 410 is an other payable. Insurance: 1,800 paid on 1 September for 12 months, 150 a month, 4 months used so the expense is 600 and the other receivable is 1,200. Rent received: 9,600 received including 800 for next year, so income is 8,800 and the other payable is 800. Grouping: insurance prepaid 1,200 and interest due 150 give other receivables of 1,350; wages owing 900 and rent received in advance 800 give other payables of 1,700." loading="lazy">
+  <figcaption>Work out the expense or income for the year; the other receivable or other payable is the balance left over.</figcaption>
+</figure>
+
 ## Effects
 
 | Adjustment | Profit | Statement of financial position |
