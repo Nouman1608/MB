@@ -64,6 +64,11 @@ A **sanction** is a reward or punishment that encourages conformity.
 Exam answers gain marks for precise examples in the correct box: a detention is a formal negative
 sanction within a school, not an informal one.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-formal-and-informal-social-control--01-sanctions-grid.webp" width="900" height="532" alt="A two by two grid of sanctions. Informal positive sanctions are praise, a smile, popularity and being included; informal negative are a frown, teasing, gossip and being ignored. Formal positive are a certificate, promotion, medal or merit; formal negative are a fine, detention, dismissal or prison sentence." loading="lazy">
+  <figcaption>Place each example in the correct box: a detention is a formal negative sanction.</figcaption>
+</figure>
+
 ## Agencies of informal control
 
 - **Families:** parents reward and punish children's behaviour; adult relatives may pressure members
@@ -87,6 +92,11 @@ sanction within a school, not an informal one.
 - **Criminal justice systems:** courts decide guilt and sentences; prisons and probation services
   carry them out.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-formal-and-informal-social-control--02-agencies-of-control.webp" width="900" height="880" alt="Two columns. Informal control by families, schools, peers, media, religion and the workplace, each with a short note on how it controls behaviour. Formal control by government and laws, police and other enforcement agencies, and criminal justice systems." loading="lazy">
+  <figcaption>Six informal agencies and three formal agencies, and how each controls behaviour.</figcaption>
+</figure>
+
 ## Consensus and conflict views
 
 A key debate is **whose interests** social control serves.
@@ -95,6 +105,11 @@ A key debate is **whose interests** social control serves.
   benefit of everyone. Laws reflect what most people agree is right.
 - **Conflict views:** society is divided by unequal power, and social control serves the interests of
   powerful groups, whether a ruling class (Marxism) or men (feminism).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-formal-and-informal-social-control--03-consensus-and-conflict.webp" width="900" height="564" alt="The question whose interests does social control serve leads to two views. The consensus view holds that society rests on shared values and control benefits everyone. Conflict views hold that society is divided by unequal power and control serves powerful groups, such as a ruling class in Marxism or men in feminism." loading="lazy">
+  <figcaption>Consensus and conflict views of social control.</figcaption>
+</figure>
 
 ## Four perspectives on social control
 
@@ -138,6 +153,11 @@ and they are enforced selectively: the same act may be ignored in one person and
 
 *Evaluation:* it explains how control is applied but says less about where the power to label comes
 from.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-formal-and-informal-social-control--04-four-perspectives.webp" width="900" height="654" alt="Four perspectives on social control. Functionalist: Durkheim and the collective conscience. Marxist: Althusser on repressive and ideological state apparatuses. Feminist: Heidensohn, Women and Crime 1985, on the control of women at home, in public and at work. Interactionist: Becker, Outsiders 1963, on labelling and moral entrepreneurs." loading="lazy">
+  <figcaption>Four perspectives, each with a named sociologist and an argument.</figcaption>
+</figure>
 
 ## Worked example 1: a short-answer question
 

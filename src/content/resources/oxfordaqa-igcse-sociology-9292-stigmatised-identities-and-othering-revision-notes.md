@@ -53,11 +53,21 @@ and build on the identity material in the [Socialisation revision notes](/resour
 - **Discredited** vs **discreditable**; strategies of **passing** and **covering**.
 - *Asylums* (1961): **total institutions** and the **mortification of the self**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-stigmatised-identities-and-othering--01-goffman-stigma.webp" width="900" height="678" alt="Goffman defined stigma as a deeply discrediting attribute that produces a spoiled identity. Three types: physical, character (such as a criminal record, addiction, mental illness or unemployment) and tribal (race, nation or religion). Discredited people have a visible or known stigma and may try covering; discreditable people have a hidden stigma and may try passing, such as hiding a prison record from an employer." loading="lazy">
+  <figcaption>Goffman: three types of stigma, and discredited versus discreditable.</figcaption>
+</figure>
+
 ## Becker's link
 
 - A deviant label can become a **master status**.
 - This can produce a **self-fulfilling prophecy**: exclusion from work and respect makes conformity
   harder.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-stigmatised-identities-and-othering--02-master-status.webp" width="900" height="456" alt="A chain of four steps. A deviant label is applied; it becomes a master status overriding all other statuses, so a person is an ex-prisoner first and a parent, worker or neighbour second; the person is excluded from work and respect; and it may become harder to stay within the law, a self-fulfilling prophecy." loading="lazy">
+  <figcaption>Becker: a deviant label can become a master status and a self-fulfilling prophecy.</figcaption>
+</figure>
 
 ## Othering in four points
 
@@ -74,6 +84,11 @@ and build on the identity material in the [Socialisation revision notes](/resour
 - *Black Skin, White Masks* (1952): colonised Black people were taught to see themselves through the
   white coloniser's eyes, internalising inferiority.
 - *The Wretched of the Earth* (1961): colonialism as a system that dehumanised colonised peoples.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-stigmatised-identities-and-othering--03-othering-and-fanon.webp" width="900" height="616" alt="Othering defines a group as fundamentally different from and usually inferior to us, simplifying diverse people into a stereotype and justifying unequal treatment; examples include media portrayals of migrants, colonial rule as a civilising mission, minorities blamed for social problems and caste-based exclusion. Fanon argued colonial racism taught colonised people to see themselves through the coloniser's eyes and absorb a view of inferiority." loading="lazy">
+  <figcaption>Othering, and Fanon on how colonial racism affects self-image.</figcaption>
+</figure>
 
 ## Why this is social control
 
@@ -106,6 +121,11 @@ can ask about criminal records would affect how far this happens."
 
 - Social movements **reclaim** stigmatised identities (disability rights, anti-caste campaigns).
 - Individuals **challenge labels** in interaction, as interactionists expect.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-stigmatised-identities-and-othering--04-consequences-and-resistance.webp" width="900" height="580" alt="Four consequences of stigma: discrimination, exclusion, internalisation and the self-fulfilling prophecy. People also resist: social movements reclaim stigmatised identities, for example campaigns for disability rights or against caste discrimination, and individuals challenge labels in everyday interaction." loading="lazy">
+  <figcaption>Four consequences of stigma, and how people resist.</figcaption>
+</figure>
 
 ## Exam traps
 
