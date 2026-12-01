@@ -56,6 +56,11 @@ Anything that distorts the message along the way is often called **noise**: a no
 
 **Diagnosing a failure.** A delivery firm, Calderbrook Logistics, emails drivers a revised route at 6 a.m. Half the drivers follow the old route. Use the process to find the fault. The sender wrote the message clearly. The method (email) suited a detailed route, but drivers check their phones only at breaks, so the receiver did not see it in time. No feedback was requested, so the depot did not know until deliveries were late. The remedy follows directly: a short spoken briefing at the depot before departure, with drivers confirming the change, and the email kept as the record.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-business-communication--01-process-and-failure.webp" width="900" height="516" alt="A six-step flow: sender, message, method, channel, receiver and feedback. Each step is paired with its typical failure: badly worded message, wrong medium, delayed or changed on the way, not read or trusted or overloaded, and nobody checked. Anything that distorts the message is noise." loading="lazy">
+  <figcaption>Locate a communication failure by finding which step of the process broke down.</figcaption>
+</figure>
+
 ## 7.2.1 Situations in which communication is essential
 
 The syllabus does not list the situations, so justify each one by its consequence if communication fails.

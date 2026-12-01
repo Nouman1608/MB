@@ -78,6 +78,11 @@ A **power–interest grid** places each group on two scales: how much power it h
 
 The key exam point is that positions change **with the decision**. Local residents may have little interest in a firm's pricing but high interest in a plan to run lorries past a school at night.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-stakeholders-in-a-business--01-power-interest-grid.webp" width="900" height="564" alt="A two by two grid. High power and low interest: keep satisfied. High power and high interest: manage closely. Low power and low interest: monitor. Low power and high interest: keep informed. Positions change with each decision, so the grid is re-mapped for every case." loading="lazy">
+  <figcaption>Map each stakeholder by power and interest, then choose how to handle the group.</figcaption>
+</figure>
+
 ## Impact of decisions and stakeholder reactions: worked example
 
 **Ferrowby Distribution** plans to automate its warehouse. The machines cost $1.2 million and will save $300 000 a year in wages by replacing 25 of its 80 warehouse jobs. The saving would cover the cost in 1 200 000 ÷ 300 000 = 4 years.

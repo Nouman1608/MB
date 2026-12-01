@@ -108,6 +108,11 @@ The longer this cycle takes, the more working capital the business needs.
 
 The right level depends on the business. A supermarket selling for cash and paying suppliers later needs little; a construction firm paid in stages needs a lot.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-business-finance--01-working-capital-cycle.webp" width="900" height="364" alt="A cycle of four steps: cash is spent on inventory, inventory is sold on credit, the sales become trade receivables, and receivables are collected as cash. The gap in days equals inventory days plus production days plus customer credit days minus supplier credit days, and finance needed is about the gap times daily costs." loading="lazy">
+  <figcaption>Cash goes round the cycle; the longer the gap, the more finance is needed.</figcaption>
+</figure>
+
 ## Managing trade receivables and trade payables
 
 Every method involves a trade-off:
