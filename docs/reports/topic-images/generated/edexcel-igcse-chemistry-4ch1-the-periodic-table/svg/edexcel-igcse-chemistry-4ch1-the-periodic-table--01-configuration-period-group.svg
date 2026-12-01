@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 708" width="900" height="708" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="708" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Configuration, period and group</text>
+
+<rect x="50" y="100" width="390" height="450" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="245" cy="280" r="40" fill="none" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="245" cy="240" r="5" fill="#2b5a9a"/><circle cx="245" cy="320" r="5" fill="#2b5a9a"/>
+<circle cx="245" cy="280" r="75" fill="none" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="271" cy="210" r="5" fill="#2b5a9a"/><circle cx="313" cy="248" r="5" fill="#2b5a9a"/><circle cx="315" cy="306" r="5" fill="#2b5a9a"/><circle cx="277" cy="348" r="5" fill="#2b5a9a"/><circle cx="219" cy="350" r="5" fill="#2b5a9a"/><circle cx="177" cy="312" r="5" fill="#2b5a9a"/><circle cx="175" cy="254" r="5" fill="#2b5a9a"/><circle cx="213" cy="212" r="5" fill="#2b5a9a"/>
+<circle cx="245" cy="280" r="110" fill="none" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="316" cy="196" r="5" fill="#b5602e"/><circle cx="283" cy="383" r="5" fill="#b5602e"/><circle cx="137" cy="261" r="5" fill="#b5602e"/>
+<circle cx="245" cy="280" r="22" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="245" y="287" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Al</text>
+<text x="245" y="462" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Aluminium, Al (atomic number 13)</text>
+<text x="245" y="488" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Configuration 2,8,3</text>
+<text x="245" y="512" font-size="16" font-weight="400" fill="#2b5a9a" text-anchor="middle">3 shells = Period 3</text>
+<text x="245" y="536" font-size="16" font-weight="400" fill="#b5602e" text-anchor="middle">3 outer electrons = Group 3</text>
+<rect x="460" y="100" width="390" height="450" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="655" cy="280" r="40" fill="none" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="655" cy="240" r="5" fill="#2b5a9a"/><circle cx="655" cy="320" r="5" fill="#2b5a9a"/>
+<circle cx="655" cy="280" r="75" fill="none" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="681" cy="210" r="5" fill="#2b5a9a"/><circle cx="723" cy="248" r="5" fill="#2b5a9a"/><circle cx="725" cy="306" r="5" fill="#2b5a9a"/><circle cx="687" cy="348" r="5" fill="#2b5a9a"/><circle cx="629" cy="350" r="5" fill="#2b5a9a"/><circle cx="587" cy="312" r="5" fill="#2b5a9a"/><circle cx="585" cy="254" r="5" fill="#2b5a9a"/><circle cx="623" cy="212" r="5" fill="#2b5a9a"/>
+<circle cx="655" cy="280" r="110" fill="none" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="726" cy="196" r="5" fill="#2b5a9a"/><circle cx="765" cy="270" r="5" fill="#2b5a9a"/><circle cx="739" cy="351" r="5" fill="#2b5a9a"/><circle cx="665" cy="390" r="5" fill="#2b5a9a"/><circle cx="584" cy="364" r="5" fill="#2b5a9a"/><circle cx="545" cy="290" r="5" fill="#2b5a9a"/><circle cx="571" cy="209" r="5" fill="#2b5a9a"/><circle cx="645" cy="170" r="5" fill="#2b5a9a"/>
+<circle cx="655" cy="280" r="145" fill="none" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="781" cy="208" r="5" fill="#b5602e"/>
+<circle cx="655" cy="280" r="22" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="655" y="287" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">K</text>
+<text x="655" y="462" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Potassium, K (atomic number 19)</text>
+<text x="655" y="488" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Configuration 2,8,8,1</text>
+<text x="655" y="512" font-size="16" font-weight="400" fill="#2b5a9a" text-anchor="middle">4 shells = Period 4</text>
+<text x="655" y="536" font-size="16" font-weight="400" fill="#b5602e" text-anchor="middle">1 outer electron = Group 1</text>
+<rect x="50" y="576" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="612" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Period = number of shells. Group = outer electrons (Groups 1 to 7). Group 0 =</text><text x="70" y="642" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">full outer shell.</text>
+</svg>

@@ -118,6 +118,11 @@ With bromine water, look for a **change** from the colour of the reagent; a solu
 
 Use a fume cupboard for chlorine water and bromine water, because the halogens are toxic.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-group-7-halogens--01-displacement-grid.webp" width="900" height="580" alt="A grid of halogen displacement reactions. Chlorine water added to potassium chloride: no entry. Chlorine water added to potassium bromide: orange, bromine formed. Chlorine water added to potassium iodide: brown, iodine formed. Bromine water added to potassium chloride: no reaction; to potassium bromide: no entry; to potassium iodide: brown, iodine formed. Iodine solution added to potassium chloride or potassium bromide: no reaction. Equations: Cl2 plus 2KBr gives 2KCl plus Br2; Cl2 plus 2KI gives 2KCl plus I2; Br2 plus 2KI gives 2KBr plus I2. Chlorine is more reactive than bromine, which is more reactive than iodine." loading="lazy">
+  <figcaption>A more reactive halogen displaces a less reactive one from its halide.</figcaption>
+</figure>
+
 ## Explaining the trend (2.8C) — Paper 2 only
 
 A halogen atom reacts by **gaining one electron** to fill its outer shell (chlorine 2,8,7 → Cl⁻ 2,8,8). The more easily it attracts an extra electron, the more reactive it is.

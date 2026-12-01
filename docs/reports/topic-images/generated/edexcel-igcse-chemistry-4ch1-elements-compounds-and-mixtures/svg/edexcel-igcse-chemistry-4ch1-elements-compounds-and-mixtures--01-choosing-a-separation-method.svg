@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Choosing a separation method</text>
+
+<rect x="50" y="100" width="330" height="70" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="215" y="128.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Solid and liquid; the solid</text>
+<text x="215" y="151.14999999999998" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">is insoluble</text>
+<line x1="384" y1="135" x2="436" y2="135" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="440" y="100" width="410" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="458" y="129" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Filtration</text>
+<text x="458" y="154" font-size="15.5" font-weight="400" fill="#4a5568" text-anchor="start">Residue stays on the paper; filtrate passes through</text>
+<rect x="50" y="184" width="330" height="70" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="215" y="223.675" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Want the dissolved solid</text>
+<line x1="384" y1="219" x2="436" y2="219" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="440" y="184" width="410" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="458" y="213" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Crystallisation</text>
+<text x="458" y="238" font-size="15.5" font-weight="400" fill="#4a5568" text-anchor="start">Do not evaporate to dryness</text>
+<rect x="50" y="268" width="330" height="70" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="215" y="296.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Want the liquid from a</text>
+<text x="215" y="319.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">solution</text>
+<line x1="384" y1="303" x2="436" y2="303" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="440" y="268" width="410" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="458" y="297" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Simple distillation</text>
+<text x="458" y="322" font-size="15.5" font-weight="400" fill="#4a5568" text-anchor="start">The solute stays in the flask</text>
+<rect x="50" y="352" width="330" height="70" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="215" y="391.67499999999995" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Two liquids that mix</text>
+<line x1="384" y1="387" x2="436" y2="387" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="440" y="352" width="410" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="458" y="381" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Fractional distillation</text>
+<text x="458" y="406" font-size="15.5" font-weight="400" fill="#4a5568" text-anchor="start">Lowest boiling point liquid is collected first</text>
+<rect x="50" y="436" width="330" height="70" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="215" y="475.67499999999995" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Identify dyes in a mixture</text>
+<line x1="384" y1="471" x2="436" y2="471" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="440" y="436" width="410" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="458" y="465" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Paper chromatography</text>
+<text x="458" y="490" font-size="15.5" font-weight="400" fill="#4a5568" text-anchor="start">Pencil baseline; mark the solvent front</text>
+<rect x="50" y="530" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">For an insoluble and a soluble solid mixed together: dissolve, filter, then</text><text x="70" y="596" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">crystallise the filtrate.</text>
+</svg>

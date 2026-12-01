@@ -117,6 +117,11 @@ Match the method to the property that differs between the substances.
 5 Leave to cool and crystallise; filter off the crystals and dry them.
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-elements-compounds-and-mixtures--01-choosing-a-separation-method.webp" width="900" height="662" alt="Five situations lead to five separation methods. A solid and liquid where the solid is insoluble: filtration, the residue stays on the paper and the filtrate passes through. Want the dissolved solid: crystallisation, do not evaporate to dryness. Want the liquid from a solution: simple distillation, the solute stays in the flask. Two liquids that mix: fractional distillation, the lowest boiling point liquid is collected first. Identify dyes in a mixture: paper chromatography, with a pencil baseline and the solvent front marked. For an insoluble and a soluble solid together, dissolve, filter, then crystallise the filtrate." loading="lazy">
+  <figcaption>Match each mixture to its separation method.</figcaption>
+</figure>
+
 ## What a chromatogram tells you (1.11, 1.12)
 
 Spots are placed on a pencil baseline and a solvent moves up the paper. Each dissolved substance moves at its own rate, so a mixture separates into spots.
