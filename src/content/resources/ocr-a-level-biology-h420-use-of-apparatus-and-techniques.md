@@ -82,6 +82,11 @@ A serial dilution gives a range of concentrations by repeating the same dilution
 
 The volumes of liquid must be measured accurately, because an error at one stage carries through all later tubes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-biology-h420-use-of-apparatus-and-techniques--01-serial-dilutions.webp" width="900" height="612" alt="Two rows of tubes. A ten-fold serial dilution starts at 1.0 mol dm⁻³ and moves 1 cm³ into 9 cm³ of water at each step to give 0.1, 0.01 and 0.001 mol dm⁻³. A two-fold serial dilution mixes 5 cm³ of solution with 5 cm³ of water at each step to give 0.5, 0.25 and 0.125 mol dm⁻³. A note says to use a clean pipette tip or rinse between tubes and that an error carries through every later tube." loading="lazy">
+  <figcaption>A ten-fold series divides by 10 at each step; a two-fold series halves the concentration.</figcaption>
+</figure>
+
 ## Light microscope and graticule (d)
 
 Start with the **low-power** objective, because it has a wider field of view and is easier to focus. Use the coarse focus first, then the fine focus. Move to high power only after the specimen is centred and in focus. Never lower the objective towards the slide while looking through the eyepiece.

@@ -96,6 +96,11 @@ The specification uses the negative index form, such as mol dm⁻³ and cm³ min
 
 **Standard form.** Very small values, such as the size of organelles, are written in standard form. 0.0050 mol dm⁻³ is 5.0 × 10⁻³ mol dm⁻³. Keep the same number of significant figures when you convert, so that 0.0050 becomes 5.0 and not 5.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-biology-h420-implementing--01-unit-conversions.webp" width="900" height="662" alt="Five conversion arrows: millimetres to micrometres multiply by 1000, cubic centimetres to cubic millimetres multiply by 1000, cubic decimetres to cubic centimetres multiply by 1000, grams to milligrams multiply by 1000, and minutes to seconds multiply by 60. A panel notes that a smaller unit gives a bigger number, that a rate is the change in quantity divided by time, and that a unit must always be written." loading="lazy">
+  <figcaption>Going to a smaller unit multiplies; a smaller unit always gives a bigger number.</figcaption>
+</figure>
+
 ## Units for rates
 
 A rate is the change in a quantity divided by the time taken. Its unit is the unit of the quantity divided by the unit of time.

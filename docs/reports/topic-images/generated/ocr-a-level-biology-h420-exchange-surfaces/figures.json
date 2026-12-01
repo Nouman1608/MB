@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ocr-a-level-biology-h420-exchange-surfaces--01-spirometer-trace.webp",
+  "width": 900,
+  "height": 612,
+  "after": "## Spirometry: lung volumes and oxygen uptake (e)",
+  "alt": "Schematic spirometer trace of repeated breaths sloping downwards over time. The height of one peak to trough is the tidal volume, the number of peaks per minute is the breathing rate, and the fall in the trace divided by time is the oxygen uptake. A worked example gives a ventilation rate of 0.48 times 15, which is 7.2 dm³ per minute, and an oxygen uptake of 3.20 minus 2.40 divided by 4.0, which is 0.20 dm³ per minute.",
+  "caption": "On a spirometer trace, breath height gives tidal volume and the downward slope gives oxygen uptake.",
+  "bytes": 107210
+ }
+]

@@ -79,6 +79,11 @@ A control system has:
 
 Negative feedback is the basis of homeostasis. Having separate mechanisms that raise and that lower a factor gives more precise control than one mechanism alone. Positive feedback is useful only when a fast, one-off change is needed; if it happens by accident, for example when a very low body temperature slows metabolism and reduces heat production further, it can be dangerous.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-biology-h420-communication-and-homeostasis--01-control-system-feedback.webp" width="900" height="600" alt="Flow diagram of a control system: a stimulus, which is a change from the set point, is detected by a receptor, passed by nerves or hormones to a coordinator such as the hypothalamus, then to an effector, a muscle or gland, which produces a response so the factor returns towards the set point. Below, two cards compare negative feedback, which reverses the change and keeps a factor stable, with positive feedback, which amplifies the change." loading="lazy">
+  <figcaption>A control system links receptor, coordinator and effector; negative feedback reverses a change, positive feedback amplifies it.</figcaption>
+</figure>
+
 ## Temperature control (d)
 
 **Endotherms** (mammals and birds) use heat from metabolism to keep a fairly constant core temperature. **Ectotherms** (such as reptiles, amphibians and most fish) rely largely on heat from their surroundings, so their body temperature varies with the environment.

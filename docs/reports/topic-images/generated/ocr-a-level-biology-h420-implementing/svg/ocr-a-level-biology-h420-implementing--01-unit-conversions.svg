@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Converting units</text>
+
+<text x="450" y="118" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Large unit to smaller unit: multiply</text>
+<rect x="130" y="140" width="160" height="46" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="210" y="171" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">mm</text>
+<line x1="300" y1="163" x2="540" y2="163" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="420" y="154" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">× 1000</text>
+<rect x="550" y="140" width="160" height="46" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="630" y="171" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">μm</text>
+<rect x="130" y="202" width="160" height="46" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="210" y="233" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">cm³</text>
+<line x1="300" y1="225" x2="540" y2="225" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="420" y="216" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">× 1000</text>
+<rect x="550" y="202" width="160" height="46" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="630" y="233" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">mm³</text>
+<rect x="130" y="264" width="160" height="46" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="210" y="295" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">dm³</text>
+<line x1="300" y1="287" x2="540" y2="287" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="420" y="278" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">× 1000</text>
+<rect x="550" y="264" width="160" height="46" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="630" y="295" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">cm³</text>
+<rect x="130" y="326" width="160" height="46" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="210" y="357" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">g</text>
+<line x1="300" y1="349" x2="540" y2="349" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="420" y="340" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">× 1000</text>
+<rect x="550" y="326" width="160" height="46" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="630" y="357" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">mg</text>
+<rect x="130" y="388" width="160" height="46" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="210" y="419" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">min</text>
+<line x1="300" y1="411" x2="540" y2="411" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="420" y="402" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">× 60</text>
+<rect x="550" y="388" width="160" height="46" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="630" y="419" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">s</text>
+<text x="450" y="470" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">Small unit to larger unit: divide by the same factor</text>
+<rect x="40" y="500" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A smaller unit gives a bigger number: 0.25 mm × 1000 = 250 μm.</text><text x="60" y="566" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Rate = change in quantity ÷ time. 28 cm³ in 4.0 min is 7.0 cm³ min⁻¹.</text><text x="60" y="596" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Always write the unit: a number without a unit scores no marks in most calculation questions.</text>
+</svg>

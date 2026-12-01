@@ -90,6 +90,11 @@ The outward push is larger than the inward pull, which is why some fluid is left
 
 Externally: coronary arteries on the surface supply the heart muscle; the aorta and pulmonary artery leave from the top, and the vena cava and pulmonary vein bring blood in. Internally: the right atrium and ventricle receive and pump deoxygenated blood to the lungs; the left side pumps oxygenated blood to the body. The **septum** separates the two sides. The **left ventricle wall is thickest** because it pumps blood all round the body against high resistance. **Atrioventricular valves** (tricuspid on the right, bicuspid on the left) are held by tendinous cords so they cannot turn inside out; **semilunar valves** sit at the bases of the aorta and pulmonary artery. In a dissection (PAG2), identify vessels by their walls (arteries thicker) and compare the ventricle walls.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-biology-h420-transport-in-animals--01-heart-route.webp" width="900" height="707" alt="Two columns separated by the septum. The right side carries deoxygenated blood from the vena cava to the right atrium, through the tricuspid valve to the right ventricle and out through the pulmonary artery. The left side carries oxygenated blood from the pulmonary vein to the left atrium, through the bicuspid valve to the left ventricle and out through the aorta. Notes say the left ventricle wall is thickest and describe the semilunar valves, tendinous cords and coronary arteries." loading="lazy">
+  <figcaption>The right side pumps deoxygenated blood to the lungs; the left side pumps oxygenated blood to the body.</figcaption>
+</figure>
+
 ## The cardiac cycle (f)
 
 | Stage | What happens | Valves |
