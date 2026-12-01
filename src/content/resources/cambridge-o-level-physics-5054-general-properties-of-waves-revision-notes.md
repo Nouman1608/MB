@@ -70,6 +70,11 @@ Units: m/s, Hz, m. Convert cm → m (÷ 100) and kHz → Hz (× 1000).
 - Amplitude is **half** the crest-to-trough height.
 - Frequency = waves passing ÷ time.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-general-properties-of-waves--01-wave-features.webp" width="900" height="644" alt="A transverse wave drawn about a dashed mean position with five numbered crests. One wavelength is marked from crest to crest, the amplitude from the mean position to a crest, and a trough is labelled. The first crest to the fifth crest spans four wavelengths. Energy travels along the wave while the vibration is at right angles to it." loading="lazy">
+  <figcaption>Wavelength is crest to crest, amplitude is from the mean position; five crests span four wavelengths.</figcaption>
+</figure>
+
 ## Transverse versus longitudinal
 
 | Transverse | Longitudinal |

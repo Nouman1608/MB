@@ -105,6 +105,11 @@ a lamp or ammeter.
 
 Find R at a point by R = V ÷ I using that point's readings.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-electrical-quantities--01-iv-graphs.webp" width="900" height="593" alt="Three current-against-p.d. graphs. The fixed resistor gives a straight line through the origin, so its resistance is constant. The filament lamp gives an S-shaped curve through the origin that flattens at high p.d. in either direction, so its resistance rises as it heats. The diode gives almost no current in reverse and a steep rise above a small forward p.d." loading="lazy">
+  <figcaption>I–V graphs: resistor (straight), filament lamp (S-shaped) and diode (one direction).</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Definition |

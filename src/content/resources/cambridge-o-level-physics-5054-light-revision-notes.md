@@ -81,6 +81,11 @@ gives c = 48.8°.
 reflected along the fibre. Advantages: much more information per second
 than copper cable, no electrical interference, thin and light.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-light--01-total-internal-reflection.webp" width="900" height="620" alt="Three ray diagrams of light inside glass meeting a glass and air boundary. When the angle of incidence i is less than the critical angle c, the ray refracts out into the air bending away from the normal with a weak reflected ray. At i equal to c the refracted ray runs along the boundary. For i greater than c all the light is reflected back into the glass. For glass with n equal to 1.50 the critical angle is 41.8 degrees." loading="lazy">
+  <figcaption>Below c light refracts out; at c it grazes the boundary; above c it is totally internally reflected.</figcaption>
+</figure>
+
 ## Thin lenses (3.2.3)
 
 | Term | Meaning |

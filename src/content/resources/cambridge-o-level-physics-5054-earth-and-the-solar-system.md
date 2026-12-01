@@ -111,6 +111,11 @@ The force that keeps a planet in orbit is the **gravitational attraction of the 
 
 The syllabus then states two linked trends as distance from the Sun increases: the Sun's field strength decreases, and the planets' orbital speeds decrease. An outer planet therefore has both a longer path (larger 2πr) and a lower speed, so its period is much longer. Doubling the radius more than doubles the period.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-earth-and-the-solar-system--01-orbits-gravity-speed.webp" width="900" height="782" alt="Diagram of the Sun with two circular orbits. On each planet a gravity arrow points towards the Sun and a velocity arrow points along the orbit at right angles to it. The further planet has a shorter gravity arrow and a shorter velocity arrow. A panel lists the eight planets in order from the Sun with the asteroid belt between Mars and Jupiter." loading="lazy">
+  <figcaption>Gravity acts towards the Sun and changes direction; further out, the field and the orbital speed are lower.</figcaption>
+</figure>
+
 ## Analysing and interpreting planetary data
 
 The data below are **invented for practice**; they do not describe real planets.

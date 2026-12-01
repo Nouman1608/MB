@@ -182,6 +182,11 @@ For water at standard atmospheric pressure: **melting point 0 °C, boiling point
 state the energy does work against the **forces between particles**, separating them, rather than
 increasing their kinetic energy, so the temperature stays constant.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-thermal-properties-and-temperature--01-heating-curve.webp" width="900" height="688" alt="Temperature against time heating curve with five sections: a slope as the solid warms, a flat section at 0 degrees Celsius while it melts, a slope as the liquid warms, a flat section at 100 degrees Celsius while it boils, and a slope as the gas warms. During the flat sections the energy separates the particles so the temperature does not rise." loading="lazy">
+  <figcaption>Heating curve: the temperature stays constant while a substance melts or boils.</figcaption>
+</figure>
+
 ## Evaporation versus boiling
 
 | Evaporation | Boiling |

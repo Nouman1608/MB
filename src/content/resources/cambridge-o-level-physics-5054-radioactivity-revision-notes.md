@@ -58,6 +58,11 @@ Identifying a source: measure the corrected count with no absorber, paper,
 aluminium and lead. A big drop with paper → α; a big drop with aluminium →
 β; counts left after aluminium but removed by lead → γ.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-radioactivity--01-penetration.webp" width="900" height="628" alt="Three arrows from a radioactive source meet barriers of paper, a few millimetres of aluminium and thick lead. Alpha is stopped by paper or a few centimetres of air. Beta passes the paper but is stopped by a few millimetres of aluminium. Gamma passes both and is only reduced by thick lead or concrete. Alpha is the most strongly ionising and gamma the least." loading="lazy">
+  <figcaption>Alpha is stopped by paper, beta by aluminium, and gamma is only reduced by thick lead.</figcaption>
+</figure>
+
 ## Decay (5.2.3)
 
 - A change in an **unstable nucleus**; spontaneous and random.
