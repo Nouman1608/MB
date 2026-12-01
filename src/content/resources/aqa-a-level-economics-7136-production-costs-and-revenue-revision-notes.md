@@ -52,6 +52,11 @@ All figures are invented.
 | Constant returns to scale | Output rises by exactly x% |
 | Decreasing returns to scale | Output rises by less than x% |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-production-costs-and-revenue--02-diminishing-returns.webp" width="900" height="682" alt="Bar chart of marginal product for six workers at the print workshop: 20, 30, 40, 30, 20 and 10 posters. Marginal product rises for the first three workers and falls from the fourth, which is diminishing returns. Marginal cost under the bars is 5.00, 3.33, 2.50, 3.33, 5.00 and 10.00." loading="lazy">
+  <figcaption>Falling marginal product from the fourth worker means rising marginal cost.</figcaption>
+</figure>
+
 ## Cost formulae (3.1.4.4)
 
 - TC = TFC + TVC
@@ -68,6 +73,11 @@ All figures are invented.
 - **LRAC** shape comes from economies and diseconomies of scale, not diminishing returns.
 - **Factor prices and productivity:** higher wages shift cost curves up unless productivity rises; firms substitute
   towards the relatively cheaper factor.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-production-costs-and-revenue--01-cost-curves.webp" width="900" height="682" alt="Graph of the print workshop with output on the horizontal axis and cost per poster on the vertical axis. Average total cost falls from 15.00 at 20 posters to a lowest value of 5.00 between 120 and 140 posters and then rises to 5.33 at 150. Marginal cost falls to 2.50 at 90 posters then rises to 5.00 at 140 and 10.00 at 150, cutting average total cost at its minimum." loading="lazy">
+  <figcaption>Marginal cost cuts average total cost at its minimum.</figcaption>
+</figure>
 
 ## Economies and diseconomies of scale (3.1.4.5)
 
@@ -92,6 +102,11 @@ All figures are invented.
 - Downward-sloping demand: MR lies below AR; for a straight-line demand curve MR falls twice as steeply.
 - TR rises while MR > 0, peaks where **MR = 0**, falls when MR < 0.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-production-costs-and-revenue--03-ar-mr-tr.webp" width="900" height="677" alt="Graph of average revenue and marginal revenue for a firm with market power. Average revenue falls from 10 at 1 unit to 5 at 6 units. Marginal revenue falls from 10 to 0 at 6 units, always below average revenue. Total revenue is at its maximum of 30 where marginal revenue is zero." loading="lazy">
+  <figcaption>MR lies below AR, and total revenue is highest where MR = 0.</figcaption>
+</figure>
+
 ## Profit (3.1.4.7)
 
 - Profit = TR − TC.
@@ -99,6 +114,11 @@ All figures are invented.
 - **Abnormal (supernormal) profit:** profit above normal profit.
 - Role of profit: signal of where resources should go, reward for risk, source of investment funds, incentive
   for entry.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-production-costs-and-revenue--04-profit-at-price-6.webp" width="900" height="667" alt="Graph of the print workshop marginal cost with a price line at 6.00. At 140 posters marginal cost is 5.00, below the price, so the fifth worker adds to profit. The sixth worker adds posters at a marginal cost of 10.00, above the price, and reduces profit. A table shows profit of 120 at 120 posters, 140 at 140 posters and 100 at 150 posters." loading="lazy">
+  <figcaption>At a price of 6.00, profit is highest at 140 posters.</figcaption>
+</figure>
 
 ## Technological change (3.1.4.8)
 

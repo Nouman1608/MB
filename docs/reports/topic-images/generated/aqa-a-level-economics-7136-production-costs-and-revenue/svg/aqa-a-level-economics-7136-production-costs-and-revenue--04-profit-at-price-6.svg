@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 667" width="900" height="667" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="667" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Print workshop: choosing output at a price of 6.00</text>
+
+<line x1="110" y1="440" x2="550" y2="440" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="440" x2="110" y2="140" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="546" y="480" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Output (posters a day)</text><text x="96" y="128" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Cost or price</text>
+<text x="422" y="462" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">120</text>
+<text x="474" y="462" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">140</text>
+<text x="500" y="462" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">150</text>
+<text x="100" y="315" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">5</text>
+<text x="100" y="289" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">6</text>
+<text x="100" y="185" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">10</text>
+<path d="M110,284 L526,284" fill="none" stroke="#2e6b62" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 6"/>
+<text x="119.2" y="274" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Price = MR = 6.00</text>
+<path d="M162,310 L240,353.42 L344,375 L422,353.42 L474,310 L500,180" fill="none" stroke="#b5602e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="162" cy="310" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="240" cy="353.42" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="344" cy="375" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="422" cy="353.42" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="474" cy="310" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="500" cy="180" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="344" y="405" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">MC</text>
+<line x1="474" y1="310" x2="474" y2="440" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<circle cx="474" cy="310" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="488" y="344" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">5th worker:</text>
+<text x="488" y="362" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">MC 5.00 &lt; 6.00</text>
+<text x="488" y="174" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="end">6th worker: MC 10.00 &gt; 6.00</text>
+<rect x="640" y="150" width="235" height="205" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="654" y="182" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Price 6.00</text>
+<text x="654" y="212" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Output</text>
+<text x="752" y="212" font-size="14" font-weight="700" fill="#4a5568" text-anchor="end">TR</text>
+<text x="805" y="212" font-size="14" font-weight="700" fill="#4a5568" text-anchor="end">TC</text>
+<text x="860" y="212" font-size="14" font-weight="700" fill="#4a5568" text-anchor="end">Profit</text>
+<text x="654" y="245" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">120</text>
+<text x="752" y="245" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">720</text>
+<text x="805" y="245" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">600</text>
+<text x="860" y="245" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">120</text>
+<text x="654" y="277" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">140</text>
+<text x="752" y="277" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">840</text>
+<text x="805" y="277" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">700</text>
+<text x="860" y="277" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="end">140</text>
+<text x="654" y="309" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">150</text>
+<text x="752" y="309" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">900</text>
+<text x="805" y="309" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">800</text>
+<text x="860" y="309" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">100</text>
+<text x="654" y="335" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">Highest profit at 140</text>
+<rect x="50" y="505" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="541" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Profit = TR − TC, and TC is assumed to include normal profit.</text><text x="70" y="571" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">5th worker: adds 20 posters at MC 5.00, below the price of 6.00, so profit rises.</text><text x="70" y="601" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">6th worker: adds 10 posters at 10.00, above the price, so profit falls (MC = MR reasoning).</text>
+</svg>

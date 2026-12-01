@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Country C: injections and withdrawals</text>
+
+<line x1="110" y1="450" x2="800" y2="450" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="450" x2="110" y2="130" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="796" y="490" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">National income (billion)</text><text x="96" y="118" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Billion</text>
+<text x="246" y="472" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">1,000</text>
+<text x="382" y="472" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">1,200</text>
+<text x="518" y="472" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">1,400</text>
+<text x="654" y="472" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">1,600</text>
+<text x="790" y="472" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">1,800</text>
+<text x="100" y="407.5" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">250</text>
+<text x="100" y="360" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">300</text>
+<text x="100" y="312.5" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">350</text>
+<text x="100" y="265" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">400</text>
+<text x="100" y="217.5" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">450</text>
+<path d="M246,260 L790,260" fill="none" stroke="#2b5a9a" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M246,212.5 L790,212.5" fill="none" stroke="#2b5a9a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 6"/>
+<path d="M246,402.5 L382,355 L518,307.5 L654,260 L790,212.5" fill="none" stroke="#b5602e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="654" y1="260" x2="654" y2="450" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="790" y1="212.5" x2="790" y2="450" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="654" cy="260" r="10" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="790" cy="212.5" r="10" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="722" y="300" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Equilibrium</text>
+<text x="722" y="320" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">1,600</text>
+<text x="254" y="248" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">Injections (I + G + X) = 400</text>
+<text x="254" y="200.5" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">Injections rise to 450</text>
+<text x="254" y="430.5" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Withdrawals (S + T + M)</text>
+<text x="804" y="194.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">New equilibrium: 1,800</text>
+<text x="382" y="140" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Below 1,600: injections</text>
+<text x="382" y="160" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">exceed withdrawals, income rises</text>
+<rect x="50" y="520" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Equilibrium: planned injections equal planned withdrawals, at income of 1,600.</text><text x="70" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A 50 rise in injections moves equilibrium to 1,800: income rises by 200, the multiplier at work.</text><text x="70" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Equilibrium income need not be full employment income.</text>
+</svg>

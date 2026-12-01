@@ -71,6 +71,11 @@ about what people believe is positive even if the belief itself is normative. Th
 statement ("if the aim is X, then Y works better") can be positive because the value judgement has been
 placed in the condition.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-economic-methodology-and-the-economic-problem--03-positive-or-normative.webp" width="900" height="642" alt="Flow chart. The test is whether evidence could in principle settle a claim. If yes, the claim is positive, even if false; the example is that a higher minimum wage in Country P reduced employment of 16 to 17 year olds. If it depends on what is good, it is normative; the example is that the minimum wage in Country P is too low to live on." loading="lazy">
+  <figcaption>One test separates positive from normative statements.</figcaption>
+</figure>
+
 ## Value judgements in decision making and policy
 
 The specification says people's views on the best option "are influenced by the positive consequences of
@@ -134,6 +139,11 @@ cost, which happens only when resources are equally productive in both uses.
 are unemployed. Moving to point C would add 14 thousand machines with **no** loss of food: there is no
 opportunity cost to using idle resources.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-economic-methodology-and-the-economic-problem--01-opportunity-cost-boundary.webp" width="900" height="682" alt="Production possibility boundary for Country N with food in million tonnes on the horizontal axis and machines in thousand on the vertical axis. Points A to F run from 0 food and 50 machines to 50 food and 0 machines, bowed outward. Opportunity cost of food rises from 0.2 to 2.7 thousand machines per million tonnes. A point inside the boundary at 20 food and 30 machines shows unemployed resources, 14 thousand machines below point C." loading="lazy">
+  <figcaption>Country N: the opportunity cost of food rises along a concave boundary.</figcaption>
+</figure>
+
 ## Production possibility diagrams that answer the question
 
 The specification lists four features: resource allocation, opportunity cost and trade-offs, unemployment of
@@ -156,6 +166,11 @@ All points **on** the boundary are **productively efficient**: no more of one go
 less of the other. Not all are **allocatively efficient**, because allocative efficiency requires the mix of
 output that best matches what society wants. Point F in Country N (all food, no machines) is productively
 efficient but almost certainly not allocatively efficient.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-economic-methodology-and-the-economic-problem--02-which-diagram.webp" width="900" height="787" alt="Four small production possibility diagrams. A movement along the boundary means more of one good and fewer of the other. A recession is a point inside an unchanged boundary. Better technology in machine making only pivots the boundary outward along the machine axis with the food intercept unchanged. Net investment or a larger labour force shifts the whole boundary outward." loading="lazy">
+  <figcaption>Choose the movement that matches the event in the question.</figcaption>
+</figure>
 
 ## Annotated model answer
 

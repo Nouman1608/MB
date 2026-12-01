@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 637" width="900" height="637" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="637" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Country C: two shocks that start abroad</text>
+
+<rect x="40" y="110" width="400" height="290" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="240" y="138" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Demand-side shock: AD shifts left</text>
+<line x1="100" y1="355" x2="410" y2="355" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="100" y1="355" x2="100" y2="165" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="410" y="377" font-size="12.5" font-weight="700" fill="#4a5568" text-anchor="end">Real national output</text>
+<text x="94" y="157" font-size="12.5" font-weight="700" fill="#4a5568" text-anchor="start">Price level</text>
+<path d="M125,191.3 L385,308.3" fill="none" stroke="#2b5a9a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="389" y="313.25" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="start">AD1</text>
+<path d="M125,216.0 L385,333.0" fill="none" stroke="#2e6b62" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="389" y="338" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">AD2</text>
+<path d="M125,330.0 L385,174.0" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="389" y="179" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">SRAS</text>
+<line x1="100" y1="250.71428571428572" x2="257.1428571428571" y2="250.71428571428572" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="257.1428571428571" y1="250.71428571428572" x2="257.1428571428571" y2="355" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<circle cx="257.1428571428571" cy="250.71428571428572" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="92" y="255.71428571428572" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="end">P1</text>
+<text x="257.1428571428571" y="372" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">Y1</text>
+<line x1="100" y1="264.85714285714283" x2="233.57142857142856" y2="264.85714285714283" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="233.57142857142856" y1="264.85714285714283" x2="233.57142857142856" y2="355" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<circle cx="233.57142857142856" cy="264.85714285714283" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="92" y="269.85714285714283" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="end">P2</text>
+<text x="233.57142857142856" y="372" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">Y2</text>
+<rect x="460" y="110" width="400" height="290" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="660" y="138" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Supply-side shock: SRAS shifts left</text>
+<line x1="520" y1="355" x2="830" y2="355" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="520" y1="355" x2="520" y2="165" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="830" y="377" font-size="12.5" font-weight="700" fill="#4a5568" text-anchor="end">Real national output</text>
+<text x="514" y="157" font-size="12.5" font-weight="700" fill="#4a5568" text-anchor="start">Price level</text>
+<path d="M545,191.3 L805,308.3" fill="none" stroke="#2b5a9a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="809" y="313.25" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="start">AD</text>
+<path d="M545,330.0 L805,174.0" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="809" y="196" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">SRAS1</text>
+<path d="M545,297.0 L756.6666666666667,170.0" fill="none" stroke="#2e6b62" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="760.6666666666667" y="161.99999999999997" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">SRAS2</text>
+<line x1="520" y1="250.71428571428572" x2="677.1428571428571" y2="250.71428571428572" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="677.1428571428571" y1="250.71428571428572" x2="677.1428571428571" y2="355" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<circle cx="677.1428571428571" cy="250.71428571428572" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="512" y="255.71428571428572" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="end">P1</text>
+<text x="677.1428571428571" y="372" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">Y1</text>
+<line x1="520" y1="236.57142857142856" x2="645.7142857142857" y2="236.57142857142856" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="645.7142857142857" y1="236.57142857142856" x2="645.7142857142857" y2="355" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<circle cx="645.7142857142857" cy="236.57142857142856" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="512" y="241.57142857142856" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="end">P2</text>
+<text x="645.7142857142857" y="372" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">Y2</text>
+<text x="240" y="430" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">Exports fall 15 billion; with k = 4,</text>
+<text x="240" y="450" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">income falls by up to 60 billion</text>
+<text x="660" y="430" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">World oil prices double: costs rise,</text>
+<text x="660" y="450" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">price level up and real output down</text>
+<rect x="50" y="475" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="511" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Demand-side shock: output falls, cyclical unemployment rises, inflationary pressure eases.</text><text x="70" y="541" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Supply-side shock: price level rises and output falls, a combination called stagflation.</text><text x="70" y="571" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Dilemma for demand-side policy: raising AD worsens inflation, cutting it worsens unemployment.</text>
+</svg>
