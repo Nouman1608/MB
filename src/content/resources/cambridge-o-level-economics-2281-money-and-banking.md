@@ -63,6 +63,11 @@ The clearest way to explain a function is to show the problem it solves.
 
 **Worked example 1: when the store of value fails.** A family keeps $2,000 in cash for a year while prices rise by 8%. The cash now buys only 2,000 ÷ 1.08 = $1,852 worth of goods at the old prices, a loss of about $148 of purchasing power. If the family had placed it in a deposit paying 3% interest, it would have $2,060, worth 2,060 ÷ 1.08 = $1,907 in old prices. Interest reduces the loss but does not remove it. When prices rise very fast, people stop holding money, spend it immediately or switch to goods or a foreign currency, and money starts to fail as a medium of exchange too.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-money-and-banking--01-functions-of-money.webp" width="900" height="636" alt="Four rows linking a problem under barter to the function of money that solves it. The need for a double coincidence of wants is solved by money as a medium of exchange. No common measure of value is solved by unit of account. Goods that perish or cost money to store are solved by store of value. Debts in goods that are hard to define and repay are solved by standard of deferred payment." loading="lazy">
+  <figcaption>Each function of money solves a problem that barter cannot.</figcaption>
+</figure>
+
 ### Characteristics: judging an item
 
 Good money is **acceptable, durable, portable, divisible, homogeneous (uniform), limited in supply and stable in value**. Exam questions often ask you to judge a given item. Work through the list and give a reason for each judgement.

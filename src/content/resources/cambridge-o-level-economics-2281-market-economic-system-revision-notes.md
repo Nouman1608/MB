@@ -59,6 +59,11 @@ A **market economic system** allocates resources mainly through the **price mech
 4. Land, labour and capital move in from products where demand has fallen (reallocation).
 5. Until supply catches up, the higher price limits who buys (rationing).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-market-economic-system--01-price-mechanism-steps.webp" width="900" height="688" alt="Five-step chain. Demand for a product rises. A shortage at the old price makes the price rise, which is the signal. Profit rises, so firms expand and new firms enter, which is the incentive. Land, labour and capital move in from products with falling demand, which is reallocation. Until supply catches up, the higher price limits who buys, which is rationing." loading="lazy">
+  <figcaption>Signal, incentive, reallocation and rationing: prices steer resources without a planner.</figcaption>
+</figure>
+
 ## Advantages, with the reason
 
 | Advantage | Why it happens |

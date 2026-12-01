@@ -60,6 +60,11 @@ Markets fail to provide public goods, under-provide merit goods, over-produce go
 | National | Law and defence; health and education systems; competition and safety law; taxes and benefits; managing the economy | Can set rules for the whole country; can tax and borrow on a large scale | Far from local needs; slower; cannot control other countries |
 | International | Trade agreements; membership of international organisations; climate, pollution, fish stock and disease agreements; aid | Can deal with cross-border problems | Depends on countries agreeing and keeping to agreements |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-the-role-of-government--01-three-levels.webp" width="900" height="658" alt="Three columns for the levels of government. Local government: waste collection, local roads, parks, planning permission and licences; best suited to problems in one area. National government: law and defence, health and education, competition and safety law, taxes and benefits, managing the economy; best suited to problems needing one rule everywhere. International: trade agreements, the World Trade Organization, International Monetary Fund and World Bank, agreements on climate, pollution, fish stocks and disease, and aid; best suited to problems that cross borders." loading="lazy">
+  <figcaption>Match the level of government to the problem; many problems need all three.</figcaption>
+</figure>
+
 ## International organisations to know
 
 - **World Trade Organization**: sets rules for international trade and settles trade disputes.

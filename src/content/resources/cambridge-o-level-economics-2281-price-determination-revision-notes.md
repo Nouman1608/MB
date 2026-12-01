@@ -85,6 +85,11 @@ Adjustment is fast where prices are easy to change (auctions, street markets) an
 - Pe and Qe marked with dashed lines from the crossing point.
 - For disequilibrium: a horizontal line at the given price, with Qd and Qs marked where it meets each curve, and the gap labelled "shortage" or "surplus".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-price-determination--01-equilibrium-and-gaps.webp" width="900" height="636" alt="Demand and supply diagram. D slopes down and S slopes up and cross at the equilibrium, with the equilibrium price Pe on the vertical axis and equilibrium quantity Qe on the horizontal axis. At a price above Pe the quantity supplied exceeds the quantity demanded, a surplus. At a price below Pe the quantity demanded exceeds the quantity supplied, a shortage." loading="lazy">
+  <figcaption>Above Pe there is a surplus; below Pe there is a shortage; they cross at equilibrium.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Swapping shortage and surplus. Low price, shortage; high price, surplus.

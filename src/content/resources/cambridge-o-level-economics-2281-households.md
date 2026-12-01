@@ -81,6 +81,11 @@ Interest rates rise from 4% to 6%.
 
 The same policy cuts D's spending and may raise E's. This is the heart of "between different households": a change in interest rates moves income from borrowers to savers. Younger households, who are more likely to have mortgages, tend to lose; older households, who are more likely to hold savings, tend to gain.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-households--01-interest-rate-rise.webp" width="900" height="640" alt="When interest rates rise from 4 percent to 6 percent, a borrower with a variable-rate debt of 60,000 dollars pays 200 dollars a month at 4 percent and 300 dollars a month at 6 percent, leaving less to spend. A saver with 20,000 dollars earns 800 dollars a year at 4 percent and 1,200 dollars a year at 6 percent. The change moves income from borrowers to savers. Income and confidence are two other influences." loading="lazy">
+  <figcaption>A rise in interest rates hurts borrowers and helps savers.</figcaption>
+</figure>
+
 ## Influence 3: confidence
 
 **Confidence** is how secure households feel about their future jobs, incomes and prices. It matters because spending and borrowing are decisions about the future.

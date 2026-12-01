@@ -135,6 +135,11 @@ A government cannot always meet every criterion at once, so it decides which aim
 
 Not every pair conflicts. Growth usually helps employment, since firms need more workers to produce more. Low inflation supports the balance of payments by keeping exports competitive. Strong answers say when aims support each other as well as when they clash.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-the-macroeconomic-aims-of-government--01-aims-and-conflicts.webp" width="900" height="652" alt="Four of the five macroeconomic aims arranged in a square: economic growth, stable prices, full employment and balance of payments stability, each with its measure. Three rust lines mark the named conflicts: full employment versus stable prices, economic growth versus balance of payments stability, and full employment versus balance of payments stability. Teal lines link aims that support each other: growth and employment, and low inflation and the balance of payments. Redistribution of income, the fifth aim, is shown separately." loading="lazy">
+  <figcaption>Three named conflicts between aims; some aims support each other.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Defining full employment as zero unemployment or stable prices as no price change.

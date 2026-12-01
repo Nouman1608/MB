@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 604" width="900" height="604" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="604" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The price mechanism answers what, how and for whom</text>
+
+<rect x="40" y="100" width="230" height="94" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="155" y="156" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="middle">What to produce?</text>
+<line x1="274" y1="147" x2="318" y2="147" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="322" y="100" width="538" height="94" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text x="342" y="124" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Goods with rising demand rise in price and profit,</text>
+<text x="342" y="148" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">so firms make more; resources leave goods</text>
+<text x="342" y="172" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">with falling demand</text>
+<rect x="40" y="212" width="230" height="94" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="155" y="268" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="middle">How to produce?</text>
+<line x1="274" y1="259" x2="318" y2="259" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="322" y="212" width="538" height="94" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text x="342" y="236" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Firms choose the lowest-cost method at current</text>
+<text x="342" y="260" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">factor prices; dearer wages push them</text>
+<text x="342" y="284" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">towards machines</text>
+<rect x="40" y="324" width="230" height="94" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="155" y="380" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="middle">For whom?</text>
+<line x1="274" y1="371" x2="318" y2="371" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="322" y="324" width="538" height="94" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text x="342" y="360" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Those willing and able to pay:</text>
+<text x="342" y="384" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">income decides ability to pay</text>
+<text x="450" y="462" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">The three jobs of price</text>
+<rect x="40" y="476" width="260" height="96" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="56" y="506" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Signalling</text>
+<text x="56" y="532" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">carries information about</text>
+<text x="56" y="553" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">changes in demand or supply</text>
+<rect x="320" y="476" width="260" height="96" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="336" y="506" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Incentive</text>
+<text x="336" y="532" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">higher prices and profits</text>
+<text x="336" y="553" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">encourage more supply</text>
+<rect x="600" y="476" width="260" height="96" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="616" y="506" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Rationing</text>
+<text x="616" y="532" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">a higher price limits a scarce</text>
+<text x="616" y="553" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">good to those willing and able</text>
+</svg>
