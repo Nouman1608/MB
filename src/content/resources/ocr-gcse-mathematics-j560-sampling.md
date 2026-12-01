@@ -138,6 +138,11 @@ In a **simple random sample**, every member of the population has an equal chanc
 
 The sample is members **583, 117 and 249**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-sampling--01-random-sampling-steps.webp" width="900" height="590" alt="Five steps for a simple random sample: 1 get a full list of the population, the sampling frame; 2 number every member using the same number of digits; 3 generate random numbers; 4 ignore any number with no matching member and any repeat; 5 stop when you reach the sample size. The method gives every member an equal chance of selection. A sample that looks unusual by chance is not bias." loading="lazy">
+  <figcaption>Simple random sampling: list, number, draw random numbers, discard out-of-range and repeats, stop at the sample size.</figcaption>
+</figure>
+
 ## Bias in sampling
 
 A sample is **biased** when the way it is chosen makes some members of the population more likely to be included than others, so the results lean one way. Bias comes from the method, so collecting more data the same way does not remove it.

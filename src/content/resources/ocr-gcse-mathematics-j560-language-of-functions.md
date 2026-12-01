@@ -85,6 +85,11 @@ Every input has exactly one output, but different inputs can share an output: �
 
 To find an input from an output, set up an equation. For y = 3(x − 4) and output 21: 3(x − 4) = 21, so x − 4 = 7 and x = 11.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-language-of-functions--01-function-machines.webp" width="900" height="580" alt="Two function machines. y equals a x plus b is input x, times a, plus b, output y. y equals a times the bracket x plus b is input x, plus b, times a, output y. The order of operations decides the order of the boxes. For Higher tier, an inverse undoes each box in the opposite order, and a composite function A then B puts the whole expression for A wherever x appears in B." loading="lazy">
+  <figcaption>The order of operations decides the order of the boxes. Higher tier: an inverse reverses the boxes; a composite puts one function inside the next.</figcaption>
+</figure>
+
 ## Inverse functions (Higher tier only)
 
 The inverse function reverses the process: it takes an output back to the input that produced it.

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" width="900" height="590" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="590" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Which chart?</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Match the chart to the type of data</text>
+<rect x="30" y="130" width="270" height="96" rx="14" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2.5"/><text x="165" y="185.14" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Categorical</text>
+<line x1="306" y1="178" x2="350" y2="178" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="355" y="130" width="515" height="96" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="380" y="172" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Bar chart (gaps between bars),</text>
+<text x="380" y="202" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">pie chart or pictogram</text>
+<rect x="715" y="170" width="22" height="40" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/><rect x="743" y="148" width="22" height="62" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/><rect x="771" y="182" width="22" height="28" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/><path d="M825,178 L853,178 A28,28 0 0 0 807,156.55 Z" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round"/><path d="M825,178 L807,156.55 A28,28 0 1 0 853,178 Z" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="30" y="242" width="270" height="96" rx="14" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2.5"/><text x="165" y="297.14" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Ungrouped discrete</text>
+<line x1="306" y1="290" x2="350" y2="290" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="355" y="242" width="515" height="96" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="380" y="284" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Vertical line chart,</text>
+<text x="380" y="314" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">or bar chart</text>
+<line x1="725" y1="322" x2="725" y2="292" stroke="#1e2a44" stroke-width="4" stroke-linecap="round" /><circle cx="725" cy="292" r="5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/><line x1="755" y1="322" x2="755" y2="267" stroke="#1e2a44" stroke-width="4" stroke-linecap="round" /><circle cx="755" cy="267" r="5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/><line x1="785" y1="322" x2="785" y2="302" stroke="#1e2a44" stroke-width="4" stroke-linecap="round" /><circle cx="785" cy="302" r="5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/><line x1="815" y1="322" x2="815" y2="280" stroke="#1e2a44" stroke-width="4" stroke-linecap="round" /><circle cx="815" cy="280" r="5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<rect x="30" y="354" width="270" height="96" rx="14" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2.5"/><text x="165" y="409.14" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Over time</text>
+<line x1="306" y1="402" x2="350" y2="402" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="355" y="354" width="515" height="96" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="380" y="396" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Line graph, with time on</text>
+<text x="380" y="426" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">the horizontal axis</text>
+<polyline points="715,419 745,394 775,412 805,379 835,399" fill="none" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="30" y="466" width="270" height="96" rx="14" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2.5"/><text x="165" y="507.49" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Grouped continuous</text><text x="165" y="534.79" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">(Higher tier only)</text>
+<line x1="306" y1="514" x2="350" y2="514" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="355" y="466" width="515" height="96" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="380" y="508" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Histogram, or a cumulative</text>
+<text x="380" y="538" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">frequency graph</text>
+<rect x="715" y="521" width="24" height="25" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/><rect x="739" y="498" width="24" height="48" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/><rect x="763" y="480" width="24" height="66" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/><rect x="787" y="506" width="24" height="40" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/><rect x="811" y="528" width="24" height="18" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+</svg>
