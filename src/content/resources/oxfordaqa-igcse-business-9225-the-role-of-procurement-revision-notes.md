@@ -92,6 +92,11 @@ The cheapest supplier is not always the best value: late or faulty supplies can 
 - Total supplier cost = price x quantity + expected cost of late deliveries + cost of defects.
 - Cost per usable unit = total cost / usable units.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-the-role-of-procurement--01-bulk-against-jit.webp" width="900" height="602" alt="Bulk buying 1,200 units costs $6,000 plus $100 delivery, a total of $6,100. JIT with four deliveries costs 1,200 units at $5.40, $6,480, plus 4 deliveries at $100, $400, a total of $6,880. The extra cost of JIT is $780, less a saving on holding costs of $225, a net extra cost of $555 a month." loading="lazy">
+  <figcaption>Compare the extra cost of JIT with the holding costs it saves.</figcaption>
+</figure>
+
 ## How to evaluate a JIT decision
 
 1. State the benefits: lower holding cost, less waste.

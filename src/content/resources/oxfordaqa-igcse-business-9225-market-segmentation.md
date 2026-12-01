@@ -130,6 +130,11 @@ Over 51:   2% x 25,000 =   500 members; cost per member = $12,000 / 500   = $24.
 
 The social media campaign wins three times as many members for the same budget. The over-51s are a larger group, but fewer are likely to join. The gym also needs to consider that older members might stay longer, so the lifetime value may differ.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-market-segmentation--01-segments-and-methods.webp" width="900" height="690" alt="Six customer segments and the marketing methods that suit them. Young adults: social media, influencers, mobile offers and student discounts. Families: family offers, shared packs, TV and online adverts. Older customers: local newspapers, direct mail and in-store advice. High income: premium packaging, exclusive events and quality service. Low income: low prices, discounts and loyalty points. Local area: local radio, posters and regional offers." loading="lazy">
+  <figcaption>Choose the marketing method that suits the segment, and say why it suits them.</figcaption>
+</figure>
+
 ## Limits of segmentation
 
 - Segments overlap. A 20-year-old may be a student on a low income or a young professional on a high one.

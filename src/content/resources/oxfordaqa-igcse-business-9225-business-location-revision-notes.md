@@ -70,6 +70,11 @@ Site A: $3,500 + $9,000 + $1,200 = $13,700 a month. Site B: $2,000 + $7,500 + $3
 
 **Customers from footfall** = people passing x percentage entering. 1,200 x 5% = 60 customers a day.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-business-location--01-site-cost-comparison.webp" width="900" height="536" alt="Two stacked bars of monthly costs. Site A: rent $3,500, wages $9,000 and transport $1,200, total $13,700. Site B: rent $2,000, wages $7,500 and transport $3,000, total $12,500. Site B is cheaper by $1,200 a month, or $14,400 a year." loading="lazy">
+  <figcaption>Add up rent, wages and transport for each site: the cheaper rent does not always give the cheaper site.</figcaption>
+</figure>
+
 ## How governments influence location
 
 - **Grants and cheap loans** for areas with high unemployment.
