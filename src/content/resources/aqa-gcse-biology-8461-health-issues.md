@@ -62,6 +62,11 @@ The specification lists four interactions. For each, learn a cause-and-effect ch
 
 Questions often present an unfamiliar case. If a patient on drugs that suppress the immune system keeps catching infections, recognise the first interaction and apply its chain to that patient.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-health-issues--01-disease-interactions.webp" width="900" height="533" alt="Four rows, each a chain of boxes joined by arrows. Immune defects lead to infections: fewer working white blood cells, pathogens are not destroyed, infection. Viruses lead to cancers: a virus living inside cells changes them, cells divide uncontrollably, tumour. Pathogen-triggered immune reactions lead to allergies: the immune system later over-reacts, skin rashes and asthma. Severe physical ill health leads to mental illness: pain, disability, loss of work or independence, depression." loading="lazy">
+  <figcaption>The four interactions between types of disease, each written as a chain of cause and effect.</figcaption>
+</figure>
+
 ## Handling disease data
 
 ### Incidence and rates

@@ -51,6 +51,11 @@ These are condensed recall notes for **4.2.2.6 The effect of lifestyle on some n
 | Smoking and alcohol in pregnancy | Harm to unborn babies | Carbon monoxide reduces oxygen to the fetus (low birth weight, premature birth); alcohol harms development |
 | Carcinogens, including ionising radiation | Cancer | DNA damaged → uncontrolled cell division |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-the-effect-of-lifestyle-on-some-non-communicable-diseases--01-six-named-effects.webp" width="900" height="642" alt="A table of six lifestyle factors, the disease or effect each causes and how. Diet, smoking and exercise affect cardiovascular disease. Obesity leads to type 2 diabetes because body cells stop responding properly to insulin. Alcohol affects liver and brain function. Smoking causes lung disease and lung cancer through tar. Smoking and alcohol in pregnancy harm unborn babies. Carcinogens, including ionising radiation, cause cancer by damaging DNA." loading="lazy">
+  <figcaption>Six named effects of lifestyle factors on non-communicable diseases.</figcaption>
+</figure>
+
 ## Key statements to quote
 
 - A causal mechanism has been proven for some risk factors, but not in others.

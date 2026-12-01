@@ -78,6 +78,11 @@ cover the rest of Topic 5.
 | Treatment | Insulin injections | Carbohydrate-controlled diet; exercise |
 | Risk factor | | Obesity |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-hormonal-coordination-in-humans--01-blood-glucose.webp" width="900" height="488" alt="Two columns of boxes joined by down arrows. When blood glucose is too high, the pancreas releases insulin, glucose moves from the blood into cells, and in liver and muscle cells excess glucose is converted to glycogen for storage. When blood glucose is too low, which is Higher tier only, the pancreas releases glucagon, glycogen is converted into glucose, and glucose is released into the blood." loading="lazy">
+  <figcaption>Insulin lowers high blood glucose; glucagon (Higher tier only) raises low blood glucose.</figcaption>
+</figure>
+
 ## Water and nitrogen (Biology only)
 
 - Lungs (breathing out) and skin (sweat): **uncontrolled** losses.

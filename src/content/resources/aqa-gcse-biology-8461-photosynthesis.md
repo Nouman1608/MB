@@ -49,6 +49,11 @@ carbon dioxide + water  ------>  glucose + oxygen
   through the xylem.
 - **Products:** oxygen diffuses out of the leaf or is used in respiration; glucose is used or converted.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-photosynthesis--01-equation-and-factors.webp" width="900" height="464" alt="The photosynthesis equation as four boxes: carbon dioxide (CO2) plus water (H2O) on the left, an arrow labelled light energy needed, then glucose (C6H12O6) plus oxygen (O2) on the right. Below are four cards for the factors that affect the rate: light intensity provides the energy; carbon dioxide concentration is a reactant; temperature is enzyme-controlled and rises to an optimum then falls sharply as enzymes denature; the amount of chlorophyll absorbs light and is reduced by disease or magnesium deficiency." loading="lazy">
+  <figcaption>Carbon dioxide and water make glucose and oxygen using light energy; four factors affect the rate.</figcaption>
+</figure>
+
 ## Thinking about rate as a supply chain
 
 The rate of photosynthesis can only be as fast as its slowest input allows. Each of the four factors supplies

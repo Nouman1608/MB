@@ -119,6 +119,11 @@ cope with a new disease.
 | What is favoured | Characteristics that help survival | Characteristics humans want |
 | Speed | Usually slow | Faster |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-variation-and-evolution--01-selective-breeding.webp" width="900" height="418" alt="Four boxes joined by arrows from left to right: choose parents with the desired characteristic, breed them, choose offspring with the desired characteristic, breed them then repeat. A note says this continues until all the offspring show the characteristic. A second note gives the risk: inbreeding leaves them prone to disease or inherited defects and gives less variation." loading="lazy">
+  <figcaption>Selective breeding: choose, breed, choose, breed, repeated over many generations.</figcaption>
+</figure>
+
 ## 4.6.2.4 Genetic engineering
 
 **Genetic engineering** modifies the **genome** of an organism by **introducing a gene from another organism** to

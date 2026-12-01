@@ -66,6 +66,11 @@ fertilised egg:   39 + 39 = 78 chromosomes (two sets restored)
 embryo cells:     78 (mitosis keeps the number)
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-reproduction--01-meiosis-steps.webp" width="900" height="326" alt="Four boxes joined by arrows from left to right. One, genetic information is copied. Two, the cell divides twice. Three, four gametes are made, each with a single set of chromosomes. Four, all the gametes are genetically different. A note below says that fertilisation restores the full number of chromosomes, then mitosis makes more cells and the cells differentiate." loading="lazy">
+  <figcaption>Meiosis: one cell divides twice to make four genetically different gametes.</figcaption>
+</figure>
+
 ## 4.6.1.3 Advantages of each method (Biology only)
 
 | Sexual reproduction | Asexual reproduction |
