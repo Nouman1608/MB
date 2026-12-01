@@ -56,6 +56,11 @@ These notes cover the section 3.3 statement "Accounting for depreciation and dis
 
 Shortcut: NBV after n years on reducing balance = cost × (1 − rate)ⁿ. For example, 40,000 at 20% for 2 years: 40,000 × 0.8 × 0.8 = 25,600.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-accounting-9215-depreciation-and-disposal--01-two-methods.webp" width="900" height="642" alt="Bar chart comparing annual depreciation on equipment costing 9,600. Straight line charges 3,000 in each of three years. Reducing balance at 50 percent charges 4,800, 2,400 and 1,200. Straight line leaves 600 after three years and reducing balance leaves 1,200." loading="lazy">
+  <figcaption>Straight line is level at 3,000; reducing balance starts at 4,800 and falls.</figcaption>
+</figure>
+
 ## Part-year policies
 
 - **Time basis**: months owned ÷ 12 × annual charge, in the year of purchase and the year of sale.

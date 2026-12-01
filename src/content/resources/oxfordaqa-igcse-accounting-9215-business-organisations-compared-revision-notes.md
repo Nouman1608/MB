@@ -77,6 +77,11 @@ These notes cover the section 3.4 statement "The advantages and disadvantages of
 | Statement of financial position | Equity | Non-current liability |
 | Income statement | Dividends not an expense | Interest is an expense |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-accounting-9215-business-organisations-compared--01-share-or-loan-capital.webp" width="900" height="662" alt="Two-column comparison of share capital and loan capital. Share capital: provided by shareholders who become owners; dividends paid only if directors decide and there are profits; not normally repaid; ordinary shareholders vote; shown as equity; dividends are not an expense. Loan capital: provided by lenders who are not owners; interest must be paid whether or not there is a profit; repaid on an agreed date; no vote; shown as a non-current liability; interest is an expense." loading="lazy">
+  <figcaption>Shareholders are owners paid dividends; lenders are paid compulsory interest.</figcaption>
+</figure>
+
 ## Quick example
 
 A company has 8% debentures of 50,000. Interest = 8% × 50,000 = 4,000 a year, charged as an expense whether profit is high or low. If it raised the 50,000 by issuing shares instead, it would pay no compulsory return, but the new shareholders would share control and future dividends.
