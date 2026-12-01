@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Print workshop: MC and average total cost</text>
+
+<line x1="110" y1="450" x2="790" y2="450" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="450" x2="110" y2="120" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="786" y="490" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Output (posters a day)</text><text x="96" y="108" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Cost per poster</text>
+<text x="190" y="472" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">20</text>
+<text x="310" y="472" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">50</text>
+<text x="470" y="472" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">90</text>
+<text x="590" y="472" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">120</text>
+<text x="670" y="472" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">140</text>
+<text x="710" y="472" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">150</text>
+<text x="100" y="355" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">5</text>
+<text x="100" y="255" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">10</text>
+<text x="100" y="155" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">15</text>
+<path d="M190,150 L310,290 L470,338.8 L590,350 L670,350 L710,343.4" fill="none" stroke="#2b5a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M190,350 L310,383.4 L470,400 L590,383.4 L670,350 L710,250" fill="none" stroke="#b5602e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="190" cy="150" r="5" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="310" cy="290" r="5" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="470" cy="338.8" r="5" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="590" cy="350" r="5" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="670" cy="350" r="5" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="710" cy="343.4" r="5" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="190" cy="350" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="310" cy="383.4" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="470" cy="400" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="590" cy="383.4" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="670" cy="350" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="710" cy="250" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="202" y="154" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">ATC</text>
+<text x="722" y="255" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">MC</text>
+<text x="558" y="290" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">ATC lowest: 5.00</text>
+<text x="558" y="309" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">between 120 and 140 posters</text>
+<line x1="610" y1="318" x2="630" y2="338" stroke="#1e2a44" stroke-width="2" marker-end="url(#ah)"/>
+<text x="194" y="380" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">MC</text>
+<rect x="50" y="520" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Fixed cost 200 a day; each worker costs 100 a day, so MC = 100 ÷ marginal product.</text><text x="70" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">MC is below ATC at 120 posters (ATC falling) and above it at 150 (ATC rising).</text><text x="70" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">MC cuts ATC at the minimum of ATC. Points are the lesson table; lines join them.</text>
+</svg>

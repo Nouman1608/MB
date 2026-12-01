@@ -66,6 +66,11 @@ future generations to meet their needs; an evaluation should ask what kind of gr
 Potential output cannot be observed directly; it has to be estimated, so measured output gaps are uncertain and
 often revised. That is an evaluation point when an extract quotes one.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-economic-performance--01-output-gap.webp" width="900" height="697" alt="Vertical scale of real GDP in billion for Country P with potential output of 2,000 shown as a dashed line. Actual output of 1,960 lies below it, a gap of minus 40, which is minus 2.0 per cent, a negative output gap. Actual output of 2,050 lies above it, a gap of plus 50, which is plus 2.5 per cent, a positive output gap." loading="lazy">
+  <figcaption>Output gap for Country P: potential output 2,000 billion.</figcaption>
+</figure>
+
 ## Reading the cycle from indicators
 
 The specification asks you to use real GDP, inflation, unemployment and investment to identify phases of the
@@ -85,6 +90,11 @@ hold on to trained staff early in a downturn.
 bubbles, destabilising speculation, and "animal spirits" or herding, where optimism or pessimism spreads and
 drives spending beyond what fundamentals justify. Both domestic and global, demand-side and supply-side shocks can
 change the phase.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-economic-performance--03-cycle-indicators.webp" width="900" height="757" alt="A wave of real GDP around a dashed trend line with four phases labelled: boom at the peak, downturn on the way down, recession at the trough and recovery on the way up. Under each phase, a panel lists real GDP growth, the output gap, unemployment, inflation and investment as set out in the lesson." loading="lazy">
+  <figcaption>The four phases of the cycle and the indicators that identify them.</figcaption>
+</figure>
 
 ## Unemployment: measures and types
 
@@ -133,6 +143,11 @@ for example when people hoard money in a crisis.
 inflation. The specification also warns that **deflationary policies** reduce AD but do not necessarily cause
 deflation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-economic-performance--04-equation-of-exchange.webp" width="900" height="692" alt="Three columns using MV = PQ with V equal to 4. Start: M 500, Q 1,000, PQ 2,000, P 2.0. M rises 10 per cent to 550: PQ 2,200 and P 2.2. M at 550 and Q growing 3 per cent to 1,030: P about 2.14, a rise of about 6.8 per cent. Bars show the price level in each case." loading="lazy">
+  <figcaption>The quantity theory: a rise in M raises the price level unless output grows.</figcaption>
+</figure>
+
 ## Conflicts and the Phillips curves
 
 **Short-run Phillips curve.** When the output gap is positive and unemployment is low, firms compete for workers,
@@ -148,6 +163,11 @@ long-run curve is **vertical at the natural rate**: in the long run there is no 
 unemployment below the natural rate without accelerating inflation. Supply-side policies that reduce the natural
 rate shift the long-run curve left. This underpins the **monetarist and supply-side view** in the specification
 that the major objectives are compatible in the long run, even though they can conflict in the short run.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-economic-performance--02-phillips-curves.webp" width="900" height="682" alt="Phillips curve diagram with unemployment rate on the horizontal axis and inflation rate on the vertical axis. A vertical long-run Phillips curve sits at the natural rate. Starting at the natural rate (1), raising AD moves the economy along the short-run Phillips curve to lower unemployment and higher inflation (2). Expectations then shift the short-run curve up and unemployment returns to the natural rate at higher inflation (3)." loading="lazy">
+  <figcaption>Pushing unemployment below the natural rate raises inflation without a lasting gain.</figcaption>
+</figure>
 
 ## Common errors
 

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 767" width="900" height="767" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="767" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The Keynesian aggregate supply curve</text>
+
+<line x1="110" y1="400" x2="670" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="400" x2="110" y2="130" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="666" y="440" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Real national output</text><text x="96" y="118" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price level</text>
+<path d="M150,360 L330,360" fill="none" stroke="#2e6b62" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M330,360 Q 500,355 545,215" fill="none" stroke="#8a6d0d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M545,215 L549,150" fill="none" stroke="#b5602e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="560" y="160" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">AS</text>
+<rect x="40" y="470" width="265" height="115" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="54" y="498" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Horizontal: deep recession</text>
+<text x="54" y="525" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Rise in AD: real output and</text>
+<text x="54" y="546" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">employment rise; little or no</text>
+<text x="54" y="567" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">rise in the price level</text>
+<rect x="318" y="470" width="265" height="115" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="332" y="498" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Rising: approaching capacity</text>
+<text x="332" y="525" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Rise in AD: both output and</text>
+<text x="332" y="546" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">prices rise</text>
+<rect x="596" y="470" width="265" height="115" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="610" y="498" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Vertical: full capacity</text>
+<text x="610" y="525" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Rise in AD: only the price</text>
+<text x="610" y="546" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">level rises</text>
+<text x="230" y="345" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Large spare capacity</text>
+<text x="390" y="300" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">Bottlenecks appear</text>
+<text x="535" y="190" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">Full capacity</text>
+<rect x="50" y="605" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="641" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The Keynesian AS curve has three ranges; the same rise in AD has different effects in each.</text><text x="70" y="671" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The vertical LRAS instead marks normal capacity output: more AD only raises prices in the long run.</text><text x="70" y="701" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">If an extract describes high unemployment and idle factories, the horizontal range fits.</text>
+</svg>

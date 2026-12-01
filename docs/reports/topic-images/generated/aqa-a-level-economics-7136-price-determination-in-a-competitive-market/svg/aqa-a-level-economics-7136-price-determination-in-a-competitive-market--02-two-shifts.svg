@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 622" width="900" height="622" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="622" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Country H: two shifts in the helmet market</text>
+
+<rect x="40" y="105" width="260" height="330" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="170" y="135" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">Event 1: demand rises</text>
+<line x1="80" y1="365" x2="280" y2="365" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="80" y1="365" x2="80" y2="175" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="280" y="383" font-size="12.5" font-weight="700" fill="#4a5568" text-anchor="end">Quantity</text>
+<text x="76" y="168" font-size="12.5" font-weight="700" fill="#4a5568" text-anchor="start">Price</text>
+<path d="M80,245 L256,355" fill="none" stroke="#4a5568" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="259" y="360" font-size="13" font-weight="700" fill="#4a5568" text-anchor="start">D0</text>
+<path d="M80,215 L256,325" fill="none" stroke="#2b5a9a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="259" y="330" font-size="13" font-weight="700" fill="#2b5a9a" text-anchor="start">D1</text>
+<path d="M80,350 L256,295" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="259" y="300" font-size="13" font-weight="700" fill="#b5602e" text-anchor="start">S</text>
+<circle cx="192" cy="315" r="6" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="224" cy="305" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="170" y="395" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">P = 12, Q = 900</text>
+<text x="170" y="415" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">PES = 28.6 ÷ 20 = 1.43</text>
+<rect x="320" y="105" width="260" height="330" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="450" y="135" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Event 2: supply rises</text>
+<line x1="360" y1="365" x2="560" y2="365" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="360" y1="365" x2="360" y2="175" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="560" y="383" font-size="12.5" font-weight="700" fill="#4a5568" text-anchor="end">Quantity</text>
+<text x="356" y="168" font-size="12.5" font-weight="700" fill="#4a5568" text-anchor="start">Price</text>
+<path d="M360,245 L536,355" fill="none" stroke="#2b5a9a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="539" y="360" font-size="13" font-weight="700" fill="#2b5a9a" text-anchor="start">D</text>
+<path d="M360,350 L536,295" fill="none" stroke="#4a5568" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="539" y="300" font-size="13" font-weight="700" fill="#4a5568" text-anchor="start">S0</text>
+<path d="M360,365 L536,310" fill="none" stroke="#2e6b62" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="539" y="322" font-size="13" font-weight="700" fill="#2e6b62" text-anchor="start">S1</text>
+<circle cx="472" cy="315" r="6" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="488" cy="325" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="450" y="395" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">P = 8, Q = 800</text>
+<text x="450" y="415" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">PED = 14.3 ÷ (−20) = −0.71</text>
+<rect x="600" y="105" width="260" height="330" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="730" y="135" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">Both events together</text>
+<line x1="640" y1="365" x2="840" y2="365" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="640" y1="365" x2="640" y2="175" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="840" y="383" font-size="12.5" font-weight="700" fill="#4a5568" text-anchor="end">Quantity</text>
+<text x="636" y="168" font-size="12.5" font-weight="700" fill="#4a5568" text-anchor="start">Price</text>
+<path d="M640,245 L816,355" fill="none" stroke="#4a5568" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="819" y="360" font-size="13" font-weight="700" fill="#4a5568" text-anchor="start">D0</text>
+<path d="M640,215 L816,325" fill="none" stroke="#2b5a9a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="819" y="341" font-size="13" font-weight="700" fill="#2b5a9a" text-anchor="start">D1</text>
+<path d="M640,350 L816,295" fill="none" stroke="#4a5568" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="819" y="287" font-size="13" font-weight="700" fill="#4a5568" text-anchor="start">S0</text>
+<path d="M640,365 L816,310" fill="none" stroke="#2e6b62" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="819" y="322" font-size="13" font-weight="700" fill="#2e6b62" text-anchor="start">S1</text>
+<circle cx="752" cy="315" r="6" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="800" cy="315" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="730" y="395" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">P = 10, Q = 1,000</text>
+<text x="730" y="415" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Quantity +300, price unchanged</text>
+<rect x="50" y="460" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="496" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Start: P = 10, Q = 700. Hollow dot: the starting equilibrium. Event 1: Qd = 1,500 − 50P.</text><text x="70" y="526" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Event 2: Qs = 100P. Total revenue falls from 7,000 to 6,400, as an inelastic PED predicts.</text><text x="70" y="556" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">When both curves shift right, quantity certainly rises, but the effect on price is uncertain.</text>
+</svg>
