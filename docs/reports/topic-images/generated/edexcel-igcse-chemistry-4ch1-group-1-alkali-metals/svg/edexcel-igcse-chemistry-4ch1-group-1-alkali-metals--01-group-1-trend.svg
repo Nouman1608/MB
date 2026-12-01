@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 602" width="900" height="602" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="602" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Reactivity down Group 1</text>
+
+<rect x="130" y="100" width="720" height="106" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="150" y="142" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Lithium, Li</text>
+<text x="150" y="174" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Electrons: 2,1</text>
+<text x="350" y="134" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">With water</text>
+<text x="350" y="160" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Fizzes steadily</text>
+<text x="620" y="134" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">In air</text>
+<text x="620" y="160" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Tarnishes slowly</text>
+<rect x="130" y="220" width="720" height="106" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="150" y="262" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="start">Sodium, Na</text>
+<text x="150" y="294" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Electrons: 2,8,1</text>
+<text x="350" y="254" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">With water</text>
+<text x="350" y="280" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Fizzes rapidly, melts</text>
+<text x="350" y="303" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">into a ball</text>
+<text x="620" y="254" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">In air</text>
+<text x="620" y="280" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Tarnishes quickly</text>
+<rect x="130" y="340" width="720" height="106" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="150" y="382" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">Potassium, K</text>
+<text x="150" y="414" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Electrons: 2,8,8,1</text>
+<text x="350" y="374" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">With water</text>
+<text x="350" y="400" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Violent; lilac flame;</text>
+<text x="350" y="423" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">may spark</text>
+<text x="620" y="374" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">In air</text>
+<text x="620" y="400" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Tarnishes almost at</text>
+<text x="620" y="423" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">once</text>
+<line x1="70" y1="112" x2="70" y2="436" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text transform="translate(52 280) rotate(-90)" text-anchor="middle" font-size="18" font-weight="700" fill="#b5602e">reactivity increases</text>
+<rect x="50" y="470" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="506" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Down the group there are more shells and more shielding, so the outer electron</text><text x="70" y="536" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">is held less strongly and is lost more easily (Paper 2 only).</text>
+</svg>

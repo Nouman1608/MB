@@ -70,6 +70,11 @@ Product tests: lighted splint → squeaky pop (hydrogen); red litmus → blue (a
 
 Reactivity increases **down** the group. Oxides formed in air: Li₂O, Na₂O, K₂O (for example 4Na + O₂ → 2Na₂O). All are stored under oil.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-group-1-alkali-metals--01-group-1-trend.webp" width="900" height="602" alt="Three rows going down Group 1 with an arrow showing reactivity increases. Lithium, electrons 2,1: fizzes steadily with water and tarnishes slowly in air. Sodium, electrons 2,8,1: fizzes rapidly and melts into a ball with water, and tarnishes quickly in air. Potassium, electrons 2,8,8,1: violent with water with a lilac flame and possible sparks, and tarnishes almost at once in air. Down the group there are more shells and more shielding, so the outer electron is lost more easily." loading="lazy">
+  <figcaption>Reactivity of the alkali metals increases down the group.</figcaption>
+</figure>
+
 ## Predicting (2.3)
 
 For rubidium and caesium, below potassium:

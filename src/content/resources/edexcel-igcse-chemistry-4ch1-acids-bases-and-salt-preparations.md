@@ -116,6 +116,11 @@ Method questions reward each step that has a purpose. Know the purpose and you w
 | Wash the precipitate with distilled water (2.41C) | Removes the soluble by-product | The salt contains, for example, sodium nitrate |
 | Dry between filter papers or in a warm oven | Removes surface water | The mass and purity are wrong |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-acids-bases-and-salt-preparations--01-choosing-the-method.webp" width="900" height="730" alt="Three decisions lead to three methods. If the salt is insoluble, use precipitation: mix two soluble solutions, filter and keep the residue, wash with distilled water, then dry. If the salt is soluble but a reactant is insoluble, use excess solid and filter: warm the acid, add solid until some remains, filter and keep the filtrate, heat to the crystallisation point, cool, filter the crystals and dry. If the salt is a sodium, potassium or ammonium salt, use titration with indicator, note the volume, repeat without indicator, partly evaporate, crystallise, filter and dry." loading="lazy">
+  <figcaption>Decide the method from the solubility of the salt and of the reactants.</figcaption>
+</figure>
+
 ## Worked example 1: a soluble salt from an insoluble carbonate
 
 *Describe how to prepare pure, dry crystals of magnesium sulfate from magnesium carbonate and dilute sulfuric acid.* **[6]**
