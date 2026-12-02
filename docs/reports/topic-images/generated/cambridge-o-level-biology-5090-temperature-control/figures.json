@@ -4,7 +4,7 @@
   "width": 900,
   "height": 434,
   "after": "### Reduced sweating",
-  "alt": "A box says temperature changes: receptors detect it and the hypothalamus is the control centre. Two arrows lead to two sets of responses that happen together. Too hot, to lose heat: more sweat, with evaporation cooling the skin; vasodilation, with more blood near the surface; hair erector muscles relax so hairs lie flat and give less insulation. Too cold, to conserve and make heat: little or no sweat; vasoconstriction, with less blood near the surface; hair erector muscles contract so hairs are upright and give more insulation; shivering, in which respiration releases heat.",
+  "alt": "A box says temperature changes: receptors detect it and the hypothalamus is the control centre. Two arrows lead to two sets of responses, one for too hot and one for too cold. Within each set the responses happen together. Too hot, to lose heat: more sweat, with evaporation cooling the skin; vasodilation, with more blood near the surface; hair erector muscles relax so hairs lie flat and give less insulation. Too cold, to conserve and make heat: little or no sweat; vasoconstriction, with less blood near the surface; hair erector muscles contract so hairs are upright and give more insulation; shivering, in which respiration releases heat.",
   "caption": "When hot, the body loses heat; when cold, it conserves heat and makes more.",
   "bytes": 87752
  }

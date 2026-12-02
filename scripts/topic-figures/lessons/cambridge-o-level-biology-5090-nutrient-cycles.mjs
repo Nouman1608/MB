@@ -5,7 +5,7 @@ const W = 1000;
 const left = [
   { head: 'Respiration', body: 'All living things release carbon dioxide as they respire' },
   { head: 'Decomposition', body: 'Decomposers respire and release carbon dioxide' },
-  { head: 'Combustion', body: 'Burning wood or fossil fuels releases carbon dioxide' },
+  { head: 'Combustion', body: 'Burning fuels releases carbon dioxide' },
 ];
 let body = '';
 body += t(165, 134, 'Add carbon dioxide', { size: 18, weight: 700, anchor: 'middle', fill: C.tealDark });
@@ -24,7 +24,7 @@ const rc = card(700, 0, 270, { size: 17, head: 'Photosynthesis', body: 'Plants t
 const ry = Math.round((y0 + bottom) / 2 - rc.h / 2);
 body += card(700, ry, 270, { size: 17, head: 'Photosynthesis', body: 'Plants take carbon dioxide from the air to make carbohydrates', fill: '#d9ead3' }).svg;
 body += line(cx + cw + 4, ry + rc.h / 2, 696, ry + rc.h / 2);
-const f1 = card(30, bottom + 36, W - 60, { size: 17, align: 'left', body: 'Feeding passes carbon along food chains from plants to herbivores to carnivores, with no change in the air.', fill: '#ffffff' });
+const f1 = card(30, bottom + 36, W - 60, { size: 17, align: 'left', body: 'Feeding passes carbon along food chains, with no change in the air.', fill: '#ffffff' });
 body += f1.svg;
 const f2 = card(30, bottom + 36 + f1.h + 14, W - 60, { size: 17, align: 'left', body: 'Formation of fossil fuels stores carbon over millions of years.', fill: '#ffffff' });
 body += f2.svg;

@@ -72,18 +72,25 @@ export function loop4(title, sub, nodes, labels = [], { W = 1000, size = 17, box
 
 // Rows of "label | box -> box -> box": the label card is NOT joined to the chain. Each step is {head, body, fill, arrow} where
 // `arrow` is optional small text above the arrow that leads INTO that step.
-export function eqrows(title, sub, rows, { W = 1000, labelW = 210, size = 17, gap = 110, rowGap = 22 } = {}) {
+export function eqrows(title, sub, rows, { W = 1000, labelW = 210, size = 17, gap = 110, rowGap = 22, heads = null, join = 30 } = {}) {
   let y = sub ? 124 : 96;
   let body = '';
+  if (heads) {
+    const n0 = rows[0].steps.length; const bw0 = Math.floor((W - 60 - labelW - join - gap * (n0 - 1)) / n0);
+    body += t(30 + labelW / 2, y + 14, heads[0], { size: 17, weight: 700, anchor: 'middle', fill: C.tealDark });
+    for (let i = 0; i < n0; i++) body += t(30 + labelW + join + i * (bw0 + gap) + bw0 / 2, y + 14, heads[i + 1], { size: 17, weight: 700, anchor: 'middle', fill: C.tealDark });
+    y += 34;
+  }
   for (const r of rows) {
     const n = r.steps.length;
-    const bw = Math.floor((W - 60 - labelW - 30 - gap * (n - 1)) / n);
+    const bw = Math.floor((W - 60 - labelW - join - gap * (n - 1)) / n);
     const items = r.steps.map((s) => (typeof s === 'string' ? { head: s } : s));
     const h = Math.max(...items.map((it) => card(0, 0, bw, { size, ...it }).h), card(0, 0, labelW, { size, head: r.label }).h);
     body += card(30, y, labelW, { size, head: r.label, fill: r.fill || C.teal, h }).svg;
     items.forEach((it, i) => {
-      const bx = 30 + labelW + 30 + i * (bw + gap);
+      const bx = 30 + labelW + join + i * (bw + gap);
       body += card(bx, y, bw, { size, ...it, h }).svg;
+      if (i === 0 && join > 30) body += line(30 + labelW + 4, y + h / 2, bx - 4, y + h / 2);
       if (i > 0) body += line(bx - gap + 6, y + h / 2, bx - 4, y + h / 2);
       if (i > 0 && it.arrow) body += t(bx - gap / 2 + 1, y + h / 2 - 12, it.arrow, { size: 15, fill: C.muted, italic: true, anchor: 'middle' });
     });
