@@ -128,6 +128,11 @@ To repeat a fixed number of times, use a counter and a decision.
 
 This outputs 2, 4, 6, 8 and 10. The decision is placed **before** the output, so it behaves like a WHILE loop. If the counter was not increased in box 5, the loop would never end.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-flowcharts--01-total-until-zero.webp" width="900" height="560" alt="A flowchart. START, then total set to 0, then INPUT number. A decision asks whether number equals 0. If No, total becomes total plus number and the flow returns to INPUT number. If Yes, OUTPUT total and STOP. A trace table shows inputs 4, 9, 2 and 0 giving totals 4, 13 and 15, and the output is 15 because the 0 is not added." loading="lazy">
+  <figcaption>Totalling until zero: inputs 4, 9, 2 and 0 give totals 4, 13 and 15. The decision sends the 0 out of the loop, so the output is 15.</figcaption>
+</figure>
+
 ## Using a subroutine symbol
 
 If part of the process is a separate task, such as working out postage, draw one subroutine box and show its steps in a different flowchart that also has its own START and STOP (or RETURN).

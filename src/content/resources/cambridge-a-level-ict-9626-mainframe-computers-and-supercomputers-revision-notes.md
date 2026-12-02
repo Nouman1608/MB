@@ -31,6 +31,11 @@ These notes condense **section 2.1 Mainframe computers and supercomputers** (Top
 - **Mainframe**: a very large number of relatively simple tasks, processed reliably and securely, often for thousands of users at once. Measured in **MIPS**.
 - **Supercomputer**: a small number of extremely complex calculations, completed as fast as possible using massive parallel processing. Measured in **FLOPS**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-mainframe-computers-and-supercomputers--01-mainframe-vs-supercomputer.webp" width="900" height="595" alt="A table comparing mainframes and supercomputers. A mainframe handles a very large number of relatively simple tasks reliably and securely and is measured in MIPS; a supercomputer does a small number of extremely complex calculations as fast as possible with parallel processing and is measured in FLOPS. Mainframes last many years and run several operating systems in virtual machines; supercomputers are usually replaced within about five years and usually run Linux." loading="lazy">
+  <figcaption>A mainframe handles many simple tasks reliably (MIPS); a supercomputer runs few, extremely complex calculations as fast as possible (FLOPS).</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

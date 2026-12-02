@@ -156,6 +156,11 @@ The **OSI model** has seven layers: **Application** (network services for progra
 
 **Comparison.** OSI is a theoretical reference model with seven layers; TCP/IP is the working suite on the internet, with four. OSI separates presentation and session functions, while TCP/IP includes them in its application layer. Both use layers and encapsulate data as it passes down.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-network-protocols--01-tcpip-and-osi-layers.webp" width="900" height="650" alt="The four TCP/IP layers lined up against the seven OSI layers. TCP/IP Application covers OSI Application, Presentation and Session. Transport matches Transport. Internet matches Network. Network access covers Data link and Physical. Each OSI layer has a job: Application gives services for programs; Presentation formats, encrypts and compresses; Session starts, manages and ends a conversation; Transport gives end-to-end delivery; Network handles logical addresses and routing; Data link handles frames and MAC addresses; Physical handles signals, cables and radio." loading="lazy">
+  <figcaption>TCP/IP layers lined up with the seven OSI layers, with the job of each OSI layer.</figcaption>
+</figure>
+
 ## Firewalls
 
 A **firewall** examines traffic entering or leaving a network and allows or blocks it according to rules. It may be hardware or software. Configuring one means setting rules based on:

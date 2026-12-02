@@ -81,6 +81,11 @@ Customer numbers 1000 to 9999 are stored in order, with an index entry for every
 2. Go to the block that the index gives for 3000.
 3. Read the records in that block in order until 3250 is reached.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-file-and-data-management--01-direct-access-hashing.webp" width="900" height="540" alt="Seven storage positions numbered 0 to 6 with position = key MOD 7. Key 15 gives remainder 1 so it is stored at position 1. Key 22 also gives remainder 1, which is a collision, so it is stored in the next free position, 2. Key 38 gives remainder 3 so it is stored at position 3. To find 22, go to position 1, see it holds 15, then check the next position." loading="lazy">
+  <figcaption>Direct access: the position is worked out from the key (key MOD 7). A collision is resolved by using the next free position.</figcaption>
+</figure>
+
 ## Choosing an access method
 
 | Scenario | Method | Reason |

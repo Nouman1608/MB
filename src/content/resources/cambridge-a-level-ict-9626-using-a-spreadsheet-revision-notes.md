@@ -94,6 +94,11 @@ For scores 72, 88, 55 (class 9A), 55, 91, 78 (9B) and 49, 66 (9C):
 - Grand average = 554 / 8 = 69.25.
 - The grand average is **not** the mean of the three class averages (71.67, 74.67 and 57.5), because the classes have different sizes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-using-a-spreadsheet--01-pivot-table-check.webp" width="900" height="536" alt="Eight scores listed by class: 9A 72, 88 and 55; 9B 55, 91 and 78; 9C 49 and 66. A pivot table summarises them: 9A sum 215, average 71.67; 9B sum 224, average 74.67; 9C sum 115, average 57.5; grand total 554, grand average 69.25 (554 divided by 8). The grand average is not the mean of the three class averages because the classes have different sizes." loading="lazy">
+  <figcaption>A pivot table summarises scores by class. The grand average (554 ÷ 8 = 69.25) is not the mean of the class averages, because the classes differ in size.</figcaption>
+</figure>
+
 ## Importing and exporting
 
 | Format | Features | Limits |

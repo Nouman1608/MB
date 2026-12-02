@@ -132,6 +132,11 @@ Key 22 produces the same position as key 15. This is a **collision**. One way to
 | Indexed sequential | Yes | Yes |
 | Direct | Yes, the fastest | No |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-file-and-data-management--01-direct-access-hashing.webp" width="900" height="540" alt="Seven storage positions numbered 0 to 6 with position = key MOD 7. Key 15 gives remainder 1 so it is stored at position 1. Key 22 also gives remainder 1, which is a collision, so it is stored in the next free position, 2. Key 38 gives remainder 3 so it is stored at position 3. To find 22, go to position 1, see it holds 15, then check the next position." loading="lazy">
+  <figcaption>Direct access: the position is worked out from the key (key MOD 7). A collision is resolved by using the next free position.</figcaption>
+</figure>
+
 ## Database management systems (DBMS)
 
 A **database management system** is the software that creates, stores, protects and gives access to a database. The syllabus names four types, which differ in how data is organised.

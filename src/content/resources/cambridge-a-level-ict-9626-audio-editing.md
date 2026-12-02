@@ -66,6 +66,11 @@ Divide by 8 for bytes.
 
 **Worked example 3: lowering the rate.** A 60-second telephone message is recorded at 8,000 Hz, 8 bits, mono. Bits = 8,000 × 8 × 1 × 60 = 3,840,000. Bytes = 480,000, which is **0.48 MB**. Speech is still understandable, but music would sound dull and thin because high frequencies are lost.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-audio-editing--01-file-size-sum.webp" width="900" height="640" alt="Audio file size in bits is sampling rate times resolution times channels times seconds, divided by 8 for bytes. For 22,050 Hz, 16 bits, 1 channel and 60 seconds: 22,050 × 16 × 1 × 60 = 21,168,000 bits, which is 2,646,000 bytes or about 2.6 MB. The same clip in stereo is 5,292,000 bytes, about 5.3 MB." loading="lazy">
+  <figcaption>File size = rate × resolution × channels × seconds, divided by 8 for bytes. A 60-second mono clip at 22,050 Hz and 16 bits is about 2.6 MB; in stereo it doubles to about 5.3 MB.</figcaption>
+</figure>
+
 ## Importing and building up a project
 
 - **Importing new tracks** brings existing recordings into the project.

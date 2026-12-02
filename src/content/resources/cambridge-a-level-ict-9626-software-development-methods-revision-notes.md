@@ -64,6 +64,11 @@ All methods use the same stages (analysis, design, build, test, and so on). A me
 | System can be split into independent modules; some features needed first | Incremental |
 | Needed quickly; users free for workshops; not too large or critical | RAD |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-software-development-methods--01-method-for-situation.webp" width="900" height="694" alt="Four situations matched to methods. Requirements clear and fixed with very costly errors, such as medical device control: waterfall. Requirements unclear and likely to change with a customer available: agile or iterative. A system that can be split into independent modules with some features needed first: incremental. Needed quickly with users free for workshops and not too large or critical: RAD. A note says iterative repeats and refines the whole system while incremental adds finished parts." loading="lazy">
+  <figcaption>Matching situations to development methods, and the difference between iterative and incremental.</figcaption>
+</figure>
+
 ## Iterative vs incremental
 
 - **Iterative:** repeat and refine the *whole system*.
