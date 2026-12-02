@@ -74,6 +74,11 @@ The comparison is made **item by item**, or for each group of identical
 items, never on totals. Comparing totals lets the profit expected on some
 lines hide the losses on others.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-valuation-of-inventory--01-lower-of-cost-and-nrv.webp" width="900" height="507" alt="Valuing inventory at the lower of cost and net realisable value, item by item. Cost is purchase price minus trade discount plus carriage inwards and similar costs. Net realisable value is expected selling price minus costs to repair or complete and costs to sell. If NRV is below cost, use NRV and recognise the loss now, following prudence. If NRV is above cost, use cost and do not recognise profit early, following realisation. Effect of an incorrect closing inventory: overvalued by X, gross profit, profit, equity and current assets are overstated by X in the year of error and profit is understated by X next year; undervalued by X, they are understated by X in the year of error and overstated by X next year." loading="lazy">
+  <figcaption>How cost and net realisable value are found, which one to use, and how a wrong closing inventory affects two years.</figcaption>
+</figure>
+
 ## Worked example 1: item-by-item valuation
 
 Kerry's hardware store counts its inventory at 31 December 2027.

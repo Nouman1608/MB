@@ -42,6 +42,11 @@ The shared [accounting concepts, ethics, technology and sustainability guide](/r
 | Prudence | Profits and assets are not overstated; losses are recognised as soon as they are expected |
 | Realisation | Revenue is recognised when goods or services pass to the customer, not when an order is taken or cash is received |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-accounting-concepts--01-ten-concepts.webp" width="900" height="747" alt="Table of the ten accounting concepts in Cambridge O Level Accounting 7707 with what each requires and where to spot it. Business entity: separate from the owner. Consistency: same methods each period. Duality: two equal effects. Going concern: the business continues. Historic cost: assets at original cost. Matching or accruals: income and expenses in the period they relate to. Materiality: small items treated simply. Money measurement: only items measurable in money. Prudence: do not overstate profit or assets. Realisation: revenue when goods or services pass to the customer." loading="lazy">
+  <figcaption>The ten concepts, what each one requires and the situations that point to it.</figcaption>
+</figure>
+
 ## Where the concepts hide in other topics
 
 Concepts often sit inside questions on another topic. The table links each procedure to the concept behind it.
