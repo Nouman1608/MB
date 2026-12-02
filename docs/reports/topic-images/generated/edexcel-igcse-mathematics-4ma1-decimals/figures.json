@@ -6,6 +6,6 @@
   "after": "## Recurring decimals into fractions (Higher tier only)",
   "alt": "Working: 100x = 45.454545… and x = 0.454545… are subtracted, the repeating tails cancel, so 99x = 45 and x = 45/99 = 5/11.",
   "caption": "Higher tier only: for 0.4545… multiply by 100, subtract x, and simplify: 99x = 45, so x = 45/99 = 5/11.",
-  "bytes": 58388
+  "bytes": 58394
  }
 ]

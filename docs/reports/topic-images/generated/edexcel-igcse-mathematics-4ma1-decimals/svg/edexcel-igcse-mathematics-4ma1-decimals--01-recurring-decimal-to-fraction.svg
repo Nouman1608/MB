@@ -19,7 +19,7 @@
 <line x1="140" y1="352" x2="700" y2="352" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
 <text x="332" y="394" font-size="30" font-weight="700" fill="#b5602e" text-anchor="end">99x =</text>
 <text x="360" y="394" font-size="30" font-weight="700" fill="#b5602e" text-anchor="start">45</text>
-<text x="245" y="304" font-size="34" font-weight="700" fill="#1e2a44" text-anchor="start">−</text>
+<text x="268" y="322" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="end">−</text>
 <text x="620" y="262" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">the repeating tails match,</text>
 <text x="620" y="284" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">so they cancel</text>
 <text x="450" y="462" font-size="28" font-weight="700" fill="#2e6b62" text-anchor="middle">x = 45/99 = 5/11</text>

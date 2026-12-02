@@ -14,7 +14,7 @@ function barc(c, r, b, col) {
 const o = [];
 o.push(panel(20, 110, 410, 470), panel(445, 110, 435, 470));
 // left: compass bearings
-const c = [225, 345], R = 130;
+const c = [235, 345], R = 107;
 o.push(t(225, 148, 'Three-figure bearings', { size: 21, weight: 700, anchor: 'middle', fill: C.tealDark }));
 const dirs = [[0, 'North'], [45, 'NE 045°'], [90, 'E 090°'], [135, 'SE 135°'], [180, 'S 180°'], [225, 'SW 225°'], [270, 'W 270°'], [315, 'NW 315°']];
 dirs.forEach(([b, lab]) => {

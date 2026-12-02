@@ -5,17 +5,17 @@ export const slug = 'edexcel-igcse-mathematics-4ma1-integers';
 assert.equal(6 - -13, 19);
 const mn = (v) => (v < 0 ? '−' + -v : String(v));
 const o = [];
-function numberLine(top, head, lo, hi, step, marks, y) {
+function numberLine(top, head, lo, hi, step, marks, y, fs = 16) {
   o.push(panel(40, top, 820, 215));
   o.push(t(450, top + 38, head, { size: 21, weight: 700, anchor: 'middle', fill: C.tealDark }));
   const x0 = 80, x1 = 820;
   const X = (v) => x0 + 20 + ((v - lo) / (hi - lo)) * (x1 - x0 - 40);
   o.push(arrow(x0, y, x1, y, { color: C.ink, w: 3 }));
-  for (let v = lo; v <= hi; v += step) { o.push(line(X(v), y - 7, X(v), y + 7, C.ink, 2.5)); o.push(t(X(v), y + 30, mn(v), { size: 16, anchor: 'middle', fill: C.muted })); }
+  for (let v = lo; v <= hi; v += step) { o.push(line(X(v), y - 7, X(v), y + 7, C.ink, 2.5)); o.push(t(X(v), y + 30, mn(v), { size: fs, anchor: 'middle', fill: C.muted })); }
   return X;
 }
 // line 1: temperature difference
-let X = numberLine(110, 'From −13 °C to 6 °C: difference = larger − smaller', -15, 8, 1, null, 245);
+let X = numberLine(110, 'From −13 °C to 6 °C: difference = larger − smaller', -15, 8, 1, null, 245, 12);
 o.push(`<circle cx="${X(-13)}" cy="245" r="9" fill="${C.mustard}" stroke="${C.ink}" stroke-width="2.5"/><circle cx="${X(6)}" cy="245" r="9" fill="${C.mustard}" stroke="${C.ink}" stroke-width="2.5"/>`);
 o.push(`<path d="M${X(-13)},228 C${X(-13)},170 ${X(6)},170 ${X(6)},228" fill="none" stroke="${C.rust}" stroke-width="3.5"/>`);
 o.push(t((X(-13) + X(6)) / 2, 172, '6 − (−13) = 19 degrees', { size: 20, weight: 700, anchor: 'middle', fill: C.rust }));

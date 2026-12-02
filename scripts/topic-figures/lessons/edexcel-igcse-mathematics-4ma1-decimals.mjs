@@ -23,7 +23,7 @@ rows.forEach((r) => { o.push(t(330, r.y, r.lab + ' =', { size: 30, weight: 700, 
 o.push(line(140, 352, 700, 352, C.ink, 3));
 o.push(t(332, 354 + 40, '99x =', { size: 30, weight: 700, anchor: 'end', fill: C.rust }));
 o.push(t(nx, 394, '45', { size: 30, weight: 700, fill: C.rust }));
-o.push(t(245, 304, '−', { size: 34, weight: 700 }));
+o.push(t(268, 322, '−', { size: 30, weight: 700, anchor: 'end' }));
 o.push(t(620, 262, 'the repeating tails match,', { size: 16, fill: C.olive, weight: 700 }));
 o.push(t(620, 284, 'so they cancel', { size: 16, fill: C.olive, weight: 700 }));
 o.push(t(450, 462, 'x = 45/99 = 5/11', { size: 28, weight: 700, anchor: 'middle', fill: C.tealDark }));
