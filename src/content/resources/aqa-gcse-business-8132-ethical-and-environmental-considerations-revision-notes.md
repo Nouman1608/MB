@@ -77,6 +77,11 @@ Choosing products with less packaging, recycling at home, buying second-hand, re
 
 Action → cost or lost sales → benefit gained → net effect on profit → judgement for this business. Check the timing: many costs come now and benefits later.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-ethical-and-environmental-considerations--01-three-parts-trade-off.webp" width="900" height="600" alt="The three parts of the specification: ethical considerations, environmental considerations and sustainability. Below, the trade-off method: action, then cost or lost sales, then benefit gained, then net effect on profit, then a judgement for this business." loading="lazy">
+  <figcaption>The three parts of the specification and the trade-off method: action, cost, benefit, net effect on profit, then a judgement.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

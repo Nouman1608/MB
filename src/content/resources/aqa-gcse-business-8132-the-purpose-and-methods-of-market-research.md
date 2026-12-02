@@ -72,6 +72,11 @@ Secondary research (desk research) uses information that already exists, collect
 
 **Primary or secondary first?** Many businesses start with secondary research because it is cheap and quick, then use primary research to answer the specific questions secondary data cannot.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-the-purpose-and-methods-of-market-research--01-research-methods.webp" width="900" height="629" alt="A table of six research methods. Questionnaire, survey, interview and focus group are primary research; internet research and printed press are secondary. Questionnaires give quantitative or qualitative data, surveys mainly quantitative, interviews and focus groups qualitative, and internet research and printed press either." loading="lazy">
+  <figcaption>The six named market research methods, whether each is primary or secondary, and the type of data it usually gives.</figcaption>
+</figure>
+
 ## Types of data
 
 | | Quantitative | Qualitative |

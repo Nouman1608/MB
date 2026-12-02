@@ -120,6 +120,11 @@ The business is forecast to be overdrawn by £1,000 at the end of March. The cau
 
 When interpreting, always say: what happens, when, why, and how serious it is.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-cash-flow--01-forecast-rows.webp" width="900" height="602" alt="Net cash flow is cash inflows minus cash outflows. The closing balance is the opening balance plus net cash flow, and each month's closing balance becomes the next month's opening balance." loading="lazy">
+  <figcaption>The rows of a cash flow forecast: net cash flow is inflows minus outflows, and the closing balance is the opening balance plus net cash flow.</figcaption>
+</figure>
+
 ## Solving cash flow problems
 
 | Solution | How it works | Best when | Drawback |

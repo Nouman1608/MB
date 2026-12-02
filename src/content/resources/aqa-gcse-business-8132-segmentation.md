@@ -49,6 +49,11 @@ Segmentation follows directly from 3.5.1: customers do not all have the same nee
 2. **Choose** the segment or segments to target, based on size, spending power, growth and competition.
 3. **Design** a marketing mix for each chosen segment: product features, price, promotion methods and places to sell.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-segmentation--01-steps-and-criteria.webp" width="900" height="570" alt="Three steps: divide the market, choose the target segments, then design the marketing mix for each. The four criteria named in the specification are gender, age, location and income, with example segments for each." loading="lazy">
+  <figcaption>The three steps of segmentation and the four criteria in the specification, with example segments.</figcaption>
+</figure>
+
 ## The four criteria
 
 ### Gender

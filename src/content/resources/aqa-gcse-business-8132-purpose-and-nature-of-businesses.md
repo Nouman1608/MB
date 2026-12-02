@@ -56,6 +56,11 @@ Exam cases rarely say "she started the business to fulfil a business opportunity
 
 A business can have more than one reason. A community bakery that bakes bread (producing goods) and gives unsold loaves to a food bank (benefiting others) shows two. If a question asks for one reason, choose the one with the strongest evidence and quote it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-purpose-and-nature-of-businesses--01-spotting-the-reason.webp" width="900" height="647" alt="Clue words in a case and the reason for starting a business each points to. Makes, builds, bakes: producing goods. Repairs, teaches, cleans, advises: supplying services. Buys from producers and delivers to shops: distributing products. Nobody else offers it locally: fulfilling a business opportunity. Profits fund a cause or a free service to the community: providing a good or service to benefit others." loading="lazy">
+  <figcaption>Clue words in a case study matched to the five reasons for starting a business.</figcaption>
+</figure>
+
 ## Goods, services, needs and wants: why the distinction matters
 
 Classifying is only the first step; higher marks come from explaining why it matters to the business.
