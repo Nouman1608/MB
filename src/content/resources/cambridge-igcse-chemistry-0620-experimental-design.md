@@ -56,6 +56,11 @@ Each piece of volume apparatus is a compromise between **accuracy** and **conven
 
 Choosing a smaller measuring cylinder for a small volume improves accuracy: 8 cm³ is measured more accurately in a 10 cm³ cylinder than in a 100 cm³ one, because the graduations are finer.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-experimental-design--01-choosing-volume-apparatus.webp" width="900" height="596" alt="Four pieces of volume apparatus matched to a phrase in a question. Volumetric pipette: exactly 25.0 cm3 of alkali into a flask. Burette: add acid until the indicator changes colour. Measuring cylinder: about 50 cm3 of acid, in excess. Gas syringe: measure the gas given off every 20 s." loading="lazy">
+  <figcaption>Match the apparatus to the wording: pipette for an exact volume, burette to add until a colour change, cylinder for approximate volumes, gas syringe for gas.</figcaption>
+</figure>
+
 ## Taking readings
 
 - **Read at eye level** to avoid parallax error.

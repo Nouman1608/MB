@@ -51,6 +51,11 @@ Condensed for revision. For the full explanation and worked examples, use the [c
 - Calcium chloride → drying agent, absorbs water vapour.
 - Stopper → keeps moist air out.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-corrosion-of-metals--01-three-tube-rusting.webp" width="900" height="690" alt="Three test tubes each holding an iron nail. Tube A: nail in tap water, open, so water and oxygen are present and the nail rusts. Tube B: nail in boiled water with a layer of oil, so only water is present and there is no rust. Tube C: nail with anhydrous calcium chloride, stoppered, so only oxygen in dry air is present and there is no rust." loading="lazy">
+  <figcaption>Only tube A has both water and oxygen, and only its nail rusts.</figcaption>
+</figure>
+
 ## Barrier methods (Core)
 
 **How they work:** a layer that **excludes oxygen or water** from the iron surface.

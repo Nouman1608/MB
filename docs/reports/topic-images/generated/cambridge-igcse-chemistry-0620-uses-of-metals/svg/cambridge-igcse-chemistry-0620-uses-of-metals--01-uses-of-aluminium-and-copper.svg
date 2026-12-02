@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 696" width="900" height="696" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="696" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Uses of aluminium and copper</text>
+
+<rect x="40" y="100" width="400" height="206" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="3"/>
+<rect x="40" y="100" width="400" height="48" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="56" y="132" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Aluminium: aircraft</text>
+<text x="56" y="178" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Property</text>
+<text x="56" y="200" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">low density</text>
+<text x="56" y="250" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Why it matters</text>
+<text x="56" y="272" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">lighter aircraft, so less fuel needed</text>
+<rect x="460" y="100" width="400" height="206" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="3"/>
+<rect x="460" y="100" width="400" height="48" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="476" y="132" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Aluminium: overhead electrical cables</text>
+<text x="476" y="178" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Property</text>
+<text x="476" y="200" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">low density + good electrical</text>
+<text x="476" y="222.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">conductivity</text>
+<text x="476" y="250" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Why it matters</text>
+<text x="476" y="272" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">light enough to hang between pylons;</text>
+<text x="476" y="293.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">carries current well</text>
+<rect x="40" y="318" width="400" height="206" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="3"/>
+<rect x="40" y="318" width="400" height="48" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="56" y="350" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Aluminium: food containers</text>
+<text x="56" y="396" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Property</text>
+<text x="56" y="418" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">resistance to corrosion</text>
+<text x="56" y="468" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Why it matters</text>
+<text x="56" y="490" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">not attacked by moist or acidic food;</text>
+<text x="56" y="511.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">container does not weaken</text>
+<rect x="460" y="318" width="400" height="206" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="3"/>
+<rect x="460" y="318" width="400" height="48" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="476" y="350" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Copper: electrical wiring</text>
+<text x="476" y="396" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Property</text>
+<text x="476" y="418" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">good electrical conductivity + ductility</text>
+<text x="476" y="468" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Why it matters</text>
+<text x="476" y="490" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">carries current well; can be drawn into</text>
+<text x="476" y="511.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">thin wires</text>
+<text x="450" y="560" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Density (about)</text>
+<rect x="160" y="576" width="81" height="26" rx="4" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="150" y="595" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">Aluminium</text>
+<text x="251" y="595" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">2.7 g/cm<tspan xml:space="preserve" dy="-0.379em" font-size="78%">3</tspan></text>
+<rect x="160" y="610" width="270" height="26" rx="4" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="150" y="629" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">Copper</text>
+<text x="440" y="629" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">9.0 g/cm<tspan xml:space="preserve" dy="-0.379em" font-size="78%">3</tspan></text>
+<text x="450" y="668" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Aluminium is the ‘low density’ metal; copper is the ‘wire’ metal.</text>
+</svg>

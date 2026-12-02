@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 692" width="900" height="692" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="692" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Treating the domestic water supply</text>
+
+<rect x="40" y="110" width="195" height="475" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<rect x="40" y="110" width="195" height="50" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="68" cy="135" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="68" y="141" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="92" y="142" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Sedimentation</text>
+<rect x="57" y="180" width="160" height="100" rx="6" fill="#e6efee" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="87" cy="260" r="6" fill="#9c8f6e" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="117" cy="266" r="6" fill="#9c8f6e" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="147" cy="262" r="6" fill="#9c8f6e" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="177" cy="268" r="6" fill="#9c8f6e" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="102" cy="252" r="6" fill="#9c8f6e" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="162" cy="254" r="6" fill="#9c8f6e" stroke="#1e2a44" stroke-width="1.5"/>
+<text x="54" y="316" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">large insoluble</text>
+<text x="54" y="336.25" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">particles settle</text>
+<text x="56" y="462" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Why this order</text>
+<text x="54" y="484" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">goes first so the</text>
+<text x="54" y="504.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">filter does not clog</text>
+<line x1="237" y1="135" x2="248" y2="135" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="247" y="110" width="195" height="475" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<rect x="247" y="110" width="195" height="50" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="275" cy="135" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="275" y="141" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="299" y="142" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Filtration</text>
+<rect x="264" y="180" width="160" height="100" rx="6" fill="#e6efee" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="266" y="232" width="156" height="22" rx="0" fill="#efdfa8" stroke="none" stroke-width="0"/>
+<rect x="266" y="254" width="156" height="24" rx="0" fill="#cbbf9f" stroke="none" stroke-width="0"/>
+<text x="344" y="224" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">water</text>
+<text x="261" y="316" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">smaller insoluble</text>
+<text x="261" y="336.25" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">particles removed</text>
+<text x="261" y="356.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">(for example through</text>
+<text x="261" y="376.75" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">sand and gravel)</text>
+<text x="263" y="462" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Why this order</text>
+<text x="261" y="484" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">removes what did not</text>
+<text x="261" y="504.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">settle</text>
+<line x1="444" y1="135" x2="455" y2="135" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="454" y="110" width="195" height="475" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<rect x="454" y="110" width="195" height="50" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="482" cy="135" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="482" y="141" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="506" y="142" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Carbon</text>
+<rect x="471" y="180" width="160" height="100" rx="6" fill="#e6efee" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="473" y="220" width="156" height="58" rx="0" fill="#3b3f46" stroke="none" stroke-width="0"/>
+<text x="551" y="256" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">carbon</text>
+<text x="468" y="316" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">removes tastes and</text>
+<text x="468" y="336.25" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">odours</text>
+<text x="470" y="462" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Why this order</text>
+<text x="468" y="484" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">works on the clear</text>
+<text x="468" y="504.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">water</text>
+<line x1="651" y1="135" x2="662" y2="135" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="661" y="110" width="195" height="475" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<rect x="661" y="110" width="195" height="50" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="689" cy="135" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="689" y="141" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="713" y="142" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Chlorination</text>
+<rect x="678" y="180" width="160" height="100" rx="6" fill="#e6efee" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="758" y="240" font-size="28" font-weight="700" fill="#2e6b62" text-anchor="middle">Cl<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="675" y="316" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">kills microbes</text>
+<text x="677" y="462" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Why this order</text>
+<text x="675" y="484" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">goes last: solids,</text>
+<text x="675" y="504.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">filters and carbon</text>
+<text x="675" y="524.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">cannot remove</text>
+<text x="675" y="544.75" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">microbes</text>
+<rect x="40" y="606" width="820" height="56" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="450" y="640" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Not removed: dissolved salts. Treated water is safe to drink but not pure.</text>
+</svg>

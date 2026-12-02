@@ -62,6 +62,11 @@ Metal → non-metal, left to right.
 
 Period 3: Na, Mg, Al (metals) → Si → P, S, Cl (non-metals) → Ar (noble gas).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-arrangement-of-elements--01-period-3-groups-and-ions.webp" width="900" height="560" alt="Period 3 elements with electronic configuration, group and usual ion: Na 2,8,1 Group I 1+; Mg 2,8,2 Group II 2+; Al 2,8,3 Group III 3+; Si 2,8,4 Group IV no usual ion; P 2,8,5 Group V 3-; S 2,8,6 Group VI 2-; Cl 2,8,7 Group VII 1-; Ar 2,8,8 Group VIII no usual ion. An arrow shows metal to non-metal from left to right." loading="lazy">
+  <figcaption>Period 3: the last number of the configuration is the group, and the ion charge follows from the group.</figcaption>
+</figure>
+
 ## Group number and ion charge
 
 | Group | I | II | III | IV | V | VI | VII | VIII |

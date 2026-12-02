@@ -73,6 +73,11 @@ or dissolved. Solid ionic compounds do not undergo electrolysis.
 
 Electrons never travel through the electrolyte; ions carry the charge there.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-electrolysis--01-molten-lead-bromide-cell.webp" width="900" height="616" alt="An electrolysis cell with a power supply, two inert electrodes and molten lead(II) bromide. Pb2+ ions move to the cathode, which is negative, where lead forms as a silvery-grey liquid. Br- ions move to the anode, which is positive, where bromine forms as red-brown fumes. Half-equations (Supplement): Pb2+ plus 2e- gives Pb; 2Br- gives Br2 plus 2e-. Electrons flow in the external circuit." loading="lazy">
+  <figcaption>Cations move to the cathode and anions to the anode; here lead forms at the cathode and bromine at the anode.</figcaption>
+</figure>
+
 ## Products and observations (Core)
 
 Observations are what you would **see**, not the names of products. Learn both.

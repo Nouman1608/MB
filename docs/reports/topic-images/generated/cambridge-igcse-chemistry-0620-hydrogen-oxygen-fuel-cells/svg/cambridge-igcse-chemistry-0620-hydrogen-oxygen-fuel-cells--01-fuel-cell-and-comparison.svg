@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="600" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The hydrogen–oxygen fuel cell</text>
+
+<rect x="300" y="130" width="300" height="150" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="450" y="192" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Hydrogen–oxygen</text>
+<text x="450" y="220" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">fuel cell</text>
+<text x="450" y="250" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">no flame</text>
+<line x1="70" y1="185" x2="292" y2="185" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<text x="70" y="142" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">hydrogen, H<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="70" y="164" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">(supplied continuously)</text>
+<line x1="70" y1="255" x2="292" y2="255" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<text x="70" y="212" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">oxygen, O<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="70" y="234" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">(usually from air)</text>
+<line x1="608" y1="185" x2="830" y2="185" stroke="#8a6d0d" stroke-width="4" marker-end="url(#ahO)"/>
+<text x="620" y="164" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start">electricity</text>
+<line x1="608" y1="255" x2="830" y2="255" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="620" y="284" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">water, H<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O</tspan></text>
+<text x="620" y="306" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">(the only chemical product)</text>
+<text x="450" y="330" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">2H<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> + O</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> → 2H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O</tspan></text>
+<rect x="260" y="360" width="194" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="357" y="387" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Fuel cell</text>
+<rect x="460" y="360" width="194" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="557" y="387" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Battery</text>
+<rect x="660" y="360" width="194" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="757" y="387" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Burning hydrogen</text>
+<rect x="40" y="410" width="820" height="46" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="54" y="440" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Reactants</text>
+<text x="357" y="440" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">supplied continuously</text>
+<text x="557" y="440" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">fixed amount inside</text>
+<text x="757" y="440" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">supplied continuously</text>
+<rect x="40" y="462" width="820" height="46" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="54" y="492" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Energy out mainly as</text>
+<text x="357" y="492" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">electricity</text>
+<text x="557" y="492" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">electricity</text>
+<text x="757" y="492" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">heat (flame)</text>
+<rect x="40" y="514" width="820" height="46" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="54" y="544" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Stops when</text>
+<text x="357" y="544" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">fuel supply stops</text>
+<text x="557" y="544" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">reactants used up</text>
+<text x="757" y="544" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">fuel supply stops</text>
+</svg>

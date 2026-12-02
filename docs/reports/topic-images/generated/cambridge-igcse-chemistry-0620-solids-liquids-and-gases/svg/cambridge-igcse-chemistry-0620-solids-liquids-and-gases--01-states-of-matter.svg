@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="600" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Solids, liquids and gases</text>
+
+<rect x="40" y="110" width="190" height="190" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="66" cy="136" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="66" cy="163" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="66" cy="190" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="66" cy="217" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="66" cy="244" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="66" cy="271" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="93" cy="136" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="93" cy="163" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="93" cy="190" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="93" cy="217" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="93" cy="244" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="93" cy="271" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="120" cy="136" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="120" cy="163" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="120" cy="190" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="120" cy="217" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="120" cy="244" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="120" cy="271" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="147" cy="136" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="147" cy="163" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="147" cy="190" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="147" cy="217" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="147" cy="244" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="147" cy="271" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="174" cy="136" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="174" cy="163" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="174" cy="190" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="174" cy="217" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="174" cy="244" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="174" cy="271" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="201" cy="136" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="201" cy="163" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="201" cy="190" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="201" cy="217" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="201" cy="244" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="201" cy="271" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<rect x="355" y="110" width="190" height="190" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="377.0057132495594" cy="228.02258534451136" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="490.59188520237427" cy="174.81459630411797" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="473.92008331088357" cy="145.84020601950596" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="411.34256983657485" cy="189.57124331387283" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="434.8863762607269" cy="230.32581403680416" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="510.9565165675974" cy="219.17395160960683" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="399.60470266202685" cy="157.23764068504687" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="428.93905037638683" cy="137.61967593413763" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="444.1343702530183" cy="171.36084247816393" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="457.5342062574505" cy="250.40456897039178" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="476.33977574731216" cy="225.61098507494245" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="400.8261545579071" cy="246.1796547445374" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="516.4572914398542" cy="252.69722962970718" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="440.1576895989281" cy="203.28908918392335" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="516.5129152459618" cy="165.56653888037732" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="489.2155832695847" cy="257.3080119105559" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="510.8127208714433" cy="138.399686346948" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="469.00248841289545" cy="277.8227555341193" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="413.7536285253026" cy="270.23462476033467" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="377.43438101207573" cy="132.64166995726603" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="377.73737863206185" cy="261.1226690631" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="407.39180089551576" cy="218.9976509329852" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="380.3309314359589" cy="196.9646441615022" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="465.8698804000718" cy="188.079884006679" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="440.3096453805033" cy="275.2099101195158" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="521.1880930933114" cy="193.28061928566575" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<rect x="670" y="110" width="190" height="190" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="694.0122247887832" cy="197.46202507962568" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="738.2555132686418" cy="140.41150606442778" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="816.1824248378083" cy="192.01424904447714" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="777.5070739395484" cy="251.39170198952394" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="707.9826913513162" cy="273.09354157237965" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="835.3746694248982" cy="274.06902426577597" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<text x="135" y="334" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Solid</text>
+<text x="135" y="362" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">fixed shape and volume</text>
+<text x="135" y="384.25" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">particles touching, in a</text>
+<text x="135" y="404.5" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">regular arrangement,</text>
+<text x="135" y="424.75" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">vibrating in place</text>
+<text x="450" y="334" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Liquid</text>
+<text x="450" y="362" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">takes the shape of its container,</text>
+<text x="450" y="382.25" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">fixed volume</text>
+<text x="450" y="404.5" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">particles mostly</text>
+<text x="450" y="424.75" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">touching, random,</text>
+<text x="450" y="445" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">sliding past each other</text>
+<text x="765" y="334" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Gas</text>
+<text x="765" y="362" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">fills the container</text>
+<text x="765" y="384.25" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">particles far apart,</text>
+<text x="765" y="404.5" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">random, moving fast in</text>
+<text x="765" y="424.75" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">all directions</text>
+<line x1="242" y1="180" x2="343" y2="180" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<line x1="343" y1="230" x2="242" y2="230" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<text x="292.5" y="164" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">melting</text>
+<text x="292.5" y="256" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">freezing</text>
+<line x1="557" y1="180" x2="658" y2="180" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<line x1="658" y1="230" x2="557" y2="230" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<text x="607.5" y="150" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">boiling,</text>
+<text x="607.5" y="168" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">evaporating</text>
+<text x="607.5" y="256" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">condensing</text>
+<rect x="40" y="484" width="820" height="84" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="60" y="518" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Melting, boiling and evaporating take in energy.</text>
+<text x="60" y="548" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">Freezing and condensing give out energy.</text>
+</svg>

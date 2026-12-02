@@ -57,6 +57,11 @@ Condensed for revision. For the full explanation and worked examples, use the [n
 - from a molecular formula → the general formula or the OH / COOH at the end;
 - from a displayed formula → C=C (alkene), O–H on a carbon without C=O (alcohol), C=O and O–H on the same carbon (carboxylic acid).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-naming-organic-compounds--01-stems-endings-and-core-names.webp" width="900" height="622" alt="Stems give the number of carbons: meth is 1, eth is 2, prop is 3, but is 4. Endings give the series: -ane alkane, -ene alkene, -ol alcohol, -oic acid carboxylic acid. The Core names are methane CH4 alkane, ethane C2H6 alkane, ethene C2H4 alkene, ethanol C2H5OH alcohol and ethanoic acid CH3COOH carboxylic acid." loading="lazy">
+  <figcaption>Stem plus ending gives the name; the five Core compounds with their formulae.</figcaption>
+</figure>
+
 ## Reaction products to name (11.4–11.7)
 
 | Reaction | Product |

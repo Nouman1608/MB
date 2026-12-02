@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" width="900" height="690" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="690" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The three-tube rusting investigation</text>
+
+<rect x="40" y="100" width="230" height="560" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="155" y="134" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Tube A</text>
+<text x="155" y="166" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Tap water, open</text>
+<path d="M120,290 L120,375 A35,35 0 0 0 190,375 L190,290 Z" fill="#cfe3ef"/><path d="M120,220 L120,375 A35,35 0 0 0 190,375 L190,220" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="155" y1="310" x2="155" y2="372" stroke="#a8501f" stroke-width="7" stroke-linecap="round"/>
+<rect x="144" y="304" width="22" height="8" rx="3" fill="#a8501f"/>
+<text x="155" y="450" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">water + oxygen</text>
+<rect x="80" y="468" width="150" height="40" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="155" y="494" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">rusts</text>
+<rect x="335" y="100" width="230" height="560" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="134" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Tube B</text>
+<text x="450" y="166" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Boiled water + oil</text>
+<path d="M415,290 L415,375 A35,35 0 0 0 485,375 L485,290 Z" fill="#cfe3ef"/><path d="M415,220 L415,375 A35,35 0 0 0 485,375 L485,220" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<rect x="417" y="290" width="66" height="22" fill="#e9d36a"/>
+<path d="M415,220 L415,375 A35,35 0 0 0 485,375 L485,220" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="450" y1="328" x2="450" y2="390" stroke="#6b7280" stroke-width="7" stroke-linecap="round"/>
+<rect x="439" y="322" width="22" height="8" rx="3" fill="#6b7280"/>
+<text x="493" y="306" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">oil</text>
+<text x="450" y="450" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">water only</text>
+<rect x="375" y="468" width="150" height="40" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="450" y="494" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">no rust</text>
+<rect x="630" y="100" width="230" height="560" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="745" y="134" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Tube C</text>
+<text x="745" y="166" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Anhydrous calcium</text>
+<text x="745" y="187.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">chloride, stoppered</text>
+<path d="M710,220 L710,375 A35,35 0 0 0 780,375 L780,220" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<circle cx="728" cy="338" r="5.5" fill="#ffffff" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="745" cy="338" r="5.5" fill="#ffffff" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="762" cy="338" r="5.5" fill="#ffffff" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="728" cy="353" r="5.5" fill="#ffffff" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="745" cy="353" r="5.5" fill="#ffffff" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="762" cy="353" r="5.5" fill="#ffffff" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="728" cy="368" r="5.5" fill="#ffffff" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="745" cy="368" r="5.5" fill="#ffffff" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="762" cy="368" r="5.5" fill="#ffffff" stroke="#1e2a44" stroke-width="1.5"/>
+<line x1="745" y1="264" x2="745" y2="326" stroke="#6b7280" stroke-width="7" stroke-linecap="round"/>
+<rect x="734" y="258" width="22" height="8" rx="3" fill="#6b7280"/>
+<rect x="704" y="206" width="82" height="22" rx="4" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="745" y="450" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">oxygen only (dry air)</text>
+<rect x="670" y="468" width="150" height="40" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="745" y="494" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">no rust</text>
+<text x="155" y="556" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Rust needs both water</text>
+<text x="155" y="577.6" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">and oxygen.</text>
+<text x="450" y="556" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Boiling removes</text>
+<text x="450" y="577.6" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">dissolved air; the oil</text>
+<text x="450" y="599.2" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">layer stops it</text>
+<text x="450" y="620.8" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">dissolving back in.</text>
+<text x="745" y="556" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Calcium chloride</text>
+<text x="745" y="577.6" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">absorbs water vapour;</text>
+<text x="745" y="599.2" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">the stopper keeps moist</text>
+<text x="745" y="620.8" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">air out.</text>
+</svg>

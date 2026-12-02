@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 556" width="900" height="556" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="556" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Simple distillation</text>
+
+<g transform="translate(0,-70)">
+<circle cx="190" cy="440" r="72" fill="#ffffff" stroke="#1e2a44" stroke-width="4"/>
+<path d="M120,454 A72,72 0 0 0 260,454 Z" fill="#e6efee"/>
+<circle cx="190" cy="440" r="72" fill="none" stroke="#1e2a44" stroke-width="4"/>
+<path d="M170,370 L170,250 L210,250 L210,370" fill="#ffffff" stroke="#1e2a44" stroke-width="4"/>
+<rect x="174" y="366" width="32" height="8" fill="#ffffff"/>
+<rect x="166" y="236" width="48" height="18" rx="3" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="186" y="180" width="8" height="130" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="190" cy="316" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M210,300 L300,300 L300,330 L210,330" fill="#ffffff" stroke="#1e2a44" stroke-width="4"/>
+<rect x="204" y="298" width="8" height="34" fill="#ffffff"/>
+<g transform="rotate(8 300 315)">
+<rect x="300" y="285" width="330" height="60" fill="#cfe3ef" stroke="#1e2a44" stroke-width="4"/>
+<rect x="290" y="300" width="360" height="30" fill="#ffffff" stroke="#1e2a44" stroke-width="4"/>
+</g>
+<line x1="580" y1="436" x2="580" y2="372" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<text x="566" y="430" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="end">water in (bottom)</text>
+<line x1="352" y1="288" x2="352" y2="214" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<text x="366" y="232" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">water out (top)</text>
+<path d="M640,446 L640,520 L740,520 L740,446" fill="none" stroke="#1e2a44" stroke-width="4"/>
+<rect x="643" y="490" width="94" height="28" fill="#cfe3ef"/>
+<circle cx="650" cy="418" r="5" fill="#cfe3ef" stroke="#1e2a44" stroke-width="2"/>
+<text x="690" y="548" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">distillate: pure solvent</text>
+<text x="190" y="556" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">heat</text>
+<line x1="190" y1="534" x2="190" y2="520" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="190" y="592" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">flask: solution; the solid stays here</text>
+<text x="14" y="262" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">thermometer bulb</text>
+<text x="14" y="284" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">level with the</text>
+<text x="14" y="306" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">side arm</text>
+<line x1="108" y1="312" x2="178" y2="316" stroke="#2e6b62" stroke-width="2" stroke-linecap="round"/>
+</g>
+</svg>

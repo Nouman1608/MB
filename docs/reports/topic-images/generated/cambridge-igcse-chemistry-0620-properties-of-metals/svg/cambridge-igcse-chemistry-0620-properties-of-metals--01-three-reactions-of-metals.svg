@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="650" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The three chemical reactions of metals</text>
+
+<rect x="40" y="100" width="260" height="520" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="3"/>
+<rect x="40" y="100" width="260" height="50" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="170" y="133" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">Dilute acids</text>
+<text x="56" y="182" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">metal + acid → salt +</text>
+<text x="56" y="203.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">hydrogen</text>
+<rect x="52" y="223.2" width="236" height="34" rx="8" fill="#f3d9c8" stroke="none" stroke-width="0"/>
+<text x="170" y="246.2" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Fe + 2HCl → FeCl<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> + H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<rect x="52" y="265.2" width="236" height="34" rx="8" fill="#f3d9c8" stroke="none" stroke-width="0"/>
+<text x="170" y="288.2" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Mg + H<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">SO</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">4</tspan><tspan xml:space="preserve" dy="-0.203em"> → MgSO</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">4</tspan><tspan xml:space="preserve" dy="-0.203em"> + H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="56" y="333.2" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• fizzing, metal dissolves,</text>
+<text x="56" y="353.45" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">mixture warms</text>
+<text x="56" y="381.7" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• lighted splint: squeaky</text>
+<text x="56" y="401.95" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">pop</text>
+<text x="56" y="430.2" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Cu, Ag, Au: no reaction</text>
+<rect x="320" y="100" width="260" height="520" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="3"/>
+<rect x="320" y="100" width="260" height="50" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="450" y="133" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">Cold water and steam</text>
+<text x="336" y="182" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">metal + cold water → metal</text>
+<text x="336" y="203.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">hydroxide + hydrogen</text>
+<rect x="332" y="223.2" width="236" height="34" rx="8" fill="#dfe9f6" stroke="none" stroke-width="0"/>
+<text x="450" y="246.2" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">2Na + 2H<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O → 2NaOH + H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="336" y="281.2" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">metal + steam → metal oxide</text>
+<text x="336" y="301.45" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">+ hydrogen</text>
+<rect x="332" y="319.7" width="236" height="34" rx="8" fill="#dfe9f6" stroke="none" stroke-width="0"/>
+<text x="450" y="342.7" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Mg + H<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O → MgO + H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="336" y="387.7" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• cold water gives an</text>
+<text x="336" y="407.95" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">alkaline solution</text>
+<text x="336" y="436.2" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• only the most reactive</text>
+<text x="336" y="456.45" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">metals react with cold water</text>
+<rect x="600" y="100" width="260" height="520" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="3"/>
+<rect x="600" y="100" width="260" height="50" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="730" y="133" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">Oxygen</text>
+<text x="616" y="182" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">metal + oxygen → metal</text>
+<text x="616" y="203.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">oxide</text>
+<rect x="612" y="223.2" width="236" height="34" rx="8" fill="#f2e7b8" stroke="none" stroke-width="0"/>
+<text x="730" y="246.2" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">2Mg + O<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> → 2MgO</tspan></text>
+<rect x="612" y="265.2" width="236" height="34" rx="8" fill="#f2e7b8" stroke="none" stroke-width="0"/>
+<text x="730" y="288.2" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">2Cu + O<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> → 2CuO</tspan></text>
+<rect x="612" y="307.2" width="236" height="34" rx="8" fill="#f2e7b8" stroke="none" stroke-width="0"/>
+<text x="730" y="330.2" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">4Na + O<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> → 2Na</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O</tspan></text>
+<text x="616" y="375.2" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Mg: bright white flame,</text>
+<text x="616" y="395.45" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">white powder</text>
+<text x="616" y="423.7" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Cu: no flame, surface</text>
+<text x="616" y="443.95" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">turns black</text>
+<text x="616" y="472.2" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Na: tarnishes quickly in</text>
+<text x="616" y="492.45" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">air</text>
+<text x="616" y="520.7" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• metal oxides are generally</text>
+<text x="616" y="540.95" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">basic</text>
+</svg>

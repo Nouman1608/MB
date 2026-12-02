@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" width="900" height="590" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="590" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Tests for gases and flame test colours</text>
+
+<rect x="40" y="110" width="520" height="42" rx="10" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="300" y="138" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Gas tests</text>
+<text x="52" y="176" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">Gas</text>
+<text x="170" y="176" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">Test</text>
+<text x="380" y="176" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">Result</text>
+<rect x="40" y="190" width="520" height="50" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="52" y="223" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">NH<tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan></text>
+<text x="170" y="223" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">damp red litmus paper</text>
+<text x="380" y="223" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">turns blue</text>
+<rect x="40" y="248" width="520" height="50" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="52" y="281" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">CO<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="170" y="281" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">limewater</text>
+<text x="380" y="281" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">turns milky</text>
+<rect x="40" y="306" width="520" height="50" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="52" y="339" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">Cl<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="170" y="339" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">damp litmus paper</text>
+<text x="380" y="339" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">bleached</text>
+<rect x="40" y="364" width="520" height="50" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="52" y="397" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">H<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="170" y="397" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">lighted splint</text>
+<text x="380" y="397" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">pops</text>
+<rect x="40" y="422" width="520" height="50" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="52" y="455" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">O<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="170" y="455" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">glowing splint</text>
+<text x="380" y="455" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">relights</text>
+<rect x="40" y="480" width="520" height="50" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="52" y="513" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">SO<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="170" y="513" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">acidified KMnO<tspan xml:space="preserve" dy="0.26em" font-size="78%">4</tspan><tspan xml:space="preserve" dy="-0.203em">(aq)</tspan></text>
+<text x="380" y="513" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">purple → colourless</text>
+<rect x="590" y="110" width="270" height="42" rx="10" fill="#8a6d0d" stroke="#8a6d0d" stroke-width="2"/>
+<text x="725" y="138" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Flame test colours</text>
+<rect x="590" y="172" width="270" height="50" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="622" cy="197" r="15" fill="#d9453a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="654" y="205" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Li<tspan xml:space="preserve" dy="-0.379em" font-size="78%">+</tspan></text>
+<text x="730" y="205" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">red</text>
+<rect x="590" y="230" width="270" height="50" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="622" cy="255" r="15" fill="#f2d84a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="654" y="263" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Na<tspan xml:space="preserve" dy="-0.379em" font-size="78%">+</tspan></text>
+<text x="730" y="263" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">yellow</text>
+<rect x="590" y="288" width="270" height="50" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="622" cy="313" r="15" fill="#b79ad6" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="654" y="321" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">K<tspan xml:space="preserve" dy="-0.379em" font-size="78%">+</tspan></text>
+<text x="730" y="321" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">lilac</text>
+<rect x="590" y="346" width="270" height="50" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="622" cy="371" r="15" fill="#e0592a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="654" y="379" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Ca<tspan xml:space="preserve" dy="-0.379em" font-size="78%">2+</tspan></text>
+<text x="730" y="379" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">orange-red</text>
+<rect x="590" y="404" width="270" height="50" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="622" cy="429" r="15" fill="#9bd18a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="654" y="437" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Ba<tspan xml:space="preserve" dy="-0.379em" font-size="78%">2+</tspan></text>
+<text x="730" y="437" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">light green</text>
+<rect x="590" y="462" width="270" height="50" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="622" cy="487" r="15" fill="#2fa59a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="654" y="495" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Cu<tspan xml:space="preserve" dy="-0.379em" font-size="78%">2+</tspan></text>
+<text x="730" y="495" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">blue-green</text>
+<text x="450" y="556" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Memory aids: the two reds are Li (red) and Ca (orange-red); the two greens are Ba (light green) and Cu (blue-green).</text>
+</svg>

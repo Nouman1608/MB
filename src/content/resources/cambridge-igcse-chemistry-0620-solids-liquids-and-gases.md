@@ -72,6 +72,11 @@ When you draw or interpret particle diagrams, keep the particles the same size i
 
 A pure substance melts and freezes at the same temperature, its melting point. Boiling happens at a fixed temperature, the boiling point, for a given pressure. Evaporation can happen at any temperature at which the substance is a liquid, which is why a puddle dries on a cool day.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-solids-liquids-and-gases--01-states-of-matter.webp" width="900" height="600" alt="Particle diagrams of a solid, a liquid and a gas. A solid has a fixed shape and volume, with particles touching in a regular arrangement and vibrating in place. A liquid takes the shape of its container with a fixed volume, with particles mostly touching, random, sliding past each other. A gas fills the container with particles far apart, random and moving fast in all directions. Melting, boiling and evaporating take in energy; freezing and condensing give out energy." loading="lazy">
+  <figcaption>Particle models of the three states and the changes of state between them.</figcaption>
+</figure>
+
 ## Worked example 1: deducing the state from data
 
 | Substance | Melting point / °C | Boiling point / °C |

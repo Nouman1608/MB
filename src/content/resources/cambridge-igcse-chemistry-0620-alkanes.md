@@ -57,6 +57,11 @@ H — C — C — H
     H   H
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-alkanes--01-first-four-alkanes.webp" width="900" height="690" alt="Displayed formulae of the first four alkanes. Methane CH4 has one carbon with four hydrogens. Ethane C2H6 has two carbons joined by a single bond. Propane C3H8 and butane C4H10 (marked Extended) are unbranched chains of three and four carbons. Every carbon has four single bonds and every hydrogen one. General formula CnH2n+2." loading="lazy">
+  <figcaption>Displayed formulae of methane, ethane, propane and butane: all bonds are single, so alkanes are saturated.</figcaption>
+</figure>
+
 ## Why alkanes are unreactive
 
 Alkanes have **no double bond** and no reactive functional group. The C–C and C–H single bonds are strong, and there is nowhere for another molecule to add on. That is why alkanes do not decolourise aqueous bromine at room temperature, which is the basis of the test in 11.5 that distinguishes them from alkenes. The two reactions the syllabus names are exceptions that need a large energy input to start: a flame for combustion, ultraviolet light for substitution.

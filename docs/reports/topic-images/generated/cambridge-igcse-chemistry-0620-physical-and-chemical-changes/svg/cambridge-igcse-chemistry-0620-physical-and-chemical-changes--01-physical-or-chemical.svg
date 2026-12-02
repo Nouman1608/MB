@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 716" width="900" height="716" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="716" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Physical or chemical change?</text>
+
+<rect x="250" y="100" width="400" height="70" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="450" y="144" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">Has a new substance formed?</text>
+<line x1="380" y1="172" x2="240" y2="220" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<line x1="520" y1="172" x2="660" y2="220" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<text x="300" y="190" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">Yes</text>
+<text x="600" y="190" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">No</text>
+<rect x="40" y="226" width="400" height="430" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="3"/>
+<rect x="40" y="226" width="400" height="56" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="240" y="262" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">Chemical change</text>
+<text x="60" y="312" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Bonds broken, atoms rearranged, bonds</text>
+<text x="60" y="333.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">made: new particles form.</text>
+<text x="60" y="372" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Evidence (confirm a new substance)</text>
+<text x="60" y="396" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• gas given off (fizzing)</text>
+<text x="60" y="419.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• precipitate forms</text>
+<text x="60" y="443.20000000000005" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• permanent colour change</text>
+<text x="60" y="466.80000000000007" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• temperature change from the reaction</text>
+<text x="60" y="490.4000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• light given out</text>
+<text x="60" y="538.0000000000001" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Examples</text>
+<text x="60" y="562.0000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">combustion, neutralisation, displacement,</text>
+<text x="60" y="583.6000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">thermal decomposition, cracking,</text>
+<text x="60" y="605.2000000000002" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">fermentation, electrolysis, rusting</text>
+<rect x="460" y="226" width="400" height="430" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<rect x="460" y="226" width="400" height="56" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="660" y="262" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Physical change</text>
+<text x="480" y="312" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Same particles; only their arrangement,</text>
+<text x="480" y="333.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">spacing or movement changes.</text>
+<text x="480" y="372" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Examples</text>
+<text x="480" y="396" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">melting, boiling, condensing,</text>
+<text x="480" y="417.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">sublimation, dissolving, filtration,</text>
+<text x="480" y="439.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">crystallisation, distillation,</text>
+<text x="480" y="460.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">chromatography</text>
+<text x="450" y="690" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Mass is conserved in both kinds of change, so it is not a difference between them.</text>
+</svg>

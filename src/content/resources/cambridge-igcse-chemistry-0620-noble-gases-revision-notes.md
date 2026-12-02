@@ -56,6 +56,11 @@ Condensed notes for subtopic **8.5 Noble gases**, Cambridge IGCSE Chemistry 0620
 
 Helium: full outer shell with **two** electrons (first shell only). Neon and argon: **eight** outer electrons.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-noble-gases--01-he-ne-ar-shells.webp" width="900" height="626" alt="Electron shell diagrams of three noble gases. Helium, proton number 2, has configuration 2, a full outer shell of two. Neon, proton number 10, has configuration 2,8. Argon, proton number 18, has configuration 2,8,8. Each has a full outer shell, so noble gases are unreactive, monatomic gases in Group VIII with no tendency to lose, gain or share electrons." loading="lazy">
+  <figcaption>Helium (2), neon (2,8) and argon (2,8,8) each have a full outer shell, which is why they are unreactive.</figcaption>
+</figure>
+
 ## The explanation chain
 
 1. Atoms react to obtain a full outer shell.

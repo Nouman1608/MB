@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="610" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">From mass to gas volume in three moves</text>
+
+<text x="450" y="128" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Volume of CO<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> at r.t.p. from heating 4.2 g of magnesium carbonate (Mᵣ 84)</tspan></text>
+<text x="450" y="160" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">MgCO<tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="-0.203em"> → MgO + CO</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<rect x="40" y="200" width="240" height="190" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="160" y="236" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">1  Into moles</text>
+<text x="160" y="292" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">4.2 ÷ 84</text>
+<text x="160" y="350" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">0.050 mol MgCO<tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan></text>
+<line x1="286" y1="295" x2="324" y2="295" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="330" y="200" width="240" height="190" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="450" y="236" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">2  Ratio 1 : 1</text>
+<text x="450" y="292" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">MgCO<tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="-0.203em"> : CO</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="450" y="350" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">0.050 mol CO<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<line x1="576" y1="295" x2="614" y2="295" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="620" y="200" width="240" height="190" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="740" y="236" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="middle">3  Out of moles</text>
+<text x="740" y="292" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">0.050 × 24</text>
+<text x="740" y="350" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">1.2 dm<tspan xml:space="preserve" dy="-0.379em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="0.296em"> CO</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="450" y="424" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">1.2 dm<tspan xml:space="preserve" dy="-0.379em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="0.296em"> = 1200 cm</tspan><tspan xml:space="preserve" dy="-0.379em" font-size="78%">3</tspan></text>
+<rect x="40" y="450" width="820" height="130" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="60" y="482" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Tools (Extended)</text>
+<text x="60" y="514" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">n = m ÷ M        V(gas, dm<tspan xml:space="preserve" dy="-0.379em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="0.296em">) = n × 24        particles = n × 6.02 × 10</tspan><tspan xml:space="preserve" dy="-0.379em" font-size="78%">23</tspan></text>
+<text x="60" y="544" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">n = c × V(dm<tspan xml:space="preserve" dy="-0.379em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="0.296em">)        1 dm</tspan><tspan xml:space="preserve" dy="-0.379em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="0.296em"> = 1000 cm</tspan><tspan xml:space="preserve" dy="-0.379em" font-size="78%">3</tspan></text>
+<text x="60" y="570" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Core: concentration is measured in g/dm<tspan xml:space="preserve" dy="-0.379em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="0.296em"> or mol/dm</tspan><tspan xml:space="preserve" dy="-0.379em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="0.296em">.</tspan></text>
+</svg>

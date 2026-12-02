@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="580" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Homologous series and their general formulae</text>
+
+<rect x="50" y="110" width="164" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="64" y="137" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Series</text>
+<rect x="220" y="110" width="204" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="234" y="137" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">General formula</text>
+<rect x="430" y="110" width="164" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="444" y="137" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Functional group</text>
+<rect x="600" y="110" width="244" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="614" y="137" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Check with n = 2</text>
+<rect x="50" y="160" width="800" height="58" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="197" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">alkanes</text>
+<text x="234" y="197" font-size="21" font-weight="400" fill="#1e2a44" text-anchor="start">C<tspan xml:space="preserve" dy="0.26em" font-size="78%">n</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2n+2</tspan></text>
+<text x="444" y="197" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">—</text>
+<text x="614" y="197" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">C<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">6</tspan><tspan xml:space="preserve" dy="-0.203em"> ethane</tspan></text>
+<rect x="50" y="226" width="800" height="58" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="263" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">alkenes</text>
+<text x="234" y="263" font-size="21" font-weight="400" fill="#1e2a44" text-anchor="start">C<tspan xml:space="preserve" dy="0.26em" font-size="78%">n</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2n</tspan></text>
+<text x="444" y="263" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">C=C</text>
+<text x="614" y="263" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">C<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">4</tspan><tspan xml:space="preserve" dy="-0.203em"> ethene</tspan></text>
+<rect x="50" y="292" width="800" height="58" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="329" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">alcohols</text>
+<text x="234" y="329" font-size="21" font-weight="400" fill="#1e2a44" text-anchor="start">C<tspan xml:space="preserve" dy="0.26em" font-size="78%">n</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2n+1</tspan><tspan xml:space="preserve" dy="-0.203em">OH</tspan></text>
+<text x="444" y="329" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">–OH</text>
+<text x="614" y="329" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">C<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">5</tspan><tspan xml:space="preserve" dy="-0.203em">OH ethanol</tspan></text>
+<rect x="50" y="358" width="800" height="58" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="395" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">carboxylic acids</text>
+<text x="234" y="395" font-size="21" font-weight="400" fill="#1e2a44" text-anchor="start">C<tspan xml:space="preserve" dy="0.26em" font-size="78%">n</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2n+1</tspan><tspan xml:space="preserve" dy="-0.203em">COOH</tspan></text>
+<text x="444" y="395" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">–COOH</text>
+<text x="614" y="395" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">C<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">5</tspan><tspan xml:space="preserve" dy="-0.203em">COOH propanoic acid</tspan></text>
+<rect x="50" y="440" width="390" height="112" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="70" y="472" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start">Carboxylic acid trap</text>
+<text x="70" y="500" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">C<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">5</tspan><tspan xml:space="preserve" dy="-0.203em">COOH has 3 carbons in total: n + 1.</tspan></text>
+<text x="70" y="521.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Methanoic acid is HCOOH (n = 0).</text>
+<rect x="460" y="440" width="390" height="112" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="480" y="472" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Spot the series from a formula</text>
+<text x="480" y="500" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">H = 2C + 2 → alkane (e.g. C<tspan xml:space="preserve" dy="0.26em" font-size="78%">5</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">12</tspan><tspan xml:space="preserve" dy="-0.203em">)</tspan></text>
+<text x="480" y="524" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">H = 2C → alkene (e.g. C<tspan xml:space="preserve" dy="0.26em" font-size="78%">5</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">10</tspan><tspan xml:space="preserve" dy="-0.203em">)</tspan></text>
+</svg>
