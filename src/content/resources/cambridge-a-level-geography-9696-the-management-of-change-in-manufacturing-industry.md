@@ -78,6 +78,11 @@ In the early 1960s South Korea was a low-income, largely rural economy with few 
 - **Location:** high-technology production clustered in the Seoul metropolitan region, especially in Gyeonggi province south of Seoul, close to research institutes and skilled graduates.
 - **Organisation:** chaebol became global TNCs, opening factories abroad.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-the-management-of-change-in-manufacturing-industry--01-south-korea-phases.webp" width="900" height="620" alt="Three columns for South Korea. 1960s: five-year plans from 1962, export promotion and the Masan Free Export Zone in 1970; textiles, clothing, footwear, wigs and plywood; Seoul and Busan; private firms with state-directed credit. 1970s: the Heavy and Chemical Industry drive of 1973; steel, ships, machinery, chemicals and electronics; south-east coast complexes at Pohang, Ulsan and Changwon and Gumi for electronics; chaebol favoured with loans and licences. 1980s onwards: research, education, high technology and gradual liberalisation; semiconductors, displays, cars and ships; the Seoul metropolitan region, especially Gyeonggi; chaebol become global TNCs." loading="lazy">
+  <figcaption>South Korea’s manufacturing in three phases: policy, character, location and organisation.</figcaption>
+</figure>
+
 ### Issues faced and attempted solutions
 
 | Issue | What happened | Attempted solution | Judgement |

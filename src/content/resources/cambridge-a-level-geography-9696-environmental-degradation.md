@@ -99,6 +99,11 @@ These factors interact in a **downward spiral**: degraded land yields less, so p
 - **Inadequate waste management:** open dumping and burning release smoke and toxic chemicals; leachate pollutes groundwater; rubbish blocks drains, worsening floods; dumps attract disease vectors. Informal waste pickers recover materials but work in dangerous conditions.
 - **Traffic:** congestion and older vehicles concentrate air pollution at street level.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-environmental-degradation--01-degradation-chains.webp" width="900" height="584" alt="Two flow charts. Rural degradation: overpopulation leads to shorter fallows, farming of steep or dry land and fuelwood cutting, then loss of cover and nutrients, then erosion and lower yields, then more clearance, which repeats the cycle. Urban degradation: rapid urbanisation, infrastructure lags behind, no sewerage, drainage or waste collection, then polluted water, blocked drains, floods and disease." loading="lazy">
+  <figcaption>The rural degradation chain loops back to more clearance; the urban chain runs from rapid urbanisation to polluted water, blocked drains, floods and disease.</figcaption>
+</figure>
+
 ## Constraints on improving degraded environments
 
 - **Financial:** clean-up, treatment works and landfill cost more than many cities or households can afford.

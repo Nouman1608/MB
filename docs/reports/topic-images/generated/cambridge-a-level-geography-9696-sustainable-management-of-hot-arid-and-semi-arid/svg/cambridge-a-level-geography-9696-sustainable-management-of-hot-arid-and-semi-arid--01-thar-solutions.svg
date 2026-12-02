@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 490" width="900" height="490" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="490" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Weighing the solutions</text>
+
+<text x="450" y="112" font-size="20" font-weight="700" fill="#4a5568" text-anchor="middle">Thar Desert, Rajasthan: three solutions</text>
+<rect x="30" y="130" width="270" height="330" rx="12" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<rect x="30" y="130" width="270" height="56" rx="12" fill="#2b5a9a" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="165" y="165" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Indira Gandhi Canal</text>
+<text x="46" y="220" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Strengths</text>
+<circle cx="52" cy="241" r="4" fill="#2e6b62"/>
+<text x="66" y="246" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">More farming, drinking</text><text x="66" y="266" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">water, settlement</text>
+<text x="46" y="316" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Limitations</text>
+<circle cx="52" cy="337" r="4" fill="#b5602e"/>
+<text x="66" y="342" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Waterlogging and salinity</text>
+<circle cx="52" cy="365" r="4" fill="#b5602e"/>
+<text x="66" y="370" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Seepage</text>
+<circle cx="52" cy="393" r="4" fill="#b5602e"/>
+<text x="66" y="398" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Dependence on outside water</text>
+<rect x="315" y="130" width="270" height="330" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<rect x="315" y="130" width="270" height="56" rx="12" fill="#2e6b62" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="450" y="165" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Johads, Alwar district</text>
+<text x="331" y="220" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Strengths</text>
+<circle cx="337" cy="241" r="4" fill="#2e6b62"/>
+<text x="351" y="246" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Cheap</text>
+<circle cx="337" cy="269" r="4" fill="#2e6b62"/>
+<text x="351" y="274" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Recharges groundwater</text>
+<circle cx="337" cy="297" r="4" fill="#2e6b62"/>
+<text x="351" y="302" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Community-run</text>
+<text x="331" y="352" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Limitations</text>
+<circle cx="337" cy="373" r="4" fill="#b5602e"/>
+<text x="351" y="378" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Labour needed</text>
+<circle cx="337" cy="401" r="4" fill="#b5602e"/>
+<text x="351" y="406" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Depends on the monsoon</text>
+<circle cx="337" cy="429" r="4" fill="#b5602e"/>
+<text x="351" y="434" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">May encourage more pumping</text>
+<rect x="600" y="130" width="270" height="330" rx="12" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<rect x="600" y="130" width="270" height="56" rx="12" fill="#8a6d0d" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="735" y="156" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Dune stabilisation</text><text x="735" y="178" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">(CAZRI)</text>
+<text x="616" y="220" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Strengths</text>
+<circle cx="622" cy="241" r="4" fill="#2e6b62"/>
+<text x="636" y="246" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Protects farmland, roads</text><text x="636" y="266" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">and canals</text>
+<text x="616" y="316" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Limitations</text>
+<circle cx="622" cy="337" r="4" fill="#b5602e"/>
+<text x="636" y="342" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Invasive Prosopis juliflora</text>
+<circle cx="622" cy="365" r="4" fill="#b5602e"/>
+<text x="636" y="370" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Needs community support</text>
+</svg>

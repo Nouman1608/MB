@@ -61,6 +61,11 @@ The ratio of resisting to driving forces is the **factor of safety**. A slope wi
 
 **Human causes** include deforestation (losing root cohesion and interception), road cuttings that steepen and undercut slopes, adding weight with buildings or waste tips, leaking water pipes and poor drainage, quarrying and mining, and reservoir filling, which raises pore-water pressure in valley sides.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-hazards-resulting-from-mass-movements--01-balance-of-forces.webp" width="900" height="590" alt="A block on a slope with a downslope arrow for shear stress, the driving force, and an upslope arrow for shear strength, the resisting force. Two boxes list ways to raise shear stress and ways to lower shear strength. The factor of safety is resisting forces divided by driving forces: above 1 the slope is stable, at 1 or below it fails." loading="lazy">
+  <figcaption>Mass movement is a balance of forces: shear stress against shear strength. Factor of safety = resisting forces ÷ driving forces.</figcaption>
+</figure>
+
 ## Impacts on lives and property
 
 **Primary impacts** include deaths and injuries from burial or impact, destruction of homes, roads, railways and pipelines, and loss of farmland. **Secondary impacts** include blocked rivers forming landslide-dammed lakes that later burst and cause floods, loss of access for rescue and supplies, disease and homelessness, and economic losses from damaged transport routes and tourism.

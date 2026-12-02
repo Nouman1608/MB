@@ -100,6 +100,11 @@ Libya's **Great Man-Made River** project, begun in 1984, pumps fossil groundwate
 | Fossil water mining | Great Man-Made River | National | Depletes non-renewable store | Low |
 | Restoration | Dune stabilisation, shelterbelts | Local to regional | Neutral | Varies |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-sustainable-management-of-hot-arid-and-semi-arid--01-thar-solutions.webp" width="900" height="490" alt="Three columns for the Thar Desert, Rajasthan. Indira Gandhi Canal: strengths are more farming, drinking water and settlement; limitations are waterlogging and salinity, seepage and dependence on outside water. Johads in Alwar district: cheap, recharge groundwater and community-run; labour needed, depend on the monsoon and may encourage more pumping. Dune stabilisation by CAZRI: protects farmland, roads and canals; invasive Prosopis juliflora and the need for community support." loading="lazy">
+  <figcaption>Strengths and limitations of three solutions in the Thar Desert, Rajasthan.</figcaption>
+</figure>
+
 ## Worked paragraph
 
 *"The revival of johads in Alwar district is more sustainable than canal irrigation, because it stores monsoon runoff in the ground and so works within the local water balance, raising well levels and restoring flow to the Arvari river [evidence]. Communities built and manage the structures, giving them a stake in conserving water [social]. However, it depends on monsoon rain and on suitable hill slopes to collect runoff, so it cannot replace imported water in the arid west of the Thar [limitation]. The most sustainable strategy probably combines water harvesting with careful management of canal water [judgement]."*

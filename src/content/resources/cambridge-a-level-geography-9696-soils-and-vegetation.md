@@ -98,6 +98,11 @@ In humid climates, rain moves downward through the soil, leaching soluble minera
 
 **Remedies:** field drains and lowering the water table; leaching with extra water where drainage exists; drip irrigation to apply only what crops need; salt-tolerant crops; lining canals to reduce seepage.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-soils-and-vegetation--01-salinisation.webp" width="900" height="590" alt="Cross-section of desert soil above a water table. Capillary rise carries dissolved salts upward, water evaporates at the surface leaving a salt crust, and calcrete and gypcrete form lower down. Four numbered steps: evaporation exceeds precipitation so water moves upward; capillary rise carries dissolved salts; water evaporates at the surface leaving salts; salt crusts form and calcrete and gypcrete form lower down. Irrigation without drainage raises the water table and speeds this up." loading="lazy">
+  <figcaption>Salinisation in four steps: evaporation exceeds precipitation, so water and dissolved salts rise by capillary action and are left at the surface.</figcaption>
+</figure>
+
 ## Desertification
 
 Desertification is land degradation in arid, semi-arid and dry sub-humid areas resulting from climatic variations and human activities. It is a **process** that degrades soils and vegetation, not the spreading of sand dunes.

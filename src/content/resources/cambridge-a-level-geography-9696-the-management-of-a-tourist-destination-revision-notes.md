@@ -72,6 +72,11 @@ Keep a single sheet per destination with at least three dates, three named place
 - **Management:** closed in June 2018; coral replanted; reopened January 2022 with boats kept out of the bay, a pier and boardwalk on the far side, no swimming, timed visits with a cap on numbers.
 - **Evaluation:** environmental recovery is clear (coral replanting, return of blacktip reef sharks); economic impact was negative for operators in the short term but protects the attraction; social pressure was redistributed rather than reduced. Works because one authority controls access to an uninhabited site.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-the-management-of-a-tourist-destination--01-maya-bay-timeline.webp" width="900" height="585" alt="Timeline for Maya Bay, Thailand. Before 2000 the bay was visited mainly by divers and backpackers. In 2000 the film The Beach brought fame and mass day trips by speedboat. In June 2018 the bay was closed and coral replanted. In January 2022 it reopened with boats kept out, a pier and boardwalk on the far side, no swimming, and timed visits with a cap on numbers." loading="lazy">
+  <figcaption>Maya Bay, Thailand: from divers and backpackers to closure in June 2018 and reopening in January 2022 under new rules.</figcaption>
+</figure>
+
 ## Comparing two destinations
 
 | Question | Small, uninhabited site (Maya Bay) | Lived-in historic city (Venice, see the Topic 13 notes) |

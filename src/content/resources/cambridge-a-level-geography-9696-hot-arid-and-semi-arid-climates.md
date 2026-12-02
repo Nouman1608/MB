@@ -59,6 +59,11 @@ Rainfall alone does not define a desert, because the same rainfall is more effec
 
 **4. Continentality** (a contributing factor): distance from the sea means air has lost moisture by the time it arrives, as in parts of interior Australia.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-hot-arid-and-semi-arid-climates--01-rain-shadow-causes.webp" width="900" height="597" alt="Cross-section of a rain shadow: moist air rises over mountains and rain falls on the windward side, then descending air warms and dries on the lee side, giving a rain shadow desert. Below, three other causes of aridity: pressure and winds, where sinking air warms and dries and an inversion caps convection; cold currents, where stable cool air gives fog not rain; and continentality, where moisture is lost before air reaches the interior." loading="lazy">
+  <figcaption>Rain shadow, plus the other causes of aridity in one line each.</figcaption>
+</figure>
+
 ## Key feature: temperature variation
 
 **Diurnal range is large** because of the energy budget:

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="610" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Coastal management methods</text>
+
+<rect x="30" y="100" width="410" height="480" rx="12" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<rect x="30" y="100" width="410" height="46" rx="12" fill="#b5602e" stroke="#b5602e" stroke-width="2.5"/>
+<text x="235" y="131" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">Hard engineering</text>
+<text x="46" y="168" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Sea wall</text>
+<text x="46" y="189" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Reflects energy; beach scour in front; costly</text>
+<text x="46" y="224" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Revetment</text>
+<text x="46" y="245" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Sloping; absorbs energy</text>
+<text x="46" y="280" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Rock armour</text>
+<text x="46" y="301" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Boulders dissipate energy through gaps</text>
+<text x="46" y="336" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Gabions</text>
+<text x="46" y="357" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Cheap stone cages; short life</text>
+<text x="46" y="392" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Groynes</text>
+<text x="46" y="413" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Trap drift; starve downdrift beaches</text>
+<text x="46" y="448" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Offshore breakwater or reef</text>
+<text x="46" y="469" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Waves break early; changes drift</text>
+<text x="46" y="504" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Surge barrier</text>
+<text x="46" y="525" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Closes for forecast surges; estuaries only</text>
+<rect x="460" y="100" width="410" height="480" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<rect x="460" y="100" width="410" height="46" rx="12" fill="#2e6b62" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="665" y="131" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">Soft engineering</text>
+<text x="476" y="168" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Beach nourishment</text>
+<text x="476" y="189" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Wider beach absorbs energy; must be repeated</text>
+<text x="476" y="224" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Recycling and reprofiling</text>
+<text x="476" y="245" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Move drifted sediment back</text>
+<text x="476" y="280" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Dune regeneration</text>
+<text x="476" y="301" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Fencing, marram, boardwalks</text>
+<text x="476" y="336" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Managed realignment</text>
+<text x="476" y="357" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Breach defences; saltmarsh absorbs energy</text>
+<text x="476" y="392" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Mangrove and saltmarsh restoration</text>
+<text x="476" y="413" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Slow water, trap sediment</text>
+<text x="476" y="448" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Cliff drainage and regrading</text>
+<text x="476" y="469" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Reduce slumping</text>
+</svg>

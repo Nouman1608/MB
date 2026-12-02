@@ -63,6 +63,11 @@ Condensed recall for **8.2 Characteristics and formation of coastal landforms** 
 - **Debris removed quickly:** cliff stays steep. **Debris accumulates:** base protected, sub-aerial processes lower the angle.
 - **Platform widens:** waves lose energy crossing it, so retreat slows (negative feedback). Weathering and rock-boring organisms also lower the platform.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-characteristics-and-formation-of-coastal-landforms--01-wave-cut-platform.webp" width="900" height="677" alt="Cross-section of a cliff and wave-cut platform. The platform slopes gently seaward from the cliff foot at usually under about 4 degrees and is best developed in the intertidal zone between the high and low tide lines. Waves break further out and lose energy crossing the platform, so less energy reaches the cliff foot and cliff retreat slows." loading="lazy">
+  <figcaption>A wave-cut platform: gentle slope, best developed in the intertidal zone. As it widens, waves lose energy crossing it and cliff retreat slows.</figcaption>
+</figure>
+
 ## Depositional recall
 
 - **Storm profile:** sediment moved offshore, flatter upper beach, offshore bars. **Swell profile:** sediment moved onshore, berms, steeper upper beach.

@@ -87,6 +87,11 @@ Physical causes are seldom decisive alone; human responses such as irrigation or
 
 **Why the geometric mean matters.** Fictional indices 0.80, 0.60, 0.70 give an HDI of 0.695; 0.90, 0.40, 0.80 give 0.660. Both have an arithmetic mean of 0.700, but the uneven profile scores lower.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-national-development--01-hdi-geometric-mean.webp" width="900" height="668" alt="Bar chart of two fictional sets of health, education and income indices. First set: 0.80, 0.60 and 0.70, giving an HDI of 0.695. Second set: 0.90, 0.40 and 0.80, giving an HDI of 0.660. Both have an arithmetic mean of 0.700, but the uneven second set scores lower on the geometric mean." loading="lazy">
+  <figcaption>Fictional HDI worked example: both sets have an arithmetic mean of 0.700, but the geometric mean gives 0.695 and 0.660.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Treating sector models as fixed laws; countries can skip or shorten stages.
