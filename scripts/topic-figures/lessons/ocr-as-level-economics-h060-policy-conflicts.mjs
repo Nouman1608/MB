@@ -5,7 +5,7 @@ export const slug = 'ocr-as-level-economics-h060-policy-conflicts';
 
 function diagram() {
   const o = [];
-  const cx = 250, cy = 330, R = 170, bw = 164, bh = 58;
+  const cx = 270, cy = 330, R = 190, bw = 156, bh = 58;
   const ang = [-90, -18, 54, 126, 198].map((a) => (a * Math.PI) / 180);
   const pos = ang.map((a) => [cx + R * Math.cos(a), cy + R * Math.sin(a)]);
   const names = ['Economic growth', 'Full employment', 'Low and stable inflation', 'Sustainable balance of payments', 'Sustainable development'];
@@ -32,8 +32,8 @@ function diagram() {
     ['4  Growth versus sustainable development', 'More output uses more resources and pollutes. Weakest when growth comes from services and clean technology.'],
   ];
   let y = 108;
-  s.forEach(([ti, b]) => { const c = card(520, y, 360, { title: ti, body: [b], fill: '#f3d9c8', edge: C.rust, tsize: 16, bsize: 14 }); o.push(c.svg); y += c.h + 10; });
-  const c2 = card(520, y, 360, { title: 'When objectives are complementary', body: ['In a recession, higher AD raises growth and cuts unemployment with little inflation. Supply side gains raise output and lower inflationary pressure together.'], fill: C.tealLight, edge: C.tealDark, tsize: 16, bsize: 14 });
+  s.forEach(([ti, b]) => { const c = card(545, y, 335, { title: ti, body: [b], fill: '#f3d9c8', edge: C.rust, tsize: 16, bsize: 14 }); o.push(c.svg); y += c.h + 10; });
+  const c2 = card(545, y, 335, { title: 'When objectives are complementary', body: ['In a recession, higher AD raises growth and cuts unemployment with little inflation. Supply side gains raise output and lower inflationary pressure together.'], fill: C.tealLight, edge: C.tealDark, tsize: 16, bsize: 14 });
   o.push(c2.svg);
   return svg(900, Math.ceil(Math.max(cy + R + 60, y + c2.h + 28)), 'Conflicts between macroeconomic objectives', o.join('\n'));
 }
@@ -42,6 +42,6 @@ export const figures = [{
   name: '01-objective-conflicts',
   after: '## 1. The objectives, and why they can clash',
   svg: diagram(),
-  alt: 'Five macroeconomic objectives arranged in a pentagon: economic growth, full employment, low and stable inflation, sustainable balance of payments and sustainable development. Numbered lines mark four conflicts: growth and jobs versus inflation, growth versus the current account, inflation versus the current account, and growth versus sustainable development. Cards explain each conflict and when objectives are complementary.',
+  alt: 'Five macroeconomic objectives arranged in a ring: economic growth, full employment, low and stable inflation, sustainable balance of payments and sustainable development. Numbered lines mark four conflicts: growth and jobs versus inflation, growth versus the current account, inflation versus the current account, and growth versus sustainable development. Cards explain each conflict and when objectives are complementary.',
   caption: 'The main conflicts between macroeconomic objectives; in a recession or with supply side gains the objectives can instead support each other.',
 }];

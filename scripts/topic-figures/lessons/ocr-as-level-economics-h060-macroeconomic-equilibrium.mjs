@@ -1,5 +1,5 @@
 // OCR AS Economics H060, Macroeconomic equilibrium: AD = SRAS, adjustment from disequilibrium and a gap below potential (no numbers).
-import { C, svg, t, axes, dash, dot, line, arrow, mkPlot, lab, stack, adF, asF } from '../_ocr-as-economics-helpers.mjs';
+import { C, svg, t, axesLow, dash, dot, line, arrow, mkPlot, lab, stack, adF, asF } from '../_ocr-as-economics-helpers.mjs';
 import { crvClip } from '../_ocr-as-economics-adas.mjs';
 
 export const slug = 'ocr-as-level-economics-h060-macroeconomic-equilibrium';
@@ -8,14 +8,14 @@ function diagram() {
   const p = mkPlot(100, 480, 380, 340);
   const AD = adF(0.95, 0.8), AS = asF(0.15, 0.8);
   const ue = 0.5, ve = 0.55, yp = 0.9;
-  const o = [axes(p.x0, p.y0, p.w, p.h, 'Real output', 'Price level')];
+  const o = [axesLow(p.x0, p.y0, p.w, p.h, 'Real output', 'Price level')];
   o.push(line(p.X(yp), p.y0, p.X(yp), p.Y(0.97), C.olive, 4));
   o.push(lab(p.X(yp) - 8, p.Y(0.97) + 6, 'LRAS', C.olive, 17, 'end'));
   o.push(crvClip(p, AD, C.blue, 4, 0.05, 0.9, 0.08, 0.95).svg, crvClip(p, AS, C.tealDark, 4, 0.05, 0.8, 0.08, 0.95).svg);
   o.push(lab(p.X(0.12), p.Y(AD(0.12)) - 12, 'AD', C.blue, 19), lab(p.X(0.07), p.Y(AS(0.07)) + 34, 'SRAS', C.tealDark, 19));
   o.push(dash(p.x0, p.Y(ve), p.X(ue), p.Y(ve), C.muted, 2), dash(p.X(ue), p.Y(ve), p.X(ue), p.y0, C.muted, 2));
   o.push(dot(p.X(ue), p.Y(ve), C.mustard, 9));
-  o.push(lab(p.x0 - 10, p.Y(ve) + 6, 'P*', C.ink, 17, 'end'), lab(p.X(ue), p.y0 + 22, 'Y*', C.ink, 17, 'middle'), lab(p.X(yp) + 8, p.y0 - 28, 'Yp', C.ink, 17, 'start'));
+  o.push(lab(p.x0 - 10, p.Y(ve) + 6, 'P*', C.ink, 17, 'end'), lab(p.X(ue), p.y0 + 22, 'Y*', C.ink, 17, 'middle'), lab(p.X(yp), p.y0 + 22, 'Yp', C.ink, 17, 'middle'));
   // excess supply at a high price level, excess demand at a low one
   const hi = 0.8, lo = 0.3;
   o.push(arrow(p.X(AD(hi) === 0 ? 0 : (0.95 - hi) / 0.8) + 4, p.Y(hi), p.X((hi - 0.15) / 0.8) - 4, p.Y(hi), { color: C.rust, marker: 'ahR', w: 4 }));

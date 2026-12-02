@@ -3,6 +3,7 @@ import { C, svg, t, panel, path, badge } from './style.mjs';
 import { axes, dash, line, dot, rect } from './shapes.mjs';
 import { card, arrow, wrap, W } from './aqa-gcse-economics-helpers.mjs';
 
+export const axesLow = (x0, y0, w, h, xl, yl) => axes(x0, y0, w, h, '', yl) + t(x0 + w - 4, y0 + 58, xl, { size: 18, weight: 700, anchor: 'end' });
 export { C, svg, t, panel, path, badge, axes, dash, line, dot, rect, card, arrow, wrap, W };
 
 // A plot area in 0..1 space. mkPlot(x0, y0, w, h) -> { X(u), Y(v), x0, y0, w, h }

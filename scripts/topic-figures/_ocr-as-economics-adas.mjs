@@ -1,5 +1,5 @@
 // AD/AS and supply-demand panel helpers for the OCR AS Level Economics (H060) figures.
-import { C, t, panel, path, axes, dot, mkPlot, lab, guides, adF, asF, cross } from './_ocr-as-economics-helpers.mjs';
+import { C, t, panel, path, axes, axesLow, dot, mkPlot, lab, guides, adF, asF, cross } from './_ocr-as-economics-helpers.mjs';
 
 // Curve clipped to the plot box; returns { svg, first, last } with first/last visible points.
 export function crvClip(p, f, col, sw = 4, umin = 0.03, umax = 0.97, vmin = 0.03, vmax = 0.95) {
@@ -12,14 +12,14 @@ export function crvClip(p, f, col, sw = 4, umin = 0.03, umax = 0.97, vmin = 0.03
 // One mini AD/AS panel. kind: 'AD' | 'SRAS'; s: shift in Y (+ right, - left).
 export function adasPanel(x, y, w, h, kind, s, title, result) {
   const a = 0.95, b = 0.8, c = 0.15, d = 0.8;
-  const p = mkPlot(x + 64, y + h - 56, w - 130, h - 56 - 100);
+  const p = mkPlot(x + 64, y + h - 74, w - 130, h - 74 - 100);
   const ad0 = adF(a, b), as0 = asF(c, d);
   const ad1 = kind === 'AD' ? adF(a, b, s) : ad0, as1 = kind === 'SRAS' ? asF(c, d, s) : as0;
   const e0 = cross(ad0, as0), e1 = cross(ad1, as1);
   const out = [panel(x, y, w, h)];
   out.push(t(x + w / 2, y + 32, title, { size: 21, weight: 700, anchor: 'middle' }));
   out.push(t(x + w / 2, y + 58, result, { size: 16, fill: C.muted, anchor: 'middle' }));
-  out.push(axes(p.x0, p.y0, p.w, p.h, 'Real output', 'Price level'));
+  out.push(axesLow(p.x0, p.y0, p.w, p.h, 'Real output', 'Price level'));
   const A0 = crvClip(p, ad0, C.blue, 4, 0.03, 0.97, 0.08);
   const S0 = crvClip(p, as0, C.tealDark, 4, 0.03, 0.97, 0.08);
   out.push(A0.svg, S0.svg);

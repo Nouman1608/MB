@@ -75,7 +75,7 @@ Market: Qd = 200 − 4P and Qs = 4P − 40, so P = £30 and Q = 80. MEC = £4.
 - **Administration:** a scheme that removes a loss of 16 but costs 20 to run leaves society 4 worse off.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-government-failure--01-excessive-tax.webp" width="900" height="600" alt="Diagram of a negative production externality. Market output Qm exceeds the social optimum Qopt, with a pale welfare loss triangle between them. A tax set too high shifts the private cost curve above MSC and cuts output to Qtax, below the optimum, creating a larger shaded welfare loss triangle: complete government failure. A card lists the causes of government failure." loading="lazy">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-government-failure--01-excessive-tax.webp" width="900" height="605" alt="Diagram of a negative production externality. Market output Qm exceeds the social optimum Qopt, with a pale welfare loss triangle between them. A tax set too high shifts the private cost curve above MSC and cuts output to Qtax, below the optimum, creating a larger shaded welfare loss triangle: complete government failure. A card lists the causes of government failure." loading="lazy">
   <figcaption>A tax set too high cuts output below the social optimum and can create a larger welfare loss than no tax at all.</figcaption>
 </figure>
 

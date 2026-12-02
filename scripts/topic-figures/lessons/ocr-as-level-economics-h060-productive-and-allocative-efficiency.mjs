@@ -25,18 +25,15 @@ function right(x, y, w, h) {
   o.push(axes(p.x0, p.y0, p.w, p.h, 'Quantity', 'Price'));
   o.push(poly([[0, 0.95], [0, pe], [qe, pe]], C.tealLight, C.tealDark));
   o.push(poly([[0, 0.15], [0, pe], [qe, pe]], C.cream, C.olive));
-  o.push(poly([[qr, D(qr)], [qr, S(qr)], [qe, pe]], '#f3d9c8', C.rust));
   o.push(line(p.X(0.02), p.Y(D(0.02)), p.X(0.8), p.Y(D(0.8)), C.blue, 4), line(p.X(0.02), p.Y(S(0.02)), p.X(0.8), p.Y(S(0.8)), C.tealDark, 4));
   o.push(lab(p.X(0.8) + 8, p.Y(D(0.8)) + 6, 'D = MB', C.blue, 16), lab(p.X(0.8) + 8, p.Y(S(0.8)) + 6, 'S = MC', C.tealDark, 16));
   o.push(dot(p.X(qe), p.Y(pe), C.mustard, 8));
   o.push(dash(p.X(qe), p.Y(pe), p.X(qe), p.y0, C.muted, 2));
-  o.push(t(p.X(0.03), p.Y(0.6), 'Consumer surplus', { size: 14, weight: 700, fill: C.tealDark }));
-  o.push(t(p.X(0.03), p.Y(0.43), 'Producer surplus', { size: 14, weight: 700, fill: C.olive }));
-  o.push(lab(p.X(qr) - 6, p.y0 + 22, 'Actual Q', C.rust, 14, 'end'));
-  o.push(dash(p.X(qr), p.y0, p.X(qr), p.Y(D(qr)), C.rust, 2));
-  o.push(lab(p.X(qe) + 6, p.y0 + 22, 'Efficient Q', C.ink, 14, 'start'));
+  o.push(t(p.X(0.03), p.Y(0.64), 'Consumer', { size: 14, weight: 700, fill: C.tealDark }), t(p.X(0.03), p.Y(0.64) + 17, 'surplus', { size: 14, weight: 700, fill: C.tealDark }));
+  o.push(t(p.X(0.03), p.Y(0.45), 'Producer', { size: 14, weight: 700, fill: C.olive }), t(p.X(0.03), p.Y(0.45) + 17, 'surplus', { size: 14, weight: 700, fill: C.olive }));
+  o.push(lab(p.X(qe), p.y0 + 22, 'Efficient Q', C.ink, 14, 'middle'));
   o.push(t(p.X(qr) + 10, p.Y(0.5) + 4, '', {}));
-  o.push(t(p.X(0.62), p.Y(0.17) + 2, 'Deadweight loss if output', { size: 13, fill: C.rust, weight: 700 }), t(p.X(0.62), p.Y(0.17) + 18, 'is below efficient Q', { size: 13, fill: C.rust, weight: 700 }));
+  o.push(t(p.X(0.62), p.Y(0.17) + 2, 'At the efficient output total', { size: 13, fill: C.muted, weight: 700 }), t(p.X(0.62), p.Y(0.17) + 18, 'surplus is at its maximum', { size: 13, fill: C.muted, weight: 700 }));
   return o.join('\n');
 }
 function diagram() {
@@ -49,6 +46,6 @@ export const figures = [{
   name: '01-two-efficiencies',
   after: '## 3. Allocative efficiency',
   svg: diagram(),
-  alt: 'Two diagrams. Left: a U-shaped average cost curve with productive efficiency at its lowest point. Right: demand (marginal benefit) and supply (marginal cost) with consumer surplus above the price and producer surplus below it at the efficient output, and a shaded deadweight loss triangle if output is below the efficient quantity.',
+  alt: 'Two diagrams. Left: a U-shaped average cost curve with productive efficiency at its lowest point. Right: demand (marginal benefit) and supply (marginal cost) with consumer surplus above the price and producer surplus below it at the efficient output, with total surplus at its maximum at the efficient quantity.',
   caption: 'Productive efficiency is at the lowest point of AC; allocative efficiency is where price equals marginal cost and total surplus is greatest.',
 }];
