@@ -47,6 +47,11 @@ These notes condense **section 1.4, Powers and roots**, of the Pearson Edexcel I
 
 **Tests:** all powers even → square number; all powers multiples of 3 → cube number. To make n × k a square, k supplies each prime with an odd power once more.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-powers-and-roots--01-prime-factor-tree-540.webp" width="900" height="650" alt="A factor tree for 540 splitting off the primes 2, 2, 3, 3, 3 and ending in 5, giving 540 = 2 × 2 × 3 × 3 × 3 × 5 = 2² × 3³ × 5." loading="lazy">
+  <figcaption>Prime factorisation of 540: 540 = 2 × 2 × 3 × 3 × 3 × 5 = 2² × 3³ × 5.</figcaption>
+</figure>
+
 ## Condensed recall: Higher tier only
 
 **Surd rules:** √(ab) = √a√b; √(a/b) = √a/√b; (√a)² = a.

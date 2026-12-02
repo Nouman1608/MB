@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="580" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Solving a linear equation and checking it</text>
+
+<rect x="40" y="120" width="820" height="420" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="90" y="156" width="330" height="62" rx="12" fill="#f4f6f6" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="255" y="198" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">7 − 3x = 2x + 22</text>
+<line x1="255" y1="222" x2="255" y2="247" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<rect x="90" y="251" width="330" height="62" rx="12" fill="#f4f6f6" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="255" y="293" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">7 = 5x + 22</text>
+<line x1="255" y1="317" x2="255" y2="342" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text x="285" y="243.5" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">add 3x to both sides  (collect)</text>
+<rect x="90" y="346" width="330" height="62" rx="12" fill="#f4f6f6" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="255" y="388" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">−15 = 5x</text>
+<line x1="255" y1="412" x2="255" y2="437" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text x="285" y="338.5" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">subtract 22 from both sides</text>
+<rect x="90" y="441" width="330" height="62" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="255" y="483" font-size="28" font-weight="700" fill="#2e6b62" text-anchor="middle">x = −3</text>
+<text x="285" y="433.5" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">divide both sides by 5</text>
+<rect x="560" y="300" width="270" height="185" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="580" y="336" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Check in the ORIGINAL</text>
+<text x="580" y="362" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">equation, x = −3:</text>
+<text x="580" y="404" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">left:  7 − 3(−3) = 16</text>
+<text x="580" y="434" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">right: 2(−3) + 22 = 16</text>
+<text x="580" y="460" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">both sides agree</text>
+</svg>

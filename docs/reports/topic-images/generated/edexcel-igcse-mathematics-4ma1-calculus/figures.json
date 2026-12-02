@@ -1,0 +1,11 @@
+[
+ {
+  "file": "edexcel-igcse-mathematics-4ma1-calculus--01-cubic-turning-points.webp",
+  "width": 900,
+  "height": 620,
+  "after": "## Stationary points and turning points",
+  "alt": "The graph of y = x³ − 3x² − 9x + 5 with a maximum at (−1, 10) and a minimum at (3, −22), each with a horizontal dashed tangent.",
+  "caption": "Higher tier only: y = x³ − 3x² − 9x + 5 has dy/dx = 3(x − 3)(x + 1), so the turning points are the maximum (−1, 10) and the minimum (3, −22).",
+  "bytes": 52944
+ }
+]

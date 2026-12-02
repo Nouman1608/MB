@@ -110,6 +110,11 @@ If the length scale factor is k:
 - Model at 1 : 50 with surface area 0.18 m². Real area 0.18 × 2500 = 450 m².
 - Map at 1 : 50 000: 1 cm² represents 0.25 km², so 8 cm² is 2 km².
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-similarity--01-length-area-volume-ratios.webp" width="900" height="580" alt="For similar figures with lengths in the ratio 2 : 3: two line segments of 2 and 3 units, two squares of 4 and 9 unit squares giving areas 4 : 9, and two cubes of 8 and 27 unit cubes giving volumes 8 : 27." loading="lazy">
+  <figcaption>Higher tier only: lengths 2 : 3 give areas 4 : 9 (k²) and volumes 8 : 27 (k³).</figcaption>
+</figure>
+
 ## Quick chains
 
 - k = 3: lengths × 3, areas × 9, volumes × 27.

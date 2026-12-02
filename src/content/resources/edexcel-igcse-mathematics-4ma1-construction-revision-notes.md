@@ -77,6 +77,11 @@ Condensed recall for section 4.5 (Construction) of the 4MA1 specification. It is
 
 **Fact:** every point on it is equidistant from A and B. It works because the four points form a rhombus, whose diagonals bisect at right angles.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-construction--01-perpendicular-bisector.webp" width="900" height="620" alt="A line segment AB with arcs of equal radius drawn from A and from B above and below it, crossing at two points. A line through the two crossing points cuts AB at a right angle at its midpoint." loading="lazy">
+  <figcaption>Construct the perpendicular bisector with arcs of the same setting from A and from B, then join the crossing points.</figcaption>
+</figure>
+
 ## Angle bisector of angle ABC
 
 1. Arc from B crossing both arms at P and Q.
