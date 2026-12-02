@@ -64,6 +64,11 @@ The key idea running through all of it: a **mainframe** is designed to handle an
 
 A system can be fault tolerant without being very reliable (parts fail often but backups take over), so treat the terms separately.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-mainframe-computers-and-supercomputers--01-mainframe-vs-supercomputer.webp" width="900" height="595" alt="A table comparing mainframes and supercomputers. A mainframe handles a very large number of relatively simple tasks reliably and securely and is measured in MIPS; a supercomputer does a small number of extremely complex calculations as fast as possible with parallel processing and is measured in FLOPS. Mainframes last many years and run several operating systems in virtual machines; supercomputers are usually replaced within about five years and usually run Linux." loading="lazy">
+  <figcaption>A mainframe handles many simple tasks reliably (MIPS); a supercomputer runs few, extremely complex calculations as fast as possible (FLOPS).</figcaption>
+</figure>
+
 ## Worked example 1: sizing a mainframe in MIPS
 
 A card-payment processor (figures invented) must handle a peak of 30,000 transactions per second, and each transaction needs about 2 million instructions.

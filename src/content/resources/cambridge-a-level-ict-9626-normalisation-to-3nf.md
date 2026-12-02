@@ -78,6 +78,11 @@ A table is in 3NF when:
 1. It is in **2NF**.
 2. There are **no transitive dependencies**: no non-key attribute depends on **another non-key attribute**. Every non-key attribute depends on "the key, the whole key and nothing but the key".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-normalisation-to-3nf--01-invoice-3nf.webp" width="900" height="552" alt="The invoice example normalised in four stages. UNF: the items form a repeating group. 1NF: one row per item with key InvoiceNo plus ItemCode. 2NF: Invoice, Item and InvoiceLine tables. 3NF: ClientName depends on ClientID, so a Client table is added. Final tables: Client(ClientID, ClientName); Invoice(InvoiceNo, Date, ClientID); InvoiceLine(InvoiceNo, ItemCode, Quantity); Item(ItemCode, ItemName, Price). Tables are linked by shared key fields." loading="lazy">
+  <figcaption>An invoice taken from unnormalised form to 3NF gives four tables: Client, Invoice, InvoiceLine and Item, linked by their keys.</figcaption>
+</figure>
+
 ## Worked example: normalising an order
 
 A shop records each order on a form. The data in **UNF** is:

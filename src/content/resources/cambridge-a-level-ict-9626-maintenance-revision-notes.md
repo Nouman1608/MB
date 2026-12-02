@@ -48,6 +48,11 @@ Test yourself with the [practice questions](/resources/cambridge-a-level-ict-962
 | **Perfective** | Improve a working system | Users want faster, easier or extra features | Collect requests, assess value and cost, design, build, test, release with updated documents |
 | **Preventive** | Avoid future problems | Hidden risks (messy code, old documents, weak security) | Review or audit, tidy code, update documentation, apply security updates, test, release in planned downtime |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-maintenance--01-spot-the-type.webp" width="900" height="648" alt="Four causes matched to four types of maintenance. A fault happened: corrective, which fixes faults found in use. The environment changed, such as law, device or operating system: adaptive, which changes the system for the changed environment. Users want it better and nothing is wrong: perfective, which improves a working system. Nothing has gone wrong yet and a risk is being removed: preventive, which avoids future problems." loading="lazy">
+  <figcaption>Ask what caused the change: a fault (corrective), a changed environment (adaptive), a wish for improvement (perfective) or a risk to remove (preventive).</figcaption>
+</figure>
+
 ## Advantages and disadvantages
 
 | Type | Advantages | Disadvantages |

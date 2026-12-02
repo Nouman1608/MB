@@ -113,6 +113,11 @@ A **protocol** is a set of agreed rules for communication: data format, how a co
 
 **Why layers?** Each layer does one job, can be changed independently, and makers' equipment works together.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-network-protocols--01-tcpip-and-osi-layers.webp" width="900" height="650" alt="The four TCP/IP layers lined up against the seven OSI layers. TCP/IP Application covers OSI Application, Presentation and Session. Transport matches Transport. Internet matches Network. Network access covers Data link and Physical. Each OSI layer has a job: Application gives services for programs; Presentation formats, encrypts and compresses; Session starts, manages and ends a conversation; Transport gives end-to-end delivery; Network handles logical addresses and routing; Data link handles frames and MAC addresses; Physical handles signals, cables and radio." loading="lazy">
+  <figcaption>TCP/IP layers lined up with the seven OSI layers, with the job of each OSI layer.</figcaption>
+</figure>
+
 ## Firewalls
 
 A firewall filters traffic by rules on **IP address, port, protocol, direction and state**. A default-deny policy blocks anything not allowed. Used to control access to a network. Limits: cannot stop attacks over allowed ports or threats from inside; strict rules may block genuine users.

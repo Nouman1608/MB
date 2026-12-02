@@ -141,6 +141,11 @@ The upper limit appears in tests 8 and 9 as a pair: the highest accepted value a
 
 Test 13 checks that 50 does not trigger the format because the rule is "over 50".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-testing-a-spreadsheet--01-pay-expected-results.webp" width="900" height="635" alt="A line graph of expected pay against hours worked at 12 pounds an hour with time-and-a-half after 40 hours. The line rises at 12 pounds an hour to 480 pounds at 40 hours, then more steeply at 18 pounds an hour to 840 pounds at 60 hours. A table gives 20 hours as 240 pounds, 40 hours as 480, 41 hours as 498 and 60 hours as 840. A result of 492 for 41 hours would mean the overtime multiplier was left out." loading="lazy">
+  <figcaption>Expected pay at £12 an hour with time-and-a-half after 40 hours: 20 hours £240, 40 hours £480, 41 hours £498, 60 hours £840.</figcaption>
+</figure>
+
 ## Carrying out the tests
 
 1. Enter the first test data in the input cell.

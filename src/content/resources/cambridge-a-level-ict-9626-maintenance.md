@@ -132,6 +132,11 @@ Maintenance is carried out by support or development staff, using the **technica
 | Makes later changes easier and safer | Users see no visible change, so it can be hard to justify |
 | Reduces the risk of security breaches and unplanned downtime | Careless changes can themselves cause faults |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-maintenance--01-spot-the-type.webp" width="900" height="648" alt="Four causes matched to four types of maintenance. A fault happened: corrective, which fixes faults found in use. The environment changed, such as law, device or operating system: adaptive, which changes the system for the changed environment. Users want it better and nothing is wrong: perfective, which improves a working system. Nothing has gone wrong yet and a risk is being removed: preventive, which avoids future problems." loading="lazy">
+  <figcaption>Ask what caused the change: a fault (corrective), a changed environment (adaptive), a wish for improvement (perfective) or a risk to remove (preventive).</figcaption>
+</figure>
+
 ## Comparing the types
 
 | Type | Trigger | Aim | Planned? |

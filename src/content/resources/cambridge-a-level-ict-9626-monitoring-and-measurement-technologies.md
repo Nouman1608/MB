@@ -46,6 +46,11 @@ A monitoring system does not change the environment itself: a person decides wha
 
 Two settings are chosen for every monitoring task: the **sampling interval** (time between readings) and the **period** of monitoring (how long readings are taken for). A patient's heart rate might be read every second for days; a river's pH might be read every 15 minutes for a year.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-monitoring-and-measurement-technologies--01-monitoring-chain.webp" width="900" height="556" alt="A monitoring chain: a sensor feeds an analogue-to-digital converter, which feeds a computer that stores, displays and compares readings with limits, which gives a warning to a person. There is no automatic action; that would be control. Below, a row of readings shows the sampling interval, the time between readings, and the period, how long monitoring lasts." loading="lazy">
+  <figcaption>Monitoring: sensor, converter, computer, then a warning to a person. The sampling interval is the time between readings; the period is how long monitoring lasts.</figcaption>
+</figure>
+
 ## The sensors named in 3.1
 
 | Sensor | What it measures | Example in monitoring |

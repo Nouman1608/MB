@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-ict-9626-data-dictionary--01-data-types.webp",
+  "width": 900,
+  "height": 482,
+  "after": "## Data types",
+  "alt": "A table of the eight data types: text, alphanumeric, integer, decimal, currency, percentage, date and time, and Boolean. Each row gives what the type is used for and an example, such as product code AB1234 for alphanumeric and Yes/No for Boolean.",
+  "caption": "The eight data types named in the syllabus, what each is used for, and an example field.",
+  "bytes": 81676
+ }
+]

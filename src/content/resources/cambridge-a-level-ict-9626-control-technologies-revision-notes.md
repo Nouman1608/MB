@@ -30,6 +30,11 @@ These notes condense **section 3.2 Control technologies** (Topic 3 Monitoring an
 
 Sensor → analogue-to-digital converter → microprocessor compares with preset value → signal to actuator → physical action → sensor reads again (**feedback**, so a **closed loop**).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-control-technologies--01-control-loop.webp" width="900" height="560" alt="A closed control loop. A sensor feeds an analogue-to-digital converter, which feeds a microprocessor that compares the reading with a preset value. The microprocessor sends a signal to an actuator, which produces a physical action. A feedback arrow returns from the physical action to the sensor, which reads again." loading="lazy">
+  <figcaption>The control loop: sensor, converter, microprocessor, actuator and physical action, with feedback to the sensor.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

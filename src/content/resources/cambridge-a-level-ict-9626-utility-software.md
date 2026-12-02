@@ -69,6 +69,11 @@ An office holds 200 GB of data, and about 5 GB changes each working day (figures
 
 Incremental back-ups save storage and time each night but make restoring slower, and one damaged incremental breaks the chain. Back-ups should be stored away from the original, for example off-site or in the cloud, so one fire does not destroy both.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-utility-software--01-backup-types.webp" width="900" height="465" alt="A table comparing three back-up types. Full: a copy of all selected data; slowest to back up, most storage, fastest restore from one set. Incremental: data changed since the last back-up of any kind; fastest, least storage, slowest restore needing the full back-up and every incremental. Differential: data changed since the last full back-up; middle speed that grows through the week, middle storage, restore needs the full back-up and the latest differential. Example: 120 GB full plus 6 days of 4 GB incrementals is 144 GB." loading="lazy">
+  <figcaption>Full, incremental and differential back-ups compared on what they copy, speed, storage and restore.</figcaption>
+</figure>
+
 ## Data compression
 
 Compression reduces the size of a file so it takes less storage and transfers faster.

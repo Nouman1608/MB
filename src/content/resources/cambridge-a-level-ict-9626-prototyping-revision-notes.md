@@ -46,6 +46,11 @@ Test yourself with the [practice questions](/resources/cambridge-a-level-ict-962
 | **Throwaway** | Built to find out what is needed, then discarded; the real system is built afresh | Requirements are poorly understood; mistakes are costly |
 | **Rapid** | Built as quickly as possible with fast tools; may be discarded or developed | Fast feedback is needed |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-prototyping--01-four-prototype-types.webp" width="900" height="660" alt="Four panels. Evolutionary: build, test with users, improve, repeated again and again until the final version becomes the real system; needed when requirements are unclear or changing. Incremental: separate prototypes for components A, B and C are combined into the whole system; needed when a large system can be split into parts. Throwaway: a prototype to find out what is needed is discarded and the real system is built afresh; needed when requirements are poorly understood and mistakes are costly. Rapid: built as quickly as possible with fast tools, then may be discarded or developed; needed when fast feedback is needed." loading="lazy">
+  <figcaption>The four prototype types: evolutionary improves one prototype until it is the system; incremental combines component prototypes; throwaway is discarded; rapid is built as fast as possible.</figcaption>
+</figure>
+
 ## Advantages and disadvantages
 
 | Type | Advantages | Disadvantages |
