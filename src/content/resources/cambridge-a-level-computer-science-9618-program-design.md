@@ -101,6 +101,11 @@ CALL PrintTicket(Minutes, Fee)
 
 *Why it scores:* GetTimes sends **two** values up, so it is a procedure with BYREF parameters; ValidateTimes, CalculateStay and CalculateFee each send **one** value up, so they are functions whose return types match the data (BOOLEAN, INTEGER, REAL); PrintTicket only receives data, so it is a procedure with BYVAL parameters; the curved arrow becomes a REPEAT loop around the first two calls, controlled by the flag.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-program-design--01-checkout-structure-chart.webp" width="900" height="716" alt="A structure chart. The top module Checkout calls four modules from left to right. ScanItems passes Total and ItemCount up. CheckVoucher receives Total and passes a Valid flag up. ApplyVoucher is under a diamond, so it is called only if a condition is met; it receives Total and passes it back changed. PrintReceipt receives Total and ItemCount. Two values up gives BYREF parameters, one flag up gives a BOOLEAN function, a value down and back up gives a BYREF parameter, and the diamond gives an IF." loading="lazy">
+  <figcaption>The Checkout structure chart: parameters passed between modules decide procedures, functions, BYREF and BYVAL.</figcaption>
+</figure>
+
 ## State-transition diagrams
 
 A **state-transition diagram** documents an algorithm whose behaviour depends on what has happened before. It shows:

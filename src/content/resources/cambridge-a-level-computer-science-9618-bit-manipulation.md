@@ -92,6 +92,11 @@ RESULT: 0
 
 This needs only a few instructions, whereas repeated addition needs one pass of a loop for every unit of the multiplier.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-bit-manipulation--01-shift-examples.webp" width="900" height="600" alt="Five 8-bit shift examples. Logical left shift 1: 00110101 (53) becomes 01101010 (106). Logical right shift 2: 00110101 (53) becomes 00001101 (13). Arithmetic right shift 1: 11101000 (minus 24) becomes 11110100 (minus 12). Cyclic left shift 1: 10110001 becomes 01100011. Cyclic right shift 1: 10110001 becomes 11011000." loading="lazy">
+  <figcaption>Logical, arithmetic and cyclic shifts of 8-bit values, with the bits that enter highlighted.</figcaption>
+</figure>
+
 ## Bit masks
 
 A **mask** is a binary value used with AND, OR or XOR to work on chosen bits while leaving others unchanged.

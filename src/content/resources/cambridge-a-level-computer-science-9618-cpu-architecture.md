@@ -83,6 +83,11 @@ CIR ← [MDR]       copy the contents of MDR into CIR
 
 The double brackets in MDR ← [[MAR]] are the step students most often get wrong: [MAR] is an address, and [[MAR]] is what is stored at that address.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-cpu-architecture--01-fetch-register-transfers.webp" width="900" height="620" alt="Four register transfers of the fetch stage. Step 1: the contents of the PC are copied to the MAR. Step 2: the PC is increased by 1. Step 3: the address in the MAR is sent to main memory and the contents of that location are placed in the MDR. Step 4: the contents of the MDR are copied to the CIR. The control unit then decodes the instruction in the CIR." loading="lazy">
+  <figcaption>Fetch: MAR receives [PC], PC increases by 1, MDR receives the contents of the location addressed by MAR, CIR receives [MDR].</figcaption>
+</figure>
+
 ## Worked example: one instruction through the F-E cycle
 
 The PC holds 300. Memory location 300 holds the instruction LDD 450 ("load the contents of address 450 into the ACC"). Location 450 holds the value 27.

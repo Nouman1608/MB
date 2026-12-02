@@ -99,6 +99,11 @@ Variables and constants · assignment · sequence, selection, iteration · proce
 | A large system with many kinds of related item | Object-oriented | Encapsulation, inheritance and reuse |
 | Answering questions from a set of known relationships | Declarative | Facts and rules queried with goals |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-programming-paradigms--01-matching-paradigm-to-task.webp" width="900" height="620" alt="Four tasks with the suitable paradigm and the reason. Controlling a device register bit by bit: low-level, because it gives direct access to memory addresses and registers. A short calculation script: imperative, a clear step-by-step method. A large system with many kinds of related item: object-oriented, for encapsulation, inheritance and reuse. Answering questions from a set of known relationships: declarative, with facts and rules queried with goals." loading="lazy">
+  <figcaption>Low-level, imperative, object-oriented and declarative paradigms matched to the tasks they suit.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Indirect and direct addressing swapped.

@@ -60,6 +60,11 @@ Quick-recall notes for **8.1 Database Concepts** (AS content, Paper 1). The [Dat
 
 **E-R diagram**: entities as labelled rectangles; lines show relationships; crow's foot (three prongs) marks the "many" end.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-database-concepts--01-many-to-many-link-table.webp" width="900" height="600" alt="Top: PUPIL and TEACHER joined by a many-to-many line with a crow's foot at each end, which cannot be stored directly. Bottom: the relationship is resolved with a link table, LESSON, between them. Each of PUPIL and TEACHER has a one-to-many relationship with LESSON, with the crow's foot at the LESSON end, and LESSON holds a foreign key to each." loading="lazy">
+  <figcaption>A many-to-many relationship between pupils and teachers is resolved with a LESSON link table giving two one-to-many relationships.</figcaption>
+</figure>
+
 ## Normal forms
 
 | Form | Test | Fix |

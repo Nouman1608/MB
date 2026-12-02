@@ -138,6 +138,11 @@ Nums[Index + 1] ← Temp
 
 Pass 3 makes no swaps, so Swapped stays FALSE and the sort stops after 3 + 2 + 1 = 6 comparisons. Notice that 5, the largest value, reached the end in pass 1.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-arrays--01-bubble-sort-pass-trace.webp" width="900" height="646" alt="Trace of a bubble sort on 5, 1, 4, 2, one comparison per row with the array after each. Pass 1: 5 and 1 swap giving 1, 5, 4, 2; 5 and 4 swap giving 1, 4, 5, 2; 5 and 2 swap giving 1, 4, 2, 5. Pass 2: 1 and 4 no swap; 4 and 2 swap giving 1, 2, 4, 5. Pass 3: 1 and 2 no swap, so the sort stops after 6 comparisons." loading="lazy">
+  <figcaption>Bubble sort of 5, 1, 4, 2: the array after each of the 6 comparisons.</figcaption>
+</figure>
+
 ## Smallest value and its position
 
 ```

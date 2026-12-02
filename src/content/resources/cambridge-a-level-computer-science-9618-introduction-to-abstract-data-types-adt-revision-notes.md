@@ -52,6 +52,11 @@ An **abstract data type** is a collection of data together with a set of operati
   - Dequeue: check count > 0; read item at FrontPointer; move FrontPointer on (wrapping); subtract 1 from count.
 - **Uses**: print queue, keyboard buffer, processes waiting for the processor, data waiting to be sent.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-introduction-to-abstract-data-types-adt--01-stack-and-queue.webp" width="900" height="650" alt="Two structures. A stack is last in, first out: items are pushed onto and popped from the top only. A queue is first in, first out: items are enqueued at the rear and dequeued from the front. Pushing onto a full stack is overflow and popping an empty stack is underflow." loading="lazy">
+  <figcaption>A stack is LIFO (push and pop at the top); a queue is FIFO (enqueue at the rear, dequeue from the front).</figcaption>
+</figure>
+
 ## Linked list at a glance
 
 - Each **node** = data + pointer to the next node. **Start pointer** to the first node; last node holds the **null pointer**.

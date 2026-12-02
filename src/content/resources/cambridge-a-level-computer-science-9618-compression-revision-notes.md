@@ -70,6 +70,11 @@ These notes condense section 1.3 Compression of the Cambridge International AS &
 
 Mini example: AAAABBBBBBC (11 bytes) → 4A 6B 1C (6 bytes).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-compression--01-rle-aaaabbbbbbc.webp" width="900" height="560" alt="The 11 characters AAAABBBBBBC form three runs: four A, six B and one C. Run-length encoding stores each run as a count and a value, giving 4A 6B 1C, which is 6 bytes instead of 11." loading="lazy">
+  <figcaption>Run-length encoding turns AAAABBBBBBC (11 bytes) into 4A 6B 1C (6 bytes).</figcaption>
+</figure>
+
 ## Methods by file type
 
 | File type | Lossless method | Lossy method |
