@@ -57,7 +57,7 @@ Condensed notes on section **3.7.8 Analysing strategic options: investment appra
 **Converting a fraction of a year into months:** multiply by 12.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-strategic-options-investment-appraisal--01-appraisal-formulas.webp" width="900" height="639" alt="Table of investment appraisal formulas and decision rules. Payback: years before recovery plus the amount still to recover divided by the cash flow in the recovery year. ARR: total inflows minus cost, divided by years, divided by cost, times 100. Present value is cash flow times discount factor. NPV is the sum of present values minus the initial cost; accept if positive." loading="lazy">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-strategic-options-investment-appraisal--01-appraisal-formulas.webp" width="900" height="579" alt="Table of investment appraisal formulas and decision rules. Payback: years before recovery plus the amount still to recover divided by the cash flow in the recovery year. ARR: total inflows minus cost, divided by years, divided by cost, times 100. Present value is cash flow times discount factor. NPV is the sum of present values minus the initial cost; accept if positive." loading="lazy">
   <figcaption>Payback, ARR and NPV: formulas and decision rules.</figcaption>
 </figure>
 

@@ -21,7 +21,7 @@ function brindle() {
     o.push(t(x0 + 12, y + 82, lab, { size: 14, fill: C.muted }));
   });
   o.push(`<line x1="${x0}" y1="100" x2="${x0}" y2="${110 + 4 * 92 - 4}" stroke="${C.ink}" stroke-width="3"/>`);
-  return fin('Brindle Bags: profit under four options', o, 110 + 4 * 92 + 20, [
+  return fin('Brindle Bags: profit now and under three options', o, 110 + 4 * 92 + 20, [
     'Fixed costs are £50,000 in every option.',
     'A price rise can raise profit even when revenue falls.',
     'It depends on how customers react.',
@@ -31,6 +31,6 @@ function brindle() {
 
 export const figures = [
   { name: '01-brindle-bags-profit', after: '### Worked example: price against costs', svg: brindle(),
-    alt: 'Bar chart of annual profit for Brindle Bags under four options. Now: £30,000. Price £10.50 with volume down 8 percent: £32,800. Price £10.50 with volume down 15 percent: £26,500, lower than now. Variable cost cut to £5.50: £40,000.',
+    alt: 'Bar chart of annual profit for Brindle Bags now and under three options. Now: £30,000. Price £10.50 with volume down 8 percent: £32,800. Price £10.50 with volume down 15 percent: £26,500, lower than now. Variable cost cut to £5.50: £40,000.',
     caption: 'Brindle Bags: how price and cost changes affect annual profit.' },
 ];

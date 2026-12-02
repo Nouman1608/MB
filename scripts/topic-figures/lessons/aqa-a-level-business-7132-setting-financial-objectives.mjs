@@ -19,7 +19,7 @@ function profits() {
     [hl('Profit for the year'), hl('profit before tax − tax'), hl('£160,000 (6.7%)')],
   ], { size: 16, zebra: false });
   const y = 100 + tb.h + 30;
-  return fin('Three levels of profit', [tb.svg], y, [
+  return fin('Three levels of profit (via profit before tax)', [tb.svg], y, [
     'Margins are a percentage of revenue.',
     'Gross profit shows pricing, materials costs and production efficiency.',
     'Operating profit shows how well overheads are controlled.',
