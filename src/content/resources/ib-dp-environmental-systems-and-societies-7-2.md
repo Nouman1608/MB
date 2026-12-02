@@ -33,6 +33,11 @@ The public subject brief names Topic 7 but not its detailed understandings, so c
 
 This distinction stops a common error. An electric car is only as low-carbon as the grid that charges it. A country that generates most of its electricity from coal cuts tailpipe pollution in its cities by switching to electric vehicles, but much less of its CO₂.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-7-2--01-energy-conversion.webp" width="900" height="640" alt="Primary energy, found in nature, passes through a conversion such as a thermal power station to become secondary energy, a carrier such as electricity, refined fuels or hydrogen. Every conversion loses some energy as waste heat. Combined heat and power uses the waste heat. Efficiency equals useful output divided by input times 100." loading="lazy">
+  <figcaption>Conversion turns primary energy into a secondary carrier and loses some as waste heat, which combined heat and power can use.</figcaption>
+</figure>
+
 ## Energy conversion and efficiency
 
 Every conversion loses some energy as heat, in line with the second law of thermodynamics from Topic 1. Efficiency is:

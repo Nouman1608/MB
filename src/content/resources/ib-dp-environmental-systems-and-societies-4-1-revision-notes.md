@@ -80,6 +80,11 @@ Short reminder: P = 700 mm, E = 450 mm, Q = 280 mm gives ΔS = 700 − 280 − 4
 - **Turnover** (autumn, often spring): uniform density lets wind mix the whole lake; oxygen goes down, nutrients come up, phytoplankton bloom follows.
 - Ocean warming strengthens stratification: less oxygen at depth, fewer nutrients at the surface, lower productivity.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-4-1--01-storm-hydrograph.webp" width="900" height="750" alt="A graph of river discharge against time. Discharge starts at the baseflow level, rises along the rising limb after the peak rainfall to the peak discharge, then declines along the falling or recession limb. The lag time is the gap between peak rainfall and peak discharge. Two boxes below list what makes a basin flashier, with a short lag and high peak, or slower, with a long lag and low peak." loading="lazy">
+  <figcaption>A storm hydrograph shows baseflow, the rising limb, peak discharge, lag time and the falling limb.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

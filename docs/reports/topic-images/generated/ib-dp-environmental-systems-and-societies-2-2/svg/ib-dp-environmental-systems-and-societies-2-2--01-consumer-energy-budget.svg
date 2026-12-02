@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 670" width="900" height="670" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="670" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Energy budget of a consumer</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Where the energy in one consumer’s food goes</text>
+<rect x="20" y="110" width="860" height="400" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="310" y="130" width="280" height="60" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="167.35" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Food ingested</text>
+<rect x="50" y="250" width="250" height="70" rx="12" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/><text x="175" y="278.8" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Egested</text><text x="175" y="303.8" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">passes out as faeces</text>
+<rect x="590" y="250" width="270" height="70" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="725" y="278.8" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Assimilated</text><text x="725" y="303.8" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">absorbed into the body</text>
+<line x1="400" y1="194" x2="250" y2="246" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="500" y1="194" x2="650" y2="246" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="290" y="400" width="180" height="80" rx="12" fill="#d5e6c6" stroke="#c9d6d4" stroke-width="2.5"/><text x="380" y="424.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Respiration</text><text x="380" y="446.3" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">energy released,</text><text x="380" y="468.3" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">much of it as heat</text>
+<line x1="725" y1="324" x2="380" y2="396" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="485" y="400" width="180" height="80" rx="12" fill="#d5e6c6" stroke="#c9d6d4" stroke-width="2.5"/><text x="575" y="424.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">New biomass</text><text x="575" y="446.3" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">growth and</text><text x="575" y="468.3" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">reproduction</text>
+<line x1="725" y1="324" x2="575" y2="396" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="680" y="400" width="180" height="80" rx="12" fill="#d5e6c6" stroke="#c9d6d4" stroke-width="2.5"/><text x="770" y="435.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Excretion</text><text x="770" y="457.3" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">waste products</text>
+<line x1="725" y1="324" x2="770" y2="396" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="175" y="350" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Herbivores egest a lot:</text>
+<text x="175" y="372" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">cellulose is hard to digest.</text>
+<rect x="20" y="530" width="860" height="110" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="568" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Ingested = egested + assimilated</text>
+<text x="450" y="604" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Assimilated = respiration + new biomass + excretion</text>
+<text x="450" y="628" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Endotherms respire a lot, to keep warm.</text>
+</svg>

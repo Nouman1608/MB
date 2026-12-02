@@ -185,6 +185,11 @@ voice. But baselines may be too short to capture seasonal or yearly variation; p
 uncertain; the developer often pays for the report; indirect and cumulative impacts are hard to
 assess; and decision-makers may still give economic benefits more weight.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-1-3--01-eia-sequence.webp" width="900" height="610" alt="Eight numbered boxes in order: screening, scoping, baseline, prediction on the top row, then mitigation, report and consultation, decision and monitoring on the second row. A panel below lists the limits of an EIA: short baselines, uncertain predictions, developer-funded, cumulative impacts missed, and economic interests that may dominate." loading="lazy">
+  <figcaption>An EIA runs from screening to monitoring, and each stage has limits worth evaluating.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Treating sustainability and sustainable development as identical terms.

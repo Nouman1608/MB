@@ -38,6 +38,11 @@ These notes condense subtopic 8.1, Human populations, from Topic 8 of IB DP Envi
 - Kerala is often cited for low fertility reached through female literacy and healthcare.
 - Impact depends on numbers and consumption: total footprint = population × footprint per person.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-8-1--01-population-system.webp" width="900" height="540" alt="A population box, the storage of people, has two inputs, births and immigration, and two outputs, deaths and emigration. Natural change equals births minus deaths, net migration equals immigration minus emigration, and population change equals natural change plus net migration." loading="lazy">
+  <figcaption>A population is an open system: births and immigration add people, deaths and emigration remove them.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -73,6 +73,11 @@ has the full worked examples.
 - Biomagnification: concentration increases up trophic levels.
 - Biomagnifying substances: persistent, fat-soluble, poorly excreted (DDT, PCBs, methyl mercury).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-2-2--01-consumer-energy-budget.webp" width="900" height="670" alt="Food ingested splits into egested material, which passes out as faeces, and assimilated energy. The assimilated energy splits into respiration, new biomass for growth and reproduction, and excretion. Two equations below state ingested equals egested plus assimilated, and assimilated equals respiration plus new biomass plus excretion." loading="lazy">
+  <figcaption>A consumer egests part of its food, and the rest is assimilated and used for respiration, new biomass and excretion.</figcaption>
+</figure>
+
 ## Method in steps: efficiency questions
 
 ```

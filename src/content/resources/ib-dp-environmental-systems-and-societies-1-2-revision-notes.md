@@ -80,6 +80,11 @@ learning outcomes, so check the scope with your teacher.
 **Evaluating models**
 - Purpose, simplifications, assumptions, data quality, testing, range of use.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-1-2--01-feedback-chains.webp" width="900" height="620" alt="Two panels. Negative feedback: more prey leads to more predators, which leads to fewer prey, and an arrow returns to more prey; the response reduces the original change. Positive feedback: clearing reduces forest cover, which means less transpiration and less rain, then a drier forest with more fires, then further loss of forest, with an arrow returning to the start; the response amplifies the original change." loading="lazy">
+  <figcaption>Negative feedback reduces a change and stabilises a system; positive feedback amplifies it.</figcaption>
+</figure>
+
 ## Method in steps: drawing a system diagram
 
 ```

@@ -92,6 +92,11 @@ These notes condense ESS subtopic 6.1, Introduction to the atmosphere. The expla
 - Greenhouse gases have three or more atoms (H₂O, CO₂, CH₄, N₂O, O₃): their vibrations change charge distribution, so they absorb infrared.
 - N₂ and O₂ (two identical atoms) do not absorb infrared, despite making up about 99% of dry air.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-6-1--01-atmosphere-layers.webp" width="900" height="665" alt="Four stacked layers, top to bottom. Thermosphere, above the mesosphere: temperature rises with height because it absorbs high-energy solar radiation. Mesosphere, about 50 to 80-85 km: temperature falls with height; little ozone and very thin air. Stratosphere, about 12 to 50 km: temperature rises with height because ozone absorbs UV. Troposphere, surface to about 12 km: temperature falls with height because it is heated from the ground and rising air expands and cools. The mesopause, stratopause and tropopause separate the layers." loading="lazy">
+  <figcaption>Temperature alternately falls and rises through the four layers, and the boundaries are the tropopause, stratopause and mesopause.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

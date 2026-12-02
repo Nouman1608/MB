@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" width="900" height="660" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="660" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Designing a nature reserve</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Shape, size and connection</text>
+<rect x="20" y="110" width="420" height="520" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="230" y="142" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Core and edge of a reserve</text>
+<circle cx="220" cy="315" r="130" fill="#e8d9a8" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="220" cy="315" r="90" fill="#bcd8b0" stroke="#1e2a44" stroke-width="3"/>
+<text x="220" y="285" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">core</text>
+<text x="220" y="213" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">edge</text>
+<line x1="220" y1="315" x2="350" y2="315" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="6 5"/>
+<text x="358" y="321" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">radius</text>
+<line x1="220" y1="405" x2="220" y2="445" stroke="#b5602e" stroke-width="5"/>
+<text x="220" y="474" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">edge depth</text>
+<text x="230" y="524" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Core area = π × (radius − edge depth)²</text>
+<text x="230" y="556" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">For equal area, a circle has the shortest</text>
+<text x="230" y="578" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">boundary and the largest core.</text>
+<text x="230" y="610" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Diagram not to scale.</text>
+<rect x="460" y="110" width="420" height="520" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="670" y="142" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Reserves act as habitat islands</text>
+<circle cx="540" cy="215" r="40" fill="#d5e6c6" stroke="#1e2a44" stroke-width="3"/><circle cx="615" cy="235" r="17" fill="#d5e6c6" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="650" y="198" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Large</text>
+<text x="650" y="224" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">more habitats,</text>
+<text x="650" y="244" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">lower extinction rate</text>
+<circle cx="510" cy="355" r="24" fill="#d5e6c6" stroke="#1e2a44" stroke-width="2.5"/><circle cx="575" cy="355" r="24" fill="#d5e6c6" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="650" y="338" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Close together</text>
+<text x="650" y="364" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">more colonists arrive</text>
+<circle cx="505" cy="520" r="24" fill="#d5e6c6" stroke="#1e2a44" stroke-width="2.5"/><rect x="529" y="514" width="42" height="12" fill="#d5e6c6" stroke="#1e2a44" stroke-width="2.5"/><circle cx="595" cy="520" r="24" fill="#d5e6c6" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="650" y="488" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Joined by corridors</text>
+<text x="650" y="514" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">animals can move</text>
+<text x="650" y="534" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">between them</text>
+</svg>

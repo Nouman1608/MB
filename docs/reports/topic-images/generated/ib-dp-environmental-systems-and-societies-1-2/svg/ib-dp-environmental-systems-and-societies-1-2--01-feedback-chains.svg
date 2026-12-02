@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="620" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Feedback loops as chains</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Write the full chain, then judge the direction of the last step</text>
+<rect x="20" y="110" width="420" height="470" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="230" y="144" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Negative feedback</text>
+<rect x="60" y="175" width="250" height="60" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="185" y="211.65" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">More prey</text>
+<rect x="60" y="285" width="250" height="60" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="185" y="321.65" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">More predators</text>
+<rect x="60" y="395" width="250" height="60" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="185" y="431.65" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">Fewer prey</text>
+<line x1="185" y1="237" x2="185" y2="283" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="185" y1="347" x2="185" y2="393" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<path d="M312,425 L385,425 L385,205 L312,205" fill="none" stroke="#2e6b62" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ahT)"/>
+<text x="230" y="500" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">The response reduces the original change.</text>
+<text x="230" y="528" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">The system is stabilised.</text>
+<rect x="460" y="110" width="420" height="470" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="670" y="144" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">Positive feedback</text>
+<rect x="500" y="170" width="270" height="56" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="635" y="204.3" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">Clearing reduces forest cover</text>
+<rect x="500" y="255" width="270" height="56" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="635" y="289.3" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">Less transpiration, less rain</text>
+<rect x="500" y="340" width="270" height="56" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="635" y="374.3" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">Drier forest, more fires</text>
+<rect x="500" y="425" width="270" height="56" rx="12" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/><text x="635" y="459.3" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">Further loss of forest</text>
+<line x1="635" y1="228" x2="635" y2="253" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="635" y1="313" x2="635" y2="338" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="635" y1="398" x2="635" y2="423" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<path d="M772,453 L845,453 L845,198 L772,198" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ahR)"/>
+<text x="670" y="520" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">The response amplifies the original change.</text>
+<text x="670" y="548" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">The system moves away from its state.</text>
+</svg>
