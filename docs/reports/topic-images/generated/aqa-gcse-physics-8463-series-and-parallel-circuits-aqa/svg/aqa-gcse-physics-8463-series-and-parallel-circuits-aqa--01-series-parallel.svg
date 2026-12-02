@@ -23,15 +23,15 @@
 <text x="50" y="459" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">R<tspan baseline-shift="sub" font-size="14">total</tspan> = R<tspan baseline-shift="sub" font-size="14">1</tspan> + R<tspan baseline-shift="sub" font-size="14">2</tspan> (more resistors: total goes up)</text>
 <rect x="460" y="110" width="410" height="400" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
 <text x="665" y="142" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Parallel</text>
-<polyline points="510,200 830,200 830,350 510,350 510,200" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="510,200 790,200 790,350 510,350 510,200" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <rect x="486" y="261" width="48" height="28" fill="#f4f6f6"/><line x1="490" y1="267" x2="530" y2="267" stroke="#1e2a44" stroke-width="3"/><line x1="499" y1="283" x2="521" y2="283" stroke="#1e2a44" stroke-width="7"/>
-<polyline points="670,200 670,350" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<rect x="722" y="188" width="56" height="24" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
-<rect x="722" y="338" width="56" height="24" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
-<circle cx="670" cy="200" r="5" fill="#1e2a44"/><circle cx="670" cy="350" r="5" fill="#1e2a44"/>
-<text x="750" y="180" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">R<tspan baseline-shift="sub" font-size="14">1</tspan></text>
-<text x="750" y="385" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">R<tspan baseline-shift="sub" font-size="14">2</tspan></text>
-<text x="590" y="285" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">branches</text>
+<polyline points="650,200 650,350" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="638" y="247" width="24" height="56" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<rect x="778" y="247" width="24" height="56" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="650" cy="200" r="5" fill="#1e2a44"/><circle cx="650" cy="350" r="5" fill="#1e2a44"/>
+<text x="678" y="282" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">R<tspan baseline-shift="sub" font-size="14">1</tspan></text>
+<text x="764" y="282" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">R<tspan baseline-shift="sub" font-size="14">2</tspan></text>
+<text x="650" y="385" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">two branches between the same two points</text>
 <text x="480" y="415" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Branch currents add up to the total current</text>
 <text x="480" y="437" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Same pd across each branch</text>
 <text x="480" y="459" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">R<tspan baseline-shift="sub" font-size="14">total</tspan> less than the smallest resistor</text>

@@ -34,13 +34,13 @@ function conservation() {
   o.push(t(70, 404, 'before: total momentum 0', { size: 14, fill: C.muted }));
   o.push(trolley(150, 425, 90, C.cream, 'm' + sb('1')));
   o.push(trolley(240, 425, 90, C.tealLight, 'm' + sb('2')));
-  o.push(t(490, 404, 'after', { size: 14, fill: C.muted }));
+  o.push(t(610, 404, 'after', { size: 14, fill: C.muted }));
   o.push(trolley(470, 425, 90, C.cream, 'm' + sb('1')));
-  o.push(arrow(490, 410, 410, 410, { color: C.rust, marker: 'ahR', w: 3.5 }));
-  o.push(t(445, 400, 'v' + sb('1'), { size: 17, weight: 700, anchor: 'middle', fill: C.rust }));
+  o.push(arrow(548, 412, 474, 412, { color: C.rust, marker: 'ahR', w: 3.5 }));
+  o.push(t(511, 402, 'v' + sb('1'), { size: 17, weight: 700, anchor: 'middle', fill: C.rust }));
   o.push(trolley(660, 425, 90, C.tealLight, 'm' + sb('2')));
-  o.push(arrow(705, 410, 785, 410, { color: C.blue, w: 3.5 }));
-  o.push(t(745, 400, 'v' + sb('2'), { size: 17, weight: 700, anchor: 'middle', fill: C.blue }));
+  o.push(arrow(668, 412, 742, 412, { color: C.blue, w: 3.5 }));
+  o.push(t(705, 402, 'v' + sb('2'), { size: 17, weight: 700, anchor: 'middle', fill: C.blue }));
   o.push(t(60, 532, '0 = m' + sb('1') + 'v' + sb('1') + ' + m' + sb('2') + 'v' + sb('2') + ',  so  m' + sb('1') + 'v' + sb('1') + ' = −m' + sb('2') + 'v' + sb('2'), { size: 20, weight: 700, fill: C.tealDark }));
   return svg(900, 575, 'Conservation of momentum', o.join('\n'));
 }
