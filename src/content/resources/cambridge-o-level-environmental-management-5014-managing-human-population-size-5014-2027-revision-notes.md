@@ -50,6 +50,11 @@ Test yourself: [managing human population size practice questions](/resources/ca
 | (d) Access to healthcare | Clinics, vaccination, maternal care | Death rate first, birth rate later |
 | (e) Control of migration | Visas, permits, quotas, border controls | Migration |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-managing-human-population-size-5014-2027--01-strategies-and-factors.webp" width="900" height="665" alt="Five strategies for managing human population size, what each does, and the population factor it changes: contraception, population policies and education change birth rate; healthcare changes death rate first and birth rate later; control of migration changes migration." loading="lazy">
+  <figcaption>Each of the five strategies changes one population factor.</figcaption>
+</figure>
+
 ## Benefits and limitations
 
 | Strategy | Benefit | Limitation |

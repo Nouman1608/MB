@@ -114,6 +114,11 @@ It happens in all living organisms, including plants, all the time. Notice that 
 
 In a balanced cycle, photosynthesis removes about as much carbon dioxide as respiration and decomposition release. Combustion of fossil fuels releases carbon stored over millions of years, and deforestation reduces photosynthesis, so the balance tips towards more carbon dioxide in the air.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-ecosystems-5014-2027--01-carbon-cycle.webp" width="900" height="548" alt="Carbon cycle diagram: carbon dioxide in the air is taken in by producers in photosynthesis; producers and consumers return it by respiration; producers are eaten by consumers in feeding; dead matter returns it by decomposition; dead matter forms fossil fuels over millions of years; combustion of fossil fuels returns carbon dioxide to the air." loading="lazy">
+  <figcaption>The six processes of the carbon cycle: photosynthesis, respiration, feeding, decomposition, formation of fossil fuels and combustion.</figcaption>
+</figure>
+
 ## Worked example 1: energy through a pond food chain
 
 *Figures invented for practice.* Algae in a pond capture 45,000 kJ per m² per year.

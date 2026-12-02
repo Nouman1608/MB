@@ -67,6 +67,11 @@ groups the generating methods so they are easier to remember, and practises the 
 The key ideas examiners look for are: **remains of living things**, **lack of oxygen**, **burial**,
 **heat and pressure** and **millions of years**. That last point is why fossil fuels are finite.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-energy-resources-5014-2027--01-fossil-fuel-formation.webp" width="900" height="657" alt="Two step-by-step chains. Coal: swamp plants die, waterlogged low-oxygen ground stops full decay, peat builds up, buried under sediment, heat and pressure over millions of years give coal. Oil and gas: marine organisms die, sink into mud on the sea bed, buried without oxygen, heat and pressure over millions of years give oil and gas, which rise through permeable rock and are trapped under impermeable rock." loading="lazy">
+  <figcaption>Fossil fuel formation chains. Five key words: remains, no oxygen, burial, heat and pressure, millions of years.</figcaption>
+</figure>
+
 ## Renewable or non-renewable?
 
 The test is whether the resource is replaced as fast as it is used.

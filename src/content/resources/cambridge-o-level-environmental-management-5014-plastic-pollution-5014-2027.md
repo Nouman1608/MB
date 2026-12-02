@@ -41,6 +41,11 @@ Because the questions are separate, the categories overlap. A bioplastic can be 
 | Biodegradable plastics | Designed to decompose in water or soil; decomposed by bacteria and fungi into water, biomass and gases (carbon dioxide and methane); rates depend on biotic and abiotic factors | Decomposition can be slow in cold or low-oxygen places |
 | Non-biodegradable plastics | Break down over a long period of time | They fragment into smaller pieces rather than being decomposed |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-plastic-pollution-5014-2027--01-two-questions-four-labels.webp" width="900" height="563" alt="Two questions give four labels. What is it made from: fossil fuels gives conventional plastic, biological raw materials give a bioplastic. What happens at the end: decomposed by microorganisms gives biodegradable, breaks down slowly into fragments gives non-biodegradable. A single plastic gets one label from each question." loading="lazy">
+  <figcaption>Two questions, four labels: a plastic gets one label from each question.</figcaption>
+</figure>
+
 ## Biodegradable plastics in more detail
 
 Statement 3.6.3 has three parts.

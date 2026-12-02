@@ -40,6 +40,11 @@ Statement 4.4.1 asks you to **state** that **chlorofluorocarbons (CFCs)** in **a
 
 Do not confuse this with climate change. CFCs are the cause of ozone depletion in this syllabus; carbon dioxide and methane are not.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-ozone-depletion-5014-2027--01-cfc-to-impacts-chain.webp" width="900" height="660" alt="Flow diagram: CFCs from aerosols and refrigerants are unreactive at ground level and drift up to the stratosphere; ultraviolet radiation breaks them apart; chlorine is released and destroys ozone; the thinner ozone layer lets higher levels of solar radiation reach the surface, causing increased rates of cancer and cataracts and damage to vegetation, so crop yields fall." loading="lazy">
+  <figcaption>From CFCs to impacts: how ozone depletion happens and what follows.</figcaption>
+</figure>
+
 ## The three impacts
 
 | Impact | Explanation |
