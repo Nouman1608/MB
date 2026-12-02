@@ -160,6 +160,11 @@ Examples are brochures, web pages, product videos and data sheets.
 
 If the technician asks "how do I move the database to a new server?", only the technical documentation can answer. If a teacher asks "how do I swap a lesson?", only the user guide should be needed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-documentation--01-which-document.webp" width="900" height="696" alt="Five questions matched to four documents. What did the client ask for: requirements and design documentation. What does the customer table look like, and how do I restore the system from a backup: technical documentation. How do I change my password: user documentation. What does this system cost and offer: marketing documentation. Each document lists its reader." loading="lazy">
+  <figcaption>Each question is answered by the document written for that reader: requirements and design, technical, user or marketing.</figcaption>
+</figure>
+
 ## Common errors
 
 - Saying that user documentation contains program code. It does not.

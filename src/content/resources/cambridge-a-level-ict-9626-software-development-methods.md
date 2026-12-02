@@ -139,6 +139,11 @@ In practice they are often combined: each increment is built in iterations.
 
 A charity needs a volunteer rota system. The manager knows she wants a rota, but is unsure about reports or text alerts, and her staff are happy to meet the developers weekly. The best choice is **agile**: a first sprint delivers the rota, later sprints add reports or alerts as she decides, and weekly meetings give feedback. Waterfall would fix the features before anyone had seen the system, so late changes would be costly.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-software-development-methods--01-method-for-situation.webp" width="900" height="694" alt="Four situations matched to methods. Requirements clear and fixed with very costly errors, such as medical device control: waterfall. Requirements unclear and likely to change with a customer available: agile or iterative. A system that can be split into independent modules with some features needed first: incremental. Needed quickly with users free for workshops and not too large or critical: RAD. A note says iterative repeats and refines the whole system while incremental adds finished parts." loading="lazy">
+  <figcaption>Matching situations to development methods, and the difference between iterative and incremental.</figcaption>
+</figure>
+
 ## Common errors
 
 - Confusing iterative and incremental. Iterative repeats the whole cycle to refine; incremental adds finished parts.

@@ -50,6 +50,11 @@ These notes condense **section 14.7 Wireless technology** (Topic 14 Communicatio
 
 **Rule of thumb:** lower frequency means longer range and better passage through walls; higher frequency means more data but shorter range.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-wireless-technology--01-six-wireless-methods.webp" width="900" height="619" alt="A table of six wireless methods with range, key facts and use. Wi-Fi: tens of metres, radio via an access point. Bluetooth: about 10 m, 2.4 GHz with frequency hopping. Infrared: very short range, line of sight. Microwave: tens of km, point to point. Radio: long range, passes walls. NFC: a few cm, 13.56 MHz magnetic induction. Lower frequency gives longer range and better passage through walls; higher frequency gives more data but shorter range." loading="lazy">
+  <figcaption>The six wireless methods compared by range, key facts and use.</figcaption>
+</figure>
+
 ## Operation
 
 - **Modulation:** data is carried by changing the amplitude, frequency or phase of a carrier wave; the receiver demodulates.

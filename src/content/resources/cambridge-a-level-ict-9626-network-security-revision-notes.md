@@ -92,6 +92,11 @@ These notes condense **section 14.9 Network security** (Topic 14 Communications 
 | Insiders | Access rights; logs; physical security |
 | Poor policies | Written policy; training; audits |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-network-security--01-threat-to-defence.webp" width="900" height="436" alt="A table matching threats to defences. Brute force: long varied password, lock-out after failed attempts, two-factor authentication. DoS and botnet: firewall filtering, extra capacity, patching devices, anti-malware. Malware: anti-malware, updates, not opening unknown attachments. SQL injection: validate input, parameterised queries, least privilege. Insiders: access rights, logs, physical security. Poor policies: written policy, training, audits." loading="lazy">
+  <figcaption>Each network threat matched to its defences.</figcaption>
+</figure>
+
 ## Quick examples
 
 **Brute force.** A PIN of 4 digits has 10⁴ = **10,000** combinations. At 100 guesses per second: 10,000 ÷ 100 = **100 seconds**. With a lock-out after 3 attempts, only 3 guesses are possible.
