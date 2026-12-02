@@ -11,7 +11,7 @@ export { slug, figures };
   s += ray(140, cy, 300, cy, C.ink, 4);
   s += rect(300, cy - 70, 10, 140, C.muted, C.ink, 2) + t(305, cy - 82, 'thin graphite', { size: 16, weight: 700, anchor: 'middle' });
   // diffracted cones
-  for (const [h, col] of [[60, C.rust], [110, C.tealDark]]) { s += line(310, cy, 520, cy - h, col, 2.5) + line(310, cy, 520, cy + h, col, 2.5); }
+  for (const [h, col] of [[110, C.rust], [60, C.tealDark]]) { s += line(310, cy, 520, cy - h, col, 2.5) + line(310, cy, 520, cy + h, col, 2.5); }
   s += ray(310, cy, 520, cy, C.ink, 3);
   s += rect(520, cy - 140, 12, 280, '#d9dfe6', C.ink, 2) + t(526, cy + 164, 'fluorescent screen', { size: 16, weight: 700, anchor: 'middle' });
   // ring patterns seen face-on: lower and higher p.d.

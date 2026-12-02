@@ -6,6 +6,6 @@
   "after": "## 3.12.1.3 Specific charge of the electron",
   "alt": "Left: electrons travel to the right between a positive top plate and a negative bottom plate in a magnetic field into the page. The electric force eE acts up and the magnetic force Bev acts down, and when they balance the beam goes straight, so v = E/B. Right: with the electric field removed, the magnetic force alone bends the beam into a circle of radius r, giving e/m = v/(Br).",
   "caption": "Balancing eE with Bev gives the electron speed v = E/B; with E removed, the magnetic field bends the beam into a circle of radius r and e/m = v/(Br).",
-  "bytes": 68598
+  "bytes": 68692
  }
 ]

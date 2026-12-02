@@ -15,13 +15,13 @@ export { slug, figures };
   // particle path
   let d = '';
   for (let x = x0; x <= x1; x += 4) d += (d ? 'L' : 'M') + x + ',' + py(x).toFixed(1);
-  s += `<path d="M62,${y0} L${x0},${y0}" fill="none" stroke="${C.ink}" stroke-width="4"/>`;
+  s += `<path d="M82,${y0} L${x0},${y0}" fill="none" stroke="${C.ink}" stroke-width="4"/>`;
   s += `<path d="${d}" fill="none" stroke="${C.ink}" stroke-width="4"/>`;
   const slope = 2 * k * (x1 - x0), ye = py(x1), xe = 800;
   s += line(x1, ye, xe, ye - slope * (xe - x1), C.ink, 4);
   s += ray(x1 + 120, ye - slope * 120, x1 + 150, ye - slope * 150, C.ink, 4);
-  s += dot(62, y0, C.mustard, 9) + t(62, y0 + 34, 'electron', { size: 16, weight: 700, anchor: 'middle' });
-  s += ray(76, y0 - 30, 124, y0 - 30, C.ink, 3) + t(100, y0 - 40, 'v', { size: 18, weight: 700, anchor: 'middle' });
+  s += dot(82, y0, C.mustard, 9) + t(82, y0 + 34, 'electron', { size: 16, weight: 700, anchor: 'middle' });
+  s += ray(96, y0 - 30, 132, y0 - 30, C.ink, 3) + t(114, y0 - 40, 'v', { size: 18, weight: 700, anchor: 'middle' });
   // force on the electron (towards the + plate)
   const fx = 380;
   s += ray(fx, py(fx) - 6, fx, py(fx) - 56, C.rust, 4) + t(fx + 12, py(fx) - 30, 'force QE', { size: 17, weight: 700, fill: C.rust });

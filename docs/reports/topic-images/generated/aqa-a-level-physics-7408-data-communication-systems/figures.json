@@ -6,6 +6,6 @@
   "after": "## How radio waves travel",
   "alt": "Diagram of the curved Earth with a transmitter. A ground wave follows the surface to a receiver. A sky wave goes up to the ionosphere and is reflected back down to a receiver beyond the horizon. Microwaves pass through the ionosphere in a straight line to a satellite on an up-link and return to a ground dish on a down-link.",
   "caption": "Long wavelengths travel as ground waves, short wavelengths as sky waves reflected by the ionosphere, and microwaves go in straight lines through the ionosphere to satellites.",
-  "bytes": 106438
+  "bytes": 106690
  }
 ]
