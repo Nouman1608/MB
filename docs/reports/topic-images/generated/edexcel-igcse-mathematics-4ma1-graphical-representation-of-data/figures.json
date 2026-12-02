@@ -6,6 +6,6 @@
   "after": "## Histograms (Higher tier only)",
   "alt": "A histogram bar of class width 10 and height 2.4 on a frequency density axis, with area 24 representing the frequency, and the rule frequency density = frequency divided by class width.",
   "caption": "Higher tier only: frequency density = frequency ÷ class width, so a bar of width 10 that represents a frequency of 24 has height 2.4 and area 24.",
-  "bytes": 53726
+  "bytes": 53542
  }
 ]

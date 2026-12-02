@@ -14,7 +14,7 @@ const rows = [
   ['(4.6² − 1.8) / (2.3 + √7.29)', 'no brackets', '23.077…', '3.872'],
   ['32^(2/5)', '32 ^ 2 ÷ 5', '204.8', '4'],
   ['(−1.4)⁴', '−1.4⁴', '−3.8416', '3.8416'],
-  ['(8.1 × 10⁶) ÷ (2.7 × 10⁻²)', '8.1 × 10 ^ 6 ÷ 2.7 × 10 ^ −2', '30 000', '3 × 10⁸'],
+  ['(8.1 × 10⁶) ÷ (2.7 × 10⁻²)', '8.1 × 10 ^ 6 ÷ 2.7 × 10 ^ −2', '30 000', '3 × 10⁸', 'Higher tier'],
   ['sin 30°', 'radian mode', '−0.988…', '0.5'],
 ];
 const o = [];
@@ -24,7 +24,8 @@ o.push(t(x.c + 60, 138, 'Wrong result', { size: 17, weight: 700, fill: C.rust, a
 rows.forEach((r, i) => {
   const y = 158 + i * 84;
   o.push(panel(30, y, 840, 70));
-  o.push(t(x.a, y + 42, r[0], { size: 19, weight: 700 }));
+  o.push(t(x.a, y + (r[4] ? 34 : 42), r[0], { size: 19, weight: 700 }));
+  if (r[4]) o.push(t(x.a, y + 58, '(Higher tier: standard form)', { size: 14, weight: 700, fill: C.olive }));
   o.push(t(x.b, y + 42, r[1], { size: 16 }));
   o.push(rect(x.c, y + 12, 130, 46, '#f6e2d6', C.rust, 2, 10) + t(x.c + 65, y + 42, r[2], { size: 20, weight: 700, anchor: 'middle', fill: C.rust }));
   o.push(rect(x.d, y + 12, 120, 46, '#dce9e7', C.tealDark, 2, 10) + t(x.d + 60, y + 42, r[3], { size: 20, weight: 700, anchor: 'middle', fill: C.tealDark }));

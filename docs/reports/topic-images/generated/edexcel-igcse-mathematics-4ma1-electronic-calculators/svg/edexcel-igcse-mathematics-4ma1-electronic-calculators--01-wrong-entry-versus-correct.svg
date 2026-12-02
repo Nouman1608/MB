@@ -28,7 +28,8 @@
 <rect x="600" y="338" width="130" height="46" rx="10" fill="#f6e2d6" stroke="#b5602e" stroke-width="2"/><text x="665" y="368" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">−3.8416</text>
 <rect x="740" y="338" width="120" height="46" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/><text x="800" y="368" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">3.8416</text>
 <rect x="30" y="410" width="840" height="70" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
-<text x="50" y="452" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">(8.1 × 10⁶) ÷ (2.7 × 10⁻²)</text>
+<text x="50" y="444" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">(8.1 × 10⁶) ÷ (2.7 × 10⁻²)</text>
+<text x="50" y="468" font-size="14" font-weight="700" fill="#8a6d0d" text-anchor="start">(Higher tier: standard form)</text>
 <text x="330" y="452" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">8.1 × 10 ^ 6 ÷ 2.7 × 10 ^ −2</text>
 <rect x="600" y="422" width="130" height="46" rx="10" fill="#f6e2d6" stroke="#b5602e" stroke-width="2"/><text x="665" y="452" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">30 000</text>
 <rect x="740" y="422" width="120" height="46" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/><text x="800" y="452" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">3 × 10⁸</text>

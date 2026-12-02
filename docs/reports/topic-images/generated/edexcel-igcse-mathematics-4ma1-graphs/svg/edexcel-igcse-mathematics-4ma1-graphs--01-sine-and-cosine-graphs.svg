@@ -1,41 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" width="900" height="570" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 585" width="900" height="585" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
 <defs>
  <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
  <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
  <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
  <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
 </defs>
-<rect width="900" height="570" fill="#f4f6f6"/>
+<rect width="900" height="585" fill="#f4f6f6"/>
 <text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Sine and cosine graphs (Higher)</text>
 
-<rect x="20" y="105" width="860" height="440" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="20" y="105" width="860" height="455" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
 <line x1="120" y1="425" x2="770" y2="425" stroke="#d5dedc" stroke-width="1.5" stroke-linecap="round"/>
 <line x1="120" y1="175" x2="770" y2="175" stroke="#d5dedc" stroke-width="1.5" stroke-linecap="round"/>
 <line x1="106" y1="300" x2="790" y2="300" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
-<line x1="120" y1="147" x2="120" y2="453" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="120" y1="163" x2="120" y2="453" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
 <line x1="120" y1="294" x2="120" y2="306" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
 <line x1="282.5" y1="294" x2="282.5" y2="306" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="282.5" y1="175" x2="282.5" y2="439" stroke="#e3eae9" stroke-width="1.5" stroke-dasharray="5 5"/>
 <line x1="445" y1="294" x2="445" y2="306" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="445" y1="175" x2="445" y2="439" stroke="#e3eae9" stroke-width="1.5" stroke-dasharray="5 5"/>
 <line x1="607.5" y1="294" x2="607.5" y2="306" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="607.5" y1="175" x2="607.5" y2="439" stroke="#e3eae9" stroke-width="1.5" stroke-dasharray="5 5"/>
 <line x1="770" y1="294" x2="770" y2="306" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="770" y1="175" x2="770" y2="439" stroke="#e3eae9" stroke-width="1.5" stroke-dasharray="5 5"/>
 <text x="108" y="181" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">1</text>
 <text x="108" y="431" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">−1</text>
 <polyline points="120,300 125.42,293.46 130.83,286.93 136.25,280.45 141.67,274.01 147.08,267.65 152.5,261.37 157.92,255.2 163.33,249.16 168.75,243.25 174.17,237.5 179.58,231.92 185,226.53 190.42,221.33 195.83,216.36 201.25,211.61 206.67,207.11 212.08,202.86 217.5,198.87 222.92,195.17 228.33,191.75 233.75,188.62 239.17,185.81 244.58,183.3 250,181.12 255.42,179.26 260.83,177.73 266.25,176.54 271.67,175.68 277.08,175.17 282.5,175 287.92,175.17 293.33,175.68 298.75,176.54 304.17,177.73 309.58,179.26 315,181.12 320.42,183.3 325.83,185.81 331.25,188.62 336.67,191.75 342.08,195.17 347.5,198.87 352.92,202.86 358.33,207.11 363.75,211.61 369.17,216.36 374.58,221.33 380,226.53 385.42,231.92 390.83,237.5 396.25,243.25 401.67,249.16 407.08,255.2 412.5,261.37 417.92,267.65 423.33,274.01 428.75,280.45 434.17,286.93 439.58,293.46 445,300 450.42,306.54 455.83,313.07 461.25,319.55 466.67,325.99 472.08,332.35 477.5,338.63 482.92,344.8 488.33,350.84 493.75,356.75 499.17,362.5 504.58,368.08 510,373.47 515.42,378.67 520.83,383.64 526.25,388.39 531.67,392.89 537.08,397.14 542.5,401.13 547.92,404.83 553.33,408.25 558.75,411.38 564.17,414.19 569.58,416.7 575,418.88 580.42,420.74 585.83,422.27 591.25,423.46 596.67,424.32 602.08,424.83 607.5,425 612.92,424.83 618.33,424.32 623.75,423.46 629.17,422.27 634.58,420.74 640,418.88 645.42,416.7 650.83,414.19 656.25,411.38 661.67,408.25 667.08,404.83 672.5,401.13 677.92,397.14 683.33,392.89 688.75,388.39 694.17,383.64 699.58,378.67 705,373.47 710.42,368.08 715.83,362.5 721.25,356.75 726.67,350.84 732.08,344.8 737.5,338.63 742.92,332.35 748.33,325.99 753.75,319.55 759.17,313.07 764.58,306.54 770,300" fill="none" stroke="#2e6b62" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
 <polyline points="120,175 125.42,175.17 130.83,175.68 136.25,176.54 141.67,177.73 147.08,179.26 152.5,181.12 157.92,183.3 163.33,185.81 168.75,188.62 174.17,191.75 179.58,195.17 185,198.87 190.42,202.86 195.83,207.11 201.25,211.61 206.67,216.36 212.08,221.33 217.5,226.53 222.92,231.92 228.33,237.5 233.75,243.25 239.17,249.16 244.58,255.2 250,261.37 255.42,267.65 260.83,274.01 266.25,280.45 271.67,286.93 277.08,293.46 282.5,300 287.92,306.54 293.33,313.07 298.75,319.55 304.17,325.99 309.58,332.35 315,338.63 320.42,344.8 325.83,350.84 331.25,356.75 336.67,362.5 342.08,368.08 347.5,373.47 352.92,378.67 358.33,383.64 363.75,388.39 369.17,392.89 374.58,397.14 380,401.13 385.42,404.83 390.83,408.25 396.25,411.38 401.67,414.19 407.08,416.7 412.5,418.88 417.92,420.74 423.33,422.27 428.75,423.46 434.17,424.32 439.58,424.83 445,425 450.42,424.83 455.83,424.32 461.25,423.46 466.67,422.27 472.08,420.74 477.5,418.88 482.92,416.7 488.33,414.19 493.75,411.38 499.17,408.25 504.58,404.83 510,401.13 515.42,397.14 520.83,392.89 526.25,388.39 531.67,383.64 537.08,378.67 542.5,373.47 547.92,368.08 553.33,362.5 558.75,356.75 564.17,350.84 569.58,344.8 575,338.63 580.42,332.35 585.83,325.99 591.25,319.55 596.67,313.07 602.08,306.54 607.5,300 612.92,293.46 618.33,286.93 623.75,280.45 629.17,274.01 634.58,267.65 640,261.37 645.42,255.2 650.83,249.16 656.25,243.25 661.67,237.5 667.08,231.92 672.5,226.53 677.92,221.33 683.33,216.36 688.75,211.61 694.17,207.11 699.58,202.86 705,198.87 710.42,195.17 715.83,191.75 721.25,188.62 726.67,185.81 732.08,183.3 737.5,181.12 742.92,179.26 748.33,177.73 753.75,176.54 759.17,175.68 764.58,175.17 770,175" fill="none" stroke="#b5602e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
-<circle cx="282.5" cy="175" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
-<circle cx="607.5" cy="425" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
-<circle cx="120" cy="175" r="7" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
-<circle cx="445" cy="425" r="7" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
-<circle cx="770" cy="175" r="7" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
-<text x="282.5" y="326" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle" stroke="#ffffff" stroke-width="6" paint-order="stroke">90°</text>
-<text x="445" y="326" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle" stroke="#ffffff" stroke-width="6" paint-order="stroke">180°</text>
-<text x="607.5" y="326" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle" stroke="#ffffff" stroke-width="6" paint-order="stroke">270°</text>
-<text x="770" y="326" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle" stroke="#ffffff" stroke-width="6" paint-order="stroke">360°</text>
-<line x1="120" y1="142" x2="160" y2="142" stroke="#2e6b62" stroke-width="5" stroke-linecap="round"/>
-<text x="168" y="148" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">y = sin x</text>
-<line x1="300" y1="142" x2="340" y2="142" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
-<text x="348" y="148" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">y = cos x</text>
-<text x="560" y="148" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">Higher tier only</text>
-<text x="70" y="490" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">sin x: max 1 at 90°, min −1 at 270°, period 360°</text>
-<text x="70" y="520" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">cos x: max 1 at 0° and 360°, min −1 at 180°</text>
+<circle cx="282.5" cy="175" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="607.5" cy="425" r="7" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="120" cy="175" r="7" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="445" cy="425" r="7" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="770" cy="175" r="7" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<text x="282.5" y="463" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle">90°</text>
+<line x1="282.5" y1="429" x2="282.5" y2="439" stroke="#4a5568" stroke-width="2" stroke-linecap="round"/>
+<text x="445" y="463" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle">180°</text>
+<line x1="445" y1="429" x2="445" y2="439" stroke="#4a5568" stroke-width="2" stroke-linecap="round"/>
+<text x="607.5" y="463" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle">270°</text>
+<line x1="607.5" y1="429" x2="607.5" y2="439" stroke="#4a5568" stroke-width="2" stroke-linecap="round"/>
+<text x="770" y="463" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle">360°</text>
+<line x1="770" y1="429" x2="770" y2="439" stroke="#4a5568" stroke-width="2" stroke-linecap="round"/>
+<line x1="150" y1="130" x2="190" y2="130" stroke="#2e6b62" stroke-width="5" stroke-linecap="round"/>
+<text x="198" y="136" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">y = sin x</text>
+<line x1="330" y1="130" x2="370" y2="130" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<text x="378" y="136" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">y = cos x</text>
+<text x="600" y="162" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">dots: max and min of that curve</text>
+<text x="560" y="136" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">Higher tier only</text>
+<text x="70" y="500" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">sin x: max 1 at 90°, min −1 at 270°, period 360°</text>
+<text x="70" y="530" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">cos x: max 1 at 0° and 360°, min −1 at 180°</text>
 </svg>

@@ -11,23 +11,23 @@
 <rect x="20" y="110" width="410" height="470" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
 <rect x="445" y="110" width="435" height="470" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
 <text x="225" y="148" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Three-figure bearings</text>
-<line x1="225" y1="345" x2="225" y2="223" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
-<text x="225" y="193" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">North</text>
-<line x1="225" y1="345" x2="311.2670273047588" y2="258.7329726952412" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
-<text x="329.651803615609" y="246.34819638439097" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">NE 045°</text>
-<line x1="225" y1="345" x2="347" y2="345" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
-<text x="373" y="351" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">E 090°</text>
-<line x1="225" y1="345" x2="311.2670273047588" y2="431.2670273047588" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
-<text x="329.651803615609" y="455.651803615609" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">SE 135°</text>
-<line x1="225" y1="345" x2="225.00000000000003" y2="467" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
-<text x="225.00000000000003" y="513" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">S 180°</text>
-<line x1="225" y1="345" x2="138.7329726952412" y2="431.2670273047588" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
-<text x="120.34819638439097" y="455.6518036156091" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">SW 225°</text>
-<line x1="225" y1="345" x2="103" y2="345" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
-<text x="77" y="351" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">W 270°</text>
-<line x1="225" y1="345" x2="138.7329726952412" y2="258.73297269524124" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
-<text x="120.34819638439095" y="246.34819638439097" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">NW 315°</text>
-<circle cx="225" cy="345" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="235" y1="345" x2="235" y2="246" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text x="235" y="216" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">North</text>
+<line x1="235" y1="345" x2="305.0035713374682" y2="274.9964286625318" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="323.3883476483184" y="262.6116523516815" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">NE 045°</text>
+<line x1="235" y1="345" x2="334" y2="345" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="360" y="351" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">E 090°</text>
+<line x1="235" y1="345" x2="305.0035713374682" y2="415.0035713374682" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="323.3883476483185" y="439.3883476483184" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">SE 135°</text>
+<line x1="235" y1="345" x2="235" y2="444" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="235.00000000000003" y="490" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">S 180°</text>
+<line x1="235" y1="345" x2="164.9964286625318" y2="415.00357133746826" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="146.61165235168158" y="439.3883476483185" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">SW 225°</text>
+<line x1="235" y1="345" x2="136" y2="345" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="110" y="351" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">W 270°</text>
+<line x1="235" y1="345" x2="164.99642866253177" y2="274.9964286625318" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="146.61165235168153" y="262.6116523516816" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">NW 315°</text>
+<circle cx="235" cy="345" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
 <text x="225" y="540" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">From north, clockwise, always three figures.</text>
 <text x="662" y="148" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Back bearing: 064° and 244°</text>
 <line x1="540" y1="450" x2="728.7467497228251" y2="357.9420591742937" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>

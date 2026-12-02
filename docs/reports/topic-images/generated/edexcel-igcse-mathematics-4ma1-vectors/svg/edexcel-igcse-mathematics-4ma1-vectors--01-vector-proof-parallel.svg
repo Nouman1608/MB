@@ -12,7 +12,7 @@
 <line x1="180" y1="370" x2="240" y2="170" stroke="#b7c4c2" stroke-width="3" stroke-linecap="round"/>
 <line x1="150" y1="470" x2="236" y2="436.5" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
 <line x1="150" y1="470" x2="179" y2="374" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
-<line x1="235.2" y1="429.8" x2="184.8" y2="375.2" stroke="#2b5a9a" stroke-width="4.5" marker-end="url(#ah)"/>
+<line x1="235.2" y1="429.8" x2="192" y2="383" stroke="#2b5a9a" stroke-width="4.5" marker-end="url(#ah)"/>
 <line x1="412.8" y1="357.2" x2="247.20000000000002" y2="177.8" stroke="#2b5a9a" stroke-width="4.5" marker-end="url(#ah)"/>
 <circle cx="150" cy="470" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
 <circle cx="240" cy="435" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
@@ -30,9 +30,13 @@
 <text x="205" y="305" font-size="22" font-weight="700" fill="#b5602e" text-anchor="end">3b</text>
 <text x="232" y="400" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">AB</text>
 <text x="352" y="262" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">CD</text>
-<rect x="520" y="150" width="360" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="540" y="186" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Higher tier only: show CD ∥ AB</text><text x="540" y="216" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">→OA = a, →OB = b, →OC = 3a, →OD = 3b</text><text x="540" y="246" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">→AB = −a + b = b − a</text><text x="540" y="276" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">→CD = −3a + 3b = 3(b − a) = 3→AB</text>
-<text x="520" y="336" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">→CD is a multiple of →AB, so CD is</text>
-<text x="520" y="360" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">parallel to AB, and three times as long.</text>
-<text x="520" y="384" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Two lines of working, then one sentence</text>
-<text x="520" y="408" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">giving the conclusion and the reason.</text>
+<rect x="520" y="150" width="360" height="150" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="540" y="186" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Higher tier only: show CD ∥ AB</text>
+<text x="540" y="216" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">→OA = <tspan font-weight="700">a</tspan>, →OB = <tspan font-weight="700">b</tspan>, →OC = <tspan font-weight="700">3a</tspan>, →OD = <tspan font-weight="700">3b</tspan></text>
+<text x="540" y="246" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">→AB = −<tspan font-weight="700">a</tspan> + <tspan font-weight="700">b</tspan> = <tspan font-weight="700">b</tspan> − <tspan font-weight="700">a</tspan></text>
+<text x="540" y="276" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">→CD = −<tspan font-weight="700">3a</tspan> + <tspan font-weight="700">3b</tspan> = 3(<tspan font-weight="700">b</tspan> − <tspan font-weight="700">a</tspan>) = 3→AB</text>
+<text x="520" y="334" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">→CD is a multiple of →AB, so CD is</text>
+<text x="520" y="358" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">parallel to AB, and three times as long.</text>
+<text x="520" y="382" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Two lines of working, then one sentence</text>
+<text x="520" y="406" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">giving the conclusion and the reason.</text>
 </svg>

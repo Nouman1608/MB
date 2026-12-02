@@ -9,7 +9,7 @@ const x0 = 110, y0 = 470, sx = 22, sy = 70; // px per unit width, per unit densi
 const o = [];
 // axes
 o.push(arrow(x0, y0, x0 + 440, y0, { color: C.ink, w: 3 }), arrow(x0, y0, x0, y0 - 340, { color: C.ink, w: 3 }));
-o.push(t(x0 + 440, y0 + 36, 'class width', { size: 17, weight: 700, anchor: 'end' }));
+o.push(t(x0 + 440, y0 + 36, 'data value', { size: 17, weight: 700, anchor: 'end' }));
 o.push(t(x0 - 16, y0 - 352, 'frequency density', { size: 17, weight: 700, anchor: 'start' }));
 for (let d = 1; d <= 4; d++) { o.push(line(x0 - 6, y0 - d * sy, x0 + 6, y0 - d * sy, C.ink, 2.5), t(x0 - 14, y0 - d * sy + 6, String(d), { size: 16, anchor: 'end', fill: C.muted })); }
 const bx = x0 + 100, bw = width * sx, bh = density * sy;

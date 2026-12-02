@@ -14,7 +14,7 @@ o.push(`<path d="M${cx - R},${baseY} A${R},${ry} 0 0 1 ${cx + R},${baseY}" fill=
 o.push(line(cx, apexY, cx - R, baseY), line(cx, apexY, cx + R, baseY));
 o.push(dash(cx, apexY, cx, baseY, C.rust, 3), dash(cx, baseY, cx + R, baseY, C.tealDark, 3));
 const my = (apexY + baseY) / 2;
-o.push(rect(cx - 70, baseY - 112, 62, 28, '#f4f6f6', '#f4f6f6', 1, 6) + t(cx - 39, baseY - 91, 'h = 12', { size: 18, weight: 700, fill: C.rust, anchor: 'middle' }));
+o.push(rect(cx + 8, baseY - 100, 62, 28, '#f4f6f6', '#f4f6f6', 1, 6) + t(cx + 39, baseY - 79, 'h = 12', { size: 18, weight: 700, fill: C.rust, anchor: 'middle' }));
 o.push(t(cx + R / 2, baseY + 24, 'r = 5', { size: 18, weight: 700, fill: C.tealDark, anchor: 'middle' }));
 o.push(t(cx + R / 2 + 22, my - 8, 'l = 13', { size: 18, weight: 700, anchor: 'start' }));
 const n = note(470, 150, 400, [

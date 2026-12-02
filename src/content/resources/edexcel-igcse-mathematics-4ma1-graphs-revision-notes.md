@@ -88,7 +88,7 @@ y = tan x              repeats every 180°, undefined at 90°, 270°
 ```
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-graphs--01-sine-and-cosine-graphs.webp" width="900" height="570" alt="The graphs of y = sin x and y = cos x for x from 0 to 360 degrees. Sine has a maximum of 1 at 90 degrees and a minimum of −1 at 270 degrees. Cosine has maxima of 1 at 0 and 360 degrees and a minimum of −1 at 180 degrees." loading="lazy">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-graphs--01-sine-and-cosine-graphs.webp" width="900" height="585" alt="The graphs of y = sin x and y = cos x for x from 0 to 360 degrees. Sine has a maximum of 1 at 90 degrees and a minimum of −1 at 270 degrees. Cosine has maxima of 1 at 0 and 360 degrees and a minimum of −1 at 180 degrees." loading="lazy">
   <figcaption>Higher tier only: y = sin x has its maximum 1 at 90° and minimum −1 at 270°; y = cos x has maximum 1 at 0° and 360° and minimum −1 at 180°; both repeat every 360°.</figcaption>
 </figure>
 
