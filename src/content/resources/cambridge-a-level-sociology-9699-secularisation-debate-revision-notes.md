@@ -87,6 +87,11 @@ which one you mean.
 | Technology gives practical control, so prayer is needed less (Bruce) | Explains institutional decline better than private belief |
 | Pluralism creates a "crisis of credibility" (Berger, 1967) | Built on Western European history; may not transfer elsewhere |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-secularisation-debate--01-rationalisation.webp" width="900" height="569" alt="Rationalisation and religious decline. A table with columns For decline, Against decline. Weber: disenchantment; natural causes replace the supernatural; Belief persists among people who use science daily. Protestantism removed magic and sacraments, preparing a secular worldview (Berger, Bruce); New spiritualities suggest change of form, not loss (12.3). Technology gives practical control, so prayer is needed less (Bruce); Explains institutional decline better than private belief. Pluralism creates a “crisis of credibility” (Berger, 1967); Built on Western European history; may not transfer elsewhere. Is rationalisation leading to a decline in religious belief? Weigh both columns before judging." loading="lazy">
+  <figcaption>Arguments for and against the claim that rationalisation leads to religious decline.</figcaption>
+</figure>
+
 ## 4. Social significance
 
 - **Lost:** Wilson's societal-level argument; laicisation of education, welfare and law;

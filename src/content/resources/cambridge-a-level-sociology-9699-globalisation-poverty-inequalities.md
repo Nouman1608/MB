@@ -84,6 +84,11 @@ Terminology is itself debated. "Developing countries", "less economically develo
 
 **Neo-liberal and modernisation explanations.** These locate the causes of poverty mainly inside poor countries — weak institutions, conflict, lack of investment — and see global integration as the solution. Collier's traps belong broadly here, although he supports targeted outside help.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-globalisation-poverty-inequalities--01-explanations.webp" width="900" height="607" alt="Explanations of global inequality. A table with columns Explanation, Key names, Cause, Solution implied. Modernisation / neo-liberal; Rostow (1960); Collier (2007); Internal barriers; Integration and investment. Capitalism: dependency / world-systems; Frank (1966); Wallerstein; Unequal global system; Change or delink from the system. Colonialism; Rodney, How Europe Underdeveloped Africa (1972); Extraction and export-oriented economies; Repair historical damage. Post-colonialism; Nkrumah, Neo-Colonialism (1965); Continuing economic and cultural control; End neo-colonial relations. Patriarchy; Boserup (1970); Pearce (1978) feminisation of poverty; Mies (1986); Women’s work ignored or exploited; Gender-focused development. Compare causes and solutions, rather than just listing explanations." loading="lazy">
+  <figcaption>Five explanations of global inequality: cause and solution implied.</figcaption>
+</figure>
+
 ## Comparing explanations
 
 | Explanation | Cause located | Solution implied |

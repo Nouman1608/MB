@@ -83,6 +83,11 @@ age, gender and education.
 - **Outcomes.** Many networked movements mobilise quickly but struggle to build lasting
   organisations or achieve policy change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-impact-of-the-new-media--01-challenge-to-power.webp" width="900" height="610" alt="Does the new media challenge power?. A table with columns Challenge, Limit. WikiLeaks cables (2010); Snowden disclosures (2013); States respond with prosecutions and more surveillance. Arab Spring, Occupy (Castells, 2012); Many movements fail to build lasting organisations. #MeToo (2017); Online pressure varies by country and by who is accused. Citizen journalism; Misinformation spreads as easily as evidence. Low-cost publishing for all; Platforms profit from users’ digital labour (Fuchs). Name the specific power structure being challenged: states, corporations, traditional media, patriarchy." loading="lazy">
+  <figcaption>Ways the new media challenges power, and the limit on each.</figcaption>
+</figure>
+
 ## Digital optimism versus digital pessimism
 
 | Issue | Digital optimists | Digital pessimists |

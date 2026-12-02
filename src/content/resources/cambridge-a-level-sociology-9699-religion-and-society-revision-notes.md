@@ -79,6 +79,11 @@ ideologies as belief systems, though the line between open and closed systems is
 **Methods:** positivists favour surveys and counts; interpretivists favour interviews and
 observation; triangulation combines them.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-religion-and-society--01-measuring-belief.webp" width="900" height="618" alt="Problems in measuring religious belief. A table with columns Problem, Example. Dimensions differ; Belief, belonging and practice can separate (Davie, 1994). Census measures identity; England and Wales census religion question from 2001. Over-reporting; Hadaway, Marler and Chaves (1993): US self-reports exceeded counts. Under-reporting; Where religion is stigmatised or risky. Counts miss some worshippers; English Church Census (Brierley) misses irregular attenders and home worship. Cross-cultural bias; Home-shrine worship in many Hindu households. Operationalisation; Glock and Stark’s five dimensions. A census measures identity, not belief." loading="lazy">
+  <figcaption>Seven problems in measuring religious belief.</figcaption>
+</figure>
+
 ## Social groups and religiosity
 
 **Gender**

@@ -83,6 +83,11 @@ Hybrid identities combine elements of more than one culture into something new, 
 
 **Active audiences.** John Tomlinson, in *Cultural Imperialism* (1991), argued that the cultural imperialism thesis assumes audiences passively absorb Western meanings, when in practice people interpret imported media through their own culture. This links to active audience models in the media section of Paper 4.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-globalisation-and-identity--01-convergence-divergence.webp" width="900" height="547" alt="Convergence versus divergence. A table with columns Convergence, Divergence. Ritzer: McDonaldization (efficiency, calculability, predictability, control); Glocalisation. Schiller (1969): cultural imperialism; Thussu (2007): contra-flows from non-Western media centres. Global brands and English as a global language; Minority language revival. Barber: McWorld; Tomlinson (1991): active audiences reinterpret imported media. Cultures becoming more alike, or more distinct? Contra-flows and active audiences complicate convergence." loading="lazy">
+  <figcaption>Evidence and ideas for cultural convergence and divergence.</figcaption>
+</figure>
+
 ## Western ideology and Westernisation
 
 Westernisation is the spread of Western values, institutions and lifestyles — individualism, consumerism, secularism, liberal democracy — often presented as the natural endpoint of modernisation.

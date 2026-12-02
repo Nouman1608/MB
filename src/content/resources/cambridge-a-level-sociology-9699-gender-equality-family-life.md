@@ -45,6 +45,11 @@ The [Paper 2 family guide](/resources/a-level-cambridge-sociology-the-family/) o
 
 **Evaluating each.** Liberal feminists are criticised by radical feminists for mistaking legal equality for real equality. Radical feminists are criticised for treating all men and all women as uniform groups and for ignoring evidence of change. Marxist feminists are criticised for linking everything to capitalism, though gender inequality exists in non-capitalist societies too.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-gender-equality-family-life--01-three-feminist-perspectives.webp" width="900" height="550" alt="Three feminist perspectives on the family. A table with columns Liberal, Radical, Marxist feminist. Cause; Socialisation, attitudes, laws; Patriarchy; Capitalism. Change?; Real, gradual progress; Little; Limited under capitalism. Remedy; Reform: equal pay, parental leave; Overturn patriarchal structures; End capitalism and gender roles. Name; Equal pay and anti-discrimination law as evidence; Delphy and Leonard (1992); Ansley (1972); Benston (1969). Criticism; Legal equality is not real equality; Treats men and women as uniform; ignores change; Gender inequality also exists outside capitalism. Name the strand: do not write “feminists think…”." loading="lazy">
+  <figcaption>Liberal, radical and Marxist feminists explain family inequality differently.</figcaption>
+</figure>
+
 ## Conjugal roles
 
 **Conjugal roles** are the roles of partners in a marriage or cohabiting relationship. Elizabeth Bott (*Family and Social Network*, 1957) distinguished:

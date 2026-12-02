@@ -86,6 +86,11 @@ Condensed notes for section 2.2, *Approaches to sociological research*, of Cambr
 - Prefers: unstructured interviews, participant observation, personal documents.
 - Criticism: findings are hard to repeat and generalise, and depend on the researcher's interpretation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/a-level-cambridge-sociology-socialisation-identity-methods--04-positivism-interpretivism.webp" width="900" height="693" alt="Positivists use quantitative, structured methods such as surveys and official statistics to aim for objectivity, reliability and generalisation, modelling sociology on the natural sciences. Interpretivists use qualitative, less structured methods such as unstructured interviews and participant observation to aim for validity and understanding of meaning." loading="lazy">
+  <figcaption>Positivists aim for reliability and generalisation; interpretivists aim for validity and meaning.</figcaption>
+</figure>
+
 ## Can and should sociology be scientific?
 
 | Position | Argument |
