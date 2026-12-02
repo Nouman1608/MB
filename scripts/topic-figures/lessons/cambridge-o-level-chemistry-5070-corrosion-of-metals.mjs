@@ -24,6 +24,8 @@ function fig() {
     if (i === 0) nail(o, x + 16, y + 40, x + 48, y + 180, true);
     if (i === 1) nail(o, x + 16, y + 40, x + 48, y + 168, false);
     if (i === 2) nail(o, x + 14, y + 88, x + 52, y + 150, false);
+    if (i === 1) o.push(t(c.cx + 48, y + 84, 'oil layer', { size: 14, weight: 700, fill: '#9a7a14' }));
+    if (i === 2) { o.push(t(c.cx - 48, y + 168, 'anhydrous', { size: 14, weight: 700, anchor: 'end' })); o.push(t(c.cx - 48, y + 186, 'calcium chloride', { size: 14, weight: 700, anchor: 'end' })); }
     o.push(tc(c.cx, 392, c.cond, { size: 15, weight: 700 }));
     o.push(tc(c.cx, 416, 'Result: ' + c.res, { size: 16, weight: 700, fill: c.res === 'Rust' ? C.rust : C.tealDark }));
   });

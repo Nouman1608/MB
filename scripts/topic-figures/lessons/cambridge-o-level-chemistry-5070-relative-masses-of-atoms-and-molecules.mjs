@@ -22,7 +22,7 @@ function fig() {
   bar(o, 320, '(NH₄)₂SO₄', 'N 2, H 8, S 1, O 4: 28 + 8 + 32 + 64', [['N×2', 28, C.cream], ['H×8', 8, '#ffffff'], ['S', 32, C.teal], ['O×4', 64, '#f3d9c8']], 132);
   o.push(t(70, 476, 'Subscript after a bracket multiplies every atom inside: (NH₄)₂ = N 2, H 8.', { size: 15.5 }));
   o.push(t(70, 502, 'Ar used: H 1, N 14, O 16, S 32, Ca 40.', { size: 15.5, fill: C.muted }));
-  o.push(t(70, 528, 'Segment widths are proportional to the mass each element contributes.', { size: 15.5, fill: C.muted }));
+  o.push(t(70, 528, 'Segment widths are proportional to mass; each bar is scaled to its own total.', { size: 15.5, fill: C.muted }));
   return finish(o, 560, 'Working out Mr from a formula', ['Relative masses have no units. Write the counts, then the sum, then the answer: showing the counts earns method credit even if the final addition slips.']);
 }
 export const figures = [{

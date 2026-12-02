@@ -24,6 +24,7 @@
 <rect x="412" y="134" width="76" height="24" rx="3" fill="#c9a27a" stroke="#1e2a44" stroke-width="2.5"/>
 <line x1="431" y1="190" x2="463" y2="318" stroke="#7d8793" stroke-width="7" stroke-linecap="round"/>
 <circle cx="431" cy="190" r="7" fill="#7d8793" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="498" y="234" font-size="14" font-weight="700" fill="#9a7a14" text-anchor="start">oil layer</text>
 <text xml:space="preserve" x="450" y="392" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Water, no oxygen</text>
 <text xml:space="preserve" x="450" y="416" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Result: No rust</text>
 <text xml:space="preserve" x="725" y="124" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Tube C</text>
@@ -37,6 +38,8 @@
 <rect x="687" y="134" width="76" height="24" rx="3" fill="#c9a27a" stroke="#1e2a44" stroke-width="2.5"/>
 <line x1="704" y1="238" x2="742" y2="300" stroke="#7d8793" stroke-width="7" stroke-linecap="round"/>
 <circle cx="704" cy="238" r="7" fill="#7d8793" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="677" y="318" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="end">anhydrous</text>
+<text xml:space="preserve" x="677" y="336" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="end">calcium chloride</text>
 <text xml:space="preserve" x="725" y="392" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Oxygen, no water</text>
 <text xml:space="preserve" x="725" y="416" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Result: No rust</text>
 <rect x="50" y="450" width="800" height="146" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>

@@ -19,10 +19,10 @@ function fig() {
   // electrodes
   o.push(rect(cathX - 9, top, 18, 190, '#4b5563', C.ink, 2.5)); o.push(rect(anoX - 9, top, 18, 190, '#4b5563', C.ink, 2.5));
   // ions
-  o.push(tc(432, 372, 'Pb^2+^', { size: 16, weight: 700, fill: C.rust })); o.push(arrow(445, 384, 396, 384, { color: C.rust, marker: 'ahR', w: 3 }));
-  o.push(tc(468, 418, 'Br^−^', { size: 16, weight: 700, fill: C.blue })); o.push(arrow(455, 430, 504, 430, { color: C.blue, marker: 'ah', w: 3 }));
+  o.push(tc(432, 372, 'Pb^2+^', { size: 16, weight: 700, fill: C.blue })); o.push(arrow(445, 384, 396, 384, { color: C.blue, marker: 'ah', w: 3 }));
+  o.push(tc(468, 418, 'Br^−^', { size: 16, weight: 700, fill: C.rust })); o.push(arrow(455, 430, 504, 430, { color: C.rust, marker: 'ahR', w: 3 }));
   // products
-  o.push(circ(cathX, 452, 12, '#9aa5b1', C.ink, 2));
+  o.push(circ(cathX, 440, 12, '#9aa5b1', C.ink, 2));
   [[anoX + 26, 342, 7], [anoX + 32, 314, 6], [anoX + 27, 288, 5]].forEach(([x, y, r]) => o.push(circ(x, y, r, '#a8421f', C.ink, 1.5)));
   // heat
   [[400, 480], [450, 480], [500, 480]].forEach(([x, y]) => o.push(path(`M${x},${y + 26} C${x - 14},${y + 10} ${x + 4},${y + 6} ${x},${y - 8} C${x + 16},${y + 6} ${x + 14},${y + 16} ${x},${y + 26}`, { fill: C.mustard, w: 2 })));
