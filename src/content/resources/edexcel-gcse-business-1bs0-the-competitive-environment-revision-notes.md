@@ -53,6 +53,11 @@ Understanding the competitive environment:
 - **Product range:** enough choice for target customers?
 - **Customer service:** helpful, quick, reliable after the sale?
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-the-competitive-environment--01-five-factors.webp" width="900" height="452" alt="Table of the five factors for comparing competitors with a question for each: price, quality, location, product range and customer service. Below, a market share example: a café selling 900 of a town's 5,000 coffees a week has 900 divided by 5,000 times 100, which is 18 per cent." loading="lazy">
+  <figcaption>The five competitor factors in the specification, with a market share calculation.</figcaption>
+</figure>
+
 ### Patterns to expect
 - Low price often comes with less range or service.
 - High quality often comes with high price.

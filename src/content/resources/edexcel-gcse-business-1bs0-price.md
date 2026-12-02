@@ -61,6 +61,11 @@ Northgate Gym opens near two established gyms that charge about £25 a month. Th
 
 Penetration gives slightly more contribution and twice as many members, which builds word of mouth. The plan is to raise the price to £20 after six months. If 500 members stay, monthly contribution becomes 500 × £16 = **£8,000**. The risk is that more than 100 members leave once the low price ends, especially if the rival gyms respond with their own offers.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-price--01-pricing-strategies.webp" width="900" height="492" alt="Table of six pricing strategies: penetration, price skimming, competitive, cost-plus, psychological and promotional pricing, each with its meaning. Below it, a cost-plus example: unit cost £2.40 plus a 75% mark-up of £1.80 gives a price of £4.20." loading="lazy">
+  <figcaption>The six pricing strategies, with a cost-plus calculation: unit cost £2.40 plus a 75% mark-up gives £4.20.</figcaption>
+</figure>
+
 ## Influence 1: technology
 
 - **Price comparison:** websites and apps let customers compare prices in seconds, which pushes prices for similar products close together and favours competitive pricing.

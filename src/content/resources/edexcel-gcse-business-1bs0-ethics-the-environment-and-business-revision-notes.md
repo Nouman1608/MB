@@ -74,6 +74,11 @@ These notes condense content item 2.1.4 Ethics, the environment and business, fr
 
 **What decides the impact?** How much publicity the group gets; whether customers care; how easily customers can switch; how costly the change is for the business.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-ethics-the-environment-and-business--01-pressure-groups-mix.webp" width="900" height="412" alt="Table of how a pressure group campaign can change each marketing mix element. Product: new ingredients, materials or packaging, or withdrawal. Price: higher costs passed on, or lower profit per unit. Promotion: bad publicity to answer, and adverts showing the change. Place: retailers or venues stop stocking or hosting the business. The impact depends on publicity, whether customers care, how easily they can switch, and the cost of change." loading="lazy">
+  <figcaption>A pressure group campaign can change the product, price, promotion or place of a business.</figcaption>
+</figure>
+
 ## Linking phrases for trade-off answers
 
 These are suggestions, not specification wording.

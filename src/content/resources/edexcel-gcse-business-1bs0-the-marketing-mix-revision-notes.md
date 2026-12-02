@@ -54,6 +54,11 @@ These notes condense content item 1.4.3, The marketing mix, in Topic 1.4 (Making
 
 Which matters most depends on the business: convenience businesses lean on place; crowded markets lean on product and promotion.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-the-marketing-mix--01-four-elements-start-up.webp" width="900" height="478" alt="Table of the four marketing mix elements and why each matters at start-up. Product gives an unknown business a reason to be chosen. Price must cover costs and attract first customers, and also signals quality. Promotion creates awareness. Place makes buying easy. Which matters most depends on the business." loading="lazy">
+  <figcaption>Why product, price, promotion and place each matter to a start-up.</figcaption>
+</figure>
+
 ## How the elements work together
 
 A change in one element needs matching changes in others.

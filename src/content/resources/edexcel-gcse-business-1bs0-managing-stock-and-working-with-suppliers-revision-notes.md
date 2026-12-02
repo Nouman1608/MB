@@ -61,6 +61,11 @@ The graph labels are standard textbook terms; the specification asks you to inte
 
 **Quick calculation.** Usage 300 units a week, lead time 3 weeks, buffer 400 units. Reorder level = (300 × 3) + 400 = **1,300 units**. With a maximum of 2,500, a delivery arriving at the buffer would be 2,500 − 400 = **2,100 units**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-managing-stock-and-working-with-suppliers--01-bar-gate-graph.webp" width="900" height="689" alt="Bar gate stock graph. Stock falls steadily from a maximum of 2,500 units. An order is placed when stock reaches the reorder level of 1,300 units. During the lead time of 3 weeks stock keeps falling to the buffer stock of 400 units, when the delivery of 2,100 units lifts stock back to 2,500. The pattern then repeats." loading="lazy">
+  <figcaption>Stock falls at 300 units a week; at the reorder level of 1,300 an order is placed, and 3 weeks later a delivery of 2,100 refills it.</figcaption>
+</figure>
+
 ## Warning signs on a graph
 
 - Stock falls below the buffer: demand rose or a delivery was late.

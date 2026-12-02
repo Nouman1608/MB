@@ -58,6 +58,11 @@ Services cannot usually be stored, and the customer is often present while the s
 
 The choice depends mainly on demand. A business with small orders for unique products uses job production. One with steady demand for a range of standard products uses batch production. One with very high, steady demand for an identical product can justify the investment in a flow line.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-business-operations--01-three-processes.webp" width="900" height="514" alt="Table comparing job, batch and flow production. Volume: very low, medium, very high. Variety: unique, a range of standard products, one standard product. Worker skill: high, medium, low or machines. Cost per unit: highest, middle, lowest. Flexibility: highest, middle, lowest. Typical price: premium, mid-range, low and competitive. Main risk: high prices limit sales; idle time when switching; huge investment and a stoppage halts everything." loading="lazy">
+  <figcaption>Job, batch and flow production compared on volume, variety, skill, cost, flexibility, price and risk.</figcaption>
+</figure>
+
 ## Impact on productivity, costs and prices
 
 Productivity measures how efficiently inputs are turned into output. A standard measure is **labour productivity = output ÷ number of workers** for a given period. (This is the standard form; it is not one of the Appendix 3 formulae.)

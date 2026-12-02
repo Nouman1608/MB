@@ -77,6 +77,11 @@ These come from inside the business.
 - The business having grown enough that the owner now wants stability rather than further expansion.
 - A shortage of finance or skills that limits what the business can do.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-changes-in-business-aims--01-five-reasons.webp" width="900" height="380" alt="Table of the five reasons aims and objectives change, with typical triggers. Market conditions: new rivals, rising or falling demand, changing tastes. Technology: online selling, automation, products made out of date. Performance: profit rising or falling, objectives met early or missed. Legislation: new costs, restrictions or bans. Internal reasons: new owner or manager, owner retiring, lack of finance or skills." loading="lazy">
+  <figcaption>The five reasons in the specification and the typical triggers for each.</figcaption>
+</figure>
+
 ## How aims and objectives change: the four directions
 
 | Change | In one direction | In the other |
