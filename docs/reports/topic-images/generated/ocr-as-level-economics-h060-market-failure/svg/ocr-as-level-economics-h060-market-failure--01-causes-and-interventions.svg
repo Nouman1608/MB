@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 737" width="900" height="737" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="737" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Causes of market failure and typical interventions</text>
+
+<rect x="20" y="108" width="270" height="40" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="155" y="135" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Cause</text>
+<rect x="330" y="108" width="270" height="40" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="465" y="135" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Result</text>
+<rect x="640" y="108" width="240" height="40" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="760" y="135" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Typical intervention</text>
+<rect x="20" y="160" width="270" height="96" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="36" y="195.39999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">External cost</text>
+<rect x="330" y="160" width="270" height="96" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="346" y="195.39999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Overproduction or</text><text x="346" y="216.51999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">overconsumption</text>
+<rect x="640" y="160" width="240" height="96" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="656" y="195.39999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Taxation, regulation,</text><text x="656" y="216.51999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">tradable pollution</text><text x="656" y="237.64" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">permits</text>
+<line x1="294" y1="208" x2="326" y2="208" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="604" y1="208" x2="636" y2="208" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="20" y="266" width="270" height="75" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="36" y="301.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">External benefit</text>
+<rect x="330" y="266" width="270" height="75" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="346" y="301.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Underproduction or</text><text x="346" y="322.52" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">underconsumption</text>
+<rect x="640" y="266" width="240" height="75" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="656" y="301.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Subsidies, government</text><text x="656" y="322.52" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">expenditure</text>
+<line x1="294" y1="303.5" x2="326" y2="303.5" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="604" y1="303.5" x2="636" y2="303.5" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="20" y="351" width="270" height="75" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="36" y="386.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Missing market</text>
+<rect x="330" y="351" width="270" height="75" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="346" y="386.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Resource used without being</text><text x="346" y="407.52" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">priced</text>
+<rect x="640" y="351" width="240" height="75" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="656" y="386.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Legislation; permits that</text><text x="656" y="407.52" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">create a market</text>
+<line x1="294" y1="388.5" x2="326" y2="388.5" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="604" y1="388.5" x2="636" y2="388.5" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="20" y="436" width="270" height="75" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="36" y="471.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Poor information</text>
+<rect x="330" y="436" width="270" height="75" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="346" y="471.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Wrong level of demand</text>
+<rect x="640" y="436" width="240" height="75" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="656" y="471.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Information provision,</text><text x="656" y="492.52" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">regulation</text>
+<line x1="294" y1="473.5" x2="326" y2="473.5" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="604" y1="473.5" x2="636" y2="473.5" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="20" y="521" width="270" height="75" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="36" y="556.4000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Market power</text>
+<rect x="330" y="521" width="270" height="75" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="346" y="556.4000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Output restricted, price</text><text x="346" y="577.5200000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">raised</text>
+<rect x="640" y="521" width="240" height="75" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="656" y="556.4000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Competition policy</text>
+<line x1="294" y1="558.5" x2="326" y2="558.5" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="604" y1="558.5" x2="636" y2="558.5" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="20" y="606" width="270" height="75" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="36" y="641.4000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Price instability</text>
+<rect x="330" y="606" width="270" height="75" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="346" y="641.4000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Hardship for producers,</text><text x="346" y="662.5200000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">under-investment</text>
+<rect x="640" y="606" width="240" height="75" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="656" y="641.4000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Buffer stocks, price</text><text x="656" y="662.5200000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">controls</text>
+<line x1="294" y1="643.5" x2="326" y2="643.5" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="604" y1="643.5" x2="636" y2="643.5" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="450" y="715" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">The market produces where MPB = MPC; the social optimum is where MSB = MSC.</text>
+</svg>

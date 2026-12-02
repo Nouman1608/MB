@@ -105,6 +105,11 @@ Debt 600, nominal GDP 1,000: ratio **60%**. A deficit of 30 and nominal GDP grow
 - Crowding out is **weak in a deep recession**, **strong near full capacity**.
 - **Laffer curve:** revenue is zero at 0% and near zero at 100%; above the peak, a rate cut raises revenue. The position of the peak is uncertain.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-fiscal-policy--01-laffer-curve.webp" width="900" height="610" alt="The Laffer curve: tax revenue plotted against tax rate rises from zero at a 0 per cent rate to a peak of uncertain position, then falls towards zero at 100 per cent. Cards define the average and marginal tax rate and progressive, proportional and regressive taxes." loading="lazy">
+  <figcaption>Tax revenue rises, then falls, as the tax rate rises; above the peak a rate cut raises revenue, but the position of the peak is uncertain.</figcaption>
+</figure>
+
 ## Evaluating effectiveness
 
 - Time lags mean policy may arrive too late.

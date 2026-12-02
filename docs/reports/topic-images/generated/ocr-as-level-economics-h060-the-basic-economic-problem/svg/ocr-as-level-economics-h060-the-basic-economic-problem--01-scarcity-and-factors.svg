@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 552" width="900" height="552" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="552" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Scarcity, choice and the factors of production</text>
+
+<rect x="160" y="104" width="580" height="66" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="450" y="134" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Scarcity: wants exceed the resources available</text>
+<text x="450" y="158" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Choice cannot be avoided</text>
+<line x1="310" y1="174" x2="156.5" y2="210" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="20" y="216" width="273" height="106" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="36" y="250" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">What to produce</text><text x="36" y="280.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Which goods, in what</text><text x="36" y="301.32" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">quantities.</text>
+<line x1="450" y1="174" x2="449.5" y2="210" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="313" y="216" width="273" height="106" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="329" y="250" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">How to produce</text><text x="329" y="280.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Which combination of factors</text><text x="329" y="301.32" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">and techniques.</text>
+<line x1="590" y1="174" x2="742.5" y2="210" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="606" y="216" width="273" height="106" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="622" y="250" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">For whom</text><text x="622" y="280.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">How output is shared.</text>
+<text x="20" y="364" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Factors of production and their rewards</text>
+<rect x="20" y="378" width="205" height="122" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="36" y="411.1" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Land</text><text x="36" y="439.85" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Reward: rent</text>
+<rect x="239" y="378" width="205" height="122" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="255" y="411.1" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Labour</text><text x="255" y="439.85" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Reward: wages</text>
+<rect x="458" y="378" width="205" height="122" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="474" y="411.1" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Capital</text><text x="474" y="439.85" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Man-made equipment,</text><text x="474" y="459.65000000000003" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">not money. Reward:</text><text x="474" y="479.45000000000005" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">interest</text>
+<rect x="677" y="378" width="205" height="122" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="693" y="411.1" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Enterprise</text><text x="693" y="439.85" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Organises the other</text><text x="693" y="459.65000000000003" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">factors and bears</text><text x="693" y="479.45000000000005" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">risk. Reward: profit</text>
+<text x="450" y="530" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Economic agents: households (supply factors and consume), firms (combine factors to produce) and government.</text>
+</svg>

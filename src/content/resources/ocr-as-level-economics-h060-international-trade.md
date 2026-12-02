@@ -47,6 +47,11 @@ Trade openness = (exports + imports) / GDP x 100
 
 **Worked example 2: gains from specialisation.** With the same resources, Country B can produce either 100 tonnes of grain or 50 machines, and Country C either 30 tonnes of grain or 60 machines. With each splitting resources equally and not trading, B produces 50 grain and 25 machines, C produces 15 grain and 30 machines: a total of **65 grain and 55 machines**. If B makes only grain and C only machines, the world has **100 grain and 60 machines**, more of both. Trade lets each country consume a share of the larger total.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-international-trade--01-trade-flows-and-reasons.webp" width="900" height="551" alt="Diagram of the home economy and the rest of the world. Exports (goods and services sold abroad, an injection) flow out and imports (goods and services bought from abroad, a withdrawal) flow in. Trade openness is exports plus imports divided by GDP times 100. Five cards give reasons why countries trade: different resources, specialisation, economies of scale, wider choice and quality, and competition and technology spread." loading="lazy">
+  <figcaption>Exports are an injection and imports a withdrawal; countries trade for five main reasons.</figcaption>
+</figure>
+
 ## 3. Patterns of international trade over time
 
 The specification asks you to explain how trade patterns have changed. These are the main long-run trends.

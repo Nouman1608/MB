@@ -99,6 +99,11 @@ Both measures miss **hidden unemployment** (people who would like a job but have
 - **Frictional** unemployment can be shortened by better information on vacancies, but it cannot be eliminated and is partly a sign of a healthy, mobile labour market.
 - Types overlap: cyclical unemployment can become structural if workers lose skills while out of work for a long time.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-employment-unemployment--01-labour-force-and-types.webp" width="900" height="641" alt="Diagram showing the labour force as employed plus unemployed, with economically inactive people outside it, the unemployment rate formula, and four cards for frictional, structural, cyclical and seasonal unemployment with their causes, remedies and whether more aggregate demand helps." loading="lazy">
+  <figcaption>The unemployment rate is unemployed divided by the labour force; the four types differ in cause and in whether more aggregate demand helps.</figcaption>
+</figure>
+
 ## 5. Consequences of unemployment
 
 **Worked example 2 (Country S, a recession).** Cyclical unemployment rises by 0.6 million.

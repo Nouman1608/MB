@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 694" width="900" height="694" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="694" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The circular flow of income</text>
+
+<rect x="60" y="110" width="360" height="76" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="240" y="156" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">Households</text>
+<rect x="60" y="410" width="360" height="76" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="240" y="456" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">Firms</text>
+<line x1="130" y1="404" x2="130" y2="194" stroke="#2e6b62" stroke-width="5" marker-end="url(#ahT)"/>
+<line x1="350" y1="192" x2="350" y2="402" stroke="#1e2a44" stroke-width="5" marker-end="url(#ah)"/>
+<text x="146" y="232" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Factor incomes:</text><text x="146" y="252.8" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">wages, rent,</text><text x="146" y="273.6" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">interest, profit</text>
+<text x="334" y="350" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">Spending on</text><text x="334" y="370.8" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">firms' output</text>
+<line x1="358" y1="300" x2="552" y2="300" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<line x1="552" y1="360" x2="358" y2="360" stroke="#8a6d0d" stroke-width="5" marker-end="url(#ahO)"/>
+<text x="455" y="288" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">Withdrawals</text>
+<text x="455" y="322" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">S + T + M</text>
+<text x="455" y="348" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Injections</text>
+<text x="455" y="386" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">I + G + X</text>
+<rect x="560" y="220" width="320" height="197" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="576" y="253.1" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Other sectors</text><text x="576" y="281.85" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Financial sector: saving leaks out,</text><text x="576" y="301.65000000000003" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">investment is injected.</text><text x="576" y="329.45000000000005" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Government: taxation leaks out,</text><text x="576" y="349.25000000000006" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">government spending is injected.</text><text x="576" y="377.05000000000007" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Foreign sector: imports leak out,</text><text x="576" y="396.8500000000001" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">exports are injected.</text>
+<rect x="20" y="540" width="280" height="102" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="36" y="573.1" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">J &gt; W</text><text x="36" y="601.85" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Injections exceed withdrawals:</text><text x="36" y="621.65" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">national income rises.</text>
+<rect x="310" y="540" width="280" height="102" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="326" y="573.1" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">J = W</text><text x="326" y="601.85" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Equilibrium: planned injections</text><text x="326" y="621.65" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">equal planned withdrawals.</text>
+<rect x="600" y="540" width="280" height="102" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="616" y="573.1" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">J &lt; W</text><text x="616" y="601.85" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Withdrawals exceed injections:</text><text x="616" y="621.65" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">national income falls.</text>
+<text x="450" y="672" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">W = S + T + M (withdrawals); J = I + G + X (injections).</text>
+</svg>

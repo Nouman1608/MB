@@ -40,6 +40,11 @@ These notes condense the **Circular flow of income**, topic 1.1 in Component 02,
 4. Withdrawals (S, T, M) leave the flow; injections (I, G, X) enter it.
 5. National income is in equilibrium when planned injections equal planned withdrawals.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-circular-flow-of-income--01-circular-flow.webp" width="900" height="694" alt="Circular flow diagram. Firms pay factor incomes (wages, rent, interest, profit) to households, who spend on firms' output. Withdrawals (saving, taxation, imports) leave the spending flow and injections (investment, government spending, exports) enter it via the financial, government and foreign sectors. Cards show that income rises when injections exceed withdrawals, is in equilibrium when they are equal and falls when withdrawals exceed injections." loading="lazy">
+  <figcaption>Withdrawals (S, T, M) leave the circular flow and injections (I, G, X) enter it; national income is in equilibrium when they are equal.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

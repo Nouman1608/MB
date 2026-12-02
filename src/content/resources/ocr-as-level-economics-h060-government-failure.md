@@ -69,6 +69,11 @@ How the £9 row is found: at Q = 120, buyers value the last box at £18 (from de
 
 A £6 tax is government failure: it cuts output too far and leaves welfare exactly where the market left it, while imposing extra costs on buyers. A £9 tax is complete government failure: the intervention causes four times the original loss. The lesson is that intervention based on poor information can be worse than none.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-government-failure--01-excessive-tax.webp" width="900" height="600" alt="Diagram of a negative production externality. Market output Qm exceeds the social optimum Qopt, with a pale welfare loss triangle between them. A tax set too high shifts the private cost curve above MSC and cuts output to Qtax, below the optimum, creating a larger shaded welfare loss triangle: complete government failure. A card lists the causes of government failure." loading="lazy">
+  <figcaption>A tax set too high cuts output below the social optimum and can create a larger welfare loss than no tax at all.</figcaption>
+</figure>
+
 ## 3. Worked example: a maximum price and a black market
 
 In the same market, suppose the government imposes a maximum price of **£9** to keep the product cheap for small food stalls.

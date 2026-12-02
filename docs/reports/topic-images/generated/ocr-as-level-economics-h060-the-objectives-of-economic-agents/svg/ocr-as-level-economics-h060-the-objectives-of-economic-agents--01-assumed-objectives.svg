@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 671" width="900" height="671" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="671" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The assumed objectives of economic agents</text>
+
+<rect x="20" y="108" width="270" height="40" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="155" y="135" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Agent</text>
+<rect x="330" y="108" width="270" height="40" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="465" y="135" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Assumed objective</text>
+<rect x="640" y="108" width="240" height="40" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="760" y="135" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Constraint</text>
+<rect x="20" y="160" width="270" height="56" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="36" y="197.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Consumer</text>
+<rect x="330" y="160" width="270" height="56" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="346" y="197.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Maximise utility</text>
+<rect x="640" y="160" width="240" height="56" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="656" y="197.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Income and prices</text>
+<line x1="294" y1="188" x2="326" y2="188" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="604" y1="188" x2="636" y2="188" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="20" y="226" width="270" height="77" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="36" y="263.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Worker</text>
+<rect x="330" y="226" width="270" height="77" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="346" y="263.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Maximise utility from</text><text x="346" y="285.84" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">income and leisure</text>
+<rect x="640" y="226" width="240" height="77" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="656" y="263.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Wage rate, hours</text><text x="656" y="285.84" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">available</text>
+<line x1="294" y1="264.5" x2="326" y2="264.5" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="604" y1="264.5" x2="636" y2="264.5" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="20" y="313" width="270" height="56" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="36" y="350.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Firm</text>
+<rect x="330" y="313" width="270" height="56" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="346" y="350.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Maximise profit</text>
+<rect x="640" y="313" width="240" height="56" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="656" y="350.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Costs and demand</text>
+<line x1="294" y1="341" x2="326" y2="341" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="604" y1="341" x2="636" y2="341" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="20" y="379" width="270" height="77" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="36" y="416.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Government</text>
+<rect x="330" y="379" width="270" height="77" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="346" y="416.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Maximise social welfare</text>
+<rect x="640" y="379" width="240" height="77" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="656" y="416.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Budget, information,</text><text x="656" y="438.84" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">political pressures</text>
+<line x1="294" y1="417.5" x2="326" y2="417.5" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="604" y1="417.5" x2="636" y2="417.5" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="20" y="478" width="430" height="169" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="36" y="511.1" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Alternative firm objectives</text><text x="36" y="539.85" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Revenue maximisation, sales maximisation (subject</text><text x="36" y="559.65" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">to covering costs), growth, survival, satisficing,</text><text x="36" y="579.4499999999999" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">corporate social responsibility and social aims.</text><text x="36" y="607.2499999999999" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">A revenue or sales maximiser produces more and</text><text x="36" y="627.0499999999998" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">charges less than a profit maximiser.</text>
+<rect x="470" y="478" width="410" height="169" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="486" y="511.1" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Why firms may not maximise profit</text><text x="486" y="539.85" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Managers' interests differ from owners'</text><text x="486" y="559.65" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">(separation of ownership and control), many</text><text x="486" y="579.4499999999999" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">stakeholders, lack of information, reputation</text><text x="486" y="599.2499999999999" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">and long-run profit.</text>
+</svg>

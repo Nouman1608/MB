@@ -82,6 +82,11 @@ These notes condense most of topic 1.1 **The economic problem** from Introductio
 - Example: a water store of 900 million cubic metres with recharge of 30 million and extraction of 45 million a year falls by 15 million a year and lasts 60 years.
 - Responses (charges, quotas, new technology) all carry present costs.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-the-basic-economic-problem--01-scarcity-and-factors.webp" width="900" height="552" alt="Diagram showing scarcity (wants exceed the resources available) forcing three questions: what to produce, how to produce and for whom. Below, four cards give the factors of production and their rewards: land earns rent, labour earns wages, capital earns interest and enterprise earns profit." loading="lazy">
+  <figcaption>Scarcity forces choices about what, how and for whom; the factors of production earn rent, wages, interest and profit.</figcaption>
+</figure>
+
 ## Classification drill
 
 | Item | Answer |

@@ -111,6 +111,11 @@ The same idea gives the **real interest rate**: roughly the nominal rate minus i
 
 Causes interact. A cost shock can start a **wage-price spiral**: workers bargain for higher wages to restore their real pay, firms pass the wage costs on, and inflation persists. Whether this happens depends on **expectations**. If people believe the target will be met, one-off price rises fade.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-inflation--01-demand-pull-and-cost-push.webp" width="900" height="648" alt="Two AD and SRAS diagrams. In demand-pull inflation AD shifts right, raising the price level and real output unless the economy is at full capacity. In cost-push inflation SRAS shifts left, raising the price level and lowering real output, with a risk of stagflation. Four cards define inflation, disinflation, deflation and hyperinflation." loading="lazy">
+  <figcaption>Demand-pull inflation comes from AD shifting right; cost-push inflation comes from SRAS shifting left.</figcaption>
+</figure>
+
 ## 8. Consequences of inflation
 
 When evaluating, separate **anticipated** inflation, which people can plan for, from **unanticipated** inflation, which causes most of the harm.
