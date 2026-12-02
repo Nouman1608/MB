@@ -73,6 +73,11 @@ Before meiosis, DNA is replicated in interphase, so each chromosome consists of 
 | Anaphase II | **Centromeres divide**; sister chromatids are pulled to opposite poles | Spindle fibres shorten |
 | Telophase II | Chromatids (now chromosomes) reach the poles | Nuclear envelopes re-form; cytokinesis gives **four haploid cells** |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-passage-of-information-from-parents-to-offspring-cambridge--01-eight-stages-of-meiosis.webp" width="900" height="538" alt="Eight boxes in two rows run in order. Meiosis I: prophase I, where homologues pair as bivalents, crossing over happens at chiasmata, the nuclear envelope breaks down and the spindle forms; metaphase I, with bivalents on the equator and random orientation; anaphase I, where homologous chromosomes separate to opposite poles with centromeres intact; telophase I, where nuclear envelopes may re-form and cytokinesis gives two haploid cells. Meiosis II: prophase II, where chromosomes condense and new spindles form; metaphase II, with single chromosomes on the equator and random orientation of chromatids; anaphase II, where centromeres divide and sister chromatids separate; telophase II, where nuclear envelopes re-form and cytokinesis gives four haploid cells." loading="lazy">
+  <figcaption>Meiosis I separates homologous chromosomes; meiosis II separates sister chromatids.</figcaption>
+</figure>
+
 ## Counting through meiosis
 
 ### Worked example 1: chromosomes, chromatids and DNA

@@ -60,6 +60,11 @@ The environmental factor that makes some phenotypes more successful is called a 
 
 **Stabilising selection** is the most common type in an unchanging environment: it keeps a population well adapted. **Directional selection** usually follows a change in the environment. **Disruptive selection** is less common; it can be a step towards the formation of two separate forms.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-natural-and-artificial-selection--01-forces-of-selection.webp" width="900" height="650" alt="Three panels each show a bell-shaped distribution of a trait before selection (dashed) and after selection (solid). Stabilising selection favours intermediates: the mean is unchanged and variation is reduced, as in human birth mass in a stable environment. Directional selection favours one extreme: the mean shifts and variation may fall, as in antibiotic resistance in a changing environment. Disruptive selection favours both extremes: the population may split into two peaks and variation is increased, when two niches or backgrounds favour two extremes. The curves are schematic." loading="lazy">
+  <figcaption>Stabilising, directional and disruptive selection change the distribution of a trait in different ways.</figcaption>
+</figure>
+
 ## Selection or chance?
 
 Allele frequencies can change for reasons other than selection.

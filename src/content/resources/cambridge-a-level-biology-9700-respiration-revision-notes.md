@@ -67,6 +67,11 @@ Per turn: 2 CO₂, 3 reduced NAD, 1 reduced FAD, 1 ATP.
 | Krebs × 2 | 4 | 6 | 2 | 2 |
 | Total | 6 | 10 | 2 | 4 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-respiration--01-respiration-stages.webp" width="900" height="554" alt="Four boxes in order. Glycolysis in the cytoplasm: glucose is split via fructose 1,6-bisphosphate into 2 triose phosphate and oxidised to pyruvate, with a net of 2 ATP, 2 reduced NAD and 2 pyruvate. Link reaction in the mitochondrial matrix: pyruvate is decarboxylated and dehydrogenated and acetyl joins coenzyme A. Krebs cycle in the mitochondrial matrix: acetyl joins oxaloacetate to give citrate; per turn 2 carbon dioxide, 3 reduced NAD, 1 reduced FAD and 1 ATP. Oxidative phosphorylation on the inner mitochondrial membrane: the electron transport chain moves hydrogen ions into the intermembrane space, they return through ATP synthase to make ATP, and oxygen is the final electron acceptor forming water. Totals per glucose are 6 carbon dioxide, 10 reduced NAD, 2 reduced FAD and 4 ATP made directly." loading="lazy">
+  <figcaption>Respiration runs glycolysis, link reaction, Krebs cycle and oxidative phosphorylation.</figcaption>
+</figure>
+
 ## Oxidative phosphorylation
 
 1. NAD and FAD carry hydrogen to carriers in the inner membrane.

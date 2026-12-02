@@ -130,6 +130,11 @@ The eye suits gene therapy because:
 
 All approved gene therapies alter **somatic** (body) cells: the change is not inherited by the patient's children. Altering **germ-line** cells (gametes or early embryos) would pass the change to future generations and is prohibited in many countries.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-genetic-technology-applied-to-medicine-cambridge--01-scid-gene-therapy-steps.webp" width="900" height="465" alt="Four boxes in order: remove bone marrow stem cells; insert the normal ADA allele using a retrovirus or lentivirus vector; grow the cells and return them; the stem cells give lymphocytes that make ADA. A note gives the risk: the vector inserted near a cell-division gene caused leukaemia in some early trial patients." loading="lazy">
+  <figcaption>SCID gene therapy inserts a normal ADA allele into bone marrow stem cells.</figcaption>
+</figure>
+
 ## Social and ethical considerations (19.2.4)
 
 "Discuss" needs points on both sides. A useful plan: benefit → concern → how the concern might be reduced.

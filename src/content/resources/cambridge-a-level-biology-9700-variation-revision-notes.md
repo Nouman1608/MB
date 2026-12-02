@@ -57,6 +57,11 @@ Many genes at different loci each contribute a small additive amount to the phen
 |---|---|---|---|---|---|---|---|
 | Proportion (out of 64) | 1 | 6 | 15 | 20 | 15 | 6 | 1 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-variation--01-additive-polygenes.webp" width="900" height="590" alt="Bar chart of the proportion, out of 64, of offspring from a cross of AaBbCc with AaBbCc, by number of contributing alleles. With 0 to 6 contributing alleles the proportions are 1, 6, 15, 20, 15, 6 and 1, forming a symmetrical bell shape with the highest bar at 3 contributing alleles." loading="lazy">
+  <figcaption>Many genes with small additive effects give a bell-shaped spread of phenotypes.</figcaption>
+</figure>
+
 ### The t-test
 
 ```
