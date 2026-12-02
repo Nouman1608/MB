@@ -74,6 +74,11 @@ released = 20 × (0.96 − 0.66) = 20 × 0.30 = 6.0 cm³ per 100 cm³
 - Carbaminohaemoglobin releases CO₂.
 - CO₂ diffuses into alveoli; Hb affinity for O₂ rises; O₂ loads.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-transport-of-oxygen-and-carbon-dioxide-cambridge--01-carbon-dioxide-five-routes.webp" width="900" height="541" alt="A table of five steps for carbon dioxide transport. Step 1, red blood cell: carbon dioxide and water form carbonic acid, catalysed by carbonic anhydrase. Step 2, red blood cell: carbonic acid forms hydrogen ions and hydrogencarbonate ions. Step 3, red blood cell: hydrogen ions combine with haemoglobin to form haemoglobinic acid, oxygen is released and pH is buffered. Step 4, red blood cell: carbon dioxide combines with the amine groups of haemoglobin to form carbaminohaemoglobin. Step 5, plasma: hydrogencarbonate ions are carried in solution, which is most of the carbon dioxide, and some carbon dioxide is dissolved. The chloride shift: hydrogencarbonate ions diffuse out of the red blood cell into plasma and chloride ions diffuse in to balance the charge." loading="lazy">
+  <figcaption>Most carbon dioxide is carried as hydrogencarbonate ions in the plasma.</figcaption>
+</figure>
+
 ## Bohr shift
 
 - **Describe**: high pCO₂ moves the curve **to the right**.

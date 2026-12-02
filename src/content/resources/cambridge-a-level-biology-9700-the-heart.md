@@ -124,6 +124,11 @@ The syllabus does not expect nervous or hormonal control of heart rate.
 
 > The SAN acts as the pacemaker, sending out waves of excitation **(1)** that spread across both atria so they contract **(1)**. Non-conducting tissue stops the wave reaching the ventricles directly, so it passes through the AVN, which delays it **(1)**, allowing the atria to empty fully before the ventricles contract **(1)**. Purkyne tissue carries the wave to the apex, so the ventricles contract from the apex upwards, pushing blood into the arteries **(1)**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-the-heart--01-heartbeat-control-steps.webp" width="900" height="446" alt="Seven boxes in order: cardiac muscle is myogenic; the SAN in the right atrium wall is the pacemaker and sends waves of excitation; the waves spread over both atria causing atrial systole; non-conducting tissue blocks direct spread to the ventricles; the AVN passes the wave on after a delay so the atria finish emptying first; Purkyne tissue carries the wave down the septum to the apex and then up the ventricle walls; the ventricles contract from the apex upwards and blood is pushed into the arteries." loading="lazy">
+  <figcaption>The SAN starts each beat; the AVN delay lets the atria empty before the ventricles contract.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Saying valves open "to let blood through" without comparing pressures.

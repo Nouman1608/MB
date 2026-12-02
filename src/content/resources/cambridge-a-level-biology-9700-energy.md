@@ -94,6 +94,11 @@ The explanation is **hydrogen**:
 - So a gram of lipid supplies more hydrogen atoms, more reduced coenzymes, and drives more ATP synthesis. It also needs more oxygen and produces more water when oxidised.
 - Proteins give slightly more than carbohydrates per gram. They are not a normal fuel, being used in respiration mainly during starvation or when eaten in excess; the amino groups are first removed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-energy--01-energy-values-and-rq.webp" width="900" height="604" alt="Two bar charts for carbohydrate, protein and lipid. Approximate energy per gram: carbohydrate 16 kilojoules, protein 17, lipid 39. Typical respiratory quotient: carbohydrate 1.0, protein 0.9, lipid 0.7. Lipid has the highest energy value because it has more hydrogen atoms per gram, giving more reduced NAD and FAD and more ATP, but it needs more oxygen so its RQ is lowest." loading="lazy">
+  <figcaption>Lipid releases most energy per gram and has the lowest RQ.</figcaption>
+</figure>
+
 ## Respiratory quotient
 
 **Definition (learn exactly)**: RQ is the ratio of the number of molecules of carbon dioxide produced to the number of molecules of oxygen taken in, as a result of respiration.

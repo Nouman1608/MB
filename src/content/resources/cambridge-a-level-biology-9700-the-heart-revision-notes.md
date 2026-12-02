@@ -95,6 +95,11 @@ ejection = 0.42 − 0.15 = 0.27 s = 36 % of the cycle
 
 Nervous and hormonal control: **not expected**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-the-heart--01-heartbeat-control-steps.webp" width="900" height="446" alt="Seven boxes in order: cardiac muscle is myogenic; the SAN in the right atrium wall is the pacemaker and sends waves of excitation; the waves spread over both atria causing atrial systole; non-conducting tissue blocks direct spread to the ventricles; the AVN passes the wave on after a delay so the atria finish emptying first; Purkyne tissue carries the wave down the septum to the apex and then up the ventricle walls; the ventricles contract from the apex upwards and blood is pushed into the arteries." loading="lazy">
+  <figcaption>The SAN starts each beat; the AVN delay lets the atria empty before the ventricles contract.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

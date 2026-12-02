@@ -84,6 +84,11 @@ These notes cover section 19.3 Genetically modified organisms in agriculture (le
 
 **Refuge logic:** susceptible insects from refuges mate with resistant survivors → offspring mostly heterozygous or susceptible → resistance allele stays rare.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-genetically-modified-organisms-in-agriculture-cambridge--01-resistance-by-natural-selection.webp" width="900" height="568" alt="Five boxes in order: variation, where a few weeds or insects carry a resistance allele from random mutation; selection pressure from repeated herbicide spraying or Bt toxin; susceptible individuals die and resistant ones survive; survivors reproduce and pass on the resistance allele; allele frequency rises over generations and the population becomes resistant. A note explains refuges: susceptible insects from refuges mate with resistant survivors, so offspring are mostly heterozygous or susceptible and the resistance allele stays rare." loading="lazy">
+  <figcaption>Repeated spraying or Bt toxin selects for resistance; refuges keep the resistance allele rare.</figcaption>
+</figure>
+
 ## 19.3.2 Ethical and social implications
 
 | Theme | Benefits | Concerns |

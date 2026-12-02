@@ -55,6 +55,11 @@ These notes condense section **15.2 Control and coordination in plants** of the 
 5. Expansins loosen links between cellulose microfibrils.
 6. Water enters by osmosis; turgor stretches the loosened wall; the cell elongates.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-control-and-coordination-in-plants-cambridge--01-auxin-acid-growth.webp" width="900" height="450" alt="Six boxes in order: auxin made in the growing tip moves to the zone of elongation; auxin binds to a receptor in the target cell; proton pumps (H+-ATPases) are stimulated and pump H+ from the cytoplasm into the cell wall using ATP; wall pH falls and expansins are activated; expansins loosen links between cellulose microfibrils; water enters by osmosis, turgor stretches the loosened wall and the cell elongates." loading="lazy">
+  <figcaption>Auxin triggers acid growth: H+ pumped into the wall activates expansins and the cell elongates.</figcaption>
+</figure>
+
 ### Gibberellin in barley germination
 
 | Stage | Where | What happens |

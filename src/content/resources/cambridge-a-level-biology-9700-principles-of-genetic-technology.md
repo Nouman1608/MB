@@ -94,6 +94,11 @@ PCR clones and amplifies a target sequence. The mixture contains the template DN
 
 In practice amplification slows in later cycles as primers and nucleotides run low, so 2ⁿ is a maximum.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-principles-of-genetic-technology--01-pcr-three-steps.webp" width="900" height="370" alt="Three boxes in order show one PCR cycle: denature at about 95 degrees Celsius, where hydrogen bonds break and the strands separate; anneal at about 55 to 65 degrees Celsius, where two primers bind to the ends of the target; extend at about 72 degrees Celsius, where Taq polymerase adds nucleotides from the primers. The cycle is repeated. The maximum number of copies after n cycles is the starting number multiplied by 2 to the power n; for 3 copies and 12 cycles this is 3 times 4096, which is 12288." loading="lazy">
+  <figcaption>Each PCR cycle denatures, anneals and extends, doubling the target DNA at most.</figcaption>
+</figure>
+
 ## Gel electrophoresis in more depth (19.1.9)
 
 DNA fragments move through agarose gel towards the **anode** (positive electrode) because their phosphate groups carry negative charges. The gel's mesh slows longer fragments more, so **shorter fragments travel further**. A **ladder** of known fragment sizes, run in a neighbouring well, lets you estimate the size of each band.

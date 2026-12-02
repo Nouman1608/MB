@@ -59,6 +59,11 @@ Penicillin **binds to and inhibits the transpeptidases**, so new cross-links can
 - Human cells have **no cell wall** and no peptidoglycan, so penicillin does not harm them.
 - Bacteria whose walls are made differently, or that have enzymes able to destroy penicillin, are not affected.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-antibiotics--01-penicillin-six-steps.webp" width="900" height="501" alt="Six boxes in order show penicillin action: the bacterial wall is peptidoglycan with peptide cross-links; growth needs wall bonds broken and new chains added; transpeptidases seal the wall with new cross-links; penicillin inhibits transpeptidases so no new cross-links form; the wall weakens at growth points; water enters by osmosis and the cell bursts. Only growing bacteria are killed and human cells without a wall are unharmed." loading="lazy">
+  <figcaption>Penicillin stops new cross-links forming, so growing bacteria burst by osmotic lysis.</figcaption>
+</figure>
+
 ## Why antibiotics do not affect viruses
 
 Antibiotics work on features found in bacteria: the peptidoglycan wall, bacterial (70S) ribosomes, and enzymes of bacterial metabolism. A virus has:
