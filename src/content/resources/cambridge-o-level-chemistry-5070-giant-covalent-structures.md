@@ -81,6 +81,11 @@ Note that the explanation for "electrode" is about conductivity; the explanation
 
 Both are pure carbon, so the differences in properties come **only from the differences in structure and bonding**. Examiners often ask you to state this explicitly.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-giant-covalent-structures--01-giant-covalent-structures.webp" width="900" height="773" alt="Three small structure diagrams and a comparison table. Diamond: each carbon has 4 bonds in a tetrahedral 3D network. Graphite: each carbon has 3 bonds in flat hexagonal layers. Silicon(IV) oxide: 4 bonds per silicon and 2 per oxygen in a 3D network. Table: diamond has no delocalised electrons, no weak forces, is very hard, does not conduct and has a very high melting point. Graphite has 1 delocalised electron per carbon that moves along the layers, weak forces between layers, is soft and slippery, conducts and has a very high melting point. Silicon(IV) oxide has no delocalised electrons, no weak forces, is very hard, does not conduct and has a very high melting point." loading="lazy">
+  <figcaption>Diamond, graphite and silicon(IV) oxide: structure, delocalised electrons and properties.</figcaption>
+</figure>
+
 ## Silicon(IV) oxide
 
 **Structure.** Silicon(IV) oxide, SiO₂, occurs naturally as quartz, the main compound in sand. Each **silicon atom** forms **four covalent bonds** to four oxygen atoms, arranged tetrahedrally. Each **oxygen atom** forms **two covalent bonds**, to two silicon atoms. The network continues in three dimensions.

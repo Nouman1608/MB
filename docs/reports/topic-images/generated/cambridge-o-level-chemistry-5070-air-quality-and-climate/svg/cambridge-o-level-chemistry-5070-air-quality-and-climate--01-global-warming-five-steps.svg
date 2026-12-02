@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 710" width="900" height="710" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="710" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">How CO<tspan xml:space="preserve" dy="6.2" font-size="24.18">2</tspan><tspan xml:space="preserve" dy="-6.2"> and CH</tspan><tspan xml:space="preserve" dy="6.2" font-size="24.18">4</tspan><tspan xml:space="preserve" dy="-6.2"> cause global warming</tspan></text>
+
+<rect x="50" y="100" width="380" height="470" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="134" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">Space</text>
+<circle cx="330" cy="170" r="30" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text xml:space="preserve" x="372" y="176" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Sun</text>
+<rect x="70" y="300" width="340" height="74" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text xml:space="preserve" x="80" y="326" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">CO<tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3"> and CH</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">4</tspan></text>
+<text xml:space="preserve" x="80" y="348" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">absorb, re-emit</text>
+<rect x="70" y="480" width="340" height="60" rx="8" fill="#cfe0b8" stroke="#6f9a52" stroke-width="2.5"/>
+<text xml:space="preserve" x="80" y="516" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Earth's surface</text>
+<line x1="325" y1="205" x2="290" y2="474" stroke="#8a6d0d" stroke-width="4" marker-end="url(#ahO)"/>
+<circle cx="322" cy="240" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="322" y="244.68" font-size="14.95" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<circle cx="385" cy="510" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="385" y="514.68" font-size="14.95" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<line x1="150" y1="474" x2="150" y2="380" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<circle cx="120" cy="430" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="120" y="434.68" font-size="14.95" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<line x1="215" y1="380" x2="215" y2="474" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<circle cx="245" cy="430" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="245" y="434.68" font-size="14.95" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<line x1="150" y1="294" x2="150" y2="236" stroke="#4a5568" stroke-width="2" marker-end="url(#ah)" stroke-dasharray="6 5"/>
+<circle cx="120" cy="262" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="120" y="266.68" font-size="14.95" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<rect x="450" y="100" width="400" height="470" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="468" y="134" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Global warming in five steps</text>
+<circle cx="478" cy="171" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="478" y="175.68" font-size="14.95" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text xml:space="preserve" x="504" y="176" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Sun's energy reaches Earth; some is</text>
+<text xml:space="preserve" x="504" y="198.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">reflected.</text>
+<circle cx="478" cy="233.8" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="478" y="238.48000000000002" font-size="14.95" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text xml:space="preserve" x="504" y="238.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">The surface absorbs energy and</text>
+<text xml:space="preserve" x="504" y="261.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">warms.</text>
+<circle cx="478" cy="296.59999999999997" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="478" y="301.28" font-size="14.95" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text xml:space="preserve" x="504" y="301.59999999999997" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">The surface emits thermal energy.</text>
+<circle cx="478" cy="336.99999999999994" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="478" y="341.67999999999995" font-size="14.95" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text xml:space="preserve" x="504" y="341.99999999999994" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">CO<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2"> and CH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">4</tspan><tspan xml:space="preserve" dy="-3.2"> absorb this energy and</tspan></text>
+<text xml:space="preserve" x="504" y="364.3999999999999" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">re-emit it in all directions, some</text>
+<text xml:space="preserve" x="504" y="386.7999999999999" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">back to Earth.</text>
+<circle cx="478" cy="422.1999999999999" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="478" y="426.8799999999999" font-size="14.95" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<text xml:space="preserve" x="504" y="427.1999999999999" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Less thermal energy is lost to</text>
+<text xml:space="preserve" x="504" y="449.59999999999985" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">space; average temperature rises.</text>
+<rect x="50" y="592" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="624" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Greenhouse gases absorb and emit thermal energy and reduce its loss to space. They do not</text>
+<text xml:space="preserve" x="70" y="650" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">"trap sunlight" and they do not damage the ozone layer.</text>
+</svg>

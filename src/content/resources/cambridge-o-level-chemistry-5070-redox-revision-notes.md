@@ -93,6 +93,11 @@ Take Mg + 2H⁺ → Mg²⁺ + H₂ (magnesium with an acid).
 
 So magnesium is the reducing agent and hydrogen ions are the oxidising agent: the reaction of a metal with an acid is redox, even though neutralisation is not.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-redox--01-half-equations-mg-acid.webp" width="900" height="702" alt="The reaction of magnesium with an acid, Mg + 2H⁺ → Mg²⁺ + H₂, split into two half-equations. Oxidation: Mg → Mg²⁺ + 2e⁻; magnesium loses electrons and is the reducing agent. Reduction: 2H⁺ + 2e⁻ → H₂; hydrogen ions gain electrons and are the oxidising agent. An arrow shows 2 electrons passing from magnesium to the hydrogen ions. OIL RIG: Oxidation Is Loss, Reduction Is Gain of electrons. Oxidation is gain of oxygen, loss of electrons or an increase in oxidation number; reduction is loss of oxygen, gain of electrons or a decrease in oxidation number." loading="lazy">
+  <figcaption>Mg + 2H⁺ → Mg²⁺ + H₂ as an oxidation half-equation and a reduction half-equation.</figcaption>
+</figure>
+
 ## Spotting redox quickly
 
 - Any reaction in which an **element becomes a compound**, or a compound becomes an element, is redox: combustion, displacement, metal + acid, electrolysis, extraction of metals.

@@ -90,6 +90,11 @@ Water is the second product every time.
 
 Na₂O, MgO (basic) → Al₂O₃ (amphoteric) → SiO₂, P₄O₁₀, SO₂ (acidic). The change follows the change from metallic to non-metallic character across the period.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-oxides--01-period-3-oxides.webp" width="900" height="673" alt="The Period 3 oxides in order: Na₂O and MgO are basic, Al₂O₃ is amphoteric, and SiO₂, P₄O₁₀ and SO₂ are acidic, following the change from metallic to non-metallic character across the period. A table: basic oxides react with acid and not alkali, for example CuO and CaO; acidic oxides react with alkali and not acid, for example SO₂ and CO₂; amphoteric oxides react with both, for example Al₂O₃ and ZnO." loading="lazy">
+  <figcaption>Period 3 oxides change from basic to amphoteric to acidic as character changes from metallic to non-metallic.</figcaption>
+</figure>
+
 ## Two-test method for an unknown oxide
 
 1. Add to dilute acid: reacts or dissolves?

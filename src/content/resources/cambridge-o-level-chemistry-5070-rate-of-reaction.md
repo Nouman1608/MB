@@ -102,6 +102,11 @@ How does the curve change in each case?
 
 The rule: **rate** decides the steepness; the **amount of limiting reactant** decides where the curve levels off.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-rate-of-reaction--01-gas-volume-curves.webp" width="900" height="746" alt="A graph of volume of CO₂ in cm³ against time with three curves, all rising and levelling off. The original reaction, excess marble chips with 50 cm³ of 1.0 mol/dm³ HCl, levels off at 600 cm³. Powdered marble gives a steeper curve that still levels off at 600 cm³. 50 cm³ of 0.50 mol/dm³ acid gives a curve that levels off at 300 cm³. The starting gradient shows the rate and the final level is set only by the amount of limiting reactant. Mean rate is change divided by time: 36 cm³ between 20 s and 50 s gives 1.2 cm³/s." loading="lazy">
+  <figcaption>Faster reaction, steeper start; the final level depends only on the amount of limiting reactant.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - **"More collisions"** instead of "more frequent collisions" or "more collisions per second".

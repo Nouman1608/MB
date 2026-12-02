@@ -46,6 +46,11 @@ Carbon and hydrogen are non-metals included as **reference points**:
 
 A common memory aid is "**P**lease **S**end **C**harlie's **M**onkeys **A**nd **C**ute **Z**ebras **I**nto **H**ot **C**ountries **S**igned **G**ordon" for K, Na, Ca, Mg, Al, C, Zn, Fe, H, Cu, Ag, Au. Use any version that works for you, but check it against the list above.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-reactivity-series--01-reactivity-order.webp" width="900" height="736" alt="The reactivity series from most reactive at the top to least reactive at the bottom: potassium, sodium, calcium, magnesium, aluminium, carbon, zinc, iron, hydrogen, copper, silver and gold. Carbon and hydrogen are non-metals shown in brackets. Metals above hydrogen give hydrogen with dilute acids. Metals below carbon can be extracted from their oxides by heating with carbon." loading="lazy">
+  <figcaption>Reactivity series K > Na > Ca > Mg > Al > (C) > Zn > Fe > (H) > Cu > Ag > Au.</figcaption>
+</figure>
+
 ## What "more reactive" means
 
 A metal reacts by **losing electrons** to form a **positive ion**. The more reactive the metal, the greater its tendency to do this:

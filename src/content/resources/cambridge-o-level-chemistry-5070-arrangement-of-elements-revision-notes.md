@@ -71,6 +71,11 @@ form + ions               form − ions (P, S, Cl)
 
 Aluminium oxide is the amphoteric one; silicon is a non-metal with a giant covalent structure.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-arrangement-of-elements--01-period-3-groups-and-ions.webp" width="900" height="766" alt="Period 3 laid out as a table: sodium (Group I, ion Na+), magnesium (II, Mg2+), aluminium (III, Al3+), silicon (IV, no simple ion), phosphorus (V, P3−), sulfur (VI, S2−), chlorine (VII, Cl−) and argon (VIII, no simple ion). Sodium, magnesium and aluminium are metals; silicon to argon are non-metals, and argon is a noble gas. Below, formula patterns from balancing group charges: I + VII gives AB such as NaCl; II + VII gives AB₂ such as MgCl₂; I + VI gives A₂B such as Na₂O; II + VI gives AB such as MgO; III + VII gives AB₃ such as AlCl₃; III + VI gives A₂B₃ such as Al₂O₃." loading="lazy">
+  <figcaption>Period 3 by group, with the ion each group forms and the formulae from balancing group charges.</figcaption>
+</figure>
+
 ## Formulae from group numbers
 
 Write each ion charge from its group, then balance the charges to zero.

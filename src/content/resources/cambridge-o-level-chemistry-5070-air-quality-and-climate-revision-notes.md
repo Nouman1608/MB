@@ -71,6 +71,11 @@ Memory hook: **two warmers** (CO₂, CH₄), **two acid-rain makers** (SO₂, NO
 4. CO₂ and CH₄ absorb this energy and re-emit it in all directions, some back to Earth.
 5. Less thermal energy is lost to space; average temperature rises.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-air-quality-and-climate--01-global-warming-five-steps.webp" width="900" height="710" alt="Diagram of global warming in five numbered steps. Step 1: an arrow carries the Sun’s energy from space down to the Earth’s surface, and some is reflected. Step 2: the surface absorbs energy and warms. Step 3: an arrow shows the surface emitting thermal energy upward to a layer of CO₂ and CH₄. Step 4: the layer absorbs this energy and re-emits it in all directions, with some arrows back down to Earth. Step 5: a thin dashed arrow shows that less thermal energy is lost to space, so the average temperature rises." loading="lazy">
+  <figcaption>CO₂ and CH₄ absorb and re-emit thermal energy, so less of it is lost to space.</figcaption>
+</figure>
+
 ## Strategies
 
 | Problem | Strategy | Why it works |

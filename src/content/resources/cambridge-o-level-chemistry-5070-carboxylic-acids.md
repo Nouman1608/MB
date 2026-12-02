@@ -100,6 +100,11 @@ Observations: fizzing; the gas turns limewater milky.
 2CH3CH2CH2COOH + K2CO3 → 2CH3CH2CH2COOK + H2O + CO2
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-carboxylic-acids--01-ethanoic-acid-three-reactions.webp" width="900" height="660" alt="Ethanoic acid, CH₃COOH, a weak acid, reacts in three ways. With a metal: 2CH₃COOH + Mg → (CH₃COO)₂Mg + H₂, with fizzing, the metal dissolving and a gas that pops with a lighted splint. With a base: CH₃COOH + NaOH → CH₃COONa + H₂O, with no visible change with an alkali. With a carbonate: 2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂, with fizzing and a gas that turns limewater milky." loading="lazy">
+  <figcaption>Ethanoic acid with a metal, a base and a carbonate: salt formed, other product and observation.</figcaption>
+</figure>
+
 ## Making ethanoic acid by oxidising ethanol
 
 Oxidation adds oxygen to ethanol and removes hydrogen. The syllabus names two methods.

@@ -61,6 +61,11 @@ Outcome 2 lists five things you can calculate from one equation. The **molar mas
 
 Part (d) is the one candidates forget exists: if a question gives you the mass and the amount of an unknown element, dividing gives its Ar, and the Periodic Table identifies it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-the-mole-and-the-avogadro-constant--01-mole-conversions.webp" width="900" height="710" alt="A hub diagram with amount in moles at the centre linked to four quantities. Amount = mass in grams ÷ molar mass. Number of particles = amount × 6.02 × 10²³. Gas volume in dm³ at r.t.p. = amount × 24. Concentration in mol/dm³ = amount ÷ volume in dm³. The three-step method: convert to moles, use the ratio from the balanced equation, then convert back into the quantity asked for. One mole of any gas at r.t.p. is 24 dm³, which is 24 000 cm³." loading="lazy">
+  <figcaption>Amount in moles links mass, particles, gas volume and concentration.</figcaption>
+</figure>
+
 ## Gases: the molar gas volume
 
 One mole of **any** gas occupies 24 dm³ at room temperature and pressure (r.t.p.). This does not depend on which gas it is, so 0.100 mol of hydrogen and 0.100 mol of carbon dioxide both occupy 2.40 dm³, even though their masses are very different.

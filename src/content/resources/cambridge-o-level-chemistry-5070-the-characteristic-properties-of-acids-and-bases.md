@@ -94,6 +94,11 @@ A single indicator such as litmus only tells you acid or alkali; universal indic
 
 To compare solutions in practice, dip a clean glass rod into each solution in turn, touch it onto a fresh piece of universal indicator paper, and match the colour against the pH colour chart straight away. Rinse the rod with distilled water between solutions so that one does not contaminate the next. A solution of pH 2 has a higher H⁺ concentration than one of pH 4, so it is more acidic; a solution of pH 13 is more alkaline than one of pH 9.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-the-characteristic-properties-of-acids-and-bases--01-indicator-colours-ph.webp" width="900" height="725" alt="A universal indicator bar: below pH 7 the indicator is red, orange or yellow and the solution is acidic; at pH 7 it is green and neutral; above pH 7 it is blue or purple and the solution is alkaline. Lower pH means a higher H⁺ concentration and a more acidic solution. A table gives indicator colours in acid and alkali: litmus red and blue; thymolphthalein colourless and blue; methyl orange red and yellow; universal indicator red, orange or yellow below pH 7 and blue or purple above pH 7." loading="lazy">
+  <figcaption>Indicator colours in acid and alkali, and the universal indicator colour groups on the pH scale.</figcaption>
+</figure>
+
 ## Strong and weak acids
 
 Outcome 9 defines a **strong acid** as one that is **completely dissociated** in aqueous solution, and a **weak acid** as one that is **partially dissociated**.

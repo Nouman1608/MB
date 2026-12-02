@@ -57,6 +57,11 @@ These notes condense section 3.1, Formulae, of the Cambridge O Level Chemistry 5
 
 Brackets when more than one compound ion is needed: Mg(OH)₂, (NH₄)₂CO₃, Al₂(SO₄)₃, Cu(NO₃)₂.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-formulae--01-diatomic-ions-state-symbols.webp" width="900" height="750" alt="Formula reference. Diatomic elements: H₂, N₂, O₂, F₂, Cl₂, Br₂ and I₂. Compound ions: ammonium NH₄⁺ 1+, hydroxide OH⁻ 1−, nitrate NO₃⁻ 1−, sulfate SO₄²⁻ 2− and carbonate CO₃²⁻ 2−. State symbols: (l) for pure water or a molten substance, (aq) for a dissolved acid, alkali or salt, (s) for a precipitate, metal or insoluble solid, (g) for a gas given off or a gaseous reactant. Brackets are used when more than one compound ion is needed: Mg(OH)₂, (NH₄)₂CO₃, Al₂(SO₄)₃ and Cu(NO₃)₂." loading="lazy">
+  <figcaption>Diatomic elements, compound ions with charges, state symbols and bracket examples.</figcaption>
+</figure>
+
 ## Common compound formulae
 
 | Compound | Formula | | Compound | Formula |

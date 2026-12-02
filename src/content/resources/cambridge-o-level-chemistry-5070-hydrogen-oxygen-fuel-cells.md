@@ -43,6 +43,11 @@ The reaction in a fuel cell is a redox reaction, so it connects to subtopic 6.4.
 
 The reaction is also strongly exothermic (subtopic 5.1). In a fuel cell a large share of the energy released is transferred as electrical energy rather than as thermal energy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-hydrogen-oxygen-fuel-cells--01-fuel-cell-diagram.webp" width="900" height="660" alt="A hydrogen–oxygen fuel cell with an electrode on each side. Hydrogen is fed to one electrode, where it loses electrons and is oxidised. Oxygen from air is fed to the other electrode, where it gains electrons and is reduced. Electrons flow through an external circuit containing a lamp, which is the current. Water is the only chemical product. There is no combustion and no flame. Overall: 2H₂(g) + O₂(g) → 2H₂O(l). The cell runs as long as hydrogen and oxygen are supplied and is not recharged." loading="lazy">
+  <figcaption>Hydrogen–oxygen fuel cell: electrons flow through the external circuit and water is the only chemical product.</figcaption>
+</figure>
+
 ## Three devices that are easy to confuse
 
 | Device | Energy change | Reactants supplied? | Products |
