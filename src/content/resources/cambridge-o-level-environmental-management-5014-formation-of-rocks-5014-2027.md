@@ -138,6 +138,11 @@ Exam diagrams often replace process names with letters. Use the two boxes each a
 Melting and metamorphism are not in the 1.1.2 list, but you need them to explain how igneous and
 metamorphic rocks form, so use them where a diagram shows those arrows.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-formation-of-rocks-5014-2027--01-rock-cycle-processes.webp" width="900" height="624" alt="The sedimentary order of rock cycle processes: weathering, erosion, transportation, deposition, sedimentation, compaction, cementation. Crystallisation makes igneous rock from cooling magma or lava; melting turns rock to magma; metamorphism under heat and/or pressure makes metamorphic rock." loading="lazy">
+  <figcaption>The eight rock cycle processes. Seven act in order to make sedimentary rock; crystallisation makes igneous rock.</figcaption>
+</figure>
+
 ## Permeability and why it matters
 
 **Definition (1.1.3):** permeability is the ability of water to pass through the pore spaces of rock and

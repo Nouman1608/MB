@@ -76,6 +76,11 @@ No single strategy deals with every threat. Think in layers:
 
 A strong discussion answer shows that one layer fails without another: a reserve does little if poachers can sell what they take, and captive breeding has no purpose if there is no habitat to release animals into.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-managing-biodiversity-5014-2027--01-ten-strategies-sorted.webp" width="900" height="549" alt="The ten biodiversity conservation strategies sorted into three groups: in the wild (sustainable harvesting, sustainable forestry, national parks and reserves, wildlife corridors, ecotourism), away from the wild (seed banks, zoos and captive breeding) and rules and priorities (international cooperation against animal trade, regulation of trade in vulnerable and endangered species, classifying threat level)." loading="lazy">
+  <figcaption>Protect it, store it, police it: the ten strategies in three groups.</figcaption>
+</figure>
+
 ## Worked example 1: evaluating a corridor with data
 
 *The figures are invented for practice.* Two forest reserves were joined by a corridor in 2016. A survey counted one primate species in both reserves together.

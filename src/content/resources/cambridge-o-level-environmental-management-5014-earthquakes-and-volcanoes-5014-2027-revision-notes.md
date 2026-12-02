@@ -67,6 +67,11 @@ Core heats base of mantle → hot rock rises → spreads under crust → cools a
 **Hotspot**: a plume of hot mantle under a plate, away from boundaries; a moving plate gives a chain of
 volcanoes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-earthquakes-and-volcanoes-5014-2027--01-convection-and-boundaries.webp" width="900" height="564" alt="Flow diagram: the core heats the base of the mantle, hot rock rises, spreads under the crust, cools and sinks, dragging plates; the three boundary types, divergent, convergent and conservative, have different results, and a hotspot is a plume of hot mantle away from boundaries." loading="lazy">
+  <figcaption>Convection currents drag the plates; what happens depends on the type of boundary.</figcaption>
+</figure>
+
 ## Earthquake features
 
 - **Release of energy**: stress builds as plates lock; rocks slip suddenly.

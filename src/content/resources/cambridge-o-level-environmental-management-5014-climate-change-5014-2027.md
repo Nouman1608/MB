@@ -53,6 +53,11 @@ Statement 4.2.4 is a two-step chain:
 
 Keep the terms in order. Global warming is the temperature rise; climate change is the wider, long-term change it causes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-climate-change-5014-2027--01-warming-chain.webp" width="900" height="1054" alt="Flow diagram: carbon dioxide and methane sources lead to more greenhouse gases, more radiation absorbed, the enhanced greenhouse effect, global warming and climate change, which has impacts on heat and ice, ocean chemistry, wildlife and people." loading="lazy">
+  <figcaption>Causes of carbon dioxide and methane, the warming chain, and the four groups of impacts.</figcaption>
+</figure>
+
 ## The impacts of climate change
 
 The syllabus lists twelve impacts. They are easier to explain if you see how they link.

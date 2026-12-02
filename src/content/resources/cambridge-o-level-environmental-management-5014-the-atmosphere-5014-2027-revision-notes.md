@@ -89,6 +89,11 @@ Key verbs: passes through, absorbed, reflected, re-emitted.
 
 Natural effect = essential for life. Enhanced effect (sub-topic 4.2) = extra warming from human greenhouse gas emissions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-the-atmosphere-5014-2027--01-natural-greenhouse-effect.webp" width="900" height="570" alt="Diagram of the natural greenhouse effect: solar radiation from the Sun passes through the atmosphere (1) and is absorbed by land and oceans (2); some is reflected by clouds back into space (3); some is absorbed and re-emitted back to the surface by greenhouse gases and clouds (4); the Earth is kept warm enough to support life (5)." loading="lazy">
+  <figcaption>The five steps of the natural greenhouse effect. Key verbs: passes through, absorbed, reflected, re-emitted.</figcaption>
+</figure>
+
 ## Quick calculations
 
 - Gas volume = total volume × percentage ÷ 100. In 500 m³ of clean air: nitrogen 390 m³, oxygen 105 m³, others about 5 m³.

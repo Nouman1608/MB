@@ -40,6 +40,11 @@ Test yourself: [human population size practice questions](/resources/cambridge-o
 - Immigrants - emigrants = **net migration**.
 - Growth rate (%) = total change / starting population x 100.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-human-population-size-5014-2027--01-population-change-equation.webp" width="900" height="725" alt="Population change equals natural change (births minus deaths) plus net migration (immigrants minus emigrants). Growth rate is total change divided by starting population times 100. Five named factors change population." loading="lazy">
+  <figcaption>Population change = (births - deaths) + (immigrants - emigrants), and the five named factors that change it.</figcaption>
+</figure>
+
 ## Five factors (7.2.1)
 
 | Factor | Syllabus measure or detail | Raises population when... | Lowers it when... |

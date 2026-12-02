@@ -59,6 +59,11 @@ A river floods when more water reaches it than the channel can carry, so it over
 
 Interpretation: more than a third of the catchment is now impermeable, so more rain reaches the river through drains, and faster. Note the difference between the change in **share** (15% to 35%, a rise of 20 percentage points) and the percentage increase in **area** (133%). Questions often test whether you can tell them apart.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-flooding-5014-2027--01-causes-by-mechanism.webp" width="900" height="613" alt="Causes of flooding sorted by mechanism: water arrives faster, the channel holds less, water collects, more water, and the sea rises, each with its named causes." loading="lazy">
+  <figcaption>Flood causes sorted by mechanism, using the named causes in the syllabus.</figcaption>
+</figure>
+
 ## Impacts of flooding (6.3.2)
 
 The syllabus lists nine impacts.

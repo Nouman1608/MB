@@ -53,6 +53,11 @@ Heat from the core warms the rock at the base of the mantle. The warmer rock is 
 - **Convergent (destructive):** plates move towards each other. The denser plate is forced down beneath the other (**subduction**). Friction causes earthquakes, and the sinking plate melts, so magma rises to form a **line of volcanoes** parallel to the boundary.
 - **Conservative:** plates slide past each other. They lock, stress builds up, and the sudden slip causes earthquakes. No crust is made or destroyed, so there are no volcanoes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-earthquakes-and-volcanoes-5014-2027--01-convection-and-boundaries.webp" width="900" height="564" alt="Flow diagram: the core heats the base of the mantle, hot rock rises, spreads under the crust, cools and sinks, dragging plates; the three boundary types, divergent, convergent and conservative, have different results, and a hotspot is a plume of hot mantle away from boundaries." loading="lazy">
+  <figcaption>Convection currents drag the plates; what happens depends on the type of boundary.</figcaption>
+</figure>
+
 ## Features of earthquakes (6.1.5)
 
 An earthquake is the sudden **release of energy** stored in rocks as stress builds up and the rocks slip. The **focus** is the point underground where the slip begins; the **epicentre** is the point on the surface directly above the focus. **Magnitude** is the amount of energy released, measured on the **Moment Magnitude Scale**.
