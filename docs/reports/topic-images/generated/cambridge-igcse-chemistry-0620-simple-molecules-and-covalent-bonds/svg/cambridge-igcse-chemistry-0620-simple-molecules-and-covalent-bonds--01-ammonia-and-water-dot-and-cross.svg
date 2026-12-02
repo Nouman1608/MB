@@ -42,14 +42,18 @@
 <path d="M686,226 L696,236 M686,236 L696,226" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
 <path d="M634,226 L644,236 M634,236 L644,226" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
 <path d="M621,239 L631,249 M621,249 L631,239" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
-<text x="245" y="430" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">N: 3 bonds, 1 lone pair</text>
-<text x="245" y="458" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">H: 1 bond each</text>
-<text x="245" y="490" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">8 outer electrons drawn in total</text>
-<text x="665" y="430" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">O: 2 bonds, 2 lone pairs</text>
-<text x="665" y="458" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">H: 1 bond each</text>
-<text x="665" y="490" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">8 outer electrons drawn in total</text>
+<text x="245" y="442" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">N: 3 bonds, 1 lone pair</text>
+<text x="245" y="470" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">H: 1 bond each</text>
+<text x="245" y="502" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">8 outer electrons drawn in total</text>
+<text x="665" y="442" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">O: 2 bonds, 2 lone pairs</text>
+<text x="665" y="470" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">H: 1 bond each</text>
+<text x="665" y="502" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">8 outer electrons drawn in total</text>
 <path d="M65,531 L75,541 M65,541 L75,531" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
 <text x="86" y="542" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">electron from N or O</text>
-<circle cx="500" cy="536" r="5" fill="#1e2a44"/>
-<text x="516" y="542" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">electron from H</text>
+<circle cx="290" cy="536" r="5" fill="#1e2a44"/>
+<text x="306" y="542" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">from H</text>
+<path d="M495,531 L505,541 M495,541 L505,531" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<text x="516" y="542" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">electron from N or O</text>
+<circle cx="720" cy="536" r="5" fill="#1e2a44"/>
+<text x="736" y="542" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">from H</text>
 </svg>

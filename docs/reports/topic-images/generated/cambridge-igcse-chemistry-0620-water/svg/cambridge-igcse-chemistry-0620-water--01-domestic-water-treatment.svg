@@ -33,6 +33,8 @@
 <text x="299" y="142" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Filtration</text>
 <rect x="264" y="180" width="160" height="100" rx="6" fill="#e6efee" stroke="#1e2a44" stroke-width="2.5"/>
 <rect x="266" y="232" width="156" height="22" rx="0" fill="#efdfa8" stroke="none" stroke-width="0"/>
+<text x="344" y="248" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="middle">sand</text>
+<text x="344" y="271" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="middle">gravel</text>
 <rect x="266" y="254" width="156" height="24" rx="0" fill="#cbbf9f" stroke="none" stroke-width="0"/>
 <text x="344" y="224" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">water</text>
 <text x="261" y="316" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">smaller insoluble</text>

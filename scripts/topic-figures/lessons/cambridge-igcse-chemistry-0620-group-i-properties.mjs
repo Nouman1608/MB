@@ -1,5 +1,5 @@
 // Group I melting points and reaction with water (0620 8.2).
-import { C, t, rect, panel, arrow, wtext, done } from './_cambridge-igcse-chem-0620-helpers.mjs';
+import { C, t, rect, panel, arrow, wtext, key, done } from './_cambridge-igcse-chem-0620-helpers.mjs';
 export const slug = 'cambridge-igcse-chemistry-0620-group-i-properties';
 function fig() {
   const o = [];
@@ -17,18 +17,19 @@ function fig() {
     o.push(t(x + 22, y0 - h - 8, String(v), { size: 16, weight: 700, anchor: 'middle' }));
     o.push(t(x + 22, y0 + 24, n, { size: 18, weight: 700, anchor: 'middle' }));
   });
-  o.push(t(255, 548, 'Rb and Cs values as given in the prediction table', { size: 14, anchor: 'middle', fill: C.muted }));
+  key(o, 70, 560, C.cream, 'Rb and Cs: values from the prediction table', { size: 15 });
   // right panel
   o.push(panel(490, 100, 370, 520));
   o.push(t(675, 136, 'Reaction with cold water', { size: 20, weight: 700, anchor: 'middle', fill: C.tealDark }));
   const rows = [['Li', 'floats, fizzes steadily, slowly disappears'], ['Na', 'floats, melts into a ball, darts about, fizzes rapidly'], ['K', 'floats, melts, fizzes violently; hydrogen burns with a lilac flame']];
   rows.forEach(([n, d], i) => {
     const y = 160 + i * 98;
-    o.push(rect(510, y, 330, 88, C.tealLight, C.panelEdge, 2, 10));
+    o.push(rect(510, y, 310, 88, C.tealLight, C.panelEdge, 2, 10));
     o.push(t(526, y + 52, n, { size: 28, weight: 700, fill: C.tealDark }));
-    wtext(o, 580, y + 34, d, 250, { size: 16 });
+    wtext(o, 580, y + 34, d, 230, { size: 16 });
   });
-  o.push(arrow(850, 160, 850, 440, { color: C.rust, marker: 'ahR', w: 3 }));
+  o.push(`<text transform="rotate(-90 852 300)" x="852" y="300" font-size="15" font-weight="700" text-anchor="middle" fill="${C.rust}">reactivity increases</text>`);
+  o.push(arrow(835, 160, 835, 440, { color: C.rust, marker: 'ahR', w: 3 }));
   o.push(t(675, 478, '2Na + 2H₂O → 2NaOH + H₂', { size: 20, weight: 700, anchor: 'middle' }));
   o.push(t(675, 510, 'metal + water → metal hydroxide + hydrogen', { size: 16, anchor: 'middle', fill: C.muted }));
   wtext(o, 675, 538, 'Down the group the melting point decreases and the reactivity increases (arrow).', 330, { size: 16, anchor: 'middle', weight: 700 });

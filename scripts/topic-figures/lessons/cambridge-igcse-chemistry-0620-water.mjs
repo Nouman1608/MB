@@ -20,7 +20,7 @@ function fig() {
     const px = x + 17, py = 180, pw = 160, ph = 100;
     o.push(rect(px, py, pw, ph, '#e6efee', C.ink, 2.5, 6));
     if (i === 0) [[30, 80], [60, 86], [90, 82], [120, 88], [45, 72], [105, 74]].forEach(([a2, b2]) => o.push(circ(px + a2, py + b2, 6, C.rockDark, C.ink, 1.5)));
-    if (i === 1) { o.push(rect(px + 2, py + 52, pw - 4, 22, C.sand, 'none', 0)); o.push(rect(px + 2, py + 74, pw - 4, 24, C.rock, 'none', 0)); o.push(t(px + pw / 2, py + 44, 'water', { size: 14, anchor: 'middle', fill: C.muted })); }
+    if (i === 1) { o.push(rect(px + 2, py + 52, pw - 4, 22, C.sand, 'none', 0)); o.push(t(px + pw / 2, py + 68, 'sand', { size: 13, anchor: 'middle' })); o.push(t(px + pw / 2, py + 91, 'gravel', { size: 13, anchor: 'middle' })); o.push(rect(px + 2, py + 74, pw - 4, 24, C.rock, 'none', 0)); o.push(t(px + pw / 2, py + 44, 'water', { size: 14, anchor: 'middle', fill: C.muted })); }
     if (i === 2) { o.push(rect(px + 2, py + 40, pw - 4, 58, '#3b3f46', 'none', 0)); o.push(t(px + pw / 2, py + 76, 'carbon', { size: 15, weight: 700, anchor: 'middle', fill: '#ffffff' })); }
     if (i === 3) { o.push(t(px + pw / 2, py + 60, 'Cl₂', { size: 28, weight: 700, anchor: 'middle', fill: C.tealDark })); }
     wtext(o, x + 14, 316, a, 165, { size: 15, weight: 700 });

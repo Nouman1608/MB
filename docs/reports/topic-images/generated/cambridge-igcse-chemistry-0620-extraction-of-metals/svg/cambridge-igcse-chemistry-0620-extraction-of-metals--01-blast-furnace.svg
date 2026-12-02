@@ -9,8 +9,8 @@
 <text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The blast furnace</text>
 
 <path d="M130,170 L240,170 L282,320 L248,470 L122,470 L88,320 Z" fill="#e7e1d3" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
-<path d="M99,420 L271,420 L259,470 L115,470 Z" fill="#e8923a" stroke="none"/>
-<path d="M104,400 L266,400 L271,420 L99,420 Z" fill="#a9b0b8" stroke="none"/>
+<path d="M110.7,420 L259.3,420 L248,470 L122,470 Z" fill="#e8923a" stroke="none"/>
+<path d="M106.1,400 L263.9,400 L259.3,420 L110.7,420 Z" fill="#a9b0b8" stroke="none"/>
 <path d="M130,170 L240,170 L282,320 L248,470 L122,470 L88,320 Z" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
 <text x="185" y="316" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">iron(III) oxide,</text>
 <text x="185" y="336" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">coke, limestone</text>

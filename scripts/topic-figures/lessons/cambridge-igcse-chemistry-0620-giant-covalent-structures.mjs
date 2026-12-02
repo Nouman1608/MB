@@ -22,6 +22,7 @@ function fig() {
     const sx = Math.sign(dx), sy = Math.sign(dy);
     o.push(line(cx + dx, cy + dy, cx + dx + sx * 40, cy + dy, C.ink, 3));
     o.push(line(cx + dx, cy + dy, cx + dx, cy + dy + sy * 40, C.ink, 3));
+    o.push(line(cx + dx, cy + dy, cx + dx + sx * 30, cy + dy + sy * 30, C.ink, 3));
   });
   nb.forEach(([dx, dy]) => at(o, cx + dx, cy + dy));
   at(o, cx, cy, 16);

@@ -12,8 +12,8 @@ function fig() {
   o.push(t(70, 142, 'hydrogen, H₂', { size: 18, weight: 700, fill: C.blue }));
   o.push(t(70, 164, '(supplied continuously)', { size: 15, fill: C.muted }));
   o.push(arrow(70, 255, 292, 255, { color: C.blue, w: 4 }));
-  o.push(t(70, 212, 'oxygen, O₂', { size: 18, weight: 700, fill: C.blue }));
-  o.push(t(70, 234, '(usually from air)', { size: 15, fill: C.muted }));
+  o.push(t(70, 283, 'oxygen, O₂', { size: 18, weight: 700, fill: C.blue }));
+  o.push(t(70, 305, '(usually from air)', { size: 15, fill: C.muted }));
   // outputs
   o.push(arrow(608, 185, 830, 185, { color: C.olive, marker: 'ahO', w: 4 }));
   o.push(t(620, 164, 'electricity', { size: 18, weight: 700, fill: C.olive }));

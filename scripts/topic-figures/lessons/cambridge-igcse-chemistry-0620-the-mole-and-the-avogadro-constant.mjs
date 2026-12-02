@@ -24,7 +24,7 @@ function fig() {
   o.push(t(60, 514, 'n = m ÷ M        V(gas, dm³) = n × 24        particles = n × 6.02 × 10²³', { size: 18 }));
   o.push(t(60, 544, 'n = c × V(dm³)        1 dm³ = 1000 cm³', { size: 18 }));
   o.push(t(60, 570, 'Core: concentration is measured in g/dm³ or mol/dm³.', { size: 16, fill: C.muted }));
-  return done(o, 610, 'From mass to gas volume in three moves');
+  return done(o, 610, 'From mass to gas volume in three moves (Extended)');
 }
 export const figures = [{
   name: '01-mass-to-gas-volume', after: '## Worked examples', svg: fig(),

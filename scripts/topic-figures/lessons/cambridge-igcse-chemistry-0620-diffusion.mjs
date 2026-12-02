@@ -5,7 +5,7 @@ function fig() {
   const o = [];
   const x0 = 80, x1 = 820, y = 250, h = 70;
   o.push(rect(x0, y, x1 - x0, h, '#ffffff', C.ink, 4, 14));
-  const ring = 620;
+  const ring = 520;
   o.push(`<ellipse cx="${ring}" cy="${y + h / 2}" rx="12" ry="${h / 2 - 6}" fill="#f2f2f2" stroke="${C.muted}" stroke-width="2"/>`);
   // end labels
   o.push(t(x0, 226, 'ammonia end', { size: 19, weight: 700, fill: C.blue }));

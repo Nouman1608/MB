@@ -12,6 +12,7 @@ function fig() {
     o.push(rect(40, y, 400, 48, i % 2 ? '#ffffff' : C.tealLight, C.panelEdge, 2, 8));
     o.push(t(60, y + 33, a, { size: 24, weight: 700, fill: C.tealDark }));
     o.push(t(180, y + 33, b, { size: 19 }));
+    if (i >= 2) o.push(t(420, y + 31, 'Extended', { size: 15, weight: 700, anchor: 'end', fill: C.olive }));
     o.push(rect(460, y, 400, 48, i % 2 ? '#ffffff' : '#f3d9c8', C.panelEdge, 2, 8));
     o.push(t(480, y + 33, ends[i][0], { size: 24, weight: 700, fill: C.rust }));
     o.push(t(640, y + 33, ends[i][1], { size: 19 }));

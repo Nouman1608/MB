@@ -29,7 +29,7 @@ function fig() {
     } else {
       o.push(tube(tx, ty, 70, 190, null, 70));
       for (let k = 0; k < 9; k++) o.push(circ(tx + 18 + (k % 3) * 17, ty + 118 + Math.floor(k / 3) * 15, 5.5, '#ffffff', C.ink, 1.5));
-      nail(o, tx + 35, ty + 44, false);
+      nail(o, tx + 35, ty + 50, false);
       o.push(rect(tx - 6, ty - 14, 82, 22, C.rockDark, C.ink, 2.5, 4));
     }
     o.push(t(c.x + 115, 450, c.has, { size: 16, anchor: 'middle', fill: C.muted }));

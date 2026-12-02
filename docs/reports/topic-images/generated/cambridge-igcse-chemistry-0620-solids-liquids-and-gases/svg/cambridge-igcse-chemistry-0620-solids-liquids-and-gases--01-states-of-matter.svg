@@ -101,8 +101,8 @@
 <text x="292.5" y="256" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">freezing</text>
 <line x1="557" y1="180" x2="658" y2="180" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
 <line x1="658" y1="230" x2="557" y2="230" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
-<text x="607.5" y="150" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">boiling,</text>
-<text x="607.5" y="168" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">evaporating</text>
+<text x="607.5" y="140" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">boiling,</text>
+<text x="607.5" y="158" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">evaporating</text>
 <text x="607.5" y="256" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">condensing</text>
 <rect x="40" y="484" width="820" height="84" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
 <text x="60" y="518" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Melting, boiling and evaporating take in energy.</text>
