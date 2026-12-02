@@ -170,6 +170,11 @@ angle OAB = 90° − 64° = 26° (tangent perpendicular to radius)
 
 Check with the isosceles triangle OAB: (180° − 128°) ÷ 2 = 26°. ✓
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-circle-properties--01-angle-at-centre-twice.webp" width="900" height="580" alt="A circle with centre O. Lines from O to points A and B make an angle of 70 degrees. Lines from point P on the circle to A and B make an angle of 35 degrees on the same arc AB." loading="lazy">
+  <figcaption>Higher tier only: the angle at the centre is twice the angle at the circumference, so an angle of 35° at the circumference gives 70° at the centre.</figcaption>
+</figure>
+
 ## Exam technique
 
 - **"Give reasons for your answer"**: write the theorem in words next to each step. "Angle at centre is twice angle at circumference" scores; "circle theorem" does not. See the [Geometrical reasoning study guide](/resources/edexcel-igcse-mathematics-4ma1-geometrical-reasoning/) for the full list of accepted wordings.

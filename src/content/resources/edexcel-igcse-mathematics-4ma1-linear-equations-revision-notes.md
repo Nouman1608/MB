@@ -58,6 +58,11 @@ Quick-recall notes for section 2.4, Linear equations, in Pearson Edexcel Interna
 | Three fractions | (x − 4)/3 + (2x + 1)/4 = 7/6 | × 12, including 7/6 → 14 | x = 2.7 |
 | Unknown in denominator | 12/(2x − 1) = 4/(x + 2) | cross-multiply | x = −7 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-linear-equations--01-solve-and-check.webp" width="900" height="580" alt="The equation 7 − 3x = 2x + 22 solved in steps: add 3x to give 7 = 5x + 22, subtract 22 to give −15 = 5x, divide by 5 to give x = −3, then a check in the original equation giving 16 on both sides." loading="lazy">
+  <figcaption>Collect, divide, then check in the original equation: 7 − 3x = 2x + 22 gives x = −3, and both sides equal 16.</figcaption>
+</figure>
+
 ## Signs after clearing fractions
 
 ```

@@ -1,0 +1,11 @@
+[
+ {
+  "file": "edexcel-igcse-mathematics-4ma1-graphs--01-sine-and-cosine-graphs.webp",
+  "width": 900,
+  "height": 585,
+  "after": "## Higher tier only",
+  "alt": "The graphs of y = sin x and y = cos x for x from 0 to 360 degrees. Sine has a maximum of 1 at 90 degrees and a minimum of −1 at 270 degrees. Cosine has maxima of 1 at 0 and 360 degrees and a minimum of −1 at 180 degrees.",
+  "caption": "Higher tier only: y = sin x has its maximum 1 at 90° and minimum −1 at 270°; y = cos x has maximum 1 at 0° and 360° and minimum −1 at 180°; both repeat every 360°.",
+  "bytes": 64600
+ }
+]

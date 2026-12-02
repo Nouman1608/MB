@@ -113,6 +113,11 @@ ff(x) = f(3 − 2x) = 3 − 2(3 − 2x) = 4x − 3
 4x − 3 = x  →  3x = 3  →  x = 1
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-function-notation--01-composite-machines.webp" width="900" height="580" alt="Two function machines for f(x) = 4x − 7 and g(x) = x + 2. fg(x): x goes through g then f giving 4(x + 2) − 7 = 4x + 1. gf(x): x goes through f then g giving (4x − 7) + 2 = 4x − 5." loading="lazy">
+  <figcaption>Higher tier only: fg(x) = f(g(x)) = 4x + 1 but gf(x) = g(f(x)) = 4x − 5, so the order matters.</figcaption>
+</figure>
+
 ## Inverse functions
 
 The inverse f⁻¹ undoes f: if f(2) = 7, then f⁻¹(7) = 2. To find it:

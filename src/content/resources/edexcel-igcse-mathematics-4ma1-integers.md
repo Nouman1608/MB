@@ -73,6 +73,11 @@ to reach 50     50 − (−21) = 50 + 21 = £71
 
 Write the final answer in the language of the context: "overdrawn by £21" or "a balance of −£21" are both clear. A difference between two directed numbers is always "larger minus smaller", which is why the gap from −21 to 50 is 71.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-integers--01-number-lines-negatives.webp" width="900" height="625" alt="Two number lines. The first shows −13 and 6 with the difference 6 − (−13) = 19 degrees marked between them. The second shows −11, −3, 0 and 2 in increasing order from left to right." loading="lazy">
+  <figcaption>On a number line numbers increase to the right: −11 &lt; −3 &lt; 0 &lt; 2, and the difference from −13 °C to 6 °C is 6 − (−13) = 19 degrees.</figcaption>
+</figure>
+
 ## The four rules with negative numbers
 
 **Adding and subtracting.** Adding a negative moves left; subtracting a negative moves right.

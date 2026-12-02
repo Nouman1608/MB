@@ -72,6 +72,11 @@ These notes condense **section 1.2, Fractions**, of the Pearson Edexcel Internat
 - **How many fit:** divide. 3 3/4 m of ribbon cut into 5/8 m pieces: 15/4 ÷ 5/8 = 6 pieces.
 - **Fraction left:** 1 − (sum of fractions used), with a common denominator.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-fractions--01-how-many-fit.webp" width="900" height="490" alt="A bar for a 3¾ m ribbon cut into six equal pieces each labelled 5/8 m, with the working 15/4 ÷ 5/8 = 15/4 × 8/5 = 6." loading="lazy">
+  <figcaption>How many 5/8 m pieces fit in 3¾ m of ribbon: 15/4 ÷ 5/8 = 15/4 × 8/5 = 6 pieces.</figcaption>
+</figure>
+
 ## Worked recall
 
 **Ordering a mixed list.** Order 0.6, 5/8 and 3/5: 5/8 = 0.625 and 3/5 = 0.6, so 0.6 and 3/5 are equal and 5/8 is the largest.

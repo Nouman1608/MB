@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="580" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Angle at the centre and at the circumference</text>
+
+<circle cx="270" cy="330" r="170" fill="#ffffff" stroke="#1e2a44" stroke-width="3.5"/>
+<path d="M270,330 L299.83,287.4 A52,52 0 0 0 240.17,287.4 Z" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2"/>
+<path d="M270,500 L291.65,431.33 A72,72 0 0 0 248.35,431.33 Z" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<line x1="270" y1="330" x2="172.49200582032222" y2="190.74415247087137" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<line x1="270" y1="330" x2="367.50799417967784" y2="190.7441524708714" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<line x1="269.99999999999994" y1="500" x2="172.49200582032222" y2="190.74415247087137" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<line x1="269.99999999999994" y1="500" x2="367.50799417967784" y2="190.7441524708714" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<circle cx="172.49200582032222" cy="190.74415247087137" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="367.50799417967784" cy="190.7441524708714" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="269.99999999999994" cy="500" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="270" cy="330" r="5" fill="#1e2a44" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="158.49200582032222" y="178.74415247087137" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">A</text>
+<text x="381.50799417967784" y="178.7441524708714" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">B</text>
+<text x="269.99999999999994" y="534" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">P</text>
+<text x="256" y="356" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">O</text>
+<text x="270" y="252" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">70°</text>
+<text x="269.99999999999994" y="388" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">35°</text>
+<rect x="520" y="190" width="350" height="182" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="540" y="226" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Higher tier only</text><text x="540" y="256" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Angle at the centre is twice</text><text x="540" y="286" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">the angle at the circumference.</text><text x="540" y="316" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Angle at circumference 35°</text><text x="540" y="346" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">gives angle at centre 70°.</text>
+<text x="520" y="406" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Both angles stand on the same arc AB.</text>
+<text x="520" y="430" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Write the full theorem as your reason.</text>
+</svg>

@@ -130,6 +130,11 @@ This is the reason the division rule works: dividing by any fraction is the same
 
 Cancelling before multiplying keeps numbers small and means the answer is already in simplest form. A sense check helps: in (b), 4.5 ÷ 1.8 should be between 2 and 3.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-fractions--01-how-many-fit.webp" width="900" height="490" alt="A bar for a 3¾ m ribbon cut into six equal pieces each labelled 5/8 m, with the working 15/4 ÷ 5/8 = 15/4 × 8/5 = 6." loading="lazy">
+  <figcaption>How many 5/8 m pieces fit in 3¾ m of ribbon: 15/4 ÷ 5/8 = 15/4 × 8/5 = 6 pieces.</figcaption>
+</figure>
+
 ## Multi-step problems
 
 Many questions combine several statements. Two patterns appear often.

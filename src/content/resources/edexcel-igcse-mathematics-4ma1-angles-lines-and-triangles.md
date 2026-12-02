@@ -102,6 +102,11 @@ Extend one side of a triangle. The angle between the extension and the next side
 exterior angle = 5(25) − 10 = 115°
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-angles-lines-and-triangles--01-exterior-angle-of-triangle.webp" width="900" height="560" alt="A triangle with interior angles 52 degrees and 71 degrees at the base. One side is extended beyond the top vertex, and the exterior angle there is marked 123 degrees, equal to 52 plus 71." loading="lazy">
+  <figcaption>The exterior angle of a triangle equals the sum of the two interior opposite angles: 52° + 71° = 123°.</figcaption>
+</figure>
+
 ## Special triangles (4.1 D)
 
 | Triangle | Sides | Angles |
