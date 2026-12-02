@@ -77,6 +77,11 @@ mgh = 1.0 × 9.81 × 1.0 × 10⁶ = 9.8 × 10⁶ J
 
 mgh assumes g stays at 9.81 N kg⁻¹ all the way up, but g decreases with height, so mgh overestimates the work. It is accurate only when h is much smaller than R, where the field is nearly uniform.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-gravitational-fields--01-g-and-v-graphs.webp" width="900" height="585" alt="Left: graph of field strength g against distance r from the centre for r at least R. g falls as 1/r² from its surface value and is a quarter of it at 2R; the area under the curve is the potential difference ΔV. Right: graph of potential V against r. V is negative everywhere and rises towards zero as −1/r; the gradient at any point equals minus g." loading="lazy">
+  <figcaption>Outside a planet, g falls as 1/r² and V = −GM/r is negative, rising towards zero; the area under the g–r graph gives ΔV and the gradient of the V–r graph gives −g.</figcaption>
+</figure>
+
 ## Orbits
 
 For a circular orbit, gravity provides the centripetal force:

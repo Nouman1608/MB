@@ -82,6 +82,11 @@ Condensed notes for sub-section 3.9.2 Classification of stars of the AQA AS and 
 - **Sun**: main sequence, G class, about 5800 K, M ≈ +5.
 - **Sun-like evolution**: main sequence → red giant (up and right) → white dwarf (left and down).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-classification-of-stars--01-hr-diagram.webp" width="900" height="660" alt="Hertzsprung–Russell diagram with absolute magnitude from −10 at the top to +15 at the bottom and spectral class O to M from left to right, so temperature falls to the right. The main sequence runs from top left to bottom right, with the Sun marked in class G at absolute magnitude about +5. Giants and supergiants sit at the top right and white dwarfs at the bottom left." loading="lazy">
+  <figcaption>On the HR diagram the main sequence runs from top left to bottom right, giants and supergiants lie at the top right, and white dwarfs at the bottom left.</figcaption>
+</figure>
+
 ## 3.9.2.6 Supernovae and compact objects: recall
 
 - **Supernova**: rapid increase in absolute magnitude.

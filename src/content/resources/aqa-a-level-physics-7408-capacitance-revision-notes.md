@@ -71,6 +71,11 @@ Condensed notes for sub-section 3.7.4 Capacitance of the AQA AS and A-level Phys
 
 **Required practical 9**: record V against t for charge and discharge (data logger, or stopwatch for large RC); plot ln V against t for discharge; gradient = −1/RC.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-capacitance--01-charge-discharge-curves.webp" width="900" height="595" alt="Two graphs of charge Q against time t. Charging: Q rises exponentially towards Q₀ = Cε and has reached 63% of Q₀ after one time constant RC. Discharging: Q falls exponentially from Q₀ and leaves 37% after one RC. Both are effectively complete after about 5RC." loading="lazy">
+  <figcaption>Charging and discharging through a resistor are exponential: after 1 RC the charge is 63% of its final value on charging and 37% of its starting value on discharging.</figcaption>
+</figure>
+
 ## Rearranged forms
 
 | To find | Use |

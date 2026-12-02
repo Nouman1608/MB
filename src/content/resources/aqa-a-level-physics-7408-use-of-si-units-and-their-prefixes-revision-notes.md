@@ -62,6 +62,11 @@ V = kg m² s⁻² ÷ (A s) = kg m² s⁻³ A⁻¹
 
 Worked reminder (the Planck constant): E = hf, so h = E/f has unit J ÷ s⁻¹ = J s = kg m² s⁻² × s = kg m² s⁻¹.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-alevel-physics-use-of-si-units-and-their-prefixes--01-volt-and-conversions.webp" width="900" height="620" alt="Left: a chain of boxes derives the volt in base units. V = W/Q so 1 V = 1 J ÷ 1 C; J = kg m² s⁻² and C = A s; so V = kg m² s⁻² ÷ (A s) = kg m² s⁻³ A⁻¹. Right: five conversion cards. km h⁻¹ to m s⁻¹ divides by 3.6, g cm⁻³ to kg m⁻³ multiplies by 1000, N mm⁻² to Pa multiplies by 10⁶, and mm² to m² and cm³ to m³ multiply by 10⁻⁶." loading="lazy">
+  <figcaption>A derived unit follows from a defining equation by substituting units and combining powers; compound units are converted part by part.</figcaption>
+</figure>
+
 ## Converting compound units
 
 Convert each part of the unit separately, keeping the powers.

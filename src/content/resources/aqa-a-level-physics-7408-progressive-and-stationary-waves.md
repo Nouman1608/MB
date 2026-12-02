@@ -120,6 +120,11 @@ third-harmonic wavelength = 2l/3 = 0.433 m; nodes 0.217 m apart
 
 To double f₁, the tension must be multiplied by 4 (to 300 N), because f ∝ √T. Halving the length also doubles f₁, because f ∝ 1/l.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-progressive-and-stationary-waves--01-string-harmonics.webp" width="900" height="640" alt="Three stationary-wave patterns on a string fixed at both ends, drawn as envelopes with nodes marked by dots. The first harmonic has one loop with l = λ/2 and frequency f₁. The second has two loops with f₂ = 2f₁. The third has three loops with f₃ = 3f₁. The nodes at the ends are marked and the middle of the first loop is an antinode." loading="lazy">
+  <figcaption>On a string fixed at both ends, harmonic n has n loops, wavelength 2l/n and frequency n times the first harmonic.</figcaption>
+</figure>
+
 ## Stationary waves with microwaves and sound
 
 A microwave transmitter facing a metal plate, or a loudspeaker facing a hard wall, sets up a stationary wave between source and reflector. A detector (a microwave probe or a microphone with an oscilloscope) moved along the line finds alternating maxima and minima.

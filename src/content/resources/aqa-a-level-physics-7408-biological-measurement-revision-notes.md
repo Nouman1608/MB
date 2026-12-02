@@ -59,6 +59,11 @@ These notes condense section **3.10.3 Biological measurement** of the AQA AS and
 
 Atrial repolarisation is not seen separately: it is small and occurs during the QRS complex.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-biological-measurement--01-ecg-waveform.webp" width="900" height="670" alt="Graph of potential difference against time showing two heartbeats of a normal ECG. Each beat has a small rounded P wave from atrial depolarisation, a flat PR section while the AV node delays the signal, a tall sharp QRS complex from ventricular depolarisation, and a lower broader T wave from ventricular repolarisation. The distance between successive R peaks is one period T." loading="lazy">
+  <figcaption>The normal ECG: a small P wave, a flat PR section, a tall sharp QRS complex and a lower, broader T wave, repeating once per heartbeat.</figcaption>
+</figure>
+
 ## Obtaining the trace: one point per stage
 
 1. **Electrode positions**: standard sites on limbs and chest, so traces can be compared.
