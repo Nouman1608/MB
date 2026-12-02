@@ -96,6 +96,11 @@ thickness = 42.4 mm
 | Cheap and portable | Cannot pass through bone or gas |
 | Real-time images of movement | Image quality depends on the operator and on the patient's build |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-non-ionising-imaging--01-ultrasound-echoes.webp" width="900" height="670" alt="Cross-section of an ultrasound scan. A transducer on a layer of gel sends a pulse down through two layers of soft tissue towards bone or gas. Each boundary sends an echo back up to the transducer. The soft tissue boundary gives a weak echo of about 1% and the boundary with bone or gas gives a strong echo, so nothing beyond it is imaged. Depth is ct/2 where t is the round-trip time." loading="lazy">
+  <figcaption>An ultrasound pulse goes down and a weak echo returns from each soft-tissue boundary; depth = ct/2, with t the round-trip time.</figcaption>
+</figure>
+
 ## 3.10.4.2 Fibre optics and endoscopy
 
 An optical fibre has a **core** of higher refractive index surrounded by a **cladding** of lower refractive index. Light hitting the core–cladding boundary at more than the critical angle is **totally internally reflected**, so it travels along the fibre even when it bends. The cladding protects the core surface and stops light leaking between touching fibres.

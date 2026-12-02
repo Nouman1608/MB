@@ -70,6 +70,11 @@ The load switches on in bright light. Swapping the LDR and resistor makes it swi
 
 Because the gate draws almost no current, a MOSFET does not load the circuit driving it. A sensor with a high internal resistance (or a potential divider made of large resistors) keeps its output voltage, and the tiny current from a logic output or a microcontroller pin can control a load that takes amperes. When fully on, the channel resistance is small: with an illustrative on-resistance of 0.10 Ω and a 2.0 A load, V_DS = 0.20 V and the MOSFET dissipates only 0.40 W.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-discrete-semiconductor-devices--01-mosfet-characteristic.webp" width="900" height="650" alt="Graph of drain current I_D against gate-source voltage V_GS for an N-channel enhancement MOSFET. I_D is zero while V_GS is below the threshold voltage V_th because there is no channel. Above V_th a channel forms and I_D rises with V_GS." loading="lazy">
+  <figcaption>A MOSFET is off while V_GS is below the threshold voltage V_th; above it a channel forms and the drain current rises with V_GS.</figcaption>
+</figure>
+
 ## 3.13.1.2 The zener diode
 
 A zener diode has an **anode** and a **cathode** like any diode. Forward biased (anode positive), it conducts above about 0.7 V like an ordinary silicon diode. It is used **reverse biased** (cathode positive).

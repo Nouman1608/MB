@@ -67,6 +67,11 @@ Low pressure is needed so electrons travel far enough between collisions to gain
 - Remove E: circular path of radius r in B: e/m = v/(Br). Or use e/m = v²/(2V_a).
 - Accepted value: about 1.76 × 10¹¹ C kg⁻¹.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-the-discovery-of-the-electron--01-specific-charge-method.webp" width="900" height="640" alt="Left: electrons travel to the right between a positive top plate and a negative bottom plate in a magnetic field into the page. The electric force eE acts up and the magnetic force Bev acts down, and when they balance the beam goes straight, so v = E/B. Right: with the electric field removed, the magnetic force alone bends the beam into a circle of radius r, giving e/m = v/(Br)." loading="lazy">
+  <figcaption>Balancing eE with Bev gives the electron speed v = E/B; with E removed, the magnetic field bends the beam into a circle of radius r and e/m = v/(Br).</figcaption>
+</figure>
+
 ## Significance
 
 - **Thomson**: e/m independent of gas and cathode material, so electrons are in all matter; about 1800 times the specific charge of the hydrogen ion (9.6 × 10⁷ C kg⁻¹), so the electron is far lighter than any atom: a sub-atomic particle.

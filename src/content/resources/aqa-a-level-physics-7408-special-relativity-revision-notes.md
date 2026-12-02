@@ -82,6 +82,11 @@ Useful values: electron rest energy about 0.51 MeV (8.20 × 10⁻¹⁴ J); proto
 - Mass–speed: flat at m₀, then rising to infinity as v → c.
 - Kinetic energy–speed: matches ½m₀v² at low v, then rises steeply to infinity as v → c (asymptote at c).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-special-relativity--01-mass-energy-graphs.webp" width="900" height="640" alt="Left: graph of mass against speed. The curve is flat at the rest mass m₀ at low speed and rises towards infinity as v approaches c, shown by a dashed asymptote. Right: graph of kinetic energy against speed. The relativistic curve follows the dashed classical curve ½m₀v² at low speed, then rises steeply towards infinity as v approaches c." loading="lazy">
+  <figcaption>Mass and kinetic energy both rise without limit as v approaches c; at low speed the kinetic energy matches ½m₀v².</figcaption>
+</figure>
+
 ## Bertozzi
 
 - Electrons accelerated to known energies; time of flight over a known distance gave speed.

@@ -75,6 +75,11 @@ Not every system uses every block. An analogue AM broadcast has no ADC, multiple
 
 **Line of sight.** At still higher frequencies, waves pass through the ionosphere and diffract very little, so transmitter and receiver must be in line of sight. This suits microwave links and communication with satellites.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-data-communication-systems--01-radio-propagation.webp" width="900" height="720" alt="Diagram of the curved Earth with a transmitter. A ground wave follows the surface to a receiver. A sky wave goes up to the ionosphere and is reflected back down to a receiver beyond the horizon. Microwaves pass through the ionosphere in a straight line to a satellite on an up-link and return to a ground dish on a down-link." loading="lazy">
+  <figcaption>Long wavelengths travel as ground waves, short wavelengths as sky waves reflected by the ionosphere, and microwaves go in straight lines through the ionosphere to satellites.</figcaption>
+</figure>
+
 ## Satellite systems
 
 Satellites relay signals using microwaves in the gigahertz range: at these frequencies the waves pass through the ionosphere and narrow beams can be formed with dishes. A typical value is several GHz; 12 GHz gives λ = 2.5 cm.
