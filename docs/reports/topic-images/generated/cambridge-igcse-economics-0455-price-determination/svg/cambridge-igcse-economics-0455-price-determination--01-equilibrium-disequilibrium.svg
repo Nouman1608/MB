@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 708" width="900" height="708" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="708" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Equilibrium and disequilibrium</text>
+
+<line x1="110" y1="450" x2="560" y2="450" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="450" x2="110" y2="160" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="556" y="490" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity</text><text x="96" y="148" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price</text>
+<line x1="164" y1="194.8" x2="506" y2="415.2" stroke="#2b5a9a" stroke-width="5" stroke-linecap="round"/>
+<line x1="164" y1="415.2" x2="506" y2="194.8" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<text x="158" y="182.8" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">D</text>
+<text x="520" y="186.8" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">S</text>
+<line x1="110" y1="305" x2="335" y2="305" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="335" y1="450" x2="335" y2="368.8" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="335" y1="325.3" x2="335" y2="313.7" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="100" y="311" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Pe</text>
+<text x="335" y="478" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Qe</text>
+<circle cx="335" cy="305" r="10" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="328" y="285" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">E</text>
+<line x1="110" y1="363" x2="245" y2="363" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="100" y="369" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">P1</text>
+<line x1="245" y1="363" x2="425" y2="363" stroke="#2e6b62" stroke-width="7" stroke-linecap="round"/>
+<circle cx="245" cy="363" r="7" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="425" cy="363" r="7" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="335" y="349" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Shortage</text>
+<text x="249" y="389" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Qs</text>
+<text x="421" y="389" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">Qd</text>
+<line x1="110" y1="247" x2="245" y2="247" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="100" y="253" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">P2</text>
+<line x1="245" y1="247" x2="425" y2="247" stroke="#b5602e" stroke-width="7" stroke-linecap="round"/>
+<circle cx="245" cy="247" r="7" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="425" cy="247" r="7" fill="#fff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="335" y="235" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Surplus</text>
+<text x="259" y="235" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Qd</text>
+<text x="411" y="235" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">Qs</text>
+<rect x="590" y="150" width="280" height="314" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="606" y="184" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Price below Pe (P1)</text><text x="606" y="206" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Shortage (excess demand) =</text><text x="606" y="228" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">quantity demanded minus quantity</text><text x="606" y="250" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">supplied</text><text x="606" y="272" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Quantity traded = quantity</text><text x="606" y="294" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">supplied</text><text x="606" y="326" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Price above Pe (P2)</text><text x="606" y="348" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Surplus (excess supply) =</text><text x="606" y="370" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">quantity supplied minus quantity</text><text x="606" y="392" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">demanded</text><text x="606" y="414" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Quantity traded = quantity</text><text x="606" y="436" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">demanded</text>
+<rect x="50" y="520" width="800" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">At E, quantity demanded equals quantity supplied: no pressure for price to change.</text><text x="70" y="586" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Shortage: price rises, Qd contracts, Qs extends, until the gap closes.</text><text x="70" y="616" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Surplus: price falls, Qd extends, Qs contracts, until the gap closes.</text><text x="70" y="646" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The quantity traded is always the smaller of the two quantities.</text>
+</svg>

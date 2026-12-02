@@ -127,6 +127,11 @@ Country Marava has three industries. Their output in a year (in millions, invent
 
 Looking at manufacturing alone (a 10% rise) is micro; looking at the effect on the total (3%) is macro.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-microeconomics-and-macroeconomics--01-micro-versus-macro.webp" width="900" height="553" alt="Two columns comparing microeconomics and macroeconomics. Micro is the study of individual decision makers and individual markets. Macro is the study of the economy as a whole: total output, the general price level, total unemployment and trade with the rest of the world. A note says the difference is scale, not subject." loading="lazy">
+  <figcaption>Microeconomics studies individual markets and decision makers; macroeconomics studies the whole economy.</figcaption>
+</figure>
+
 ## Classifying statements: a method
 
 1. Ask: is the statement about one market, one product, one firm or one group of workers? If so, it is micro.

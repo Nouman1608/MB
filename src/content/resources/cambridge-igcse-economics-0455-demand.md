@@ -91,6 +91,11 @@ A change in the **price of the product itself** causes a movement along its exis
 
 The demand curve has not moved; the canteen has moved down along it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-demand--01-movement-or-shift.webp" width="900" height="668" alt="Demand diagram with price on the vertical axis and quantity demanded on the horizontal axis. Curve D1 slopes down. A movement from point A to point B along D1 is an extension in demand caused by a fall in the own price; B to A is a contraction. D2 to the right of D1 shows an increase in demand and D3 to the left shows a decrease in demand." loading="lazy">
+  <figcaption>A change in the product’s own price moves along the demand curve; any other change shifts it.</figcaption>
+</figure>
+
 ## 2.3.3 Individual and market demand
 
 **Individual demand** is one buyer's demand. **Market demand** is the total demand of all buyers in the market. It is found by **aggregation**: at each price, add the quantities demanded by every buyer.

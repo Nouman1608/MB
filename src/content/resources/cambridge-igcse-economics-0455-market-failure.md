@@ -68,6 +68,11 @@ Social benefit = 7.00 + 0    = 7.00 a day
 
 Amira drives because her private benefit (7.00) is greater than her private cost (6.00). For society the trip costs 8.50 and yields 7.00, a net loss of 1.50 a day. Multiply this by thousands of drivers and the market produces too much car use. This is the general logic of an external cost.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-market-failure--01-private-social-and-direction.webp" width="900" height="618" alt="Two equation rows: private cost plus external cost equals social cost, and private benefit plus external benefit equals social benefit. Below are four boxes on the direction of misallocation: demerit goods and goods with external costs are over-consumed, merit goods and goods with external benefits are under-consumed, public goods are not provided, and a monopoly restricts output and charges a high price." loading="lazy">
+  <figcaption>Social cost and benefit equal private plus external, and market failure misallocates resources in a predictable direction.</figcaption>
+</figure>
+
 ## 2.10.2 The causes
 
 The syllabus names five areas: public goods; merit and demerit goods; external costs and external benefits; abuse of monopoly power; and factor immobility. Below, each of the paired areas is split so that every cause has its own heading.

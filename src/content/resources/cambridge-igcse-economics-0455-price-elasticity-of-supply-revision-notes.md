@@ -63,6 +63,11 @@ Q = 20 x P (through origin): P 5 -> 6 is +20%; Q 100 -> 120 is +20%; PES = 1
 Q = 60 + 8 x P (meets quantity axis): P 5 -> 6 is +20%; Q 100 -> 108 is +8%; PES = 0.4
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-price-elasticity-of-supply--01-pes-types.webp" width="900" height="760" alt="Five small supply diagrams with price on the vertical axis and quantity on the horizontal axis, plus a formula box. PES of 0 is a vertical line, perfectly inelastic. A straight line meeting the quantity axis has PES between 0 and 1, inelastic. A straight line through the origin has PES of 1, unitary. A straight line meeting the price axis has PES above 1, elastic. Infinite PES is a horizontal line, perfectly elastic." loading="lazy">
+  <figcaption>The five types of price elasticity of supply and how each looks on a diagram.</figcaption>
+</figure>
+
 ## 2.8.3 Determinants
 
 | Factor | Elastic supply | Inelastic supply |

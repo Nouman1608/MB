@@ -57,6 +57,11 @@ These notes condense section 2.1 of the Cambridge IGCSE Economics 0455 syllabus 
 
 **Macro aims of government (section 4.2):** economic growth, full employment or low unemployment, stable prices or low inflation, balance of payments stability, redistribution of income.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-microeconomics-and-macroeconomics--01-micro-versus-macro.webp" width="900" height="553" alt="Two columns comparing microeconomics and macroeconomics. Micro is the study of individual decision makers and individual markets. Macro is the study of the economy as a whole: total output, the general price level, total unemployment and trade with the rest of the world. A note says the difference is scale, not subject." loading="lazy">
+  <figcaption>Microeconomics studies individual markets and decision makers; macroeconomics studies the whole economy.</figcaption>
+</figure>
+
 ## Classification method
 
 1. One market, product, firm or group of workers? Micro.

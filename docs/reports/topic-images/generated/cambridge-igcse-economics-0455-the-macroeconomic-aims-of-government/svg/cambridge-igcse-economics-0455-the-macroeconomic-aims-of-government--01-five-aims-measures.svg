@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 703" width="900" height="703" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="703" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The five macroeconomic aims and their measures</text>
+
+<text x="60" y="138" font-size="18" font-weight="700" fill="#4a5568" text-anchor="start">Aim</text>
+<text x="380" y="138" font-size="18" font-weight="700" fill="#4a5568" text-anchor="start">Usual measure</text>
+<rect x="50" y="150" width="300" height="70" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="66" y="191" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Economic growth</text>
+<line x1="354" y1="185" x2="372" y2="185" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="376" y="150" width="474" height="70" rx="12" fill="#ffffff" stroke="#2b5a9a" stroke-width="3"/>
+<text x="392" y="191" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Percentage change in real GDP</text>
+<rect x="50" y="232" width="300" height="70" rx="12" fill="#e2efd6" stroke="#4f7a2f" stroke-width="3"/>
+<text x="66" y="262" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Full employment / low</text>
+<text x="66" y="284" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">unemployment</text>
+<line x1="354" y1="267" x2="372" y2="267" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="376" y="232" width="474" height="70" rx="12" fill="#ffffff" stroke="#4f7a2f" stroke-width="3"/>
+<text x="392" y="273" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Unemployment rate = unemployed / labour force x 100</text>
+<rect x="50" y="314" width="300" height="70" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="66" y="344" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Stable prices / low</text>
+<text x="66" y="366" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">inflation</text>
+<line x1="354" y1="349" x2="372" y2="349" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="376" y="314" width="474" height="70" rx="12" fill="#ffffff" stroke="#b5602e" stroke-width="3"/>
+<text x="392" y="355" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Percentage change in a price index</text>
+<rect x="50" y="396" width="300" height="70" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="66" y="426" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Balance of payments</text>
+<text x="66" y="448" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">stability</text>
+<line x1="354" y1="431" x2="372" y2="431" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="376" y="396" width="474" height="70" rx="12" fill="#ffffff" stroke="#8a6d0d" stroke-width="3"/>
+<text x="392" y="437" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Current account balance, often as a percentage of GDP</text>
+<rect x="50" y="478" width="300" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="66" y="519" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Redistribution of income</text>
+<line x1="354" y1="513" x2="372" y2="513" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="376" y="478" width="474" height="70" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text x="392" y="519" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Gap between high and low incomes; numbers in poverty</text>
+<rect x="50" y="575" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="611" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Labour force = employed + unemployed.</text><text x="70" y="641" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A target is usually a number or a range, and differs between countries and over time.</text>
+</svg>

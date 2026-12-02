@@ -101,6 +101,11 @@ Productivity: 9,000 / 30 = 300 falls to 10,800 / 40 = 270, down 10%
 
 **Why productivity matters to firms:** lower cost per unit → lower prices or higher profit → greater competitiveness; can fund higher wages.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-firms-production--01-production-and-productivity.webp" width="900" height="573" alt="A two-by-two grid of production rising or falling against productivity rising or falling, with a typical cause in each cell: better technology or training, more workers hired each producing less, machines replacing some workers, and lower demand with idle workers kept on. A side box defines production, productivity, labour productivity and capital productivity." loading="lazy">
+  <figcaption>Production can rise while productivity falls, and the other way round.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **Total versus ratio.** Production is a total; productivity is per unit of input.
