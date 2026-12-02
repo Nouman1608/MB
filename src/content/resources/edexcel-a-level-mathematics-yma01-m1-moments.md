@@ -101,6 +101,11 @@ moments about D, with R_C = 0:
 
 Taking moments about D removes R_D, and R_C is zero, so only the two weights remain. Always ask which support the rod would turn about, and set the reaction at the other one to zero.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-m1-moments--01-tilting-about-d.webp" width="900" height="670" alt="A uniform plank of mass 30 kg and length 8 m rests on two supports, each 2 m from an end. A man of mass 75 kg stands a distance y beyond the right-hand support D. On the point of tilting about D the other reaction is zero, and moments about D give 30g times 2 equals 75g times y, so y is 0.8 m." loading="lazy">
+  <figcaption>On the point of tilting about D the other reaction is zero: 30g(2) = 75g(y), so the man is 0.8 m beyond D.</figcaption>
+</figure>
+
 ## Worked example 3: a rod hanging from two strings
 
 A uniform rod AB has length 5 m and mass 12 kg. It hangs horizontally from two vertical strings, attached at P, where AP = 0.5 m, and at B. A particle of mass 3 kg is attached at a point D of the rod. The tensions in the two strings are equal. Find AD.

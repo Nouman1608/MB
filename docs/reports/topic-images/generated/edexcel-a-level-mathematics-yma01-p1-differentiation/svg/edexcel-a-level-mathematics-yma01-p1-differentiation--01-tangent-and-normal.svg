@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="700" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Tangent and normal at a point</text>
+
+<line x1="136.5" y1="629.5000000000001" x2="193.5" y2="230.50000000000006" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<line x1="60" y1="415" x2="255" y2="442.8571428571429" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<path d="M167.0,416.1L180.8,418.1L178.9,432.0" fill="none" stroke="#1e2a44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="165" cy="430" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="151" y="470" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="end">(4, 8)</text>
+<text x="60" y="676" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Equal scales on both axes; the axes and the curve are not drawn.</text>
+<text x="340" y="150" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">y = x<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan> − 4√x at x = 4</text>
+<text x="340" y="214" font-size="21" font-weight="400" fill="#1e2a44" text-anchor="start">1.  dy/dx = 2x − 2x<tspan dy="-0.42em" font-size="0.78em">−1/2</tspan><tspan dy="0.42em">&#8203;</tspan>, so m = 8 − 1 = 7</text>
+<text x="340" y="260" font-size="21" font-weight="400" fill="#1e2a44" text-anchor="start">2.  y = 16 − 8 = 8, taken from the curve</text>
+<text x="340" y="306" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">3.  Tangent: y − 8 = 7(x − 4), so y = 7x − 20</text>
+<text x="340" y="352" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">4.  Normal: y − 8 = −(1/7)(x − 4),</text>
+<text x="340" y="398" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">     so x + 7y − 60 = 0</text>
+<line x1="340" y1="540" x2="376" y2="540" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<text x="390" y="547" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">the tangent at (4, 8), gradient 7</text>
+<line x1="340" y1="580" x2="376" y2="580" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<text x="390" y="587" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">the normal at (4, 8), gradient −1/7</text>
+</svg>

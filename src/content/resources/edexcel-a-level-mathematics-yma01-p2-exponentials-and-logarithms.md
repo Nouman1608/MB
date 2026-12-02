@@ -93,6 +93,11 @@ x = log 15 ÷ log(9/5) = 4.6072... so **x = 4.61** (3 s.f.)
 
 Writing log 15 and log(9/5) uses the laws to tidy the exact answer before the calculator step, which reduces rounding errors.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p2-exponentials-and-logarithms--01-two-bases-graph.webp" width="900" height="690" alt="The graphs of y = 3^x and y = 2^(x + 2), which meet where x = 3.42. Taking logs gives x log 3 = (x + 2) log 2, so x(log 3 − log 2) = 2 log 2 and x = log 4 ÷ log 1.5 = 3.42 to three significant figures." loading="lazy">
+  <figcaption>Solving 3^x = 2^(x + 2) with logs: x = log 4 ÷ log 1.5 = 3.42, where the two curves meet.</figcaption>
+</figure>
+
 ## Equations inside logarithms
 
 When the unknown is inside a logarithm, combine the logs into one, then undo the logarithm by writing the equation in index form.

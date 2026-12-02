@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 750" width="900" height="750" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="750" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Combining two groups of data</text>
+
+<rect x="40" y="130" width="390" height="210" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="235" y="168" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Group 1</text>
+<text x="235" y="212" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">n = 10, x̄ = 12, sd = 3</text>
+<text x="235" y="250" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Σx = 120</text>
+<text x="235" y="288" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Σx<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan> = 10(3<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan> + 12<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan>) = 1530</text>
+<rect x="470" y="130" width="390" height="210" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="665" y="168" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Group 2</text>
+<text x="665" y="212" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">n = 15, x̄ = 14, sd = 2</text>
+<text x="665" y="250" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Σx = 210</text>
+<text x="665" y="288" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Σx<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan> = 15(2<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan> + 14<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan>) = 3000</text>
+<line x1="235" y1="346" x2="380" y2="410" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="665" y1="346" x2="520" y2="410" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="130" y="416" width="640" height="250" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="454" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Combined: add the sums, then rebuild</text>
+<text x="450" y="498" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">n = 25, Σx = 330, Σx<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan> = 4530</text>
+<text x="450" y="534" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">x̄ = 330/25 = 13.2</text>
+<text x="450" y="576" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">variance = 4530/25 − 13.2<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan> = 6.96</text>
+<text x="450" y="618" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">sd = 2.64</text>
+<text x="450" y="710" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">You cannot average two standard deviations.</text>
+</svg>

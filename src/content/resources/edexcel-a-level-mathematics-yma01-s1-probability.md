@@ -103,6 +103,11 @@ P(Y | faulty) = P(Y ∩ faulty) / P(faulty) = 0.02 / 0.038 = 0.526 (3 s.f.)
 
 Although Y supplies only 40% of the bulbs, just over half of the faulty bulbs come from Y. The tree gives P(faulty | Y) directly; P(Y | faulty) needs the conditional probability formula with the total from the sum law as the denominator.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-s1-probability--01-machines-tree.webp" width="900" height="810" alt="A tree diagram for machines A, B and C producing 50%, 30% and 20% of output with defect rates 2%, 3% and 5%. The defective paths have probabilities 0.010, 0.009 and 0.010, so P(defective) = 0.029 and P(C | defective) = 0.010 / 0.029 = 0.345." loading="lazy">
+  <figcaption>Machines A, B and C make 50%, 30% and 20% of output with defect rates 2%, 3% and 5%: P(defective) = 0.029 and P(C | defective) = 0.010 / 0.029 = 0.345.</figcaption>
+</figure>
+
 ## Sampling with and without replacement
 
 With replacement, the probabilities stay the same for every draw, so draws are independent. Without replacement, each later probability is conditional on what has already been removed.

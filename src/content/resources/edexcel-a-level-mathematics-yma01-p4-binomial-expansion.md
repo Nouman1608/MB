@@ -77,6 +77,11 @@ For (1 − 3x)⁻², validity is |3x| < 1, so |x| < 1/3. For (9 + 2x)^(1/2) it i
 
 When two series are combined, by adding or multiplying them, the result is valid only where both are. Give the narrower interval.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p4-binomial-expansion--01-expansion-and-validity.webp" width="900" height="730" alt="The expansion (8 + 3x)^(1/3) = 2(1 + 3x/8)^(1/3) = 2 + x/4 − x²/32 + …, and a number line showing it is valid for |x| &lt; 8/3, with open circles at −8/3 and 8/3." loading="lazy">
+  <figcaption>(8 + 3x)^(1/3) = 2 + x/4 − x²/32 + …, valid for |x| &lt; 8/3.</figcaption>
+</figure>
+
 ## Worked example 1: an expansion and an approximation
 
 **(a)** Expand (4 − x)^(1/2) in ascending powers of x up to and including the term in x³, and state the values of x for which it is valid. **(b)** Use x = 0.4 to estimate √10.

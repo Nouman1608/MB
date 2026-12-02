@@ -1,0 +1,11 @@
+[
+ {
+  "file": "edexcel-a-level-mathematics-yma01-s1-probability--01-machines-tree.webp",
+  "width": 900,
+  "height": 810,
+  "after": "## Worked example 3: reversing a conditional",
+  "alt": "A tree diagram for machines A, B and C producing 50%, 30% and 20% of output with defect rates 2%, 3% and 5%. The defective paths have probabilities 0.010, 0.009 and 0.010, so P(defective) = 0.029 and P(C | defective) = 0.010 / 0.029 = 0.345.",
+  "caption": "Machines A, B and C make 50%, 30% and 20% of output with defect rates 2%, 3% and 5%: P(defective) = 0.029 and P(C | defective) = 0.010 / 0.029 = 0.345.",
+  "bytes": 101250
+ }
+]

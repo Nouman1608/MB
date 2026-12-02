@@ -119,6 +119,11 @@ route to Z: Z from Y (7 + 3 = 10), Y from X (5 + 2 = 7), X from W
 shortest route W–X–Y–Z, length 10
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-d1-algorithms-on-graphs--01-dijkstra-from-w.webp" width="900" height="720" alt="A network with vertices W, X, Y and Z and arcs WX 5, WY 8, XY 2, XZ 7, YZ 3, with Dijkstra's algorithm run from W. Boxes show order and final values W 0, X 5, Y 7 (working 8, 7) and Z 10 (working 12, 10). The route W, X, Y, Z of length 10 is highlighted." loading="lazy">
+  <figcaption>Dijkstra's algorithm from W on the network WX 5, WY 8, XY 2, XZ 7, YZ 3: the shortest route to Z is W–X–Y–Z, length 10.</figcaption>
+</figure>
+
 ## Mini example: Kruskal's algorithm
 
 Arcs PQ 2, QR 3, PR 4, RS 5, QS 6. Accept PQ, accept QR, reject PR (cycle PQR), accept RS: 3 arcs for 4 vertices, total 10.

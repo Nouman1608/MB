@@ -48,6 +48,11 @@ Mechanics replaces a real situation with a simpler one you can solve:
 
 Questions test stages 1, 4 and 5 in words. Stage 2 is where you show that you know what each assumption does.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-m1-mathematical-models-in-mechanics--01-modelling-cycle.webp" width="900" height="610" alt="The modelling cycle as five boxes joined by arrows: simplify (choose assumptions), set up equations, solve, interpret and check against reality, refine the assumptions, with an arrow returning to the start. Below, two panels: light is about mass so the tension is the same all along; inextensible is about length so the acceleration is the same for both ends." loading="lazy">
+  <figcaption>The modelling cycle, and the difference between a light string (same tension throughout) and an inextensible string (same acceleration at both ends).</figcaption>
+</figure>
+
 ## The models, one at a time
 
 **Particle.** The object's mass is treated as concentrated at a single point. Its size and shape are ignored, so it cannot rotate, and all forces act through that point. A particle still has mass. In working: you resolve all forces at one point and there are no moments.

@@ -1,0 +1,11 @@
+[
+ {
+  "file": "edexcel-a-level-mathematics-yma01-d1-algorithms--01-bin-packing.webp",
+  "width": 900,
+  "height": 886,
+  "after": "## Bin packing",
+  "alt": "Two rows of bins of capacity 10 packing the items 8, 5, 9, 4, 7, 3, 6, 2, 5, 1. First-fit gives six bins: 8 and 2; 5, 4 and 1; 9; 7 and 3; 6; 5. First-fit decreasing gives five full bins: 9 and 1; 8 and 2; 7 and 3; 6 and 4; 5 and 5.",
+  "caption": "Bin packing the items 8, 5, 9, 4, 7, 3, 6, 2, 5, 1 into bins of capacity 10: first-fit uses 6 bins, first-fit decreasing uses 5, which equals the lower bound of 5.",
+  "bytes": 68194
+ }
+]

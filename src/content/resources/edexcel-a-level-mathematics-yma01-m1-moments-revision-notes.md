@@ -71,6 +71,11 @@ Both are needed. A rod with zero resultant force can still turn.
 
 **Example:** uniform plank, mass 30 kg, length 8 m, supports 2 m from each end. A man of mass 75 kg walks beyond the support D. The plank's weight is 2 m from D on the other side. Tilting: 30g(2) = 75g(y), so y = 0.8 m beyond D.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-m1-moments--01-tilting-about-d.webp" width="900" height="670" alt="A uniform plank of mass 30 kg and length 8 m rests on two supports, each 2 m from an end. A man of mass 75 kg stands a distance y beyond the right-hand support D. On the point of tilting about D the other reaction is zero, and moments about D give 30g times 2 equals 75g times y, so y is 0.8 m." loading="lazy">
+  <figcaption>On the point of tilting about D the other reaction is zero: 30g(2) = 75g(y), so the man is 0.8 m beyond D.</figcaption>
+</figure>
+
 ## Rods on strings
 
 - Vertical strings act like supports, but pull upwards.

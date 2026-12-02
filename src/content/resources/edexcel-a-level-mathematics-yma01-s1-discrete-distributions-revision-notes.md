@@ -34,6 +34,11 @@ P(X = x) = 1/n        E(X) = (n + 1)/2        Var(X) = (n² − 1)/12
 
 n is the **number** of equally likely values.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-s1-discrete-distributions--01-uniform-one-to-six.webp" width="900" height="650" alt="A bar chart of the discrete uniform distribution on 1 to 6 with every bar equal to 1/6 and the mean 3.5 marked halfway between 3 and 4. For n = 6, E(X) = (n + 1)/2 = 3.5 and Var(X) = (n² − 1)/12 = 35/12." loading="lazy">
+  <figcaption>The discrete uniform distribution on 1, 2, …, 6: each probability is 1/6, E(X) = 3.5 and Var(X) = 35/12.</figcaption>
+</figure>
+
 ## Counting probabilities
 
 ```
