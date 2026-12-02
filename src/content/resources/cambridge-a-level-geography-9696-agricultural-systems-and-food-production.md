@@ -106,6 +106,11 @@ A system answer must show flows, not a list: inputs pass through throughputs to 
 - *Outputs:* milk, meat, hides, animals sold or exchanged, and social status, since herds also act as savings.
 - *System stress:* when grazing land is fenced or farmed, herds are confined, grass cannot recover and the system loses flexibility.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-agricultural-systems-and-food-production--01-farm-system.webp" width="900" height="602" alt="Systems diagram of a farm: inputs lead to throughputs, which lead to outputs of products, waste and income. A two-way subsystem link below the throughputs shows crop residues feeding livestock and manure returning to the fields. A feedback arrow runs from outputs back to inputs: income from sales buys next season’s inputs, and a bad year depletes them." loading="lazy">
+  <figcaption>A full system answer has inputs, throughputs, at least one subsystem link, outputs and feedback.</figcaption>
+</figure>
+
 ## Intensive, extensive and productivity
 
 **Intensity** describes inputs per hectare. **Productivity** describes output per unit of an input. Three measures are useful:

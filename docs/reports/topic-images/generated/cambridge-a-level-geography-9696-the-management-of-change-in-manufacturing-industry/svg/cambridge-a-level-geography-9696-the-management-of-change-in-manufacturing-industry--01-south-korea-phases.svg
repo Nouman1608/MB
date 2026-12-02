@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="620" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">South Korea: manufacturing in three phases</text>
+
+<rect x="30" y="100" width="270" height="470" rx="12" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<rect x="30" y="100" width="270" height="46" rx="12" fill="#2b5a9a" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="165" y="131" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">1960s</text>
+<text x="46" y="176" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">Policy</text>
+<text x="46" y="198" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Five-year plans from 1962;</text><text x="46" y="218" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">export promotion; Masan Free</text><text x="46" y="238" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Export Zone (1970)</text>
+<text x="46" y="278" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">Character</text>
+<text x="46" y="300" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Textiles, clothing, footwear,</text><text x="46" y="320" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">wigs, plywood</text>
+<text x="46" y="360" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">Location</text>
+<text x="46" y="382" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Seoul and Busan</text>
+<text x="46" y="422" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">Organisation</text>
+<text x="46" y="444" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Private firms; state-directed</text><text x="46" y="464" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">credit</text>
+<rect x="315" y="100" width="270" height="470" rx="12" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<rect x="315" y="100" width="270" height="46" rx="12" fill="#b5602e" stroke="#b5602e" stroke-width="2.5"/>
+<text x="450" y="131" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">1970s</text>
+<text x="331" y="176" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Policy</text>
+<text x="331" y="198" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Heavy and Chemical Industry</text><text x="331" y="218" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">drive (1973)</text>
+<text x="331" y="258" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Character</text>
+<text x="331" y="280" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Steel, ships, machinery,</text><text x="331" y="300" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">chemicals, electronics</text>
+<text x="331" y="340" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Location</text>
+<text x="331" y="362" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">South-east coast complexes at</text><text x="331" y="382" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Pohang, Ulsan and Changwon;</text><text x="331" y="402" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Gumi for electronics</text>
+<text x="331" y="442" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Organisation</text>
+<text x="331" y="464" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Chaebol favoured with loans</text><text x="331" y="484" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">and licences</text>
+<rect x="600" y="100" width="270" height="470" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<rect x="600" y="100" width="270" height="46" rx="12" fill="#2e6b62" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="735" y="131" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">1980s onwards</text>
+<text x="616" y="176" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Policy</text>
+<text x="616" y="198" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Research, education, high</text><text x="616" y="218" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">technology; gradual</text><text x="616" y="238" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">liberalisation</text>
+<text x="616" y="278" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Character</text>
+<text x="616" y="300" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Semiconductors, displays,</text><text x="616" y="320" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">cars, ships</text>
+<text x="616" y="360" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Location</text>
+<text x="616" y="382" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Seoul metropolitan region,</text><text x="616" y="402" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">especially Gyeonggi</text>
+<text x="616" y="442" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Organisation</text>
+<text x="616" y="464" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Chaebol become global TNCs</text>
+<text x="450" y="596" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">South Korea: policy, character, location and organisation of manufacturing.</text>
+</svg>

@@ -74,6 +74,11 @@ Rapid urbanisation → infrastructure lags → no sewerage, drainage or waste co
 - **Waste:** open dumping and burning; leachate; methane; blocked drains; risks for waste pickers.
 - **Traffic:** street-level air pollution.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-environmental-degradation--01-degradation-chains.webp" width="900" height="584" alt="Two flow charts. Rural degradation: overpopulation leads to shorter fallows, farming of steep or dry land and fuelwood cutting, then loss of cover and nutrients, then erosion and lower yields, then more clearance, which repeats the cycle. Urban degradation: rapid urbanisation, infrastructure lags behind, no sewerage, drainage or waste collection, then polluted water, blocked drains, floods and disease." loading="lazy">
+  <figcaption>The rural degradation chain loops back to more clearance; the urban chain runs from rapid urbanisation to polluted water, blocked drains, floods and disease.</figcaption>
+</figure>
+
 ## Constraints
 
 Financial · institutional (weak enforcement, corruption) · economic interests (jobs and tax) · physical (slow recovery) · social (poverty, awareness) · spatial (transboundary) · lack of data.

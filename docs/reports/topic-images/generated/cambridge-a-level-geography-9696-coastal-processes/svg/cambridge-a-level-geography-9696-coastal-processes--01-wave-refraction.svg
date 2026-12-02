@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" width="900" height="660" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="660" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Wave refraction at headlands and bays</text>
+
+<rect x="30" y="90" width="840" height="540" rx="14" fill="#dfe9f6"/>
+<path d="M30,330 C100,330 120,255 180,255 C240,255 262,330 300,378 C350,400 550,400 600,378 C640,330 660,255 720,255 C780,255 800,330 870,330 L870,630 L30,630 Z" fill="#efdfa8" stroke="#9c8f6e" stroke-width="3" stroke-linejoin="round"/>
+<text x="60" y="130" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">Sea</text>
+<text x="60" y="612" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start">Land</text>
+<path d="M110,120 C110,173 160,185 160,238" fill="none" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<path d="M180,120 C180,173 180,185 180,238" fill="none" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<path d="M250,120 C250,173 200,185 200,238" fill="none" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<path d="M650,120 C650,173 700,185 700,238" fill="none" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<path d="M720,120 C720,173 720,185 720,238" fill="none" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<path d="M790,120 C790,173 740,185 740,238" fill="none" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<path d="M370,120 C370,231 330,255 330,366" fill="none" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<path d="M450,120 C450,238 450,265 450,383" fill="none" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<path d="M530,120 C530,231 570,255 570,366" fill="none" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="180" y="292" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Headland</text>
+<text x="720" y="292" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Headland</text>
+<text x="450" y="440" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Bay</text>
+<text x="450" y="108" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Arrows are orthogonals: lines at right angles to the wave crests</text>
+<rect x="50" y="470" width="380" height="80" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/><text x="64" y="502" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">Headlands: orthogonals converge</text><text x="64" y="528.04" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Energy concentrated, so erosion</text>
+<rect x="470" y="470" width="380" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="484" y="502" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Bays: orthogonals diverge</text><text x="484" y="528.04" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Energy spread out, so deposition</text>
+<text x="450" y="585" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Long-term result: refraction tends to straighten an indented coastline.</text>
+</svg>

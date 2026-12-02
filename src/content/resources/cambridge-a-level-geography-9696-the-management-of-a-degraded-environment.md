@@ -40,6 +40,11 @@ The [Topic 12 study guide](/resources/a-level-geography-9696-environmental-manag
 
 The 12.3 ideas (pollution types, rural and urban factors, constraints) are the tools you apply here. 12.4 tests whether you can use them on one real place.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-the-management-of-a-degraded-environment--01-case-study-frame.webp" width="900" height="530" alt="Case-study frame in two groups. Degradation: causes (ranked human and physical causes) and problems (effects on health, livelihoods and ecosystems); problems are consequences of degradation. Response: attempted solutions (named programmes, dates, who led them) and issues (cost, governance, conflict, physical limits, maintenance); issues are difficulties in fixing it. Below, evaluation: a criteria-based judgement by place, group and time." loading="lazy">
+  <figcaption>Keep problems (consequences of degradation) separate from issues (difficulties in fixing it), then evaluate.</figcaption>
+</figure>
+
 ## Choosing a good case study
 
 A strong 12.4 example has clear human causes, several attempted solutions over time, and enough evidence to judge outcomes. Possible types:

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 552" width="900" height="552" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="552" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Granite: from weathering profile to landform</text>
+
+<rect x="30" y="100" width="270" height="255" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="320" y="100" width="270" height="255" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="610" y="100" width="270" height="255" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<polygon points="40,330 290,330 290,282 245,300 205,255 160,306 120,262 80,300 40,285" fill="#8d8d97" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="40,150 290,150 290,282 245,300 205,255 160,306 120,262 80,300 40,285" fill="#e6d3a3" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="85" cy="235" rx="22" ry="15" fill="#b8b8c2" stroke="#1e2a44" stroke-width="2.5"/>
+<ellipse cx="150" cy="215" rx="20" ry="14" fill="#b8b8c2" stroke="#1e2a44" stroke-width="2.5"/>
+<ellipse cx="235" cy="232" rx="22" ry="15" fill="#b8b8c2" stroke="#1e2a44" stroke-width="2.5"/>
+<polygon points="330,330 580,330 580,282 535,300 495,255 450,306 410,262 370,300 330,285" fill="#8d8d97" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="330,215 390,210 450,218 510,205 580,212 580,282 535,300 495,255 450,306 410,262 370,300 330,285" fill="#e6d3a3" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="375" cy="232" rx="22" ry="15" fill="#b8b8c2" stroke="#1e2a44" stroke-width="2.5"/>
+<ellipse cx="525" cy="232" rx="22" ry="15" fill="#b8b8c2" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="455" y1="150" x2="455" y2="198" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="468" y="176" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Erosion strips</text>
+<text x="468" y="194" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">the saprolite</text>
+<polygon points="620,330 870,330 870,285 620,285" fill="#8d8d97" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M760,285 C760,200 785,175 815,175 C845,175 865,200 865,285 Z" fill="#8d8d97" stroke="#1e2a44" stroke-width="2.5"/>
+<ellipse cx="670" cy="268" rx="24" ry="17" fill="#b8b8c2" stroke="#1e2a44" stroke-width="2.5"/>
+<ellipse cx="670" cy="240" rx="20" ry="14" fill="#b8b8c2" stroke="#1e2a44" stroke-width="2.5"/>
+<ellipse cx="670" cy="217" rx="15" ry="11" fill="#b8b8c2" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="670" y="196" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Tor</text>
+<text x="812" y="160" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Bornhardt</text>
+<text x="745" y="135" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Inselbergs above a plain</text>
+<text x="44" y="133" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Saprolite (rotted rock)</text>
+<text x="44" y="322" font-size="15" font-weight="700" fill="#ffffff" text-anchor="start">Fresh granite</text>
+<text x="107" y="192" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Corestones</text>
+<text x="44" y="392" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">1  Deep weathering</text>
+<text x="44" y="418" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Water enters along joints;</text><text x="44" y="437" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">feldspar rots to kaolinite,</text><text x="44" y="456" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">quartz survives. Closely jointed</text><text x="44" y="475" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">rock rots deeply; widely jointed</text><text x="44" y="494" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">rock survives as corestones.</text>
+<text x="334" y="392" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">2  Stripping</text>
+<text x="334" y="418" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Uplift, a fall in base level or</text><text x="334" y="437" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">climate change lets erosion</text><text x="334" y="456" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">strip the saprolite.</text>
+<text x="624" y="392" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">3  Landforms</text>
+<text x="624" y="418" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Corestones emerge as tors; large</text><text x="624" y="437" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">massive compartments as</text><text x="624" y="456" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">bornhardts. Together they form</text><text x="624" y="475" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">inselbergs.</text>
+<text x="450" y="528" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Schematic cross-sections of granite: deep weathering, then stripping (the two-stage model).</text>
+</svg>

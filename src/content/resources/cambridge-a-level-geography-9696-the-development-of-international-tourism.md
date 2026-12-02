@@ -138,6 +138,11 @@ Plog's traveller types (1974) fit alongside: **allocentric** travellers seek new
 
 **Judgement to aim for:** the model is a useful descriptive framework and planning warning, but a poor predictor, and works best when combined with carrying capacity and resident attitudes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-the-development-of-international-tourism--01-butler-life-cycle.webp" width="900" height="570" alt="Schematic S-shaped curve of visitor numbers over time through Butler’s stages: exploration, involvement, development, consolidation and stagnation, after which three outcomes branch off: rejuvenation, stabilisation or decline. A note records Plog: allocentric travellers arrive early and psychocentric travellers arrive at the mass stage." loading="lazy">
+  <figcaption>Butler’s life cycle model: five stages, then rejuvenation, stabilisation or decline. Schematic, not to scale.</figcaption>
+</figure>
+
 ## Annotated model answer
 
 *Question: Explain why the tourism multiplier effect is smaller in some destinations than others. [5]*

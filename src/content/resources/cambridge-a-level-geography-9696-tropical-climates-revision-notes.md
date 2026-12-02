@@ -55,6 +55,11 @@ The syllabus asks for the distribution and characteristics of humid tropical and
 3. Air sinks near 30°N and 30°S, warms adiabatically and dries: subtropical highs, clear skies.
 4. Trade winds return towards the equator and converge at the ITCZ, deflected by the Coriolis effect.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-tropical-climates--01-hadley-circulation.webp" width="900" height="700" alt="Cross-section from 30 degrees south to 30 degrees north. Air rises at the equator under the ITCZ, spreads polewards near the top of the troposphere, sinks near 30 degrees north and south, and returns as trade winds that converge at the ITCZ. Four numbered steps: heating makes air rise and give heavy convective rain with low pressure; air spreads polewards aloft; air sinks near 30 degrees, warms and dries, giving subtropical highs and clear skies; trade winds return and converge, deflected by the Coriolis effect." loading="lazy">
+  <figcaption>The Hadley circulation in four steps: rising air at the equator, poleward flow aloft, sinking near 30°N and 30°S, and trade winds returning.</figcaption>
+</figure>
+
 ## ITCZ movement: what to remember
 
 - Follows the overhead sun between the tropics, but with a lag of about one to two months.

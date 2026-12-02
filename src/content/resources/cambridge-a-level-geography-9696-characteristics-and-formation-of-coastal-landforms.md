@@ -60,6 +60,11 @@ A wave-cut (shore) platform is a gently sloping rock surface, usually less than 
 
 As the platform widens, waves break further out and lose energy crossing it, so cliff retreat slows. Weathering of the platform surface itself (wetting and drying, salt crystallisation, biological action by rock-boring organisms) also lowers it, so platforms are not cut by waves alone.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-characteristics-and-formation-of-coastal-landforms--01-wave-cut-platform.webp" width="900" height="677" alt="Cross-section of a cliff and wave-cut platform. The platform slopes gently seaward from the cliff foot at usually under about 4 degrees and is best developed in the intertidal zone between the high and low tide lines. Waves break further out and lose energy crossing the platform, so less energy reaches the cliff foot and cliff retreat slows." loading="lazy">
+  <figcaption>A wave-cut platform: gentle slope, best developed in the intertidal zone. As it widens, waves lose energy crossing it and cliff retreat slows.</figcaption>
+</figure>
+
 ### Concordant and discordant coasts
 
 The pattern of headlands and bays reflects how rock bands meet the coast. On a **discordant** coast, bands of hard and soft rock run at right angles to the shoreline, so soft rock is eroded into bays and hard rock is left as headlands. On a **concordant** coast, bands run parallel to the shoreline, so a resistant outer band protects softer rock behind it until it is breached. In Dorset, England, the coast around Swanage is discordant, while the Lulworth area is concordant: Lulworth Cove is a near-circular bay eroded in softer rock after the sea breached the outer limestone. Headlands on discordant coasts are where caves, arches and stacks develop. Old Harry Rocks, in chalk at the end of the Purbeck headland, is a well-known group of stacks.

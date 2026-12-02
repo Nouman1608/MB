@@ -42,6 +42,11 @@ The [Topic 9 hazardous environments study guide](/resources/a-level-geography-96
 
 Two points earn analysis credit. First, **depth of focus** changes the hazard: shallow earthquakes cause stronger shaking at the surface, while the deepest subduction earthquakes, hundreds of kilometres down, are felt over large areas but less violently. Second, not all hazards are on margins: intraplate earthquakes occur on old faults within plates, and hotspot volcanoes lie far from boundaries.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-hazards-resulting-from-tectonic-processes--01-plate-settings.webp" width="900" height="577" alt="Table of plate settings. Subduction: deepest and largest earthquakes, explosive volcanoes, for example the Andes and Japan. Divergent: shallow moderate earthquakes, effusive basalt volcanoes, Iceland. Conservative: shallow earthquakes that can be large, no volcanoes, San Andreas and North Anatolian faults. Collision: shallow earthquakes in a wide belt, few volcanoes, Himalaya. Hotspot: mostly small earthquakes, effusive shield volcanoes, Hawaii." loading="lazy">
+  <figcaption>Earthquakes and volcanoes by plate setting, with the examples named in the notes.</figcaption>
+</figure>
+
 ## Earthquakes and their hazards
 
 An earthquake is the sudden release of strain along a fault. Energy travels as **P waves** (compressional and fastest), **S waves** (shear waves, slower, which cannot pass through liquids) and **surface waves**, which arrive last and cause most damage. **Moment magnitude** measures energy: each whole unit is about 32 times more energy, so an Mw 9.0 earthquake releases about 1,000 times the energy of an Mw 7.0.
