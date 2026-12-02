@@ -71,6 +71,11 @@ Solids are not included. In a solid the particles vibrate about fixed positions 
 
 **A coloured gas.** A gas jar of brown bromine vapour is placed under a jar of air, separated by a cover. When the cover is removed, the brown colour spreads upwards, even though bromine is denser than air, until both jars are the same pale brown. The fact that it spreads upwards, against what gravity alone would do, is evidence for random particle motion. Bromine is toxic, so this is done in a fume cupboard.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-diffusion--01-ammonia-hcl-tube.webp" width="900" height="566" alt="A horizontal tube with an ammonia end on the left and a hydrochloric acid end on the right. Ammonia (Mr 17) is lighter, moves faster and travels further, hydrogen chloride (Mr 36.5) travels less far, so a white ring of ammonium chloride forms nearer the hydrochloric acid end. NH3(g) plus HCl(g) gives NH4Cl(s). Extended: the lower the Mr, the faster a gas diffuses." loading="lazy">
+  <figcaption>Ammonia diffuses faster than hydrogen chloride, so the white ring forms nearer the hydrochloric acid end.</figcaption>
+</figure>
+
 ## Relative molecular mass and rate (Extended only)
 
 At the same temperature, particles of different gases have the same average kinetic energy. A particle with a smaller mass must therefore move faster to have the same kinetic energy. So:

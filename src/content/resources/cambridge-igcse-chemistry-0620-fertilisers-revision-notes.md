@@ -61,6 +61,11 @@ Condensed for revision. For the full explanation and worked examples, use the [f
 
 **Choosing a mixture:** match the salts to the elements the soil lacks. A soil already rich in nitrogen needs a phosphorus salt and a potassium salt, not more ammonium nitrate. Any extra element supplied is not harmful to the crop, but unused fertiliser can be washed away.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-fertilisers--01-npk-ions-and-salts.webp" width="900" height="600" alt="Three columns for nitrogen, phosphorus and potassium. Nitrogen comes from the ammonium ion NH4+ or the nitrate ion NO3-, in ammonium nitrate, ammonium sulfate, ammonium phosphate and potassium nitrate. Phosphorus comes from the phosphate ion PO4 3-, in ammonium phosphate. Potassium comes from K+, in potassium nitrate and potassium chloride. An NPK fertiliser is a mixture of salts providing all three, such as ammonium phosphate plus potassium chloride." loading="lazy">
+  <figcaption>Read each ion in a fertiliser formula to see which of N, P and K it provides.</figcaption>
+</figure>
+
 ## Solubility link
 
 - Fertilisers must be **soluble** so plants can absorb them.

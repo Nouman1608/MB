@@ -69,6 +69,11 @@ Rule: a halogen displaces any halide **below** it in the group.
 
 Colours of products in solution: bromine, **orange**; iodine, **brown**. The halide solutions start **colourless**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-group-vii-properties--01-displacement-grid.webp" width="900" height="640" alt="A grid of halogens added to aqueous halide solutions. Chlorine with bromide gives orange (bromine), with iodide gives brown (iodine). Bromine with iodide gives brown; bromine with chloride gives no reaction. Iodine with chloride or bromide gives no reaction. A halogen displaces any halide below it in the group. Cl2 plus 2KBr gives 2KCl plus Br2; Br2 plus 2KI gives 2KBr plus I2." loading="lazy">
+  <figcaption>A more reactive halogen displaces a less reactive halide: chlorine displaces bromide and iodide, bromine displaces iodide, iodine displaces neither.</figcaption>
+</figure>
+
 ## Equations
 
 ```

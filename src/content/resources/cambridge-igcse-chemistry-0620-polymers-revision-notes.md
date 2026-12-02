@@ -45,6 +45,11 @@ n CH₂=CH₂ → —[CH₂—CH₂]ₙ—
 - The C=C opens; monomers join in a chain.
 - The **polymer is the only product**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-polymers--01-addition-polymerisation-of-ethene.webp" width="900" height="620" alt="Three ethene molecules, each a C=C double bond with four hydrogens, join by addition polymerisation: each C=C opens and the molecules link into a long chain of carbon atoms each with two hydrogens, poly(ethene). The equation is n CH2=CH2 gives a chain of CH2 CH2 units repeated n times. The monomer must have a C=C and the polymer is the only product." loading="lazy">
+  <figcaption>Addition polymerisation: ethene monomers join through their C=C bonds to make poly(ethene).</figcaption>
+</figure>
+
 ## Plastics: properties and problems
 
 | Challenge | Cause | Consequence |

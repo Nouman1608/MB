@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="540" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Dot-and-cross diagram of sodium chloride</text>
+
+<text x="60" y="134" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Atoms</text>
+<text x="520" y="134" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Ions</text>
+<circle cx="120" cy="250" r="60" fill="none" stroke="#2e6b62" stroke-width="3"/>
+<text x="120" y="260" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">Na</text>
+<circle cx="180" cy="250" r="5" fill="#1e2a44"/>
+<circle cx="330" cy="250" r="60" fill="none" stroke="#2e6b62" stroke-width="3"/>
+<text x="330" y="260" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<path d="M283,203 L293,213 M283,213 L293,203" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M325,185 L335,195 M325,195 L335,185" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M367,203 L377,213 M367,213 L377,203" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M385,245 L395,255 M385,255 L395,245" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M367,287 L377,297 M367,297 L377,287" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M325,305 L335,315 M325,315 L335,305" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M283,287 L293,297 M283,297 L293,287" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<line x1="190" y1="250" x2="262" y2="250" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<text x="226" y="234" font-size="15" font-weight="400" fill="#2b5a9a" text-anchor="middle">electron</text>
+<text x="120" y="344" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Na  2,8,1</text>
+<text x="330" y="344" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl  2,8,7</text>
+<line x1="420" y1="250" x2="480" y2="250" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<path d="M520,188 L508,188 L508,312 L520,312" fill="none" stroke="#1e2a44" stroke-width="4"/>
+<path d="M600,188 L612,188 L612,312 L600,312" fill="none" stroke="#1e2a44" stroke-width="4"/>
+<text x="560" y="260" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">Na</text>
+<text x="622" y="204" font-size="40" font-weight="700" fill="#2b5a9a" text-anchor="start">+</text>
+<text x="560" y="344" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Na<tspan xml:space="preserve" dy="-0.379em" font-size="78%">+</tspan><tspan xml:space="preserve" dy="0.296em">  2,8</tspan></text>
+<path d="M676,174 L664,174 L664,326 L676,326" fill="none" stroke="#1e2a44" stroke-width="4"/>
+<path d="M804,174 L816,174 L816,326 L804,326" fill="none" stroke="#1e2a44" stroke-width="4"/>
+<circle cx="740" cy="250" r="60" fill="none" stroke="#2e6b62" stroke-width="3"/>
+<text x="740" y="260" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<path d="M693,203 L703,213 M693,213 L703,203" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M735,185 L745,195 M735,195 L745,185" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M777,203 L787,213 M777,213 L787,203" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M795,245 L805,255 M795,255 L805,245" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M777,287 L787,297 M777,297 L787,287" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M735,305 L745,315 M735,315 L745,305" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M693,287 L703,297 M693,297 L703,287" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<circle cx="680" cy="250" r="5" fill="#1e2a44"/>
+<text x="826" y="198" font-size="44" font-weight="700" fill="#b5602e" text-anchor="start">−</text>
+<text x="740" y="344" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl<tspan xml:space="preserve" dy="-0.379em" font-size="78%">−</tspan><tspan xml:space="preserve" dy="0.296em">  2,8,8</tspan></text>
+<circle cx="80" cy="380" r="5" fill="#1e2a44"/>
+<text x="96" y="386" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">electron from the sodium atom</text>
+<path d="M395,375 L405,385 M395,385 L405,375" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<text x="416" y="386" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">electrons from the chlorine atom</text>
+<rect x="60" y="416" width="780" height="96" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="80" y="446" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Metal ion: no outer electrons shown. Non-metal ion: eight electrons.</text>
+<text x="80" y="474" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Each ion goes in square brackets with its charge at the top right, outside the bracket.</text>
+<text x="80" y="498" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Electrons lost = electrons gained: here 1 : 1, so the compound is NaCl.</text>
+</svg>

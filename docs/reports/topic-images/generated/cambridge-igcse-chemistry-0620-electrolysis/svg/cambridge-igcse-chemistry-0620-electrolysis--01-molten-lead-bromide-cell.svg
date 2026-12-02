@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 616" width="900" height="616" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="616" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Electrolysis of molten lead(II) bromide</text>
+
+<line x1="430" y1="150" x2="430" y2="186" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="470" y1="138" x2="470" y2="198" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<text x="430" y="220" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">−</text>
+<text x="470" y="220" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<text x="450" y="244" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">power supply</text>
+<path d="M430,168 L250,168 L250,250" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M470,168 L650,168 L650,250" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round"/>
+<line x1="380" y1="152" x2="300" y2="152" stroke="#2b5a9a" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="330" y="140" font-size="15" font-weight="400" fill="#2b5a9a" text-anchor="middle">electrons (Supplement)</text>
+<rect x="130" y="290" width="640" height="150" rx="0" fill="#f1ebe0" stroke="none" stroke-width="0"/>
+<path d="M130,270 L130,440 Q130,452 142,452 L758,452 Q770,452 770,440 L770,270" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
+<rect x="236" y="250" width="28" height="170" rx="3" fill="#8a8f98" stroke="#1e2a44" stroke-width="3"/>
+<rect x="636" y="250" width="28" height="170" rx="3" fill="#8a8f98" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="370" cy="358" r="24" fill="#dfe9f6" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="370" y="364" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Pb<tspan xml:space="preserve" dy="-0.379em" font-size="78%">2+</tspan></text>
+<circle cx="370" cy="418" r="24" fill="#dfe9f6" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="370" y="424" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Pb<tspan xml:space="preserve" dy="-0.379em" font-size="78%">2+</tspan></text>
+<circle cx="530" cy="358" r="24" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="530" y="364" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Br<tspan xml:space="preserve" dy="-0.379em" font-size="78%">−</tspan></text>
+<circle cx="530" cy="418" r="24" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="530" y="424" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Br<tspan xml:space="preserve" dy="-0.379em" font-size="78%">−</tspan></text>
+<line x1="338" y1="358" x2="296" y2="358" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="338" y1="418" x2="296" y2="418" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="562" y1="358" x2="604" y2="358" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<line x1="562" y1="418" x2="604" y2="418" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text x="450" y="322" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">molten PbBr<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> (inert electrodes)</tspan></text>
+<text x="250" y="488" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">Cathode (−)</text>
+<text x="250" y="512" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">lead: silvery-grey liquid</text>
+<text x="250" y="538" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Pb<tspan xml:space="preserve" dy="-0.379em" font-size="78%">2+</tspan><tspan xml:space="preserve" dy="0.296em"> + 2e</tspan><tspan xml:space="preserve" dy="-0.379em" font-size="78%">−</tspan><tspan xml:space="preserve" dy="0.296em"> → Pb  (Supplement)</tspan></text>
+<text x="650" y="488" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">Anode (+)</text>
+<text x="650" y="512" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">bromine: red-brown fumes</text>
+<text x="650" y="538" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">2Br<tspan xml:space="preserve" dy="-0.379em" font-size="78%">−</tspan><tspan xml:space="preserve" dy="0.296em"> → Br</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> + 2e</tspan><tspan xml:space="preserve" dy="-0.379em" font-size="78%">−</tspan><tspan xml:space="preserve" dy="0.296em">  (Supplement)</tspan></text>
+<text x="450" y="586" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Positive ions (cations) move to the cathode; negative ions (anions) move to the anode.</text>
+</svg>

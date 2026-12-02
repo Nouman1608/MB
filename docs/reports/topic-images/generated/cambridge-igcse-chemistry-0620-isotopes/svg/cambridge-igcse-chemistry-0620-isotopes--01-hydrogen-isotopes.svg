@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 606" width="900" height="606" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="606" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The isotopes of hydrogen</text>
+
+<rect x="40" y="100" width="260" height="360" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="90" y="160" font-size="30" font-weight="700" fill="#2b5a9a" text-anchor="middle">1</text>
+<text x="90" y="196" font-size="30" font-weight="700" fill="#b5602e" text-anchor="middle">1</text>
+<text x="140" y="196" font-size="58" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="170" cy="290" r="70" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="219" cy="240" r="5" fill="#1e2a44"/>
+<circle cx="170" cy="290" r="13" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<text x="170" y="295" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">p</text>
+<text x="170" y="398" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">1 proton, 0 neutrons</text>
+<text x="170" y="426" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">mass number 1, 1 electron</text>
+<rect x="320" y="100" width="260" height="360" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="370" y="160" font-size="30" font-weight="700" fill="#2b5a9a" text-anchor="middle">2</text>
+<text x="370" y="196" font-size="30" font-weight="700" fill="#b5602e" text-anchor="middle">1</text>
+<text x="420" y="196" font-size="58" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="450" cy="290" r="70" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="499" cy="240" r="5" fill="#1e2a44"/>
+<circle cx="437" cy="290" r="13" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<text x="437" y="295" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">p</text>
+<circle cx="463" cy="290" r="13" fill="#b8bec6" stroke="#1e2a44" stroke-width="2"/>
+<text x="463" y="295" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">n</text>
+<text x="450" y="398" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">1 proton, 1 neutron</text>
+<text x="450" y="426" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">mass number 2, 1 electron</text>
+<rect x="600" y="100" width="260" height="360" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="650" y="160" font-size="30" font-weight="700" fill="#2b5a9a" text-anchor="middle">3</text>
+<text x="650" y="196" font-size="30" font-weight="700" fill="#b5602e" text-anchor="middle">1</text>
+<text x="700" y="196" font-size="58" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="730" cy="290" r="70" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="779" cy="240" r="5" fill="#1e2a44"/>
+<circle cx="717" cy="302" r="13" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<text x="717" y="307" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">p</text>
+<circle cx="743" cy="302" r="13" fill="#b8bec6" stroke="#1e2a44" stroke-width="2"/>
+<text x="743" y="307" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">n</text>
+<circle cx="730" cy="277" r="13" fill="#b8bec6" stroke="#1e2a44" stroke-width="2"/>
+<text x="730" y="282" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">n</text>
+<text x="730" y="398" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">1 proton, 2 neutrons</text>
+<text x="730" y="426" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">mass number 3, 1 electron</text>
+<rect x="40" y="480" width="820" height="96" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="60" y="510" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Isotopes: same number of protons, different numbers of neutrons.</text>
+<text x="60" y="538" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Same bottom number, different top number = isotopes.</text>
+<text x="60" y="562" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Different bottom numbers are different elements: <tspan xml:space="preserve" dy="-0.379em" font-size="78%">14</tspan><tspan xml:space="preserve" dy="0.64em" font-size="78%">6</tspan><tspan xml:space="preserve" dy="-0.203em">C and </tspan><tspan xml:space="preserve" dy="-0.379em" font-size="78%">14</tspan><tspan xml:space="preserve" dy="0.64em" font-size="78%">7</tspan><tspan xml:space="preserve" dy="-0.203em">N are not isotopes.</tspan></text>
+</svg>

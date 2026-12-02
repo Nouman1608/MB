@@ -120,6 +120,11 @@ Each stage has one job. Sedimentation and filtration deal with **solids**; carbo
 
 **What treatment does not do.** None of these stages removes **dissolved** salts. Sedimentation and filtration remove only insoluble solids, and chlorination adds a substance. That is why treated tap water is safe to drink but is still not pure water, and why distilled water is used in the laboratory.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-water--01-domestic-water-treatment.webp" width="900" height="692" alt="Four stages of domestic water treatment in order. Sedimentation: large insoluble particles settle. Filtration: smaller insoluble particles are removed, for example through sand and gravel. Carbon: removes tastes and odours. Chlorination: kills microbes. Dissolved salts are not removed, so treated water is safe to drink but not pure." loading="lazy">
+  <figcaption>The four stages of domestic water treatment; dissolved salts are not removed.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - **Using the colour tests to show purity.** They only show that water is present.

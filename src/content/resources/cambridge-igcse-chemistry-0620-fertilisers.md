@@ -71,6 +71,11 @@ An **NPK fertiliser** is a mixture of salts that provides all three elements in 
 
 > Ammonium phosphate provides nitrogen and phosphorus [1]; potassium chloride provides potassium, so all three elements are present [1].
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-fertilisers--01-npk-ions-and-salts.webp" width="900" height="600" alt="Three columns for nitrogen, phosphorus and potassium. Nitrogen comes from the ammonium ion NH4+ or the nitrate ion NO3-, in ammonium nitrate, ammonium sulfate, ammonium phosphate and potassium nitrate. Phosphorus comes from the phosphate ion PO4 3-, in ammonium phosphate. Potassium comes from K+, in potassium nitrate and potassium chloride. An NPK fertiliser is a mixture of salts providing all three, such as ammonium phosphate plus potassium chloride." loading="lazy">
+  <figcaption>Read each ion in a fertiliser formula to see which of N, P and K it provides.</figcaption>
+</figure>
+
 ## Making a fertiliser salt
 
 Fertiliser salts are made by neutralisation. Ammonium sulfate is made from aqueous ammonia, an alkali, and sulfuric acid:

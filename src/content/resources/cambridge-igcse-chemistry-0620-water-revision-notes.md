@@ -79,6 +79,11 @@ Condensed for revision. For the full explanation and worked examples, use the [w
 
 **Not removed:** dissolved salts. Treated water is safe to drink but not pure.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-water--01-domestic-water-treatment.webp" width="900" height="692" alt="Four stages of domestic water treatment in order. Sedimentation: large insoluble particles settle. Filtration: smaller insoluble particles are removed, for example through sand and gravel. Carbon: removes tastes and odours. Chlorination: kills microbes. Dissolved salts are not removed, so treated water is safe to drink but not pure." loading="lazy">
+  <figcaption>The four stages of domestic water treatment; dissolved salts are not removed.</figcaption>
+</figure>
+
 ## Why the stages come in this order
 
 - **Sedimentation first:** the largest particles settle, so the filter does not clog.

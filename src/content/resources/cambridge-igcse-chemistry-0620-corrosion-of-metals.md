@@ -66,6 +66,11 @@ A standard investigation uses three test tubes, each with a clean iron nail, lef
 
 **Model answer (4 marks):** "In tube B there is water but no oxygen, because boiling removed dissolved oxygen and the oil stops more dissolving [1]; the nail does not rust [1]. In tube C there is air but no water, because the calcium chloride is a drying agent [1]; the nail does not rust. Only tube A, with both, rusts, so both water and oxygen are needed [1]."
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-corrosion-of-metals--01-three-tube-rusting.webp" width="900" height="690" alt="Three test tubes each holding an iron nail. Tube A: nail in tap water, open, so water and oxygen are present and the nail rusts. Tube B: nail in boiled water with a layer of oil, so only water is present and there is no rust. Tube C: nail with anhydrous calcium chloride, stoppered, so only oxygen in dry air is present and there is no rust." loading="lazy">
+  <figcaption>Only tube A has both water and oxygen, and only its nail rusts.</figcaption>
+</figure>
+
 ## Barrier methods
 
 A **barrier method** puts a layer over the iron that **excludes oxygen or water** from its surface. Without contact with both, the iron cannot rust.
