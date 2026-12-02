@@ -60,6 +60,11 @@ Whole-topic notes: [rocks, ores and minerals revision notes](/resources/o-level-
 - **Phytomining**: grow plants → they absorb metal compounds → harvest and burn → recover metal from ash.
 - **Bioleaching**: bacteria release metal compounds into solution → metal extracted from the solution.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-extraction-of-rocks-ores-and-minerals-5014--01-extraction-methods.webp" width="900" height="592" alt="Three columns comparing surface, subsurface and biological extraction: named methods, what each suits, one plus and one minus." loading="lazy">
+  <figcaption>Three groups of extraction methods: what each suits, with one plus and one minus.</figcaption>
+</figure>
+
 ## Eight decision factors
 
 | Factor | How it affects the decision |

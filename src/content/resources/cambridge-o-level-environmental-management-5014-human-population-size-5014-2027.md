@@ -35,6 +35,11 @@ Every change in the size of a population comes from four flows:
 
 The first bracket is **natural change**; the second is **net migration**. For the world as a whole there is no migration, so world population changes only through births and deaths. For a country, region or city, migration can matter as much as natural change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-human-population-size-5014-2027--01-population-change-equation.webp" width="900" height="725" alt="Population change equals natural change (births minus deaths) plus net migration (immigrants minus emigrants). Growth rate is total change divided by starting population times 100. Five named factors change population." loading="lazy">
+  <figcaption>Population change = (births - deaths) + (immigrants - emigrants), and the five named factors that change it.</figcaption>
+</figure>
+
 ## Factors that affect population change (7.2.1)
 
 ### (a) Birth rates: children per woman

@@ -57,6 +57,11 @@ through the calculations and "discuss" answers the sub-topic generates.
 Strategies in the first column cut demand, so fewer resources are used at all. Those in the second column
 make better use of supply, often helping renewable resources replace fossil fuels.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-conservation-and-management-of-energy--01-two-families-of-strategy.webp" width="900" height="538" alt="Two columns: five strategies that use less energy, and three strategies that supply or store energy differently, with the four new energy resources listed below." loading="lazy">
+  <figcaption>The eight strategies for managing energy resources sort into two families.</figcaption>
+</figure>
+
 ## The eight strategies explained
 
 **Reducing consumption.** Switching off lights and devices not in use, turning heating down by a degree,

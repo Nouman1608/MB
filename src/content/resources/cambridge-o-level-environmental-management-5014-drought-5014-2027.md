@@ -100,6 +100,11 @@ The syllabus lists five strategies, one of which has four parts.
 
 The calculation shows why conservation is often the first response: it costs little and extends supply significantly. A good evaluation adds that evaporation from the reservoir in hot weather would shorten both figures.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-drought-5014-2027--01-strategies-before-during-after.webp" width="900" height="646" alt="Three columns, before, during and after a drought, showing where the five drought strategies are used, followed by what each strategy involves." loading="lazy">
+  <figcaption>The five drought strategies by stage. Water conservation is used before and during; international aid during and after.</figcaption>
+</figure>
+
 ## Benefits and limitations (6.4.5)
 
 | Strategy | Benefit | Limitation |

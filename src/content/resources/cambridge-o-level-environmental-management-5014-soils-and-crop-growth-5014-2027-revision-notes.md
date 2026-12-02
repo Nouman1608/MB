@@ -85,6 +85,11 @@ Whole-topic notes: [Topic 2 Land revision notes](/resources/o-level-environmenta
 | Nutrients | Leached | Held | Held |
 | Cultivation | Easy | Heavy, sticky | Easy |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-soils-and-crop-growth-5014-2027--01-sand-clay-loam.webp" width="900" height="442" alt="Three columns comparing sand, clay and loam for particles, pores, drainage, water holding, air, nutrients and cultivation." loading="lazy">
+  <figcaption>Sand, clay and loam compared. Loam combines the good features of both.</figcaption>
+</figure>
+
 ## Loam: five reasons (learn in syllabus order)
 
 1. Ideal combination of mineral particles and pore spaces.

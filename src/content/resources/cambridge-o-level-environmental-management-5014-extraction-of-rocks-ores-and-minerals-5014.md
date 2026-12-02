@@ -84,6 +84,11 @@ flooding, poor air and gas explosions.
 Both are slow and give small amounts of metal, but they use land that is already damaged and avoid digging
 new pits.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-extraction-of-rocks-ores-and-minerals-5014--01-extraction-methods.webp" width="900" height="592" alt="Three columns comparing surface, subsurface and biological extraction: named methods, what each suits, one plus and one minus." loading="lazy">
+  <figcaption>Three groups of extraction methods: what each suits, with one plus and one minus.</figcaption>
+</figure>
+
 ## The decision to extract
 
 The eight factors fall into three questions:

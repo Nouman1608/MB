@@ -44,6 +44,11 @@ Condensed notes for sub-topic 4.4 Ozone depletion in the Cambridge O Level Envir
 
 Ozone layer = lower stratosphere (from 4.1). The deepest thinning is over Antarctica in spring.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-ozone-depletion-5014-2027--01-cfc-to-impacts-chain.webp" width="900" height="660" alt="Flow diagram: CFCs from aerosols and refrigerants are unreactive at ground level and drift up to the stratosphere; ultraviolet radiation breaks them apart; chlorine is released and destroys ozone; the thinner ozone layer lets higher levels of solar radiation reach the surface, causing increased rates of cancer and cataracts and damage to vegetation, so crop yields fall." loading="lazy">
+  <figcaption>From CFCs to impacts: how ozone depletion happens and what follows.</figcaption>
+</figure>
+
 ## Impact chain
 
 CFCs → thinner ozone layer → less ultraviolet absorbed → **higher levels of solar radiation reach the surface** → then:
