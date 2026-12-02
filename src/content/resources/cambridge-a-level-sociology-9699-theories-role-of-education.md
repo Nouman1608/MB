@@ -86,6 +86,11 @@ Both views tie education to the economy; they disagree about who should run it.
 - Of social democrats: expansion has not closed class gaps, and Wolf questions the automatic link between spending and growth.
 - Of the New Right: Phillip Brown (1990) described a shift to **parentocracy**, where a child's education depends on the wealth and wishes of parents rather than ability and effort. Marxists add that vocational schemes can train young people in attitudes for low-paid work; Dan Finn (1987) argued that British youth training schemes supplied cheap labour and lowered unemployment figures rather than providing real skills.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-theories-role-of-education--01-new-right-social-democratic.webp" width="900" height="567" alt="Social democratic and New Right views. A table with columns Social democratic, New Right. Core aim; Equal opportunity and growth together; Standards, efficiency and choice. Key idea; Human capital: Schultz (1961); Vouchers: Friedman (1955); competition: Chubb and Moe (1990). Policy; Comprehensive schools, free state education, wider higher education; Marketisation, league tables, vocationalism. Main criticism; Expansion has not closed class gaps; Wolf doubts spending automatically boosts growth; Brown (1990): parentocracy, wealth and wishes of parents replace ability and effort; Finn (1987): youth training gave cheap labour, not real skills. Both tie education to growth; they disagree about state versus market." loading="lazy">
+  <figcaption>Social democratic and New Right views of education and the economy.</figcaption>
+</figure>
+
 ## Worked example: Question 3 style
 
 *Quotation:* "Education exists mainly to meet the needs of the economy." Give two arguments against this view.

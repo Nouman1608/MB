@@ -52,6 +52,11 @@ Education is the main official route to better life chances, and expansion has g
 
 **Counter to Saunders:** childhood "ability" is shaped by class, so controlling for it can hide class effects.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-education-and-social-mobility--01-meritocracy-evidence-grid.webp" width="900" height="599" alt="Is the system meritocratic?. A table with columns Supports meritocracy, Challenges meritocracy. Saunders, Unequal but Fair? (1996): ability and effort predicted outcomes better than class in a British cohort; Halsey, Heath and Ridge, Origins and Destinations (1980): service-class boys far more likely to reach university. Mass schooling and wider higher education; Brown (1990): parentocracy, wealth plus parental wishes. Anonymous marking and anti-discrimination law; Collins, The Credential Society (1979): credentials filter for status culture. Functionalist role allocation; Bourdieu: schools reward cultural capital as if it were ability. Meritocracy: rewards allocated by ability plus effort (Young, 1958). Counter to Saunders: childhood ability is shaped by class, so controlling for it can hide class effects." loading="lazy">
+  <figcaption>Evidence for and against the claim that education is meritocratic.</figcaption>
+</figure>
+
 ## Explaining the link between background and education
 
 - **Boudon (1974):**

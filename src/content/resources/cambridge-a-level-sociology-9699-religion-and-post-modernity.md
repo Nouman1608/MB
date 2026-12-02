@@ -169,6 +169,11 @@ transition and marginality together); they are better at explaining why people j
 movements grow at particular times; and the label "fundamentalism" can be applied loosely to very
 different groups, so essays should define it and use specific cases.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-religion-and-post-modernity--01-fundamentalism-five.webp" width="900" height="521" alt="Five explanations of fundamentalism. A table with columns Explanation, One-line summary. Cultural defence; Religion protects identity against an external threat (Bruce). Cultural transition; Religion eases migration or rapid change. Disengagement; Withdrawal from a society seen as corrupt. Marginality; The deprived seek certainty and hope (theodicy of disprivilege). Religious revival; Renewal against perceived moral decline. Say where each of the five explanations fits best." loading="lazy">
+  <figcaption>Five explanations for the growth of fundamentalism.</figcaption>
+</figure>
+
 ## Worked example: applying the five explanations
 
 *Original practice question:* "Marginality is the main reason for the growth of fundamentalist

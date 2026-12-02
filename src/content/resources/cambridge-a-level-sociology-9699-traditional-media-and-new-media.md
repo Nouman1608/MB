@@ -97,6 +97,11 @@ streaming services, and social media carry professional content. Andrew Chadwick
 Media System* (2013) argues that older and newer media logics now operate together, so the useful
 question is how they combine rather than which one has won.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-traditional-media-and-new-media--01-old-versus-new.webp" width="900" height="577" alt="Traditional media versus new media. A table with columns Traditional, New. One-to-many; Many-to-many. Professional producers; Professional plus user-generated. Editors as gatekeepers; Algorithms and users as gatekeepers. Scheduled; On demand. National; Global. Easier to regulate; Harder to regulate. Lister et al. (2003): new media are digital, interactive, hypertextual and virtual. The boundary is blurred: newspapers online, broadcasters streaming." loading="lazy">
+  <figcaption>Traditional media and new media compared.</figcaption>
+</figure>
+
 ## Debates about who controls the media
 
 - **Owners (instrumental Marxist view):** proprietors use ownership to shape content. The closure

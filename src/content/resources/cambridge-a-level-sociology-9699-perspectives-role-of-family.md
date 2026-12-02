@@ -114,6 +114,11 @@ Feminists agree with Marxists that the family is a site of inequality, but argue
 
 **Evaluating feminist responses.** Feminists show that the family's benefits are not shared equally, but critics argue they underestimate women's choice and agency and the extent of change. Feminists also differ: radical feminists see little progress, liberal feminists see a lot.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-perspectives-role-of-family--01-comparing-three.webp" width="900" height="556" alt="Comparing the three perspectives. A table with columns Functionalist, Marxist, Feminist. Who benefits?; Society and all members; Capitalism and ruling class; Men (and capitalism, for Marxist feminists). Consensus or conflict?; Consensus; Conflict; Conflict. View of change; Family adapts to fit society; Family changes as capitalism changes; Change depends on women’s struggle and law. Main blind spot; Conflict and abuse; Gender; Agency and diversity among women. Marxism and feminism disagree about who benefits. Say which perspective or study makes each criticism." loading="lazy">
+  <figcaption>Functionalist, Marxist and feminist views of the family compared.</figcaption>
+</figure>
+
 ## Worked example: evaluating a theory
 
 *Question (practice): Evaluate the functionalist theory of the family.*
