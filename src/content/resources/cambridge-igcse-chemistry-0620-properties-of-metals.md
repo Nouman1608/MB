@@ -101,6 +101,11 @@ copper + oxygen → copper(II) oxide
 
 Magnesium ribbon burns with a very bright white flame and leaves a white powder. Copper does not burn when heated in air; its surface turns black as copper(II) oxide forms. Sodium tarnishes in air within seconds, which is why it is stored under oil. Metal oxides are generally **basic**, which links this outcome to subtopic 7.2 Oxides: a non-metal oxide such as carbon dioxide or sulfur dioxide is acidic instead.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-properties-of-metals--01-three-reactions-of-metals.webp" width="900" height="650" alt="Three cards. Dilute acids: metal plus acid gives salt plus hydrogen, for example Fe plus 2HCl gives FeCl2 plus H2; fizzing, the metal dissolves, the mixture warms, a lighted splint gives a squeaky pop; copper, silver and gold do not react. Cold water and steam: metal plus cold water gives metal hydroxide plus hydrogen, such as 2Na plus 2H2O gives 2NaOH plus H2; metal plus steam gives metal oxide plus hydrogen, such as Mg plus H2O gives MgO plus H2. Oxygen: metal plus oxygen gives metal oxide, such as 2Mg plus O2 gives 2MgO with a bright white flame; metal oxides are generally basic." loading="lazy">
+  <figcaption>Metals react with dilute acids, with water or steam, and with oxygen; each has a general equation.</figcaption>
+</figure>
+
 ## Worked example 1: classifying elements from data
 
 *The data below are invented for practice.*

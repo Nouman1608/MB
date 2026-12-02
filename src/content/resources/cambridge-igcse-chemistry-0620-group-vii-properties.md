@@ -95,6 +95,11 @@ These are redox reactions: the added halogen is reduced and the halide ion is ox
 
 > The colourless solution turns brown, because iodine forms. Chlorine is more reactive than iodine, so chlorine displaces iodine from the iodide: Cl₂ + 2NaI → 2NaCl + I₂.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-group-vii-properties--01-displacement-grid.webp" width="900" height="640" alt="A grid of halogens added to aqueous halide solutions. Chlorine with bromide gives orange (bromine), with iodide gives brown (iodine). Bromine with iodide gives brown; bromine with chloride gives no reaction. Iodine with chloride or bromide gives no reaction. A halogen displaces any halide below it in the group. Cl2 plus 2KBr gives 2KCl plus Br2; Br2 plus 2KI gives 2KBr plus I2." loading="lazy">
+  <figcaption>A more reactive halogen displaces a less reactive halide: chlorine displaces bromide and iodide, bromine displaces iodide, iodine displaces neither.</figcaption>
+</figure>
+
 ## Deducing a reactivity order from results
 
 Questions sometimes give displacement results for halogens labelled with letters and ask for an order of reactivity. Count how many halides each halogen displaces: the one that displaces the most is the most reactive.

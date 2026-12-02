@@ -157,6 +157,11 @@ percentage purity = mass of pure substance ÷ mass of impure sample × 100
   1.98 g of CO₂. n(CO₂) = 1.98 ÷ 44 = 0.0450 mol = n(CaCO₃); mass of CaCO₃ = 0.0450 × 100 =
   4.50 g; purity = 4.50 ÷ 5.00 × 100 = **90.0%**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-the-mole-and-the-avogadro-constant--01-mass-to-gas-volume.webp" width="900" height="610" alt="Three moves for the volume of carbon dioxide from heating 4.2 g of magnesium carbonate, Mr 84, in MgCO3 giving MgO plus CO2. Into moles: 4.2 divided by 84 is 0.050 mol of magnesium carbonate. Ratio 1 to 1: 0.050 mol of carbon dioxide. Out of moles: 0.050 times 24 is 1.2 dm3, which is 1200 cm3. Extended tools: n equals m divided by M, gas volume equals n times 24, particles equal n times 6.02 times 10 to the 23. Core: concentration is measured in g/dm3 or mol/dm3." loading="lazy">
+  <figcaption>Every calculation in three moves: into moles, use the ratio, out of moles (Extended).</figcaption>
+</figure>
+
 ## Choosing the right route
 
 | You are given | Convert to moles with | Then |

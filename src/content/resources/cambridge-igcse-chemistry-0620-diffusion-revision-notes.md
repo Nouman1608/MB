@@ -66,6 +66,11 @@ Check any definition you write for those three highlighted ideas.
 
 NH₃(g) + HCl(g) → NH₄Cl(s)
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-diffusion--01-ammonia-hcl-tube.webp" width="900" height="566" alt="A horizontal tube with an ammonia end on the left and a hydrochloric acid end on the right. Ammonia (Mr 17) is lighter, moves faster and travels further, hydrogen chloride (Mr 36.5) travels less far, so a white ring of ammonium chloride forms nearer the hydrochloric acid end. NH3(g) plus HCl(g) gives NH4Cl(s). Extended: the lower the Mr, the faster a gas diffuses." loading="lazy">
+  <figcaption>Ammonia diffuses faster than hydrogen chloride, so the white ring forms nearer the hydrochloric acid end.</figcaption>
+</figure>
+
 ## Relative molecular mass and rate *(Extended only)*
 
 - **Effect**: the lower the Mᵣ, the faster the gas diffuses.

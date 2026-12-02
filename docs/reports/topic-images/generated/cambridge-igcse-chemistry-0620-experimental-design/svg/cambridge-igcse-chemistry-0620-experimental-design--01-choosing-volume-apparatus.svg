@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 596" width="900" height="596" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="596" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Choosing apparatus to measure volume</text>
+
+<text x="450" y="128" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">If the question says…</text>
+<rect x="40" y="150" width="195" height="380" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="40" y="150" width="195" height="56" rx="14" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="137" y="185" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">Volumetric pipette</text>
+<rect x="132" y="226" width="10" height="70" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<ellipse cx="137" cy="321" rx="22" ry="34" fill="#cfe3ef" stroke="#1e2a44" stroke-width="3"/>
+<rect x="132" y="354" width="10" height="56" rx="3" fill="#cfe3ef" stroke="#1e2a44" stroke-width="3"/>
+<line x1="125" y1="250" x2="149" y2="250" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<rect x="52" y="428" width="171" height="90" rx="10" fill="#f2e7b8"/>
+<text x="137" y="456" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">“exactly 25.0 cm<tspan xml:space="preserve" dy="-0.379em" font-size="78%">3</tspan></text>
+<text x="137" y="477.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">of alkali into a</text>
+<text x="137" y="499.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">flask”</text>
+<rect x="250" y="150" width="195" height="380" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="250" y="150" width="195" height="56" rx="14" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="347" y="185" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">Burette</text>
+<rect x="333" y="226" width="28" height="150" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<line x1="333" y1="240" x2="343" y2="240" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="333" y1="262" x2="343" y2="262" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="333" y1="284" x2="343" y2="284" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="333" y1="306" x2="343" y2="306" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="333" y1="328" x2="343" y2="328" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="333" y1="350" x2="343" y2="350" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<rect x="327" y="376" width="40" height="12" rx="3" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="347" y1="388" x2="347" y2="410" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<rect x="262" y="428" width="171" height="90" rx="10" fill="#f2e7b8"/>
+<text x="347" y="456" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">“add acid until</text>
+<text x="347" y="477.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">the indicator</text>
+<text x="347" y="499.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">changes colour”</text>
+<rect x="460" y="150" width="195" height="380" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="460" y="150" width="195" height="56" rx="14" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="557" y="185" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">Measuring cylinder</text>
+<rect x="535" y="226" width="44" height="160" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<rect x="535" y="296" width="44" height="90" rx="0" fill="#cfe3ef" stroke="none" stroke-width="0"/>
+<rect x="535" y="226" width="44" height="160" rx="3" fill="none" stroke="#1e2a44" stroke-width="3"/>
+<line x1="535" y1="242" x2="547" y2="242" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="535" y1="262" x2="547" y2="262" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="535" y1="282" x2="547" y2="282" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="535" y1="302" x2="547" y2="302" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="535" y1="322" x2="547" y2="322" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="535" y1="342" x2="547" y2="342" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="535" y1="362" x2="547" y2="362" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<rect x="521" y="386" width="72" height="14" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<rect x="472" y="428" width="171" height="90" rx="10" fill="#f2e7b8"/>
+<text x="557" y="456" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">“about 50 cm<tspan xml:space="preserve" dy="-0.379em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="0.296em"> of</tspan></text>
+<text x="557" y="477.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">acid, in excess”</text>
+<rect x="670" y="150" width="195" height="380" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="670" y="150" width="195" height="56" rx="14" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="767" y="185" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">Gas syringe</text>
+<rect x="705" y="266" width="100" height="38" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<line x1="717" y1="266" x2="717" y2="278" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="737" y1="266" x2="737" y2="278" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="757" y1="266" x2="757" y2="278" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="777" y1="266" x2="777" y2="278" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="797" y1="266" x2="797" y2="278" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<rect x="805" y="282" width="46" height="4" rx="1" fill="#1e2a44" stroke="#1e2a44" stroke-width="1"/>
+<rect x="849" y="270" width="8" height="28" rx="2" fill="#1e2a44" stroke="#1e2a44" stroke-width="1"/>
+<rect x="697" y="278" width="8" height="14" rx="2" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<line x1="697" y1="285" x2="683" y2="285" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<rect x="682" y="428" width="171" height="90" rx="10" fill="#f2e7b8"/>
+<text x="767" y="456" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">“measure the gas</text>
+<text x="767" y="477.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">given off every</text>
+<text x="767" y="499.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">20 s”</text>
+<text x="450" y="566" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Use the apparatus that matches the quantity: fixed volume, variable volume, approximate volume, or gas.</text>
+</svg>

@@ -87,6 +87,11 @@ Why nitric acid: removes carbonate (which would also precipitate); HCl would add
 
 Memory aids: the two **reds** are Li (red) and Ca (orange-red); the two **greens** are Ba (light green) and Cu (blue-green).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-identification-of-ions-and-gases--01-gas-and-flame-tests.webp" width="900" height="590" alt="Gas tests: ammonia turns damp red litmus paper blue; carbon dioxide turns limewater milky; chlorine bleaches damp litmus paper; hydrogen pops with a lighted splint; oxygen relights a glowing splint; sulfur dioxide turns acidified potassium manganate(VII) from purple to colourless. Flame test colours: lithium red, sodium yellow, potassium lilac, calcium orange-red, barium light green, copper blue-green." loading="lazy">
+  <figcaption>Gas tests and flame test colours for the ions and gases on the 0620 list.</figcaption>
+</figure>
+
 ## Deduction routine for an unknown salt
 
 1. **Flame test** → identifies Li⁺, Na⁺, K⁺, Ca²⁺, Ba²⁺ or Cu²⁺.

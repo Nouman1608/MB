@@ -71,6 +71,11 @@ ANODE:   concentrated halide?                          yes → halogen  no → o
 | Conc. NaCl(aq) | hydrogen: colourless bubbles (pops with lighted splint) | chlorine: pale yellow-green bubbles (bleaches damp litmus) |
 | Dilute H₂SO₄ | hydrogen: colourless bubbles, twice the volume | oxygen: colourless bubbles (relights glowing splint) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-electrolysis--01-molten-lead-bromide-cell.webp" width="900" height="616" alt="An electrolysis cell with a power supply, two inert electrodes and molten lead(II) bromide. Pb2+ ions move to the cathode, which is negative, where lead forms as a silvery-grey liquid. Br- ions move to the anode, which is positive, where bromine forms as red-brown fumes. Half-equations (Supplement): Pb2+ plus 2e- gives Pb; 2Br- gives Br2 plus 2e-. Electrons flow in the external circuit." loading="lazy">
+  <figcaption>Cations move to the cathode and anions to the anode; here lead forms at the cathode and bromine at the anode.</figcaption>
+</figure>
+
 ## Copper(II) sulfate (Supplement)
 
 - **Carbon electrodes:** cathode — pink-brown copper; anode — oxygen bubbles; blue colour

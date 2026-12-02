@@ -86,6 +86,11 @@ Cu2+ + 2e- → Cu        (electrons gained: reduction)
 
 The number of electrons lost must equal the number gained. In 2Fe²⁺ + Cl₂ → 2Fe³⁺ + 2Cl⁻, each Fe²⁺ loses one electron (two in total), and the chlorine molecule gains two electrons to form two chloride ions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-redox--01-oxygen-and-electron-transfer.webp" width="900" height="670" alt="Core: in Fe2O3 plus 3CO gives 2Fe plus 3CO2, oxygen is transferred from iron(III) oxide to carbon monoxide. Fe2O3 loses oxygen so it is reduced; CO gains oxygen so it is oxidised. Extended: in Zn plus Fe2+ gives Zn2+ plus Fe, zinc loses two electrons, Zn gives Zn2+ plus 2e-, which is oxidation; Fe2+ plus 2e- gives Fe, which is reduction. OIL RIG: oxidation is loss, reduction is gain of electrons." loading="lazy">
+  <figcaption>Oxidation and reduction as oxygen transfer (Core) and as electron transfer (Extended).</figcaption>
+</figure>
+
 ## Oxidation numbers (Supplement)
 
 The four rules in the syllabus:

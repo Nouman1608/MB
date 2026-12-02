@@ -103,6 +103,11 @@ In an alloy the different atoms sit *within* the metal's own structure, in no fi
 
 *The marking points are "same size / regular layers in the pure metal", "different sized atoms in the alloy" and "layers cannot slide". Writing "the atoms are bonded more strongly" does not earn credit, because the explanation is about layers sliding, not bond strength.*
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-alloys-and-their-properties--01-pure-metal-and-alloy.webp" width="900" height="690" alt="Two particle diagrams. A pure metal has atoms all the same size in regular layers that can slide over each other. An alloy has some atoms of a different size mixed in, which disrupt the layers so they can no longer slide over each other (Extended). Alloys can be harder and stronger than the pure metal." loading="lazy">
+  <figcaption>Atoms of a different size in an alloy disrupt the layers, so alloys can be harder and stronger than the pure metal.</figcaption>
+</figure>
+
 ## Worked example: a percentage composition
 
 *The figures below are invented for practice.*

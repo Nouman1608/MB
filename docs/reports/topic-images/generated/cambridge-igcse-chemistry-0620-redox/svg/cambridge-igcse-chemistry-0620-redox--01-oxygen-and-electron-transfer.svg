@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 670" width="900" height="670" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="670" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Oxidation and reduction</text>
+
+<rect x="40" y="100" width="820" height="270" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Oxygen transfer (Core)</text>
+<rect x="60" y="230" width="150" height="56" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="135" y="266" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">Fe<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan></text>
+<rect x="250" y="230" width="150" height="56" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="325" y="266" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">3CO</text>
+<rect x="490" y="230" width="150" height="56" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="565" y="266" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">2Fe</text>
+<rect x="680" y="230" width="150" height="56" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="755" y="266" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">3CO<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="225" y="266" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<text x="655" y="266" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<line x1="410" y1="258" x2="480" y2="258" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<path d="M135,222 C135,168 325,168 325,222" fill="none" stroke="#8a6d0d" stroke-width="3.5" marker-end="url(#ahO)"/>
+<text x="230" y="170" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">oxygen transferred</text>
+<text x="135" y="316" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">loses oxygen:</text>
+<text x="135" y="338" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">reduced</text>
+<text x="325" y="316" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">gains oxygen:</text>
+<text x="325" y="338" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">oxidised</text>
+<rect x="40" y="390" width="820" height="250" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="424" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">Electron transfer (Extended)</text>
+<text x="450" y="468" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">Zn + Fe<tspan xml:space="preserve" dy="-0.379em" font-size="78%">2+</tspan><tspan xml:space="preserve" dy="0.296em"> → Zn</tspan><tspan xml:space="preserve" dy="-0.379em" font-size="78%">2+</tspan><tspan xml:space="preserve" dy="0.296em"> + Fe</tspan></text>
+<rect x="70" y="494" width="370" height="62" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="255" y="522" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Zn → Zn<tspan xml:space="preserve" dy="-0.379em" font-size="78%">2+</tspan><tspan xml:space="preserve" dy="0.296em"> + 2e</tspan><tspan xml:space="preserve" dy="-0.379em" font-size="78%">−</tspan></text>
+<text x="255" y="546" font-size="16" font-weight="400" fill="#b5602e" text-anchor="middle">oxidation: loss of electrons</text>
+<rect x="460" y="494" width="370" height="62" rx="10" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="645" y="522" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Fe<tspan xml:space="preserve" dy="-0.379em" font-size="78%">2+</tspan><tspan xml:space="preserve" dy="0.296em"> + 2e</tspan><tspan xml:space="preserve" dy="-0.379em" font-size="78%">−</tspan><tspan xml:space="preserve" dy="0.296em"> → Fe</tspan></text>
+<text x="645" y="546" font-size="16" font-weight="400" fill="#2b5a9a" text-anchor="middle">reduction: gain of electrons</text>
+<text x="450" y="598" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">OIL RIG: Oxidation Is Loss, Reduction Is Gain (of electrons). Electrons lost = electrons gained.</text>
+</svg>

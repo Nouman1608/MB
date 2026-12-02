@@ -67,6 +67,11 @@ gives 3 (Al³⁺).
   electrons**.
 - No negative ions; no electron pairs drawn between two ions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-metallic-bonding--01-metallic-lattice.webp" width="900" height="600" alt="A grid of positive ions in regular layers with small delocalised electrons between them, not attached to any one ion. Metallic bonding is the electrostatic attraction between the positive ions in a giant metallic lattice and a sea of delocalised electrons. The delocalised electrons carry charge so metals conduct in the solid and molten state. Layers of positive ions slide over each other while the electrons move with them, so the attraction is maintained and the metal is malleable and ductile. Extended content." loading="lazy">
+  <figcaption>Positive ions in layers in a sea of delocalised electrons explain conductivity and malleability (Extended).</figcaption>
+</figure>
+
 ## Property explanations
 
 **Electrical conductivity**

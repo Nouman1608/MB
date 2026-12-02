@@ -69,6 +69,11 @@ So: **neutrons = mass number − proton number**. In a neutral atom, **electrons
 | Phosphorus | 15 | 31 | 15 | 31 − 15 = 16 | 15 |
 | Calcium | 20 | 40 | 20 | 40 − 20 = 20 | 20 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-atomic-structure-and-the-periodic-table--01-aluminium-ion-symbol-and-shells.webp" width="900" height="570" alt="The symbol of the aluminium ion with mass number 27, proton number 13 and charge 3+. It has 13 protons, 14 neutrons (27 minus 13) and 10 electrons (13 minus 3). A shell diagram shows a nucleus of 13 protons and 14 neutrons with 2 electrons in the first shell and 8 in the second, configuration 2,8." loading="lazy">
+  <figcaption>Reading the symbol of Al³⁺: 13 protons, 14 neutrons and 10 electrons arranged 2,8.</figcaption>
+</figure>
+
 ## Electronic configuration, 1 to 20
 
 Electrons fill shells from the nucleus outwards. For proton numbers 1 to 20:
