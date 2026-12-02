@@ -98,6 +98,11 @@ Days pass before antibody levels rise because there are very few matching lympho
 
 Plasma cells are adapted for antibody secretion: they have extensive **rough endoplasmic reticulum** to make the protein, a large **Golgi apparatus** to modify and package it, and many **mitochondria** to supply ATP.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-the-immune-system--01-primary-immune-response.webp" width="900" height="446" alt="Seven boxes in order: 1 a macrophage engulfs the pathogen and presents antigen; 2 a T-helper cell with a complementary receptor binds the antigen, which is clonal selection; 3 the T-helper cell divides by mitosis, which is clonal expansion, and releases cytokines; 4 the matching B-lymphocyte that has bound antigen is stimulated by cytokines and divides by mitosis; 5 plasma cells differentiate from B cells and secrete antibodies; 6 T-killer cells are activated by cytokines and kill infected body cells showing the antigen; 7 memory B and T cells form from the clones and remain long term." loading="lazy">
+  <figcaption>The primary immune response runs from macrophage to plasma cells, T-killer cells and memory cells.</figcaption>
+</figure>
+
 ## Memory cells and the secondary response
 
 Memory cells are **long-lived** and far more numerous than the original matching lymphocytes. If the same antigen enters again:

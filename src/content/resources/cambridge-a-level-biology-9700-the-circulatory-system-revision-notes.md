@@ -44,6 +44,11 @@ The mammalian circulatory system is a **closed double circulation** made of a he
 
 Arteries leave the heart; veins return to it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-the-circulatory-system--01-double-circulation-vessels.webp" width="900" height="604" alt="A loop diagram of the double circulation. Deoxygenated blood (blue arrows) flows from the body through the vena cava to the right atrium, then the right ventricle, then through the pulmonary artery to the lungs. Oxygenated blood (orange arrows) flows from the lungs through the pulmonary vein to the left atrium, then the left ventricle, then through the aorta to the body. Arteries leave the heart; veins return to it." loading="lazy">
+  <figcaption>Blood passes through the heart twice in each circuit: body to lungs, then lungs to body.</figcaption>
+</figure>
+
 ## Vessel structure and function
 
 | Vessel | Key features | Why |

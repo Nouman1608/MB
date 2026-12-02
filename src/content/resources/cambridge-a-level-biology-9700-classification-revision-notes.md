@@ -75,6 +75,11 @@ These notes cover section 18.1 Classification (learning outcomes 1 to 6) of Topi
 - Same genus → also same family, order, class, phylum, kingdom.
 - Binomial: *Panthera leo* (lion); *Panthera tigris* (tiger) = same genus.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-classification--01-taxonomic-hierarchy.webp" width="900" height="728" alt="A stack of seven bars narrowing downwards: kingdom, phylum, class, order, family, genus and species. An arrow beside the stack shows that a lower rank means fewer, more closely related organisms. Two organisms in the same genus are also in the same family, order, class, phylum and kingdom; the lion Panthera leo and tiger Panthera tigris share the genus Panthera." loading="lazy">
+  <figcaption>The taxonomic hierarchy narrows from kingdom to species.</figcaption>
+</figure>
+
 ## 18.1.5 The four eukaryotic kingdoms
 
 | Feature | Protoctista | Fungi | Plantae | Animalia |

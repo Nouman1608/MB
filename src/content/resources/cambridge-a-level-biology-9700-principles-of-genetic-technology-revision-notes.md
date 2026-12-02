@@ -94,6 +94,11 @@ These notes cover section 19.1 Principles of genetic technology (learning outcom
 
 *Worked reminder:* 3 copies, 12 cycles → 3 × 4096 = **12 288**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-principles-of-genetic-technology--01-pcr-three-steps.webp" width="900" height="370" alt="Three boxes in order show one PCR cycle: denature at about 95 degrees Celsius, where hydrogen bonds break and the strands separate; anneal at about 55 to 65 degrees Celsius, where two primers bind to the ends of the target; extend at about 72 degrees Celsius, where Taq polymerase adds nucleotides from the primers. The cycle is repeated. The maximum number of copies after n cycles is the starting number multiplied by 2 to the power n; for 3 copies and 12 cycles this is 3 times 4096, which is 12288." loading="lazy">
+  <figcaption>Each PCR cycle denatures, anneals and extends, doubling the target DNA at most.</figcaption>
+</figure>
+
 ## Gel electrophoresis (19.1.9)
 
 - DNA negative (phosphate groups) → moves to **anode (+)**.

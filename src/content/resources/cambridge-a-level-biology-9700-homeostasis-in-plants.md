@@ -121,6 +121,11 @@ Illustrative data: mean stomatal aperture of leaf strips after 30 minutes.
 
 Percentage decrease caused by ABA = (8.0 − 2.4) ÷ 8.0 × 100 = **70 %**. With the calcium blocker, the decrease is (8.0 − 6.8) ÷ 8.0 × 100 = **15 %**. Blocking Ca²⁺ entry largely prevents ABA from closing the stomata, which supports the idea that Ca²⁺ is needed as a second messenger. The small remaining effect could come from calcium released from internal stores, which the drug may not block.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-homeostasis-in-plants--01-aba-stomatal-closure.webp" width="900" height="473" alt="Five boxes in order: water stress produces ABA; ABA binds to receptors on the guard cell surface membrane; calcium ions enter the cytoplasm from outside and from the vacuole and act as the second messenger; ion channels open so potassium ions and anions leave and proton pumps are inhibited; water leaves by osmosis, the guard cells become flaccid, the stoma closes and transpiration falls." loading="lazy">
+  <figcaption>ABA closes stomata through a calcium second messenger and loss of water from the guard cells.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Saying stomata close at night "to stop photosynthesis". They close because **no CO₂ is needed** in the dark, so water would be lost for nothing.

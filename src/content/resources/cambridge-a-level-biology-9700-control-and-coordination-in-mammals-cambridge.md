@@ -120,6 +120,11 @@ Synapses make transmission **one-way**, because only the presynaptic side releas
 
 *A drug inhibits acetylcholinesterase. Predict its effect at a neuromuscular junction.* ACh is not broken down, so it stays bound to the receptors; the postsynaptic membrane stays depolarised and the muscle fibre keeps being stimulated, so the muscle may stay contracted. Contrast a drug that **blocks the receptors**: ACh cannot bind, no depolarisation occurs and the muscle does not contract.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-control-and-coordination-in-mammals-cambridge--01-cholinergic-synapse-steps.webp" width="900" height="428" alt="Six boxes in order show a cholinergic synapse: an action potential arrives at the presynaptic knob; voltage-gated calcium channels open and calcium diffuses in; vesicles fuse with the membrane and acetylcholine is released by exocytosis; ACh diffuses across the cleft and binds to receptors on the postsynaptic membrane; sodium channels open and the postsynaptic membrane is depolarised; acetylcholinesterase hydrolyses ACh and choline is recycled into the knob." loading="lazy">
+  <figcaption>Transmission at a cholinergic synapse, step by step.</figcaption>
+</figure>
+
 ## From nerve to muscle
 
 1. At the **neuromuscular junction**, ACh released by the motor neurone depolarises the **sarcolemma** (muscle cell membrane).
