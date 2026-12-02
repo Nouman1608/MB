@@ -1,0 +1,11 @@
+[
+ {
+  "file": "edexcel-a-level-mathematics-yma01-m2-work-and-energy--01-rough-slope-up-and-down.webp",
+  "width": 900,
+  "height": 910,
+  "after": "## Worked example 1: up a rough slope and back down",
+  "alt": "Two diagrams of a block on a rough slope inclined at α. Going up, gravity (mg sin α) and friction F both act down the slope against the motion: ½mu² = mgd sin α + Fd. Going down, only friction acts against the motion: mgd sin α = ½mv² + Fd.",
+  "caption": "Up and down a rough slope: going up, gravity and friction both oppose the motion (½mu² = mgd sin α + Fd); going down only friction does (mgd sin α = ½mv² + Fd).",
+  "bytes": 97174
+ }
+]

@@ -59,6 +59,11 @@ Group the x and y terms and complete the square in each:
 
 Two checks are worth making. The signs flip: the term −10x gives the centre's x-coordinate +5. And the right-hand side must be positive. For x² + y² + 2x − 6y + k = 0, completing the square gives (x + 1)² + (y − 3)² = 10 − k, so the equation is a circle only when **k < 10**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p2-coordinate-geometry--01-centre-and-radius.webp" width="900" height="590" alt="The circle x² + y² + 6x − 8y = 0 rewritten by completing the square as (x + 3)² + (y − 4)² = 25, drawn on axes with centre (−3, 4) and radius 5 marked." loading="lazy">
+  <figcaption>Completing the square: x² + y² + 6x − 8y = 0 becomes (x + 3)² + (y − 4)² = 25, a circle with centre (−3, 4) and radius 5.</figcaption>
+</figure>
+
 ## Using the angle in a semicircle
 
 If angle APB is 90°, then AB is a diameter of the circle through A, P and B. This is the converse of the property, and it is often the quickest way to find a circle through three points.

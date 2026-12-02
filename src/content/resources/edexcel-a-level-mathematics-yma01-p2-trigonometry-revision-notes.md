@@ -41,6 +41,11 @@ Neither is printed in the formulae booklet for this unit.
 | Third | 180° to 270° | tan only |
 | Fourth | 270° to 360° | cos only |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p2-trigonometry--01-signs-by-quadrant.webp" width="900" height="720" alt="Four quadrants with angle ranges and the trigonometric ratios that are positive in each: first quadrant 0° to 90°, sin, cos and tan; second quadrant 90° to 180°, sin only; third quadrant 180° to 270°, tan only; fourth quadrant 270° to 360°, cos only." loading="lazy">
+  <figcaption>Signs by quadrant, in degrees: all three ratios are positive in the first quadrant, sin only in the second, tan only in the third and cos only in the fourth.</figcaption>
+</figure>
+
 ## Second solutions from the principal value α
 
 | Equation | Solutions in 0° to 360° | Solutions in 0 to 2π | Period |

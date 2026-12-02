@@ -122,6 +122,11 @@ ln y = ln k + x ln b, so ln b = −0.3 and ln k = 2.4.
 
 A negative gradient means b < 1: the quantity decays.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p3-exponentials-and-logarithms--01-ln-y-against-x.webp" width="900" height="750" alt="A graph of ln y against x: a straight line through (1, 2.0) and (4, 2.9) with gradient 0.9 ÷ 3 = 0.3 = ln b and vertical intercept 1.7 = ln k. So b = e^0.3 ≈ 1.35, k = e^1.7 ≈ 5.47 and the model is y ≈ 5.47 × 1.35^x." loading="lazy">
+  <figcaption>A straight line of ln y against x through (1, 2.0) and (4, 2.9) gives gradient 0.3 = ln b and intercept 1.7 = ln k, so y ≈ 5.47 × 1.35^x.</figcaption>
+</figure>
+
 ## Exponential models
 
 Equations of this type often come in context. For example, if the temperature of a drink is T = 20 + 70e^(−0.04t) °C after t minutes, the drink starts at 90 °C (t = 0), tends to 20 °C (the asymptote), and reaches 50 °C when e^(−0.04t) = 30/70, so t = −25 ln(3/7) ≈ 21.2 minutes. Interpreting such models (initial value, long-term value, rate of change) is developed further in the differentiation section of this unit.

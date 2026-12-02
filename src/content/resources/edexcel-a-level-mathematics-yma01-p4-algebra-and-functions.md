@@ -101,6 +101,11 @@ so the fraction is 2 + (−x − 5)/((x − 1)(x + 2)). Then −x − 5 ≡ B(x 
 
 You can also skip the division: write 2x² + x − 9 ≡ A(x − 1)(x + 2) + B(x + 2) + C(x − 1), compare x² coefficients to get A = 2, and substitute for B and C.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p4-algebra-and-functions--01-distinct-factors-method.webp" width="900" height="784" alt="Four steps for 3/((x − 1)(x + 2)): write A/(x − 1) + B/(x + 2); multiply through to get 3 ≡ A(x + 2) + B(x − 1); substitute x = 1 to get A = 1 and x = −2 to get B = −1; so the answer is 1/(x − 1) − 1/(x + 2)." loading="lazy">
+  <figcaption>Partial fractions with distinct factors: 3/((x − 1)(x + 2)) ≡ 1/(x − 1) − 1/(x + 2).</figcaption>
+</figure>
+
 ## Applications
 
 ### Integration

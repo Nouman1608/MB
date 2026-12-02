@@ -58,6 +58,11 @@ For a bearing, always sketch the vector first and decide which quadrant it point
 
 A calculator's tan⁻¹ only returns angles between −90° and 90°. The sketch, not the calculator, decides the bearing.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-m1-vectors-in-mechanics--01-bearing-north-west.webp" width="900" height="700" alt="Axes with i pointing east and j pointing north. The vector −3i + 4j points north-west. The acute angle φ between the vector and north is 36.9°, so the bearing, measured clockwise from north, is 360° − 36.9° = 323.1°." loading="lazy">
+  <figcaption>The vector −3i + 4j points north-west: φ = tan⁻¹(3/4) = 36.9°, so the bearing is 360° − φ = 323.1°.</figcaption>
+</figure>
+
 ## Resultants from a vector diagram
 
 When two forces are given as magnitudes and the angle between them, rather than in i and j form, draw them nose to tail. The resultant closes the triangle, and the cosine and sine rules solve it.
