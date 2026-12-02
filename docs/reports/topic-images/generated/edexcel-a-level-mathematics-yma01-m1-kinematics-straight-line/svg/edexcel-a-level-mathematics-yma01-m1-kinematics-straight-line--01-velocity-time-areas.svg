@@ -8,8 +8,8 @@
 <rect width="900" height="600" fill="#f4f6f6"/>
 <text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Velocity–time graph from (0, 12) to (8, −4)</text>
 
-<path d="M130.0,340.0L130.0,124.0L610.0,340.0" fill="#dce9e7" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M610.0,340.0L770.0,412.0L770.0,340.0" fill="#f2e7b8" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130.0,340.0L130.0,124.0L610.0,340.0Z" fill="#dce9e7" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M610.0,340.0L770.0,412.0L770.0,340.0Z" fill="#f2e7b8" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
 <line x1="110" y1="340" x2="860" y2="340" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
 <line x1="130" y1="457" x2="130" y2="88" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
 <text x="860" y="328" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">t</text>

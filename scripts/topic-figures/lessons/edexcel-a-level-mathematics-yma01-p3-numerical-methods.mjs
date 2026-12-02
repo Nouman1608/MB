@@ -28,7 +28,7 @@ function staircase() {
   o.push(halo(X(xs[1]) + 4, Y(xs[1]) + 34, 'x₁', { size: 19, weight: 700, anchor: 'middle' }));
   o.push(halo(X(xs[2]) - 6, Y(xs[2]) + 34, 'x₂', { size: 19, weight: 700, anchor: 'middle' }));
   // labels for curves
-  o.push(t(X(2.06), Y(g(2.06)) - 24, pw('y = √(x + 3)'), { size: 20, weight: 700, fill: C.rust }));
+  o.push(t(X(2.06), Y(g(2.06)) - 56, pw('y = √(x + 3)'), { size: 20, weight: 700, fill: C.rust }));
   o.push(t(X(2.2), Y(2.2) + 72, 'y = x', { size: 20, weight: 700, fill: C.tealDark }));
   // right column
   const cx = 620;

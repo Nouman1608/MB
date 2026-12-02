@@ -25,7 +25,7 @@ export const clip = (x, y, w, h, inner) => {
 
 // Polyline through [[x,y],...] in pixel coordinates.
 export const poly = (pts, col, w = 4, fill = 'none') =>
-  `<path d="M${pts.map((p) => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join('L')}" fill="${fill}" stroke="${col}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"/>`;
+  `<path d="M${pts.map((p) => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join('L')}${fill !== 'none' ? 'Z' : ''}" fill="${fill}" stroke="${col}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"/>`;
 
 // Small tick on x axis with label below / y axis with label left.
 export const xtick = (X, y0, v, lab, o = {}) =>

@@ -10,33 +10,33 @@
 <text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">5 kg on a slope with tan α = 3/4 and μ = 0.5; P parallel to the slope</text>
 <rect x="30" y="110" width="840" height="320" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
 <text x="60" y="148" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Least P: about to slide down, friction up the slope</text>
-<path d="M90.0,402.0L354.0,402.0L354.0,204.0" fill="#efdfa8" stroke="#9c8f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90.0,402.0L354.0,402.0L354.0,204.0Z" fill="#efdfa8" stroke="#9c8f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="142" y="394" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">α</text>
-<path d="M221.2,303.6L262.8,272.4L231.6,230.8L190.0,262.0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M221.2,303.6L262.8,272.4L231.6,230.8L190.0,262.0Z" fill="#ffffff" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <line x1="226.4" y1="267.2" x2="226.4" y2="347.2" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
 <text x="226.4" y="373.2" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">5g</text>
 <line x1="226.4" y1="267.2" x2="178.4" y2="203.2" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
 <text x="164.4" y="197.2" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="end">R</text>
 <line x1="226.4" y1="267.2" x2="314.4" y2="201.2" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
 <text x="322.4" y="189.2" font-size="22" font-weight="700" fill="#b5602e" text-anchor="start">P</text>
-<line x1="233.2" y1="309.6" x2="269.2" y2="282.6" stroke="#8a6d0d" stroke-width="4" marker-end="url(#ahO)"/>
-<text x="281.2" y="280.6" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="start">F</text>
+<line x1="262.8" y1="262.40000000000003" x2="298.8" y2="235.40000000000003" stroke="#8a6d0d" stroke-width="4" marker-end="url(#ahO)"/>
+<text x="306.8" y="263.40000000000003" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="start">F</text>
 <text x="500" y="210" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">5g sin α = 29.4 N,  μR = 19.6 N</text>
 <text x="500" y="250" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">P + F = 5g sin α</text>
 <text x="500" y="290" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">P = 29.4 − 19.6 = 9.8 N</text>
 <rect x="30" y="450" width="840" height="320" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
 <text x="60" y="488" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">Greatest P: about to slide up, friction down the slope</text>
-<path d="M90.0,742.0L354.0,742.0L354.0,544.0" fill="#efdfa8" stroke="#9c8f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90.0,742.0L354.0,742.0L354.0,544.0Z" fill="#efdfa8" stroke="#9c8f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <text x="142" y="734" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">α</text>
-<path d="M221.2,643.6L262.8,612.4L231.6,570.8L190.0,602.0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M221.2,643.6L262.8,612.4L231.6,570.8L190.0,602.0Z" fill="#ffffff" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <line x1="226.4" y1="607.2" x2="226.4" y2="687.2" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
 <text x="226.4" y="713.2" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">5g</text>
 <line x1="226.4" y1="607.2" x2="178.4" y2="543.2" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
 <text x="164.4" y="537.2" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="end">R</text>
 <line x1="226.4" y1="607.2" x2="314.4" y2="541.2" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
 <text x="322.4" y="529.2" font-size="22" font-weight="700" fill="#b5602e" text-anchor="start">P</text>
-<line x1="265.2" y1="625.6" x2="229.2" y2="652.6" stroke="#8a6d0d" stroke-width="4" marker-end="url(#ahO)"/>
-<text x="277.2" y="631.6" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="start">F</text>
+<line x1="181.2" y1="663.6" x2="145.2" y2="690.6" stroke="#8a6d0d" stroke-width="4" marker-end="url(#ahO)"/>
+<text x="137.2" y="678.6" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="end">F</text>
 <text x="500" y="550" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">5g sin α = 29.4 N,  μR = 19.6 N</text>
 <text x="500" y="590" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">P = 5g sin α + F</text>
 <text x="500" y="630" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">P = 29.4 + 19.6 = 49 N</text>

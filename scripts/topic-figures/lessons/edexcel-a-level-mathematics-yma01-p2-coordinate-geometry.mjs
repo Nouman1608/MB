@@ -21,7 +21,7 @@ function circle() {
   o.push(dot(X(cx), Y(cy), C.mustard, 9));
   o.push(dot(X(cx + 5), Y(cy), C.rust, 7));
   o.push(halo(X(cx) - 14, Y(cy) - 14, 'centre (−3, 4)', { size: 20, weight: 700, anchor: 'end' }));
-  o.push(halo(X(cx + 2.5), Y(cy) + 28, 'r = 5', { size: 20, weight: 700, anchor: 'middle', fill: C.rust }));
+  o.push(halo(X(cx + 1.4), Y(cy) - 14, 'r = 5', { size: 20, weight: 700, anchor: 'middle', fill: C.rust }));
   o.push(t(520, 130, pw('x^2 + y^2 + 6x − 8y = 0'), { size: 22, weight: 700 }));
   o.push(t(520, 168, 'complete the square in x and in y:', { size: 18, fill: C.muted }));
   o.push(t(520, 204, pw('(x + 3)^2 − 9 + (y − 4)^2 − 16 = 0'), { size: 17 }));

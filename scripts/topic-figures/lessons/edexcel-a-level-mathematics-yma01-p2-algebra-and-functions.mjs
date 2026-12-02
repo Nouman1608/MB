@@ -23,12 +23,12 @@ function inspection() {
   rows.forEach((r, j) => {
     const y = top + 62 + j * 86;
     o.push(rect(30, y, 840, 86, r[2], C.panelEdge, 2.5, 0));
-    o.push(t(50, y + 30, r[0] === 'f(x)' ? 'f(x)' : pw('(x − 3)(2x^2 + Bx − 2)'), { size: 16, weight: 700, fill: C.muted }));
+    o.push(t(50, y + 30, r[0] === 'f(x)' ? 'f(x)' : pw('(x − 3)(2x^2 + Bx − 2)'), { size: 20, weight: 700, fill: C.muted }));
     r[1].forEach((v, i) => o.push(t(colx[i], y + 62, v, { size: 26, weight: 700, anchor: 'middle' })));
   });
   const my = top + 62 + 2 * 86;
   o.push(rect(30, my, 840, 130, C.cream, C.panelEdge, 2.5, 10));
-  o.push(t(50, my + 30, 'Match the coefficients', { size: 16, weight: 700, fill: C.muted }));
+  o.push(t(50, my + 30, 'Match the coefficients', { size: 20, weight: 700, fill: C.muted }));
   o.push(t(colx[0], my + 70, '2 = 2', { size: 24, weight: 700, anchor: 'middle' }));
   o.push(t(colx[1], my + 62, 'B − 6 = −3', { size: 24, weight: 700, anchor: 'middle', fill: C.rust }));
   o.push(t(colx[1], my + 100, 'so B = 3', { size: 24, weight: 700, anchor: 'middle', fill: C.rust }));

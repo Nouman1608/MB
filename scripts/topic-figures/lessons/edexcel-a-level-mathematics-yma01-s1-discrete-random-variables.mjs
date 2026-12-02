@@ -24,6 +24,7 @@ function fromF() {
       } else {
         const c1 = bx + bw / 2, c2 = i < 2 ? c1 + bw + gap : c1 + 70;
         o.push(line(c1, y0 - h, c2, y0 - h, C.rust, 5));
+        if (i < 2) o.push(`<circle cx="${c2}" cy="${y0 - h}" r="7" fill="#ffffff" stroke="${C.rust}" stroke-width="3"/>`);
         o.push(`<circle cx="${c1}" cy="${y0 - h}" r="7" fill="${C.rust}" stroke="${C.ink}" stroke-width="2"/>`);
       }
       o.push(t(bx + bw / 2 - (kind === 'steps' ? 0 : 0), y0 - h - 12, labels[i], { size: 19, weight: 700, anchor: 'middle' }));

@@ -22,8 +22,8 @@ function quadrants() {
   });
   o.push(arrow(cx - w - 30, cy, cx + w + 50, cy, { w: 3.5 }));
   o.push(arrow(cx, cy + h + 30, cx, cy - h - 36, { w: 3.5 }));
-  o.push(t(cx + w + 44, cy + 34, '0° / 360°', { size: 18, weight: 700, anchor: 'end' }));
-  o.push(t(cx - w - 28, cy - 12, '180°', { size: 18, weight: 700 }));
+  o.push(t(cx + w + 12, cy + 34, '0° / 360°', { size: 18, weight: 700 }));
+  o.push(t(cx - w - 10, cy - 12, '180°', { size: 18, weight: 700, anchor: 'end' }));
   o.push(t(cx + 12, cy - h - 26, '90°', { size: 18, weight: 700 }));
   o.push(t(cx + 12, cy + h + 26, '270°', { size: 18, weight: 700 }));
   return fig(cy + h + 70, 'Signs of sin, cos and tan by quadrant', o.join('\n'), 'Angles measured anticlockwise from the positive x-axis, in degrees');

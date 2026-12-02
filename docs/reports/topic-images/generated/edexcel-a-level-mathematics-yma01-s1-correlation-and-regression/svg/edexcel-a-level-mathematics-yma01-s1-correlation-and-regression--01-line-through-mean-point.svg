@@ -21,16 +21,17 @@
 <text x="126" y="409" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">a = 5.25</text>
 <text x="370" y="510" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">5</text>
 <text x="98" y="246" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="end">12</text>
-<line x1="620" y1="150" x2="656" y2="150" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
-<text x="668" y="157" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">y = 5.25 + 1.35x</text>
-<text x="620" y="210" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">n = 8, Σx = 40, Σy = 96,</text>
-<text x="620" y="238" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Σx<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan> = 240, Σy<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan> = 1250, Σxy = 534</text>
-<text x="620" y="290" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Sxx = 240 − 40<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan>/8 = 40</text>
-<text x="620" y="320" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Syy = 1250 − 96<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan>/8 = 98</text>
-<text x="620" y="350" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Sxy = 534 − 40 × 96/8 = 54</text>
-<text x="620" y="400" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">r = 54/√(40 × 98) = 0.862</text>
-<text x="620" y="432" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">b = 54/40 = 1.35</text>
-<text x="620" y="464" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">a = 12 − 1.35 × 5 = 5.25</text>
-<text x="620" y="520" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">The mean point (5, 12) lies on</text>
-<text x="620" y="548" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">the line: 5.25 + 1.35 × 5 = 12.</text>
+<line x1="600" y1="150" x2="636" y2="150" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<text x="648" y="157" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">y = 5.25 + 1.35x</text>
+<text x="600" y="210" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">n = 8, Σx = 40, Σy = 96,</text>
+<text x="600" y="236" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Σx<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan> = 240, Σy<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan> = 1250,</text>
+<text x="600" y="262" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Σxy = 534</text>
+<text x="600" y="290" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Sxx = 240 − 40<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan>/8 = 40</text>
+<text x="600" y="320" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Syy = 1250 − 96<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan>/8 = 98</text>
+<text x="600" y="350" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Sxy = 534 − 40 × 96/8 = 54</text>
+<text x="600" y="400" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">r = 54/√(40 × 98) = 0.862</text>
+<text x="600" y="432" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">b = 54/40 = 1.35</text>
+<text x="600" y="464" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">a = 12 − 1.35 × 5 = 5.25</text>
+<text x="600" y="520" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">The mean point (5, 12) lies on</text>
+<text x="600" y="548" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">the line: 5.25 + 1.35 × 5 = 12.</text>
 </svg>

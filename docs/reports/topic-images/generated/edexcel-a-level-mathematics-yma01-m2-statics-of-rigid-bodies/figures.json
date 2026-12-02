@@ -6,6 +6,6 @@
   "after": "## Choosing where to take moments",
   "alt": "A rod inclined at angle θ to the horizontal with pivot P and a point A a distance d along the rod. A vertical weight at A has moment arm d cos θ about P, and a horizontal force at A has moment arm d sin θ.",
   "caption": "On a rod inclined at θ, a vertical force at distance d along the rod has moment arm d cos θ about P and a horizontal force has moment arm d sin θ.",
-  "bytes": 82848
+  "bytes": 86606
  }
 ]

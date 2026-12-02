@@ -21,7 +21,7 @@
 <text x="128.00000000000003" y="674" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">x₀ = 2</text>
 <text x="462.49516849970576" y="315.50483150029424" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">x₁</text>
 <text x="525.5438557790319" y="242.45614422096816" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">x₂</text>
-<text x="212.0000000000001" y="238.77787382344167" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">y = √(x + 3)</text>
+<text x="212.0000000000001" y="206.77787382344167" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">y = √(x + 3)</text>
 <text x="408.0000000000003" y="403.9999999999997" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">y = x</text>
 <text x="620" y="190" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">x² − x − 3 = 0 as x = √(x + 3)</text>
 <text x="620" y="232" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">with x₀ = 2:</text>

@@ -15,7 +15,7 @@ function slopePair() {
     o.push(poly([O, [A[0], O[1]], A], C.rockDark, 3, C.sand));
     o.push(t(O[0] + 52, O[1] - 8, 'α', { size: 22, weight: 700 }));
     const P0 = add(O, u, 190), Cc = add(P0, n, 26);
-    o.push(poly([add(P0, u, -26), add(P0, u, 26), add(add(P0, u, 26), n, 52), add(add(P0, u, -26), n, 52)], C.ink, 3, C.cream));
+    o.push(poly([add(P0, u, -26), add(P0, u, 26), add(add(P0, u, 26), n, 52), add(add(P0, u, -26), n, 52)], C.ink, 3, '#ffffff'));
     const arr = (p, v, k, col, mk, w = 4) => { const q = add(p, v, k); o.push(arrow(p[0], p[1], q[0], q[1], { w, color: col, marker: mk })); return q; };
     // motion arrow beside the block
     const ms = add(Cc, n, 70);
@@ -25,9 +25,9 @@ function slopePair() {
     const qg = arr(Cc, u, -75, C.rust, 'ahR');
     o.push(t(qg[0] - 10, qg[1] - 12, 'mg sin α', { size: 19, weight: 700, anchor: 'end', fill: C.rust }));
     // friction at the base, against the motion
-    const start = add(add(P0, u, up ? 20 : -20), n, -12);
+    const start = add(add(O, u, up ? 150 : 222), n, 8);
     const qf = arr(start, u, up ? -45 : 45, C.olive, 'ahO');
-    o.push(t(up ? start[0] + 12 : qf[0] + 12, (up ? start[1] : qf[1]) + 28, 'F', { size: 22, weight: 700, fill: C.olive }));
+    o.push(t(up ? qf[0] - 8 : qf[0] + 8, up ? qf[1] - 12 : qf[1] + 28, 'F', { anchor: up ? 'end' : 'start', size: 22, weight: 700, fill: C.olive }));
     eqn.forEach((l, i) => o.push(t(480, top + 112 + i * 38, l[0], { size: l[1] ? 22 : 19, weight: l[1] ? 700 : 400, fill: l[1] ? C.tealDark : C.ink })));
     why.forEach((l, i) => o.push(t(480, top + 215 + i * 28, l, { size: 18, fill: C.muted })));
   };

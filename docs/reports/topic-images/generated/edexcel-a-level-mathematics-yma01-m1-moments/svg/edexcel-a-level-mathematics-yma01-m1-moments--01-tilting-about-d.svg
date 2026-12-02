@@ -9,8 +9,8 @@
 <text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">On the point of tilting about D</text>
 
 <rect x="110" y="300" width="680" height="22" rx="3" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/>
-<path d="M280.0,322.0L258.0,370.0L302.0,370.0" fill="#dce9e7" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M620.0,322.0L598.0,370.0L642.0,370.0" fill="#dce9e7" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M280.0,322.0L258.0,370.0L302.0,370.0Z" fill="#dce9e7" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M620.0,322.0L598.0,370.0L642.0,370.0Z" fill="#dce9e7" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <line x1="90" y1="370" x2="830" y2="370" stroke="#9c8f6e" stroke-width="3" stroke-linecap="round"/>
 <line x1="450" y1="330" x2="450" y2="430" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
 <text x="450" y="460" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">30g</text>
