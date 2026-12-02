@@ -33,6 +33,11 @@ A resource is renewable only if it is used no faster than it regenerates. A fore
 
 So in an answer, do not stop at "fish are renewable". Say: "fish stocks are renewable natural capital as long as the catch does not exceed the stock's natural increase."
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-7-1--01-stock-and-flows.webp" width="900" height="575" alt="A box for natural capital, the stock, has an arrow in labelled natural increase and an arrow out labelled harvest. The relation stock change equals natural increase minus harvest is shown. Three outcomes: harvest below natural increase and the stock grows; harvest equal to natural increase and the stock is steady, so use is sustainable; harvest above natural increase and the stock falls." loading="lazy">
+  <figcaption>A resource is used renewably only while the harvest stays within the natural increase of the stock.</figcaption>
+</figure>
+
 ## Ecosystem services applied: a mangrove coast
 
 Learn the four categories through one example and you can transfer them to any ecosystem in a Paper 1 case study.

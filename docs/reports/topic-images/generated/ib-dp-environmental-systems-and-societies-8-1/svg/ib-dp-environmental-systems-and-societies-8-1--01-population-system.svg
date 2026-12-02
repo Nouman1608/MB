@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="540" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A population as an open system</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">What adds people to a population and what removes them</text>
+<rect x="20" y="110" width="860" height="400" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="155" y="142" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Inputs</text>
+<text x="745" y="142" font-size="21" font-weight="700" fill="#b5602e" text-anchor="middle">Outputs</text>
+<rect x="310" y="190" width="280" height="200" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="257.1" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">Population</text><text x="450" y="285.1" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">the storage:</text><text x="450" y="313.1" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">the number of people,</text><text x="450" y="341.1" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">by age and sex</text>
+<rect x="40" y="190" width="190" height="70" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="135" y="232.35" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Births</text>
+<rect x="40" y="320" width="190" height="70" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="135" y="362.35" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Immigration</text>
+<rect x="670" y="190" width="190" height="70" rx="12" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/><text x="765" y="232.35" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Deaths</text>
+<rect x="670" y="320" width="190" height="70" rx="12" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/><text x="765" y="362.35" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Emigration</text>
+<line x1="232" y1="225" x2="308" y2="270" stroke="#2e6b62" stroke-width="4.5" marker-end="url(#ahT)"/>
+<line x1="232" y1="355" x2="308" y2="320" stroke="#2e6b62" stroke-width="4.5" marker-end="url(#ahT)"/>
+<line x1="592" y1="270" x2="668" y2="225" stroke="#b5602e" stroke-width="4.5" marker-end="url(#ahR)"/>
+<line x1="592" y1="320" x2="668" y2="355" stroke="#b5602e" stroke-width="4.5" marker-end="url(#ahR)"/>
+<text x="450" y="436" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Natural change = births − deaths</text>
+<text x="450" y="462" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Net migration = immigration − emigration</text>
+<text x="450" y="494" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Population change = natural change + net migration</text>
+</svg>

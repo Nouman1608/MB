@@ -86,6 +86,11 @@ Short reminder: 2 mg L⁻¹ × 5 m³ s⁻¹ = 10 g s⁻¹ = 864 000 g = **864 kg
 - **Minamata, Japan (1950s)**: factory mercury → methylmercury → bioaccumulation and biomagnification in seafood → neurological disease. **Minamata Convention (2013)**.
 - **Lake Erie**: eutrophic by the 1960s; Great Lakes Water Quality Agreement (1972) cut point-source phosphorus; recovery; blooms returned from the 1990s through farm runoff of dissolved phosphorus.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-4-4--01-bod-method.webp" width="900" height="600" alt="Three steps: on day 0 measure dissolved oxygen at once; incubate the sample sealed, in the dark, at 20 degrees Celsius with no photosynthesis and no air contact; on day 5 measure dissolved oxygen again. BOD5 equals DO on day 0 minus DO on day 5. Heavily polluted samples must be diluted or the oxygen runs out early and BOD is underestimated." loading="lazy">
+  <figcaption>BOD5 is the fall in dissolved oxygen over five days in a sealed, dark sample at 20 degrees Celsius.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

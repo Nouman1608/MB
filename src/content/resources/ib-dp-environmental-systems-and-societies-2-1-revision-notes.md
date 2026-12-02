@@ -72,6 +72,11 @@ are in the [2.1 study guide](/resources/ib-dp-environmental-systems-and-societie
   meter.
 - Reliability: more samples, consistent method. Validity: unbiased placement, full coverage.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-2-1--01-j-and-s-curves.webp" width="900" height="650" alt="Two graphs of population size against time. The J-curve rises faster and faster, then crashes. The S-curve starts with a lag, rises exponentially, slows in a transitional phase and levels off at a plateau along a dashed line marked K, the carrying capacity." loading="lazy">
+  <figcaption>Unchecked growth gives a J-curve and a crash; density-dependent regulation gives an S-curve that levels off at K.</figcaption>
+</figure>
+
 ## Method in steps: quadrat calculations
 
 ```

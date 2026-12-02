@@ -44,6 +44,11 @@ Wastewater collected = 0.85 × 720,000 = 612,000 m³ per day
 
 Two management points follow. Repairing pipes cuts the input needed by up to 180,000 m³ a day without asking residents to change anything. And 612,000 m³ of wastewater a day is a potential resource: treated water can be reused for industry or irrigation, which turns a linear flow into a partly circular one. The same method works for energy, food or waste flows.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-8-2--01-urban-metabolism.webp" width="900" height="540" alt="A city box takes in water, food, energy and materials, transforms them and releases wastes: wastewater, waste heat, leaks and other wastes. Quantifying each flow shows where losses happen, and leaks, wastewater and waste heat can be reduced or reused by planning." loading="lazy">
+  <figcaption>Urban metabolism treats a city as a system that takes in resources and releases wastes, so each flow can be measured.</figcaption>
+</figure>
+
 ## Urbanisation versus urban growth
 
 These terms are often confused.

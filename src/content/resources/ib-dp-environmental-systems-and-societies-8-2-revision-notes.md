@@ -38,6 +38,11 @@ These notes condense subtopic 8.2, Urban systems and urban planning, from Topic 
 - London's green belt has limited outward growth since the mid-twentieth century, but can raise prices and cause leapfrog development.
 - Sustainability indicators make comparison possible but averages can hide inequality.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-8-2--01-urban-metabolism.webp" width="900" height="540" alt="A city box takes in water, food, energy and materials, transforms them and releases wastes: wastewater, waste heat, leaks and other wastes. Quantifying each flow shows where losses happen, and leaks, wastewater and waste heat can be reduced or reused by planning." loading="lazy">
+  <figcaption>Urban metabolism treats a city as a system that takes in resources and releases wastes, so each flow can be measured.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

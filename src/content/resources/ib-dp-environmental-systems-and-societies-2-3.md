@@ -143,6 +143,11 @@ About 40% of the nitrogen added does not leave in the crop. Some builds up in th
 escapes to water or air, where it can cause eutrophication, add a greenhouse gas or contribute to
 fine-particle air pollution.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-2-3--01-nitrogen-conversions.webp" width="900" height="650" alt="Nitrogen gas N2 is fixed into ammonium NH4+ by Rhizobium in legumes, free-living bacteria, lightning and the Haber process. Ammonium is converted to nitrite NO2- and then to nitrate NO3- by nitrification, which needs oxygen. Nitrate returns to nitrogen gas by denitrification in waterlogged, anaerobic soil, forming some N2O. Nitrate can also be lost by leaching from bare, recently fertilised soil after heavy rain." loading="lazy">
+  <figcaption>Fixation, nitrification and denitrification move nitrogen between the air, the soil and living things, and leaching removes nitrate.</figcaption>
+</figure>
+
 ## Managing human impacts
 
 | Cycle | Problem | Management options | Limitation |

@@ -36,6 +36,11 @@ Two measures of water use are easily confused:
 
 A power station may withdraw a large volume for cooling but return most of it, warmer, to the river: high withdrawal, low consumption. Irrigation consumes a large share of what it withdraws, because crops transpire it. Globally, agriculture accounts for about 70% of freshwater withdrawals, followed by industry and then domestic use. The balance differs by country: industry takes a larger share in many high-income countries.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-4-2--01-withdrawal-consumption.webp" width="900" height="650" alt="Water is withdrawn from a source (river, lake or aquifer) for a water use. Part is returned to the source, and the part not returned, through evaporation, transpiration or being built into products, is consumption. Cooling water has high withdrawal and low consumption; irrigation has high withdrawal and high consumption." loading="lazy">
+  <figcaption>Withdrawal is water taken from a source; consumption is the part that is not returned.</figcaption>
+</figure>
+
 ## Measuring pressure on supply
 
 The per-person indicator in the Topic 4 guide shows how much water exists for each person. A second indicator shows how hard the supply is being worked:
