@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 886" width="900" height="886" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="886" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Bin packing: first-fit and first-fit decreasing</text>
+
+<rect x="30" y="110" width="840" height="322" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="148" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">First-fit (items in the order given): 6 bins</text>
+<rect x="60" y="170" width="90" height="220" rx="4" fill="#f4f6f6" stroke="#9c8f6e" stroke-width="2"/>
+<rect x="60" y="214" width="90" height="176" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="105" y="308" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">8</text>
+<rect x="60" y="170" width="90" height="44" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="105" y="198" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="105" y="414" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Bin 1</text>
+<rect x="184" y="170" width="90" height="220" rx="4" fill="#f4f6f6" stroke="#9c8f6e" stroke-width="2"/>
+<rect x="184" y="280" width="90" height="110" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="229" y="341" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<rect x="184" y="192" width="90" height="88" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="229" y="242" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<rect x="184" y="170" width="90" height="22" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="229" y="187" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="229" y="414" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Bin 2</text>
+<rect x="308" y="170" width="90" height="220" rx="4" fill="#f4f6f6" stroke="#9c8f6e" stroke-width="2"/>
+<rect x="308" y="192" width="90" height="198" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="353" y="297" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">9</text>
+<text x="353" y="414" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Bin 3</text>
+<rect x="432" y="170" width="90" height="220" rx="4" fill="#f4f6f6" stroke="#9c8f6e" stroke-width="2"/>
+<rect x="432" y="236" width="90" height="154" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="477" y="319" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">7</text>
+<rect x="432" y="170" width="90" height="66" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="477" y="209" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="477" y="414" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Bin 4</text>
+<rect x="556" y="170" width="90" height="220" rx="4" fill="#f4f6f6" stroke="#9c8f6e" stroke-width="2"/>
+<rect x="556" y="258" width="90" height="132" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="601" y="330" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">6</text>
+<text x="601" y="414" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Bin 5</text>
+<rect x="680" y="170" width="90" height="220" rx="4" fill="#f4f6f6" stroke="#9c8f6e" stroke-width="2"/>
+<rect x="680" y="280" width="90" height="110" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="725" y="341" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<text x="725" y="414" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Bin 6</text>
+<rect x="30" y="452" width="840" height="322" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="490" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">First-fit decreasing (largest first): 5 bins</text>
+<rect x="60" y="512" width="90" height="220" rx="4" fill="#f4f6f6" stroke="#9c8f6e" stroke-width="2"/>
+<rect x="60" y="534" width="90" height="198" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="105" y="639" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">9</text>
+<rect x="60" y="512" width="90" height="22" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="105" y="529" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="105" y="756" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Bin 1</text>
+<rect x="184" y="512" width="90" height="220" rx="4" fill="#f4f6f6" stroke="#9c8f6e" stroke-width="2"/>
+<rect x="184" y="556" width="90" height="176" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="229" y="650" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">8</text>
+<rect x="184" y="512" width="90" height="44" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="229" y="540" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="229" y="756" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Bin 2</text>
+<rect x="308" y="512" width="90" height="220" rx="4" fill="#f4f6f6" stroke="#9c8f6e" stroke-width="2"/>
+<rect x="308" y="578" width="90" height="154" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="353" y="661" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">7</text>
+<rect x="308" y="512" width="90" height="66" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="353" y="551" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="353" y="756" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Bin 3</text>
+<rect x="432" y="512" width="90" height="220" rx="4" fill="#f4f6f6" stroke="#9c8f6e" stroke-width="2"/>
+<rect x="432" y="600" width="90" height="132" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="477" y="672" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">6</text>
+<rect x="432" y="512" width="90" height="88" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="477" y="562" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="477" y="756" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Bin 4</text>
+<rect x="556" y="512" width="90" height="220" rx="4" fill="#f4f6f6" stroke="#9c8f6e" stroke-width="2"/>
+<rect x="556" y="622" width="90" height="110" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="601" y="683" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<rect x="556" y="512" width="90" height="110" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="601" y="573" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<text x="601" y="756" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Bin 5</text>
+<text x="450" y="812" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">Items: 8, 5, 9, 4, 7, 3, 6, 2, 5, 1.   Each bin holds 10.</text>
+<text x="450" y="846" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Total 50, so the lower bound is 50 ÷ 10 = 5 bins; 5 bins is optimal.</text>
+</svg>

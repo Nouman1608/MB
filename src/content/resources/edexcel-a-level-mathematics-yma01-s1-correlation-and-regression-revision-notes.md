@@ -109,6 +109,11 @@ line: y = 5.25 + 1.35x
 
 Check: the mean point (5, 12) satisfies 5.25 + 1.35 × 5 = 12.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-s1-correlation-and-regression--01-line-through-mean-point.webp" width="900" height="620" alt="The regression line y = 5.25 + 1.35x drawn through the mean point (5, 12) with intercept a = 5.25, with the working from n = 8, Σx = 40, Σy = 96, Σx² = 240, Σy² = 1250 and Σxy = 534 giving Sxx = 40, Syy = 98, Sxy = 54, r = 0.862, b = 1.35 and a = 5.25." loading="lazy">
+  <figcaption>From n = 8, Σx = 40, Σy = 96, Σx² = 240, Σy² = 1250, Σxy = 534: r = 0.862 and the regression line y = 5.25 + 1.35x, which passes through the mean point (5, 12).</figcaption>
+</figure>
+
 ## Reading a scatter diagram before calculating
 
 - Points close to a straight line: r near 1 or −1; a linear model is reasonable.

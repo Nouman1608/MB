@@ -62,6 +62,11 @@ For f′(x) = k(x − a)(x − b) with k > 0 and a < b: decreasing for a < x < b
 
 A local maximum can be lower than a local minimum: for y = 8x + 2/x, the maximum (−½, −8) lies below the minimum (½, 8).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p2-differentiation--01-maximum-below-minimum.webp" width="900" height="700" alt="The graph of y = 8x + 2/x in two branches either side of the asymptote x = 0. The local minimum (½, 8) is on the right-hand branch and the local maximum (−½, −8) is on the left-hand branch, below the minimum." loading="lazy">
+  <figcaption>For y = 8x + 2/x the local maximum (−½, −8) lies below the local minimum (½, 8).</figcaption>
+</figure>
+
 ## Curve sketching checklist
 
 - Stationary points, with coordinates and nature.

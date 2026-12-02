@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" width="900" height="720" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="720" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Dijkstra's algorithm from W</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Order of labelling, final value and working values at each vertex</text>
+<line x1="192.4" y1="341.4" x2="407.6" y2="258.6" stroke="#b5602e" stroke-width="6" stroke-linecap="round"/>
+<text x="284" y="286" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">5</text>
+<line x1="191.8" y1="360.1" x2="408.2" y2="459.9" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="288" y="440" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">8</text>
+<line x1="430.0" y1="274.0" x2="430.0" y2="446.0" stroke="#b5602e" stroke-width="6" stroke-linecap="round"/>
+<text x="456" y="366" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">2</text>
+<line x1="452.4" y1="258.6" x2="667.6" y2="341.4" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="576" y="286" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">7</text>
+<line x1="451.8" y1="459.9" x2="668.2" y2="360.1" stroke="#b5602e" stroke-width="6" stroke-linecap="round"/>
+<text x="578" y="440" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">3</text>
+<circle cx="170" cy="350" r="26" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/><text x="170" y="357.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">W</text>
+<circle cx="430" cy="250" r="26" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/><text x="430" y="257.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">X</text>
+<circle cx="430" cy="470" r="26" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/><text x="430" y="477.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Y</text>
+<circle cx="690" cy="350" r="26" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/><text x="690" y="357.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Z</text>
+<rect x="60" y="222" width="170" height="92" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="74" y="250" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">order 1</text><text x="74" y="276" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">final value 0</text>
+<rect x="345" y="104" width="170" height="92" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="359" y="132" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">order 2</text><text x="359" y="158" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">final value 5</text><text x="359" y="184" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">working 5</text>
+<rect x="345" y="512" width="170" height="92" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="359" y="540" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">order 3</text><text x="359" y="566" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">final value 7</text><text x="359" y="592" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">working 8, 7</text>
+<rect x="640" y="396" width="170" height="92" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="654" y="424" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">order 4</text><text x="654" y="450" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">final value 10</text><text x="654" y="476" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">working 12, 10</text>
+<line x1="60" y1="640" x2="100" y2="640" stroke="#b5602e" stroke-width="6" stroke-linecap="round"/>
+<text x="112" y="647" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">route to Z found by tracing back: 7 + 3 = 10, 5 + 2 = 7, and X from W</text>
+<text x="60" y="684" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Shortest route W–X–Y–Z, length 10. Y keeps 7, not the direct arc WY of 8.</text>
+</svg>

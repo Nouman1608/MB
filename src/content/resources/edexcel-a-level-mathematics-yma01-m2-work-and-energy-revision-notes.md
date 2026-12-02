@@ -78,6 +78,11 @@ KE + PE is constant when only gravity does work: smooth surfaces, no air resista
 - It slides back only if mg sin α > μmg cos α, that is if μ < tan α.
 - It always returns slower than it left.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-m2-work-and-energy--01-rough-slope-up-and-down.webp" width="900" height="910" alt="Two diagrams of a block on a rough slope inclined at α. Going up, gravity (mg sin α) and friction F both act down the slope against the motion: ½mu² = mgd sin α + Fd. Going down, only friction acts against the motion: mgd sin α = ½mv² + Fd." loading="lazy">
+  <figcaption>Up and down a rough slope: going up, gravity and friction both oppose the motion (½mu² = mgd sin α + Fd); going down only friction does (mgd sin α = ½mv² + Fd).</figcaption>
+</figure>
+
 ## Power
 
 | Situation | Equation |

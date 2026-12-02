@@ -65,6 +65,11 @@ The modelling words also matter. "Uniform" puts the weight at the midpoint. "Non
 
 Take moments about the point where the most unknown forces act, because their moments vanish. For a hinged rod that is the hinge, which removes both H and V at once. For a ladder on rough ground it is usually the foot, which removes the normal reaction and the friction there. Then resolve to find what remains.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-m2-statics-of-rigid-bodies--01-moment-arms-inclined-rod.webp" width="900" height="650" alt="A rod inclined at angle θ to the horizontal with pivot P and a point A a distance d along the rod. A vertical weight at A has moment arm d cos θ about P, and a horizontal force at A has moment arm d sin θ." loading="lazy">
+  <figcaption>On a rod inclined at θ, a vertical force at distance d along the rod has moment arm d cos θ about P and a horizontal force has moment arm d sin θ.</figcaption>
+</figure>
+
 ## Worked example 1: a hinged rod with an oblique string (non-parallel forces)
 
 A uniform rod AB of length 2 m and mass 6 kg is freely hinged at A to a vertical wall. A particle of mass 4 kg hangs from B. The rod is held horizontal by a light string joining B to the point C on the wall, 1.5 m vertically above A. Find the tension and the magnitude and direction of the force at the hinge. Take g = 9.8.

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="700" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Bearing of the vector −3i + 4j</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">i points east and j points north</text>
+<line x1="100" y1="450" x2="660" y2="450" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="330" y1="490" x2="330" y2="140" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="660" y="484" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">i (east)</text>
+<text x="344" y="146" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">j (north)</text>
+<path d="M330,355 A95,95 0 1 1 273.0,374.0" fill="none" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<text x="442" y="366" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">bearing 323.1°</text>
+<text x="442" y="392" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">clockwise from north</text>
+<path d="M330,388 A62,62 0 0 0 292.8,400.4" fill="none" stroke="#b5602e" stroke-width="3"/>
+<text x="315.35088935932646" y="406.05266807797943" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">φ</text>
+<line x1="330" y1="450" x2="150" y2="210" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<text x="132" y="190" font-size="22" font-weight="700" fill="#b5602e" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">−3i + 4j</text>
+<circle cx="330" cy="450" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="318" y="478" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">O</text>
+<text x="60" y="590" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">a = −3 &lt; 0 and b = 4 &gt; 0, so the vector points north-west.</text>
+<text x="60" y="622" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">tan φ = 3/4, so φ = 36.9°, measured from the north–south line.</text>
+<text x="60" y="656" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">North-west: bearing = 360° − φ = 323.1°.</text>
+</svg>

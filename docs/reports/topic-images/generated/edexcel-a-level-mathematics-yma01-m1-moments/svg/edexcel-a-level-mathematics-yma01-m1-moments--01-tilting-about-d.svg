@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 670" width="900" height="670" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="670" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">On the point of tilting about D</text>
+
+<rect x="110" y="300" width="680" height="22" rx="3" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/>
+<path d="M280.0,322.0L258.0,370.0L302.0,370.0Z" fill="#dce9e7" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M620.0,322.0L598.0,370.0L642.0,370.0Z" fill="#dce9e7" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="90" y1="370" x2="830" y2="370" stroke="#9c8f6e" stroke-width="3" stroke-linecap="round"/>
+<line x1="450" y1="330" x2="450" y2="430" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="450" y="460" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">30g</text>
+<text x="450" y="486" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">plank weight, at the midpoint</text>
+<line x1="688" y1="150" x2="688" y2="296" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="704" y="230" font-size="22" font-weight="700" fill="#b5602e" text-anchor="start">75g</text>
+<line x1="620" y1="430" x2="620" y2="376" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<text x="620" y="456" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">reaction at D</text>
+<text x="280" y="400" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">other support:</text>
+<text x="280" y="424" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">reaction = 0</text>
+<line x1="450" y1="150" x2="450" y2="300" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="620" y1="150" x2="620" y2="300" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="450" y1="150" x2="620" y2="150" stroke="#4a5568" stroke-width="2" stroke-linecap="round"/><line x1="450" y1="142" x2="450" y2="158" stroke="#4a5568" stroke-width="2" stroke-linecap="round"/><line x1="620" y1="142" x2="620" y2="158" stroke="#4a5568" stroke-width="2" stroke-linecap="round"/><text x="535" y="136" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">2 m</text>
+<line x1="620" y1="150" x2="688" y2="150" stroke="#4a5568" stroke-width="2" stroke-linecap="round"/><line x1="620" y1="142" x2="620" y2="158" stroke="#4a5568" stroke-width="2" stroke-linecap="round"/><line x1="688" y1="142" x2="688" y2="158" stroke="#4a5568" stroke-width="2" stroke-linecap="round"/><text x="628" y="136" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">y = 0.8 m</text>
+<text x="60" y="570" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Plank: mass 30 kg, length 8 m, supports 2 m from each end. Man: mass 75 kg.</text>
+<text x="60" y="604" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">On the point of tilting about D, the other reaction is zero. Moments about D:</text>
+<text x="60" y="638" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">30g(2) = 75g(y), so y = 0.8 m beyond D.</text>
+</svg>

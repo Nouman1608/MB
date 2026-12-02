@@ -59,6 +59,11 @@ These notes cover section 3 of Unit M1 in Pearson Edexcel International A Level 
 - Speed–time graphs show that part reflected upwards, giving a V shape.
 - Acceleration–time graphs for a multi-stage journey are separate horizontal segments, with jumps between them.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-m1-kinematics-straight-line--01-velocity-time-areas.webp" width="900" height="600" alt="A velocity–time graph: a straight line from (0, 12) to (8, −4) crossing the time axis at t = 6. The area above the axis is a triangle of area 36; the area below is a triangle of area 4. Displacement is 32 m and distance travelled is 40 m." loading="lazy">
+  <figcaption>A velocity–time line from (0, 12) to (8, −4): the gradient gives the acceleration −2 m s⁻², the areas give displacement 32 m and distance 40 m.</figcaption>
+</figure>
+
 ## Multi-stage journeys
 
 1. Sketch the velocity–time graph and label every known speed and time.

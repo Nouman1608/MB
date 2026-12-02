@@ -78,6 +78,11 @@ All require a, x, y > 0 and a ≠ 1.
 
 **Two bases.** 3ˣ = 2ˣ⁺² → x log 3 = (x + 2) log 2 → x(log 3 − log 2) = 2 log 2 → x = log 4 ÷ log 1.5 = 3.42 (3 s.f.). Tidying with the laws (2 log 2 = log 4, log 3 − log 2 = log 1.5) gives a clean exact form before the calculator step.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p2-exponentials-and-logarithms--01-two-bases-graph.webp" width="900" height="690" alt="The graphs of y = 3^x and y = 2^(x + 2), which meet where x = 3.42. Taking logs gives x log 3 = (x + 2) log 2, so x(log 3 − log 2) = 2 log 2 and x = log 4 ÷ log 1.5 = 3.42 to three significant figures." loading="lazy">
+  <figcaption>Solving 3^x = 2^(x + 2) with logs: x = log 4 ÷ log 1.5 = 3.42, where the two curves meet.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

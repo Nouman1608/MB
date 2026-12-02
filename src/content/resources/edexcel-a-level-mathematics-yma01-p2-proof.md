@@ -128,6 +128,11 @@ Notice that a counter-example must satisfy the condition (here, x > y) and fail 
 
 Some questions then ask you to amend the claim. The statement in (b) becomes true for x > y > 0: x² − y² = (x − y)(x + y), and both brackets are positive.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p2-proof--01-counter-example.webp" width="900" height="620" alt="The graphs of y = x and y = x³ for x > 0. At x = ½ the cube curve is at ⅛, below the line at ½, so the claim x³ > x for all x > 0 is false." loading="lazy">
+  <figcaption>A counter-example: x³ > x fails at x = ½, since ⅛ &lt; ½.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - **Using one letter for two different numbers.** Writing two odd numbers as 2n + 1 and 2n + 1 proves only that an odd number plus itself is even.

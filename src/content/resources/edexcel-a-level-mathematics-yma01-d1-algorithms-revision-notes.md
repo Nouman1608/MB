@@ -105,6 +105,11 @@ first-fit:            (8, 2) (5, 4, 1) (9) (7, 3) (6) (5)        6 bins
 first-fit decreasing: (9, 1) (8, 2) (7, 3) (6, 4) (5, 5)         5 bins, optimal
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-d1-algorithms--01-bin-packing.webp" width="900" height="886" alt="Two rows of bins of capacity 10 packing the items 8, 5, 9, 4, 7, 3, 6, 2, 5, 1. First-fit gives six bins: 8 and 2; 5, 4 and 1; 9; 7 and 3; 6; 5. First-fit decreasing gives five full bins: 9 and 1; 8 and 2; 7 and 3; 6 and 4; 5 and 5." loading="lazy">
+  <figcaption>Bin packing the items 8, 5, 9, 4, 7, 3, 6, 2, 5, 1 into bins of capacity 10: first-fit uses 6 bins, first-fit decreasing uses 5, which equals the lower bound of 5.</figcaption>
+</figure>
+
 ## Mini example: binary search
 
 Ordered list of 9 values: 3, 8, 11, 15, 19, 24, 27, 31, 36. Search for 27: middle 5 (19), keep 6–9; middle 8 (31), keep 6–7; middle 7 (27): found in 3 iterations.

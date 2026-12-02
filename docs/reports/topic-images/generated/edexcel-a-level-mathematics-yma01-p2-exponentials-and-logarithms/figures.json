@@ -1,0 +1,11 @@
+[
+ {
+  "file": "edexcel-a-level-mathematics-yma01-p2-exponentials-and-logarithms--01-two-bases-graph.webp",
+  "width": 900,
+  "height": 690,
+  "after": "## Solving aˣ = b",
+  "alt": "The graphs of y = 3^x and y = 2^(x + 2), which meet where x = 3.42. Taking logs gives x log 3 = (x + 2) log 2, so x(log 3 − log 2) = 2 log 2 and x = log 4 ÷ log 1.5 = 3.42 to three significant figures.",
+  "caption": "Solving 3^x = 2^(x + 2) with logs: x = log 4 ÷ log 1.5 = 3.42, where the two curves meet.",
+  "bytes": 54068
+ }
+]
