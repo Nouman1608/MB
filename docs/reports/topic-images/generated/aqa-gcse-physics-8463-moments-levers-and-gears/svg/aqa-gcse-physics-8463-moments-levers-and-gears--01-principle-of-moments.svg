@@ -10,15 +10,18 @@
 
 <rect x="130" y="250" width="640" height="22" fill="#cbbf9f" stroke="#1e2a44" stroke-width="3"/>
 <polygon points="450,272 416,340 484,340" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
-<text x="450" y="366" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">pivot</text>
+<text x="450" y="330" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">pivot</text>
 <line x1="250" y1="150" x2="250" y2="246" stroke="#2b5a9a" stroke-width="4.5" marker-end="url(#ah)"/>
 <text x="250" y="138" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">F<tspan baseline-shift="sub" font-size="14">1</tspan></text>
 <line x1="640" y1="150" x2="640" y2="246" stroke="#b5602e" stroke-width="4.5" marker-end="url(#ahR)"/>
 <text x="640" y="138" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">F<tspan baseline-shift="sub" font-size="14">2</tspan></text>
-<line x1="250" y1="300" x2="436" y2="300" stroke="#2b5a9a" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
-<text x="350" y="324" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">d<tspan baseline-shift="sub" font-size="14">1</tspan></text>
-<line x1="464" y1="300" x2="640" y2="300" stroke="#b5602e" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
-<text x="545" y="324" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">d<tspan baseline-shift="sub" font-size="14">2</tspan></text>
+<line x1="250" y1="272" x2="250" y2="370" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="450" y1="340" x2="450" y2="370" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="640" y1="272" x2="640" y2="370" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="250" y1="362" x2="450" y2="362" stroke="#2b5a9a" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="350" y="388" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">d<tspan baseline-shift="sub" font-size="14">1</tspan></text>
+<line x1="450" y1="362" x2="640" y2="362" stroke="#b5602e" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="545" y="388" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">d<tspan baseline-shift="sub" font-size="14">2</tspan></text>
 <text x="264" y="198" font-size="15" font-weight="400" fill="#2b5a9a" text-anchor="start">turns anticlockwise</text>
 <text x="654" y="198" font-size="15" font-weight="400" fill="#b5602e" text-anchor="start">turns clockwise</text>
 <rect x="40" y="400" width="820" height="150" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>

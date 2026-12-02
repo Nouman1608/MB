@@ -18,14 +18,11 @@ function states() {
     o.push(t(bx[i] + bw / 2, by + bh + 26, desc[i], { size: 15, anchor: 'middle', fill: C.muted }));
     o.push(t(bx[i] + bw / 2, by + bh + 48, dens[i], { size: 16, weight: 700, anchor: 'middle', fill: C.tealDark }));
   }
-  // solid: regular grid
-  for (let r = 0; r < 5; r++) for (let c = 0; c < 6; c++) o.push(circ(bx[0] + 28 + c * 29, by + 26 + r * 29));
-  // liquid: touching, irregular (fixed offsets)
-  const jit = [[0, 2], [-3, 4], [2, -3], [3, 1], [-2, -2], [1, 3]];
-  for (let r = 0; r < 5; r++) for (let c = 0; c < 6; c++) {
-    const j = jit[(r * 6 + c * 5 + r) % 6];
-    o.push(circ(bx[1] + 28 + c * 29 + j[0] + (r % 2) * 5 - 3, by + 26 + r * 29 + j[1] * 0.8));
-  }
+  // solid: regular grid, particles touching
+  for (let r = 0; r < 5; r++) for (let c = 0; c < 6; c++) o.push(circ(bx[0] + 37 + c * 25, by + 33 + r * 26));
+  // liquid: touching (centres 25 px apart or more), irregular row offsets
+  const off = [0, 9, 3, 13, 6, 11];
+  for (let r = 0; r < 6; r++) for (let c = 0; c < 6; c++) o.push(circ(bx[1] + 31 + off[r] + c * 25, by + 25 + r * 24));
   // gas: few, spread out
   const g = [[30, 32], [100, 24], [165, 55], [55, 95], [125, 112], [170, 140], [40, 148]];
   for (const [x, y] of g) o.push(circ(bx[2] + x, by + y));

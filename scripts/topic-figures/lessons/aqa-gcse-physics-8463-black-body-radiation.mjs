@@ -24,7 +24,10 @@ function curves() {
   const peakHot = Math.min(...hot.map((p) => p[1]));
   const k = h / (y0 - peakHot);
   const norm = (T) => curve(T, x0, y0, w, h, k).filter((p) => p[1] > y0 - h - 5);
-  const cool = norm(1.0), hotN = norm(1.35);
+  const cool = norm(1.0), hotRaw = norm(1.35);
+  // keep a visible gap after the cooler peak: the hotter curve stays at least 7 px above the cooler one
+  const cpk = cool.reduce((m, p, i) => (p[1] < cool[m][1] ? i : m), 0);
+  const hotN = hotRaw.map((p, i) => (i > cpk && i < cool.length ? [p[0], Math.min(p[1], cool[i][1] - 7)] : p));
   o.push(poly(cool, C.blue, 4.5));
   o.push(poly(hotN, C.rust, 4.5));
   const pk = (pts) => pts.reduce((a, b) => (b[1] < a[1] ? b : a));

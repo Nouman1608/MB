@@ -46,17 +46,17 @@ function sphere(cx, cy, sign) {
 
 function fields() {
   const o = [];
-  o.push(panel(40, 110, 400, 330));
-  o.push(panel(460, 110, 400, 330));
+  o.push(panel(40, 110, 400, 345));
+  o.push(panel(460, 110, 400, 345));
   o.push(t(240, 145, 'Positive sphere', { size: 20, weight: 700, anchor: 'middle', fill: C.rust }));
   o.push(t(660, 145, 'Negative sphere', { size: 20, weight: 700, anchor: 'middle', fill: C.blue }));
   o.push(sphere(240, 290, 1));
   o.push(sphere(660, 290, -1));
-  o.push(t(240, 412, 'arrows point away from the sphere', { size: 15, anchor: 'middle' }));
-  o.push(t(660, 412, 'arrows point towards the sphere', { size: 15, anchor: 'middle' }));
-  o.push(t(450, 475, 'The arrow shows the direction of the force on a small positive charge placed there.', { size: 16, anchor: 'middle' }));
-  o.push(t(450, 503, 'Lines are closest together at the surface: the field is strongest close to the charged object.', { size: 16, anchor: 'middle', fill: C.muted }));
-  return svg(900, 530, 'Electric field of an isolated charged sphere', o.join('\n'));
+  o.push(t(240, 432, 'arrows point away from the sphere', { size: 15, anchor: 'middle' }));
+  o.push(t(660, 432, 'arrows point towards the sphere', { size: 15, anchor: 'middle' }));
+  o.push(t(450, 490, 'The arrow shows the direction of the force on a small positive charge placed there.', { size: 16, anchor: 'middle' }));
+  o.push(t(450, 518, 'Lines are closest together at the surface: the field is strongest close to the charged object.', { size: 16, anchor: 'middle', fill: C.muted }));
+  return svg(900, 545, 'Electric field of an isolated charged sphere', o.join('\n'));
 }
 
 export const figures = [

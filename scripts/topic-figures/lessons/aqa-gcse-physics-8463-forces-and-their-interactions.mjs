@@ -10,18 +10,19 @@ function pairs() {
   o.push(`<rect x="50" y="330" width="380" height="28" fill="${C.rock}" stroke="${C.ink}" stroke-width="3"/>`);
   o.push(`<rect x="60" y="358" width="20" height="80" fill="${C.rock}" stroke="${C.ink}" stroke-width="3"/><rect x="400" y="358" width="20" height="80" fill="${C.rock}" stroke="${C.ink}" stroke-width="3"/>`);
   o.push(`<rect x="130" y="270" width="160" height="60" fill="${C.cream}" stroke="${C.ink}" stroke-width="3"/>`);
-  o.push(t(210, 308, 'book', { size: 20, weight: 700, anchor: 'middle' }));
+  o.push(t(210, 292, 'book', { size: 20, weight: 700, anchor: 'middle' }));
   o.push(t(330, 350, 'table', { size: 16, weight: 700, anchor: 'start' }));
   // weight of the book (blue), starts on the book
-  o.push(arrow(160, 300, 160, 400, { color: C.blue, w: 4 }));
-  o.push(t(150, 420, 'weight of book', { size: 15, weight: 700, fill: C.blue, anchor: 'middle' }));
+  o.push(arrow(210, 305, 210, 400, { color: C.blue, w: 4 }));
+  o.push(t(200, 410, 'weight', { size: 15, weight: 700, fill: C.blue, anchor: 'end' }));
+  o.push(t(200, 430, 'of book', { size: 15, weight: 700, fill: C.blue, anchor: 'end' }));
   // interaction pair (rust): table on book (up) and book on table (down)
-  o.push(arrow(260, 318, 260, 200, { color: C.rust, marker: 'ahR', w: 4 }));
-  o.push(t(274, 220, 'table pushes', { size: 15, weight: 700, fill: C.rust }));
-  o.push(t(274, 240, 'up on book', { size: 15, weight: 700, fill: C.rust }));
-  o.push(arrow(260, 342, 260, 460, { color: C.rust, marker: 'ahR', w: 4 }));
-  o.push(t(274, 430, 'book pushes', { size: 15, weight: 700, fill: C.rust }));
-  o.push(t(274, 450, 'down on table', { size: 15, weight: 700, fill: C.rust }));
+  o.push(arrow(260, 330, 260, 212, { color: C.rust, marker: 'ahR', w: 4 }));
+  o.push(t(274, 232, 'table pushes', { size: 15, weight: 700, fill: C.rust }));
+  o.push(t(274, 252, 'up on book', { size: 15, weight: 700, fill: C.rust }));
+  o.push(arrow(260, 330, 260, 448, { color: C.rust, marker: 'ahR', w: 4 }));
+  o.push(t(274, 420, 'book pushes', { size: 15, weight: 700, fill: C.rust }));
+  o.push(t(274, 440, 'down on table', { size: 15, weight: 700, fill: C.rust }));
   o.push(t(210, 150, 'Book on a table', { size: 18, weight: 700, anchor: 'middle' }));
   // legend panel
   o.push(panel(450, 130, 410, 330));

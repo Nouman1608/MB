@@ -6,6 +6,6 @@
   "after": "## The rules, and the reason behind each",
   "alt": "Two circuit diagrams, each with a cell and two resistors R1 and R2. In the series circuit the resistors are in one loop: the current is the same through each, the supply pd is shared, and R total equals R1 plus R2, which rises as resistors are added. In the parallel circuit the resistors are on separate branches between the same two points: branch currents add up to the total, the pd is the same across each branch, and the total resistance is less than the smallest resistor.",
   "caption": "Series (one loop) and parallel (branches): current, pd and resistance rules.",
-  "bytes": 60294
+  "bytes": 64018
  }
 ]

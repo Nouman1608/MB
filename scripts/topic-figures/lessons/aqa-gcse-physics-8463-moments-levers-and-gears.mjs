@@ -9,17 +9,18 @@ function moments() {
   const px = 450, by = 250;
   o.push(`<rect x="130" y="${by}" width="640" height="22" fill="${C.rock}" stroke="${C.ink}" stroke-width="3"/>`);
   o.push(`<polygon points="${px},${by + 22} ${px - 34},${by + 90} ${px + 34},${by + 90}" fill="${C.mustard}" stroke="${C.ink}" stroke-width="3"/>`);
-  o.push(t(px, by + 116, 'pivot', { size: 17, weight: 700, anchor: 'middle' }));
+  o.push(t(px, by + 80, 'pivot', { size: 14, weight: 700, anchor: 'middle' }));
   // left force (anticlockwise) at x=250, right force (clockwise) at x=640
   o.push(arrow(250, by - 100, 250, by - 4, { color: C.blue, w: 4.5 }));
   o.push(t(250, by - 112, 'F' + sb('1'), { size: 22, weight: 700, anchor: 'middle', fill: C.blue }));
   o.push(arrow(640, by - 100, 640, by - 4, { color: C.rust, marker: 'ahR', w: 4.5 }));
   o.push(t(640, by - 112, 'F' + sb('2'), { size: 22, weight: 700, anchor: 'middle', fill: C.rust }));
-  // distances
-  o.push(`<line x1="250" y1="${by + 50}" x2="${px - 14}" y2="${by + 50}" stroke="${C.blue}" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>`);
-  o.push(t(350, by + 74, 'd' + sb('1'), { size: 20, weight: 700, anchor: 'middle', fill: C.blue }));
-  o.push(`<line x1="${px + 14}" y1="${by + 50}" x2="640" y2="${by + 50}" stroke="${C.rust}" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>`);
-  o.push(t(545, by + 74, 'd' + sb('2'), { size: 20, weight: 700, anchor: 'middle', fill: C.rust }));
+  // distances, drawn below the pivot so the arrowheads stay clear of it
+  for (const x of [250, px, 640]) o.push(`<line x1="${x}" y1="${x === px ? by + 90 : by + 22}" x2="${x}" y2="${by + 120}" stroke="${C.muted}" stroke-width="1.5" stroke-dasharray="5 5"/>`);
+  o.push(`<line x1="250" y1="${by + 112}" x2="${px}" y2="${by + 112}" stroke="${C.blue}" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>`);
+  o.push(t(350, by + 138, 'd' + sb('1'), { size: 20, weight: 700, anchor: 'middle', fill: C.blue }));
+  o.push(`<line x1="${px}" y1="${by + 112}" x2="640" y2="${by + 112}" stroke="${C.rust}" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/>`);
+  o.push(t(545, by + 138, 'd' + sb('2'), { size: 20, weight: 700, anchor: 'middle', fill: C.rust }));
   o.push(t(264, by - 52, 'turns anticlockwise', { size: 15, anchor: 'start', fill: C.blue }));
   o.push(t(654, by - 52, 'turns clockwise', { size: 15, anchor: 'start', fill: C.rust }));
   o.push(panel(40, 400, 820, 150));

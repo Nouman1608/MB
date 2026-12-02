@@ -81,7 +81,7 @@ Then practise with the [static electricity practice questions](/resources/aqa-gc
 positive, **in** for negative. Lines are closest together near the surface.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-static-electricity--02-sphere-fields.webp" width="900" height="530" alt="Electric field of an isolated charged sphere drawn as straight radial lines. For a positive sphere the arrows point away from the sphere; for a negative sphere they point towards it. The lines are closest together at the surface, showing the field is strongest close to the object." loading="lazy">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-static-electricity--02-sphere-fields.webp" width="900" height="545" alt="Electric field of an isolated charged sphere drawn as straight radial lines. For a positive sphere the arrows point away from the sphere; for a negative sphere they point towards it. The lines are closest together at the surface, showing the field is strongest close to the object." loading="lazy">
   <figcaption>Field of a charged sphere: radial lines, out for positive, in for negative, closest at the surface.</figcaption>
 </figure>
 
