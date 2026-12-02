@@ -9,14 +9,14 @@
 <text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Diffusion of ammonia and hydrogen chloride</text>
 
 <rect x="80" y="250" width="740" height="70" rx="14" fill="#ffffff" stroke="#1e2a44" stroke-width="4"/>
-<ellipse cx="620" cy="285" rx="12" ry="29" fill="#f2f2f2" stroke="#4a5568" stroke-width="2"/>
+<ellipse cx="520" cy="285" rx="12" ry="29" fill="#f2f2f2" stroke="#4a5568" stroke-width="2"/>
 <text x="80" y="226" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">ammonia end</text>
 <text x="820" y="226" font-size="19" font-weight="700" fill="#b5602e" text-anchor="end">hydrochloric acid end</text>
-<line x1="100" y1="285" x2="580" y2="285" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
-<line x1="800" y1="285" x2="660" y2="285" stroke="#b5602e" stroke-width="4" marker-end="url(#ah)"/>
-<line x1="620" y1="326" x2="620" y2="360" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
-<text x="620" y="386" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">white ring of ammonium chloride</text>
-<text x="620" y="412" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">forms nearer the hydrochloric acid end</text>
+<line x1="100" y1="285" x2="480" y2="285" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="800" y1="285" x2="560" y2="285" stroke="#b5602e" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="520" y1="326" x2="520" y2="360" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="520" y="386" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">white ring of ammonium chloride</text>
+<text x="520" y="412" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">forms nearer the hydrochloric acid end</text>
 <rect x="60" y="100" width="360" height="74" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
 <text x="240" y="128" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="middle">NH<tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="-0.203em">: Mᵣ 17 (lighter)</tspan></text>
 <text x="240" y="156" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">moves faster, travels further</text>

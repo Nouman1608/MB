@@ -6,7 +6,7 @@
  <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
 </defs>
 <rect width="900" height="610" fill="#f4f6f6"/>
-<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">From mass to gas volume in three moves</text>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">From mass to gas volume in three moves (Extended)</text>
 
 <text x="450" y="128" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Volume of CO<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> at r.t.p. from heating 4.2 g of magnesium carbonate (Mᵣ 84)</tspan></text>
 <text x="450" y="160" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">MgCO<tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="-0.203em"> → MgO + CO</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>

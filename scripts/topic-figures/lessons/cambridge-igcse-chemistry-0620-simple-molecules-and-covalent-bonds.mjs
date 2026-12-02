@@ -26,14 +26,14 @@ function fig() {
   o.push(t(665, 136, 'Water, H₂O', { size: 21, weight: 700, anchor: 'middle', fill: C.tealDark }));
   molecule(o, 245, 290, 'N', [180, 0, 90], [-90]);
   molecule(o, 665, 270, 'O', [135, 45], [-45, 225]);
-  o.push(t(245, 430, 'N: 3 bonds, 1 lone pair', { size: 18, weight: 700, anchor: 'middle' }));
-  o.push(t(245, 458, 'H: 1 bond each', { size: 16, anchor: 'middle', fill: C.muted }));
-  o.push(t(245, 490, '8 outer electrons drawn in total', { size: 16, anchor: 'middle', fill: C.muted }));
-  o.push(t(665, 430, 'O: 2 bonds, 2 lone pairs', { size: 18, weight: 700, anchor: 'middle' }));
-  o.push(t(665, 458, 'H: 1 bond each', { size: 16, anchor: 'middle', fill: C.muted }));
-  o.push(t(665, 490, '8 outer electrons drawn in total', { size: 16, anchor: 'middle', fill: C.muted }));
-  o.push(eCross(70, 536, C.rust)); o.push(t(86, 542, 'electron from N or O', { size: 16 }));
-  o.push(eDot(500, 536)); o.push(t(516, 542, 'electron from H', { size: 16 }));
+  o.push(t(245, 442, 'N: 3 bonds, 1 lone pair', { size: 18, weight: 700, anchor: 'middle' }));
+  o.push(t(245, 470, 'H: 1 bond each', { size: 16, anchor: 'middle', fill: C.muted }));
+  o.push(t(245, 502, '8 outer electrons drawn in total', { size: 16, anchor: 'middle', fill: C.muted }));
+  o.push(t(665, 442, 'O: 2 bonds, 2 lone pairs', { size: 18, weight: 700, anchor: 'middle' }));
+  o.push(t(665, 470, 'H: 1 bond each', { size: 16, anchor: 'middle', fill: C.muted }));
+  o.push(t(665, 502, '8 outer electrons drawn in total', { size: 16, anchor: 'middle', fill: C.muted }));
+  [70, 500].forEach((kx) => { o.push(eCross(kx, 536, C.rust)); o.push(t(kx + 16, 542, 'electron from N or O', { size: 16 })); o.push(eDot(kx + 220, 536)); o.push(t(kx + 236, 542, 'from H', { size: 16 })); });
+  
   return done(o, 600, 'Dot-and-cross diagrams of two Core molecules');
 }
 export const figures = [{

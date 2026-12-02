@@ -7,8 +7,8 @@ function fig() {
   const shell = 'M130,170 L240,170 L282,320 L248,470 L122,470 L88,320 Z';
   o.push(`<path d="${shell}" fill="#e7e1d3" stroke="${C.ink}" stroke-width="4" stroke-linejoin="round"/>`);
   // slag over iron at the bottom
-  o.push(`<path d="M99,420 L271,420 L259,470 L115,470 Z" fill="#e8923a" stroke="none"/>`);
-  o.push(`<path d="M104,400 L266,400 L271,420 L99,420 Z" fill="#a9b0b8" stroke="none"/>`);
+  o.push(`<path d="M110.7,420 L259.3,420 L248,470 L122,470 Z" fill="#e8923a" stroke="none"/>`);
+  o.push(`<path d="M106.1,400 L263.9,400 L259.3,420 L110.7,420 Z" fill="#a9b0b8" stroke="none"/>`);
   o.push(`<path d="${shell}" fill="none" stroke="${C.ink}" stroke-width="4" stroke-linejoin="round"/>`);
   o.push(t(185, 316, 'iron(III) oxide,', { size: 15, anchor: 'middle' }));
   o.push(t(185, 336, 'coke, limestone', { size: 15, anchor: 'middle' }));

@@ -16,8 +16,8 @@
 <text x="70" y="142" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">hydrogen, H<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
 <text x="70" y="164" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">(supplied continuously)</text>
 <line x1="70" y1="255" x2="292" y2="255" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
-<text x="70" y="212" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">oxygen, O<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
-<text x="70" y="234" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">(usually from air)</text>
+<text x="70" y="283" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">oxygen, O<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="70" y="305" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">(usually from air)</text>
 <line x1="608" y1="185" x2="830" y2="185" stroke="#8a6d0d" stroke-width="4" marker-end="url(#ahO)"/>
 <text x="620" y="164" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start">electricity</text>
 <line x1="608" y1="255" x2="830" y2="255" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>

@@ -35,7 +35,7 @@ function fig() {
     o.push(arrow(a + 12, y + 70, b - 12, y + 70, { color: C.rust, marker: 'ahR', w: 4 }));
     o.push(arrow(b - 12, y + 120, a + 12, y + 120, { color: C.blue, w: 4 }));
     if (i === 0) o.push(t((a + b) / 2, y + 54, 'melting', { size: 15, weight: 700, anchor: 'middle', fill: C.rust }));
-    else { o.push(t((a + b) / 2, y + 40, 'boiling,', { size: 15, weight: 700, anchor: 'middle', fill: C.rust })); o.push(t((a + b) / 2, y + 58, 'evaporating', { size: 15, weight: 700, anchor: 'middle', fill: C.rust })); }
+    else { o.push(t((a + b) / 2, y + 30, 'boiling,', { size: 15, weight: 700, anchor: 'middle', fill: C.rust })); o.push(t((a + b) / 2, y + 48, 'evaporating', { size: 15, weight: 700, anchor: 'middle', fill: C.rust })); }
     o.push(t((a + b) / 2, y + 146, i === 0 ? 'freezing' : 'condensing', { size: 15, weight: 700, anchor: 'middle', fill: C.blue }));
   });
   o.push(rect(40, 484, 820, 84, C.cream, C.olive, 2.5, 12));
