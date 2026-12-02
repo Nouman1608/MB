@@ -33,6 +33,11 @@ Condensed recall for **6.5 Limitations of accounting statements**. The syllabus 
 
 Statements can be accurate and still incomplete: they show **past** transactions at **original cost**, using **chosen methods**, and only what can be **measured in money**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-limitations-of-accounting-statements--01-three-limitations.webp" width="900" height="553" alt="Three limitations of accounting statements. Historic cost: a van cost 30,000 three years ago; straight line at 20 percent of cost is 6,000 a year, so net book value is 30,000 minus 3 times 6,000, which is 12,000; a similar used van sells for 17,000 and a new one costs 38,000, but the statement shows 12,000. Application of accounting policies: equipment costing 20,000 gives depreciation of 2,000 in year 1 by straight line at 10 percent and 5,000 by reducing balance at 25 percent, so profit differs by 3,000 with no difference in trading. Non-financial aspects: skill of the workforce (only wages appear), location of the business (only rent or cost of premises appears) and economic climate (recession, interest rates and rising prices affect future sales and costs) are not shown." loading="lazy">
+  <figcaption>Statements show past transactions at original cost, using chosen methods, and only what can be measured in money.</figcaption>
+</figure>
+
 ## 1. Historic cost
 
 - Assets are recorded at what they cost, which can be checked, but may be far from today's value.

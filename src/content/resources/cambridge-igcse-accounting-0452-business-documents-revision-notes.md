@@ -63,6 +63,11 @@ Condensed notes for sub-topic **2.2 Business documents**. Worked invoice, credit
 | Kept by the business itself | Cheque counterfoil, paying-in slip counterfoil |
 | Bank to business | Bank statement |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-business-documents--01-who-sends-what.webp" width="900" height="468" alt="Table of who sends what. Seller to buyer: invoice, credit note, statement of account and receipt. Buyer to seller: debit note and payment by cheque or transfer. Kept by the business itself: cheque counterfoil and paying-in slip counterfoil. Bank to business: bank statement. Below, a discount example: list price 900 less trade discount of 20 percent (180) gives an invoice of 720, which is what the sales journal shows; a cash discount of 5 percent (36) for payment within 7 days makes a prompt payment of 684." loading="lazy">
+  <figcaption>Which party sends which document, and how trade and cash discounts change the amounts.</figcaption>
+</figure>
+
 ## Discounts on documents
 
 | | Trade discount | Cash discount |
