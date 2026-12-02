@@ -14,7 +14,7 @@ export const figures = [{
       { head: 'Photosynthesis', body: 'Chlorophyll absorbs light', fill: C.tealLight },
       { head: 'Shortage', body: 'Yellow leaves, less glucose made', fill: '#f1d3c3' },
     ] },
-  ], { W: 1100, labelW: 200, gap: 60 }),
+  ], { W: 1100, labelW: 200, gap: 60, join: 60 }),
   alt: 'Two rows of boxes joined by arrows from left to right. Nitrate ions: amino acids, made using the nitrogen in nitrate; then proteins, needed for growth and for enzymes; then, with a shortage, stunted growth. Magnesium ions: chlorophyll, each molecule containing magnesium; then photosynthesis, because chlorophyll absorbs light; then, with a shortage, yellow leaves and less glucose made.',
   caption: 'Nitrate is needed for amino acids and proteins; magnesium is needed for chlorophyll.',
 }];

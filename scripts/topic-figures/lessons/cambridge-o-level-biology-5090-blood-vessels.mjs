@@ -10,7 +10,7 @@ export const figures = [{
     row('Pulmonary artery', 'Heart', 'Lungs'),
     row('Pulmonary vein', 'Lungs', 'Heart'),
     row('Hepatic portal vein', 'Gut', 'Liver'),
-  ], { W: 960, labelW: 270, gap: 90 }),
+  ], { W: 960, labelW: 270, gap: 90, heads: ['Vessel', 'From', 'To'] }),
   alt: 'Five rows, each naming a vessel and showing the direction of blood flow with an arrow. Aorta: from the left ventricle to the body. Vena cava: from the body to the right atrium. Pulmonary artery: from the heart to the lungs. Pulmonary vein: from the lungs to the heart. Hepatic portal vein: from the gut to the liver.',
   caption: 'Each vessel is named by the direction of flow, not by its oxygen content.',
 }];

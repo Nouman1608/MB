@@ -11,7 +11,7 @@ export const figures = [{
       { body: 'Blood glucose falls to the set point and insulin release falls', fill: '#d9ead3' },
     ] },
     { head: 'Glucose too low', fill: C.cream, steps: [
-      { body: 'Blood glucose falls below the set point, for example in exercise or between meals' },
+      { body: 'Blood glucose falls below the set point, for example in exercise or when fasting' },
       { body: 'The pancreas detects the fall and secretes glucagon' },
       { body: 'Glucagon is carried in the blood to the liver, which converts glycogen to glucose' },
       { body: 'Blood glucose rises to the set point and glucagon release falls', fill: '#d9ead3' },

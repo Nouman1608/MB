@@ -51,7 +51,7 @@ These notes condense subtopic **6.3 Mineral nutrition** of Cambridge O Level Bio
 3. No magnesium means leaves are yellow, less light is absorbed and less glucose is made.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-mineral-nutrition--01-ion-chains.webp" width="900" height="315" alt="Two rows of boxes joined by arrows from left to right. Nitrate ions: amino acids, made using the nitrogen in nitrate; then proteins, needed for growth and for enzymes; then, with a shortage, stunted growth. Magnesium ions: chlorophyll, each molecule containing magnesium; then photosynthesis, because chlorophyll absorbs light; then, with a shortage, yellow leaves and less glucose made." loading="lazy">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-mineral-nutrition--01-ion-chains.webp" width="900" height="334" alt="Two rows of boxes joined by arrows from left to right. Nitrate ions: amino acids, made using the nitrogen in nitrate; then proteins, needed for growth and for enzymes; then, with a shortage, stunted growth. Magnesium ions: chlorophyll, each molecule containing magnesium; then photosynthesis, because chlorophyll absorbs light; then, with a shortage, yellow leaves and less glucose made." loading="lazy">
   <figcaption>Nitrate is needed for amino acids and proteins; magnesium is needed for chlorophyll.</figcaption>
 </figure>
 
