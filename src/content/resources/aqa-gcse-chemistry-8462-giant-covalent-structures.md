@@ -150,6 +150,11 @@ Silicon dioxide: giant covalent structure, strong covalent bonds in all directio
 The two oxides have similar-looking formulae, but the structures are completely different. This is a favourite
 exam comparison.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-giant-covalent-structures--01-silicon-dioxide-network.webp" width="900" height="676" alt="Left: a 2D diagram of part of the silicon dioxide network, with silicon atoms joined through oxygen atoms and dashed lines showing the network continues. Right: facts about silicon dioxide, SiO₂. Each silicon is bonded to 4 oxygen and each oxygen to 2 silicon, so 4 ÷ 2 gives 2 oxygen atoms for each silicon atom. It is found in sand and quartz, has a melting point of 1710 °C and does not conduct." loading="lazy">
+  <figcaption>Silicon dioxide: each Si is bonded to 4 O and each O to 2 Si, giving SiO₂ in a giant covalent structure.</figcaption>
+</figure>
+
 ## Recognising giant covalent structures from diagrams
 
 Look for these features:

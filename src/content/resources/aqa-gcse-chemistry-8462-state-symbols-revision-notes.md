@@ -49,6 +49,11 @@ required practical. For full explanations, see the
 | (g) | gas | H₂(g), O₂(g), CO₂(g), Cl₂(g) |
 | (aq) | dissolved in water | HCl(aq), NaOH(aq), CuSO₄(aq) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-state-symbols--01-state-symbols-key.webp" width="900" height="674" alt="Four cards for the state symbols. (s) means solid, for example Mg(s), CaCO3(s) and a precipitate. (l) means liquid, for example H2O(l), Br2(l) and molten NaCl(l). (g) means gas, for example H2(g), O2(g), CO2(g) and Cl2(g). (aq) means dissolved in water, for example HCl(aq), NaOH(aq) and CuSO4(aq). Below, the equation Mg(s) + 2HCl(aq) → MgCl2(aq) + H2(g) is annotated: magnesium is a solid, the acid and the salt are solutions and hydrogen is a gas." loading="lazy">
+  <figcaption>State symbols (s), (l), (g) and (aq), shown on Mg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g).</figcaption>
+</figure>
+
 ## Choosing the symbol
 
 | Clue in the question | Symbol |

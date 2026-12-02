@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 686" width="900" height="686" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="686" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Small molecules: weak forces between molecules</text>
+
+<rect x="50" y="100" width="380" height="430" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Two kinds of attraction</text>
+<line x1="106" y1="200" x2="154" y2="200" stroke="#1e2a44" stroke-width="6" stroke-linecap="round"/>
+<circle cx="106" cy="200" r="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="154" cy="200" r="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<line x1="306" y1="200" x2="354" y2="200" stroke="#1e2a44" stroke-width="6" stroke-linecap="round"/>
+<circle cx="306" cy="200" r="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="354" cy="200" r="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<line x1="106" y1="350" x2="154" y2="350" stroke="#1e2a44" stroke-width="6" stroke-linecap="round"/>
+<circle cx="106" cy="350" r="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="154" cy="350" r="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<line x1="306" y1="350" x2="354" y2="350" stroke="#1e2a44" stroke-width="6" stroke-linecap="round"/>
+<circle cx="306" cy="350" r="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="354" cy="350" r="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<line x1="164" y1="200" x2="296" y2="200" stroke="#b5602e" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="130" y1="224" x2="130" y2="326" stroke="#b5602e" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="330" y1="224" x2="330" y2="326" stroke="#b5602e" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="164" y1="350" x2="296" y2="350" stroke="#b5602e" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="80" y1="436" x2="120" y2="436" stroke="#1e2a44" stroke-width="6" stroke-linecap="round"/>
+<text x="130" y="442" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Covalent bond: strong, not broken</text>
+<line x1="80" y1="466" x2="120" y2="466" stroke="#b5602e" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="130" y="472" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Intermolecular force: weak,</text>
+<text x="130" y="492" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">overcome on melting and boiling</text>
+<rect x="450" y="100" width="400" height="430" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="468" y="134" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">Boiling points of alkanes / °C</text>
+<line x1="780" y1="170" x2="780" y2="470" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="470" y="216" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Methane, CH<tspan font-size="75%" baseline-shift="-22%">4</tspan></text>
+<rect x="642.3" y="196" width="137.7" height="28" rx="3" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="636.3" y="217" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">−162</text>
+<text x="470" y="278" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Ethane, C<tspan font-size="75%" baseline-shift="-22%">2</tspan>H<tspan font-size="75%" baseline-shift="-22%">6</tspan></text>
+<rect x="704.35" y="258" width="75.64999999999999" height="28" rx="3" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="698.35" y="279" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">−89</text>
+<text x="470" y="340" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Propane, C<tspan font-size="75%" baseline-shift="-22%">3</tspan>H<tspan font-size="75%" baseline-shift="-22%">8</tspan></text>
+<rect x="744.3" y="320" width="35.699999999999996" height="28" rx="3" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="738.3" y="341" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">−42</text>
+<text x="470" y="402" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Butane, C<tspan font-size="75%" baseline-shift="-22%">4</tspan>H<tspan font-size="75%" baseline-shift="-22%">10</tspan></text>
+<rect x="779.15" y="382" width="2" height="28" rx="3" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="773.15" y="403" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">−1</text>
+<text x="470" y="464" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Pentane, C<tspan font-size="75%" baseline-shift="-22%">5</tspan>H<tspan font-size="75%" baseline-shift="-22%">12</tspan></text>
+<rect x="780" y="444" width="30.599999999999998" height="28" rx="3" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="816.6" y="465" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">36</text>
+<text x="615" y="510" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Boiling points rise as molecular size rises.</text>
+<rect x="50" y="554" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="590" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Melting or boiling overcomes the weak intermolecular forces, not the covalent</text><text x="70" y="620" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">bonds. Bigger molecules have stronger intermolecular forces.</text>
+</svg>

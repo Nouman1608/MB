@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="650" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Evaluating nanoparticles</text>
+
+<rect x="50" y="104" width="390" height="360" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="138" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Advantages</text>
+<rect x="460" y="104" width="390" height="360" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="478" y="138" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">Possible risks and drawbacks</text>
+<text x="72" y="180" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• Smaller amounts of material</text>
+<text x="72" y="205.2" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">may be needed</text>
+<text x="72" y="230.39999999999998" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• New medical treatments and</text>
+<text x="72" y="255.59999999999997" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">electronics</text>
+<text x="72" y="280.79999999999995" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• Better cosmetics and catalysts</text>
+<text x="72" y="305.99999999999994" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• An active area of research</text>
+<text x="482" y="180" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• Very small particles may enter</text>
+<text x="482" y="205.2" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">the body through the skin or</text>
+<text x="482" y="230.39999999999998" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">lungs</text>
+<text x="482" y="255.59999999999997" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• Long-term health effects may</text>
+<text x="482" y="280.79999999999995" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">be unknown</text>
+<text x="482" y="305.99999999999994" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• Nanoparticles might spread in</text>
+<text x="482" y="331.19999999999993" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">the environment</text>
+<text x="482" y="356.3999999999999" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• Production can be costly and</text>
+<text x="482" y="381.5999999999999" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">testing is incomplete</text>
+<rect x="50" y="488" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="524" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Use the word possible with risks: they are not all proven. A good evaluation</text><text x="70" y="554" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">gives a benefit linked to a property, a risk, evidence from the question, and a</text><text x="70" y="584" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">conclusion.</text>
+</svg>

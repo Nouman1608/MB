@@ -65,6 +65,11 @@ Layer 3:  ...
 The layers are held together by weak forces. This is a different arrangement from diamond, where every carbon
 atom has four bonds in all directions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-graphite--01-graphite-layers-properties.webp" width="900" height="731" alt="Left: two layers of hexagonal rings of carbon atoms with a dashed line between them marked no covalent bonds between layers. Each carbon atom forms three covalent bonds and one electron from each atom is delocalised. Right: three properties. Conducts electricity, because delocalised electrons are free to move and carry charge. Soft and slippery, because the layers slide as there are no covalent bonds between them. Very high melting point, because many strong covalent bonds within the layers must be broken." loading="lazy">
+  <figcaption>Graphite: layers of hexagonal rings with delocalised electrons explain its properties.</figcaption>
+</figure>
+
 ## Properties explained
 
 | Property | Explanation |

@@ -51,6 +51,11 @@ to test yourself use the
 
 More greenhouse gas → more absorbed and returned → higher average temperature.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-carbon-dioxide-and-methane-as-greenhouse-gases--01-greenhouse-effect.webp" width="900" height="696" alt="Diagram of the greenhouse effect with five numbered steps. 1: short wavelength radiation from the Sun passes through the atmosphere to the Earth’s surface. 2: the surface absorbs it and warms. 3: the surface emits long wavelength infrared radiation upwards. 4: the layer of greenhouse gases absorbs some of it. 5: the gases re-radiate it in all directions, some back down to the surface, so the Earth is warmer. The greenhouse gases are water vapour, carbon dioxide and methane." loading="lazy">
+  <figcaption>Short wavelength radiation in, long wavelength infrared out, and greenhouse gases send some of it back.</figcaption>
+</figure>
+
 ## Human sources
 
 | Gas | Activities (know two each) |

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 674" width="900" height="674" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="674" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">State symbols</text>
+
+<rect x="50" y="104" width="190" height="230" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="145" y="166" font-size="38" font-weight="700" fill="#b5602e" text-anchor="middle">(s)</text>
+<text x="145" y="204" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">solid</text>
+<text x="66" y="244" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Mg(s), CaCO<tspan font-size="75%" baseline-shift="-22%">3</tspan>(s),</text>
+<text x="66" y="264.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">a precipitate</text>
+<rect x="253" y="104" width="190" height="230" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="348" y="166" font-size="38" font-weight="700" fill="#8a6d0d" text-anchor="middle">(l)</text>
+<text x="348" y="204" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">liquid</text>
+<text x="269" y="244" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">H<tspan font-size="75%" baseline-shift="-22%">2</tspan>O(l), Br<tspan font-size="75%" baseline-shift="-22%">2</tspan>(l),</text>
+<text x="269" y="264.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">molten NaCl(l)</text>
+<rect x="456" y="104" width="190" height="230" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="551" y="166" font-size="38" font-weight="700" fill="#2e6b62" text-anchor="middle">(g)</text>
+<text x="551" y="204" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">gas</text>
+<text x="472" y="244" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">H<tspan font-size="75%" baseline-shift="-22%">2</tspan>(g), O<tspan font-size="75%" baseline-shift="-22%">2</tspan>(g),</text>
+<text x="472" y="264.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">CO<tspan font-size="75%" baseline-shift="-22%">2</tspan>(g), Cl<tspan font-size="75%" baseline-shift="-22%">2</tspan>(g)</text>
+<rect x="659" y="104" width="190" height="230" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="754" y="166" font-size="38" font-weight="700" fill="#2b5a9a" text-anchor="middle">(aq)</text>
+<text x="754" y="204" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">dissolved in water</text>
+<text x="675" y="244" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">HCl(aq),</text>
+<text x="675" y="264.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">NaOH(aq),</text>
+<text x="675" y="284.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">CuSO<tspan font-size="75%" baseline-shift="-22%">4</tspan>(aq)</text>
+<rect x="50" y="368" width="800" height="150" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="70" y="402" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Balance first, then add the symbols after each formula</text>
+<rect x="70" y="424" width="120" height="54" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="130" y="460" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Mg(s)</text>
+<text x="130" y="502" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">solid</text>
+<rect x="235" y="424" width="150" height="54" rx="10" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="310" y="460" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">2HCl(aq)</text>
+<text x="310" y="502" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">solution</text>
+<rect x="505" y="424" width="165" height="54" rx="10" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="587.5" y="460" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">MgCl<tspan font-size="75%" baseline-shift="-22%">2</tspan>(aq)</text>
+<text x="587.5" y="502" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">solution</text>
+<rect x="720" y="424" width="110" height="54" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="775" y="460" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">H<tspan font-size="75%" baseline-shift="-22%">2</tspan>(g)</text>
+<text x="775" y="502" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">gas</text>
+<text x="213" y="460" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<line x1="405" y1="451" x2="490" y2="451" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text x="695" y="460" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="50" y="542" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="578" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">State symbols do not affect balancing. They go in brackets straight after the</text><text x="70" y="608" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">formula.</text>
+</svg>

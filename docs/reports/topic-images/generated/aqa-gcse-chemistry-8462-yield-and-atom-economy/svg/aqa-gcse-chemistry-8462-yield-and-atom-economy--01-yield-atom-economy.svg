@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" width="900" height="660" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="660" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Percentage yield and atom economy</text>
+
+<rect x="50" y="104" width="390" height="400" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="138" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Percentage yield</text>
+<text x="72" y="180" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">percentage yield = (actual mass of</text>
+<text x="72" y="201.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">product ÷ maximum theoretical mass)</text>
+<text x="72" y="223.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">× 100</text>
+<text x="72" y="264" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Maximum theoretical mass of</text>
+<text x="72" y="289.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">calcium oxide: 28.0 g.</text>
+<text x="72" y="315" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Mass obtained: 22.4 g.</text>
+<text x="72" y="340.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">22.4 ÷ 28.0 × 100 = 80%</text>
+<rect x="72" y="394" width="346" height="30" rx="6" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="72" y="394" width="276.8" height="30" rx="6" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="72" y="448" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">0%</text>
+<text x="418" y="448" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">100%</text>
+<text x="210.4" y="415" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">80%</text>
+<rect x="460" y="104" width="390" height="400" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="478" y="138" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">Atom economy</text>
+<text x="482" y="180" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">atom economy (%) = (M<tspan font-size="75%" baseline-shift="-22%">r</tspan> of desired</text>
+<text x="482" y="201.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">product ÷ sum of M<tspan font-size="75%" baseline-shift="-22%">r</tspan> of all</text>
+<text x="482" y="223.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">reactants) × 100</text>
+<text x="482" y="264" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">CaCO<tspan font-size="75%" baseline-shift="-22%">3</tspan> → CaO + CO<tspan font-size="75%" baseline-shift="-22%">2</tspan>, desired</text>
+<text x="482" y="289.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">product CaO.</text>
+<text x="482" y="315" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">M<tspan font-size="75%" baseline-shift="-22%">r</tspan> of CaCO<tspan font-size="75%" baseline-shift="-22%">3</tspan> = 100, M<tspan font-size="75%" baseline-shift="-22%">r</tspan> of CaO =</text>
+<text x="482" y="340.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">56.</text>
+<text x="482" y="366" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">56 ÷ 100 × 100 = 56%</text>
+<rect x="482" y="394" width="346" height="30" rx="6" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="482" y="394" width="193.76" height="30" rx="6" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="482" y="448" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">0%</text>
+<text x="828" y="448" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">100%</text>
+<text x="578.88" y="415" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">56%</text>
+<rect x="50" y="528" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="564" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Use the balanced equation and include the balancing numbers when finding M<tspan font-size="75%" baseline-shift="-22%">r</tspan></text><text x="70" y="594" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">totals. A reaction that makes only one product has an atom economy of 100%.</text>
+</svg>

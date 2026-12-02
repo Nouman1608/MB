@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 618" width="900" height="618" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="618" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The reactivity series and extraction</text>
+
+<line x1="90" y1="140" x2="782" y2="140" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="56" y="120" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Most reactive</text>
+<text x="836" y="120" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">Least reactive</text>
+<rect x="50" y="190" width="66" height="56" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="83" y="227" font-size="24" font-weight="700" fill="#b5602e" text-anchor="middle">K</text>
+<rect x="122" y="190" width="66" height="56" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="155" y="227" font-size="24" font-weight="700" fill="#b5602e" text-anchor="middle">Na</text>
+<rect x="194" y="190" width="66" height="56" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="227" y="227" font-size="24" font-weight="700" fill="#b5602e" text-anchor="middle">Li</text>
+<rect x="266" y="190" width="66" height="56" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="299" y="227" font-size="24" font-weight="700" fill="#b5602e" text-anchor="middle">Ca</text>
+<rect x="338" y="190" width="66" height="56" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="371" y="227" font-size="24" font-weight="700" fill="#b5602e" text-anchor="middle">Mg</text>
+<rect x="410" y="190" width="66" height="56" rx="10" fill="#ffffff" stroke="#4a5568" stroke-width="2.5"/>
+<text x="443" y="227" font-size="24" font-weight="700" fill="#4a5568" text-anchor="middle">Al</text>
+<rect x="482" y="190" width="66" height="56" rx="10" fill="#ffffff" stroke="#4a5568" stroke-width="2.5"/>
+<text x="515" y="227" font-size="24" font-weight="700" fill="#4a5568" text-anchor="middle">C</text>
+<rect x="554" y="190" width="66" height="56" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="587" y="227" font-size="24" font-weight="700" fill="#b5602e" text-anchor="middle">Zn</text>
+<rect x="626" y="190" width="66" height="56" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="659" y="227" font-size="24" font-weight="700" fill="#b5602e" text-anchor="middle">Fe</text>
+<rect x="698" y="190" width="66" height="56" rx="10" fill="#ffffff" stroke="#4a5568" stroke-width="2.5"/>
+<text x="731" y="227" font-size="24" font-weight="700" fill="#4a5568" text-anchor="middle">H</text>
+<rect x="770" y="190" width="66" height="56" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="803" y="227" font-size="24" font-weight="700" fill="#b5602e" text-anchor="middle">Cu</text>
+<path d="M50,264 L50,276 L476,276 L476,264" fill="none" stroke="#2b5a9a" stroke-width="3" stroke-linejoin="round"/>
+<text x="50" y="308" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">K to Al are more reactive than carbon:</text>
+<text x="50" y="329.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">carbon does not extract them, for example</text>
+<text x="50" y="351.20000000000005" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">aluminium and potassium</text>
+<path d="M554,264 L554,276 L836,276 L836,264" fill="none" stroke="#2e6b62" stroke-width="3" stroke-linejoin="round"/>
+<text x="554" y="308" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Zn, Fe and Cu are less</text>
+<text x="554" y="329.6" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">reactive than carbon:</text>
+<text x="554" y="351.20000000000005" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">their oxides are reduced by</text>
+<text x="554" y="372.80000000000007" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">carbon</text>
+<rect x="50" y="430" width="22" height="18" rx="4" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="82" y="445" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Metals in the specification</text>
+<rect x="350" y="430" width="22" height="18" rx="4" fill="#ffffff" stroke="#4a5568" stroke-width="2.5"/>
+<text x="382" y="445" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Often included: aluminium, carbon, hydrogen</text>
+<rect x="50" y="486" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="522" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A more reactive metal can displace a less reactive metal from a compound.</text><text x="70" y="552" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Unreactive metals such as gold are found uncombined.</text>
+</svg>

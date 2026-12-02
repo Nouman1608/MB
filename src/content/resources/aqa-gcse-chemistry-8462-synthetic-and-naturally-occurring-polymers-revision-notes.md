@@ -62,6 +62,11 @@ Drawing checklist:
 
 Finding the monomer: take the repeating unit, **put C=C back**, remove the outer bonds, then name it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-synthetic-and-naturally-occurring-polymers--01-addition-polymerisation.webp" width="900" height="666" alt="Diagram of addition polymerisation. Left: the monomer ethene, two carbon atoms joined by a double bond, each with two hydrogen atoms. An arrow labelled n molecules leads to the polymer poly(ethene): the repeating unit, two carbon atoms joined by a single bond, each with two hydrogen atoms, in square brackets with bonds passing through the brackets and n after the second bracket. The double bond opens and each monomer links to the next. No other molecule is formed, so the repeating unit has the same atoms as the monomer. The equation is n CH2=CH2 gives (–CH2–CH2–)n." loading="lazy">
+  <figcaption>Addition polymerisation: the C=C opens, the repeating unit has the same atoms as the monomer.</figcaption>
+</figure>
+
 ## Condensation polymerisation (Higher tier only)
 
 - Monomers have **two functional groups** each.
