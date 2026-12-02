@@ -93,6 +93,11 @@ Always finish with what is **observed** (colour, amount of gas) if the question 
 | Catalyst | Iron | Vanadium(V) oxide |
 | Why that pressure | Yield needs high pressure | Yield already high at low pressure |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-reversible-reactions-and-equilibrium--01-haber-and-contact.webp" width="900" height="710" alt="Two cards compare the Haber and Contact processes. Haber: N₂(g) + 3H₂(g) ⇌ 2NH₃(g); nitrogen from air and hydrogen from methane; 450 °C; 20 000 kPa (200 atm); iron catalyst; 4 gas molecules become 2 and the forward reaction is exothermic; the yield needs high pressure. Contact: 2SO₂(g) + O₂(g) ⇌ 2SO₃(g); SO₂ from burning sulfur or roasting sulfide ores and O₂ from air; 450 °C; 200 kPa (2 atm); vanadium(V) oxide catalyst; 3 gas molecules become 2 and the forward reaction is exothermic; the yield is already high at low pressure." loading="lazy">
+  <figcaption>Haber and Contact processes: equations, sources and conditions.</figcaption>
+</figure>
+
 ## Why these conditions
 
 | Condition | Effect on yield | Effect on rate | Other factors |

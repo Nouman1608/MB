@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="700" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Working out Mr from a formula</text>
+
+<rect x="50" y="100" width="800" height="460" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="132" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Mr = Σ (number of atoms × Ar)</text>
+<text xml:space="preserve" x="70" y="170" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Ca(NO<tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan><tspan xml:space="preserve" dy="-3.6">)</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan></text>
+<text xml:space="preserve" x="70" y="194" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Ca 1, N 2, O 6: 40 + 28 + 96</text>
+<rect x="70" y="210" width="168.29268292682926" height="54" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="154.14634146341461" y="233" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Ca</text>
+<text xml:space="preserve" x="154.14634146341461" y="254" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">40</text>
+<rect x="238.29268292682926" y="210" width="117.80487804878048" height="54" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="297.1951219512195" y="233" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">N×2</text>
+<text xml:space="preserve" x="297.1951219512195" y="254" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">28</text>
+<rect x="356.0975609756097" y="210" width="403.9024390243902" height="54" rx="0" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="558.0487804878048" y="233" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">O×6</text>
+<text xml:space="preserve" x="558.0487804878048" y="254" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">96</text>
+<text xml:space="preserve" x="772" y="244" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">= 164</text>
+<text xml:space="preserve" x="70" y="320" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">(NH<tspan xml:space="preserve" dy="3.6" font-size="14.04">4</tspan><tspan xml:space="preserve" dy="-3.6">)</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">SO</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">4</tspan></text>
+<text xml:space="preserve" x="70" y="344" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">N 2, H 8, S 1, O 4: 28 + 8 + 32 + 64</text>
+<rect x="70" y="360" width="146.36363636363637" height="54" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="143.1818181818182" y="383" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">N×2</text>
+<text xml:space="preserve" x="143.1818181818182" y="404" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">28</text>
+<rect x="216.36363636363637" y="360" width="41.81818181818182" height="54" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="237.27272727272728" y="383" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">H×8</text>
+<text xml:space="preserve" x="237.27272727272728" y="404" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">8</text>
+<rect x="258.1818181818182" y="360" width="167.27272727272728" height="54" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="341.8181818181818" y="383" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">S</text>
+<text xml:space="preserve" x="341.8181818181818" y="404" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">32</text>
+<rect x="425.4545454545455" y="360" width="334.54545454545456" height="54" rx="0" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="592.7272727272727" y="383" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">O×4</text>
+<text xml:space="preserve" x="592.7272727272727" y="404" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">64</text>
+<text xml:space="preserve" x="772" y="394" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">= 132</text>
+<text xml:space="preserve" x="70" y="476" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Subscript after a bracket multiplies every atom inside: (NH<tspan xml:space="preserve" dy="3.1" font-size="12.09">4</tspan><tspan xml:space="preserve" dy="-3.1">)</tspan><tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan><tspan xml:space="preserve" dy="-3.1"> = N 2, H 8.</tspan></text>
+<text xml:space="preserve" x="70" y="502" font-size="15.5" font-weight="400" fill="#4a5568" text-anchor="start">Ar used: H 1, N 14, O 16, S 32, Ca 40.</text>
+<text xml:space="preserve" x="70" y="528" font-size="15.5" font-weight="400" fill="#4a5568" text-anchor="start">Segment widths are proportional to the mass each element contributes.</text>
+<rect x="50" y="582" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="614" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Relative masses have no units. Write the counts, then the sum, then the answer: showing the</text>
+<text xml:space="preserve" x="70" y="640" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">counts earns method credit even if the final addition slips.</text>
+</svg>

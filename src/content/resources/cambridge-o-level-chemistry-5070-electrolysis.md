@@ -46,6 +46,11 @@ Outcome 3 asks you to describe the transfer of charge in three places. A full an
 
 The most common error is saying that electrons flow through the electrolyte. They do not: in the electrolyte, charge is carried only by moving ions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-electrolysis--01-molten-lead-bromide-cell.webp" width="900" height="756" alt="An electrolysis cell for molten lead(II) bromide. Two inert electrodes dip into the molten liquid, heated from below. The cathode (−) is joined to the negative terminal of the power supply and the anode (+) to the positive terminal. Electrons flow in the wires from the anode through the power supply to the cathode. In the molten liquid, Pb²⁺ ions move to the cathode and Br⁻ ions move to the anode. At the cathode Pb²⁺ + 2e⁻ → Pb, so lead forms as a grey liquid. At the anode 2Br⁻ → Br₂ + 2e⁻, so bromine forms as a red-brown vapour." loading="lazy">
+  <figcaption>Molten lead(II) bromide: ions move in the electrolyte, electrons flow from anode to cathode through the power supply.</figcaption>
+</figure>
+
 ## Predicting products: the rules
 
 Outcome 6 gives the general pattern: **metals or hydrogen form at the cathode; non-metals (other than hydrogen) form at the anode.**

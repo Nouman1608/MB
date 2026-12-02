@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 710" width="900" height="710" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="710" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The atom</text>
+
+<rect x="50" y="100" width="380" height="470" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="240" y="134" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle"><tspan xml:space="preserve" dy="-7.6" font-size="14.82">7</tspan><tspan xml:space="preserve" dy="7.6">Li atom: Z = 3, A = 7</tspan></text>
+<circle cx="240" cy="300" r="78" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="240" cy="300" r="124" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="240" cy="222" r="7" fill="#1e2a44"/>
+<circle cx="240" cy="378" r="7" fill="#1e2a44"/>
+<circle cx="335" cy="220" r="7" fill="#1e2a44"/>
+<circle cx="240" cy="300" r="33" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="240" cy="300" r="8" fill="#b5602e" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="257.5" cy="300" r="8" fill="#9aa5b1" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="222.5" cy="300" r="8" fill="#b5602e" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="248.75" cy="315.2" r="8" fill="#9aa5b1" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="231.25" cy="315.2" r="8" fill="#b5602e" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="248.75" cy="284.8" r="8" fill="#9aa5b1" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="231.25" cy="284.8" r="8" fill="#9aa5b1" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="80" cy="498" r="8" fill="#b5602e" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="98" y="504" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">proton (3)</text>
+<circle cx="210" cy="498" r="8" fill="#9aa5b1" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="228" y="504" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">neutron (4)</text>
+<circle cx="340" cy="498" r="7" fill="#1e2a44"/>
+<text xml:space="preserve" x="354" y="504" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">electron</text>
+<text xml:space="preserve" x="70" y="540" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Configuration 2,1; neutrons = 7 − 3 = 4</text>
+<rect x="450" y="100" width="400" height="470" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="468" y="134" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Relative charge and relative mass</text>
+<rect x="460" y="156" width="384" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="472" y="183" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Particle</text>
+<text xml:space="preserve" x="568" y="183" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Charge</text>
+<text xml:space="preserve" x="656" y="183" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Mass</text>
+<text xml:space="preserve" x="748" y="183" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Location</text>
+<rect x="460" y="202" width="384" height="39" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="472" y="228" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">proton</text>
+<text xml:space="preserve" x="568" y="228" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">+1</text>
+<text xml:space="preserve" x="656" y="228" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">1</text>
+<text xml:space="preserve" x="748" y="228" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">nucleus</text>
+<rect x="460" y="246" width="384" height="39" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="472" y="272" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">neutron</text>
+<text xml:space="preserve" x="568" y="272" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">0</text>
+<text xml:space="preserve" x="656" y="272" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">1</text>
+<text xml:space="preserve" x="748" y="272" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">nucleus</text>
+<rect x="460" y="290" width="384" height="39" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="472" y="316" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">electron</text>
+<text xml:space="preserve" x="568" y="316" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">−1</text>
+<text xml:space="preserve" x="656" y="316" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">1/1840</text>
+<text xml:space="preserve" x="748" y="316" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">shells</text>
+<text xml:space="preserve" x="468" y="364" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Proton number = number of protons in the</text>
+<text xml:space="preserve" x="468" y="386.4" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">nucleus.</text>
+<text xml:space="preserve" x="468" y="408.79999999999995" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Mass number = protons + neutrons in the</text>
+<text xml:space="preserve" x="468" y="431.19999999999993" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">nucleus.</text>
+<text xml:space="preserve" x="468" y="453.5999999999999" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">A neutral atom has equal numbers of</text>
+<text xml:space="preserve" x="468" y="475.9999999999999" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">protons and electrons.</text>
+<text xml:space="preserve" x="468" y="512.3999999999999" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Shell capacities (Z = 1 to 20)</text>
+<text xml:space="preserve" x="468" y="534.7999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">1st shell: 2 electrons; 2nd shell: 8; 3rd</text>
+<text xml:space="preserve" x="468" y="557.1999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">shell: 8, then the 4th shell begins at K.</text>
+<rect x="50" y="592" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="624" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Relative charge and relative mass are shown. The nucleus holds almost all the mass in a tiny</text>
+<text xml:space="preserve" x="70" y="650" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">volume; the electrons occupy shells around it.</text>
+</svg>

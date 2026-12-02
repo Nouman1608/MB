@@ -53,6 +53,11 @@ The numeral gives the oxidation number of the element it follows, which is not a
 
 **Redox** reactions involve **simultaneous** reduction and oxidation: if one substance is oxidised, another must be reduced in the same reaction. Use whichever definition fits the information you are given. The oxygen definition is fine for reactions involving oxides; electrons suit ionic equations and half-equations; oxidation numbers work for every case.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-redox--01-half-equations-mg-acid.webp" width="900" height="702" alt="The reaction of magnesium with an acid, Mg + 2H⁺ → Mg²⁺ + H₂, split into two half-equations. Oxidation: Mg → Mg²⁺ + 2e⁻; magnesium loses electrons and is the reducing agent. Reduction: 2H⁺ + 2e⁻ → H₂; hydrogen ions gain electrons and are the oxidising agent. An arrow shows 2 electrons passing from magnesium to the hydrogen ions. OIL RIG: Oxidation Is Loss, Reduction Is Gain of electrons. Oxidation is gain of oxygen, loss of electrons or an increase in oxidation number; reduction is loss of oxygen, gain of electrons or a decrease in oxidation number." loading="lazy">
+  <figcaption>Mg + 2H⁺ → Mg²⁺ + H₂ as an oxidation half-equation and a reduction half-equation.</figcaption>
+</figure>
+
 ## The oxidation number rules
 
 The syllabus lists four rules:
