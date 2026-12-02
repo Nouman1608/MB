@@ -56,6 +56,11 @@ These notes condense **Aggregate supply (AS)**, topic 1.3 in Component 02, Macro
 | Neo-classical LRAS | Vertical at potential output | Wages and prices are fully flexible, so output depends only on capacity |
 | Keynesian LRAS | Horizontal, then rising, then vertical | Spare capacity at low output; bottlenecks in the middle; full capacity at the end |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-aggregate-supply-as--01-sras-and-lras.webp" width="900" height="546" alt="Two aggregate supply diagrams. Left: an upward-sloping SRAS curve crossing a vertical neo-classical LRAS at potential output. Right: a Keynesian LRAS that is flat at low output (spare capacity), then rising (bottlenecks), then vertical (full capacity)." loading="lazy">
+  <figcaption>SRAS slopes upward; LRAS is vertical in the neo-classical view and flat, rising, then vertical in the Keynesian view.</figcaption>
+</figure>
+
 ## What shifts each curve
 
 | Shifts SRAS | Shifts LRAS |

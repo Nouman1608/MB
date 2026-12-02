@@ -66,6 +66,11 @@ To classify a transaction, ask first whether something is produced and sold: if 
 
 A classic trap: a foreign firm *building* a factory at home is a financial account inflow, not a current account item. Only the profits it later sends abroad appear, as a primary income debit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-balance-of-payments--01-accounts-structure.webp" width="900" height="796" alt="Structure diagram of the balance of payments. The current account has four components: trade in goods, trade in services (together the balance of trade), primary income and secondary income. The financial account and capital account sit beside it. Each balance is credits minus debits." loading="lazy">
+  <figcaption>The current account has four components; each balance is credits minus debits, and the financial and capital accounts are separate.</figcaption>
+</figure>
+
 ## 3. Calculating balances
 
 Each component has its own balance, and they build up in a fixed order.

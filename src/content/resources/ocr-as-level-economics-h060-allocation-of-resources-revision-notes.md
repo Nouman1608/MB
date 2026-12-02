@@ -51,6 +51,11 @@ Demand rises, so price rises (signal), so some buyers buy less (rationing) and f
 - Consequences: queues, ballots, favouritism, resale at higher prices, weaker incentive to supply more.
 - Lesson: if price does not ration, something else does, with its own costs.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-allocation-of-resources--01-price-cap-shortage.webp" width="900" height="649" alt="Diagram of a concert venue with 4,000 seats shown as a vertical supply line and a downward-sloping demand curve. The market price is 50. A price cap at 30 lies below it, where 6,000 tickets are demanded, leaving a shortage of 2,000. Cards explain the signalling, rationing and incentive functions of price." loading="lazy">
+  <figcaption>With the price capped at 30, 6,000 tickets are demanded for 4,000 seats: a shortage of 2,000, so something other than price must ration the seats.</figcaption>
+</figure>
+
 ## Incentives: what makes them work
 
 | Factor | Effect on effectiveness |

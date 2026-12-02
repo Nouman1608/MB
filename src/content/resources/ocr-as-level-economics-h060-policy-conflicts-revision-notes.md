@@ -59,6 +59,11 @@ These notes condense topic 3.4 **Policy conflicts** from Implementing policy in 
 | Deficit reduction versus growth and jobs | Consolidation cuts AD | Weak economy | Strong private demand |
 | Supply shock: inflation versus output | SRAS shifts left | Large, lasting shock | Short-lived shock |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-policy-conflicts--01-objective-conflicts.webp" width="900" height="826" alt="Five macroeconomic objectives arranged in a ring: economic growth, full employment, low and stable inflation, sustainable balance of payments and sustainable development. Numbered lines mark four conflicts: growth and jobs versus inflation, growth versus the current account, inflation versus the current account, and growth versus sustainable development. Cards explain each conflict and when objectives are complementary." loading="lazy">
+  <figcaption>The main conflicts between macroeconomic objectives; in a recession or with supply side gains the objectives can instead support each other.</figcaption>
+</figure>
+
 ## When objectives are complementary
 
 - In a **recession**, higher AD raises growth and cuts unemployment with little inflation.

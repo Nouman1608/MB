@@ -68,6 +68,11 @@ When you evaluate an answer that uses AD/AS, pick the assumption that matters mo
 
 Demand shifts move prices and output in the **same** direction. Supply shifts move them in **opposite** directions. That pattern is the quickest way to infer the cause from data: if inflation and output rise together, look for a demand cause; if inflation rises while output falls, look for a supply cause.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-aggregate-demand-and-supply--01-single-shift-patterns.webp" width="900" height="846" alt="Four small AD and SRAS diagrams. AD shifting right raises price level and real output. AD shifting left lowers both. SRAS shifting right lowers the price level and raises real output. SRAS shifting left raises the price level and lowers real output." loading="lazy">
+  <figcaption>Single shifts: demand shocks move the price level and real output the same way; supply shocks move them in opposite ways.</figcaption>
+</figure>
+
 ## 5. Simultaneous shifts
 
 Real events often shift both curves. The outcome for one variable is then clear, but the outcome for the other depends on the **relative size** of the shifts.

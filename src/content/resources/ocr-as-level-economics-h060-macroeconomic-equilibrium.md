@@ -50,6 +50,11 @@ Equilibrium matters because the economy tends to move towards it. The table give
 
 Unplanned changes in stocks are the signal. This links the AD/AS model to the circular flow: when injections exceed withdrawals, spending exceeds output and stocks fall.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-macroeconomic-equilibrium--01-equilibrium-and-adjustment.webp" width="900" height="641" alt="AD and SRAS diagram with equilibrium price level P* and real output Y*, to the left of a vertical LRAS at potential output Yp. At a price level above P* SRAS exceeds AD, showing excess supply; below P* AD exceeds SRAS, showing excess demand. A double arrow marks that equilibrium output is below potential. Cards explain how adjustment works and that equilibrium is not full employment." loading="lazy">
+  <figcaption>Prices adjust until AD = AS; the equilibrium can lie below potential output, so equilibrium is not the same as full employment.</figcaption>
+</figure>
+
 ## 3. Short-run and long-run equilibrium
 
 ### Short-run equilibrium

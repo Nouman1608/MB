@@ -68,6 +68,11 @@ These notes condense topic 2.1 **Specialisation and trade** from The role of mar
 - Money's four functions remove these problems, which allows much greater specialisation.
 - High inflation weakens money as a store of value.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-specialisation-and-trade--01-specialisation-to-money.webp" width="900" height="518" alt="Chain of four boxes: specialisation, higher productivity, a surplus of one good, and exchange (barter needs a double coincidence of wants; money removes this problem). Below, four cards give the functions of money: medium of exchange, measure of value, store of value and standard of deferred payment." loading="lazy">
+  <figcaption>Specialisation raises productivity but means people must exchange; money overcomes the double coincidence of wants.</figcaption>
+</figure>
+
 ## Worked reminders
 
 - Sandwich kitchen: four workers making 120 an hour rises to 180 with division of labour. Output per worker rises from 30 to 45 (+50%). At £12 an hour each, labour cost per sandwich falls from £0.40 to £0.27.

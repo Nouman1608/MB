@@ -70,6 +70,11 @@ AD rises by 40 at every price level (510, 490, 470 at P = 95, 100, 105). New equ
 
 Potential output is 500 but equilibrium is 450, a shortfall of 50, or **10%** of potential. Expect high unemployment and low inflation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-macroeconomic-equilibrium--01-equilibrium-and-adjustment.webp" width="900" height="641" alt="AD and SRAS diagram with equilibrium price level P* and real output Y*, to the left of a vertical LRAS at potential output Yp. At a price level above P* SRAS exceeds AD, showing excess supply; below P* AD exceeds SRAS, showing excess demand. A double arrow marks that equilibrium output is below potential. Cards explain how adjustment works and that equilibrium is not full employment." loading="lazy">
+  <figcaption>Prices adjust until AD = AS; the equilibrium can lie below potential output, so equilibrium is not the same as full employment.</figcaption>
+</figure>
+
 ## Two views of what happens below potential
 
 | | Neo-classical | Keynesian |

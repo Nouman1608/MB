@@ -40,6 +40,11 @@ The H460 A Level page on [business objectives and the principal-agent problem](/
 
 To **maximise** is to choose the option that gives the greatest possible value of an objective, subject to a constraint. A consumer's constraint is income; a firm's is its costs and the demand for its product; a government's is its budget. Maximising usually means thinking at the margin: carrying on with an activity while the extra benefit is at least the extra cost.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-the-objectives-of-economic-agents--01-assumed-objectives.webp" width="900" height="671" alt="Table linking each economic agent to its assumed objective and constraint: consumers maximise utility subject to income and prices, workers maximise utility from income and leisure, firms maximise profit subject to costs and demand, and government maximises social welfare subject to budget, information and political pressures. Two cards list alternative firm objectives and reasons firms may not maximise profit." loading="lazy">
+  <figcaption>Each agent is assumed to maximise an objective subject to a constraint; firms may pursue alternatives to profit.</figcaption>
+</figure>
+
 ## Consumers: maximising utility
 
 Economists assume consumers aim to maximise **utility**, the satisfaction they get from consumption, given their income and prices.
