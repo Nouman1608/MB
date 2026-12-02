@@ -54,6 +54,11 @@ Each leakage pairs naturally with an injection from the same sector: saving with
 
 Transfer payments, such as pensions and unemployment benefits, are not part of G as an injection. They move income from taxpayers to recipients without any new output being bought, so they are best treated as negative taxes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-circular-flow-of-income--01-circular-flow.webp" width="900" height="694" alt="Circular flow diagram. Firms pay factor incomes (wages, rent, interest, profit) to households, who spend on firms' output. Withdrawals (saving, taxation, imports) leave the spending flow and injections (investment, government spending, exports) enter it via the financial, government and foreign sectors. Cards show that income rises when injections exceed withdrawals, is in equilibrium when they are equal and falls when withdrawals exceed injections." loading="lazy">
+  <figcaption>Withdrawals (S, T, M) leave the circular flow and injections (I, G, X) enter it; national income is in equilibrium when they are equal.</figcaption>
+</figure>
+
 ## 3. Equilibrium national income
 
 National income is in **equilibrium** when total planned injections equal total planned withdrawals:

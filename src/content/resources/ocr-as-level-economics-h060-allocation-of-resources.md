@@ -71,6 +71,11 @@ With price no longer rationing the tickets, something else must: queues, a ballo
 
 This example shows why economists say prices allocate scarce goods: when the price cannot do it, another allocation method appears, and it has its own costs, such as time spent queuing.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-allocation-of-resources--01-price-cap-shortage.webp" width="900" height="649" alt="Diagram of a concert venue with 4,000 seats shown as a vertical supply line and a downward-sloping demand curve. The market price is 50. A price cap at 30 lies below it, where 6,000 tickets are demanded, leaving a shortage of 2,000. Cards explain the signalling, rationing and incentive functions of price." loading="lazy">
+  <figcaption>With the price capped at 30, 6,000 tickets are demanded for 4,000 seats: a shortage of 2,000, so something other than price must ration the seats.</figcaption>
+</figure>
+
 ## Incentives
 
 An **incentive** is a reward or penalty that changes the pay-off of a choice and so changes behaviour. Prices are one incentive; others include taxes, subsidies, fines, bonuses and recognition.

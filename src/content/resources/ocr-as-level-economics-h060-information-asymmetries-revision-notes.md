@@ -68,6 +68,11 @@ These notes condense **Information asymmetries** for the OCR *AS Level Economics
 - One cost curve if there are no externalities.
 - Welfare loss between the cost curve and the **true** benefit curve, from the informed output to the market output.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-information-asymmetries--01-information-failure.webp" width="900" height="641" alt="Diagram with perceived marginal private benefit above true marginal private benefit and a marginal private cost curve. The market output Qm, where perceived benefit equals cost, is above the informed output, so there is overconsumption and a shaded welfare loss triangle between the cost curve and the true benefit curve. Cards distinguish asymmetric information before a deal from moral hazard after it." loading="lazy">
+  <figcaption>When buyers overestimate a benefit, the market output exceeds the informed output and the welfare loss lies between the cost curve and the true benefit curve.</figcaption>
+</figure>
+
 ## Remedies and their limits
 
 | Remedy | Works best when | Limit |

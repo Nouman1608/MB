@@ -79,6 +79,11 @@ These notes condense the specification requirement to explain "Market failure" a
 | Market power | Output restricted, price raised | Competition policy |
 | Price instability | Hardship for producers, under-investment | Buffer stocks, price controls |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-market-failure--01-causes-and-interventions.webp" width="900" height="737" alt="Table-style diagram with three columns linked by arrows: cause, result and typical intervention. External cost leads to overproduction or overconsumption and taxation, regulation or tradable permits. External benefit leads to underproduction or underconsumption and subsidies or government expenditure. Missing market, poor information, market power and price instability are also matched to results and interventions." loading="lazy">
+  <figcaption>Each cause of market failure has a typical result and a matching intervention.</figcaption>
+</figure>
+
 ## Evaluation points
 
 - The MEC or MEB is hard to measure in money, so the "right" correction is uncertain.

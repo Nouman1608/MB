@@ -106,6 +106,11 @@ Actual output fluctuates around its long-run trend. The **economic cycle** (busi
 - Growth is negative in quarters 5, 6 and 7, three consecutive falls, so Country N is in **recession**. The **trough** is quarter 7.
 - **Recovery** begins in quarter 8. Output passes its previous peak (101.9) only in quarter 9.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-economic-growth--01-economic-cycle.webp" width="900" height="678" alt="Line chart of real GDP over time. Actual output fluctuates around a rising dashed trend line, passing through recovery, boom, downturn and recession, with a peak at the top of the boom and a trough at the bottom of the recession. Four cards describe output, unemployment and inflation in each stage." loading="lazy">
+  <figcaption>The economic cycle: actual output fluctuates around trend through recovery, boom, downturn and recession.</figcaption>
+</figure>
+
 ## 5. Short run and long run growth
 
 **Short run growth** is an increase in actual output using existing spare capacity, usually driven by a rise in aggregate demand (AD).

@@ -95,6 +95,11 @@ Rule of thumb: revenue maximisation gives a higher output and lower price than p
 - In most firms AVC eventually rises as the fixed factor becomes crowded, so short-run AC is U-shaped.
 - The AR curve slopes down for a firm that must cut price to sell more; MR lies below it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-costs-and-revenue--01-cost-and-revenue-curves.webp" width="900" height="510" alt="Two diagrams. Left: short-run average fixed cost (AFC) falling continuously, average variable cost (AVC) constant at first then rising as the fixed factor becomes crowded, and average cost (AC) U-shaped above AVC, with AC equal to AFC plus AVC. Right: a downward-sloping average revenue (AR) curve, the demand curve, with marginal revenue (MR) below it reaching zero at the output where demand is unit elastic and total revenue is greatest." loading="lazy">
+  <figcaption>AFC falls as output rises, AVC eventually rises and AC is U-shaped; AR is the demand curve with MR below it, and TR is greatest where MR = 0.</figcaption>
+</figure>
+
 ## Exam traps
 
 - A large cost is not necessarily fixed: ask whether it varies with output.

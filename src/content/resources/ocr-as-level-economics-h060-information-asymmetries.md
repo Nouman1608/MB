@@ -101,6 +101,11 @@ At Q = 12, the true benefit is £12 while the cost is £18. Welfare loss = ½ ×
 
 **Diagram:** draw the perceived MPB curve above the true MPB curve, a single cost curve, and shade the triangle between the cost curve and the true MPB curve from 9 to 12. The reverse case, where people **underestimate** the benefit of something (such as regular eye tests or saving for retirement), puts the perceived curve below the true curve and leads to underconsumption.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-information-asymmetries--01-information-failure.webp" width="900" height="641" alt="Diagram with perceived marginal private benefit above true marginal private benefit and a marginal private cost curve. The market output Qm, where perceived benefit equals cost, is above the informed output, so there is overconsumption and a shaded welfare loss triangle between the cost curve and the true benefit curve. Cards distinguish asymmetric information before a deal from moral hazard after it." loading="lazy">
+  <figcaption>When buyers overestimate a benefit, the market output exceeds the informed output and the welfare loss lies between the cost curve and the true benefit curve.</figcaption>
+</figure>
+
 ## 6. Responses to information asymmetries
 
 **Government intervention**

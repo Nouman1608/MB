@@ -61,6 +61,11 @@ Each channel reduces a component of AD, so **AD shifts left**. On an AD/AS diagr
 
 **Worked example 2: a firm.** A firm expects a new machine to earn a return of 6% a year. If it can borrow at 5%, the project is profitable. If the borrowing rate rises to 7%, the cost exceeds the return and the project is shelved. Across the economy, many such decisions reduce investment.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-monetary-policy--01-transmission-mechanism.webp" width="900" height="609" alt="Flow diagram. A rise in Bank Rate works through five channels: borrowing costs up (consumption and investment fall), saving rewarded (consumption falls), asset prices down (consumption falls), expected returns versus cost (investment falls) and currency appreciation (net exports fall). The result is that AD shifts left, so inflation and output are lower than they would have been. A cut reverses every arrow." loading="lazy">
+  <figcaption>A rise in Bank Rate reduces consumption, investment and net exports through five channels, shifting AD left.</figcaption>
+</figure>
+
 ## 4. Changes in the money supply
 
 The **money supply** is the total stock of money in the economy, mostly bank deposits. Draw the money market with the **interest rate** on the vertical axis and the **quantity of money** on the horizontal axis.

@@ -71,6 +71,11 @@ Country F can make 40 cloth or 20 tools; Country G 10 cloth or 30 tools. Splitti
 
 Exports to Asia: 10 of 100 in year 1 (10%), 30 of 200 in year 10 (15%). Exports to Europe: 60 of 100 (60%) then 100 of 200 (50%). Europe's **share** fell by 10 percentage points, but its **value** rose from 60 to 100.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-international-trade--01-trade-flows-and-reasons.webp" width="900" height="551" alt="Diagram of the home economy and the rest of the world. Exports (goods and services sold abroad, an injection) flow out and imports (goods and services bought from abroad, a withdrawal) flow in. Trade openness is exports plus imports divided by GDP times 100. Five cards give reasons why countries trade: different resources, specialisation, economies of scale, wider choice and quality, and competition and technology spread." loading="lazy">
+  <figcaption>Exports are an injection and imports a withdrawal; countries trade for five main reasons.</figcaption>
+</figure>
+
 ## Patterns over time
 
 | Trend | Key point |

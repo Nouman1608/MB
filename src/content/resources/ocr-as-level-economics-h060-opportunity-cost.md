@@ -74,6 +74,11 @@ The last column shows **increasing opportunity cost**. The first 10m tonnes of f
 
 Opportunity cost per unit can be calculated too. Between D and E, 10m tonnes of food cost 14 thousand machines, so each million tonnes costs 1.4 thousand machines.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-opportunity-cost--01-ppc-points-and-shifts.webp" width="900" height="661" alt="Production possibility curve for capital goods and consumer goods, bowed outwards. Point A lies on the curve, point B inside it and point C outside it. A dashed outer curve PPC1 shows an outward shift. Cards explain what points on, inside and outside the curve mean, and what shifts the curve." loading="lazy">
+  <figcaption>Points on the PPC are efficient, inside are wasteful and outside are unattainable now; more or better resources shift the curve outward.</figcaption>
+</figure>
+
 ## What shifts the PPC
 
 | Change | Effect on the PPC |

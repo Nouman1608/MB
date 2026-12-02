@@ -62,6 +62,11 @@ These notes condense **Aggregate demand (AD)**, topic 1.2 in Component 02, Macro
 
 A change in the price level gives a **movement along** AD, not a shift.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-aggregate-demand-ad--01-ad-movement-and-shift.webp" width="900" height="648" alt="Downward-sloping aggregate demand curve AD on axes of price level and real output, with points A and B showing a movement along the curve when the price level changes, and a second curve AD1 to the right showing a shift. Cards list why AD slopes downwards (wealth, interest rate and international trade effects)." loading="lazy">
+  <figcaption>A change in the price level moves along AD; a change in a component of AD not caused by the price level shifts the whole curve.</figcaption>
+</figure>
+
 ## What shifts AD
 
 | Component | Shifts AD right when... |
