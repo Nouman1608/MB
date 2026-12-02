@@ -55,6 +55,11 @@ Condensed notes on section **3.8.2 Strategic positioning: choosing how to compet
 | Broad market | Cost leadership | Differentiation |
 | Narrow segment | Cost focus | Differentiation focus |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-strategic-positioning-how-to-compete--01-porter-generic-strategies.webp" width="900" height="668" alt="Porter’s generic strategies as a grid. Broad market: cost leadership (lower cost) and differentiation (uniqueness). Narrow segment: cost focus and differentiation focus." loading="lazy">
+  <figcaption>Porter’s generic strategies: cost leadership, differentiation and focus.</figcaption>
+</figure>
+
 ## The three strategies
 
 | Strategy | How | Benefits | Risks |

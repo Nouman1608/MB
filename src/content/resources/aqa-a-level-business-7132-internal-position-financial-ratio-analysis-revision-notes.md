@@ -47,6 +47,11 @@ Condensed notes on section **3.7.2 Analysing the existing internal position of a
 
 **Capital employed** = total assets − current liabilities = equity + non-current liabilities.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-internal-position-financial-ratio-analysis--01-ratio-formulas.webp" width="900" height="590" alt="Table of six financial ratios with formulas and units. ROCE is operating profit divided by capital employed times 100. Current ratio is current assets divided by current liabilities. Gearing is non-current liabilities divided by capital employed times 100. Receivables days is receivables divided by revenue times 365. Payables days is payables divided by cost of sales times 365. Inventory turnover is cost of sales divided by inventory." loading="lazy">
+  <figcaption>The six ratios and their formulas.</figcaption>
+</figure>
+
 ## What each ratio tells you
 
 | Ratio | Higher means | Warning signs |

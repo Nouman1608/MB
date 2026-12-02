@@ -147,6 +147,11 @@ Other barriers include a lack of resources, a culture that resists change, and c
 
 The best approach depends on how fast change is needed, how strong the resistance is, who holds power, and the relationship between managers and staff. Often a combination is used: communicate first, involve staff, support them, and use harder methods only as a last resort.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-managing-change--01-six-ways-to-overcome-resistance.webp" width="900" height="645" alt="Table of Kotter and Schlesinger’s six ways to overcome resistance to change, with when each is best and its drawback: education and communication, participation and involvement, facilitation and support, negotiation and agreement, manipulation and co-optation, and explicit and implicit coercion." loading="lazy">
+  <figcaption>Kotter and Schlesinger’s six ways to overcome resistance to change.</figcaption>
+</figure>
+
 ## Assessing a change programme
 
 - **Need:** is there a real driver, and is the change in line with the strategy?

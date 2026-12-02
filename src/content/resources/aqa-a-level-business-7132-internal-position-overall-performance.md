@@ -143,6 +143,11 @@ John Elkington argued that business success should be judged on three "bottom li
 
 **Limits:** profit is easy to measure, while people and planet are harder to quantify and combine, so a business may pick measures that flatter it. The three may conflict, for example a cleaner process may cost more. Some critics argue that a business that does not make profit cannot survive to benefit people or the planet at all.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-internal-position-overall-performance--01-triple-bottom-line.webp" width="900" height="498" alt="Elkington’s Triple Bottom Line: profit (economic return), people (employees, customers, communities, fair treatment) and planet (energy, emissions, waste, resources), with its value and limits." loading="lazy">
+  <figcaption>The Triple Bottom Line: profit, people and planet.</figcaption>
+</figure>
+
 ## Exam technique
 
 - **Analyse data:** quote the figures, calculate the change, and then explain what could have caused it and what effect it will have.

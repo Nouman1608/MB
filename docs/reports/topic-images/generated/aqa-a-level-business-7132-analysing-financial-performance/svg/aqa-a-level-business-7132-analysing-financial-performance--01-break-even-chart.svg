@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 778" width="900" height="778" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="860" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Break-even chart</text>
+
+<line x1="130" y1="500" x2="810" y2="500" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="130" y1="500" x2="130" y2="110" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="806" y="540" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Output (units)</text><text x="116" y="98" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">£</text>
+<text x="130" y="524" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">0</text>
+<text x="290" y="524" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">2,000</text>
+<text x="450" y="524" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">4,000</text>
+<text x="610" y="524" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">6,000</text>
+<text x="118" y="505" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">0</text>
+<text x="118" y="392.5" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">100,000</text>
+<text x="118" y="280" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">200,000</text>
+<text x="118" y="167.5" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">300,000</text>
+<line x1="130" y1="398.75" x2="770" y2="398.75" stroke="#8a6d0d" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="130" y1="398.75" x2="770" y2="200.75" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<line x1="130" y1="500" x2="770" y2="140" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<line x1="530" y1="275" x2="530" y2="500" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="130" y1="275" x2="530" y2="275" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="530" cy="275" r="10" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M530 552 V562 H650 V552" fill="none" stroke="#2b5a9a" stroke-width="3"/>
+<text x="590" y="586" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">Margin of safety 1,500 units</text>
+<line x1="650" y1="494" x2="650" y2="552" stroke="#2b5a9a" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="530" y="548" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start"></text>
+<text x="676" y="173.75" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="end">Total revenue</text>
+<text x="764" y="279.5" font-size="17" font-weight="700" fill="#b5602e" text-anchor="end">Total cost</text>
+<text x="764" y="386.75" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="end">Fixed costs £90,000</text>
+<text x="548" y="319" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Break-even: 5,000 units</text>
+<text x="548" y="339" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">(revenue £200,000)</text><rect x="50" y="620" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="656" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Contribution per unit = £40 − £22 = £18; break-even = 90,000 ÷ 18 = 5,000 units.</text><text x="70" y="686" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">At 6,500 units: total contribution £117,000, profit £27,000.</text><text x="70" y="716" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The margin of safety is the gap between actual output and break-even output.</text>
+</svg>

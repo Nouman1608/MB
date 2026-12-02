@@ -96,6 +96,11 @@ Bigger samples are more reliable but cost more. A big biased sample is still unr
 - Use of elasticity: pricing, promotion, forecasting in recession or boom, product range.
 - Limits: based on past data; rivals react; other factors change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-understanding-markets-and-customers--01-elasticity-values.webp" width="900" height="543" alt="Table of elasticity values. PED above 1 is elastic and a price rise lowers revenue. PED below 1 is inelastic and a price rise raises revenue. YED above 1 is a luxury, between 0 and 1 a necessity, and negative an inferior good." loading="lazy">
+  <figcaption>How to read price elasticity (PED) and income elasticity (YED) values.</figcaption>
+</figure>
+
 ## Using data in decisions
 
 Spot trends, choose target segments, set prices, forecast sales, judge campaigns. Risks: small or biased samples, confusing correlation with cause, ethical limits on personal data. Data supports judgement; it does not replace it.

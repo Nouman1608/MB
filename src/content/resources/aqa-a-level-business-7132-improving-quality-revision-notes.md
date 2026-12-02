@@ -84,6 +84,11 @@ External failure is usually the most damaging.
 - **Assurance:** £10,000 on prevention; defect rate 1.5% = 300; 270 reworked at £6 = £1,620; 30 reach customers at £40 = £1,200; inspection £3,000; total **£15,820**.
 - Saving £1,580 a month, plus fewer lost customers and better morale. The case depends on the defect rate really falling.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-improving-quality--01-control-vs-assurance-cost.webp" width="900" height="543" alt="Table comparing monthly quality costs for 20,000 kettles. Quality control: inspection £8,000, rework £5,400, faulty kettles reaching customers £4,000, total £17,400. Quality assurance: prevention £10,000, inspection £3,000, rework £1,620, faulty kettles reaching customers £1,200, total £15,820." loading="lazy">
+  <figcaption>Quality control compared with quality assurance: monthly cost for 20,000 kettles.</figcaption>
+</figure>
+
 ## Benefits of improving quality
 
 Fewer defects and less waste; fewer returns and claims; satisfaction and loyalty; better reputation and room for higher prices; lower total costs if prevention beats correction; competitive advantage; motivated staff; ability to win demanding contracts.

@@ -154,6 +154,11 @@ YED measures how responsive demand is to a change in consumers' incomes.
 
 *Example.* A YED of +2 means a 5% rise in incomes increases demand by about 10%. A YED of −0.4 means a 5% rise in incomes reduces demand by about 2%, as customers trade up to better brands.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-understanding-markets-and-customers--01-elasticity-values.webp" width="900" height="543" alt="Table of elasticity values. PED above 1 is elastic and a price rise lowers revenue. PED below 1 is inelastic and a price rise raises revenue. YED above 1 is a luxury, between 0 and 1 a necessity, and negative an inferior good." loading="lazy">
+  <figcaption>How to read price elasticity (PED) and income elasticity (YED) values.</figcaption>
+</figure>
+
 ## The value of elasticity to decision makers
 
 - **Pricing**: knowing demand is inelastic supports a price rise; elastic demand warns that a rise may lose revenue.

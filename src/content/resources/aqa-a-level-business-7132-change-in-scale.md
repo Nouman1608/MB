@@ -159,6 +159,11 @@ So Tarn must find about £229,000 of extra cash just to fund growth, before buyi
 
 Risks: regulators may block horizontal mergers that reduce competition; vertical integration needs new skills; conglomerates may lack focus.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-change-in-scale--01-types-of-integration.webp" width="900" height="758" alt="Diagram of four types of integration around the firm. Horizontal: same stage, same industry, such as two supermarkets. Backward: earlier in the supply chain, such as a bakery buying a flour mill. Forward: later in the supply chain, such as a brewer buying pubs. Conglomerate: an unrelated industry, such as a food firm buying a hotel." loading="lazy">
+  <figcaption>Types of integration: horizontal, backward, forward and conglomerate.</figcaption>
+</figure>
+
 ## Assessing a change in scale
 
 Questions often ask whether growth or retrenchment is the right decision. Consider:

@@ -87,6 +87,11 @@ Condensed notes on section **3.3.1 Setting marketing objectives** of AQA A-level
 - Sales growth **below** market growth: sales rise but share falls.
 - Say "percentage points" for the difference between two shares.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-setting-marketing-objectives--01-growth-and-share.webp" width="900" height="508" alt="Three cases comparing sales growth with market growth. Sales growth above market growth means market share is rising. Equal means share is steady. Below means sales rise but share falls." loading="lazy">
+  <figcaption>Sales growth compared with market growth shows what happens to market share.</figcaption>
+</figure>
+
 ## Influences on the choice of objective
 
 Corporate objectives; product life cycle stage; market conditions; competition; capacity and finance; ethical and environmental influences; technology (data that can measure loyalty and conversion).

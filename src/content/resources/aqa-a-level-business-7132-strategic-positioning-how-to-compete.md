@@ -87,6 +87,11 @@ The business concentrates on a **narrow segment**, such as a particular customer
 
 Porter warned that a business with neither the lowest cost nor a distinct, valued difference earns poor returns. It cannot compete on price, and customers see no reason to pay more. A business is likely to do better by choosing a clear position and committing to it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-strategic-positioning-how-to-compete--01-porter-generic-strategies.webp" width="900" height="668" alt="Porter’s generic strategies as a grid. Broad market: cost leadership (lower cost) and differentiation (uniqueness). Narrow segment: cost focus and differentiation focus." loading="lazy">
+  <figcaption>Porter’s generic strategies: cost leadership, differentiation and focus.</figcaption>
+</figure>
+
 ## Worked example: three footwear makers
 
 | | Low cost (Tamsin Footwear) | Differentiation (Aldric & Rowe) | No clear position (Brightwell Shoes) |

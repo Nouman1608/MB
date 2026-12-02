@@ -75,6 +75,11 @@ Condensed notes on section **3.7.5 Analysing the external environment to assess 
 - Tools: invoice in sterling; buy currency forward; match costs and revenues in the same currency (natural hedge).
 - Remember: the effect depends on how much of the business's costs and revenues are overseas and how price-sensitive customers are.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-external-environment-economic-change--01-pound-effects.webp" width="900" height="510" alt="Table comparing a weaker pound with a stronger pound. A weaker pound makes UK exports cheaper abroad, imports and imported inputs dearer, and raises inbound tourism. A stronger pound makes exports dearer abroad, imports and imported inputs cheaper, and makes overseas travel cheaper for UK residents." loading="lazy">
+  <figcaption>What a weaker and a stronger pound do to exports, imports and inputs.</figcaption>
+</figure>
+
 ## Inflation
 
 - **Demand-pull:** spending grows faster than output.

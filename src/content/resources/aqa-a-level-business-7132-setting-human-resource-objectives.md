@@ -115,6 +115,11 @@ Brook Engineering has 40 production employees, each making 300 units a month. A 
 
 The calculation is only as good as the forecast: if productivity rose by only 1%, the gain would be one-fifth as large (£17,280), which would not repay the £24,000 cost in the first year. Employees may also leave and take their skills elsewhere, and the training may have other benefits, such as fewer accidents, that are not counted.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-setting-human-resource-objectives--01-soft-vs-hard-hrm.webp" width="900" height="615" alt="Table comparing soft and hard HRM. Soft HRM treats staff as valuable assets, uses involvement and development, and suits skilled, creative or service roles. Hard HRM treats staff as a resource and cost, uses control and tight targets, and suits routine work and seasonal jobs." loading="lazy">
+  <figcaption>Soft HRM compared with hard HRM.</figcaption>
+</figure>
+
 ## Influences on setting HR objectives
 
 - **Corporate strategy and objectives**.
