@@ -96,6 +96,11 @@ Example: 100 operatives, span 5: 20 + 4 + 1 = **25**. Span 10: 10 + 1 = **11**. 
 | Manipulation and co-optation | Other methods too costly | Mistrust if discovered |
 | Explicit and implicit coercion | Speed essential; managers have power | Resentment; harms trust |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-managing-change--01-six-ways-to-overcome-resistance.webp" width="900" height="645" alt="Table of Kotter and Schlesinger’s six ways to overcome resistance to change, with when each is best and its drawback: education and communication, participation and involvement, facilitation and support, negotiation and agreement, manipulation and co-optation, and explicit and implicit coercion." loading="lazy">
+  <figcaption>Kotter and Schlesinger’s six ways to overcome resistance to change.</figcaption>
+</figure>
+
 ## Choosing an approach
 
 Depends on speed required, strength of resistance, who holds power and the quality of relations. Often start soft (communicate, involve) and use harder methods last.

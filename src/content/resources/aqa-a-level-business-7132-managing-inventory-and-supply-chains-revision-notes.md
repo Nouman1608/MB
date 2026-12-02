@@ -89,6 +89,11 @@ Demand and its predictability; lead time; supplier reliability; cost of holding 
 
 **Limits of charts:** assume steady use and fixed lead time; say nothing of quality; software updating continuously is more accurate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-managing-inventory-and-supply-chains--01-inventory-control-chart.webp" width="900" height="723" alt="Inventory control chart. Stock falls steadily from 1,000 kg. An order is placed at the re-order level of 600 kg on day 4. After the 4-day lead time the delivery arrives on day 8 when stock has fallen to the buffer of 200 kg, and stock jumps back to 1,000 kg. The cycle repeats." loading="lazy">
+  <figcaption>Inventory control chart: maximum 1,000 kg, re-order level 600 kg, buffer 200 kg.</figcaption>
+</figure>
+
 ## Choosing suppliers
 
 Price and credit terms; quality and consistency; reliability and lead time; flexibility; location; reputation and financial stability; ethical and environmental standards; relationship and data links; single supplier (discounts, dependence) against several (less risk, smaller discounts).

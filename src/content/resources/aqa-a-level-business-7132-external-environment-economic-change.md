@@ -90,6 +90,11 @@ Tarrant Engineering sells 40 machines a year to the US at £50,000 each and buys
 
 **Analysis.** A weaker pound helps Tarrant's competitiveness in the US but raises the cost of imported components. The net effect depends on how much of the costs are imported and how price-sensitive US customers are. **Judgement.** Because Tarrant's components are a small part of its costs and its machines are priced in sterling, the fall is probably a net opportunity. It should still plan for volatility, for example by buying dollars in advance or finding dollar costs to match its dollar revenues (a "natural hedge").
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-external-environment-economic-change--01-pound-effects.webp" width="900" height="510" alt="Table comparing a weaker pound with a stronger pound. A weaker pound makes UK exports cheaper abroad, imports and imported inputs dearer, and raises inbound tourism. A stronger pound makes exports dearer abroad, imports and imported inputs cheaper, and makes overseas travel cheaper for UK residents." loading="lazy">
+  <figcaption>What a weaker and a stronger pound do to exports, imports and inputs.</figcaption>
+</figure>
+
 ## Inflation
 
 **Inflation** is a sustained rise in the general price level. It is measured by indices such as the consumer price index.

@@ -80,6 +80,11 @@ Link people to strategy; give measurable targets; coordinate with other function
 
 Most businesses use a mix. Choice depends on the type of work, labour market, culture and objectives.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-setting-human-resource-objectives--01-soft-vs-hard-hrm.webp" width="900" height="615" alt="Table comparing soft and hard HRM. Soft HRM treats staff as valuable assets, uses involvement and development, and suits skilled, creative or service roles. Hard HRM treats staff as a resource and cost, uses control and tight targets, and suits routine work and seasonal jobs." loading="lazy">
+  <figcaption>Soft HRM compared with hard HRM.</figcaption>
+</figure>
+
 ## Training worked example
 
 40 employees make 300 units a month. Training costs £600 each = **£24,000**; raises productivity 5% to 315 units; extra output 15 × 40 = **600 units** a month; contribution £12 each = £7,200 a month = **£86,400** a year, 3.6 times the cost. If the gain were only 1%, extra contribution would be £17,280, below the cost. Staff who leave take the skills with them.

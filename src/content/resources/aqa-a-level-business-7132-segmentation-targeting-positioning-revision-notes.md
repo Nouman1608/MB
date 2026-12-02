@@ -111,6 +111,11 @@ A wearable tracker firm studies three segments.
 
 The largest segment (students) is not the most valuable. Young professionals give 60% of the £3 million total because they buy more often and spend more. Before choosing, check cost of reaching each segment, competition and fit with the firm's strengths. The figures are estimates, so state that they carry uncertainty.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-segmentation-targeting-positioning--01-segment-revenue-potential.webp" width="900" height="528" alt="Table of revenue potential for three segments of a wearable tracker market. Students: 120,000 people, 10 percent buy, £60 spend, £720,000. Young professionals: 80,000, 15 percent, £150, £1,800,000. Retired people: 50,000, 8 percent, £120, £480,000." loading="lazy">
+  <figcaption>Revenue potential of three segments: size × proportion expected to buy × average spend.</figcaption>
+</figure>
+
 ## How to write a good answer
 
 - Name the method from the evidence in the case (age is demographic, location is geographic, income band is income, buying habits are behavioural).

@@ -92,6 +92,11 @@ Payroll £3m. Union asks 4% (£120,000). Employer offers 2% (£60,000). Gap **£
 - A 3% settlement costs £90,000 a year, £30,000 more than the offer. The strike's net cost is about 2.4 times that extra annual cost.
 - But a pay rise is permanent and a strike cost is one-off; the strike figure also ignores lasting damage to trust and morale.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-employer-employee-relations--01-dispute-cost.webp" width="900" height="568" alt="Cost of a strike: lost gross profit of £73,500, plus compensation of £15,000 gives £88,500, less wages saved of £16,000 gives a net cost of £72,500. A 3 percent settlement on a £3 million payroll costs £90,000 a year, £30,000 more than the 2 percent offer." loading="lazy">
+  <figcaption>The cost of a strike compared with the cost of a settlement.</figcaption>
+</figure>
+
 ## How to write a good answer
 
 - Identify who is involved (union, works council, individual staff) and what they can do.

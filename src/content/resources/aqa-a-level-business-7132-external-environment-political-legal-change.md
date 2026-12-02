@@ -147,6 +147,11 @@ When asked how serious a change is, use these questions:
 
 Large, well-resourced firms can often adapt more easily, and can lobby; small firms may find compliance costs heavy. Some firms benefit: a ban on a polluting process helps the firm already using the cleaner method.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-external-environment-political-legal-change--01-six-questions.webp" width="900" height="578" alt="Six questions for assessing a political or legal change: scale, timing, certainty, who is affected, flexibility and opportunity." loading="lazy">
+  <figcaption>Six questions for assessing a change in the political or legal environment.</figcaption>
+</figure>
+
 ## Exam technique
 
 - **Analyse:** pick one change, say what it does to costs or revenues, and trace the effect on a decision in the case. For example: higher minimum wage, higher labour cost, lower profit unless prices rise, so the pricing decision changes.

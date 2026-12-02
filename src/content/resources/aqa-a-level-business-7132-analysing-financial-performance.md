@@ -119,6 +119,11 @@ The chart has output on the horizontal axis and money (£) on the vertical axis.
 
 Revenue crosses total cost at 5,000 units and £200,000: the break-even point. To the left, total costs are above revenue (a loss); to the right, revenue is above costs (a profit). The margin of safety is the horizontal distance between actual output and the break-even output. The vertical gap between the revenue and total cost lines at any output shows profit or loss.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-analysing-financial-performance--01-break-even-chart.webp" width="900" height="778" alt="Break-even chart with output in units on the horizontal axis and pounds on the vertical axis. The fixed cost line is horizontal at £90,000, the total cost line starts there and rises, and the revenue line starts at zero. They cross at 5,000 units, where revenue is £200,000. At 6,500 units the margin of safety is 1,500 units." loading="lazy">
+  <figcaption>Break-even chart: price £40, variable cost £22, fixed costs £90,000.</figcaption>
+</figure>
+
 ### Effects of changes
 
 | Change | Effect on chart | Effect on break-even |

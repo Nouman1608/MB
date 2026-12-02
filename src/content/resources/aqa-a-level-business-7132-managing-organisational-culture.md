@@ -98,6 +98,11 @@ The organisation exists to serve the individuals within it, such as professional
 
 Most organisations show a mix. A large bank may have a role culture overall, a task culture in its digital team and a power culture among its senior traders.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-managing-organisational-culture--01-handy-four-cultures.webp" width="900" height="598" alt="Handy’s four cultures. Power culture, a spider’s web: central leader, fast but depends on one person. Role culture, a Greek temple: roles and rules, stable but slow to change. Task culture, a net: project teams, flexible but hard to control. Person culture, a cluster of stars: individuals first, attracts specialists but hard to co-ordinate." loading="lazy">
+  <figcaption>Handy’s four cultures: features, strength and weakness.</figcaption>
+</figure>
+
 ## Influences on organisational culture
 
 - **Founders and leaders:** their values and behaviour set the tone, especially in young businesses.
