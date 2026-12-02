@@ -14,7 +14,7 @@ function fig() {
     const y = 150 + i * 62;
     o.push(t(50, y + 28, n, { size: 16, weight: 700 }));
     if (a === null) { o.push(circ(X(b), y + 20, 10, C.mustard, C.ink, 2.5)); o.push(t(X(b) + 20, y + 26, lab, { size: 15 })); }
-    else { o.push(rect(X(a), y + 4, X(b) - X(a), 32, fill, edge, 3, 5)); o.push(t(X(b) + 8 > xb - 140 ? X(a) - 8 : X(b) + 8, y + 26, lab, { size: 15, weight: 700, anchor: X(b) + 8 > xb - 140 ? 'end' : 'start' })); }
+    else { o.push(rect(X(a), y + 4, X(b) - X(a), 32, fill, edge, 3, 5)); { const lx = X(b) + 8 > xb - 140 ? X(a) - 8 : X(b) + 8, wd = lab.length * 8.6 + 10; o.push(rect(X(b) + 8 > xb - 140 ? lx - wd + 4 : lx - 4, y + 8, wd, 24, C.bg, C.bg, 0, 0)); } o.push(t(X(b) + 8 > xb - 140 ? X(a) - 8 : X(b) + 8, y + 26, lab, { size: 15, weight: 700, anchor: X(b) + 8 > xb - 140 ? 'end' : 'start' })); }
   });
   return finish(o, y0 + 76, 'Particle sizes', ['1 nm = 1 × 10⁻⁹ m. Nanoparticles are smaller than fine particles. Coarse particles are often called dust.']);
 }

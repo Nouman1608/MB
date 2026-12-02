@@ -17,10 +17,10 @@ function fig() {
   o.push(tc(685, 195, 'Condenser', { size: 20, weight: 700, fill: C.blue })); o.push(tc(685, 225, 'cooling: ammonia', { size: 16 })); o.push(tc(685, 247, 'liquefies', { size: 16 }));
   // product out of the bottom
   o.push(arrow(685, 270, 685, 340, { w: 3.5, color: C.rust, marker: 'ahR' }));
-  o.push(rect(595, 345, 180, 56, '#f3d9c8', C.rust, 3, 12)); o.push(tc(685, 370, 'Liquid ammonia, NH₃', { size: 16, weight: 700, fill: C.rust })); o.push(tc(685, 391, 'run off', { size: 14 }));
+  o.push(rect(575, 345, 220, 56, '#f3d9c8', C.rust, 3, 12)); o.push(tc(685, 370, 'Liquid ammonia, NH₃', { size: 16, weight: 700, fill: C.rust })); o.push(tc(685, 391, 'run off', { size: 14 }));
   // recycle loop from condenser underside back to the reactor
   o.push(`<path d="M630,270 L630,320 L415,320 L415,280" fill="none" stroke="${C.tealDark}" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ahT)"/>`);
-  o.push(tc(470, 346, 'Unreacted N₂ and H₂ recycled', { size: 15, weight: 700, fill: C.tealDark }));
+  o.push(tc(425, 346, 'Unreacted N₂ and H₂ recycled', { size: 15, weight: 700, fill: C.tealDark }));
   o.push(rect(50, 430, 800, 64, '#ffffff', C.panelEdge, 2.5, 14));
   o.push(t(70, 468, 'N₂(g) + 3H₂(g) ⇌ 2NH₃(g)   reversible, exothermic in the forward direction', { size: 18, weight: 700 }));
   return finish(o, 494, 'The Haber process', ['Volume ratio N₂ : H₂ : NH₃ = 1 : 3 : 2. The ammonia is used to make nitrogen-based fertilisers.']);
