@@ -39,6 +39,11 @@ These notes condense section 3.1.2, Business ownership, of the AQA GCSE Business
 - A structure suits a stage of growth; businesses change structure as their needs change.
 - You do not need to know the legal process of incorporation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-business-ownership--01-ownership-grid.webp" width="900" height="566" alt="A grid comparing sole trader, partnership, private limited company and public limited company on control, finance, liability and profits. Sole traders and partnerships have unlimited liability; ltd and plc companies have limited liability." loading="lazy">
+  <figcaption>Four of the legal structures compared on the specification's four issues: control, finance, liability and profits.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Definition |

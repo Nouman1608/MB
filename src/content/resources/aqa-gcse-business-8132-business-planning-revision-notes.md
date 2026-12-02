@@ -78,6 +78,11 @@ If sales fall, revenue and total variable costs fall, but fixed costs stay the s
 
 Figures invented: a stall sells mugs at £12, with a variable cost of £4. Losing 50 sales cuts profit by 50 × (£12 − £4) = £400, whatever the fixed costs are.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-business-planning--01-reasons-and-formulas.webp" width="900" height="597" alt="Four reasons businesses plan: setting up a new business, raising finance, setting objectives, and organising the functions. Below, the formulas: revenue is price times quantity sold; total variable costs are variable cost per unit times quantity; total costs are fixed costs plus total variable costs; profit or loss is revenue minus total costs." loading="lazy">
+  <figcaption>The specification's four reasons for business planning and the four formulas used in the financial forecasts of a plan.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -118,6 +118,11 @@ TQM is an approach in which every employee, in every department, is responsible 
 - It takes time to change the culture of a business.
 - It only works if all staff are committed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-the-concept-of-quality--01-tqm-and-costs-benefits.webp" width="900" height="607" alt="A table comparing inspection at the end with TQM: inspectors against everyone, faults found after production against at each stage, faulty items already made against fewer faults made. Below, the seven items in the specification sorted into benefits (additional sales, image and reputation, higher price), costs (inspection costs, staff training, the provision of services) and product recalls." loading="lazy">
+  <figcaption>Inspection at the end compared with TQM, and the specification's costs and benefits of maintaining quality sorted.</figcaption>
+</figure>
+
 ## Costs and benefits of maintaining quality
 
 The specification lists seven items. Sort them as you write.

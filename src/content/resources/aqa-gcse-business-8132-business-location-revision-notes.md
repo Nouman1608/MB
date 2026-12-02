@@ -56,6 +56,11 @@ Rules of thumb are a starting point. Always check the case-study details, which 
 
 Leases, fitting out and staff who live nearby tie a business to a site. Moving costs money and may lose customers who knew the old address. So a good location answer looks ahead: will demand, rents or competition change?
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-business-location--01-five-factors.webp" width="900" height="752" alt="Five factor boxes: proximity to the market, availability of raw materials, labour, competition and costs, each with the kind of business it pulls hardest on. Three rules of thumb: customers come to the business so the market dominates; inputs heavier than the product so raw materials dominate; sold online and posted so costs and labour dominate." loading="lazy">
+  <figcaption>The five location factors in the specification, who feels each most, and three rules of thumb that are only a starting point.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

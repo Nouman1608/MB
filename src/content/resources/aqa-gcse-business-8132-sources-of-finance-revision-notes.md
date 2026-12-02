@@ -64,6 +64,11 @@ Memory hook for internal: **R**etained and **S**old, the two **R**eal **S**aving
 | Little security | Property and equipment as security |
 | Relies on owners' savings, family and friends, grants, trade credit, hire purchase | Can use retained profit, loans, mortgages, share issues |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-sources-of-finance--01-sources-of-finance.webp" width="900" height="880" alt="A table of the named sources of finance, showing whether each is internal or external and what it is. Retained profit and selling unwanted assets are internal; family and friends, new share issue, loan, mortgage, overdraft, trade credit, hire purchase and government grants are external." loading="lazy">
+  <figcaption>The sources of finance in the specification, whether each is internal or external, and what each one is.</figcaption>
+</figure>
+
 ## Calculations
 
 - **Total repaid on a loan** = number of instalments × instalment. 24 × £450 = £10,800.

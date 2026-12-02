@@ -93,6 +93,11 @@ Size; type of work; skills of staff; speed of change in the market; need for con
 
 Figures invented. A business has an owner, 3 managers and 24 staff split equally. The owner's span is 3; each manager's span is 8; there are 3 levels. If the owner removes the managers, the owner's span becomes 24 and there are 2 levels.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-organisational-structures--01-tall-flat.webp" width="900" height="781" alt="Two organisation charts. A tall structure has many levels, with each manager having a narrow span of control. A flat structure has few levels and a wide span of control. A table compares them: tall has a long chain of command, narrow span, slow decisions, high management cost and many promotion steps; flat has a short chain of command, wide span, fast decisions, low management cost and few promotion steps." loading="lazy">
+  <figcaption>Tall and flat structures drawn side by side and compared on chain of command, span of control, decisions, cost and promotion steps.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

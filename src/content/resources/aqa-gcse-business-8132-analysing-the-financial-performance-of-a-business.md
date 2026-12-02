@@ -115,6 +115,11 @@ The statement of financial position shows what a business owns and owes **on one
 
 Net assets: £235,000 − £115,000 = £120,000, which matches total equity of £50,000 + £70,000 = £120,000.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-analysing-the-financial-performance-of-a-business--01-income-statement-margins.webp" width="900" height="632" alt="The income statement runs down from sales revenue, minus cost of sales gives gross profit, minus expenses gives net profit. Gross profit margin is gross profit divided by sales revenue times 100. Net profit margin is net profit divided by sales revenue times 100." loading="lazy">
+  <figcaption>The income statement from sales revenue to net profit, with the two margin formulae that both divide by sales revenue.</figcaption>
+</figure>
+
 ## Assets and liabilities
 
 An **asset** is something the business owns or is owed that has value: a building, stock, money owed by customers, cash. A **liability** is something the business owes to others: money owed to suppliers, an overdraft, a loan.
