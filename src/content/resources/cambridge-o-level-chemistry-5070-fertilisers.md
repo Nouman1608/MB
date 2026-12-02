@@ -63,6 +63,11 @@ To decide which elements a compound supplies, read its formula and look for N, P
 
 A common error is to think "sulfate" or "phosphate" contains potassium because the name ends in a familiar way. Always check the formula: the symbol for potassium is K, and phosphorus is P.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-fertilisers--01-percentage-nitrogen-bars.webp" width="900" height="640" alt="Bar chart of the percentage of nitrogen by mass in five fertiliser compounds: ammonium nitrate NH₄NO₃ (Mr 80) 35.0%, ammonium phosphate (NH₄)₃PO₄ (Mr 149) 28.2%, ammonium chloride NH₄Cl (Mr 53.5) 26.2%, ammonium sulfate (NH₄)₂SO₄ (Mr 132) 21.2% and potassium nitrate KNO₃ (Mr 101) 13.9%. The formula used is percentage of nitrogen = number of N atoms × Ar ÷ Mr × 100." loading="lazy">
+  <figcaption>Percentage of nitrogen by mass: % N = (number of N atoms × Ar) ÷ Mr × 100.</figcaption>
+</figure>
+
 ## Making ammonium salt fertilisers
 
 Ammonia is a base. It is neutralised by acids to form ammonium salts:

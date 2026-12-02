@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-o-level-chemistry-5070-hydrogen-oxygen-fuel-cells--01-fuel-cell-diagram.webp",
+  "width": 900,
+  "height": 660,
+  "after": "## Where the electricity comes from",
+  "alt": "A hydrogen–oxygen fuel cell with an electrode on each side. Hydrogen is fed to one electrode, where it loses electrons and is oxidised. Oxygen from air is fed to the other electrode, where it gains electrons and is reduced. Electrons flow through an external circuit containing a lamp, which is the current. Water is the only chemical product. There is no combustion and no flame. Overall: 2H₂(g) + O₂(g) → 2H₂O(l). The cell runs as long as hydrogen and oxygen are supplied and is not recharged.",
+  "caption": "Hydrogen–oxygen fuel cell: electrons flow through the external circuit and water is the only chemical product.",
+  "bytes": 76074
+ }
+]

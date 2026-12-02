@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" width="900" height="680" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="680" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The blast furnace</text>
+
+<rect x="50" y="100" width="380" height="440" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="62" y="114" width="104" height="30" rx="6" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text xml:space="preserve" x="114" y="135" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Hematite</text>
+<rect x="178" y="114" width="104" height="30" rx="6" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text xml:space="preserve" x="230" y="135" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Coke</text>
+<rect x="294" y="114" width="104" height="30" rx="6" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text xml:space="preserve" x="346" y="135" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Limestone</text>
+<line x1="114" y1="146" x2="205" y2="192" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="230" y1="146" x2="235" y2="192" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="346" y1="146" x2="265" y2="192" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<path d="M185,196 L285,196 L320,380 L295,495 L175,495 L150,380 Z" fill="#e7dcc8" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M177,470 L293,470 L295,495 L175,495 Z" fill="#9aa5b1"/>
+<path d="M180,448 L290,448 L293,470 L177,470 Z" fill="#d8b48a"/>
+<path d="M185,196 L285,196 L320,380 L295,495 L175,495 L150,380 Z" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="76" y1="405" x2="148" y2="405" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="68" y="388" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Hot air</text>
+<line x1="400" y1="405" x2="324" y2="405" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="332" y="388" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Hot air</text>
+<line x1="293" y1="459" x2="332" y2="459" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="338" y="464" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Slag</text>
+<line x1="293" y1="483" x2="332" y2="483" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="338" y="488" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Molten iron</text>
+<rect x="450" y="100" width="400" height="440" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="468" y="134" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Raw materials and their jobs</text>
+<line x1="468" y1="146" x2="850" y2="146" stroke="#c9d6d4" stroke-width="1.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="468" y="172" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Hematite</text>
+<text xml:space="preserve" x="560" y="172" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">provides iron(III) oxide</text>
+<line x1="468" y1="182" x2="850" y2="182" stroke="#c9d6d4" stroke-width="1.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="468" y="208" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Coke</text>
+<text xml:space="preserve" x="560" y="208" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">burns for heat; forms carbon</text>
+<text xml:space="preserve" x="560" y="227.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">monoxide</text>
+<line x1="468" y1="234" x2="850" y2="234" stroke="#c9d6d4" stroke-width="1.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="468" y="260" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Limestone</text>
+<text xml:space="preserve" x="560" y="260" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">decomposes to calcium oxide, which</text>
+<text xml:space="preserve" x="560" y="279.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">removes silicon dioxide</text>
+<line x1="468" y1="290" x2="850" y2="290" stroke="#c9d6d4" stroke-width="1.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="468" y="316" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Hot air</text>
+<text xml:space="preserve" x="560" y="316" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">supplies oxygen to burn the coke</text>
+<text xml:space="preserve" x="468" y="362" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">The five equations</text>
+<text xml:space="preserve" x="468" y="396" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">(a) C + O<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4"> → CO</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan></text>
+<text xml:space="preserve" x="468" y="428" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">(b) CO<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4"> + C → 2CO</tspan></text>
+<text xml:space="preserve" x="468" y="460" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">(c) Fe<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">O</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4"> + 3CO → 2Fe + 3CO</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan></text>
+<text xml:space="preserve" x="468" y="492" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">(d) CaCO<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4"> → CaO + CO</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan></text>
+<text xml:space="preserve" x="468" y="524" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">(e) CaO + SiO<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4"> → CaSiO</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan></text>
+<rect x="50" y="562" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="594" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">In (c) Fe<tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">O</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3"> is reduced and CO is the reducing agent. In (e) basic CaO and acidic SiO</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3"> form</tspan></text>
+<text xml:space="preserve" x="70" y="620" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">the slag, calcium silicate, which floats on the molten iron and is run off.</text>
+</svg>

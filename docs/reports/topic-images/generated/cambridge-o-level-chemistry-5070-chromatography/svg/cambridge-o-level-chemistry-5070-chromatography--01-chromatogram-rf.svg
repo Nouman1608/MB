@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" width="900" height="720" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="720" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Chromatography: matching spots and Rf values</text>
+
+<rect x="50" y="100" width="470" height="480" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="150" y="160" width="340" height="370" rx="2" fill="#faf8ee" stroke="#9c8f6e" stroke-width="2.5"/>
+<line x1="150" y1="200" x2="490" y2="200" stroke="#2b5a9a" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="150" y1="500" x2="490" y2="500" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="120" y1="500" x2="120" y2="200" stroke="#4a5568" stroke-width="2" stroke-linecap="round"/>
+<line x1="112" y1="500" x2="120" y2="500" stroke="#4a5568" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="104" y="505" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">0</text>
+<line x1="112" y1="440" x2="120" y2="440" stroke="#4a5568" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="104" y="445" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">1</text>
+<line x1="112" y1="380" x2="120" y2="380" stroke="#4a5568" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="104" y="385" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">2</text>
+<line x1="112" y1="320" x2="120" y2="320" stroke="#4a5568" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="104" y="325" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">3</text>
+<line x1="112" y1="260" x2="120" y2="260" stroke="#4a5568" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="104" y="265" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">4</text>
+<line x1="112" y1="200" x2="120" y2="200" stroke="#4a5568" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="104" y="205" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">5</text>
+<text x="68" y="350" font-size="13" fill="#4a5568" text-anchor="middle" transform="rotate(-90 68 350)">distance from baseline / cm</text>
+<ellipse cx="180" cy="410" rx="14" ry="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="200" y="415" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">0.30</text>
+<ellipse cx="180" cy="260" rx="14" ry="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="200" y="265" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">0.80</text>
+<text xml:space="preserve" x="180" y="526" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">U</text>
+<ellipse cx="258" cy="410" rx="14" ry="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="278" y="415" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">0.30</text>
+<text xml:space="preserve" x="258" y="526" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">V</text>
+<ellipse cx="336" cy="350" rx="14" ry="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="356" y="355" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">0.50</text>
+<text xml:space="preserve" x="336" y="526" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">W</text>
+<ellipse cx="414" cy="260" rx="14" ry="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="434" y="265" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">0.80</text>
+<text xml:space="preserve" x="414" y="526" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">X</text>
+<text xml:space="preserve" x="300" y="194" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="start">Solvent front: 5.0 cm</text>
+<text xml:space="preserve" x="160" y="562" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">Baseline (pencil); sample letters below it</text>
+<rect x="540" y="100" width="310" height="480" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="558" y="134" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Reading the chromatogram</text>
+<text xml:space="preserve" x="558" y="172" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Rf = distance travelled by</text>
+<text xml:space="preserve" x="558" y="194.4" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">substance ÷ distance travelled</text>
+<text xml:space="preserve" x="558" y="216.8" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">by solvent</text>
+<text xml:space="preserve" x="558" y="245.20000000000002" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Both distances measured from the</text>
+<text xml:space="preserve" x="558" y="266.20000000000005" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">baseline. Rf has no units and is</text>
+<text xml:space="preserve" x="558" y="287.20000000000005" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">between 0 and 1.</text>
+<text xml:space="preserve" x="558" y="320.20000000000005" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Spot at 1.5 cm: 1.5 ÷ 5.0 = 0.30</text>
+<text xml:space="preserve" x="558" y="341.20000000000005" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Spot at 2.5 cm: 2.5 ÷ 5.0 = 0.50</text>
+<text xml:space="preserve" x="558" y="362.20000000000005" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Spot at 4.0 cm: 4.0 ÷ 5.0 = 0.80</text>
+<text xml:space="preserve" x="558" y="395.20000000000005" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">U is impure (two spots) and</text>
+<text xml:space="preserve" x="558" y="417.6" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">contains V and X but not W.</text>
+<text xml:space="preserve" x="558" y="452" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">One spot: pure (in that solvent).</text>
+<text xml:space="preserve" x="558" y="473" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Two or more spots: a mixture. A</text>
+<text xml:space="preserve" x="558" y="494" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">spot level with a known substance</text>
+<text xml:space="preserve" x="558" y="515" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">on the same paper: the sample</text>
+<text xml:space="preserve" x="558" y="536" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">contains that substance.</text>
+<rect x="50" y="602" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="634" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">A sample and references are run on the same paper in the same solvent. One spot means pure</text>
+<text xml:space="preserve" x="70" y="660" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">only if every component moved; check the baseline for an undissolved spot.</text>
+</svg>

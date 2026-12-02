@@ -40,6 +40,11 @@ Condensed recall for subtopic 4.2 of Cambridge O Level Chemistry 5070. For full 
 - The overall reaction is exothermic.
 - The fuel cell reverses the electrolysis of water: electrolysis makes H₂ and O₂ in a 2 : 1 volume ratio; the fuel cell uses them in the same ratio.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-hydrogen-oxygen-fuel-cells--01-fuel-cell-diagram.webp" width="900" height="660" alt="A hydrogen–oxygen fuel cell with an electrode on each side. Hydrogen is fed to one electrode, where it loses electrons and is oxidised. Oxygen from air is fed to the other electrode, where it gains electrons and is reduced. Electrons flow through an external circuit containing a lamp, which is the current. Water is the only chemical product. There is no combustion and no flame. Overall: 2H₂(g) + O₂(g) → 2H₂O(l). The cell runs as long as hydrogen and oxygen are supplied and is not recharged." loading="lazy">
+  <figcaption>Hydrogen–oxygen fuel cell: electrons flow through the external circuit and water is the only chemical product.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

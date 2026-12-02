@@ -60,6 +60,11 @@ Monomer → repeat unit: C=C becomes C–C; add extension bonds through brackets
 
 Repeat unit → monomer: take the two main-chain carbons; make the bond between them C=C; remove extension bonds.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-polymers--01-ethene-to-poly-ethene.webp" width="900" height="757" alt="Displayed formulas showing addition polymerisation. An ethene monomer, two carbons joined by a double bond with four hydrogens, joins with others to form poly(ethene). In the repeat unit the double bond has become a single bond, each carbon keeps two hydrogens, and extension bonds run through square brackets with n as the number of repeat units. A table lists ethene, CH₂=CH₂, giving poly(ethene) with repeat unit –[CH₂–CH₂]–; propene, CH₂=CHCH₃, giving poly(propene), –[CH₂–CH(CH₃)]–; and chloroethene, CH₂=CHCl, giving poly(chloroethene), –[CH₂–CHCl]–." loading="lazy">
+  <figcaption>Addition polymerisation: the C=C of ethene becomes C–C in the repeat unit of poly(ethene).</figcaption>
+</figure>
+
 ## Condensation polymerisation
 
 | Polymer type | Monomer 1 | Monomer 2 | Linkage | Small molecule lost | Example |

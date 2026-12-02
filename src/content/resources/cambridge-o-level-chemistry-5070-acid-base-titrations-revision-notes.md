@@ -41,6 +41,11 @@ These notes condense section 12.2, Acid–base titrations, of the Cambridge O Le
 7. Stop at the first permanent colour change; read the burette.
 8. Rough titration first, then repeat until results are concordant (within 0.10 cm³).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-acid-base-titrations--01-titration-apparatus.webp" width="900" height="740" alt="A burette holding acid stands above a conical flask on a white tile. The flask holds 25.0 cm³ of alkali measured with a volumetric pipette plus 2 to 3 drops of indicator. The burette is read at eye level at the bottom of the meniscus. A table lists indicators when acid is added to alkali: methyl orange is red in acid, yellow in alkali and changes yellow to orange at the end-point; thymolphthalein is colourless in acid, blue in alkali and changes blue to colourless; universal indicator is not used because it changes gradually with no sharp end-point." loading="lazy">
+  <figcaption>Titration set-up and the two indicators: stop at the first permanent colour change.</figcaption>
+</figure>
+
 ## Why each technique point matters
 
 | Technique | What goes wrong without it |

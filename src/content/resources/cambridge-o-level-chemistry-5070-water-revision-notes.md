@@ -95,6 +95,11 @@ domestic supply
 
 Filtration cannot remove dissolved substances. Chlorine kills microbes but does not remove them.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-water--01-water-treatment-order.webp" width="900" height="736" alt="Flow chart of water treatment in order. River or reservoir, then sedimentation, where large insoluble solids settle out; then filtration through sand and gravel, which removes smaller insoluble particles; then carbon, which removes tastes and odours; then chlorination, which kills microbes; then the domestic supply. Filtration cannot remove dissolved substances, and chlorine kills microbes but does not remove them." loading="lazy">
+  <figcaption>Water treatment in order: sedimentation, filtration, carbon, chlorination.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -50,6 +50,11 @@ These notes condense section 10.2, Fertilisers, of the Cambridge O Level Chemist
 
 Ar values used: H = 1, N = 14, O = 16, P = 31, S = 32, Cl = 35.5, K = 39.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-fertilisers--01-percentage-nitrogen-bars.webp" width="900" height="640" alt="Bar chart of the percentage of nitrogen by mass in five fertiliser compounds: ammonium nitrate NH₄NO₃ (Mr 80) 35.0%, ammonium phosphate (NH₄)₃PO₄ (Mr 149) 28.2%, ammonium chloride NH₄Cl (Mr 53.5) 26.2%, ammonium sulfate (NH₄)₂SO₄ (Mr 132) 21.2% and potassium nitrate KNO₃ (Mr 101) 13.9%. The formula used is percentage of nitrogen = number of N atoms × Ar ÷ Mr × 100." loading="lazy">
+  <figcaption>Percentage of nitrogen by mass: % N = (number of N atoms × Ar) ÷ Mr × 100.</figcaption>
+</figure>
+
 ## Percentage composition method
 
 ```

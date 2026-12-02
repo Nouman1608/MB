@@ -90,6 +90,11 @@ A common wrong answer for Ea is 210 − 130 = 80 kJ/mol, measured from the produ
 
 A catalyst (subtopic 6.2) would lower the peak, reducing Ea, but the reactant and product lines would not move, so **ΔH is unchanged**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-exothermic-and-endothermic-reactions--01-reaction-pathway-diagrams.webp" width="900" height="730" alt="Two reaction pathway diagrams with energy on the vertical axis and progress of reaction on the horizontal axis. Exothermic: the reactant line is high on the left, one smooth hump rises above it, and the product line is lower on the right; Ea is an arrow from the reactant line up to the top of the hump and ΔH is a downward arrow from reactants to products, so ΔH is negative and surroundings get hotter. A second, lower hump marks a catalyst with the same ΔH. Endothermic: the product line is higher than the reactant line, ΔH is an upward arrow and positive, and surroundings get colder." loading="lazy">
+  <figcaption>Exothermic and endothermic pathways: Ea from the reactants to the top of the hump, ΔH from reactants to products.</figcaption>
+</figure>
+
 ## Why reactions are exothermic or endothermic
 
 Outcome 6: **bond breaking is endothermic** (energy must be supplied to pull atoms apart) and **bond making is exothermic** (energy is released when atoms bond).

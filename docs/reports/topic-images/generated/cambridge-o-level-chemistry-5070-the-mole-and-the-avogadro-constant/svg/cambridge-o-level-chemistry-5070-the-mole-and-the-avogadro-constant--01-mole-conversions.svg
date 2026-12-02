@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 710" width="900" height="710" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="710" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Amount in moles links four quantities</text>
+
+<rect x="50" y="100" width="800" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<line x1="360" y1="196" x2="380" y2="232" stroke="#2e6b62" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="540" y1="196" x2="520" y2="232" stroke="#2e6b62" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="360" y1="336" x2="380" y2="300" stroke="#2e6b62" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="540" y1="336" x2="520" y2="300" stroke="#2e6b62" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="370" y="226" width="160" height="84" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="260" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">Amount</text>
+<text xml:space="preserve" x="450" y="287" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">in moles</text>
+<rect x="70" y="124" width="290" height="74" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="215" y="154.6" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Mass in grams</text>
+<text xml:space="preserve" x="215" y="176.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">amount = mass ÷ molar mass</text>
+<rect x="540" y="124" width="290" height="74" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="685" y="154.6" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Number of particles</text>
+<text xml:space="preserve" x="685" y="176.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">particles = amount × 6.02 × 10<tspan xml:space="preserve" dy="-6.4" font-size="12.48">23</tspan></text>
+<rect x="70" y="334" width="290" height="74" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="215" y="364.59999999999997" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Gas volume at r.t.p.</text>
+<text xml:space="preserve" x="215" y="386.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">volume (dm<tspan xml:space="preserve" dy="-6.4" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="6.4">) = amount × 24</tspan></text>
+<rect x="540" y="334" width="290" height="74" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="685" y="364.59999999999997" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Concentration</text>
+<text xml:space="preserve" x="685" y="386.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">mol/dm<tspan xml:space="preserve" dy="-6.4" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="6.4"> = amount ÷ volume (dm</tspan><tspan xml:space="preserve" dy="-6.4" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="6.4">)</tspan></text>
+<rect x="50" y="450" width="800" height="120" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="70" y="480" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Three-step method</text>
+<text xml:space="preserve" x="70" y="508" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">1. Convert to moles (from mass, gas volume, or concentration and volume).</text>
+<text xml:space="preserve" x="70" y="528.925" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">2. Use the ratio from the balanced equation.</text>
+<text xml:space="preserve" x="70" y="549.8499999999999" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">3. Convert back into the quantity asked for.</text>
+<rect x="50" y="592" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="624" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Conversions: cm<tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6"> ÷ 1000 = dm</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6">. One mole of any gas at r.t.p. is 24 dm</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6"> (24 000 cm</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6">). The 24</tspan></text>
+<text xml:space="preserve" x="70" y="650" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">dm<tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6"> value applies to gases only, never to liquids or solutions.</tspan></text>
+</svg>

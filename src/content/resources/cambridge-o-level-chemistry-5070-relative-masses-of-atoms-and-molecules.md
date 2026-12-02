@@ -91,6 +91,11 @@ Mr = 24 + 32 + (4 × 16) + (7 × 18) = 24 + 32 + 64 + 126 = **246**.
 
 Do not multiply the 7 into the MgSO₄ part. It applies only to the water.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-relative-masses-of-atoms-and-molecules--01-mr-stacked-bars.webp" width="900" height="700" alt="Two bars showing relative formula mass as a sum. Ca(NO₃)₂ has Ca 1, N 2 and O 6, giving 40 + 28 + 96 = 164. (NH₄)₂SO₄ has N 2, H 8, S 1 and O 4, giving 28 + 8 + 32 + 64 = 132. Ar values used are H 1, N 14, O 16, S 32 and Ca 40. A subscript after a bracket multiplies every atom inside the bracket." loading="lazy">
+  <figcaption>Mr of Ca(NO₃)₂ = 164 and (NH₄)₂SO₄ = 132 as sums of Ar values.</figcaption>
+</figure>
+
 ## Elements: Ar or Mr?
 
 For an element, which value you need depends on the particles it is made of.

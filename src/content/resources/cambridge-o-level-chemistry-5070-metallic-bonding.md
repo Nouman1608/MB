@@ -51,6 +51,11 @@ A typical diagram shows circles labelled with a positive charge (such as 2+ for 
 
 *Annotated answer.* Calcium has a **giant metallic lattice** of **Ca²⁺ ions** arranged in layers [1]. Each calcium atom (2,8,8,2) has released its **two outer-shell electrons**, which are **delocalised** and free to move throughout the lattice [1]. The bonding is the **strong electrostatic attraction** between the positive ions and this sea of delocalised electrons [1]. *(Giving the ion's charge and linking it to the configuration shows the examiner you understand where the electrons come from.)*
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-metallic-bonding--01-metallic-lattice-electron-sea.webp" width="900" height="710" alt="A diagram of metallic bonding in sodium: three rows of four positive Na⁺ ions in a regular lattice with 12 delocalised electrons in the spaces between the ions, one per ion, so the total electron charge equals the total ion charge. The electrons are free to move, so the metal conducts when solid and when molten. The ions are in layers that slide under force while the electrons still attract the ions, so the bonding is not broken and the metal is malleable and ductile." loading="lazy">
+  <figcaption>Metallic bonding: positive ions in layers with a sea of delocalised electrons between them.</figcaption>
+</figure>
+
 ## Explaining electrical conductivity
 
 Electric current is a flow of charge. For a substance to conduct, it needs **charged particles that are free to move** through it.

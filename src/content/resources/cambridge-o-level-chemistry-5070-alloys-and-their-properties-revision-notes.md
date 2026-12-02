@@ -65,6 +65,11 @@ alloy:      atoms of different sizes → layers distorted → layers cannot slid
 
 Key phrases: **different sized atoms**; **layers can no longer slide over each other**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-alloys-and-their-properties--01-pure-metal-and-alloy-layers.webp" width="900" height="700" alt="Two particle diagrams of closely packed atoms. In the pure metal every atom is the same size, in regular layers, and an arrow shows that the layers slide over each other easily, so the metal is soft. In the alloy a few atoms of a different size, drawn smaller, are scattered through the main lattice; the layers are distorted and cannot slide easily, so the alloy is harder and stronger. Brass is copper and zinc; stainless steel is iron with chromium, nickel and carbon." loading="lazy">
+  <figcaption>Atoms of a different size stop the layers sliding easily, so an alloy is harder and stronger.</figcaption>
+</figure>
+
 ## The two named alloys
 
 | Alloy | Made of | Why better than the pure metal |

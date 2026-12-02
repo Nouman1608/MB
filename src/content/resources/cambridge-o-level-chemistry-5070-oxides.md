@@ -44,6 +44,11 @@ This fits the Periodic Table trend from metallic to non-metallic character acros
 
 You only need to recall the six named examples (SO₂, CO₂, CuO, CaO, Al₂O₃, ZnO), but the trend lets you predict the type of others.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-oxides--01-period-3-oxides.webp" width="900" height="673" alt="The Period 3 oxides in order: Na₂O and MgO are basic, Al₂O₃ is amphoteric, and SiO₂, P₄O₁₀ and SO₂ are acidic, following the change from metallic to non-metallic character across the period. A table: basic oxides react with acid and not alkali, for example CuO and CaO; acidic oxides react with alkali and not acid, for example SO₂ and CO₂; amphoteric oxides react with both, for example Al₂O₃ and ZnO." loading="lazy">
+  <figcaption>Period 3 oxides change from basic to amphoteric to acidic as character changes from metallic to non-metallic.</figcaption>
+</figure>
+
 ## Basic oxides
 
 A basic oxide reacts with an **acid** to give a **salt and water**. It does not react with alkalis.

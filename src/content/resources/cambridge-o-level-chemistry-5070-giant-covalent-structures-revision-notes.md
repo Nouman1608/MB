@@ -50,6 +50,11 @@ These notes condense section 2.6, Giant covalent structures, of the Cambridge O 
 | Conducts? | no | yes | no |
 | Melting point | very high | very high | very high |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-giant-covalent-structures--01-giant-covalent-structures.webp" width="900" height="773" alt="Three small structure diagrams and a comparison table. Diamond: each carbon has 4 bonds in a tetrahedral 3D network. Graphite: each carbon has 3 bonds in flat hexagonal layers. Silicon(IV) oxide: 4 bonds per silicon and 2 per oxygen in a 3D network. Table: diamond has no delocalised electrons, no weak forces, is very hard, does not conduct and has a very high melting point. Graphite has 1 delocalised electron per carbon that moves along the layers, weak forces between layers, is soft and slippery, conducts and has a very high melting point. Silicon(IV) oxide has no delocalised electrons, no weak forces, is very hard, does not conduct and has a very high melting point." loading="lazy">
+  <figcaption>Diamond, graphite and silicon(IV) oxide: structure, delocalised electrons and properties.</figcaption>
+</figure>
+
 ## Structure → property → use chains
 
 **Diamond in cutting tools**

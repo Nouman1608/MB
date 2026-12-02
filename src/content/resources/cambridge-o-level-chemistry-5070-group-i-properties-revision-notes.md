@@ -56,6 +56,11 @@ Condensed recall for Cambridge O Level Chemistry 5070 subtopic **8.2 Group I pro
 
 Potassium's density is below sodium's in real data: the syllabus describes the **general** trend as an increase. All three float on water.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-group-i-properties--01-group-i-data.webp" width="900" height="741" alt="Two bar charts and a table for lithium, sodium and potassium. Melting points: lithium 181 °C, sodium 98 °C, potassium 63 °C, decreasing down the group. Densities: lithium 0.53, sodium 0.97 and potassium 0.86 g cm⁻³, increasing as a general trend. Reaction with cold water: lithium fizzes steadily, floats and slowly disappears; sodium melts into a ball, darts about and fizzes rapidly; potassium is very vigorous and the hydrogen burns with a lilac flame." loading="lazy">
+  <figcaption>Group I data for Li, Na and K: melting point, density and reaction with cold water.</figcaption>
+</figure>
+
 ## Equations
 
 ```

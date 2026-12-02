@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 865" width="900" height="865" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="865" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">How metals react</text>
+
+<rect x="50" y="104" width="800" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Metal</text>
+<text xml:space="preserve" x="232" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Cold water</text>
+<text xml:space="preserve" x="382" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Steam</text>
+<text xml:space="preserve" x="532" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Dilute HCl</text>
+<text xml:space="preserve" x="682" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Oxygen (heated)</text>
+<rect x="50" y="150" width="800" height="60" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="176" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Potassium, sodium</text>
+<text xml:space="preserve" x="232" y="176" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">vigorous</text>
+<text xml:space="preserve" x="382" y="176" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">— (too</text>
+<text xml:space="preserve" x="382" y="197" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">dangerous)</text>
+<text xml:space="preserve" x="532" y="176" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">violent (not</text>
+<text xml:space="preserve" x="532" y="197" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">done)</text>
+<text xml:space="preserve" x="682" y="176" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">burns</text>
+<rect x="50" y="215" width="800" height="39" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="241" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Calcium</text>
+<text xml:space="preserve" x="232" y="241" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">steady fizzing</text>
+<text xml:space="preserve" x="382" y="241" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">—</text>
+<text xml:space="preserve" x="532" y="241" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">vigorous</text>
+<text xml:space="preserve" x="682" y="241" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">burns</text>
+<rect x="50" y="259" width="800" height="60" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="285" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Magnesium</text>
+<text xml:space="preserve" x="232" y="285" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">very slow</text>
+<text xml:space="preserve" x="382" y="285" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">fast, white</text>
+<text xml:space="preserve" x="382" y="306" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">glow</text>
+<text xml:space="preserve" x="532" y="285" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">fast fizzing</text>
+<text xml:space="preserve" x="682" y="285" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">bright white flame</text>
+<rect x="50" y="324" width="800" height="60" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="350" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Zinc</text>
+<text xml:space="preserve" x="232" y="350" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">no</text>
+<text xml:space="preserve" x="382" y="350" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">reacts when</text>
+<text xml:space="preserve" x="382" y="371" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">heated</text>
+<text xml:space="preserve" x="532" y="350" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">steady fizzing</text>
+<text xml:space="preserve" x="682" y="350" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">forms oxide</text>
+<rect x="50" y="389" width="800" height="60" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="415" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Iron</text>
+<text xml:space="preserve" x="232" y="415" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">no (rusts</text>
+<text xml:space="preserve" x="232" y="436" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">slowly)</text>
+<text xml:space="preserve" x="382" y="415" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">reacts when</text>
+<text xml:space="preserve" x="382" y="436" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">heated</text>
+<text xml:space="preserve" x="532" y="415" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">slow fizzing</text>
+<text xml:space="preserve" x="682" y="415" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">sparks (iron wool)</text>
+<rect x="50" y="454" width="800" height="60" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="480" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Copper</text>
+<text xml:space="preserve" x="232" y="480" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">no</text>
+<text xml:space="preserve" x="382" y="480" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">no</text>
+<text xml:space="preserve" x="532" y="480" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">no</text>
+<text xml:space="preserve" x="682" y="480" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">black coating of</text>
+<text xml:space="preserve" x="682" y="501" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">CuO</text>
+<rect x="50" y="519" width="800" height="39" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="545" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Silver, gold</text>
+<text xml:space="preserve" x="232" y="545" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">no</text>
+<text xml:space="preserve" x="382" y="545" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">no</text>
+<text xml:space="preserve" x="532" y="545" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">no</text>
+<text xml:space="preserve" x="682" y="545" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">no</text>
+<rect x="50" y="575" width="800" height="150" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="70" y="605" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Products at a glance</text>
+<text xml:space="preserve" x="70" y="633" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">Dilute acid: salt + hydrogen</text>
+<text xml:space="preserve" x="70" y="653" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Mg + 2HCl → MgCl<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2"> + H</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan></text>
+<text xml:space="preserve" x="470" y="633" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">Cold water: hydroxide + hydrogen</text>
+<text xml:space="preserve" x="470" y="653" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Ca + 2H<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">O → Ca(OH)</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2"> + H</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan></text>
+<text xml:space="preserve" x="70" y="673" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">Steam: oxide + hydrogen</text>
+<text xml:space="preserve" x="70" y="693" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Mg + H<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">O → MgO + H</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan></text>
+<text xml:space="preserve" x="470" y="673" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">Oxygen: oxide</text>
+<text xml:space="preserve" x="470" y="693" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">2Mg + O<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2"> → 2MgO</tspan></text>
+<rect x="50" y="747" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="779" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Metal + acid gives hydrogen, not water. Cold water gives the hydroxide; steam gives the</text>
+<text xml:space="preserve" x="70" y="805" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">oxide. Copper, silver and gold do not react with dilute hydrochloric acid.</text>
+</svg>
