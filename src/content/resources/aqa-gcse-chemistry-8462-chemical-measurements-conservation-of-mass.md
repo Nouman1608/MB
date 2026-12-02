@@ -185,6 +185,11 @@ Mass of gas lost = 10.0 - 5.6 = 4.4 g
 
 In a **closed** (enclosed) system, no gas can escape and the total mass stays the same.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-chemical-measurements-conservation-of-mass--01-mass-changes-open-closed.webp" width="900" height="656" alt="Three panels. Metal burns in air: oxygen from the air enters an open crucible, so the mass goes up as the oxide forms. Metal carbonate heated: carbon dioxide gas leaves the open crucible, so the mass goes down. Closed flask: nothing can escape, so the mass stays the same." loading="lazy">
+  <figcaption>Mass changes in open containers are a gas joining or leaving; a closed flask keeps the same mass.</figcaption>
+</figure>
+
 ## Chemical measurements and uncertainty
 
 Whenever a measurement is made there is some **uncertainty** about the result. Repeating a measurement shows how

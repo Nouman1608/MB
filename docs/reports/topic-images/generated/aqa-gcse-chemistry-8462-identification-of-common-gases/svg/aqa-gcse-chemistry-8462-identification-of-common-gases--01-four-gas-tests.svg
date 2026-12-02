@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 635" width="900" height="635" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="635" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Tests for four common gases</text>
+
+<rect x="50" y="104" width="390" height="165.2" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="70" y="140" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Hydrogen, H<tspan font-size="75%" baseline-shift="-22%">2</tspan></text>
+<text x="70" y="172" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Test: a burning splint held at the</text>
+<text x="70" y="195.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">open end of a test tube of the gas</text>
+<text x="70" y="219.6" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Positive result: burns rapidly</text>
+<text x="70" y="243.39999999999998" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">with a pop (squeaky pop)</text>
+<rect x="460" y="104" width="390" height="165.2" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="480" y="140" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="start">Oxygen, O<tspan font-size="75%" baseline-shift="-22%">2</tspan></text>
+<text x="480" y="172" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Test: a glowing splint inserted</text>
+<text x="480" y="195.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">into a test tube of the gas</text>
+<text x="480" y="219.6" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Positive result: the splint</text>
+<text x="480" y="243.39999999999998" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">relights</text>
+<rect x="50" y="289.2" width="390" height="189" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="70" y="325.2" font-size="21" font-weight="700" fill="#2b5a9a" text-anchor="start">Carbon dioxide, CO<tspan font-size="75%" baseline-shift="-22%">2</tspan></text>
+<text x="70" y="357.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Test: limewater (aqueous calcium</text>
+<text x="70" y="381" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">hydroxide) bubbled through or</text>
+<text x="70" y="404.79999999999995" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">shaken with the gas</text>
+<text x="70" y="428.59999999999997" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Positive result: limewater turns</text>
+<text x="70" y="452.4" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">milky (cloudy)</text>
+<rect x="460" y="289.2" width="390" height="189" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="480" y="325.2" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">Chlorine, Cl<tspan font-size="75%" baseline-shift="-22%">2</tspan></text>
+<text x="480" y="357.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Test: damp litmus paper put into</text>
+<text x="480" y="381" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">the gas</text>
+<text x="480" y="404.79999999999995" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Positive result: the paper is</text>
+<text x="480" y="428.59999999999997" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">bleached and turns white</text>
+<rect x="50" y="502.2" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="538.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A lit splint that goes out is not one of these tests. Use limewater to identify</text><text x="70" y="568.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">carbon dioxide.</text>
+</svg>

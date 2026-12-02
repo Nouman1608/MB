@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 648" width="900" height="648" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="648" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Where fuel pollutants come from</text>
+
+<rect x="50" y="104" width="800" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="64" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Cause</text>
+<text x="354" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Product</text>
+<text x="574" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Effect</text>
+<rect x="50" y="150" width="800" height="91.39999999999999" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="178" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Incomplete combustion</text>
+<text x="64" y="201.8" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">(limited oxygen)</text>
+<text x="354" y="178" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Carbon monoxide</text>
+<text x="574" y="178" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Toxic; colourless and</text>
+<text x="574" y="201.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">odourless, so hard to</text>
+<text x="574" y="225.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">detect</text>
+<rect x="50" y="247.39999999999998" width="800" height="67.6" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="275.4" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Incomplete combustion</text>
+<text x="64" y="299.2" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">(very limited oxygen)</text>
+<text x="354" y="275.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Soot (carbon):</text>
+<text x="354" y="299.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">particulates</text>
+<text x="574" y="275.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Global dimming; health</text>
+<text x="574" y="299.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">problems (lungs)</text>
+<rect x="50" y="321" width="800" height="67.6" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="349" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Sulfur impurities in the</text>
+<text x="64" y="372.8" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">fuel burn</text>
+<text x="354" y="349" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Sulfur dioxide</text>
+<text x="574" y="349" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Respiratory problems;</text>
+<text x="574" y="372.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">acid rain</text>
+<rect x="50" y="394.6" width="800" height="91.39999999999999" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="422.6" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Nitrogen and oxygen from</text>
+<text x="64" y="446.40000000000003" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">the air react at high</text>
+<text x="64" y="470.20000000000005" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">temperature in engines</text>
+<text x="354" y="422.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Oxides of nitrogen</text>
+<text x="574" y="422.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Respiratory problems;</text>
+<text x="574" y="446.40000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">acid rain</text>
+<rect x="50" y="516" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="552" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Complete combustion, with plenty of oxygen, gives carbon dioxide and water.</text><text x="70" y="582" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Sulfur comes from the fuel; oxides of nitrogen come from the air.</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 581" width="900" height="581" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="581" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Addition reactions of ethene</text>
+
+<rect x="50" y="104" width="800" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="64" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Added to ethene, C<tspan font-size="75%" baseline-shift="-22%">2</tspan>H<tspan font-size="75%" baseline-shift="-22%">4</tspan></text>
+<text x="314" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Conditions</text>
+<text x="634" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Product</text>
+<rect x="50" y="150" width="800" height="67.6" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="178" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Hydrogen: C<tspan font-size="75%" baseline-shift="-22%">2</tspan>H<tspan font-size="75%" baseline-shift="-22%">4</tspan> + H<tspan font-size="75%" baseline-shift="-22%">2</tspan> →</text>
+<text x="64" y="201.8" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">C<tspan font-size="75%" baseline-shift="-22%">2</tspan>H<tspan font-size="75%" baseline-shift="-22%">6</tspan></text>
+<text x="314" y="178" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Nickel catalyst, about 60 °C</text>
+<text x="634" y="178" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Ethane, C<tspan font-size="75%" baseline-shift="-22%">2</tspan>H<tspan font-size="75%" baseline-shift="-22%">6</tspan> (an</text>
+<text x="634" y="201.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">alkane)</text>
+<rect x="50" y="223.6" width="800" height="91.39999999999999" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="251.6" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Steam: C<tspan font-size="75%" baseline-shift="-22%">2</tspan>H<tspan font-size="75%" baseline-shift="-22%">4</tspan> + H<tspan font-size="75%" baseline-shift="-22%">2</tspan>O →</text>
+<text x="64" y="275.4" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">C<tspan font-size="75%" baseline-shift="-22%">2</tspan>H<tspan font-size="75%" baseline-shift="-22%">5</tspan>OH</text>
+<text x="314" y="251.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Phosphoric acid catalyst,</text>
+<text x="314" y="275.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">high temperature and</text>
+<text x="314" y="299.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">pressure</text>
+<text x="634" y="251.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Ethanol, C<tspan font-size="75%" baseline-shift="-22%">2</tspan>H<tspan font-size="75%" baseline-shift="-22%">5</tspan>OH (an</text>
+<text x="634" y="275.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">alcohol)</text>
+<rect x="50" y="321" width="800" height="67.6" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="349" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Bromine: C<tspan font-size="75%" baseline-shift="-22%">2</tspan>H<tspan font-size="75%" baseline-shift="-22%">4</tspan> + Br<tspan font-size="75%" baseline-shift="-22%">2</tspan> →</text>
+<text x="64" y="372.8" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">C<tspan font-size="75%" baseline-shift="-22%">2</tspan>H<tspan font-size="75%" baseline-shift="-22%">4</tspan>Br<tspan font-size="75%" baseline-shift="-22%">2</tspan></text>
+<text x="314" y="349" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Room temperature</text>
+<text x="634" y="349" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A dihaloalkane,</text>
+<text x="634" y="372.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">C<tspan font-size="75%" baseline-shift="-22%">2</tspan>H<tspan font-size="75%" baseline-shift="-22%">4</tspan>Br<tspan font-size="75%" baseline-shift="-22%">2</tspan></text>
+<rect x="50" y="418.6" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="454.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">In an addition reaction atoms add across C=C, which becomes a single bond, and</text><text x="70" y="484.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">only one product forms. Bromine water goes from orange to colourless with an</text><text x="70" y="514.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">alkene.</text>
+</svg>

@@ -107,6 +107,11 @@ Mr MgCl2 = 24 + 2 x 35.5 = 95
 mass = 0.25 x 95 = 23.75 g = 23.8 g (3 s.f.)
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-amount-of-substance-and-masses--01-reacting-mass-method.webp" width="900" height="652" alt="Four numbered steps joined by downward arrows, Higher tier only. Step 1: write and check the balanced equation, Mg + 2HCl → MgCl₂ + H₂. Step 2: moles of the known substance equal mass divided by Mᵣ, 6.0 ÷ 24 = 0.25 mol of magnesium. Step 3: use the equation ratio, Mg to MgCl₂ is 1 to 1, so 0.25 mol of MgCl₂. Step 4: mass of the wanted substance equals moles times Mᵣ, 0.25 × 95 = 23.8 g of MgCl₂." loading="lazy">
+  <figcaption>Reacting mass method (Higher tier only): 6.0 g Mg gives 23.8 g MgCl₂.</figcaption>
+</figure>
+
 ## Using moles to balance equations (HT only)
 
 If you know the masses of the reactants and products, convert each to moles, divide by the smallest number of

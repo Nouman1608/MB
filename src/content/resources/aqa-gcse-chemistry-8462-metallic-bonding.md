@@ -64,6 +64,11 @@ Two consequences matter in questions:
 - The electrons are **not lost** from the metal. They have left their own atoms, but they stay within the
   structure.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-metallic-bonding--01-metallic-bonding-model.webp" width="900" height="706" alt="Left: a regular grid of positive metal ions surrounded by small dots for delocalised electrons, with strong electrostatic attraction between the ions and the electrons. Right: a table of delocalised electrons per atom and the ion left behind. Sodium 1, Na+. Potassium 1, K+. Magnesium 2, Mg2+. Calcium 2, Ca2+. Aluminium 3, Al3+. The structure is neutral overall because the negative charge of the electrons equals the positive charge of the ions." loading="lazy">
+  <figcaption>Metallic bonding: positive ions in a regular pattern with delocalised electrons; the structure is neutral overall.</figcaption>
+</figure>
+
 ## Atoms or ions?
 
 The specification describes metals as giant structures of **atoms** and the particles in metallic bonding as

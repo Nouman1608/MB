@@ -71,6 +71,11 @@ then practise with the
 The boiling points rise as molecular size rises. You do not have to learn the values. You must be able to
 describe a trend from data.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-properties-of-small-molecules--01-small-molecules-forces.webp" width="900" height="686" alt="Left: four small molecules, each two atoms joined by a thick line for a strong covalent bond that is not broken, with dashed lines between the molecules for weak intermolecular forces that are overcome on melting and boiling. Right: boiling points of alkanes in degrees Celsius: methane −162, ethane −89, propane −42, butane −1, pentane 36, rising as the molecules get bigger." loading="lazy">
+  <figcaption>Small molecules: weak intermolecular forces are overcome when they melt or boil; boiling points rise with molecular size.</figcaption>
+</figure>
+
 ## Writing an explanation
 
 1. **Name the particles:** small molecules.
