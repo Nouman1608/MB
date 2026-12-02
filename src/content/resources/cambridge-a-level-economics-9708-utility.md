@@ -54,6 +54,11 @@ Three points to state when you interpret a table like this:
 - TU rises while MU is positive, is at its maximum when MU is zero (here at 5 and 6 cups), and falls once MU is negative.
 - A consumer who had to pay for tea would stop well before MU reaches zero, because each cup must be worth at least what it costs.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-utility--01-tu-and-mu.webp" width="900" height="584" alt="Two aligned graphs. Marginal utility falls with each extra unit, crossing zero. Total utility rises while marginal utility is positive, reaches its maximum where marginal utility is zero, and falls when marginal utility is negative." loading="lazy">
+  <figcaption>TU rises while MU is positive, peaks where MU = 0 and falls when MU is negative.</figcaption>
+</figure>
+
 ## 7.1.2 Why marginal utility diminishes
 
 As a consumer has more of a good within a period, each extra unit satisfies a less urgent want. The first glass of water on a hot day relieves thirst; the fifth adds little. Diminishing marginal utility is the reason a consumer's willingness to pay for extra units falls, which is the basis for a downward-sloping demand curve. Note the time period: diminishing MU applies within a given period, not across a lifetime.

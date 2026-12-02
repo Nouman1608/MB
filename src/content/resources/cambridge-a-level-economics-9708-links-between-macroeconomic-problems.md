@@ -93,6 +93,11 @@ Bringing inflation from 8% to 2% costs three years with unemployment 2.5 points 
 
 **Stagflation explained.** A supply shock, such as a sharp rise in import prices, raises inflation at every level of unemployment, shifting the SRPC up. Inflation and unemployment can then rise together, which a single stable curve cannot explain.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-links-between-macroeconomic-problems--01-phillips-curves.webp" width="900" height="590" alt="Phillips curve diagram with a vertical long-run curve at the natural rate of unemployment and a downward-sloping short-run curve SRPC1. Expansionary policy moves the economy up SRPC1 from A to B, lowering unemployment and raising inflation. Higher expectations then shift the curve up to SRPC2 and unemployment returns to the natural rate at higher inflation, point C." loading="lazy">
+  <figcaption>Expansionary policy moves up the SRPC, then expectations shift it up: no long-run trade-off.</figcaption>
+</figure>
+
 ## Annotated model answer
 
 *Question:* Explain why the long-run Phillips curve is vertical.

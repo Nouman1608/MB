@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="610" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Movement along a curve or shift of the curve?</text>
+
+<text x="250" y="124" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Movement along a curve</text>
+<text x="700" y="124" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Shift of the curve</text>
+<line x1="70" y1="400" x2="430" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="70" y1="400" x2="70" y2="150" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="426" y="440" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity</text><text x="56" y="138" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price</text>
+<line x1="100" y1="160" x2="360" y2="350" stroke="#2b5a9a" stroke-width="4.5" stroke-linecap="round"/>
+<text x="366" y="360" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">D</text>
+<line x1="70" y1="211.15384615384616" x2="170" y2="211.15384615384616" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="170" y1="211.15384615384616" x2="170" y2="400" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="70" y1="298.8461538461538" x2="290" y2="298.8461538461538" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="290" y1="298.8461538461538" x2="290" y2="400" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="170" cy="211.15384615384616" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="290" cy="298.8461538461538" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="60" y="217.15384615384616" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">P1</text>
+<text x="60" y="304.8461538461538" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">P2</text>
+<text x="170" y="424" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Q1</text>
+<text x="290" y="424" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Q2</text>
+<line x1="191" y1="203.15384615384616" x2="295" y2="270.8461538461538" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="312" y="231.15384615384616" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">The good's own price</text>
+<text x="312" y="249.15384615384616" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">falls: extension</text>
+<line x1="520" y1="400" x2="880" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="520" y1="400" x2="520" y2="150" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="876" y="440" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity</text><text x="506" y="138" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price</text>
+<line x1="580" y1="160" x2="800" y2="330" stroke="#2b5a9a" stroke-width="4.5" stroke-linecap="round"/>
+<text x="806" y="342" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">D0</text>
+<line x1="650" y1="160" x2="870" y2="330" stroke="#2e6b62" stroke-width="4.5" stroke-linecap="round"/>
+<text x="872" y="352" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">D1</text>
+<line x1="530" y1="160" x2="750" y2="330" stroke="#b5602e" stroke-width="4.5" stroke-linecap="round"/>
+<text x="722" y="356" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">D2</text>
+<line x1="700.4705882352941" y1="250" x2="762.4705882352941" y2="250" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="692.4705882352941" y1="250" x2="650.4705882352941" y2="250" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="784.4705882352941" y="255" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">increase</text>
+<text x="630.4705882352941" y="255" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">decrease</text>
+<rect x="30" y="458" width="840" height="126" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="50" y="488" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">The one test: did the good's own price change first?</text>
+<text x="50" y="518" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Yes: movement along the curve. Say extension (more) or contraction (less) of quantity.</text>
+<text x="50" y="546" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">No: shift of the curve. Say increase (right) or decrease (left) in demand or supply.</text>
+<text x="50" y="574" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">A rightward shift means more is demanded (or supplied) at every price.</text>
+</svg>

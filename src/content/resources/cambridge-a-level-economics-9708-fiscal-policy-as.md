@@ -174,6 +174,11 @@ The syllabus allows LRAS to be drawn in three sections: **highly elastic**, **up
 
 The analysis shows why **diagnosis comes first**: expansionary policy suits an economy with spare capacity, while contractionary policy is most appropriate when the economy is near full capacity and inflation is rising.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-fiscal-policy-as--01-ad-shift-three-sections.webp" width="900" height="636" alt="Three AD and AS diagrams. With spare capacity, a rightward AD shift raises output and employment with little change in the price level. On the upward-sloping section, output, price level and employment all rise. On the vertical section at full capacity, output and employment are unchanged and only the price level rises." loading="lazy">
+  <figcaption>The same rightward AD shift has different effects on output and prices depending on the section of AS.</figcaption>
+</figure>
+
 ## Annotated model answer
 
 **Question:** Explain, using AD/AS analysis, how a cut in income tax may affect real output, the price level and employment in an economy with some spare capacity. **[4]**
