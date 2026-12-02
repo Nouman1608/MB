@@ -159,6 +159,11 @@ Choose SRAM where speed matters more than capacity (cache); choose DRAM where la
 4. If the water is below 28 °C, it sends a signal to switch the heater on; if at or above, the heater is switched off.
 5. The change in water temperature is detected at the next reading (feedback), and the loop repeats continuously.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-computers-and-their-components--01-control-feedback-loop.webp" width="900" height="550" alt="A four-step loop. Sensors measure; the reading is compared with the set value; actuators act to change the conditions; the change is measured at the next reading and the loop repeats. A note says a monitoring system stops after the measuring step, recording, displaying or raising alarms without changing conditions." loading="lazy">
+  <figcaption>Control systems measure, compare with a set value, act, and measure the change at the next reading.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Saying ROM "cannot be changed": EEPROM and flash are types of ROM that can be rewritten.

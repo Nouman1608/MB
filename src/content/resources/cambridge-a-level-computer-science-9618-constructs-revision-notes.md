@@ -79,6 +79,11 @@ UNTIL <condition>
 - A negative STEP counts down.
 - WHILE and REPEAT need a statement in the body that changes the condition, or they never end.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-constructs--01-while-versus-repeat.webp" width="900" height="630" alt="Two flowcharts. In a WHILE loop the condition is tested before the statements: TRUE runs the statements and returns to the test, FALSE exits, so the fewest passes is 0. In a REPEAT UNTIL loop the statements run first and the condition is tested after: FALSE returns to the statements, TRUE exits, so the fewest passes is 1. A strip shows FOR I from 3 to 19 step 4 giving 3, 7, 11, 15 and 19." loading="lazy">
+  <figcaption>WHILE tests before each pass (0 passes possible); REPEAT ... UNTIL tests after (at least 1 pass).</figcaption>
+</figure>
+
 ## How to justify a loop
 
 Fact about the problem + matching loop feature, in the scenario's terms.

@@ -87,6 +87,11 @@ OUTPUT "Amount to pay: ", ToPay
 
 Check: Price 12.00 and Quantity 3 give a subtotal of 36.00 and 36.00 × 0.95 = 34.20. The fixed 5% is a constant; Quantity is an INTEGER because it counts whole items.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-programming-basics--01-discount-flowchart.webp" width="900" height="814" alt="A flowchart from START: INPUT Price (12.00), INPUT Quantity (3), Subtotal assigned Price times Quantity giving 36.00, ToPay assigned Subtotal times one minus Discount giving 36.00 times 0.95 which is 34.20, OUTPUT the amount to pay 34.20, then END. Discount is a constant of 0.05 and Quantity is an INTEGER." loading="lazy">
+  <figcaption>Price 12.00 and Quantity 3 give a subtotal of 36.00 and 36.00 × 0.95 = 34.20 to pay.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

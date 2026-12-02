@@ -124,6 +124,11 @@ CLOSEFILE "Log.txt"
 
 Step 4 is the classic trap: opening FOR WRITE throws away A, B and C before anything is written. Each OPENFILE FOR READ also starts again from the first line.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-files--01-file-mode-trace.webp" width="900" height="670" alt="Four steps. Step 1: open for WRITE, write A and B, close; the file holds A, B. Step 2: open for APPEND, write C, close; the file holds A, B, C. Step 3: open for READ and read twice; the file still holds A, B, C because reading changes nothing. Step 4: open for WRITE, write D, close; the file holds D only, because WRITE throws away A, B and C." loading="lazy">
+  <figcaption>WRITE replaces, APPEND adds and READ changes nothing: the file ends holding D only.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

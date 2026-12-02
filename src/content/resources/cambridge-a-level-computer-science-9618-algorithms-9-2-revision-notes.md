@@ -73,6 +73,11 @@ Assignment `←`; comparison `=`, `<>`, `<`, `<=`, `>`, `>=`; join strings with 
 | Diamond | Decision, two labelled exits |
 | Arrow | Flow of control |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-algorithms-9-2--01-flowchart-symbols.webp" width="900" height="650" alt="Five flowchart symbols and their meanings: a rounded terminator means START or STOP; a parallelogram means INPUT or OUTPUT; a rectangle is a process such as an assignment or calculation; a diamond is a decision with two labelled exits; an arrow shows the flow of control." loading="lazy">
+  <figcaption>Flowchart symbols: terminator, parallelogram, rectangle, diamond and arrow.</figcaption>
+</figure>
+
 ## Converting between forms
 
 | From → to | What to look for |
