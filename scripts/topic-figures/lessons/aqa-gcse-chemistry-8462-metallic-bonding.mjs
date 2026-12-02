@@ -5,7 +5,7 @@ function fig() {
   const o = []; const y0 = 100, h = 450;
   card(o, 50, y0, 420, h, 'Metallic bonding', C.tealLight, C.tealDark);
   const xs = [105, 195, 285, 375], ys = [190, 270, 350];
-  const el = [[150, 150], [240, 150], [330, 150], [150, 230], [240, 230], [330, 230], [150, 310], [240, 310], [330, 310], [150, 390], [240, 390], [330, 390], [105, 230], [195, 310], [285, 230], [375, 310], [195, 150], [285, 390]];
+  const el = []; ys.forEach((y) => xs.forEach((x) => el.push([x, y + 40])));
   el.forEach(([x, y]) => o.push(eDot(x, y, C.blue)));
   ys.forEach((y) => xs.forEach((x) => { o.push(circ(x, y, 20, '#f3d9c8', C.rust, 3)); o.push(tc(x, y + 9, '+', { size: 26, weight: 700, fill: C.rust })); }));
   o.push(circ(80, 450, 12, '#f3d9c8', C.rust, 2.5)); o.push(tc(80, 458, '+', { size: 17, weight: 700, fill: C.rust })); o.push(t(100, 456, 'positive metal ion', { size: 15 }));

@@ -7,7 +7,7 @@ function fig() {
   const heads = [['Solid', C.tealLight, C.tealDark], ['Molten', '#f3d9c8', C.rust], ['In aqueous solution', '#dfe9f6', C.blue]];
   heads.forEach(([hd, fill, edge], i) => card(o, xs[i], y0, w, h, hd, fill, edge));
   // solid: fixed grid
-  for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) ion(o, xs[0] + 62 + c * 66, y0 + 100 + r * 66, (r + c) % 2 === 0);
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 4; c++) ion(o, xs[0] + 50 + c * 52, y0 + 90 + r * 52, (r + c) % 2 === 0);
   // molten and solution: scattered ions with movement arrows
   const sc = [[60, 100, 1], [150, 120, 0], [210, 90, 1], [100, 180, 0], [190, 200, 1], [60, 250, 1], [140, 255, 0], [210, 270, 0]];
   [1, 2].forEach((k) => sc.forEach(([dx, dy, p]) => ion(o, xs[k] + dx, y0 + dy, !!p)));

@@ -9,7 +9,7 @@ function fig() {
   // solid: regular pattern, touching
   for (let a = 0; a < 4; a++) for (let b = 0; b < 4; b++) o.push(circ(xs[0] + 59 + b * 2 * r + 2, y0 + 80 + a * 2 * r + 2, r, '#ffffff', C.tealDark, 2.5));
   // liquid: touching, no regular pattern
-  const liq = [[75, 90], [100, 112], [128, 88], [152, 118], [180, 92], [60, 134], [86, 160], [116, 140], [144, 168], [172, 144], [198, 122], [70, 186], [100, 192], [130, 192], [158, 196], [186, 178]];
+  const liq = []; [[100, 90, 3], [85, 116, 4], [98, 142, 4], [84, 168, 3], [100, 194, 4]].forEach(([sx, yy, n]) => { for (let k = 0; k < n; k++) liq.push([sx - 10 + k * 26, yy]); });
   liq.forEach(([dx, dy]) => o.push(circ(xs[1] + dx, y0 + dy, r, '#ffffff', C.blue, 2.5)));
   // gas: far apart, no pattern
   const gas = [[60, 90], [170, 100], [110, 140], [190, 176], [60, 195], [130, 190], [40, 150]];

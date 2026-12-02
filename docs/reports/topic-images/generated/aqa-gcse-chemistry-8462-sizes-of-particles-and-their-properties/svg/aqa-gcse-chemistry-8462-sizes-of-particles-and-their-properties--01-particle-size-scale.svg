@@ -27,12 +27,15 @@
 <text x="260" y="176" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">About 0.1 nm</text>
 <text x="50" y="240" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Nanoparticle</text>
 <rect x="358" y="216" width="236" height="32" rx="5" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<rect x="598" y="220" width="104.6" height="24" rx="0" fill="#f4f6f6" stroke="#f4f6f6" stroke-width="0"/>
 <text x="602" y="238" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">1 to 100 nm</text>
 <text x="50" y="302" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Fine particle (PM2.5)</text>
 <rect x="594" y="278" width="164.95692102330042" height="32" rx="5" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<rect x="459.6" y="282" width="130.39999999999998" height="24" rx="0" fill="#f4f6f6" stroke="#f4f6f6" stroke-width="0"/>
 <text x="586" y="300" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">100 to 2500 nm</text>
 <text x="50" y="364" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Coarse particle (PM10)</text>
 <rect x="758.9569210233004" y="340" width="71.04307897669958" height="32" rx="5" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<rect x="598.7569210233005" y="344" width="156.2" height="24" rx="0" fill="#f4f6f6" stroke="#f4f6f6" stroke-width="0"/>
 <text x="750.9569210233004" y="362" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">2500 to 10 000 nm</text>
 <rect x="50" y="500" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="536" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">1 nm = 1 × 10<tspan font-size="75%" baseline-shift="45%">−9</tspan> m. Nanoparticles are smaller than fine particles. Coarse</text><text x="70" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">particles are often called dust.</text>
 </svg>

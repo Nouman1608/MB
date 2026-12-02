@@ -6,6 +6,6 @@
   "after": "## The simple particle model",
   "alt": "Three panels of particles drawn as small spheres. Solid: a regular pattern, touching, particles vibrate about fixed positions. Liquid: touching with no regular pattern, particles move around each other. Gas: far apart with no pattern, particles move quickly in all directions. Below, arrows show melting from solid to liquid with energy taken in and freezing back with energy given out, at the melting point; and boiling from liquid to gas with energy taken in and condensing back with energy given out, at the boiling point. The temperature stays constant during a change of state.",
   "caption": "Particle model of solid, liquid and gas, and the four changes of state with the energy flow.",
-  "bytes": 110308
+  "bytes": 109550
  }
 ]
