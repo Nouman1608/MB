@@ -117,6 +117,11 @@ A business cannot satisfy every group fully, so it must decide. Typical approach
 
 Which approach is best depends on how powerful each group is and how much the decision matters to them. Saying so is the route to the top level in Evaluate answers.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-business-stakeholders--01-typical-conflicts.webp" width="900" height="380" alt="Table of five typical stakeholder conflicts and their trade-offs. Shareholders versus employees: higher wages mean less profit. Shareholders versus customers: lower prices or better quality mean less profit per sale. Managers versus local community: expansion brings growth but also noise and traffic. Business versus suppliers: lower prices paid mean lower supplier income. Business versus pressure groups: greener or fairer methods may cost more." loading="lazy">
+  <figcaption>Five typical conflicts between stakeholder groups and the trade-off behind each.</figcaption>
+</figure>
+
 ## Annotated model answer
 
 **Question (Explain style):** Explain **one** possible conflict between shareholders and customers. [3]

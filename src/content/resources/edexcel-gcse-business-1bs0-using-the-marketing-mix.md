@@ -66,6 +66,11 @@ Ember Pizza Co sells pizzas from a van at £8, with a variable cost of £3.20, s
 
 The change earns £192 a week more, but only because price, promotion and place were all adjusted to match the new product. If Ember had raised quality and price while staying at the retail park, where customers were looking for a cheap lunch, sales might have fallen far more.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-using-the-marketing-mix--01-knock-on-chains.webp" width="900" height="504" alt="Two chains. Product up-market leads to higher unit cost, then higher price, then promotion must justify the price, then place must match with upmarket outlets. Price cut leads to lower profit per unit, then costs must fall, then simpler product or packaging, then promotion stresses value, then place in high-volume outlets." loading="lazy">
+  <figcaption>A change to one element knocks on to the others: trace at least two steps.</figcaption>
+</figure>
+
 ## Competitive advantage
 
 Competitive advantage is something that makes customers choose a business over its rivals, and that rivals find hard to copy. It is a standard term; the specification uses it without a definition. A business usually builds it in one of two ways, both shaped by the marketing mix:

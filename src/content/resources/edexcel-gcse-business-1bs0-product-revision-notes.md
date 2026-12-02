@@ -68,6 +68,11 @@ Remember: profit lags behind sales, and the length of each phase varies by produ
 
 **Spotting the phase from data.** Calculate percentage change year on year: large rises suggest growth, changes near zero suggest maturity, steady falls suggest decline. A product selling 12,000, 12,300 and 12,100 units in three years is in maturity: the changes are +2.5% and about −1.6%.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-product--01-life-cycle-phases.webp" width="900" height="455" alt="Table of the four product life cycle phases. Introduction: low, slowly rising sales, usually a loss, focus on awareness and trial. Growth: sales rising fast, profit becoming positive, focus on wider distribution and loyalty. Maturity: peak sales levelling off, profit usually highest, focus on defending share. Decline: sales and profit falling, extend or withdraw." loading="lazy">
+  <figcaption>Sales, profit and marketing focus in each phase of the product life cycle.</figcaption>
+</figure>
+
 ## Extension strategies
 
 | Method | Example |

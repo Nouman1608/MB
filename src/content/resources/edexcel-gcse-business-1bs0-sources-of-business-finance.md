@@ -49,6 +49,11 @@ When a case asks which source a business should use, work through these question
 5. **Is it available to this business?** A start-up has no retained profit and no trading record, so lenders and suppliers may be cautious. An established business can show past accounts.
 6. **What happens if things go badly?** Loan repayments must be made even in a poor month. Share capital does not have to be repaid.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-sources-of-business-finance--01-matching-sources.webp" width="900" height="514" alt="Table matching needs to sources of finance. Temporary cash gap: overdraft. Buying stock: trade credit. Small start-up costs: personal savings. Equipment or a vehicle: loan or retained profit. Large growth plan with an owner willing to share: venture capital or share capital. Testing an idea: crowd funding. Below, a loan example: £10,000 repaid as £11,800 over 36 months is 18 per cent interest and £327.78 a month." loading="lazy">
+  <figcaption>Quick matches between a business need and a source of finance, with a loan interest calculation.</figcaption>
+</figure>
+
 ## Part 2: short-term sources in detail
 
 ### Overdraft

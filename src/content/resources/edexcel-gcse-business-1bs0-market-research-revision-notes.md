@@ -61,6 +61,11 @@ These notes condense content item 1.2.2, Market research, from Topic 1.2 Spottin
 | Up to date? | Yes | May be out of date |
 | Best for | Opinions about the business's own idea | Background facts about the market and population |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-market-research--01-primary-v-secondary.webp" width="900" height="402" alt="Table comparing primary and secondary research. Primary research usually costs more, is slower, is specific to the business, is up to date, and is best for opinions about the business's own idea. Secondary research is often low cost or free, quicker, often not specific, may be out of date, and is best for background facts about the market and population." loading="lazy">
+  <figcaption>Primary research against secondary research: cost, time, relevance, currency and best use.</figcaption>
+</figure>
+
 ### Closed and open questions
 - Closed (tick box, yes/no, rating) → quantitative data, easy to analyse.
 - Open (own words) → qualitative data, explains reasons, harder to compare.

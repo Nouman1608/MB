@@ -56,6 +56,11 @@ These notes condense content item 2.3.1 Business operations from Topic 2.3 Makin
 | Typical price | Premium | Mid-range | Low and competitive |
 | Main risk | High prices limit sales | Idle time when switching between groups | Huge investment; a stoppage halts everything |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-business-operations--01-three-processes.webp" width="900" height="514" alt="Table comparing job, batch and flow production. Volume: very low, medium, very high. Variety: unique, a range of standard products, one standard product. Worker skill: high, medium, low or machines. Cost per unit: highest, middle, lowest. Flexibility: highest, middle, lowest. Typical price: premium, mid-range, low and competitive. Main risk: high prices limit sales; idle time when switching; huge investment and a stoppage halts everything." loading="lazy">
+  <figcaption>Job, batch and flow production compared on volume, variety, skill, cost, flexibility, price and risk.</figcaption>
+</figure>
+
 ## Reading the clues in a case
 
 | Clue in the case | Likely process | What to say about it |

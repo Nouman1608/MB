@@ -66,6 +66,11 @@ These notes condense content item 1.4.4, Business plans, in Topic 1.4 (Making th
 | Location | Where will we operate, and why there? |
 | Marketing mix | What price, product, promotion and place will we use? |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-business-plans--01-plan-sections.webp" width="900" height="522" alt="Table of the eight sections of a business plan and the question each answers: business idea, aims and objectives, target market, forecast revenue cost and profit, cash-flow forecast, sources of finance, location and marketing mix." loading="lazy">
+  <figcaption>The eight sections of a business plan and the question each one answers.</figcaption>
+</figure>
+
 ## The chain inside a plan
 
 Research → sales estimate → revenue forecast → profit and cash-flow forecasts → finance needed.

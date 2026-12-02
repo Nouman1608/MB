@@ -75,6 +75,11 @@ A well-known approach to QA is total quality management (TQM, a standard term), 
 
 QC and QA are not either/or. Most businesses use QA to prevent faults and a lighter level of QC to catch the few that still occur.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-managing-quality--01-qc-v-qa.webp" width="900" height="493" alt="Table comparing quality control and quality assurance. Aim: find faults versus prevent faults. When: end of process or set stages versus every stage from suppliers onwards. Who: inspectors or managers versus every worker. Waste: faults found after resources are used versus fewer faults made. Set-up cost: lower versus higher. Goods example: testing a sample of each run versus supplier standards and worker self-checks. Service example: mystery shoppers versus service standards and staff training." loading="lazy">
+  <figcaption>Quality control finds faults; quality assurance prevents them at every stage.</figcaption>
+</figure>
+
 ## Quality and controlling costs
 
 Poor quality is expensive. The costs of faults include:

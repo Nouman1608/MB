@@ -56,6 +56,11 @@ These notes condense content item 2.3.4 The sales process from Topic 2.3 Making 
 
 Remember the specification says **responses** to feedback: acting on it, not just collecting it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-the-sales-process--01-five-parts.webp" width="900" height="490" alt="Table of the five parts of the sales process with an example and a benefit for each: product knowledge, speed and efficiency, customer engagement, responses to feedback and post-sales service." loading="lazy">
+  <figcaption>The five parts of the sales process, each with an example and its benefit to the business.</figcaption>
+</figure>
+
 ## Why good customer service matters
 
 1. **Repeat custom:** loyal customers buy regularly and cost less to keep than new ones cost to win.

@@ -51,6 +51,11 @@ These notes condense content item 1.5.2, Technology and business, in Topic 1.5 (
 | Digital communication | Quick replies turn enquiries into orders | Less printing, postage and travel | Promotion (emails); place (ordering by message) |
 | Payment systems | Customers without cash can buy; shorter queues | Card reader rental; fee per transaction; less cash handling | Place (how the customer completes the purchase) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-technology-and-business--01-effects-grid.webp" width="900" height="448" alt="Grid of four technologies against sales, costs and marketing mix. E-commerce: wider market and 24-hour sales; website, postage, packaging, returns and marketplace fees; place and price. Social media: awareness and shared posts; staff time and paid adverts; promotion and product feedback. Digital communication: quick replies turn enquiries into orders; less printing, postage and travel; promotion and place. Payment systems: customers without cash can buy and queues shorten; reader rental, transaction fees, less cash handling; place." loading="lazy">
+  <figcaption>E-commerce, social media, digital communication and payment systems: effects on sales, costs and the marketing mix.</figcaption>
+</figure>
+
 ## Short run v longer run
 
 - Short run: set-up costs, training, teething problems.

@@ -78,6 +78,11 @@ Place: **methods of distribution: retailers and e-tailers (e-commerce)**.
 
 **Quick calculation.** Thistle Socks makes a pack for £3. A shop pays £6 for it. Online, Thistle sells it for £10 but pays £1.80 postage and a 15% marketplace fee (£1.50). Contribution: shop £3.00; online £10 − £1.50 − £1.80 − £3 = **£3.70**. Online earns 70p more per pack, but only if enough people find it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-place--01-shop-or-online.webp" width="900" height="425" alt="Thistle Socks makes a pack for £3. Selling to a shop at £6 gives a contribution of £3.00 per pack. Selling online at £10, less a £1.50 marketplace fee, £1.80 postage and the £3 cost, gives £3.70 per pack. Online earns 70p more per pack, but only if enough people find it." loading="lazy">
+  <figcaption>Selling to a shop contributes £3.00 a pack; selling online contributes £3.70, but only if enough people find it.</figcaption>
+</figure>
+
 ## Which route suits which business?
 
 | Business | Likely route | Reason |

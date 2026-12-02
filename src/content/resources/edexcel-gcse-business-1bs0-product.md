@@ -75,6 +75,11 @@ The life cycle tracks sales of a product over time. It is useful because each ph
 
 Two points earn credit in analysis answers. First, profit lags behind sales: a product can be selling well in introduction and still be making a loss. Second, the cycle is not fixed. Its length varies greatly: some fashion and toy products pass through all four phases within a year, while some food brands stay in maturity for decades because of repeated extension strategies.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-product--01-life-cycle-phases.webp" width="900" height="455" alt="Table of the four product life cycle phases. Introduction: low, slowly rising sales, usually a loss, focus on awareness and trial. Growth: sales rising fast, profit becoming positive, focus on wider distribution and loyalty. Maturity: peak sales levelling off, profit usually highest, focus on defending share. Decline: sales and profit falling, extend or withdraw." loading="lazy">
+  <figcaption>Sales, profit and marketing focus in each phase of the product life cycle.</figcaption>
+</figure>
+
 ## Extension strategies
 
 An extension strategy aims to lengthen the life of a product, usually when it is in late maturity or early decline. Common methods:

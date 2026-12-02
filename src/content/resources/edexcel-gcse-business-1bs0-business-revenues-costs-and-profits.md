@@ -123,6 +123,11 @@ You may be given a diagram and asked to read it. Use these rules.
 - Fixed costs: the height where the total costs line meets the vertical axis.
 - Price: revenue at any output ÷ that output.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-business-revenues-costs-and-profits--01-break-even-diagram.webp" width="900" height="768" alt="Break even diagram for Garnet Glassworks with output in items per month on the horizontal axis and money on the vertical axis. The revenue line starts at zero and rises more steeply than the total costs line, which starts at the fixed costs of £4,500. The lines cross at the break even point of 300 items and £7,200. The budget is 420 items, so the margin of safety is 120 items, worth £2,880." loading="lazy">
+  <figcaption>Garnet Glassworks breaks even at 300 items (£7,200); budgeting 420 items gives a margin of safety of 120 items.</figcaption>
+</figure>
+
 ## Annotated model answer
 
 **Question (Analyse):** Analyse the impact on Puffin Rock Kayak Tours of raising its price to £40 while adding a hot drink. **[6]**

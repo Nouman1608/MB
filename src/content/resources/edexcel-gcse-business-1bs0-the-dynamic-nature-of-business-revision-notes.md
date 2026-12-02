@@ -32,6 +32,11 @@ These notes condense content item 1.1.1, The dynamic nature of business, from To
 - Triggers in the specification: changes in technology; changes in what consumers want; products and services becoming obsolete.
 - Routes in the specification: original ideas; adapting existing products/services/ideas.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-the-dynamic-nature-of-business--01-trigger-to-route.webp" width="900" height="317" alt="A chain from trigger to route. Trigger, the why: changes in technology, changes in what consumers want, products and services becoming obsolete. Then the need still exists or a new need appears. Then the route, the how: original ideas or adapting existing products, services or ideas. The result is an opportunity for a new business and a threat to an old one." loading="lazy">
+  <figcaption>The order of ideas for item 1.1.1: trigger (why), need, route (how), then opportunity or threat.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

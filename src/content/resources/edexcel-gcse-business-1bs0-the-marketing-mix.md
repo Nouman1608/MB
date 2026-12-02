@@ -47,6 +47,11 @@ A new business has little money, no reputation and no regular customers. Each el
 
 The word "importance" in the specification invites you to judge. For some businesses one element dominates. A food stall at a busy station depends heavily on place. A new craft gin relies on product and promotion to stand out among many rivals. Saying which element matters most for the business in the source, and why, is a sign of strong application.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-the-marketing-mix--01-four-elements-start-up.webp" width="900" height="478" alt="Table of the four marketing mix elements and why each matters at start-up. Product gives an unknown business a reason to be chosen. Price must cover costs and attract first customers, and also signals quality. Promotion creates awareness. Place makes buying easy. Which matters most depends on the business." loading="lazy">
+  <figcaption>Why product, price, promotion and place each matter to a start-up.</figcaption>
+</figure>
+
 ## Balancing the mix: one decision affects the others
 
 "Balancing" means making the four elements consistent with each other and with what customers expect. A change in one element usually needs a change in another.
