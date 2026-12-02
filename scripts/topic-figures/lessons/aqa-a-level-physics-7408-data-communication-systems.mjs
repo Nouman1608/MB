@@ -28,11 +28,11 @@ export { slug, figures };
   s += t(180, 430, 'sky wave', { size: 16, weight: 700, fill: C.rust, anchor: 'end' });
   // microwaves via a satellite
   const d1 = 650, d2 = 800, sat = [720, 170];
-  s += line(d1, ye(d1) - 2, sat[0] - 4, sat[1] + 10, C.blue, 3) + ray(sat[0] + 4, sat[1] + 10, d2 - 2, ye(d2) - 18, C.blue, 3);
+  s += ray(d1, ye(d1) - 2, sat[0] - 4, sat[1] + 14, C.blue, 3) + ray(sat[0] + 4, sat[1] + 10, d2 - 2, ye(d2) - 18, C.blue, 3);
   s += rect(sat[0] - 10, sat[1] - 10, 20, 20, C.mustard, C.ink, 2.5) + rect(sat[0] - 42, sat[1] - 5, 28, 10, '#d9dfe6', C.ink, 2) + rect(sat[0] + 14, sat[1] - 5, 28, 10, '#d9dfe6', C.ink, 2);
   s += dot(d1, ye(d1) - 2, C.mustard, 6) + dot(d2, ye(d2) - 2, C.mustard, 6);
   s += t(sat[0] - 20, sat[1] - 20, 'satellite', { size: 16, weight: 700, anchor: 'end' });
-  s += t(d1 - 4, 380, 'up-link', { size: 16, weight: 700, fill: C.blue, anchor: 'end' }) + t(790, 380, 'down-link', { size: 16, weight: 700, fill: C.blue });
+  s += t(d1 - 4, 380, 'up-link', { size: 16, weight: 700, fill: C.blue, anchor: 'end' }) + t(716, 410, 'down-link', { size: 16, weight: 700, fill: C.blue, anchor: 'middle' });
   s += t(690, 250, 'microwaves', { size: 16, weight: 700, fill: C.blue, anchor: 'end' });
   s += box(30, 595, 840, 100, ['Long wavelengths (hundreds of metres or more): ground waves, diffracted around the Earth.', 'Short wavelengths (tens of metres): sky waves, refracted and reflected by the ionosphere.', 'Microwaves (centimetres): pass through the ionosphere, line of sight, used for satellites.'], { size: 16, weight: 600, lh: 28 });
   add('01-radio-propagation',

@@ -6,6 +6,6 @@
   "after": "## Analogue-to-digital conversion step by step",
   "alt": "A smooth analogue voltage curve against time is sampled at regular intervals. Each sample, shown as a yellow dot on the curve, is rounded to the nearest of four horizontal quantisation levels, shown as an open dot. The vertical gap between two levels is the step size.",
   "caption": "Conversion samples the signal at regular intervals and rounds each sample to one of 2ⁿ levels; the sampling rate sets detail in time and the number of bits sets detail in voltage.",
-  "bytes": 92550
+  "bytes": 92222
  }
 ]

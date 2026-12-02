@@ -29,10 +29,10 @@ export { slug, figures };
   s += dash(img[0], Y(img[1]), xe + 170, Y(tb * (xe + 170 - xe)), C.tealDark, 2.5);
   s += dot(img[0], Y(img[1]), C.mustard, 7);
   // angles
-  s += t(xo - 50, Y(0) + 28, 'α', { size: 20, weight: 700, fill: C.rust }) + t(xe + 110, Y(0) + 55, 'β', { size: 20, weight: 700, fill: C.rust });
-  s += t(xo - 66, 162, 'parallel rays from a distant object', { size: 16, weight: 700, fill: C.rust });
+  s += t(xo - 70, Y(0) + 26, 'α', { size: 20, weight: 700, fill: C.rust }) + t(xe + 72, Y(0) - 10, 'β', { size: 20, weight: 700, fill: C.rust }) + `<path d="M${xo - 55},${Y(0)} A55,55 0 0 1 ${(xo - 55 * Math.cos(0.1489)).toFixed(1)},${(Y(0) - 55 * Math.sin(0.1489)).toFixed(1)}" fill="none" stroke="${C.rust}" stroke-width="3"/>` + `<path d="M${xe + 60},${Y(0)} A60,60 0 0 0 ${(xe + 60 * Math.cos(0.5404)).toFixed(1)},${(Y(0) - 60 * Math.sin(0.5404)).toFixed(1)}" fill="none" stroke="${C.rust}" stroke-width="3"/>`;
+  s += t(64, 468, 'parallel rays from a distant object', { size: 16, weight: 700, fill: C.rust });
   s += t(img[0] - 6, Y(img[1]) + 40, 'real, inverted image', { size: 16, weight: 700, anchor: 'end' }) + t(img[0] - 6, Y(img[1]) + 60, 'in the shared focal plane', { size: 16, weight: 700, anchor: 'end' });
-  s += t(xo, 128, 'objective', { size: 17, weight: 700, anchor: 'middle' }) + t(xe, 160, 'eyepiece', { size: 17, weight: 700, anchor: 'middle' });
+  s += t(xo, 170, 'objective', { size: 17, weight: 700, anchor: 'middle' }) + t(xe, 160, 'eyepiece', { size: 17, weight: 700, anchor: 'middle' });
   s += dim(xo, 442, xf, 442, 'fₒ', { ly: 434 }) + dim(xf, 442, xe, 442, 'fₑ', { ly: 434 });
   s += box(30, 495, 840, 70, ['Normal adjustment: the principal foci coincide, so lens separation = fₒ + fₑ.', 'Angular magnification M = β/α = fₒ/fₑ; the final image is at infinity and inverted.'], { size: 16, weight: 600, lh: 28 });
   add('01-refracting-telescope',

@@ -17,7 +17,7 @@ export { slug, figures };
   // main sequence
   s += `<path d="M180,${y(-7)} Q380,${y(-1)} ${cx(4)},${y(5)} T${cx(6) + 10},${y(13)}" fill="none" stroke="${C.rust}" stroke-width="12" stroke-linecap="round" opacity="0.75"/>`;
   s += dot(cx(4), y(5), C.mustard, 11);
-  s += t(cx(4) - 18, y(5) + 40, 'Sun: G, M ≈ +5', { size: 17, weight: 700, anchor: 'end' });
+  s += line(cx(4) - 8, y(5) + 9, cx(4) - 22, y(5) + 26, C.ink, 2) + t(cx(4) - 26, y(5) + 38, 'Sun: G, M ≈ +5', { size: 17, weight: 700, anchor: 'end' });
   s += t(300, y(-3) - 32, 'main sequence', { size: 18, weight: 700, fill: C.rust });
   s += t(690, y(-1) + 5, 'giants', { size: 17, weight: 700, anchor: 'middle' });
   s += t(700, y(-7) + 5, 'supergiants', { size: 16, weight: 700, anchor: 'middle' });

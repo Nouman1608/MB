@@ -26,7 +26,7 @@ export { slug, figures };
   const pts = [[X(V1), oy - p1, '1', 16, 28], [X(V2), oy - p2, '2', -24, 22], [X(V2), oy - p3, '3', -24, -6], [X(V1), oy - p4, '4', 16, -8]];
   for (const [x, y, n, dx, dy] of pts) s += dot(x, y, C.mustard, 8) + t(x + dx, y + dy, n, { size: 20, weight: 700 });
   s += tl(X(V2) + 16, oy - p3 - 28, ['heat in at', 'constant V (spark)'], { size: 16, weight: 700, fill: C.rust }, 20);
-  s += t(360, oy - 150, 'adiabatic expansion', { size: 16, weight: 700, fill: C.rust });
+  s += t(392, oy - 165, 'adiabatic expansion', { size: 16, weight: 700, fill: C.rust });
   s += tl(X(V1) + 24, ym41 + 2, ['heat out at', 'constant V'], { size: 16, weight: 700, fill: C.rust }, 20);
   s += t(380, oy - 14, 'adiabatic compression', { size: 16, weight: 700, fill: C.rust, anchor: 'middle' });
   s += t(560, oy - 200, 'work per cycle = area of the loop', { size: 17, weight: 700, fill: C.tealDark }) + ray(620, oy - 184, 420, oy - 84, C.tealDark, 3);

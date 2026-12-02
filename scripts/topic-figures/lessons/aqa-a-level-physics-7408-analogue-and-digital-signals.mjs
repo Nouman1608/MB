@@ -7,7 +7,7 @@ export { slug, figures };
   const ox = 110, oy = 450, step = 60, nl = 4, H = step * nl;
   let s = panel(30, 110, 840, 420);
   // level grid
-  for (let k = 0; k <= nl; k++) s += line(ox, oy - k * step, ox + 660, oy - k * step, C.panelEdge, 1.5);
+  for (let k = 0; k < nl; k++) s += line(ox, oy - (k + 0.5) * step, ox + 660, oy - (k + 0.5) * step, C.panelEdge, 1.5);
   s += baseAxes(ox, oy, 700, H + 40, 'time', 'voltage');
   const v = (x) => H / 2 + 100 * Math.sin((2 * Math.PI * x) / 330 + 0.5);
   s += curve(v, 0, 660, ox, oy, 1, 1, C.tealDark, 4, 220);
@@ -18,8 +18,8 @@ export { slug, figures };
     s += dot(ox + x, oy - v(x), C.mustard, 7) + circ(ox + x, oy - q, 6, '#ffffff', C.rust, 3);
   }
   s += dim(ox + dx * 4, oy + 20, ox + dx * 5, oy + 20, 'sampling interval', { ly: oy + 48, size: 16 });
-  s += dim(ox + 685, oy - 2 * step, ox + 685, oy - 3 * step, '', {});
-  s += t(ox + 698, oy - 2.5 * step + 6, 'step', { size: 16, weight: 700 });
+  s += dim(ox + 685, oy - 1.5 * step, ox + 685, oy - 2.5 * step, '', {});
+  s += t(ox + 698, oy - 2 * step + 6, 'step', { size: 16, weight: 700 });
   s += t(ox + 60, 156, 'curve: the analogue signal', { size: 16, weight: 700, fill: C.tealDark });
   s += t(ox + 60, 178, 'yellow dots: samples; open dots: quantised levels', { size: 16, weight: 700, fill: C.rust });
   s += box(30, 545, 840, 100, ['Sampling rate sets the detail in time; bits per sample set the detail in voltage.', 'n bits give 2ⁿ levels (shown: 4 levels, n = 2); step size = input range / 2ⁿ.', 'Each extra bit doubles the levels and halves the step size.'], { size: 17, weight: 600, lh: 28 });
