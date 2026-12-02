@@ -15,7 +15,7 @@ body += arr(tl[0] + bw + 2, tl[1] + bh / 2, tr[0] - 2, tr[1] + bh / 2);
 body += arr(tr[0] + bw / 2, tr[1] + bh + 2, br[0] + bw / 2, br[1] - 2);
 body += arr(br[0] - 2, br[1] + bh / 2, bl[0] + bw + 2, bl[1] + bh / 2);
 body += arr(bl[0] + bw / 2, bl[1] - 2, tl[0] + bw / 2, tl[1] + bh + 2);
-body += ctext(W / 2, 266, ['Repeat'], { size: 20, weight: 700, fill: C.tealDark });
+body += t(240, 286, 'Repeat', { size: 20, weight: 700, fill: C.tealDark });
 body += panel(30, 450, 840, 70, '#ffffff', C.panelEdge);
 body += ctext(W / 2, 478, ['A monitoring system stops after step 1: readings are recorded, displayed', 'or raise alarms, but conditions are not changed.'], { size: 17, fill: C.muted, lh: 1.35 });
 

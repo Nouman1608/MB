@@ -22,7 +22,7 @@ body += t(W / 2, 492, 'A linear search on 1,000,000 items may need up to 1,000,0
 export const figures = [{
   name: '01-binary-search-comparisons',
   after: '## When a binary search can be used, and how it scales',
-  svg: svg(W, 520, 'Binary search: most comparisons needed', body, 'Sorted data in an array: about log2 n + 1 comparisons'),
+  svg: svg(W, 520, 'Binary search: most comparisons needed', body, 'Sorted data in an array: about log₂ n + 1 comparisons'),
   alt: 'Horizontal bars showing the maximum comparisons for a binary search: 11 items need 4, 500 items need 9, 1,000 items need 10 and 1,000,000 items need 20.',
   caption: 'Maximum comparisons for a binary search: 11 items 4, 500 items 9, 1,000 items 10, 1,000,000 items 20.',
 }];

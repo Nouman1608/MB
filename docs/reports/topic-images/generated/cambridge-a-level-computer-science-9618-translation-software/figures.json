@@ -6,6 +6,6 @@
   "after": "## The stages of compilation",
   "alt": "Four compilation stages. Lexical analysis takes source code characters, removes spaces and comments, forms tokens and adds identifiers to the symbol table, and outputs a token sequence and symbol table. Syntax analysis takes the tokens, checks their order obeys the grammar, builds the parse tree and reports syntax errors, and outputs the parse tree. Code generation takes the parse tree and symbol table, produces machine or intermediate code and replaces identifiers with addresses, and outputs object code. Optimisation takes the object code, removes redundant instructions, evaluates constant expressions once and moves unchanging work out of loops, and outputs faster or smaller object code.",
   "caption": "Compilation: lexical analysis, syntax analysis, code generation and optimisation, with each stage's input and output.",
-  "bytes": 109092
+  "bytes": 109108
  }
 ]

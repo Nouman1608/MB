@@ -26,7 +26,7 @@ for (let i = 0; i < size; i++) {
   const k = slots[i];
   body += cell(x0 + i * cw, cy, cw, 64, k === null ? '' : String(k), { size: 24, weight: 700, rx: 0, fill: k === null ? '#ffffff' : (probed.has(k) ? '#f6d9cc' : C.cream), edge: k !== null && probed.has(k) ? C.rust : C.ink });
 }
-body += t(x0 - 8, cy - 10, 'address', { size: 16, fill: C.muted, anchor: 'end' });
+body += t(x0, cy - 38, 'address', { size: 16, fill: C.muted });
 // wrap-round route from address 9 back to address 0
 const xr = x0 + 9 * cw + cw / 2, xl = x0 + cw / 2, yb = cy + 64;
 body += `<path d="M${xr} ${yb + 2} V${yb + 46} H${xl} V${yb + 8}" fill="none" stroke="${C.rust}" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ahR)"/>`;
