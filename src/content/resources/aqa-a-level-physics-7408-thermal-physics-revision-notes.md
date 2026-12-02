@@ -49,6 +49,11 @@ Condensed notes for sub-section 3.6.2 Thermal physics of the AQA AS and A-level 
 - Heat loss to surroundings → calculated c or l **too large** (systematic error).
 - **Method of mixtures**: energy lost by hot parts = energy gained by cold parts (include any latent heat).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-thermal-physics--01-heating-curve.webp" width="900" height="650" alt="Graph of temperature against energy supplied at constant power. The line rises in three sloping sections for solid, liquid and gas, separated by two flat plateaus where the state changes. On the slopes Q = mcΔθ and on the plateaus Q = ml. A shallower slope means a larger specific heat capacity." loading="lazy">
+  <figcaption>On a heating curve at constant power the slopes obey Q = mcΔθ and the plateaus, where the state changes and the temperature is constant, obey Q = ml.</figcaption>
+</figure>
+
 ## 3.6.2.2 Ideal gases: recall
 
 | Law | Constant | Relationship | Straight-line graph |

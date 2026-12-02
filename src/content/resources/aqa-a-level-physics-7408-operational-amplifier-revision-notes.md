@@ -58,6 +58,11 @@ These notes condense section 3.13.4 of the AQA AS and A-level Physics specificat
 3. I = V_in/R_in and I = (0 − V_out)/R_f.
 4. So V_out/V_in = −R_f/R_in.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-operational-amplifier--01-inverting-amplifier.webp" width="900" height="630" alt="Circuit diagram of an inverting op-amp amplifier. The input voltage V_in passes through R_in to the inverting input, which is a virtual earth at about 0 V. The non-inverting input is connected to 0 V. The feedback resistor R_f runs from the inverting input to the output V_out. The same current I flows through R_in and R_f, so V_out/V_in = −R_f/R_in." loading="lazy">
+  <figcaption>In the inverting amplifier the inverting input is a virtual earth and the same current flows through R_in and R_f, giving V_out/V_in = −R_f/R_in.</figcaption>
+</figure>
+
 ## Condensed recall
 
 - Two working rules (output unsaturated): no input current; V₋ ≈ V₊.

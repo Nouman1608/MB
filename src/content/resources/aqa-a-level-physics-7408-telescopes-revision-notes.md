@@ -44,6 +44,11 @@ Condensed notes for sub-section 3.9.1 Telescopes of the AQA AS and A-level Physi
 - Final image is **inverted**.
 - Ray diagram checklist: three parallel incoming rays at α; one undeviated through objective centre; rays meet at one point in the shared focal plane; construction line through eyepiece centre; rays emerge parallel to it at β.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-telescopes--01-refracting-telescope.webp" width="900" height="590" alt="Ray diagram of a refracting telescope in normal adjustment. Three parallel rays from a distant object make angle α with the axis and are focused by a long focal length objective onto one point in the shared focal plane, forming a real inverted image. A short focal length eyepiece, whose focal point coincides with the objective focal point, makes the rays emerge parallel at a larger angle β. The lens separation is fₒ plus fₑ." loading="lazy">
+  <figcaption>In normal adjustment the focal points of the objective and eyepiece coincide, the lens separation is fₒ + fₑ and the angular magnification is β/α = fₒ/fₑ.</figcaption>
+</figure>
+
 ## 3.9.1.2 Reflecting telescopes: recall
 
 - **Cassegrain**: parabolic concave primary → convex secondary → back through a hole in the primary → eyepiece behind it.

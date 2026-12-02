@@ -61,6 +61,11 @@ Condensed notes for sub-section 3.7.1 Fields of the AQA AS and A-level Physics s
 - Radial field: concentric spheres, spacing **increases** outwards for equal steps of V.
 - Potential is a **scalar**: add the potentials from several sources directly, with sign.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-fields--01-field-lines-equipotentials.webp" width="900" height="630" alt="Left: radial field around a point mass M. Solid arrows point inwards along radii; dashed concentric circles are equipotentials whose spacing increases outwards for equal steps of potential. Right: uniform field between a positive top plate and a negative bottom plate. Arrows run straight down from plus to minus and the dashed equipotentials are equally spaced horizontal planes." loading="lazy">
+  <figcaption>Equipotentials are perpendicular to field lines: concentric spheres whose spacing grows outwards in a radial field, and equally spaced planes in a uniform field.</figcaption>
+</figure>
+
 ## Comparison table
 
 | | Gravitational | Electrostatic |

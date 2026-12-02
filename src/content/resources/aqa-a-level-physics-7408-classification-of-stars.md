@@ -107,6 +107,11 @@ Reading the diagram: two stars at the same temperature but different M must diff
 
 **Evolution of a Sun-like star**: it forms from a contracting cloud and joins the main sequence, where it fuses hydrogen for most of its life; it then expands and cools into a red giant (moving up and to the right); it sheds its outer layers, and the core moves to the left and down to become a white dwarf.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-classification-of-stars--01-hr-diagram.webp" width="900" height="660" alt="Hertzsprung–Russell diagram with absolute magnitude from −10 at the top to +15 at the bottom and spectral class O to M from left to right, so temperature falls to the right. The main sequence runs from top left to bottom right, with the Sun marked in class G at absolute magnitude about +5. Giants and supergiants sit at the top right and white dwarfs at the bottom left." loading="lazy">
+  <figcaption>On the HR diagram the main sequence runs from top left to bottom right, giants and supergiants lie at the top right, and white dwarfs at the bottom left.</figcaption>
+</figure>
+
 ## Supernovae, neutron stars and black holes
 
 - A **supernova** is defined by a rapid increase in absolute magnitude.

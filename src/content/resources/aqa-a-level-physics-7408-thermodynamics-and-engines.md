@@ -110,6 +110,11 @@ friction power = 6.1 kW;  input power = 4.5 × 10⁷ × 2.4 × 10⁻³ = 108 kW
 overall 0.22, thermal 0.28, mechanical 0.80
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-thermodynamics-and-engines--01-otto-cycle.webp" width="900" height="640" alt="Pressure against volume diagram for a petrol (Otto) engine cycle. The gas follows four steps: adiabatic compression from 1 to 2, heat in at constant volume from 2 to 3 when the spark ignites the fuel, adiabatic expansion from 3 to 4, and heat out at constant volume from 4 back to 1. The shaded loop is traversed clockwise and its area is the work done per cycle." loading="lazy">
+  <figcaption>In the petrol engine cycle the shaded p–V loop is traversed clockwise, and its area is the work done per cycle.</figcaption>
+</figure>
+
 ## 3.11.2.5 The Second Law and engines
 
 An engine cannot work by the First Law alone: it cannot convert all the heat it takes in into work. The **Second Law** requires a heat engine to operate between a **hot source** (T_H) and a **cold sink** (T_C), rejecting some energy Q_C to the sink.

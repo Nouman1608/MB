@@ -71,6 +71,11 @@ To measure w precisely, measure across many fringes, for example 8 spacings, and
 
 **Changing ideas about light.** The double-slit experiment showed interference, which is a wave property, and supported a wave model of light over a particle model at the time. Later, the photoelectric effect required a particle model too; ideas changed as evidence accumulated.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-refraction-diffraction-and-interference--01-double-slit.webp" width="900" height="620" alt="Light passes through two slits S₁ and S₂ a distance s apart in a barrier and falls on a screen a distance D away. Rays from both slits to the centre of the screen have path difference zero and give a bright fringe; rays to the next bright fringe differ in path by one wavelength. The fringes are equally spaced with fringe spacing w = λD/s." loading="lazy">
+  <figcaption>In Young's double slit, bright fringes where the path difference is a whole number of wavelengths are equally spaced by w = λD/s.</figcaption>
+</figure>
+
 ## Diffraction
 
 Diffraction is the spreading of waves as they pass through a gap or around an obstacle. It is most noticeable when the gap is similar in size to the wavelength.

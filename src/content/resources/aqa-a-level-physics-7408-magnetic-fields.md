@@ -68,6 +68,11 @@ T = 2πr/v = 2πm/BQ = 1.8 × 10⁻⁸ s
 
 The period does not depend on speed: a faster particle travels a larger circle in the same time. That is the principle of the **cyclotron**. Two hollow semicircular electrodes sit in a uniform field; an alternating p.d. between them, at the fixed frequency BQ/2πm, accelerates the particles each time they cross the gap, so they spiral outwards with increasing speed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-magnetic-fields--01-circular-path-in-field.webp" width="900" height="620" alt="A positively charged particle moves anticlockwise on a circular path in a uniform magnetic field that points into the page, shown by crosses. At the bottom of the circle its velocity v points right and the force F points up towards the centre. The force is perpendicular to the velocity, so the speed is constant. The radius is r = mv/BQ." loading="lazy">
+  <figcaption>A magnetic force perpendicular to the velocity does no work, so a charged particle keeps a constant speed and moves in a circle of radius r = mv/BQ.</figcaption>
+</figure>
+
 ## Flux and flux linkage
 
 **Magnetic flux** Φ = BA (weber, Wb) when B is normal to the area A. **Flux linkage** is NΦ for a coil of N turns. For a coil whose normal is at angle θ to B, **NΦ = BAN cos θ**: maximum when the coil faces the field (θ = 0), zero when its plane is parallel to the field.
