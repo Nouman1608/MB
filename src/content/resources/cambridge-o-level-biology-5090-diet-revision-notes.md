@@ -52,6 +52,11 @@ These notes condense subtopic **8.1 Diet** of Cambridge O Level Biology 5090, 20
 
 Two nutrients, **vitamin D and calcium**, link to the same disease: vitamin D is needed to absorb calcium, and calcium is needed to build bone.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-diet--01-deficiency.webp" width="900" height="390" alt="Four rows, each linking a missing nutrient to a disease and its symptoms. Lack of vitamin C causes scurvy, with bleeding gums, loose teeth, bruising, slow wound healing and painful joints. Lack of vitamin D causes rickets, with soft, weak bones and bowed legs. Lack of calcium also causes rickets. Lack of iron causes anaemia, with tiredness, pale skin and breathlessness." loading="lazy">
+  <figcaption>Vitamin D and calcium are linked to the same disease, rickets.</figcaption>
+</figure>
+
 ## Balanced diet
 
 **A diet that contains all the nutrients in the correct proportions and provides the right amount of energy.**

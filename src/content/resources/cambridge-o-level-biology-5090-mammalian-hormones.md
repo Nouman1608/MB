@@ -66,6 +66,11 @@ This subtopic asks you to know which gland makes which hormone. Their detailed e
 - **FSH and LH** control the menstrual cycle together with oestrogen and progesterone (see sexual reproduction in humans).
 - **Testosterone and oestrogen** control the development of secondary sexual characteristics at puberty.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-mammalian-hormones--01-glands-hormones.webp" width="900" height="289" alt="A box labelled endocrine glands, which release hormones directly into the blood, has five arrows to five glands and their hormones. Adrenal glands: adrenaline. Pancreas: insulin and glucagon. Pituitary gland: FSH and LH. Testes: testosterone. Ovaries: oestrogen and progesterone." loading="lazy">
+  <figcaption>Match each gland to the hormone or hormones it makes.</figcaption>
+</figure>
+
 ## Adrenaline
 
 Adrenaline is made by the **adrenal glands**. It is sometimes called the "fight or flight" hormone because it prepares the body for action. The syllabus asks for two effects.

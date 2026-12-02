@@ -76,6 +76,11 @@ Features of root hair cells that make this work:
 
 The ions taken up by active transport are used in the plant. Nitrate ions are used to make amino acids and so proteins, and magnesium ions are used to make chlorophyll. These uses are covered in subtopic 6.3. Without active transport, a plant growing in poor soil could not collect enough of them.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-active-transport--01-root-hair-uptake.webp" width="900" height="240" alt="Three boxes joined by arrows from left to right. Soil water has a low concentration of ions such as nitrate and magnesium. Active transport uses energy released by respiration, and root hair cells have many mitochondria. The root hair cell has a higher concentration of the ions." loading="lazy">
+  <figcaption>Active transport moves ions into root hair cells against the concentration gradient.</figcaption>
+</figure>
+
 ## Evidence that ion uptake uses energy
 
 Several observations show that root hair cells use active transport.

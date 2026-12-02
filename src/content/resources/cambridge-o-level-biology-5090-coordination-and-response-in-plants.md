@@ -84,6 +84,11 @@ The key idea follows from point 4. Where there is more auxin in a shoot, the cel
 
 In both cases, the sequence of "unequal auxin, unequal elongation, bending" is what earns the marks. A frequent error is to say that auxin makes cells divide. At this level, auxin stimulates cell **elongation**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-coordination-and-response-in-plants--01-shoot-bending.webp" width="900" height="431" alt="Two columns of boxes joined by downward arrows. Light from one side: auxin collects on the shaded side of the shoot; cells on the shaded side elongate more; the shoot bends towards the light. Shoot on its side: auxin collects on the lower side of the shoot; cells on the lower side elongate more; the shoot bends upwards." loading="lazy">
+  <figcaption>In both cases the side with more auxin elongates more, so the shoot bends.</figcaption>
+</figure>
+
 ### Roots (extension, not required)
 
 The syllabus asks you to explain auxin in shoots only. For interest, roots respond to unequal auxin in the opposite way: a high concentration of auxin on the lower side of a root slows the growth of that side, so the root bends downwards. If a question asks about roots you can describe the response, but the explanation required at this level concerns shoots.

@@ -42,6 +42,11 @@ These notes condense subtopic **7.2 Transpiration and translocation** of Cambrid
 
 Xylem → mesophyll cells → **evaporates** from the cell surfaces into air spaces → **diffuses** out through the stomata as water vapour.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-transpiration-and-translocation--01-water-loss-route.webp" width="900" height="203" alt="Four boxes joined by arrows from left to right. Xylem: water reaches the leaf in the xylem. Mesophyll cells: water evaporates from their surfaces. Air spaces: inside the leaf, they fill with water vapour. Stomata: water vapour diffuses out through the stomata." loading="lazy">
+  <figcaption>Transpiration is the loss of water vapour from the leaves, through the stomata.</figcaption>
+</figure>
+
 ## Factors that change the rate
 
 | Factor | Effect on rate | Reason |

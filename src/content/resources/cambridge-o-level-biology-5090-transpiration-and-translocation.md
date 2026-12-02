@@ -41,6 +41,11 @@ The [Transport in flowering plants guide](/resources/o-level-biology-5090-transp
 
 Transpiration seems wasteful, but it has benefits: it keeps a stream of water and mineral ions moving up the plant, it cools the leaf as water evaporates, and it supplies water for the cells. The stomata must be open for carbon dioxide to enter, so some water loss cannot be avoided.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-transpiration-and-translocation--01-water-loss-route.webp" width="900" height="203" alt="Four boxes joined by arrows from left to right. Xylem: water reaches the leaf in the xylem. Mesophyll cells: water evaporates from their surfaces. Air spaces: inside the leaf, they fill with water vapour. Stomata: water vapour diffuses out through the stomata." loading="lazy">
+  <figcaption>Transpiration is the loss of water vapour from the leaves, through the stomata.</figcaption>
+</figure>
+
 ### Factors that affect the rate
 
 Transpiration rate depends on how steep the water vapour concentration gradient is between the air spaces and the air outside, and on how fast the water vapour is removed.

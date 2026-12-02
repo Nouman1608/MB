@@ -106,6 +106,11 @@ Consider a plant cell placed in different solutions.
 
 Animal cells have no cell wall. A red blood cell placed in pure water takes in water by osmosis. It swells and bursts, because there is no wall to resist the expansion. In a concentrated solution it loses water and shrinks. This is why intravenous fluids and body fluids must have a water potential close to that of blood cells.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-diffusion-and-osmosis--01-osmosis-cells.webp" width="900" height="401" alt="A box labelled cell in a solution has three arrows leading to three outcomes. Surroundings with a higher water potential than the cell, such as pure water or a dilute solution: water moves in, a plant cell becomes turgid and an animal cell swells and may burst. Surroundings with the same water potential: no net movement of water, and no change to plant or animal cells. Surroundings with a lower water potential, such as a concentrated solution: water moves out, a plant cell becomes flaccid and then plasmolysed, and an animal cell shrinks." loading="lazy">
+  <figcaption>The direction of net water movement depends on the water potential outside the cell.</figcaption>
+</figure>
+
 ## Practical: potato cylinders
 
 *Identical cylinders of potato are weighed and placed in sucrose solutions of different concentration for a set time. They are removed, blotted dry and weighed again.*

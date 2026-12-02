@@ -66,6 +66,11 @@ If most of a population is vaccinated, the pathogen finds few susceptible hosts,
 
 Example: 9200 of 10 000 vaccinated leaves 800 unvaccinated, which is 8 per cent.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-immunity--01-vaccination.webp" width="900" height="580" alt="Four boxes joined by downward arrows. One: weakened pathogens, or their antigens, are given. Two: the antigens stimulate lymphocytes, which produce antibodies. Three: memory cells are produced, giving long-term immunity. Later infection: the memory cells make antibodies quickly, so the person does not become ill." loading="lazy">
+  <figcaption>Vaccination produces memory cells that give long-term immunity.</figcaption>
+</figure>
+
 ## Passive immunity
 
 - Antibodies come from **another individual**.

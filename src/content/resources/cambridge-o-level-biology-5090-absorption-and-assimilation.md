@@ -126,6 +126,11 @@ The products of digestion leave the villus by two different routes. Keeping them
 
 If a question asks "which nutrients are carried by the hepatic portal vein", answer with the first row. Fat products travel by the lacteal and do not take the liver route first.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-absorption-and-assimilation--01-two-routes.webp" width="900" height="466" alt="A box labelled villus has two arrows leading from it. One arrow goes to the capillaries, which absorb glucose, amino acids, ions, water-soluble vitamins and water; these are then carried by the hepatic portal vein to the liver. The other arrow goes to the lacteal, which absorbs fatty acids and glycerol; these pass into the lymph, not the hepatic portal vein." loading="lazy">
+  <figcaption>Glucose and amino acids use the capillaries; fatty acids and glycerol use the lacteal.</figcaption>
+</figure>
+
 ## Why the ileum and not the stomach?
 
 Questions sometimes ask why most absorption happens in the ileum. Use features of the ileum, not just "it is the small intestine".
