@@ -54,6 +54,11 @@ These notes condense content item 2.2.3 Promotion from Topic 2.2 Making marketin
 | Special offers | Urgency; attracts price-sensitive buyers | Cuts profit per unit; customers wait for offers |
 | Branding | Recognition, trust, premium price, loyalty | Slow and costly to build; easily damaged |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-promotion--01-five-strategies.webp" width="900" height="468" alt="Table of the five promotion strategies with a strength and a weakness for each. Advertising: wide reach, but paid for whether or not people buy. Sponsorship: links the brand with something the segment likes, but sales effect is hard to measure. Product trials: remove the risk of trying something new, but cost free product. Special offers: urgency, but cut profit per unit. Branding: recognition and trust, but slow and costly to build." loading="lazy">
+  <figcaption>The five promotion strategies in the specification, each with one strength and one weakness.</figcaption>
+</figure>
+
 ## Technology methods
 
 | Method | Strength | Weakness |

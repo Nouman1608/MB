@@ -66,6 +66,11 @@ Sources of finance for a start-up or established small business:
 | Large growth plan, owner willing to share | Venture capital or share capital |
 | Testing an idea with an enthusiastic audience | Crowd funding |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-sources-of-business-finance--01-matching-sources.webp" width="900" height="514" alt="Table matching needs to sources of finance. Temporary cash gap: overdraft. Buying stock: trade credit. Small start-up costs: personal savings. Equipment or a vehicle: loan or retained profit. Large growth plan with an owner willing to share: venture capital or share capital. Testing an idea: crowd funding. Below, a loan example: £10,000 repaid as £11,800 over 36 months is 18 per cent interest and £327.78 a month." loading="lazy">
+  <figcaption>Quick matches between a business need and a source of finance, with a loan interest calculation.</figcaption>
+</figure>
+
 ### Ownership and repayment
 - Keeps full ownership: personal savings, loans, retained profit, overdraft, trade credit.
 - Gives up some ownership: share capital, venture capital (and some crowd funding).

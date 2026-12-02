@@ -72,6 +72,11 @@ Reading the graph:
 
 **What if?** If demand rose to 250 bags a week with the same reorder level, stock would fall from 600 to 100 bags during the two-week lead time, cutting into the buffer. If the delivery were also a week late, stock would fall below zero and Kelda would run out. This is why examiners ask what the buffer is for, and why a change in usage should lead to a change in the reorder level.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-managing-stock-and-working-with-suppliers--01-bar-gate-graph.webp" width="900" height="689" alt="Bar gate stock graph. Stock falls steadily from a maximum of 2,500 units. An order is placed when stock reaches the reorder level of 1,300 units. During the lead time of 3 weeks stock keeps falling to the buffer stock of 400 units, when the delivery of 2,100 units lifts stock back to 2,500. The pattern then repeats." loading="lazy">
+  <figcaption>Stock falls at 300 units a week; at the reorder level of 1,300 an order is placed, and 3 weeks later a delivery of 2,100 refills it.</figcaption>
+</figure>
+
 ## Just in time (JIT) stock control
 
 JIT means ordering stock so that it arrives just when it is needed for production or sale, keeping little or no buffer stock.
