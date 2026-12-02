@@ -67,6 +67,11 @@ Product, Price, Promotion, Place, **People, Process, Physical environment**. The
 - Cash from cash cows funds question marks, which become stars, then cash cows.
 - **Limits:** only two measures; market definition is a judgement; dogs may still help other sales.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-using-the-marketing-mix--01-boston-matrix.webp" width="900" height="608" alt="The Boston Matrix. High growth and high relative share: star, invest. High growth and low relative share: question mark, invest or drop. Low growth and high relative share: cash cow, milk cash. Low growth and low relative share: dog, consider dropping." loading="lazy">
+  <figcaption>The Boston Matrix: stars, question marks, cash cows and dogs.</figcaption>
+</figure>
+
 ## Product life cycle
 
 | Stage | Sales | Emphasis |

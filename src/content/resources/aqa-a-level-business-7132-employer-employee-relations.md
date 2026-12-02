@@ -130,6 +130,11 @@ A strike by distribution centre workers would, the employer estimates, lose sale
 
 If the employer settles at 3%, the extra pay is £3m × 0.03 = **£90,000**, which is £30,000 a year more than the offer. The strike's net cost of £72,500 is about 2.4 times that extra annual cost. However, a pay rise is a permanent addition to payroll, while a strike's cost is one-off. The strike cost is also an under-estimate, because it ignores lasting damage to customers' trust and staff morale. So the decision depends on the business's ability to afford a permanent increase, on competitors' pay, on how long a dispute might last and on whether other staff will make similar claims. Good relations before the dispute would have made agreement easier.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-employer-employee-relations--01-dispute-cost.webp" width="900" height="568" alt="Cost of a strike: lost gross profit of £73,500, plus compensation of £15,000 gives £88,500, less wages saved of £16,000 gives a net cost of £72,500. A 3 percent settlement on a £3 million payroll costs £90,000 a year, £30,000 more than the 2 percent offer." loading="lazy">
+  <figcaption>The cost of a strike compared with the cost of a settlement.</figcaption>
+</figure>
+
 ## Technique for exam questions
 
 - Link the choice of involvement to the case: workforce skills, union presence, management style, size.

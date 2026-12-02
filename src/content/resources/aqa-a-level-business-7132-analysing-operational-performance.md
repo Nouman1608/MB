@@ -106,6 +106,11 @@ Marsden Ceramics makes plates. Data for one month:
 
 **Interpretation.** More output spreads the fixed costs of £90,000 over more plates, so unit cost falls. The workers have not changed in number, so productivity is higher. But Marsden is now close to capacity: if demand rose further it would need extra shifts, overtime (which may raise variable costs per unit) or investment in new machinery. The data supports the decision to take the contract, provided that the contract price is above the unit cost and quality can be maintained.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-analysing-operational-performance--01-unit-cost-falls.webp" width="900" height="688" alt="Stacked bar chart of cost per plate at three output levels. At 48,000 plates (80 percent utilisation) unit cost is £4.875, made of £3 variable cost and £1.875 of fixed costs. At 54,000 plates (90 percent) it is £4.67. At 60,000 plates (100 percent) it is £4.50. Fixed costs of £90,000 are spread over more units." loading="lazy">
+  <figcaption>Marsden Ceramics: unit cost falls as the same fixed costs are spread over more plates.</figcaption>
+</figure>
+
 ## Interpreting capacity utilisation
 
 | Utilisation | Likely position | Consequences |

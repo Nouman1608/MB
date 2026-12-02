@@ -99,6 +99,11 @@ Direction; control (compare actual with target); motivation and accountability; 
 
 What each shows: gross profit shows pricing, materials costs and production efficiency; operating profit shows how well overheads are controlled; profit for the year is what is left for shareholders.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-setting-financial-objectives--01-three-levels-of-profit.webp" width="900" height="750" alt="Worked example of three levels of profit. Revenue £2,400,000 less cost of sales £1,440,000 gives gross profit £960,000, a 40 percent margin. Less operating expenses £720,000 gives operating profit £240,000, 10 percent. Less interest £40,000 gives profit before tax £200,000; tax at 20 percent is £40,000, leaving profit for the year of £160,000, 6.7 percent." loading="lazy">
+  <figcaption>Gross profit, operating profit and profit for the year, worked from revenue.</figcaption>
+</figure>
+
 ## Influences on financial objectives
 
 Corporate objectives; stage of life (start-up, growth, maturity); market conditions and competition; stakeholders' wants; ethical and environmental pressures; technology (crowd funding, online payments); links with other functions. Objectives can conflict (revenue growth by discounting cuts margins).

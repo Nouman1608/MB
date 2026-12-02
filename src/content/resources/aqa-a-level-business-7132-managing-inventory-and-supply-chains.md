@@ -117,6 +117,11 @@ Larger orders mean fewer orders but higher holding costs, so the best quantity b
 
 **Limits of control charts:** they assume steady use and a fixed lead time; they say nothing about quality; and modern software that updates stock continuously and orders automatically (technology) is more accurate and responsive than manual charts.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-managing-inventory-and-supply-chains--01-inventory-control-chart.webp" width="900" height="723" alt="Inventory control chart. Stock falls steadily from 1,000 kg. An order is placed at the re-order level of 600 kg on day 4. After the 4-day lead time the delivery arrives on day 8 when stock has fallen to the buffer of 200 kg, and stock jumps back to 1,000 kg. The cycle repeats." loading="lazy">
+  <figcaption>Inventory control chart: maximum 1,000 kg, re-order level 600 kg, buffer 200 kg.</figcaption>
+</figure>
+
 ## Choosing suppliers
 
 Influences on the choice include:

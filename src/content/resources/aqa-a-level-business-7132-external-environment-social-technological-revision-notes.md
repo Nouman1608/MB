@@ -87,6 +87,11 @@ Condensed notes on section **3.7.6 Analysing the external environment to assess 
 
 Use: judge how far a business goes. Paying only the legal minimum wage is the legal layer; paying a living wage is ethical.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-external-environment-social-technological--01-carroll-pyramid.webp" width="900" height="658" alt="Carroll’s CSR pyramid from base to top: economic (be profitable), legal (obey the law), ethical (do what is right and fair beyond the law) and philanthropic (contribute to society, such as donations or volunteering)." loading="lazy">
+  <figcaption>Carroll’s CSR pyramid, from base to top.</figcaption>
+</figure>
+
 ## Pressures for socially responsible behaviour
 
 Customers (boycotts); employees; pressure groups and social media; investors; government and regulation; competitors' marketing. Strength depends on visibility, ease of switching and seriousness.

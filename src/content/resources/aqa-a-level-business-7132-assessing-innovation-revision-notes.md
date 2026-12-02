@@ -75,6 +75,11 @@ Competition; customer expectations; technology change; product life cycles; cost
 | Intrapreneurship | Uses staff creativity; keeps talent; faster | Needs risk-tolerant culture; hard to manage alongside normal work |
 | Benchmarking | Realistic targets; learns from the best | Copies, does not lead; data may be unavailable; may not fit |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-assessing-innovation--01-innovation-methods.webp" width="900" height="588" alt="Table comparing four ways of becoming an innovative organisation. Research and development: patentable, unique products, but expensive and uncertain. Kaizen: low cost and staff ideas, but small steps only. Intrapreneurship: uses staff creativity, but needs a risk-tolerant culture. Benchmarking: realistic targets, but copies rather than leads." loading="lazy">
+  <figcaption>Four ways of becoming an innovative organisation: value and limits.</figcaption>
+</figure>
+
 ## Protecting IP
 
 | Protection | Covers | Notes |
