@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-physics-7408-thermal-physics--01-heating-curve.webp",
+  "width": 900,
+  "height": 650,
+  "after": "## Reading a heating curve",
+  "alt": "Graph of temperature against energy supplied at constant power. The line rises in three sloping sections for solid, liquid and gas, separated by two flat plateaus where the state changes. On the slopes Q = mcΔθ and on the plateaus Q = ml. A shallower slope means a larger specific heat capacity.",
+  "caption": "On a heating curve at constant power the slopes obey Q = mcΔθ and the plateaus, where the state changes and the temperature is constant, obey Q = ml.",
+  "bytes": 72842
+ }
+]

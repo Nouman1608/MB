@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-physics-7408-capacitance--01-charge-discharge-curves.webp",
+  "width": 900,
+  "height": 595,
+  "after": "## Charge and discharge through a resistor",
+  "alt": "Two graphs of charge Q against time t. Charging: Q rises exponentially towards Q₀ = Cε and has reached 63% of Q₀ after one time constant RC. Discharging: Q falls exponentially from Q₀ and leaves 37% after one RC. Both are effectively complete after about 5RC.",
+  "caption": "Charging and discharging through a resistor are exponential: after 1 RC the charge is 63% of its final value on charging and 37% of its starting value on discharging.",
+  "bytes": 65292
+ }
+]

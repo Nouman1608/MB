@@ -102,6 +102,11 @@ From front to back:
 
 **Worked example 4.** A tube has 10 dynodes, each releasing 4 electrons for every electron that strikes it. Overall gain = 4¹⁰ ≈ 1.0 × 10⁶, so one photoelectron becomes about a million electrons.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-radionuclide-imaging-and-therapy--01-gamma-camera.webp" width="900" height="640" alt="Cross-section of a gamma camera below a patient. Gamma rays from the tracer spread in all directions. A collimator with parallel holes lets only rays travelling along a hole through; the others are blocked. The surviving ray strikes a scintillator crystal and makes a flash of light. Photomultiplier tubes detect the flash and position logic with a computer builds the image." loading="lazy">
+  <figcaption>In a gamma camera the collimator passes only rays along its holes, the crystal turns each photon into a flash, photomultiplier tubes detect it and a computer builds the image.</figcaption>
+</figure>
+
 ## 3.10.6.4 and 3.10.6.5 Therapy
 
 **External treatment with high-energy X-rays.** A beam of high-energy X-rays (megavolt energies) is aimed at the tumour to kill its cells. To **limit exposure to healthy cells**:

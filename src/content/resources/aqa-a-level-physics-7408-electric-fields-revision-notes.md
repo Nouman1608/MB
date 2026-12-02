@@ -69,6 +69,11 @@ Condensed notes for sub-section 3.7.3 Electric fields of the AQA AS and A-level 
 - Time between plates t = L/v; deflection y = ½at²; exit angle tan θ = at/v.
 - After acceleration through V_a, deflection y = V_d L²/(4dV_a), independent of charge and mass.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-electric-fields--01-deflection-between-plates.webp" width="900" height="615" alt="An electron enters at right angles to a uniform electric field between a positive top plate and a negative bottom plate. The field points from the positive plate to the negative plate. The electron travels at constant velocity along the plates, feels a constant force QE towards the positive plate, follows a parabola between the plates, then moves in a straight line after leaving them." loading="lazy">
+  <figcaption>A particle entering a uniform field at right angles moves at constant velocity along the plates and accelerates uniformly across them, giving a parabolic path.</figcaption>
+</figure>
+
 ## 3.7.3.3 Potential: recall
 
 - **Absolute potential**: work done per unit positive charge bringing it from infinity; V = 0 at infinity.

@@ -76,6 +76,11 @@ Because so much energy becomes heat, the anode is a disc that **rotates rapidly*
 
 **Worked example 2: geometric blur.** Focal spot 1.2 mm wide, source-to-object 0.80 m, object-to-detector 0.20 m. By similar triangles, blur width = 1.2 × 0.20/0.80 = **0.30 mm**. Halving the object-to-detector distance halves the blur.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-x-ray-imaging--01-spectrum-changes.webp" width="900" height="650" alt="Two graphs of X-ray intensity against photon energy, each showing a continuous spectrum with two sharp characteristic lines. Left: raising the tube current gives a taller spectrum with more photons at every energy, but the maximum photon energy and the line positions do not change. Right: raising the tube voltage extends the spectrum to a higher maximum photon energy with more intensity, while the lines stay at the same energies." loading="lazy">
+  <figcaption>Tube current changes only the intensity of an X-ray spectrum; tube voltage changes the maximum photon energy E_max = eV, while the characteristic lines stay at fixed energies.</figcaption>
+</figure>
+
 ## 3.10.5.2 Image detection and enhancement
 
 **Flat panel (FTP) detector.** An **X-ray scintillator** layer converts each X-ray photon into many visible photons. Beneath it, an array of **photodiode pixels** converts the light into charge. The charges are read out row by row by **electronic scanning** to form a digital image.

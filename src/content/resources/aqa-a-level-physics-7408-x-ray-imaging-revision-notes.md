@@ -60,6 +60,11 @@ These notes condense section **3.10.5 X-ray imaging** of the AQA AS and A-level 
 - **Target changed**: lines move; E_max set by V only.
 - **Filter added**: low-energy end removed; mean energy up ("harder" beam).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-x-ray-imaging--01-spectrum-changes.webp" width="900" height="650" alt="Two graphs of X-ray intensity against photon energy, each showing a continuous spectrum with two sharp characteristic lines. Left: raising the tube current gives a taller spectrum with more photons at every energy, but the maximum photon energy and the line positions do not change. Right: raising the tube voltage extends the spectrum to a higher maximum photon energy with more intensity, while the lines stay at the same energies." loading="lazy">
+  <figcaption>Tube current changes only the intensity of an X-ray spectrum; tube voltage changes the maximum photon energy E_max = eV, while the characteristic lines stay at fixed energies.</figcaption>
+</figure>
+
 ## Controls in one table
 
 | Quantity | How it is controlled |

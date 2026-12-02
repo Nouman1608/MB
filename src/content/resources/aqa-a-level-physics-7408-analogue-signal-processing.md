@@ -97,6 +97,11 @@ Q = 50.0 / 4.5 = 11
 
 Because these points are at 0.71 of the peak voltage, they are the 50% energy points, so this is the bandwidth the specification defines.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-analogue-signal-processing--01-lc-resonance.webp" width="900" height="640" alt="Graph of voltage against frequency for an LC filter showing two resonance curves that peak at the resonant frequency f₀. The tall narrow curve has a higher Q and a narrow bandwidth f_B measured at 0.71 of the peak voltage. The lower broad curve has a lower Q and passes a wider band of frequencies." loading="lazy">
+  <figcaption>A resonance curve peaks at f₀; the bandwidth f_B is measured between the 0.71 voltage points, and Q = f₀/f_B.</figcaption>
+</figure>
+
 ## The ideal operational amplifier
 
 An **operational amplifier** (op-amp) is a high-gain amplifier treated as a building block: you need its connections and behaviour, not its internal circuit.

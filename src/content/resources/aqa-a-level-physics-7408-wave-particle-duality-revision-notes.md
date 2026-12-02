@@ -92,6 +92,11 @@ Einstein: one photon, one electron; light has a particle nature.
 - TEM: filament, anode, magnetic condenser lens, thin sample, magnetic objective and projector lenses, fluorescent screen. Limits: sample thickness (slows electrons, spreads λ), aberrations.
 - STM: sharp tip about 1 nm above a conducting surface; tunnelling current very sensitive to gap; constant-height or constant-current mode.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-wave-particle-duality--01-electron-diffraction.webp" width="900" height="650" alt="An electron gun fires a beam through a thin sheet of graphite onto a fluorescent screen, where the diffracted electrons make concentric rings. This shows that electrons behave as waves. At a lower accelerating p.d. the rings are larger. At a higher p.d. the electrons have more momentum, a shorter wavelength and less diffraction, so the rings are smaller." loading="lazy">
+  <figcaption>Electrons passing through thin graphite make diffraction rings, showing wave behaviour; a higher accelerating p.d. gives a shorter wavelength and smaller rings.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Newton predicted light **faster** in water, not slower.

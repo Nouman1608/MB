@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-physics-7408-force-energy-and-momentum--01-motion-graphs.webp",
+  "width": 900,
+  "height": 620,
+  "after": "## Motion along a straight line",
+  "alt": "Left: velocity against time for uniform acceleration, a straight line from u to v. Its gradient is the acceleration and the area beneath it is the displacement. Right: displacement against time, a curve whose tangent at any time has a gradient equal to the instantaneous velocity.",
+  "caption": "On a v–t graph the gradient is acceleration and the area is displacement; on an s–t graph the tangent gradient is the instantaneous velocity.",
+  "bytes": 65354
+ }
+]

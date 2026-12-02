@@ -80,6 +80,11 @@ age ≈ 1/H = 4.46 × 10¹⁷ s = 1.4 × 10¹⁰ years
 
 The assumption that H is constant is the weak point: if expansion has changed rate, 1/H is only an estimate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-cosmology--01-hubble-graph.webp" width="900" height="650" alt="Graph of recession speed v in km per second against distance d in megaparsecs for distant galaxies. The points lie close to a straight dashed line through the origin, so v is proportional to d. The gradient of the line, marked as Δv over Δd, is the Hubble constant H." loading="lazy">
+  <figcaption>A graph of v against d for distant galaxies is a straight line through the origin; its gradient is Hubble's constant H.</figcaption>
+</figure>
+
 ## The Big Bang (qualitative)
 
 The Big Bang theory states that the Universe began in an extremely hot, dense state and has been expanding and cooling ever since. Two pieces of evidence are required:

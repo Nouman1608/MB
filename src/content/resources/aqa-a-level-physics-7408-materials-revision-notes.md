@@ -64,6 +64,11 @@ These notes condense section 3.4.2 Materials (3.4.2.1 Bulk properties of solids 
 - **Brittle material** (glass): straight line to fracture, no plastic region.
 - **Loading past the elastic limit, then unloading**: the unloading line runs parallel to the original straight section and leaves a permanent extension.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-materials--01-force-extension-graphs.webp" width="900" height="640" alt="Two force–extension graphs. Left, a ductile metal such as copper: a straight section with gradient k, then a large plastic region before fracture. An unloading line from the plastic region runs parallel to the straight section and meets the extension axis at a permanent extension. Right, a brittle material such as glass: a straight line to fracture with no plastic region, with the area under the line shaded as the energy stored." loading="lazy">
+  <figcaption>A ductile metal has a large plastic region before it fractures; glass is a straight line to fracture. Unloading past the elastic limit leaves a permanent extension.</figcaption>
+</figure>
+
 ## Energy
 
 **Method for a spring-launch problem**

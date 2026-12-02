@@ -79,6 +79,11 @@ v = ω√(A² − x²) = 10.5 × √(0.050² − 0.025²) = 0.45 m s⁻¹
 
 A useful result follows: moving from maximum displacement to half amplitude takes T/6, not T/8. The motion is slowest near the extremes, so it covers the outer half of the amplitude in more than half of the quarter-period.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-periodic-motion--01-shm-graphs.webp" width="900" height="625" alt="Three stacked graphs against time over one period T for simple harmonic motion starting at x = +A. Displacement x follows A cos ωt. Velocity v is a quarter cycle ahead of x with maximum ωA at x = 0. Acceleration a is in antiphase with x with maximum ω²A at x = ±A." loading="lazy">
+  <figcaption>Starting from x = +A, velocity is a quarter cycle ahead of displacement and acceleration is in antiphase with it.</figcaption>
+</figure>
+
 ## Simple harmonic systems
 
 **Why a mass on a spring is SHM.** Displace the mass x from equilibrium and the resultant force is −kx (Hooke's law, taking the extra extension from equilibrium). Newton's second law gives a = −(k/m)x, which has the SHM form with ω² = k/m, so T = 2π√(m/k). The same result holds for a vertical spring because the weight is balanced by the initial extension at equilibrium.

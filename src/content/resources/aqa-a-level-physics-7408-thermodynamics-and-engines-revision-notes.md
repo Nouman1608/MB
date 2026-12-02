@@ -76,6 +76,11 @@ These notes condense section **3.11.2 Thermodynamics and engines** of the AQA AS
 - **Real vs theoretical**: rounded corners and smaller area because burning takes time, valves take time to move, heat leaks through cylinder walls, the gas is not ideal; small pumping loop for induction and exhaust.
 - **Four-stroke**: one power stroke per cylinder every **two** revolutions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-thermodynamics-and-engines--01-otto-cycle.webp" width="900" height="640" alt="Pressure against volume diagram for a petrol (Otto) engine cycle. The gas follows four steps: adiabatic compression from 1 to 2, heat in at constant volume from 2 to 3 when the spark ignites the fuel, adiabatic expansion from 3 to 4, and heat out at constant volume from 4 back to 1. The shaded loop is traversed clockwise and its area is the work done per cycle." loading="lazy">
+  <figcaption>In the petrol engine cycle the shaded p–V loop is traversed clockwise, and its area is the work done per cycle.</figcaption>
+</figure>
+
 ## Second Law and reversed engines
 
 - No engine can turn all of Q_H into work; it must reject Q_C to a sink.

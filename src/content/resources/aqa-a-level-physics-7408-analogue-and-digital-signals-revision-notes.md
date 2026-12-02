@@ -80,6 +80,11 @@ Binary arithmetic is not required; you only need binary numbers 1 to 10 (0001 to
 
 **Disadvantages:** quantisation error; loss of information between samples; more bandwidth needed; extra conversion stages.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-analogue-and-digital-signals--01-sampling-quantising.webp" width="900" height="670" alt="A smooth analogue voltage curve against time is sampled at regular intervals. Each sample, shown as a yellow dot on the curve, is rounded to the nearest of four horizontal quantisation levels, shown as an open dot. The vertical gap between two levels is the step size." loading="lazy">
+  <figcaption>Conversion samples the signal at regular intervals and rounds each sample to one of 2ⁿ levels; the sampling rate sets detail in time and the number of bits sets detail in voltage.</figcaption>
+</figure>
+
 ## Quick-check numbers
 
 | ADC | Levels | Step size |

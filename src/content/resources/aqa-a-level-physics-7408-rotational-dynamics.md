@@ -96,6 +96,11 @@ The uniform-α equations:
 revolutions = 1200/2π = 191
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-rotational-dynamics--01-rotation-graphs.webp" width="900" height="620" alt="Left: graph of angular velocity ω against time t for uniform angular acceleration, a straight line from ω₁ to ω₂. Its gradient is the angular acceleration α and the area beneath it is the angular displacement θ. Right: graph of angular displacement θ against time; a curve whose gradient at any point, found from a tangent, is the angular velocity ω." loading="lazy">
+  <figcaption>On an ω–t graph the gradient is α and the area is θ; on a θ–t graph the gradient is ω.</figcaption>
+</figure>
+
 ## 3.11.1.4 Torque and angular acceleration
 
 **T = Fr**, with r the perpendicular distance from the axis to the line of action of the force. **T = Iα**, where T is the **resultant** torque, including any frictional torque acting against the motion.

@@ -70,6 +70,11 @@ Worked reminder: path difference 7.5 cm with λ = 3.0 cm is 2.5λ, so a **minimu
 
 **Laser safety**: do not look along the beam; avoid reflections; keep the beam below eye level.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-refraction-diffraction-and-interference--01-double-slit.webp" width="900" height="620" alt="Light passes through two slits S₁ and S₂ a distance s apart in a barrier and falls on a screen a distance D away. Rays from both slits to the centre of the screen have path difference zero and give a bright fringe; rays to the next bright fringe differ in path by one wavelength. The fringes are equally spaced with fringe spacing w = λD/s." loading="lazy">
+  <figcaption>In Young's double slit, bright fringes where the path difference is a whole number of wavelengths are equally spaced by w = λD/s.</figcaption>
+</figure>
+
 ## Diffraction
 
 **Single slit (monochromatic)**: central maximum twice the width of the others and much brighter.
