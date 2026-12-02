@@ -91,6 +91,11 @@ So the nuclear plant, with less capacity, produces more electricity. Intermitten
 
 **The energy trilemma.** Governments try to balance three goals: **security** (reliable supply), **equity** (affordable access) and **environmental sustainability**. Improving one often worsens another: cheap domestic coal gives security and affordability but high emissions; rapid expansion of wind and solar cuts emissions but needs investment in grids and storage. Use the trilemma to structure "assess" answers.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-sustainable-energy-supplies--01-ladder-trilemma.webp" width="900" height="570" alt="Left, the energy ladder as four rising steps: dung and crop waste, fuelwood and charcoal, kerosene and LPG, then electricity, as household income rises. Many households use several fuels at once, known as fuel stacking. Right, the energy trilemma as a triangle with security, equity and environmental sustainability at its corners: gains in one often cost another." loading="lazy">
+  <figcaption>The energy ladder and the energy trilemma.</figcaption>
+</figure>
+
 ## Trends by income group
 
 | Source | HICs | MICs | LICs |

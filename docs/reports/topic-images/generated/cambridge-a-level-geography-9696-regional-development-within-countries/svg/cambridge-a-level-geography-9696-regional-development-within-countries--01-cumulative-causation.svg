@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="900" height="550" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="550" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Cumulative causation</text>
+
+<text x="450" y="112" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Growth region: the cycle builds</text>
+<rect x="30" y="135" width="145" height="88" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/><text x="44" y="167" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Initial</text><text x="44" y="188.12" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">advantage</text>
+<rect x="200" y="135" width="145" height="88" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="214" y="167" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">New industry</text>
+<rect x="369" y="135" width="145" height="88" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="383" y="167" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Jobs and</text><text x="383" y="188.12" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">in-migration</text>
+<rect x="538" y="135" width="145" height="88" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="552" y="167" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Multiplier</text><text x="552" y="188.12" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">effect</text>
+<rect x="707" y="135" width="145" height="88" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="721" y="167" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Agglomeration</text><text x="721" y="188.12" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">economies</text>
+<rect x="707" y="290" width="145" height="88" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="721" y="322" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Higher tax</text><text x="721" y="343.12" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">revenue</text>
+<rect x="538" y="290" width="145" height="88" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="552" y="322" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Better</text><text x="552" y="343.12" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">infrastructure</text><text x="552" y="364.24" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">and skills</text>
+<rect x="369" y="290" width="145" height="88" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="383" y="322" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">More</text><text x="383" y="343.12" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">investment</text>
+<line x1="177" y1="179" x2="198" y2="179" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="347" y1="179" x2="367" y2="179" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="516" y1="179" x2="536" y2="179" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="685" y1="179" x2="705" y2="179" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="779.5" y1="225" x2="779.5" y2="288" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="705" y1="334" x2="685" y2="334" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="536" y1="334" x2="516" y2="334" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<path d="M367,334 L272.5,334 L272.5,225" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ahR)"/>
+<text x="262.5" y="362" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Cycle repeats</text>
+<text x="450" y="435" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">Declining region: the same logic in reverse</text>
+<rect x="30" y="460" width="140" height="68" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/><text x="44" y="492" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Job losses</text>
+<rect x="205" y="460" width="140" height="68" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/><text x="219" y="492" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Less spending</text>
+<rect x="380" y="460" width="140" height="68" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/><text x="394" y="492" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Lower tax</text><text x="394" y="513.12" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">revenue</text>
+<rect x="555" y="460" width="140" height="68" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/><text x="569" y="492" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Poorer</text><text x="569" y="513.12" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">services</text>
+<rect x="730" y="460" width="140" height="68" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/><text x="744" y="492" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Out-migration</text>
+<line x1="172" y1="494" x2="203" y2="494" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<line x1="347" y1="494" x2="378" y2="494" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<line x1="522" y1="494" x2="553" y2="494" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<line x1="697" y1="494" x2="728" y2="494" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+</svg>

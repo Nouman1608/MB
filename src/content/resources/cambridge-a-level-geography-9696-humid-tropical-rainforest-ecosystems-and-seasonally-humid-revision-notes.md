@@ -82,6 +82,11 @@ Tree cover in savanna decreases from wetter woodland savanna to drier grass sava
 | Flows | Large and fast | Smaller, seasonal |
 | Special feature | Mycorrhizae speed uptake | Fire returns nutrients as ash; some nitrogen lost |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-humid-tropical-rainforest-ecosystems-and-seasonally-humid--01-gersmehl-compared.webp" width="900" height="556" alt="Two Gersmehl nutrient-cycle diagrams with circles for biomass, litter and soil joined by arrows. Rainforest: the biomass store is largest, litter and soil stores are small, flows are large and fast, and mycorrhizae speed uptake. Savanna: a smaller biomass store, a small litter store, a relatively larger soil store, smaller seasonal flows, and fire returns nutrients as ash with some nitrogen lost." loading="lazy">
+  <figcaption>Gersmehl comparison of rainforest and savanna: relative sizes of stores and flows, not to scale.</figcaption>
+</figure>
+
 ## Why rainforest soils are infertile
 
 1. Year-round leaching removes calcium, magnesium and potassium.

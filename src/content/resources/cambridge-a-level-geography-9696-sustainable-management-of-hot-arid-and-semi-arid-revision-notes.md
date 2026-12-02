@@ -66,6 +66,11 @@ A case study of the problems of sustainable management in **either** a hot arid 
 | Johads, Alwar district | Tarun Bharat Sangh with villages from the mid-1980s; Arvari river revived | Cheap, recharges groundwater, community-run | Labour; depends on monsoon; may encourage more pumping |
 | Dune stabilisation (CAZRI, Jodhpur, founded 1959) | Grazing control, brushwood windbreaks, grasses, shelterbelts | Protects farmland, roads, canals | Invasive *Prosopis juliflora*; needs community support |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-sustainable-management-of-hot-arid-and-semi-arid--01-thar-solutions.webp" width="900" height="490" alt="Three columns for the Thar Desert, Rajasthan. Indira Gandhi Canal: strengths are more farming, drinking water and settlement; limitations are waterlogging and salinity, seepage and dependence on outside water. Johads in Alwar district: cheap, recharge groundwater and community-run; labour needed, depend on the monsoon and may encourage more pumping. Dune stabilisation by CAZRI: protects farmland, roads and canals; invasive Prosopis juliflora and the need for community support." loading="lazy">
+  <figcaption>Strengths and limitations of three solutions in the Thar Desert, Rajasthan.</figcaption>
+</figure>
+
 ## Contrast: Libya's Great Man-Made River
 
 Begun 1984; pumps fossil water from the Nubian Sandstone aquifer system to coastal cities. Large supply, but mines a non-renewable store.

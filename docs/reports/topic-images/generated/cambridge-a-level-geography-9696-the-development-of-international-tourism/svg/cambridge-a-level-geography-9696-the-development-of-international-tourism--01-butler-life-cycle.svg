@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" width="900" height="570" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="570" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Butler’s tourism area life cycle</text>
+
+<line x1="90" y1="420" x2="860" y2="420" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="90" y1="420" x2="90" y2="120" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="90" y="108" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Number of visitors</text>
+<text x="860" y="482" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">Time</text>
+<line x1="205" y1="420" x2="205" y2="170" stroke="#c9d6d4" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="315" y1="420" x2="315" y2="170" stroke="#c9d6d4" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="440" y1="420" x2="440" y2="170" stroke="#c9d6d4" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="550" y1="420" x2="550" y2="170" stroke="#c9d6d4" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="650" y1="420" x2="650" y2="170" stroke="#c9d6d4" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="152.5" y="446" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="middle">Exploration</text>
+<text x="260" y="446" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="middle">Involvement</text>
+<text x="377.5" y="446" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="middle">Development</text>
+<text x="495" y="446" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="middle">Consolidation</text>
+<text x="600" y="446" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="middle">Stagnation</text>
+<text x="750" y="446" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Possible outcomes</text>
+<path d="M100,402 C185,402 245,396 310,340 C375,284 425,232 505,208 C545,196 590,190 650,190" fill="none" stroke="#2e6b62" stroke-width="5" stroke-linecap="round"/>
+<path d="M650,190 C670,186 700,155 735,140" fill="none" stroke="#2e6b62" stroke-width="4" stroke-linecap="round" marker-end="url(#ahT)"/>
+<path d="M650,190 C675,190 705,192 735,194" fill="none" stroke="#8a6d0d" stroke-width="4" stroke-linecap="round" marker-end="url(#ahO)"/>
+<path d="M650,190 C675,205 705,290 735,330" fill="none" stroke="#b5602e" stroke-width="4" stroke-linecap="round" marker-end="url(#ahR)"/>
+<text x="748" y="146" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Rejuvenation</text>
+<text x="748" y="200" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Stabilisation</text>
+<text x="748" y="336" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Decline</text>
+<text x="450" y="520" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Plog (1974): allocentric travellers arrive early; psychocentric travellers arrive at the mass stage.</text>
+<text x="450" y="546" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Butler (1980): schematic curve, not to scale.</text>
+</svg>

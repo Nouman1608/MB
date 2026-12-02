@@ -105,6 +105,11 @@ Both countries have the same arithmetic mean, but Q's HDI is lower because its e
 
 **Limitations.** National averages hide regional and social differences; only three dimensions are included; it ignores environmental sustainability, security and political freedom; data for some countries are estimates and arrive late.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-national-development--01-hdi-geometric-mean.webp" width="900" height="668" alt="Bar chart of two fictional sets of health, education and income indices. First set: 0.80, 0.60 and 0.70, giving an HDI of 0.695. Second set: 0.90, 0.40 and 0.80, giving an HDI of 0.660. Both have an arithmetic mean of 0.700, but the uneven second set scores lower on the geometric mean." loading="lazy">
+  <figcaption>Fictional HDI worked example: both sets have an arithmetic mean of 0.700, but the geometric mean gives 0.695 and 0.660.</figcaption>
+</figure>
+
 ### The Gini coefficient and the Lorenz curve
 
 A **Lorenz curve** plots the cumulative share of income against the cumulative share of the population, from poorest to richest. A straight diagonal line means perfect equality. The **Gini coefficient** is the area between the diagonal and the curve divided by the whole area under the diagonal: 0 is perfect equality and 1 is maximum inequality.

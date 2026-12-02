@@ -68,6 +68,11 @@ Condensed recall for **10.2 Landforms of hot arid and semi-arid environments** (
 | Star | Many directions | Plentiful | Radiating arms, grows upward |
 | Parabolic | One direction, vegetated | Moderate | U-shape, arms upwind |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-landforms-of-hot-arid-and-semi-arid-environments--01-dune-types.webp" width="900" height="584" alt="Plan-view sketches of five dune types. Barchan: one wind direction, limited sand, a crescent with horns pointing downwind. Transverse: one direction, plentiful sand, ridges at right angles to the wind. Seif: two directions, moderate sand, long ridges parallel to the overall wind. Star: more than two directions, plentiful sand, radiating arms that grow upward. Parabolic: one direction with vegetation, moderate sand, a U-shape with arms pointing upwind." loading="lazy">
+  <figcaption>Dune types by wind regime, sand supply and form, in plan view.</figcaption>
+</figure>
+
 ## Fluvial landforms in one line
 
 - **Wadi / arroyo:** flat-floored, steep-sided channel cut by flash floods.

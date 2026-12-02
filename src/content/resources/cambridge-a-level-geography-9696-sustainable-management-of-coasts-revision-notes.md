@@ -66,6 +66,11 @@ A case study of the problems of sustainably managing a stretch or stretches of c
 - **Mangrove and saltmarsh restoration:** slow water, trap sediment.
 - **Cliff drainage and regrading:** reduce slumping.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-sustainable-management-of-coasts--01-hard-soft-engineering.webp" width="900" height="610" alt="Two columns. Hard engineering: sea wall, revetment, rock armour, gabions, groynes, offshore breakwater or reef, and surge barrier, each with a one-line note. Soft engineering: beach nourishment, recycling and reprofiling, dune regeneration, managed realignment, mangrove and saltmarsh restoration, and cliff drainage and regrading, each with a one-line note." loading="lazy">
+  <figcaption>Hard and soft engineering methods with a one-line recall of each.</figcaption>
+</figure>
+
 ## Examples at a glance
 
 | Example | Approach | Evaluation point |

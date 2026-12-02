@@ -47,6 +47,11 @@ Borrowing → spent on projects that do not raise exports or tax → commodity p
 
 Other causes: trade deficits, shocks (drought, conflict, pandemic), corruption and capital flight, "odious debt".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-international-debt-and-international-aid--01-debt-chain-measures.webp" width="900" height="596" alt="Left, a flow chart: borrowing, spent on projects that do not raise exports or tax, commodity prices fall or interest rates rise or the currency falls, debt service ratio rises, more borrowing or default. Right, three measures: debt-to-GDP is debt divided by GDP times 100; debt service is interest plus principal repayments due in a year; debt service ratio is debt service divided by export earnings times 100." loading="lazy">
+  <figcaption>How a debt problem builds, and the three measures used in data questions.</figcaption>
+</figure>
+
 ## Problems
 
 - Crowding out of health, education and infrastructure.

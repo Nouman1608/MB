@@ -79,6 +79,11 @@ In 1978 eighteen farming households in Xiaogang secretly agreed to divide the co
 - The national agricultural tax was abolished in 2006.
 - To protect food security, the state set a minimum area of farmland (the "red line" of 1.8 billion mu, about 120 million hectares) that must not be lost to building.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-the-management-of-agricultural-change--01-china-timeline.webp" width="900" height="585" alt="Timeline for China. 1958: farming organised in large people’s communes. 1959 to 61: famine. 1978: eighteen households in Xiaogang divide collective land into household plots. Early 1980s: the Household Responsibility System spreads. 2006: national agricultural tax abolished. 2017: a further 30-year extension of contracts announced." loading="lazy">
+  <figcaption>China’s agricultural change: communes from 1958, Xiaogang in 1978 and national reform from the early 1980s. Ticks are in date order, not to scale.</figcaption>
+</figure>
+
 ### Difficulties that remain
 
 - Holdings are small, well under a hectare on average, and often split into scattered strips, which limits mechanisation.

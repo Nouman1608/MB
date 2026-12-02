@@ -76,6 +76,11 @@ Condensed recall for **8.3 Coral reefs** (Cambridge 9696, Paper 3, Coastal envir
 | Glacial control (Daly) | Waves planed platforms at low glacial sea level; reefs grew on rims as sea rose | Explains uniform lagoon depths / does not explain thick reef rock |
 | Antecedent platform | Reefs grow on any shallow surface; lagoons partly from solution at low sea level | Fits continental-shelf barrier reefs / varies by site |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-coral-reefs--01-darwin-subsidence.webp" width="900" height="580" alt="Three schematic cross-sections of a sinking island. In the first, a fringing reef grows from the shore with little or no lagoon. In the second, the island is smaller and a barrier reef is separated from it by a wide, deep lagoon. In the third, the island has sunk and an atoll is a ring of reef around a lagoon with no central island." loading="lazy">
+  <figcaption>Darwin’s subsidence theory: a fringing reef round a sinking island grows upward, becoming a barrier reef and then an atoll.</figcaption>
+</figure>
+
 ## Threats and management at a glance
 
 | Threat | Mechanism | Strategy |

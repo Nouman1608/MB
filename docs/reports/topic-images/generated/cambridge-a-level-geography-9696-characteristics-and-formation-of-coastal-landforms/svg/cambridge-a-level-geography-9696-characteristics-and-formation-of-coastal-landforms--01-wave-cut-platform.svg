@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 677" width="900" height="677" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="677" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Cliff and wave-cut platform</text>
+
+<rect x="300" y="318" width="490" height="180" fill="#cfe0f2"/>
+<polygon points="40,150 300,150 300,330 790,364 790,497 40,497" fill="#cbbf9f" stroke="#9c8f6e" stroke-width="3" stroke-linejoin="round"/>
+<line x1="304" y1="318" x2="790" y2="318" stroke="#2b5a9a" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="304" y1="352" x2="790" y2="352" stroke="#2b5a9a" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="800" y="323" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">High tide</text>
+<text x="800" y="357" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">Low tide</text>
+<text x="170" y="300" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Cliff</text>
+<text x="580" y="450" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Wave-cut platform</text>
+<text x="580" y="476" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">rock surface sloping gently seaward, usually under about 4°</text>
+<line x1="306" y1="392" x2="615" y2="392" stroke="#2e6b62" stroke-width="3" stroke-linecap="round"/>
+<line x1="306" y1="384" x2="306" y2="400" stroke="#2e6b62" stroke-width="3" stroke-linecap="round"/>
+<line x1="615" y1="384" x2="615" y2="400" stroke="#2e6b62" stroke-width="3" stroke-linecap="round"/>
+<text x="460.5" y="418" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Intertidal zone: platform best developed here</text>
+<text x="330" y="190" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Waves break further out and lose energy crossing the platform</text>
+<line x1="760" y1="262" x2="420" y2="262" stroke="#2b5a9a" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="330" y="300" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Less energy reaches the cliff foot</text>
+<rect x="40" y="515" width="820" height="114" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/><text x="54" y="547" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Feedback</text><text x="54" y="573.04" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Platform widens → waves lose more energy crossing it → cliff retreat slows (negative</text><text x="54" y="595.48" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">feedback).</text>
+<text x="450" y="657" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Cross-section; platform slope drawn at 4°.</text>
+</svg>

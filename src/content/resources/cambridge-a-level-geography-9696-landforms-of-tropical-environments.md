@@ -59,6 +59,11 @@ Water enters the rock along **joints**, so weathering follows them. A typical de
 
 The weathering front is uneven. It dips deeply where joints are close together and stays high where the rock is massive. This **irregular weathering front** is the key to all three granite landforms.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-landforms-of-tropical-environments--01-granite-sequence.webp" width="900" height="552" alt="Three schematic cross-sections of granite. First, deep weathering: saprolite with corestones above an irregular weathering front on fresh granite. Second, stripping: erosion removes the saprolite after uplift, a fall in base level or climate change. Third, landforms: corestones emerge as tors and large massive compartments as bornhardts, forming inselbergs above a plain." loading="lazy">
+  <figcaption>Deep weathering then stripping: corestones emerge as tors, massive compartments as bornhardts, and together they form inselbergs.</figcaption>
+</figure>
+
 ## Tors
 
 A tor is a pile of rounded granite blocks standing above the surrounding surface.
