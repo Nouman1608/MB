@@ -130,6 +130,11 @@ Each method earns one mark for the choice and one for a reason tied to the scena
 | Failure of a link | Communication lost | Packets rerouted |
 | Best for | Continuous real-time streams | Data that must arrive complete |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-circuit-switching-packet-switching--01-circuit-versus-packet.webp" width="900" height="730" alt="Two columns. Circuit switching: establish the circuit by reserving the whole path, transfer data along it, then release it. Packet switching: split the message into packets, add a header to each, send each packet independently, each router reads the destination IP and forwards using its routing table, packets may arrive out of order, and the destination checks, reorders, re-requests missing packets and reassembles the message." loading="lazy">
+  <figcaption>Circuit switching reserves a path first; packet switching splits the message and sends each packet separately.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Saying that in packet switching "all packets follow the same path". They are routed independently and may differ.

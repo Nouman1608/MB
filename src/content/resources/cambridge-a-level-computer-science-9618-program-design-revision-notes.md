@@ -82,6 +82,11 @@ CALL PrintReceipt(Total, ItemCount)
 
 Two values up gives BYREF parameters; one flag up gives a BOOLEAN function; a value passed down and back gives BYREF; the diamond gives the IF.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-program-design--01-checkout-structure-chart.webp" width="900" height="716" alt="A structure chart. The top module Checkout calls four modules from left to right. ScanItems passes Total and ItemCount up. CheckVoucher receives Total and passes a Valid flag up. ApplyVoucher is under a diamond, so it is called only if a condition is met; it receives Total and passes it back changed. PrintReceipt receives Total and ItemCount. Two values up gives BYREF parameters, one flag up gives a BOOLEAN function, a value down and back up gives a BYREF parameter, and the diamond gives an IF." loading="lazy">
+  <figcaption>The Checkout structure chart: parameters passed between modules decide procedures, functions, BYREF and BYVAL.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

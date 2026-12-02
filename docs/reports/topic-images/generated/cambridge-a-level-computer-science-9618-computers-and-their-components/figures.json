@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-computer-science-9618-computers-and-their-components--01-control-feedback-loop.webp",
+  "width": 900,
+  "height": 550,
+  "after": "## Monitoring and control systems",
+  "alt": "A four-step loop. Sensors measure; the reading is compared with the set value; actuators act to change the conditions; the change is measured at the next reading and the loop repeats. A note says a monitoring system stops after the measuring step, recording, displaying or raising alarms without changing conditions.",
+  "caption": "Control systems measure, compare with a set value, act, and measure the change at the next reading.",
+  "bytes": 66880
+ }
+]

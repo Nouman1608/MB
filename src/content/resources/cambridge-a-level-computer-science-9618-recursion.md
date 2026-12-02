@@ -75,6 +75,11 @@ Trace SumDigits(4072).
 
 Check: 4 + 0 + 7 + 2 = 13. The deepest point had four calls active at once.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-recursion--01-sumdigits-winding-unwinding.webp" width="900" height="616" alt="Three calls. SumDigits(352) is 2 plus SumDigits(35). SumDigits(35) is 5 plus SumDigits(3). SumDigits(3) is the base case and returns 3. Winding goes down through the calls; unwinding returns 3, then 3 plus 5 equals 8, then 3 plus 5 plus 2 equals 10." loading="lazy">
+  <figcaption>SumDigits(352) winds down to the base case SumDigits(3) = 3, then unwinds to give 3 + 5 + 2 = 10.</figcaption>
+</figure>
+
 ## Worked example 2: work done after the recursive call
 
 Where an instruction sits relative to the recursive call decides when it runs.

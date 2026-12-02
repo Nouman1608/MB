@@ -70,6 +70,11 @@ GUI (windows, icons, menus) · device drivers (general request → device comman
 
 Never Blocked → Running.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-purposes-of-an-operating-system-os--01-process-states.webp" width="900" height="600" alt="Three process states. Ready moves to Running when the scheduler selects the process. Running moves back to Ready when the time slice ends (timer interrupt) or on pre-emption. Running moves to Blocked when the process requests I/O or waits for an event. Blocked moves to Ready when the event completes (interrupt). A process never moves from Blocked straight to Running." loading="lazy">
+  <figcaption>Ready, Running and Blocked: four transitions, and never Blocked to Running.</figcaption>
+</figure>
+
 ## Scheduling routines
 
 | Routine | Pre-emptive? | Rule | Benefit | Drawback |

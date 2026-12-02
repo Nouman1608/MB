@@ -178,6 +178,11 @@ The sort stops after pass 3 with 5 + 4 + 3 = **12** comparisons. Without the `Sw
 
 To sort into **descending** order, change `>` to `<` in the comparison. The same algorithm sorts strings alphabetically, because strings can be compared with `>`.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-arrays--01-bubble-sort-pass-trace.webp" width="900" height="646" alt="Trace of a bubble sort on 5, 1, 4, 2, one comparison per row with the array after each. Pass 1: 5 and 1 swap giving 1, 5, 4, 2; 5 and 4 swap giving 1, 4, 5, 2; 5 and 2 swap giving 1, 4, 2, 5. Pass 2: 1 and 4 no swap; 4 and 2 swap giving 1, 2, 4, 5. Pass 3: 1 and 2 no swap, so the sort stops after 6 comparisons." loading="lazy">
+  <figcaption>Bubble sort of 5, 1, 4, 2: the array after each of the 6 comparisons.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Looping from 0 when the lower bound is 1, or to the upper bound in a bubble sort's inner loop, which compares beyond the end.

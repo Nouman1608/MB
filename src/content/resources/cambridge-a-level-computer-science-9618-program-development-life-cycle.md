@@ -50,6 +50,11 @@ A **development life cycle** is a structured sequence of stages that a program p
 
 The stages are linked. A vague requirement specification leads to a design that misses what the client wanted; an incomplete design leads to code that is hard to test; poor documentation from any stage makes maintenance slow and costly.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-program-development-life-cycle--01-five-stages-and-outputs.webp" width="900" height="690" alt="The five stages in order, each with its key question and output. Analysis: what must the program do? Output: requirement specification. Design: how will it do it? Output: structure charts, algorithms, data structures, interface designs and a test plan. Coding: build it. Output: commented source code. Testing: does it work and meet the requirements? Output: completed test plan and faults fixed. Maintenance: keep it working and useful. Output: corrected, adapted or improved versions." loading="lazy">
+  <figcaption>Analysis, design, coding, testing and maintenance, with the question each answers and what it produces.</figcaption>
+</figure>
+
 ## Why different programs need different life cycles
 
 Programs differ in how well their requirements are known at the start, how much the requirements are likely to change, how soon the client needs something working, how large and risky the project is, and how available the users are to give feedback. A life cycle that suits one combination can fail badly for another, so the model is chosen to fit the project.

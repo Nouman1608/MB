@@ -99,6 +99,11 @@ DEFINE Vowels ('a', 'e', 'i', 'o', 'u') : TCharSet
 
 A set suits data where the only questions asked are "is this value included?" or "what do these collections share?", not "what is in position 3?".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-user-defined-data-types--01-set-operations-venn.webp" width="900" height="660" alt="A Venn diagram of A = {2, 4, 6, 8} and B = {3, 6, 9}. Only in A: 2, 4 and 8. In both: 6. Only in B: 3 and 9. Union A union B is {2, 3, 4, 6, 8, 9}; intersection A intersect B is {6}; difference A minus B is {2, 4, 8}. 4 is a member of A and not a member of B." loading="lazy">
+  <figcaption>With A = {2, 4, 6, 8} and B = {3, 6, 9}: union {2, 3, 4, 6, 8, 9}, intersection {6}, difference A − B = {2, 4, 8}.</figcaption>
+</figure>
+
 ### Class and object
 
 A **class** is a composite type that combines data (attributes) with the operations (methods) that act on that data. An **object** is an instance of a class. The class is the most complete user-defined type, because it groups the data with its own behaviour and can hide the data so that it is changed only through the methods. Object-oriented programming in Topic 20 builds on this.
