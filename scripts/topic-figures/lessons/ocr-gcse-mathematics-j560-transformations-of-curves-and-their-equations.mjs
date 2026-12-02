@@ -8,14 +8,14 @@ const panels = [
   { head: 'y = x² + a', sub: 'translation (0 over a)', rule: '(p, q) → (p, q + a)', base: (x) => x * x, f: (x) => x * x + A, lo: -2.2, hi: 2.2, col: C.tealDark },
   { head: 'y = (x + a)²', sub: 'translation (−a over 0)', rule: '(p, q) → (p − a, q)', base: (x) => x * x, f: (x) => (x + A) * (x + A), lo: -2.2 - A, hi: 2.2 - A, col: C.rust },
   { head: 'y = −x²', sub: 'reflection in the x-axis', rule: '(p, q) → (p, −q)', base: (x) => x * x, f: (x) => -x * x, lo: -2, hi: 2, col: C.blue },
-  { head: 'y = 2⁻ˣ  (x replaced by −x)', sub: 'reflection in the y-axis', rule: '(p, q) → (−p, q)', base: (x) => 2 ** x, f: (x) => 2 ** -x, lo: -2.4, hi: 2.4, col: C.olive },
+  { head: 'y = (−x)³  (x replaced by −x)', sub: 'reflection in the y-axis', rule: '(p, q) → (−p, q)', base: (x) => x ** 3, f: (x) => (-x) ** 3, lo: -1.5, hi: 1.5, col: C.olive },
 ];
 panels.forEach((p, i) => {
   const px = 25 + (i % 2) * 435, py = 125 + Math.floor(i / 2) * 270, ox = px + 205, oy = py + 150;
   o.push(`<rect x="${px}" y="${py}" width="415" height="255" rx="14" fill="#fff" stroke="${C.panelEdge}" stroke-width="2.5"/>`);
   o.push(t(px + 207, py + 30, p.head, { size: 20, weight: 700, anchor: 'middle', fill: p.col }));
   o.push(ln(px + 20, oy, px + 395, oy, C.ink, 2.5), ln(ox, py + 48, ox, py + 215, C.ink, 2.5));
-  const baseLo = i === 3 ? -2.4 : i === 2 ? -2 : -2.2, baseHi = i === 3 ? 2.4 : i === 2 ? 2 : 2.2;
+  const baseLo = i === 3 ? -1.5 : i === 2 ? -2 : -2.2, baseHi = i === 3 ? 1.5 : i === 2 ? 2 : 2.2;
   o.push(pline(sample(p.base, baseLo, baseHi, ox, oy), C.muted, 3).replace('<polyline', '<polyline stroke-dasharray="8 7"'));
   o.push(pline(sample(p.f, p.lo, p.hi, ox, oy), p.col, 5));
   o.push(t(px + 207, py + 238, `${p.sub}:  ${p.rule}`, { size: 16, anchor: 'middle' }));
