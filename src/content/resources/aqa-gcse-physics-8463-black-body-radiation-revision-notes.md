@@ -78,6 +78,11 @@ Step 2  which peak is at shorter wavelength?  → same hotter body (check they a
 Step 3  write both points about BOTH bodies in one sentence each
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-black-body-radiation--01-intensity-wavelength.webp" width="900" height="520" alt="Intensity against wavelength for a hotter and a cooler body. Both curves rise to a peak then fall away. The hotter curve is higher at every wavelength and its peak is at a shorter wavelength. The curves do not cross." loading="lazy">
+  <figcaption>A hotter body emits more at every wavelength, and its peak moves to a shorter wavelength.</figcaption>
+</figure>
+
 ## Surfaces compared
 
 | Surface | Absorbing | Emitting at a given temperature |

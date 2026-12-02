@@ -78,6 +78,11 @@ Pressure and volume are inversely proportional: V × 2 → p ÷ 2; V ÷ 3 → p 
 - Volume halved at constant temperature: pressure **doubles**.
 - Data check: if p × V is the same for every row, the data fit pV = constant.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-particle-model-and-pressure--01-pv-constant.webp" width="900" height="625" alt="A fixed mass of gas in a cylinder with a piston, shown at volume V and again at volume V divided by 2 after the piston is pushed in. The same molecules at the same temperature hit each unit area of wall more often in the smaller volume, so the pressure is larger. Pressure and volume are inversely proportional, p1 V1 equals p2 V2, so halving the volume doubles the pressure." loading="lazy">
+  <figcaption>At constant temperature, halving the volume doubles the pressure: p₁V₁ = p₂V₂.</figcaption>
+</figure>
+
 ## What changes, and what does not
 
 Match the explanation to the situation. Each row says what happens to the molecules' average speed, how often they

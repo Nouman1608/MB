@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 530" width="900" height="530" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="530" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">How the National Grid saves energy</text>
+
+<rect x="20" y="120" width="140" height="90" rx="10" fill="#efe0a8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="90" y="158" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Power</text>
+<text x="90" y="182" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">station</text>
+<line x1="164" y1="165" x2="196" y2="165" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="200" y="120" width="140" height="90" rx="10" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="270" y="158" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Step-up</text>
+<text x="270" y="182" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">transformer</text>
+<text x="270" y="236" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">raises the pd</text>
+<line x1="344" y1="165" x2="376" y2="165" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="380" y="120" width="140" height="90" rx="10" fill="#e8eaee" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="450" y="158" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Transmission</text>
+<text x="450" y="182" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">cables</text>
+<text x="450" y="236" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">high pd,</text>
+<text x="450" y="256" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">low current</text>
+<line x1="524" y1="165" x2="556" y2="165" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="560" y="120" width="140" height="90" rx="10" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="630" y="158" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Step-down</text>
+<text x="630" y="182" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">transformer</text>
+<text x="630" y="236" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">lowers the pd</text>
+<line x1="704" y1="165" x2="736" y2="165" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="740" y="120" width="140" height="90" rx="10" fill="#efe0a8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="810" y="158" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Homes and</text>
+<text x="810" y="182" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">consumers</text>
+<text x="810" y="236" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">safe, much</text>
+<text x="810" y="256" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">lower pd</text>
+<rect x="20" y="290" width="860" height="220" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="44" y="326" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The National Grid in four links</text>
+<text x="44" y="358" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">1.  Step-up transformers raise the pd for transmission.</text>
+<text x="44" y="390" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">2.  For the same power (P = V I), a higher pd means a lower current.</text>
+<text x="44" y="422" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">3.  Lower current means much less heating of the cables (heating power I²R).</text>
+<text x="44" y="454" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">4.  Less energy is wasted, so the system is efficient.</text>
+<text x="44" y="486" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">     Step-down transformers then reduce the pd for safe domestic use.</text>
+</svg>

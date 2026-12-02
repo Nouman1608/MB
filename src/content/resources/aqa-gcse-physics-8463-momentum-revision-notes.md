@@ -75,6 +75,11 @@ to the left: p = −1.2 kg m/s.
 *Worked reminder (push apart).* A 0.60 kg trolley and a 0.40 kg trolley spring apart from rest. The 0.60 kg
 trolley moves at 0.50 m/s. The 0.40 kg trolley moves at 0.60 × 0.50 / 0.40 = **0.75 m/s** the other way.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-momentum--01-conservation.webp" width="900" height="575" alt="Two trolley diagrams for conservation of momentum with right taken as positive. When two objects stick together, m1 u1 plus m2 u2 equals m1 plus m2 times v. When two objects push apart from rest, the total momentum is zero before and after, so m1 v1 equals minus m2 v2 and the objects move off in opposite directions." loading="lazy">
+  <figcaption>Conservation of momentum: stick together, and push apart from rest (total momentum stays zero).</figcaption>
+</figure>
+
 ## Force and change in momentum
 
 ```
@@ -107,6 +112,11 @@ feature deforms / stretches / squashes
 | Gym crash mat | Thick foam compresses |
 | Cycle helmet | Foam liner crushes |
 | Playground surface | Rubber or bark surface compresses |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-momentum--02-safety-features.webp" width="900" height="500" alt="A chain of four boxes. A safety feature deforms, so the time taken for the person’s momentum to change increases, so the rate of change of momentum decreases, so the force on the person decreases and there is less injury. Force equals the rate of change of momentum, F equals m delta v over delta t." loading="lazy">
+  <figcaption>Safety features: longer time to change momentum means a smaller force (F = m Δv / Δt).</figcaption>
+</figure>
 
 ## Exam traps
 

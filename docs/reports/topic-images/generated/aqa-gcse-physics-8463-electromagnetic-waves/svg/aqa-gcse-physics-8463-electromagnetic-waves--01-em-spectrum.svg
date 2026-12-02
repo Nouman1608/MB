@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="400" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The electromagnetic spectrum</text>
+
+<defs><linearGradient id="vis" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#e45b4c"/><stop offset="0.25" stop-color="#e8b43c"/><stop offset="0.5" stop-color="#7fbf5a"/><stop offset="0.75" stop-color="#4a8fd0"/><stop offset="1" stop-color="#7a52b8"/></linearGradient></defs>
+<rect x="26" y="150" width="116" height="60" rx="8" fill="#e8d8c4" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="84" y="186" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Radio</text>
+<text x="84" y="242" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">TV and</text>
+<text x="84" y="262" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">radio</text>
+<rect x="148" y="150" width="116" height="60" rx="8" fill="#efe0a8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="206" y="186" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Microwave</text>
+<text x="206" y="242" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Satellite</text>
+<text x="206" y="262" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">communications;</text>
+<text x="206" y="282" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">cooking</text>
+<rect x="270" y="150" width="116" height="60" rx="8" fill="#e8b4a0" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="328" y="186" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Infrared</text>
+<text x="328" y="242" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Heaters;</text>
+<text x="328" y="262" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">cooking;</text>
+<text x="328" y="282" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">infrared</text>
+<text x="328" y="302" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">cameras</text>
+<rect x="392" y="150" width="116" height="60" rx="8" fill="url(#vis)" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="450" y="186" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Visible</text>
+<text x="450" y="242" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Fibre optic</text>
+<text x="450" y="262" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">communications</text>
+<rect x="514" y="150" width="116" height="60" rx="8" fill="#cdbbe6" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="572" y="186" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Ultraviolet</text>
+<text x="572" y="242" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Energy</text>
+<text x="572" y="262" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">efficient</text>
+<text x="572" y="282" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">lamps; sun</text>
+<text x="572" y="302" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">tanning</text>
+<rect x="636" y="150" width="116" height="60" rx="8" fill="#b9c7e0" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="694" y="186" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">X-rays</text>
+<text x="694" y="242" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Medical</text>
+<text x="694" y="262" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">imaging and</text>
+<text x="694" y="282" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">treatments</text>
+<rect x="758" y="150" width="116" height="60" rx="8" fill="#a9b8d6" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="816" y="186" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Gamma</text>
+<text x="816" y="242" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Medical</text>
+<text x="816" y="262" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">imaging and</text>
+<text x="816" y="282" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">treatments</text>
+<text x="450" y="138" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">red → violet</text>
+<line x1="40" y1="108" x2="874" y2="108" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<text x="40" y="96" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">long wavelength, low frequency</text>
+<text x="874" y="96" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="end">short wavelength, high frequency</text>
+<text x="450" y="345" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">All travel at the same speed in a vacuum or air (questions give 3.0 × 10⁸ m/s).  v = f λ</text>
+<text x="450" y="372" font-size="16" font-weight="400" fill="#b5602e" text-anchor="middle">Ultraviolet: skin ageing, skin cancer risk.  X-rays and gamma rays: ionising, gene mutation and cancer.</text>
+</svg>

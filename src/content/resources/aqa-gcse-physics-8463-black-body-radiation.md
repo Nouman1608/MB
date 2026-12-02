@@ -109,6 +109,11 @@ When a question shows two or more curves:
 - The curves for different temperatures **do not cross**: a hotter black body emits more at every
   wavelength, not just at the peak.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-black-body-radiation--01-intensity-wavelength.webp" width="900" height="520" alt="Intensity against wavelength for a hotter and a cooler body. Both curves rise to a peak then fall away. The hotter curve is higher at every wavelength and its peak is at a shorter wavelength. The curves do not cross." loading="lazy">
+  <figcaption>A hotter body emits more at every wavelength, and its peak moves to a shorter wavelength.</figcaption>
+</figure>
+
 ## Higher tier only: the radiation balance
 
 A body is absorbing and emitting radiation all the time. Its temperature depends on which rate is bigger.

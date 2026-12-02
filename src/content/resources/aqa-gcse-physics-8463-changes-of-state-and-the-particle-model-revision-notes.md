@@ -85,6 +85,11 @@ Conversions: 1 cm³ = 1 × 10⁻⁶ m³; 1 g/cm³ = 1000 kg/m³; 1 ml = 1 cm³; 
 - Changes of state are **physical changes**: reverse the change and the material recovers its original properties.
 - Chemical changes make new substances and are not undone simply by reversing the conditions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-changes-of-state-and-the-particle-model--01-states-and-changes.webp" width="900" height="530" alt="Particle diagrams of a solid, a liquid and a gas. In the solid the particles touch in a regular pattern with fixed positions; in the liquid they touch but are irregular and move past each other; in the gas they are far apart and random. Arrows show melting and freezing between solid and liquid, boiling or evaporating and condensing between liquid and gas, and sublimating directly from solid to gas. Mass is conserved in every change of state." loading="lazy">
+  <figcaption>Particle arrangement in the three states and the five changes of state; mass is conserved in each change.</figcaption>
+</figure>
+
 ## Worked reminders
 
 - Block 2.0 cm × 3.0 cm × 5.0 cm, mass 237 g: V = 30 cm³, ρ = 7.9 g/cm³ = **7900 kg/m³**.
