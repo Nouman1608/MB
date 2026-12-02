@@ -30,8 +30,8 @@
 <text x="600" y="604" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="middle">cos only</text>
 <line x1="120" y1="400" x2="800" y2="400" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
 <line x1="450" y1="680" x2="450" y2="114" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
-<text x="794" y="434" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">0° / 360°</text>
-<text x="122" y="388" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">180°</text>
+<text x="762" y="434" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">0° / 360°</text>
+<text x="140" y="388" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">180°</text>
 <text x="462" y="124" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">90°</text>
 <text x="462" y="676" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">270°</text>
 </svg>

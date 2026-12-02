@@ -9,7 +9,7 @@ function family() {
   const X = (x) => x0 + x * sx, Y = (y) => y0 - y * sy;
   const o = [];
   o.push(arrow(X(-1.6), Y(0), X(2.7), Y(0), { w: 3 }));
-  o.push(arrow(X(0), Y(-7), X(0), Y(17.5), { w: 3 }));
+  o.push(arrow(X(0), Y(-4.5), X(0), Y(17.5), { w: 3 }));
   o.push(t(X(2.7), Y(0) - 12, 'x', { size: 22, weight: 700, anchor: 'end' }));
   o.push(t(X(0) + 14, Y(17.5) + 6, 'y', { size: 22, weight: 700 }));
   const body = [-2, 1, 7, 10].map((c) => curve(F(c), -1.5, 2.6, X, Y, C.tealDark, { w: 2.5, dashed: '' })).join('')

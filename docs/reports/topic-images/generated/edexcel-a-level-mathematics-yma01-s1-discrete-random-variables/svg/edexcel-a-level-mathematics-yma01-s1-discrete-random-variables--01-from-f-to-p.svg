@@ -27,10 +27,12 @@
 <line x1="516" y1="450" x2="834" y2="450" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
 <line x1="516" y1="450" x2="516" y2="182" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
 <line x1="565" y1="410" x2="665" y2="410" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<circle cx="665" cy="410" r="7" fill="#ffffff" stroke="#b5602e" stroke-width="3"/>
 <circle cx="565" cy="410" r="7" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
 <text x="565" y="398" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">2/12</text>
 <text x="565" y="480" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
 <line x1="665" y1="330" x2="765" y2="330" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<circle cx="765" cy="330" r="7" fill="#ffffff" stroke="#b5602e" stroke-width="3"/>
 <circle cx="665" cy="330" r="7" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
 <text x="665" y="318" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">6/12</text>
 <text x="665" y="480" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>

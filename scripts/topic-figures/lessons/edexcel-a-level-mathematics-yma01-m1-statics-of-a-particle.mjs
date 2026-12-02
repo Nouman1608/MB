@@ -20,7 +20,7 @@ function holding() {
     o.push(t(O[0] + 52, O[1] - 8, 'α', { size: 22, weight: 700 }));
     const P0 = add(O, u, 190), Cc = add(P0, n, 26);
     const corners = [add(add(P0, u, -26), n, 0), add(add(P0, u, 26), n, 0), add(add(P0, u, 26), n, 52), add(add(P0, u, -26), n, 52)];
-    o.push(poly(corners, C.ink, 3, C.cream));
+    o.push(poly(corners, C.ink, 3, '#ffffff'));
     const arr = (p, v, k, col, mk) => { const q = add(p, v, k); o.push(arrow(p[0], p[1], q[0], q[1], { w: 4, color: col, marker: mk })); return q; };
     const qw = arr(Cc, [0, 1], 80, C.ink, 'ah');
     o.push(t(qw[0], qw[1] + 26, '5g', { size: 20, weight: 700, anchor: 'middle' }));
@@ -28,9 +28,9 @@ function holding() {
     o.push(t(qR[0] - 14, qR[1] - 6, 'R', { size: 22, weight: 700, anchor: 'end', fill: C.tealDark }));
     const qP = arr(Cc, u, 110, C.rust, 'ahR');
     o.push(t(qP[0] + 8, qP[1] - 12, 'P', { size: 22, weight: 700, fill: C.rust }));
-    const start = add(add(P0, u, sign > 0 ? -20 : 20), n, -12);
+    const start = add(add(O, u, sign > 0 ? 222 : 120), n, 8);
     const qF = arr(start, u, 45 * sign, C.olive, 'ahO');
-    o.push(t(sign > 0 ? qF[0] + 12 : start[0] + 12, sign > 0 ? qF[1] - 2 : start[1] + 6, 'F', { size: 22, weight: 700, fill: C.olive }));
+    o.push(t(sign > 0 ? qF[0] + 8 : qF[0] - 8, sign > 0 ? qF[1] + 28 : qF[1] - 12, 'F', { anchor: sign > 0 ? 'start' : 'end', size: 22, weight: 700, fill: C.olive }));
     lines.forEach((l, i) => o.push(t(500, top + 100 + i * 40, l[0], { size: l[1] ? 21 : 19, weight: l[1] ? 700 : 400, fill: l[1] ? C.tealDark : C.ink })));
   };
   panel(110, 'Least P: about to slide down, friction up the slope', 1, [['5g sin α = 29.4 N,  μR = 19.6 N'], ['P + F = 5g sin α'], ['P = 29.4 − 19.6 = 9.8 N', 1]]);

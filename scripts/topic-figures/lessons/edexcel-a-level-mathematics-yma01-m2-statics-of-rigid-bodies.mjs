@@ -18,7 +18,7 @@ function arms() {
   // rod
   o.push(line(P[0] - 30 * Math.cos(th), P[1] + 30 * Math.sin(th), A[0] + 60 * Math.cos(th), A[1] - 60 * Math.sin(th), C.ink, 10));
   o.push(dot(P[0], P[1], C.mustard, 10), dot(A[0], A[1], C.mustard, 9));
-  o.push(t(P[0] - 18, P[1] + 34, 'P', { size: 22, weight: 700, anchor: 'end' }));
+  o.push(t(P[0] + 26, P[1] + 42, 'P', { size: 22, weight: 700 }));
   o.push(t(A[0] - 16, A[1] - 16, 'A', { size: 22, weight: 700, anchor: 'end' }));
   // forces at A
   o.push(arrow(A[0], A[1], A[0], A[1] + 100, { w: 4.5, color: C.rust, marker: 'ahR' }));
@@ -27,7 +27,10 @@ function arms() {
   o.push(t(A[0] + 138, A[1] + 6, 'horizontal force', { size: 18, weight: 700, fill: C.tealDark }));
   // d along the rod
   const mx = (P[0] + A[0]) / 2, my = (P[1] + A[1]) / 2;
-  o.push(halo(mx + 30, my + 50, 'd along the rod', { size: 18, weight: 700 }));
+  const nx = Math.sin(th) * 26, ny = Math.cos(th) * 26;
+  o.push(line(P[0] + nx, P[1] + ny, A[0] + nx, A[1] + ny, C.muted, 2));
+  o.push(line(P[0] + nx - 6 * Math.sin(th), P[1] + ny - 6 * Math.cos(th), P[0] + nx + 6 * Math.sin(th), P[1] + ny + 6 * Math.cos(th), C.muted, 2), line(A[0] + nx - 6 * Math.sin(th), A[1] + ny - 6 * Math.cos(th), A[0] + nx + 6 * Math.sin(th), A[1] + ny + 6 * Math.cos(th), C.muted, 2));
+  o.push(`<text transform="translate(${(mx + nx).toFixed(1)},${(my + ny).toFixed(1)}) rotate(-30)" text-anchor="middle" font-size="18" font-weight="700" fill="${C.ink}" stroke="#f4f6f6" stroke-width="6" paint-order="stroke">d along the rod</text>`);
   // theta arc
   const r = 90;
   o.push(`<path d="M${P[0] + r},${P[1]} A${r},${r} 0 0 0 ${(P[0] + r * Math.cos(th)).toFixed(1)},${(P[1] - r * Math.sin(th)).toFixed(1)}" fill="none" stroke="${C.ink}" stroke-width="3"/>`);

@@ -24,10 +24,10 @@ function regression() {
   o.push(halo(X(0) + 16, Y(5.25) + 34, 'a = 5.25', { size: 20, weight: 700, fill: C.tealDark }));
   o.push(t(X(5), Y(0) + 30, '5', { size: 18, anchor: 'middle' }));
   o.push(t(X(0) - 12, Y(12) + 6, '12', { size: 18, anchor: 'end' }));
-  const cx = 620;
+  const cx = 600;
   o.push(line(cx, 150, cx + 36, 150, C.rust, 5)); o.push(t(cx + 48, 157, 'y = 5.25 + 1.35x', { size: 20, weight: 700, fill: C.rust }));
   o.push(t(cx, 210, 'n = 8, Σx = 40, Σy = 96,', { size: 18 }));
-  o.push(t(cx, 238, pw('Σx^2 = 240, Σy^2 = 1250, Σxy = 534'), { size: 18 }));
+  o.push(t(cx, 236, pw('Σx^2 = 240, Σy^2 = 1250,'), { size: 18 })); o.push(t(cx, 262, 'Σxy = 534', { size: 18 }));
   o.push(t(cx, 290, pw('Sxx = 240 − 40^2/8 = 40'), { size: 18 }));
   o.push(t(cx, 320, pw('Syy = 1250 − 96^2/8 = 98'), { size: 18 }));
   o.push(t(cx, 350, 'Sxy = 534 − 40 × 96/8 = 54', { size: 18 }));
