@@ -18,7 +18,7 @@ function diagram() {
   o.push(arrow(p.X((0.95 - hi) / 0.8) + 4, p.Y(hi), p.X((hi - 0.15) / 0.7) - 4, p.Y(hi), { color: C.rust, marker: 'ahR', w: 4 }));
   o.push(lab(p.X(0.55), p.Y(hi) - 12, 'Excess supply (surplus)', C.rust, 15, 'middle'));
   o.push(arrow(p.X((lo - 0.15) / 0.7) + 4, p.Y(lo), p.X((0.95 - lo) / 0.8) - 4, p.Y(lo), { color: C.olive, marker: 'ahO', w: 4 }));
-  o.push(lab(p.X(0.52), p.Y(lo) + 24, 'Excess demand', C.olive, 15, 'end'), lab(p.X(0.52), p.Y(lo) + 44, '(shortage)', C.olive, 15, 'end'));
+  o.push(lab(p.X(0.49), p.Y(lo) + 24, 'Excess demand', C.olive, 15, 'end'), lab(p.X(0.49), p.Y(lo) + 44, '(shortage)', C.olive, 15, 'end'));
   const s = stack(540, 108, 340, [
     { title: 'Adjustment chains', body: ['Shortage: price rises, demand contracts, supply extends, until equilibrium.', 'Surplus: price falls, demand extends, supply contracts, until equilibrium.'], fill: C.tealLight, edge: C.tealDark, tsize: 19, bsize: 15 },
     { title: 'Shifts of one curve', body: ['Demand shifts right: higher price and quantity; producer surplus rises.', 'Supply shifts left: higher price, lower quantity; consumer surplus falls.', 'An own-price change moves along a curve; any other change shifts it.'], fill: '#ffffff', edge: C.panelEdge, tsize: 19, bsize: 15 },

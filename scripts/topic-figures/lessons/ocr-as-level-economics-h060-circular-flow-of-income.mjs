@@ -19,10 +19,8 @@ function diagram() {
   const rx = 560, rw = 320, ry = 220, rh = 190;
   o.push(arrow(ax2 + 8, 300, rx - 8, 300, { color: C.rust, marker: 'ahR', w: 5 }));
   o.push(arrow(rx - 8, 360, ax2 + 8, 360, { color: C.olive, marker: 'ahO', w: 5 }));
-  o.push(t((ax2 + rx) / 2, 288, 'Withdrawals', { size: 16, weight: 700, fill: C.rust, anchor: 'middle' }));
-  o.push(t((ax2 + rx) / 2, 322, 'S + T + M', { size: 16, weight: 700, fill: C.rust, anchor: 'middle' }));
-  o.push(t((ax2 + rx) / 2, 348, 'Injections', { size: 16, weight: 700, fill: C.olive, anchor: 'middle' }));
-  o.push(t((ax2 + rx) / 2, 386, 'I + G + X', { size: 16, weight: 700, fill: C.olive, anchor: 'middle' }));
+  o.push(t((ax2 + rx) / 2, 288, 'Withdrawals: S + T + M', { size: 16, weight: 700, fill: C.rust, anchor: 'middle' }));
+  o.push(t((ax2 + rx) / 2, 390, 'Injections: I + G + X', { size: 16, weight: 700, fill: C.olive, anchor: 'middle' }));
   const side = card(rx, ry, rw, { title: 'Other sectors', body: ['Financial sector: saving leaks out, investment is injected.', 'Government: taxation leaks out, government spending is injected.', 'Foreign sector: imports leak out, exports are injected.'], fill: '#ffffff', edge: C.panelEdge, tsize: 19, bsize: 15 });
   o.push(side.svg);
   // equilibrium cards

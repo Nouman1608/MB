@@ -5,8 +5,8 @@ export const slug = 'ocr-as-level-economics-h060-opportunity-cost';
 
 const ppc = (s) => (u) => (u >= s ? 0 : s * Math.sqrt(1 - (u / s) * (u / s)));
 function curvePath(p, s, col, sw, dashed) {
-  const f = ppc(s), pts = [];
-  for (let i = 0; i <= 60; i++) { const u = (s * i) / 60; pts.push(`${i ? 'L' : 'M'}${p.X(u).toFixed(1)},${p.Y(f(u)).toFixed(1)}`); }
+  const pts = [];
+  for (let i = 0; i <= 90; i++) { const a = (Math.PI / 2) * (i / 90); pts.push(`${i ? 'L' : 'M'}${p.X(s * Math.sin(a)).toFixed(1)},${p.Y(s * Math.cos(a)).toFixed(1)}`); }
   return `<path d="${pts.join(' ')}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="round"${dashed ? ' stroke-dasharray="9 7"' : ''}/>`;
 }
 
@@ -19,7 +19,7 @@ function diagram() {
   o.push(lab(p.X(0.94) + 8, p.Y(0.06), 'PPC1', C.rust, 17, 'start'));
   const A = [0.5, ppc(0.82)(0.5)], B = [0.32, 0.4], Cc = [0.74, 0.72];
   o.push(dot(p.X(A[0]), p.Y(A[1]), C.mustard, 9), dot(p.X(B[0]), p.Y(B[1]), '#ffffff', 9), dot(p.X(Cc[0]), p.Y(Cc[1]), '#ffffff', 9));
-  o.push(lab(p.X(A[0]) + 14, p.Y(A[1]) - 12, 'A', C.ink, 19), lab(p.X(B[0]) + 14, p.Y(B[1]) + 6, 'B', C.ink, 19), lab(p.X(Cc[0]) + 14, p.Y(Cc[1]) - 8, 'C', C.ink, 19));
+  o.push(lab(p.X(A[0]) - 6, p.Y(A[1]) - 14, 'A', C.ink, 19), lab(p.X(B[0]) + 14, p.Y(B[1]) + 6, 'B', C.ink, 19), lab(p.X(Cc[0]) + 14, p.Y(Cc[1]) - 8, 'C', C.ink, 19));
   const s = stack(530, 108, 350, [
     { title: 'Reading the PPC', body: ['A, on the curve: resources fully and efficiently used.', 'B, inside: unemployed or wasted resources.', 'C, outside: unattainable now.', 'Moving along the curve is a choice; the opportunity cost is the fall in the other good.', 'Concave shape: increasing opportunity cost. A straight line: constant opportunity cost.'], fill: C.tealLight, edge: C.tealDark, tsize: 19, bsize: 15 },
     { title: 'Shifting the PPC', body: ['Outward (PPC to PPC1): more or better resources, better technology.', 'Inward: loss of resources through disaster, war or emigration.', 'No shift: reducing unemployment only moves the economy toward the curve.'], fill: '#ffffff', edge: C.panelEdge, tsize: 19, bsize: 15 },

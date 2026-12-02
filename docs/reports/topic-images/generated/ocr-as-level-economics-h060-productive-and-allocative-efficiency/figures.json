@@ -4,8 +4,8 @@
   "width": 900,
   "height": 566,
   "after": "## 3. Allocative efficiency",
-  "alt": "Two diagrams. Left: a U-shaped average cost curve with productive efficiency at its lowest point. Right: demand (marginal benefit) and supply (marginal cost) with consumer surplus above the price and producer surplus below it at the efficient output, and a shaded deadweight loss triangle if output is below the efficient quantity.",
+  "alt": "Two diagrams. Left: a U-shaped average cost curve with productive efficiency at its lowest point. Right: demand (marginal benefit) and supply (marginal cost) with consumer surplus above the price and producer surplus below it at the efficient output, with total surplus at its maximum at the efficient quantity.",
   "caption": "Productive efficiency is at the lowest point of AC; allocative efficiency is where price equals marginal cost and total surplus is greatest.",
-  "bytes": 80912
+  "bytes": 78440
  }
 ]

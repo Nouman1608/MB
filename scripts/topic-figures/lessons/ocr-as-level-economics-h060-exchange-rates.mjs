@@ -1,5 +1,5 @@
 // OCR AS Economics H060, Exchange rates: floating-system determination (no numbers).
-import { C, svg, t, axes, dash, dot, arrow, mkPlot, lab, stack } from '../_ocr-as-economics-helpers.mjs';
+import { C, svg, t, axesLow, dash, dot, arrow, mkPlot, lab, stack } from '../_ocr-as-economics-helpers.mjs';
 import { crvClip } from '../_ocr-as-economics-adas.mjs';
 import { adF, asF, cross } from '../_ocr-as-economics-helpers.mjs';
 
@@ -9,7 +9,7 @@ function diagram() {
   const p = mkPlot(120, 480, 360, 330);
   const D = adF(0.95, 0.8), D1 = adF(0.95, 0.8, 0.2), S = asF(0.15, 0.8);
   const e0 = cross(D, S), e1 = cross(D1, S);
-  const o = [axes(p.x0, p.y0, p.w, p.h, 'Quantity of the currency', 'Price of the currency in another currency')];
+  const o = [axesLow(p.x0, p.y0, p.w, p.h, 'Quantity of the currency', 'Price of the currency in another currency')];
   o.push(crvClip(p, D, C.blue, 4, 0.05, 0.9, 0.05, 0.95).svg, crvClip(p, D1, C.rust, 4, 0.25, 0.95, 0.05, 0.95).svg, crvClip(p, S, C.tealDark, 4, 0.05, 0.9, 0.05, 0.95).svg);
   o.push(lab(p.X(0.9) + 8, p.Y(D(0.9)) + 6, 'D', C.blue, 20), lab(p.X(0.95) + 8, p.Y(D1(0.95)) + 6, 'D1', C.rust, 20), lab(p.X(0.9) + 8, p.Y(S(0.9)) + 6, 'S', C.tealDark, 20));
   for (const e of [e0, e1]) {

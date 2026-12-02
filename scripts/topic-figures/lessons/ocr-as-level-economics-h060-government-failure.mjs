@@ -25,9 +25,12 @@ function diagram() {
     o.push(dash(p.X(q), p.y0, p.X(q), p.Y(q === qm ? MSC(q) : q === qo ? D(q) : MSC(q)), C.muted, 2));
     o.push(lab(p.X(q) + (a === 'end' ? 6 : -6), p.y0 + 22, n, C.ink, 15, a));
   }
+  const kx = p.X(0.58), ky = p.Y(0.15);
+  o.push(`<rect x="${kx}" y="${ky - 14}" width="16" height="16" fill="${C.cream}" stroke="${C.olive}" stroke-width="2"/>`, t(kx + 24, ky, 'Loss with no tax', { size: 14, weight: 700, fill: C.olive }));
+  o.push(`<rect x="${kx}" y="${ky + 14}" width="16" height="16" fill="#f3d9c8" stroke="${C.rust}" stroke-width="2"/>`, t(kx + 24, ky + 28, 'Loss with excessive tax', { size: 14, weight: 700, fill: C.rust }));
   o.push(dot(p.X(qm), p.Y(D(qm)), C.mustard, 7), dot(p.X(qo), p.Y(D(qo)), C.mustard, 7), dot(p.X(qt), p.Y(D(qt)), C.mustard, 7));
   const s = stack(520, 108, 360, [
-    { title: 'An excessive tax is government failure', body: ['A tax set correctly closes the gap between MPC and MSC (output Qopt). A tax that is too high (MPC + tax) cuts output to Qtax, below the optimum.', 'The pale triangle is the loss with no tax; the shaded triangle is the new, larger loss: complete government failure.'], fill: '#f3d9c8', edge: C.rust, tsize: 19, bsize: 15 },
+    { title: 'An excessive tax is government failure', body: ['A tax set correctly closes the gap between MPC and MSC (output Qopt). A tax that is too high (MPC + tax) cuts output to Qtax, below the optimum.', 'The yellow triangle is the loss with no tax; the salmon triangle is the new, larger loss with the excessive tax (see the key): complete government failure.'], fill: '#f3d9c8', edge: C.rust, tsize: 19, bsize: 15 },
     { title: 'Causes of government failure', body: ['Inadequate information (wrong tax, subsidy or limit). Unintended consequences. Distorted price signals. Administrative costs above the welfare gain. Conflicting objectives. Political self-interest and short-termism. Regulatory capture. Time lags.'], fill: '#ffffff', edge: C.panelEdge, tsize: 19, bsize: 15 },
   ]);
   o.push(s.svg);
