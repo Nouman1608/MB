@@ -40,6 +40,11 @@ These notes condense subtopic **6.1 Photosynthesis** of Cambridge O Level Biolog
 
 **Chemical equation:** 6CO2 + 6H2O → C6H12O6 + 6O2 (light, chlorophyll)
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-photosynthesis--01-equation.webp" width="900" height="423" alt="Carbon dioxide, which comes from the air through the stomata, and water, which comes from the roots through the xylem, are joined by a plus sign on the left. An arrow labelled in light and with chlorophyll leads to glucose, a carbohydrate, and oxygen, which is released, joined by a plus sign on the right." loading="lazy">
+  <figcaption>Photosynthesis: carbon dioxide + water, in light and with chlorophyll, gives glucose + oxygen.</figcaption>
+</figure>
+
 ## Uses of the carbohydrates
 
 | Substance | Use |

@@ -91,6 +91,11 @@ Only a small fraction of the energy at one trophic level is passed on to the nex
 - some energy is lost in **excretion**, for example in urine;
 - dead organisms and waste are used by **decomposers**, so the energy does not pass to the next consumer.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-energy-flow--01-energy-losses.webp" width="900" height="292" alt="A box labelled energy at one trophic level has five arrows to five ways energy is lost rather than passed on: lost as heat in respiration; parts not eaten, such as bones, roots and shells; food not digested and lost in faeces; energy lost in excretion; and dead organisms passing to decomposers. Only about 10 per cent of the energy passes to the next trophic level." loading="lazy">
+  <figcaption>Five losses explain why only about 10 per cent of energy passes on.</figcaption>
+</figure>
+
 ### Why food chains are short
 
 Because only about 10 per cent of the energy is passed to the next level, there is very little energy left after four or five stages. There is not enough energy to support another group of organisms, so food chains usually have **fewer than five trophic levels**.

@@ -43,6 +43,11 @@ These notes condense subtopic **10.3 Anaerobic respiration** of Cambridge O Leve
 
 No oxygen on the left and no water in the products of either.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-anaerobic-respiration--01-word-equations.webp" width="900" height="264" alt="Two word equations, each with an arrow from left to right labelled energy released. In humans, glucose is broken down to lactic acid. In yeast, glucose is broken down to ethanol and carbon dioxide. There is no oxygen on the left and no water in the products of either." loading="lazy">
+  <figcaption>Anaerobic respiration in humans and in yeast.</figcaption>
+</figure>
+
 ## Aerobic and anaerobic compared
 
 | Feature | Aerobic | Anaerobic |

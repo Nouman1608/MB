@@ -50,6 +50,11 @@ These notes condense subtopic **19.2 Nutrient cycles** of Cambridge O Level Biol
 
 **Summary path:** carbon dioxide in air → photosynthesis → carbohydrates in plants → feeding → animals → respiration, decomposition and combustion → carbon dioxide in air.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-nutrient-cycles--01-carbon-dioxide.webp" width="900" height="671" alt="Carbon dioxide in the air is shown in a central box. Arrows from respiration, decomposition and combustion point into it, because they add carbon dioxide to the air. An arrow from the box points to photosynthesis, which removes carbon dioxide from the air to make carbohydrates in plants. Two notes below say that feeding passes carbon along food chains with no change in the air, and that the formation of fossil fuels stores carbon over millions of years." loading="lazy">
+  <figcaption>Respiration, decomposition and combustion add carbon dioxide to the air; photosynthesis removes it.</figcaption>
+</figure>
+
 ## Nitrogen cycle: stages in order
 
 | Stage | Change |

@@ -92,6 +92,11 @@ The vascular bundle carries materials to and from the leaf cells.
 
 A dense network of veins means that no cell is far from a supply of water, and sucrose can be removed quickly.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-leaf-structure--01-leaf-layers.webp" width="900" height="669" alt="Five boxes stacked from the top of the leaf to the bottom. Cuticle: waxy, waterproof and transparent, reduces water loss and lets light through. Upper epidermis: one transparent layer with no chloroplasts, lets light reach the palisade cells. Palisade mesophyll: tall narrow cells packed close with many chloroplasts, the main site of photosynthesis. Spongy mesophyll: rounded, loosely packed cells with fewer chloroplasts and large air spaces, for gas movement. Lower epidermis: contains the stomata and guard cells, for gas exchange. A vascular bundle of xylem and phloem runs through the middle." loading="lazy">
+  <figcaption>The layers of a dicotyledonous leaf, from the cuticle at the top to the lower epidermis.</figcaption>
+</figure>
+
 ## Distribution of chloroplasts
 
 Chloroplasts contain chlorophyll, which absorbs light for photosynthesis. They are **not spread evenly** through the leaf.

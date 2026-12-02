@@ -97,6 +97,11 @@ When a small number of organisms arrives in a new area with plenty of resources,
 2. **Rapid growth.** The population increases quickly (each generation is larger than the last), because food is plentiful and there are few predators and diseases.
 3. **Levelling off.** The population stops increasing because resources become limited and competition, predation and disease increase. The population stays about constant at the level the environment can support.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-ecosystems-and-biodiversity--01-growth-curve.webp" width="900" height="536" alt="A graph of population size against time showing an S-shaped curve in three phases. Phase 1, slow start, with few individuals. Phase 2, rapid increase, with plentiful resources. Phase 3, levelling off, as resources become limiting." loading="lazy">
+  <figcaption>Population growth starts slowly, speeds up, then levels off as resources become limiting.</figcaption>
+</figure>
+
 ### Worked example 3: interpreting population data
 
 *A population of yeast cells was counted every 2 hours in a flask of sugar solution.*

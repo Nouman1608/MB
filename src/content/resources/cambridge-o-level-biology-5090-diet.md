@@ -84,6 +84,11 @@ Food is needed for **energy**, for **growth and repair** of tissue, and to keep 
 - **Sources**: drinks, and most foods, especially fruit and vegetables.
 - **Importance**: water is the **solvent** in which reactions take place, it is a major part of blood plasma and so carries substances, and it is used in sweat to cool the body. Water is lost in urine, sweat and breath and must be replaced.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-diet--01-deficiency.webp" width="900" height="390" alt="Four rows, each linking a missing nutrient to a disease and its symptoms. Lack of vitamin C causes scurvy, with bleeding gums, loose teeth, bruising, slow wound healing and painful joints. Lack of vitamin D causes rickets, with soft, weak bones and bowed legs. Lack of calcium also causes rickets. Lack of iron causes anaemia, with tiredness, pale skin and breathlessness." loading="lazy">
+  <figcaption>Vitamin D and calcium are linked to the same disease, rickets.</figcaption>
+</figure>
+
 ## Choosing the wording
 
 Compare a weak answer with a strong answer.

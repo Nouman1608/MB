@@ -121,6 +121,11 @@ Explain the change: in dim light the radial muscles contract and the circular mu
 
 A good way to remember it: **near means muscles contract, ligaments loose, lens fat.** **Far means muscles relax, ligaments tight, lens thin.**
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-mammalian-sense-organs--01-accommodation.webp" width="900" height="432" alt="A box labelled light from an object, which must be focused on the retina, has two arrows. For a near object, the ciliary muscles contract, the suspensory ligaments are slack with less tension, the lens is thicker and more curved, and there is more refraction. For a distant object, the ciliary muscles relax, the suspensory ligaments are taut with more tension, the lens is thinner and flatter, and there is less refraction." loading="lazy">
+  <figcaption>Near: muscles contract, ligaments loose, lens fat. Far: muscles relax, ligaments tight, lens thin.</figcaption>
+</figure>
+
 ## Worked example: an accommodation answer
 
 *Explain how the eye changes focus when a person looks up from a book at a bird flying in the distance.*

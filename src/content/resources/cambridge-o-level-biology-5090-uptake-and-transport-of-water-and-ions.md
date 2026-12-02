@@ -77,6 +77,11 @@ In summary: **soil → root hair cell → root cortex cells → xylem (root, ste
 
 The more concentrated the sap, the **lower** the water potential. Water moves by osmosis from a higher water potential to a lower one. The soil water has the highest water potential, then the root hair cell, then the outer cortex cell, then the inner cortex cell. So water moves **inwards**: soil, root hair cell, outer cortex cell, inner cortex cell. This **water potential gradient** is what carries water across the root. If the soil became very salty so that the soil water had a **lower** water potential than the root hair cell, water would move **out** of the plant and it would wilt.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-uptake-and-transport-of-water-and-ions--01-water-pathway.webp" width="900" height="265" alt="Four boxes joined by arrows from left to right. Root hair cell: water enters from the soil by osmosis. Root cortex cells: water moves from cell to cell across the cortex. Xylem: water travels up through the stem to the leaf. Mesophyll cells: water leaves the xylem and enters these cells. A note below says some water evaporates from the mesophyll cell surfaces and escapes through the stomata, which is transpiration." loading="lazy">
+  <figcaption>Water passes from the soil through the root hair, cortex, xylem and mesophyll.</figcaption>
+</figure>
+
 ## Ions in the pathway
 
 Ions enter the root hair cells by active transport (or diffusion). They are then carried with the water through the cortex and into the **xylem**, which transports water and mineral ions up the stem to the leaves and growing regions. Ions are used, for example, to make amino acids (nitrate) and chlorophyll (magnesium).

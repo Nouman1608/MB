@@ -55,6 +55,11 @@ Balanced chemical equation:
 
 Count the atoms to check. Left side: 6 carbon, 12 oxygen (from 6 CO2) plus 6 oxygen (from 6 H2O), so 18 oxygen, and 12 hydrogen. Right side: C6H12O6 has 6 carbon, 12 hydrogen and 6 oxygen, plus 6 O2 gives 12 oxygen, so 18 oxygen in total. The equation balances. Write "light" and "chlorophyll" above or below the arrow if the question asks for conditions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-photosynthesis--01-equation.webp" width="900" height="423" alt="Carbon dioxide, which comes from the air through the stomata, and water, which comes from the roots through the xylem, are joined by a plus sign on the left. An arrow labelled in light and with chlorophyll leads to glucose, a carbohydrate, and oxygen, which is released, joined by a plus sign on the right." loading="lazy">
+  <figcaption>Photosynthesis: carbon dioxide + water, in light and with chlorophyll, gives glucose + oxygen.</figcaption>
+</figure>
+
 ## What happens to the carbohydrates made
 
 The first carbohydrate made is glucose. It is then used or changed as follows.
