@@ -69,6 +69,11 @@ Every system answer needs:
 
 Arable examples to know: commercial grain (Topic 11 guide) and smallholder rain-fed maize and beans. Pastoral examples: commercial dairying (Topic 11 guide) and nomadic pastoralism in East African drylands.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-agricultural-systems-and-food-production--01-farm-system.webp" width="900" height="602" alt="Systems diagram of a farm: inputs lead to throughputs, which lead to outputs of products, waste and income. A two-way subsystem link below the throughputs shows crop residues feeding livestock and manure returning to the fields. A feedback arrow runs from outputs back to inputs: income from sales buys next season’s inputs, and a bad year depletes them." loading="lazy">
+  <figcaption>A full system answer has inputs, throughputs, at least one subsystem link, outputs and feedback.</figcaption>
+</figure>
+
 ## Productivity measures
 
 | Measure | Formula | Who tends to score highest |

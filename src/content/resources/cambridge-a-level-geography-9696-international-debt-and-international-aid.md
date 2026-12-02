@@ -73,6 +73,11 @@ Borrowing is normal; problems arise when debt grows faster than the ability to r
 - **Shocks** such as droughts, conflicts or pandemics that reduce income and force more borrowing.
 - **Poor governance**: corruption, capital flight and loans spent on prestige projects. The term "odious debt" is used for debt taken on by regimes for purposes that did not benefit the population.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-international-debt-and-international-aid--01-debt-chain-measures.webp" width="900" height="596" alt="Left, a flow chart: borrowing, spent on projects that do not raise exports or tax, commodity prices fall or interest rates rise or the currency falls, debt service ratio rises, more borrowing or default. Right, three measures: debt-to-GDP is debt divided by GDP times 100; debt service is interest plus principal repayments due in a year; debt service ratio is debt service divided by export earnings times 100." loading="lazy">
+  <figcaption>How a debt problem builds, and the three measures used in data questions.</figcaption>
+</figure>
+
 ## Problems of debt for countries
 
 - **Crowding out:** debt service takes money from health, education and infrastructure.

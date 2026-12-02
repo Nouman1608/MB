@@ -65,6 +65,11 @@ These notes condense section 11.3, Manufacturing and related service industry, o
 - LQ above 1 → industry concentrated in the region.
 - LQ below 1 → under-represented.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-manufacturing-and-related-service-industry--01-material-index-lq.webp" width="900" height="560" alt="Two scales each divided at 1. Material index, weight of localised materials divided by weight of product: below 1 locate near the market, above 1 locate near the materials. Location quotient, percentage of a region’s jobs in an industry divided by the percentage of national jobs in that industry: below 1 the industry is under-represented in the region, above 1 it is concentrated in the region." loading="lazy">
+  <figcaption>Material index and location quotient: what a value below or above 1 means.</figcaption>
+</figure>
+
 ## Agglomeration and linkages
 
 - **Localisation economies:** benefits from firms in the same industry nearby.

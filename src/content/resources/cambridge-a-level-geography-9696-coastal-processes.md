@@ -90,6 +90,11 @@ The wave **breaks** when it becomes too steep to support itself, usually when th
 
 Where waves approach an irregular coastline, the parts of each wave in shallow water slow down first. Wave crests bend to become more parallel to the depth contours. Lines drawn at right angles to the crests (orthogonals) **converge** on headlands and **diverge** in bays. Energy is therefore concentrated on headlands, which are eroded, and spread out in bays, where deposition occurs. Over time, refraction tends to straighten an indented coastline.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-coastal-processes--01-wave-refraction.webp" width="900" height="660" alt="Plan view of an indented coastline. Orthogonals, lines at right angles to the wave crests, converge on each headland, concentrating energy and causing erosion, and diverge in the bay between, spreading energy and causing deposition. Over time refraction tends to straighten an indented coastline." loading="lazy">
+  <figcaption>Wave refraction: orthogonals converge on headlands (erosion) and diverge in bays (deposition). Schematic.</figcaption>
+</figure>
+
 ### High-energy and low-energy waves
 
 | | High-energy (destructive) waves | Low-energy (constructive) waves |

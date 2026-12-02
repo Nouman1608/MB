@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 584" width="900" height="584" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="584" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Five types of sand dune</text>
+
+<rect x="30" y="100" width="160" height="430" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="110" y="134" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Barchan</text>
+<rect x="40" y="150" width="140" height="130" rx="8" fill="#faf3dc" stroke="#c9d6d4" stroke-width="1.5"/>
+<g transform="translate(110,215)"><line x1="-60" y1="0" x2="-40" y2="0" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/><path d="M32,-40 C-46,-38 -46,38 32,40 C2,24 2,-24 32,-40 Z" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="44" y="310" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Wind</text>
+<text x="44" y="332" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">One direction</text>
+<text x="44" y="366" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Sand supply</text>
+<text x="44" y="388" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Limited</text>
+<text x="44" y="422" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Form</text>
+<text x="44" y="444" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Crescent, horns</text><text x="44" y="464" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">pointing</text><text x="44" y="484" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">downwind</text>
+<rect x="200" y="100" width="160" height="430" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="280" y="134" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Transverse</text>
+<rect x="210" y="150" width="140" height="130" rx="8" fill="#faf3dc" stroke="#c9d6d4" stroke-width="1.5"/>
+<g transform="translate(280,215)"><line x1="-70" y1="0" x2="-52" y2="0" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/><path d="M-30,-42 C-20,-20 -40,-8 -30,10 C-22,24 -36,34 -30,42" fill="none" stroke="#8a6d0d" stroke-width="9" stroke-linecap="round"/><path d="M0,-42 C10,-20 -10,-8 0,10 C8,24 -6,34 0,42" fill="none" stroke="#8a6d0d" stroke-width="9" stroke-linecap="round"/><path d="M30,-42 C40,-20 20,-8 30,10 C38,24 24,34 30,42" fill="none" stroke="#8a6d0d" stroke-width="9" stroke-linecap="round"/></g>
+<text x="214" y="310" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Wind</text>
+<text x="214" y="332" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">One direction</text>
+<text x="214" y="366" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Sand supply</text>
+<text x="214" y="388" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Plentiful</text>
+<text x="214" y="422" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Form</text>
+<text x="214" y="444" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Ridges at right</text><text x="214" y="464" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">angles to the</text><text x="214" y="484" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">wind</text>
+<rect x="370" y="100" width="160" height="430" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="134" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Seif</text>
+<rect x="380" y="150" width="140" height="130" rx="8" fill="#faf3dc" stroke="#c9d6d4" stroke-width="1.5"/>
+<g transform="translate(450,215)"><path d="M-50,-26 C-20,-32 20,-20 50,-26" fill="none" stroke="#8a6d0d" stroke-width="9" stroke-linecap="round"/><path d="M-50,0 C-20,-6 20,6 50,0" fill="none" stroke="#8a6d0d" stroke-width="9" stroke-linecap="round"/><path d="M-50,26 C-20,20 20,32 50,26" fill="none" stroke="#8a6d0d" stroke-width="9" stroke-linecap="round"/></g>
+<text x="384" y="310" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Wind</text>
+<text x="384" y="332" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Two directions</text>
+<text x="384" y="366" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Sand supply</text>
+<text x="384" y="388" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Moderate</text>
+<text x="384" y="422" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Form</text>
+<text x="384" y="444" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Long ridges</text><text x="384" y="464" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">parallel to the</text><text x="384" y="484" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">overall wind</text>
+<rect x="540" y="100" width="160" height="430" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="620" y="134" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Star</text>
+<rect x="550" y="150" width="140" height="130" rx="8" fill="#faf3dc" stroke="#c9d6d4" stroke-width="1.5"/>
+<g transform="translate(620,215)"><line x1="0" y1="0" x2="44.0" y2="0.0" stroke="#8a6d0d" stroke-width="12" stroke-linecap="round"/><line x1="0" y1="0" x2="13.6" y2="41.8" stroke="#8a6d0d" stroke-width="12" stroke-linecap="round"/><line x1="0" y1="0" x2="-35.6" y2="25.9" stroke="#8a6d0d" stroke-width="12" stroke-linecap="round"/><line x1="0" y1="0" x2="-35.6" y2="-25.9" stroke="#8a6d0d" stroke-width="12" stroke-linecap="round"/><line x1="0" y1="0" x2="13.6" y2="-41.8" stroke="#8a6d0d" stroke-width="12" stroke-linecap="round"/><circle cx="0" cy="0" r="9" fill="#8a6d0d"/></g>
+<text x="554" y="310" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Wind</text>
+<text x="554" y="332" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">More than two</text><text x="554" y="352" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">directions</text>
+<text x="554" y="386" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Sand supply</text>
+<text x="554" y="408" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Plentiful</text>
+<text x="554" y="442" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Form</text>
+<text x="554" y="464" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Radiating arms;</text><text x="554" y="484" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">grows upward</text>
+<rect x="710" y="100" width="160" height="430" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="790" y="134" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Parabolic</text>
+<rect x="720" y="150" width="140" height="130" rx="8" fill="#faf3dc" stroke="#c9d6d4" stroke-width="1.5"/>
+<g transform="translate(790,215)"><line x1="-70" y1="0" x2="-52" y2="0" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/><path d="M-40,-36 C20,-36 42,-18 42,0 C42,18 20,36 -40,36" fill="none" stroke="#8a6d0d" stroke-width="10" stroke-linecap="round"/></g>
+<text x="724" y="310" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Wind</text>
+<text x="724" y="332" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">One direction,</text><text x="724" y="352" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">with vegetation</text>
+<text x="724" y="386" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Sand supply</text>
+<text x="724" y="408" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Moderate</text>
+<text x="724" y="442" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Form</text>
+<text x="724" y="464" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">U-shape, arms</text><text x="724" y="484" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">pointing upwind</text>
+<text x="450" y="560" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Plan-view sketches (looking down). Blue arrows show the wind where it has one dominant direction.</text>
+</svg>

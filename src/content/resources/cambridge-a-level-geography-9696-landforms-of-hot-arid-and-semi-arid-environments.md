@@ -67,6 +67,11 @@ A dune forms where sand supply, wind and a trap (an obstacle, a rough surface or
 
 Barchans move faster when they are smaller, because less sand must be moved for the dune to advance. Migrating dunes can bury roads, canals and farmland.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-landforms-of-hot-arid-and-semi-arid-environments--01-dune-types.webp" width="900" height="584" alt="Plan-view sketches of five dune types. Barchan: one wind direction, limited sand, a crescent with horns pointing downwind. Transverse: one direction, plentiful sand, ridges at right angles to the wind. Seif: two directions, moderate sand, long ridges parallel to the overall wind. Star: more than two directions, plentiful sand, radiating arms that grow upward. Parabolic: one direction with vegetation, moderate sand, a U-shape with arms pointing upwind." loading="lazy">
+  <figcaption>Dune types by wind regime, sand supply and form, in plan view.</figcaption>
+</figure>
+
 ## Wind-sculptured rocks
 
 **Yardangs** are streamlined ridges aligned with the dominant wind, carved from soft rock or old lake sediments by abrasion and deflation. They can range from a metre to kilometres long. **Zeugen** are flat-topped ridges where a horizontal resistant cap protects softer rock beneath; abrasion near the ground and weathering along joints cut the softer layer. Many wind-sculptured rocks were first shaped by water or weathering and later modified by wind, so they are useful in discussions of process interaction.
