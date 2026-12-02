@@ -105,6 +105,11 @@ and post-modernity*, in Paper 4 Section C. Full explanations and a worked essay 
 - **Bruce:** Western fundamentalism reacts to internal diversity; elsewhere it reacts to change
   imposed from outside.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-religion-and-post-modernity--01-fundamentalism-five.webp" width="900" height="521" alt="Five explanations of fundamentalism. A table with columns Explanation, One-line summary. Cultural defence; Religion protects identity against an external threat (Bruce). Cultural transition; Religion eases migration or rapid change. Disengagement; Withdrawal from a society seen as corrupt. Marginality; The deprived seek certainty and hope (theodicy of disprivilege). Religious revival; Renewal against perceived moral decline. Say where each of the five explanations fits best." loading="lazy">
+  <figcaption>Five explanations for the growth of fundamentalism.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Assuming spiritual shopping disproves secularisation; it can be read either way.

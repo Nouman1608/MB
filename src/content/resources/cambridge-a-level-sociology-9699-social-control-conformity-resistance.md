@@ -90,6 +90,11 @@ The syllabus names four reasons. Each fits a different picture of human beings.
 
 A good evaluation asks which mechanism is dominant in a given society and points out that they usually combine: consent for most people, force at the margins.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-social-control-conformity-resistance--01-mechanisms-of-order.webp" width="900" height="588" alt="How order is maintained. A table with columns Mechanism, Argument, Theory. Power and authority; Weber: traditional, charismatic, rational-legal authority make power legitimate; Weberian. Ideology; Ruling ideas make inequality seem fair; false consciousness; Marxist. Force; The state claims a monopoly of legitimate force (Weber, 1919); Weberian, Marxist. Consensus; Shared values; Durkheim’s collective conscience; Functionalist. Surveillance; Foucault (1975): the panopticon; people discipline themselves; Post-structuralist. Societies combine mechanisms; heavy use of force usually signals weak consent." loading="lazy">
+  <figcaption>Five mechanisms by which order is maintained, and the theory linked to each.</figcaption>
+</figure>
+
 ## Explaining deviance and non-conformity
 
 **Deviance** is behaviour that breaks a group's norms; it is not the same as crime, which breaks the law. **Non-conformity** includes deviance but also principled refusal to follow norms.

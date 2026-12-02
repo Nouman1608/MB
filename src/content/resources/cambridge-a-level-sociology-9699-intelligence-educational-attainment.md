@@ -41,6 +41,11 @@ Psychologists ask how intelligence works. Sociologists ask different questions: 
 
 **Why the difficulty matters sociologically.** Whoever controls the definition controls who is labelled able. If schools adopt a narrow, verbal, abstract definition, pupils whose strengths lie elsewhere are judged less intelligent. The definition is therefore a source of unequal opportunity in itself.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-intelligence-educational-attainment--01-four-problems-defining.webp" width="900" height="547" alt="Four problems in defining intelligence. A table with columns Problem, Point, Name to use. One or many?; General factor versus several intelligences; Spearman (g); Gardner; Sternberg. Circularity; Intelligence becomes “what the test measures”; Gould (reification). Cultural variation; Societies value different kinds of intelligent behaviour; Cross-cultural comparison. Expanding definitions; Emotional intelligence and others widen the concept; Goleman (1995). So what? Whoever defines intelligence decides who is labelled able: a narrow definition becomes unequal opportunity." loading="lazy">
+  <figcaption>Four difficulties in defining intelligence.</figcaption>
+</figure>
+
 ## IQ tests and social factors
 
 The overview page explains cultural bias in items, language, test-wiseness and the Flynn effect. Two further ideas strengthen this part of an answer.

@@ -91,6 +91,11 @@ Condensed notes for section 3.1, *Perspectives on the role of the family*, of Ca
 | View of change | Family adapts to fit society | Family changes as capitalism changes | Change depends on women's struggle and law |
 | Main blind spot | Conflict and abuse | Gender | Agency and diversity among women |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-perspectives-role-of-family--01-comparing-three.webp" width="900" height="556" alt="Comparing the three perspectives. A table with columns Functionalist, Marxist, Feminist. Who benefits?; Society and all members; Capitalism and ruling class; Men (and capitalism, for Marxist feminists). Consensus or conflict?; Consensus; Conflict; Conflict. View of change; Family adapts to fit society; Family changes as capitalism changes; Change depends on women’s struggle and law. Main blind spot; Conflict and abuse; Gender; Agency and diversity among women. Marxism and feminism disagree about who benefits. Say which perspective or study makes each criticism." loading="lazy">
+  <figcaption>Functionalist, Marxist and feminist views of the family compared.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **Leaving out the loss of functions debate**: the syllabus names it.
