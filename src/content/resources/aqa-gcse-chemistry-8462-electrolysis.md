@@ -82,6 +82,11 @@ Binary means two elements, such as lead bromide, PbBr₂.
 Cathode: calcium. Anode: bromine. Both can be seen: a silvery-grey metal at the bottom and brown bromine fumes
 at the top (bromine is hazardous, so a fume cupboard is used with lead bromide).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-electrolysis--01-electrolysis-cell.webp" width="900" height="736" alt="Diagram of an electrolysis cell: a beaker of electrolyte with two inert electrodes joined by wires to a power supply. The left electrode is the cathode, connected to the negative terminal, where the metal forms; a positive ion moves towards it. The right electrode is the anode, connected to the positive terminal, where the non-metal forms; a negative ion moves towards it. A side panel says the electrolyte is a molten or dissolved ionic compound whose ions are free to move, cations go to the cathode, anions go to the anode, inert electrodes are graphite or platinum, and PANIC means Positive Anode, Negative Is Cathode." loading="lazy">
+  <figcaption>Electrolysis: cations go to the cathode (−), anions go to the anode (+).</figcaption>
+</figure>
+
 ## 4.4.3.3 Using electrolysis to extract metals
 
 Metals above carbon in the reactivity series, and metals that react with carbon, **cannot be extracted by

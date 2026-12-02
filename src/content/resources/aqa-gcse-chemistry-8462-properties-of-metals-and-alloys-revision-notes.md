@@ -60,6 +60,11 @@ Pure metal:       Alloy:
  o o o o           o o o o
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-properties-of-metals-and-alloys--01-pure-metal-alloy-layers.webp" width="900" height="756" alt="Two panels of atoms in layers. Pure metal: all atoms the same size in regular layers, so the layers slide easily and the metal is soft and can be bent and shaped. Alloy: one larger atom of a different size distorts the layers, so the layers cannot slide easily and the alloy is harder. Alloys are mixtures, not compounds; examples are brass from copper and zinc, bronze from copper and tin, and steel from iron and a small amount of carbon." loading="lazy">
+  <figcaption>Pure metal layers slide easily; in an alloy, different-sized atoms distort the layers, so it is harder.</figcaption>
+</figure>
+
 ## Examples of alloys
 
 | Alloy | Made from | Compared with the pure metal |

@@ -135,6 +135,11 @@ Improved:  The outer-shell electrons of the copper atoms are delocalised,
            the positive metal ions, which holds the structure together.
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-chemical-bonds--01-three-bond-types.webp" width="900" height="634" alt="Table comparing ionic, covalent and metallic bonding. Ionic occurs in compounds of a metal with a non-metal, electrons are transferred from metal atoms to non-metal atoms, the positive charge is on positive metal ions and the negative charge on negative non-metal ions. Covalent occurs in most non-metal elements and compounds of non-metals, a pair of electrons is shared between two atoms, the positive charge is the nuclei of the two bonded atoms and the negative charge is the shared pair. Metallic occurs in metallic elements and alloys, outer electrons become delocalised, the positive charge is on positive metal ions and the negative charge is the delocalised electrons." loading="lazy">
+  <figcaption>Ionic, covalent and metallic bonds: where they occur, what happens to the electrons and what attracts what.</figcaption>
+</figure>
+
 ## Exam technique for AQA command words
 
 - **Name / Give / State:** one word or phrase is enough: "ionic", "covalent", "metallic". Do not add

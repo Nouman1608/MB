@@ -47,6 +47,11 @@ statements and no required practical. For full explanations, see the
 | N | 3 | 5 outer electrons, needs 3 |
 | C | 4 | 4 outer electrons, needs 4 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-covalent-bonding--01-bonds-per-atom.webp" width="900" height="771" alt="Five cards, one per atom. Hydrogen: 1 outer electron, needs 1 to reach 2, usually forms 1 bond. Chlorine: 7 outer electrons, needs 1, forms 1 bond. Oxygen: 6 outer electrons, needs 2, forms 2 bonds. Nitrogen: 5 outer electrons, needs 3, forms 3 bonds. Carbon: 4 outer electrons, needs 4, forms 4 bonds. Below, one line between two atoms is a single bond with one shared pair of electrons, two lines a double bond with two shared pairs, and three lines a triple bond with three shared pairs." loading="lazy">
+  <figcaption>Atoms form as many covalent bonds as the electrons they need; each line is one shared pair.</figcaption>
+</figure>
+
 ## The eight required dot and cross molecules
 
 | Molecule | Bonds | Total outer electrons | Lone pairs |

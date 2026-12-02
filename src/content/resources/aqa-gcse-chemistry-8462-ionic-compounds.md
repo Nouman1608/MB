@@ -75,6 +75,11 @@ you its diagram.
 The chloride ion is drawn larger than the sodium ion in good models; a question may ask which sphere is
 which, and size is the clue.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-ionic-compounds--01-sodium-chloride-lattice.webp" width="900" height="696" alt="Left: a 2D slice of the sodium chloride lattice, a 4 by 4 grid of alternating small positive sodium ions and larger negative chloride ions. Right: ionic compounds form a giant lattice, a regular repeating pattern of alternating positive and negative ions, held together by strong electrostatic forces between oppositely charged ions in all directions. In 3D each ion has six neighbours of the opposite charge, the slice shows four. The ratio is 1 to 1, so the empirical formula is NaCl and there are no molecules." loading="lazy">
+  <figcaption>Sodium chloride: alternating Na⁺ and Cl⁻ ions in a regular lattice, ratio 1 : 1.</figcaption>
+</figure>
+
 ## Skill 1: deducing that a compound is ionic
 
 Look for **two kinds of particle with opposite charges** arranged in a **regular, repeating** pattern.

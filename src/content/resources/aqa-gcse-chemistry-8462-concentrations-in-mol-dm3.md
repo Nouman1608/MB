@@ -120,6 +120,11 @@ moles = 0.100 x 0.250 = 0.0250 mol
 mass = 0.0250 x 106 = 2.65 g
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-concentrations-in-mol-dm3--01-mass-moles-concentration.webp" width="900" height="656" alt="Higher tier only. Three boxes in a row: mass in grams, moles, and concentration in mol/dm³. Arrows above run left to right: divide by Mᵣ to go from mass to moles, and divide by V, the volume in dm³, to go from moles to concentration. Arrows below run right to left: multiply by V and multiply by Mᵣ. A fourth box, concentration in g/dm³, sits below concentration in mol/dm³: multiply by Mᵣ to go down to g/dm³ and divide by Mᵣ to go back. A note says V, the volume in dm³, equals volume in cm³ divided by 1000, so 250 cm³ is 0.250 dm³." loading="lazy">
+  <figcaption>Mass, moles and concentration (Higher tier only): divide by Mᵣ, then by the volume in dm³.</figcaption>
+</figure>
+
 ## Titration calculations
 
 In a **titration**, a measured volume of one solution is reacted with just enough of a second solution to

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 696" width="900" height="696" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="696" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The greenhouse effect</text>
+
+<rect x="50" y="250" width="490" height="80" rx="10" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="430" y="296" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="middle">Greenhouse gases</text>
+<rect x="50" y="470" width="490" height="50" rx="10" fill="#cfe0bf" stroke="#2e6b62" stroke-width="3"/>
+<text x="300" y="503" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Earth’s surface</text>
+<circle cx="95" cy="150" r="36" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="95" y="156" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Sun</text>
+<line x1="110" y1="190" x2="160" y2="466" stroke="#8a6d0d" stroke-width="5" marker-end="url(#ahO)"/>
+<circle cx="76" cy="228" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/><text x="76" y="234" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<circle cx="76" cy="495" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/><text x="76" y="501" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<line x1="250" y1="466" x2="250" y2="336" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<circle cx="222" cy="400" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/><text x="222" y="406" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<circle cx="76" cy="290" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/><text x="76" y="296" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<line x1="340" y1="336" x2="340" y2="466" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<circle cx="370" cy="400" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/><text x="370" y="406" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<line x1="320" y1="246" x2="275" y2="160" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<line x1="400" y1="246" x2="430" y2="160" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<line x1="470" y1="246" x2="520" y2="190" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<line x1="250" y1="104" x2="300" y2="104" stroke="#8a6d0d" stroke-width="5" marker-end="url(#ahO)"/>
+<text x="312" y="110" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">short wavelength</text>
+<line x1="250" y1="132" x2="300" y2="132" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<text x="312" y="138" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">long wavelength infrared</text>
+<circle cx="590" cy="119" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/><text x="590" y="125" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="620" y="124" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Short wavelength</text>
+<text x="620" y="145.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">radiation from the Sun</text>
+<text x="620" y="167.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">passes through the</text>
+<text x="620" y="188.79999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">atmosphere.</text>
+<circle cx="590" cy="227.39999999999998" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/><text x="590" y="233.39999999999998" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="620" y="232.39999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">The Earth’s surface</text>
+<text x="620" y="253.99999999999997" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">absorbs it and warms.</text>
+<circle cx="590" cy="292.59999999999997" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/><text x="590" y="298.59999999999997" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="620" y="297.59999999999997" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">The surface emits long</text>
+<text x="620" y="319.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">wavelength infrared</text>
+<text x="620" y="340.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">radiation.</text>
+<circle cx="590" cy="379.40000000000003" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/><text x="590" y="385.40000000000003" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="620" y="384.40000000000003" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Greenhouse gases absorb</text>
+<text x="620" y="406.00000000000006" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">some of it.</text>
+<circle cx="590" cy="444.6000000000001" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/><text x="590" y="450.6000000000001" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<text x="620" y="449.6000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">They re-radiate it in</text>
+<text x="620" y="471.2000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">all directions, some</text>
+<text x="620" y="492.8000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">back to the surface, so</text>
+<text x="620" y="514.4000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">the Earth is warmer.</text>
+<rect x="50" y="564" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="600" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Greenhouse gases: water vapour, carbon dioxide and methane. They absorb and</text><text x="70" y="630" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">re-radiate infrared; they do not reflect sunlight.</text>
+</svg>

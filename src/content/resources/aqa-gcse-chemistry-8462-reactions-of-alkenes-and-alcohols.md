@@ -83,6 +83,11 @@ In an **addition reaction**, atoms add **across the C=C bond**. The double bond 
 The product of hydrogen addition is an **alkane**. The product of water addition is an **alcohol**. The
 product of halogen addition is a compound with one halogen atom on each carbon.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-reactions-of-alkenes-and-alcohols--01-ethene-addition-reactions.webp" width="900" height="581" alt="Table of addition reactions of ethene, C2H4. With hydrogen, using a nickel catalyst at about 60 degrees Celsius, the product is ethane, C2H6, an alkane. With steam, using a phosphoric acid catalyst at high temperature and pressure, the product is ethanol, C2H5OH, an alcohol. With bromine at room temperature, the product is a dihaloalkane, C2H4Br2. Atoms add across the C=C bond, which becomes a single bond, and only one product forms." loading="lazy">
+  <figcaption>Ethene adds hydrogen, steam or bromine across C=C to give ethane, ethanol or a dihaloalkane.</figcaption>
+</figure>
+
 ### Worked example 1: bromine and propene
 
 *Draw the product of propene with bromine and write the equation.*

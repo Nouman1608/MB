@@ -62,6 +62,11 @@ Use the balanced equation and include the balancing numbers when finding Mr tota
 
 A reaction that makes only one product has an atom economy of 100%.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-yield-and-atom-economy--01-yield-atom-economy.webp" width="900" height="660" alt="Two panels with bars from 0 to 100 percent. Percentage yield equals actual mass of product divided by maximum theoretical mass, times 100: with a theoretical mass of calcium oxide of 28.0 g and 22.4 g obtained, 22.4 ÷ 28.0 × 100 = 80 percent. Atom economy equals Mᵣ of desired product divided by the sum of Mᵣ of all reactants, times 100: for CaCO3 → CaO + CO2 with desired product CaO, 56 ÷ 100 × 100 = 56 percent." loading="lazy">
+  <figcaption>Percentage yield (22.4 g of 28.0 g gives 80%) and atom economy (CaO from CaCO₃ gives 56%).</figcaption>
+</figure>
+
 ## Theoretical mass method (HT only)
 
 1. Balanced equation.

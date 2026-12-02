@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 656" width="900" height="656" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="656" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Why the mass seems to change</text>
+
+<rect x="50" y="100" width="255" height="400" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="68" y="134" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">Metal burns in air</text>
+<rect x="322" y="100" width="255" height="400" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="340" y="134" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">Metal carbonate heated</text>
+<rect x="595" y="100" width="255" height="400" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="613" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Closed flask</text>
+<path d="M127.5,270 L139.5,314 L215.5,314 L227.5,270 Z" fill="#ffffff" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/><ellipse cx="177.5" cy="308" rx="30" ry="9" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2"/>
+<line x1="177.5" y1="195" x2="177.5" y2="260" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<text x="177.5" y="180" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">oxygen from air</text>
+<path d="M399.5,270 L411.5,314 L487.5,314 L499.5,270 Z" fill="#ffffff" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/><ellipse cx="449.5" cy="308" rx="30" ry="9" fill="#cbbf9f" stroke="#1e2a44" stroke-width="2"/>
+<line x1="449.5" y1="260" x2="449.5" y2="195" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="449.5" y="180" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">carbon dioxide gas</text>
+<path d="M706.5,210 L706.5,250 L664.5,314 L780.5,314 L738.5,250 L738.5,210" fill="#ffffff" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
+<rect x="700.5" y="198" width="44" height="14" rx="3" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="722.5" y="180" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">nothing can escape</text>
+<text x="177.5" y="370" font-size="21" font-weight="700" fill="#b5602e" text-anchor="middle">Mass goes up</text>
+<text x="70" y="406" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Oxygen from the air</text>
+<text x="70" y="428.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">joins the metal to</text>
+<text x="70" y="450.79999999999995" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">make the oxide.</text>
+<text x="449.5" y="370" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="middle">Mass goes down</text>
+<text x="342" y="406" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Carbon dioxide gas</text>
+<text x="342" y="428.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">escapes into the air.</text>
+<text x="722.5" y="370" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Mass stays the same</text>
+<text x="615" y="406" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">No gas can escape.</text>
+<rect x="50" y="524" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="560" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">No atoms are lost or made. A change in mass in an open container is a gas being</text><text x="70" y="590" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">added or escaping.</text>
+</svg>

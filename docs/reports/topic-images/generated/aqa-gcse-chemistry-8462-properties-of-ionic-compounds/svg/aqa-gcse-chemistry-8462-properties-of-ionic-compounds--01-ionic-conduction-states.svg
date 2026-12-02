@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 676" width="900" height="676" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="676" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">When do ionic compounds conduct?</text>
+
+<rect x="50" y="100" width="255" height="420" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Solid</text>
+<rect x="322" y="100" width="255" height="420" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="340" y="134" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">Molten</text>
+<rect x="595" y="100" width="255" height="420" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="613" y="134" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">In aqueous solution</text>
+<circle cx="112" cy="200" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="112" y="207" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="178" cy="200" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="178" y="207" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="244" cy="200" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="244" y="207" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="112" cy="266" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="112" y="273" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="178" cy="266" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="178" y="273" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="244" cy="266" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="244" y="273" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="112" cy="332" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="112" y="339" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="178" cy="332" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="178" y="339" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="244" cy="332" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="244" y="339" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="382" cy="200" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="382" y="207" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="472" cy="220" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="472" y="227" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="532" cy="190" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="532" y="197" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="422" cy="280" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="422" y="287" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="512" cy="300" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="512" y="307" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="382" cy="350" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="382" y="357" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="462" cy="355" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="462" y="362" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="532" cy="370" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="532" y="377" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="655" cy="200" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="655" y="207" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="745" cy="220" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="745" y="227" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="805" cy="190" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="805" y="197" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="695" cy="280" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="695" y="287" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="785" cy="300" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="785" y="307" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="655" cy="350" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="655" y="357" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="735" cy="355" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="735" y="362" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="805" cy="370" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="805" y="377" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<text x="177.5" y="436" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Ions fixed in the lattice</text>
+<text x="177.5" y="476" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Does not conduct</text>
+<text x="449.5" y="436" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Ions are free to move</text>
+<text x="449.5" y="476" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">Conducts</text>
+<text x="722.5" y="436" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Ions are free to move</text>
+<text x="722.5" y="476" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">Conducts</text>
+<rect x="50" y="544" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="580" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The particles that carry the charge are ions. Charge can flow only when the</text><text x="70" y="610" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">ions are free to move.</text>
+</svg>

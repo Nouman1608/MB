@@ -105,6 +105,11 @@ ground, lakes and rivers. Most potable water is produced by:
 | Filter beds | Remove insoluble particles |
 | Sterilise | Kill bacteria and other microbes that cause disease |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-using-the-earths-resources-and-obtaining-potable-water--01-potable-water-steps.webp" width="900" height="637" alt="Four steps to produce potable water in the UK. 1: choose a fresh water source with low levels of dissolved salts, such as a reservoir, river or aquifer. 2: filter beds remove insoluble solids. 3: sterilise with chlorine, ozone or ultraviolet light to kill microbes. 4: potable water, safe to drink, with low dissolved salts and microbes; it is not pure water. A box below says that salty water needs desalination when fresh water is limited, using distillation or reverse osmosis, both needing large amounts of energy." loading="lazy">
+  <figcaption>Potable water from fresh water: choose a source, filter, sterilise. Salty water needs desalination.</figcaption>
+</figure>
+
 ### Treating salty water: desalination
 
 If supplies of fresh water are limited, **desalination** of salty water or sea water may be needed. Methods:
