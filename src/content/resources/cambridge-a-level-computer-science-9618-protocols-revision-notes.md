@@ -61,6 +61,11 @@ Without these, devices could not interpret each other's data. Published standard
 - IP addresses stay the same end to end; hardware addresses change at every hop.
 - Port numbers direct data to the right application on a host.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-protocols--01-encapsulation-down-the-stack.webp" width="900" height="700" alt="Four rows, one per TCP/IP layer. The application layer holds application data. The transport layer adds a header with port numbers and sequence numbers, making a segment. The internet layer adds source and destination IP addresses, making a packet. The link layer adds hardware (MAC) addresses, making a frame. Going up the stack each layer removes its header; IP addresses stay the same end to end while hardware addresses change at every hop." loading="lazy">
+  <figcaption>Each layer adds its header on the way down: segment, packet, frame.</figcaption>
+</figure>
+
 ## The six protocols
 
 | Protocol | Purpose | Key feature |

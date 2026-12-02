@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-computer-science-9618-data-representation--01-conversion-214.webp",
+  "width": 900,
+  "height": 600,
+  "after": "## Number systems and conversion",
+  "alt": "The denary value 214 written in binary as 11010110 with place values 128, 64, 32, 16, 8, 4, 2 and 1. The place values with a 1 add up as 128 + 64 + 16 + 4 + 2 = 214. Grouping the bits in fours gives 1101, which is hexadecimal D, and 0110, which is 6, so 214 is &D6. Check: 13 times 16 plus 6 is 214.",
+  "caption": "214 in binary and hexadecimal: 11010110 = &D6, and 13 × 16 + 6 = 214.",
+  "bytes": 51370
+ }
+]

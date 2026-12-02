@@ -67,6 +67,11 @@ A **full adder** adds A, B and a carry in (Cin):
 
 S is 1 when an odd number of inputs are 1, so S = A ⊕ B ⊕ Cin. Cout is 1 when two or more inputs are 1. A full adder can be built from two half adders and an OR gate: the first half adder adds A and B; the second adds that sum to Cin; Cout is the OR of the two carries. Chaining full adders, each carry out feeding the next carry in, adds multi-bit numbers.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-boolean-algebra-and-logic-circuits--01-full-adder-from-half-adders.webp" width="900" height="500" alt="A full adder circuit. Inputs A and B enter half adder 1, whose sum A XOR B passes into half adder 2 together with the carry in Cin. Half adder 2 gives the sum output S. The carry from half adder 1 (A AND B) and the carry from half adder 2 ((A XOR B) AND Cin) are the two inputs of an OR gate, which gives the carry out Cout." loading="lazy">
+  <figcaption>A full adder is two half adders plus one OR gate that combines their carries.</figcaption>
+</figure>
+
 ## Flip-flops as data storage
 
 A **flip-flop** is a circuit with two stable states, so it can store one bit. Its output depends on its inputs **and** on its previous output, because the outputs are fed back into the gates. Eight flip-flops side by side form an 8-bit register; static RAM is built from flip-flop circuits.

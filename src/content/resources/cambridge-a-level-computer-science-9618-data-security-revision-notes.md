@@ -76,6 +76,11 @@ Security is the toolkit; privacy and integrity are two of the things it protects
 | Phishing | User training (check sender, never follow login links); email filtering; two-step authentication |
 | Pharming | Check for a secure connection and the correct address in the browser; anti-virus to remove the redirecting code; use a trusted DNS service |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-data-security--01-threats-and-measures.webp" width="900" height="660" alt="Five threats and the methods that restrict each. Virus: anti-virus updated regularly, do not open unexpected attachments, scan removable media. Spyware: anti-spyware, a firewall blocking unknown outgoing connections, on-screen keypads or two-step login. Hacker: firewall, strong passwords with lockout after failed attempts, keep software updated, access rights, encryption. Phishing: user training, email filtering, two-step authentication. Pharming: check for a secure connection and the correct address, anti-virus to remove the redirecting code, a trusted DNS service." loading="lazy">
+  <figcaption>Each threat is restricted by a combination of methods, not one measure alone.</figcaption>
+</figure>
+
 ## Protecting the data itself
 
 - **Encryption**: stolen or intercepted data cannot be understood without the key.

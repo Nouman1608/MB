@@ -73,6 +73,11 @@ Divide by 8 for bytes, then by 1,024 for KiB or 1,048,576 for MiB. The header ad
 
 **Worked example 2: several changes at once.** The same image is resized to 2048 × 1536 and its colour depth is cut to 8 bits. Rather than recalculate from scratch, use ratios: doubling the width and the height multiplies the number of pixels by 4; halving the colour depth halves the bits per pixel. 4 × ½ = 2, so the new file is about 3 MiB. Showing the ratio reasoning in words earns credit in "explain the effect" questions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-multimedia-graphics-sound--01-file-size-worked-reminders.webp" width="900" height="630" alt="Two worked file-size calculations. Bitmap, 640 by 480 pixels with 4-bit colour depth: 640 times 480 times 4 is 1,228,800 bits, divided by 8 is 153,600 bytes, divided by 1,024 is 150 KiB. Sound, 10 seconds of stereo at 32,000 Hz with 16-bit resolution: 32,000 times 16 times 10 times 2 is 10,240,000 bits, divided by 8 is 1,280,000 bytes, divided by 1,024 is 1,250 KiB." loading="lazy">
+  <figcaption>Bitmap 640 × 480 at 4 bits is 150 KiB; 10 seconds of 16-bit stereo sound at 32,000 Hz is 1,250 KiB.</figcaption>
+</figure>
+
 ## Effects of changing resolution and colour depth
 
 | Change | Effect on quality | Effect on file size |

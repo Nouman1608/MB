@@ -77,6 +77,11 @@ Quick-recall notes for **5.2 Language Translators** (AS content, Paper 1). For f
 **Benefits:** one compiled version runs on any platform with a JVM; syntax errors are found before distribution; bytecode executes faster than interpreting the source; the source code is not given out.
 **Drawbacks:** every user needs a JVM; generally slower than native machine code.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-language-translators--01-java-partial-compilation.webp" width="900" height="620" alt="Java source code is translated by the Java compiler into bytecode. The bytecode is distributed to users, and on each user's computer a Java Virtual Machine interprets the bytecode. Benefits: one compiled version runs on any platform with a JVM, syntax errors are found before distribution, bytecode runs faster than interpreting the source, and the source is not given out. Drawbacks: every user needs a JVM and it is generally slower than native machine code." loading="lazy">
+  <figcaption>Java is compiled to bytecode once; each user's JVM then interprets that bytecode.</figcaption>
+</figure>
+
 ## IDE features (learn them in the syllabus groups)
 
 | Group | Feature | One-line use |

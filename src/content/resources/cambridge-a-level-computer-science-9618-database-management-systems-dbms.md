@@ -39,6 +39,11 @@ The first statement is written as "features that address the issues", so most ma
 
 A **database management system** is the software that sits between the stored data and everyone who uses it: users, application programs and developers. Nobody reads or writes the data files directly; every request goes through the DBMS. That single point of control is why the DBMS can solve the file-based problems: it can enforce one set of rules, one set of permissions and one description of the data for everybody.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-database-management-systems-dbms--01-all-access-through-the-dbms.webp" width="900" height="610" alt="Users and programs send requests to the DBMS, which sits between them and the data. The DBMS applies one definition (the data dictionary), one set of rules (data integrity) and one set of permissions (access rights) to every user and program, and reads from and writes to the database. A note lists what a data dictionary holds: table and field names, data types and sizes, keys, relationships, validation rules, indexes and access rights." loading="lazy">
+  <figcaption>Every user and program reaches the data through the DBMS, which applies one definition, one set of rules and one set of permissions.</figcaption>
+</figure>
+
 ## Data management and the data dictionary
 
 The DBMS manages how data is stored, retrieved and updated, and keeps a **data dictionary**: a store of **metadata**, data about the data. For one table in an invented gym database, the dictionary might hold:

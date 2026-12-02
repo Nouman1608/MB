@@ -135,6 +135,11 @@ X = (A NAND B) AND (B XOR C)
 
 Notice that input B feeds two gates. When reading a circuit, follow every branch of a wire: a junction dot means one input is shared.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-logic-gates-and-logic-circuits--01-circuit-and-truth-table.webp" width="900" height="520" alt="A logic circuit with inputs B, A and C. An OR gate takes A and B and feeds a NOT gate; an AND gate takes A and C; an OR gate combines the NOT output and the AND output to give X. The truth table for A, B, C gives X as 1, 1, 0, 0, 0, 1, 0, 1 for the eight rows in binary order." loading="lazy">
+  <figcaption>The circuit for X = NOT (A OR B) OR (A AND C) and its truth table: X is 1 in rows 000, 001, 101 and 111.</figcaption>
+</figure>
+
 ## Translating problem statements
 
 | Words in the statement | Logic |

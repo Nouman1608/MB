@@ -97,6 +97,11 @@ Sensors in the syllabus: **temperature, pressure, infra-red, sound**. Analogue r
 
 **Feedback loop:** measure → compare with set value → act → change is measured at the next reading → repeat.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-computers-and-their-components--01-control-feedback-loop.webp" width="900" height="550" alt="A four-step loop. Sensors measure; the reading is compared with the set value; actuators act to change the conditions; the change is measured at the next reading and the loop repeats. A note says a monitoring system stops after the measuring step, recording, displaying or raising alarms without changing conditions." loading="lazy">
+  <figcaption>Control systems measure, compare with a set value, act, and measure the change at the next reading.</figcaption>
+</figure>
+
 ## Exam traps
 
 - ROM types EEPROM and flash **can** be rewritten.

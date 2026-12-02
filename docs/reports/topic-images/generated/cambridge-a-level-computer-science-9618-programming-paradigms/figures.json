@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-computer-science-9618-programming-paradigms--01-matching-paradigm-to-task.webp",
+  "width": 900,
+  "height": 620,
+  "after": "## What a paradigm is",
+  "alt": "Four tasks with the suitable paradigm and the reason. Controlling a device register bit by bit: low-level, because it gives direct access to memory addresses and registers. A short calculation script: imperative, a clear step-by-step method. A large system with many kinds of related item: object-oriented, for encapsulation, inheritance and reuse. Answering questions from a set of known relationships: declarative, with facts and rules queried with goals.",
+  "caption": "Low-level, imperative, object-oriented and declarative paradigms matched to the tasks they suit.",
+  "bytes": 85882
+ }
+]

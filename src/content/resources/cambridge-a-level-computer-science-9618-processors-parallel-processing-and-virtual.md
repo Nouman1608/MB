@@ -74,6 +74,11 @@ RISC suits pipelining because instructions are the same length (so the fetch sta
 
 This explains why branches reduce, but do not remove, the benefit of pipelining.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-processors-parallel-processing-and-virtual--01-pipeline-ten-instructions.webp" width="900" height="676" alt="A grid of 10 instructions through the five pipeline stages IF, ID, OF, IE and WB. Each instruction starts one clock cycle after the one before, so all 10 finish in 14 cycles: 5 plus 10 minus 1. Without pipelining the same instructions would take 5 times 10, which is 50 cycles. No hazards are assumed." loading="lazy">
+  <figcaption>With no hazards, 10 instructions take 14 cycles in a five-stage pipeline instead of 50.</figcaption>
+</figure>
+
 ## Interrupt handling on CISC and RISC processors
 
 In a processor without a pipeline, the processor checks for interrupts at the end of each fetch-execute cycle. On a CISC processor an instruction may take many clock cycles, so the interrupt may wait until that long instruction completes before it is serviced. Then the register contents are saved, the interrupt service routine runs, and the registers are restored.

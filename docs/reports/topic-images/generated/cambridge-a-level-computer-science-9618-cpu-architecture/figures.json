@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-computer-science-9618-cpu-architecture--01-fetch-register-transfers.webp",
+  "width": 900,
+  "height": 620,
+  "after": "## Register transfer notation",
+  "alt": "Four register transfers of the fetch stage. Step 1: the contents of the PC are copied to the MAR. Step 2: the PC is increased by 1. Step 3: the address in the MAR is sent to main memory and the contents of that location are placed in the MDR. Step 4: the contents of the MDR are copied to the CIR. The control unit then decodes the instruction in the CIR.",
+  "caption": "Fetch: MAR receives [PC], PC increases by 1, MDR receives the contents of the location addressed by MAR, CIR receives [MDR].",
+  "bytes": 60570
+ }
+]

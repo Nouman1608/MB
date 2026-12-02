@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-computer-science-9618-boolean-algebra-and-logic-circuits--01-full-adder-from-half-adders.webp",
+  "width": 900,
+  "height": 500,
+  "after": "## Adders",
+  "alt": "A full adder circuit. Inputs A and B enter half adder 1, whose sum A XOR B passes into half adder 2 together with the carry in Cin. Half adder 2 gives the sum output S. The carry from half adder 1 (A AND B) and the carry from half adder 2 ((A XOR B) AND Cin) are the two inputs of an OR gate, which gives the carry out Cout.",
+  "caption": "A full adder is two half adders plus one OR gate that combines their carries.",
+  "bytes": 45210
+ }
+]

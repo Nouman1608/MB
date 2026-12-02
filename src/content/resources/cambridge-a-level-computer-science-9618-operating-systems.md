@@ -83,6 +83,11 @@ A **process** is a program that is being executed.
 - Keeps processes separate and lets them **communicate** safely when they need to.
 - Prevents one process from monopolising the processor.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-operating-systems--01-five-management-tasks.webp" width="900" height="700" alt="The operating system manages the hardware and provides services and an interface through five tasks. Memory management allocates and frees memory, protects each process's memory and tracks free and used locations. File management covers the directory structure, create, open, save, copy, move, rename and delete, access rights and naming. Security management covers user accounts and authentication, access rights, security updates, a firewall and logs of access. Hardware management covers device drivers, interrupts, buffers and queues and detecting new devices. Process management schedules processes for multitasking, allocates resources and stops one process monopolising the processor." loading="lazy">
+  <figcaption>An operating system carries out memory, file, security, hardware and process management.</figcaption>
+</figure>
+
 ## Utility software
 
 Utility programs help to maintain, protect and optimise the computer. Each one named in the syllabus solves a specific problem.

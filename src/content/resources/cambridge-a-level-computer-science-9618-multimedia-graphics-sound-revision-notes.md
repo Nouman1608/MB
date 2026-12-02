@@ -72,6 +72,11 @@ bits → bytes: ÷ 8      bytes → KiB: ÷ 1,024      KiB → MiB: ÷ 1,024
 
 **Ratio shortcut.** File size is proportional to every factor in the formula. Double width and height → × 4. Halve the colour depth → × ½. Change from stereo to mono → × ½. Multiply the ratios together.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-multimedia-graphics-sound--01-file-size-worked-reminders.webp" width="900" height="630" alt="Two worked file-size calculations. Bitmap, 640 by 480 pixels with 4-bit colour depth: 640 times 480 times 4 is 1,228,800 bits, divided by 8 is 153,600 bytes, divided by 1,024 is 150 KiB. Sound, 10 seconds of stereo at 32,000 Hz with 16-bit resolution: 32,000 times 16 times 10 times 2 is 10,240,000 bits, divided by 8 is 1,280,000 bytes, divided by 1,024 is 1,250 KiB." loading="lazy">
+  <figcaption>Bitmap 640 × 480 at 4 bits is 150 KiB; 10 seconds of 16-bit stereo sound at 32,000 Hz is 1,250 KiB.</figcaption>
+</figure>
+
 ## Effects of changes
 
 | Change | Quality or accuracy | File size |
