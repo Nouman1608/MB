@@ -67,6 +67,11 @@ Also: births and immigration increase a population; deaths and emigration decrea
 
 The levelling occurs because of shortage of food, competition, predation and disease.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-ecosystems-and-biodiversity--01-growth-curve.webp" width="900" height="536" alt="A graph of population size against time showing an S-shaped curve in three phases. Phase 1, slow start, with few individuals. Phase 2, rapid increase, with plentiful resources. Phase 3, levelling off, as resources become limiting." loading="lazy">
+  <figcaption>Population growth starts slowly, speeds up, then levels off as resources become limiting.</figcaption>
+</figure>
+
 ## Predator and prey
 
 - Prey increase, so predators have more food and increase later.

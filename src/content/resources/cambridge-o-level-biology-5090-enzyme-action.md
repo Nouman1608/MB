@@ -70,6 +70,11 @@ Enzymes catalyse two kinds of reaction:
 
 In both cases the enzyme leaves unchanged.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-enzyme-action--01-six-steps.webp" width="900" height="770" alt="Six boxes joined by downward arrows. One: enzyme and substrate molecules collide. Two: the substrate enters the active site, which has a complementary shape. Three: an enzyme-substrate complex forms. Four: the reaction takes place in the active site. Five: the product or products are released. Six: the enzyme is unchanged and its active site is free to bind another substrate molecule." loading="lazy">
+  <figcaption>The same enzyme molecule can be used again and again.</figcaption>
+</figure>
+
 ## Specificity and the lock-and-key hypothesis
 
 Each enzyme catalyses only one reaction, or a small group of very similar reactions. This is **specificity**.

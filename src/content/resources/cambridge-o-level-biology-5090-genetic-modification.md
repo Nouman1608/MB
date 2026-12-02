@@ -53,6 +53,11 @@ People with Type 1 diabetes need insulin, a protein hormone. Insulin used to be 
 
 The names of the enzymes are not required at this level. What matters is that a gene is cut out, inserted into a plasmid and carried into a bacterium, which then makes the protein.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-genetic-modification--01-insulin-steps.webp" width="900" height="746" alt="Six boxes joined by downward arrows. One: the human insulin gene is cut out of human DNA. Two: a bacterial plasmid is cut open. Three: the gene is inserted into the plasmid. Four: the plasmid is put into bacteria. Five: the bacteria are grown in a fermenter and reproduce rapidly. Six: the insulin is extracted and purified." loading="lazy">
+  <figcaption>Bacteria carrying the human insulin gene make human insulin.</figcaption>
+</figure>
+
 ### Why bacteria are used
 
 This links to the biotechnology subtopic: bacteria reproduce rapidly, they contain plasmids, they can make complex protein molecules, and there are fewer ethical concerns than with using animals.

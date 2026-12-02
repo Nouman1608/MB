@@ -48,6 +48,11 @@ Two features do most of the sorting.
 
 Protoctists are the group that does not fit elsewhere. They have a nucleus, so they are not prokaryotes, and they are mostly single cells, so they are neither plants nor animals.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-features-of-organisms--01-five-kingdoms.webp" width="900" height="361" alt="A box labelled organisms, sorted by cell type, number of cells and how they feed, has five arrows to the five kingdoms. Animal: many cells with a nucleus, no cell wall, no chlorophyll, take in food. Plant: many cells with a nucleus, cellulose cell wall, chloroplasts with chlorophyll, photosynthesise. Fungus: nucleus, wall not cellulose (chitin), no chlorophyll, digest food outside the body and absorb it. Prokaryote: single cell with no nucleus, circular DNA, cell wall not cellulose, bacteria. Protoctist: mostly single-celled with a nucleus, for example Amoeba and Chlorella. Viruses are not placed in any kingdom." loading="lazy">
+  <figcaption>Cell type, number of cells and feeding method sort organisms into five kingdoms.</figcaption>
+</figure>
+
 ## The vertebrates
 
 **Vertebrates** are animals with a backbone. The syllabus lists five groups. Learn the features that **separate** one group from the others.

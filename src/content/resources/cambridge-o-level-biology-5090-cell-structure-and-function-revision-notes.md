@@ -31,6 +31,11 @@ These notes condense subtopic **1.1 Cell structure and function** of Cambridge O
 - **Plant cell (identify):** all of the above plus chloroplasts, sap vacuole and cellulose cell wall.
 - **Bacterial cell (describe):** ribosomes, circular DNA and plasmids, cytoplasm, cell membrane, cell wall.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-cell-structure-and-function--01-structures.webp" width="900" height="377" alt="A box labelled cells has three arrows leading to three boxes. The animal cell has ribosomes, mitochondria, nucleus, cytoplasm and cell membrane. The plant cell has all the animal cell structures plus chloroplasts, a sap vacuole and a cellulose cell wall. The bacterial cell has ribosomes, circular DNA and plasmids, cytoplasm, a cell membrane and a cell wall." loading="lazy">
+  <figcaption>The structures to learn for animal, plant and bacterial cells.</figcaption>
+</figure>
+
 ## Key terms and functions
 
 | Structure | Function, in exam wording |

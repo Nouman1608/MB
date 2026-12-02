@@ -73,6 +73,11 @@ These notes condense subtopic **14.5 Temperature control** of Cambridge O Level 
 | Hair erector muscles | Relax; hairs flat; less insulation | Contract; hairs upright; more insulation |
 | Shivering | None | Skeletal muscles contract rapidly; respiration releases heat |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-temperature-control--01-hot-and-cold.webp" width="900" height="434" alt="A box says temperature changes: receptors detect it and the hypothalamus is the control centre. Two arrows lead to two sets of responses that happen together. Too hot, to lose heat: more sweat, with evaporation cooling the skin; vasodilation, with more blood near the surface; hair erector muscles relax so hairs lie flat and give less insulation. Too cold, to conserve and make heat: little or no sweat; vasoconstriction, with less blood near the surface; hair erector muscles contract so hairs are upright and give more insulation; shivering, in which respiration releases heat." loading="lazy">
+  <figcaption>When hot, the body loses heat; when cold, it conserves heat and makes more.</figcaption>
+</figure>
+
 ## Key explanations
 
 - **Sweating cools** because the evaporation of water needs energy, and this energy is taken from the skin.

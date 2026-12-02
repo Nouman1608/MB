@@ -58,6 +58,11 @@ Large insoluble molecules (starch, protein, lipids) cannot cross the gut wall. D
 | Colon | Absorbs water |
 | Rectum and anus | Egestion |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-human-digestive-system--01-gut-route.webp" width="900" height="824" alt="Seven boxes joined by downward arrows showing the route of food. Mouth: ingestion, chewing and saliva with amylase. Oesophagus: carries food to the stomach. Stomach: churning, hydrochloric acid and protease. Duodenum: receives bile and pancreatic juice, and chemical digestion. Ileum: chemical digestion and absorption of nutrients. Colon: absorbs water. Rectum and anus: egestion of faeces." loading="lazy">
+  <figcaption>Food passes along the gut from mouth to anus, with a different job in each region.</figcaption>
+</figure>
+
 ## Enzymes
 
 | Enzyme | Substrate | End-product |

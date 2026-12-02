@@ -80,6 +80,11 @@ Insulin and glucagon have opposite effects and work against each other, which ke
 
 A good short summary is: **insulin lowers blood glucose; glucagon raises it.** A common memory aid is that insulin "puts glucose in store" and glucagon "gets glucose out".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-blood-glucose-control--01-feedback-loops.webp" width="900" height="563" alt="Two columns of boxes joined by downward arrows. Glucose too high: blood glucose rises above the set point; the pancreas detects the rise and secretes insulin; insulin is carried in the blood to the liver, which converts glucose to glycogen; blood glucose falls to the set point and insulin release falls. Glucose too low: blood glucose falls below the set point; the pancreas detects the fall and secretes glucagon; glucagon is carried in the blood to the liver, which converts glycogen to glucose; blood glucose rises to the set point and glucagon release falls." loading="lazy">
+  <figcaption>Insulin lowers blood glucose and glucagon raises it, each switched off when the set point is reached.</figcaption>
+</figure>
+
 ### The role of adrenaline
 
 Adrenaline also raises blood glucose. It is released in times of danger or excitement, and it causes the liver to release glucose, giving muscles extra fuel. It acts as an emergency boost rather than as part of the everyday control by insulin and glucagon.
