@@ -220,7 +220,7 @@ export function householdsFig() {
   o.push(t(450, 156, 'Disposable income = spending + saving', { size: 24, weight: 700, anchor: 'middle', fill: TD }));
   o.push(t(450, 218, 'A higher rate of interest affects three groups of households', { size: 20, weight: 700, anchor: 'middle' }));
   const g = [
-    ['New borrowers', 'Loans cost more', 'Fewer loans taken; less spending on cars, furniture and houses', BLUE, B],
+    ['New borrowers', 'Loans cost more', 'Fewer loans taken; fewer purchases on credit', BLUE, B],
     ['Variable-rate borrowers', 'Repayments on current debts rise', 'Less income left to spend', ORANGE, R],
     ['Savers', 'Saving earns more', 'More saving; but savers living on interest have more income to spend', GREEN, '#4f7a2f'],
   ];
@@ -303,14 +303,15 @@ export function povertyFig() {
   const absLine = 60, med = 150, relLine = 90;
   hs.forEach((h, i) => {
     const x = ox + 20 + i * 88;
-    const poor = h < relLine || h < absLine;
-    o.push(rect(x, oy - h, 70, h, poor ? '#e9c3a8' : C.tealLight, poor ? R : TD, 2.5, 4));
+    const belowAbs = h < absLine, belowRel = h < relLine;
+    o.push(rect(x, oy - h, 70, h, belowAbs ? '#e9c3a8' : belowRel ? '#b9cce6' : C.tealLight, belowAbs ? R : belowRel ? B : TD, 2.5, 4));
   });
   const hl = (y, col, w, dash) => '<line x1="' + ox + '" y1="' + (oy - y) + '" x2="' + (ox + aw) + '" y2="' + (oy - y) + '" stroke="' + col + '" stroke-width="' + w + '"' + (dash ? ' stroke-dasharray="' + dash + '"' : '') + '/>';
   o.push(hl(absLine, R, 3.5), hl(med, C.muted, 2.5, '8 6'), hl(relLine, B, 3.5, '3 5'));
   o.push(t(ox + aw + 14, oy - med + 5, 'Median income', { size: 16, fill: C.muted }));
   o.push(t(ox + aw + 14, oy - relLine + 5, 'Relative line', { size: 16, weight: 700, fill: B }));
   o.push(t(ox + aw + 14, oy - absLine + 5, 'Absolute line', { size: 16, weight: 700, fill: R }));
+  o.push(rect(ox + aw + 14, oy - 290, 18, 14, '#e9c3a8', R, 2, 3), t(ox + aw + 38, oy - 278, 'Below both lines', { size: 14 }), rect(ox + aw + 14, oy - 268, 18, 14, '#b9cce6', B, 2, 3), t(ox + aw + 38, oy - 256, 'Below relative line only', { size: 14 }));
   o.push(t(450, 122, 'Schematic only: six households ranked by income, not to scale', { size: 16, italic: true, anchor: 'middle', fill: C.muted }));
   o.push(bx(50, 485, 385, 190, 'Absolute poverty', [
     'Income too low to buy the basic necessities of life: food, clean water, shelter, clothing.',
