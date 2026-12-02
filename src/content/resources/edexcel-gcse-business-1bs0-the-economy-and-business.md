@@ -49,6 +49,11 @@ The most important idea in this item is that the same change in the economy affe
 - Does it **import** materials, or **export** its products?
 - Are its **costs mainly wages**, materials or rent?
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-the-economy-and-business--01-effects-at-a-glance.webp" width="900" height="640" alt="Table of eight economic changes with the typical effect on sales, the typical effect on costs and who may gain: rising unemployment, rising consumer income, rising inflation, rising interest rates, rising taxes on income, rising taxes on profits, a weaker pound and a stronger pound." loading="lazy">
+  <figcaption>Eight economic changes, their typical effect on sales and costs, and who may gain.</figcaption>
+</figure>
+
 ## Unemployment
 
 Unemployment is when people who want to work cannot find a job.

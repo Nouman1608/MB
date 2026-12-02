@@ -54,6 +54,11 @@ These notes condense content item 2.1.3 Business and globalisation, part of Topi
 
 **Quick landed-cost check.** Corrin Glassware can buy a vase abroad for £3.50, with £0.40 freight and an 8% tariff on the £3.50. Tariff = £0.28, so landed cost = £3.50 + £0.40 + £0.28 = **£4.18**. Compare that, not £3.50, with the UK price.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-business-and-globalisation--01-landed-cost.webp" width="900" height="554" alt="Landed cost of an imported vase: price abroad £3.50, freight £0.40 and an 8 per cent tariff on £3.50 of £0.28 give a landed cost of £4.18, which should be compared with the UK price. A tariff is passed on to buyers: a £60 product facing a 15 per cent tariff costs the overseas buyer £69." loading="lazy">
+  <figcaption>Landed cost adds freight and tariff to the overseas price; a tariff also raises the price an overseas buyer pays.</figcaption>
+</figure>
+
 ## Exports
 
 **Why:** growth beyond a crowded home market; higher output can lower unit costs; risk spread across several markets.

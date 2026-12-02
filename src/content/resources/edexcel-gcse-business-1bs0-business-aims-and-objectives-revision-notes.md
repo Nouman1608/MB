@@ -53,6 +53,11 @@ These notes condense content item 1.3.1, Business aims and objectives, from Topi
 
 "Increase sales" is weak. "Increase sales revenue by 10% by the end of next year" is useful.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-business-aims-and-objectives--01-useful-objective.webp" width="900" height="376" alt="An objective is useful when it says what is measured, has a target figure and has a time limit. Weak: increase sales. Useful: increase sales revenue by 10 per cent by the end of next year. An aim is a long-term general goal; an objective is a specific measurable target with a time limit." loading="lazy">
+  <figcaption>Three tests of a useful objective, with a weak and a useful example.</figcaption>
+</figure>
+
 ### Checking an objective
 - Work out the target figure (for example original × 1.15 for a 15% rise).
 - Compare the actual figure with the target, not just with last year.

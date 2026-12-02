@@ -75,6 +75,11 @@ Tamsin plans to repair bikes from a van. She has £6,000 of savings, needs no lo
 
 Now change one fact: Tamsin wants a workshop with a £45,000 bank loan and two employees. The possible debts are now far larger than her savings, so the case for a private limited company becomes much stronger. The best option depends on the facts in the source, and that is exactly what an Analyse or Justify answer should show.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-options-for-start-up-and-small-businesses--01-ownership-compared.webp" width="900" height="400" alt="Table comparing sole trader, partnership and private limited company. Sole trader: full control and all the profit; unlimited liability and limited capital; suits low-risk small-scale start-ups. Partnership: more capital and skills; unlimited liability and disagreements; suits owners who need a partner's skills or money. Private limited company: limited liability; paperwork and shared profit and control; suits start-ups with large borrowing or several investors." loading="lazy">
+  <figcaption>Main advantage, main disadvantage and best use of each start-up form of ownership.</figcaption>
+</figure>
+
 ## Partnerships: shared skills, shared risk
 
 A partnership brings in more capital and a wider mix of skills than one person can offer, and the workload and decisions are shared. The less obvious disadvantage is that, in an ordinary partnership, each partner can be responsible for debts that another partner ran up for the business. Disagreements over how hard each partner works, or what to do with profit, are a common reason partnerships end. Many partners therefore write a partnership agreement covering how profit is shared and what happens if one partner wants to leave. Mentioning that agreement shows you understand how owners reduce the risks of this option.

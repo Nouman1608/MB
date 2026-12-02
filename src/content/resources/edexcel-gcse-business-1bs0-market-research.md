@@ -61,6 +61,11 @@ A small business with little money often starts with free secondary research, th
 ### Survey or questionnaire?
 The specification lists both. A **survey** is the process of gathering answers from a sample of people, which might be done face to face, by phone or online. A **questionnaire** is the written list of questions used to collect the answers. A survey often uses a questionnaire.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-market-research--01-primary-v-secondary.webp" width="900" height="402" alt="Table comparing primary and secondary research. Primary research usually costs more, is slower, is specific to the business, is up to date, and is best for opinions about the business's own idea. Secondary research is often low cost or free, quicker, often not specific, may be out of date, and is best for background facts about the market and population." loading="lazy">
+  <figcaption>Primary research against secondary research: cost, time, relevance, currency and best use.</figcaption>
+</figure>
+
 ## Part 3: writing questions that produce useful data
 
 The way a question is written decides the kind of data it produces.

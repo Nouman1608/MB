@@ -75,6 +75,11 @@ The importance of external influences on business: possible responses by the bus
 | Weaker pound | Switch to UK suppliers; target exports |
 | Higher taxes on spending | Absorb some of the rise; promote value |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-external-influences--01-responses-by-change.webp" width="900" height="571" alt="Table of nine external changes and possible business responses, covering new technology, payment methods, minimum wage, product rules, falling incomes, rising interest rates, inflation, a weaker pound and higher taxes on spending." loading="lazy">
+  <figcaption>Nine external changes and the responses a business might make to each.</figcaption>
+</figure>
+
 ## Five tests for judging a response
 
 1. Cost: can the business afford it?

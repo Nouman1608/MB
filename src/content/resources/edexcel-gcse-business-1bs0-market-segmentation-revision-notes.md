@@ -67,6 +67,11 @@ How businesses use market segmentation to target customers:
 
 Mini example: 3,000 households, 8% interested, £25 a month each. 3,000 × 8% = 240 households; 240 × £25 = £6,000 a month.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-market-segmentation--01-valuing-a-segment.webp" width="900" height="330" alt="Three steps for valuing a segment. Size: 3,000 households. Interested customers: 3,000 times 8 per cent equals 240 households. Segment value: 240 times £25 equals £6,000 a month. Compare the value of segments, not just their size." loading="lazy">
+  <figcaption>Valuing a segment: 3,000 households, 8% interested, £25 a month each is worth £6,000 a month.</figcaption>
+</figure>
+
 ### Market mapping steps
 1. Choose two features customers care about (price and quality, basic and luxury, and so on).
 2. Place each existing business on the map.

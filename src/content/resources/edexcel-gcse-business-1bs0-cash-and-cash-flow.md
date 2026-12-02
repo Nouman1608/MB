@@ -98,6 +98,11 @@ In February Fellside makes a **profit of £600** but its cash **falls by £1,400
 - Possible actions: arrange an overdraft of at least £1,500 for three months; ask customers for a deposit; offer a small discount for quick payment; ask the materials supplier for credit so that payments are made a month later.
 - April's recovery shows the problem is temporary, which makes short-term finance more suitable than a long-term loan (sources are covered in 1.3.4).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-cash-and-cash-flow--01-forecast-rows.webp" width="900" height="546" alt="Cash-flow forecast for Pebble Cove Café in pounds. July: inflows 7,000, outflows 7,800, net cash flow minus 800, opening balance 2,000, closing balance 1,200. August: inflows 6,500, outflows 7,200, net minus 700, opening 1,200, closing 500. September: inflows 9,000, outflows 7,400, net 1,600, opening 500, closing 2,100." loading="lazy">
+  <figcaption>Net cash flow is inflows minus outflows; each closing balance is the next month's opening balance.</figcaption>
+</figure>
+
 ## Part 4: working out missing values
 
 Rearrange the Appendix 3 formulae:

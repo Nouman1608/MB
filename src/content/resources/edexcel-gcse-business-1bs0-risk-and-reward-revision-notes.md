@@ -50,6 +50,11 @@ The heading is "the impact of risk and reward on business activity", so be ready
 ### How the risks link
 Lack of security (no fixed wage) → a poor period brings financial loss → repeated losses or no cash → business failure.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-risk-and-reward--01-risk-and-reward-chains.webp" width="900" height="479" alt="Two chains. Risks: lack of security (no fixed wage) leads to financial loss in a poor period, which leads to business failure after repeated losses or no cash. Rewards: the business meets customers' needs, leading to business success, leading to profit for the owner, who also enjoys independence." loading="lazy">
+  <figcaption>Risks and rewards each follow a chain: lack of security to failure, and meeting needs to profit and independence.</figcaption>
+</figure>
+
 ### How the rewards link
 The business meets customers' needs → business success → profit for the owner, who also enjoys independence.
 

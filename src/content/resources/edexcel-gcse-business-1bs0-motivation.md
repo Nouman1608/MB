@@ -86,6 +86,11 @@ The schemes give the same pay when commission equals the £400 difference in bas
 
 Using the figures: Scheme A rewards strong sellers and costs Calder less in a poor month, so the business shares the risk with the salesperson. A new salesperson may prefer Scheme B's security. A judgement could recommend Scheme A for experienced staff and Scheme B during a new employee's first months.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-motivation--01-motivation-methods.webp" width="900" height="671" alt="Table of eight motivation methods, whether financial or non-financial, who each suits and its drawback. Financial: remuneration, bonus, commission, promotion and fringe benefits. Non-financial: job rotation, job enrichment and autonomy. Rotation means different tasks at the same level; enrichment means a more demanding job." loading="lazy">
+  <figcaption>Five financial and three non-financial motivation methods, with when each suits and its drawback.</figcaption>
+</figure>
+
 ## Non-financial methods: changing the job itself
 
 - **Job rotation** moves employees between tasks. It suits repetitive work where boredom is the problem, as at Hollins Print, and gives cover for absences. It does not make any single task more challenging.
