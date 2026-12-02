@@ -57,12 +57,22 @@ Then practise with the [domestic uses and safety practice questions](/resources/
 - Earth: **0 V**; carries a current **only if there is a fault**.
 - Insulation is colour coded **for easy identification**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-domestic-uses-and-safety--01-three-core-cable.webp" width="900" height="490" alt="The three wires in a three-core cable. Live is brown, carries the alternating pd from the supply and is at about 230 V. Neutral is blue, completes the circuit and is at or near earth potential, 0 V. Earth is green and yellow striped, is a safety wire that carries current only if there is a fault, and is at 0 V." loading="lazy">
+  <figcaption>Three-core cable: live (brown, about 230 V), neutral (blue, about 0 V), earth (green and yellow, 0 V).</figcaption>
+</figure>
+
 ## Ac and dc on a pd–time graph
 
 - Dc: a flat horizontal line, staying on one side of zero.
 - Ac: a repeating wave crossing zero, positive then negative.
 - Frequency = 1 ÷ time for one complete cycle.
 - Example: one cycle takes 0.020 s, so f = 1 ÷ 0.020 = **50 Hz**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-domestic-uses-and-safety--02-ac-and-dc.webp" width="900" height="500" alt="Two potential difference against time graphs. Direct pd is a flat horizontal line on one side of zero. Alternating pd is a repeating wave that crosses zero, positive then negative, with one cycle marked. UK mains is ac at 50 Hz, one cycle every 0.02 seconds, at about 230 volts." loading="lazy">
+  <figcaption>dc stays on one side of zero; ac repeats, crossing zero. UK mains: 50 Hz, about 230 V.</figcaption>
+</figure>
 
 ## The two dangers to explain
 

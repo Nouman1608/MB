@@ -58,6 +58,11 @@ Then practise with the [static electricity practice questions](/resources/aqa-gc
 2. Electrons are rubbed off one material and on to the other.
 3. The gainer becomes negative; the loser is left equally positive.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-static-electricity--01-charging-by-rubbing.webp" width="900" height="530" alt="Two insulating materials rubbed together. Electrons are rubbed off material A, which is left with an equal positive charge, and on to material B, which becomes negatively charged. Only electrons move; protons stay in the nuclei. The charges are equal in size and opposite in sign. Same types of charge repel and different types attract, both non-contact forces." loading="lazy">
+  <figcaption>Rubbing moves electrons from one insulator to the other: the gainer is negative, the loser equally positive.</figcaption>
+</figure>
+
 ## Forces
 
 - Same type of charge → **repel**. Different types → **attract**.
@@ -74,6 +79,11 @@ Then practise with the [static electricity practice questions](/resources/aqa-gc
 
 **Sphere field pattern:** straight radial lines, evenly spaced, starting at the surface. Arrows **out** for
 positive, **in** for negative. Lines are closest together near the surface.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-static-electricity--02-sphere-fields.webp" width="900" height="545" alt="Electric field of an isolated charged sphere drawn as straight radial lines. For a positive sphere the arrows point away from the sphere; for a negative sphere they point towards it. The lines are closest together at the surface, showing the field is strongest close to the object." loading="lazy">
+  <figcaption>Field of a charged sphere: radial lines, out for positive, in for negative, closest at the surface.</figcaption>
+</figure>
 
 ## Sparking in three steps
 

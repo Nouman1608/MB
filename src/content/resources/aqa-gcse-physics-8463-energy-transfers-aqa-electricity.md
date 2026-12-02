@@ -157,6 +157,11 @@ Four times the pd gives a quarter of the current and one sixteenth of the heatin
 How transformers work is in 4.7.3, which is Higher tier only; for this subtopic you only need what they do to the
 pd and why.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-energy-transfers-aqa-electricity--01-national-grid.webp" width="900" height="530" alt="A chain from power station to step-up transformer, transmission cables at high pd and low current, a step-down transformer, and homes at a safe lower pd. Four links explain the efficiency: step-up transformers raise the pd, a higher pd means a lower current for the same power P equals V I, lower current means much less heating of the cables (I squared R), so less energy is wasted." loading="lazy">
+  <figcaption>National Grid: high pd means low current, so less heating (I²R) in the cables.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Forgetting to square the current in P = I²R, or squaring the resistance.

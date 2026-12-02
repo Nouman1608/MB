@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 615" width="900" height="615" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="615" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The life cycle of a star</text>
+
+<rect x="20" y="250" width="108" height="56" rx="10" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/><text x="74" y="284" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Nebula</text>
+<rect x="160" y="250" width="108" height="56" rx="10" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/><text x="214" y="284" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Protostar</text>
+<rect x="300" y="250" width="108" height="56" rx="10" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/><text x="354" y="276" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Main</text><text x="354" y="296" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">sequence</text>
+<line x1="131" y1="278" x2="157" y2="278" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="271" y1="278" x2="297" y2="278" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="440" y="116" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">Sun-sized star</text>
+<rect x="440" y="130" width="108" height="56" rx="10" fill="#e8b4a0" stroke="#1e2a44" stroke-width="2.5"/><text x="494" y="156" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Red</text><text x="494" y="176" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">giant</text>
+<rect x="580" y="130" width="108" height="56" rx="10" fill="#f4f6f6" stroke="#1e2a44" stroke-width="2.5"/><text x="634" y="156" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">White</text><text x="634" y="176" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">dwarf</text>
+<rect x="720" y="130" width="108" height="56" rx="10" fill="#c9d0d8" stroke="#1e2a44" stroke-width="2.5"/><text x="774" y="156" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Black</text><text x="774" y="176" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">dwarf</text>
+<line x1="551" y1="158" x2="577" y2="158" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="691" y1="158" x2="717" y2="158" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="440" y="326" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Massive star</text>
+<rect x="440" y="340" width="108" height="56" rx="10" fill="#e8b4a0" stroke="#1e2a44" stroke-width="2.5"/><text x="494" y="366" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Red super</text><text x="494" y="386" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">giant</text>
+<rect x="580" y="340" width="108" height="56" rx="10" fill="#efe0a8" stroke="#1e2a44" stroke-width="2.5"/><text x="634" y="366" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Super-</text><text x="634" y="386" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">nova</text>
+<rect x="720" y="304" width="108" height="56" rx="10" fill="#c9d0d8" stroke="#1e2a44" stroke-width="2.5"/><text x="774" y="330" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Neutron</text><text x="774" y="350" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">star</text>
+<rect x="720" y="396" width="108" height="56" rx="10" fill="#7a8494" stroke="#1e2a44" stroke-width="2.5"/><text x="774" y="422" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Black</text><text x="774" y="442" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">hole</text>
+<text x="774" y="392" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">or</text>
+<line x1="551" y1="368" x2="577" y2="368" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="691" y1="360" x2="717" y2="332" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="691" y1="376" x2="717" y2="424" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<path d="M411 268 H424 V158 H436" fill="none" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<path d="M411 288 H424 V368 H436" fill="none" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="408" y="334" font-size="15" font-weight="700" fill="#4a5568" text-anchor="end">Mass decides the path</text>
+<rect x="20" y="470" width="860" height="120" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="40" y="504" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Every star starts: nebula → protostar → main sequence (hydrogen fuses to helium).</text>
+<text x="40" y="534" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">A Sun-sized star never becomes a supernova, neutron star or black hole.</text>
+<text x="40" y="562" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Elements heavier than iron form only in a supernova, which distributes them through the universe.</text>
+</svg>

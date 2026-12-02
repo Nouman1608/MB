@@ -78,6 +78,11 @@ An arrow represents a vector: **length** = magnitude (to scale), **direction** =
 
 Weight of a book and the support from a table are **not** a pair: different types, same object.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-forces-and-their-interactions--01-interaction-pairs.webp" width="900" height="500" alt="A book resting on a table. The weight of the book acts down on the book and the push of the table acts up on the book: these are equal and opposite but are different types of force on the same object, so they are not an interaction pair. The interaction pair is the book pushing down on the table and the table pushing up on the book: the same type of force, equal in size, opposite in direction and on different objects." loading="lazy">
+  <figcaption>An interaction pair is the same type of force, equal and opposite, on different objects.</figcaption>
+</figure>
+
 ## Weight
 
 ```

@@ -64,6 +64,11 @@ Step 3  bigger increase → receding faster → further away
 
 Example (invented): lab 656 nm; galaxy X 676 nm (+20 nm); galaxy Y 696 nm (+40 nm) → Y is faster and further.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-red-shift--01-red-shift-spectra.webp" width="900" height="640" alt="Three spectra with the same pattern of dark absorption lines. The laboratory spectrum has the lines at fixed wavelengths; galaxy X has every line shifted to a longer wavelength; galaxy Y has them shifted further. The increase in wavelength is the observed wavelength minus the laboratory wavelength. Further away means faster recession and a bigger increase in wavelength, evidence that space is expanding." loading="lazy">
+  <figcaption>Red-shift: the same absorption-line pattern at longer wavelengths; further galaxies show bigger shifts.</figcaption>
+</figure>
+
 ## The expanding universe
 
 - Pattern: speed away ∝ distance (for the data you are given, check speed ÷ distance is constant).

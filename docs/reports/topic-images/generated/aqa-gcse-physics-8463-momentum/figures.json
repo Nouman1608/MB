@@ -1,0 +1,20 @@
+[
+ {
+  "file": "aqa-gcse-physics-8463-momentum--01-conservation.webp",
+  "width": 900,
+  "height": 575,
+  "after": "## 4.5.7.2 Conservation of momentum",
+  "alt": "Two trolley diagrams for conservation of momentum with right taken as positive. When two objects stick together, m1 u1 plus m2 u2 equals m1 plus m2 times v. When two objects push apart from rest, the total momentum is zero before and after, so m1 v1 equals minus m2 v2 and the objects move off in opposite directions.",
+  "caption": "Conservation of momentum: stick together, and push apart from rest (total momentum stays zero).",
+  "bytes": 59984
+ },
+ {
+  "file": "aqa-gcse-physics-8463-momentum--02-safety-features.webp",
+  "width": 900,
+  "height": 500,
+  "after": "## 4.5.7.3 Changes in momentum (physics only)",
+  "alt": "A chain of four boxes. A safety feature deforms, so the time taken for the person’s momentum to change increases, so the rate of change of momentum decreases, so the force on the person decreases and there is less injury. Force equals the rate of change of momentum, F equals m delta v over delta t.",
+  "caption": "Safety features: longer time to change momentum means a smaller force (F = m Δv / Δt).",
+  "bytes": 80924
+ }
+]

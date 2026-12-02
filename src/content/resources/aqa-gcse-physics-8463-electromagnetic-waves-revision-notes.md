@@ -60,6 +60,11 @@ radio  microwave  infrared  visible (red→violet)  ultraviolet  X-rays  gamma
 
 *Worked reminder.* Microwaves at 12 GHz: λ = 3.0 × 10⁸ / 12 × 10⁹ = **0.025 m** (2.5 cm).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-electromagnetic-waves--01-em-spectrum.webp" width="900" height="400" alt="The electromagnetic spectrum from radio, microwave, infrared, visible light (red to violet), ultraviolet, X-rays to gamma rays, running from long wavelength and low frequency to short wavelength and high frequency. Uses are listed under each group, such as TV and radio, satellite communications and cooking, heaters and infrared cameras, fibre optic communications, energy efficient lamps and sun tanning, and medical imaging and treatments. All travel at the same speed in a vacuum or air." loading="lazy">
+  <figcaption>The electromagnetic spectrum: from radio (long wavelength, low frequency) to gamma rays (short wavelength, high frequency).</figcaption>
+</figure>
+
 ## Refraction
 
 - Air → glass: bends **towards** the normal (slows down).
