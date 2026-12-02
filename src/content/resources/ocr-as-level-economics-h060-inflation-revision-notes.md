@@ -109,6 +109,11 @@ Nominal rate 5%, inflation 2%: real rate about **+3%** (exactly 1.05 / 1.02 - 1 
 
 **Deflation:** "good" deflation follows productivity gains (AS shifts right, output rises). "Bad" deflation follows falling AD: delayed spending, a heavier real debt burden, higher real interest rates and job losses.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-inflation--01-demand-pull-and-cost-push.webp" width="900" height="648" alt="Two AD and SRAS diagrams. In demand-pull inflation AD shifts right, raising the price level and real output unless the economy is at full capacity. In cost-push inflation SRAS shifts left, raising the price level and lowering real output, with a risk of stagflation. Four cards define inflation, disinflation, deflation and hyperinflation." loading="lazy">
+  <figcaption>Demand-pull inflation comes from AD shifting right; cost-push inflation comes from SRAS shifting left.</figcaption>
+</figure>
+
 ## Exam traps
 
 - An index of 126.9 does not mean 26.9% inflation this year; it means prices are 26.9% above the base year.

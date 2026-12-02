@@ -61,6 +61,11 @@ A **market economy** (free market economy) is one in which most resources are pr
 
 In a **planned economy**, the state owns most resources and a central authority decides what is produced, how and for whom, often setting prices and output targets. A **mixed economy** combines both: markets allocate most goods, while the government provides some (such as defence and much of health care and education), taxes, regulates and redistributes. Every real economy is mixed; they differ in the share of decisions taken by the state. The UK, for example, has a large private sector alongside publicly funded health care and schooling.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-the-market-economy--01-market-economy-questions.webp" width="900" height="780" alt="A table showing how a market economy answers the three questions: what to produce is decided by consumer spending and the profit motive, how to produce by cost-minimising methods, and for whom by ability to pay. Two cards list the strengths (information, incentives, choice, responsiveness) and weaknesses (missing goods, externalities, information, inequality, market power, instability) of a market economy." loading="lazy">
+  <figcaption>A market economy answers what, how and for whom through prices and profit; its strengths come with six weaknesses.</figcaption>
+</figure>
+
 ## Strengths of a market economy
 
 Each point needs a chain of reasoning, not just a label.

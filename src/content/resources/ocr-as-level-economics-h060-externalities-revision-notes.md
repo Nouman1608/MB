@@ -48,6 +48,11 @@ These notes condense the specification requirement to explain, with the aid of a
 | **Negative** | MSC above MPC: overproduction (factory fumes, quarry dust) | MSB below MPB: overconsumption (loud music late at night, congestion from car use) |
 | **Positive** | MSC below MPC: underproduction (firm training general skills, orchard helping beekeepers) | MSB above MPB: underconsumption (vaccination, education) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-externalities--01-four-externality-cases.webp" width="900" height="804" alt="Four small diagrams. Negative production externality: MSC above MPC, market output above the optimum, overproduction. Negative consumption externality: MSB below MPB, overconsumption. Positive production externality: MSC below MPC, market output below the optimum, underproduction. Positive consumption externality: MSB above MPB, underconsumption. Each shows a shaded welfare loss triangle between the social curves." loading="lazy">
+  <figcaption>Production externalities move the cost curve and consumption externalities move the benefit curve; the shaded triangle is the welfare loss.</figcaption>
+</figure>
+
 ## Diagram checklist
 
 - Axes: price, cost and benefit (vertical); quantity (horizontal).

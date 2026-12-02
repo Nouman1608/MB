@@ -41,6 +41,11 @@ A **conflict** exists when a policy that moves the economy towards one objective
 
 Conflicts arise because most policies work by shifting AD, and a shift in AD moves output, jobs, prices and imports together.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-policy-conflicts--01-objective-conflicts.webp" width="900" height="826" alt="Five macroeconomic objectives arranged in a ring: economic growth, full employment, low and stable inflation, sustainable balance of payments and sustainable development. Numbered lines mark four conflicts: growth and jobs versus inflation, growth versus the current account, inflation versus the current account, and growth versus sustainable development. Cards explain each conflict and when objectives are complementary." loading="lazy">
+  <figcaption>The main conflicts between macroeconomic objectives; in a recession or with supply side gains the objectives can instead support each other.</figcaption>
+</figure>
+
 ## 2. Growth and employment versus inflation
 
 When AD rises, firms produce more and hire more, so growth rises and unemployment falls. But as the economy approaches full capacity, bottlenecks appear and firms raise prices. On the rising section of the AS curve, more output and jobs come with more inflation.

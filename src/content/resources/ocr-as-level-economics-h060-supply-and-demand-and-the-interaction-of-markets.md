@@ -135,6 +135,11 @@ P is the price in pounds per punnet; Q is in thousand punnets.
 
 Adjustment takes time. Strawberries are perishable, so a surplus must be cleared quickly with price cuts, while a shortage of houses can last years because supply responds slowly.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-supply-and-demand-and-the-interaction-of-markets--01-equilibrium-shortage-surplus.webp" width="900" height="600" alt="Supply and demand diagram with equilibrium price P* and quantity Q*. At a price above P* supply exceeds demand, giving excess supply (a surplus); at a price below P* demand exceeds supply, giving excess demand (a shortage). Cards give the adjustment chains for a shortage and a surplus and the effect of shifts of one curve." loading="lazy">
+  <figcaption>Above the equilibrium price there is a surplus and below it a shortage; price changes until quantity demanded equals quantity supplied.</figcaption>
+</figure>
+
 ## The interaction of markets
 
 Markets are linked, so a change in one spreads to others.

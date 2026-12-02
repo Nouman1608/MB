@@ -72,6 +72,11 @@ The third statement in topic 1.4, explain equilibrium in the macroeconomy, is co
 
 **Demand shocks move P and Y the same way; supply shocks move them opposite ways.**
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-aggregate-demand-and-supply--01-single-shift-patterns.webp" width="900" height="846" alt="Four small AD and SRAS diagrams. AD shifting right raises price level and real output. AD shifting left lowers both. SRAS shifting right lowers the price level and raises real output. SRAS shifting left raises the price level and lowers real output." loading="lazy">
+  <figcaption>Single shifts: demand shocks move the price level and real output the same way; supply shocks move them in opposite ways.</figcaption>
+</figure>
+
 ## Simultaneous-shift patterns
 
 | Shifts | Certain | Depends on relative size |

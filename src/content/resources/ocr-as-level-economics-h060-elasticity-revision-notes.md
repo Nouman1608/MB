@@ -64,6 +64,11 @@ Percentage change = (new − old) ÷ old × 100. The responding variable always 
 
 Along a straight-line demand curve PED changes: elastic near the top, unitary at the midpoint, inelastic near the bottom. A constant slope does not mean a constant elasticity.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-elasticity--01-elasticity-curve-shapes.webp" width="900" height="592" alt="Two rows of five small diagrams. Demand curves: vertical for a value of 0, steep for inelastic, a rectangular hyperbola for unitary elasticity, shallow for elastic and horizontal for infinite elasticity. Supply curves: vertical for 0, a straight line starting on the quantity axis for inelastic, a straight line through the origin for unitary, a straight line starting on the price axis for elastic and horizontal for infinite." loading="lazy">
+  <figcaption>The shape of a demand or supply curve shows its elasticity: vertical for 0, horizontal for infinite, and a hyperbola or a line through the origin for exactly 1.</figcaption>
+</figure>
+
 ## PED and total revenue
 
 | Demand | Price up | Price down |

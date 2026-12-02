@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 804" width="900" height="804" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="804" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Externalities: the four cases</text>
+
+<text x="450" y="92" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">Shaded triangle: welfare loss between the social curves, from Qopt to Qm</text>
+<rect x="15" y="110" width="430" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="230" y="140" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Negative production externality</text>
+<text x="230" y="164" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">MSC above MPC: overproduction</text>
+<line x1="79" y1="388" x2="349" y2="388" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="79" y1="388" x2="79" y2="206" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="345" y="428" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity</text><text x="65" y="194" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price, cost, benefit</text>
+<path d="M196.0,278.2 L223.0,292.8 L223.0,265.5 Z" fill="#f3d9c8" stroke="#b5602e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="92.5" y1="222.38000000000002" x2="316.6" y2="343.228" stroke="#2b5a9a" stroke-width="4" stroke-linecap="round"/>
+<text x="324.6" y="349.228" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">MPB = MSB</text>
+<line x1="92.5" y1="354.33" x2="316.6" y2="248.588" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<text x="324.6" y="254.588" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">MPC</text>
+<line x1="92.5" y1="327.03000000000003" x2="316.6" y2="221.288" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<text x="324.6" y="227.288" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">MSC</text>
+<line x1="223" y1="292.75333333333333" x2="223" y2="388" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="196" y1="278.1933333333333" x2="196" y2="388" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="202" y="410" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">Qopt</text>
+<text x="217" y="410" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Qm</text>
+<rect x="455" y="110" width="430" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="670" y="140" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Negative consumption externality</text>
+<text x="670" y="164" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">MSB below MPB: overconsumption</text>
+<line x1="519" y1="388" x2="789" y2="388" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="519" y1="388" x2="519" y2="206" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="785" y="428" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity</text><text x="505" y="194" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price, cost, benefit</text>
+<path d="M636.0,305.5 L663.0,320.1 L663.0,292.8 Z" fill="#f3d9c8" stroke="#b5602e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="532.5" y1="222.38000000000002" x2="756.6" y2="343.228" stroke="#2b5a9a" stroke-width="4" stroke-linecap="round"/>
+<text x="764.6" y="349.228" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">MPB</text>
+<line x1="532.5" y1="249.68" x2="756.6" y2="370.528" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<text x="764.6" y="376.528" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">MSB</text>
+<line x1="532.5" y1="354.33" x2="756.6" y2="248.588" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<text x="764.6" y="254.588" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">MPC = MSC</text>
+<line x1="663" y1="292.75333333333333" x2="663" y2="388" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="636" y1="305.49333333333334" x2="636" y2="388" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="642" y="410" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">Qopt</text>
+<text x="657" y="410" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Qm</text>
+<rect x="15" y="454" width="430" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="230" y="484" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Positive production externality</text>
+<text x="230" y="508" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">MSC below MPC: underproduction</text>
+<line x1="79" y1="732" x2="349" y2="732" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="79" y1="732" x2="79" y2="550" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="345" y="772" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity</text><text x="65" y="538" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price, cost, benefit</text>
+<path d="M223.0,636.8 L196.0,622.2 L196.0,649.5 Z" fill="#f3d9c8" stroke="#b5602e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="92.5" y1="566.38" x2="316.6" y2="687.2280000000001" stroke="#2b5a9a" stroke-width="4" stroke-linecap="round"/>
+<text x="324.6" y="693.2280000000001" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">MPB = MSB</text>
+<line x1="92.5" y1="671.03" x2="316.6" y2="565.288" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<text x="324.6" y="571.288" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">MPC</text>
+<line x1="92.5" y1="698.33" x2="316.6" y2="592.588" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<text x="324.6" y="598.588" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">MSC</text>
+<line x1="196" y1="622.1933333333334" x2="196" y2="732" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="223" y1="636.7533333333333" x2="223" y2="732" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="202" y="754" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">Qm</text>
+<text x="217" y="754" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Qopt</text>
+<rect x="455" y="454" width="430" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="670" y="484" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Positive consumption externality</text>
+<text x="670" y="508" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">MSB above MPB: underconsumption</text>
+<line x1="519" y1="732" x2="789" y2="732" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="519" y1="732" x2="519" y2="550" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="785" y="772" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity</text><text x="505" y="538" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price, cost, benefit</text>
+<path d="M690.0,624.0 L663.0,609.5 L663.0,636.8 Z" fill="#f3d9c8" stroke="#b5602e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="532.5" y1="566.38" x2="756.6" y2="687.2280000000001" stroke="#2b5a9a" stroke-width="4" stroke-linecap="round"/>
+<text x="764.6" y="693.2280000000001" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">MPB</text>
+<line x1="569.625" y1="559.1" x2="756.6" y2="659.928" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<text x="764.6" y="665.928" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">MSB</text>
+<line x1="532.5" y1="698.33" x2="756.6" y2="592.588" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<text x="764.6" y="598.588" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">MPC = MSC</text>
+<line x1="663" y1="636.7533333333333" x2="663" y2="732" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="690" y1="624.0133333333333" x2="690" y2="732" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="669" y="754" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">Qm</text>
+<text x="684" y="754" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Qopt</text>
+</svg>

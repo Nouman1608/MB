@@ -70,6 +70,11 @@ These notes condense topic 1.3 **Opportunity cost** from Introduction to microec
 - Hard to identify and value the next best option, especially for non-market goods.
 - The PPC simplifies to two goods and fixed technology.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-opportunity-cost--01-ppc-points-and-shifts.webp" width="900" height="661" alt="Production possibility curve for capital goods and consumer goods, bowed outwards. Point A lies on the curve, point B inside it and point C outside it. A dashed outer curve PPC1 shows an outward shift. Cards explain what points on, inside and outside the curve mean, and what shifts the curve." loading="lazy">
+  <figcaption>Points on the PPC are efficient, inside are wasteful and outside are unattainable now; more or better resources shift the curve outward.</figcaption>
+</figure>
+
 ## Worked reminders
 
 - A farmer can grow wheat (£9,000 profit), rent the field (£7,500) or run a campsite (£6,000). Choosing wheat, the opportunity cost is £7,500.

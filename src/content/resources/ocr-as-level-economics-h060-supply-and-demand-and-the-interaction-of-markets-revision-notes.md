@@ -85,6 +85,11 @@ These notes condense topics 2.2 **Demand**, 2.3 **Supply** and 2.5 **The interac
 - **Demand shifts right:** higher price and quantity; producer surplus rises.
 - **Supply shifts left:** higher price, lower quantity; consumer surplus falls.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-supply-and-demand-and-the-interaction-of-markets--01-equilibrium-shortage-surplus.webp" width="900" height="600" alt="Supply and demand diagram with equilibrium price P* and quantity Q*. At a price above P* supply exceeds demand, giving excess supply (a surplus); at a price below P* demand exceeds supply, giving excess demand (a shortage). Cards give the adjustment chains for a shortage and a surplus and the effect of shifts of one curve." loading="lazy">
+  <figcaption>Above the equilibrium price there is a surplus and below it a shortage; price changes until quantity demanded equals quantity supplied.</figcaption>
+</figure>
+
 ## Related markets in one line each
 
 - Substitute's price up: demand for this good shifts right.

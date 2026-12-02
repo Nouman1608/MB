@@ -89,6 +89,11 @@ A scheme brings 50,000 extra workers into a labour force of 5 million: a **1%** 
 - New equilibrium: higher real output, lower price level than with LRAS1.
 - Arrow showing the rightward shift, labelled with the measure.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-supply-side-policy--01-lras-shift.webp" width="900" height="648" alt="AD curve with a vertical LRAS1 that shifts right to LRAS2 after supply side policy, so equilibrium moves to higher real output Y2 and a lower price level P2. Cards group the supply side measures into market-based and interventionist, explain the diagram and give six evaluation words." loading="lazy">
+  <figcaption>Supply side policy raises productive capacity: LRAS shifts right, giving higher real output and a lower price level than with LRAS1.</figcaption>
+</figure>
+
 ## Evaluation in six words
 
 **Lags, cost, uncertainty, equity, targeting, interaction.**
