@@ -144,6 +144,11 @@ The method:
 3. Choose the vertex with the smallest working value that is not yet finally labelled, and give it the next order number and that value as its final value.
 4. Repeat until the destination has a final value.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-d1-algorithms-on-graphs--01-dijkstra-from-w.webp" width="900" height="720" alt="A network with vertices W, X, Y and Z and arcs WX 5, WY 8, XY 2, XZ 7, YZ 3, with Dijkstra's algorithm run from W. Boxes show order and final values W 0, X 5, Y 7 (working 8, 7) and Z 10 (working 12, 10). The route W, X, Y, Z of length 10 is highlighted." loading="lazy">
+  <figcaption>Dijkstra's algorithm from W on the network WX 5, WY 8, XY 2, XZ 7, YZ 3: the shortest route to Z is W–X–Y–Z, length 10.</figcaption>
+</figure>
+
 ## Worked example 4: shortest route from A to G
 
 | Vertex | Order | Final value | Working values |

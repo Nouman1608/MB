@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" width="900" height="720" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="720" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A staircase iteration</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Zoomed in near the root: both axes start at 1.98 and use equal scales</text>
+<line x1="80" y1="640" x2="595.9999999999998" y2="640" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="100" y1="660" x2="100" y2="144.00000000000023" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="595.9999999999998" y="674" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">x</text>
+<text x="114" y="150.00000000000023" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">y</text>
+<clipPath id="c0"><rect x="100" y="164.00000000000023" width="475.9999999999998" height="475.9999999999998"/></clipPath><g clip-path="url(#c0)"><line x1="100" y1="640" x2="575.9999999999998" y2="164.00000000000023" stroke="#2e6b62" stroke-width="3.5" stroke-linecap="round"/><path d="M100.0,287.8L102.8,287.1L105.6,286.5L108.4,285.9L111.2,285.3L114.0,284.6L116.8,284.0L119.6,283.4L122.4,282.8L125.2,282.1L128.0,281.5L130.8,280.9L133.6,280.3L136.4,279.6L139.2,279.0L142.0,278.4L144.8,277.8L147.6,277.1L150.4,276.5L153.2,275.9L156.0,275.3L158.8,274.6L161.6,274.0L164.4,273.4L167.2,272.8L170.0,272.1L172.8,271.5L175.6,270.9L178.4,270.3L181.2,269.6L184.0,269.0L186.8,268.4L189.6,267.8L192.4,267.1L195.2,266.5L198.0,265.9L200.8,265.3L203.6,264.6L206.4,264.0L209.2,263.4L212.0,262.8L214.8,262.2L217.6,261.5L220.4,260.9L223.2,260.3L226.0,259.7L228.8,259.0L231.6,258.4L234.4,257.8L237.2,257.2L240.0,256.6L242.8,255.9L245.6,255.3L248.4,254.7L251.2,254.1L254.0,253.5L256.8,252.8L259.6,252.2L262.4,251.6L265.2,251.0L268.0,250.4L270.8,249.7L273.6,249.1L276.4,248.5L279.2,247.9L282.0,247.3L284.8,246.6L287.6,246.0L290.4,245.4L293.2,244.8L296.0,244.2L298.8,243.5L301.6,242.9L304.4,242.3L307.2,241.7L310.0,241.1L312.8,240.5L315.6,239.8L318.4,239.2L321.2,238.6L324.0,238.0L326.8,237.4L329.6,236.7L332.4,236.1L335.2,235.5L338.0,234.9L340.8,234.3L343.6,233.7L346.4,233.0L349.2,232.4L352.0,231.8L354.8,231.2L357.6,230.6L360.4,230.0L363.2,229.3L366.0,228.7L368.8,228.1L371.6,227.5L374.4,226.9L377.2,226.3L380.0,225.7L382.8,225.0L385.6,224.4L388.4,223.8L391.2,223.2L394.0,222.6L396.8,222.0L399.6,221.4L402.4,220.7L405.2,220.1L408.0,219.5L410.8,218.9L413.6,218.3L416.4,217.7L419.2,217.1L422.0,216.4L424.8,215.8L427.6,215.2L430.4,214.6L433.2,214.0L436.0,213.4L438.8,212.8L441.6,212.2L444.4,211.5L447.2,210.9L450.0,210.3L452.8,209.7L455.6,209.1L458.4,208.5L461.2,207.9L464.0,207.3L466.8,206.6L469.6,206.0L472.4,205.4L475.2,204.8L478.0,204.2L480.8,203.6L483.6,203.0L486.4,202.4L489.2,201.8L492.0,201.1L494.8,200.5L497.6,199.9L500.4,199.3L503.2,198.7L506.0,198.1L508.8,197.5L511.6,196.9L514.4,196.3L517.2,195.7L520.0,195.0L522.8,194.4L525.6,193.8L528.4,193.2L531.2,192.6L534.0,192.0L536.8,191.4L539.6,190.8L542.4,190.2L545.2,189.6L548.0,189.0L550.8,188.3L553.6,187.7L556.4,187.1L559.2,186.5L562.0,185.9L564.8,185.3L567.6,184.7L570.4,184.1L573.2,183.5L576.0,182.9" fill="none" stroke="#b5602e" stroke-width="4" stroke-linejoin="round"/></g>
+<path d="M128.0,640.0L128.0,281.5L458.5,281.5L458.5,208.5L531.5,208.5L531.5,192.5L547.5,192.5" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="7 5"/>
+<circle cx="128.00000000000003" cy="612" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="458.49516849970576" cy="281.50483150029424" r="8" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="531.5438557790319" cy="208.45614422096816" r="8" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="547.4660113271336" cy="192.53398867286643" r="8" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="128.00000000000003" y="674" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">x₀ = 2</text>
+<text x="462.49516849970576" y="315.50483150029424" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">x₁</text>
+<text x="525.5438557790319" y="242.45614422096816" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">x₂</text>
+<text x="212.0000000000001" y="238.77787382344167" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">y = √(x + 3)</text>
+<text x="408.0000000000003" y="403.9999999999997" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">y = x</text>
+<text x="620" y="190" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">x² − x − 3 = 0 as x = √(x + 3)</text>
+<text x="620" y="232" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">with x₀ = 2:</text>
+<text x="620" y="270" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">x₁ = √5 = 2.2361</text>
+<text x="620" y="304" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">x₂ = 2.2882</text>
+<text x="620" y="338" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">x₃ = 2.2996</text>
+<text x="620" y="396" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">The values increase towards</text>
+<text x="620" y="426" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">the positive root</text>
+<text x="620" y="456" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">(1 + √13)/2 = 2.3028:</text>
+<text x="620" y="486" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">a staircase pattern.</text>
+</svg>

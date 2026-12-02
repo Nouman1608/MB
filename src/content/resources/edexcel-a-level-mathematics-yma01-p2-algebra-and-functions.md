@@ -84,6 +84,11 @@ Quotient **2x² + x − 3**, remainder **6**:
 
 You can also find the quotient by writing f(x) ≡ (2x + 1)(Ax² + Bx + C) + R and matching coefficients: x³ gives 2A = 4, so A = 2; x² gives A + 2B = 4, so B = 1; x gives B + 2C = −5, so C = −3; the constant gives C + R = 3, so R = 6. This is quick when the question asks for the result "in the form (2x + 1)(Ax² + Bx + C) + R".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p2-algebra-and-functions--01-quotient-by-inspection.webp" width="900" height="678" alt="A coefficient-matching table for f(x) = 2x³ − 3x² − 11x + 6 with factor (x − 3). Expanding (x − 3)(2x² + Bx − 2) gives coefficients 2, B − 6, −2 − 3B and 6. Matching the x² term gives B − 6 = −3, so B = 3, and the x term checks: −2 − 3(3) = −11." loading="lazy">
+  <figcaption>Shortcut by inspection: matching coefficients of (x − 3)(2x² + Bx − 2) with 2x³ − 3x² − 11x + 6 gives B = 3.</figcaption>
+</figure>
+
 ## Why the remainder theorem works
 
 Put x = b/a into the identity f(x) ≡ (ax − b) q(x) + R. The bracket (ax − b) becomes zero, so

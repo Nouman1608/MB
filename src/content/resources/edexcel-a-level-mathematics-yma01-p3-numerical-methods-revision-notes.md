@@ -69,6 +69,11 @@ These notes condense section 6 of Unit P3 (Pearson Edexcel International Advance
 
 x² − x − 3 = 0 can be written x = √(x + 3) (for x > 0). With x₀ = 2: x₁ = √5 = 2.2361, x₂ = 2.2882, x₃ = 2.2996. The values increase towards the positive root (1 + √13)/2 = 2.3028, a staircase pattern. Let f(x) = x² − x − 3. To confirm 2.303 to 3 decimal places, check f(2.3025) < 0 and f(2.3035) > 0.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p3-numerical-methods--01-staircase-iteration.webp" width="900" height="720" alt="The graphs of y = √(x + 3) and y = x near their meeting point, with the iteration x₀ = 2, x₁ = 2.2361, x₂ = 2.2882, x₃ = 2.2996 drawn as a staircase from one side towards the root (1 + √13)/2 = 2.3028." loading="lazy">
+  <figcaption>Iterating x = √(x + 3) from x₀ = 2 gives a staircase towards the positive root of x² − x − 3 = 0, which is 2.3028.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

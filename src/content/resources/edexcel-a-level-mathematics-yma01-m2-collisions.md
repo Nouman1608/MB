@@ -82,6 +82,11 @@ For a particle hitting a fixed smooth surface at right angles: rebound speed = e
 
 Writing the restitution equation with velocities, not speeds, avoids sign errors. Then v₂ − v₁ (separation) and u₁ − u₂ (approach) are both positive for a real collision.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-m2-collisions--01-direct-impact-method.webp" width="900" height="690" alt="A before and after sketch of two particles of masses m1 and m2 on a line with initial velocities u1 and u2 and final velocities v1 and v2, with the momentum equation m1u1 + m2u2 = m1v1 + m2v2 and the restitution equation v2 − v1 = e(u1 − u2), with 0 ≤ e ≤ 1." loading="lazy">
+  <figcaption>The direct impact method: sketch before and after with a positive direction, then solve the momentum and restitution equations together.</figcaption>
+</figure>
+
 ## Kinetic energy lost
 
 ```

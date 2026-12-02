@@ -76,6 +76,11 @@ For a particle held on a rough slope by a force P:
 
 Example: 5 kg on a slope with tan α = 3/4 and μ = 0.5, P parallel to the slope. R = 39.2 N, μR = 19.6 N, 5g sin α = 29.4 N. Least P = 29.4 − 19.6 = 9.8 N; greatest P = 29.4 + 19.6 = 49 N.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-m1-statics-of-a-particle--01-holding-force-range.webp" width="900" height="840" alt="Two force diagrams of a 5 kg block on a rough slope with tan α = 3/4, held by a force P up the slope. For the least P the block is about to slide down and friction acts up the slope: P = 29.4 − 19.6 = 9.8 N. For the greatest P it is about to slide up and friction acts down the slope: P = 29.4 + 19.6 = 49 N." loading="lazy">
+  <figcaption>A 5 kg block on a slope with tan α = 3/4 and μ = 0.5 is held by P parallel to the slope: the least P is 9.8 N (friction up) and the greatest is 49 N (friction down).</figcaption>
+</figure>
+
 ## Exact values for slopes
 
 | tan α | sin α | cos α |

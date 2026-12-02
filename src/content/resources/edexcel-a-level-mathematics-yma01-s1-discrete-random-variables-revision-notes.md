@@ -113,6 +113,11 @@ E(X) = (2 + 8 + 18)/12 = 7/3
 
 Check that each p(x) is positive and that the values add to 1.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-s1-discrete-random-variables--01-from-f-to-p.webp" width="900" height="670" alt="Two charts for a variable taking the values 1, 2 and 3 with F(x) = (x² + kx)/12. Setting F(3) = 1 gives k = 1. The cumulative values are F(1) = 2/12, F(2) = 6/12 and F(3) = 12/12, and the probabilities are p(1) = 2/12, p(2) = 4/12 and p(3) = 6/12, so E(X) = 7/3." loading="lazy">
+  <figcaption>F(x) = (x² + kx)/12 with F(3) = 1 gives k = 1; then p(1) = 2/12, p(2) = 4/12, p(3) = 6/12 and E(X) = 7/3.</figcaption>
+</figure>
+
 ## Expectation of a function
 
 E(g(X)) = Σ g(x) p(x). For example, if X takes 0, 1, 2 with probabilities 0.5, 0.3, 0.2, then E(X² + 1) = 1(0.5) + 2(0.3) + 5(0.2) = 2.1. In general E(g(X)) is not g(E(X)): here g(E(X)) = 0.7² + 1 = 1.49.

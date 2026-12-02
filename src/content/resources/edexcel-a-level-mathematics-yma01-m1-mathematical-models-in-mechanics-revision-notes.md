@@ -29,6 +29,11 @@ These notes cover section 1 of Unit M1 in Pearson Edexcel International A Level 
 
 Simplify (choose assumptions) → set up equations → solve → interpret and check against reality → refine the assumptions and repeat.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-m1-mathematical-models-in-mechanics--01-modelling-cycle.webp" width="900" height="610" alt="The modelling cycle as five boxes joined by arrows: simplify (choose assumptions), set up equations, solve, interpret and check against reality, refine the assumptions, with an arrow returning to the start. Below, two panels: light is about mass so the tension is the same all along; inextensible is about length so the acceleration is the same for both ends." loading="lazy">
+  <figcaption>The modelling cycle, and the difference between a light string (same tension throughout) and an inextensible string (same acceleration at both ends).</figcaption>
+</figure>
+
 ## The specified terms and what they do
 
 The left column is the word. The right column is what to write when asked how you used it.

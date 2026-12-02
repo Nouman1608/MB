@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="650" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Moment arms on an inclined rod</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Rod inclined at θ to the horizontal; distances measured from P along the rod</text>
+<line x1="140" y1="420" x2="503.73066958946424" y2="420" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="503.73066958946424" y1="420" x2="503.73066958946424" y2="210.00000000000003" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="140" y1="420" x2="140" y2="210.00000000000003" stroke="#2e6b62" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="140" y1="210.00000000000003" x2="503.73066958946424" y2="210.00000000000003" stroke="#2e6b62" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="114.01923788646684" y1="435" x2="555.6921938165306" y2="180.00000000000003" stroke="#1e2a44" stroke-width="10" stroke-linecap="round"/>
+<circle cx="140" cy="420" r="10" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="503.73066958946424" cy="210.00000000000003" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="122" y="454" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">P</text>
+<text x="487.73066958946424" y="194.00000000000003" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">A</text>
+<line x1="503.73066958946424" y1="210.00000000000003" x2="503.73066958946424" y2="310" stroke="#b5602e" stroke-width="4.5" marker-end="url(#ahR)"/>
+<text x="517.7306695894642" y="310" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">vertical weight</text>
+<line x1="503.73066958946424" y1="210.00000000000003" x2="633.7306695894642" y2="210.00000000000003" stroke="#2e6b62" stroke-width="4.5" marker-end="url(#ahT)"/>
+<text x="641.7306695894642" y="216.00000000000003" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">horizontal force</text>
+<text x="351.8653347947321" y="365" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">d along the rod</text>
+<path d="M230,420 A90,90 0 0 0 217.9,375.0" fill="none" stroke="#1e2a44" stroke-width="3"/>
+<text x="244" y="406" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">θ</text>
+<text x="361.8653347947321" y="454" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">arm of the weight: d cos θ</text>
+<text x="154" y="260" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">arm of the horizontal</text>
+<text x="154" y="284" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">force: d sin θ</text>
+<text x="60" y="548" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Moment of the weight about P = weight × d cos θ.</text>
+<text x="60" y="580" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Moment of the horizontal force about P = force × d sin θ.</text>
+<text x="60" y="618" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Moment = force × perpendicular distance from P to the line of action.</text>
+</svg>
