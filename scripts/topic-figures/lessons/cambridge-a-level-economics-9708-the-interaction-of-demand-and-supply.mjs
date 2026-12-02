@@ -28,7 +28,8 @@ function equilibrium() {
   o.push(dash(x0, Y(pl), X(qdL), Y(pl), C.tealDark, 2));
   o.push(dot(X(qsL), Y(pl), C.rust, 6)); o.push(dot(X(qdL), Y(pl), C.blue, 6));
   o.push(arr(X(qsL) + 8, Y(pl) + 20, X(qdL) - 8, Y(pl) + 20, 'teal'));
-  o.push(halo(X(qsL) - 4, Y(pl) + 42, 'Excess demand (shortage)', { size: 15, fill: C.tealDark }));
+  o.push(halo(X(155), Y(pl) + 56, 'Excess demand', { size: 15, fill: C.tealDark, anchor: 'end' }));
+  o.push(halo(X(155), Y(pl) + 74, '(shortage)', { size: 15, fill: C.tealDark, anchor: 'end' }));
   o.push(t(x0 - 10, Y(pl) + 5, 'Low', { size: 14, weight: 700, anchor: 'end' }));
   // adjustment panel
   o.push(panel(630, 140, 250, 340, '#fff', C.panelEdge));

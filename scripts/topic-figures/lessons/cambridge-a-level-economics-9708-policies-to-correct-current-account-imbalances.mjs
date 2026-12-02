@@ -6,10 +6,10 @@ export const slug = 'cambridge-a-level-economics-9708-policies-to-correct-curren
 function routes() {
   const o = [];
   o.push(cap(30, 126, 'Fiscal policy: tax up or spending down', C.tealDark, 19));
-  o.push(box(30, 146, 230, 66, ['Fall in', 'disposable income'], { fill: C.cream, size: 16 }));
-  o.push(arr(264, 179, 326, 179, 'ink'));
-  o.push(t(295, 166, 'x share', { size: 13, anchor: 'middle', weight: 700 }));
-  o.push(t(295, 202, 'consumed', { size: 13, anchor: 'middle', weight: 700 }));
+  o.push(box(30, 146, 216, 66, ['Fall in', 'disposable income'], { fill: C.cream, size: 16 }));
+  o.push(arr(252, 179, 326, 179, 'ink'));
+  o.push(t(290, 166, 'x share', { size: 13, anchor: 'middle', weight: 700 }));
+  o.push(t(290, 202, 'consumed', { size: 13, anchor: 'middle', weight: 700 }));
   o.push(box(330, 146, 230, 66, ['Fall in', 'consumption'], { fill: C.tealLight, size: 16 }));
   o.push(arr(564, 179, 626, 179, 'ink'));
   o.push(t(595, 166, 'x import', { size: 13, anchor: 'middle', weight: 700 }));

@@ -10,7 +10,7 @@ function ppc() {
   const ell = (a, b) => sample((th) => 0, 0, 1, 1) && Array.from({ length: 61 }, (_, i) => { const th = (i / 60) * (Math.PI / 2); return [x0 + a * Math.sin(th), y0 - b * Math.cos(th)]; });
   o.push(poly(ell(375, 312.5), C.tealDark, 4, '10 7'));
   o.push(poly(ell(300, 250), C.blue, 5));
-  o.push(cap(x0 + 380, y0 - 28, 'PPC1', C.blue, 18, 'start'));
+  o.push(cap(x0 + 308, y0 - 22, 'PPC1', C.blue, 18, 'start'));
   o.push(cap(x0 + 150, y0 - 330, 'PPC2 (outward shift)', C.tealDark, 17, 'start'));
   // points A (on), B (inside), C (outside)
   const on = [x0 + 212, y0 - 177], inside = [x0 + 140, y0 - 110], out = [x0 + 270, y0 - 200];
