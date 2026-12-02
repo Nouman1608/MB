@@ -69,6 +69,11 @@ Purpose of each step:
 - Calcium chloride: absorbs water vapour.
 - Stoppers: keep out fresh air and moisture.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-corrosion-of-metals--01-three-tube-rusting.webp" width="900" height="762" alt="Three test tubes each hold an iron nail. Tube A holds tap water and is open, so the nail has water and oxygen and rusts. Tube B holds boiled water with a layer of oil on top and is stoppered, so the nail has water but no oxygen and does not rust. Tube C holds anhydrous calcium chloride and is stoppered, so the nail has oxygen but no water and does not rust. Boiling removes dissolved oxygen, the oil layer stops oxygen redissolving, calcium chloride absorbs water vapour and the stoppers keep out fresh air and moisture." loading="lazy">
+  <figcaption>Rust forms only when iron has both water and oxygen.</figcaption>
+</figure>
+
 ## Barrier methods matched to objects
 
 | Method | Example | Note |

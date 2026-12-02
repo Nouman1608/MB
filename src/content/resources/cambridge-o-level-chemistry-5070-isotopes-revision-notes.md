@@ -52,6 +52,11 @@ Same number of protons → same number of electrons → **same electronic config
 
 Neutrons affect mass only, not reactions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-isotopes--01-chlorine-isotopes.webp" width="900" height="680" alt="Two isotopes of chlorine. Chlorine-35, symbol 35Cl, has 17 protons, 18 neutrons and 17 electrons in a neutral atom. Chlorine-37, symbol 37Cl, has 17 protons, 20 neutrons and 17 electrons. Same number of protons leads to the same number of electrons, the same electronic configuration and the same chemical properties. Neutrons affect mass only, not reactions." loading="lazy">
+  <figcaption>Chlorine-35 and chlorine-37 differ only in neutrons, so they have the same chemical properties.</figcaption>
+</figure>
+
 ## Reading symbols
 
 ```

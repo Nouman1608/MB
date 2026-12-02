@@ -133,6 +133,11 @@ Butane similarly gives **1-chlorobutane**, CH₃CH₂CH₂CH₂Cl, and **2-chlor
 
 Counting the products is the quickest way to recognise the reaction type in an equation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-alkanes--01-methane-chlorine-substitution.webp" width="900" height="596" alt="Displayed-formula equation for the substitution of methane with chlorine in ultraviolet light. Methane, a carbon bonded to four hydrogen atoms, reacts with chlorine, Cl–Cl, to give chloromethane, a carbon bonded to three hydrogen atoms and one chlorine atom, plus hydrogen chloride, H–Cl. CH₄ + Cl₂ → CH₃Cl + HCl. One hydrogen is replaced by one chlorine; the other product is always HCl; UV light provides the activation energy." loading="lazy">
+  <figcaption>CH₄ + Cl₂ → CH₃Cl + HCl: UV light provides the activation energy; one H is replaced by one Cl.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Writing H₂ as the second product of substitution. It is **HCl**.

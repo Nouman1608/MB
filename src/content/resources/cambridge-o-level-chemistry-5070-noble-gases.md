@@ -74,6 +74,11 @@ Annotation: the first mark needs a reference to the **full outer shell** (quotin
 
 A note on wording: chemists describe the noble gases as **unreactive** rather than completely inert, because a few compounds of the heavier noble gases can be made under extreme conditions. Use the syllabus word, "unreactive".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-noble-gases--01-noble-gas-shells.webp" width="900" height="716" alt="Electron shell diagrams of helium (configuration 2), neon (2,8) and argon (2,8,8), each with a full outer shell. A full outer shell means no tendency to lose, gain or share electrons, so the noble gases are unreactive and monatomic, existing as single atoms. Only weak forces act between the separate atoms, giving very low boiling points, so they are gases at r.t.p." loading="lazy">
+  <figcaption>Helium, neon and argon each have a full outer shell, so they are unreactive and monatomic.</figcaption>
+</figure>
+
 ## Why they are monatomic
 
 **Monatomic** means existing as **single atoms**. Most gaseous elements are diatomic: hydrogen (H₂), nitrogen (N₂), oxygen (O₂) and chlorine (Cl₂). Their atoms share electrons to reach a full outer shell, so they pair up. A noble gas atom already has a full outer shell, so there is no reason for two atoms to bond: each atom stays separate.

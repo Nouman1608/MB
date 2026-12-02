@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 728" width="900" height="728" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="728" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Cation tests: hydroxide precipitates</text>
+
+<rect x="50" y="100" width="800" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="127" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Ion</text>
+<text xml:space="preserve" x="152" y="127" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Add NaOH(aq)</text>
+<text xml:space="preserve" x="487" y="127" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Add NH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">(aq)</tspan></text>
+<rect x="50" y="146" width="800" height="46" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="176" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Al<tspan xml:space="preserve" dy="-7.6" font-size="14.82">3+</tspan></text>
+<circle cx="164" cy="169" r="11" fill="#fafafa" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="186" y="170" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">white ppt., dissolves in excess</text>
+<circle cx="499" cy="169" r="11" fill="#fafafa" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="521" y="170" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">white ppt., stays in excess</text>
+<rect x="50" y="198" width="800" height="46" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="228" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">NH<tspan xml:space="preserve" dy="3.8" font-size="14.82">4</tspan><tspan xml:space="preserve" dy="-11.4" font-size="14.82">+</tspan></text>
+<text xml:space="preserve" x="152" y="222" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">NH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3"> on warming</tspan></text>
+<text xml:space="preserve" x="487" y="222" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">—</text>
+<rect x="50" y="250" width="800" height="46" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="280" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Ca<tspan xml:space="preserve" dy="-7.6" font-size="14.82">2+</tspan></text>
+<circle cx="164" cy="273" r="11" fill="#fafafa" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="186" y="274" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">white ppt., stays in excess</text>
+<circle cx="499" cy="273" r="11" fill="#fafafa" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="521" y="274" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">none or very slight white ppt.</text>
+<rect x="50" y="302" width="800" height="46" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="332" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Cr<tspan xml:space="preserve" dy="-7.6" font-size="14.82">3+</tspan></text>
+<circle cx="164" cy="325" r="11" fill="#6fa86f" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="186" y="326" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">green ppt., dissolves in excess</text>
+<circle cx="499" cy="325" r="11" fill="#6fa86f" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="521" y="326" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">green ppt., stays in excess</text>
+<rect x="50" y="354" width="800" height="46" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="384" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Cu<tspan xml:space="preserve" dy="-7.6" font-size="14.82">2+</tspan></text>
+<circle cx="164" cy="377" r="11" fill="#a9cdf0" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="186" y="378" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">light blue ppt., stays in excess</text>
+<circle cx="499" cy="377" r="11" fill="#a9cdf0" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="527" cy="377" r="11" fill="#1f3f8f" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="549" y="369" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">light blue ppt., dissolves to a</text>
+<text xml:space="preserve" x="549" y="387" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">dark blue solution</text>
+<rect x="50" y="406" width="800" height="46" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="436" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Fe<tspan xml:space="preserve" dy="-7.6" font-size="14.82">2+</tspan></text>
+<circle cx="164" cy="429" r="11" fill="#6fa86f" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="186" y="421" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">green ppt., stays; browns at</text>
+<text xml:space="preserve" x="186" y="439" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">surface</text>
+<circle cx="499" cy="429" r="11" fill="#6fa86f" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="521" y="430" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">same</text>
+<rect x="50" y="458" width="800" height="46" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="488" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Fe<tspan xml:space="preserve" dy="-7.6" font-size="14.82">3+</tspan></text>
+<circle cx="164" cy="481" r="11" fill="#a64b2a" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="186" y="482" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">red-brown ppt., stays</text>
+<circle cx="499" cy="481" r="11" fill="#a64b2a" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="521" y="482" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">same</text>
+<rect x="50" y="510" width="800" height="46" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="540" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Zn<tspan xml:space="preserve" dy="-7.6" font-size="14.82">2+</tspan></text>
+<circle cx="164" cy="533" r="11" fill="#fafafa" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="186" y="534" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">white ppt., dissolves in excess</text>
+<circle cx="499" cy="533" r="11" fill="#fafafa" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="521" y="534" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">white ppt., dissolves in excess</text>
+<rect x="50" y="584" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="616" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Add each reagent dropwise, then in excess: two observations, not one. Circles show the</text>
+<text xml:space="preserve" x="70" y="642" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">colour of the precipitate (or solution). "White solution" is never right: a precipitate is a</text>
+<text xml:space="preserve" x="70" y="668" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">solid.</text>
+</svg>

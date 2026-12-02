@@ -55,6 +55,11 @@ Three restrictions catch candidates out:
 - **Copper does not react with dilute acids**, so copper(II) salts are made from copper(II) oxide, hydroxide or carbonate instead.
 - **An insoluble product stops the reaction.** Calcium carbonate with sulfuric acid forms calcium sulfate, which is insoluble and coats the carbonate, so the reaction soon stops. Use the solubility rules for the product as well as the reactants.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-preparation-of-salts--01-choosing-salt-method.webp" width="900" height="774" alt="A decision chart for preparing a salt. Is the salt insoluble? If yes, use precipitation: mix two soluble solutions, then filter, wash with distilled water and dry, for example lead(II) nitrate and sodium sulfate for lead(II) sulfate. If no, is it a sodium, potassium or ammonium salt? If yes, use titration: acid and alkali with indicator, then repeat without indicator and crystallise, for example aqueous ammonia and dilute sulfuric acid for ammonium sulfate. If no, it is another soluble salt: use an acid with an excess of a metal that is not sodium, potassium or copper, an insoluble base or an insoluble carbonate, then filter, evaporate to the point of crystallisation, cool, filter, wash and dry." loading="lazy">
+  <figcaption>Choosing a method: precipitation for insoluble salts, titration for Na, K and NH₄ salts, otherwise acid plus excess solid.</figcaption>
+</figure>
+
 ## The excess-solid method, with reasons
 
 Making zinc sulfate crystals from zinc oxide and dilute sulfuric acid:

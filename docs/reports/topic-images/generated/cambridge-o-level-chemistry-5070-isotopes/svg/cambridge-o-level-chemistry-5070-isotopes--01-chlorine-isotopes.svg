@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" width="900" height="680" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="680" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Isotopes of chlorine</text>
+
+<rect x="50" y="100" width="390" height="250" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="245" y="168" font-size="58" font-weight="700" fill="#2e6b62" text-anchor="middle"><tspan xml:space="preserve" dy="-23.2" font-size="45.24">35</tspan><tspan xml:space="preserve" dy="23.2">Cl</tspan></text>
+<text xml:space="preserve" x="245" y="200" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">chlorine-35</text>
+<text xml:space="preserve" x="80" y="244" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Protons</text>
+<text xml:space="preserve" x="380" y="244" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">17</text>
+<text xml:space="preserve" x="80" y="278" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Neutrons</text>
+<text xml:space="preserve" x="380" y="278" font-size="20" font-weight="700" fill="#b5602e" text-anchor="end">18</text>
+<text xml:space="preserve" x="80" y="312" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Electrons (neutral atom)</text>
+<text xml:space="preserve" x="380" y="312" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">17</text>
+<rect x="460" y="100" width="390" height="250" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="655" y="168" font-size="58" font-weight="700" fill="#2e6b62" text-anchor="middle"><tspan xml:space="preserve" dy="-23.2" font-size="45.24">37</tspan><tspan xml:space="preserve" dy="23.2">Cl</tspan></text>
+<text xml:space="preserve" x="655" y="200" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">chlorine-37</text>
+<text xml:space="preserve" x="490" y="244" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Protons</text>
+<text xml:space="preserve" x="790" y="244" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">17</text>
+<text xml:space="preserve" x="490" y="278" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Neutrons</text>
+<text xml:space="preserve" x="790" y="278" font-size="20" font-weight="700" fill="#b5602e" text-anchor="end">20</text>
+<text xml:space="preserve" x="490" y="312" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Electrons (neutral atom)</text>
+<text xml:space="preserve" x="790" y="312" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">17</text>
+<rect x="50" y="370" width="800" height="170" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="70" y="402" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Why the chemistry is the same</text>
+<rect x="70" y="424" width="168" height="56" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="154" y="446" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">same number</text>
+<text xml:space="preserve" x="154" y="466.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">of protons</text>
+<line x1="240" y1="452" x2="264" y2="452" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="266" y="424" width="168" height="56" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="350" y="446" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">same number</text>
+<text xml:space="preserve" x="350" y="466.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">of electrons</text>
+<line x1="436" y1="452" x2="460" y2="452" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="462" y="424" width="168" height="56" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="546" y="446" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">same electronic</text>
+<text xml:space="preserve" x="546" y="466.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">configuration</text>
+<line x1="632" y1="452" x2="656" y2="452" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="658" y="424" width="168" height="56" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="742" y="446" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">same chemical</text>
+<text xml:space="preserve" x="742" y="466.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">properties</text>
+<text xml:space="preserve" x="70" y="516" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Neutrons affect mass only, not reactions.</text>
+<rect x="50" y="562" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="594" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Isotopes are different atoms of the same element that have the same number of protons but</text>
+<text xml:space="preserve" x="70" y="620" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">different numbers of neutrons. Neutrons = mass number − proton number.</text>
+</svg>

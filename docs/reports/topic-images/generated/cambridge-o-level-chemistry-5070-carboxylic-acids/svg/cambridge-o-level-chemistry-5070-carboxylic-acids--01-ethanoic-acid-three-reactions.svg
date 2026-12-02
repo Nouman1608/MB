@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" width="900" height="660" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="660" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Reactions of ethanoic acid</text>
+
+<rect x="270" y="104" width="360" height="62" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="128.2" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Ethanoic acid, CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">COOH</tspan></text>
+<text xml:space="preserve" x="450" y="151.14999999999998" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">a weak acid (partially dissociated)</text>
+<line x1="450" y1="168" x2="170" y2="226" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="50" y="230" width="240" height="290" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="66" y="262" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">With a metal</text>
+<text xml:space="preserve" x="66" y="292" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">acid + metal → salt +</text>
+<text xml:space="preserve" x="66" y="313" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">hydrogen</text>
+<rect x="62" y="338" width="216" height="78" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="72" y="360" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">2CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">COOH + Mg →</tspan></text>
+<text xml:space="preserve" x="72" y="381" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">(CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">COO)</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">Mg + H</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan></text>
+<text xml:space="preserve" x="66" y="446" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Observation:</text>
+<text xml:space="preserve" x="66" y="467" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">fizzing; metal dissolves;</text>
+<text xml:space="preserve" x="66" y="488" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">gas pops with a lighted</text>
+<text xml:space="preserve" x="66" y="509" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">splint</text>
+<line x1="450" y1="168" x2="450" y2="226" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="330" y="230" width="240" height="290" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="346" y="262" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">With a base</text>
+<text xml:space="preserve" x="346" y="292" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">acid + base → salt +</text>
+<text xml:space="preserve" x="346" y="313" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">water</text>
+<rect x="342" y="338" width="216" height="78" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="352" y="360" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">COOH + NaOH →</tspan></text>
+<text xml:space="preserve" x="352" y="381" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">COONa + H</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">O</tspan></text>
+<text xml:space="preserve" x="346" y="446" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Observation:</text>
+<text xml:space="preserve" x="346" y="467" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">no visible change with an</text>
+<text xml:space="preserve" x="346" y="488" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">alkali</text>
+<line x1="450" y1="168" x2="730" y2="226" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="610" y="230" width="240" height="290" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="626" y="262" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">With a carbonate</text>
+<text xml:space="preserve" x="626" y="292" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">acid + carbonate → salt +</text>
+<text xml:space="preserve" x="626" y="313" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">water + carbon dioxide</text>
+<rect x="622" y="338" width="216" height="78" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="632" y="360" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">2CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">COOH + Na</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">CO</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3"> →</tspan></text>
+<text xml:space="preserve" x="632" y="381" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">2CH<tspan xml:space="preserve" dy="3" font-size="11.7">3</tspan><tspan xml:space="preserve" dy="-3">COONa + H</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan><tspan xml:space="preserve" dy="-3">O + CO</tspan><tspan xml:space="preserve" dy="3" font-size="11.7">2</tspan></text>
+<text xml:space="preserve" x="626" y="446" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Observation:</text>
+<text xml:space="preserve" x="626" y="467" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">fizzing; gas turns</text>
+<text xml:space="preserve" x="626" y="488" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">limewater milky</text>
+<rect x="50" y="542" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="574" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Weak acids react more slowly than strong acids of the same concentration, but give the same</text>
+<text xml:space="preserve" x="70" y="600" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">amount of product. Salts end -oate, with brackets for 2+ metals.</text>
+</svg>

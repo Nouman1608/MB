@@ -84,6 +84,11 @@ temperature
 - The boiling plateau is longer than the melting plateau: separating particles fully needs more energy.
 - Cooling curve: the reverse. On the freezing plateau, energy released as particles are attracted into fixed positions balances heat lost to the surroundings.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-solids-liquids-and-gases--01-particles-and-heating-curve.webp" width="900" height="766" alt="Three particle diagrams and a heating curve. Solid: particles in a regular lattice, very close and touching, vibrating on the spot. Liquid: particles close and touching but in an irregular arrangement, sliding past each other. Gas: particles far apart, random and fast. The heating curve of temperature against time has a sloping solid section, a flat melting plateau where solid and liquid are present, a sloping liquid section, a longer flat boiling plateau where liquid and gas are present, and a sloping gas section." loading="lazy">
+  <figcaption>Particle arrangements in the three states, and a heating curve with melting and boiling plateaus.</figcaption>
+</figure>
+
 ## Gas volume explanations
 
 | Change | Particle reason | Effect on volume |

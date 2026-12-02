@@ -67,6 +67,11 @@ Rule: total positive charge = total negative charge. Quick method: swap the char
 
 Example, sodium sulfide: two Na atoms each give one electron to one S atom. Draw [Na]⁺ twice and [S]²⁻ once, with 6 crosses and 2 dots on the sulfide ion.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-ion-and-ionic-bonds--01-sodium-sulfide-dot-and-cross.webp" width="900" height="778" alt="A dot-and-cross diagram of sodium sulfide, Na₂S. Two sodium ions, each in square brackets with a 1+ charge and no outer electrons, and one sulfide ion in square brackets with a 2− charge. The sulfide ion has 8 outer electrons: 6 crosses for sulfur’s own electrons and 2 dots for the electrons given by the two sodium atoms. Arrows show one electron moving from each sodium atom to sulfur; 2 electrons lost equal 2 gained. A table of charge ratios: magnesium chloride Mg²⁺ and Cl⁻ 1 : 2 gives MgCl₂; sodium sulfide Na⁺ and S²⁻ 2 : 1 gives Na₂S; aluminium oxide Al³⁺ and O²⁻ 2 : 3 gives Al₂O₃; magnesium nitride Mg²⁺ and N³⁻ 3 : 2 gives Mg₃N₂." loading="lazy">
+  <figcaption>Sodium sulfide: each Na loses one electron and S gains two, so the formula is Na₂S.</figcaption>
+</figure>
+
 ## Properties explained
 
 | Property | Description | Explanation |

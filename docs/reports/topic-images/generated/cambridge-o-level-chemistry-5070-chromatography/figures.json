@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-o-level-chemistry-5070-chromatography--01-chromatogram-rf.webp",
+  "width": 900,
+  "height": 720,
+  "after": "## Worked example 1: identifying the parts of a mixture",
+  "alt": "A chromatogram of samples U, V, W and X with a pencil baseline and a solvent front 5.0 cm above it. U has two spots, at 1.5 cm and 4.0 cm, with Rf 0.30 and 0.80. V has one spot at 1.5 cm, Rf 0.30. W has one spot at 2.5 cm, Rf 0.50. X has one spot at 4.0 cm, Rf 0.80. Rf is the distance travelled by the substance divided by the distance travelled by the solvent. U is impure and contains V and X but not W.",
+  "caption": "Spots level with a reference show what a sample contains; Rf = distance of spot ÷ distance of solvent front.",
+  "bytes": 123510
+ }
+]

@@ -63,6 +63,11 @@ Each **double** bond uses up two of an atom's bonds; each **triple** bond uses t
 
 **Counting rule:** for each atom, (2 × number of shared pairs it is in) + (2 × its non-bonding pairs) = 8 (or 2 for H).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-simple-molecules-and-covalent-bonds--01-dot-and-cross-h2o-nh3-n2.webp" width="900" height="734" alt="Dot-and-cross diagrams for water, ammonia and nitrogen, with overlapping outer-shell circles. Water: the oxygen atom shares 2 pairs with two hydrogen atoms and has 2 non-bonding pairs. Ammonia: the nitrogen atom shares 3 pairs with three hydrogen atoms and has 1 non-bonding pair. Nitrogen, N₂: the two nitrogen atoms share 3 pairs, a triple bond, and each has 1 non-bonding pair. Crosses are electrons from the first atom and dots from the other atom. Each atom ends with 8 outer electrons, or 2 for hydrogen." loading="lazy">
+  <figcaption>H₂O, NH₃ and N₂: shared pairs sit in the overlap; remaining outer electrons are non-bonding pairs.</figcaption>
+</figure>
+
 ## Dot-and-cross checklist
 
 - Overlapping circles for outer shells (only outer shells needed).

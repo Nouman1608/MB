@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" width="900" height="660" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="660" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Hydrogen–oxygen fuel cell</text>
+
+<rect x="50" y="100" width="800" height="420" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="300" y="270" width="300" height="190" rx="10" fill="#eef4f4" stroke="#1e2a44" stroke-width="4"/>
+<rect x="300" y="270" width="40" height="190" rx="6" fill="#9aa5b1" stroke="#1e2a44" stroke-width="3"/>
+<rect x="560" y="270" width="40" height="190" rx="6" fill="#9aa5b1" stroke="#1e2a44" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="360" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Fuel cell</text>
+<text xml:space="preserve" x="450" y="388" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">no combustion, no flame</text>
+<line x1="120" y1="400" x2="296" y2="400" stroke="#2b5a9a" stroke-width="4.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="70" y="296" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">Hydrogen in</text>
+<text xml:space="preserve" x="70" y="320" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">fed to one electrode:</text>
+<text xml:space="preserve" x="70" y="341" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">loses electrons (oxidised)</text>
+<line x1="780" y1="400" x2="604" y2="400" stroke="#b5602e" stroke-width="4.5" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="620" y="296" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">Oxygen in</text>
+<text xml:space="preserve" x="620" y="320" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">from air, to the other</text>
+<text xml:space="preserve" x="620" y="341" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">electrode: gains electrons</text>
+<text xml:space="preserve" x="620" y="362" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">(reduced)</text>
+<path d="M320,270 L320,190 L420,190" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M480,190 L580,190 L580,270" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="450" cy="190" r="30" fill="#fff3b0" stroke="#1e2a44" stroke-width="3"/>
+<path d="M435,205 L445,178 L455,200 L465,175" fill="none" stroke="#b5602e" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="340" y1="190" x2="392" y2="190" stroke="#8a6d0d" stroke-width="3.5" marker-end="url(#ahO)"/>
+<line x1="508" y1="190" x2="562" y2="190" stroke="#8a6d0d" stroke-width="3.5" marker-end="url(#ahO)"/>
+<text xml:space="preserve" x="450" y="146" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Electrons flow through the external circuit: the current</text>
+<line x1="450" y1="462" x2="450" y2="494" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<text xml:space="preserve" x="470" y="488" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Water: the only chemical product</text>
+<rect x="50" y="542" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="574" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Overall equation: 2H<tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">(g) + O</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">(g) → 2H</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">O(l). The cell runs for as long as hydrogen and oxygen</tspan></text>
+<text xml:space="preserve" x="70" y="600" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">are supplied; it is not recharged. The overall reaction is exothermic.</text>
+</svg>
