@@ -27,8 +27,8 @@ panels.forEach(([head, sub], i) => {
   o.push(t(px + 102, py + 255, i === 0 ? 'm = rise ÷ run' : i === 3 ? 'not of the form y = mx + c' : '', { size: 15, anchor: 'middle', fill: C.muted }));
 });
 o.push(box(25, 420, 420, 66, [['m = (y₂ − y₁)/(x₂ − x₁)', { weight: 700 }]], { size: 23, fill: '#eef3f2' }));
-o.push(box(460, 420, 190, 66, [['y = mx + c', { weight: 700 }]], { size: 23, fill: '#eef3f2' }));
-o.push(box(665, 420, 210, 66, [['perpendicular:', {}], ['m₁ × m₂ = −1', { weight: 700 }]], { size: 18, fill: '#eef3f2' }));
+o.push(box(460, 420, 165, 66, [['y = mx + c', { weight: 700 }]], { size: 23, fill: '#eef3f2' }));
+o.push(box(640, 420, 235, 66, [['perpendicular (Higher tier):', {}], ['m₁ × m₂ = −1', { weight: 700 }]], { size: 18, fill: '#eef3f2' }));
 export const figures = [{
   name: '01-gradient-kinds', after: '## Gradient from a graph',
   svg: make('slg', 520, 'Gradient of a straight line', o, 'Sign of the gradient from the direction of the line'),

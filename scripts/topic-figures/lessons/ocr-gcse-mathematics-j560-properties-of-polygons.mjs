@@ -9,12 +9,12 @@ const sh = [
   ['Rhombus', 2, 2, [[0, -56], [80, 0], [0, 56], [-80, 0]], [[0, -66, 0, 66], [-96, 0, 96, 0]]],
   ['Parallelogram', 0, 2, [[-80, 45], [35, 45], [80, -45], [-35, -45]], []],
   ['Kite', 1, 1, [[0, -62], [46, -10], [0, 54], [-46, -10]], [[0, -72, 0, 64]]],
-  ['Trapezium', 0, 1, [[-75, 45], [75, 45], [35, -45], [-15, -45]], []],
+  ['Trapezium (not isosceles)', 0, 1, [[-75, 45], [75, 45], [35, -45], [-15, -45]], []],
 ];
 sh.forEach(([name, lines, order, pts, mir], i) => {
   const px = 25 + (i % 3) * 287, py = 125 + Math.floor(i / 3) * 225, cx = px + 137, cy = py + 108;
   o.push(`<rect x="${px}" y="${py}" width="275" height="212" rx="14" fill="#ffffff" stroke="${C.panelEdge}" stroke-width="2.5"/>`);
-  o.push(t(px + 137, py + 32, name, { size: 22, weight: 700, anchor: 'middle', fill: C.tealDark }));
+  o.push(t(px + 137, py + 32, name, { size: name.length > 14 ? 19 : 22, weight: 700, anchor: 'middle', fill: C.tealDark }));
   o.push(poly(pts.map(([x, y]) => [cx + x, cy + 4 + y]), '#f2e7b8', C.ink, 3.5));
   mir.forEach(([a, b, c, d]) => o.push(dsh(cx + a, cy + 4 + b, cx + c, cy + 4 + d, C.rust, 2.5)));
   o.push(t(px + 137, py + 205, `lines: ${lines}    order: ${order}`, { size: 19, weight: 700, anchor: 'middle' }));

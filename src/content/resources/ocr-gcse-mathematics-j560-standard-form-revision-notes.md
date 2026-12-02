@@ -63,7 +63,7 @@ tidy a "nearly" standard form number:
 | A larger power of 10 | A larger number (for positive numbers) |
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-standard-form--01-size-and-conversion.webp" width="900" height="580" alt="Standard form is A times 10 to the power n, with A between 1 and 10 and n a whole number. On a number line (not to scale): n of minus 1 or less gives a number between 0 and 1; n equal to 0 gives a number between 1 and 10; n of 1 or more gives a number of 10 or more. Converting: to standard form, put the point after the first non-zero digit and count the places it moved, left for positive n and right for negative n; from standard form, move the point n places, right for positive n and left for negative n." loading="lazy">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-standard-form--01-size-and-conversion.webp" width="900" height="580" alt="Standard form is A times 10 to the power n, with A at least 1 and less than 10 and n a whole number. On a number line (not to scale): n of minus 1 or less gives a number between 0 and 1; n equal to 0 gives a number between 1 and 10; n of 1 or more gives a number of 10 or more. Converting: to standard form, put the point after the first non-zero digit and count the places it moved, left for positive n and right for negative n; from standard form, move the point n places, right for positive n and left for negative n." loading="lazy">
   <figcaption>In A × 10ⁿ, the index n tells you the size: negative n gives a number between 0 and 1, n = 0 between 1 and 10, positive n 10 or more.</figcaption>
 </figure>
 

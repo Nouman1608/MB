@@ -14,7 +14,7 @@ o.push(circ(...M, 8, C.mustard));
 o.push(t(212, 312, 'a', { size: 28, weight: 700, anchor: 'end', fill: C.tealDark }));
 o.push(t(445, 440, 'b', { size: 28, weight: 700, anchor: 'middle', fill: C.tealDark }));
 o.push(t(438, 205, 'b − a', { size: 26, weight: 700, anchor: 'middle', fill: C.rust }));
-o.push(t(M[0] + 16, M[1] - 16, 'M = ½(a + b)', { size: 21, weight: 700, anchor: 'start' }));
+o.push(t(M[0] + 16, M[1] - 16, 'M = ½(a + b)  (Higher)', { size: 21, weight: 700, anchor: 'start' }));
 o.push(t(O[0] - 14, O[1] + 24, 'O', { size: 24, weight: 700, anchor: 'end' }), t(A[0], A[1] - 16, 'A', { size: 24, weight: 700, anchor: 'middle' }), t(B[0] + 16, B[1] + 8, 'B', { size: 24, weight: 700 }));
 o.push(t(60, 165, 'OA = a, OB = b', { size: 20, weight: 700, fill: C.tealDark }));
 o.push(box(25, 500, 560, 62, [['AB = AO + OB = −a + b = b − a', { weight: 700 }]], { size: 23, fill: '#eef3f2' }));

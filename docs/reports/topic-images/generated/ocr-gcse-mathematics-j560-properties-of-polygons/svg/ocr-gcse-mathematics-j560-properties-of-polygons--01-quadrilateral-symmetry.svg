@@ -38,7 +38,7 @@
 <line x1="449" y1="390" x2="449" y2="526" stroke="#b5602e" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 7"/>
 <text x="449" y="555" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">lines: 1    order: 1</text>
 <rect x="599" y="350" width="275" height="212" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
-<text x="736" y="382" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Trapezium</text>
+<text x="736" y="382" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Trapezium (not isosceles)</text>
 <polygon points="661,507 811,507 771,417 721,417" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" />
 <text x="736" y="555" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">lines: 0    order: 1</text>
 <rect x="25" y="585" width="850" height="56" rx="14" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="619.46" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Regular n-sided polygon: n lines of symmetry, rotation order n.</text>
