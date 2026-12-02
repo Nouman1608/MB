@@ -74,4 +74,8 @@ export function rowsFig(title, items, { per = 3, sub = '', top = 110, x = 40, w 
   return svg(W, Math.round(y + 36), title, b, sub || undefined);
 }
 
-export const fig = (name, after, svgStr, alt, caption) => ({ name, after, svg: svgStr, alt, caption });
+const SUP={'⁺':'+','⁻':'−','²':'2','ⁿ':'n'};
+// Post-wrap markup: unicode superscripts become real raised tspans; marker pairs U+2039/U+203A become italic.
+export const fin = (s) => s.replace(/[⁺⁻²ⁿ]/g, (c) => '<tspan baseline-shift="super" font-size="75%">' + SUP[c] + '</tspan>').replace(/‹/g, '<tspan font-style="italic">').replace(/›/g, '</tspan>');
+export const it = (s) => s.split(' ').map((w) => '‹' + w + '›').join(' ');
+export const fig = (name, after, svgStr, alt, caption) => ({ name, after, svg: fin(svgStr), alt, caption });

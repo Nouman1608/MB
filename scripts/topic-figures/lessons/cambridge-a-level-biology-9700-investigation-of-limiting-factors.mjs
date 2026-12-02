@@ -6,7 +6,8 @@ function f() {
   const x0 = 140, y0 = 470, sx = 180, sy = 300;
   const X = (d) => x0 + d * sx, Y = (v) => y0 - v * sy;
   let b = panel(40, 100, 820, 440);
-  b += axes(x0, y0, 650, 340, 'Distance d from the lamp (relative)', 'Relative light intensity');
+  b += axes(x0, y0, 650, 340, '', 'Relative light intensity');
+  b += t(x0 + 650 - 4, y0 + 64, 'Distance d from the lamp (relative)', { size: 18, weight: 700, anchor: 'end' });
   let d = [];
   for (let k = 1; k <= 3.25001; k += 0.05) d.push(`${X(k).toFixed(1)},${Y(1 / (k * k)).toFixed(1)}`);
   b += `<polyline points="${d.join(' ')}" fill="none" stroke="${C.rust}" stroke-width="4" stroke-linejoin="round"/>`;

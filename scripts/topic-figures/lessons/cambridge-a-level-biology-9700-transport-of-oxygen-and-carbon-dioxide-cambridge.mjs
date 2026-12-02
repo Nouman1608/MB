@@ -3,7 +3,7 @@ import { gridFig, fig } from '../cambridge-a-bio-helpers.mjs';
 export const slug = 'cambridge-a-level-biology-9700-transport-of-oxygen-and-carbon-dioxide-cambridge';
 export const figures = [
   fig('01-carbon-dioxide-five-routes', '## Carbon dioxide transport',
-    gridFig('Carbon dioxide transport: five steps', ['Step', 'Where', 'What happens'], [
+    gridFig('Carbon dioxide transport: five routes and reactions', ['Step', 'Where', 'What happens'], [
       ['1', 'Red blood cell', 'CO₂ + H₂O → H₂CO₃, catalysed by carbonic anhydrase'],
       ['2', 'Red blood cell', 'H₂CO₃ → H⁺ + HCO₃⁻'],
       ['3', 'Red blood cell', 'H⁺ + Hb → haemoglobinic acid (HHb); O₂ released; pH buffered'],

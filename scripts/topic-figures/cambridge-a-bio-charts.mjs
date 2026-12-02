@@ -2,8 +2,8 @@
 import { C, t, panel } from './style.mjs';
 
 // bars: [{label,value,fill}] ; max = axis maximum ; ticks = [..]
-export function barPanel(x, y, w, h, title, yLabel, bars, max, ticks, fmt = (v) => String(v)) {
-  const left = x + 70, base = y + h - 50, top = y + 70, ph = base - top;
+export function barPanel(x, y, w, h, title, yLabel, bars, max, ticks, fmt = (v) => String(v), xTitle = null) {
+  const left = x + 70, base = y + h - (xTitle ? 80 : 50), top = y + 70, ph = base - top;
   let s = panel(x, y, w, h);
   s += t(x + w / 2, y + 34, title, { size: 19, weight: 700, anchor: 'middle', fill: C.tealDark });
   s += t(left - 10, top - 14, yLabel, { size: 15, anchor: 'start', fill: C.muted });
@@ -19,5 +19,6 @@ export function barPanel(x, y, w, h, title, yLabel, bars, max, ticks, fmt = (v) 
     s += t(bx + bw / 2, base - bh - 8, fmt(b.value), { size: 17, weight: 700, anchor: 'middle' });
     s += t(bx + bw / 2, base + 26, b.label, { size: 16, anchor: 'middle' });
   });
+  if (xTitle) s += t(x + w / 2 + 25, y + h - 22, xTitle, { size: 18, weight: 700, anchor: "middle" });
   return s;
 }
