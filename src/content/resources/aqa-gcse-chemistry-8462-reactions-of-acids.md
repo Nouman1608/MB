@@ -105,6 +105,11 @@ Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂
 To get formulae of salts, use the charges of common ions: Na⁺, Mg²⁺, Ca²⁺, Zn²⁺ and Al³⁺ with Cl⁻, NO₃⁻ and
 SO₄²⁻. Magnesium nitrate is Mg(NO₃)₂ because one Mg²⁺ needs two NO₃⁻.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-reactions-of-acids--01-acid-reactions-salts.webp" width="900" height="722" alt="Three acid reactions. Acid plus metal gives salt plus hydrogen. Acid plus alkali or base gives salt plus water. Acid plus metal carbonate gives salt plus water plus carbon dioxide. The salt name is the positive ion of the alkali, base or carbonate plus the acid used: hydrochloric acid, HCl, gives a chloride such as magnesium chloride, MgCl2; sulfuric acid, H2SO4, gives a sulfate such as zinc sulfate, ZnSO4; nitric acid, HNO3, gives a nitrate such as calcium nitrate, Ca(NO3)2." loading="lazy">
+  <figcaption>Acids make salts: with metals, bases and carbonates; the acid decides the salt family.</figcaption>
+</figure>
+
 ## 4.4.2.3 Making soluble salts (required practical 1)
 
 You must be able to describe how to make a **pure, dry sample** of a named soluble salt. The specification's

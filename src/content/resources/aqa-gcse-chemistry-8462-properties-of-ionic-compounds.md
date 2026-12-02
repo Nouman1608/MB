@@ -99,6 +99,11 @@ exam point. A well-written answer says "the **ions** are free to move, so **char
 A common mistake is to say that ionic compounds "conduct because they contain ions". A solid ionic compound
 contains ions and still does not conduct. What matters is that the ions can move.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-properties-of-ionic-compounds--01-ionic-conduction-states.webp" width="900" height="676" alt="Three panels showing positive and negative ions. Solid: ions fixed in a regular lattice, so the compound does not conduct. Molten: ions scattered and free to move, so it conducts. In aqueous solution: ions scattered and free to move, so it conducts." loading="lazy">
+  <figcaption>Ionic compounds conduct when molten or dissolved, because the ions are free to move; solid ionic compounds do not.</figcaption>
+</figure>
+
 ## Worked examples
 
 ### Worked example 1: explaining a high melting point

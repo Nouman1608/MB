@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 706" width="900" height="706" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="706" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Metallic bonding</text>
+
+<rect x="50" y="100" width="420" height="450" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Metallic bonding</text>
+<circle cx="105" cy="230" r="5" fill="#2b5a9a"/>
+<circle cx="195" cy="230" r="5" fill="#2b5a9a"/>
+<circle cx="285" cy="230" r="5" fill="#2b5a9a"/>
+<circle cx="375" cy="230" r="5" fill="#2b5a9a"/>
+<circle cx="105" cy="310" r="5" fill="#2b5a9a"/>
+<circle cx="195" cy="310" r="5" fill="#2b5a9a"/>
+<circle cx="285" cy="310" r="5" fill="#2b5a9a"/>
+<circle cx="375" cy="310" r="5" fill="#2b5a9a"/>
+<circle cx="105" cy="390" r="5" fill="#2b5a9a"/>
+<circle cx="195" cy="390" r="5" fill="#2b5a9a"/>
+<circle cx="285" cy="390" r="5" fill="#2b5a9a"/>
+<circle cx="375" cy="390" r="5" fill="#2b5a9a"/>
+<circle cx="105" cy="190" r="20" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="105" y="199" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="195" cy="190" r="20" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="195" y="199" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="285" cy="190" r="20" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="285" y="199" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="375" cy="190" r="20" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="375" y="199" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="105" cy="270" r="20" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="105" y="279" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="195" cy="270" r="20" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="195" y="279" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="285" cy="270" r="20" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="285" y="279" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="375" cy="270" r="20" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="375" y="279" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="105" cy="350" r="20" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="105" y="359" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="195" cy="350" r="20" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="195" y="359" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="285" cy="350" r="20" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="285" y="359" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="375" cy="350" r="20" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="375" y="359" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="80" cy="450" r="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="80" y="458" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<text x="100" y="456" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">positive metal ion</text>
+<circle cx="280" cy="450" r="5" fill="#2b5a9a"/>
+<text x="294" y="456" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">delocalised electron</text>
+<text x="70" y="494" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Strong electrostatic attraction between</text>
+<text x="70" y="513.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">the ions and the delocalised electrons.</text>
+<rect x="500" y="104" width="350" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="514" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Metal</text>
+<text x="634" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Electrons</text>
+<text x="764" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Ion</text>
+<rect x="500" y="150" width="350" height="43.8" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="514" y="178" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Sodium</text>
+<text x="634" y="178" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">1</text>
+<text x="764" y="178" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Na<tspan font-size="75%" baseline-shift="45%">+</tspan></text>
+<rect x="500" y="199.8" width="350" height="43.8" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="514" y="227.8" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Potassium</text>
+<text x="634" y="227.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">1</text>
+<text x="764" y="227.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">K<tspan font-size="75%" baseline-shift="45%">+</tspan></text>
+<rect x="500" y="249.60000000000002" width="350" height="43.8" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="514" y="277.6" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Magnesium</text>
+<text x="634" y="277.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">2</text>
+<text x="764" y="277.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Mg<tspan font-size="75%" baseline-shift="45%">2+</tspan></text>
+<rect x="500" y="299.40000000000003" width="350" height="43.8" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="514" y="327.40000000000003" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Calcium</text>
+<text x="634" y="327.40000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">2</text>
+<text x="764" y="327.40000000000003" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Ca<tspan font-size="75%" baseline-shift="45%">2+</tspan></text>
+<rect x="500" y="349.20000000000005" width="350" height="43.8" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="514" y="377.20000000000005" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Aluminium</text>
+<text x="634" y="377.20000000000005" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">3</text>
+<text x="764" y="377.20000000000005" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Al<tspan font-size="75%" baseline-shift="45%">3+</tspan></text>
+<text x="500" y="421.00000000000006" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Electrons = delocalised electrons per</text>
+<text x="500" y="441.25000000000006" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">atom. The structure is neutral</text>
+<text x="500" y="461.50000000000006" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">overall: the negative charge of the</text>
+<text x="500" y="481.75000000000006" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">electrons equals the positive charge</text>
+<text x="500" y="502.00000000000006" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">of the ions.</text>
+<rect x="50" y="574" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="610" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Metals are giant structures of atoms in a regular pattern. The outer-shell</text><text x="70" y="640" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">electrons are delocalised and free to move through the whole structure.</text>
+</svg>

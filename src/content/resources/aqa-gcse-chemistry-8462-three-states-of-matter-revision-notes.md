@@ -63,6 +63,11 @@ particles. It does not make the particles move faster.
 | Shape | Fixed | Takes shape of container | Fills container |
 | Volume | Fixed | Fixed | Not fixed |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-three-states-of-matter--01-particle-model-changes-of-state.webp" width="900" height="666" alt="Three panels of particles drawn as small spheres. Solid: a regular pattern, touching, particles vibrate about fixed positions. Liquid: touching with no regular pattern, particles move around each other. Gas: far apart with no pattern, particles move quickly in all directions. Below, arrows show melting from solid to liquid with energy taken in and freezing back with energy given out, at the melting point; and boiling from liquid to gas with energy taken in and condensing back with energy given out, at the boiling point. The temperature stays constant during a change of state." loading="lazy">
+  <figcaption>Particle model of solid, liquid and gas, and the four changes of state with the energy flow.</figcaption>
+</figure>
+
 ## Bonding decides the melting point and boiling point
 
 | Type | What is overcome | Melting and boiling points |

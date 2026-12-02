@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 594" width="900" height="594" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="594" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The four stages of a life cycle assessment</text>
+
+<rect x="50" y="110" width="180" height="250" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="74" y="150" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">1</text>
+<text x="66" y="184" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Extracting and</text>
+<text x="66" y="204.8" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">processing raw</text>
+<text x="66" y="225.60000000000002" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">materials</text>
+<text x="66" y="258.40000000000003" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Mining,</text>
+<text x="66" y="277.90000000000003" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">quarrying</text>
+<text x="66" y="297.40000000000003" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Energy, water</text>
+<text x="66" y="316.90000000000003" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Habitat loss</text>
+<line x1="233" y1="235" x2="254" y2="235" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="257" y="110" width="180" height="250" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="281" y="150" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">2</text>
+<text x="273" y="184" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Manufacturing</text>
+<text x="273" y="204.8" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">and packaging</text>
+<text x="273" y="237.60000000000002" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Energy</text>
+<text x="273" y="257.1" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Waste</text>
+<text x="273" y="276.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Pollution</text>
+<text x="273" y="296.1" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Packaging</text>
+<text x="273" y="315.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">materials</text>
+<line x1="440" y1="235" x2="461" y2="235" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="464" y="110" width="180" height="250" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="488" y="150" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">3</text>
+<text x="480" y="184" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">Use and</text>
+<text x="480" y="204.8" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">operation</text>
+<text x="480" y="225.60000000000002" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">during its</text>
+<text x="480" y="246.40000000000003" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">lifetime</text>
+<text x="480" y="279.20000000000005" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Energy or</text>
+<text x="480" y="298.70000000000005" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">water used</text>
+<text x="480" y="318.20000000000005" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">during life</text>
+<text x="480" y="337.70000000000005" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Number of uses</text>
+<line x1="647" y1="235" x2="668" y2="235" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="671" y="110" width="180" height="250" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="695" y="150" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">4</text>
+<text x="687" y="184" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Disposal at the</text>
+<text x="687" y="204.8" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">end of its life</text>
+<text x="687" y="237.60000000000002" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• How long it</text>
+<text x="687" y="257.1" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">lasts in the</text>
+<text x="687" y="276.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">environment</text>
+<text x="687" y="296.1" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Recycling</text>
+<rect x="50" y="384" width="801" height="54" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="70" y="418" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Transport and distribution at every stage: fuel used and emissions</text>
+<rect x="50" y="462" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="498" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">An LCA is not purely objective: water, resources and energy are easy to</text><text x="70" y="528" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">measure, but the effects of pollutants need value judgements.</text>
+</svg>

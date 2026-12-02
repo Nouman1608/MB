@@ -76,6 +76,11 @@ reactivity series, the **larger the voltage**. Two electrodes of the same metal 
 Typical values vary slightly with the electrolyte and conditions, so always base your answer on the data you
 are given.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-chemical-cells-and-fuel-cells--01-simple-cell-voltage.webp" width="900" height="664" alt="Bar chart of the voltage of a simple cell with copper as one electrode and a second metal as the other. Magnesium with copper gives 2.7 V, zinc with copper 1.1 V, iron with copper 0.8 V, and copper with copper 0.0 V, so there is no bar for the same metal twice." loading="lazy">
+  <figcaption>Voltage of a simple cell: the bigger the reactivity gap from copper, the larger the voltage.</figcaption>
+</figure>
+
 ### Batteries
 
 A **battery** is **two or more cells connected in series**. The voltages add up, so a battery gives a greater

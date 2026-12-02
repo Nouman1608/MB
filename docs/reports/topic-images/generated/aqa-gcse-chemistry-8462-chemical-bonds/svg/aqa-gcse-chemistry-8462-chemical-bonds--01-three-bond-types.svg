@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 634" width="900" height="634" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="634" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The three strong chemical bonds</text>
+
+<rect x="50" y="104" width="800" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="64" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start"></text>
+<text x="214" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Ionic</text>
+<text x="429" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Covalent</text>
+<text x="644" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Metallic</text>
+<rect x="50" y="150" width="800" height="87.19999999999999" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="178" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Occurs in</text>
+<text x="214" y="178" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Compounds of a</text>
+<text x="214" y="200.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">metal with a</text>
+<text x="214" y="222.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">non-metal</text>
+<text x="429" y="178" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Most non-metal</text>
+<text x="429" y="200.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">elements; compounds</text>
+<text x="429" y="222.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">of non-metals</text>
+<text x="644" y="178" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Metallic elements</text>
+<text x="644" y="200.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">and alloys</text>
+<rect x="50" y="243.2" width="800" height="87.19999999999999" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="271.2" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Electrons</text>
+<text x="214" y="271.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Transferred from</text>
+<text x="214" y="293.59999999999997" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">metal atoms to</text>
+<text x="214" y="316" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">non-metal atoms</text>
+<text x="429" y="271.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">A pair is shared</text>
+<text x="429" y="293.59999999999997" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">between two atoms</text>
+<text x="644" y="271.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Outer electrons</text>
+<text x="644" y="293.59999999999997" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">become delocalised</text>
+<rect x="50" y="336.4" width="800" height="64.8" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="364.4" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Positive</text>
+<text x="64" y="386.79999999999995" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">charge</text>
+<text x="214" y="364.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Positive metal ions</text>
+<text x="429" y="364.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">The nuclei of the</text>
+<text x="429" y="386.79999999999995" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">two bonded atoms</text>
+<text x="644" y="364.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Positive metal ions</text>
+<rect x="50" y="407.2" width="800" height="64.8" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="435.2" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Negative</text>
+<text x="64" y="457.59999999999997" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">charge</text>
+<text x="214" y="435.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Negative non-metal</text>
+<text x="214" y="457.59999999999997" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">ions</text>
+<text x="429" y="435.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">The shared pair of</text>
+<text x="429" y="457.59999999999997" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">electrons</text>
+<text x="644" y="435.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">The delocalised</text>
+<text x="644" y="457.59999999999997" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">electrons</text>
+<rect x="50" y="502" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="538" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">All three are electrostatic attraction between opposite charges. Group 0 atoms</text><text x="70" y="568" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">stay separate: there are no strong bonds between them.</text>
+</svg>

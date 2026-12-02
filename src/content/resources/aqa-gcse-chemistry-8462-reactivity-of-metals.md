@@ -129,6 +129,11 @@ Order: C > B > D > A
 Zinc is more reactive than copper, so zinc has a greater tendency to form positive ions. Zinc atoms form zinc
 ions, and copper ions are changed to copper atoms, which appear as a brown solid.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-reactivity-of-metals--01-reactivity-series-extraction.webp" width="900" height="618" alt="The reactivity series from most to least reactive: potassium K, sodium Na, lithium Li, calcium Ca, magnesium Mg, aluminium Al, carbon C, zinc Zn, iron Fe, hydrogen H, copper Cu. The metals in the specification are shaded; aluminium, carbon and hydrogen are often included. Metals more reactive than carbon are not extracted by reduction with carbon. Zinc, iron and copper, which are less reactive than carbon, have their oxides reduced by carbon." loading="lazy">
+  <figcaption>Reactivity series: metals less reactive than carbon can be extracted from their oxides by reduction with carbon.</figcaption>
+</figure>
+
 ## Extraction of metals (4.4.1.3)
 
 Unreactive metals such as **gold** are found in the Earth as the metal itself. Most metals are found as

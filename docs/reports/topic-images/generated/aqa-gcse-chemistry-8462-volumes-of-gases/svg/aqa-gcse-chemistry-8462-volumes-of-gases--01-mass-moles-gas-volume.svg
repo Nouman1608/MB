@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 652" width="900" height="652" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="652" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Mass, moles and gas volume (Higher tier only)</text>
+
+<rect x="50" y="190" width="220" height="130" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="160" y="234" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="middle">Mass</text>
+<text x="160" y="262" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">in g</text>
+<text x="160" y="298" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">e.g. 4.4 g of CO<tspan font-size="75%" baseline-shift="-22%">2</tspan></text>
+<rect x="340" y="190" width="220" height="130" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="450" y="234" font-size="24" font-weight="700" fill="#8a6d0d" text-anchor="middle">Moles</text>
+<text x="450" y="262" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">in mol</text>
+<text x="450" y="298" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">e.g. 0.10 mol</text>
+<rect x="630" y="190" width="220" height="130" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="740" y="234" font-size="24" font-weight="700" fill="#2b5a9a" text-anchor="middle">Gas volume</text>
+<text x="740" y="262" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">in dm<tspan font-size="75%" baseline-shift="45%">3</tspan></text>
+<text x="740" y="298" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">e.g. 2.4 dm<tspan font-size="75%" baseline-shift="45%">3</tspan></text>
+<line x1="275" y1="170" x2="335" y2="170" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<text x="305" y="146" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">÷ M<tspan font-size="75%" baseline-shift="-22%">r</tspan></text>
+<line x1="565" y1="170" x2="625" y2="170" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<text x="595" y="146" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">× 24</text>
+<line x1="335" y1="342" x2="275" y2="342" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="305" y="376" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">× M<tspan font-size="75%" baseline-shift="-22%">r</tspan></text>
+<line x1="625" y1="342" x2="565" y2="342" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="595" y="376" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">÷ 24</text>
+<rect x="50" y="410" width="800" height="86" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="70" y="444" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">One mole of any gas has a volume of 24 dm<tspan font-size="75%" baseline-shift="45%">3</tspan> at room temperature and pressure</text>
+<text x="70" y="474" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">(20 °C and 1 atmosphere). 4.4 ÷ 44 = 0.10 mol, and 0.10 × 24 = 2.4 dm<tspan font-size="75%" baseline-shift="45%">3</tspan>.</text>
+<rect x="50" y="520" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Equal amounts in moles of gases occupy the same volume under the same</text><text x="70" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">conditions of temperature and pressure.</text>
+</svg>

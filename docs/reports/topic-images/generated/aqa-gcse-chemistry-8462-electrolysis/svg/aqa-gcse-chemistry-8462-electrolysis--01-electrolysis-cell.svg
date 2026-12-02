@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 736" width="900" height="736" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="736" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Electrolysis of a molten ionic compound</text>
+
+<path d="M110,235 L110,470 L520,470 L520,235" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="112" y="290" width="406" height="178" rx="0" fill="#dfe9f6" stroke="#dfe9f6" stroke-width="1"/>
+<path d="M110,290 L520,290" stroke="#2b5a9a" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M110,235 L110,470 L520,470 L520,235" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="200" y="205" width="22" height="230" rx="3" fill="#9c8f6e" stroke="#1e2a44" stroke-width="3"/>
+<rect x="408" y="205" width="22" height="230" rx="3" fill="#9c8f6e" stroke="#1e2a44" stroke-width="3"/>
+<path d="M211,205 L211,150 L296,150" fill="none" stroke="#1e2a44" stroke-width="3"/>
+<path d="M419,205 L419,150 L336,150" fill="none" stroke="#1e2a44" stroke-width="3"/>
+<line x1="300" y1="136" x2="300" y2="164" stroke="#1e2a44" stroke-width="7" stroke-linecap="round"/>
+<line x1="332" y1="124" x2="332" y2="176" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="284" y="126" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">−</text>
+<text x="350" y="126" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<text x="316" y="202" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">power supply</text>
+<circle cx="380" cy="335" r="15" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="380" y="342" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<line x1="362" y1="335" x2="236" y2="335" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<circle cx="250" cy="400" r="15" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="250" y="406" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<line x1="268" y1="400" x2="394" y2="400" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<text x="315" y="452" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">electrolyte</text>
+<text x="211" y="504" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Cathode (−)</text>
+<text x="211" y="526" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">metal forms</text>
+<text x="419" y="504" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">Anode (+)</text>
+<text x="419" y="526" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">non-metal forms</text>
+<rect x="560" y="100" width="290" height="470" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="578" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Electrolysis</text>
+<text x="578" y="166" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Electrolyte</text>
+<text x="578" y="187.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">A molten or dissolved</text>
+<text x="578" y="209.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">ionic compound. Its ions</text>
+<text x="578" y="230.79999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">are free to move, so it</text>
+<text x="578" y="252.39999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">conducts.</text>
+<text x="578" y="286" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Cations (+)</text>
+<text x="578" y="307.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">go to the cathode (−) and</text>
+<text x="578" y="329.20000000000005" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">are discharged.</text>
+<text x="578" y="362.80000000000007" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">Anions (−)</text>
+<text x="578" y="384.4000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">go to the anode (+) and</text>
+<text x="578" y="406.0000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">are discharged.</text>
+<text x="578" y="439.60000000000014" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Inert electrodes</text>
+<text x="578" y="461.20000000000016" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">graphite or platinum: they</text>
+<text x="578" y="482.8000000000002" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">do not react.</text>
+<text x="578" y="516.4000000000002" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">PANIC</text>
+<text x="578" y="538.0000000000002" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Positive Anode, Negative</text>
+<text x="578" y="559.6000000000003" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Is Cathode.</text>
+<rect x="50" y="604" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="640" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A molten binary compound gives the metal at the cathode and the non-metal at</text><text x="70" y="670" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">the anode.</text>
+</svg>
