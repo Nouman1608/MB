@@ -55,6 +55,11 @@ Quick check: if price rises 20% and PES is 0.5, quantity supplied rises 10%. To 
 
 **Relative percentages:** the coefficient says whether quantity changed by more or less, in percentage terms, than price. A PES of 1.5 means quantity changed by one and a half times the percentage change in price.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-price-elasticity-of-supply--01-pes-curve-shapes.webp" width="900" height="700" alt="Five supply curves. PES of 0: a vertical line, for example seats at one performance. PES between 0 and 1: a steep line that meets the quantity axis. PES of 1: any straight line through the origin. PES above 1: a shallower line that meets the price axis. PES infinite: a horizontal line." loading="lazy">
+  <figcaption>Vertical for PES = 0, steep when inelastic, through the origin when unitary, shallow when elastic, horizontal when infinite.</figcaption>
+</figure>
+
 ## Factors affecting PES
 
 Each one answers: **how fast and how cheaply can output change?**

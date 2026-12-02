@@ -77,6 +77,11 @@ Real interest rate is approximately nominal interest rate - inflation
 
 **Imported cost-push chain:** the currency falls -> imported fuel, food and components cost more in domestic currency -> firms' costs rise -> SRAS shifts left -> higher price level and lower real output. Workers may then seek higher wages to protect real pay, which raises costs again.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-price-stability--01-demand-pull-cost-push.webp" width="900" height="660" alt="Two AD and SRAS diagrams. In demand-pull inflation the AD curve shifts right, so real output and the price level both rise. In cost-push inflation the SRAS curve shifts left, so the price level rises and real output falls." loading="lazy">
+  <figcaption>Demand-pull is an AD shift right with output up; cost-push is an SRAS shift left with output down.</figcaption>
+</figure>
+
 ## Consequences (4.6.5)
 
 - **Losers:** fixed-income earners, savers with interest below inflation, lenders at fixed rates.

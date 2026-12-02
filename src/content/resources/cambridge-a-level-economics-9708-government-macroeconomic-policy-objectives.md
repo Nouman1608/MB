@@ -100,6 +100,11 @@ Fiscal and monetary policy can each be **expansionary**, raising AD, or **contra
 
 The table shows why diagnosing the **cause** comes first. Unemployment from weak demand calls for expansionary policy; unemployment from a skills mismatch calls for a supply-side response. Using the wrong tool may not help.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-government-macroeconomic-policy-objectives--01-problem-to-policy.webp" width="900" height="700" alt="Five problems matched to policies and their main effect. Demand-pull inflation above target: contractionary fiscal or monetary policy, AD shifts left. Cyclical unemployment in a downturn: expansionary fiscal or monetary policy, AD shifts right. Slow growth with spare capacity: expansionary demand-side policy, AD shifts right. Slow growth of capacity: supply-side policy, LRAS shifts right. Structural unemployment from a skills mismatch: supply-side measures such as training, LRAS shifts right." loading="lazy">
+  <figcaption>Diagnose the cause of the problem first, then choose the policy that targets it.</figcaption>
+</figure>
+
 ## Judging performance from data
 
 Data-response questions often give a table of indicators and ask which objectives are being met.

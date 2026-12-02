@@ -60,6 +60,11 @@ Money flows in         -> currency appreciates      -> X falls, M rises
 
 A cut in rates reverses every arrow.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-monetary-policy-as--01-rate-rise-transmission.webp" width="900" height="660" alt="Flow diagram. A rise in interest rates acts through four routes: the cost of borrowing rises so credit spending falls and consumption falls; the reward for saving rises so saving rises and consumption falls; fewer projects pay so investment falls; money flows in so the currency appreciates, exports fall and imports rise. All four shift aggregate demand left. A cut in rates reverses every arrow." loading="lazy">
+  <figcaption>A rise in interest rates shifts AD left through consumption, investment and the exchange rate.</figcaption>
+</figure>
+
 ## Money supply and interest rates
 
 - More money supply, given demand for money: lower interest rate.

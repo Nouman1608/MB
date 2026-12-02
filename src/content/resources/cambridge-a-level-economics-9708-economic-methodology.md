@@ -109,6 +109,11 @@ The length of each period differs between industries. A street food stall can ch
 
 **Worked example 2: petrol demand over time.** In an invented country, after a 20% rise in petrol prices, petrol use falls 3% in the first year and 12% after five years, as people replace their cars. A minister who judged a petrol tax only on the first year would conclude it barely changes behaviour; over five years it cuts use four times as much.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-economic-methodology--01-method-and-time.webp" width="900" height="640" alt="Two rows. The method of a social science: observe, model, predict, test, revise. Below, three time periods defined by what can change: short run (at least one factor of production fixed), long run (all factors variable, technology given) and very long run (technology and the quality of factors can also change). A note states ceteris paribus means all other influences are held constant." loading="lazy">
+  <figcaption>Short run, long run and very long run are defined by what can change, not by a number of months.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Judging whether a statement is positive by whether it is true.

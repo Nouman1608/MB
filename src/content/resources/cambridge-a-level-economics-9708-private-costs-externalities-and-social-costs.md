@@ -102,6 +102,11 @@ The deadweight welfare loss is the net loss of welfare to society from producing
 
 In a diagram, shade only the triangle between MSB and MSC, bounded by the two quantities, and label both quantities and both curves.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-private-costs-externalities-and-social-costs--01-negative-externality.webp" width="900" height="590" alt="Cost and benefit diagram for a negative production externality. MSC lies above MPC. The market output where MPB equals MPC is above the optimum where MSB equals MSC. The deadweight welfare loss is the triangle between MSB and MSC from the optimum quantity to the market quantity." loading="lazy">
+  <figcaption>With MSC above MPC the market produces too much; the welfare loss is the triangle between MSB and MSC.</figcaption>
+</figure>
+
 ## 7.4.6 Asymmetric information and moral hazard
 
 **Asymmetric information** exists when one party to a transaction knows more than the other. Examples: a seller of a used phone knows whether the battery is failing; a buyer of health insurance knows more about their own health than the insurer. The less-informed party may pay too much, refuse to trade, or set terms that drive good-quality sellers or low-risk buyers out of the market, so mutually beneficial trades are lost.

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="700" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Matching the problem to the policy</text>
+
+<text x="450" y="128" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Diagnose the cause first, then choose the policy</text>
+<text x="30" y="164" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Problem</text>
+<text x="430" y="164" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Policy</text>
+<text x="720" y="164" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Main effect</text>
+<rect x="30" y="176" width="340" height="66" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="200" y="204.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Demand-pull inflation</text><text x="200" y="225" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">above target</text>
+<line x1="374" y1="209" x2="424" y2="209" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="430" y="176" width="270" height="66" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="565" y="204.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Contractionary fiscal</text><text x="565" y="225" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">or monetary policy</text>
+<line x1="704" y1="209" x2="724" y2="209" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="728" y="176" width="142" height="66" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/><text x="799" y="204.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">AD</text><text x="799" y="224" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">shifts left</text>
+<rect x="30" y="260" width="340" height="66" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="200" y="288.20000000000005" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Cyclical unemployment</text><text x="200" y="309.00000000000006" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">in a downturn</text>
+<line x1="374" y1="293" x2="424" y2="293" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="430" y="260" width="270" height="66" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="565" y="288.20000000000005" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Expansionary fiscal</text><text x="565" y="309.00000000000006" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">or monetary policy</text>
+<line x1="704" y1="293" x2="724" y2="293" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="728" y="260" width="142" height="66" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/><text x="799" y="288.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">AD</text><text x="799" y="308" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">shifts right</text>
+<rect x="30" y="344" width="340" height="66" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="200" y="372.20000000000005" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Slow growth with</text><text x="200" y="393.00000000000006" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">spare capacity</text>
+<line x1="374" y1="377" x2="424" y2="377" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="430" y="344" width="270" height="66" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="565" y="372.20000000000005" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Expansionary</text><text x="565" y="393.00000000000006" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">demand-side policy</text>
+<line x1="704" y1="377" x2="724" y2="377" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="728" y="344" width="142" height="66" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/><text x="799" y="372.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">AD</text><text x="799" y="392" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">shifts right</text>
+<rect x="30" y="428" width="340" height="66" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="200" y="456.20000000000005" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Slow growth of</text><text x="200" y="477.00000000000006" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">capacity itself</text>
+<line x1="374" y1="461" x2="424" y2="461" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="430" y="428" width="270" height="66" rx="14" fill="#efdfa8" stroke="#c9d6d4" stroke-width="2.5"/><text x="565" y="466.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Supply-side policy</text>
+<line x1="704" y1="461" x2="724" y2="461" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="728" y="428" width="142" height="66" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/><text x="799" y="456.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">LRAS</text><text x="799" y="476" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">shifts right</text>
+<rect x="30" y="512" width="340" height="66" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="200" y="540.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Structural unemployment</text><text x="200" y="561" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">(skills mismatch)</text>
+<line x1="374" y1="545" x2="424" y2="545" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="430" y="512" width="270" height="66" rx="14" fill="#efdfa8" stroke="#c9d6d4" stroke-width="2.5"/><text x="565" y="540.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Supply-side measures</text><text x="565" y="561" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">such as training</text>
+<line x1="704" y1="545" x2="724" y2="545" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="728" y="512" width="142" height="66" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/><text x="799" y="540.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">LRAS</text><text x="799" y="560" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">shifts right</text>
+<rect x="30" y="610" width="840" height="64" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="637" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Fiscal, monetary and supply-side policy are the three types; expansionary raises AD,</text>
+<text x="450" y="660" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">contractionary reduces AD, supply-side policy raises productive capacity (LRAS).</text>
+</svg>

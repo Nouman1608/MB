@@ -92,6 +92,11 @@ The syllabus tools of protection are tariffs, import quotas, export subsidies, e
 
 Protection can also raise costs for firms that use imported inputs, reducing their export competitiveness, and it may break trade agreements.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-policies-to-correct-current-account-imbalances--01-fiscal-monetary-routes.webp" width="900" height="590" alt="Two routes. Fiscal policy: a fall in disposable income times the share consumed gives a fall in consumption; times the import share gives a fall in imports; the fall in spending on home output equals the fall in consumption minus the fall in imports, so output and jobs fall. Monetary policy: higher rates cut consumption and investment so imports fall and the account improves, but money flowing in raises the currency, exports fall and imports rise, so the account worsens. The net effect depends on the size of the appreciation." loading="lazy">
+  <figcaption>Fiscal tightening cuts imports but also home output; higher rates work through two opposing routes.</figcaption>
+</figure>
+
 ## Matching the policy to the cause
 
 | Cause of the deficit | Most suitable policy | Why |
