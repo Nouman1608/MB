@@ -28,7 +28,8 @@
 <circle cx="165" cy="400" r="6" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
 <circle cx="340" cy="400" r="6" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
 <line x1="173" y1="420" x2="332" y2="420" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
-<text x="161" y="442" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start" stroke="#f4f6f6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Excess demand (shortage)</text>
+<text x="245" y="456" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="end" stroke="#f4f6f6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Excess demand</text>
+<text x="245" y="474" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="end" stroke="#f4f6f6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">(shortage)</text>
 <text x="80" y="405" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="end">Low</text>
 <rect x="630" y="140" width="250" height="340" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
 <text x="646" y="172" font-size="14.5" font-weight="700" fill="#b5602e" text-anchor="start">Price above equilibrium</text>

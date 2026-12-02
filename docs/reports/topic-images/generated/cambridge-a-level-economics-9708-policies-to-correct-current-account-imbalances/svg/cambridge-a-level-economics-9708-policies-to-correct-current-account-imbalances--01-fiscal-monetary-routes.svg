@@ -9,10 +9,10 @@
 <text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Fiscal and monetary policy and the current account</text>
 
 <text x="30" y="126" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Fiscal policy: tax up or spending down</text>
-<rect x="30" y="146" width="230" height="66" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="145" y="174.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Fall in</text><text x="145" y="195" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">disposable income</text>
-<line x1="264" y1="179" x2="326" y2="179" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
-<text x="295" y="166" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">x share</text>
-<text x="295" y="202" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">consumed</text>
+<rect x="30" y="146" width="216" height="66" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="138" y="174.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Fall in</text><text x="138" y="195" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">disposable income</text>
+<line x1="252" y1="179" x2="326" y2="179" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="290" y="166" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">x share</text>
+<text x="290" y="202" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">consumed</text>
 <rect x="330" y="146" width="230" height="66" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="445" y="174.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Fall in</text><text x="445" y="195" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">consumption</text>
 <line x1="564" y1="179" x2="626" y2="179" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
 <text x="595" y="166" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">x import</text>
