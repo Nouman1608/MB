@@ -93,6 +93,11 @@ Percentage increase = (final − initial) ÷ initial × 100; for example (11.8 �
 
 *Interpretation.* Acid alone (pH 4.5) causes almost as much elongation as auxin, which supports the idea that auxin works by acidifying the wall. When proton pumps are inhibited, auxin has almost no effect, which supports the idea that auxin acts **by stimulating the pumps**. In a "suggest" question, also note limitations: segments from a single set of seedlings, no repeats or variation shown, and a short time span.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-control-and-coordination-in-plants-cambridge--01-auxin-acid-growth.webp" width="900" height="450" alt="Six boxes in order: auxin made in the growing tip moves to the zone of elongation; auxin binds to a receptor in the target cell; proton pumps (H+-ATPases) are stimulated and pump H+ from the cytoplasm into the cell wall using ATP; wall pH falls and expansins are activated; expansins loosen links between cellulose microfibrils; water enters by osmosis, turgor stretches the loosened wall and the cell elongates." loading="lazy">
+  <figcaption>Auxin triggers acid growth: H+ pumped into the wall activates expansins and the cell elongates.</figcaption>
+</figure>
+
 ## Gibberellin and the germination of barley
 
 A barley grain contains an **embryo**, a large **endosperm** full of starch, and a thin **aleurone layer** of living cells around the endosperm.

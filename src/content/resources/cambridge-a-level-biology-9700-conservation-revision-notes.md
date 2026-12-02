@@ -88,6 +88,11 @@ These notes cover section 18.3 Conservation (learning outcomes 1 to 6) of Topic 
 
 **Why:** more offspring per valuable female; breed animals that will not or cannot mate; add genetic diversity using stored gametes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-conservation--01-assisted-reproduction-steps.webp" width="900" height="533" alt="Seven boxes in order: 1 hormones to stimulate many follicles in the female; 2 collect eggs; 3 collect sperm or thaw frozen sperm; 4 IVF, fertilising in a dish; 5 culture embryos for a few days; 6 embryo transfer into a hormone-prepared uterus, or freeze the embryos; 7 surrogacy, where the embryo is carried by another female of the same or a closely related species. The reasons are more offspring per valuable female, breeding animals that will not or cannot mate, and adding genetic diversity using stored gametes." loading="lazy">
+  <figcaption>Assisted reproduction gives more offspring per valuable female and can add genetic diversity.</figcaption>
+</figure>
+
 ## 18.3.5 Invasive alien species: reasons to control
 
 - Compete with native species.

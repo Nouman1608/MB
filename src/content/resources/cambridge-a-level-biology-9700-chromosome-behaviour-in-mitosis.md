@@ -79,6 +79,11 @@ Plant cells have **no centrioles**, yet they still form a spindle from microtubu
 
 Cytokinesis usually begins during late anaphase or telophase.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-chromosome-behaviour-in-mitosis--01-four-stages-of-mitosis.webp" width="900" height="464" alt="Four boxes in order, linked by arrows: prophase, where chromosomes condense as two sister chromatids joined at the centromere, the nuclear envelope breaks down at the end and the spindle forms; metaphase, where chromosomes line up on the equator and spindle microtubules attach to each centromere; anaphase, where centromeres divide and sister chromatids are pulled to opposite poles centromere first as V-shapes while attached microtubules shorten; telophase, where chromosomes reach the poles and uncoil, the nuclear envelope re-forms around each set and the spindle breaks down." loading="lazy">
+  <figcaption>Mitosis runs prophase, metaphase, anaphase, telophase.</figcaption>
+</figure>
+
 ## Counting during mitosis
 
 **Worked example 1.** A plant cell has 6 chromosomes in G1.

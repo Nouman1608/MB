@@ -131,6 +131,11 @@ Relative light intensity = 10 000 ÷ d² (d in cm).
 
 Doubling the distance from 10 cm to 20 cm reduces intensity to a quarter, not a half. Plot rate against **light intensity**, not against distance, or the shape of the curve is distorted.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-investigation-of-limiting-factors--01-light-intensity-distance.webp" width="900" height="584" alt="Graph of relative light intensity against distance d from the lamp, following intensity proportional to one divided by d squared. The curve falls steeply: at distance 1 the intensity is 1, at twice the distance it is a quarter, and at three times the distance it is a ninth." loading="lazy">
+  <figcaption>Relative light intensity falls as 1 divided by the distance squared.</figcaption>
+</figure>
+
 ## Evaluating the investigations
 
 These are the weaknesses examiners most often look for, with an improvement for each:

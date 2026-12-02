@@ -143,6 +143,11 @@ Their job is to keep the sieve tube element alive and to load assimilates into i
 
 Each sentence pairs one feature with one function, which is how mark schemes award the marks.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-structure-of-transport-tissues--01-three-transport-cells.webp" width="900" height="559" alt="A table comparing three cells. Xylem vessel element: not living when mature, no nucleus, no cytoplasm, walls thickened with lignin and with pits, end walls absent or reduced, no notable organelles, pits to neighbouring vessels. Sieve tube element: living, no nucleus, a thin layer of cytoplasm at the edge, thin cellulose walls, end walls with sieve plates with pores, few organelles, plasmodesmata to the companion cell. Companion cell: living, a large nucleus, dense cytoplasm, thin cellulose walls, normal end walls, many mitochondria and ribosomes, plasmodesmata to the sieve tube element." loading="lazy">
+  <figcaption>The three transport cells differ in contents, walls, end walls and connections.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Drawing cells or stippling inside a plan diagram.

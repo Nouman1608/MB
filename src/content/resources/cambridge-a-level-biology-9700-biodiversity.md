@@ -153,6 +153,11 @@ A strong negative correlation: bare ground decreases with distance from the path
 
 Evenness matters as well as richness. Two ponds each have two species of 50 individuals in total. Pond A has 25 and 25: D = 1 − (0.25 + 0.25) = **0.50**. Pond B has 45 and 5: D = 1 − (0.81 + 0.01) = **0.18**. Same richness, different diversity.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-biodiversity--01-simpsons-index-steps.webp" width="900" height="479" alt="Five boxes in order give the method for Simpson's index of diversity D = 1 minus the sum of (n divided by N) squared: find N, the total number of individuals; divide each n by N; square each value; add the squares; subtract from 1. A D near 1 means high diversity with many species evenly represented; a D near 0 means low diversity with few species, or one or two dominating." loading="lazy">
+  <figcaption>Simpson's index: a five-step method, with D near 1 meaning high diversity.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Defining niche as "where an organism lives". That is its habitat; a niche is its role.

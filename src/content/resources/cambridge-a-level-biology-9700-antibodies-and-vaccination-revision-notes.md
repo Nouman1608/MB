@@ -47,6 +47,11 @@ These notes condense sub-topic **11.2 Antibodies and vaccination** of the Cambri
 | 4. Screen and select | Only some hybridomas make the right antibody |
 | 5. Clone and culture; collect antibody | Large amounts of identical antibody |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-antibodies-and-vaccination--01-hybridoma-five-steps.webp" width="900" height="451" alt="Five boxes in order: 1 inject a mouse with the antigen to stimulate B cells making the wanted antibody; 2 take B-lymphocytes from the spleen; 3 fuse them with myeloma cells to make hybridomas, because plasma cells cannot divide but myeloma cells divide indefinitely; 4 screen and select, since only some hybridomas make the right antibody; 5 clone and culture, then collect large amounts of identical antibody." loading="lazy">
+  <figcaption>The hybridoma method produces large amounts of identical monoclonal antibody.</figcaption>
+</figure>
+
 ## Using monoclonal antibodies
 
 **Principle**: binds **only one specific antigen**.

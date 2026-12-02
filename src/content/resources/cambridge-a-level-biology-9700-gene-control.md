@@ -105,6 +105,11 @@ Illustrative data: β-galactosidase activity in a culture of *E. coli* growing o
 
 *Explanation.* The low starting value shows the repressor keeping the genes off. After lactose is added there is a short **lag** while lactose enters, binds the repressor and transcription and translation take place. Activity levels off when the rate of enzyme synthesis balances its breakdown and dilution as cells divide. The fall suggests the lactose has been **used up**: the repressor binds to the operator again, no new enzyme is made, and existing enzyme is broken down or diluted.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-gene-control--01-lac-operon-two-states.webp" width="900" height="646" alt="Two columns of four steps each. Lactose absent: the repressor binds to the operator; RNA polymerase is blocked; there is no transcription of lacZ, lacY and lacA; no enzymes are made. Lactose present: lactose binds to the repressor; the repressor changes shape and leaves the operator; RNA polymerase transcribes all three genes as one mRNA; enzymes are made and lactose is taken up and hydrolysed. When lactose runs out the repressor rebinds and transcription stops." loading="lazy">
+  <figcaption>The lac operon is switched off without lactose and on when lactose is present.</figcaption>
+</figure>
+
 ## Transcription factors in eukaryotes
 
 **Transcription factors** are proteins that **bind to DNA**, usually near the promoter of a gene, and **increase or decrease the rate of transcription**. Some help RNA polymerase bind to the promoter and start transcription; others block it. This is how different cells in one organism express different genes, and how hormones switch genes on or off.
