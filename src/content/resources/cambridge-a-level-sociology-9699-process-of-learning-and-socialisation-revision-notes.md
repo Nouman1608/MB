@@ -84,6 +84,11 @@ Condensed notes for section 1.1, *The process of learning and socialisation*, of
 | Media | Role models, repeated representations | Shaming, moral panics | Bandura (1961) imitation versus Blumler and Katz (1974) active audience |
 | Religion | Moral codes, ritual, sacred texts | Promise of reward, fear of sanction, community disapproval | Durkheim: collective conscience |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-process-of-learning-and-socialisation--01-five-agencies.webp" width="900" height="637" alt="The five agencies of socialisation. A table with columns Agency, Socialises through, Controls through, Key name. Family; Imitation, praise, gender norms; Punishment, withdrawal of affection; Parsons (personality formed around shared values). Education; Formal and hidden curriculum; Grades, detention, exclusion; Bowles and Gintis (1976): hidden curriculum prepares for work hierarchy. Peer group; Acceptance, shared styles; Teasing, exclusion; Interactionist negotiation of identity. Media; Role models, repeated representations; Shaming, moral panics; Bandura (1961) imitation versus Blumler and Katz (1974) active audience. Religion; Moral codes, ritual, sacred texts; Promise of reward, fear of sanction, community disapproval; Durkheim: collective conscience. Agencies can contradict each other: peer groups and media can contradict family and school." loading="lazy">
+  <figcaption>How each agency socialises and controls, with a key name for each.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **Defining without linking.** Show how values become norms and how power shapes both.

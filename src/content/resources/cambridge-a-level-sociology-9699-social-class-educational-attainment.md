@@ -71,6 +71,11 @@ The syllabus names parental attitudes, values, speech codes and cultural capital
 
 **Bourdieu's habitus** adds a further layer. Habitus is a set of dispositions learned in early life. When a pupil's habitus fits the school "field", they feel at ease; when it does not, they may feel education is "not for people like us" and withdraw. This explains self-exclusion without assuming that working-class pupils lack ability or values.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-social-class-educational-attainment--01-cultural-positions.webp" width="900" height="454" alt="Cultural explanations: three positions. A table with columns Position, Claim, Names. Cultural deprivation; Home lacks what school needs; Douglas (1964); Sugarman; Hyman. Cultural difference; Working-class culture is different, not deficient; Keddie (1973); Labov. Cultural capital; School rewards middle-class culture as merit; Bourdieu; Sullivan (2001); Lareau (2003). Do not confuse cultural deprivation with cultural capital." loading="lazy">
+  <figcaption>Three cultural explanations of class differences in attainment.</figcaption>
+</figure>
+
 ## In-school factors: beyond pro- and anti-school
 
 Studies of subcultures are often reduced to a simple pro-school versus anti-school split. Peter Woods, in *The Divided School* (1979), identified a wider range of adaptations to school, including ingratiation, compliance, opportunism, ritualism, retreatism, colonisation, intransigence and rebellion. Pupils may comply without believing, or "colonise" school by doing just enough to get by. This range helps you avoid deterministic answers: a label does not produce one fixed response.

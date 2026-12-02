@@ -63,6 +63,11 @@ Chris Jenks (*Childhood*, 1996) contrasted two traditions in Western thought: th
 
 **The toxic or disappearing childhood debate.** Some writers argue that media, technology and consumer culture are blurring childhood and adulthood or harming children's development; others reply that children are active, competent users of technology. Treat this as a debate, not a settled fact.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-age-and-family-life--01-march-of-progress-conflict.webp" width="900" height="547" alt="Children’s changing position. A table with columns March of progress, Conflict view. Laws on child labour and compulsory schooling; Gittins (1985): age patriarchy. Child protection and the UN Convention on the Rights of the Child (1989); Adults control time, space, bodies and money. Child-centred families; more say in decisions; Protection doubles as control. Lower infant mortality, smaller families, more investment per child; Abuse shows the danger of adult power. Two views of how children’s position has changed. Child-centred is not child power: investment does not mean control." loading="lazy">
+  <figcaption>The march of progress view and the conflict view of children’s position.</figcaption>
+</figure>
+
 ## Grandparents and changing life expectancy
 
 ### Changing role and position
