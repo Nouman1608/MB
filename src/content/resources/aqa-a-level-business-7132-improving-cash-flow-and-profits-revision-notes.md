@@ -88,6 +88,11 @@ Condensed notes on section **3.5.4 Making financial decisions: improving cash fl
 - Same price rise, volume down 15% to 17,000: profit **£26,500**, below the original.
 - Variable cost cut to £5.50 (volume and price unchanged): profit **£40,000**; margin **20%**. Risk: lower quality or reliability.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-improving-cash-flow-and-profits--01-brindle-bags-profit.webp" width="900" height="686" alt="Bar chart of annual profit for Brindle Bags under four options. Now: £30,000. Price £10.50 with volume down 8 percent: £32,800. Price £10.50 with volume down 15 percent: £26,500, lower than now. Variable cost cut to £5.50: £40,000." loading="lazy">
+  <figcaption>Brindle Bags: how price and cost changes affect annual profit.</figcaption>
+</figure>
+
 ## Effects on cash and profit
 
 | Method | Cash | Profit |

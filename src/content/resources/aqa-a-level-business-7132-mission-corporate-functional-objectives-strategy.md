@@ -52,6 +52,11 @@ Strategic planning works as a chain. Each link must make sense in the light of t
 
 A **mission** is a statement of the purpose and values of the business. It is not usually measurable. A **corporate objective** is a measurable target for the whole business. A **strategy** is a medium- to long-term plan that commits significant resources to achieve those objectives. **Functional objectives** are targets for finance, marketing, operations and human resources, set so that, if each is met, the corporate objectives are met too.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-mission-corporate-functional-objectives-strategy--01-mission-to-tactics.webp" width="900" height="688" alt="The cascade from mission to tactics: mission (why we exist), corporate objectives (what we want overall), strategy (how, over years), functional objectives (what each department must achieve) and tactics (what we do this month)." loading="lazy">
+  <figcaption>The cascade from mission to tactics.</figcaption>
+</figure>
+
 ## Influences on the mission
 
 Missions rarely change often, but they are shaped by several things:

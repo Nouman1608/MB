@@ -88,6 +88,11 @@ Classification: sparkling water is a **star**, still water a **cash cow**, the e
 
 **Value:** it gives a clear picture of the portfolio and supports investment decisions. **Limits:** it uses only two measures; market growth and share are not always the best predictors of success; defining the market is a judgement; a "dog" may still earn a profit or support other sales.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-using-the-marketing-mix--01-boston-matrix.webp" width="900" height="608" alt="The Boston Matrix. High growth and high relative share: star, invest. High growth and low relative share: question mark, invest or drop. Low growth and high relative share: cash cow, milk cash. Low growth and low relative share: dog, consider dropping." loading="lazy">
+  <figcaption>The Boston Matrix: stars, question marks, cash cows and dogs.</figcaption>
+</figure>
+
 ### The product life cycle
 
 The **product life cycle** shows a product's sales over time through **introduction, growth, maturity and decline**.

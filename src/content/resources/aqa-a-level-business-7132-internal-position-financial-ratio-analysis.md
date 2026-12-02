@@ -83,6 +83,11 @@ How long the business takes to pay suppliers. A higher figure helps cash flow, b
 
 How many times inventory is sold and replaced in a year. A higher figure means stock is moving quickly, with lower storage costs and less risk of unsold stock. Too high may mean stock-outs. Convert to days with 365 ÷ turnover if asked.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-internal-position-financial-ratio-analysis--01-ratio-formulas.webp" width="900" height="590" alt="Table of six financial ratios with formulas and units. ROCE is operating profit divided by capital employed times 100. Current ratio is current assets divided by current liabilities. Gearing is non-current liabilities divided by capital employed times 100. Receivables days is receivables divided by revenue times 365. Payables days is payables divided by cost of sales times 365. Inventory turnover is cost of sales divided by inventory." loading="lazy">
+  <figcaption>The six ratios and their formulas.</figcaption>
+</figure>
+
 ## Worked example: Ardent Joinery Ltd
 
 Figures are in £000.

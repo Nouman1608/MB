@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 498" width="900" height="498" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="498" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Elkington’s Triple Bottom Line</text>
+
+<rect x="40" y="110" width="260" height="100" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="170" y="142" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Profit</text><text x="170" y="168" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Economic return</text>
+<rect x="320" y="110" width="260" height="100" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="450" y="142" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">People</text><text x="450" y="168" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Employees, customers,</text><text x="450" y="190" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">communities, fair treatment</text>
+<rect x="600" y="110" width="260" height="100" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/><text x="730" y="142" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">Planet</text><text x="730" y="168" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Energy, emissions, waste,</text><text x="730" y="190" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">resources</text>
+<rect x="40" y="240" width="820" height="130" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="56" y="272" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Value and limits</text><text x="56" y="298" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Value: a wider view of success; protects reputation; meets stakeholder pressure.</text><text x="56" y="320" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Limits: people and planet are hard to measure and compare; the three can conflict; reporting can be</text><text x="56" y="342" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">selective; survival still needs profit.</text>
+<rect x="50" y="400" width="800" height="62" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="436" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The Triple Bottom Line adds to profit; it does not replace it.</text>
+</svg>

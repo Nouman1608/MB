@@ -119,6 +119,11 @@ Now change one thing at a time by 10%:
 
 **What this shows.** A 10% change in any one part changes profit by much more than 10%, because profit is a small figure left over after large costs. Price has the biggest effect here because every extra penny goes straight to profit. But the price row assumes sales do not fall; if customers react to the rise, the volume row shows how quickly that gain could disappear. This kind of reasoning turns a calculation into analysis.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-nature-and-purpose-of-business--01-profit-build-up.webp" width="900" height="628" alt="Profit equals revenue minus total costs. Revenue is price times quantity sold. Total costs are fixed costs plus variable costs. Fixed costs do not change with output in the short run; variable costs change directly with output." loading="lazy">
+  <figcaption>How profit is measured: revenue, fixed costs and variable costs.</figcaption>
+</figure>
+
 ## Why profit matters, and to whom
 
 - **Owners and shareholders**: reward for risk, and the source of dividends.

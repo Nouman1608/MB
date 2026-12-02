@@ -57,6 +57,11 @@ Condensed notes on section **3.7.7 Analysing the external environment to assess 
 | Rivalry | Many similar rivals; slow growth; high fixed costs; high exit barriers | Few rivals; fast growth; differentiated products |
 | Substitutes | Close alternatives at lower price or better quality; low switching cost | No close alternatives; high loyalty |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-external-environment-competitive-environment--01-five-forces.webp" width="900" height="838" alt="Diagram of Porter’s five forces around industry rivalry: threat of new entrants above, supplier power to the left, buyer power to the right and threat of substitutes below, each with when it is stronger." loading="lazy">
+  <figcaption>Porter’s five forces and when each is stronger.</figcaption>
+</figure>
+
 ## Barriers to entry
 
 Economies of scale; start-up cost; brand loyalty; switching costs; distribution access; legal barriers (patents, licences); know-how; fear of retaliation.
