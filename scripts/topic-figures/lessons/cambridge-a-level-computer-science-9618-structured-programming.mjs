@@ -24,10 +24,8 @@ body += cell(500, 204, 150, 44, 'Argument', { size: 16, weight: 700, fill: '#fff
 body += cell(680, 204, 150, 44, 'Parameter', { size: 16, weight: 700, fill: '#ffffff', edge: C.ink });
 body += arr(575, 250, 575, 266, { w: 3 });
 body += arr(755, 250, 755, 266, { w: 3 });
-body += ctext(665, 408, 'The parameter and the argument are the', { size: 17, weight: 700 });
-body += ctext(665, 432, 'same location, so changes are seen by the caller.', { size: 17, weight: 700 });
-body += ctext(665, 498, 'Use when a procedure must return one or more results;', { size: 16, fill: C.muted });
-body += ctext(665, 522, 'the argument must be a variable.', { size: 16, fill: C.muted });
+body += ctext(665, 408, ['The parameter and the argument', 'are the same location, so changes', 'are seen by the caller.'], { size: 17, weight: 700 });
+body += ctext(665, 490, ['Use when a procedure must return', 'one or more results; the argument', 'must be a variable.'], { size: 16, fill: C.muted });
 
 export const figures = [{
   name: '01-byval-versus-byref',

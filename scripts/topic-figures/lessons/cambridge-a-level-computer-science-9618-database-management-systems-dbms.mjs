@@ -21,8 +21,8 @@ body += cell(724, 220, 146, 150, ['Data', '(the database)'], { size: 17, weight:
 [190, 282, 374].forEach((y) => { body += arr(172, y, 286, y); });
 body += arr(624, 270, 720, 270) + arr(720, 320, 624, 320);
 body += t(230, 178, 'requests', { size: 16, fill: C.muted, anchor: 'middle' });
-body += t(672, 258, 'read', { size: 16, fill: C.muted, anchor: 'middle' });
-body += t(672, 346, 'write', { size: 16, fill: C.muted, anchor: 'middle' });
+body += t(672, 258, 'write', { size: 16, fill: C.muted, anchor: 'middle' });
+body += t(672, 346, 'read', { size: 16, fill: C.muted, anchor: 'middle' });
 body += panel(30, 500, 840, 74, '#ffffff', C.panelEdge);
 body += ctext(W / 2, 528, 'A data dictionary lists table and field names, data types and sizes, keys, relationships,', { size: 16, fill: C.ink });
 body += ctext(W / 2, 551, 'validation rules, indexes and access rights. It is metadata: data about the data.', { size: 16, fill: C.ink });

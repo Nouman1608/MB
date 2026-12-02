@@ -13,7 +13,7 @@ assert.equal(sumDigits(3), 3);
 
 const frames = [
   ['SumDigits(352)', '2 + SumDigits(35)', 'returns 3 + 5 + 2 = 10'],
-  ['SumDigits(35)', '5 + SumDigits(3)', 'returns 3 + 5 = 8'],
+  ['SumDigits(35)', '5 + SumDigits(3)', 'returns 3 + 5'],
   ['SumDigits(3)', 'base case: 3', 'returns 3'],
 ];
 let body = '';
@@ -37,6 +37,6 @@ export const figures = [{
   name: '01-sumdigits-winding-unwinding',
   after: '## Worked example 1: tracing a function as it winds and unwinds',
   svg: svg(W, 616, 'Tracing SumDigits(352)', body),
-  alt: 'Three calls. SumDigits(352) is 2 plus SumDigits(35). SumDigits(35) is 5 plus SumDigits(3). SumDigits(3) is the base case and returns 3. Winding goes down through the calls; unwinding returns 3, then 3 plus 5 equals 8, then 3 plus 5 plus 2 equals 10.',
+  alt: 'Three calls. SumDigits(352) is 2 plus SumDigits(35). SumDigits(35) is 5 plus SumDigits(3). SumDigits(3) is the base case and returns 3. Winding goes down through the calls; unwinding returns 3, then 3 plus 5, then 3 plus 5 plus 2 equals 10.',
   caption: 'SumDigits(352) winds down to the base case SumDigits(3) = 3, then unwinds to give 3 + 5 + 2 = 10.',
 }];

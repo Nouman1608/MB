@@ -6,6 +6,6 @@
   "after": "## Random files: go straight to a record",
   "alt": "Eight steps to update a record in a random file: calculate the address by hashing the key, SEEK to that address, GETRECORD to read the record, check the key is the right record, change the fields, SEEK again to the same address, PUTRECORD to write the record back, then CLOSEFILE. Random mode needs fixed-length records.",
   "caption": "Updating a random file: calculate address, SEEK, GETRECORD, check key, change fields, SEEK again, PUTRECORD, CLOSEFILE.",
-  "bytes": 73908
+  "bytes": 71562
  }
 ]

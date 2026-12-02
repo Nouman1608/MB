@@ -14,7 +14,7 @@ const steps = [
   ['PUTRECORD', 'write the record back'],
   ['CLOSEFILE', ''],
 ];
-const bw = 198, bh = 84, gap = 18, x0 = 26;
+const bw = 184, bh = 84, gap = 14, x0 = 61;
 const rowY = [170, 350];
 let body = '';
 body += panel(20, 112, 860, 380, '#ffffff', C.panelEdge);
@@ -22,7 +22,7 @@ steps.forEach((s, i) => {
   const r = Math.floor(i / 4), c = i % 4;
   const x = x0 + c * (bw + gap), y = rowY[r];
   const lines = s[1] ? [`${i + 1}. ${s[0]}`, s[1]] : [`${i + 1}. ${s[0]}`];
-  body += cell(x, y, bw, bh, lines, { size: 16, weight: 700, fill: i === 4 ? C.cream : C.tealLight, edge: i === 4 ? C.olive : C.tealDark });
+  body += cell(x, y, bw, bh, lines, { size: 15, weight: 700, fill: i === 4 ? C.cream : C.tealLight, edge: i === 4 ? C.olive : C.tealDark });
   if (c < 3) body += arr(x + bw + 2, y + bh / 2, x + bw + gap - 2, y + bh / 2);
 });
 // elbow from step 4 to step 5

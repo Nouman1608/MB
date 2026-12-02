@@ -22,7 +22,7 @@ stages.forEach((s, i) => {
   s.work.forEach((w, k) => { body += t(x + 14, 352 + k * 24, w, { size: 14.5 }); });
   body += t(x + 16, 494, 'Output', { size: 15, weight: 700, fill: C.muted });
   body += cell(x + 12, 504, bw - 24, 62, s.out, { size: 16, weight: 700, fill: C.tealLight, edge: C.tealDark });
-  if (i < 3) body += arr(x + bw + 2, 535, x + bw + gap - 2, 535, { w: 2.5 });
+  if (i < 3) body += arr(x + bw + 2, 167, x + bw + gap - 2, 167, { w: 2.5 });
 });
 
 export const figures = [{
