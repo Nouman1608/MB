@@ -73,6 +73,11 @@ and to the business at the year end.
 | Transfer of expense for the year | Statement of profit or loss | Expense account |
 | Transfer of income for the year | Income account | Statement of profit or loss |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-other-payables-and-other-receivables--01-four-adjustments.webp" width="900" height="616" alt="The four year-end adjustments. Accrued expense, incurred but unpaid: debit the expense account, credit other payables. Prepaid expense, paid for a later period: debit other receivables, credit the expense account. Accrued income, earned but not received: debit other receivables, credit the income account. Income received in advance: debit the income account, credit other payables. Balance brought down: an expense account has a debit balance b/d for a prepaid expense and a credit balance b/d for an accrued expense; an income account has a debit balance b/d for accrued income and a credit balance b/d for income received in advance. The statement of profit or loss shows incomes earned and expenses incurred in the period, not cash received or paid." loading="lazy">
+  <figcaption>The four adjustments for matching, their journal entries and the side each balance is brought down on.</figcaption>
+</figure>
+
 ## Balance brought down: which side?
 
 | Account | Debit b/d | Credit b/d |

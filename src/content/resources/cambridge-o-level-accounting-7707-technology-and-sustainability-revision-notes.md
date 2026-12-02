@@ -90,6 +90,11 @@ No specific accounting software is required. Describe functions, never brand nam
 
 **A mix is strongest:** working copy on a device, second copy in a cloud service, key originals on paper.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-technology-and-sustainability--01-four-storage-systems.webp" width="900" height="531" alt="The four types of accounting storage system. Manual: advantages are no power, internet or equipment needed, little training, and no remote hacking; disadvantages are destruction by fire or flood with no copy, bulk, slow searching and copying, and paper use. Data storage devices: fast, large capacity, the business controls its data and no internet is needed; small devices are lost or stolen, devices fail, a device in the office is lost with the office, and old devices become electronic waste. Cloud services: access from anywhere with internet, data held off-site, the provider maintains equipment and staff can share work; they need internet, a continuing charge, depend on a third party and need controlled access. Other digital services: records created automatically, less paper and independent evidence; records are spread across systems, kept for a limited time and in a format controlled by others. Most businesses combine types." loading="lazy">
+  <figcaption>The four storage systems for accounting data, with the main advantages and disadvantages of each.</figcaption>
+</figure>
+
 ## Answer pattern for 7.3 questions
 
 1. Name the point (storage type, risk, advantage).
