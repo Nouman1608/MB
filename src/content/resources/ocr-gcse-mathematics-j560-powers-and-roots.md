@@ -126,6 +126,11 @@ The laws need the **same base**. When the bases differ, try to rewrite them as p
 
 Once both sides are written with the same base, the indices must be equal.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-powers-and-roots--01-index-laws.webp" width="900" height="615" alt="Eight index rules: a to the m times a to the n equals a to the m plus n; a to the m divided by a to the n equals a to the m minus n; a to the m to the n equals a to the mn; a to the 0 equals 1; a to the minus n equals 1 over a to the n; a over b to the minus n equals b over a to the n; a to the one over n is the nth root of a, and a to the m over n is the nth root of a to the power m, both Higher tier. The laws only work when the bases are the same." loading="lazy">
+  <figcaption>Index laws: the first three need the same base. Fractional indices (shaded) are Higher tier only.</figcaption>
+</figure>
+
 ## Fractional indices (Higher tier only)
 
 The denominator of a fractional index is a root; the numerator is a power.

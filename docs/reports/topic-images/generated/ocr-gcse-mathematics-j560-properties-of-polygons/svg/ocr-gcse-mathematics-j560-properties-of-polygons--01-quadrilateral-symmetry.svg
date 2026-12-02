@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 665" width="900" height="665" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="665" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Symmetry of the quadrilaterals</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Dashed lines are lines of symmetry</text>
+<rect x="25" y="125" width="275" height="212" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="162" y="157" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Square</text>
+<polygon points="112,187 212,187 212,287 112,287" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" />
+<line x1="162" y1="171" x2="162" y2="303" stroke="#b5602e" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 7"/>
+<line x1="96" y1="237" x2="228" y2="237" stroke="#b5602e" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 7"/>
+<line x1="96" y1="171" x2="228" y2="303" stroke="#b5602e" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 7"/>
+<line x1="96" y1="303" x2="228" y2="171" stroke="#b5602e" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 7"/>
+<text x="162" y="330" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">lines: 4    order: 4</text>
+<rect x="312" y="125" width="275" height="212" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="449" y="157" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Rectangle</text>
+<polygon points="374,192 524,192 524,282 374,282" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" />
+<line x1="449" y1="175" x2="449" y2="299" stroke="#b5602e" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 7"/>
+<line x1="357" y1="237" x2="541" y2="237" stroke="#b5602e" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 7"/>
+<text x="449" y="330" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">lines: 2    order: 2</text>
+<rect x="599" y="125" width="275" height="212" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="736" y="157" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Rhombus</text>
+<polygon points="736,181 816,237 736,293 656,237" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" />
+<line x1="736" y1="171" x2="736" y2="303" stroke="#b5602e" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 7"/>
+<line x1="640" y1="237" x2="832" y2="237" stroke="#b5602e" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 7"/>
+<text x="736" y="330" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">lines: 2    order: 2</text>
+<rect x="25" y="350" width="275" height="212" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="162" y="382" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Parallelogram</text>
+<polygon points="82,507 197,507 242,417 127,417" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" />
+<text x="162" y="555" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">lines: 0    order: 2</text>
+<rect x="312" y="350" width="275" height="212" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="449" y="382" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Kite</text>
+<polygon points="449,400 495,452 449,516 403,452" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" />
+<line x1="449" y1="390" x2="449" y2="526" stroke="#b5602e" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 7"/>
+<text x="449" y="555" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">lines: 1    order: 1</text>
+<rect x="599" y="350" width="275" height="212" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="736" y="382" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Trapezium (not isosceles)</text>
+<polygon points="661,507 811,507 771,417 721,417" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" />
+<text x="736" y="555" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">lines: 0    order: 1</text>
+<rect x="25" y="585" width="850" height="56" rx="14" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="619.46" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Regular n-sided polygon: n lines of symmetry, rotation order n.</text>
+</svg>

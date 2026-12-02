@@ -93,6 +93,11 @@ Any route from A to B gives the same vector.
 | P on AB with AP : PB = 3 : 1 | **a** + ¾(**b** − **a**) = ¼**a** + ¾**b** |
 | P on AB with AP : PB = m : n | **a** + m/(m + n) (**b** − **a**) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-plane-vector-geometry--01-vector-routes.webp" width="900" height="590" alt="A triangle OAB with OA equal to a and OB equal to b. The vector AB is b minus a, found by the route A to O to B: AB equals AO plus OB, which is minus a plus b. M, the midpoint of AB, is half of a plus b. Going against an arrow changes the sign." loading="lazy">
+  <figcaption>With OA = a and OB = b, the route A → O → B gives AB = −a + b = b − a. The midpoint of AB is ½(a + b).</figcaption>
+</figure>
+
 ## Proof patterns (Higher tier only)
 
 ```

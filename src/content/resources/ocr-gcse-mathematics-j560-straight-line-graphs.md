@@ -51,6 +51,11 @@ From a drawn line, pick two points where the line crosses grid corners exactly, 
 
 Common scale trap: if the x-axis goes up in 2s and the y-axis in 5s, a triangle 3 squares across and 2 squares up has run 6 and rise 10, so m = 10/6 = 5/3, not 2/3.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-straight-line-graphs--01-gradient-kinds.webp" width="900" height="520" alt="Four graphs. A line that rises left to right has a positive gradient, found as rise divided by run. A line that falls left to right has a negative gradient. A horizontal line y = k has gradient 0. A vertical line x = k has an undefined gradient and is not of the form y = mx + c. Formulae: m equals y2 minus y1 over x2 minus x1; y equals mx plus c; for perpendicular lines the gradients multiply to minus 1." loading="lazy">
+  <figcaption>Gradient m = (y₂ − y₁)/(x₂ − x₁). Rising lines have positive gradient, falling lines negative, horizontal lines 0, vertical lines undefined.</figcaption>
+</figure>
+
 ## Gradient and intercept in context
 
 In a real-world graph, the gradient is a **rate** (units of y per unit of x) and the y-intercept is the **starting value** when x = 0.

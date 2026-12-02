@@ -58,6 +58,11 @@ x ≤ −1    filled circle at −1, arrow left
 
 Open circle: not included (< or >). Filled circle: included (≤ or ≥).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-algebraic-inequalities--01-number-lines.webp" width="900" height="700" alt="Three number lines. x > a has an open circle at a with an arrow to the right. x ≤ b has a filled circle at b with an arrow to the left. a &lt; x ≤ b has an open circle at a, a filled circle at b and a line between." loading="lazy">
+  <figcaption>Open circle for &lt; and >, filled circle for ≤ and ≥. Multiplying or dividing by a negative number reverses the sign.</figcaption>
+</figure>
+
 ## Linear inequalities: method
 
 ```

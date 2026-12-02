@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 625" width="900" height="625" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="625" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Inverse operations</text>
+
+<rect x="25" y="125" width="850" height="215" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><path d="M25,169 L25,139 Q25,125 39,125 L861,125 Q875,125 875,139 L875,169 Z" fill="#2e6b62"/><text x="450" y="155" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">The inverse pairs</text>
+<rect x="45" y="190" width="70" height="56" rx="14" fill="#e6f1ef" stroke="#2e6b62" stroke-width="2.5"/><text x="80" y="225.82" font-size="23" font-weight="700" fill="#1e2a44" text-anchor="middle">+ a</text>
+<rect x="135" y="190" width="70" height="56" rx="14" fill="#f6e3d8" stroke="#b5602e" stroke-width="2.5"/><text x="170" y="225.82" font-size="23" font-weight="700" fill="#1e2a44" text-anchor="middle">− a</text>
+<text x="125" y="227" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">↔</text>
+<rect x="253" y="190" width="70" height="56" rx="14" fill="#e6f1ef" stroke="#2e6b62" stroke-width="2.5"/><text x="288" y="225.82" font-size="23" font-weight="700" fill="#1e2a44" text-anchor="middle">× a</text>
+<rect x="343" y="190" width="70" height="56" rx="14" fill="#f6e3d8" stroke="#b5602e" stroke-width="2.5"/><text x="378" y="225.82" font-size="23" font-weight="700" fill="#1e2a44" text-anchor="middle">÷ a</text>
+<text x="333" y="227" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">↔</text>
+<rect x="461" y="190" width="70" height="56" rx="14" fill="#e6f1ef" stroke="#2e6b62" stroke-width="2.5"/><text x="496" y="225.82" font-size="23" font-weight="700" fill="#1e2a44" text-anchor="middle">x²</text>
+<rect x="551" y="190" width="70" height="56" rx="14" fill="#f6e3d8" stroke="#b5602e" stroke-width="2.5"/><text x="586" y="225.82" font-size="23" font-weight="700" fill="#1e2a44" text-anchor="middle">√x</text>
+<text x="541" y="227" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">↔</text>
+<rect x="669" y="190" width="70" height="56" rx="14" fill="#e6f1ef" stroke="#2e6b62" stroke-width="2.5"/><text x="704" y="225.82" font-size="23" font-weight="700" fill="#1e2a44" text-anchor="middle">x³</text>
+<rect x="759" y="190" width="70" height="56" rx="14" fill="#f6e3d8" stroke="#b5602e" stroke-width="2.5"/><text x="794" y="225.82" font-size="23" font-weight="700" fill="#1e2a44" text-anchor="middle">∛x</text>
+<text x="749" y="227" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">↔</text>
+<text x="450" y="290" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">Square and square root are inverses for positive numbers.</text>
+<text x="450" y="320" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Each operation is undone by the operation in its pair.</text>
+<rect x="25" y="360" width="850" height="235" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><path d="M25,404 L25,374 Q25,360 39,360 L861,360 Q875,360 875,374 L875,404 Z" fill="#2e6b62"/><text x="450" y="390" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">“I’m thinking of a number”: reverse the ORDER</text>
+<text x="40" y="438" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Forward</text>
+<rect x="125" y="410" width="110" height="44" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="180" y="438.12" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">number</text>
+<rect x="300" y="410" width="120" height="44" rx="14" fill="#e6f1ef" stroke="#2e6b62" stroke-width="2.5"/><text x="360" y="438.12" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">step 1</text>
+<rect x="480" y="410" width="120" height="44" rx="14" fill="#e6f1ef" stroke="#2e6b62" stroke-width="2.5"/><text x="540" y="438.12" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">step 2</text>
+<rect x="685" y="410" width="110" height="44" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="740" y="438.12" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">answer</text>
+<line x1="240" y1="432" x2="294" y2="432" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<line x1="424" y1="432" x2="474" y2="432" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<line x1="604" y1="432" x2="678" y2="432" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<text x="40" y="533" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Reverse</text>
+<rect x="685" y="505" width="110" height="44" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="740" y="533.12" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">answer</text>
+<rect x="480" y="505" width="120" height="44" rx="14" fill="#f6e3d8" stroke="#b5602e" stroke-width="2.5"/><text x="540" y="533.12" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">undo step 2</text>
+<rect x="300" y="505" width="120" height="44" rx="14" fill="#f6e3d8" stroke="#b5602e" stroke-width="2.5"/><text x="360" y="533.12" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">undo step 1</text>
+<rect x="125" y="505" width="110" height="44" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="180" y="533.12" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">number</text>
+<line x1="678" y1="527" x2="606" y2="527" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<line x1="476" y1="527" x2="426" y2="527" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<line x1="296" y1="527" x2="241" y2="527" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+</svg>

@@ -162,6 +162,11 @@ LCM: highest power of every prime        = 2⁴ × 3³ × 5 × 7 = 15 120
 
 Leave the LCM as 2⁴ × 3³ × 5 × 7 if the question asks for a product of primes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-whole-number-theory--01-hcf-lcm-venn.webp" width="900" height="615" alt="A Venn diagram of the prime factors of two numbers. The overlap holds the shared primes, and the HCF is the shared primes at the lowest power of each. Everything in both circles gives the LCM: every prime at the highest power of each. Check: HCF times LCM equals the product of the two numbers." loading="lazy">
+  <figcaption>Venn diagram of prime factors: the overlap gives the HCF; everything in both circles gives the LCM. HCF × LCM = the product of the two numbers.</figcaption>
+</figure>
+
 ## Problems: choosing HCF or LCM
 
 | Clue in the question | Use |
