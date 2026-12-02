@@ -40,6 +40,11 @@ These notes condense **section 1.9, Standard form**, of the Pearson Edexcel Inte
 - Positive n: a number of 10 or more. Negative n: a number between 0 and 1.
 - To write as an ordinary number, move the point n places (right if n > 0, left if n < 0).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-standard-form--01-moving-the-point.webp" width="900" height="725" alt="Two digit rows. In 3 080 000 the decimal point moves 6 places left to give 3.08 × 10⁶. In 0.000 507 the decimal point moves 4 places right to give 5.07 × 10⁻⁴." loading="lazy">
+  <figcaption>Standard form a × 10ⁿ with 1 ≤ a &lt; 10: 3 080 000 = 3.08 × 10⁶ (point 6 places left) and 0.000 507 = 5.07 × 10⁻⁴ (point 4 places right).</figcaption>
+</figure>
+
 ## Condensed recall: comparing and calculating
 
 - **Order:** compare powers first, then a. 2 × 10⁻³ > 9 × 10⁻⁴.

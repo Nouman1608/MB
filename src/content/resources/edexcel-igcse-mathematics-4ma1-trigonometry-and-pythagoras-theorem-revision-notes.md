@@ -57,6 +57,11 @@ area = ½ab sin C
 
 Rearranged cosine rule for an angle: cos A = (b² + c² − a²)/2bc.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-trigonometry-and-pythagoras-theorem--01-opp-adj-hyp.webp" width="900" height="560" alt="A right-angled triangle with angle θ at the bottom left. The side facing θ is labelled opposite, the base next to θ is adjacent and the longest side is the hypotenuse. The ratios sin θ = opp/hyp, cos θ = adj/hyp and tan θ = opp/adj are listed." loading="lazy">
+  <figcaption>Label the hypotenuse, opposite and adjacent sides from the angle θ, then use sin θ = opp/hyp, cos θ = adj/hyp or tan θ = opp/adj.</figcaption>
+</figure>
+
 ## Pythagoras checklist
 
 - Finding the hypotenuse → **add** the squares.

@@ -178,6 +178,11 @@ A **hemisphere** is half a sphere. Its volume is half the sphere's, so 2/3 πr³
 
 **Worked example 11.** A solid is a cylinder of radius 3 cm and height 10 cm with a hemisphere of radius 3 cm on top. Volume = cylinder + hemisphere = π × 9 × 10 + 2/3 × π × 27 = 90π + 18π = 108π = 339.29... = **339 cm³**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-3d-shapes-and-volume--01-cone-slant-height.webp" width="900" height="560" alt="A cone with radius 5, vertical height 12 and slant height 13, with the volume, curved area and total area formulae and values." loading="lazy">
+  <figcaption>Cone with r = 5 and h = 12 (Higher tier only): l = 13, volume 100π ≈ 314 cm³, curved area 65π ≈ 204 cm², total area 90π ≈ 283 cm².</figcaption>
+</figure>
+
 ## Exam technique
 
 - **Write the formula** and then substitute. This earns the method mark even if the arithmetic goes wrong.

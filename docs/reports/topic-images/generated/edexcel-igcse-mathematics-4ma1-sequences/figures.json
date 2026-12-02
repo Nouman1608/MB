@@ -1,0 +1,11 @@
+[
+ {
+  "file": "edexcel-igcse-mathematics-4ma1-sequences--01-linear-nth-term.webp",
+  "width": 900,
+  "height": 520,
+  "after": "## The nth term of an arithmetic sequence (both tiers)",
+  "alt": "Two sequences with their common difference and nth term. 7, 10, 13, 16 goes up by 3 and has nth term 3n + 4. 20, 17, 14, 11 goes down by 3 and has nth term 23 − 3n.",
+  "caption": "For an arithmetic sequence the nth term is dn + (first term − d): 7, 10, 13, 16, … is 3n + 4 and 20, 17, 14, 11, … is 23 − 3n.",
+  "bytes": 57076
+ }
+]

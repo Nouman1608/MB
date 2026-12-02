@@ -96,6 +96,11 @@ original = 52 ÷ 0.65 = £80
 
 Check: 35% of £80 is £28, and £80 − £28 = £52. Taking 35% of £52 and adding it gives £70.20, which is wrong, because the 35% was a percentage of the original price, not of the sale price.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-percentages--01-multiplier-and-reverse.webp" width="900" height="610" alt="An original £70 is multiplied by 1.2 to give £84 after a 20% increase, and dividing £84 by 1.2 returns £70. Boxes show that a 6% increase has multiplier 1.06 and a 6% decrease has multiplier 0.94." loading="lazy">
+  <figcaption>A 20% increase is × 1.2, so £70 becomes £84 and a reverse percentage divides: 84 ÷ 1.2 = £70. A 6% increase is × 1.06 and a 6% decrease is × 0.94.</figcaption>
+</figure>
+
 ## Compound interest and depreciation (1.6 G)
 
 **Simple interest** adds the same amount each year: £1200 at 3.5% simple interest earns £42 every year. **Compound interest** adds interest to the balance, so next year's interest is calculated on a bigger amount.

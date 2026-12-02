@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 725" width="900" height="725" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="725" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Writing a number in standard form</text>
+
+<text x="450" y="134" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">a × 10ⁿ, with 1 ≤ a &lt; 10 and n an integer</text>
+<rect x="40" y="150" width="820" height="245" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="186" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">3 080 000: the point moves 6 places left</text>
+<rect x="90" y="285" width="58" height="56" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="119" y="323" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<rect x="148" y="285" width="58" height="56" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="177" y="323" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="206" y="285" width="58" height="56" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="235" y="323" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">8</text>
+<rect x="264" y="285" width="58" height="56" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="293" y="323" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="322" y="285" width="58" height="56" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="351" y="323" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="380" y="285" width="58" height="56" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="409" y="323" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="438" y="285" width="58" height="56" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="467" y="323" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<circle cx="496" cy="285" r="7" fill="#b5602e"/>
+<circle cx="148" cy="285" r="10" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M496,279 C496,241 148,241 148,279" fill="none" stroke="#b5602e" stroke-width="3.5"/>
+<text x="322" y="231" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">6 places left</text>
+<text x="640" y="323" font-size="28" font-weight="700" fill="#2e6b62" text-anchor="start">=  3.08 × 10⁶</text>
+<rect x="40" y="420" width="820" height="245" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="456" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">0.000 507: the point moves 4 places right</text>
+<rect x="90" y="555" width="58" height="56" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="119" y="593" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="148" y="555" width="58" height="56" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="177" y="593" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="206" y="555" width="58" height="56" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="235" y="593" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="264" y="555" width="58" height="56" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="293" y="593" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="322" y="555" width="58" height="56" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="351" y="593" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<rect x="380" y="555" width="58" height="56" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="409" y="593" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="438" y="555" width="58" height="56" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="467" y="593" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">7</text>
+<circle cx="148" cy="555" r="7" fill="#b5602e"/>
+<circle cx="380" cy="555" r="10" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<path d="M148,549 C148,511 380,511 380,549" fill="none" stroke="#b5602e" stroke-width="3.5"/>
+<text x="264" y="501" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">4 places right</text>
+<text x="640" y="593" font-size="28" font-weight="700" fill="#2e6b62" text-anchor="start">=  5.07 × 10⁻⁴</text>
+<text x="450" y="696" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">Positive n: a number of 10 or more. Negative n: a number between 0 and 1.</text>
+</svg>

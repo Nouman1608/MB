@@ -81,6 +81,11 @@ Notation follows from these rules: 3 × a is written 3a, a × a is a², and a ÷
 
 The order of operations decides each answer. In (a) only x is squared; in (b) the bracket is worked out first; in (c) the square is applied before the minus sign.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-use-of-symbols--01-brackets-and-squares.webp" width="900" height="550" alt="Four expressions evaluated at x = −4: 2x² = 32, (2x)² = 64, −x² = −16 and (−x)² = 16, with the working for each." loading="lazy">
+  <figcaption>When x = −4: 2x² = 32, (2x)² = 64, −x² = −16 and (−x)² = 16, so brackets decide what is squared.</figcaption>
+</figure>
+
 ## Index notation (both tiers)
 
 A power, or index, counts repeated multiplication: a × a × a = a³. Do not confuse it with a coefficient: 3a means a + a + a, while a³ means a × a × a.

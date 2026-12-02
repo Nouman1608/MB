@@ -78,6 +78,11 @@ The centre is **(3, 3)**. Check with the third vertex: (1, 2) − (3, 3) = (−2
 
 **Answer: rotation, 90° anticlockwise (or +90°), centre (3, 3).** On a grid, tracing paper does the same job: guess a centre, pin it, turn 90° and see whether the tracing lands on B.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-transformation-geometry--01-half-turn-about-origin.webp" width="900" height="600" alt="A triangle with vertices (2, 1), (4, 1) and (2, 2) and its image with vertices (−2, −1), (−4, −1) and (−2, −2). Dashed lines from each vertex to its image pass through the origin, showing a rotation of 180 degrees about (0, 0)." loading="lazy">
+  <figcaption>The triangle (2, 1), (4, 1), (2, 2) maps to (−2, −1), (−4, −1), (−2, −2): same size, same vertex order, so a rotation of 180° about (0, 0).</figcaption>
+</figure>
+
 ## Reflections
 
 ### Finding a mirror line

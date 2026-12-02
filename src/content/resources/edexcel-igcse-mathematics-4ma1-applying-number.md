@@ -66,6 +66,11 @@ cost                = 3 × 18.99 = £56.97
 
 Using the perimeter times the height finds all four walls in one step. The tin count rounds **up**: 2 tins would hold only 5 litres.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-applying-number--01-area-and-volume-unit-factors.webp" width="900" height="570" alt="A square of side 1 m marked 100 cm, giving 100 × 100 = 10 000 cm², and a cube of side 1 m marked 100 cm, giving 1 000 000 cm³, with 1000 cm³ equal to 1 litre." loading="lazy">
+  <figcaption>Convert the lengths first: 1 m² = 100 × 100 = 10 000 cm² and 1 m³ = 100 × 100 × 100 = 1 000 000 cm³, which is 1000 litres.</figcaption>
+</figure>
+
 ## Time (1.10 C)
 
 ### Reading a timetable

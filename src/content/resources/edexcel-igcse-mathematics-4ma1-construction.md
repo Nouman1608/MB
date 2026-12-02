@@ -109,6 +109,11 @@ The same tools build quadrilaterals and polygons.
 
 **Combining constructions.** Bisect a 60° angle (from an equilateral triangle) to get 30°. Bisect a straight angle of 180°, which is the same as constructing a perpendicular, to get 90°, then bisect again to get 45°.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-construction--01-perpendicular-bisector.webp" width="900" height="620" alt="A line segment AB with arcs of equal radius drawn from A and from B above and below it, crossing at two points. A line through the two crossing points cuts AB at a right angle at its midpoint." loading="lazy">
+  <figcaption>Construct the perpendicular bisector with arcs of the same setting from A and from B, then join the crossing points.</figcaption>
+</figure>
+
 ## 4.5 C: Scale drawings
 
 A scale is written as a ratio (1 : 200) or in words (1 cm represents 2 m). Both mean that real lengths are 200 times the lengths on the drawing. Angles are **not** scaled: a 35° angle on a plan is 35° in real life.

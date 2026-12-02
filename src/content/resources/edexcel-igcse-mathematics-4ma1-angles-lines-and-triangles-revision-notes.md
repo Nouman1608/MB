@@ -69,6 +69,11 @@ right-angled                 other two angles add to 90°
 | Two interior angles 52° and 71° | exterior angle at the third vertex 123° |
 | Angle 130° where two lines meet | the other side of the point is the reflex angle 230° |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-angles-lines-and-triangles--01-exterior-angle-of-triangle.webp" width="900" height="560" alt="A triangle with interior angles 52 degrees and 71 degrees at the base. One side is extended beyond the top vertex, and the exterior angle there is marked 123 degrees, equal to 52 plus 71." loading="lazy">
+  <figcaption>The exterior angle of a triangle equals the sum of the two interior opposite angles: 52° + 71° = 123°.</figcaption>
+</figure>
+
 ## Why the triangle facts hold
 
 - **Angle sum:** draw a line through one vertex parallel to the opposite side; the two alternate-angle pairs and the third angle lie on a straight line.

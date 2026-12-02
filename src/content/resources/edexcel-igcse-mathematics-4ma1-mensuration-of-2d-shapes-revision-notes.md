@@ -99,6 +99,11 @@ None of these is on the formulae sheet, so learn them.
 
 Example: a 10 cm by 6 cm rectangle with a semicircle of diameter 6 cm on one short side. Area = 60 + 14.1 = 74.1 cm². Perimeter = 10 + 10 + 6 + π × 3 = 35.4 cm.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-mensuration-of-2d-shapes--01-compound-shape.webp" width="900" height="612" alt="A 10 cm by 6 cm rectangle with a semicircle of diameter 6 cm joined to one short side. The outside edges are highlighted and the joined diameter is dashed. Area 60 + 14.1 = 74.1 square centimetres and perimeter 10 + 10 + 6 + π × 3 = 35.4 centimetres." loading="lazy">
+  <figcaption>Compound shape: add the areas, 60 + 14.1 = 74.1 cm², and add only the outside edges, 10 + 10 + 6 + π × 3 = 35.4 cm.</figcaption>
+</figure>
+
 ## Sectors (Higher tier only)
 
 Fraction of the circle = θ/360.

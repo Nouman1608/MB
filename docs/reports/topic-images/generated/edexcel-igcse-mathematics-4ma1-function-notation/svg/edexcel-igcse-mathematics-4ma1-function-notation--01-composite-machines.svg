@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="580" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Composite functions step by step (Higher)</text>
+
+<text x="450" y="140" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Higher tier only: f(x) = 4x − 7 and g(x) = x + 2</text>
+<text x="450" y="193" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">fg(x): do g first, then f</text>
+<rect x="30" y="227" rx="12" width="80" height="56" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="261.12" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">x</text>
+<line x1="112" y1="255" x2="168" y2="255" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="175" y="223" rx="12" width="150" height="64" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="250" y="260.44" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">g(x) = x + 2</text>
+<line x1="328" y1="255" x2="392" y2="255" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="360" y="241" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">x + 2</text>
+<rect x="399" y="223" rx="12" width="150" height="64" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="474" y="260.44" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">f(x) = 4x − 7</text>
+<line x1="552" y1="255" x2="618" y2="255" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="645" y="223" rx="12" width="230" height="64" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/><text x="760" y="261.12" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">4(x + 2) − 7 = 4x + 1</text>
+<text x="450" y="403" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">gf(x): do f first, then g</text>
+<rect x="30" y="437" rx="12" width="80" height="56" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="471.12" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">x</text>
+<line x1="112" y1="465" x2="168" y2="465" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<rect x="175" y="433" rx="12" width="150" height="64" fill="#f6e2d6" stroke="#b5602e" stroke-width="2.5"/><text x="250" y="470.44" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">f(x) = 4x − 7</text>
+<line x1="328" y1="465" x2="392" y2="465" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="360" y="451" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">4x − 7</text>
+<rect x="399" y="433" rx="12" width="150" height="64" fill="#f6e2d6" stroke="#b5602e" stroke-width="2.5"/><text x="474" y="470.44" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">g(x) = x + 2</text>
+<line x1="552" y1="465" x2="618" y2="465" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<rect x="645" y="433" rx="12" width="230" height="64" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/><text x="760" y="471.12" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">(4x − 7) + 2 = 4x − 5</text>
+<text x="450" y="550" font-size="18" font-weight="700" fill="#4a5568" text-anchor="middle">fg is not gf: the function written next to x acts first.</text>
+</svg>

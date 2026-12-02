@@ -133,6 +133,11 @@ If the first bearing is less than 180°, add 180° instead. The north lines at A
 
 **Worked example 6.** Ship P is on a bearing of 040° from a port, and ship Q is on a bearing of 115° from the same port. The angle between the two directions, at the port, is 115° − 40° = **75°**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-measures--01-bearings-and-back-bearings.webp" width="900" height="610" alt="A compass with eight arrows labelled North, NE 045, E 090, SE 135, S 180, SW 225, W 270 and NW 315, and a diagram with points A and B where the bearing of B from A is 064 degrees and the back bearing of A from B is 244 degrees, both measured clockwise from a north line." loading="lazy">
+  <figcaption>Bearings are measured clockwise from north in three figures; the back bearing differs by 180°, so 064° and 244° are a pair.</figcaption>
+</figure>
+
 ## 4.4 F: Average speed, distance and time
 
 ```

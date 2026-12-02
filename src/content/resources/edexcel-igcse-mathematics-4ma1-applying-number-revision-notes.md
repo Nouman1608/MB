@@ -41,6 +41,11 @@ The specification says metric units only.
 - Smaller unit: multiply. Larger unit: divide.
 - For area or volume, convert the lengths first, then calculate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-applying-number--01-area-and-volume-unit-factors.webp" width="900" height="570" alt="A square of side 1 m marked 100 cm, giving 100 × 100 = 10 000 cm², and a cube of side 1 m marked 100 cm, giving 1 000 000 cm³, with 1000 cm³ equal to 1 litre." loading="lazy">
+  <figcaption>Convert the lengths first: 1 m² = 100 × 100 = 10 000 cm² and 1 m³ = 100 × 100 × 100 = 1 000 000 cm³, which is 1000 litres.</figcaption>
+</figure>
+
 ## Condensed recall: time (1.10 C)
 
 - 24-hour times use four digits: 7:05 pm = 19:05; 12:30 am = 00:30.
