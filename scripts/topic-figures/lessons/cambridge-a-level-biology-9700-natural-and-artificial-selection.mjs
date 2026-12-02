@@ -10,7 +10,7 @@ function curve(px, base, ux, fn, stroke, dashA) {
 function f() {
   const panels = [
     { head: 'Stabilising', after: (u) => pdf(u, 0, 0.6), lines: ['Favours intermediates', 'Mean unchanged', 'Variation reduced'], ex: 'Stable environment (human birth mass)' },
-    { head: 'Directional', after: (u) => pdf(u, 1.0, 1), lines: ['Favours one extreme', 'Mean shifts', 'Variation may fall'], ex: 'Changing environment (antibiotic resistance)' },
+    { head: 'Directional', after: (u) => pdf(u, 0.7, 1), lines: ['Favours one extreme', 'Mean shifts', 'Variation may fall'], ex: 'Changing environment (antibiotic resistance)' },
     { head: 'Disruptive', after: (u) => 0.5 * pdf(u, -1.3, 0.7) + 0.5 * pdf(u, 1.3, 0.7), lines: ['Favours both extremes', 'May split into two peaks', 'Variation increased'], ex: 'Two niches or backgrounds favour two extremes' },
   ];
   let b = '';

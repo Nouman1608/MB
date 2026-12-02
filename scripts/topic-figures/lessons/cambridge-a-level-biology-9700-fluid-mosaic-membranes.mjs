@@ -7,6 +7,7 @@ function f() {
   let b = panel(40, 100, 820, 340);
   b += t(840, 132, 'Outside the cell (tissue fluid)', { size: 17, weight: 700, fill: C.muted, anchor: 'end' });
   b += t(840, 424, 'Cytoplasm', { size: 17, weight: 700, fill: C.muted, anchor: 'end' });
+  b += '<g transform="translate(84,0)">';
   const outerY = 200, innerY = 332;
   const skip = [[245, 315], [415, 485]];
   for (let i = 0; i < 20; i++) {
@@ -37,6 +38,7 @@ function f() {
   b += `<line x1="366" y1="174" x2="366" y2="216" stroke="${C.ink}" stroke-width="2.5"/>`;
   b += badge(450, 122, 14, '6');
   b += badge(156, 122, 14, '7');
+  b += '</g>';
   // key
   const key = [
     ['1', 'Phospholipid heads: hydrophilic, facing the watery surroundings'],

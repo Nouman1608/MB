@@ -4,8 +4,8 @@ import { barPanel } from '../cambridge-a-bio-charts.mjs';
 export const slug = 'cambridge-a-level-biology-9700-variation';
 function f() {
   const vals = [1, 6, 15, 20, 15, 6, 1];
-  let b = barPanel(40, 110, 820, 450, 'Offspring of AaBbCc × AaBbCc, by number of contributing alleles', 'Proportion (out of 64)', vals.map((v, i) => ({ label: String(i), value: v, fill: C.tealDark })), 24, [0, 5, 10, 15, 20]);
-  return svg(W, 590, 'Polygenes: an additive model', b);
+  let b = barPanel(40, 110, 820, 470, 'Offspring of AaBbCc × AaBbCc', 'Proportion (out of 64)', vals.map((v, i) => ({ label: String(i), value: v, fill: C.tealDark })), 24, [0, 5, 10, 15, 20], (v) => String(v), 'Number of contributing alleles');
+  return svg(W, 610, 'Polygenes: an additive model', b);
 }
 export const figures = [
   fig('01-additive-polygenes', '## The genetic basis explained', f(),

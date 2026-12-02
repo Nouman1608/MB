@@ -19,7 +19,7 @@ function f() {
   const y2 = bottom + 34;
   b += `<rect x="40" y="${y2}" width="820" height="84" rx="12" fill="#fff" stroke="${C.panelEdge}" stroke-width="2.5"/>`;
   b += t(450, y2 + 34, 'Two organisms in the same genus are also in the same family, order, class, phylum and kingdom.', { size: 17, anchor: 'middle' });
-  b += t(450, y2 + 64, 'Binomial examples: Panthera leo (lion) and Panthera tigris (tiger) share the genus Panthera.', { size: 17, anchor: 'middle' });
+  b += t(450, y2 + 64, 'Binomial examples: ‹Panthera› ‹leo› (lion) and ‹Panthera› ‹tigris› (tiger) share the genus ‹Panthera›.', { size: 17, anchor: 'middle' });
   return svg(W, y2 + 84 + 36, 'Taxonomic hierarchy', b);
 }
 export const figures = [
