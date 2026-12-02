@@ -89,6 +89,11 @@ Find the original value:  original = new ÷ multiplier
 
 Decide which value you know before you start. "After", "now", "sale price" and "including VAT" usually mean you know the new value.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-percentages--01-multiplier-triangle.webp" width="900" height="640" alt="A formula triangle with new at the top and original and multiplier below, so new equals original times multiplier. Three question types: find the new value, new equals original times multiplier; find the percentage change, multiplier equals new divided by original; find the original value, original equals new divided by multiplier. An increase of r percent has multiplier 1 plus r over 100; a decrease has multiplier 1 minus r over 100." loading="lazy">
+  <figcaption>new = original × multiplier. Decide which value you know, then multiply or divide. Increase r%: × (1 + r/100); decrease r%: × (1 − r/100).</figcaption>
+</figure>
+
 ## Simple interest
 
 ```

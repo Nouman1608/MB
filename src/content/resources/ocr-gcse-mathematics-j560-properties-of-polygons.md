@@ -142,6 +142,11 @@ A shape has **reflection symmetry** if a mirror line maps it onto itself. It has
 
 Two traps: a rectangle's diagonals are **not** lines of symmetry (fold one along a diagonal and the corners do not meet), and a parallelogram has rotation symmetry of order 2 but no lines of symmetry.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-properties-of-polygons--01-quadrilateral-symmetry.webp" width="900" height="665" alt="Six quadrilaterals with their dashed lines of symmetry. Square: 4 lines, rotation order 4. Rectangle: 2 lines, order 2. Rhombus: 2 lines, order 2. Parallelogram: 0 lines, order 2. Kite: 1 line, order 1. Trapezium: 0 lines, order 1. A regular n-sided polygon has n lines of symmetry and rotation symmetry of order n." loading="lazy">
+  <figcaption>Lines of symmetry and order of rotation symmetry for the quadrilaterals. (An isosceles trapezium has 1 line of symmetry.)</figcaption>
+</figure>
+
 ## A formal proof (Higher tier only)
 
 The specification gives circle theorems as an example of formal proofs that use polygon properties.

@@ -100,6 +100,11 @@ Order the sizes, then reverse.
 
 The open side faces the larger value. ≤ and ≥ include the end value; < and > do not.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-ordering-fractions-decimals-and-percentages--01-symbols-and-method.webp" width="900" height="690" alt="Left: the symbols less than, more than, at most, at least, equals and not equals, with the words that match each. Right: a five-step method for ordering: convert every value to one form, write every decimal to the same number of places, put negatives first, compare digit by digit from the left, and write the list in the original forms. The open side of the symbol faces the larger value." loading="lazy">
+  <figcaption>Inequality symbols with their everyday words, and the five-step method for ordering fractions, decimals and percentages.</figcaption>
+</figure>
+
 ## Worked reminder
 
 Order 0.72, 3/4, 72.5% and 18/25, largest first.

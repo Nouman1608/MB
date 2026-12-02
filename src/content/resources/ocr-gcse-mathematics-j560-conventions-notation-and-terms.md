@@ -74,6 +74,11 @@ A single letter is acceptable only when exactly one angle sits at that vertex, a
 
 **Side labels in a triangle.** In triangle ABC, the side opposite angle A is called a, so a = BC. Lower-case side, capital angle, matching letters, on opposite sides of the triangle. This is the labelling the Higher tier sine and cosine rules use.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-conventions-notation-and-terms--01-angle-types.webp" width="900" height="575" alt="Four angle diagrams: acute, between 0 and 90 degrees; right, 90 degrees, marked with a small square; obtuse, between 90 and 180 degrees; reflex, between 180 and 360 degrees. A note says angle ABC has its vertex at B and that a reflex angle at a point is 360 degrees minus the angle inside." loading="lazy">
+  <figcaption>Acute, right, obtuse and reflex angles. The vertex is the middle letter of an angle name.</figcaption>
+</figure>
+
 ## The order of letters in a shape's name
 
 A polygon is named by listing its vertices **in order around the shape**, either way round. So rectangle ABCD has sides AB, BC, CD and DA, and its diagonals are AC and BD. Rectangle ABDC would be a different arrangement, with AD as a side.

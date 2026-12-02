@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="640" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Length, area and volume conversions</text>
+
+<rect x="25" y="125" width="270" height="44" rx="12" fill="#2e6b62"/><text x="160" y="155" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">Length</text>
+<rect x="25" y="182" width="270" height="172" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<line x1="90" y1="256" x2="230" y2="256" stroke="#2e6b62" stroke-width="7" stroke-linecap="round" /><line x1="90" y1="244" x2="90" y2="268" stroke="#1e2a44" stroke-width="3" stroke-linecap="round" /><line x1="230" y1="244" x2="230" y2="268" stroke="#1e2a44" stroke-width="3" stroke-linecap="round" />
+<text x="160" y="310" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">1 m = 100 cm</text>
+<text x="160" y="338" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">× 100</text>
+<rect x="25" y="367" width="270" height="172" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<line x1="90" y1="441" x2="230" y2="441" stroke="#2e6b62" stroke-width="7" stroke-linecap="round" /><line x1="90" y1="429" x2="90" y2="453" stroke="#1e2a44" stroke-width="3" stroke-linecap="round" /><line x1="230" y1="429" x2="230" y2="453" stroke="#1e2a44" stroke-width="3" stroke-linecap="round" />
+<text x="160" y="495" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">1 cm = 10 mm</text>
+<text x="160" y="523" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">× 10</text>
+<rect x="317" y="125" width="270" height="44" rx="12" fill="#b5602e"/><text x="452" y="155" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">Area</text>
+<rect x="317" y="182" width="270" height="172" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<polygon points="419,223 485,223 485,289 419,289" fill="#fff" stroke="#b5602e" stroke-width="4" stroke-linejoin="round" />
+<text x="452" y="310" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">1 m² = 10 000 cm²</text>
+<text x="452" y="338" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">× 100² = × 10 000</text>
+<rect x="317" y="367" width="270" height="172" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<polygon points="419,408 485,408 485,474 419,474" fill="#fff" stroke="#b5602e" stroke-width="4" stroke-linejoin="round" />
+<text x="452" y="495" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">1 cm² = 100 mm²</text>
+<text x="452" y="523" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">× 10² = × 100</text>
+<rect x="609" y="125" width="270" height="44" rx="12" fill="#8a6d0d"/><text x="744" y="155" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">Volume</text>
+<rect x="609" y="182" width="270" height="172" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<polygon points="708,276 756,276 756,228 708,228" fill="#fff" stroke="#8a6d0d" stroke-width="4" stroke-linejoin="round" /><polygon points="708,228 756,228 780,208 732,208" fill="#f6f2e0" stroke="#8a6d0d" stroke-width="4" stroke-linejoin="round" /><polygon points="756,276 780,256 780,208 756,228" fill="#ece6c8" stroke="#8a6d0d" stroke-width="4" stroke-linejoin="round" />
+<text x="744" y="310" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">1 m³ = 1 000 000 cm³</text>
+<text x="744" y="338" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">× 100³ = × 1 000 000</text>
+<rect x="609" y="367" width="270" height="172" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<polygon points="708,461 756,461 756,413 708,413" fill="#fff" stroke="#8a6d0d" stroke-width="4" stroke-linejoin="round" /><polygon points="708,413 756,413 780,393 732,393" fill="#f6f2e0" stroke="#8a6d0d" stroke-width="4" stroke-linejoin="round" /><polygon points="756,461 780,441 780,393 756,413" fill="#ece6c8" stroke="#8a6d0d" stroke-width="4" stroke-linejoin="round" />
+<text x="744" y="495" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">1 cm³ = 1000 mm³</text>
+<text x="744" y="523" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">× 10³ = × 1000</text>
+<rect x="25" y="560" width="420" height="56" rx="14" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2.5"/><text x="235" y="582.12" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Area factor = (length factor)²</text><text x="235" y="606.12" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Volume factor = (length factor)³</text>
+<rect x="460" y="560" width="415" height="56" rx="14" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2.5"/><text x="667.5" y="582.12" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Smaller unit: multiply.</text><text x="667.5" y="606.12" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Larger unit: divide.</text>
+</svg>

@@ -47,6 +47,11 @@ A × 10ⁿ,   where 1 ≤ A < 10 and n is an integer
 
 The index n tells you the size at a glance. A positive n means the number is at least 10; n = 0 means it is between 1 and 10; a negative n means it is less than 1. So 3.6 × 10⁻⁴ is 0.00036, a small positive number, and 3.6 × 10⁴ is 36 000.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-standard-form--01-size-and-conversion.webp" width="900" height="580" alt="Standard form is A times 10 to the power n, with A at least 1 and less than 10 and n a whole number. On a number line (not to scale): n of minus 1 or less gives a number between 0 and 1; n equal to 0 gives a number between 1 and 10; n of 1 or more gives a number of 10 or more. Converting: to standard form, put the point after the first non-zero digit and count the places it moved, left for positive n and right for negative n; from standard form, move the point n places, right for positive n and left for negative n." loading="lazy">
+  <figcaption>In A × 10ⁿ, the index n tells you the size: negative n gives a number between 0 and 1, n = 0 between 1 and 10, positive n 10 or more.</figcaption>
+</figure>
+
 ## Tidying "nearly standard form" numbers
 
 Calculations often produce answers such as 42 × 10⁻⁵ or 0.4 × 10⁵. Fix A, then compensate in the index.

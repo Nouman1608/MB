@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ocr-gcse-mathematics-j560-sampling--01-random-sampling-steps.webp",
+  "width": 900,
+  "height": 590,
+  "after": "## Simple random sampling",
+  "alt": "Five steps for a simple random sample: 1 get a full list of the population, the sampling frame; 2 number every member using the same number of digits; 3 generate random numbers; 4 ignore any number with no matching member and any repeat; 5 stop when you reach the sample size. The method gives every member an equal chance of selection. A sample that looks unusual by chance is not bias.",
+  "caption": "Simple random sampling: list, number, draw random numbers, discard out-of-range and repeats, stop at the sample size.",
+  "bytes": 91232
+ }
+]

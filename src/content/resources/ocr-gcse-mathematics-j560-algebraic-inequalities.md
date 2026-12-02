@@ -60,6 +60,11 @@ d ≤ 6
 
 Ravi can travel at most 6 miles. On a number line: a filled circle at 6 with an arrow to the left (in context, d must also be positive).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-algebraic-inequalities--01-number-lines.webp" width="900" height="700" alt="Three number lines. x > a has an open circle at a with an arrow to the right. x ≤ b has a filled circle at b with an arrow to the left. a &lt; x ≤ b has an open circle at a, a filled circle at b and a line between." loading="lazy">
+  <figcaption>Open circle for &lt; and >, filled circle for ≤ and ≥. Multiplying or dividing by a negative number reverses the sign.</figcaption>
+</figure>
+
 ## Solving linear inequalities
 
 Treat an inequality like an equation, with one extra rule: **multiplying or dividing both sides by a negative number reverses the sign**.
