@@ -76,6 +76,11 @@ Ethanol can also be used as a fuel, often mixed with petrol.
 
 The rate of fermentation increases as temperature rises, because the enzymes work faster. At 40 degrees Celsius the rate is 88 divided by 2 = 44 bubbles per minute. At 70 degrees Celsius there are no bubbles because the enzymes in the yeast were denatured. The percentage increase from 10 to 40 degrees Celsius is (88 - 12) divided by 12 x 100 = 633 per cent.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-biotechnology--01-yeast-uses.webp" width="900" height="498" alt="A box labelled yeast ferments sugar (anaerobic respiration, with little or no oxygen) has two arrows. One goes to bread, where the carbon dioxide makes the dough rise and baking sets the bubbles; the useful product is carbon dioxide. The other goes to alcoholic drinks and fuel, where yeast ferments sugar with no oxygen and the ethanol is collected; the useful product is ethanol." loading="lazy">
+  <figcaption>Bread uses the carbon dioxide from fermentation; drinks and fuel use the ethanol.</figcaption>
+</figure>
+
 ## Bacteria
 
 Bacteria are single-celled organisms without a nucleus. They are widely used in biotechnology and genetic modification for these reasons.

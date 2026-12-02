@@ -72,6 +72,11 @@ These notes condense subtopic **13.1 Excretion** of Cambridge O Level Biology 50
 5. Urea is carried in the blood to the kidneys.
 6. The kidneys remove it in the urine.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-excretion--01-urea-pathway.webp" width="900" height="658" alt="Five boxes joined by downward arrows. One: excess amino acids go to the liver. Two: the nitrogen-containing part is removed, which is deamination. Three: the nitrogen-containing part is made into urea. Four: urea is carried in the blood plasma to the kidneys. Five: the kidneys remove urea in the urine." loading="lazy">
+  <figcaption>Urea is made in the liver and removed by the kidneys.</figcaption>
+</figure>
+
 ## Worked data
 
 Urea in the hepatic portal vein is 2.0 and in the hepatic vein 5.0 (mmol per dm cubed) after a protein-rich meal.

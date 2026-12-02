@@ -47,6 +47,11 @@ These notes condense subtopic **18.1 Biotechnology** of Cambridge O Level Biolog
 | Bread | Carbon dioxide makes the dough rise | Yeast ferments sugar in the dough; baking sets the bubbles |
 | Ethanol | Alcoholic drinks and fuel | Yeast ferments sugar with no oxygen; ethanol is collected |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-biotechnology--01-yeast-uses.webp" width="900" height="498" alt="A box labelled yeast ferments sugar (anaerobic respiration, with little or no oxygen) has two arrows. One goes to bread, where the carbon dioxide makes the dough rise and baking sets the bubbles; the useful product is carbon dioxide. The other goes to alcoholic drinks and fuel, where yeast ferments sugar with no oxygen and the ethanol is collected; the useful product is ethanol." loading="lazy">
+  <figcaption>Bread uses the carbon dioxide from fermentation; drinks and fuel use the ethanol.</figcaption>
+</figure>
+
 ## Why bacteria are useful
 
 | Reason | Explanation |

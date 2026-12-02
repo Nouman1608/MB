@@ -58,6 +58,11 @@ These notes condense subtopic **5.1 Enzyme action** of Cambridge O Level Biology
 **Breakdown:** one substrate → smaller products (amylase: starch → maltose).
 **Synthesis:** smaller substrates joined → one larger product, held together in the active site.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-enzyme-action--01-six-steps.webp" width="900" height="770" alt="Six boxes joined by downward arrows. One: enzyme and substrate molecules collide. Two: the substrate enters the active site, which has a complementary shape. Three: an enzyme-substrate complex forms. Four: the reaction takes place in the active site. Five: the product or products are released. Six: the enzyme is unchanged and its active site is free to bind another substrate molecule." loading="lazy">
+  <figcaption>The same enzyme molecule can be used again and again.</figcaption>
+</figure>
+
 ## Lock and key
 
 - Lock = active site; key = substrate.

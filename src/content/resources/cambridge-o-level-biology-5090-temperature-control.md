@@ -111,6 +111,11 @@ Skeletal muscles contract and relax rapidly and involuntarily. Respiration in th
 
 Sweat production falls, so less cooling by evaporation occurs.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-temperature-control--01-hot-and-cold.webp" width="900" height="434" alt="A box says temperature changes: receptors detect it and the hypothalamus is the control centre. Two arrows lead to two sets of responses, one for too hot and one for too cold. Within each set the responses happen together. Too hot, to lose heat: more sweat, with evaporation cooling the skin; vasodilation, with more blood near the surface; hair erector muscles relax so hairs lie flat and give less insulation. Too cold, to conserve and make heat: little or no sweat; vasoconstriction, with less blood near the surface; hair erector muscles contract so hairs are upright and give more insulation; shivering, in which respiration releases heat." loading="lazy">
+  <figcaption>When hot, the body loses heat; when cold, it conserves heat and makes more.</figcaption>
+</figure>
+
 ## Common confusion: vessels do not move
 
 A frequent error is to say that the blood vessels "move closer to the skin" or "move away". The vessels do not move. Arterioles widen or narrow. The blood is diverted to or away from the surface capillaries according to the width of the arterioles. Capillaries themselves cannot change width, because their walls have no muscle.

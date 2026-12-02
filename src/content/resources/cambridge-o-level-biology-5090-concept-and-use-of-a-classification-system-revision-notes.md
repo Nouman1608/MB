@@ -57,6 +57,11 @@ Choose features that are **observable** and **consistent** within a group (for e
 - Different breeds of dog interbreed and their offspring are fertile, so they are **one species**.
 - Differences inside a species (size, colour, coat) do not create new species.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-concept-and-use-of-a-classification-system--01-species-test.webp" width="900" height="498" alt="A box asks: can they breed, and are the offspring fertile? Two arrows lead to two examples. A horse and a donkey can breed and the offspring is a mule; mules are sterile, so they are different species. Different breeds of dog can breed and the offspring are fertile, so they are one species." loading="lazy">
+  <figcaption>Mating alone does not make two organisms the same species; the offspring must be fertile.</figcaption>
+</figure>
+
 ## Binomial names
 
 1. Two parts: **genus** first, **species** second.

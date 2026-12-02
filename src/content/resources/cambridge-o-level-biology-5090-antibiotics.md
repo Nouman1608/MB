@@ -68,6 +68,11 @@ Bacteria can become **resistant** to an antibiotic, which means the antibiotic n
 4. It passes the gene for resistance to its offspring. Bacteria can divide very quickly (as often as every 20 minutes), so the resistant population grows fast.
 5. The infection can no longer be treated with that antibiotic.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-antibiotics--01-resistance.webp" width="900" height="682" alt="Five boxes joined by downward arrows. One: by chance, a mutation makes a bacterium resistant. Two: the antibiotic kills the non-resistant bacteria. Three: the resistant bacterium survives and reproduces, with little competition. Four: its offspring inherit the resistance gene. Five: the resistant population grows and the antibiotic no longer works." loading="lazy">
+  <figcaption>Resistance arises by mutation and spreads by selection.</figcaption>
+</figure>
+
 ### Worked example: how fast resistance spreads
 
 *A population of 1 000 000 bacteria contains 1 in 100 000 resistant bacteria. An antibiotic kills all the non-resistant bacteria. The survivors divide every 20 minutes. How many resistant bacteria are there after 4 hours?*

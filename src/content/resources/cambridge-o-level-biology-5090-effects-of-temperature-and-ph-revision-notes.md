@@ -89,6 +89,11 @@ Example: 50 s → 1000 ÷ 50 = 20.0; 80 s → 12.5; 150 s → 6.7. A shorter tim
 - Extreme pH denatures the enzyme.
 - Proteases in the stomach and the duodenum have different optimum pH values, matching the acidic stomach and the alkaline conditions in the duodenum.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-effects-of-temperature-and-ph--01-temperature-curve.webp" width="900" height="560" alt="A graph of rate of reaction against temperature. The curve rises to a peak marked optimum, then falls. Below the optimum the rate rises because there is more kinetic energy and more effective collisions. Above the optimum the rate falls because the shape of the active site changes and the enzyme is denatured." loading="lazy">
+  <figcaption>Rate rises with temperature to the optimum, then falls as the enzyme is denatured.</figcaption>
+</figure>
+
 ## Exam traps
 
 - "Killed" is wrong; enzymes are denatured.

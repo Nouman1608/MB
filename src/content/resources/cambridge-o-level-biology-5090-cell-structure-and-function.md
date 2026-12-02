@@ -79,6 +79,11 @@ A bacterial cell is much smaller and simpler than animal and plant cells. Learn 
 
 The key structural fact: genetic material is not enclosed in a nucleus. A question that asks "where is the DNA in a bacterial cell?" wants "free in the cytoplasm, as a circular loop, with plasmids".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-cell-structure-and-function--01-structures.webp" width="900" height="377" alt="A box labelled cells has three arrows leading to three boxes. The animal cell has ribosomes, mitochondria, nucleus, cytoplasm and cell membrane. The plant cell has all the animal cell structures plus chloroplasts, a sap vacuole and a cellulose cell wall. The bacterial cell has ribosomes, circular DNA and plasmids, cytoplasm, a cell membrane and a cell wall." loading="lazy">
+  <figcaption>The structures to learn for animal, plant and bacterial cells.</figcaption>
+</figure>
+
 ## Worked example: identifying an unknown cell
 
 *Three cells are described. Identify each as animal, plant or bacterial, giving two reasons.*

@@ -78,6 +78,11 @@ If a plant lacks nitrate, it cannot make enough protein.
 
 A strong answer on magnesium has two links: magnesium makes chlorophyll, and chlorophyll absorbs light for photosynthesis.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-mineral-nutrition--01-ion-chains.webp" width="900" height="334" alt="Two rows of boxes joined by arrows from left to right. Nitrate ions: amino acids, made using the nitrogen in nitrate; then proteins, needed for growth and for enzymes; then, with a shortage, stunted growth. Magnesium ions: chlorophyll, each molecule containing magnesium; then photosynthesis, because chlorophyll absorbs light; then, with a shortage, yellow leaves and less glucose made." loading="lazy">
+  <figcaption>Nitrate is needed for amino acids and proteins; magnesium is needed for chlorophyll.</figcaption>
+</figure>
+
 ## How the ions reach the plant
 
 Both ions are dissolved in the **soil water**, at low concentration. Root hair cells absorb them by **active transport**, against a concentration gradient and using energy from respiration (see subtopic 3.2). The ions then travel in the **xylem** with water to the leaves and growing regions.

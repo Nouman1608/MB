@@ -55,6 +55,11 @@ These notes condense subtopic **7.1 Uptake and transport of water and ions** of 
 
 Memory line: **root hair, cortex, xylem, mesophyll**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-uptake-and-transport-of-water-and-ions--01-water-pathway.webp" width="900" height="265" alt="Four boxes joined by arrows from left to right. Root hair cell: water enters from the soil by osmosis. Root cortex cells: water moves from cell to cell across the cortex. Xylem: water travels up through the stem to the leaf. Mesophyll cells: water leaves the xylem and enters these cells. A note below says some water evaporates from the mesophyll cell surfaces and escapes through the stomata, which is transpiration." loading="lazy">
+  <figcaption>Water passes from the soil through the root hair, cortex, xylem and mesophyll.</figcaption>
+</figure>
+
 ## Water potential gradient
 
 - Water moves from a **higher** water potential to a **lower** water potential.
