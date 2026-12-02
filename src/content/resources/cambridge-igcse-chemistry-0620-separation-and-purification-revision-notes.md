@@ -60,6 +60,11 @@ Do not evaporate to dryness: soluble impurities stay mixed in, and some salts de
 - Fractional distillation: the lower-boiling liquid distils first; thermometer **steady** at its boiling point; a **rise** means the next liquid is starting.
 - Example: ethanol (78 °C) distils before water (100 °C).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-separation-and-purification--01-simple-distillation.webp" width="900" height="556" alt="Simple distillation apparatus. A flask of solution is heated; the thermometer bulb is level with the side arm to measure the vapour temperature. The vapour passes down a sloping condenser; cooling water enters at the bottom of the jacket and leaves at the top. The distillate, pure solvent, drips into a beaker and the dissolved solid stays in the flask." loading="lazy">
+  <figcaption>Simple distillation: thermometer bulb level with the side arm, condenser water in at the bottom and out at the top.</figcaption>
+</figure>
+
 ## Choosing a method
 
 | You are told... | Use |

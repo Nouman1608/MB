@@ -54,6 +54,11 @@ Condensed notes for subtopic **8.2 Group I properties**, Cambridge IGCSE Chemist
 
 Memory link: Group I melting points go **down**; Group VII melting points go **up**. Group I reactivity goes **up**; Group VII reactivity goes **down**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-group-i-properties--01-group-i-melting-points-and-water.webp" width="900" height="650" alt="A bar chart of Group I melting points: lithium 181 degrees Celsius, sodium 98, potassium 63, with rubidium 39 and caesium 28 from the prediction table, decreasing down the group. Beside it, reactions with cold water: lithium floats, fizzes steadily and slowly disappears; sodium floats, melts into a ball, darts about and fizzes rapidly; potassium floats, melts and fizzes violently with a lilac flame. Reactivity increases down the group. 2Na plus 2H2O gives 2NaOH plus H2." loading="lazy">
+  <figcaption>Down Group I the melting point decreases and the reaction with water becomes more vigorous.</figcaption>
+</figure>
+
 ## Reaction with cold water
 
 **metal + water → metal hydroxide + hydrogen**

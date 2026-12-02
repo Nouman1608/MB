@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 796" width="900" height="796" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="796" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The reactivity series and named reactions</text>
+
+<text x="100" y="150" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Most reactive</text>
+<line x1="100" y1="164" x2="100" y2="188" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<rect x="170" y="126" width="400" height="34" rx="10" fill="#2b5a9a" stroke="#2b5a9a" stroke-width="2"/>
+<text x="370" y="148.25" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Cold water (alkaline hydroxide + hydrogen)</text>
+<rect x="580" y="126" width="280" height="34" rx="10" fill="#b5602e" stroke="#b5602e" stroke-width="2"/>
+<text x="720" y="148.25" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Dilute hydrochloric acid</text>
+<rect x="40" y="196" width="120" height="36" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="100" y="222" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">K</text>
+<rect x="170" y="196" width="400" height="36" rx="6" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="180" y="222" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">floats; melts; moves very fast; lilac flame</text>
+<rect x="580" y="196" width="280" height="36" rx="6" fill="none" stroke="none" stroke-width="2"/>
+<rect x="40" y="236" width="120" height="36" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="100" y="262" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Na</text>
+<rect x="170" y="236" width="400" height="36" rx="6" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="180" y="262" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">floats; melts into a ball; moves around; fizzes</text>
+<rect x="580" y="236" width="280" height="36" rx="6" fill="none" stroke="none" stroke-width="2"/>
+<rect x="40" y="276" width="120" height="36" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="100" y="302" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Ca</text>
+<rect x="170" y="276" width="400" height="36" rx="6" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="180" y="302" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">sinks; steady fizzing; cloudy solution</text>
+<rect x="580" y="276" width="280" height="36" rx="6" fill="none" stroke="none" stroke-width="2"/>
+<rect x="40" y="316" width="120" height="36" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="100" y="342" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Mg</text>
+<rect x="170" y="316" width="400" height="36" rx="6" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="180" y="342" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">steam only: bright white glow, white solid</text>
+<rect x="580" y="316" width="280" height="36" rx="6" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="590" y="342" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">vigorous fizzing</text>
+<rect x="40" y="356" width="120" height="36" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="100" y="382" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Al</text>
+<rect x="170" y="356" width="400" height="36" rx="6" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="180" y="382" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">oxide layer: appears unreactive (Extended)</text>
+<rect x="580" y="356" width="280" height="36" rx="6" fill="none" stroke="none" stroke-width="2"/>
+<rect x="40" y="396" width="120" height="36" rx="8" fill="#e8e8e8" stroke="#4a5568" stroke-width="2.5"/>
+<text x="100" y="422" font-size="20" font-weight="700" fill="#4a5568" text-anchor="middle">C</text>
+<rect x="170" y="396" width="400" height="36" rx="6" fill="none" stroke="none" stroke-width="2"/>
+<rect x="580" y="396" width="280" height="36" rx="6" fill="none" stroke="none" stroke-width="2"/>
+<rect x="40" y="436" width="120" height="36" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="100" y="462" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Zn</text>
+<rect x="170" y="436" width="400" height="36" rx="6" fill="none" stroke="none" stroke-width="2"/>
+<rect x="580" y="436" width="280" height="36" rx="6" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="590" y="462" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">steady fizzing</text>
+<rect x="40" y="476" width="120" height="36" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="100" y="502" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Fe</text>
+<rect x="170" y="476" width="400" height="36" rx="6" fill="none" stroke="none" stroke-width="2"/>
+<rect x="580" y="476" width="280" height="36" rx="6" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="590" y="502" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">slow fizzing</text>
+<rect x="40" y="516" width="120" height="36" rx="8" fill="#e8e8e8" stroke="#4a5568" stroke-width="2.5"/>
+<text x="100" y="542" font-size="20" font-weight="700" fill="#4a5568" text-anchor="middle">H</text>
+<rect x="170" y="516" width="400" height="36" rx="6" fill="none" stroke="none" stroke-width="2"/>
+<rect x="580" y="516" width="280" height="36" rx="6" fill="none" stroke="none" stroke-width="2"/>
+<rect x="40" y="556" width="120" height="36" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="100" y="582" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Cu</text>
+<rect x="170" y="556" width="400" height="36" rx="6" fill="none" stroke="none" stroke-width="2"/>
+<rect x="580" y="556" width="280" height="36" rx="6" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="590" y="582" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">no reaction</text>
+<rect x="40" y="596" width="120" height="36" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="100" y="622" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Ag</text>
+<rect x="170" y="596" width="400" height="36" rx="6" fill="none" stroke="none" stroke-width="2"/>
+<rect x="580" y="596" width="280" height="36" rx="6" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="590" y="622" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">no reaction</text>
+<rect x="40" y="636" width="120" height="36" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="100" y="662" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Au</text>
+<rect x="170" y="636" width="400" height="36" rx="6" fill="none" stroke="none" stroke-width="2"/>
+<rect x="580" y="636" width="280" height="36" rx="6" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="590" y="662" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">no reaction</text>
+<text x="100" y="696" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">Least reactive</text>
+<rect x="40" y="722" width="18" height="18" rx="4" fill="#e8e8e8" stroke="#4a5568" stroke-width="2"/>
+<text x="66" y="737" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Carbon and hydrogen are non-metals included for reference. Metals above hydrogen react with</text>
+<text x="66" y="757.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">dilute acids. Blank cells: no named observation.</text>
+</svg>

@@ -79,6 +79,11 @@ Each condition has a reason, and "explain" questions want the reason, not just t
 
 The mixture produced is **dilute aqueous ethanol** containing yeast and other substances. The yeast is removed by filtration and the ethanol is concentrated by **fractional distillation** (see [separation and purification](/resources/cambridge-igcse-chemistry-0620-separation-and-purification/)).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-alcohols--01-two-routes-to-ethanol.webp" width="900" height="590" alt="Table comparing two routes to ethanol. Fermentation: aqueous glucose, 25 to 35 degrees Celsius, normal pressure, yeast catalyst, absence of oxygen, C6H12O6 gives 2C2H5OH plus 2CO2, by-product carbon dioxide. Ethene and steam: 300 degrees Celsius, 6000 kPa (60 atm), acid catalyst, C2H4 plus H2O gives C2H5OH, no by-product because addition gives one product." loading="lazy">
+  <figcaption>Fermentation and the catalytic addition of steam to ethene compared; both make ethanol.</figcaption>
+</figure>
+
 ## Method 2: catalytic addition of steam to ethene
 
 Ethene, made by cracking alkanes from petroleum, reacts with **steam**:

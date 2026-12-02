@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" width="900" height="590" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="590" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Two ways to make ethanol</text>
+
+<rect x="200" y="100" width="320" height="42" rx="10" fill="#8a6d0d" stroke="#8a6d0d" stroke-width="2"/>
+<text x="360" y="128" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Fermentation</text>
+<rect x="530" y="100" width="320" height="42" rx="10" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="690" y="128" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Ethene + steam</text>
+<rect x="50" y="154" width="800" height="46" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="184" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Reactant(s)</text>
+<text x="212" y="184" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">aqueous glucose</text>
+<text x="542" y="184" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">ethene + steam</text>
+<rect x="50" y="208" width="800" height="46" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="238" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Temperature</text>
+<text x="212" y="238" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">25–35 °C</text>
+<text x="542" y="238" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">300 °C</text>
+<rect x="50" y="262" width="800" height="46" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="292" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Pressure</text>
+<text x="212" y="292" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">normal</text>
+<text x="542" y="292" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">6000 kPa (60 atm)</text>
+<rect x="50" y="316" width="800" height="46" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="346" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Catalyst</text>
+<text x="212" y="346" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">yeast (its enzymes)</text>
+<text x="542" y="346" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">acid</text>
+<rect x="50" y="370" width="800" height="46" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="400" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Other condition</text>
+<text x="212" y="400" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">absence of oxygen</text>
+<text x="542" y="400" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">—</text>
+<rect x="50" y="424" width="800" height="46" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="454" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Equation</text>
+<text x="212" y="454" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">C<tspan xml:space="preserve" dy="0.26em" font-size="78%">6</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">12</tspan><tspan xml:space="preserve" dy="-0.203em">O</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">6</tspan><tspan xml:space="preserve" dy="-0.203em"> → 2C</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">5</tspan><tspan xml:space="preserve" dy="-0.203em">OH + 2CO</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="542" y="454" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">C<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">4</tspan><tspan xml:space="preserve" dy="-0.203em"> + H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O → C</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">5</tspan><tspan xml:space="preserve" dy="-0.203em">OH</tspan></text>
+<rect x="50" y="478" width="800" height="46" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="508" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">By-product</text>
+<text x="212" y="508" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">carbon dioxide</text>
+<text x="542" y="508" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">none (addition gives one product)</text>
+<text x="450" y="556" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">After fermentation: filter off the yeast, then concentrate the ethanol by fractional distillation.</text>
+</svg>

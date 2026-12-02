@@ -65,6 +65,11 @@ Foil trays and drink cans hold moist and sometimes acidic food for a long time. 
 
 Wiring inside buildings and appliances needs to carry current with little loss, so good electrical conductivity matters. It also has to be made into long, thin wires and bent around corners, so the metal must be **ductile**. Weight is not a problem for wiring inside a wall, so copper's higher density does not count against it here, unlike for overhead cables.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-uses-of-metals--01-uses-of-aluminium-and-copper.webp" width="900" height="696" alt="Four uses. Aluminium in aircraft: low density, so lighter aircraft and less fuel. Aluminium in overhead electrical cables: low density and good electrical conductivity, light enough to hang between pylons and carries current well. Aluminium in food containers: resistance to corrosion, not attacked by moist or acidic food. Copper in electrical wiring: good electrical conductivity and ductility, carries current well and can be drawn into thin wires. A bar chart shows aluminium about 2.7 g per cm3 and copper about 9.0 g per cm3." loading="lazy">
+  <figcaption>The four named uses of aluminium and copper, each matched to a property, with the densities of the two metals.</figcaption>
+</figure>
+
 ## Physical properties, not reactivity
 
 The syllabus asks for uses "in terms of their physical properties": density, conductivity, ductility, malleability, strength and melting point. Corrosion resistance is the one chemical behaviour included in the list. Do not explain a use by quoting the reactivity series unless the question asks for it; "aluminium is reactive" is the opposite of what explains its use in food containers.

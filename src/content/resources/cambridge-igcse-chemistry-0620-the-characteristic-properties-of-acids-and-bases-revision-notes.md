@@ -92,6 +92,11 @@ Ammonia test: damp red litmus turns blue.
 - Higher pH (above 7) → higher OH⁻ concentration → more alkaline.
 - Universal indicator gives a pH value; litmus, methyl orange and thymolphthalein only show acid or alkali.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-the-characteristic-properties-of-acids-and-bases--01-ph-scale-and-indicators.webp" width="900" height="690" alt="The pH scale from 0 to 14 coloured as universal indicator: red 0 to 2 strongly acidic; orange or yellow 3 to 6 weakly acidic; green 7 neutral; blue 8 to 10 weakly alkaline; purple 11 to 14 strongly alkaline. Other indicators: litmus red in acid and blue in alkali; thymolphthalein colourless in acid and blue in alkali; methyl orange red in acid and yellow in alkali. Neutralisation: H+ plus OH- gives H2O." loading="lazy">
+  <figcaption>Universal indicator colours against pH, and the colours of litmus, thymolphthalein and methyl orange.</figcaption>
+</figure>
+
 ## Neutralisation
 
 ```

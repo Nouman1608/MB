@@ -160,6 +160,11 @@ Forgetting the 2 in front of Fe would give 14 tonnes — exactly half the right 
 No equation is needed: 4.8 ÷ 1.2 = 4, so the mass of oxide is 4 × 1.5 = **6.0 g**. The
 syllabus calls this "simple proportions" because the masses scale together.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-relative-masses-of-atoms-and-molecules--01-reacting-masses-proportion.webp" width="900" height="640" alt="Reacting masses for 2H2 plus O2 gives 2H2O. Using Ar of H as 1 and O as 16, 2 times 2 is 4 g of hydrogen and 2 times 18 is 36 g of water. The scale factor to 1 g of hydrogen is 1 divided by 4, which is 0.25. So 1 g of hydrogen gives 36 times 0.25, which is 9 g of water." loading="lazy">
+  <figcaption>4 g of hydrogen gives 36 g of water, so 1 g of hydrogen gives 9 g: scale by 0.25.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - **Using the atomic (proton) number instead of Ar** — e.g. 8 for oxygen instead of 16.

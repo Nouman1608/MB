@@ -40,6 +40,11 @@ Condensed for revision. For the full explanation and worked examples, use the [u
 
 **Memory hook:** aluminium is the "low density" metal; copper is the "wire" metal.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-uses-of-metals--01-uses-of-aluminium-and-copper.webp" width="900" height="696" alt="Four uses. Aluminium in aircraft: low density, so lighter aircraft and less fuel. Aluminium in overhead electrical cables: low density and good electrical conductivity, light enough to hang between pylons and carries current well. Aluminium in food containers: resistance to corrosion, not attacked by moist or acidic food. Copper in electrical wiring: good electrical conductivity and ductility, carries current well and can be drawn into thin wires. A bar chart shows aluminium about 2.7 g per cm3 and copper about 9.0 g per cm3." loading="lazy">
+  <figcaption>The four named uses of aluminium and copper, each matched to a property, with the densities of the two metals.</figcaption>
+</figure>
+
 ## Key comparisons
 
 **Aluminium or copper for overhead cables?**

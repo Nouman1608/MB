@@ -101,6 +101,11 @@ values such as 1.5 or 1.33) → empirical formula. Molecular formula = empirical
 MgCO₃ → MgO + CO₂. Into moles: 4.2 ÷ 84 = 0.050 mol. Ratio 1 : 1 → 0.050 mol CO₂. Out of
 moles: 0.050 × 24 = **1.2 dm³** (1200 cm³).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-the-mole-and-the-avogadro-constant--01-mass-to-gas-volume.webp" width="900" height="610" alt="Three moves for the volume of carbon dioxide from heating 4.2 g of magnesium carbonate, Mr 84, in MgCO3 giving MgO plus CO2. Into moles: 4.2 divided by 84 is 0.050 mol of magnesium carbonate. Ratio 1 to 1: 0.050 mol of carbon dioxide. Out of moles: 0.050 times 24 is 1.2 dm3, which is 1200 cm3. Extended tools: n equals m divided by M, gas volume equals n times 24, particles equal n times 6.02 times 10 to the 23. Core: concentration is measured in g/dm3 or mol/dm3." loading="lazy">
+  <figcaption>Every calculation in three moves: into moles, use the ratio, out of moles (Extended).</figcaption>
+</figure>
+
 ## Yield versus purity
 
 | | Percentage yield | Percentage purity |
