@@ -110,6 +110,11 @@ Flower part names other than anther and stigma are **not** required.
 
 Human effect: combustion and deforestation tip the balance towards more carbon dioxide in the air.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-ecosystems-5014-2027--01-carbon-cycle.webp" width="900" height="548" alt="Carbon cycle diagram: carbon dioxide in the air is taken in by producers in photosynthesis; producers and consumers return it by respiration; producers are eaten by consumers in feeding; dead matter returns it by decomposition; dead matter forms fossil fuels over millions of years; combustion of fossil fuels returns carbon dioxide to the air." loading="lazy">
+  <figcaption>The six processes of the carbon cycle: photosynthesis, respiration, feeding, decomposition, formation of fossil fuels and combustion.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

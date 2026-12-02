@@ -66,6 +66,11 @@ fracturing).
 6. Sand holds the cracks open.
 7. Waste water flows back; gas or oil flows through the cracks to the well.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-fracking-5014-2027--01-fracking-seven-steps.webp" width="900" height="530" alt="Seven steps of fracking: drill a vertical well to the shale far below aquifers, turn the drill horizontally, line the well with steel casing and cement, perforate the casing, pump fracking fluid at very high pressure so the shale cracks, sand holds the cracks open, waste water flows back and gas or oil flows to the well." loading="lazy">
+  <figcaption>Fracking in seven steps.</figcaption>
+</figure>
+
 ## Benefits bank
 
 | Benefit | Because |

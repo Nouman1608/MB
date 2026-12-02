@@ -59,6 +59,11 @@ Test yourself: [flooding practice questions](/resources/cambridge-o-level-enviro
 | | Storm surges | Low pressure and wind push sea onshore |
 | | Tsunamis | Displaced sea water floods the coast |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-flooding-5014-2027--01-causes-by-mechanism.webp" width="900" height="613" alt="Causes of flooding sorted by mechanism: water arrives faster, the channel holds less, water collects, more water, and the sea rises, each with its named causes." loading="lazy">
+  <figcaption>Flood causes sorted by mechanism, using the named causes in the syllabus.</figcaption>
+</figure>
+
 ## Nine impacts
 
 Damage to buildings and infrastructure · loss of crops · livestock and habitats · evacuation of people and

@@ -83,6 +83,11 @@ The nine strategies fall into three groups.
 - **Conservation laws** protect named species or set rules such as minimum sizes that may be landed.
 - **International agreements** are needed because fish move across national boundaries. They only work with **implementation and monitoring**, for example inspections at ports, observers on boats and tracking of vessels.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-marine-aquaculture-5014-2027--01-nine-harvesting-controls.webp" width="900" height="488" alt="Nine strategies for managing the harvesting of wild marine species in three groups. Gear: limits on boat size and overall net size, increased mesh size, pole and line. Amount and time: quotas, closed seasons, limited fishing days. Place and law: protected areas, conservation laws, international agreements." loading="lazy">
+  <figcaption>Nine harvesting controls in three groups, with how each protects the stock.</figcaption>
+</figure>
+
 ## Discussing the strategies
 
 Strengths and weaknesses recur across the list, so learn them as patterns.

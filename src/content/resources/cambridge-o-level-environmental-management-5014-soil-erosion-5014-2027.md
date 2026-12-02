@@ -116,6 +116,11 @@ The syllabus states what each strategy does; your job is to explain **how**.
 - **Addition of organic matter**, such as manure or compost, **improves soil structure**: it binds
   particles into larger crumbs that are harder for wind and water to carry away, and helps water soak in.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-soil-erosion-5014-2027--01-six-strategies-mechanisms.webp" width="900" height="521" alt="Six strategies to reduce soil erosion with what each is and its mechanism: terracing, contour ploughing, bunds, wind breaks, maintaining vegetation cover and addition of organic matter." loading="lazy">
+  <figcaption>Six strategies to reduce soil erosion and the mechanism for each.</figcaption>
+</figure>
+
 ## Worked example: data on soil loss
 
 *Invented data* from test plots on the same slope:
