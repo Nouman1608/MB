@@ -50,6 +50,11 @@ These notes condense **section 1.6, Percentages**, of the Pearson Edexcel Intern
 | Depreciation at r% | P × (1 − r/100)ⁿ | £9000 at 15% for 2 years: 9000 × 0.85² = £6502.50 |
 | Simple interest at r% | P + n × (r/100) × P | £500 at 4% for 3 years: 500 + 3 × 20 = £560 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-percentages--01-multiplier-and-reverse.webp" width="900" height="610" alt="An original £70 is multiplied by 1.2 to give £84 after a 20% increase, and dividing £84 by 1.2 returns £70. Boxes show that a 6% increase has multiplier 1.06 and a 6% decrease has multiplier 0.94." loading="lazy">
+  <figcaption>A 20% increase is × 1.2, so £70 becomes £84 and a reverse percentage divides: 84 ÷ 1.2 = £70. A 6% increase is × 1.06 and a 6% decrease is × 0.94.</figcaption>
+</figure>
+
 ## Condensed recall: Higher tier only
 
 - **Repeated change:** multiply the multipliers. +25% then −20%: 1.25 × 0.8 = 1, no overall change.

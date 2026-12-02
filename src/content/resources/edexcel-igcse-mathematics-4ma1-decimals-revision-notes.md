@@ -59,6 +59,11 @@ These notes condense **section 1.3, Decimals**, of the Pearson Edexcel Internati
 - Non-repeating digit first: use two multiples (10x and 100x) whose tails match.
 - "Prove" or "show that": write out the full subtraction.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-decimals--01-recurring-decimal-to-fraction.webp" width="900" height="580" alt="Working: 100x = 45.454545… and x = 0.454545… are subtracted, the repeating tails cancel, so 99x = 45 and x = 45/99 = 5/11." loading="lazy">
+  <figcaption>Higher tier only: for 0.4545… multiply by 100, subtract x, and simplify: 99x = 45, so x = 45/99 = 5/11.</figcaption>
+</figure>
+
 ## Worked recall
 
 **Ordering with a mix of forms.** Order 0.38, 3/8 and 37.5%. Convert each to a decimal: 3/8 = 0.375 and 37.5% = 0.375, so 3/8 and 37.5% are equal and both are smaller than 0.38. Equal values can appear in an ordering list; write them side by side.

@@ -81,6 +81,11 @@ The specification uses the word "allied"; "co-interior" means the same thing, an
 | Four points on a circle | Opposite angles of a cyclic quadrilateral add up to 180° | Higher |
 | Tangent and chord | Alternate segment theorem | Higher |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-geometrical-reasoning--01-z-f-c-shapes.webp" width="900" height="600" alt="Three pairs of parallel lines crossed by a transversal. In the Z shape the two shaded alternate angles are equal. In the F shape the two shaded corresponding angles are equal. In the C shape the two shaded co-interior angles add up to 180 degrees." loading="lazy">
+  <figcaption>A Z shape marks alternate angles (equal), an F shape marks corresponding angles (equal) and a C shape marks co-interior angles (add to 180°).</figcaption>
+</figure>
+
 ## How to lay out a reasoned answer
 
 1. Find one angle at a time.

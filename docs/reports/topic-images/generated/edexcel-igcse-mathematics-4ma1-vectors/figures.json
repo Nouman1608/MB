@@ -1,0 +1,11 @@
+[
+ {
+  "file": "edexcel-igcse-mathematics-4ma1-vectors--01-vector-proof-parallel.webp",
+  "width": 900,
+  "height": 560,
+  "after": "## Vector proof",
+  "alt": "Points O, A, B, C and D with OA = a, OB = b, OC = 3a and OD = 3b. The vector AB equals b − a and the vector CD equals 3(b − a), so CD is parallel to AB and three times as long.",
+  "caption": "Higher tier only: →AB = b − a and →CD = 3(b − a) = 3→AB, so CD is parallel to AB and three times as long.",
+  "bytes": 65200
+ }
+]

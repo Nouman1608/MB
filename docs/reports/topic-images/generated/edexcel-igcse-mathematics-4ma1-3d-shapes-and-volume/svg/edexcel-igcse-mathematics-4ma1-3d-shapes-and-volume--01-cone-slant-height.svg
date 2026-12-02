@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="560" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A right circular cone: r, h and l</text>
+
+<polygon points="230,206 120,470 340,470" fill="#dce9e7" stroke="none"/>
+<path d="M120,470 A110,34 0 0 0 340,470" fill="#dce9e7" stroke="#1e2a44" stroke-width="3"/>
+<path d="M120,470 A110,34 0 0 1 340,470" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="230" y1="206" x2="120" y2="470" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="230" y1="206" x2="340" y2="470" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="230" y1="206" x2="230" y2="470" stroke="#b5602e" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="230" y1="470" x2="340" y2="470" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<rect x="160" y="358" width="62" height="28" rx="6" fill="#f4f6f6" stroke="#f4f6f6" stroke-width="1"/><text x="191" y="379" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">h = 12</text>
+<text x="285" y="494" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">r = 5</text>
+<text x="307" y="330" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">l = 13</text>
+<rect x="470" y="150" width="400" height="212" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="490" y="186" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Cone, r = 5, h = 12 (Higher tier only)</text><text x="490" y="216" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Slant height: l² = r² + h² = 25 + 144 = 169</text><text x="490" y="246" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">so l = 13</text><text x="490" y="276" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Volume = ⅓πr²h = 100π = 314 cm³</text><text x="490" y="306" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Curved area = πrl = 65π = 204 cm²</text><text x="490" y="336" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Total area = πrl + πr² = 90π = 283 cm²</text>
+<text x="470" y="396" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Use the slant height l in πrl,</text>
+<text x="470" y="420" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">and the vertical height h in ⅓πr²h.</text>
+</svg>

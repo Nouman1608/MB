@@ -61,6 +61,11 @@ a(b + c) = ab + ac                         (distributive)
 
 When x = −4: 2x² = 32, (2x)² = 64, −x² = −16, (−x)² = 16.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-use-of-symbols--01-brackets-and-squares.webp" width="900" height="550" alt="Four expressions evaluated at x = −4: 2x² = 32, (2x)² = 64, −x² = −16 and (−x)² = 16, with the working for each." loading="lazy">
+  <figcaption>When x = −4: 2x² = 32, (2x)² = 64, −x² = −16 and (−x)² = 16, so brackets decide what is squared.</figcaption>
+</figure>
+
 ## Powers you must know
 
 ```

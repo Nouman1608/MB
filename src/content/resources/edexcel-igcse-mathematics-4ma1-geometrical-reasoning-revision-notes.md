@@ -101,6 +101,11 @@ The converse facts let you **prove** lines are parallel:
 | C or U | Co-interior | Add to 180° |
 | Arrowhead pointing between the lines | Split with an extra parallel line | Two alternate pairs |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-geometrical-reasoning--01-z-f-c-shapes.webp" width="900" height="600" alt="Three pairs of parallel lines crossed by a transversal. In the Z shape the two shaded alternate angles are equal. In the F shape the two shaded corresponding angles are equal. In the C shape the two shaded co-interior angles add up to 180 degrees." loading="lazy">
+  <figcaption>A Z shape marks alternate angles (equal), an F shape marks corresponding angles (equal) and a C shape marks co-interior angles (add to 180°).</figcaption>
+</figure>
+
 ## Polygon quick values
 
 | Regular polygon | Exterior | Interior | Sum of interior angles |

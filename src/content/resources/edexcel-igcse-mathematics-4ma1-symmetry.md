@@ -77,6 +77,11 @@ These results come up constantly. Learn the reason for each, not just the number
 - The reverse is not true. A parallelogram has rotational symmetry of order 2 but no lines of symmetry. This is the fact behind the specification's own example.
 - A shape with exactly one line of symmetry (a kite, an isosceles triangle) has order 1.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-symmetry--01-lines-and-order.webp" width="900" height="590" alt="Four shapes with their symmetry. A rectangle has 2 lines of symmetry through the midpoints of opposite sides and rotational order 2. A rhombus has 2 lines of symmetry along its diagonals and order 2. A parallelogram has no lines of symmetry and order 2. A kite has 1 line of symmetry along one diagonal and order 1." loading="lazy">
+  <figcaption>Rectangle: 2 lines, order 2. Rhombus: 2 lines, order 2. Parallelogram: 0 lines, order 2. Kite: 1 line, order 1.</figcaption>
+</figure>
+
 ## Worked example 1: a shape on a coordinate grid
 
 A quadrilateral has vertices A(1, 1), B(5, 1), C(6, 4) and D(2, 4).

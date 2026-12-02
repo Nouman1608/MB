@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="610" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Bearings and back bearings</text>
+
+<rect x="20" y="110" width="410" height="470" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="445" y="110" width="435" height="470" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="225" y="148" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Three-figure bearings</text>
+<line x1="225" y1="345" x2="225" y2="223" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text x="225" y="193" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">North</text>
+<line x1="225" y1="345" x2="311.2670273047588" y2="258.7329726952412" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="329.651803615609" y="246.34819638439097" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">NE 045°</text>
+<line x1="225" y1="345" x2="347" y2="345" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="373" y="351" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">E 090°</text>
+<line x1="225" y1="345" x2="311.2670273047588" y2="431.2670273047588" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="329.651803615609" y="455.651803615609" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">SE 135°</text>
+<line x1="225" y1="345" x2="225.00000000000003" y2="467" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="225.00000000000003" y="513" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">S 180°</text>
+<line x1="225" y1="345" x2="138.7329726952412" y2="431.2670273047588" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="120.34819638439097" y="455.6518036156091" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">SW 225°</text>
+<line x1="225" y1="345" x2="103" y2="345" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="77" y="351" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">W 270°</text>
+<line x1="225" y1="345" x2="138.7329726952412" y2="258.73297269524124" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="120.34819638439095" y="246.34819638439097" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">NW 315°</text>
+<circle cx="225" cy="345" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="225" y="540" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">From north, clockwise, always three figures.</text>
+<text x="662" y="148" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Back bearing: 064° and 244°</text>
+<line x1="540" y1="450" x2="728.7467497228251" y2="357.9420591742937" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="540" y1="450" x2="540" y2="300" stroke="#b5602e" stroke-width="3" stroke-dasharray="7 6"/>
+<line x1="728.7467497228251" y1="357.9420591742937" x2="728.7467497228251" y2="227.94205917429372" stroke="#b5602e" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="540" y="294" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">N</text>
+<text x="728.7467497228251" y="221.94205917429372" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">N</text>
+<path d="M540,388 A62,62 0 0 1 595.73,422.82" fill="none" stroke="#2e6b62" stroke-width="3.5"/>
+<path d="M728.75,309.94 A48,48 0 1 1 685.6,378.98" fill="none" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="595.4457471193087" y="377.72854332493614" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">064°</text>
+<text x="773.7467497228251" y="428.0279390543422" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start">244°</text>
+<circle cx="540" cy="450" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="728.7467497228251" cy="357.9420591742937" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="526" y="478" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">A</text>
+<text x="742.7467497228251" y="351.9420591742937" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">B</text>
+<text x="465" y="188" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Bearing of B from A = 064°</text>
+<text x="465" y="214" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">Bearing of A from B = 244°</text>
+<text x="662" y="520" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Back bearing: add 180° if the bearing is less than</text>
+<text x="662" y="542" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">180°; subtract 180° if it is more.</text>
+</svg>

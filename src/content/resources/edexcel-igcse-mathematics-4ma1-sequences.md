@@ -96,6 +96,11 @@ For a decreasing sequence the coefficient of n is negative. Writing −3n + 23 o
 
 n = 1, 2, 3 give **3, 8, 13**; the 50th term is 5 × 50 − 2 = **248**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-sequences--01-linear-nth-term.webp" width="900" height="520" alt="Two sequences with their common difference and nth term. 7, 10, 13, 16 goes up by 3 and has nth term 3n + 4. 20, 17, 14, 11 goes down by 3 and has nth term 23 − 3n." loading="lazy">
+  <figcaption>For an arithmetic sequence the nth term is dn + (first term − d): 7, 10, 13, 16, … is 3n + 4 and 20, 17, 14, 11, … is 23 − 3n.</figcaption>
+</figure>
+
 ## Higher tier only: a, d and a + (n − 1)d
 
 In Higher notation, a is the first term and d is the common difference. To reach the nth term you add d a total of (n − 1) times:

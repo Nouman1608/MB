@@ -1,0 +1,11 @@
+[
+ {
+  "file": "edexcel-igcse-mathematics-4ma1-transformation-geometry--01-half-turn-about-origin.webp",
+  "width": 900,
+  "height": 600,
+  "after": "## Rotations",
+  "alt": "A triangle with vertices (2, 1), (4, 1) and (2, 2) and its image with vertices (−2, −1), (−4, −1) and (−2, −2). Dashed lines from each vertex to its image pass through the origin, showing a rotation of 180 degrees about (0, 0).",
+  "caption": "The triangle (2, 1), (4, 1), (2, 2) maps to (−2, −1), (−4, −1), (−2, −2): same size, same vertex order, so a rotation of 180° about (0, 0).",
+  "bytes": 55180
+ }
+]

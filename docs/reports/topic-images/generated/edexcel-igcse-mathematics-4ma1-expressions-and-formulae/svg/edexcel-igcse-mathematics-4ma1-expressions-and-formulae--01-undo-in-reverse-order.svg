@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="560" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Changing the subject: undo in reverse order</text>
+
+<text x="450" y="150" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Build v = u + at from t</text>
+<rect x="65" y="187" rx="12" width="170" height="66" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="150" y="226.12" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">t</text>
+<rect x="365" y="187" rx="12" width="170" height="66" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="226.12" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">at</text>
+<rect x="665" y="187" rx="12" width="170" height="66" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="750" y="226.12" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">v = u + at</text>
+<line x1="240" y1="220" x2="358" y2="220" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="540" y1="220" x2="658" y2="220" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="300" y="204" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">× a</text>
+<text x="600" y="204" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">+ u</text>
+<text x="450" y="330" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">Undo it in reverse order to make t the subject</text>
+<rect x="665" y="367" rx="12" width="170" height="66" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="750" y="406.12" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">v</text>
+<rect x="365" y="367" rx="12" width="170" height="66" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="406.12" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">v − u</text>
+<rect x="55" y="367" rx="12" width="190" height="66" fill="#f6e2d6" stroke="#b5602e" stroke-width="2.5"/><text x="150" y="406.12" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">t = (v − u)/a</text>
+<line x1="660" y1="400" x2="542" y2="400" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<line x1="360" y1="400" x2="252" y2="400" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="600" y="384" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">− u</text>
+<text x="306" y="384" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">÷ a</text>
+<text x="450" y="490" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">Check with easy numbers: u = 2, a = 3, t = 4 gives v = 14.</text>
+<text x="450" y="520" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">(14 − 2)/3 = 4, which is the t we started with.</text>
+</svg>

@@ -200,6 +200,11 @@ A proof must work for **every** value, so use general forms: n for any integer, 
 
 8(2n + 1) has a factor of 8, and 2n + 1 is an integer, so the expression is a multiple of 8 for every integer n. The final sentence is part of the proof: without it, the algebra alone is incomplete.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-algebraic-manipulation--01-completed-square-turning-points.webp" width="900" height="590" alt="Three parabolas with their turning points marked: y = (x − 3)² + 5 has a minimum at (3, 5), y = 15 − 2(x − 2)² has a maximum at (2, 15) and y = (x + 4)² − 13 has a minimum at (−4, −13)." loading="lazy">
+  <figcaption>Higher tier only: the turning point of a completed-square form, read from the bracket and the constant.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Subtracting a bracket without changing every sign inside it.

@@ -88,6 +88,11 @@ Solve the inequality, then take the next whole number.
 
 If each new pattern adds the same number of pieces, the number of pieces is a linear sequence: count the pieces in patterns 1, 2 and 3, find the difference, and write the nth term.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-sequences--01-linear-nth-term.webp" width="900" height="520" alt="Two sequences with their common difference and nth term. 7, 10, 13, 16 goes up by 3 and has nth term 3n + 4. 20, 17, 14, 11 goes down by 3 and has nth term 23 − 3n." loading="lazy">
+  <figcaption>For an arithmetic sequence the nth term is dn + (first term − d): 7, 10, 13, 16, … is 3n + 4 and 20, 17, 14, 11, … is 23 − 3n.</figcaption>
+</figure>
+
 ## Higher essentials
 
 ```
