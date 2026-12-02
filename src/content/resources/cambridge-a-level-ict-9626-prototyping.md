@@ -108,6 +108,11 @@ A **prototype** is an early, working model of all or part of a system. It may be
 
 The two overlap. **Rapid** describes *how* the prototype is built (very quickly). **Throwaway** describes *what happens* to it (it is discarded after it has been used to find out requirements). A prototype can be both, but a rapid prototype need not be thrown away. In answers, make clear which feature you mean: speed of building, or being discarded.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-prototyping--01-four-prototype-types.webp" width="900" height="660" alt="Four panels. Evolutionary: build, test with users, improve, repeated again and again until the final version becomes the real system; needed when requirements are unclear or changing. Incremental: separate prototypes for components A, B and C are combined into the whole system; needed when a large system can be split into parts. Throwaway: a prototype to find out what is needed is discarded and the real system is built afresh; needed when requirements are poorly understood and mistakes are costly. Rapid: built as quickly as possible with fast tools, then may be discarded or developed; needed when fast feedback is needed." loading="lazy">
+  <figcaption>The four prototype types: evolutionary improves one prototype until it is the system; incremental combines component prototypes; throwaway is discarded; rapid is built as fast as possible.</figcaption>
+</figure>
+
 ## Comparing the four
 
 | Type | Final product | Main purpose | Main risk |

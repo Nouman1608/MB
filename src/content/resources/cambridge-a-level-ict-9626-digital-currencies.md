@@ -84,6 +84,11 @@ A **ledger** is a record of all transactions. In a centralised system, the bank 
 
 This makes the ledger very hard to alter and gives the user confidence without a bank. Transactions use **public key cryptography**: a user signs a payment with a private key, and others check the signature using the public key.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-digital-currencies--01-blockchain-links.webp" width="900" height="550" alt="Three blocks, A, B and C. Each block holds validated transactions, a time stamp, the hash of the previous block and its own hash. Arrows point from the previous-hash cell of block B to the own-hash cell of block A, and from block C to block B. A hash is a fixed-length code worked out from the contents; changing an old block breaks every later block." loading="lazy">
+  <figcaption>A blockchain: each block stores the hash of the block before it, so changing an old block breaks every later block.</figcaption>
+</figure>
+
 ## Uses of digital currencies
 
 - Everyday purchases in shops and online.

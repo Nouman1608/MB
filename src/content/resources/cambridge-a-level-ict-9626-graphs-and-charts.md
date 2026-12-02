@@ -138,6 +138,11 @@ The task: show both series in one chart for the reader.
 
 Without the secondary axis, the temperature line would hug the bottom of the chart and the trend would be hard to see.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-graphs-and-charts--01-pie-chart-figures.webp" width="900" height="530" alt="A pie chart of units sold: North 102 units is 58.29% with a sector angle of 209.8 degrees, South 43 units is 24.57% and 88.5 degrees, and East 30 units is 17.14% and 61.7 degrees. The total is 175 units, 100% and 360 degrees. Share equals value divided by total times 100, and angle equals value divided by total times 360." loading="lazy">
+  <figcaption>Pie chart figures: share = value ÷ total × 100 and angle = value ÷ total × 360. The shares add to 100% and the angles to 360 degrees.</figcaption>
+</figure>
+
 ## Making charts clear and honest
 
 - Use **one idea per chart**.

@@ -116,6 +116,11 @@ These two are often confused.
 - **Phased:** *part* of the system, introduced *everywhere*.
 - **Pilot:** *all* of the system, introduced in *one place*.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-implementation--01-phased-vs-pilot.webp" width="900" height="580" alt="Two grids of modules and locations. In phased implementation, one module at a time is changed over in every location: module 1 first, then module 2, then module 3. In pilot implementation, all modules are changed over in one location first, then the other locations follow." loading="lazy">
+  <figcaption>Phased changes part of the system everywhere, one module at a time. Pilot changes the whole system in one place first.</figcaption>
+</figure>
+
 ## Choosing a method: worked comparison
 
 A regional bank must replace the system that calculates interest on savings accounts. An error would affect thousands of customers. **Parallel running** is the best fit: the bank calculates interest both ways for two months, compares the results, and only then closes the old system. The extra cost is justified by the risk.

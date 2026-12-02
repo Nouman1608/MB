@@ -85,6 +85,11 @@ A very short-range method (a few centimetres) that uses magnetic induction at 13
 - *Advantages:* quick and simple; very short range makes interception hard; low power.
 - *Disadvantages:* very low data rate; works only within centimetres; can be abused by an attacker holding a reader close to a device.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-wireless-technology--01-six-wireless-methods.webp" width="900" height="619" alt="A table of six wireless methods with range, key facts and use. Wi-Fi: tens of metres, radio via an access point. Bluetooth: about 10 m, 2.4 GHz with frequency hopping. Infrared: very short range, line of sight. Microwave: tens of km, point to point. Radio: long range, passes walls. NFC: a few cm, 13.56 MHz magnetic induction. Lower frequency gives longer range and better passage through walls; higher frequency gives more data but shorter range." loading="lazy">
+  <figcaption>The six wireless methods compared by range, key facts and use.</figcaption>
+</figure>
+
 ## How wireless transmission operates
 
 ### Methods of data transfer

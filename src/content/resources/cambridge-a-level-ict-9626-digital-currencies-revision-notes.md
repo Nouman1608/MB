@@ -67,6 +67,11 @@ These notes condense **section 12.1 Digital currencies** (Topic 12 IT in society
 
 **Why it is not perfect:** wallets, exchanges and passwords can still be attacked; lost private keys mean lost coins; mining can use large amounts of electricity.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-digital-currencies--01-blockchain-links.webp" width="900" height="550" alt="Three blocks, A, B and C. Each block holds validated transactions, a time stamp, the hash of the previous block and its own hash. Arrows point from the previous-hash cell of block B to the own-hash cell of block A, and from block C to block B. A hash is a fixed-length code worked out from the contents; changing an old block breaks every later block." loading="lazy">
+  <figcaption>A blockchain: each block stores the hash of the block before it, so changing an old block breaks every later block.</figcaption>
+</figure>
+
 ## Impact: recall
 
 | Group | Benefits | Risks |

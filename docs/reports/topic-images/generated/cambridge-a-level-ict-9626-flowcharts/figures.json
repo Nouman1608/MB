@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-ict-9626-flowcharts--01-total-until-zero.webp",
+  "width": 900,
+  "height": 560,
+  "after": "## Iteration: a loop",
+  "alt": "A flowchart. START, then total set to 0, then INPUT number. A decision asks whether number equals 0. If No, total becomes total plus number and the flow returns to INPUT number. If Yes, OUTPUT total and STOP. A trace table shows inputs 4, 9, 2 and 0 giving totals 4, 13 and 15, and the output is 15 because the 0 is not added.",
+  "caption": "Totalling until zero: inputs 4, 9, 2 and 0 give totals 4, 13 and 15. The decision sends the 0 out of the loop, so the output is 15.",
+  "bytes": 49452
+ }
+]

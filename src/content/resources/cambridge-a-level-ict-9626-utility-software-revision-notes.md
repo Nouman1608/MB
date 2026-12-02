@@ -78,6 +78,11 @@ File management systems · disk management systems · data compression utilities
 
 **Deleting.** Normal deletion removes the directory entry and frees the clusters; data remains until overwritten. Secure deletion overwrites it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-utility-software--01-backup-types.webp" width="900" height="465" alt="A table comparing three back-up types. Full: a copy of all selected data; slowest to back up, most storage, fastest restore from one set. Incremental: data changed since the last back-up of any kind; fastest, least storage, slowest restore needing the full back-up and every incremental. Differential: data changed since the last full back-up; middle speed that grows through the week, middle storage, restore needs the full back-up and the latest differential. Example: 120 GB full plus 6 days of 4 GB incrementals is 144 GB." loading="lazy">
+  <figcaption>Full, incremental and differential back-ups compared on what they copy, speed, storage and restore.</figcaption>
+</figure>
+
 ## Types: uses, advantages, disadvantages
 
 - **File management systems:** organise, find, copy, move, rename, delete, set permissions. Easy organisation and access control; user mistakes can delete or overwrite work.

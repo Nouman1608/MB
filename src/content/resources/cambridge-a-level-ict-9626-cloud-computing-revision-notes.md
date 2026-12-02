@@ -59,6 +59,11 @@ These notes condense **section 14.4 Cloud computing** (Topic 14 Communications t
 | Private cloud | Used by one organisation | Bank's own system |
 | Hybrid cloud | Public and private combined | Confidential data private, extra capacity public |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-cloud-computing--01-service-and-deployment-types.webp" width="900" height="590" alt="Two columns. Service types: SaaS is a finished application through a browser, such as web email; PaaS is a platform to build and run applications; IaaS is virtual servers, storage and networks that a company rents. Deployment types: a public cloud is shared by many customers, a private cloud is used by one organisation, and a hybrid cloud combines public and private." loading="lazy">
+  <figcaption>Cloud service types (SaaS, PaaS, IaaS) and deployment types (public, private, hybrid).</figcaption>
+</figure>
+
 ## Uses: recall
 
 | User | Uses |

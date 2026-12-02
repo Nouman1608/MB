@@ -95,6 +95,11 @@ The system recognises **movements** of the user's body, hands or fingers and tre
 | Works in noise? | Yes | Yes | Poorly | Yes |
 | Accessibility | Poor for most | Good with features | Good for limited sight or movement | Varies |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-user-interfaces--01-interface-comparison.webp" width="900" height="457" alt="A grid comparing command line (CLI), graphical (GUI), dialogue and gesture-based interfaces. Input: typed commands; pointer, clicks and taps; speech or typed conversation; body, hand or finger movement. Learning needed: high, low, low, low to medium. Expert speed: very fast, medium, slow for complex tasks, medium. Resources: very few, high, speech processing, sensors and processing. Weak in: untrained users, repetitive tasks, noise and privacy, poor lighting and long use." loading="lazy">
+  <figcaption>The four interface types compared on input, learning needed, expert speed, resources and weaknesses.</figcaption>
+</figure>
+
 ## Worked example 2: matching interfaces to users
 
 A hospital has four needs. Choose an interface for each and justify it.

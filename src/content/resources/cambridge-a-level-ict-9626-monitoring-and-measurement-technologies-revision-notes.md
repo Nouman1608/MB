@@ -32,6 +32,11 @@ Sensor → analogue-to-digital converter → computer stores, displays and compa
 
 Choose a **sampling interval** (time between readings) and a **period** (how long monitoring lasts).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-monitoring-and-measurement-technologies--01-monitoring-chain.webp" width="900" height="556" alt="A monitoring chain: a sensor feeds an analogue-to-digital converter, which feeds a computer that stores, displays and compares readings with limits, which gives a warning to a person. There is no automatic action; that would be control. Below, a row of readings shows the sampling interval, the time between readings, and the period, how long monitoring lasts." loading="lazy">
+  <figcaption>Monitoring: sensor, converter, computer, then a warning to a person. The sampling interval is the time between readings; the period is how long monitoring lasts.</figcaption>
+</figure>
+
 ## Sensors named in 3.1
 
 | Sensor | Measures | Monitoring example |
