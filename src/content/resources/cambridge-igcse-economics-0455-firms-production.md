@@ -138,6 +138,11 @@ Production rose by 50 / 160 x 100 = 31.25%. Land productivity rose by 5% and lab
 - **Quality of land and materials:** fertile soil, reliable inputs.
 - **Working conditions:** safe, comfortable workplaces reduce errors and absence.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-firms-production--01-production-and-productivity.webp" width="900" height="573" alt="A two-by-two grid of production rising or falling against productivity rising or falling, with a typical cause in each cell: better technology or training, more workers hired each producing less, machines replacing some workers, and lower demand with idle workers kept on. A side box defines production, productivity, labour productivity and capital productivity." loading="lazy">
+  <figcaption>Production can rise while productivity falls, and the other way round.</figcaption>
+</figure>
+
 ## Annotated model answer
 
 **Question (invented):** Discuss whether a clothing firm should switch from labour-intensive to capital-intensive production. [6]

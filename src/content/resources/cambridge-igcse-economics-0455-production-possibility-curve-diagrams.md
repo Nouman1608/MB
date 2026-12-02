@@ -100,6 +100,11 @@ The curve slopes down from left to right, showing that more clothing means less 
 
 A point beyond the curve, such as 30 million units of clothing with 40 million tonnes of food, cannot be produced now because point Y shows only 30 million tonnes of food at that clothing level.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-production-possibility-curve-diagrams--01-points-on-under-beyond.webp" width="900" height="643" alt="Production possibility curve bowed outward from the origin with good X on the horizontal axis and good Y on the vertical axis. Point A is on the curve: resources fully and efficiently used. Point B is under the curve: unemployed or inefficiently used resources. Point C is beyond the curve: unattainable now." loading="lazy">
+  <figcaption>Points on, under and beyond a production possibility curve.</figcaption>
+</figure>
+
 ## 1.4.3 Movements along the curve
 
 A movement along the curve is a reallocation of fully used resources from one good to the other. Because the economy is already on the curve, gaining more of one good always means giving up some of the other.

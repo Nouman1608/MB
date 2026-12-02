@@ -42,6 +42,11 @@ Two directions:
 | Exchange rate | Allowed or encouraged to fall | Allowed or encouraged to rise |
 | Aim | Raise spending, output and employment | Reduce spending to control inflation |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-monetary-policy--01-three-tools.webp" width="900" height="666" alt="Table of the three tools of monetary policy. Expansionary policy means lower interest rates, more money supply and a lower exchange rate. Contractionary policy means higher interest rates, less money supply and a higher exchange rate." loading="lazy">
+  <figcaption>Monetary policy uses interest rates, the money supply and the exchange rate.</figcaption>
+</figure>
+
 ## 4.4.2 Measure 1: changes in interest rates
 
 ### Five routes from the interest rate to spending

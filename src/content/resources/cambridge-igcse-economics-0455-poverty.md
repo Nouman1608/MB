@@ -70,6 +70,11 @@ Now the top five incomes rise by 20% and the bottom five do not change. The 6th 
 
 Nobody's income fell, yet relative poverty rose by half. Growth that reaches only the better-off widens the gap.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-poverty--01-absolute-and-relative.webp" width="900" height="793" alt="Schematic bar chart of six households ranked by income with three lines: a fixed absolute poverty line set by the cost of basic necessities, the median income line, and a relative poverty line set at a percentage of median income. Below, two boxes define absolute poverty and relative poverty." loading="lazy">
+  <figcaption>Absolute poverty is judged against basic necessities; relative poverty against median income.</figcaption>
+</figure>
+
 ## 5.2.2 Causes of poverty
 
 Each cause should be written as a chain that ends in too little income for needs.

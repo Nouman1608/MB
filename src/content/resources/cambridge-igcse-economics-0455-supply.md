@@ -91,6 +91,11 @@ A change in the **price of the product itself** causes a movement along the exis
 
 The supply curve has not moved; the brick works has moved up along it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-supply--01-movement-or-shift.webp" width="900" height="668" alt="Supply diagram with price on the vertical axis and quantity supplied on the horizontal axis. Curve S1 slopes up. A movement from point A to point B along S1 is an extension in supply caused by a rise in the own price; B to A is a contraction. S2 to the right of S1 shows an increase in supply and S3 to the left shows a decrease in supply." loading="lazy">
+  <figcaption>A change in the product’s own price moves along the supply curve; any other change shifts it.</figcaption>
+</figure>
+
 ## 2.4.3 Individual and market supply
 
 **Individual supply** is one firm's supply. **Market supply** is the total supply of all firms in the market, found by **aggregation**: at each price, add the quantities supplied by every firm.

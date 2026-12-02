@@ -35,6 +35,11 @@ These notes condense section 2.2 of the Cambridge IGCSE Economics 0455 syllabus 
 - **Equilibrium:** quantity demanded equals quantity supplied; no pressure on price.
 - **Disequilibrium:** shortage (price too low) pushes price up; surplus (price too high) pushes price down.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-the-role-of-markets-in-allocating-resources--01-product-and-factor-markets.webp" width="900" height="640" alt="Circular flow diagram. Households on the left and firms on the right are linked through product markets at the top and factor markets at the bottom. Goods and services flow from firms through product markets to households. Labour, land and capital flow from households through factor markets to firms, which pay wages, rent and interest." loading="lazy">
+  <figcaption>Product markets and factor markets link households and firms.</figcaption>
+</figure>
+
 ## 2.2.2 The three key questions
 
 | Question | Meaning | Market answer in one line |

@@ -129,6 +129,11 @@ Governments have limited tax revenue and borrowing. Spending on one priority mea
 
 Governments also face opportunity costs in what they do not spend on: a tax cut gives up the public services the revenue would have paid for.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-opportunity-cost--01-next-best-alternative.webp" width="900" height="628" alt="Three stacked boxes ranking options by benefit: the first option is the one chosen, the second option is the next best and is the opportunity cost, and other options are not counted. A text box defines opportunity cost as the next best alternative forgone and says to choose the first option only if its benefit is greater." loading="lazy">
+  <figcaption>Opportunity cost is the next best alternative forgone, not the sum of all alternatives.</figcaption>
+</figure>
+
 ## Limits of opportunity cost as a decision tool
 
 - **Hard to value.** Benefits such as cleaner air, safety or leisure have no market price, so comparing them is a judgement.

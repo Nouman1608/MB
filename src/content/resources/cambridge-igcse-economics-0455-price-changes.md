@@ -115,6 +115,11 @@ Both shifts push the price up, so the price is certain to rise (here to 5.50). T
 
 For the same shift, the change in price is larger when the other curve is steep. If supply cannot respond quickly to a rise in demand (a steep supply curve), most of the adjustment comes through price. If buyers can easily switch away when supply falls (a flat demand curve), most of the adjustment comes through quantity. This idea is developed as price elasticity in sections 2.7 and 2.8.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-price-changes--01-four-single-shifts.webp" width="900" height="800" alt="Four small demand and supply diagrams. Demand shifting right raises the equilibrium price and sales. Demand shifting left lowers price and sales. Supply shifting right lowers price and raises sales. Supply shifting left raises price and lowers sales. Each shows the old equilibrium E1 and the new equilibrium E2." loading="lazy">
+  <figcaption>The four single shifts and their effects on equilibrium price and sales.</figcaption>
+</figure>
+
 ## Knock-on effects in related markets
 
 A price change in one market changes the conditions in others.
