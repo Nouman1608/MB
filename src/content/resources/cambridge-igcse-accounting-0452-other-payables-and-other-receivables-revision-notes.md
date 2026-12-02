@@ -65,6 +65,11 @@ Memory aid: anything the business **owes** comes down as a **credit**;
 anything **owed to** or **paid ahead by** the business comes down as a
 **debit**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-other-payables-and-other-receivables--01-sides-and-journals.webp" width="900" height="588" alt="Two tables. Which side the balance is: an accrued expense is carried down on the debit and brought down on the credit; a prepaid expense is carried down on the credit and brought down on the debit; accrued income is carried down on the credit and brought down on the debit; income received in advance is carried down on the debit and brought down on the credit. Anything the business owes comes down as a credit; anything owed to it or paid ahead by it comes down as a debit. Year-end journals: accrued expense, debit the expense account and credit other payables; prepaid expense, debit other receivables and credit the expense account; accrued income, debit other receivables and credit the income account; income received in advance, debit the income account and credit other payables. Example: wages paid 18,400, owing at the start 520, owing at the end 610, so the charge is 18,400 plus 610 minus 520, which is 18,490." loading="lazy">
+  <figcaption>The side a balance comes down on, and the year-end journal for each kind of adjustment.</figcaption>
+</figure>
+
 ## The two formulas
 
 ```

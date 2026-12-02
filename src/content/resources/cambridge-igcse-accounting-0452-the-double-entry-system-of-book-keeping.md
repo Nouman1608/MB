@@ -51,6 +51,11 @@ Each transaction is recorded twice: once on the debit (left) side of one account
 2. Decide what type each account is.
 3. Use the table: for example, rent paid by bank is an expense increasing (debit rent) and an asset decreasing (credit bank).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-the-double-entry-system-of-book-keeping--01-debit-credit-rules.webp" width="900" height="840" alt="Debit to increase assets, expenses and drawings; credit to increase liabilities, capital and income; decreases go on the opposite side. Table of entries, debit then credit: owner pays capital into the bank, Bank and Capital; credit purchase of goods for resale, Purchases and Supplier; credit sale, Customer and Sales; goods returned by a customer, Sales returns and Customer; goods returned to a supplier, Supplier and Purchases returns; cash sale, Cash and Sales; expense paid by bank, Expense and Bank; customer pays by bank, Bank and Customer; supplier paid by bank, Supplier and Bank; owner takes cash, Drawings and Cash; owner takes goods, Drawings and Purchases; loan received, Bank and Loan; non-current asset bought by bank, the asset account and Bank; income received such as rent or commission, Bank and Rent received or Commission received." loading="lazy">
+  <figcaption>Debit to increase assets, expenses and drawings; credit to increase liabilities, capital and income.</figcaption>
+</figure>
+
 ## 2. Worked example 1: deciding the entries
 
 | Date | Transaction | Debit | Credit |

@@ -81,6 +81,11 @@ Mei has just joined Kerrow and Co as a trainee. Her manager asks her to prepare 
 - Preparing the company accounts alone, untrained and in a rush, threatens **professional competence and due care**. She should tell her manager, ask for supervision or more time, and have the work checked.
 - Naming clients to her cousin would breach **confidentiality**, and the family link creates pressure. She should politely refuse.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-ethical-considerations--01-principles-and-method.webp" width="900" height="553" alt="Table of the five fundamental principles and the test for each. Integrity: is it honest? Objectivity: is the judgement free from influence? Professional competence and due care: competence is having the skill, due care is applying it carefully and on time. Confidentiality: disclose only with proper authority, such as the client's permission or a legal requirement; using information for personal gain is also a breach. Professional behaviour: breaking the law or damaging the profession's reputation. Below, a four-step scenario method: facts, principle, consequence, action." loading="lazy">
+  <figcaption>Name the principle each fact threatens, then follow facts, principle, consequence and action.</figcaption>
+</figure>
+
 ## Significance to stakeholders and society
 
 Applying an ethical framework matters beyond the individual accountant.

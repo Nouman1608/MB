@@ -88,6 +88,11 @@ net current assets; less non-current liabilities; equals capital section.
 | Goods taken by owner | Deduct from purchases (at cost) | Add to drawings |
 | Private expenses paid | Deduct from that expense | Add to drawings |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-sole-traders--01-adjustments.webp" width="900" height="656" alt="Table of where each adjustment goes. Straight-line depreciation: expense of cost times percentage; accumulated depreciation increases. Reducing balance depreciation: expense of cost less accumulated depreciation times percentage; accumulated depreciation increases. Revaluation method: expense of opening value plus additions less closing value; closing valuation shown. Accrued expense: add to expense; other payables. Prepaid expense: deduct from expense; other receivables. Accrued income: add to income; other receivables. Income in advance: deduct from income; other payables. Irrecoverable debt: expense; deduct from trade receivables. Allowance change: an increase is an expense and a decrease is income; deduct the new allowance from receivables. Goods taken by the owner: deduct from purchases at cost; add to drawings. Private expenses paid: deduct from that expense; add to drawings." loading="lazy">
+  <figcaption>Each adjustment changes one line in the statement of profit or loss and one in the statement of financial position.</figcaption>
+</figure>
+
 ## Effect of a change in one balance
 
 Follow each change to **every** figure it touches.

@@ -98,6 +98,11 @@ Balance of profit (or loss) shared in the agreed ratio         X
 If salaries and interest on capital exceed the profit available, the balance is a
 **loss**, shared in the same ratio and debited to the current accounts.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-partnerships--01-appropriation-and-current.webp" width="900" height="676" alt="Appropriation account: profit for the year 48,000, add interest on drawings 500 in total, giving 48,500; less partners' salaries 10,000 and less interest on capital 4,500 in total; the balance of profit of 34,000 is shared equally, 17,000 each. Below, a partner's current account. Debit side: opening balance 600, drawings 21,500, interest on drawings 210, balance carried down 4,222, total 26,532. Credit side: salary 9,000, interest on capital 2,000, share of profit 15,532, total 26,532. The closing balance of 4,222 is a credit balance." loading="lazy">
+  <figcaption>Interest on drawings is added, salaries and interest on capital are deducted, and the balance is shared in the agreed ratio.</figcaption>
+</figure>
+
 ## Current account entries
 
 | Debit side | Credit side |
