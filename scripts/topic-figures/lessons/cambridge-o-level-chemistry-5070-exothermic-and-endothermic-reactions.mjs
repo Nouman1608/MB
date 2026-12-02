@@ -4,7 +4,7 @@ export const slug = 'cambridge-o-level-chemistry-5070-exothermic-and-endothermic
 function profile(o, x0, exo) {
   axes2(o, x0, 470, 340, 290, 'Progress of reaction', 'Energy');
   const r = exo ? 280 : 400, p = exo ? 400 : 300, pk = 190, xs = x0 + 20;
-  const hump = (peak) => `M${xs},${r} L${xs + 50},${r} C${xs + 100},${r} ${xs + 100},${peak} ${xs + 150},${peak} C${xs + 200},${peak} ${xs + 200},${p} ${xs + 250},${p} L${xs + 290},${p}`;
+  const hump = (peak) => `M${xs},${r} L${xs + 50},${r} C${xs + 100},${r} ${xs + 100},${peak} ${xs + 150},${peak} C${xs + 200},${peak} ${xs + 200},${p} ${xs + 250},${p} L${xs + 270},${p}`;
   o.push(path(hump(pk), { w: 4, stroke: C.tealDark }));
   if (exo) o.push(path(`M${xs + 50},${r} C${xs + 100},${r} ${xs + 100},${235} ${xs + 150},${235} C${xs + 200},${235} ${xs + 200},${p} ${xs + 250},${p}`, { w: 3, stroke: C.rust }));
   o.push(t(xs, r + 24, 'Reactants', { size: 15, weight: 700 }));
@@ -13,8 +13,8 @@ function profile(o, x0, exo) {
   o.push(arrow(xs + 150, r - 2, xs + 150, pk + 3, { color: C.olive, marker: 'ahO', w: 3 }));
   o.push(t(xs + 140, exo ? 226 : (r + pk) / 2 + 12, 'Ea', { size: 18, weight: 700, fill: C.olive, anchor: 'end' }));
   // ΔH: from the reactant level to the product level
-  const xd = xs + 315;
-  o.push(dash(xs + 50, r, xd + 10, r, C.muted, 2)); o.push(dash(xs + 290, p, xd + 10, p, C.muted, 2));
+  const xd = xs + 285;
+  o.push(dash(xs + 50, r, xd + 10, r, C.muted, 2)); o.push(dash(xs + 270, p, xd + 10, p, C.muted, 2));
   o.push(arrow(xd, r + (exo ? 3 : -3), xd, p + (exo ? -3 : 3), { color: C.rust, marker: 'ahR', w: 3.5 }));
   o.push(t(xd + 12, (r + p) / 2 + 6, 'ΔH', { size: 18, weight: 700, fill: C.rust }));
 }

@@ -39,7 +39,7 @@
 <text xml:space="preserve" x="772" y="394" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">= 132</text>
 <text xml:space="preserve" x="70" y="476" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Subscript after a bracket multiplies every atom inside: (NH<tspan xml:space="preserve" dy="3.1" font-size="12.09">4</tspan><tspan xml:space="preserve" dy="-3.1">)</tspan><tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan><tspan xml:space="preserve" dy="-3.1"> = N 2, H 8.</tspan></text>
 <text xml:space="preserve" x="70" y="502" font-size="15.5" font-weight="400" fill="#4a5568" text-anchor="start">Ar used: H 1, N 14, O 16, S 32, Ca 40.</text>
-<text xml:space="preserve" x="70" y="528" font-size="15.5" font-weight="400" fill="#4a5568" text-anchor="start">Segment widths are proportional to the mass each element contributes.</text>
+<text xml:space="preserve" x="70" y="528" font-size="15.5" font-weight="400" fill="#4a5568" text-anchor="start">Segment widths are proportional to mass; each bar is scaled to its own total.</text>
 <rect x="50" y="582" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
 <text xml:space="preserve" x="70" y="614" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Relative masses have no units. Write the counts, then the sum, then the answer: showing the</text>
 <text xml:space="preserve" x="70" y="640" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">counts earns method credit even if the final addition slips.</text>

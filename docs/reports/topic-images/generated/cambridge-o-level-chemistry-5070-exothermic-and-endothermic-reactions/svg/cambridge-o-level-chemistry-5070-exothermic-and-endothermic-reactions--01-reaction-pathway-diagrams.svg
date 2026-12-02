@@ -16,29 +16,29 @@
 <line x1="70" y1="470" x2="70" y2="180" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
 <text xml:space="preserve" x="240" y="500" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Progress of reaction</text>
 <text x="56" y="325" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle" transform="rotate(-90 56 325)">Energy</text>
-<path d="M90,280 L140,280 C190,280 190,190 240,190 C290,190 290,400 340,400 L380,400" fill="none" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M90,280 L140,280 C190,280 190,190 240,190 C290,190 290,400 340,400 L360,400" fill="none" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <path d="M140,280 C190,280 190,235 240,235 C290,235 290,400 340,400" fill="none" stroke="#b5602e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <text xml:space="preserve" x="90" y="304" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Reactants</text>
 <text xml:space="preserve" x="265" y="426" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Products</text>
 <line x1="240" y1="278" x2="240" y2="193" stroke="#8a6d0d" stroke-width="3" marker-end="url(#ahO)"/>
 <text xml:space="preserve" x="230" y="226" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="end">Ea</text>
-<line x1="140" y1="280" x2="415" y2="280" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
-<line x1="380" y1="400" x2="415" y2="400" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
-<line x1="405" y1="283" x2="405" y2="397" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
-<text xml:space="preserve" x="417" y="346" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">ΔH</text>
+<line x1="140" y1="280" x2="385" y2="280" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="360" y1="400" x2="385" y2="400" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="375" y1="283" x2="375" y2="397" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="387" y="346" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">ΔH</text>
 <line x1="490" y1="470" x2="830" y2="470" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
 <line x1="490" y1="470" x2="490" y2="180" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
 <text xml:space="preserve" x="660" y="500" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Progress of reaction</text>
 <text x="476" y="325" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle" transform="rotate(-90 476 325)">Energy</text>
-<path d="M510,400 L560,400 C610,400 610,190 660,190 C710,190 710,300 760,300 L800,300" fill="none" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M510,400 L560,400 C610,400 610,190 660,190 C710,190 710,300 760,300 L780,300" fill="none" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
 <text xml:space="preserve" x="510" y="424" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Reactants</text>
 <text xml:space="preserve" x="685" y="326" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Products</text>
 <line x1="660" y1="398" x2="660" y2="193" stroke="#8a6d0d" stroke-width="3" marker-end="url(#ahO)"/>
 <text xml:space="preserve" x="650" y="307" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="end">Ea</text>
-<line x1="560" y1="400" x2="835" y2="400" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
-<line x1="800" y1="300" x2="835" y2="300" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
-<line x1="825" y1="397" x2="825" y2="303" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
-<text xml:space="preserve" x="837" y="356" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">ΔH</text>
+<line x1="560" y1="400" x2="805" y2="400" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="780" y1="300" x2="805" y2="300" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="795" y1="397" x2="795" y2="303" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="807" y="356" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">ΔH</text>
 <text xml:space="preserve" x="70" y="160" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">ΔH negative: products lower than reactants</text>
 <text xml:space="preserve" x="490" y="160" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">ΔH positive: products higher than reactants</text>
 <line x1="70" y1="528" x2="104" y2="528" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>

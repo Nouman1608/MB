@@ -11,7 +11,7 @@
 <rect x="270" y="104" width="360" height="62" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
 <text xml:space="preserve" x="450" y="128.2" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Ethanoic acid, CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">COOH</tspan></text>
 <text xml:space="preserve" x="450" y="151.14999999999998" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">a weak acid (partially dissociated)</text>
-<line x1="450" y1="168" x2="170" y2="226" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="450" y1="168" x2="170" y2="222" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
 <rect x="50" y="230" width="240" height="290" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
 <text xml:space="preserve" x="66" y="262" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">With a metal</text>
 <text xml:space="preserve" x="66" y="292" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">acid + metal → salt +</text>
@@ -23,7 +23,7 @@
 <text xml:space="preserve" x="66" y="467" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">fizzing; metal dissolves;</text>
 <text xml:space="preserve" x="66" y="488" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">gas pops with a lighted</text>
 <text xml:space="preserve" x="66" y="509" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">splint</text>
-<line x1="450" y1="168" x2="450" y2="226" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="450" y1="168" x2="450" y2="222" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
 <rect x="330" y="230" width="240" height="290" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
 <text xml:space="preserve" x="346" y="262" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">With a base</text>
 <text xml:space="preserve" x="346" y="292" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">acid + base → salt +</text>
@@ -34,7 +34,7 @@
 <text xml:space="preserve" x="346" y="446" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Observation:</text>
 <text xml:space="preserve" x="346" y="467" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">no visible change with an</text>
 <text xml:space="preserve" x="346" y="488" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">alkali</text>
-<line x1="450" y1="168" x2="730" y2="226" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="450" y1="168" x2="730" y2="222" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
 <rect x="610" y="230" width="240" height="290" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
 <text xml:space="preserve" x="626" y="262" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">With a carbonate</text>
 <text xml:space="preserve" x="626" y="292" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">acid + carbonate → salt +</text>

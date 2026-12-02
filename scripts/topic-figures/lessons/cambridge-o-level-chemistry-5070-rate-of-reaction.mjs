@@ -14,8 +14,8 @@ function fig() {
   [0, 300, 600].forEach((v) => { o.push(line(x0 - 6, y0 - v * sy, x0, y0 - v * sy, C.ink, 2)); o.push(t(x0 - 12, y0 - v * sy + 5, String(v), { size: 14, anchor: 'end' })); });
   o.push(dash(x0, y0 - 300, x0 + 360, y0 - 300, C.muted, 1.5)); o.push(dash(x0, y0 - 150, x0 + 360, y0 - 150, C.muted, 1.5));
   o.push(path(curve(0.5, 600, x0, y0, sx, sy), { w: 4, stroke: C.rust }));
-  o.push(path(curve(1, 600, x0, y0, sx, sy), { w: 4, stroke: C.tealDark }));
-  o.push(path(curve(1, 300, x0, y0, sx, sy), { w: 4, stroke: C.blue }));
+  o.push(path(curve(0.75, 600, x0, y0, sx, sy), { w: 4, stroke: C.tealDark }));
+  o.push(path(curve(0.75, 300, x0, y0, sx, sy), { w: 4, stroke: C.blue }));
   o.push(rect(540, 100, 310, 480, C.tealLight, C.tealDark, 3, 14));
   lines(o, 558, 134, [['Excess marble chips, 50 cm^3^ of 1.0 mol/dm^3^ HCl', { weight: 700, fill: C.tealDark }]], 270, { size: 15.5 });
   [[C.tealDark, 'original: 600 cm^3^ CO₂'], [C.rust, 'powdered marble: steeper, still 600 cm^3^'], [C.blue, '50 cm^3^ of 0.50 mol/dm^3^ acid: shallower, 300 cm^3^']].forEach(([col, s], i) => {

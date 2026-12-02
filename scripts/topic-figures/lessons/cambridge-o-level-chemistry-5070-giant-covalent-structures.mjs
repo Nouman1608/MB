@@ -11,24 +11,24 @@ function fig() {
     o.push(tc(x + w / 2, 128, h, { size: 18, weight: 700, fill: C.tealDark }));
   });
   // diamond: C with 4 neighbours
-  let cx = 50 + w / 2, cy = 210;
+  let cx = 50 + w / 2, cy = 202;
   [[-52, -38], [52, -38], [-52, 38], [52, 38]].forEach(([dx, dy]) => { o.push(line(cx, cy, cx + dx, cy + dy, C.ink, 3)); ext(o, cx + dx, cy + dy, Math.sign(dx) * 20, Math.sign(dy) * 15); });
   [[-52, -38], [52, -38], [-52, 38], [52, 38]].forEach(([dx, dy]) => atom(o, cx + dx, cy + dy, 'C', 13, C.cream, 14));
   atom(o, cx, cy, 'C', 15, C.cream, 15);
-  o.push(tc(cx, 288, '4 bonds per C: tetrahedral, 3D', { size: 14 }));
+  o.push(tc(cx, 292, '4 bonds per C: tetrahedral, 3D', { size: 14 }));
   // graphite: one hexagonal ring in a flat layer
-  cx = 50 + (w + gap) + w / 2; cy = 205;
+  cx = 50 + (w + gap) + w / 2; cy = 197;
   const pts = [0, 1, 2, 3, 4, 5].map((k) => [cx + 40 * Math.cos((Math.PI / 3) * k + Math.PI / 6), cy + 40 * Math.sin((Math.PI / 3) * k + Math.PI / 6)]);
   pts.forEach(([x, y], k) => { const [x2, y2] = pts[(k + 1) % 6]; o.push(line(x, y, x2, y2, C.ink, 3)); });
   pts.forEach(([x, y]) => { const ax = x - cx, ay = y - cy; o.push(line(x, y, x + ax * 0.55, y + ay * 0.55, C.ink, 3)); });
   pts.forEach(([x, y]) => atom(o, x, y, 'C', 12, C.cream, 13));
-  o.push(tc(cx, 288, '3 bonds per C: flat hexagonal layers', { size: 14 }));
+  o.push(tc(cx, 292, '3 bonds per C: flat hexagonal layers', { size: 14 }));
   // SiO2: Si with four O
-  cx = 50 + 2 * (w + gap) + w / 2; cy = 210;
+  cx = 50 + 2 * (w + gap) + w / 2; cy = 202;
   [[-52, -38], [52, -38], [-52, 38], [52, 38]].forEach(([dx, dy]) => { o.push(line(cx, cy, cx + dx, cy + dy, C.ink, 3)); ext(o, cx + dx, cy + dy, Math.sign(dx) * 20, Math.sign(dy) * 15); });
   [[-52, -38], [52, -38], [-52, 38], [52, 38]].forEach(([dx, dy]) => atom(o, cx + dx, cy + dy, 'O', 13, '#f3d9c8', 14));
   atom(o, cx, cy, 'Si', 17, C.teal, 14);
-  o.push(tc(cx, 288, '4 bonds per Si; 2 per O', { size: 14 }));
+  o.push(tc(cx, 292, '4 bonds per Si; 2 per O', { size: 14 }));
   const y = tbl(o, ['', 'Diamond', 'Graphite', 'Silicon(IV) oxide'], [170, 190, 220, 220], [
     ['Delocalised electrons', 'none', '1 per C, move along layers', 'none'],
     ['Weak forces', 'none', 'between layers', 'none'],

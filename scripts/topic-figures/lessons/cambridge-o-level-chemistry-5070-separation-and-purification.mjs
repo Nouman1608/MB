@@ -42,10 +42,11 @@ function fig() {
   o.push(`<rect x="${rx - 40}" y="${ry + 30}" width="100" height="56" fill="#e6eef6"/>`);
   o.push(path(`M${rx - 40},${ry} L${rx - 40},${ry + 86} L${rx + 60},${ry + 86} L${rx + 60},${ry}`, { w: 4 }));
   o.push(t(rx + 70, ry + 62, 'Distillate', { size: 15, weight: 700 }));
+  o.push(line(284, 408, fx + 26, fy + 44, C.muted, 1.5)); o.push(t(288, 414, 'granules', { size: 14, weight: 700 }));
   // labels
   o.push(t(236, 150, 'Thermometer bulb at the side arm', { size: 15, weight: 700, fill: C.rust }));
   o.push(t(236, 174, 'measures the vapour that is distilling', { size: 14.5 }));
-  o.push(t(70, 560, 'Anti-bumping granules for smooth boiling', { size: 14.5 }));
+  o.push(t(70, 538, 'Anti-bumping granules for smooth boiling', { size: 14.5 }));
   return finish(o, 570, 'Simple distillation', ['Simple distillation separates a pure solvent from a solution. Condenser water enters at the bottom so the condenser fills completely with cold water. Use fractional distillation, not simple distillation, for ethanol and water.']);
 }
 export const figures = [{

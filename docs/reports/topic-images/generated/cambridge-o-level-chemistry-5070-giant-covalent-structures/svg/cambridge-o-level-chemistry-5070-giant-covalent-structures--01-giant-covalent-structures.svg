@@ -14,69 +14,69 @@
 <text xml:space="preserve" x="450" y="128" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Graphite</text>
 <rect x="594" y="100" width="256" height="200" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
 <text xml:space="preserve" x="722" y="128" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Silicon(IV) oxide</text>
-<line x1="178" y1="210" x2="126" y2="172" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="114" y1="163" x2="88" y2="144" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
-<line x1="178" y1="210" x2="230" y2="172" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="242" y1="163" x2="268" y2="144" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
-<line x1="178" y1="210" x2="126" y2="248" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="114" y1="257" x2="88" y2="276" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
-<line x1="178" y1="210" x2="230" y2="248" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="242" y1="257" x2="268" y2="276" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
-<circle cx="126" cy="172" r="13" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
-<text xml:space="preserve" x="126" y="177.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
-<circle cx="230" cy="172" r="13" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
-<text xml:space="preserve" x="230" y="177.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
-<circle cx="126" cy="248" r="13" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
-<text xml:space="preserve" x="126" y="253.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
-<circle cx="230" cy="248" r="13" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
-<text xml:space="preserve" x="230" y="253.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
-<circle cx="178" cy="210" r="15" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
-<text xml:space="preserve" x="178" y="215.4" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
-<text xml:space="preserve" x="178" y="288" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">4 bonds per C: tetrahedral, 3D</text>
-<line x1="484.6410161513775" y1="225" x2="450" y2="245" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="450" y1="245" x2="415.3589838486225" y2="225" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="415.3589838486225" y1="225" x2="415.3589838486224" y2="185" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="415.3589838486224" y1="185" x2="450" y2="165" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="450" y1="165" x2="484.6410161513775" y2="184.99999999999997" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="484.6410161513775" y1="184.99999999999997" x2="484.6410161513775" y2="225" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="484.6410161513775" y1="225" x2="503.69357503463516" y2="236" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="450" y1="245" x2="450" y2="267" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="415.3589838486225" y1="225" x2="396.30642496536484" y2="236" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="415.3589838486224" y1="185" x2="396.3064249653647" y2="174" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="450" y1="165" x2="450" y2="143" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="484.6410161513775" y1="184.99999999999997" x2="503.69357503463516" y2="173.99999999999994" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<circle cx="484.6410161513775" cy="225" r="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
-<text xml:space="preserve" x="484.6410161513775" y="229.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
-<circle cx="450" cy="245" r="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
-<text xml:space="preserve" x="450" y="249.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
-<circle cx="415.3589838486225" cy="225" r="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
-<text xml:space="preserve" x="415.3589838486225" y="229.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
-<circle cx="415.3589838486224" cy="185" r="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
-<text xml:space="preserve" x="415.3589838486224" y="189.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
-<circle cx="450" cy="165" r="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
-<text xml:space="preserve" x="450" y="169.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
-<circle cx="484.6410161513775" cy="184.99999999999997" r="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
-<text xml:space="preserve" x="484.6410161513775" y="189.67999999999998" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
-<text xml:space="preserve" x="450" y="288" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">3 bonds per C: flat hexagonal layers</text>
-<line x1="722" y1="210" x2="670" y2="172" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="658" y1="163" x2="632" y2="144" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
-<line x1="722" y1="210" x2="774" y2="172" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="786" y1="163" x2="812" y2="144" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
-<line x1="722" y1="210" x2="670" y2="248" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="658" y1="257" x2="632" y2="276" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
-<line x1="722" y1="210" x2="774" y2="248" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
-<line x1="786" y1="257" x2="812" y2="276" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
-<circle cx="670" cy="172" r="13" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2.5"/>
-<text xml:space="preserve" x="670" y="177.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
-<circle cx="774" cy="172" r="13" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2.5"/>
-<text xml:space="preserve" x="774" y="177.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
-<circle cx="670" cy="248" r="13" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2.5"/>
-<text xml:space="preserve" x="670" y="253.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
-<circle cx="774" cy="248" r="13" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2.5"/>
-<text xml:space="preserve" x="774" y="253.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
-<circle cx="722" cy="210" r="17" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
-<text xml:space="preserve" x="722" y="215.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Si</text>
-<text xml:space="preserve" x="722" y="288" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">4 bonds per Si; 2 per O</text>
+<line x1="178" y1="202" x2="126" y2="164" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="114" y1="155" x2="88" y2="136" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="178" y1="202" x2="230" y2="164" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="242" y1="155" x2="268" y2="136" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="178" y1="202" x2="126" y2="240" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="114" y1="249" x2="88" y2="268" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="178" y1="202" x2="230" y2="240" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="242" y1="249" x2="268" y2="268" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
+<circle cx="126" cy="164" r="13" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="126" y="169.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="230" cy="164" r="13" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="230" y="169.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="126" cy="240" r="13" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="126" y="245.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="230" cy="240" r="13" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="230" y="245.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="178" cy="202" r="15" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="178" y="207.4" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<text xml:space="preserve" x="178" y="292" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">4 bonds per C: tetrahedral, 3D</text>
+<line x1="484.6410161513775" y1="217" x2="450" y2="237" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="450" y1="237" x2="415.3589838486225" y2="217" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="415.3589838486225" y1="217" x2="415.3589838486224" y2="177" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="415.3589838486224" y1="177" x2="450" y2="157" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="450" y1="157" x2="484.6410161513775" y2="176.99999999999997" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="484.6410161513775" y1="176.99999999999997" x2="484.6410161513775" y2="217" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="484.6410161513775" y1="217" x2="503.69357503463516" y2="228" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="450" y1="237" x2="450" y2="259" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="415.3589838486225" y1="217" x2="396.30642496536484" y2="228" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="415.3589838486224" y1="177" x2="396.3064249653647" y2="166" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="450" y1="157" x2="450" y2="135" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="484.6410161513775" y1="176.99999999999997" x2="503.69357503463516" y2="165.99999999999994" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="484.6410161513775" cy="217" r="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="484.6410161513775" y="221.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="450" cy="237" r="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="450" y="241.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="415.3589838486225" cy="217" r="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="415.3589838486225" y="221.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="415.3589838486224" cy="177" r="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="415.3589838486224" y="181.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="450" cy="157" r="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="450" y="161.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="484.6410161513775" cy="176.99999999999997" r="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="484.6410161513775" y="181.67999999999998" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<text xml:space="preserve" x="450" y="292" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">3 bonds per C: flat hexagonal layers</text>
+<line x1="722" y1="202" x2="670" y2="164" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="658" y1="155" x2="632" y2="136" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="722" y1="202" x2="774" y2="164" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="786" y1="155" x2="812" y2="136" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="722" y1="202" x2="670" y2="240" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="658" y1="249" x2="632" y2="268" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="722" y1="202" x2="774" y2="240" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="786" y1="249" x2="812" y2="268" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="6 6"/>
+<circle cx="670" cy="164" r="13" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="670" y="169.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="774" cy="164" r="13" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="774" y="169.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="670" cy="240" r="13" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="670" y="245.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="774" cy="240" r="13" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="774" y="245.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="722" cy="202" r="17" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="722" y="207.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Si</text>
+<text xml:space="preserve" x="722" y="292" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">4 bonds per Si; 2 per O</text>
 <rect x="50" y="320" width="800" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
 <text xml:space="preserve" x="62" y="347" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start"></text>
 <text xml:space="preserve" x="232" y="347" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Diamond</text>

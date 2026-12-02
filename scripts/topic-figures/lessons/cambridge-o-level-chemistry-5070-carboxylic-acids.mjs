@@ -10,7 +10,7 @@ function fig() {
     { x: 610, head: 'With a carbonate', gen: 'acid + carbonate → salt + water + carbon dioxide', eq: '2CH₃COOH + Na₂CO₃ → 2CH₃COONa + H₂O + CO₂', obs: 'fizzing; gas turns limewater milky' },
   ];
   cols.forEach((c) => {
-    o.push(arrow(450, 168, c.x + 120, 226, { w: 3 }));
+    o.push(arrow(450, 168, c.x + 120, 222, { w: 3 }));
     o.push(rect(c.x, 230, 240, 290, C.tealLight, C.tealDark, 3, 14));
     o.push(t(c.x + 16, 262, c.head, { size: 19, weight: 700, fill: C.tealDark }));
     let y = lines(o, c.x + 16, 292, [[c.gen, { fill: C.muted }]], 210, { size: 15 }) + 10;
