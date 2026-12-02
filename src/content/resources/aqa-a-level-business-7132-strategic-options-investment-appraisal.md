@@ -76,7 +76,7 @@ Money received later is worth less than money received now, because it could be 
 *Weaknesses:* more complex; the result depends heavily on the chosen discount rate; the forecasts of far-future cash flows are least reliable; does not show the size of the investment relative to the gain.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-strategic-options-investment-appraisal--01-appraisal-formulas.webp" width="900" height="639" alt="Table of investment appraisal formulas and decision rules. Payback: years before recovery plus the amount still to recover divided by the cash flow in the recovery year. ARR: total inflows minus cost, divided by years, divided by cost, times 100. Present value is cash flow times discount factor. NPV is the sum of present values minus the initial cost; accept if positive." loading="lazy">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-strategic-options-investment-appraisal--01-appraisal-formulas.webp" width="900" height="579" alt="Table of investment appraisal formulas and decision rules. Payback: years before recovery plus the amount still to recover divided by the cash flow in the recovery year. ARR: total inflows minus cost, divided by years, divided by cost, times 100. Present value is cash flow times discount factor. NPV is the sum of present values minus the initial cost; accept if positive." loading="lazy">
   <figcaption>Payback, ARR and NPV: formulas and decision rules.</figcaption>
 </figure>
 

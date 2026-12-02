@@ -9,8 +9,7 @@ function methods() {
     ['Method', 'Formula', 'Decision rule'],
     ['Payback', 'years before recovery + (amount still to recover ÷ cash flow in the recovery year)', 'Accept if within the target period; shorter is better'],
     ['ARR', '(total inflows − cost) ÷ number of years ÷ cost × 100', 'Accept if above the target or the cost of finance; higher is better'],
-    ['Present value', 'cash flow × discount factor', 'Used to build the NPV'],
-    ['NPV', 'sum of present values − initial cost', 'Accept if positive; choose the higher NPV between projects'],
+    ['NPV', 'sum of present values − initial cost (present value = cash flow × discount factor)', 'Accept if positive; choose the higher NPV between projects'],
   ], { size: 16 });
   const y = 100 + tb.h + 30;
   return fin('Three investment appraisal methods', [tb.svg], y, [

@@ -8,9 +8,9 @@ function integration() {
   const H = 118;
   const mk = (x, y, title, body, tone, w = 260) => box(x, y, w, { title, body, tone, h: H }).svg;
   o.push(mk(320, 100, 'Horizontal', ['Same stage, same industry', 'Example: two supermarkets'], 'blue'));
-  o.push(mk(20, 290, 'Backward', ['Earlier in the supply chain (towards suppliers)', 'Example: a bakery buys a flour mill'], 'cream', 240));
+  o.push(mk(20, 290, 'Backward (vertical)', ['Earlier in the supply chain (towards suppliers)', 'Example: a bakery buys a flour mill'], 'cream', 240));
   o.push(mk(320, 290, 'The firm', ['Choosing a direction of growth by external integration'], 'teal'));
-  o.push(mk(640, 290, 'Forward', ['Later in the supply chain (towards customers)', 'Example: a brewer buys pubs'], 'cream', 240));
+  o.push(mk(640, 290, 'Forward (vertical)', ['Later in the supply chain (towards customers)', 'Example: a brewer buys pubs'], 'cream', 240));
   o.push(mk(320, 480, 'Conglomerate', ['Unrelated industry', 'Example: a food firm buys a hotel'], 'rust'));
   o.push(arrow(450, 292, 450, 222, { w: 3 }));
   o.push(arrow(318, 349, 264, 349, { w: 3 }));

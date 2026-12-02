@@ -6,7 +6,7 @@
  <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
 </defs>
 <rect width="900" height="686" fill="#f4f6f6"/>
-<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Brindle Bags: profit under four options</text>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Brindle Bags: profit now and under three options</text>
 
 <text x="50" y="138" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Now</text>
 <text x="50" y="162" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">£10 price, £6 variable cost</text>
