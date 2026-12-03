@@ -52,6 +52,11 @@ In Year 3, the same pattern uses "a range of terminology" and "developed and acc
 
 The words that move you up a band are **range** (how many relevant terms), **accuracy** (are they correct), **appropriateness** (are they in the right context) and **thorough** (how much detail the examples carry).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-a-knowing-and-understanding--01-year-5-bands.webp" width="900" height="719" alt="Four columns for the Year 5 bands of Criterion A, 1-2, 3-4, 5-6 and 7-8, rising from left to right. Terminology moves from limited, to some, to a range, to a consistently wide range used effectively. Knowledge moves from basic, to adequate, to substantial, to excellent, through descriptions, explanations and examples." loading="lazy">
+  <figcaption>Criterion A, Year 5: terminology and knowledge descriptors rise through the four bands.</figcaption>
+</figure>
+
 ## Command terms and what they ask for
 
 The guide gives a list of MYP command terms for the subject. These are the ones used most for Criterion A.
@@ -86,6 +91,11 @@ The guide lists related concepts such as power, processes, scale and sustainabil
 - Best: "Rural to urban migration, driven by push factors such as unemployment on farms and pull factors such as factory jobs, caused rapid urbanisation." (several terms, each used accurately and linked)
 
 **A tip.** Do not drop terms into a sentence to impress. A term that is used wrongly lowers your accuracy. If you are unsure, use a simpler term correctly.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-a-knowing-and-understanding--02-using-a-term-well.webp" width="900" height="695" alt="Three sentences about migration to cities, ranked from weak to best. The weak sentence uses no term. The better one uses rural to urban migration. The best one uses rural to urban migration, push factors, pull factors and urbanisation, each accurately and linked." loading="lazy">
+  <figcaption>The best sentence uses several terms accurately and links them.</figcaption>
+</figure>
 
 ## Strand ii: descriptions, explanations and examples
 
@@ -137,6 +147,16 @@ Here the key terms are industrialisation, migration, urbanisation and cause and 
 - **Example**: a seller at a beach with a fixed amount in the freezer might raise the price after the first hour, when the queue is long.
 
 You can see how scarcity, demand, supply and price work together in a few sentences.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-a-knowing-and-understanding--03-point-detail-reason-example.webp" width="900" height="730" alt="Four stacked boxes labelled P, D, R and E for point, detail, reason and example, filled in for the worked example on urbanisation: the definition, how it happens, the push and pull factors behind it, and the example of migration to cities in south-east Brazil." loading="lazy">
+  <figcaption>Point, detail, reason, example: one answer on urbanisation.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-a-knowing-and-understanding--04-natural-increase.webp" width="900" height="568" alt="A bar for a birth rate of 18 per 1000 split into a death rate of 6 per 1000 and a natural increase of 12 per 1000. The working shows 18 minus 6 equals 12 per 1000, which is 1.2 per cent per year." loading="lazy">
+  <figcaption>Natural increase is the birth rate minus the death rate: 18 − 6 = 12 per 1000.</figcaption>
+</figure>
 
 ## Making examples work
 

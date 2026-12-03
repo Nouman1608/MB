@@ -75,6 +75,11 @@ heater 2 useful energy = 0.55 x 22 = 12.1 MJ
 
 The first heater delivers 5.5 MJ more useful energy from the same fuel, so it costs less to run and releases fewer combustion products for the same heating.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-energy-resources--01-fuel-energy-flow.webp" width="900" height="560" alt="Flow diagram. The fuel releases energy equal to the mass of fuel multiplied by its energy content. A heater, engine or boiler with an efficiency passes on useful energy equal to efficiency multiplied by the energy released; the rest heats the surroundings." loading="lazy">
+  <figcaption>Energy released = mass × energy content; useful energy = efficiency × energy released.</figcaption>
+</figure>
+
 ## Energy sources at national and global scale
 
 Electricity and heat are produced from a range of sources. The specification asks you to consider the **implications for society**, including renewability and the environmental impacts of **extraction, use and disposal**. Organising answers under those three headings keeps them balanced.

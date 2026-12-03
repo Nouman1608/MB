@@ -111,6 +111,11 @@ The Rapoports also identified **life-course** and **cohort** diversity, which ar
 
 **Evaluating postmodernism**: critics argue it exaggerates choice, since class, income, law, religion and gender still constrain family life. Anthony Giddens (*The Transformation of Intimacy*, 1992) offers a related "late modern" view: the **pure relationship**, entered for its own sake and lasting while it satisfies both partners.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-diversity-and-social-change--01-new-right-postmodernist.webp" width="900" height="525" alt="New Right versus postmodernist. A table with columns New Right, Postmodernist. Diversity is; A problem; Choice. Ideal; Married two-parent family; None. Names; Murray (underclass); Dennis and Erdos (1992); Stacey (1990). Criticism; Poverty, not family form, explains disadvantage; blames individuals; Overstates choice; structures still constrain. Two perspectives on family diversity. Late modern addition: Giddens’ pure relationship (1992)." loading="lazy">
+  <figcaption>The New Right and postmodernists disagree about family diversity.</figcaption>
+</figure>
+
 ## The state and social policy
 
 States influence family life through law, tax, welfare and population policy.

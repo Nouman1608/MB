@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 707" width="900" height="707" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="707" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">How a rise in bank rate works</text>
+
+<rect x="250" y="95" width="400" height="50" rx="12" fill="#f2e7b8" stroke="#d4b02e" stroke-width="2.5"/><text x="450" y="126" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Bank rate rises</text>
+<line x1="450" y1="147" x2="450" y2="178" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="200" y="180" width="500" height="50" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="210.66666666666666" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Commercial banks raise loan and mortgage rates</text>
+<line x1="450" y1="232" x2="450" y2="263" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="200" y="265" width="500" height="50" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="295.6666666666667" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Borrowing is dearer and saving more rewarding</text>
+<line x1="330" y1="317" x2="220" y2="348" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<line x1="570" y1="317" x2="680" y2="348" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="50" y="350" width="330" height="70" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="215" y="379.8333333333333" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Consumption and investment fall</text><text x="215" y="400.8333333333333" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">(C and I)</text>
+<rect x="520" y="350" width="330" height="70" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="685" y="379.8333333333333" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Exchange rate tends to rise; exports</text><text x="685" y="400.8333333333333" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">dearer, imports cheaper: net exports fall</text>
+<line x1="215" y1="422" x2="400" y2="452" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<line x1="685" y1="422" x2="500" y2="452" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="150" y="455" width="600" height="60" rx="12" fill="#dce9e7" stroke="#b5d3cf" stroke-width="2.5"/><text x="450" y="479.6666666666667" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">AD shifts left: demand-pull pressure eases,</text><text x="450" y="501.6666666666667" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">inflation falls back towards the target</text>
+<rect x="50" y="545" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="581" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The MPC uses bank rate to meet the government’s 2% CPI inflation target.</text><text x="70" y="611" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The full effect on inflation takes a considerable time.</text><text x="70" y="641" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">So the MPC sets bank rate using forecasts of inflation, not today’s figure.</text>
+</svg>

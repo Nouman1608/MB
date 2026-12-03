@@ -106,6 +106,11 @@ Salt soluble, reactant insoluble?     → excess solid + filter (2.39)
 Salt soluble, Na/K/NH₄ salt?          → titration (2.40C)
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-acids-bases-and-salt-preparations--01-choosing-the-method.webp" width="900" height="730" alt="Three decisions lead to three methods. If the salt is insoluble, use precipitation: mix two soluble solutions, filter and keep the residue, wash with distilled water, then dry. If the salt is soluble but a reactant is insoluble, use excess solid and filter: warm the acid, add solid until some remains, filter and keep the filtrate, heat to the crystallisation point, cool, filter the crystals and dry. If the salt is a sodium, potassium or ammonium salt, use titration with indicator, note the volume, repeat without indicator, partly evaporate, crystallise, filter and dry." loading="lazy">
+  <figcaption>Decide the method from the solubility of the salt and of the reactants.</figcaption>
+</figure>
+
 ## The three methods as step lists
 
 **Excess insoluble solid (2.39, practical 2.42)**

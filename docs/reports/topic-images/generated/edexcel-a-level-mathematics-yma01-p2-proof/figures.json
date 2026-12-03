@@ -1,0 +1,11 @@
+[
+ {
+  "file": "edexcel-a-level-mathematics-yma01-p2-proof--01-counter-example.webp",
+  "width": 900,
+  "height": 620,
+  "after": "## Disproof by counter-example",
+  "alt": "The graphs of y = x and y = x³ for x > 0. At x = ½ the cube curve is at ⅛, below the line at ½, so the claim x³ > x for all x > 0 is false.",
+  "caption": "A counter-example: x³ > x fails at x = ½, since ⅛ < ½.",
+  "bytes": 54042
+ }
+]

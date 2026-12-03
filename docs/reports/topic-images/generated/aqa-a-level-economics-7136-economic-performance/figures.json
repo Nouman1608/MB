@@ -1,0 +1,38 @@
+[
+ {
+  "file": "aqa-a-level-economics-7136-economic-performance--01-output-gap.webp",
+  "width": 900,
+  "height": 697,
+  "after": "## The output gap",
+  "alt": "Vertical scale of real GDP in billion for Country P with potential output of 2,000 shown as a dashed line. Actual output of 1,960 lies below it, a gap of minus 40, which is minus 2.0 per cent, a negative output gap. Actual output of 2,050 lies above it, a gap of plus 50, which is plus 2.5 per cent, a positive output gap.",
+  "caption": "Output gap for Country P: potential output 2,000 billion.",
+  "bytes": 87660
+ },
+ {
+  "file": "aqa-a-level-economics-7136-economic-performance--02-phillips-curves.webp",
+  "width": 900,
+  "height": 682,
+  "after": "## Conflicts and the Phillips curves",
+  "alt": "Phillips curve diagram with unemployment rate on the horizontal axis and inflation rate on the vertical axis. A vertical long-run Phillips curve sits at the natural rate. Starting at the natural rate (1), raising AD moves the economy along the short-run Phillips curve to lower unemployment and higher inflation (2). Expectations then shift the short-run curve up and unemployment returns to the natural rate at higher inflation (3).",
+  "caption": "Pushing unemployment below the natural rate raises inflation without a lasting gain.",
+  "bytes": 100446
+ },
+ {
+  "file": "aqa-a-level-economics-7136-economic-performance--03-cycle-indicators.webp",
+  "width": 900,
+  "height": 757,
+  "after": "## Reading the cycle from indicators",
+  "alt": "A wave of real GDP around a dashed trend line with four phases labelled: boom at the peak, downturn on the way down, recession at the trough and recovery on the way up. Under each phase, a panel lists real GDP growth, the output gap, unemployment, inflation and investment as set out in the lesson.",
+  "caption": "The four phases of the cycle and the indicators that identify them.",
+  "bytes": 125206
+ },
+ {
+  "file": "aqa-a-level-economics-7136-economic-performance--04-equation-of-exchange.webp",
+  "width": 900,
+  "height": 692,
+  "after": "## Inflation: causes and the quantity theory",
+  "alt": "Three columns using MV = PQ with V equal to 4. Start: M 500, Q 1,000, PQ 2,000, P 2.0. M rises 10 per cent to 550: PQ 2,200 and P 2.2. M at 550 and Q growing 3 per cent to 1,030: P about 2.14, a rise of about 6.8 per cent. Bars show the price level in each case.",
+  "caption": "The quantity theory: a rise in M raises the price level unless output grows.",
+  "bytes": 76152
+ }
+]

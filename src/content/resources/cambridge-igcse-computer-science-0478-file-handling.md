@@ -218,6 +218,11 @@ CLOSEFILE "Names.txt"
 
 If `Names.txt` held Ali, Bea and Cai, it now holds Ali, Bea, Cai and Dev. The array must be declared with room for four items, for example `ARRAY[1:4] OF STRING`.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-file-handling--01-update-a-file.webp" width="900" height="540" alt="Three stages. The file Names.txt holds Ali, Bea and Cai. It is opened in READ mode and a loop of 3 reads copies the items into the array Names, which has room for four. The item Dev is added as Names[4]. The file is then opened in WRITE mode and a loop of 4 writes all four items back, so Names.txt holds Ali, Bea, Cai and Dev." loading="lazy">
+  <figcaption>Because WRITE mode erases the old contents, read the data into an array, add the new item, then write every item back.</figcaption>
+</figure>
+
 ## Choosing between a variable, an array and a file
 
 | Need | Best choice |

@@ -65,6 +65,11 @@ The seven impacts are easier to remember, and to explain, if you group them.
 
 The highest marks go to answers that connect a cause to a chain of impacts. For example, a hydro-electric scheme floods a valley (cause) → habitat loss for species in the valley → biodiversity loss and isolated populations on surviving hilltops → genetic depletion. Each arrow is a separate creditable point.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-forest-ecosystems-5014-2027--01-deforestation-impact-chains.webp" width="900" height="618" alt="Three impact chains of deforestation. Living chain: habitat loss, loss of biodiversity, small isolated populations, genetic depletion. Soil and water chain: no canopy or roots, rain splash and run-off, soil erosion, soil carried into rivers causing silting, flooding downstream. Air chain: burning and decay release carbon dioxide and there is no more uptake by photosynthesis, leading to global warming; less transpiration gives less water vapour and changes to rainfall patterns." loading="lazy">
+  <figcaption>Seven impacts of deforestation arranged as three chains.</figcaption>
+</figure>
+
 ## Defining sustainable management (5.2.3)
 
 Learn the syllabus definition word for word: sustainable management of forests means **balancing the needs of the environment, wildlife and humans while conserving forests for future generations**. A definition question usually carries one or two marks, and examiners look for both halves: the balance of three needs, and the future-generations idea. "Using forests without damaging them" misses both.

@@ -71,6 +71,11 @@ collected beneath an impermeable layer: a simple well can let them flow out with
 
 Several wells are often drilled from one site, called a well pad, and each well may be fracked in stages.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-fracking-5014-2027--01-fracking-seven-steps.webp" width="900" height="530" alt="Seven steps of fracking: drill a vertical well to the shale far below aquifers, turn the drill horizontally, line the well with steel casing and cement, perforate the casing, pump fracking fluid at very high pressure so the shale cracks, sand holds the cracks open, waste water flows back and gas or oil flows to the well." loading="lazy">
+  <figcaption>Fracking in seven steps.</figcaption>
+</figure>
+
 ## Benefits of fracking
 
 | Benefit | Explanation |

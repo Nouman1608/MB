@@ -93,6 +93,11 @@ Check: the same five external flows appear at level 0 and level 1 (Trip details,
 
 **Level 2** for process 2 might show "Check payment amount", "Record consent" and "Print receipt", with sub-processes numbered 2.1, 2.2 and 2.3.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-design--01-dfd-flow-rules.webp" width="900" height="640" alt="Two panels. Allowed flows each have a process at one end: entity to process, process to data store, data store to process, and process to entity. Not allowed, shown crossed out: entity to entity, entity to data store, and data store to data store. A note says every flow must be labelled, level 0 has no data stores, and levels must balance." loading="lazy">
+  <figcaption>In a data flow diagram, data must pass through a process: no flow from entity to entity, entity to store, or store to store.</figcaption>
+</figure>
+
 ## System flowcharts
 
 A **system flowchart** shows the hardware and files that data passes through and the processes applied to it. It is more physical than a DFD: it shows the media (disk, paper, screen) involved. Symbols from the syllabus are:

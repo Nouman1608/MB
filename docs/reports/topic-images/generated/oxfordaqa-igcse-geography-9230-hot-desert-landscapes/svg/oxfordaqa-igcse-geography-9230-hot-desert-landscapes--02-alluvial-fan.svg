@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 692" width="900" height="692" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="692" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">How an alluvial fan is formed</text>
+
+<rect x="60" y="100" width="780" height="410" rx="0" fill="#f6efd2" stroke="none" stroke-width="0"/>
+<path d="M60,100 L250,100 L250,230 L215,290 L250,330 L250,460 L60,460 Z" fill="#cbbf9f" stroke="#9c8f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="150" y="290" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Mountains</text>
+<text x="150" y="315" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">heavy rain, flash flood</text>
+<path d="M215,290 L330,290" fill="none" stroke="#2b5a9a" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="260" y1="290" x2="335" y2="290" stroke="#2b5a9a" stroke-width="6" marker-end="url(#ah)"/>
+<text x="280" y="262" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="middle">Wadi: narrow valley</text>
+<path d="M330,290 L660,130 Q790,290 660,450 Z" fill="#efdfa8" stroke="#9c8f6e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="355" cy="290" r="16" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="385" cy="276" r="14" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="385" cy="304" r="14" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="420" cy="262" r="11" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="420" cy="320" r="11" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="440" cy="291" r="11" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="520" cy="240" r="6" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="520" cy="345" r="6" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="545" cy="292" r="6" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="500" cy="292" r="6" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="560" cy="215" r="6" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="560" cy="370" r="6" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="640" cy="220" r="2.5" fill="#9c8f6e"/>
+<circle cx="650" cy="292" r="2.5" fill="#9c8f6e"/>
+<circle cx="640" cy="360" r="2.5" fill="#9c8f6e"/>
+<circle cx="700" cy="250" r="2.5" fill="#9c8f6e"/>
+<circle cx="705" cy="330" r="2.5" fill="#9c8f6e"/>
+<circle cx="690" cy="292" r="2.5" fill="#9c8f6e"/>
+<circle cx="610" cy="280" r="2.5" fill="#9c8f6e"/>
+<circle cx="610" cy="310" r="2.5" fill="#9c8f6e"/>
+<line x1="500" y1="160" x2="600" y2="190" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="500" y1="425" x2="600" y2="395" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<text x="450" y="125" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">Water spreads out, slows and sinks in</text>
+<text x="395" y="400" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Boulders near the apex</text>
+<text x="700" y="492" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Finer material further out</text>
+<text x="450" y="535" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Seen from above. Over many floods the deposit builds a fan shape.</text>
+<rect x="50" y="560" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="596" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Why a fan forms: the flood loses energy where the valley opens onto the plain.</text><text x="70" y="626" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">It drops its load with the largest material first, so boulders end up near the mouth of the valley.</text>
+</svg>

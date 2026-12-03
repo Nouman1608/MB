@@ -91,6 +91,11 @@ The basic chlorine cycle runs everywhere in the stratosphere, but most chlorine 
 
 The Arctic sees smaller and more variable losses because its stratosphere is usually warmer and its vortex weaker, so fewer clouds form. Be ready to explain this contrast; it is a favourite "explain" question.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-6-4--01-antarctic-sequence.webp" width="900" height="610" alt="Seven numbered steps: a polar vortex isolates the air over Antarctica; temperatures fall; polar stratospheric clouds form; reservoir compounds become chlorine molecules in the dark; sunlight returns in September and October and UV makes chlorine atoms; rapid catalytic ozone loss begins; the vortex breaks up and ozone-rich air mixes in. A note says the Arctic has a warmer stratosphere and weaker vortex, so fewer clouds and smaller, more variable losses." loading="lazy">
+  <figcaption>The Antarctic ozone hole forms in spring because of the vortex, polar stratospheric clouds and returning sunlight.</figcaption>
+</figure>
+
 ## Evidence and the timeline of discovery
 
 - **1974:** Mario Molina and F. Sherwood Rowland proposed that chlorine from CFCs could destroy stratospheric ozone. With Paul Crutzen, they shared the 1995 Nobel Prize in Chemistry for work on ozone chemistry.

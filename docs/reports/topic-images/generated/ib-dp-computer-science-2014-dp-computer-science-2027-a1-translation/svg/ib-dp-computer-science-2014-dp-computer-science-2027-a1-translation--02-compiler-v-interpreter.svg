@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 732" width="900" height="732" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="732" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Compiler and interpreter compared</text>
+
+<rect x="30" y="110" width="840" height="190" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="50" y="142" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="start">Compiler: translates the whole program once, before it runs</text>
+<rect x="50" y="170" width="170" height="80" rx="12" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/><text x="135" y="216.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Source code</text>
+<line x1="224" y1="210" x2="276" y2="210" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="280" y="170" width="190" height="80" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="375" y="204.60000000000002" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Compiler</text><text x="375" y="228.00000000000003" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">whole program, once</text>
+<line x1="474" y1="210" x2="526" y2="210" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="530" y="170" width="150" height="80" rx="12" fill="#f6e4dc" stroke="#b5602e" stroke-width="3"/><text x="605" y="216.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Executable</text>
+<line x1="684" y1="210" x2="716" y2="210" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="720" y="170" width="130" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="785" y="204.60000000000002" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Run</text><text x="785" y="228.00000000000003" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">many times</text>
+<rect x="30" y="320" width="840" height="190" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="50" y="352" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Interpreter: translates and runs one statement at a time, every run</text>
+<rect x="50" y="380" width="170" height="80" rx="12" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/><text x="135" y="426.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Source code</text>
+<line x1="224" y1="420" x2="276" y2="420" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="280" y="380" width="300" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="430" y="414.6" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Interpreter</text><text x="430" y="438" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">one statement at a time</text>
+<line x1="584" y1="420" x2="636" y2="420" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="640" y="380" width="210" height="80" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/><text x="745" y="414.6" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Program runs</text><text x="745" y="438" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">no executable produced</text>
+<path d="M 560 466 C 560 492 300 492 300 466" fill="none" stroke="#2e6b62" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"  marker-end="url(#ahT)"/>
+<text x="430" y="500" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="middle">repeat for the next statement</text>
+<rect x="60" y="540" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="576" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Compiler: fast to run; lists all errors; executable can be shared without the source code.</text><text x="80" y="606" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Interpreter: slower; stops at the first error and shows the line; changes run immediately.</text><text x="80" y="636" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A compiled executable is specific to one processor family and must be recompiled per platform.</text><text x="80" y="666" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The user of an interpreted program needs the interpreter installed.</text>
+</svg>

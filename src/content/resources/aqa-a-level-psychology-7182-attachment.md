@@ -64,6 +64,11 @@ This guide covers **Attachment**, one of the four compulsory topics in Paper 1, 
 
 *Evaluation.* The idea of a critical period has been softened to a *sensitive period*, since some late-adopted children do form attachments. Monotropy is disputed: many infants form multiple attachments early, and attachment to a father or other caregiver can predict later outcomes. The theory has also been criticised for placing responsibility on mothers.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-attachment--02-learning-theory-v-bowlby.webp" width="900" height="632" alt="Two columns comparing learning theory, where attachment comes from feeding through classical and operant conditioning, with Bowlby's monotropic theory, where attachment is innate, with monotropy, social releasers, a critical period and the internal working model." loading="lazy">
+  <figcaption>Learning theory and Bowlby's monotropic theory side by side.</figcaption>
+</figure>
+
 ## Ainsworth's Strange Situation
 
 A **controlled observation** of infants aged roughly 12 to 18 months in a laboratory playroom, in eight episodes of about three minutes each, including: the caregiver and infant alone; a stranger enters; the caregiver leaves; the caregiver returns; the infant alone; the stranger returns; the caregiver returns. Observers record **proximity seeking**, **exploration and secure-base behaviour**, **stranger anxiety**, **separation anxiety** and **response to reunion**.
@@ -75,6 +80,11 @@ A **controlled observation** of infants aged roughly 12 to 18 months in a labora
 | Insecure-resistant | Explores little; strong stranger and separation anxiety; seeks and resists contact at reunion | About an eighth |
 
 *Evaluation.* Standardised procedures and trained observers give good inter-rater reliability. But the procedure may be culture-bound (see below), and some infants fit none of the three types, which led later researchers to add a disorganised type that the specification does not require.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-attachment--01-strange-situation-types.webp" width="900" height="642" alt="Bar chart of the share of Ainsworth's sample in each attachment type: secure about two-thirds, insecure-avoidant about a fifth and insecure-resistant about an eighth, with the typical behaviour of each type." loading="lazy">
+  <figcaption>Ainsworth's three attachment types and how common each was.</figcaption>
+</figure>
 
 ## Cultural variations
 
@@ -91,6 +101,11 @@ A **controlled observation** of infants aged roughly 12 to 18 months in a labora
 **The English and Romanian Adoptees project** (Rutter and colleagues) followed 165 Romanian children raised in poor-quality institutions and adopted by British families, compared with British children adopted at a similar age. Children adopted after about six months were more likely to show **disinhibited attachment** (indiscriminate friendliness to strangers) and lower intellectual ability on average than those adopted earlier, who largely caught up.
 
 *Evaluation.* The longitudinal design tracks real outcomes over many years. Children were not randomly allocated to late or early adoption, so differences in the children themselves could affect who was adopted first. The findings have informed adoption practice, supporting early placement.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-attachment--03-44-thieves.webp" width="900" height="592" alt="Stacked bars for Bowlby's 44 thieves study. Of 14 affectionless psychopaths, 12 had prolonged early separation and 2 did not. Of the other 30 thieves, 5 had prolonged separation and 25 did not." loading="lazy">
+  <figcaption>Prolonged early separation in Bowlby's 44 thieves study.</figcaption>
+</figure>
 
 ## Early attachment and later relationships
 

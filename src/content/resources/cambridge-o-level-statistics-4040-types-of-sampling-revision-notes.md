@@ -83,6 +83,11 @@ These notes condense section 1.2 of the Cambridge O Level Statistics (4040) syll
 
 **Rounding problem.** 23.64, 15.53, 10.83 round to 24, 16, 11 = 51. Reduce the one rounded up most (15.53 → 15): 24, 15, 11 = 50.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-types-of-sampling--01-stratified-numbers.webp" width="900" height="708" alt="Two bars and a table for a stratified sample of 50 from a college of 660 students: 312 science, 205 arts and 143 business. The calculation size over 660 times 50 gives 23.64, 15.53 and 10.83, which round to 24, 16 and 11, a total of 51. Reducing arts, which was rounded up the most, gives a final sample of 24 science, 15 arts and 11 business, a total of 50." loading="lazy">
+  <figcaption>Each stratum is sampled in proportion to its size: 23.64, 15.53 and 10.83 round to 24, 16, 11 (51), so arts is reduced to give 24, 15, 11 (50).</figcaption>
+</figure>
+
 ## Stratified versus quota
 
 - Both give the right proportions in each group.

@@ -70,6 +70,11 @@ These notes condense content item 2.5.1, Organisational structures, from Theme 2
 
 A business can mix them: prices centralised, local stock ordering decentralised.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-organisational-structures--01-structures-compared.webp" width="900" height="717" alt="Two comparison tables. Hierarchical versus flat: hierarchical suits large businesses needing control, has slower communication, more managers and a clear promotion ladder; flat suits small or fast businesses, has quicker communication, fewer managers and fewer promotion steps. Centralised versus decentralised: centralised gives consistent controlled decisions but is slow for distant branches; decentralised gives faster local decisions but branches may act inconsistently." loading="lazy">
+  <figcaption>Hierarchical against flat structures (layers), and centralised against decentralised (decisions).</figcaption>
+</figure>
+
 ## Communication: cause and effect chains
 
 - Insufficient → errors and duplicated work → **efficiency falls**; staff feel left out → **motivation falls**.

@@ -1,0 +1,38 @@
+[
+ {
+  "file": "cambridge-a-level-accounting-9706-costs-and-cost-behaviour--01-cost-ladder.webp",
+  "width": 900,
+  "height": 710,
+  "after": "## 1. Building a cost from its elements",
+  "alt": "Cost build-up for a Fenwick Lamps desk lamp: direct materials 9.50, direct labour 12.00 and direct expense 1.50 make prime cost 23.00; production overhead 6.00 gives production cost 29.00; non-production overheads 4.50 give total cost 33.50; a 20 percent mark-up of 6.70 gives a selling price of 40.20.",
+  "caption": "Prime cost, production cost and total cost build up in layers.",
+  "bytes": 108812
+ },
+ {
+  "file": "cambridge-a-level-accounting-9706-costs-and-cost-behaviour--02-high-low.webp",
+  "width": 900,
+  "height": 632,
+  "after": "## 2. Cost behaviour and the high-low method",
+  "alt": "Scatter graph of machine hours against maintenance cost for four months. A line through February (2,600 hours, 12,180) and March (1,200 hours, 8,260) gives variable cost of 2.80 an hour and fixed cost of 4,900. January lies on the line; April, at 12,400, lies above it because of a one-off repair.",
+  "caption": "High-low uses the highest and lowest activity, not the highest and lowest cost.",
+  "bytes": 91996
+ },
+ {
+  "file": "cambridge-a-level-accounting-9706-costs-and-cost-behaviour--03-fifo-avco.webp",
+  "width": 900,
+  "height": 627,
+  "after": "## 4. Accounting for materials and valuing inventory",
+  "alt": "Bar chart comparing inventory methods when prices fall. Closing inventory is 960 under FIFO, 991.50 under perpetual AVCO and 1,016 under periodic AVCO; gross profit is 3,430, 3,461.50 and 3,486 respectively.",
+  "caption": "With falling prices, FIFO gives the lowest closing inventory and profit.",
+  "bytes": 95758
+ },
+ {
+  "file": "cambridge-a-level-accounting-9706-costs-and-cost-behaviour--04-jit-decision.webp",
+  "width": 900,
+  "height": 692,
+  "after": "## 5. Just in time (JIT)",
+  "alt": "Waterfall chart of the yearly effect of adopting just in time: holding cost saved 6,300, bulk discount lost 12,000 and extra delivery 3,000, giving a net effect of 8,700 worse each year.",
+  "caption": "The holding-cost saving does not cover the lost discount and extra delivery.",
+  "bytes": 79746
+ }
+]

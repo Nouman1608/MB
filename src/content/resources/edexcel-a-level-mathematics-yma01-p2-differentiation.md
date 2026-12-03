@@ -94,6 +94,11 @@ d²y/dx² = 12x² − 24x.
 
 The factor 4x² in dy/dx is the clue: a squared factor does not change sign, so the gradient does not change sign there.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p2-differentiation--01-maximum-below-minimum.webp" width="900" height="700" alt="The graph of y = 8x + 2/x in two branches either side of the asymptote x = 0. The local minimum (½, 8) is on the right-hand branch and the local maximum (−½, −8) is on the left-hand branch, below the minimum." loading="lazy">
+  <figcaption>For y = 8x + 2/x the local maximum (−½, −8) lies below the local minimum (½, 8).</figcaption>
+</figure>
+
 ## Practical maximum and minimum problems
 
 The method is always the same:

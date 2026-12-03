@@ -43,6 +43,11 @@ All countries, households and figures are invented. The case-study country is Qu
 | Indebtedness | |
 | Geography, including landlocked countries | |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-4-9--01-poverty-trap-cycle.webp" width="900" height="618" alt="A cycle of four boxes. Low income leads to low saving and low tax revenue, which leads to low investment in physical and human capital, then to low productivity, and back to low income." loading="lazy">
+  <figcaption>The poverty trap: low income, low saving and tax revenue, low investment, low productivity.</figcaption>
+</figure>
+
 ## Growth barriers and development barriers
 
 The sub-topic title says "growth and/or development" because some barriers mainly hold back **real GDP growth**, while others mainly hold back **development**: improvements in health, education, freedom and living standards for the many.
@@ -63,6 +68,11 @@ A farming family in Quorvia earns 1,200 quors a year and must spend 1,150 on foo
 - The bank refuses: the family's land has **no registered title**, so it cannot be offered as collateral.
 
 The trap is not caused by one barrier but by several together: low income (little saving), a weak **banking system** (no credit for small borrowers) and missing **property rights** (no collateral). Remove the property rights barrier and the loan becomes possible. This is the reasoning examiners want: barriers reinforce one another.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-4-9--02-household-poverty-trap-numbers.webp" width="900" height="688" alt="A Quorvia farming family earns 1,200 quors, spends 1,150 and saves 50. An irrigation pump costing 400 raises income by 250 a year. Saving 50 a year takes 8 years. A 20% loan costs 80 a year, leaving a gain of 170, but the bank refuses because the family has no registered land title to offer as collateral." loading="lazy">
+  <figcaption>Low income, a weak banking system and missing property rights together trap the household.</figcaption>
+</figure>
 
 ## A country profile: Quorvia
 
@@ -97,6 +107,11 @@ The price shock does more than cut export earnings: it pushes the share of expor
 
 **Landlocked geography.** Every export must cross a neighbour's territory, raising transport costs and making Quorvia's coffee less competitive and its imported inputs dearer. It also strengthens the link to lack of access to international markets.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-4-9--03-coffee-price-shock-debt-service.webp" width="900" height="618" alt="Two bars of Quorvia’s exports. Now: coffee 3.9 billion and other exports 2.1 billion, a total of 6.0, with a debt service ratio of 30%. After a 40% coffee price fall: coffee 2.34 and other 2.1, a total of 4.44, with a debt service ratio of about 40.5%." loading="lazy">
+  <figcaption>A 40% fall in the coffee price pushes the debt service ratio from 30% to about 40.5%.</figcaption>
+</figure>
+
 ## Judging significance
 
 The guide asks you to evaluate the **relative significance** of barriers. Use explicit criteria:
@@ -112,6 +127,11 @@ The guide asks you to evaluate the **relative significance** of barriers. Use ex
 **A model judgement.** "In Quorvia, landlocked geography is a real cost but cannot be changed, so it is less useful as a policy target. The most significant barrier is the weak institutional framework, because missing property rights and a narrow tax base help explain the household poverty trap, the large informal economy and the reliance on borrowing. However, in the short term the combination of coffee dependence and indebtedness is the most urgent risk, since a single price shock can push debt service to over 40% of export earnings."
 
 Notice how the judgement distinguishes the **root** barrier from the most **urgent** one and uses the data.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-4-9--04-significance-criteria.webp" width="900" height="748" alt="Table of five criteria for judging the significance of barriers: scale, root or symptom, reversibility, vulnerability and time horizon, each with a question to ask and a Quorvia example." loading="lazy">
+  <figcaption>Five criteria for judging how significant a barrier is, with Quorvia examples.</figcaption>
+</figure>
 
 ## Common mistakes
 

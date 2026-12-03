@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 748" width="900" height="748" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="748" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Judging the significance of barriers</text>
+
+<text x="70" y="112" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Criterion</text>
+<text x="300" y="112" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Question to ask</text>
+<text x="590" y="112" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Quorvia example</text>
+<rect x="50" y="124" width="200" height="84" rx="12" fill="#2e6b62" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="150" y="174" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Scale</text>
+<rect x="258" y="124" width="270" height="84" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="272" y="158" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">How much output or how many</text>
+<text x="272" y="180" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">people does it affect?</text>
+<rect x="536" y="124" width="314" height="84" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="550" y="154" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Gender inequality affects half the</text>
+<text x="550" y="175" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">working-age population</text>
+<rect x="50" y="220" width="200" height="84" rx="12" fill="#8a6d0d" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="150" y="270" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Root or symptom</text>
+<rect x="258" y="220" width="270" height="84" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="272" y="254" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Does it cause other barriers?</text>
+<rect x="536" y="220" width="314" height="84" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="550" y="250" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Weak property rights and tax</text>
+<text x="550" y="271" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">structures feed the poverty trap,</text>
+<text x="550" y="292" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">informality and debt</text>
+<rect x="50" y="316" width="200" height="84" rx="12" fill="#2b5a9a" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="150" y="366" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Reversibility</text>
+<rect x="258" y="316" width="270" height="84" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="272" y="350" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Can policy change it, or is it</text>
+<text x="272" y="372" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">fixed?</text>
+<rect x="536" y="316" width="314" height="84" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="550" y="346" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Geography is fixed; institutions can</text>
+<text x="550" y="367" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">be reformed, though slowly</text>
+<rect x="50" y="412" width="200" height="84" rx="12" fill="#b5602e" stroke="#b5602e" stroke-width="2.5"/>
+<text x="150" y="462" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Vulnerability</text>
+<rect x="258" y="412" width="270" height="84" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="272" y="446" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Does it expose the economy to</text>
+<text x="272" y="468" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">shocks?</text>
+<rect x="536" y="412" width="314" height="84" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="550" y="442" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Coffee dependence combined with debt</text>
+<text x="550" y="463" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">makes a price fall far more damaging</text>
+<rect x="50" y="508" width="200" height="84" rx="12" fill="#2e6b62" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="150" y="558" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Time horizon</text>
+<rect x="258" y="508" width="270" height="84" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="272" y="542" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Does it matter now or over</text>
+<text x="272" y="564" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">decades?</text>
+<rect x="536" y="508" width="314" height="84" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="550" y="538" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Debt service is pressing now; human</text>
+<text x="550" y="559" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">capital matters over a generation</text>
+<rect x="50" y="620" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="656" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Use explicit criteria; separate the root barrier from the most urgent one.</text><text x="70" y="686" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Quorvia: weak institutions are the root; coffee dependence with debt is the urgent risk.</text>
+</svg>

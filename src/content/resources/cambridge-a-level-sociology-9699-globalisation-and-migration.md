@@ -146,6 +146,11 @@ and represented for visitors, which also shapes how migrants imagine destination
 - **Costs to migrants.** Exploitation, debt to recruiters, insecure legal status and loss of
   occupational status, for example qualified teachers working as cleaners.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-globalisation-and-migration--01-consequences-of-migration.webp" width="900" height="477" alt="Consequences of migration. A table with columns Receiving society, Sending society, Migrants. Positive; Labour shortages filled; taxes; business start-ups; cultural diversity; Remittances; returning skills and investment; Higher income; safety; education for children. Negative; Concern over scarce resources; tension; negative perceptions; Brain drain; family separation; dependence on remittances; Exploitation; insecure status; loss of occupational status; racism. Always say who gains or loses, not just that migration has “positive and negative effects”." loading="lazy">
+  <figcaption>Positive and negative consequences of migration for three groups.</figcaption>
+</figure>
+
 ## Debates about who benefits
 
 | Perspective | Who benefits? | Key idea or source |

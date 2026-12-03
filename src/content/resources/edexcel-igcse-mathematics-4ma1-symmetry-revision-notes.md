@@ -75,6 +75,11 @@ Where the lines are:
 - **Regular polygon, odd n**: each line joins a vertex to the midpoint of the opposite side.
 - **Regular polygon, even n**: half the lines join opposite vertices and half join midpoints of opposite sides.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-symmetry--01-lines-and-order.webp" width="900" height="590" alt="Four shapes with their symmetry. A rectangle has 2 lines of symmetry through the midpoints of opposite sides and rotational order 2. A rhombus has 2 lines of symmetry along its diagonals and order 2. A parallelogram has no lines of symmetry and order 2. A kite has 1 line of symmetry along one diagonal and order 1." loading="lazy">
+  <figcaption>Rectangle: 2 lines, order 2. Rhombus: 2 lines, order 2. Parallelogram: 0 lines, order 2. Kite: 1 line, order 1.</figcaption>
+</figure>
+
 ## Quick checks
 
 **Is a line a line of symmetry?** Pick a vertex, move at right angles to the line, and go the same distance beyond it. You must land on another vertex every time.

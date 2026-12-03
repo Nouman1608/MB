@@ -71,6 +71,11 @@ P(X > k)  = 1 − table value at k
 
 **Mini example.** X ~ B(10, 0.25), H₁: p > 0.25, 5% level. P(X ≥ 6) = 0.0197 and P(X ≥ 5) = 0.0781, so the critical region is X ≥ 6 with actual significance level 0.0197.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-s2-hypothesis-tests--01-critical-region-binomial.webp" width="900" height="690" alt="A bar chart of the binomial distribution B(10, 0.25) for x from 0 to 10, with the bars for x = 6 to 10 shaded as the critical region for a 5% one-tailed test of H1: p > 0.25. P(X ≥ 6) = 0.0197 and P(X ≥ 5) = 0.0781, so the critical region is X ≥ 6 with actual significance level 0.0197." loading="lazy">
+  <figcaption>For X ~ B(10, 0.25), H₁: p > 0.25 at the 5% level, the critical region is X ≥ 6 (P(X ≥ 6) = 0.0197; P(X ≥ 5) = 0.0781 is too large).</figcaption>
+</figure>
+
 ## Poisson tests
 
 - Scale λ to the observation period using the additive property: a rate of λ per week gives 3λ per three weeks.

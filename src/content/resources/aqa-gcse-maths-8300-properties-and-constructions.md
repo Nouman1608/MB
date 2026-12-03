@@ -93,6 +93,11 @@ A **locus** is the set of points that obey a rule.
 
 For region questions, draw each boundary, then shade the region where all conditions hold, and keep construction arcs.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-maths-8300-properties-and-constructions--01-perpendicular-bisector.webp" width="900" height="652" alt="Construction of the perpendicular bisector of line AB. Arcs of equal radius, more than half of AB, are drawn centred on A and on B and cross above and below the line. Joining the crossing points gives a line that cuts AB in half at 90 degrees." loading="lazy">
+  <figcaption>Equal arcs from A and B cross; join the crossings to bisect AB at 90°.</figcaption>
+</figure>
+
 ## Angle facts (G3)
 
 - Angles at a point add to **360°**; on a straight line to **180°**.
@@ -107,6 +112,16 @@ Exterior angle = 180° − 162° = 18°. Number of sides = 360° ÷ 18° = **20*
 
 **Example 2.** Find the sum of the interior angles of a hexagon, and the interior angle of a regular octagon.
 Hexagon: (6 − 2) × 180° = **720°**. Regular octagon: (8 − 2) × 180° ÷ 8 = 1080° ÷ 8 = **135°**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-maths-8300-properties-and-constructions--02-parallel-line-angles.webp" width="900" height="672" alt="Two parallel lines cut by a transversal. Alternate angles, marked a, are equal; corresponding angles, marked b, are equal; co-interior angles add to 180 degrees." loading="lazy">
+  <figcaption>Alternate and corresponding angles are equal; co-interior angles add to 180°.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-maths-8300-properties-and-constructions--03-regular-polygon-angles.webp" width="900" height="662" alt="A regular octagon with one interior angle of 135 degrees and the matching exterior angle of 45 degrees marked where a side is extended. Interior angle sum is (n minus 2) times 180 degrees, exterior angles add to 360 degrees, and interior plus exterior makes 180 degrees." loading="lazy">
+  <figcaption>Exterior angle = 360° ÷ n; interior = 180° − exterior.</figcaption>
+</figure>
 
 ## Properties of triangles and quadrilaterals (G4)
 

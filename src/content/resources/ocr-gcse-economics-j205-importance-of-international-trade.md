@@ -106,6 +106,11 @@ An imported bicycle costs £400. A 15% tariff makes its price £460. A domestic 
 - A free trade agreement removes the tariff. The imported bicycle now costs £400, **£50 less** than the domestic one and £60 less than before.
 - Consumers gain; the domestic producer must cut costs, improve quality or lose sales.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-importance-of-international-trade--01-levels-of-agreement.webp" width="900" height="435" alt="Table comparing a free trade agreement, a customs union and a single market on barriers between members, external tariff, and shared rules with free movement." loading="lazy">
+  <figcaption>A customs union adds a common external tariff, and a single market adds shared rules and free movement.</figcaption>
+</figure>
+
 ## The European Union
 
 The **European Union (EU)** is a group of 27 European countries. It goes further than a free trade agreement: it is a **customs union** with a common external tariff and a **single market** with shared product rules and free movement of goods, services, capital and people between members.

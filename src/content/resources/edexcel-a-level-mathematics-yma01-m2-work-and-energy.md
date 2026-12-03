@@ -100,6 +100,11 @@ v = 4.50 m s^-1
 
 The particle returns slower than it set off, because friction did work on both legs. Equivalently, μ = 0.3 < tan 30° = 0.577, which is the condition for sliding back.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-m2-work-and-energy--01-rough-slope-up-and-down.webp" width="900" height="910" alt="Two diagrams of a block on a rough slope inclined at α. Going up, gravity (mg sin α) and friction F both act down the slope against the motion: ½mu² = mgd sin α + Fd. Going down, only friction acts against the motion: mgd sin α = ½mv² + Fd." loading="lazy">
+  <figcaption>Up and down a rough slope: going up, gravity and friction both oppose the motion (½mu² = mgd sin α + Fd); going down only friction does (mgd sin α = ½mv² + Fd).</figcaption>
+</figure>
+
 ## Worked example 2: a smooth curve, then a rough floor
 
 A small block is released from rest at the top of a smooth curved slide, 5 m above a rough horizontal floor. At the bottom it moves onto the floor, where the coefficient of friction is 0.4. Find its speed at the bottom of the slide, and how far it travels along the floor.

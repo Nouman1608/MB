@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 576" width="900" height="576" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="576" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Match the sustainable action to the stage</text>
+
+<rect x="50" y="110" width="800" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="64" y="137" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Stage of the supply chain</text>
+<text x="364" y="137" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Actions that fit</text>
+<rect x="50" y="156" width="800" height="73.19999999999999" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="184" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Sourcing and production</text>
+<text x="364" y="184" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">Sustainable materials; water stewardship;</text>
+<text x="364" y="210.6" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">waste reduction</text>
+<rect x="50" y="235.2" width="800" height="46.599999999999994" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="263.2" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Storage and transport</text>
+<text x="364" y="263.2" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">Sustainable logistics</text>
+<rect x="50" y="287.79999999999995" width="800" height="46.599999999999994" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="315.79999999999995" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Packing and selling</text>
+<text x="364" y="315.79999999999995" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">Reduced packaging; eco-friendly products</text>
+<rect x="50" y="340.4" width="800" height="73.19999999999999" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="368.4" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">After sale</text>
+<text x="364" y="368.4" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">Fewer returns; digital resale; free</text>
+<text x="364" y="395" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">repairs; recycling</text>
+<rect x="50" y="443.59999999999997" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="479.59999999999997" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Name the stage first, then choose the action that fits it.</text><text x="70" y="509.59999999999997" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Costs often come first and benefits later, so remember the timing.</text>
+</svg>

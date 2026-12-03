@@ -92,6 +92,11 @@ Rule: when the two shifts push a variable the same way, that change is certain; 
 - A flat demand curve: a supply shift changes sales a lot and price a little.
 - This links to price elasticity (sections 2.7 and 2.8).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-price-changes--01-four-single-shifts.webp" width="900" height="800" alt="Four small demand and supply diagrams. Demand shifting right raises the equilibrium price and sales. Demand shifting left lowers price and sales. Supply shifting right lowers price and raises sales. Supply shifting left raises price and lowers sales. Each shows the old equilibrium E1 and the new equilibrium E2." loading="lazy">
+  <figcaption>The four single shifts and their effects on equilibrium price and sales.</figcaption>
+</figure>
+
 ## Related markets
 
 | Change in market X | Effect in market Y | Reason |

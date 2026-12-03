@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 638" width="900" height="638" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="638" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Recording a transaction: manual and computerised</text>
+
+<rect x="250" y="108" width="300" height="36" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="400" y="133" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Manual method</text>
+<rect x="570" y="108" width="300" height="36" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="720" y="133" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Computerised software</text>
+<rect x="40" y="153" width="820" height="52" rx="8" fill="#fbfcfc" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="54" y="184" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Book of prime entry</text>
+<text x="262" y="184" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Written by hand in the day book</text>
+<text x="582" y="184" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Recorded when the invoice is entered</text>
+<rect x="40" y="211" width="820" height="52" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="54" y="242" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Ledger posting</text>
+<text x="262" y="242" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Copied by hand to two accounts</text>
+<text x="582" y="242" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Both sides posted automatically</text>
+<rect x="40" y="269" width="820" height="52" rx="8" fill="#fbfcfc" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="54" y="300" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Balancing accounts</text>
+<text x="262" y="300" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Added and balanced by hand</text>
+<text x="582" y="300" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Balances update instantly</text>
+<rect x="40" y="327" width="820" height="52" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="54" y="358" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Trial balance</text>
+<text x="262" y="358" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Listed and totalled, may not agree</text>
+<text x="582" y="358" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Produced on demand, always agrees</text>
+<rect x="40" y="385" width="820" height="52" rx="8" fill="#fbfcfc" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="54" y="416" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Control accounts</text>
+<text x="262" y="416" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Prepared separately as a check</text>
+<text x="582" y="416" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Built in, from the same entries</text>
+<rect x="40" y="443" width="820" height="52" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="54" y="474" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Financial statements</text>
+<text x="262" y="465" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Prepared from the trial balance</text>
+<text x="262" y="484" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">by hand</text>
+<text x="582" y="465" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Produced from the ledger at the</text>
+<text x="582" y="484" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">click of a report</text>
+<rect x="40" y="516" width="820" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="552" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">One entry by a person replaces several copying steps.</text><text x="60" y="582" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">The person still decides which account and what amount, so input errors survive.</text>
+</svg>

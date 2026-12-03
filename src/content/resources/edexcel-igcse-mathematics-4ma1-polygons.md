@@ -143,6 +143,11 @@ AB = BC (regular), so triangle ABC is isosceles
 angle BAC = (180 − 135) ÷ 2 = 22.5°
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-polygons--01-regular-hexagon-angles.webp" width="900" height="590" alt="A regular hexagon with one side extended. The exterior angle at that vertex is 60 degrees and the interior angle is 120 degrees, with the working 360 ÷ 6 = 60 and 180 − 60 = 120." loading="lazy">
+  <figcaption>Regular hexagon: exterior angle 360° ÷ 6 = 60°, interior angle 180° − 60° = 120°, and the interior angles add up to (6 − 2) × 180° = 720°.</figcaption>
+</figure>
+
 ## Congruence (4.2 F and 4.2 G)
 
 Two shapes are **congruent** if they are exactly the same shape and size: one would fit exactly on top of the other, possibly after turning it over. A reflection or a rotation of a shape is congruent to the original; an enlargement with a scale factor other than 1 is not, because the size changes.

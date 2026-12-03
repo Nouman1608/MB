@@ -76,6 +76,11 @@ Globalisation has helped spread democratic and rights ideals, but unevenly and w
 
 **Marxist view:** states serve global capital, so weak regulation of corporations reflects class interest, not incapacity.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-globalisation-power-and-politics--01-nation-state-views.webp" width="900" height="485" alt="The nation state and global problems. A table with columns Weakened state, State still central, Transformationalist. Strange, The Retreat of the State (1996): power shifts to markets and non-state actors; States control borders, armies, law, tax, citizenship; States pool sovereignty. Climate change crosses borders; Border closures in the coronavirus pandemic from 2020; WTO (1995), G20 leaders’ summits since 2008. Capital mobility avoids tax and regulation; Paris Agreement (2015) relies on national commitments; Held: states change role. Marxist view: states serve global capital, so weak regulation of corporations reflects class interest, not incapacity." loading="lazy">
+  <figcaption>Three views of the nation state in tackling global problems.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

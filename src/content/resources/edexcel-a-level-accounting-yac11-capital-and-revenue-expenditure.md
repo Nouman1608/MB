@@ -36,6 +36,11 @@ A classification table and the basic profit effect of a misclassification are in
 
 The question to ask is always about **purpose**: does the spending create or improve a long-term resource, or does it use up a benefit in the current period?
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-capital-and-revenue-expenditure--01-capital-vs-revenue.webp" width="900" height="693" alt="Two panels. Capital expenditure acquires or improves a non-current asset: debited to a non-current asset account, shown in the statement of financial position, written off by depreciation. Revenue expenditure is day-to-day running: debited to an expense account and charged in full in the statement of profit or loss. Below, the test is purpose." loading="lazy">
+  <figcaption>Capital and revenue expenditure: where each is recorded and how it is charged.</figcaption>
+</figure>
+
 ## What forms part of the cost of a non-current asset
 
 The cost of an asset includes everything needed to bring it to the location and condition for its intended use. IAS 16 Property, Plant and Equipment applies this idea.
@@ -67,6 +72,11 @@ Larch Bakery buys a new oven. The payments are:
 
 The oven is recorded at **$29,250** (27,000 + 600 + 1,400 + 250). The $1,950 of training and advertising is charged to profit this year.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-capital-and-revenue-expenditure--02-oven-cost.webp" width="900" height="673" alt="Larch Bakery oven payments: list price less 10 percent trade discount 27,000, delivery 600, installation 1,400 and test bake 250 are capital, giving an oven cost of 29,250 dollars. Training 750 and advertising 1,200 are revenue, 1,950 charged to profit." loading="lazy">
+  <figcaption>Capital items make up the oven’s cost; training and advertising are revenue.</figcaption>
+</figure>
+
 ## Improvement or repair?
 
 Spending on an existing asset is capital only if it improves the asset beyond its original condition. Tests that indicate capital expenditure:
@@ -79,6 +89,11 @@ Spending on an existing asset is capital only if it improves the asset beyond it
 Restoring an asset to how it was, however expensive, is revenue expenditure. A $9,000 engine overhaul that only returns a lorry to its normal condition is a repair; fitting a larger engine that lets it carry heavier loads is an improvement.
 
 When one invoice covers both, **split it**. A builder's bill of $12,000 for repairing a damaged roof ($4,500) and adding a storage loft ($7,500) gives $4,500 revenue and $7,500 capital.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-capital-and-revenue-expenditure--03-improvement-or-repair.webp" width="900" height="673" alt="Improvement is capital if it extends useful life, increases capacity, improves quality or cuts running costs; restoring an asset to how it was is a repair and revenue. A 12,000 dollar builder’s bill splits into 4,500 revenue for roof repair and 7,500 capital for a storage loft." loading="lazy">
+  <figcaption>Improvement or repair, and how to split one invoice.</figcaption>
+</figure>
 
 ## Own work on non-current assets
 
@@ -123,6 +138,11 @@ Over the five years the errors cancel (4,800 − 4 × 1,200 = 0), but every indi
 | Effect on profit | Understated by 12,000 | Overstated by 3,000 each year |
 
 Questions often ask for the effect on profit **and** on the statement of financial position. Error B also understates non-current assets by $12,000 at the end of Year 1.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-capital-and-revenue-expenditure--04-misclassification-years.webp" width="900" height="669" alt="Two bar charts of profit effects over five years. Error A, a 6,000 repair capitalised: profit overstated by 4,800 in year 1 and understated by 1,200 in each of years 2 to 5. Error B, a 15,000 machine expensed: profit understated by 12,000 in year 1 and overstated by 3,000 in each of years 2 to 5." loading="lazy">
+  <figcaption>Misclassification errors reverse over the asset’s life but distort every year.</figcaption>
+</figure>
 
 ## Correcting the error in Year 1
 

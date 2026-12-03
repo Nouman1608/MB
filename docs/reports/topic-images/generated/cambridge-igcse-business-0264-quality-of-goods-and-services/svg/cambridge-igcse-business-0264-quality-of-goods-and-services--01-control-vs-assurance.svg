@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 689" width="900" height="689" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="689" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Quality control or quality assurance?</text>
+
+<rect x="50" y="110" width="800" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="64" y="137" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start"></text>
+<text x="234" y="137" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Quality control</text>
+<text x="549" y="137" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Quality assurance</text>
+<rect x="50" y="156" width="800" height="64.8" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="184" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Idea</text>
+<text x="234" y="184" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Check products to find and</text>
+<text x="234" y="206.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">remove faults</text>
+<text x="549" y="184" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Organise every stage to</text>
+<text x="549" y="206.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">prevent faults</text>
+<rect x="50" y="226.8" width="800" height="64.8" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="254.8" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">When</text>
+<text x="234" y="254.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">After production, or at</text>
+<text x="234" y="277.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">checkpoints</text>
+<text x="549" y="254.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Throughout the process, from</text>
+<text x="549" y="277.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">suppliers to delivery</text>
+<rect x="50" y="297.6" width="800" height="42.4" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="325.6" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Who</text>
+<text x="234" y="325.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Inspectors or supervisors</text>
+<text x="549" y="325.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Every employee</text>
+<rect x="50" y="346" width="800" height="87.19999999999999" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="374" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Methods</text>
+<text x="234" y="374" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Inspecting finished items or</text>
+<text x="234" y="396.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">a sample; testing</text>
+<text x="549" y="374" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Training; set procedures and</text>
+<text x="549" y="396.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">checklists; choosing and</text>
+<text x="549" y="418.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">checking suppliers</text>
+<rect x="50" y="439.2" width="800" height="87.19999999999999" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="467.2" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Choose when</text>
+<text x="234" y="467.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Small workshop, simple</text>
+<text x="234" y="489.59999999999997" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">products; tight budget and no</text>
+<text x="234" y="512" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">time to retrain staff</text>
+<text x="549" y="467.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Food or medicine; services;</text>
+<text x="549" y="489.59999999999997" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">costly rejects; brand built</text>
+<text x="549" y="512" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">on reliability</text>
+<rect x="50" y="556.4" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="592.4" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Many businesses use both approaches.</text><text x="70" y="622.4" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Even with assurance, some final checks are sensible; justify the choice from the situation.</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" width="900" height="680" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="680" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Trial balance: columns and error tests</text>
+
+<rect x="40" y="100" width="400" height="210" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/><text x="240" y="138" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">Debit column: DEAD</text>
+<text x="70" y="178" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">• Expenses</text>
+<text x="70" y="212" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">• Assets</text>
+<text x="70" y="246" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">• Drawings</text>
+<text x="70" y="290" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Also discount allowed, carriage inwards</text>
+<rect x="460" y="100" width="400" height="210" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/><text x="660" y="138" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Credit column: CLIC</text>
+<text x="490" y="178" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">• Liabilities</text>
+<text x="490" y="212" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">• Income</text>
+<text x="490" y="246" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">• Capital</text>
+<text x="490" y="290" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Also provisions, discount received</text>
+<rect x="40" y="330" width="820" height="96" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="366" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">One figure missing (often capital): it is the difference between the totals</text>
+<text x="60" y="404" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Debits 84,600 − credits other than capital 31,950 = capital 52,650</text>
+<rect x="40" y="446" width="820" height="42" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/><text x="52" y="472.95" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Test on the difference</text><text x="402" y="472.95" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Suggests</text><rect x="40" y="488" width="820" height="42" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/><text x="52" y="514.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A balance equals the difference</text><text x="402" y="514.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">That balance was omitted</text><rect x="40" y="530" width="820" height="42" fill="#f4f6f6" stroke="#c9d6d4" stroke-width="2"/><text x="52" y="556.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A balance equals half the difference</text><text x="402" y="556.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">That balance is in the wrong column</text><rect x="40" y="572" width="820" height="42" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/><text x="52" y="598.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Difference divisible by 9</text><text x="402" y="598.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Transposed digits</text>
+<text x="40" y="652" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Worked check: debits 40,600, credits 41,500, difference 900; wages 900 missing from the debits fixes it.</text>
+</svg>

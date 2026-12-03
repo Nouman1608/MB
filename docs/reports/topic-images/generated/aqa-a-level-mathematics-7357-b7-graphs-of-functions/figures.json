@@ -1,0 +1,38 @@
+[
+ {
+  "file": "aqa-a-level-mathematics-7357-b7-graphs-of-functions--01-root-multiplicity.webp",
+  "width": 900,
+  "height": 627,
+  "after": "## Polynomials: multiplicity of a root",
+  "alt": "Three small graphs of a single, squared and cubed factor at a root: crossing, touching and crossing with a flat section.",
+  "caption": "The power of a factor controls the behaviour at its root: odd powers cross the axis, even powers touch it.",
+  "bytes": 79700
+ },
+ {
+  "file": "aqa-a-level-mathematics-7357-b7-graphs-of-functions--02-equation-from-sketch.webp",
+  "width": 900,
+  "height": 602,
+  "after": "## Working backwards: an equation from a sketch",
+  "alt": "Graph of y = 2(x + 2)(x − 1) squared crossing the x-axis at −2, touching it at 1 and meeting the y-axis at 4.",
+  "caption": "Worked example 2: crossing at −2, touching at 1 and passing through (0, 4) gives y = 2(x + 2)(x − 1)² = 2x³ − 6x + 4.",
+  "bytes": 58948
+ },
+ {
+  "file": "aqa-a-level-mathematics-7357-b7-graphs-of-functions--03-modulus-both-sides.webp",
+  "width": 900,
+  "height": 607,
+  "after": "## Modulus of a linear function: both sides",
+  "alt": "Graphs of y = |x − 3| and y = |2x + 1| meeting at x = −4 and x = 2/3, with the regions where the first is below the second shaded.",
+  "caption": "The two V-shapes meet at x = −4 and x = 2/3, so |x − 3| < |2x + 1| for x < −4 or x > 2/3.",
+  "bytes": 75378
+ },
+ {
+  "file": "aqa-a-level-mathematics-7357-b7-graphs-of-functions--04-tangent-repeated-root.webp",
+  "width": 900,
+  "height": 612,
+  "after": "## Interpreting an algebraic solution graphically",
+  "alt": "Graph of y = 4/x² and the line y = x + 3, crossing at (1, 4) and touching at (−2, 1).",
+  "caption": "A repeated root of 4/x² = x + 3 at x = −2 means the line touches the curve at (−2, 1) instead of crossing it.",
+  "bytes": 72708
+ }
+]

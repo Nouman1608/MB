@@ -75,6 +75,11 @@ Exam point: always link the reason to the *decision* in the case, such as "to es
 
 **Overall:** cheaper and quicker, wide view of the market; but may be out of date, not specific, and available to rivals too.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-market-research--01-primary-and-secondary.webp" width="900" height="551" alt="Two cards. Primary research is new data collected for this purpose, by questionnaire or survey, interview, focus group or observation; it is up to date, specific and not seen by rivals, but costly and slow. Secondary research is existing data collected for another purpose, from competitor websites, government sources, market reports and trade magazines; it is cheaper and quicker with a wide view, but may be out of date, not specific and available to rivals." loading="lazy">
+  <figcaption>Primary research is tailored but costly; secondary research is cheaper but less specific.</figcaption>
+</figure>
+
 ## Factors affecting accuracy
 
 | Factor | How it distorts results |

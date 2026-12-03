@@ -93,6 +93,11 @@ Lysosome + phagocytic vacuole: engulfed particle digested inside a membrane; pro
 
 **Secretory route:** ribosome on rER → rER lumen → vesicle → Golgi → vesicle → plasma membrane → exocytosis.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-biology-2-b2-2--01-secretory-route.webp" width="900" height="600" alt="Seven numbered boxes in order: rER-bound ribosome, rER lumen, transport vesicle, Golgi apparatus, secretory vesicle, plasma membrane, exocytosis. Brief notes say the ribosome makes proteins that enter the rER lumen, vesicles carry materials between compartments, the Golgi is a stack of cisternae that modifies proteins, and a secretory vesicle buds from the Golgi carrying the proteins. A side box notes that free ribosomes make proteins for use within the cytoplasm." loading="lazy">
+  <figcaption>A secreted protein passes from the rER through the Golgi apparatus in vesicles and leaves by exocytosis.</figcaption>
+</figure>
+
 ## Worked reminders
 
 **Concentration.** 3.0 × 10⁴ protons in 1.5 × 10⁻³ µm³ gives 2.0 × 10⁷ per µm³; in ten times the volume, 2.0 × 10⁶.

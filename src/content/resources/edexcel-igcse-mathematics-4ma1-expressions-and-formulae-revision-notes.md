@@ -105,6 +105,11 @@ E = ½mv²        →   v = √(2E/m)
 V = (4/3)πr³    →   r = ∛(3V/(4π))
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-expressions-and-formulae--01-undo-in-reverse-order.webp" width="900" height="560" alt="A forward flow t, multiply by a, add u, giving v = u + at, and a backward flow v, subtract u, divide by a, giving t = (v − u)/a, with the check u = 2, a = 3, t = 4 giving v = 14." loading="lazy">
+  <figcaption>To change the subject, undo the operations in reverse order: v = u + at becomes t = (v − u)/a, checked with u = 2, a = 3, t = 4, v = 14.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **Dividing one term only.** From 4K = a − 3b you need b = (a − 4K)/3, with the whole of a − 4K divided by 3.

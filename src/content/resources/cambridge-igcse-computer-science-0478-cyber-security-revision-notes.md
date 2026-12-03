@@ -94,6 +94,11 @@ Condensed notes for syllabus section 5.3, Cyber security. For every threat, lear
 | Phishing | Check URL, check spelling and tone |
 | Pharming | Check URL, anti-malware, firewall |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-cyber-security--01-threats-and-solutions.webp" width="900" height="650" alt="Seven threats each linked to solutions. Brute-force: strong passwords, two-step verification and limited attempts. Data interception: SSL. DDoS: firewall and proxy server. Hacking: firewall, authentication, access levels and automatic updates. Malware: anti-malware and automatic updates. Phishing: check the URL of a link and check spelling and tone. Pharming: check the URL of a link." loading="lazy">
+  <figcaption>Matching each cyber security threat to the solutions that help against it.</figcaption>
+</figure>
+
 ## Brute-force arithmetic
 
 - A 4-digit PIN has 10⁴ = 10,000 combinations.

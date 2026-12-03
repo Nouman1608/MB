@@ -122,20 +122,59 @@ const H3 = `h${level + 2}` as 'h4' | 'h5';
 const full = mode === 'full';
 /** Compact mode renders no qualification headings, so board headings move up a level. */
 const BoardH = full ? H3 : H2;
-const chip = 'flex min-h-11 cursor-pointer items-center gap-2 rounded-full border-2 border-rule bg-white px-4 text-small font-medium text-ink transition-colors hover:border-teal-500 has-[:checked]:border-teal-700 has-[:checked]:bg-teal-50 has-[:checked]:font-semibold has-[:checked]:text-teal-800 has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-teal-700';
+// D-557: py-2 so a chip whose name wraps at 320px keeps 8px above and below its text (it had 4px).
+const chip = 'flex min-h-11 cursor-pointer items-center gap-2 rounded-full border-2 border-rule bg-white px-4 py-2 text-small font-medium text-ink transition-colors hover:border-teal-500 has-[:checked]:border-teal-700 has-[:checked]:bg-teal-50 has-[:checked]:font-semibold has-[:checked]:text-teal-800 has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-teal-700';
 /**
  * Course-label fix (29 Nov 2026): an AS Level entry that opens the A Level course page (no
  * separate AS page) is named for both, "AS & A Level Chemistry", so it does not read as an
  * AS-only page; the remembered course label says the same.
  */
 const AS_AND_A = 'AS & A Level';
-const courseLabel = (e: { bs: string; q: string; b: string; s: string; code?: string; label?: string; asVia?: boolean }) =>
+type Entry = { id: string; hub: string; bs: string; q: string; b: string; s: string; code?: string; label?: string; asVia?: boolean; n: number };
+const courseLabel = (e: Omit<Entry, 'id' | 'hub' | 'n'>) =>
   e.label ?? `${e.bs === 'ib' ? e.q : `${e.b} ${e.asVia ? AS_AND_A : e.q}`} ${e.s}${e.code && e.bs !== 'ib' ? ` (${e.code})` : ''}`;
+const courseTitle = (e: Entry) => (e.asVia ? `${AS_AND_A} ${e.s}` : e.s);
+const courseMeta = (e: Entry) =>
+  `${e.code && e.bs !== 'ib' ? `${e.code} · ` : ''}${e.n > 0 ? `${e.n} ${e.n === 1 ? 'resource' : 'resources'}` : 'topics only'}${e.asVia ? ' · one course page for AS and A Level' : ''}`;
+const courseSearch = (e: Entry) => `${e.s} ${e.code ?? ''}`.toLowerCase();
+
+/* One set of classes for a course card, used by the HTML directory (full mode)
+   and by the template the script fills in (compact mode). */
+const boardBlockClass = 'mt-5 scroll-mt-24 first:mt-0';
+const boardHeadingClass = 'm-0 mb-2 mb-label text-teal-700';
+const courseListClass = `m-0 grid list-none gap-2 p-0 sm:grid-cols-2 ${full ? 'lg:grid-cols-3' : ''}`;
+const courseLinkClass = 'flex h-full min-h-11 flex-col gap-0.5 rounded-md border border-rule bg-white px-4 py-3 transition-colors hover:border-teal-700 hover:bg-teal-50 hover:text-navy-800 active:bg-teal-100';
+const courseTitleClass = 'font-display text-body font-semibold leading-tight text-navy-800';
+const courseMetaClass = 'font-mono text-label text-ink-mute';
+
+/**
+ * D-557 (design audit, 29 Nov 2026) -- compact mode (the homepage) no longer
+ * puts the whole directory in the HTML. It was about 160 KB of hidden markup
+ * (1,888 nodes) for a list a visitor only ever sees one board of. The courses
+ * travel as compact JSON instead, and the script builds the chosen
+ * qualification's list from the template below. Full mode (/resources/)
+ * keeps the HTML directory: there it is visible content and works without
+ * JavaScript. Order of each course row: id, link, remembered label, title,
+ * meta line, filter text, syllabus code.
+ */
+const finderJson = full
+  ? ''
+  : JSON.stringify(
+      tree.map((q) => [
+        q.qs,
+        q.q,
+        q.boards.map((b) => [
+          b.bs,
+          b.heading,
+          (b.courses as Entry[]).map((e) => [e.id, e.hub, courseLabel(e), courseTitle(e), courseMeta(e), courseSearch(e), e.bs !== 'ib' ? e.code ?? '' : '']),
+        ]),
+      ]),
+    ).replace(/</g, '\\u003c');
 ---
 <div id={id} data-course-finder data-source={source} data-mode={mode} class="scroll-mt-24">
   <div class={full ? '' : 'rounded-md border border-rule bg-white p-[clamp(20px,2.6vw,32px)]'}>
     <H class={full ? 'm-0 text-[length:var(--text-h2)] font-bold leading-[1.08] tracking-[-0.025em] text-navy-800' : 'm-0 text-title font-bold tracking-[-0.015em] text-navy-800'}>{heading}</H>
-    <p class="m-0 mt-2 max-w-[62ch] text-small leading-[1.6] text-ink-mute">
+    <p class="m-0 mt-2 max-w-measure text-small leading-[1.6] text-ink-mute">
       Choose your qualification, then your exam board, then your subject. You'll see that course's topics, each with its study guides, revision notes and practice questions. Free, no sign-up.
     </p>
 
@@ -188,22 +227,21 @@ const courseLabel = (e: { bs: string; q: string; b: string; s: string; code?: st
         mode (and filtered by the choices above); in compact mode only the
         chosen board's subjects are revealed. */}
     <div data-finder-directory role="group" aria-labelledby={`${id}-subject-label`} data-pagefind-ignore={full ? undefined : 'all'} hidden={!full} class={full ? 'mt-8' : 'mt-2'}>
-      {tree.map((q) => (
-        <section data-q-block={q.qs} id={full ? q.qs : undefined} aria-label={full ? undefined : q.q} class={full ? 'mt-10 scroll-mt-24 first:mt-0' : ''}>
-          {full && <H2 data-q-heading class="m-0 mb-4 border-b-2 border-navy-800 pb-2.5 text-title font-semibold tracking-[-0.01em] text-navy-800">{q.q}</H2>}
+      {full && tree.map((q) => (
+        <section data-q-block={q.qs} id={q.qs} class="mt-10 scroll-mt-24 first:mt-0">
+          <H2 data-q-heading class="m-0 mb-4 border-b-2 border-navy-800 pb-2.5 text-title font-semibold tracking-[-0.01em] text-navy-800">{q.q}</H2>
           {q.boards.map((b) => (
-            <div data-b-block={b.bs} id={full ? `${q.qs}-${b.bs}` : undefined} class="mt-5 scroll-mt-24 first:mt-0">
-              {/* In full mode the qualification heading above already names an IB group, so its board line would repeat it. */}
-              {!(full && b.heading === q.q) && (
-                <BoardH class="m-0 mb-2 mb-label text-teal-700">{b.heading}</BoardH>
+            <div data-b-block={b.bs} id={`${q.qs}-${b.bs}`} class={boardBlockClass}>
+              {/* The qualification heading above already names an IB group, so its board line would repeat it. */}
+              {b.heading !== q.q && (
+                <BoardH class={boardHeadingClass}>{b.heading}</BoardH>
               )}
-              <ul class={`m-0 grid list-none gap-2 p-0 sm:grid-cols-2 ${full ? 'lg:grid-cols-3' : ''}`}>
-                {b.courses.map((e) => (
-                  <li class="m-0" data-course-item data-search={`${e.s} ${e.code ?? ''}`.toLowerCase()}>
-                    <a href={e.hub} data-course-link={e.id} data-course-label={courseLabel(e)} data-course-code={e.bs !== 'ib' ? e.code : undefined}
-                      class="flex h-full min-h-11 flex-col gap-0.5 rounded-md border border-rule bg-white px-4 py-3 transition-colors hover:border-teal-700 hover:bg-teal-50 hover:text-navy-800 active:bg-teal-100">
-                      <span class="font-display text-body font-semibold leading-tight text-navy-800">{e.asVia ? `${AS_AND_A} ${e.s}` : e.s}</span>
-                      <span class="font-mono text-label text-ink-mute">{e.code && e.bs !== 'ib' && <>{e.code} · </>}{e.n > 0 ? `${e.n} ${e.n === 1 ? 'resource' : 'resources'}` : 'topics only'}{e.asVia && <> · one course page for AS and A Level</>}</span>
+              <ul class={courseListClass}>
+                {(b.courses as Entry[]).map((e) => (
+                  <li class="m-0" data-course-item data-search={courseSearch(e)}>
+                    <a href={e.hub} data-course-link={e.id} data-course-label={courseLabel(e)} data-course-code={e.bs !== 'ib' ? e.code : undefined} class={courseLinkClass}>
+                      <span class={courseTitleClass}>{courseTitle(e)}</span>
+                      <span class={courseMetaClass}>{courseMeta(e)}</span>
                     </a>
                   </li>
                 ))}
@@ -212,6 +250,16 @@ const courseLabel = (e: { bs: string; q: string; b: string; s: string; code?: st
           ))}
         </section>
       ))}
+      {!full && (
+        <>
+          {/* D-557: the course list as data, plus the markup the script copies for each board and course. */}
+          <script type="application/json" data-finder-data set:html={finderJson} />
+          <template data-finder-tpl>
+            <div data-b-block class={boardBlockClass}><BoardH class={boardHeadingClass}></BoardH><ul class={courseListClass}></ul></div>
+            <li class="m-0" data-course-item><a class={courseLinkClass}><span class={courseTitleClass}></span><span class={courseMetaClass}></span></a></li>
+          </template>
+        </>
+      )}
       <p data-finder-filter-empty hidden class="m-0 mt-3 text-small text-ink-mute">No subject matches that filter. <button type="button" data-finder-filter-clear class="underline decoration-teal-500 underline-offset-2">Show all subjects</button></p>
     </div>
   </div>
@@ -236,6 +284,55 @@ const courseLabel = (e: { bs: string; q: string; b: string; s: string; code?: st
     const filter = form.querySelector<HTMLInputElement>('[data-finder-filter]')!;
     const filterEmpty = root.querySelector<HTMLElement>('[data-finder-filter-empty]')!;
     const qBlocks = [...dir.querySelectorAll<HTMLElement>('[data-q-block]')];
+
+    /* D-557 -- compact mode ships the courses as JSON. Each qualification's
+       block is built from the template the first time it is chosen, so the
+       page holds only what a visitor has asked to see. */
+    type Course = [id: string, hub: string, label: string, title: string, meta: string, search: string, code: string];
+    type Qual = [qs: string, name: string, boards: [bs: string, heading: string, courses: Course[]][]];
+    const dataEl = root.querySelector<HTMLScriptElement>('[data-finder-data]');
+    const data: Qual[] = dataEl ? JSON.parse(dataEl.textContent || '[]') : [];
+    const tpl = root.querySelector<HTMLTemplateElement>('[data-finder-tpl]');
+    const ensureQual = (qs: string) => {
+      if (!tpl || !qs || qBlocks.some((b) => b.dataset.qBlock === qs)) return;
+      const qual = data.find((d) => d[0] === qs);
+      if (!qual) return;
+      const [boardTpl, courseTpl] = [...tpl.content.children] as HTMLElement[];
+      const section = document.createElement('section');
+      section.dataset.qBlock = qs;
+      section.setAttribute('aria-label', qual[1]);
+      for (const [bs, heading, courses] of qual[2]) {
+        const block = boardTpl.cloneNode(true) as HTMLElement;
+        block.dataset.bBlock = bs;
+        block.firstElementChild!.textContent = heading;
+        const list = block.querySelector('ul')!;
+        for (const [cid, hub, label, title, meta, search, code] of courses) {
+          const item = courseTpl.cloneNode(true) as HTMLElement;
+          item.dataset.search = search;
+          const a = item.querySelector('a')!;
+          a.href = hub;
+          a.dataset.courseLink = cid;
+          a.dataset.courseLabel = label;
+          if (code) a.dataset.courseCode = code;
+          a.children[0].textContent = title;
+          a.children[1].textContent = meta;
+          list.append(item);
+        }
+        section.append(block);
+      }
+      dir.insertBefore(section, filterEmpty);
+      qBlocks.push(section);
+    };
+    /** A course's label and link, from the HTML directory (full) or the data (compact). */
+    const findCourse = (cid: string): { label: string; href: string } | null => {
+      const a = dir.querySelector<HTMLAnchorElement>(`a[data-course-link="${CSS.escape(cid)}"]`);
+      if (a) return { label: a.dataset.courseLabel ?? cid, href: a.getAttribute('href') ?? '' };
+      for (const [, , boards] of data) for (const [, , courses] of boards) {
+        const c = courses.find((x) => x[0] === cid);
+        if (c) return { label: c[2], href: c[1] };
+      }
+      return null;
+    };
     const cont = root.querySelector<HTMLElement>('[data-finder-continue]')!;
     const contLink = root.querySelector<HTMLAnchorElement>('[data-finder-continue-link]')!;
 
@@ -250,6 +347,7 @@ const courseLabel = (e: { bs: string; q: string; b: string; s: string; code?: st
 
     const view = (announce = true) => {
       const q = chosen(qRadios);
+      ensureQual(q);
       // Boards on offer for this qualification only.
       let visibleBoards = 0;
       for (const chip of bChips) {
@@ -333,10 +431,10 @@ const courseLabel = (e: { bs: string; q: string; b: string; s: string; code?: st
 
     // A remembered course: offer it back, and open the finder at its board.
     const stored = getCourse();
-    const storedLink = stored ? dir.querySelector<HTMLAnchorElement>(`a[data-course-link="${CSS.escape(stored.id)}"]`) : null;
-    if (stored && storedLink) {
-      contLink.textContent = storedLink.dataset.courseLabel ?? stored.label;
-      contLink.href = storedLink.getAttribute('href')!;
+    const storedCourse = stored ? findCourse(stored.id) : null;
+    if (stored && storedCourse) {
+      contLink.textContent = storedCourse.label;
+      contLink.href = storedCourse.href;
       cont.hidden = false;
     } else if (stored) {
       clearCourse(); // no longer published: forget it
@@ -358,7 +456,7 @@ const courseLabel = (e: { bs: string; q: string; b: string; s: string; code?: st
     if (fromHash) {
       const qs = qRadios.map((r) => r.value).filter((v) => hash === v || hash.startsWith(`${v}-`)).sort((a, b) => b.length - a.length)[0];
       preselect(qs, hash.length > qs.length ? hash.slice(qs.length + 1) : undefined);
-    } else if (full && stored && storedLink) {
+    } else if (full && stored && storedCourse) {
       const [bs, qs] = stored.id.split('/');
       preselect(qs, bs);
     } else {

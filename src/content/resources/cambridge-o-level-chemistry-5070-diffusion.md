@@ -109,6 +109,11 @@ Two follow-up points examiners like:
 
 The same reasoning works for any two gases that meet. Suppose hydrogen sulfide (H₂S, Mr 34) and sulfur dioxide (SO₂, Mr 64) were released from opposite ends of a tube. Hydrogen sulfide is lighter, so it diffuses faster and travels further; the gases would meet nearer the sulfur dioxide end.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-diffusion--01-ammonia-hydrogen-chloride-tube.webp" width="900" height="656" alt="A horizontal tube sealed with stoppers has cotton wool soaked in ammonia solution at the left end and cotton wool soaked in hydrochloric acid at the right end. NH₃ with Mr 17 travels further than HCl with Mr 36.5, so a white ring of ammonium chloride forms nearer the HCl end. NH₃(g) + HCl(g) → NH₄Cl(s). The ring takes minutes because molecules collide with air molecules in the tube." loading="lazy">
+  <figcaption>The lighter NH₃ diffuses faster, so the white ring forms nearer the HCl end.</figcaption>
+</figure>
+
 ## The porous pot experiment
 
 An unglazed porous pot full of air is connected to a U-tube of coloured water. A beaker of hydrogen is held over the pot. Gases can pass through the tiny holes in the pot in both directions.

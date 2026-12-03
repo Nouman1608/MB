@@ -47,6 +47,11 @@ These notes condense **section 1.8, Degree of accuracy**, of the Pearson Edexcel
 | 31 000 to 2 s.f. | 1000 | 30 500 ≤ x < 31 500 |
 | 600 people to nearest 100 (discrete) | 100 | 550 to 649 people |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-degree-of-accuracy--01-error-intervals.webp" width="900" height="640" alt="Two number lines. The first shows 4.6 kg to 1 decimal place with a filled dot at 4.55 and an open dot at 4.65, so 4.55 ≤ m &lt; 4.65. The second shows 70 cm to the nearest 10 cm with a filled dot at 65 and an open dot at 75, so 65 ≤ l &lt; 75." loading="lazy">
+  <figcaption>Error intervals LB ≤ x &lt; UB: 4.6 kg to 1 d.p. lies in 4.55 ≤ m &lt; 4.65, and 70 cm to the nearest 10 cm lies in 65 ≤ l &lt; 75.</figcaption>
+</figure>
+
 ## Condensed recall: estimation (1.8 D)
 
 - Round each number to 1 s.f., write the rounded calculation, then work it out.

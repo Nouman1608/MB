@@ -64,6 +64,11 @@ Class gaps begin before school through material and cultural differences, and ar
 - **Reay, *Class Work* (1998):** working-class mothers cared but lacked confidence, time and educational knowledge to intervene; middle-class mothers used cultural capital.
 - **Habitus:** early dispositions; a mismatch with the school "field" leads to self-exclusion ("not for people like us").
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-social-class-educational-attainment--01-cultural-positions.webp" width="900" height="454" alt="Cultural explanations: three positions. A table with columns Position, Claim, Names. Cultural deprivation; Home lacks what school needs; Douglas (1964); Sugarman; Hyman. Cultural difference; Working-class culture is different, not deficient; Keddie (1973); Labov. Cultural capital; School rewards middle-class culture as merit; Bourdieu; Sullivan (2001); Lareau (2003). Do not confuse cultural deprivation with cultural capital." loading="lazy">
+  <figcaption>Three cultural explanations of class differences in attainment.</figcaption>
+</figure>
+
 ## In-school factors
 
 - **Labelling** against the ideal pupil (Becker); early grouping by appearance and background (Rist).

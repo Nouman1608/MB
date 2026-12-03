@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-business-7132-managing-inventory-and-supply-chains--01-inventory-control-chart.webp",
+  "width": 900,
+  "height": 723,
+  "after": "### Inventory control charts",
+  "alt": "Inventory control chart. Stock falls steadily from 1,000 kg. An order is placed at the re-order level of 600 kg on day 4. After the 4-day lead time the delivery arrives on day 8 when stock has fallen to the buffer of 200 kg, and stock jumps back to 1,000 kg. The cycle repeats.",
+  "caption": "Inventory control chart: maximum 1,000 kg, re-order level 600 kg, buffer 200 kg.",
+  "bytes": 80850
+ }
+]

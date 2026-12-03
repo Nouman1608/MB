@@ -41,6 +41,11 @@ In a manual system a person writes each transaction in a book of prime entry, co
 
 The person still decides **which account** and **what amount**. That is where errors of commission, principle and original entry come from in both systems.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-accounting-9215-computers-in-accounting--01-manual-vs-computerised.webp" width="900" height="638" alt="Table comparing manual and computerised recording. Book of prime entry: written by hand, or recorded when the invoice is entered. Ledger posting: copied by hand to two accounts, or both sides posted automatically. Balancing: by hand, or instant. Trial balance: may not agree, or always agrees. Control accounts: prepared separately, or built in. Financial statements: prepared by hand, or produced at the click of a report." loading="lazy">
+  <figcaption>One entry by a person replaces several manual copying steps.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

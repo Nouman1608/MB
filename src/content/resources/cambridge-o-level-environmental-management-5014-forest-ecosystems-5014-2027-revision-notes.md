@@ -65,6 +65,11 @@ Test yourself: [forest ecosystems practice questions](/resources/cambridge-o-lev
 
 Seven impacts, three chains: if you can draw the chains from memory, you have all seven.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-forest-ecosystems-5014-2027--01-deforestation-impact-chains.webp" width="900" height="618" alt="Three impact chains of deforestation. Living chain: habitat loss, loss of biodiversity, small isolated populations, genetic depletion. Soil and water chain: no canopy or roots, rain splash and run-off, soil erosion, soil carried into rivers causing silting, flooding downstream. Air chain: burning and decay release carbon dioxide and there is no more uptake by photosynthesis, leading to global warming; less transpiration gives less water vapour and changes to rainfall patterns." loading="lazy">
+  <figcaption>Seven impacts of deforestation arranged as three chains.</figcaption>
+</figure>
+
 ## 5.2.3 Definition (learn exactly)
 
 Sustainable management of forests = **balancing the needs of the environment, wildlife and humans while

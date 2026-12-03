@@ -75,6 +75,11 @@ The recognition site must be absent from inside the gene of interest, otherwise 
 
 **Worked example 1: PCR cycles (invented data).** A sample contains 50 copies of a DNA fragment. A test needs more than 100 million copies. After n cycles there are 50 × 2ⁿ copies. After 20 cycles: 50 × 1,048,576 = 52,428,800, not enough. After 21 cycles: 104,857,600. So **21 cycles** are needed, assuming every copy doubles each cycle.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-gene-technologies--01-in-vivo-amplification.webp" width="900" height="648" alt="Six numbered boxes in two rows following the order of the process: add a promoter and terminator to the fragment; cut the plasmid with the same restriction endonuclease so the sticky ends are complementary; mix and let ligase join the fragment into the plasmid; transform host cells with the recombinant plasmid; use marker genes to identify transformed cells; culture them so the plasmid is copied each division and the gene can be expressed to make the protein. A note explains how a marker gene interrupted by the inserted gene separates recombinant from empty plasmids, and that PCR is the in vitro alternative." loading="lazy">
+  <figcaption>In vivo amplification: the recombinant plasmid is copied each time the host cell divides.</figcaption>
+</figure>
+
 ## Interpreting marker gene results
 
 Only a small proportion of host cells take up a plasmid, and not every plasmid takes up the gene. One way to tell them apart is to insert the gene **inside** a marker gene. The marker gene is then disrupted, so its product is no longer made.

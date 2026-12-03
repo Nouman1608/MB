@@ -40,6 +40,11 @@ For every error in a list, answer in this order:
 4. Does it change the control account, the list of balances, or both?
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-correction-of-errors--01-equal-amounts-test.webp" width="900" height="685" alt="Decision diagram. Question: were equal amounts posted to the debit side and the credit side? Yes: the trial balance still agrees and there is no suspense entry. No: the totals differ and the correction passes through suspense. A 600 cheque debited to both bank and the customer’s account puts 1,200 more on the debit side than the credit side." loading="lazy">
+  <figcaption>One question decides whether an error affects the trial balance.</figcaption>
+</figure>
+
 ## Errors that leave the trial balance agreeing (1.2.5)
 
 | Error | Typical correction pattern |
@@ -62,6 +67,11 @@ For every error in a list, answer in this order:
 | Transposition on one side | A multiple of 9 |
 | Casting error in one account | The size of the error |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-correction-of-errors--02-correcting-journal.webp" width="900" height="609" alt="Table for a 600 cheque. What was done: debit bank 600 and debit trade receivables 600. What should have been done: debit bank 600, credit trade receivables 600. Correction: debit suspense 1,200, credit trade receivables 1,200." loading="lazy">
+  <figcaption>Compare what was done with what should have been done to find the correction.</figcaption>
+</figure>
+
 ## Suspense account (1.2.7)
 
 - Open it on the **short** side: debits too high → credit suspense; credits too high → debit suspense.
@@ -70,6 +80,11 @@ For every error in a list, answer in this order:
 - Errors that leave the trial balance agreeing **never** touch suspense.
 
 **Quick check:** debit-excess errors minus credit-excess errors = the opening difference.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-correction-of-errors--03-suspense-and-revised-profit.webp" width="900" height="523" alt="Morven Electrical’s suspense account: debits of rent 90 and trade receivables control 1,200 total 1,290; credits of the trial balance difference 1,060 and trade payables control 230 total 1,290. Beside it, profit as first calculated 38,420 less 1,000 plus 90 plus 2,800 gives a revised profit of 40,310." loading="lazy">
+  <figcaption>The suspense account clears; the revised profit is 40,310.</figcaption>
+</figure>
 
 ## Statement of revised profit (1.2.8)
 
@@ -97,6 +112,11 @@ Revenue, returns and purchases corrections also change **gross profit**; other e
 | Posting to the wrong personal account | Neither total; journal between the two personal accounts |
 
 A balance on the **wrong side** of the list changes the total by **twice** the balance.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-correction-of-errors--04-control-account-correction.webp" width="900" height="753" alt="Kestrel Hardware: four errors and their effect on the control account and the list of balances. The corrected control account balances at 18,620 and the corrected list is 18,250 less 150 plus 520, also 18,620." loading="lazy">
+  <figcaption>After correction, the control account and the list both show 18,620.</figcaption>
+</figure>
 
 ## Key terms
 

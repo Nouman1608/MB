@@ -69,6 +69,11 @@ pressure gain = 1.3 × 18.75 = 24 (to 2 s.f.)
 
 The area ratio does most of the work. In an exam, state both effects and say which one gives most of the increase.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-physics-of-the-ear--01-ear-chain.webp" width="900" height="650" alt="Flow chart of eight boxes joined by arrows in two rows. The pinna collects sound, the auditory canal guides it to the eardrum, which vibrates at the sound frequency. The ossicles lever the vibration, so force rises slightly and amplitude falls. The oval window has a much smaller area than the eardrum, so pressure rises greatly. Pressure waves pass through the cochlear fluid to the basilar membrane, which vibrates most at a position set by the frequency. Hair cells there send impulses along the auditory nerve." loading="lazy">
+  <figcaption>Sound passes from the pinna to the eardrum, ossicles and oval window, where pressure rises greatly, then through the cochlear fluid to the basilar membrane and hair cells.</figcaption>
+</figure>
+
 ## 3.10.2.2 Sensitivity and frequency response
 
 ### Intensity and the logarithmic scale

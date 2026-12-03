@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 584" width="900" height="584" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="584" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Two chains of environmental degradation</text>
+
+<text x="220" y="118" font-size="21" font-weight="700" fill="#b5602e" text-anchor="middle">Rural degradation</text>
+<rect x="30" y="140" width="380" height="48" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/><text x="44" y="172" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Overpopulation</text>
+<rect x="30" y="222" width="380" height="76" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/><text x="44" y="254" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Shorter fallows; farming of steep or dry</text><text x="44" y="276.44" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">land; fuelwood cutting</text>
+<rect x="30" y="332" width="380" height="48" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/><text x="44" y="364" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Loss of cover and nutrients</text>
+<rect x="30" y="414" width="380" height="48" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/><text x="44" y="446" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Erosion, lower yields</text>
+<rect x="30" y="496" width="380" height="48" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/><text x="44" y="528" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">More clearance</text>
+<line x1="220" y1="190" x2="220" y2="220" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<line x1="220" y1="300" x2="220" y2="330" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<line x1="220" y1="382" x2="220" y2="412" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<line x1="220" y1="464" x2="220" y2="494" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<path d="M410,520 L432,520 L432,260 L412,260" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ahR)"/>
+<text x="440" y="390" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Repeats</text>
+<text x="685" y="118" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Urban degradation</text>
+<rect x="500" y="140" width="370" height="48" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="514" y="172" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Rapid urbanisation</text>
+<rect x="500" y="222" width="370" height="48" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="514" y="254" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Infrastructure lags behind</text>
+<rect x="500" y="304" width="370" height="62" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="514" y="336" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">No sewerage, drainage or waste</text><text x="514" y="358.44" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">collection</text>
+<rect x="500" y="400" width="370" height="62" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="514" y="432" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Polluted water, blocked drains, floods,</text><text x="514" y="454.44" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">disease</text>
+<line x1="685" y1="190" x2="685" y2="220" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="685" y1="272" x2="685" y2="302" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="685" y1="368" x2="685" y2="398" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+</svg>

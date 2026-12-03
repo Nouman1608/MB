@@ -78,6 +78,11 @@ The 4 mm result is about 6% above the others. The expected time is 6.25 × (2 ÷
 - View each band at eye level, or film the fall against a scale, to avoid parallax when judging when the ball passes.
 - Keep the oil at a constant temperature, monitored with a thermometer, because viscosity changes with temperature.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-implementation-and-measurements-unit-3--02-spot-the-odd-result.webp" width="900" height="662" alt="Bar chart of v divided by d squared for four steel balls of diameter 2, 3, 4 and 5 millimetres: 0.0120, 0.0119, 0.0128 and 0.0120. The 4 millimetre bar is about 6 percent above the others and is flagged as the inconsistent reading to repeat, not delete." loading="lazy">
+  <figcaption>If v ∝ d², v ÷ d² is constant: the 4 mm result stands out.</figcaption>
+</figure>
+
 ## Reading a micrometer to the correct significant figures
 
 A micrometer resolves 0.01 mm, so its readings always have two decimal places.
@@ -88,6 +93,11 @@ A micrometer resolves 0.01 mm, so its readings always have two decimal places.
 4. Subtract any zero error found with the jaws closed.
 
 **Example.** The sleeve shows 3 mm with the half-millimetre mark visible beyond it, and the thimble reads 41. Reading = 3 + 0.5 + 0.41 = **3.91 mm**. The common error is to miss the half-millimetre mark and write 3.41 mm. A reading of exactly 3 mm with the thimble at zero is written **3.00 mm**, never 3 mm, because the zeros show the resolution.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-implementation-and-measurements-unit-3--01-micrometer-reading.webp" width="900" height="642" alt="Diagram of a micrometer sleeve and thimble. The sleeve shows the 3 millimetre mark and the half-millimetre mark beyond it; the thimble reads 41. The reading is 3 plus 0.5 plus 0.41, which is 3.91 millimetres. Missing the half-millimetre mark would give the wrong value 3.41 millimetres." loading="lazy">
+  <figcaption>Sleeve 3 mm + half-mm 0.5 + thimble 0.41 = 3.91 mm.</figcaption>
+</figure>
 
 ## Significant figures in a whole table
 
@@ -110,6 +120,11 @@ A digital stopwatch shows 0.01 s, but if the timing is by hand, the true uncerta
 | Finding the start of a swing or fall is difficult | A fixed fiducial marker | Gives a definite point to start and stop timing |
 | Temperature may change during readings | Thermometer or water bath | Monitors or controls a variable that affects the result |
 | Reading a changing meter by eye | Data logger | Records many readings at fixed intervals |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-implementation-and-measurements-unit-3--03-falling-ball-improved.webp" width="900" height="752" alt="Diagram of a tall tube of oil with a ball falling between two bands. The upper band is at least 10 centimetres below the oil surface so the ball reaches terminal velocity before timing; the gap between bands is longer, with light gates as an option. A thermometer keeps the oil at constant temperature and the bands are viewed at eye level." loading="lazy">
+  <figcaption>Upper band well below the surface, a longer timed gap, and a thermometer.</figcaption>
+</figure>
 
 ## Common mistakes
 

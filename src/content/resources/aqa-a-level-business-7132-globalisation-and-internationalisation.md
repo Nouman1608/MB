@@ -130,6 +130,11 @@ For Arland: 0.30 × 4 + 0.25 × 3 + 0.20 × 5 + 0.15 × 2 + 0.10 × 4 = 1.20 + 0
 
 **Choosing between methods** depends on: the size of the opportunity, the resources and risk appetite of the firm, how much control it needs, the speed required, local rules (some countries limit foreign ownership), and the firm's experience. Firms often start with exporting and move to direct investment as the market grows.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-globalisation-and-internationalisation--01-entry-methods.webp" width="900" height="567" alt="Table of four ways of entering international markets with value and limits. Export: low cost and risk but less control. Licensing: low investment but less control of quality. Alliance: shares risk and cost but profit sharing. Direct investment: full control but high cost and political risk." loading="lazy">
+  <figcaption>Entry methods: export, licensing, alliance and direct investment.</figcaption>
+</figure>
+
 ## Producing and sourcing abroad: off-shoring and re-shoring
 
 **Off-shoring** is moving production or services to another country, usually to cut costs. **Re-shoring** is bringing them back to the home country.

@@ -93,6 +93,11 @@ Two traps catch candidates.
 
 **Target calculation.** To restore a 15% share in Year 3 if the market grows another 10% (to $105.6m), sales would need to be 0.15 × 105.6 = $15.84m, a 20% rise on Year 2. This tests whether a marketing objective is realistic.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-the-nature-of-marketing--01-share-and-growth-formulas.webp" width="900" height="408" alt="A table of three marketing formulas: market share equals the firm's sales divided by market sales times 100; market growth equals this year minus last year divided by last year times 100; and sales needed for a target share equals target share times forecast market size." loading="lazy">
+  <figcaption>Quote a change in share in percentage points and a change in sales in per cent.</figcaption>
+</figure>
+
 ## Product orientation or market orientation?
 
 Market orientation is usually safer, but not always better.

@@ -46,6 +46,11 @@ A business has one ownership classification but may carry out activities in more
 - Tertiary services such as transport, banking and insurance support every stage.
 - The sectors are **interdependent**: a problem at one stage affects the others.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-classification-of-businesses--01-chain-of-production.webp" width="900" height="500" alt="A cotton shirt passes through the sectors. Primary: a cotton farm grows and picks cotton. Secondary: a spinning mill spins cotton into yarn and a garment factory cuts and sews shirts. Tertiary: a lorry firm delivers shirts to shops and a clothing shop sells to customers. A bank, also tertiary, lends to every firm in the chain." loading="lazy">
+  <figcaption>The sectors are interdependent: tertiary services such as banking support every stage.</figcaption>
+</figure>
+
 ## Measuring importance
 
 - Share of employment: workers in the sector ÷ total workers × 100.

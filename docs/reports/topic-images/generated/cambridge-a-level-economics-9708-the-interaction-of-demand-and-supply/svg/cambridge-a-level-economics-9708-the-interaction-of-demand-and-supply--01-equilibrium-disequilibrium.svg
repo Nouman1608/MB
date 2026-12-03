@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" width="900" height="570" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="570" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Equilibrium and disequilibrium</text>
+
+<line x1="90" y1="500" x2="530" y2="500" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="90" y1="500" x2="90" y2="130" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="526" y="540" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity</text><text x="76" y="118" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price</text>
+<line x1="130" y1="232" x2="420" y2="464" stroke="#2b5a9a" stroke-width="4.5" stroke-linecap="round"/>
+<text x="424" y="468" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">D</text>
+<line x1="130" y1="428" x2="420" y2="196" stroke="#b5602e" stroke-width="4.5" stroke-linecap="round"/>
+<text x="424" y="200" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">S</text>
+<circle cx="252.5" cy="330" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="90" y1="330" x2="252.5" y2="330" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="252.5" y1="330" x2="252.5" y2="500" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="80" y="335" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">P*</text>
+<text x="252.5" y="524" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Q*</text>
+<line x1="90" y1="260" x2="340" y2="260" stroke="#b5602e" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="165" cy="260" r="6" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="340" cy="260" r="6" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="173" y1="246" x2="332" y2="246" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="161" y="234" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Excess supply (surplus)</text>
+<text x="80" y="265" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="end">High</text>
+<line x1="90" y1="400" x2="340" y2="400" stroke="#2e6b62" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="165" cy="400" r="6" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="340" cy="400" r="6" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="173" y1="420" x2="332" y2="420" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="245" y="456" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="end" stroke="#f4f6f6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Excess demand</text>
+<text x="245" y="474" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="end" stroke="#f4f6f6" stroke-width="6" stroke-linejoin="round" paint-order="stroke">(shortage)</text>
+<text x="80" y="405" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="end">Low</text>
+<rect x="630" y="140" width="250" height="340" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="646" y="172" font-size="14.5" font-weight="700" fill="#b5602e" text-anchor="start">Price above equilibrium</text>
+<text x="646" y="194" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Excess supply: price is</text>
+<text x="646" y="216" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">cut. Quantity demanded</text>
+<text x="646" y="238" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">extends, quantity supplied</text>
+<text x="646" y="260" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">contracts.</text>
+<text x="646" y="304" font-size="14.5" font-weight="700" fill="#2e6b62" text-anchor="start">Price below equilibrium</text>
+<text x="646" y="326" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Excess demand: price is</text>
+<text x="646" y="348" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">bid up. Quantity demanded</text>
+<text x="646" y="370" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">contracts, quantity supplied</text>
+<text x="646" y="392" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">extends.</text>
+<text x="646" y="436" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="start">The curves do not shift:</text>
+<text x="646" y="458" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="start">only movements along them.</text>
+</svg>

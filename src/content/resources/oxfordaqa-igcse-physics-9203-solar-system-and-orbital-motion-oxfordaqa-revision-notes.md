@@ -63,6 +63,11 @@ Moon → planet → star (our Sun) → galaxy (the Milky Way, thousands of milli
 
 Without gravity the body would move off in a straight line at constant speed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-solar-system-and-orbital-motion-oxfordaqa--01-orbit-forces.webp" width="900" height="620" alt="A satellite in a circular orbit around the Earth. The velocity arrow points along the tangent and the gravity arrow points towards the centre, at right angles to the motion. The inner orbit is drawn with a longer velocity arrow, for higher speed, and a longer gravity arrow, for stronger gravity, than the outer orbit." loading="lazy">
+  <figcaption>Gravity acts towards the centre and changes the direction of the velocity, so the satellite accelerates towards the centre.</figcaption>
+</figure>
+
 ## Distance, force and speed (3.8.2 f, g)
 
 | Further from the centre | Closer to the centre |

@@ -59,6 +59,11 @@ Worked examples, including a risk assessment and a spreadsheet layout, are in th
 
 The specification expects (b), (c), (d), (e), (f) and (j) to be developed across all activities.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-2-1--01-cpac-mapping.webp" width="900" height="710" alt="Five numbered CPAC competencies each linked by an arrow to the 1.2.1 skill letters that feed it: follows written procedures (c); applies investigative approaches (a) and (j); safely uses equipment (b); makes and records observations (d) and (e); researches, references and reports (f), (g), (h) and (i)." loading="lazy">
+  <figcaption>Each 1.2.1 skill feeds one or more of the five CPAC competencies.</figcaption>
+</figure>
+
 ## Safety: the risk assessment checklist
 
 1. List each substance and each step.
@@ -76,11 +81,21 @@ The specification expects (b), (c), (d), (e), (f) and (j) to be developed across
 | Pressure in a separating funnel | Invert and open the tap often, pointing away from people |
 | Hot apparatus | Allow to cool; use tongs |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-2-1--02-risk-assessment.webp" width="900" height="718" alt="Four rows linking a hazard to its risk and to a specific control for a haloalkane preparation: corrosive concentrated hydrochloric acid with eye protection, gloves and a fume cupboard; flammable liquids with no naked flames; pressure building up in a separating funnel with frequent venting; and carbon dioxide produced on washing with sodium hydrogencarbonate." loading="lazy">
+  <figcaption>A risk assessment links each hazard to its risk and to a specific control.</figcaption>
+</figure>
+
 ## Records and presentation
 
 **A lab record contains:** date; aim; method or reference to it, with changes noted; raw data in tables (quantity / unit headings); observations as they happen; processing; conclusion; evaluation; sources used.
 
 **Presentation conventions:** SI units; quantity / unit headings; consistent decimal places; labelled axes; correct names and formulae; a logical order from aim to evaluation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-2-1--04-lab-record.webp" width="900" height="710" alt="A lab record page with six ticked items: date and title or aim, the method followed with changes noted, raw data in tables, observations as they happened, processing with a conclusion and brief evaluation, and sources of information used. Side notes say the record is contemporaneous and that readings are recorded straight away." loading="lazy">
+  <figcaption>A useful record is written at the time and covers six things.</figcaption>
+</figure>
 
 ## Software and tools
 
@@ -88,6 +103,11 @@ The specification expects (b), (c), (d), (e), (f) and (j) to be developed across
 - Graphs with trendlines give gradients and intercepts quickly.
 - Data loggers with temperature or pH probes record many readings for continuous monitoring.
 - Always check one row by hand: a single formula error repeats down a whole column.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-2-1--03-rate-spreadsheet.webp" width="900" height="562" alt="Spreadsheet columns for a rate investigation. Temperature in degrees Celsius (A) gives T in kelvin (C, A + 273) and then 1/T (D). Time (B) gives rate (E, 1 divided by B) and then ln(rate) (F). A graph of F against D with a linear trendline has a gradient proportional to minus Ea over R." loading="lazy">
+  <figcaption>Columns turn raw temperatures and times into ln(rate) against 1/T.</figcaption>
+</figure>
 
 ## Research and citation
 

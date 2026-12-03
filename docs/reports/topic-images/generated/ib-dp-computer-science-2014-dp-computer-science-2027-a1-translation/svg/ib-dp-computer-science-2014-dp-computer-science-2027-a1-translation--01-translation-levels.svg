@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 602" width="900" height="602" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="602" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Why translation is needed</text>
+
+<text x="450" y="100" font-size="19" font-weight="700" fill="#4a5568" text-anchor="middle">A CPU can only execute machine code</text>
+<rect x="40" y="130" width="300" height="76" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="190" y="162.3" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">High-level language</text><text x="190" y="187" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">total = price * quantity</text>
+<text x="50" y="228" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Translated by: a compiler or interpreter</text>
+<rect x="40" y="240" width="300" height="76" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="190" y="272.29999999999995" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Assembly language</text><text x="190" y="296.99999999999994" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">LDA price  (mnemonics)</text>
+<text x="50" y="338" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="start">Translated by: an assembler</text>
+<rect x="40" y="350" width="300" height="76" rx="12" fill="#f6e4dc" stroke="#b5602e" stroke-width="3"/><text x="190" y="382.29999999999995" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Machine code</text><text x="190" y="406.99999999999994" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">10110100 ...</text>
+<text x="50" y="448" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Executed directly by the CPU</text>
+<rect x="560" y="130" width="300" height="296" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="580" y="168" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">High-level languages</text>
+<text x="580" y="196" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">English-like keywords,</text>
+<text x="580" y="222" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">variables, loops, functions</text>
+<text x="580" y="248" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Easier to write, read, maintain</text>
+<text x="580" y="274" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Largely independent of hardware</text>
+<text x="580" y="322" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Machine code</text>
+<text x="580" y="350" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Slow and error-prone to write</text>
+<text x="580" y="376" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Will not run on another</text>
+<text x="580" y="402" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">processor family</text>
+<rect x="60" y="470" width="780" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="506" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A translator converts high-level (or assembly) code into a form the machine can execute.</text><text x="80" y="536" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Python and Java are the two high-level languages used in the course.</text>
+</svg>

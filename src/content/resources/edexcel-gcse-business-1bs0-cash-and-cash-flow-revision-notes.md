@@ -85,6 +85,11 @@ The first three are Appendix 3 formulae; the rest are rearrangements.
 
 Reading it: two negative months shrink the balance to £500 in August, close to running out; September recovers.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-cash-and-cash-flow--01-forecast-rows.webp" width="900" height="546" alt="Cash-flow forecast for Pebble Cove Café in pounds. July: inflows 7,000, outflows 7,800, net cash flow minus 800, opening balance 2,000, closing balance 1,200. August: inflows 6,500, outflows 7,200, net minus 700, opening 1,200, closing 500. September: inflows 9,000, outflows 7,400, net 1,600, opening 500, closing 2,100." loading="lazy">
+  <figcaption>Net cash flow is inflows minus outflows; each closing balance is the next month's opening balance.</figcaption>
+</figure>
+
 ### Fixing a cash-flow problem (link to 1.3.4)
 - Short-term finance: overdraft, trade credit.
 - Ask customers to pay sooner or pay deposits.

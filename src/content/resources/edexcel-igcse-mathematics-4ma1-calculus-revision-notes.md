@@ -94,6 +94,11 @@ turning points          solve dy/dx = 0, then find y for each x
 
 Example: y = x³ − 3x² − 9x + 5 has dy/dx = 3(x − 3)(x + 1); turning points (−1, 10), a maximum, and (3, −22), a minimum.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-calculus--01-cubic-turning-points.webp" width="900" height="620" alt="The graph of y = x³ − 3x² − 9x + 5 with a maximum at (−1, 10) and a minimum at (3, −22), each with a horizontal dashed tangent." loading="lazy">
+  <figcaption>Higher tier only: y = x³ − 3x² − 9x + 5 has dy/dx = 3(x − 3)(x + 1), so the turning points are the maximum (−1, 10) and the minimum (3, −22).</figcaption>
+</figure>
+
 ## Kinematics
 
 ```

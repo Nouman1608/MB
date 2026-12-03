@@ -31,6 +31,11 @@ Related: [health psychology study guide](/resources/ib-dp-psychology-health-psyc
 
 Health problems are not only individual. They are patterns in populations, learned in social settings, and shaped by stress. The three areas give three lenses: **where and when** a problem occurs (prevalence), **how it is acquired** (social learning) and **what makes it worse** (stress). A strong answer uses the lenses together and keeps asking what the evidence shows.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-health-problems--01-three-lenses.webp" width="900" height="680" alt="Three boxes name the three lenses: prevalence (where and when), social learning (how acquired) and stress (what makes it worse). A table defines obesity, drug misuse and social media addiction with a measurement point for each. A note says the definition changes the prevalence figures." loading="lazy">
+  <figcaption>Prevalence, social learning and stress give three lenses on each health problem.</figcaption>
+</figure>
+
 ## Defining the health problems
 
 - **Obesity** is excess body fat that harms health. It is commonly defined for adults as a body mass index (BMI) of 30 or more. BMI is a convenient **measurement** but a limited one: it does not separate muscle from fat or show where fat is stored.
@@ -67,6 +72,11 @@ Differences between countries, income groups or cultures may reflect:
 
 **Concepts:** change (trends and barriers to change), measurement (definitions and BMI), causality (multiple interacting factors), bias (sampling).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-health-problems--02-prevalence-factors.webp" width="900" height="644" alt="Two columns list factors that may explain changes in obesity prevalence over time (food environment, activity, marketing, economic and urban change) and differences between populations (income and education, culture, policy, measurement and sampling). A note covers correlational evidence, natural experiments and the ecological fallacy." loading="lazy">
+  <figcaption>Present prevalence explanations as plausible and tested, not proven.</figcaption>
+</figure>
+
 ## 2. Social learning
 
 **Social learning theory** (Bandura) says behaviour is learned by observing and imitating models, especially when a model is rewarded. The four conditions are attention, retention, reproduction and motivation.
@@ -85,6 +95,11 @@ Differences between countries, income groups or cultures may reflect:
 - Selection effect: people choose friends who behave like them, so similarity does not always mean influence.
 - **Concepts:** causality, change, responsibility (advertising to children).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-health-problems--03-social-learning.webp" width="900" height="752" alt="Bandura social learning theory has four conditions: attention, retention, reproduction and motivation. A table applies it to obesity and eating, drug misuse and social media addiction, with Birch and colleagues (1980) and Harris, Bargh and Brownell (2009). A note gives evaluation and uses for prevention." loading="lazy">
+  <figcaption>Social learning explains how health behaviours spread through families, peers and media.</figcaption>
+</figure>
+
 ## 3. Stress and health
 
 The guide asks for **the role of stress in one or more health problems**. Stress is a response to demands that exceed perceived resources. Selye's general adaptation syndrome describes alarm, resistance and exhaustion. In the short term the stress response is adaptive, but chronic stress keeps cortisol and other stress hormones elevated.
@@ -99,6 +114,11 @@ There are two routes by which stress affects health problems:
 - Strength: physiological measures such as cortisol give objective data, and the model explains why a health problem can start or worsen during hard times.
 - Limitation: not everyone under stress develops the problem, because individual differences and social support (the buffering effect) matter. Studies are often correlational, so the direction of cause is unclear (does obesity cause stress through stigma?).
 - **Concepts:** causality (bidirectional ambiguity), measurement, change (stress management as a prevention strategy).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-health-problems--04-stress-routes.webp" width="900" height="800" alt="A diagram with stress at the top splitting into two routes. The direct physiological route: chronic cortisol affecting appetite, fat storage and the immune system, with Epel and colleagues (2000) and Kiecolt-Glaser and colleagues (1984). The indirect behavioural route: coping behaviours such as eating more energy-dense food, sleeping less, smoking or drinking more, leading to obesity, drug misuse and compulsive use." loading="lazy">
+  <figcaption>Stress affects health problems directly through physiology and indirectly through coping behaviour.</figcaption>
+</figure>
 
 ## Evidence about change
 

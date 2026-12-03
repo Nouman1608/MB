@@ -69,6 +69,11 @@ Deflection stage:    E = 300/0.020 = 1.5 × 10⁴ V m⁻¹
 
 Combining the stages algebraically gives y = V_d L²/(4dV_a), with no e or m in it: every charged particle accelerated through the same potential difference follows the same path through the plates. The time spent between the plates does depend on the particle.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-electric-fields--01-deflection-between-plates.webp" width="900" height="615" alt="An electron enters at right angles to a uniform electric field between a positive top plate and a negative bottom plate. The field points from the positive plate to the negative plate. The electron travels at constant velocity along the plates, feels a constant force QE towards the positive plate, follows a parabola between the plates, then moves in a straight line after leaving them." loading="lazy">
+  <figcaption>A particle entering a uniform field at right angles moves at constant velocity along the plates and accelerates uniformly across them, giving a parabolic path.</figcaption>
+</figure>
+
 ## Electric potential
 
 **Absolute electric potential** at a point is the work done per unit positive charge in bringing a small positive charge from infinity to that point, with V = 0 at infinity. Near a positive charge V is positive (work is needed to push a positive charge in); near a negative charge V is negative. **ΔW = QΔV** gives the work done moving Q through a potential difference ΔV.

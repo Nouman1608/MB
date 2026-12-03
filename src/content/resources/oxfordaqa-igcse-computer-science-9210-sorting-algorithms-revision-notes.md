@@ -74,6 +74,11 @@ UNTIL NOT swapped
 
 Five passes of 5 comparisons each make 25 comparisons.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-sorting-algorithms--01-bubble-sort-passes.webp" width="900" height="744" alt="Flowchart of a bubble sort. Start a pass at the first item and compare an adjacent pair. If the pair is in the wrong order, swap it and note that a swap was made. If more pairs remain in the pass, compare the next pair. When the pass ends, if any swaps were made, start another pass. If no swaps were made, the list is sorted and the sort stops. After each pass the largest unplaced item has bubbled to the end." loading="lazy">
+  <figcaption>Bubble sort compares adjacent pairs and repeats passes until a whole pass makes no swaps.</figcaption>
+</figure>
+
 ## Merge sort
 
 A **divide and conquer** method, using recursion.
@@ -112,6 +117,11 @@ empty, so 7 and 9 follow. That took 4 comparisons in the last merge and 9 compar
 
 Comparisons for a reverse-ordered list: 100 items need 9,900 for bubble sort and 356 for merge sort; 1,000 items need
 999,000 and 5,044. A **short** list can be bubble sorted without trouble.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-sorting-algorithms--02-bubble-v-merge-comparisons.webp" width="900" height="590" alt="Bar chart on a log scale of comparisons needed to sort a list that starts in reverse order. For 100 items bubble sort with a swap flag needs 9,900 comparisons and merge sort needs 356. For 1,000 items bubble sort needs 999,000 and merge sort needs 5,044. Merge sort needs far fewer comparisons on long lists but uses extra memory for sub-lists." loading="lazy">
+  <figcaption>On long lists merge sort needs far fewer comparisons than bubble sort.</figcaption>
+</figure>
 
 ## Advantages and disadvantages
 

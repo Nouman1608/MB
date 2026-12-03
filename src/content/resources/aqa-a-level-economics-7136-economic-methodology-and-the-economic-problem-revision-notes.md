@@ -50,6 +50,11 @@ Tricky cases:
 - "Too high", "excessive", "fair", "sensible", "should", "ought" signal normative statements.
 - A positive statement about a policy is still positive: "the tax raised 2 billion" is checkable.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-economic-methodology-and-the-economic-problem--03-positive-or-normative.webp" width="900" height="642" alt="Flow chart. The test is whether evidence could in principle settle a claim. If yes, the claim is positive, even if false; the example is that a higher minimum wage in Country P reduced employment of 16 to 17 year olds. If it depends on what is good, it is normative; the example is that the minimum wage in Country P is too low to live on." loading="lazy">
+  <figcaption>One test separates positive from normative statements.</figcaption>
+</figure>
+
 ## Value judgements in policy
 
 Views on the best option depend on two things:
@@ -87,6 +92,11 @@ tragedy of the commons, in 3.1.8).
 - With data: opportunity cost of one more unit of good X = units of good Y given up ÷ extra units of X.
 - Using unemployed resources has **no** opportunity cost in terms of other output.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-economic-methodology-and-the-economic-problem--01-opportunity-cost-boundary.webp" width="900" height="682" alt="Production possibility boundary for Country N with food in million tonnes on the horizontal axis and machines in thousand on the vertical axis. Points A to F run from 0 food and 50 machines to 50 food and 0 machines, bowed outward. Opportunity cost of food rises from 0.2 to 2.7 thousand machines per million tonnes. A point inside the boundary at 20 food and 30 machines shows unemployed resources, 14 thousand machines below point C." loading="lazy">
+  <figcaption>Country N: the opportunity cost of food rises along a concave boundary.</figcaption>
+</figure>
+
 ## Production possibility diagrams (3.1.1.5)
 
 | Feature | How it appears |
@@ -103,6 +113,11 @@ tragedy of the commons, in 3.1.8).
 - **Productive efficiency:** every point on the boundary.
 - **Allocative efficiency:** only the point whose mix matches what society most wants; not every boundary
   point.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-economic-methodology-and-the-economic-problem--02-which-diagram.webp" width="900" height="787" alt="Four small production possibility diagrams. A movement along the boundary means more of one good and fewer of the other. A recession is a point inside an unchanged boundary. Better technology in machine making only pivots the boundary outward along the machine axis with the food intercept unchanged. Net investment or a larger labour force shifts the whole boundary outward." loading="lazy">
+  <figcaption>Choose the movement that matches the event in the question.</figcaption>
+</figure>
 
 ## Worked reminder (invented)
 

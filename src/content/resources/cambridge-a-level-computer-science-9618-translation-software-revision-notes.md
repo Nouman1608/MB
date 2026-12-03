@@ -64,6 +64,11 @@ For each statement reached: read → analyse (check syntax) → execute using th
 
 **Lexical or syntax error?** A symbol that cannot be a token (for example an illegal character) is lexical. Valid tokens in an invalid order (for example `X ← + 3 Y`) is syntax.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-translation-software--01-four-compilation-stages.webp" width="900" height="640" alt="Four compilation stages. Lexical analysis takes source code characters, removes spaces and comments, forms tokens and adds identifiers to the symbol table, and outputs a token sequence and symbol table. Syntax analysis takes the tokens, checks their order obeys the grammar, builds the parse tree and reports syntax errors, and outputs the parse tree. Code generation takes the parse tree and symbol table, produces machine or intermediate code and replaces identifiers with addresses, and outputs object code. Optimisation takes the object code, removes redundant instructions, evaluates constant expressions once and moves unchanging work out of loops, and outputs faster or smaller object code." loading="lazy">
+  <figcaption>Compilation: lexical analysis, syntax analysis, code generation and optimisation, with each stage's input and output.</figcaption>
+</figure>
+
 ## BNF essentials
 
 - `::=` "is defined as"; `|` "or".

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 666" width="900" height="666" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="666" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The three states of matter</text>
+
+<rect x="50" y="104" width="230" height="270" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="138" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Solid</text>
+<rect x="335" y="104" width="230" height="270" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="353" y="138" font-size="21" font-weight="700" fill="#2b5a9a" text-anchor="start">Liquid</text>
+<rect x="620" y="104" width="230" height="270" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="638" y="138" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">Gas</text>
+<circle cx="111" cy="186" r="13" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="137" cy="186" r="13" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="163" cy="186" r="13" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="189" cy="186" r="13" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="111" cy="212" r="13" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="137" cy="212" r="13" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="163" cy="212" r="13" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="189" cy="212" r="13" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="111" cy="238" r="13" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="137" cy="238" r="13" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="163" cy="238" r="13" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="189" cy="238" r="13" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="111" cy="264" r="13" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="137" cy="264" r="13" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="163" cy="264" r="13" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="189" cy="264" r="13" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="425" cy="194" r="13" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<circle cx="451" cy="194" r="13" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<circle cx="477" cy="194" r="13" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<circle cx="410" cy="220" r="13" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<circle cx="436" cy="220" r="13" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<circle cx="462" cy="220" r="13" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<circle cx="488" cy="220" r="13" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<circle cx="423" cy="246" r="13" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<circle cx="449" cy="246" r="13" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<circle cx="475" cy="246" r="13" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<circle cx="501" cy="246" r="13" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<circle cx="409" cy="272" r="13" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<circle cx="435" cy="272" r="13" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<circle cx="461" cy="272" r="13" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<circle cx="425" cy="298" r="13" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<circle cx="451" cy="298" r="13" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<circle cx="477" cy="298" r="13" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<circle cx="503" cy="298" r="13" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<circle cx="680" cy="194" r="13" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<circle cx="790" cy="204" r="13" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<circle cx="730" cy="244" r="13" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<circle cx="810" cy="280" r="13" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<circle cx="680" cy="299" r="13" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<circle cx="750" cy="294" r="13" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<circle cx="660" cy="254" r="13" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="165" y="334" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Regular pattern, touching</text>
+<text x="165" y="356" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Vibrate about fixed positions</text>
+<text x="450" y="334" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Touching, no regular pattern</text>
+<text x="450" y="356" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Move around each other</text>
+<text x="735" y="334" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Far apart, no pattern</text>
+<text x="735" y="356" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Move quickly in all directions</text>
+<line x1="185" y1="414" x2="430" y2="414" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="307.5" y="402" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Melting: energy taken in</text>
+<line x1="430" y1="464" x2="185" y2="464" stroke="#2b5a9a" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="307.5" y="496" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">Freezing: energy given out</text>
+<text x="307.5" y="442" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">at the melting point</text>
+<line x1="470" y1="414" x2="715" y2="414" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="592.5" y="402" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Boiling: energy taken in</text>
+<line x1="715" y1="464" x2="470" y2="464" stroke="#2b5a9a" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="592.5" y="496" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">Condensing: energy given out</text>
+<text x="592.5" y="442" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">at the boiling point</text>
+<rect x="50" y="534" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="570" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">During a change of state the temperature stays constant: the energy overcomes</text><text x="70" y="600" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">the forces between particles and does not make them move faster.</text>
+</svg>

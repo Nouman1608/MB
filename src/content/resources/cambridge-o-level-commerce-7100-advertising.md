@@ -110,6 +110,11 @@ A business compares two media. Television: cost $12,000 and reaches 400,000 peop
 
 Social media is cheaper per person and also cheaper in total. Television reaches more people, which may matter if the product is for the whole country. The final choice depends on audience, budget and product.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-commerce-7100-advertising--01-cost-per-person.webp" width="900" height="570" alt="Two bars compare cost per person reached. Television: $12,000 divided by 400,000 people is $0.03 each. Social media: $3,000 divided by 150,000 people is $0.02 each." loading="lazy">
+  <figcaption>Divide the cost by the number of people reached to compare media.</figcaption>
+</figure>
+
 ## 5.1.3 Methods of appeal
 
 A **method of appeal** is the approach used in an advertisement to attract attention and influence the audience.

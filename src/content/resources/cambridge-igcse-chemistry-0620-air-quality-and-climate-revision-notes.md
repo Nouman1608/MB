@@ -56,6 +56,11 @@ Condensed for revision. For the full explanation and worked examples, use the [a
 - Global warming: CO₂ and CH₄.
 - Incomplete combustion: CO and particulates.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-air-quality-and-climate--01-air-and-pollutant-pairs.webp" width="900" height="512" alt="A bar showing clean, dry air: nitrogen N2 78 per cent, oxygen O2 21 per cent, and a thin remainder of noble gases and carbon dioxide. Below, three pairs of pollutants: acid rain is caused by sulfur dioxide and oxides of nitrogen, global warming by carbon dioxide and methane, and incomplete combustion gives carbon monoxide and particulates." loading="lazy">
+  <figcaption>Clean, dry air is 78 % nitrogen and 21 % oxygen; the pollutants group into three quick pairs.</figcaption>
+</figure>
+
 ## Strategies
 
 **Climate change:**

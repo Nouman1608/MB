@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 523" width="900" height="523" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="523" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Morven Electrical: suspense and revised profit</text>
+
+<rect x="40" y="100" width="510" height="212" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="295" y="132" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Suspense account</text><line x1="52" y1="148" x2="538" y2="148" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><line x1="295" y1="148" x2="295" y2="298" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><text x="56" y="170" font-size="13" font-weight="700" fill="#2e6b62" text-anchor="start">Dr</text><text x="311" y="170" font-size="13" font-weight="700" fill="#b5602e" text-anchor="start">Cr</text><text x="56" y="198" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Rent</text><text x="281" y="198" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">90</text><text x="56" y="228" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Trade receivables control</text><text x="281" y="228" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">1,200</text><text x="311" y="198" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Difference per trial balance</text><text x="536" y="198" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">1,060</text><text x="311" y="228" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Trade payables control</text><text x="536" y="228" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">230</text><line x1="52" y1="246" x2="538" y2="246" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><text x="281" y="274" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">1,290</text><text x="536" y="274" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">1,290</text>
+<text x="295" y="338" font-size="14.5" font-weight="700" fill="#2e6b62" text-anchor="middle">Closes with no balance: 90 + 1,200 − 230 = 1,060</text>
+<rect x="566" y="100" width="294" height="212" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="713" y="132" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Revised profit</text>
+<line x1="578" y1="148" x2="848" y2="148" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="582" y="172" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">As first calculated</text>
+<text x="844" y="172" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">38,420</text>
+<text x="582" y="200" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">1 Revenue overstated</text>
+<text x="844" y="200" font-size="16" font-weight="700" fill="#b5602e" text-anchor="end">−1,000</text>
+<text x="582" y="228" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">2 Rent overstated</text>
+<text x="844" y="228" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="end">+90</text>
+<text x="582" y="256" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">4 Purchases overstated</text>
+<text x="844" y="256" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="end">+2,800</text>
+<line x1="578" y1="270" x2="848" y2="270" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="582" y="298" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Revised profit</text>
+<text x="844" y="298" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="end">40,310</text>
+<rect x="40" y="366" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="402" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Opening entry is a credit because the credit column was short by 1,060.</text><text x="60" y="432" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Errors 3 and 5 only change statement of financial position accounts, so profit is unchanged.</text><text x="60" y="462" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Error 1 (overcast day book) and error 4 (principle) balance, so they do not use suspense.</text>
+</svg>

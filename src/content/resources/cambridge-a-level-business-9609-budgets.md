@@ -114,6 +114,11 @@ A **variance** is the difference between a budgeted figure and the actual figure
 
 Always label every variance F or A, and remember that for costs, a *higher* actual figure is *adverse*.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-budgets--01-variance-rules.webp" width="900" height="539" alt="A table of variance rules. Revenue above budget or costs below budget are favourable and raise profit. Revenue below budget or costs above budget are adverse and lower profit. The profit variance is the sum of the revenue and cost variances, and every variance must be labelled F or A." loading="lazy">
+  <figcaption>Revenue above budget and costs below budget are favourable; the opposite is adverse.</figcaption>
+</figure>
+
 ## Interpreting variances: four cautions
 
 ### 1. Favourable is not always good

@@ -73,6 +73,11 @@ These notes condense subtopic **14.2 Mammalian sense organs** of Cambridge O Lev
 | Lens shape | Thicker, more curved | Thinner, flatter |
 | Refraction by lens | More | Less |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-mammalian-sense-organs--01-accommodation.webp" width="900" height="432" alt="A box labelled light from an object, which must be focused on the retina, has two arrows. For a near object, the ciliary muscles contract, the suspensory ligaments are slack with less tension, the lens is thicker and more curved, and there is more refraction. For a distant object, the ciliary muscles relax, the suspensory ligaments are taut with more tension, the lens is thinner and flatter, and there is less refraction." loading="lazy">
+  <figcaption>Near: muscles contract, ligaments loose, lens fat. Far: muscles relax, ligaments tight, lens thin.</figcaption>
+</figure>
+
 ## Worked calculation
 
 *The pupil diameter falls from 6 mm to 3 mm when a light is switched on. Find the percentage decrease.*

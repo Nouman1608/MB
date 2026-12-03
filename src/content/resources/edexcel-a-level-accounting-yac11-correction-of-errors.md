@@ -49,6 +49,11 @@ Ask a single question of every error: **were equal amounts posted to the debit s
 
 This test handles cases that do not fit a named type. A cheque from a customer debited to bank **and** debited to the customer's account puts 1,200 more on the debit side than the credit side for a 600 cheque, so it affects the balancing even though both "sides" were posted.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-correction-of-errors--01-equal-amounts-test.webp" width="900" height="685" alt="Decision diagram. Question: were equal amounts posted to the debit side and the credit side? Yes: the trial balance still agrees and there is no suspense entry. No: the totals differ and the correction passes through suspense. A 600 cheque debited to both bank and the customer’s account puts 1,200 more on the debit side than the credit side." loading="lazy">
+  <figcaption>One question decides whether an error affects the trial balance.</figcaption>
+</figure>
+
 ## Writing correcting journals (1.2.6)
 
 Lay out what happened before you write the journal. The correction is what turns the first line into the second.
@@ -62,6 +67,11 @@ Lay out what happened before you write the journal. The correction is what turns
 The bank entry was right, so it is not touched. The receivables account needs 1,200 on the credit side: 600 to cancel the wrong debit and 600 for the missing credit. The imbalance is made up from suspense.
 
 Each journal has the date, the account debited, the account credited, the amounts and a **narrative** saying what is being corrected. Never alter or erase the original entry.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-correction-of-errors--02-correcting-journal.webp" width="900" height="609" alt="Table for a 600 cheque. What was done: debit bank 600 and debit trade receivables 600. What should have been done: debit bank 600, credit trade receivables 600. Correction: debit suspense 1,200, credit trade receivables 1,200." loading="lazy">
+  <figcaption>Compare what was done with what should have been done to find the correction.</figcaption>
+</figure>
 
 ## Worked example 1: journals, suspense and revised profit
 
@@ -118,6 +128,11 @@ The opening entry is a **credit** because the credit column was short. The accou
 
 Errors 3 and 5 change only statement of financial position accounts, so they do not affect profit. Gross profit rises by 2,800 − 1,000 = 1,800, because revenue and purchases are trading items; the rent correction affects profit for the year only. If the question gave a depreciation rate, the shop fittings would also need a depreciation charge, which would reduce the revised profit; without one, make no adjustment.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-correction-of-errors--03-suspense-and-revised-profit.webp" width="900" height="523" alt="Morven Electrical’s suspense account: debits of rent 90 and trade receivables control 1,200 total 1,290; credits of the trial balance difference 1,060 and trade payables control 230 total 1,290. Beside it, profit as first calculated 38,420 less 1,000 plus 90 plus 2,800 gives a revised profit of 40,310." loading="lazy">
+  <figcaption>The suspense account clears; the revised profit is 40,310.</figcaption>
+</figure>
+
 ## Worked example 2: correcting a control account and the list (1.2.9)
 
 Kestrel Hardware's trade receivables control account shows 18,640, but its list of customer balances totals 18,250. Errors found:
@@ -148,6 +163,11 @@ First decide where each error sits. The individual customer accounts are posted 
 **Corrected list:** 18,250 − 150 + 520 = **18,620**, which now agrees.
 
 None of these errors needs suspense. In (ii) the undercast total was posted to both the sales returns account and the control account, so both were wrong by the same amount; in (iii) and (iv) neither side of the general ledger entry was made. An error of the kind in Worked example 1, such as a discount posted to the control account as a different amount from the discount account, would involve suspense.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-correction-of-errors--04-control-account-correction.webp" width="900" height="753" alt="Kestrel Hardware: four errors and their effect on the control account and the list of balances. The corrected control account balances at 18,620 and the corrected list is 18,250 less 150 plus 520, also 18,620." loading="lazy">
+  <figcaption>After correction, the control account and the list both show 18,620.</figcaption>
+</figure>
 
 ## Common mistakes
 

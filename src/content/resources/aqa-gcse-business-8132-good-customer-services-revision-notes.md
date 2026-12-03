@@ -80,6 +80,11 @@ Training; recruiting the right people; enough staff at busy times; empowering st
 
 Figures invented. A garage has 900 customers who each spend £300 a year on servicing. Losing 5% through poor service means 45 customers × £300 = £13,500 of revenue lost each year.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-good-customer-services--01-sales-process-chains.webp" width="900" height="686" alt="The five stages of the sales process: before the sale, finding out needs, helping the customer choose, making the sale, after the sale. Good service leads to satisfaction, then loyalty, then increased spend, then profitability. Poor service leads to dissatisfied customers, then a poor reputation via word of mouth, then a reduction in revenue." loading="lazy">
+  <figcaption>The sales process and the two chains: good service builds satisfaction, loyalty, spend and profitability, poor service loses revenue.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -78,6 +78,11 @@ The specification wants you to be able to **explain that there are possible risk
 important: the risks are not all proven, and some are not yet known. Questions may give information about a
 study, the cost or the benefit, and ask you to decide.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-uses-of-nanoparticles--01-nanoparticles-advantages-risks.webp" width="900" height="650" alt="Two panels. Advantages: smaller amounts of material may be needed, new medical treatments and electronics, better cosmetics and catalysts, and an active area of research. Possible risks and drawbacks: very small particles may enter the body through the skin or lungs, long-term health effects may be unknown, nanoparticles might spread in the environment, and production can be costly with testing incomplete." loading="lazy">
+  <figcaption>Nanoparticles: advantages set against the possible risks and drawbacks.</figcaption>
+</figure>
+
 ## How to write an evaluation
 
 When a question says **evaluate**, you should:

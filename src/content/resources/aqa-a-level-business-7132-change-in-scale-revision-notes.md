@@ -115,6 +115,11 @@ Fixed £200,000, variable £5 a unit. At 40,000 units: total = £400,000; averag
 | Forward | Later in supply chain | Brewer buys pubs |
 | Conglomerate | Unrelated industry | Food firm buys a hotel |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-change-in-scale--01-types-of-integration.webp" width="900" height="758" alt="Diagram of four types of integration around the firm. Horizontal: same stage, same industry, such as two supermarkets. Backward: earlier in the supply chain, such as a bakery buying a flour mill. Forward: later in the supply chain, such as a brewer buying pubs. Conglomerate: an unrelated industry, such as a food firm buying a hotel." loading="lazy">
+  <figcaption>Types of integration: horizontal, backward, forward and conglomerate.</figcaption>
+</figure>
+
 ## Assessing a change in scale: checklist
 
 Objectives; finance and cash flow; risk and speed; economies and diseconomies; people and culture; market and rivals; time frame.

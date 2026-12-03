@@ -51,6 +51,11 @@ The equator receives the most solar energy per unit area through the year, becau
 
 Where the two sets of trade winds meet, near the equator, is the **intertropical convergence zone**. Light and variable winds there gave it the old sailors' name "the doldrums".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-tropical-climates--01-hadley-circulation.webp" width="900" height="700" alt="Cross-section from 30 degrees south to 30 degrees north. Air rises at the equator under the ITCZ, spreads polewards near the top of the troposphere, sinks near 30 degrees north and south, and returns as trade winds that converge at the ITCZ. Four numbered steps: heating makes air rise and give heavy convective rain with low pressure; air spreads polewards aloft; air sinks near 30 degrees, warms and dries, giving subtropical highs and clear skies; trade winds return and converge, deflected by the Coriolis effect." loading="lazy">
+  <figcaption>The Hadley circulation in four steps: rising air at the equator, poleward flow aloft, sinking near 30°N and 30°S, and trade winds returning.</figcaption>
+</figure>
+
 ## Why the ITCZ moves, and why unevenly
 
 The ITCZ follows the zone of greatest surface heating, which moves north and south with the overhead sun between the Tropics of Cancer and Capricorn. Three details matter in exam answers:

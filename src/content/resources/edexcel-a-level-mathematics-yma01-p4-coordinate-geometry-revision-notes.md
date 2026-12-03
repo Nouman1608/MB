@@ -70,6 +70,11 @@ cos 2t = 1 - 2 sin^2 t = 2 cos^2 t - 1
 
 Example: x = 1 − 2 cos t, y = 3 sin²t, 0 ≤ t ≤ π. As cos t falls from 1 to −1, x rises from −1 to 3. Eliminating gives y = 3 − 3(1 − x)²/4, with domain −1 ≤ x ≤ 3 and range 0 ≤ y ≤ 3.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p4-coordinate-geometry--01-domain-and-range.webp" width="900" height="660" alt="The parametric curve x = 1 − 2 cos t, y = 3 sin² t for 0 ≤ t ≤ π: an arch from (−1, 0) at t = 0, through (1, 3) at t = π/2, to (3, 0) at t = π. Its cartesian equation is y = 3 − 3(1 − x)²/4, with domain −1 ≤ x ≤ 3 and range 0 ≤ y ≤ 3." loading="lazy">
+  <figcaption>x = 1 − 2 cos t, y = 3 sin²t for 0 ≤ t ≤ π: the domain is −1 ≤ x ≤ 3 and the range is 0 ≤ y ≤ 3.</figcaption>
+</figure>
+
 ## Intersections and points
 
 - **Meeting a line:** substitute x(t) and y(t) into the line's equation, solve for t, then find the points.

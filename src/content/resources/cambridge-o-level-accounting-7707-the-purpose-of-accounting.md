@@ -50,6 +50,11 @@ A useful test: if the task **records** what happened, it is book-keeping; if it 
 
 A small business may have one person who does both. In a larger business, book-keepers record transactions while accountants prepare statements and give advice. The distinction is about the activity, not the job title.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-the-purpose-of-accounting--01-bookkeeping-or-accounting.webp" width="900" height="533" alt="Book-keeping compared with accounting. Book-keeping is the detailed day-to-day recording of financial transactions: entering documents in books of prime entry, posting to ledgers and balancing accounts; it is routine and produces accurate, complete records. Accounting uses the records to prepare, analyse, interpret and communicate financial information: preparing financial statements, comparing results, calculating ratios and advising on decisions; it is analytical and produces statements users can act on. Test: if a task records what happened it is book-keeping; if it summarises, explains or uses it, it is accounting. The difference is the activity, not the job title." loading="lazy">
+  <figcaption>Book-keeping compared with accounting, and the test for telling a task apart.</figcaption>
+</figure>
+
 ## 2. The purposes of measuring profit and loss
 
 Profit for a period is the amount by which revenue exceeds expenses; a loss is the amount by which expenses exceed revenue. Measuring it serves several purposes.

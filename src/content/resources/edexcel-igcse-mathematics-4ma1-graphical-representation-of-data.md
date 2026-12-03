@@ -133,6 +133,11 @@ Total = 10 + 24 + 26 + 24 + 9 = 93.
 
 The tallest bar (30 < h ≤ 35) is the most densely packed class, but it is not the class with the most items unless the widths are equal.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-graphical-representation-of-data--01-histogram-frequency-density.webp" width="900" height="560" alt="A histogram bar of class width 10 and height 2.4 on a frequency density axis, with area 24 representing the frequency, and the rule frequency density = frequency divided by class width." loading="lazy">
+  <figcaption>Higher tier only: frequency density = frequency ÷ class width, so a bar of width 10 that represents a frequency of 24 has height 2.4 and area 24.</figcaption>
+</figure>
+
 ## Cumulative frequency (Higher tier only)
 
 Add the frequencies as a running total, plot each total at the **upper class boundary**, start at (lowest boundary, 0), and join the points with a smooth curve or straight line segments.

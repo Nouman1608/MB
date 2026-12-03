@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="480" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">I–V graph shapes</text>
+
+<rect x="30" y="110" width="260" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="160" y="145" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Resistor (constant T)</text>
+<line x1="45" y1="255" x2="275" y2="255" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="160" y1="355" x2="160" y2="155" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="273" y="279" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">V</text>
+<text x="170" y="163" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">I</text>
+<polyline points="57.0,343.0 61.1,339.5 65.2,336.0 69.4,332.4 73.5,328.9 77.6,325.4 81.7,321.9 85.8,318.4 90.0,314.8 94.1,311.3 98.2,307.8 102.3,304.3 106.4,300.8 110.6,297.2 114.7,293.7 118.8,290.2 122.9,286.7 127.0,283.2 131.2,279.6 135.3,276.1 139.4,272.6 143.5,269.1 147.6,265.6 151.8,262.0 155.9,258.5 160.0,255.0 164.1,251.5 168.2,248.0 172.4,244.4 176.5,240.9 180.6,237.4 184.7,233.9 188.8,230.4 193.0,226.8 197.1,223.3 201.2,219.8 205.3,216.3 209.4,212.8 213.6,209.2 217.7,205.7 221.8,202.2 225.9,198.7 230.0,195.2 234.2,191.6 238.3,188.1 242.4,184.6 246.5,181.1 250.6,177.6 254.8,174.0 258.9,170.5 263.0,167.0" fill="none" stroke="#b5602e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="160" y="400" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Straight line through origin</text>
+<text x="160" y="424" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">R constant</text>
+<rect x="320" y="110" width="260" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="145" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Filament lamp</text>
+<line x1="335" y1="255" x2="565" y2="255" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="450" y1="355" x2="450" y2="155" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="563" y="279" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">V</text>
+<text x="460" y="163" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">I</text>
+<polyline points="347.0,343.0 351.1,342.2 355.2,341.4 359.4,340.4 363.5,339.4 367.6,338.2 371.7,336.9 375.8,335.4 380.0,333.8 384.1,332.1 388.2,330.1 392.3,327.9 396.4,325.5 400.6,322.8 404.7,319.8 408.8,316.5 412.9,312.8 417.0,308.7 421.2,304.2 425.3,299.1 429.4,293.5 433.5,287.4 437.6,280.5 441.8,272.9 445.9,264.4 450.0,255.0 454.1,245.6 458.2,237.1 462.4,229.5 466.5,222.6 470.6,216.5 474.7,210.9 478.8,205.8 483.0,201.3 487.1,197.2 491.2,193.5 495.3,190.2 499.4,187.2 503.6,184.5 507.7,182.1 511.8,179.9 515.9,177.9 520.0,176.2 524.2,174.6 528.3,173.1 532.4,171.8 536.5,170.6 540.6,169.6 544.8,168.6 548.9,167.8 553.0,167.0" fill="none" stroke="#b5602e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="450" y="400" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Curve, flattens at higher pd</text>
+<text x="450" y="424" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">R increases with current</text>
+<rect x="610" y="110" width="260" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="740" y="145" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Diode</text>
+<line x1="625" y1="255" x2="855" y2="255" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="740" y1="355" x2="740" y2="155" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="853" y="279" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">V</text>
+<text x="750" y="163" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">I</text>
+<polyline points="637.0,255.0 641.1,255.0 645.2,255.0 649.4,255.0 653.5,255.0 657.6,255.0 661.7,255.0 665.8,255.0 670.0,255.0 674.1,255.0 678.2,255.0 682.3,255.0 686.4,255.0 690.6,255.0 694.7,255.0 698.8,255.0 702.9,255.0 707.0,255.0 711.2,255.0 715.3,255.0 719.4,255.0 723.5,255.0 727.6,255.0 731.8,255.0 735.9,255.0 740.0,255.0 744.1,255.0 748.2,255.0 752.4,255.0 756.5,255.0 760.6,254.9 764.7,254.2 768.8,253.1 773.0,251.5 777.1,249.5 781.2,247.2 785.3,244.4 789.4,241.3 793.6,237.9 797.7,234.1 801.8,229.9 805.9,225.5 810.0,220.7 814.2,215.6 818.3,210.2 822.4,204.5 826.5,198.4 830.6,192.1 834.8,185.5 838.9,178.6 843.0,171.4" fill="none" stroke="#b5602e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="740" y="400" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Almost no current in reverse</text>
+<text x="740" y="424" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Very high R in reverse</text>
+</svg>

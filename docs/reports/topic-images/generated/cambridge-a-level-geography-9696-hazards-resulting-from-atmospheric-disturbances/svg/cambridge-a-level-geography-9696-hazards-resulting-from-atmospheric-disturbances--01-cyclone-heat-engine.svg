@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="580" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">How a tropical cyclone develops</text>
+
+<rect x="40" y="110" width="250" height="98" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/><text x="54" y="142" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">Warm sea</text><text x="54" y="168.04" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Evaporation</text>
+<rect x="325" y="110" width="250" height="98" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="339" y="142" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Convergence</text><text x="339" y="168.04" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Moist air converges and</text><text x="339" y="189.16" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">rises</text>
+<rect x="610" y="110" width="250" height="98" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/><text x="624" y="142" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">Condensation</text><text x="624" y="168.04" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Releases latent heat; core</text><text x="624" y="189.16" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">warms</text>
+<rect x="610" y="266" width="250" height="98" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/><text x="624" y="298" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start">Pressure falls</text><text x="624" y="324.04" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Surface pressure drops in</text><text x="624" y="345.16" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">the core</text>
+<rect x="325" y="266" width="250" height="98" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="339" y="298" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">More inflow</text><text x="339" y="324.04" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">More air drawn in</text>
+<line x1="292" y1="159" x2="323" y2="159" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="577" y1="159" x2="608" y2="159" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="735" y1="210" x2="735" y2="264" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="608" y1="315" x2="577" y2="315" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="450" y1="264" x2="450" y2="210" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="462" y="243" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Cycle repeats</text>
+<rect x="40" y="266" width="250" height="98" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="54" y="298" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Coriolis effect</text><text x="54" y="324.04" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Spins the inflow into a</text><text x="54" y="345.16" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">spiral; the eye forms</text>
+<line x1="292" y1="315" x2="323" y2="315" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)" stroke-dasharray="6 6"/>
+<text x="450" y="392" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Decays over land, over cool water or in strong wind shear.</text>
+<text x="450" y="436" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Stages by sustained wind speed (km per hour; segments not to scale)</text>
+<rect x="40" y="450" width="250" height="74" rx="0" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="165" y="482" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">Tropical depression</text>
+<text x="165" y="510" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Below 63</text>
+<rect x="290" y="450" width="280" height="74" rx="0" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="430" y="482" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Tropical storm</text>
+<text x="430" y="510" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">63-118</text>
+<rect x="570" y="450" width="290" height="74" rx="0" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="715" y="482" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">Hurricane, typhoon or cyclone</text>
+<text x="715" y="510" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">119 and above</text>
+<text x="450" y="556" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Category 5 on the Saffir-Simpson scale is 252 km per hour and above.</text>
+</svg>

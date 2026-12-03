@@ -125,6 +125,11 @@ Video-conferencing allows people in different places to see and hear each other 
 | An adult wants a university-level subject at low cost | MOOC | Open access and flexible |
 | A small school needs an expert in a rare language | Video-conferencing | Live access to a distant teacher |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-technology-enhanced-learning--01-choosing-a-method.webp" width="900" height="666" alt="Five scenarios matched to a delivery method and a reason. Staff safety training repeated yearly: computer-based training, because it is consistent, repeatable and records progress. Learning a spreadsheet function today: an online tutorial, quick, specific and free. A school with its own network and tracking needs: a networked course, where teachers can set and mark work. Thousands of adult learners worldwide: a MOOC, for scale and low cost. A rural school needing a specialist teacher: video-conferencing, live access without travel." loading="lazy">
+  <figcaption>Matching a scenario to the delivery method that suits it, with the reason.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Describing a method without saying how it is delivered, such as on a network or over the internet.

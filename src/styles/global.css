@@ -103,6 +103,10 @@
   --radius-md: 10px;  /* panels and resource columns */
 
   --container-site: 1280px;
+  /* D-557: one reading width for running text (max-w-measure). 1ch is the width
+     of "0", wider than Public Sans' average letter, so 58ch holds about 74
+     characters (measured); the 62-80ch values it replaced ran to about 82-100. */
+  --container-measure: 58ch;
   --spacing-gutter: clamp(20px, 5vw, 64px);
   --spacing-band: clamp(64px, 9vw, 120px);
 }
@@ -224,9 +228,19 @@
   img { max-width: 100%; height: auto; }
 }
 
+/* D-557 -- reduce motion means less movement, not no feedback. The old rule set
+   every transition to .01ms, so colour and fade changes vanished too. Now only
+   movement stops: transitions keep their colour, shadow and opacity changes and
+   drop transform, translate, scale and rotate (those still apply, instantly).
+   Animations, of which there are none today, end at once. Scripted scrolls ask
+   src/scripts/motion.ts. */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, opacity, box-shadow, visibility !important;
+  }
 }
 
 /* D-397 -- small labels and eyebrows in sentence case. These replace the

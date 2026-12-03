@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="600" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Describe the transformation fully</text>
+
+<rect x="20" y="110" width="600" height="460" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<line x1="106" y1="498" x2="106" y2="162" stroke="#e3eae9" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="162" y1="498" x2="162" y2="162" stroke="#e3eae9" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="218" y1="498" x2="218" y2="162" stroke="#e3eae9" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="274" y1="498" x2="274" y2="162" stroke="#e3eae9" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="330" y1="498" x2="330" y2="162" stroke="#e3eae9" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="386" y1="498" x2="386" y2="162" stroke="#e3eae9" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="442" y1="498" x2="442" y2="162" stroke="#e3eae9" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="498" y1="498" x2="498" y2="162" stroke="#e3eae9" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="554" y1="498" x2="554" y2="162" stroke="#e3eae9" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="72.40000000000003" y1="498" x2="587.5999999999999" y2="498" stroke="#e3eae9" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="72.40000000000003" y1="442" x2="587.5999999999999" y2="442" stroke="#e3eae9" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="72.40000000000003" y1="386" x2="587.5999999999999" y2="386" stroke="#e3eae9" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="72.40000000000003" y1="330" x2="587.5999999999999" y2="330" stroke="#e3eae9" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="72.40000000000003" y1="274" x2="587.5999999999999" y2="274" stroke="#e3eae9" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="72.40000000000003" y1="218" x2="587.5999999999999" y2="218" stroke="#e3eae9" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="72.40000000000003" y1="162" x2="587.5999999999999" y2="162" stroke="#e3eae9" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="61.19999999999999" y1="330" x2="604.4000000000001" y2="330" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="330" y1="520.4" x2="330" y2="139.6" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="604.4000000000001" y="352" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">x</text>
+<text x="340" y="153.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">y</text>
+<text x="106" y="350" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">−4</text>
+<text x="218" y="350" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">−2</text>
+<text x="442" y="350" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">2</text>
+<text x="554" y="350" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">4</text>
+<line x1="442" y1="274" x2="218" y2="386" stroke="#9aa6a4" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="554" y1="274" x2="106" y2="386" stroke="#9aa6a4" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="442" y1="218" x2="218" y2="442" stroke="#9aa6a4" stroke-width="2" stroke-dasharray="6 6"/>
+<polygon points="442,274 554,274 442,218" fill="#dce9e7" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="218,386 106,386 218,442" fill="#f6e2d6" stroke="#b5602e" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="330" cy="330" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="566" y="280" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke">(4, 1)</text>
+<text x="434" y="279" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke">(2, 1)</text>
+<text x="452" y="210" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke">(2, 2)</text>
+<text x="94" y="380" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke">(−4, −1)</text>
+<text x="208" y="376" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke">(−2, −1)</text>
+<text x="230" y="450" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke">(−2, −2)</text>
+<text x="346" y="360" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke">centre</text>
+<rect x="640" y="150" width="240" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="656" y="186" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Describe fully</text>
+<text x="656" y="222" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Same size: not an</text>
+<text x="656" y="248" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">enlargement.</text>
+<text x="656" y="274" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Same vertex order: not</text>
+<text x="656" y="300" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">a reflection.</text>
+<text x="656" y="326" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Sides reverse direction:</text>
+<text x="656" y="352" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">a half turn.</text>
+<text x="656" y="402" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">(x, y) → (−x, −y)</text>
+<text x="656" y="440" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Rotation of 180°</text>
+<text x="656" y="466" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">about (0, 0)</text>
+</svg>

@@ -134,6 +134,11 @@ A lever does not give something for nothing. The effort end moves through a larg
 
 Everyday force multipliers include a crowbar, a wheelbarrow, a bottle opener, a claw hammer pulling a nail, a spanner and scissors cutting near the hinge.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-moments-and-levers-oxfordaqa--01-lever.webp" width="900" height="610" alt="A bar balanced on a pivot. A large load acts downward close to the pivot on the left and a smaller effort acts downward far from the pivot on the right. The load distance and effort distance are marked, and the principle of moments gives effort times effort distance equals load times load distance." loading="lazy">
+  <figcaption>A small effort far from the pivot balances a larger load close to it; the price is that the effort moves further.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Using the distance along a bar when the force is not at right angles to it.

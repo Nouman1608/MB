@@ -117,6 +117,11 @@ They lie alternately above and below the root, closing in slowly: a **cobweb** p
 
 So **α = 1.895** to 3 decimal places. Notice how small f(1.8955) is: the root is very close to 1.8955, which is why checking the interval, not just rounding the iterates, matters.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p3-numerical-methods--01-staircase-iteration.webp" width="900" height="720" alt="The graphs of y = √(x + 3) and y = x near their meeting point, with the iteration x₀ = 2, x₁ = 2.2361, x₂ = 2.2882, x₃ = 2.2996 drawn as a staircase from one side towards the root (1 + √13)/2 = 2.3028." loading="lazy">
+  <figcaption>Iterating x = √(x + 3) from x₀ = 2 gives a staircase towards the positive root of x² − x − 3 = 0, which is 2.3028.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - **Not stating continuity** in a sign-change argument.

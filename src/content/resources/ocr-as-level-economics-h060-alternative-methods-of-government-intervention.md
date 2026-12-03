@@ -58,6 +58,11 @@ If the tax equals the marginal external cost, output falls towards the social op
 
 **Limits:** the external cost is hard to measure; inelastic demand means quantity falls little; taxes on necessities can be regressive; high taxes encourage smuggling or avoidance.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-alternative-methods-of-government-intervention--01-indirect-tax-and-diagram-rules.webp" width="900" height="685" alt="Supply and demand diagram. An indirect tax shifts the supply curve S up to S plus tax, raising the price buyers pay from P1 to Pb and cutting quantity from Q1 to Q2. Price kept by sellers Ps lies below P1. A shaded rectangle shows tax revenue as tax per unit times the new quantity. A card summarises what moves for subsidies, maximum and minimum prices, buffer stocks and permits." loading="lazy">
+  <figcaption>An indirect tax shifts supply up by the tax per unit; tax revenue is the tax per unit times the new quantity.</figcaption>
+</figure>
+
 ## 2. Subsidies
 
 A subsidy of £s per unit lowers firms' costs, so supply shifts down (right) by £s.

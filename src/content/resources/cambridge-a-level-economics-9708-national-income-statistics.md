@@ -88,6 +88,11 @@ Adding every sale gives 540 cu, which counts the cotton four times. Adding value
 
 When a question asks which measure better shows the **income** of a country's people, GNI is usually the stronger answer. When it asks about **production** or activity inside the country, GDP is.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-national-income-statistics--01-gdp-to-nni.webp" width="900" height="672" alt="Bridge chart in eight bars, not to scale. GDP at market prices plus net primary income from abroad gives GNI. GNI minus depreciation gives NNI at market prices. Subtracting taxes on products and adding subsidies on products gives NNI at basic prices." loading="lazy">
+  <figcaption>GDP plus net primary income is GNI; less depreciation is NNI; less taxes and plus subsidies on products gives basic prices.</figcaption>
+</figure>
+
 ## Market prices and basic prices
 
 A value at **market prices** is what buyers pay. It includes taxes on products and is reduced by subsidies on products. A value at **basic prices** is what producers receive.

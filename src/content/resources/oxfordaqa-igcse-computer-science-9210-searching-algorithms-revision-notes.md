@@ -84,6 +84,11 @@ ENDWHILE
 
 The loop ends when the item is found or the range is empty.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-searching-algorithms--01-binary-search-flow.webp" width="900" height="764" alt="Flowchart of an iterative binary search on a sorted list. Set low to 0, high to LEN(data) minus 1 and found to False. While low is at most high and not found, set mid to (low plus high) DIV 2 and compare data[mid] with the target. If data[mid] is less than the target, set low to mid plus 1. If it is greater, set high to mid minus 1. If it equals the target, set found to True and stop. The loop ends when the item is found or the range is empty, meaning the item is absent." loading="lazy">
+  <figcaption>Each pass compares the middle item with the target and discards the half that cannot contain it.</figcaption>
+</figure>
+
 ## Worked trace
 
 `data = [4, 9, 15, 22, 31, 38, 44, 57, 63]`, target **38**.

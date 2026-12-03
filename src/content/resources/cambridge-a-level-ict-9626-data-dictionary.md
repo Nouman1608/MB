@@ -73,6 +73,11 @@ Ask: **is it used in calculations, and what values can it hold?**
 - **Yes/no facts** such as "Member is paid up" are Boolean. They use less storage than text and cannot be misspelled.
 - **Dates** are date type, not text, so that they can be sorted by time and compared.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-data-dictionary--01-data-types.webp" width="900" height="482" alt="A table of the eight data types: text, alphanumeric, integer, decimal, currency, percentage, date and time, and Boolean. Each row gives what the type is used for and an example, such as product code AB1234 for alphanumeric and Yes/No for Boolean." loading="lazy">
+  <figcaption>The eight data types named in the syllabus, what each is used for, and an example field.</figcaption>
+</figure>
+
 ## Components of a data dictionary
 
 | Component | Meaning | Example |

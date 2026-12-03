@@ -92,6 +92,11 @@ Unemployment rate = unemployed / labour force x 100
 
 Reconciling: time demand policy, use supply-side policy to raise potential output; long-run productivity growth eases conflicts.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-economic-performance--04-output-gaps-and-conflicts.webp" width="900" height="567" alt="Two columns comparing output gaps. A negative output gap means spare capacity, unemployment above its normal level and weak inflationary pressure. A positive output gap means stretched resources, low unemployment, wages and prices pushed up and strong demand drawing in imports. An arrow shows that expanding aggregate demand closes the gap, lowering unemployment but raising inflation and imports." loading="lazy">
+  <figcaption>Closing a negative gap with higher demand helps unemployment but raises inflation and imports.</figcaption>
+</figure>
+
 ## Chains to learn
 
 - **World recession**: exports fall, AD shifts left, negative output gap widens, cyclical unemployment rises, demand-pull pressure eases, the current account may improve as imports fall with incomes.
@@ -107,6 +112,11 @@ Reconciling: time demand policy, use supply-side policy to raise potential outpu
 | Vacancies unfilled while unemployment is high | Structural | Training, mobility support |
 | Peaks each winter in tourist towns | Seasonal | Diversify local jobs |
 | Short spells between jobs | Frictional | Better job matching |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-economic-performance--02-types-of-unemployment.webp" width="900" height="697" alt="Four cards for types of unemployment. Seasonal: jobs that exist only at certain times of year, remedy diversifying local industries. Frictional: time spent moving between jobs, supply side, remedy better job information. Structural: decline of an industry or a skills or location mismatch, supply side, remedy retraining and help with moving. Cyclical: too little aggregate demand in a downturn, demand side, remedy raising aggregate demand." loading="lazy">
+  <figcaption>Each type of unemployment has its own cause and remedy.</figcaption>
+</figure>
 
 ## Exam traps
 

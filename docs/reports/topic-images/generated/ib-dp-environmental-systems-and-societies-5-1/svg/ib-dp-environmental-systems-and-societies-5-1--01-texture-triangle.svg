@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 780" width="900" height="780" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="780" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Soil texture triangle</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Three example samples, written as sand, silt and clay percentages</text>
+<rect x="20" y="110" width="860" height="640" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<line x1="242.0" y1="530.0" x2="658.0" y2="530.0" stroke="#d5dede" stroke-width="1.5"/>
+<line x1="606.0" y1="620.0" x2="398.0" y2="260.0" stroke="#d5dede" stroke-width="1.5"/>
+<line x1="294.0" y1="620.0" x2="502.0" y2="260.0" stroke="#d5dede" stroke-width="1.5"/>
+<line x1="294.0" y1="440.0" x2="606.0" y2="440.0" stroke="#d5dede" stroke-width="1.5"/>
+<line x1="502.0" y1="620.0" x2="346.0" y2="350.0" stroke="#d5dede" stroke-width="1.5"/>
+<line x1="398.0" y1="620.0" x2="554.0" y2="350.0" stroke="#d5dede" stroke-width="1.5"/>
+<line x1="346.0" y1="350.0" x2="554.0" y2="350.0" stroke="#d5dede" stroke-width="1.5"/>
+<line x1="398.0" y1="620.0" x2="294.0" y2="440.0" stroke="#d5dede" stroke-width="1.5"/>
+<line x1="502.0" y1="620.0" x2="606.0" y2="440.0" stroke="#d5dede" stroke-width="1.5"/>
+<line x1="398.0" y1="260.0" x2="502.0" y2="260.0" stroke="#d5dede" stroke-width="1.5"/>
+<line x1="294.0" y1="620.0" x2="242.0" y2="530.0" stroke="#d5dede" stroke-width="1.5"/>
+<line x1="606.0" y1="620.0" x2="658.0" y2="530.0" stroke="#d5dede" stroke-width="1.5"/>
+<polygon points="450,170 190,620 710,620" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round"/>
+<text x="230" y="535" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">20</text>
+<text x="606" y="644" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">20</text>
+<text x="514" y="265" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">20</text>
+<text x="282" y="445" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">40</text>
+<text x="502" y="644" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">40</text>
+<text x="566" y="355" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">40</text>
+<text x="334" y="355" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">60</text>
+<text x="398" y="644" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">60</text>
+<text x="618" y="445" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">60</text>
+<text x="386" y="265" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">80</text>
+<text x="294" y="644" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">80</text>
+<text x="670" y="535" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">80</text>
+<text x="450" y="154" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">100% clay</text>
+<text x="170" y="648" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">100% sand</text>
+<text x="730" y="648" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">100% silt</text>
+<text x="150" y="372" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Clay %</text>
+<text x="450" y="674" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Sand %</text>
+<text x="750" y="372" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Silt %</text>
+<circle cx="450.0" cy="530.0" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="307.0" cy="552.5" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="450.0" cy="350.0" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="450" y="330" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">Clay</text>
+<text x="450" y="382" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">20 sand, 20 silt, 60 clay</text>
+<text x="450" y="510" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">Loam</text>
+<text x="450" y="562" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">40 sand, 40 silt, 20 clay</text>
+<text x="307" y="586.5" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">Sandy loam</text>
+<text x="307" y="606.5" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke">70 sand, 15 silt, 15 clay</text>
+<text x="450" y="716" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Percentages of sand, silt and clay must add up to 100.</text>
+<text x="450" y="738" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Follow the clay line (parallel to the base) and the silt line; where they meet gives the class.</text>
+</svg>

@@ -58,6 +58,11 @@ Quick-recall notes for **9.1 Computational Thinking Skills** (AS content, mainly
 
 Example: a school bus app that shows arrival times needs stop names, stop order and timetable times; it does not need the driver's name, the bus colour or the exact road layout.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-computational-thinking-skills--01-abstraction-bus-app.webp" width="900" height="570" alt="For a school bus app that shows arrival times, the abstract model keeps stop names, stop order and timetable times. It leaves out the driver's name, the bus colour and the exact road layout." loading="lazy">
+  <figcaption>An abstract model of a school bus app keeps stop names, order and times, and leaves out the driver, bus colour and road layout.</figcaption>
+</figure>
+
 ## Decomposition in four lines
 
 - **Definition**: breaking a problem into smaller sub-problems, each easier to solve.

@@ -90,6 +90,11 @@ take different positions on different issues. Second, a label is only credited w
 by evidence from the source, such as the speaker's words, the solution they favour or the kind of
 value they use.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-1-1--01-evs-spectrum.webp" width="900" height="670" alt="Top panel: an environmental value system drawn as a system, with inputs (upbringing, religion, culture, education, media, peers, income, experience) leading to a process box labelled values, which leads to outputs (decisions, votes, purchases, lifestyles, arguments). Bottom panel: three columns for ecocentric, anthropocentric and technocentric positions, with deep ecologists and self-reliance soft ecologists under ecocentric, environmental managers under anthropocentric and cornucopians under technocentric." loading="lazy">
+  <figcaption>An environmental value system turns inputs into outputs through values, and its positions run from ecocentric to technocentric.</figcaption>
+</figure>
+
 ## Worldviews beyond the spectrum
 
 ### Political and economic systems

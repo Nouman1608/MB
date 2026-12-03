@@ -75,6 +75,11 @@ Suitability: one product, one country suits functional; many products suit produ
 - Span 5: 100 + 20 + 4 + 1 = **125 posts** = £5.0m; 5 levels.
 - The wider span saves **£2.76m** and speeds communication, but gives less supervision.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-organisational-design-and-human-resource-flow--01-span-of-control-cost.webp" width="900" height="578" alt="Two hierarchies for 500 operatives. A span of 10 needs 1, 5 and 50 managers: 56 management posts costing £2.24 million over 4 levels. A span of 5 needs 1, 4, 20 and 100 managers: 125 posts costing £5.0 million over 5 levels. The wider span saves £2.76 million." loading="lazy">
+  <figcaption>Span of 10 against span of 5 for 500 operatives, at £40,000 a management post.</figcaption>
+</figure>
+
 ## Centralisation, decentralisation and delegation
 
 | | Centralised | Decentralised |

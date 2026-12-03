@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Oat drinks: a rise in demand</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Qd = 300 − 8P, Qs = −60 + 12P</text>
+<line x1="110" y1="440" x2="810" y2="440" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="440" x2="110" y2="105" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="806" y="480" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity (thousand litres a week)</text><text x="96" y="93" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price (N$)</text>
+<text x="102" y="301" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">18</text>
+<text x="102" y="285" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">20</text>
+<text x="422" y="462" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">156</text>
+<text x="470" y="462" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">180</text>
+<text x="502" y="462" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">196</text>
+<line x1="110" y1="296" x2="502" y2="296" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="110" y1="280" x2="470" y2="280" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="422" y1="296" x2="422" y2="440" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="470" y1="280" x2="470" y2="440" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="502" y1="296" x2="502" y2="440" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<path d="M110,140 L710,440" fill="none" stroke="#2b5a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M150,120 L750,420" fill="none" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M110,400 L770,180" fill="none" stroke="#b5602e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="422" cy="296" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="470" cy="280" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="410" y="322" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">E0</text>
+<text x="484" y="268" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">E1</text>
+<text x="714" y="432" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">D0</text>
+<text x="756" y="410" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">D1</text>
+<text x="776" y="185" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">S</text>
+<line x1="434" y1="296" x2="496" y2="296" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text x="516" y="300" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Excess demand of 40 at P = 18</text>
+<rect x="50" y="500" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Demand rises by 40 at every price: Qd = 340 − 8P, so equilibrium moves from 18 to 20.</text><text x="70" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Quantity rises from 156 to 180 thousand litres; at 18 there is excess demand of 40.</text><text x="70" y="596" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Sellers raise the price: quantity supplied extends and quantity demanded contracts.</text>
+</svg>

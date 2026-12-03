@@ -86,6 +86,11 @@ Check by multiplying back: 8 × 3 × 7 × 11 = 1848.
 
 **Prime factorisation as a tool.** A number is a perfect square when every prime power is even, and a perfect cube when every power is a multiple of 3. So 3136 = 2⁶ × 7² is a square, with √3136 = 2³ × 7 = 56, but not a cube. And 1728 = 2⁶ × 3³ is a cube, with ∛1728 = 2² × 3 = 12.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-powers-and-roots--01-prime-factor-tree-540.webp" width="900" height="650" alt="A factor tree for 540 splitting off the primes 2, 2, 3, 3, 3 and ending in 5, giving 540 = 2 × 2 × 3 × 3 × 3 × 5 = 2² × 3³ × 5." loading="lazy">
+  <figcaption>Prime factorisation of 540: 540 = 2 × 2 × 3 × 3 × 3 × 5 = 2² × 3³ × 5.</figcaption>
+</figure>
+
 ## HCF and LCM (1.4 E)
 
 From the prime factorisations:

@@ -70,6 +70,11 @@ Platelets are **small fragments of cells** with no nucleus.
 
 Clotting **prevents blood loss** and **stops the entry of pathogens** through the wound.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-blood--01-clotting.webp" width="900" height="682" alt="Five boxes joined by downward arrows. One: a blood vessel is damaged. Two: platelets help start the clotting process. Three: soluble fibrinogen is converted to insoluble fibrin. Four: fibrin forms a mesh that traps red blood cells and forms a clot. Five: the clot prevents blood loss and stops pathogens entering." loading="lazy">
+  <figcaption>Platelets start clotting, and fibrin forms the mesh of the clot.</figcaption>
+</figure>
+
 ## Plasma
 
 Plasma is a pale yellow liquid, mostly water. It **transports** many substances in solution or suspension. The syllabus lists:

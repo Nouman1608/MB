@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 642" width="900" height="642" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="642" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Bearings and back bearings</text>
+
+<line x1="250" y1="390" x2="250" y2="200" stroke="#4a5568" stroke-width="3" marker-end="url(#ah)"/>
+<text x="260" y="198" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">N</text>
+<line x1="521.892336110995" y1="263.2145214777902" x2="521.892336110995" y2="133.21452147779019" stroke="#4a5568" stroke-width="3" marker-end="url(#ah)"/>
+<text x="531.892336110995" y="131.21452147779019" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">N</text>
+<line x1="250" y1="390" x2="521.892336110995" y2="263.2145214777902" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<path d="M250.0 300.0 A90 90 0 0 1 331.6 352.0" fill="none" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="306" y="282" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">065°</text>
+<path d="M521.9 203.2 A60 60 0 1 1 467.5 288.6" fill="none" stroke="#b5602e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="511.89233611099496" y="367.2145214777902" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">245°</text>
+<circle cx="250" cy="390" r="11" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="521.892336110995" cy="263.2145214777902" r="11" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="228" y="420" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">A</text>
+<text x="541.892336110995" y="257.2145214777902" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">B</text>
+<text x="640" y="150" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Bearing of B from A: 065°</text>
+<text x="640" y="182" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Bearing of A from B:</text>
+<text x="640" y="210" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">065° + 180° = 245°</text>
+<rect x="60" y="480" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="516" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A bearing is measured clockwise from north and written with three figures.</text><text x="80" y="546" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Back bearing: add or subtract 180°.</text><text x="80" y="576" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Scale 1 : 50 000: 1 cm is 500 m, so 6.4 cm on the map is 6.4 × 0.5 = 3.2 km.</text>
+</svg>

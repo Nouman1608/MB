@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 772" width="900" height="772" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="772" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Scalars and vectors</text>
+
+<rect x="60" y="100" width="380" height="285" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="250" y="140" font-size="23" font-weight="700" fill="#2e6b62" text-anchor="middle">Scalars</text>
+<text x="250" y="164" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">magnitude only</text>
+<text x="88" y="202" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">distance, speed</text>
+<text x="88" y="233" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">mass</text>
+<text x="88" y="264" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">time, temperature</text>
+<text x="88" y="295" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">energy, work, power</text>
+<text x="88" y="326" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">pressure, density</text>
+<text x="88" y="357" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">volume, charge</text>
+<rect x="460" y="100" width="380" height="285" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="650" y="140" font-size="23" font-weight="700" fill="#b5602e" text-anchor="middle">Vectors</text>
+<text x="650" y="164" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">magnitude and direction</text>
+<text x="488" y="202" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">displacement, velocity</text>
+<text x="488" y="233" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">weight (and every other force)</text>
+<text x="488" y="264" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">acceleration</text>
+<text x="488" y="295" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">momentum</text>
+<text x="488" y="326" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">electric field strength,</text>
+<text x="488" y="357" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">gravitational field strength</text>
+<rect x="90" y="440" width="230" height="110" rx="55" fill="#e9edf0" stroke="#1e2a44" stroke-width="4"/>
+<line x1="250" y1="440" x2="150" y2="440" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<circle cx="205" cy="440" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="205" y="425" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">start = finish</text>
+<text x="205" y="503" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">one lap</text>
+<text x="375" y="473" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">distance travelled = 400 m</text>
+<text x="375" y="513" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">displacement = zero</text>
+<rect x="60" y="580" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="616" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Scalars add arithmetically; vectors add tip to tail.</text><text x="80" y="646" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Pressure is a scalar: it acts in all directions at a point in a fluid.</text><text x="80" y="676" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Energy and work are scalars, even though work is calculated from force and displacement.</text><text x="80" y="706" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Current is treated as a scalar: currents at a junction add as numbers.</text>
+</svg>

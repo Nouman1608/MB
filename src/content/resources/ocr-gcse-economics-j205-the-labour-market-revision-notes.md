@@ -60,6 +60,11 @@ Wage above equilibrium → surplus of workers → wages fall
 
 **Worked reminder.** Demand for electricians shifts right by 200 at every wage. At the old £20 an hour there are 1,200 jobs and 1,000 willing workers: a shortage of **200**, so wages rise until the market clears.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-the-labour-market--01-wage-determination.webp" width="900" height="556" alt="Labour market diagram with wage on the vertical axis. Downward-sloping demand for labour meets upward-sloping supply at the equilibrium wage W1. Below W1 there is a shortage of workers and wages rise; above W1 there is a surplus of workers and wages fall." loading="lazy">
+  <figcaption>The equilibrium wage is where the demand for labour equals the supply of labour.</figcaption>
+</figure>
+
 ## Factors shifting labour demand
 
 - Demand for the product.

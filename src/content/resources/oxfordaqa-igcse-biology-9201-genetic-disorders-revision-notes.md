@@ -63,6 +63,11 @@ For genetic variation and monohybrid inheritance, see the [Genetic variation, mo
 The probability applies to **each child separately**. It does not mean that exactly one in four children will be
 affected.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-genetic-disorders--01-genetic-diagrams.webp" width="900" height="624" alt="Three Punnett squares: polydactyly Dd by dd, cystic fibrosis Cc by Cc and sickle cell anaemia Hh by hh, with affected, carrier and unaffected genotypes coloured and the probabilities 1/2, 1/4 and 1/2." loading="lazy">
+  <figcaption>Genetic diagrams for polydactyly, cystic fibrosis and sickle cell anaemia.</figcaption>
+</figure>
+
 ## Working out inheritance from a family
 
 - Two **unaffected** parents with an **affected** child: the allele is **recessive** and both parents are carriers.
@@ -86,6 +91,11 @@ Worked reminder: cystic fibrosis affects about 1 in 2 500 babies. In a year with
 - Body cells normally have **46** chromosomes (23 pairs). A person with Down's syndrome has **47**.
 - Gametes have 23 chromosomes; a gamete with 24 joins with a normal gamete (23): 24 + 23 = 47.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-genetic-disorders--04-chromosome-count.webp" width="900" height="632" alt="Chromosome counts: a gamete of 23 plus 1 equals 24 joined to a normal gamete of 23 gives 47; two normal gametes give 46." loading="lazy">
+  <figcaption>Counting chromosomes: an extra chromosome gives 47 in the body cells.</figcaption>
+</figure>
+
 ## Drawing a genetic diagram: checklist
 
 1. Write the key: which letter stands for which allele (capital for dominant).
@@ -104,6 +114,11 @@ is cc, so the probability of an affected child is **1/4**. Two of four are Cc, s
 - A square is a male and a circle is a female (if the question uses those symbols); shaded means affected.
 - Look for two unaffected parents with an affected child: this proves the allele is recessive.
 - Remember that unaffected people in the tree can still be carriers.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-genetic-disorders--03-inheritance-pattern.webp" width="900" height="674" alt="Table of parent and child outcomes and a small family tree showing two unaffected parents with an affected child, which shows a recessive allele." loading="lazy">
+  <figcaption>Two unaffected parents with an affected child show a recessive allele.</figcaption>
+</figure>
 
 ## Interpreting data on disorders
 

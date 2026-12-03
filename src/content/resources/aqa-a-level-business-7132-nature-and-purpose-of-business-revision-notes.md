@@ -95,6 +95,11 @@ Analysis points:
 - High fixed costs make profit very sensitive to falls in volume.
 - Profit is not cash.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-nature-and-purpose-of-business--01-profit-build-up.webp" width="900" height="628" alt="Profit equals revenue minus total costs. Revenue is price times quantity sold. Total costs are fixed costs plus variable costs. Fixed costs do not change with output in the short run; variable costs change directly with output." loading="lazy">
+  <figcaption>How profit is measured: revenue, fixed costs and variable costs.</figcaption>
+</figure>
+
 ## Fixed or variable? Quick classification
 
 | Cost | Usually | Why |

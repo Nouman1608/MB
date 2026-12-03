@@ -120,6 +120,11 @@ Harlan Motors repaints its showroom for 2,500 and debits the cost to the premise
 
 If the owner draws extra money believing profit was higher, the business may be left short of cash.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-capital-expenditure-and-revenue-expenditure--01-capital-vs-revenue.webp" width="900" height="610" alt="Comparison of capital and revenue expenditure. Capital: debit a non-current asset account, shown in the statement of financial position, benefits several periods, charged to profit through depreciation. Revenue: debit an expense account, shown in the income statement in full this period, benefits this period only. Example: equipment of 5,000 on a 5-year straight line with nil residual value is expensed in Year 1; Year 1 profit is understated by 4,000 and Years 2 to 5 are each overstated by 1,000." loading="lazy">
+  <figcaption>Where capital and revenue expenditure go, and what expensing a 5,000 asset does to profit.</figcaption>
+</figure>
+
 ## Exam technique
 
 - **Explain the terms**: define each, then add how it is recorded (asset account and statement of financial position; expense account and income statement).

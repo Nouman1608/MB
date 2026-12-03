@@ -69,6 +69,11 @@ Condensed recall for **9.3 Hazards resulting from atmospheric disturbances** (Ca
 
 **Tornado:** instability + wind shear + lift; horizontal rolling tilted upright by updraught into a mesocyclone; rear downdraught helps bring rotation to the ground.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-hazards-resulting-from-atmospheric-disturbances--01-cyclone-heat-engine.webp" width="900" height="580" alt="Flow diagram of cyclone development: warm sea evaporation, moist air converges and rises, condensation releases latent heat and warms the core, surface pressure falls, more air is drawn in and the cycle repeats. The Coriolis effect spins the inflow into a spiral and the eye forms. A strip below shows stages by sustained wind: depression below 63 km per hour, tropical storm 63 to 118, hurricane, typhoon or cyclone 119 and above." loading="lazy">
+  <figcaption>A tropical cyclone as a heat engine, with the wind-speed stages: below 63, 63-118, and 119 km per hour and above.</figcaption>
+</figure>
+
 ## Examples at a glance
 
 | Event | Main hazard | Point to remember |

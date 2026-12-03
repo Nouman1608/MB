@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 672" width="900" height="672" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="672" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Average cost is AFC plus AVC</text>
+
+<text x="60" y="112" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Print shop: fixed costs 600 a week; cost per order (average cost = AFC + AVC)</text>
+<text x="60" y="186" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">100 orders</text>
+<rect x="190" y="150" width="306" height="52" rx="0" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="343" y="183" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">AVC 9.00</text>
+<rect x="496" y="150" width="204" height="52" rx="0" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="598" y="183" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">AFC 6.00</text>
+<text x="714" y="184" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">AC = 15.00</text>
+<text x="60" y="266" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">150 orders</text>
+<rect x="190" y="230" width="312.79999999999995" height="52" rx="0" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="346.4" y="263" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">AVC 9.20</text>
+<rect x="502.79999999999995" y="230" width="136" height="52" rx="0" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="570.8" y="263" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">AFC 4.00</text>
+<text x="652.8" y="264" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">AC = 13.20</text>
+<text x="60" y="346" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">200 orders</text>
+<rect x="190" y="310" width="340" height="52" rx="0" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="360" y="343" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">AVC 10.00</text>
+<rect x="530" y="310" width="102" height="52" rx="0" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="581" y="343" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">AFC 3.00</text>
+<text x="646" y="344" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">AC = 13.00  (lowest)</text>
+<text x="60" y="426" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">250 orders</text>
+<rect x="190" y="390" width="380.79999999999995" height="52" rx="0" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="380.4" y="423" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">AVC 11.20</text>
+<rect x="570.8" y="390" width="81.6" height="52" rx="0" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="611.5999999999999" y="423" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">AFC 2.40</text>
+<text x="666.4" y="424" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">AC = 13.60</text>
+<rect x="60" y="480" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="516" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Fixed cost never changes in the short run, so AFC falls as output rises:</text><text x="80" y="546" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">600 / 100 = 6.00 at 100 orders and 600 / 200 = 3.00 at 200 orders.</text><text x="80" y="576" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Check any row with AC = AFC + AVC: at 150 orders, 4.00 + 9.20 = 13.20.</text><text x="80" y="606" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Average cost is lowest in this table at 200 orders.</text>
+</svg>

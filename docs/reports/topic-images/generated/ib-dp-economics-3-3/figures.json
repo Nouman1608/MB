@@ -1,0 +1,38 @@
+[
+ {
+  "file": "ib-dp-economics-3-3--01-unemployment-rate-discouraged-workers.webp",
+  "width": 900,
+  "height": 628,
+  "after": "### Why the official rate can mislead",
+  "alt": "Bar chart for Sorvik. The official unemployment rate is 1.26 million divided by a labour force of 18.0 million, 7.0%. Including 0.3 million discouraged workers the rate is about 8.5%.",
+  "caption": "Counting discouraged workers raises Sorvik’s unemployment rate from 7.0% to about 8.5%.",
+  "bytes": 93292
+ },
+ {
+  "file": "ib-dp-economics-3-3--02-types-of-unemployment.webp",
+  "width": 900,
+  "height": 638,
+  "after": "### Types and the natural rate",
+  "alt": "Four boxes: frictional, seasonal, structural and cyclical (demand-deficient) unemployment. The first three together make the natural rate of unemployment. Structural unemployment calls for supply-side measures such as retraining; cyclical unemployment calls for demand-side policy.",
+  "caption": "The natural rate is frictional, seasonal and structural unemployment; cyclical unemployment is extra.",
+  "bytes": 95710
+ },
+ {
+  "file": "ib-dp-economics-3-3--03-phillips-curves.webp",
+  "width": 900,
+  "height": 638,
+  "after": "## Relationships between unemployment and inflation",
+  "alt": "Phillips curve diagram with unemployment on the horizontal axis and inflation on the vertical axis. A downward-sloping short-run curve SRPC1 and a vertical long-run curve at the natural rate. Pushing unemployment below the natural rate moves the economy up SRPC1 to higher inflation; expectations then shift the curve up to SRPC2, and unemployment returns to the natural rate at higher inflation.",
+  "caption": "There is no lasting trade-off: unemployment returns to the natural rate at higher inflation.",
+  "bytes": 103068
+ },
+ {
+  "file": "ib-dp-economics-3-3--04-debt-to-gdp-and-servicing.webp",
+  "width": 900,
+  "height": 608,
+  "after": "## A sustainable level of government debt",
+  "alt": "Two bars for Sorvik. This year debt is 540 billion sors and nominal GDP 900 billion, a ratio of 60%. Next year debt is 576 billion and nominal GDP 945 billion, a ratio of about 61.0%. Debt servicing at 4% costs 21.6 billion sors, or 2.4% of GDP.",
+  "caption": "A deficit adds to debt, but the ratio also depends on how fast nominal GDP grows.",
+  "bytes": 104134
+ }
+]

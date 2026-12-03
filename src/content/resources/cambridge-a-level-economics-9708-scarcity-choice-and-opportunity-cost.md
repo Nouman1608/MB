@@ -96,6 +96,11 @@ The capital-intensive method is cheaper, so it uses fewer resources for the same
 
 The three questions are answered differently in market, planned and mixed economies, which is the subject of 1.4.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-scarcity-choice-and-opportunity-cost--01-opportunity-cost-and-allocation.webp" width="900" height="640" alt="Three alternatives ranked: the best alternative is chosen, the next best is given up and is the opportunity cost, and the third is not counted. Below, the three basic questions of resource allocation: what (which goods and services, in what quantities), how (which methods and factor combinations) and for whom (who receives the output). At the margin, keep going while extra benefit is at least as large as extra cost." loading="lazy">
+  <figcaption>Opportunity cost is the next best alternative only; every economy must also decide what, how and for whom.</figcaption>
+</figure>
+
 ## Linking 1.1 to later topics
 
 - The **production possibility curve** (1.5) is a diagram of scarcity, choice and opportunity cost for a whole economy.

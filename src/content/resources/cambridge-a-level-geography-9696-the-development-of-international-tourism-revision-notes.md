@@ -102,6 +102,11 @@ These notes condense section 13.3, The development of international tourism, of 
 
 **Verdict:** good description and warning; poor predictor.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-the-development-of-international-tourism--01-butler-life-cycle.webp" width="900" height="570" alt="Schematic S-shaped curve of visitor numbers over time through Butler’s stages: exploration, involvement, development, consolidation and stagnation, after which three outcomes branch off: rejuvenation, stabilisation or decline. A note records Plog: allocentric travellers arrive early and psychocentric travellers arrive at the mass stage." loading="lazy">
+  <figcaption>Butler’s life cycle model: five stages, then rejuvenation, stabilisation or decline. Schematic, not to scale.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

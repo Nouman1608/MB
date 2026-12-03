@@ -80,6 +80,11 @@ Example: 900 of 3 000 cells in S; cycle 24 h
 900 / 3 000 = 0.30 -> 0.30 x 24 = 7.2 h
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-replication-and-division-of-nuclei-and-cells-cambridge--01-cell-cycle-phases.webp" width="900" height="605" alt="Cycle diagram of the cell cycle. G1: growth, protein synthesis including enzymes for replication, and organelles made. S: DNA replication, so one chromatid becomes two. G2: further growth and proteins for division, such as spindle proteins, made. Mitosis: nuclear division into two identical nuclei. Cytokinesis: the cytoplasm divides. An arrow returns to G1 in each daughter cell. DNA content per cell is 1 unit in G1, rises through S, is 2 units in G2 and mitosis, and is 1 unit in each daughter cell." loading="lazy">
+  <figcaption>The cell cycle runs G1, S, G2, mitosis and cytokinesis, then returns to G1.</figcaption>
+</figure>
+
 ## 5.1.4 Telomeres
 
 1. DNA polymerase adds nucleotides only to the 3′ end.

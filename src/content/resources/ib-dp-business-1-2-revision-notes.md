@@ -58,6 +58,11 @@ Debts minus the money raised from selling business assets = the shortfall.
 
 *Reminder.* Debts 50,000; assets sell for 18,000. Shortfall 32,000. A sole trader owes it personally; a company shareholder who invested 10,000 loses only that 10,000.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-1-2--01-liability-test.webp" width="900" height="615" alt="Diagram of the liability money test. Debts minus money raised from selling business assets gives the shortfall. With unlimited liability, as for a sole trader in general, the owner is personally responsible for the shortfall. With limited liability in a company, which is a separate legal entity, the owner loses only the amount invested and creditors bear the rest." loading="lazy">
+  <figcaption>The money test: unlimited liability leaves the shortfall with the owner, limited liability with the creditors.</figcaption>
+</figure>
+
 ## Social enterprises
 
 | Group in the guide | Type | Key point |
@@ -73,6 +78,11 @@ Debts minus the money raised from selling business assets = the shortfall.
 - Public sector company: political aims against efficiency.
 - Cooperative: democracy against speed and access to finance.
 - NGO: dependence on funding and difficulty proving impact.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-1-2--02-social-enterprise-groups.webp" width="900" height="768" alt="Diagram of social enterprises. For-profit: private sector company with a social purpose, public sector company and cooperative, each with a typical tension. Non-profit: the NGO, independent of government, which keeps any surplus for its mission and faces funding uncertainty, accountability and impact measurement challenges." loading="lazy">
+  <figcaption>Social enterprises: three for-profit types and the non-profit NGO, with the typical tension of each.</figcaption>
+</figure>
 
 ## Choosing a form: criteria
 

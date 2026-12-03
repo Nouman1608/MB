@@ -64,6 +64,11 @@ Further changes that sociologists link to girls' improvement:
 
 **Evaluation.** Liberal feminists read these changes as real progress. Radical feminists point out that higher attainment has not removed patriarchy: gendered subject routes persist, and women remain under-represented at the top of many occupations.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-gender-educational-attainment--01-wider-social-changes.webp" width="900" height="544" alt="Wider social changes and girls’ attainment. A table with columns Evidence, Finding. Sharpe, Just Like a Girl (1976; 1994); Girls’ priorities shifted from love, marriage, husbands and children to jobs, careers and independence. Wilkinson, No Turning Back (1994); “Genderquake”: young women’s values shifted towards independence and paid work. Labour market; Growth in service and professional jobs open to women. Family; Rising divorce, later marriage: independence matters more. Policy and ideas; Equal opportunities; feminism reaching schools and media. Feminist split: liberal feminists see real progress; radical feminists stress continuing patriarchy in subject routes and occupations." loading="lazy">
+  <figcaption>Wider social changes help explain changing female expectations.</figcaption>
+</figure>
+
 ## The crisis of masculinity
 
 The crisis of masculinity argument links boys' under-achievement to economic change. As traditional manual jobs declined, the breadwinner identity that once required few qualifications lost its foundation. Some boys, especially working-class boys, may see little point in schooling if they cannot picture a future it leads to.

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 712" width="900" height="712" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="712" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Three types of business entity</text>
+
+<rect x="50" y="110" width="250" height="440" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="175" y="150" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Sole trader</text>
+<text x="68" y="190" font-size="12" font-weight="700" fill="#4a5568" text-anchor="start">OWNERSHIP</text>
+<text x="68" y="214" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">One owner</text>
+<text x="68" y="278" font-size="12" font-weight="700" fill="#4a5568" text-anchor="start">LEGAL FORM</text>
+<text x="68" y="302" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Not separate from the</text>
+<text x="68" y="323" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">owner in law</text>
+<text x="68" y="366" font-size="12" font-weight="700" fill="#4a5568" text-anchor="start">LIABILITY</text>
+<text x="68" y="390" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Unlimited liability</text>
+<text x="68" y="454" font-size="12" font-weight="700" fill="#4a5568" text-anchor="start">CONTINUITY</text>
+<text x="68" y="478" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Ends if the owner dies or</text>
+<text x="68" y="499" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">retires</text>
+<rect x="325" y="110" width="250" height="440" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="450" y="150" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">Partnership</text>
+<text x="343" y="190" font-size="12" font-weight="700" fill="#4a5568" text-anchor="start">OWNERSHIP</text>
+<text x="343" y="214" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Usually two or more</text>
+<text x="343" y="235" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">partners</text>
+<text x="343" y="278" font-size="12" font-weight="700" fill="#4a5568" text-anchor="start">LEGAL FORM</text>
+<text x="343" y="302" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Not separate from the</text>
+<text x="343" y="323" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">partners in law</text>
+<text x="343" y="366" font-size="12" font-weight="700" fill="#4a5568" text-anchor="start">LIABILITY</text>
+<text x="343" y="390" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Unlimited, and partners</text>
+<text x="343" y="411" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">are jointly liable</text>
+<text x="343" y="454" font-size="12" font-weight="700" fill="#4a5568" text-anchor="start">CONTINUITY</text>
+<text x="343" y="478" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Changes when a partner</text>
+<text x="343" y="499" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">joins, leaves or dies</text>
+<rect x="600" y="110" width="250" height="440" rx="16" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3.5"/>
+<text x="725" y="150" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">Limited company</text>
+<text x="618" y="190" font-size="12" font-weight="700" fill="#4a5568" text-anchor="start">OWNERSHIP</text>
+<text x="618" y="214" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Shareholders; directors</text>
+<text x="618" y="235" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">manage</text>
+<text x="618" y="278" font-size="12" font-weight="700" fill="#4a5568" text-anchor="start">LEGAL FORM</text>
+<text x="618" y="302" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">A separate legal entity</text>
+<text x="618" y="366" font-size="12" font-weight="700" fill="#4a5568" text-anchor="start">LIABILITY</text>
+<text x="618" y="390" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Limited to the amount</text>
+<text x="618" y="411" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">agreed for shares</text>
+<text x="618" y="454" font-size="12" font-weight="700" fill="#4a5568" text-anchor="start">CONTINUITY</text>
+<text x="618" y="478" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Continues despite changes</text>
+<text x="618" y="499" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">in shareholders</text>
+<rect x="50" y="580" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="616" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The business entity concept separates owner and business for accounting in every case.</text><text x="70" y="646" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">In law only a company is separate, so creditors of a sole trader can still claim private assets.</text>
+</svg>

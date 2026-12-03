@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 686" width="900" height="686" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="686" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Polymers: very large molecules</text>
+
+<rect x="50" y="100" width="470" height="430" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Poly(ethene): the repeat unit</text>
+<line x1="135" y1="290" x2="455" y2="290" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="235" y1="210" x2="235" y2="370" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="335" y1="210" x2="335" y2="370" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<circle cx="235" cy="210" r="17" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="235" y="216" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">H</text>
+<circle cx="235" cy="370" r="17" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="235" y="376" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">H</text>
+<circle cx="335" cy="210" r="17" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="335" y="216" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">H</text>
+<circle cx="335" cy="370" r="17" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="335" y="376" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">H</text>
+<circle cx="235" cy="290" r="20" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text x="235" y="297" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="335" cy="290" r="20" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text x="335" y="297" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<path d="M195,175 L175,175 L175,405 L195,405" fill="none" stroke="#b5602e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M375,175 L395,175 L395,405 L375,405" fill="none" stroke="#b5602e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="404" y="428" font-size="28" font-weight="700" fill="#b5602e" text-anchor="start" font-style="italic">n</text>
+<text x="285" y="464" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Repeat unit: C<tspan font-size="75%" baseline-shift="-22%">2</tspan>H<tspan font-size="75%" baseline-shift="-22%">4</tspan></text>
+<text x="285" y="494" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">The bond lines pass through the brackets.</text>
+<rect x="550" y="100" width="300" height="430" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="568" y="134" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">Reading a polymer diagram</text>
+<text x="570" y="166" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Square brackets</text>
+<text x="570" y="187.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">round the repeat unit.</text>
+<text x="570" y="221.2" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">The letter n</text>
+<text x="570" y="242.79999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">after the second bracket: a</text>
+<text x="570" y="264.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">very large number of repeat</text>
+<text x="570" y="286" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">units.</text>
+<text x="570" y="319.6" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Strong covalent bonds</text>
+<text x="570" y="341.20000000000005" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">link the atoms along each</text>
+<text x="570" y="362.80000000000007" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">molecule.</text>
+<text x="570" y="396.4000000000001" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Intermolecular forces</text>
+<text x="570" y="418.0000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">between the very large</text>
+<text x="570" y="439.60000000000014" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">molecules are relatively</text>
+<text x="570" y="461.20000000000016" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">strong, so a polymer is a</text>
+<text x="570" y="482.8000000000002" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">solid at room temperature.</text>
+<rect x="50" y="554" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="590" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A polymer is separate long molecules. A giant covalent structure is one</text><text x="70" y="620" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">continuous network.</text>
+</svg>

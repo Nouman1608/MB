@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 565" width="900" height="565" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="565" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Is work being done?</text>
+
+<rect x="30" y="110" width="270" height="270" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="315" y="110" width="270" height="270" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="600" y="110" width="270" height="270" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="165" y="142" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Force and movement</text>
+<text x="165" y="162" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">along the line of action</text>
+<rect x="80" y="240" width="90" height="56" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/>
+<line x1="170" y1="268" x2="245" y2="268" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/>
+<text x="210" y="256" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">F</text>
+<line x1="80" y1="325" x2="245" y2="325" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="162" y="348" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">s (movement)</text>
+<text x="165" y="374" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">YES: W = F s</text>
+<text x="450" y="142" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Force, but no movement</text>
+<text x="450" y="162" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">e.g. holding a bag still</text>
+<rect x="405" y="240" width="90" height="56" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/>
+<line x1="450" y1="238" x2="450" y2="188" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/>
+<text x="467" y="218" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">F</text>
+<text x="450" y="334" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">no displacement</text>
+<text x="450" y="374" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">NO work done</text>
+<text x="735" y="142" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Movement at right angles</text>
+<text x="735" y="162" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">e.g. carrying a bag level</text>
+<rect x="650" y="240" width="90" height="56" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/>
+<line x1="695" y1="238" x2="695" y2="188" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/>
+<text x="712" y="218" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">F</text>
+<line x1="650" y1="325" x2="815" y2="325" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="732" y="348" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">movement</text>
+<text x="735" y="374" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">NO work by F</text>
+<rect x="30" y="400" width="840" height="140" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="50" y="435" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Work done = energy transferred. W = F s: joules (J) = newtons (N) × metres (m); 1 N m = 1 J.</text>
+<text x="50" y="466" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Three checks: is there a force? does the object move? does it move along the force’s line of action?</text>
+<text x="50" y="492" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">All three yes: work is done by that force. Any no: it is not.</text>
+<text x="50" y="520" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Convert units first: kN, kJ, MJ, cm, mm, km to N, J, m.</text>
+</svg>

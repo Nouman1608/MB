@@ -48,6 +48,11 @@ These notes condense sub-topic 4.2, Movement into and out of cells, of the Cambr
 
 **Example (invented):** ions reach 60 mmol dm⁻³ inside cells in a 4 mmol dm⁻³ solution: 60 ÷ 4 = 15 times higher, so uptake is against the gradient.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-movement-into-and-out-of-cells--01-six-transport-processes.webp" width="900" height="609" alt="A table of six processes with gradient, protein and ATP. Simple diffusion: down the gradient, no protein, no ATP. Facilitated diffusion: down the gradient, channel or carrier protein, no ATP. Osmosis: water from higher to lower water potential, protein not required, no ATP. Active transport: against the gradient, carrier protein, uses ATP. Endocytosis: bulk in, in vesicles, no protein, uses ATP. Exocytosis: bulk out as vesicles fuse, no protein, uses ATP." loading="lazy">
+  <figcaption>Only active transport, endocytosis and exocytosis need ATP.</figcaption>
+</figure>
+
 ## 4.2.3 SA:V formulas
 
 ```

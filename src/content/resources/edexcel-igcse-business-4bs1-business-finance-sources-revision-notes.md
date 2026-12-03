@@ -66,6 +66,11 @@ These meanings are standard teaching; the specification names the sources withou
 | Venture capital | External | Risky high-growth start-ups | Investor takes part of the business and expects high returns |
 | Crowdfunding | External | Start-ups with an appealing idea | Uncertain; may raise nothing if the target is missed |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-business-finance-sources--01-internal-external.webp" width="900" height="660" alt="Tree diagram of sources of finance. Internal sources, from within the business or its owner: personal savings, retained profit, selling assets. External sources, from outside the business: overdraft, trade payables, loan capital, share capital including flotation, venture capital, crowdfunding. Overdraft and trade payables suit short-term needs. Only companies issue shares and only public limited companies can float on a stock market." loading="lazy">
+  <figcaption>Internal and external sources of finance named in the specification (3.1.2 and 3.1.3).</figcaption>
+</figure>
+
 ## 4. Choosing checklist
 
 Use these five tests on any case:

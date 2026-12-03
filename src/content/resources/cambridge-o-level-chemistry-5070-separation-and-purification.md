@@ -65,6 +65,11 @@ The solution is heated in a flask. The solvent boils, and its vapour passes into
 - Cold water enters the condenser at the **bottom** and leaves at the top, so the condenser stays full of cold water.
 - Anti-bumping granules give smooth boiling.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-separation-and-purification--01-simple-distillation.webp" width="900" height="736" alt="Simple distillation apparatus. A flask of boiling solution is heated from below. A thermometer in the neck has its bulb level with the side arm, so it measures the temperature of the vapour that is distilling. The side arm leads to a sloping condenser with cooling water entering at the bottom end and leaving at the top end, so the condenser fills completely with cold water. Condensed liquid, the distillate, drips into a beaker at the lower end of the condenser." loading="lazy">
+  <figcaption>Simple distillation: thermometer bulb at the side arm; water in at the bottom of the condenser, out at the top.</figcaption>
+</figure>
+
 ### Fractional distillation
 
 Used for miscible liquids with different boiling points, such as ethanol (boiling point 78 °C) and water (100 °C). A **fractionating column** is placed between the flask and the condenser. Vapour rises up the column, condensing and re-evaporating many times on the large surface inside; the liquid with the lower boiling point reaches the top first. The thermometer reading stays almost constant while one liquid distils, then rises; the receiver is changed to collect the next fraction. The same principle separates petroleum into fractions in industry.

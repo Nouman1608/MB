@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 572" width="900" height="572" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="572" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Treating phobias: SD and flooding</text>
+
+<rect x="50" y="110" width="385" height="270" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="242" y="146" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Systematic desensitisation</text>
+<text x="75" y="185" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">1. Learn a relaxation technique</text>
+<text x="75" y="215" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">2. Build an anxiety hierarchy,</text>
+<text x="75" y="245" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">    least to most frightening</text>
+<text x="75" y="275" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">3. Climb the hierarchy, moving on</text>
+<text x="75" y="305" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">    only when relaxed at each step</text>
+<text x="242" y="355" font-size="13" font-weight="700" fill="#2e6b62" text-anchor="middle">Reciprocal inhibition: fear and relaxation cannot coexist</text>
+<rect x="465" y="110" width="385" height="270" rx="16" fill="#f3d9c8" stroke="#b5602e" stroke-width="3.5"/>
+<text x="657" y="146" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">Flooding</text>
+<text x="490" y="185" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">1. Face the most frightening</text>
+<text x="490" y="215" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">    situation straight away</text>
+<text x="490" y="245" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">2. One long session, no escape</text>
+<text x="490" y="275" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">3. Fear peaks, then subsides</text>
+<text x="490" y="305" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">    (extinction)</text>
+<text x="657" y="355" font-size="13" font-weight="700" fill="#b5602e" text-anchor="middle">Learns the stimulus is harmless</text>
+<rect x="50" y="410" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="446" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">SD suits a wide range of patients, who control the pace.</text><text x="70" y="476" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Flooding is quicker and cheaper but highly distressing; some drop out.</text><text x="70" y="506" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Both are exposure therapies based on how the phobia was learned.</text>
+</svg>

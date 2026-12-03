@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 676" width="900" height="676" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="676" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Titration: set-up and calculation</text>
+
+<rect x="50" y="100" width="400" height="450" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Titration apparatus</text>
+<rect x="130" y="160" width="40" height="150" rx="3" fill="#e8f0f8" stroke="#1e2a44" stroke-width="3"/>
+<line x1="130" y1="178" x2="150" y2="178" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="130" y1="197" x2="142" y2="197" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="130" y1="216" x2="150" y2="216" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="130" y1="235" x2="142" y2="235" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="130" y1="254" x2="150" y2="254" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="130" y1="273" x2="142" y2="273" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="130" y1="292" x2="150" y2="292" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<rect x="142" y="310" width="16" height="12" rx="2" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="150" y1="322" x2="150" y2="352" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<path d="M135,375 L135,405 L85,485 L215,485 L165,405 L165,375" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
+<path d="M110,445 L190,445 L215,485 L85,485 Z" fill="#f3d9c8" stroke="none"/>
+<rect x="70" y="485" width="160" height="14" rx="2" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="75" y="522" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">White tile</text>
+<text x="200" y="190" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Burette:</text>
+<text x="200" y="214" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">acid</text>
+<text x="200" y="244" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Read the bottom of</text>
+<text x="200" y="264" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">the meniscus at eye level</text>
+<text x="242" y="440" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Conical flask:</text>
+<text x="242" y="464" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">25.0 cm³ of alkali</text>
+<text x="242" y="488" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">plus a few drops</text>
+<text x="242" y="508" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">of indicator</text>
+<rect x="470" y="100" width="380" height="450" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="488" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Calculation in four steps</text>
+<text x="488" y="176" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">1. Moles known = c × V (V in dm³)</text>
+<text x="488" y="198.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">2. Use the mole ratio from the</text>
+<text x="488" y="220.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">equation</text>
+<text x="488" y="243.20000000000002" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">3. Moles unknown</text>
+<text x="488" y="265.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">4. c unknown = moles ÷ V (dm³); ×</text>
+<text x="488" y="288" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Mᵣ for g/dm³</text>
+<text x="488" y="324.4" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Ratio acid : alkali</text>
+<text x="488" y="350.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">HCl + NaOH, HNO₃ + KOH: 1 : 1</text>
+<text x="488" y="372.79999999999995" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">H₂SO₄ + 2NaOH, H₂SO₄ + 2KOH: 1 : 2</text>
+<text x="488" y="413.19999999999993" font-size="16" font-weight="400" fill="#2e6b62" text-anchor="start">Use the mean of the concordant</text>
+<text x="488" y="435.5999999999999" font-size="16" font-weight="400" fill="#2e6b62" text-anchor="start">titres only (within 0.10 cm³).</text>
+<text x="488" y="457.9999999999999" font-size="16" font-weight="400" fill="#2e6b62" text-anchor="start">Rinse the pipette with alkali and</text>
+<text x="488" y="480.39999999999986" font-size="16" font-weight="400" fill="#2e6b62" text-anchor="start">the burette with acid, not with</text>
+<text x="488" y="502.79999999999984" font-size="16" font-weight="400" fill="#2e6b62" text-anchor="start">water.</text>
+<rect x="50" y="574" width="800" height="62" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="610" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Convert cm³ to dm³ by dividing by 1000 before using c = moles ÷ V.</text>
+</svg>

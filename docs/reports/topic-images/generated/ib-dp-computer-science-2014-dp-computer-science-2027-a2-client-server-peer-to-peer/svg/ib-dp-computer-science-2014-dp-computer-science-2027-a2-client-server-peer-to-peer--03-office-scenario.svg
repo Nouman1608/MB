@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 652" width="900" height="652" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="652" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Worked example: choosing a model for a scenario</text>
+
+<text x="450" y="100" font-size="18" font-weight="700" fill="#4a5568" text-anchor="middle">Five staff want to share files and a printer; the owner fears losing work</text>
+<rect x="30" y="130" width="400" height="230" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="230" y="164" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Peer-to-peer</text>
+<text x="52" y="204" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">+ Five computers is small enough</text>
+<text x="52" y="234" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">+ No server cost</text>
+<text x="52" y="264" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">− Each computer needs its own backup</text>
+<text x="52" y="294" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">− Drawing unavailable if its</text>
+<text x="68" y="324" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">computer is off</text>
+<rect x="470" y="130" width="400" height="230" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="670" y="164" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="middle">Client-server</text>
+<text x="492" y="204" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">+ A single file server</text>
+<text x="492" y="234" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">+ One authoritative copy of every</text>
+<text x="508" y="264" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">drawing</text>
+<text x="492" y="294" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">+ Automatic, central backups</text>
+<text x="492" y="324" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">− Extra cost, affordable at this scale</text>
+<line x1="450" y1="366" x2="450" y2="394" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="190" y="398" width="520" height="56" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="450" y="433" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Recommendation: client-server</text>
+<rect x="60" y="490" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Protecting the drawings matters more to this office than the extra cost.</text><text x="80" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A strong answer weighs the scenario’s details, not the models in general.</text><text x="80" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Decide which advantages and disadvantages actually matter to that user.</text>
+</svg>

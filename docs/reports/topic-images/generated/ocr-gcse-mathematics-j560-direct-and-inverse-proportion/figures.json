@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ocr-gcse-mathematics-j560-direct-and-inverse-proportion--01-direct-inverse-graphs.webp",
+  "width": 900,
+  "height": 600,
+  "after": "## Spotting the type of proportion",
+  "alt": "Two graphs. Direct proportion y = kx is a straight line through the origin, and the ratio y over x is constant. Inverse proportion y = k over x is a curve that falls as x increases; dashed rectangles from the axes to two points on the curve have equal area, so the product xy is constant.",
+  "caption": "Direct proportion: y = kx, so y/x is constant. Inverse proportion: y = k/x, so xy is constant.",
+  "bytes": 62480
+ }
+]

@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-physics-7408-electromagnetic-radiation-and-quantum-phenomena--01-photoelectric-graph.webp",
+  "width": 900,
+  "height": 645,
+  "after": "## The photoelectric effect",
+  "alt": "Graph of maximum kinetic energy of photoelectrons against light frequency. A straight line starts at the threshold frequency f₀ on the frequency axis and rises with gradient h. Extrapolated back as a dashed line it meets the energy axis at minus the work function ϕ. No electrons are emitted below f₀.",
+  "caption": "The photoelectric graph of Ek(max) against f is a straight line with gradient h, frequency intercept f₀ and an extrapolated energy intercept of −ϕ.",
+  "bytes": 63370
+ }
+]

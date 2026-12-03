@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 612" width="900" height="612" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="612" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Sizing quantities: will the reading fit the burette?</text>
+
+<line x1="240" y1="125" x2="240" y2="395" stroke="#1e2a44" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="250" y="128" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">50 cm³: the burette ends here</text>
+<text x="130" y="128" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">0</text>
+<line x1="130" y1="135" x2="130" y2="395" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="134" y="138" width="467.99999999999994" height="26" fill="#f4f6f6"/><text x="138" y="156" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Undiluted vinegar, 25.0 cm³ of about 0.85 mol dm⁻³</text>
+<rect x="130" y="170" width="467.50000000000006" height="50" rx="4" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="605.5" y="185" width="164.39999999999998" height="26" fill="#f4f6f6"/><text x="609.5" y="203" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">titre = 212.5 cm³</text>
+<rect x="134" y="258" width="477.2" height="26" fill="#f4f6f6"/><text x="138" y="276" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">After diluting 25.0 cm³ to 250.0 cm³ (factor of 10)</text>
+<rect x="130" y="290" width="46.75000000000001" height="50" rx="4" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="184.75" y="305" width="164.39999999999998" height="26" fill="#f4f6f6"/><text x="188.75" y="323" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">titre = 21.25 cm³</text>
+<rect x="60" y="420" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="456" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">CH₃COOH + NaOH → CH₃COONa + H₂O (1 : 1), titrating with 0.100 mol dm⁻³ NaOH.</text><text x="80" y="486" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Undiluted: titre = 25.0 × 0.85 ÷ 0.100 = 212.5 cm³, far beyond a 50 cm³ burette.</text><text x="80" y="516" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Diluted, about 0.085 mol dm⁻³: titre = 25.0 × 0.085 ÷ 0.100 = 21.25 cm³, which fits well.</text><text x="80" y="546" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Multiply the diluted concentration by 10 at the end. Bar lengths are to scale.</text>
+</svg>

@@ -92,6 +92,11 @@ Condensed notes for section 3.2, *Diversity and social change*, of Cambridge Int
 
 Late modern addition: Giddens' pure relationship (1992).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-diversity-and-social-change--01-new-right-postmodernist.webp" width="900" height="525" alt="New Right versus postmodernist. A table with columns New Right, Postmodernist. Diversity is; A problem; Choice. Ideal; Married two-parent family; None. Names; Murray (underclass); Dennis and Erdos (1992); Stacey (1990). Criticism; Poverty, not family form, explains disadvantage; blames individuals; Overstates choice; structures still constrain. Two perspectives on family diversity. Late modern addition: Giddens’ pure relationship (1992)." loading="lazy">
+  <figcaption>The New Right and postmodernists disagree about family diversity.</figcaption>
+</figure>
+
 ## State and social policy
 
 - **Examples**: China's one-child policy (from around 1980, replaced by a two-child policy announced in 2015); Romania's 1966 decree restricting abortion and contraception; child benefits, parental leave, tax and family law.

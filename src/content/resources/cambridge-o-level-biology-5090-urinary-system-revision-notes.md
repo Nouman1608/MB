@@ -48,6 +48,11 @@ These notes condense subtopic **13.2 Urinary system** of Cambridge O Level Biolo
 
 **Order of flow:** kidney, ureter, bladder, urethra, outside.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-urinary-system--01-urinary-organs.webp" width="900" height="220" alt="Four boxes joined by arrows from left to right showing the route of urine. Kidneys, two of them, remove urea and excess salts and water from the blood as urine. Ureters, two of them, carry urine from the kidneys to the bladder. The bladder stores urine. The urethra carries urine from the bladder out of the body." loading="lazy">
+  <figcaption>Urine flows from the kidneys through the ureters, bladder and urethra.</figcaption>
+</figure>
+
 ## The liver and urea
 
 | Process | What happens |

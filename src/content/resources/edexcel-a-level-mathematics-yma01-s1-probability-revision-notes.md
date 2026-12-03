@@ -90,6 +90,11 @@ P(defective) = 0.5(0.02) + 0.3(0.03) + 0.2(0.05) = 0.029
 P(C | defective) = 0.010 / 0.029 = 0.345 (3 s.f.)
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-s1-probability--01-machines-tree.webp" width="900" height="810" alt="A tree diagram for machines A, B and C producing 50%, 30% and 20% of output with defect rates 2%, 3% and 5%. The defective paths have probabilities 0.010, 0.009 and 0.010, so P(defective) = 0.029 and P(C | defective) = 0.010 / 0.029 = 0.345." loading="lazy">
+  <figcaption>Machines A, B and C make 50%, 30% and 20% of output with defect rates 2%, 3% and 5%: P(defective) = 0.029 and P(C | defective) = 0.010 / 0.029 = 0.345.</figcaption>
+</figure>
+
 ## Without replacement: quick counts
 
 Three items from n without replacement: denominators n, n − 1, n − 2. For "exactly two of a kind", multiply one ordered path by the number of orders (here 3).

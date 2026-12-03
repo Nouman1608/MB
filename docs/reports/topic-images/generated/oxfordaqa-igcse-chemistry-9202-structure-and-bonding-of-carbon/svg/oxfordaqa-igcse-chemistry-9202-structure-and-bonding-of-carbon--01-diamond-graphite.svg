@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 726" width="900" height="726" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="726" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Diamond and graphite</text>
+
+<rect x="50" y="100" width="390" height="470" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Diamond</text>
+<rect x="460" y="100" width="390" height="470" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="478" y="134" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">Graphite</text>
+<line x1="245" y1="210" x2="193" y2="172" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="193" cy="172" r="13" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="245" y1="210" x2="297" y2="172" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="297" cy="172" r="13" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="245" y1="210" x2="193" y2="248" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="193" cy="248" r="13" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="245" y1="210" x2="297" y2="248" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="297" cy="248" r="13" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="245" cy="210" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<polygon points="651,186 627,200 603,186 603,158 627,144 651,158" fill="none" stroke="#8a6d0d" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="707,186 683,200 659,186 659,158 683,144 707,158" fill="none" stroke="#8a6d0d" stroke-width="3" stroke-linejoin="round"/>
+<line x1="565" y1="212" x2="745" y2="212" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="759" y="216" font-size="13" font-weight="400" fill="#b5602e" text-anchor="middle">weak</text>
+<polygon points="651,268 627,282 603,268 603,240 627,226 651,240" fill="none" stroke="#8a6d0d" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="707,268 683,282 659,268 659,240 683,226 707,240" fill="none" stroke="#8a6d0d" stroke-width="3" stroke-linejoin="round"/>
+<text x="70" y="300" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• 4 bonds per atom</text>
+<text x="70" y="324" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• 3D giant lattice</text>
+<text x="70" y="348" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• No delocalised electrons</text>
+<text x="70" y="372" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Very hard</text>
+<text x="70" y="396" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Does not conduct electricity</text>
+<text x="70" y="420" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Very high melting point</text>
+<text x="70" y="444" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Used in cutting tools and drill</text>
+<text x="70" y="468" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">tips</text>
+<text x="480" y="300" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• 3 bonds per atom, in flat layers</text>
+<text x="480" y="324" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">of hexagons</text>
+<text x="480" y="348" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Weak forces between layers, no</text>
+<text x="480" y="372" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">covalent bonds</text>
+<text x="480" y="396" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• One delocalised electron per atom</text>
+<text x="480" y="420" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Soft and slippery</text>
+<text x="480" y="444" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Conducts electricity and heat</text>
+<text x="480" y="468" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Very high melting point</text>
+<text x="480" y="492" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Used in pencils, lubricant and</text>
+<text x="480" y="516" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">electrodes</text>
+<rect x="50" y="594" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="630" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Link structure to property: weak forces between layers means the layers slide,</text><text x="70" y="660" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">so graphite is soft; delocalised electrons carry charge, so graphite conducts.</text>
+</svg>

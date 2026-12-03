@@ -79,6 +79,11 @@ for conformity and obedience, see the
 - **Drury and colleagues:** survivors of emergencies often reported crowds helping each other, linked
   to shared identity.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-psychology-9218-crowd-behaviour--01-deindividuation.webp" width="900" height="472" alt="Diagram: anonymity and high arousal lead to deindividuation, a loss of self-awareness and personal responsibility. Following antisocial norms, as in Zimbardo’s hooded students, leads to antisocial behaviour; following prosocial norms, as in Johnson and Downing’s nurse-like uniforms, leads to fewer shocks." loading="lazy">
+  <figcaption>Anonymity and arousal produce deindividuation, which pushes people towards the norms of the situation.</figcaption>
+</figure>
+
 ## Reducing antisocial crowd behaviour
 
 - Make people **identifiable**: cameras, stewards who know regulars, good lighting.

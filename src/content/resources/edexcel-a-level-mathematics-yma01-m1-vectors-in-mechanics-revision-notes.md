@@ -55,6 +55,11 @@ vector from P to Q:     r_Q - r_P
 
 Example: (−3i + 4j) points north-west, φ = tan⁻¹(3/4) = 36.9°, bearing 323.1°.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-m1-vectors-in-mechanics--01-bearing-north-west.webp" width="900" height="700" alt="Axes with i pointing east and j pointing north. The vector −3i + 4j points north-west. The acute angle φ between the vector and north is 36.9°, so the bearing, measured clockwise from north, is 360° − 36.9° = 323.1°." loading="lazy">
+  <figcaption>The vector −3i + 4j points north-west: φ = tan⁻¹(3/4) = 36.9°, so the bearing is 360° − φ = 323.1°.</figcaption>
+</figure>
+
 ## Resultants
 
 - **In i, j form:** add the i parts, add the j parts.

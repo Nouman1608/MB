@@ -75,6 +75,11 @@ Shorter chains, higher volatility, lower boiling points and lower viscosity towa
 
 Memory aid, top to bottom: **R**eally **G**ood **N**ew **K**ids **D**on't **F**ear **L**earning **B**itumen.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-fuels--01-fractionating-column-uses.webp" width="900" height="736" alt="A fractionating column, cool at the top and hot at the bottom, with petroleum vapour entering near the bottom. Eight fractions are drawn off from the top to the bottom: refinery gas for heating and cooking; gasoline or petrol, fuel for cars; naphtha, chemical feedstock; kerosene or paraffin, jet fuel; diesel oil or gas oil, fuel for diesel engines; fuel oil, fuel for ships and home heating systems; lubricating oil, lubricants, waxes and polishes; bitumen, making roads. Towards the top the chains are shorter, boiling points lower, volatility higher and viscosity lower." loading="lazy">
+  <figcaption>Petroleum fractions from the top of the column (refinery gas) to the base (bitumen), with their uses.</figcaption>
+</figure>
+
 ## Why the trends happen
 
 | Longer chain means... | Because... |

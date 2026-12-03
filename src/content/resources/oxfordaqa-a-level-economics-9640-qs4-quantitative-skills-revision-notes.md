@@ -54,6 +54,11 @@ gradient = change in vertical variable / change in horizontal variable
 
 Choose two points far apart on a straight line. Keep the units: a consumption function rising 80 cu billion for each 100 cu billion of income has gradient 0.8, the MPC.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-economics-9640-qs4-quantitative-skills--01-consumption-gradient.webp" width="900" height="520" alt="Graph of national income against consumption for Country C, in cu billion. Points (0, 40), (100, 120), (200, 200), (300, 280) and (400, 360) lie on a straight line. A gradient triangle shows a rise of 80 for a run of 100, so the gradient is 0.8, the marginal propensity to consume. The line cuts the vertical axis at 40 and crosses the 45 degree line, where consumption equals income, at income 200." loading="lazy">
+  <figcaption>The gradient of the consumption function, 80 / 100 = 0.8, is the marginal propensity to consume.</figcaption>
+</figure>
+
 ## Quick worked checks
 
 **Opportunity cost from a table.** Moving from 20 to 30 thousand units of food cuts machines from 42 to 30 thousand: 12/10 = 1.2 machines per unit of food. A larger figure than for earlier moves means the boundary is getting steeper.

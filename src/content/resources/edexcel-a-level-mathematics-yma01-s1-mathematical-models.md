@@ -49,6 +49,11 @@ That second point is the source of the most common weak answer. A model is not w
 
 Examiners mark the cycle as a sequence, so a full answer needs the steps in order and needs the word "compare" or equivalent. Leaving out the refinement step, or describing it as "start again", usually loses the final mark.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-s1-mathematical-models--01-six-step-cycle.webp" width="900" height="780" alt="Six numbered boxes joined by arrows: real-world problem recognised; assumptions made and model devised; model used to make predictions; experimental data collected; predictions compared with data; model refined. An arrow leads from step 6 back to step 3." loading="lazy">
+  <figcaption>The six-step modelling cycle: problem, assume, predict, collect, compare, refine, with refinement returning to step 3.</figcaption>
+</figure>
+
 ## Why statisticians use models
 
 **Advantages**

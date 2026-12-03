@@ -37,6 +37,11 @@ These notes condense Criterion C (communicating) from the IB *Mathematics guide 
 
 Maximum 8. Usually assessed alongside another criterion in the same task.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-c-communicating--04-logical-structure.webp" width="900" height="672" alt="Five numbered steps in order: aim, information and assumptions, method, results and conclusion, each with a short description of what to write." loading="lazy">
+  <figcaption>Aim, information and assumptions, method, results, conclusion.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
@@ -85,6 +90,16 @@ Maximum 8. Usually assessed alongside another criterion in the same task.
 
 Worked reminder: "A gym charges 30 to join and 12 per month." Equation C = 30 + 12m. Table m = 0, 1, 2, 3 gives C = 30, 42, 54, 66. Graph: a straight line, intercept 30 (joining fee), gradient 12 (monthly fee). Words: after 6 months the total is 102.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-c-communicating--01-pen-words-to-expression.webp" width="900" height="632" alt="A rectangular pen against a long wall with 40 metres of fencing on the other three sides. The two sides at right angles to the wall are x metres and the side parallel to the wall is 40 minus 2x metres, so the area is A equals x times 40 minus 2x, which is 40x minus 2x squared." loading="lazy">
+  <figcaption>Words to diagram to expression: A = x(40 − 2x) = 40x − 2x².</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-c-communicating--02-pen-table-to-graph.webp" width="900" height="662" alt="Table of x from 0 to 20 in steps of 5 with areas 0, 150, 200, 150 and 0 square metres, and the graph of A against x, a parabola symmetrical about x equals 10 with maximum area 200 square metres." loading="lazy">
+  <figcaption>The graph is symmetrical about x = 10: the pen is 10 m by 20 m with area 200 m².</figcaption>
+</figure>
+
 ## Writing reasoning
 
 - Start by naming the fact or method used ("Angles on a straight line add to 180°").
@@ -92,6 +107,11 @@ Worked reminder: "A gym charges 30 to join and 12 per month." Equation C = 30 + 
 - Use connectives: so, because, therefore, which means, hence.
 - End with a sentence that answers the question.
 - Remove rough work that does not lead anywhere.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-c-communicating--03-co-interior-reasoning.webp" width="900" height="612" alt="Two parallel lines cut by a transversal. The co-interior angles are 3y plus 10 and 2y minus 5 degrees and add up to 180 degrees, so y is 35 and the angles are 115 and 65 degrees." loading="lazy">
+  <figcaption>Naming the fact that co-interior angles add to 180° turns an answer into reasoning.</figcaption>
+</figure>
 
 ## Exam traps
 

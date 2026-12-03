@@ -45,6 +45,11 @@ These notes condense section **4.1 Forces and equilibrium** of Mechanics (Paper 
 
 Resultant of forces with components X and Y: magnitude √(X² + Y²), direction tan⁻¹(Y/X) from the X direction (check the quadrant).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-forces-and-equilibrium--01-weight-on-a-slope.webp" width="900" height="560" alt="A block on a plane inclined at angle alpha. The weight mg points straight down and is resolved into mg sin alpha along the slope, down the slope, and mg cos alpha perpendicular to the slope, into the slope. The normal reaction R points out of the slope and friction F points up the slope. A note says the particle stays at rest if mu is at least tan alpha." loading="lazy">
+  <figcaption>On a plane inclined at α, the weight resolves into mg sin α down the slope and mg cos α into the slope.</figcaption>
+</figure>
+
 ## Friction decision
 
 1. Work out which way the particle would move without friction.

@@ -62,6 +62,11 @@ For sex-linked genes, write alleles as superscripts on X (Xᴴ, Xʰ) and show Y 
 | Two large parental classes and two small recombinant classes | Autosomal linkage with crossing over |
 | 9 : 3 : 3 : 1 pattern collapsed into three or two phenotype classes | Epistasis |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-the-roles-of-genes-in-determining-the-phenotype-cambridge--01-expected-ratios.webp" width="900" height="571" alt="A table of seven crosses and their expected ratios. Aa crossed with Aa with dominance: 3 to 1. Aa crossed with aa, a test cross: 1 to 1. Codominant heterozygotes crossed: 1 to 2 to 1. AaBb crossed with AaBb, unlinked: 9 to 3 to 3 to 1. AaBb crossed with aabb, an unlinked test cross: 1 to 1 to 1 to 1. A linked test cross: two large parental classes and two small recombinant classes. Epistasis: 9 to 3 to 3 to 1 merged into fewer classes, to be worked out rather than recalled." loading="lazy">
+  <figcaption>Recognising the expected ratio helps identify the type of cross.</figcaption>
+</figure>
+
 ## Worked example 1: sex linkage with codominance
 
 In cats, a gene on the X chromosome has two codominant alleles: Xᴼ (orange fur) and Xᴮ (black fur). A female XᴼXᴮ has patches of both colours (tortoiseshell). Cross a tortoiseshell female with a black male.

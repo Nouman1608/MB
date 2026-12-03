@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="600" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Spotting angle pairs between parallel lines</text>
+
+<rect x="20" y="120" width="280" height="380" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="160" y="156" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="middle">Z shape</text>
+<line x1="38" y1="235" x2="282" y2="235" stroke="#8c99a6" stroke-width="3" stroke-linecap="round"/>
+<polyline points="260,226 272,235 260,244" fill="none" stroke="#8c99a6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="38" y1="365" x2="282" y2="365" stroke="#8c99a6" stroke-width="3" stroke-linecap="round"/>
+<polyline points="260,356 272,365 260,374" fill="none" stroke="#8c99a6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="74.94446500534863" y1="399.6410161513775" x2="197.5" y2="187.3686027918559" stroke="#8c99a6" stroke-width="3" stroke-linecap="round"/>
+<polyline points="80,235 170,235 94.94,365 184.94,365" fill="none" stroke="#2e6b62" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M170,235 L132,235 A38,38 0 0 0 151,267.91 Z" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<path d="M94.94,365 L132.94,365 A38,38 0 0 0 113.94,332.09 Z" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<text x="160" y="448" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Alternate angles: equal</text>
+<rect x="315" y="120" width="280" height="380" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="455" y="156" font-size="24" font-weight="700" fill="#8a6d0d" text-anchor="middle">F shape</text>
+<line x1="333" y1="235" x2="577" y2="235" stroke="#8c99a6" stroke-width="3" stroke-linecap="round"/>
+<polyline points="555,226 567,235 555,244" fill="none" stroke="#8c99a6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="333" y1="365" x2="577" y2="365" stroke="#8c99a6" stroke-width="3" stroke-linecap="round"/>
+<polyline points="555,356 567,365 555,374" fill="none" stroke="#8c99a6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="369.94446500534866" y1="399.6410161513775" x2="492.5" y2="187.3686027918559" stroke="#8c99a6" stroke-width="3" stroke-linecap="round"/>
+<polyline points="555,235 465,235 389.94,365 479.94,365" fill="none" stroke="#8a6d0d" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M465,235 L503,235 A38,38 0 0 0 484,202.09 Z" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2"/>
+<path d="M389.94,365 L427.94,365 A38,38 0 0 0 408.94,332.09 Z" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2"/>
+<text x="455" y="448" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Corresponding angles: equal</text>
+<rect x="610" y="120" width="280" height="380" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="750" y="156" font-size="24" font-weight="700" fill="#b5602e" text-anchor="middle">C shape</text>
+<line x1="628" y1="235" x2="872" y2="235" stroke="#8c99a6" stroke-width="3" stroke-linecap="round"/>
+<polyline points="850,226 862,235 850,244" fill="none" stroke="#8c99a6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="628" y1="365" x2="872" y2="365" stroke="#8c99a6" stroke-width="3" stroke-linecap="round"/>
+<polyline points="850,356 862,365 850,374" fill="none" stroke="#8c99a6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="664.9444650053487" y1="399.6410161513775" x2="787.5" y2="187.3686027918559" stroke="#8c99a6" stroke-width="3" stroke-linecap="round"/>
+<polyline points="850,235 760,235 684.94,365 774.94,365" fill="none" stroke="#b5602e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M760,235 L741,267.91 A38,38 0 0 0 798,235 Z" fill="#f6e2d6" stroke="#b5602e" stroke-width="2"/>
+<path d="M684.94,365 L722.94,365 A38,38 0 0 0 703.94,332.09 Z" fill="#f6e2d6" stroke="#b5602e" stroke-width="2"/>
+<text x="750" y="448" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Co-interior angles: add to 180°</text>
+<text x="450" y="540" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Use these only when the lines are marked parallel. In an answer write the full reason,</text>
+<text x="450" y="562" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">such as “Alternate angles are equal”, not “Z angles”.</text>
+</svg>

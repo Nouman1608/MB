@@ -159,6 +159,11 @@ sequence shown: 000, 001, 010, 011, 100, (101 resets at once) → 000
 
 The state 101 exists only for an instant, so the counter displays 0 to 4. No smaller count can trigger the reset early: any number with all the 1-bits of n is at least n. A modulo-6 counter would AND Q₂ and Q₁; a modulo-10 counter from a 4-bit binary counter would AND Q₃ and Q₁, behaving like a BCD counter.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-digital-signal-processing--01-counter-timing.webp" width="900" height="660" alt="Timing diagram for a three-stage binary counter with traces for the clock and the outputs Q₀, Q₁ and Q₂. Each output changes state on the falling edge of the signal before it, so Q₀ has half the clock frequency and Q₁ a quarter. The count below reads 0, 1, 2, 3, 4, 5, 6, 7 and then returns to 0." loading="lazy">
+  <figcaption>In a binary counter each output runs at half the frequency of the one before it; Q₀, Q₁ and Q₂ carry the weights 1, 2 and 4.</figcaption>
+</figure>
+
 ## Astables
 
 An **astable** circuit has no stable state: its output switches continuously between high and low, providing the **clock pulse** for counters.

@@ -95,6 +95,11 @@ direction that brings the condition **back** towards its optimum. When the condi
 lowers it; when it is too low, the response raises it. In Higher tier content later in the topic (4.5.3), this is
 called **negative feedback**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-homeostasis--01-control-system.webp" width="900" height="272" alt="Five boxes joined by arrows from left to right: stimulus, receptor, coordination centre, effector and response. The stimulus is a change in the environment inside or outside the body. The receptor is a cell that detects it. The coordination centre, such as the brain, spinal cord or pancreas, receives and processes information. The effector is a muscle or gland. The response restores the optimum level." loading="lazy">
+  <figcaption>Every control system links a stimulus to a response that restores the optimum.</figcaption>
+</figure>
+
 ## Applying the model
 
 The skill examiners test is placing the parts of a real system into the model.

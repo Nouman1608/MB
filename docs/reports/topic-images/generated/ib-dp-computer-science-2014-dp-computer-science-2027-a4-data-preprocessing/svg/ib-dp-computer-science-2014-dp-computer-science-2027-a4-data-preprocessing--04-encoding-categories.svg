@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 562" width="900" height="562" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="562" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Encoding categorical data</text>
+
+<text x="450" y="100" font-size="18" font-weight="700" fill="#4a5568" text-anchor="middle">A categorical feature: colour (red, green, blue)</text>
+<rect x="30" y="125" width="400" height="250" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="230" y="160" font-size="21" font-weight="700" fill="#b5602e" text-anchor="middle">Label encoded</text>
+<rect x="80" y="184" width="120" height="38" rx="12" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/><text x="140" y="208.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">red</text>
+<line x1="204" y1="203" x2="256" y2="203" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="260" y="184" width="80" height="38" rx="12" fill="#f6e4dc" stroke="#b5602e" stroke-width="3"/><text x="300" y="209.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="80" y="234" width="120" height="38" rx="12" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/><text x="140" y="258.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">green</text>
+<line x1="204" y1="253" x2="256" y2="253" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="260" y="234" width="80" height="38" rx="12" fill="#f6e4dc" stroke="#b5602e" stroke-width="3"/><text x="300" y="259.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<rect x="80" y="284" width="120" height="38" rx="12" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/><text x="140" y="308.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">blue</text>
+<line x1="204" y1="303" x2="256" y2="303" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="260" y="284" width="80" height="38" rx="12" fill="#f6e4dc" stroke="#b5602e" stroke-width="3"/><text x="300" y="309.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="230" y="352" font-size="14" font-weight="700" fill="#b5602e" text-anchor="middle">Compact, but implies an order (blue > red)</text>
+<rect x="470" y="125" width="400" height="250" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="670" y="160" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">One-hot encoded</text>
+<text x="640" y="190" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">red</text>
+<text x="700" y="190" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">green</text>
+<text x="760" y="190" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">blue</text>
+<rect x="490" y="200" width="90" height="36" rx="12" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/><text x="535" y="223.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">red</text>
+<rect x="612" y="200" width="56" height="36" rx="6" fill="#d4b02e" stroke="#2e6b62" stroke-width="2.5"/>
+<rect x="672" y="200" width="56" height="36" rx="6" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<rect x="732" y="200" width="56" height="36" rx="6" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="640" y="225" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="700" y="225" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<text x="760" y="225" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="490" y="244" width="90" height="36" rx="12" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/><text x="535" y="267.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">green</text>
+<rect x="612" y="244" width="56" height="36" rx="6" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<rect x="672" y="244" width="56" height="36" rx="6" fill="#d4b02e" stroke="#2e6b62" stroke-width="2.5"/>
+<rect x="732" y="244" width="56" height="36" rx="6" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="640" y="269" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<text x="700" y="269" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="760" y="269" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="490" y="288" width="90" height="36" rx="12" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/><text x="535" y="311.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">blue</text>
+<rect x="612" y="288" width="56" height="36" rx="6" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<rect x="672" y="288" width="56" height="36" rx="6" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<rect x="732" y="288" width="56" height="36" rx="6" fill="#d4b02e" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="640" y="313" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<text x="700" y="313" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<text x="760" y="313" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="670" y="352" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="middle">No false order, but many categories give many columns</text>
+<rect x="60" y="400" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="436" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Most algorithms need numbers, so categorical data must be encoded.</text><text x="80" y="466" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Label encoding suits genuinely ordered categories, such as small, medium, large.</text><text x="80" y="496" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Use one-hot encoding when the categories have no natural order.</text>
+</svg>

@@ -46,6 +46,11 @@ The rest of Topic 6 is in the [Waves revision notes](/resources/aqa-gcse-physics
 | Ultrasound (HT) | Sound with a frequency above 20 kHz |
 | P-wave / S-wave (HT) | Longitudinal / transverse seismic wave |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-waves-in-air-fluids-and-solids--01-transverse-longitudinal.webp" width="900" height="600" alt="A transverse wave drawn as a sine curve with crest, wavelength and amplitude marked and the oscillations perpendicular to the direction of energy transfer, and a longitudinal wave drawn as columns of particles with compressions and rarefactions, with oscillations parallel to the direction of energy transfer." loading="lazy">
+  <figcaption>Transverse waves oscillate perpendicular to the energy transfer; longitudinal waves oscillate parallel to it.</figcaption>
+</figure>
+
 ## Equations
 
 | Equation | Recall or given? |
@@ -70,6 +75,11 @@ cm → m    ÷ 100           mm → m  ÷ 1000
 
 *Worked reminder.* Two full cycles take 0.010 s on a displacement–time graph: T = 0.0050 s, f = 1/0.0050 =
 **200 Hz**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-waves-in-air-fluids-and-solids--02-wave-graphs.webp" width="900" height="500" alt="Two wave graphs. A displacement–distance graph shows one wavelength as one full cycle along the distance axis and the amplitude. A displacement–time graph shows the period as one full cycle along the time axis, and the amplitude, with f equal to 1 over T. v equals f lambda." loading="lazy">
+  <figcaption>Displacement–distance gives the wavelength; displacement–time gives the period (f = 1/T).</figcaption>
+</figure>
 
 ## Evidence the wave travels, not the medium
 

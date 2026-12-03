@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 743" width="900" height="743" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="743" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Positive or normative?</text>
+
+<rect x="50" y="110" width="395" height="70" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="247.5" y="144" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Positive: can be tested</text><text x="247.5" y="173" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Checkable fact or testable prediction</text>
+<rect x="455" y="110" width="395" height="70" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="652.5" y="144" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">Normative: a value judgement</text><text x="652.5" y="173" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Says what ought to be</text>
+<rect x="50" y="200" width="395" height="114" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="68" y="230" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">“Unemployment in Velsa was 6.1% last year.”</text>
+<text x="68" y="302" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">Signal: Checkable fact</text>
+<rect x="50" y="328" width="395" height="114" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="68" y="358" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">“If bus fares fall, more people will travel</text>
+<text x="68" y="380" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">by bus.”</text>
+<text x="68" y="430" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">Signal: Testable prediction</text>
+<rect x="50" y="456" width="395" height="114" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="68" y="486" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">“The tax on sugary drinks takes a larger</text>
+<text x="68" y="508" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">share of income from poor households than</text>
+<text x="68" y="530" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">rich ones.”</text>
+<text x="68" y="558" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">Signal: Measurable claim</text>
+<rect x="455" y="200" width="395" height="114" rx="12" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="473" y="230" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">“Inequality in Velsa is too high.”</text>
+<text x="473" y="302" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">Signal: “Too high” depends on values</text>
+<rect x="455" y="328" width="395" height="114" rx="12" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="473" y="358" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">“The tax on sugary drinks is unfair to poor</text>
+<text x="473" y="380" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">households.”</text>
+<text x="473" y="430" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">Signal: “Unfair” is a value judgement</text>
+<rect x="455" y="456" width="395" height="114" rx="12" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="473" y="486" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">“Velsa’s government should keep inflation</text>
+<text x="473" y="508" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">below 2%.”</text>
+<text x="473" y="558" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">Signal: “Should” signals a value judgement</text>
+<rect x="50" y="585" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="621" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A positive statement can be false: it is still positive if data could test it.</text><text x="70" y="651" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A statement with numbers can be normative: “should” signals a value judgement.</text><text x="70" y="681" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The sugary drinks tax gives both types: one issue, two kinds of statement.</text>
+</svg>

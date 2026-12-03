@@ -144,6 +144,11 @@ Reasons it **may** succeed: genuine cost savings, complementary skills or produc
 
 A **joint venture** creates a separate business owned by two or more firms; a **strategic alliance** is an agreement to cooperate while staying separate. Both give access to markets, technology or expertise at lower cost and risk than a takeover, and can be ended more easily. They are important for entering foreign markets where local knowledge or local partners are needed. Limitations: disagreements over control and profit sharing, and the risk that a partner learns enough to become a competitor.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-size-of-business--01-external-growth.webp" width="900" height="521" alt="A table of four external growth routes, horizontal, vertical backward, vertical forward and conglomerate, with what each means and the motive for it." loading="lazy">
+  <figcaption>Each growth route joins a different kind of firm for a different motive.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Using a single measure of size as if it were definitive.

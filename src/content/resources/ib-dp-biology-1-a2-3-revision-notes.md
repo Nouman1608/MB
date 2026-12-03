@@ -85,6 +85,11 @@ Ways viruses vary: DNA or RNA; single- or double-stranded; enveloped or not; sha
 - Lytic releases virions quickly; lysogenic releases none until induction.
 - Lysogenic spreads by host division; lytic spreads by new infections.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-biology-1-a2-3--01-lytic-lysogenic.webp" width="900" height="770" alt="Flow chart of bacteriophage lambda. Shared stages: attachment of the tail to a receptor, then injection of DNA. Lytic cycle, steps 3 to 6: host enzymes and ribosomes make capsid proteins and viral enzymes, viral DNA is replicated, capsids assemble and DNA is packaged, the cell wall is broken down and the cell lyses releasing many phages; the host is destroyed. Lysogenic cycle, steps 3 to 6: viral DNA is inserted into the bacterial chromosome as a prophage, a repressor keeps lytic genes off, the prophage is copied at each division, and damage such as UV light causes induction and the lytic cycle begins; the host survives." loading="lazy">
+  <figcaption>After attachment and injection, lambda DNA either takes over the cell (lytic) or integrates as a prophage (lysogenic).</figcaption>
+</figure>
+
 ## A2.3.5: several origins
 
 - Viruses are extremely diverse in genome and structure.

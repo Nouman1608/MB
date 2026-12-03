@@ -86,6 +86,11 @@ Gersmehl's model (1976) shows three stores, **biomass**, **litter** and **soil**
 - Litter is small because fire burns it and termites remove it.
 - Fire short-circuits the cycle: nutrients move straight from biomass and litter to the soil as ash, but some, such as nitrogen, are lost to the atmosphere.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-humid-tropical-rainforest-ecosystems-and-seasonally-humid--01-gersmehl-compared.webp" width="900" height="556" alt="Two Gersmehl nutrient-cycle diagrams with circles for biomass, litter and soil joined by arrows. Rainforest: the biomass store is largest, litter and soil stores are small, flows are large and fast, and mycorrhizae speed uptake. Savanna: a smaller biomass store, a small litter store, a relatively larger soil store, smaller seasonal flows, and fire returns nutrients as ash with some nitrogen lost." loading="lazy">
+  <figcaption>Gersmehl comparison of rainforest and savanna: relative sizes of stores and flows, not to scale.</figcaption>
+</figure>
+
 ## Soil fertility
 
 Tropical rainforest soils are typically **infertile** despite supporting the most productive land vegetation. Reasons:

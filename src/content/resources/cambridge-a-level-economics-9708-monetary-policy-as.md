@@ -78,6 +78,11 @@ Credit regulations act on the quantity of lending rather than on its price. Comm
 
 Both rules reduce the credit available without any change in interest rates, so borrowing-financed consumption and investment fall. Credit rules are useful when policymakers want to cool one market, such as housing, without raising the cost of borrowing for every firm.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-monetary-policy-as--01-rate-rise-transmission.webp" width="900" height="660" alt="Flow diagram. A rise in interest rates acts through four routes: the cost of borrowing rises so credit spending falls and consumption falls; the reward for saving rises so saving rises and consumption falls; fewer projects pay so investment falls; money flows in so the currency appreciates, exports fall and imports rise. All four shift aggregate demand left. A cut in rates reverses every arrow." loading="lazy">
+  <figcaption>A rise in interest rates shifts AD left through consumption, investment and the exchange rate.</figcaption>
+</figure>
+
 ## 5.3.3 Expansionary or contractionary: matching the stance to the problem
 
 **Expansionary** monetary policy cuts interest rates, increases the money supply or relaxes credit rules, so AD shifts right. It suits an economy with spare capacity: weak growth, rising unemployment and inflation at or below target.

@@ -51,6 +51,11 @@ carbon dioxide + water → glucose + oxygen (light energy needed; written above 
 
 CO₂ + H₂O → C₆H₁₂O₆ + O₂ (you must recognise these formulae; balancing is not required)
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-photosynthesis--01-equation-and-factors.webp" width="900" height="464" alt="The photosynthesis equation as four boxes: carbon dioxide (CO2) plus water (H2O) on the left, an arrow labelled light energy needed, then glucose (C6H12O6) plus oxygen (O2) on the right. Below are four cards for the factors that affect the rate: light intensity provides the energy; carbon dioxide concentration is a reactant; temperature is enzyme-controlled and rises to an optimum then falls sharply as enzymes denature; the amount of chlorophyll absorbs light and is reduced by disease or magnesium deficiency." loading="lazy">
+  <figcaption>Carbon dioxide and water make glucose and oxygen using light energy; four factors affect the rate.</figcaption>
+</figure>
+
 ## The four factors in one line each
 
 - **Light intensity:** provides the energy.

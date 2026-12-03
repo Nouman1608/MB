@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="650" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The four parts of the current account</text>
+
+<rect x="30" y="110" width="200" height="50" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="130" y="140.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Trade in goods</text>
+<rect x="30" y="164" width="200" height="200" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="44" y="192" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">Credit (+) money in</text>
+<text x="44" y="216" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Selling copper</text>
+<text x="44" y="236" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">abroad</text>
+<text x="44" y="270" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">Debit (-) money out</text>
+<text x="44" y="294" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Buying foreign</text>
+<text x="44" y="314" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">cars</text>
+<rect x="240" y="110" width="200" height="50" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="340" y="140.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Trade in services</text>
+<rect x="240" y="164" width="200" height="200" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="254" y="192" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">Credit (+) money in</text>
+<text x="254" y="216" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Foreign tourists'</text>
+<text x="254" y="236" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">spending at home</text>
+<text x="254" y="270" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">Debit (-) money out</text>
+<text x="254" y="294" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Paying a foreign</text>
+<text x="254" y="314" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">shipping firm</text>
+<rect x="450" y="110" width="200" height="50" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="550" y="140.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Primary income</text>
+<rect x="450" y="164" width="200" height="200" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="464" y="192" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">Credit (+) money in</text>
+<text x="464" y="216" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Dividends from</text>
+<text x="464" y="236" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">shares held abroad</text>
+<text x="464" y="270" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">Debit (-) money out</text>
+<text x="464" y="294" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Profit sent home by</text>
+<text x="464" y="314" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">a foreign-owned firm</text>
+<rect x="660" y="110" width="200" height="50" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="760" y="140.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Secondary income</text>
+<rect x="660" y="164" width="200" height="200" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="674" y="192" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">Credit (+) money in</text>
+<text x="674" y="216" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Money sent home by</text>
+<text x="674" y="236" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">migrants abroad</text>
+<text x="674" y="270" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">Debit (-) money out</text>
+<text x="674" y="294" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Cash aid given to</text>
+<text x="674" y="314" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">another country</text>
+<text x="450" y="392" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Sign rule: follow the money. Money in is a credit, money out is a debit.</text>
+<rect x="30" y="420" width="230" height="56" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="145" y="443.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Goods balance</text><text x="145" y="463" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">X goods - M goods</text>
+<text x="280" y="455" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="300" y="420" width="230" height="56" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="415" y="443.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Services balance</text><text x="415" y="463" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">X services - M services</text>
+<line x1="540" y1="448" x2="590" y2="448" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="600" y="420" width="270" height="56" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="735" y="443.20000000000005" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Goods and services</text><text x="735" y="464.00000000000006" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">balance</text>
+<rect x="30" y="530" width="230" height="56" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="145" y="553.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Goods and services</text><text x="145" y="574" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">balance</text>
+<text x="280" y="566" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="300" y="530" width="160" height="56" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="380" y="553.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Primary</text><text x="380" y="574" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">income</text>
+<text x="480" y="566" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="500" y="530" width="160" height="56" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="580" y="553.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Secondary</text><text x="580" y="574" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">income</text>
+<text x="680" y="566" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">=</text>
+<rect x="700" y="530" width="170" height="56" rx="14" fill="#d4b02e" stroke="#c9d6d4" stroke-width="2.5"/><text x="785" y="553.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Current account</text><text x="785" y="574" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">balance (CAB)</text>
+<text x="450" y="624" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Surplus: credits greater than debits. Deficit: debits greater than credits.</text>
+</svg>

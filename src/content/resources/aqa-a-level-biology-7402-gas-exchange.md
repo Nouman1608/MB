@@ -66,6 +66,11 @@ Water enters the mouth and is forced over the gills and out under the operculum.
 
 If the two flowed in the same direction (parallel flow), the gradient would be steep at the start and then disappear once the concentrations became equal, about halfway along. No more oxygen would diffuse after that point, so the blood could never reach more than that equilibrium value.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-gas-exchange--01-counter-current.webp" width="900" height="782" alt="Two panels. In the counter-current panel, water flows left to right and blood flows right to left past it, with oxygen diffusing from water to blood along the whole length of the lamella because blood always meets water with a higher oxygen concentration. In the parallel flow panel both flow left to right and oxygen diffuses in only until equilibrium is reached partway along, after which no more oxygen diffuses in." loading="lazy">
+  <figcaption>Counter-current flow keeps a concentration gradient along the whole lamella; parallel flow does not.</figcaption>
+</figure>
+
 ## Dicotyledonous leaves
 
 Leaves have no ventilation and no gas transport system, because the whole leaf is thin. Gases diffuse through **stomata**, mostly in the lower epidermis, into air spaces in the spongy **mesophyll**. Mesophyll cells have a large total surface area in contact with the air spaces, and no cell is far from an air space. Guard cells open stomata to allow exchange and close them to reduce water loss. In the light, photosynthesis uses carbon dioxide and releases oxygen, so the gradients run in the opposite direction to those caused by respiration.

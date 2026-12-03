@@ -65,6 +65,11 @@ A different route: if a fox eats the rabbit, the carbon passes to the fox and re
 
 Photosynthesis removes carbon dioxide from the air and respiration, decomposition and combustion add it. When these are in balance, the concentration stays steady. Burning large amounts of fossil fuels adds carbon dioxide faster than it is removed, and cutting down forests removes plants that would take it in. These effects are covered in the effects of humans subtopic.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-nutrient-cycles--01-carbon-dioxide.webp" width="900" height="650" alt="Carbon dioxide in the air is shown in a central box. Arrows from respiration, decomposition and combustion point into it, because they add carbon dioxide to the air. An arrow from the box points to photosynthesis, which removes carbon dioxide from the air to make carbohydrates in plants. Two notes below say that feeding passes carbon along food chains with no change in the air, and that the formation of fossil fuels stores carbon over millions of years." loading="lazy">
+  <figcaption>Respiration, decomposition and combustion add carbon dioxide to the air; photosynthesis removes it.</figcaption>
+</figure>
+
 ## The nitrogen cycle
 
 Organisms need nitrogen to make proteins (amino acids) and DNA. Nitrogen gas makes up about 78 per cent of the air, but most organisms **cannot use nitrogen gas directly**. Plants take up nitrogen as **nitrate ions** from the soil. Animals get nitrogen by eating plants or other animals.

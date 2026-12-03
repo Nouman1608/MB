@@ -71,6 +71,11 @@ This factor works in both directions.
 
 Which effect is stronger depends on the type of product. Shoppers like to compare clothes or furniture, so clustering can help. People rarely compare launderettes, so a second launderette next door mainly splits the trade.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-business-location--01-four-factors.webp" width="900" height="428" alt="Table of four location factors. Market: more customers and easier delivery, but busy sites charge high rent. Labour: easier to recruit people with the right skills, but competition for staff can push wages up. Materials: lower transport costs and less waste, but sites near materials may be far from customers. Competitors: customers who compare products visit the area and demand is proven, but trade is shared and price competition follows." loading="lazy">
+  <figcaption>The four proximity factors in the specification: why each pulls a business close, and its drawback.</figcaption>
+</figure>
+
 ## The nature of the business activity
 
 This is the factor that decides how much weight to give the other four. A useful way to apply it is to ask: "What does this business do, and who needs to come to whom?"

@@ -54,6 +54,11 @@ The guide requires **one or more biological explanations of one disorder**. Thre
 - Limitations: reductionism (ignores thoughts and social context), causal direction is unclear in imaging, and twin studies assume that identical and non-identical twins share the same environments.
 - **Concepts:** causality, perspective (reductionism), measurement.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-mental-health-disorders--01-biological-explanations.webp" width="900" height="682" alt="Three biological explanations of depression, each with evidence and a limitation: genetics (twin studies, heritability roughly a third to two-fifths), neurotransmitters (monoamine hypothesis, Moncrieff 2022), and the stress system (cortisol, hippocampal volume)." loading="lazy">
+  <figcaption>Biological explanations: evidence and limitation for each.</figcaption>
+</figure>
+
 ## 2. Cognitive models
 
 The guide asks for **the value of cognitive models** in understanding a disorder. A cognitive model explains the disorder through thinking patterns.
@@ -67,6 +72,11 @@ The guide asks for **the value of cognitive models** in understanding a disorder
 **Other disorders.** For anxiety disorders, the cognitive model stresses threat bias and catastrophic thinking. For eating disorders, it stresses distorted beliefs about weight and shape. For PTSD, it stresses how traumatic memories are processed, with intrusive memories and avoidance. For OCD, it stresses misinterpretation of normal intrusive thoughts as dangerous.
 
 **Concepts:** causality, bias (cognitive bias as both a feature of the disorder and a research problem), change (models inform treatment).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-mental-health-disorders--02-becks-model.webp" width="900" height="617" alt="Beck cognitive model: negative schemas activated by stress produce the cognitive triad of negative views of the self, the world and the future; a student fails one test, avoids studying and gets another poor result, in a cycle." loading="lazy">
+  <figcaption>Beck: schemas, the cognitive triad and a self-reinforcing cycle.</figcaption>
+</figure>
 
 ## 3. Cultural differences in prevalence and approaches
 
@@ -88,6 +98,11 @@ Possible reasons for differences in reported prevalence:
 
 **Concepts:** bias, measurement, perspective (etic and emic), responsibility (avoiding stigma).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-mental-health-disorders--03-prevalence-differences.webp" width="900" height="622" alt="Five possible reasons for differences in reported prevalence between cultures: real differences in risk, cultural expression of symptoms, stigma and help-seeking, measurement bias, and gender or cultural bias in diagnosis." loading="lazy">
+  <figcaption>Reported prevalence reflects risk, expression, stigma and measurement.</figcaption>
+</figure>
+
 ## 4. Environmental factors
 
 The guide asks for **the role of environmental factors in explaining mental health disorders**. Environmental factors include early life experience, stressful events, relationships, poverty, discrimination, trauma and the physical environment.
@@ -104,6 +119,11 @@ The guide asks for **the role of environmental factors in explaining mental heal
 ## Bringing the areas together
 
 A strong Section C response uses at least three of the four areas and shows them interacting. For instance: a genetic vulnerability (biological) is triggered by a stressful life event (environmental), which activates negative schemas (cognitive), and the way symptoms are expressed and recognised depends on culture. Use the diathesis-stress model as a bridge. Then say which factor has the best evidence for which group of people, and what remains uncertain.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-mental-health-disorders--04-areas-together.webp" width="900" height="547" alt="A chain linking the four areas: a genetic vulnerability, triggered by a stressful life event, activates negative schemas, with symptom expression and recognition shaped by culture. The diathesis-stress model bridges the areas." loading="lazy">
+  <figcaption>Strong answers show the areas interacting.</figcaption>
+</figure>
 
 ## Common mistakes
 

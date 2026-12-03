@@ -135,6 +135,11 @@ OUTPUT Hours, "h ", Minutes, "m ", Seconds, "s"
 
 *Why it scores:* each line of the structured English maps to one or more statements in the same order; integer operators are used because the design asks for whole hours and minutes; the variables are declared with suitable types; and a prompt precedes the input.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-programming-basics--01-discount-flowchart.webp" width="900" height="814" alt="A flowchart from START: INPUT Price (12.00), INPUT Quantity (3), Subtotal assigned Price times Quantity giving 36.00, ToPay assigned Subtotal times one minus Discount giving 36.00 times 0.95 which is 34.20, OUTPUT the amount to pay 34.20, then END. Discount is a constant of 0.05 and Quantity is an INTEGER." loading="lazy">
+  <figcaption>Price 12.00 and Quantity 3 give a subtotal of 36.00 and 36.00 × 0.95 = 34.20 to pay.</figcaption>
+</figure>
+
 ## Worked example 2: from a flowchart using built-in functions
 
 A flowchart has these boxes in sequence: an input box "INPUT FirstName, Surname, YearJoined"; a process box "UserID = first four letters of Surname in lower case, then first letter of FirstName in upper case, then last two digits of YearJoined"; and an output box "OUTPUT UserID".

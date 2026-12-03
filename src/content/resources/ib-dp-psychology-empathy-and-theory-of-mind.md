@@ -37,6 +37,11 @@ This guide covers theory of mind and the development of empathy for the human de
 
 The two develop together but are not the same. A child can be upset by another child's crying (affective) long before understanding why that child is upset (cognitive). In an essay, keep them distinct and show how they connect.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-empathy-and-theory-of-mind--01-two-abilities.webp" width="900" height="626" alt="Theory of mind is the understanding that others have mental states that can differ from your own. Cognitive empathy, understanding what another person feels and why, depends partly on it. Affective empathy is feeling an emotional response that matches another’s emotion." loading="lazy">
+  <figcaption>Affective and cognitive empathy are related but not the same.</figcaption>
+</figure>
+
 ## Testing theory of mind: false-belief tasks
 
 The key test is whether a child understands that someone can hold a **false belief**. If a child predicts behaviour from what is really true, rather than from what the other person believes, they have not yet shown this understanding.
@@ -47,6 +52,11 @@ The key test is whether a child understands that someone can hold a **false beli
 
 **Sally-Anne: Baron-Cohen, Leslie and Frith (1985).** Using dolls, Sally puts a marble in her basket and leaves; Anne moves it to her box. Most typically developing children and children with Down syndrome said Sally would look in her basket, while most of the autistic children, despite a higher average verbal mental age than the Down syndrome group, said she would look in the box. Baron-Cohen later developed this into the idea of **"mindblindness"**: difficulty attributing mental states may underlie some social difficulties in autism. Evaluation: dolls rather than people, a small sample, and not all autistic children failed, so a deficit in theory of mind cannot be the whole explanation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-empathy-and-theory-of-mind--02-false-belief-tasks.webp" width="900" height="566" alt="Three false-belief tasks: Wimmer and Perner (1983) unexpected location with Maxi and the chocolate; Perner, Leekam and Wimmer (1987) unexpected contents with a sweet tube holding a pencil; Baron-Cohen, Leslie and Frith (1985) Sally-Anne with dolls." loading="lazy">
+  <figcaption>Each task asks whether a child predicts from the truth or from the other person’s belief.</figcaption>
+</figure>
+
 ## When does theory of mind develop?
 
 **Wellman, Cross and Watson (2001)** carried out a meta-analysis of false-belief studies. Across many studies and countries, there was a consistent shift between about three and five years: younger children usually failed and older children usually passed. Changes to the task, such as making the deception more explicit, improved performance at every age but did not remove the age trend. This suggests a real conceptual change rather than a quirk of one task.
@@ -56,6 +66,11 @@ The key test is whether a child understands that someone can hold a **false beli
 **Onishi and Baillargeon (2005)** challenged the age of three to five. Using a non-verbal **violation-of-expectation** method, they showed fifteen-month-old infants an actor who hid a toy and then, in some trials, did not see it being moved. Infants looked longer when the actor searched in the place where the toy really was, as if surprised that she acted against her false belief. The finding suggests that an implicit understanding of belief may exist long before children can answer verbal questions. Critics argue that longer looking can be explained by simpler rules about where people usually search, so the interpretation is debated.
 
 Putting the evidence together: explicit, verbal false-belief understanding develops around four to five across cultures; some implicit sensitivity may appear in infancy; and language, social experience and executive function help the explicit form emerge.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-empathy-and-theory-of-mind--03-development-timeline.webp" width="900" height="628" alt="Timeline from one to six years. Fifteen-month-old infants look longer when an actor acts against her false belief (Onishi and Baillargeon, 2005). A meta-analysis found a shift between about three and five years (Wellman, Cross and Watson, 2001). Children in five cultures began to pass at about five (Callaghan et al., 2005)." loading="lazy">
+  <figcaption>Explicit false-belief understanding emerges around four to five.</figcaption>
+</figure>
 
 ## How empathy develops
 
@@ -75,6 +90,11 @@ Evidence for the early stages:
 - **Warneken and Tomasello (2006)** found that eighteen-month-old infants spontaneously helped an unfamiliar adult who dropped a pen or could not open a cupboard while carrying something, but did not do so in matched control conditions where the adult dropped the pen deliberately. This suggests they understood the adult's goal, a step towards cognitive empathy.
 
 **Evaluation.** Reactive crying may be emotional contagion rather than empathy in any full sense. Maternal reports may be biased by what mothers hope to see. Stage accounts describe a sequence, but children vary widely, and culture shapes how distress is expressed and responded to.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-empathy-and-theory-of-mind--04-hoffman-stages.webp" width="900" height="574" alt="Hoffman’s four stages of empathy: global empathy in the first year, egocentric empathy in the second year, empathy for another’s feelings from about two to three years, and empathy for another’s life condition in late childhood, with three studies as evidence for the early stages." loading="lazy">
+  <figcaption>Hoffman’s sequence of empathy stages.</figcaption>
+</figure>
 
 ## Worked example: planning a 15-mark Section C response
 

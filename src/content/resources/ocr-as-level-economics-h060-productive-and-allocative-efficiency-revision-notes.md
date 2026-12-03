@@ -52,6 +52,11 @@ These notes condense "Economic efficiency: productive and allocative efficiency"
 2. **AC curve:** U-shaped; productive efficiency at the lowest point.
 3. **Demand and supply with surplus:** consumer surplus triangle above price, producer surplus below; restrict output and shade the deadweight triangle between the curves.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-productive-and-allocative-efficiency--01-two-efficiencies.webp" width="900" height="566" alt="Two diagrams. Left: a U-shaped average cost curve with productive efficiency at its lowest point. Right: demand (marginal benefit) and supply (marginal cost) with consumer surplus above the price and producer surplus below it at the efficient output, with total surplus at its maximum at the efficient quantity." loading="lazy">
+  <figcaption>Productive efficiency is at the lowest point of AC; allocative efficiency is where price equals marginal cost and total surplus is greatest.</figcaption>
+</figure>
+
 ## Method boxes
 
 **Is a point inside the PPC?** Fix one good at its actual level, read off how much of the other the PPC allows (interpolate along the straight section between two listed points), and compare.

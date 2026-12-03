@@ -67,6 +67,11 @@ Profit/loss on disposal  proceeds (or part-exchange allowance) − carrying amou
 | Loss on disposal | Statement of profit or loss | Disposal |
 | Revaluation method charge | Statement of profit or loss | Asset account (no provision account) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-non-current-asset-depreciation--02-revaluation-method.webp" width="900" height="597" alt="Revaluation method formula: depreciation equals opening valuation plus purchases less closing valuation, 3,800 plus 1,450 less 3,950 equals 1,300 dollars. The loose tools account shows balance b/d 3,800 and bank 1,450 on the debit side, and depreciation 1,300 and balance c/d 3,950 on the credit side, each totalling 5,250." loading="lazy">
+  <figcaption>Revaluation method: depreciation is the fall in valuation.</figcaption>
+</figure>
+
 ## Small worked reminders
 
 ### Same asset, two methods
@@ -91,6 +96,16 @@ Machine cost $12,000, accumulated depreciation $7,000, sold for $6,000. Carrying
 
 Apply the new method to the carrying amount at the date of change over the remaining life; do not restate earlier years; disclose the reason and the effect on profit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-non-current-asset-depreciation--01-part-year-policy.webp" width="900" height="665" alt="Bar chart for a machine bought on 1 April for 18,000 dollars with residual value 2,000 and life 8 years. Straight line annual charge 2,000; Year 1 by months 1,500; Year 1 full-year policy 2,000; reducing balance 25 percent Year 1 by months 3,375 and Year 2 3,656." loading="lazy">
+  <figcaption>The part-year policy changes the Year 1 charge.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-non-current-asset-depreciation--04-part-exchange-disposal.webp" width="900" height="577" alt="Disposal account for the old van: debit cost 30,000; credits provision for depreciation 18,000, part-exchange allowance 8,000 and loss on disposal 4,000, totalling 30,000. The new van is recorded at its full price of 36,000, made up of the allowance 8,000 and 28,000 paid from the bank." loading="lazy">
+  <figcaption>A part exchange: loss on disposal of $4,000 and a new van recorded at $36,000.</figcaption>
+</figure>
+
 ## Effect on profit
 
 | Method | Early years | Later years |
@@ -100,6 +115,11 @@ Apply the new method to the carrying amount at the date of change over the remai
 | Revaluation | Varies with valuations | Varies |
 
 Over the whole life total depreciation is broadly the same; the timing differs.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-non-current-asset-depreciation--03-change-of-method.webp" width="900" height="647" alt="Bar chart of Pell Joinery equipment depreciation: Year 1 12,000 and Year 2 8,400 under reducing balance at 30 percent; Year 3 4,000 under straight line, against 5,880 if the method were unchanged. Year 3 profit is 1,880 dollars higher with the change." loading="lazy">
+  <figcaption>Changing method lowers the Year 3 charge and raises profit by $1,880.</figcaption>
+</figure>
 
 ## Schedule layout (per class and in total)
 

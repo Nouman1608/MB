@@ -88,6 +88,11 @@ These notes condense ESS subtopic 5.1, Soil. Explanations and worked examples ar
 - Prairie grasses ploughed for wheat; drought; bare topsoil blown away in dust storms; families left.
 - Response: Soil Conservation Service (1935); contour ploughing, shelter belts, land returned to grass.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-5-1--01-texture-triangle.webp" width="900" height="780" alt="A triangle with 100 percent clay at the top, 100 percent sand at the bottom left and 100 percent silt at the bottom right, with grid lines every 20 percent. Three samples are plotted: loam with 40 sand, 40 silt and 20 clay; sandy loam with 70 sand, 15 silt and 15 clay; and clay with 20 sand, 20 silt and 60 clay. The percentages of sand, silt and clay must add up to 100." loading="lazy">
+  <figcaption>A soil texture triangle: the sand, silt and clay percentages (total 100) fix one point, which gives the texture class.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

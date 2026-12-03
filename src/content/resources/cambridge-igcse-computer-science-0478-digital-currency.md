@@ -140,6 +140,11 @@ To see the principle, imagine a very simple hash: add up the amounts in a block 
 
 Real blockchains use much more complicated hash functions, where a small change in the data produces a completely different code, but the checking idea is exactly the same.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-digital-currency--01-blockchain-chain.webp" width="900" height="560" alt="Three blocks joined in a chain. Each block holds transactions, a time stamp, its own hash and the hash of the previous block. Block 1 is shown altered. Changing a block changes its hash, the next block still holds the old hash so the mismatch shows the change, and a cheat would have to recalculate every later block while many computers hold copies." loading="lazy">
+  <figcaption>Each block stores the hash of the one before it, so altering a block breaks the link to the next.</figcaption>
+</figure>
+
 ## Annotated model answer
 
 **Question:** Explain how a blockchain helps to keep a record of digital currency transactions secure. [4]

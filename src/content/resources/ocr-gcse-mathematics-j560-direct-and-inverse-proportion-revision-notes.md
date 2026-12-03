@@ -48,6 +48,11 @@ The [5.02 study guide](/resources/ocr-gcse-mathematics-j560-direct-and-inverse-p
 | Product xy the same for every pair | Inverse |
 | Neither constant | Not proportional |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-direct-and-inverse-proportion--01-direct-inverse-graphs.webp" width="900" height="600" alt="Two graphs. Direct proportion y = kx is a straight line through the origin, and the ratio y over x is constant. Inverse proportion y = k over x is a curve that falls as x increases; dashed rectangles from the axes to two points on the curve have equal area, so the product xy is constant." loading="lazy">
+  <figcaption>Direct proportion: y = kx, so y/x is constant. Inverse proportion: y = k/x, so xy is constant.</figcaption>
+</figure>
+
 ## Methods
 
 **Simple direct proportion.**

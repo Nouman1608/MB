@@ -191,6 +191,11 @@ The searching algorithms are described in detail in the [searching algorithms
 guide](/resources/oxfordaqa-igcse-computer-science-9210-searching-algorithms/), and the two sorting algorithms in
 the [sorting algorithms guide](/resources/oxfordaqa-igcse-computer-science-9210-sorting-algorithms/).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-efficiency-of-algorithms--01-linear-v-binary-steps.webp" width="900" height="722" alt="Bar chart on a log scale of comparisons needed to show a value is not in a sorted list. With 10 items linear search needs 10 and binary search at most 4. With 100 items, 100 and 7. With 1,000 items, 1,000 and 10. With 1,000,000 items, 1,000,000 and 20. Binary search halves the list each time but needs a sorted list." loading="lazy">
+  <figcaption>The gap between the two searches is small for small lists and huge for large lists.</figcaption>
+</figure>
+
 ## Worked example 3: improving a bubble sort
 
 A bubble sort that always makes the maximum number of passes does needless work if the list is already sorted, or

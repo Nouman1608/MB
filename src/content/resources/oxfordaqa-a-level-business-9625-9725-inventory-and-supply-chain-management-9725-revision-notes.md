@@ -62,6 +62,11 @@ Usage per period  = fall in inventory ÷ periods
 - **Fixes**: raise the re-order level, raise the re-order quantity, enlarge the buffer, or find a faster or more reliable supplier.
 - If inventory is still well above the buffer when deliveries arrive, too much is being held: lower the re-order level.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-inventory-and-supply-chain-management-9725--01-inventory-chart.webp" width="900" height="612" alt="An inventory control chart with time on the horizontal axis and inventory level on the vertical axis. Inventory falls steadily from the maximum level. An order is placed at the re-order level. Inventory keeps falling during the lead time and reaches the buffer stock level just as the delivery arrives, lifting inventory back to the maximum. The re-order quantity is the rise from buffer stock to maximum level." loading="lazy">
+  <figcaption>On an inventory control chart, lead time is read across, and levels and quantities are read up.</figcaption>
+</figure>
+
 ## Reasons to hold inventory / influences on amount
 
 | Reasons | Influences on how much |

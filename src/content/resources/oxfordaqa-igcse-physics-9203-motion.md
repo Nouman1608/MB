@@ -82,6 +82,11 @@ Use a large triangle, at least half the length of the line, so that reading erro
 
 The robot's average speed and average velocity differ because it turned back. Speed uses total distance; velocity uses displacement.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-motion--01-distance-time.webp" width="900" height="720" alt="A distance-time graph with four sections: a straight rising line, a horizontal line, a steeper rising line and a straight falling line. A gradient triangle on the first section shows the change in distance divided by the change in time gives the speed." loading="lazy">
+  <figcaption>On a distance-time graph the gradient is the speed; a horizontal line means the object is stationary.</figcaption>
+</figure>
+
 ## Speed at an instant: the tangent
 
 When the line is curved the speed is changing, and the gradient is different at every point. To find the speed at one time:

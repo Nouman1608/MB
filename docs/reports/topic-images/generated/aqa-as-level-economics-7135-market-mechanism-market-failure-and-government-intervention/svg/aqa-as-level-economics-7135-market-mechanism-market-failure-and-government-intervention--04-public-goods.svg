@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Why a pure public good is not provided</text>
+
+<rect x="40" y="100" width="245" height="90" rx="12" fill="#dce9e7" stroke="#b5d3cf" stroke-width="2.5"/><text x="162.5" y="130" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Non-rival</text><text x="162.5" y="150" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">one person’s use does not</text><text x="162.5" y="170" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">reduce what is left for others</text>
+<rect x="300" y="100" width="245" height="90" rx="12" fill="#dce9e7" stroke="#b5d3cf" stroke-width="2.5"/><text x="422.5" y="130" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Non-excludable</text><text x="422.5" y="150" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">people who do not pay cannot</text><text x="422.5" y="170" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">be stopped from benefiting</text>
+<line x1="160" y1="192" x2="260" y2="238" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<line x1="420" y1="192" x2="320" y2="238" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="40" y="240" width="505" height="56" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="292.5" y="273.3333333333333" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Free-rider problem: people can benefit without paying</text>
+<line x1="292" y1="298" x2="292" y2="328" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="40" y="330" width="505" height="56" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="292.5" y="363.3333333333333" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">A private firm cannot raise enough revenue</text>
+<line x1="292" y1="388" x2="292" y2="418" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="40" y="420" width="505" height="70" rx="12" fill="#f2e7b8" stroke="#d4b02e" stroke-width="2.5"/><text x="292.5" y="449.8333333333333" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">The good is not provided</text><text x="292.5" y="470.8333333333333" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">complete market failure: a missing market</text>
+<rect x="585" y="100" width="285" height="390" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="727" y="132" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Quasi-public goods</text>
+<text x="727" y="156" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">one characteristic weakens</text>
+<text x="605" y="195" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">A road</text>
+<text x="605" y="221" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">non-excludable until a toll</text>
+<text x="605" y="243" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">is introduced; rival when</text>
+<text x="605" y="265" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">congested</text>
+<text x="605" y="335" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Television broadcasting</text>
+<text x="605" y="361" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">excludable once encrypted</text>
+<text x="605" y="383" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">signals and subscriptions</text>
+<text x="605" y="405" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">were possible</text>
+<rect x="50" y="520" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A flood barrier protecting a town is a standard example of a pure public good.</text><text x="70" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Define it as non-rival and non-excludable, not as “provided by the government”.</text><text x="70" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Technological change can make a good excludable, so it can be sold privately.</text>
+</svg>

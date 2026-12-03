@@ -60,6 +60,11 @@ The syllabus also lists financial terms you must be able to use and explain.
 | **Owner's savings** | The owner puts in personal money | No interest or repayment | Limited amount; owner risks losing it |
 | **Retained profit** | Profit kept in the business, not paid out | No cost or interest; no outside control | Only available once profit is made; owners get less income |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-commerce-0715-sources-of-finance-and-commercial-performance--01-sources-of-finance.webp" width="900" height="551" alt="Two cards. Short-term sources, under about a year: trade credit, debt factoring, hire purchase, leasing, sale and leaseback, overdraft, selling assets, owner’s savings and retained profit. Long-term sources, over about a year: ordinary shares, preference shares, loans, debentures, venture capital and crowdfunding." loading="lazy">
+  <figcaption>Sources of finance are chosen first by how long the money is needed.</figcaption>
+</figure>
+
 ## What are the sources of long-term finance?
 
 **Long-term finance** is needed for more than a year, for buying premises, machinery or for expansion.

@@ -168,6 +168,11 @@ Also watch for a trapezium (one pair of parallel sides) and length ratios (if �
 
 Exactly one pair of sides is parallel, so OABC is a trapezium, and OA is twice as long as CB.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-vectors--01-vector-proof-parallel.webp" width="900" height="560" alt="Points O, A, B, C and D with OA = a, OB = b, OC = 3a and OD = 3b. The vector AB equals b − a and the vector CD equals 3(b − a), so CD is parallel to AB and three times as long." loading="lazy">
+  <figcaption>Higher tier only: →AB = b − a and →CD = 3(b − a) = 3→AB, so CD is parallel to AB and three times as long.</figcaption>
+</figure>
+
 ## Exam technique
 
 - **"Find, in terms of a and b"**: simplify fully, collecting the **a** terms and the **b** terms.

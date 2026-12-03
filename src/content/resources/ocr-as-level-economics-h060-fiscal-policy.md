@@ -119,6 +119,11 @@ The **Laffer curve** shows the relationship between the tax rate and total tax r
 
 **Evaluation.** Nobody knows exactly where the peak is, and it differs by tax and by country. Supporters use the curve to argue for lower top rates; critics point out that most tax rates may already be below the peak, so cuts would reduce revenue.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-fiscal-policy--01-laffer-curve.webp" width="900" height="610" alt="The Laffer curve: tax revenue plotted against tax rate rises from zero at a 0 per cent rate to a peak of uncertain position, then falls towards zero at 100 per cent. Cards define the average and marginal tax rate and progressive, proportional and regressive taxes." loading="lazy">
+  <figcaption>Tax revenue rises, then falls, as the tax rate rises; above the peak a rate cut raises revenue, but the position of the peak is uncertain.</figcaption>
+</figure>
+
 ## 9. Evaluating the effectiveness of fiscal policy
 
 When judging whether fiscal policy can achieve growth, low unemployment, low inflation and a sustainable balance of payments, use these points.

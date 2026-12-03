@@ -123,6 +123,11 @@ The right balance depends on context. A budget airline puts unit cost first; a h
 
 **Choosing a process.** Ask how many units are needed, how much variety customers want, and how stable demand is. High volume and low variety point to flow; low volume and high variety to job; mass customisation suits markets where customers will pay a little more for a personal product and order online.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-operations-management-9725--01-process-types.webp" width="900" height="560" alt="A chart of volume against variety. Job production sits at very low volume and very high variety. Batch is at medium volume and medium variety. Mass customisation is at high volume and high variety. Flow is at very high volume and very low variety. A side panel gives unit cost and flexibility: job has the highest unit cost and high flexibility; batch is medium on both; flow has the lowest unit cost and low flexibility; mass customisation has low to medium unit cost and medium flexibility." loading="lazy">
+  <figcaption>Job, batch, flow and mass customisation compared by volume, variety, unit cost and flexibility.</figcaption>
+</figure>
+
 ## Labour-intensive or capital-intensive: the cost logic
 
 A capital-intensive process has higher fixed costs (machinery) but lower variable costs; a labour-intensive process is the reverse. Which is cheaper depends on volume.

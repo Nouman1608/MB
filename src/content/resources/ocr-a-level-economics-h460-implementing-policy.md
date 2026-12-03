@@ -50,6 +50,11 @@ Start every policy question by diagnosing the problem with the AD/AS model.
 
 Demand-side tools shift AD; supply-side tools shift LRAS (and some, such as cutting firms' costs, also SRAS). Choosing a demand tool for a supply problem is the most common error in this section.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-implementing-policy--01-match-instrument-to-problem.webp" width="900" height="690" alt="Five macroeconomic problems matched to their likely cause and the instrument that targets it. Weak aggregate demand calls for expansionary fiscal or monetary policy. Excess aggregate demand calls for contractionary policy. An energy price shock shifting SRAS left needs mainly time. Limited long-run aggregate supply and poor competitiveness call for supply-side policy." loading="lazy">
+  <figcaption>Diagnose the cause first, then pick the instrument that targets it.</figcaption>
+</figure>
+
 ## 2. Fiscal policy calculations and concepts
 
 **Average and marginal tax rates.** The **average tax rate** is total tax ÷ total income. The **marginal tax rate** is the tax on an extra unit of income.
@@ -77,6 +82,16 @@ Growth would close only the 1.5%. Closing the other 3.5% needs discretionary tax
 
 **Crowding out and the Laffer curve.** If government borrowing raises interest rates or uses resources that private firms would otherwise use, private investment may fall, reducing the net effect of fiscal expansion. This matters most when the economy is near full capacity. The **Laffer curve** shows that beyond some tax rate, higher rates reduce revenue, because work, investment or declared income fall. Where that point lies is disputed, so the curve is a reason for caution rather than a precise guide.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-implementing-policy--02-average-and-marginal-tax-rates.webp" width="900" height="624" alt="Bar chart of average and marginal tax rates for the invented income tax. At 10,000 cu both are 0 percent. At 30,000 cu the average rate is 12.0 percent and the marginal rate 20 percent. At 60,000 cu the average rate is 19.3 percent and the marginal rate 40 percent. The average rate rises with income, so the tax is progressive." loading="lazy">
+  <figcaption>The average tax rate rises with income: a progressive tax.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-implementing-policy--03-cyclical-and-structural-deficit.webp" width="900" height="572" alt="A bar split into two parts showing Country Ardan's budget deficit of 5.0 percent of GDP: a cyclical part of 1.5 percent that growth would close, and a structural part of 3.5 percent that needs discretionary tax rises or spending cuts." loading="lazy">
+  <figcaption>Only the cyclical part of a deficit closes as the economy recovers.</figcaption>
+</figure>
+
 ## 3. Monetary policy transmission
 
 A cut in the policy interest rate works through several channels.
@@ -91,6 +106,11 @@ AD shifts right, raising real output and the price level. A rise in rates revers
 **Quantitative easing.** When interest rates are already very low, the central bank can create money electronically and buy financial assets, usually government bonds. This raises bond prices and lowers long-term interest rates, and increases the money held by banks and investors, encouraging lending and spending. Its effect depends on whether banks lend and households and firms want to borrow.
 
 **Exchange rates.** In an open economy the exchange rate is part of the transmission. A rise in interest rates that causes appreciation lowers import prices and therefore inflation, but also makes exporters less competitive, so it can deepen a slowdown in export industries.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-implementing-policy--04-monetary-policy-transmission.webp" width="900" height="652" alt="Flow diagram of monetary policy. A cut in the policy interest rate works through four channels: cheaper borrowing and less rewarding saving, falling mortgage payments, rising asset prices, and a depreciating currency. Together they shift aggregate demand right, raising real output and the price level." loading="lazy">
+  <figcaption>A rate cut shifts AD right through four channels.</figcaption>
+</figure>
 
 ## 4. Supply-side policy: market-based and interventionist
 

@@ -65,6 +65,11 @@ The job description is used to write the advert and, later, the contract. The pe
 - **Skills tests or practical tasks**: show whether the applicant can actually do the work, such as a typing test or cooking a dish.
 - **References**: a previous employer or teacher confirms reliability and experience.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-recruitment-selection-and-training-of-employees--01-recruitment-stages.webp" width="900" height="452" alt="Eight stages of recruitment and selection: vacancy identified; job analysis gives a job description; person specification written; advertise internally and/or externally; applications received and shortlisted against the specification; interviews, tests and references; job offer and contract of employment; induction training." loading="lazy">
+  <figcaption>The recruitment and selection process, from vacancy to induction.</figcaption>
+</figure>
+
 ## Recommending who to employ
 
 **Worked example 1 (invented candidates).** Brightwater Hotel needs a front-desk supervisor quickly for its busy season. The person specification lists: experience of hotel reception (essential), supervising others (essential), a second language (desirable), able to start within four weeks (essential).

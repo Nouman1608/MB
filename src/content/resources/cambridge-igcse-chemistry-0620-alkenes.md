@@ -103,6 +103,11 @@ Shake the hydrocarbon with **aqueous bromine** (bromine water), which is **orang
 
 Two wording points: "colourless" not "clear" (a clear solution can still be coloured), and give **both** colours, the start and the end.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-alkenes--01-cracking-and-bromine-test.webp" width="900" height="530" alt="Left: cracking turns a larger alkane, C10H22, into a shorter alkane and an alkene, C8H18 plus C2H4, using high temperature and a catalyst; atoms balance with C 10 equals 8 plus 2 and H 22 equals 18 plus 4. Right: the aqueous bromine test. An alkene turns orange bromine colourless; an alkane leaves it orange." loading="lazy">
+  <figcaption>Cracking C10H22 gives C8H18 and the alkene C2H4; only the alkene decolourises aqueous bromine.</figcaption>
+</figure>
+
 ## Addition reactions *(Extended)*
 
 In an **addition reaction**, two molecules join to form **only one product**. The double bond opens, and one atom or group adds to each carbon of the former C=C.

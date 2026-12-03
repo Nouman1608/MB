@@ -33,6 +33,11 @@ These notes condense section **3.1 Algebra** of Pure Mathematics 3 (Paper 3) in 
 4. **Partial fractions.** Three denominator types (below). Equal-degree numerators need a constant term; higher-degree numerators are not set.
 5. **Binomial series.** (1 + x)ⁿ = 1 + nx + n(n − 1)x²/2! + n(n − 1)(n − 2)x³/3! + …, |x| < 1, n rational. It is in MF19. No general term is needed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-algebra-3--01-modulus-inequality-graph.webp" width="900" height="630" alt="Graph of y equals the modulus of x minus 4, a V with its vertex at (4, 0), and the horizontal line y equals 3. They meet at x equals 1 and x equals 7. The part of the V below the line is shaded, showing that the modulus of x minus 4 is less than 3 when x is between 1 and 7." loading="lazy">
+  <figcaption>The V-shaped graph of |x − 4| lies below y = 3 for 1 &lt; x &lt; 7.</figcaption>
+</figure>
+
 ## Partial fraction forms
 
 | Denominator | Form | Quickest constants |

@@ -33,6 +33,11 @@ Links: [preparation of salts practice questions](/resources/oxfordaqa-igcse-chem
 2. **Can the metal go straight into the acid?** Moderately reactive (Mg, Zn, Fe) → yes, metal in excess. Too reactive (Na, K, Li) or too unreactive (Cu, Ag) → no.
 3. **Is the metal's oxide or hydroxide insoluble?** Yes → add it in excess and filter. No (soluble hydroxide, or ammonia for ammonium salts) → indicator method.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-preparation-of-salts--01-choose-a-method.webp" width="900" height="832" alt="A flowchart of three questions. Question 1, is the salt soluble: if no, use precipitation by mixing two solutions, filtering, keeping the residue and washing it with distilled water. If yes, question 2, can the metal go straight into the acid: yes for Mg, Zn and Fe, no for Na, K and Li (too reactive) or Cu and Ag (too unreactive). If yes, add the metal in excess and filter. If no, question 3, is the metal oxide or hydroxide insoluble: if yes, add it in excess and filter. If no, use the indicator method with a soluble hydroxide, or ammonia for ammonium salts. For a soluble salt, filter off excess solid, keep the filtrate, evaporate some water to saturate it, then cool so crystals form." loading="lazy">
+  <figcaption>Three questions lead to the right method for making a salt.</figcaption>
+</figure>
+
 ## Solubility facts to recall
 
 | Always soluble | Mostly soluble, except | Mostly insoluble, except |

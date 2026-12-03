@@ -46,6 +46,11 @@ These notes condense section 2.9 (market economic system) of the Cambridge IGCSE
 
 No real economy is a pure market system; all have some state provision. Economies differ in how far they rely on markets.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-market-economic-system--01-features-and-three-questions.webp" width="900" height="640" alt="A definition of the market economic system above six feature boxes: private ownership, price mechanism, profit motive, consumer choice, competition and limited role for government. Below are the three questions: what is made is what earns a profit, how is the lowest-cost method, and for whom is those with income to pay." loading="lazy">
+  <figcaption>The six features of a market economic system and how it answers the three questions.</figcaption>
+</figure>
+
 ## 2.9.2 Advantages (feature -> advantage)
 
 | Feature | Advantage | Chain |

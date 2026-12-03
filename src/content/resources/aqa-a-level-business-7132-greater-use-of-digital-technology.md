@@ -44,6 +44,11 @@ The wider strategic decision-making requirements of the specification also ask y
 | Big data | Very large, fast-growing sets of data from sales, websites, sensors and social media | Purchase histories; website clicks; delivery tracking |
 | Data mining | Searching large data sets for patterns and relationships | Finding which customers are likely to leave |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-greater-use-of-digital-technology--01-digital-forms.webp" width="900" height="558" alt="Table comparing four forms of digital technology. Automation: lower unit cost but high cost and redundancies. E-commerce: wider market but price comparison and returns costs. Big data: understand customers but data quality and privacy law. Data mining: finds patterns but needs skills and correlation is not cause." loading="lazy">
+  <figcaption>Four forms of digital technology: main value and main limits.</figcaption>
+</figure>
+
 ## Pressures to adopt digital technology
 
 - **Competition:** rivals who have adopted it may offer lower prices, faster service or better products. Businesses that do not adopt risk losing customers.

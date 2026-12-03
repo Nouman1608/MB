@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="610" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Environmental impact assessment</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">The eight stages, in order</text>
+<rect x="20" y="110" width="860" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="40" y="150" width="175" height="80" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="127.5" y="197" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Screening</text>
+<circle cx="58" cy="152" r="17" fill="#1e2a44"/><text x="58" y="158.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="255" y="150" width="175" height="80" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="342.5" y="197" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Scoping</text>
+<circle cx="273" cy="152" r="17" fill="#1e2a44"/><text x="273" y="158.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="470" y="150" width="175" height="80" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="557.5" y="197" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Baseline</text>
+<circle cx="488" cy="152" r="17" fill="#1e2a44"/><text x="488" y="158.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<rect x="685" y="150" width="175" height="80" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="772.5" y="197" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Prediction</text>
+<circle cx="703" cy="152" r="17" fill="#1e2a44"/><text x="703" y="158.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<rect x="40" y="310" width="175" height="80" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="127.5" y="357" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Mitigation</text>
+<circle cx="58" cy="312" r="17" fill="#1e2a44"/><text x="58" y="318.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<rect x="255" y="310" width="175" height="80" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="342.5" y="344.5" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Report and</text><text x="342.5" y="369.5" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">consultation</text>
+<circle cx="273" cy="312" r="17" fill="#1e2a44"/><text x="273" y="318.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<rect x="470" y="310" width="175" height="80" rx="12" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/><text x="557.5" y="357" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Decision</text>
+<circle cx="488" cy="312" r="17" fill="#1e2a44"/><text x="488" y="318.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+<rect x="685" y="310" width="175" height="80" rx="12" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/><text x="772.5" y="357" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Monitoring</text>
+<circle cx="703" cy="312" r="17" fill="#1e2a44"/><text x="703" y="318.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
+<line x1="217" y1="190" x2="252" y2="190" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="432" y1="190" x2="467" y2="190" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="647" y1="190" x2="682" y2="190" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="217" y1="350" x2="252" y2="350" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="432" y1="350" x2="467" y2="350" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="647" y1="350" x2="682" y2="350" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<path d="M772,232 L772,271 L127,271 L127,308" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<rect x="20" y="460" width="860" height="120" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="492" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Limits of an EIA</text>
+<text x="450" y="524" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">short baselines, uncertain predictions, developer-funded,</text>
+<text x="450" y="552" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">cumulative impacts missed, economic interests may dominate</text>
+</svg>

@@ -56,6 +56,11 @@ Kofi has a free Saturday. He ranks his options:
 
 The opportunity cost of working the shift is **the football match**. It is not "the match, the visit and the reading", because he could only have done one of them in the time.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-opportunity-cost--01-next-best-alternative.webp" width="900" height="560" alt="Diagram ranking four options. The first-ranked option is the one chosen and the second-ranked option, the next best alternative, is the opportunity cost. The third and fourth options are not counted. Side panels give the goods formula, opportunity cost of one unit of X equals the amount of Y given up divided by the amount of X gained, say the two directions are reciprocals, and say money cost is not opportunity cost." loading="lazy">
+  <figcaption>Only the next best alternative is the opportunity cost.</figcaption>
+</figure>
+
 ### Opportunity cost is not the same as money cost
 
 The money price of something tells you what you pay. The opportunity cost tells you what you give up. They can differ a lot.

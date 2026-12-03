@@ -66,6 +66,11 @@ The choice is a trade-off between five issues:
 
 A business does not need to change form simply because it grows. Many large firms stay private because the owners value control more than access to public share capital.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-different-business-forms--01-changing-form.webp" width="900" height="588" alt="Table of four changes of business form with reasons and drawbacks. Sole trader to Ltd limits risk and brings in investors. Ltd to plc raises large capital but brings flotation cost and takeover risk. plc to Ltd escapes market pressure but needs shareholders bought out. Public to private sector brings private finance but profit may conflict with service." loading="lazy">
+  <figcaption>Changing form: the reasons and the drawbacks.</figcaption>
+</figure>
+
 ## Ordinary share capital and dividends
 
 **Ordinary share capital** is the money raised by selling ordinary shares. Ordinary shareholders usually have a vote at the annual general meeting, a right to any dividends the directors declare, and a claim on what is left if the company is wound up after debts are paid. The company does not have to repay share capital or pay a fixed return, which makes it lower risk for the company than a loan.

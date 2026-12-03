@@ -55,6 +55,11 @@ to test yourself use the
 Rule: **order the metals by reactivity** and the voltage follows the gap. The more reactive metal is the one
 that loses electrons.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-chemical-cells-and-fuel-cells--01-simple-cell-voltage.webp" width="900" height="664" alt="Bar chart of the voltage of a simple cell with copper as one electrode and a second metal as the other. Magnesium with copper gives 2.7 V, zinc with copper 1.1 V, iron with copper 0.8 V, and copper with copper 0.0 V, so there is no bar for the same metal twice." loading="lazy">
+  <figcaption>Voltage of a simple cell: the bigger the reactivity gap from copper, the larger the voltage.</figcaption>
+</figure>
+
 ## Cells and batteries compared
 
 | Feature | Non-rechargeable | Rechargeable |

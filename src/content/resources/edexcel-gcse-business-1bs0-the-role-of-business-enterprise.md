@@ -85,6 +85,11 @@ The best method depends on the business's customers.
 
 In a case study, find the evidence about the customers, then argue which method fits.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-the-role-of-business-enterprise--01-added-value.webp" width="900" height="487" alt="Added value per item is the selling price minus the cost of bought-in inputs: a candle sold at £14 using £3.50 of wax, wick and jar adds £10.50. At 800 candles a year, total added value is £8,400. A table matches customers to the strongest method: busy customers, convenience; gifts or status items, branding and design; durable or safe, quality; many similar rivals, a unique selling point." loading="lazy">
+  <figcaption>Added value is selling price minus bought-in inputs; the best way to add it depends on the customers.</figcaption>
+</figure>
+
 ## Part 4: the role of the entrepreneur
 
 The specification lists three roles. They overlap, but each needs to be shown separately in a case.

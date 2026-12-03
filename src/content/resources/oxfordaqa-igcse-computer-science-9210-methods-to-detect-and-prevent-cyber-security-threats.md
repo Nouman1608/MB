@@ -164,6 +164,11 @@ from the maker, so software that is no longer supported gets none.
 | Email confirmation | Confirm identity and email address | Fake registrations; account takeover | Relies on email security |
 | Automatic updates | Fix vulnerabilities | Unpatched software | Bandwidth; restarts; occasional faults |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-methods-to-detect-and-prevent-cyber-security-threats--01-five-security-measures.webp" width="900" height="704" alt="A table of the five measures. Biometric measures check who the person is and address weak passwords and stolen devices. Password systems check who the person is and address unauthorised access. CAPTCHA tells humans from bots and addresses automated attacks and spam. Email confirmation confirms identity and the email address, showing the user controls the address. Automatic software updates fix vulnerabilities and address unpatched software." loading="lazy">
+  <figcaption>Match each measure to the job it does and the threat it addresses.</figcaption>
+</figure>
+
 ## Worked examples
 
 **A phone manufacturer wants to improve security. Evaluate fingerprint recognition.** Advantage: the user does not have to

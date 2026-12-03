@@ -79,6 +79,11 @@ No two Es adjacent:  60 × 20 = 1200
 
 *Annotation:* the complement of "all three Es together" gives 3360 − 360 = 3000, which still includes arrangements such as NEEDSELS with two Es side by side. "Not all together" and "no two together" are different conditions; read the wording carefully.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-permutations-and-combinations--01-restriction-toolkit.webp" width="900" height="670" alt="Three panels. Must be together: glue two objects into one block, arrange the blocks, then multiply by the internal arrangements. No two adjacent: arrange the other objects first, then choose gaps; k objects in a line create k plus 1 gaps including both ends, shown with four objects and five gaps. Add or multiply: multiply for successive stages that happen together, add for mutually exclusive cases." loading="lazy">
+  <figcaption>Glue for &quot;together&quot;, use the k + 1 gaps for &quot;not adjacent&quot;, multiply for stages and add for exclusive cases.</figcaption>
+</figure>
+
 ## Restrictions: positions
 
 Fill the restricted positions first. Seven people in a line with A and B at the two ends: A and B can fill the ends in 2 ways, the others fill the middle in 5! ways, giving 2 × 120 = **240**.

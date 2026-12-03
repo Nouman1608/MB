@@ -115,6 +115,11 @@ p = F/A ≈ 690 / 0.03 ≈ 2 × 10⁴ Pa → order of magnitude 10⁴ Pa
 
 That is about a fifth of atmospheric pressure, which is a useful sense check.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-alevel-physics-estimation-of-physical-quantities--01-order-of-magnitude.webp" width="900" height="640" alt="A logarithmic scale with marks at 10⁵ J, 10⁶ J and 10⁷ J and crossover marks at 3.16 × 10⁵ and 3.16 × 10⁶. The kinetic energy of a motorway car, ½ × 1200 × 30² = 5.4 × 10⁵ J, sits above the 3.16 × 10⁵ crossover, so its order of magnitude is 10⁶ J." loading="lazy">
+  <figcaption>On a log scale an estimate above 3.16 × 10ⁿ has order of magnitude 10ⁿ⁺¹: 5.4 × 10⁵ J is of order 10⁶ J.</figcaption>
+</figure>
+
 ## Comparing quantities
 
 "How many orders of magnitude larger" means take the ratio and find its power of ten. A visible-light photon (about 3 × 10⁻¹⁹ J, from E = hc/λ with λ ≈ 6 × 10⁻⁷ m) compared with the kinetic energy of a car (about 5 × 10⁵ J) gives a ratio near 2 × 10²⁴: about 24 orders of magnitude.

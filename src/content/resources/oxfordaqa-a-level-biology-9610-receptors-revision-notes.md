@@ -63,6 +63,11 @@ These notes condense section 3.4.2 (Receptors) of the OxfordAQA International AS
 
 Required depolarisation = threshold minus resting potential. Example: from -70 mV to -55 mV needs +15 mV. A generator potential of +9 mV is subthreshold: no action potential. +21 mV is above threshold: action potentials, more frequent than at +15 mV.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-receptors--01-generator-potential.webp" width="900" height="652" alt="Bar chart of the generator potential of a Pacinian corpuscle at five pressures: plus 4 millivolts at 1 kPa, plus 9 at 2 kPa, plus 15 at 3 kPa, plus 21 at 4 kPa and plus 22 at 5 kPa. A dashed line marks the threshold, a depolarisation of plus 15 millivolts, from a resting potential of minus 70 to a threshold of minus 55 millivolts. The first two bars are below threshold so there is no action potential; at 3 kPa the threshold is just reached and at 4 kPa action potentials are more frequent. The rise from 4 to 5 kPa is only 1 millivolt because nearly all the sodium channels are already open." loading="lazy">
+  <figcaption>A larger stimulus gives a larger generator potential; the action potential only starts once the +15 mV threshold is reached.</figcaption>
+</figure>
+
 ## The retina: rods against cones
 
 | | Rods | Cones |

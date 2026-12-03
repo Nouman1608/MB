@@ -1,0 +1,38 @@
+[
+ {
+  "file": "ib-dp-economics-3-2--01-ad-slope-and-shift.webp",
+  "width": 900,
+  "height": 638,
+  "after": "## Aggregate demand",
+  "alt": "Graph with price level on the vertical axis and real output on the horizontal axis. A downward-sloping AD1 curve with a movement along it caused by a change in the price level, and a parallel AD2 curve to the right showing a shift. Beside it, three reasons for the downward slope: the wealth effect, the interest rate effect and the international trade effect.",
+  "caption": "A price level change moves along AD; any other change in spending shifts it.",
+  "bytes": 102658
+ },
+ {
+  "file": "ib-dp-economics-3-2--02-two-views-of-lras.webp",
+  "width": 900,
+  "height": 613,
+  "after": "## Two views of long-run aggregate supply",
+  "alt": "Two graphs. In the monetarist and new classical view, LRAS is vertical at potential output Yp, so a rise in AD from AD1 to AD2 only raises the price level from P1 to P2. In the Keynesian view, the AS curve is horizontal, then upward sloping, then vertical at full employment output Yf.",
+  "caption": "The vertical LRAS of the monetarist/new classical view and the three-section Keynesian AS curve.",
+  "bytes": 93372
+ },
+ {
+  "file": "ib-dp-economics-3-2--03-brenmar-equilibrium.webp",
+  "width": 900,
+  "height": 688,
+  "after": "## Solving an AD-AS equilibrium from data",
+  "alt": "AD-AS graph for Brenmar with LRAS vertical at potential output 520. AD1 and SRAS meet at price level 110 and output 500, a recessionary gap of 20. After spending rises by 50 at every price level, AD2 and SRAS meet at price level 115 and output 530, an inflationary gap of 10.",
+  "caption": "Brenmar: a rise in AD turns a recessionary gap of 20 into an inflationary gap of 10.",
+  "bytes": 94574
+ },
+ {
+  "file": "ib-dp-economics-3-2--04-recessionary-gap-two-views.webp",
+  "width": 900,
+  "height": 718,
+  "after": "## Recessionary gap: two explanations",
+  "alt": "Two columns of linked boxes. Monetarist and new classical: unemployment above its natural rate, workers accept lower wages, costs fall and SRAS shifts right, the price level falls and output returns to potential. Keynesian: wages rarely fall, the economy can stay below full employment, the gap persists without a rise in AD, which is the case for government action.",
+  "caption": "The monetarist/new classical economy self-corrects; the Keynesian economy can stay in a recessionary gap.",
+  "bytes": 123738
+ }
+]

@@ -41,6 +41,11 @@ Each level is built from units of the level below, and each has a definition tha
 
 The two words that separate the middle levels are **similar** and **different**. A tissue is many cells of the same kind; an organ always contains more than one kind of tissue. If you can name two tissues in a structure, it is an organ.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-level-of-organisation--01-five-levels.webp" width="900" height="712" alt="Ladder of five levels from organelle at the bottom to system at the top, each with its definition and key word." loading="lazy">
+  <figcaption>The five levels of organisation, with the exact definitions and key words.</figcaption>
+</figure>
+
 ## Why multicellular organisms are organised this way
 
 A single-celled organism, such as an amoeba-like protoctist, carries out every life process inside one cell. In a large organism most cells are far from the outside, so one cell cannot do everything. Instead, cells become **specialised**: their structure suits one job, such as contracting, conducting impulses or absorbing water. Similar specialised cells form a tissue, tissues combine into an organ, and organs combine into a system, so that each life process has structures adapted to it. This is the link between point 2.1 and the cell specialisation work in sub-topic 2(b).
@@ -59,6 +64,11 @@ Applying 2.1 to a named organ is the commonest exam use.
 
 Note that **blood is a tissue**: it is made of cells (red blood cells, white blood cells and platelets) in plasma, working together to transport substances and defend the body. Students often call it an organ or "a liquid", and lose the mark.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-level-of-organisation--02-small-intestine.webp" width="900" height="712" alt="Ladder showing mitochondria, epithelial cell, three tissues, the small intestine and the digestive system." loading="lazy">
+  <figcaption>The small intestine taken apart level by level.</figcaption>
+</figure>
+
 ## Taking a plant organ apart: the leaf
 
 Plants have the same levels. The leaf is an organ because it contains several different tissues working together for photosynthesis.
@@ -73,6 +83,11 @@ Plants have the same levels. The leaf is an organ because it contains several di
 | Lower epidermis | Contains stomata, opened and closed by guard cells |
 
 The organelles that matter here are **chloroplasts**, which absorb light energy. The leaf, stem and root are organs of the plant; together the leaves and stem form the **shoot system**, and the roots form the **root system**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-level-of-organisation--03-leaf-tissues.webp" width="900" height="682" alt="Cross-section of a leaf labelling upper epidermis, palisade mesophyll, spongy mesophyll, xylem, phloem, lower epidermis and a stoma with guard cells." loading="lazy">
+  <figcaption>The tissues that make the leaf an organ.</figcaption>
+</figure>
 
 ## Structures students most often misplace
 
@@ -90,6 +105,11 @@ The organelles that matter here are **chloroplasts**, which absorb light energy.
 | Circulatory, nervous, digestive, breathing systems | System | Several organs together |
 
 A useful check: ask "could this exist inside a single cell?" (organelle), "is it one cell?" (cell), "is it many cells of one type?" (tissue), "can I name two or more tissues in it?" (organ), "is it a set of organs?" (system).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-level-of-organisation--04-which-level.webp" width="900" height="722" alt="Chain of five questions that sorts a structure into organelle, cell, tissue, organ or system, with examples." loading="lazy">
+  <figcaption>Five questions, in order, to place any structure at its level.</figcaption>
+</figure>
 
 ## Worked example: a model answer
 

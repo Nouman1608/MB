@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 643" width="900" height="643" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="643" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Production possibility curve: where is the point?</text>
+
+<line x1="110" y1="450" x2="540" y2="450" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="450" x2="110" y2="160" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="536" y="490" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Good X</text><text x="96" y="148" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Good Y</text>
+<path d="M110,174.5 A408.5,275.5 0 0 1 518.5,450" fill="none" stroke="#1e2a44" stroke-width="6" stroke-linecap="round"/>
+<circle cx="398.9" cy="255.2" r="10" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="314.3" cy="339.8" r="10" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="457.2" cy="243.4" r="10" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="380.9" y="285.2" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">A</text>
+<text x="330.3" y="347.8" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">B</text>
+<text x="473.2" y="233.4" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">C</text>
+<text x="238.55" y="173.173" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">PPC</text>
+<rect x="580" y="150" width="290" height="302" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="596" y="184" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">A: on the curve</text><text x="596" y="206" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Resources fully and efficiently</text><text x="596" y="228" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">used; no more of one good without</text><text x="596" y="250" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">less of the other</text><text x="596" y="282" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">B: under the curve</text><text x="596" y="304" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Unemployed or inefficiently used</text><text x="596" y="326" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">resources; more of one good is</text><text x="596" y="348" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">possible without less of the other</text><text x="596" y="380" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">C: beyond the curve</text><text x="596" y="402" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Unattainable now, not until</text><text x="596" y="424" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">capacity grows</text>
+<rect x="50" y="515" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="551" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A PPC shows the maximum combinations of two goods an economy can produce</text><text x="70" y="581" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">with all resources fully and efficiently used, and given technology.</text>
+</svg>

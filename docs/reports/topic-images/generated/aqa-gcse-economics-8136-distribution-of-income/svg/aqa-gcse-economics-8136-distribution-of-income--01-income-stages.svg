@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 818" width="900" height="818" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="818" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">From original income to final income</text>
+
+<rect x="50" y="100" width="430" height="78" rx="14" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/>
+<text x="70" y="134" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">Original income</text>
+<text x="70" y="160" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">employment, self-employment, investments, private pensions</text>
+<line x1="120" y1="184" x2="120" y2="244" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<text x="150" y="210" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">+ cash benefits</text>
+<text x="150" y="232" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">State Pension, Universal Credit</text>
+<rect x="50" y="250" width="430" height="78" rx="14" fill="#dce9e7" stroke="#1e2a44" stroke-width="3"/>
+<text x="70" y="298" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">Gross income</text>
+<line x1="120" y1="334" x2="120" y2="394" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="150" y="360" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">− direct taxes</text>
+<text x="150" y="382" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">income tax, National Insurance</text>
+<rect x="50" y="400" width="430" height="78" rx="14" fill="#dce9e7" stroke="#1e2a44" stroke-width="3"/>
+<text x="70" y="448" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">Disposable income</text>
+<line x1="120" y1="484" x2="120" y2="544" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="150" y="510" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">− indirect taxes</text>
+<text x="150" y="532" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">VAT, fuel duty</text>
+<rect x="50" y="550" width="430" height="78" rx="14" fill="#dce9e7" stroke="#1e2a44" stroke-width="3"/>
+<text x="70" y="598" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">Post-tax income</text>
+<line x1="120" y1="634" x2="120" y2="694" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<text x="150" y="660" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">+ benefits in kind</text>
+<text x="150" y="682" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">state education, the NHS</text>
+<rect x="50" y="700" width="430" height="78" rx="14" fill="#dfe9f6" stroke="#1e2a44" stroke-width="3"/>
+<text x="70" y="748" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">Final income</text>
+<rect x="520" y="100" width="340" height="187" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="536" y="134" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">The Office for National</text><text x="536" y="159" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Statistics</text><text x="536" y="189" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Ranks UK households from lowest to</text><text x="536" y="208.8" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">highest income and splits them into</text><text x="536" y="228.60000000000002" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">five equal groups (quintiles) or ten</text><text x="536" y="248.40000000000003" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">(deciles), then traces each group</text><text x="536" y="268.20000000000005" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">through these stages.</text>
+<rect x="520" y="311" width="340" height="218" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="536" y="345" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">What to remember</text><text x="536" y="375" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Original income is very unequal; the</text><text x="536" y="394.8" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">gap narrows at each later stage.</text><text x="536" y="422.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Wealth is more unequally distributed</text><text x="536" y="442.40000000000003" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">than income.</text><text x="536" y="470.20000000000005" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Direct taxes come off before disposable</text><text x="536" y="490.00000000000006" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">income; indirect taxes come off at the</text><text x="536" y="509.80000000000007" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">next stage.</text>
+</svg>

@@ -65,6 +65,11 @@ Totals in a DNA molecule: amount of A = amount of T; amount of C = amount of G.
 
 **Therefore DNA controls cell function by controlling the production of proteins.**
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-dna--01-gene-to-function.webp" width="900" height="706" alt="Five boxes joined by downward arrows. A gene is a length of DNA with a sequence of bases. The sequence of bases determines the sequence of amino acids in the protein. The amino acid sequence determines the shape of the protein. The shape determines how the protein works, for example the active site of an enzyme. Proteins, including enzymes, control the activity of the cell." loading="lazy">
+  <figcaption>DNA controls cell function by controlling the production of proteins.</figcaption>
+</figure>
+
 ## Terms that are easy to confuse
 
 | Term | Meaning |

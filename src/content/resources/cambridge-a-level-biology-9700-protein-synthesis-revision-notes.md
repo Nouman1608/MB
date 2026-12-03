@@ -81,6 +81,11 @@ mRNA = 1 200 nt -> 400 codons -> 399 amino acids (if exons are only start-to-sto
 
 **Example:** template 3′-TAC GGT CTT-5′ → mRNA 5′-AUG CCA GAA-3′ → anticodons UAC, GGU, CUU → Met–Pro–Glu.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-protein-synthesis--01-template-to-polypeptide.webp" width="900" height="680" alt="A worked example in four rows, linked by downward arrows. The template strand 3-prime TAC GGT CTT 5-prime is transcribed, with complementary RNA nucleotides pairing and U pairing with A, to give the mRNA codons 5-prime AUG CCA GAA 3-prime. The tRNA anticodons UAC, GGU and CUU pair with these codons. In translation, peptide bonds join the amino acids methionine, proline and glutamic acid, written Met, Pro, Glu." loading="lazy">
+  <figcaption>Worked example: template strand, mRNA codons, tRNA anticodons and the amino acids Met-Pro-Glu.</figcaption>
+</figure>
+
 ## 6.2.6 and 6.2.7 Mutations
 
 **Definition:** a change in the sequence of base pairs in a DNA molecule that may result in an altered polypeptide.

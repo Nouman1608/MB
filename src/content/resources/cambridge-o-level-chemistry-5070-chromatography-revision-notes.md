@@ -93,6 +93,11 @@ A sample, U, and three references are run in the same solvent. The solvent front
 
 U is impure (two spots) and contains V and X but not W. Work across the row: count spots, match heights, then calculate Rf if asked.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-chromatography--01-chromatogram-rf.webp" width="900" height="720" alt="A chromatogram of samples U, V, W and X with a pencil baseline and a solvent front 5.0 cm above it. U has two spots, at 1.5 cm and 4.0 cm, with Rf 0.30 and 0.80. V has one spot at 1.5 cm, Rf 0.30. W has one spot at 2.5 cm, Rf 0.50. X has one spot at 4.0 cm, Rf 0.80. Rf is the distance travelled by the substance divided by the distance travelled by the solvent. U is impure and contains V and X but not W." loading="lazy">
+  <figcaption>Spots level with a reference show what a sample contains; Rf = distance of spot ÷ distance of solvent front.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

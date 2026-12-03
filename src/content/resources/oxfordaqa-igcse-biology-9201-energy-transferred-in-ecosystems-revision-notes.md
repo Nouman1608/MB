@@ -52,6 +52,11 @@ For the wider ecology unit, see the [Energy transfer, biomass pyramids and adapt
 
 Energy transferred to the surroundings is not available to the next trophic level.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-energy-transferred-in-ecosystems--02-sheep-energy-budget.webp" width="900" height="582" alt="A bar splitting 1 000 kJ eaten by a sheep into 350 kJ in waste, 520 kJ in respiration and 130 kJ stored in new body material." loading="lazy">
+  <figcaption>Where the energy in grass goes: waste, respiration and growth.</figcaption>
+</figure>
+
 ## The numbers
 
 ```
@@ -77,6 +82,11 @@ Second reminder: 800 kg of grass supports 96 kg of herbivores. Transfer = 96 ÷ 
 - Label each bar and show the scale.
 - Interpret: each bar is smaller than the one below, showing that biomass falls at each stage.
 - A pyramid of biomass shows **mass**, not the number of organisms.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-energy-transferred-in-ecosystems--03-pyramid-of-biomass.webp" width="900" height="542" alt="Pyramid of biomass with bars of 8.0 cm for 4 000 kg of producers, 0.96 cm for 480 kg of primary consumers and 0.104 cm for 52 kg of secondary consumers." loading="lazy">
+  <figcaption>Bar lengths at 1 cm per 500 kg: the top bar is about a millimetre.</figcaption>
+</figure>
 
 ## Efficiency of food production (Biology only)
 

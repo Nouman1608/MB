@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="700" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Making a soluble salt with an excess of solid</text>
+
+<rect x="40" y="100" width="330" height="40" rx="10" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="205" y="126.65" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Step</text>
+<rect x="380" y="100" width="480" height="40" rx="10" fill="#8a6d0d" stroke="#8a6d0d" stroke-width="2"/>
+<text x="620" y="126.65" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Purpose</text>
+<rect x="40" y="150" width="820" height="54" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="66" cy="177" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="66" y="183" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="94" y="174" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Warm the acid</text>
+<text x="396" y="174" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">speeds up the reaction</text>
+<rect x="40" y="212" width="820" height="54" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="66" cy="239" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="66" y="245" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="94" y="236" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Add solid until some remains</text>
+<text x="396" y="236" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">ensures all the acid reacts</text>
+<rect x="40" y="274" width="820" height="54" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="66" cy="301" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="66" y="307" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="94" y="298" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Filter</text>
+<text x="396" y="298" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">removes the excess solid</text>
+<rect x="40" y="336" width="820" height="54" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="66" cy="363" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="66" y="369" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="94" y="360" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Heat the filtrate until</text>
+<text x="94" y="381.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">saturated</text>
+<text x="396" y="360" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">concentrates the solution (crystals on a cooled</text>
+<text x="396" y="381.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">glass rod)</text>
+<rect x="40" y="398" width="820" height="54" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="66" cy="425" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="66" y="431" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<text x="94" y="422" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Leave to cool</text>
+<text x="396" y="422" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">crystals form as solubility falls</text>
+<rect x="40" y="460" width="820" height="54" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="66" cy="487" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="66" y="493" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">6</text>
+<text x="94" y="484" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Filter, wash with a little cold</text>
+<text x="94" y="505.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">distilled water</text>
+<text x="396" y="484" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">removes the remaining solution</text>
+<rect x="40" y="522" width="820" height="54" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="66" cy="549" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="66" y="555" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">7</text>
+<text x="94" y="546" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Dry between filter papers or in</text>
+<text x="94" y="567.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">a low oven</text>
+<text x="396" y="546" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">removes surface water without losing water of</text>
+<text x="396" y="567.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">crystallisation</text>
+<rect x="40" y="596" width="820" height="76" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="60" y="626" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">You know the acid has all reacted when:</text>
+<text x="60" y="654" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">metal: fizzing stops  ·  carbonate: effervescence stops  ·  base: solid stops dissolving</text>
+</svg>

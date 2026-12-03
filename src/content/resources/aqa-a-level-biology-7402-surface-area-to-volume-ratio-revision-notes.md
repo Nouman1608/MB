@@ -60,6 +60,11 @@ Circumference of a circle = 2π*r*. A cylinder's curved surface is the circumfer
 - Large organism: too little surface per unit volume, and most cells far from the surface.
 - Single-celled organism: diffusion across the body surface is enough.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-surface-area-to-volume-ratio--01-sav-falls-with-size.webp" width="900" height="660" alt="A graph of surface area to volume ratio against the radius of a sphere. A falling curve shows SA:V = 3 divided by r: small spheres have a high ratio and large spheres a low ratio, and ten times the radius gives one-tenth of the ratio. Notes say the need for exchange depends on volume while the rate of exchange depends on surface area and diffusion distance, and that larger organisms solve the problem with body shape, exchange surfaces and mass transport systems." loading="lazy">
+  <figcaption>As size increases the surface area to volume ratio decreases (for a sphere, SA:V = 3 ÷ r).</figcaption>
+</figure>
+
 ## How larger organisms solve it
 
 | Solution | How it helps | Examples |

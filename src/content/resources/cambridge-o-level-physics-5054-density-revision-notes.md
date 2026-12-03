@@ -72,6 +72,11 @@ Units: **kg/m³** (SI) or g/cm³. **1 g/cm³ = 1000 kg/m³.**
   volume = rise → ρ = m ÷ V.
 - Example: rise 25.0 → 33.5 cm³ = 8.5 cm³; mass 22.95 g → ρ = **2.7 g/cm³**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-density--01-displacement-method.webp" width="900" height="624" alt="Three steps for the density of an irregular solid that sinks: find its dry mass m on an electronic balance, read the liquid level V1 in a measuring cylinder, then lower the stone on a thread and read the higher level V2. The rise V2 minus V1 is the volume, and density is m divided by V." loading="lazy">
+  <figcaption>Displacement method: the rise in the liquid level is the volume of the stone.</figcaption>
+</figure>
+
 ## Errors in the displacement method
 
 - **Air bubbles** → volume too large → density too small.

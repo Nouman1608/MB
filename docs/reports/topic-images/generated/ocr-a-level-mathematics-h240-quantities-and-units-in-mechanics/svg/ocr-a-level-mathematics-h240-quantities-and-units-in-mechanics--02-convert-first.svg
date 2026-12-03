@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Convert to S.I. units first, then calculate</text>
+
+<text x="60" y="108" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">A 1.2 tonne car speeds up from 18 to 54 km h⁻¹ in 8 s</text>
+<rect x="60" y="130" width="230" height="56" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="175" y="165" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1.2 tonnes</text>
+<line x1="300" y1="158" x2="520" y2="158" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="410" y="148" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle">× 1000</text>
+<rect x="530" y="130" width="230" height="56" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="645" y="165" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">1200 kg</text>
+<rect x="60" y="205" width="230" height="56" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="175" y="240" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">18 km h⁻¹</text>
+<line x1="300" y1="233" x2="520" y2="233" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="410" y="223" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle">÷ 3.6</text>
+<rect x="530" y="205" width="230" height="56" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="645" y="240" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">5 m s⁻¹</text>
+<rect x="60" y="280" width="230" height="56" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="175" y="315" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">54 km h⁻¹</text>
+<line x1="300" y1="308" x2="520" y2="308" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="410" y="298" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle">÷ 3.6</text>
+<rect x="530" y="280" width="230" height="56" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="645" y="315" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">15 m s⁻¹</text>
+<rect x="60" y="370" width="700" height="120" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="80" y="408" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">a = (15 − 5) ÷ 8 = 1.25 m s⁻²</text>
+<text x="80" y="448" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">F = ma = 1200 × 1.25 = 1500 N</text>
+<text x="80" y="478" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Show the conversion as its own line: it earns a method mark.</text>
+<rect x="60" y="520" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Mechanics formulae only give S.I. answers when every input is in S.I. units.</text><text x="80" y="586" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Substituting 18 and 54 directly gives a = 4.5, which is in km h⁻¹ per second: a mixed unit.</text><text x="80" y="616" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">km h⁻¹ → m s⁻¹: ÷ 3.6.   cm, mm → m: ÷ 100, ÷ 1000.   minutes, hours → s: × 60, × 3600.</text>
+</svg>

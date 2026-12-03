@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 652" width="900" height="652" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="652" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Depreciation: exporters gain, importers pay more</text>
+
+<rect x="50" y="100" width="380" height="340" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="240" y="134" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Exporter</text>
+<text x="240" y="158" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Cabinet sold for EUR 120: dollars received</text>
+<line x1="80" y1="400" x2="400" y2="400" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<rect x="110" y="231.1153333333333" width="105" height="168.8846666666667" rx="4" fill="#eef1f1" stroke="#4a5568" stroke-width="3"/>
+<text x="162" y="221.1153333333333" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">$133.33</text>
+<text x="162" y="426" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">at $1 = EUR 0.90</text>
+<rect x="265" y="210" width="105" height="190" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="317" y="200" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">$150.00</text>
+<text x="317" y="426" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">at $1 = EUR 0.80</text>
+<rect x="470" y="100" width="380" height="340" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="660" y="134" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Importer</text>
+<text x="660" y="158" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">EUR 60,000 of fittings: dollar cost</text>
+<line x1="500" y1="400" x2="820" y2="400" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<rect x="530" y="231.11026666666666" width="105" height="168.88973333333334" rx="4" fill="#eef1f1" stroke="#4a5568" stroke-width="3"/>
+<text x="582" y="221.11026666666666" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">$66,667</text>
+<text x="582" y="426" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">at $1 = EUR 0.90</text>
+<rect x="685" y="210" width="105" height="190" rx="4" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="737" y="200" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">$75,000</text>
+<text x="737" y="426" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">at $1 = EUR 0.80</text>
+<rect x="50" y="460" width="800" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="496" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The dollar depreciates from EUR 0.90 to EUR 0.80 per $1.</text><text x="70" y="526" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Export receipt: 120 ÷ 0.90 = $133.33, but 120 ÷ 0.80 = $150.00.</text><text x="70" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Import cost: 60,000 ÷ 0.90 = $66,667, but 60,000 ÷ 0.80 = $75,000 (an extra $8,333).</text><text x="70" y="586" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The effect depends on whether the firm exports, imports or both.</text>
+</svg>

@@ -69,6 +69,11 @@ has the full pd across it.
 currents add up to the current leaving the supply. The branch with the smaller resistance carries the larger
 current.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-series-and-parallel-circuits-aqa--01-series-parallel.webp" width="900" height="535" alt="Two circuit diagrams, each with a cell and two resistors R1 and R2. In the series circuit the resistors are in one loop: the current is the same through each, the supply pd is shared, and R total equals R1 plus R2, which rises as resistors are added. In the parallel circuit the resistors are on separate branches between the same two points: branch currents add up to the total, the pd is the same across each branch, and the total resistance is less than the smallest resistor." loading="lazy">
+  <figcaption>Series (one loop) and parallel (branches): current, pd and resistance rules.</figcaption>
+</figure>
+
 ## Explaining the change in total resistance
 
 These explanations are qualitative: examiners want the idea, not a formula.

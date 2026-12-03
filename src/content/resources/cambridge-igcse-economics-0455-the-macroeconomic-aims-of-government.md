@@ -43,6 +43,11 @@ Labour force = employed + unemployed
 Current account as % of GDP = current account balance / GDP x 100
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-the-macroeconomic-aims-of-government--01-five-aims-measures.webp" width="900" height="703" alt="Five rows linking each macroeconomic aim to its usual measure: economic growth to the percentage change in real GDP, low unemployment to the unemployment rate, stable prices to the percentage change in a price index, balance of payments stability to the current account balance as a percentage of GDP, and redistribution of income to the gap between high and low incomes." loading="lazy">
+  <figcaption>Each macroeconomic aim has a usual measure.</figcaption>
+</figure>
+
 ## Reasons behind the choice of aims
 
 Each aim is chosen because missing it causes real harm.

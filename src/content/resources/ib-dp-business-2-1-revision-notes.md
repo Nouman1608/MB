@@ -77,6 +77,11 @@ These notes condense section 2.1 (Introduction to human resource management) of 
 * Disagreement: consultation and participation.
 * Disrupted routine: phased introduction or pilot.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-2-1--01-hr-planning-steps.webp" width="900" height="818" alt="Five numbered steps of human resource planning: workforce audit, forecast demand for labour, forecast supply of labour, identify the gap skill by skill, and act and review. Side panels define demand for labour as the staff the business will need and supply of labour as the staff available from the current workforce and the outside labour market." loading="lazy">
+  <figcaption>Human resource planning: audit, forecast demand, forecast supply, find the gap, act and review.</figcaption>
+</figure>
+
 ## Worked mini-example
 
 Brackenmoor Freight, an invented haulage firm, employs 120 drivers. 30 are aged 58 or over, which is 25% of the workforce. It plans a new depot needing 20 more drivers. If 15 older drivers retire within two years and 8 others leave, supply from current staff is 120 − 15 − 8 = 97. Demand is 140, so the gap is 43 drivers, more than double the 20 the depot alone suggests.

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Share capital or loan capital?</text>
+
+<rect x="215" y="108" width="322" height="38" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="376" y="134" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Share capital</text>
+<rect x="548" y="108" width="322" height="38" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="709" y="134" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Loan capital (debentures)</text>
+<rect x="40" y="154" width="830" height="54" rx="8" fill="#fbfcfc" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="54" y="187" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Provided by</text>
+<text x="227" y="187" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Shareholders, who become owners</text>
+<text x="560" y="187" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Lenders, who are not owners</text>
+<rect x="40" y="216" width="830" height="54" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="54" y="249" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Return</text>
+<text x="227" y="240" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Dividends, paid only if the directors</text>
+<text x="227" y="260" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">decide to and there are profits</text>
+<text x="560" y="240" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Interest, which must be paid</text>
+<text x="560" y="260" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">whether or not there is a profit</text>
+<rect x="40" y="278" width="830" height="54" rx="8" fill="#fbfcfc" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="54" y="311" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Repayment</text>
+<text x="227" y="302" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Not normally repaid while the</text>
+<text x="227" y="322" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">company continues</text>
+<text x="560" y="311" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Repaid on an agreed date</text>
+<rect x="40" y="340" width="830" height="54" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="54" y="373" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Control</text>
+<text x="227" y="373" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Ordinary shareholders vote</text>
+<text x="560" y="373" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">No vote</text>
+<rect x="40" y="402" width="830" height="54" rx="8" fill="#fbfcfc" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="54" y="426" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Statement of</text>
+<text x="54" y="445" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">financial position</text>
+<text x="227" y="435" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Equity</text>
+<text x="560" y="426" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Non-current liability (current</text>
+<text x="560" y="446" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">once due within a year)</text>
+<rect x="40" y="464" width="830" height="54" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="54" y="497" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Income statement</text>
+<text x="227" y="497" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Dividends are not an expense</text>
+<text x="560" y="497" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Interest is an expense</text>
+<rect x="40" y="540" width="820" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="576" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Share capital makes the providers owners; loan capital makes them lenders.</text><text x="60" y="606" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Owners who want to keep control favour loan capital over issuing shares to outsiders.</text>
+</svg>

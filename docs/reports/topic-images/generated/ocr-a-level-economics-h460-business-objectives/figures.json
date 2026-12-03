@@ -1,0 +1,38 @@
+[
+ {
+  "file": "ocr-a-level-economics-h460-business-objectives--01-average-and-marginal-cost.webp",
+  "width": 900,
+  "height": 612,
+  "after": "## Reading the cost side (3.2)",
+  "alt": "Line graph of Kestrel Kitchens average cost and marginal cost against output from 1 to 10 thousand meals a week. Marginal cost falls from 6 to 4 then rises to 24. Average cost falls from 30 to a lowest value of 11.00 between outputs 5 and 6, then rises to 14.30, with marginal cost cutting average cost at its minimum.",
+  "caption": "Marginal cost cuts average cost at its minimum, between outputs 5 and 6.",
+  "bytes": 84442
+ },
+ {
+  "file": "ocr-a-level-economics-h460-business-objectives--02-average-and-marginal-revenue.webp",
+  "width": 900,
+  "height": 612,
+  "after": "## Reading the revenue side (3.3)",
+  "alt": "Line graph of average revenue, which equals price and falls from 19 to 10, and marginal revenue, which falls by 2 each step from 19 to 1, against output from 1 to 10 thousand meals a week. At output 5, average revenue is 15 and marginal revenue is 11.",
+  "caption": "Marginal revenue lies below average revenue because the price falls on all units.",
+  "bytes": 81732
+ },
+ {
+  "file": "ocr-a-level-economics-h460-business-objectives--03-profit-and-objectives.webp",
+  "width": 900,
+  "height": 668,
+  "after": "## Choosing output under each objective (3.1)",
+  "alt": "Bar chart of Kestrel Kitchens profit at outputs 1 to 10: minus 11, 2, 12, 18, 20, 18, 11, minus 2, minus 20, minus 43 in thousands of pounds. Profit maximisation is at output 5, revenue maximisation with a profit floor of 15 at output 6, sales volume maximisation at output 7 and unconstrained revenue maximisation at output 10, which makes a loss of 43. A dashed line marks a profit target of 15.",
+  "caption": "Each objective picks a different output from the same profit table.",
+  "bytes": 87578
+ },
+ {
+  "file": "ocr-a-level-economics-h460-business-objectives--04-normal-and-supernormal-profit.webp",
+  "width": 900,
+  "height": 592,
+  "after": "## Accounting, normal and supernormal profit",
+  "alt": "Bars of accounting profit at outputs 5, 6 and 7 compared with normal profit of 12. At output 5, profit of 20 is 12 normal profit plus 8 supernormal profit. Output 6 has profit of 18, above normal profit. Output 7 has profit of 11, below normal profit.",
+  "caption": "Supernormal profit is accounting profit above normal profit.",
+  "bytes": 80250
+ }
+]

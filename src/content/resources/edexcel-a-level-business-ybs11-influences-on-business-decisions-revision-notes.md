@@ -69,6 +69,11 @@ Lost profit from lost sales = lost revenue x margin
 - **Conflict:** shareholders want dividends, staff want pay, the community wants lower emissions; all draw on the same profit.
 - **Resolving conflict:** negotiate, compromise, prioritise by power and interest, communicate openly.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-influences-on-business-decisions--01-haldane-profit-use.webp" width="900" height="652" alt="Two stacked bars of how Haldane Plc uses 2,400,000 dollars of profit. Shareholder model: dividends 1,920,000 dollars and retained for investment 480,000 dollars. Stakeholder model: dividends 1,200,000 dollars, staff training and bonuses 400,000 dollars, community and environmental projects 300,000 dollars, retained for investment 500,000 dollars." loading="lazy">
+  <figcaption>Haldane Plc: the stakeholder model pays 37.5% less in dividends and spends on staff and the community instead.</figcaption>
+</figure>
+
 ## Business ethics
 
 - **Ethics:** principles of right and wrong in business behaviour.

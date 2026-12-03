@@ -109,6 +109,11 @@ Orchardleigh Dental Practice is invented, and all figures are invented. Money is
 
 **Total:** 136,150, so capital expenditure is 76,000 ÷ 136,150 × 100 = **55.8%** of the year's spending, which is unusually high and reflects a year of investment.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-3-1--01-capital-or-revenue-test.webp" width="900" height="653" alt="Decision diagram. The test asks whether spending creates or improves an asset that will serve the business for more than a year. If yes, it is capital expenditure, shown as a non-current asset on the statement of financial position. If no, it is revenue expenditure, shown as an expense in the statement of profit or loss. Examples are listed for each, and misclassification effects are noted." loading="lazy">
+  <figcaption>The capital versus revenue test, with examples and where each appears in the accounts.</figcaption>
+</figure>
+
 ## Why the classification matters
 
 ### Effect on the final accounts

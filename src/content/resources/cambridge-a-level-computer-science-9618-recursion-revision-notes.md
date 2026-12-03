@@ -76,6 +76,11 @@ Remember RETURN before the recursive call in a function, or the result is lost.
 | A procedure that OUTPUTs n, calls itself with n − 1 while n > 0, then OUTPUTs n again, run with n = 2 | 2, 1, 1, 2 |
 | Highest common factor HCF(A, B): base case B = 0 returns A, otherwise HCF(B, A MOD B); HCF(30, 12) → HCF(12, 6) → HCF(6, 0) | 6 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-recursion--01-sumdigits-winding-unwinding.webp" width="900" height="616" alt="Three calls. SumDigits(352) is 2 plus SumDigits(35). SumDigits(35) is 5 plus SumDigits(3). SumDigits(3) is the base case and returns 3. Winding goes down through the calls; unwinding returns 3, then 3 plus 5, then 3 plus 5 plus 2 equals 10." loading="lazy">
+  <figcaption>SumDigits(352) winds down to the base case SumDigits(3) = 3, then unwinds to give 3 + 5 + 2 = 10.</figcaption>
+</figure>
+
 ## What the compiler does
 
 - **On each call**: push a stack frame (return address, parameters, local variables) and jump to the subroutine.

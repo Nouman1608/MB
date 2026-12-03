@@ -1,0 +1,11 @@
+[
+ {
+  "file": "edexcel-a-level-mathematics-yma01-p4-differentiation--01-parametric-gradient.webp",
+  "width": 900,
+  "height": 720,
+  "after": "## Parametric differentiation",
+  "alt": "The curve x = 3t², y = 2t³ with its tangent at t = 2, the point (12, 16), where the gradient dy/dx = t equals 2, drawn to equal scales.",
+  "caption": "For x = 3t², y = 2t³, dy/dx = (6t²) ÷ (6t) = t, so at t = 2 the gradient is 2 and the point is (12, 16).",
+  "bytes": 45032
+ }
+]

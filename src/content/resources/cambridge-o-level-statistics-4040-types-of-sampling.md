@@ -125,6 +125,11 @@ Rounding each number to the nearest whole number gives 51, one more than require
 
 **Strengths:** every stratum is represented in the right proportion, so the sample reflects the population on that characteristic; random selection within strata. **Weaknesses:** the strata and their sizes must be known; needs a sampling frame for each stratum; takes more work.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-types-of-sampling--01-stratified-numbers.webp" width="900" height="708" alt="Two bars and a table for a stratified sample of 50 from a college of 660 students: 312 science, 205 arts and 143 business. The calculation size over 660 times 50 gives 23.64, 15.53 and 10.83, which round to 24, 16 and 11, a total of 51. Reducing arts, which was rounded up the most, gives a final sample of 24 science, 15 arts and 11 business, a total of 50." loading="lazy">
+  <figcaption>Each stratum is sampled in proportion to its size: 23.64, 15.53 and 10.83 round to 24, 16, 11 (51), so arts is reduced to give 24, 15, 11 (50).</figcaption>
+</figure>
+
 ## Quota sampling
 
 In a **quota sample**, the interviewer is told how many people to survey from each group (the **quota**), often in proportion to the population, but chooses the individuals personally, for example by stopping people in the street until each quota is filled.

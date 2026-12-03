@@ -55,6 +55,11 @@ These notes condense the **mental health disorders** strand of the health and we
 - **Evaluate:** reductionist; twin studies assume equal environments; direction of cause unclear in imaging.
 - **Link:** diathesis-stress is the bridge to environmental factors.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-mental-health-disorders--01-biological-explanations.webp" width="900" height="682" alt="Three biological explanations of depression, each with evidence and a limitation: genetics (twin studies, heritability roughly a third to two-fifths), neurotransmitters (monoamine hypothesis, Moncrieff 2022), and the stress system (cortisol, hippocampal volume)." loading="lazy">
+  <figcaption>Biological explanations: evidence and limitation for each.</figcaption>
+</figure>
+
 ## Cognitive models
 
 - **Beck:** negative schemas are activated by stress; the cognitive triad; biases such as overgeneralising keep depression going.
@@ -62,6 +67,11 @@ These notes condense the **mental health disorders** strand of the health and we
 - **Other disorders:** anxiety (threat bias), eating disorders (distorted beliefs about weight), PTSD (intrusive memory), OCD (misinterpreting intrusive thoughts).
 - **Value:** testable, practical (the basis for CBT), connects thought to feeling and behaviour.
 - **Limitations:** correlational (thoughts may be a symptom), may ignore biology and social causes.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-mental-health-disorders--02-becks-model.webp" width="900" height="617" alt="Beck cognitive model: negative schemas activated by stress produce the cognitive triad of negative views of the self, the world and the future; a student fails one test, avoids studying and gets another poor result, in a cycle." loading="lazy">
+  <figcaption>Beck: schemas, the cognitive triad and a self-reinforcing cycle.</figcaption>
+</figure>
 
 ## Cultural differences
 
@@ -76,6 +86,11 @@ These notes condense the **mental health disorders** strand of the health and we
 - **Fiji (Becker et al., 2002):** disordered eating attitudes rose after television arrived. Natural experiment, no random allocation.
 - **Approaches differ:** spiritual, family and biomedical explanations; healers and elders as well as doctors.
 - **Evaluate:** prevalence data are not exactly comparable; etic research gives comparisons, emic research gives meaning.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-mental-health-disorders--03-prevalence-differences.webp" width="900" height="622" alt="Five possible reasons for differences in reported prevalence between cultures: real differences in risk, cultural expression of symptoms, stigma and help-seeking, measurement bias, and gender or cultural bias in diagnosis." loading="lazy">
+  <figcaption>Reported prevalence reflects risk, expression, stigma and measurement.</figcaption>
+</figure>
 
 ## Environmental factors
 
@@ -92,6 +107,11 @@ These notes condense the **mental health disorders** strand of the health and we
 - **Perspective:** biological, cognitive and sociocultural accounts; etic and emic.
 - **Change:** prevention can target thinking, relationships or conditions.
 - **Responsibility:** avoiding stigma, careful interpretation of prevalence.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-mental-health-disorders--04-areas-together.webp" width="900" height="547" alt="A chain linking the four areas: a genetic vulnerability, triggered by a stressful life event, activates negative schemas, with symptom expression and recognition shaped by culture. The diathesis-stress model bridges the areas." loading="lazy">
+  <figcaption>Strong answers show the areas interacting.</figcaption>
+</figure>
 
 ## A model answer plan (Section B style)
 

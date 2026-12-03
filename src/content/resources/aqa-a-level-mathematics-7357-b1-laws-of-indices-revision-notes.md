@@ -40,6 +40,11 @@ a^(1/n) = ⁿ√a         a^(m/n) = (ⁿ√a)ᵐ = ⁿ√(aᵐ)
 
 **Why a > 0.** With a negative base, equal fractions can give different values: (−8)^(1/3) = −2 but ⁶√((−8)²) = 2. Writing √x as x^(1/2) assumes x ≥ 0.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b1-laws-of-indices--01-index-meanings.webp" width="900" height="632" alt="Four index meanings with the reason for each, and 27 to the power 2/3 worked by root first and power first, both giving 9." loading="lazy">
+  <figcaption>The index meanings are chosen to keep aᵐ × aⁿ = aᵐ⁺ⁿ true, so 27^(2/3) = 9 whichever route you take.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
@@ -63,6 +68,11 @@ a^(1/n) = ⁿ√a         a^(m/n) = (ⁿ√a)ᵐ = ⁿ√(aᵐ)
 
 *Reminder.* (2x)⁻³ = 1/(8x³) = (1/8)x⁻³, while 2x⁻³ = 2/x³.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b1-laws-of-indices--02-kxn-form.webp" width="900" height="632" alt="Three-step working turning (8x)^(2/3) times 4 over root x into 16 x to the power 1/6." loading="lazy">
+  <figcaption>Worked example 2: split the bracket, multiply coefficients, subtract indices, giving k = 16 and n = 1/6.</figcaption>
+</figure>
+
 ## Method: factorising with fractional or negative powers
 
 1. Find the **lowest** power of the common base.
@@ -83,9 +93,19 @@ a^(1/n) = ⁿ√a         a^(m/n) = (ⁿ√a)ᵐ = ⁿ√(aᵐ)
 | Terms in x^(1/3) and x^(2/3), or x^(1/2) and x | Let u = the smaller power; solve the quadratic | Cube roots allow u < 0; square roots do not |
 | Same power on both sides with a factor | Bring to one side and factorise | Never divide by a power of x that could be 0 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b1-laws-of-indices--03-fractional-power-quadratic.webp" width="900" height="612" alt="Graph of y = u squared minus 3u minus 4 crossing the u axis at u = −1 and u = 4, with the substitution steps giving x = 64 and x = −1." loading="lazy">
+  <figcaption>Substituting u = x^(1/3) turns the equation into a quadratic with roots u = 4 and u = −1, so x = 64 or x = −1.</figcaption>
+</figure>
+
 ## Comparing sizes
 
 Raise both numbers to the lowest common multiple of the root orders. For ⁴√5 and √3, raise to the power 4: 5 against 9, so √3 is larger. State that both numbers are positive, so the order is kept.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b1-laws-of-indices--04-compare-roots.webp" width="900" height="632" alt="Bar chart showing the sixth powers of root 2 and cube root 3 as 8 and 9." loading="lazy">
+  <figcaption>Raising both numbers to the power 6 gives 8 and 9, so ³√3 is larger than √2.</figcaption>
+</figure>
 
 ## Exam traps
 

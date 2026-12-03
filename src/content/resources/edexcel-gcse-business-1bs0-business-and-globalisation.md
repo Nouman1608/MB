@@ -58,6 +58,11 @@ Saltmarsh Kitchenware sells frying pans. A UK manufacturer supplies them at £9.
 
 The figures favour importing. An answer that stops here is incomplete. Delivery from overseas takes longer, so Saltmarsh must hold more stock; a faulty shipment is harder to return; and the saving could shrink if freight costs rise. A strong conclusion weighs the £12,200 against these risks.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-business-and-globalisation--01-landed-cost.webp" width="900" height="554" alt="Landed cost of an imported vase: price abroad £3.50, freight £0.40 and an 8 per cent tariff on £3.50 of £0.28 give a landed cost of £4.18, which should be compared with the UK price. A tariff is passed on to buyers: a £60 product facing a 15 per cent tariff costs the overseas buyer £69." loading="lazy">
+  <figcaption>Landed cost adds freight and tariff to the overseas price; a tariff also raises the price an overseas buyer pays.</figcaption>
+</figure>
+
 ## Exports: selling to overseas markets
 
 Exports are goods and services sold to customers in other countries. Reasons a growing business exports:

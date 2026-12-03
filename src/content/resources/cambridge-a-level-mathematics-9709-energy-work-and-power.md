@@ -47,6 +47,11 @@ Work done = Fd cos θ, where θ is the angle between the force and the displacem
 
 Work is a scalar and is measured in joules. A force does positive work when it has a component along the motion and negative work when its component opposes the motion.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-energy-work-and-power--01-work-done-by-a-force.webp" width="900" height="870" alt="A block on horizontal ground with a force F acting at angle theta above the direction of the displacement d. F is split into F cos theta along the motion and F sin theta perpendicular to it. Work done is F d cos theta. A table lists which forces do work: driving force F d, force at an angle F d cos theta, friction F d done against it, normal reaction none, weight on horizontal motion none, weight through height h m g h as a change in potential energy." loading="lazy">
+  <figcaption>Work done by a constant force is W = Fd cos θ: only the component along the motion counts.</figcaption>
+</figure>
+
 ## Energy and the work–energy principle
 
 Kinetic energy is ½mv² and the change in gravitational potential energy when a particle rises a vertical height h is mgh. The useful form of the work–energy principle for 9709 is:

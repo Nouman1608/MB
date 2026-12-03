@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="610" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Who counts as unemployed</text>
+
+<text x="450" y="128" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Working-age population</text>
+<rect x="30" y="140" width="570" height="190" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="315" y="168" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Labour force = employed + unemployed</text>
+<rect x="50" y="188" width="340" height="120" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/><text x="220" y="255" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Employed</text>
+<rect x="410" y="188" width="170" height="120" rx="14" fill="#efdfa8" stroke="#c9d6d4" stroke-width="2.5"/><text x="495" y="254.65" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Unemployed</text>
+<rect x="620" y="140" width="250" height="190" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="745" y="168" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Economically inactive</text>
+<text x="745" y="200" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Students, carers,</text>
+<text x="745" y="226" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">retired, long-term sick:</text>
+<text x="745" y="252" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">not working and not</text>
+<text x="745" y="278" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">seeking work</text>
+<line x1="495" y1="312" x2="495" y2="372" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<rect x="30" y="380" width="840" height="64" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="421" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Unemployment rate = unemployed / labour force x 100</text>
+<rect x="30" y="464" width="840" height="118" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="50" y="494" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Unemployed: of working age, without a job, available for work and actively seeking it.</text>
+<text x="50" y="524" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">If unemployed people give up looking they leave the labour force and become inactive:</text>
+<text x="50" y="552" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">the rate falls even though no one has found a job. Always ask whether the labour force changed.</text>
+</svg>

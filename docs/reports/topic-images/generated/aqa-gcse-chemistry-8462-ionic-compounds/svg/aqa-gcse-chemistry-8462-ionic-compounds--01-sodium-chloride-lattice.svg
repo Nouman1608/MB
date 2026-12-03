@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 696" width="900" height="696" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="696" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The sodium chloride lattice</text>
+
+<rect x="50" y="100" width="450" height="440" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Sodium chloride: a 2D slice of the lattice</text>
+<circle cx="120" cy="200" r="18" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="120" y="209" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="200" cy="200" r="28" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="200" y="209" font-size="26" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="280" cy="200" r="18" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="280" y="209" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="360" cy="200" r="28" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="360" y="209" font-size="26" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="120" cy="280" r="28" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="120" y="289" font-size="26" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="200" cy="280" r="18" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="200" y="289" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="280" cy="280" r="28" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="280" y="289" font-size="26" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="360" cy="280" r="18" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="360" y="289" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="120" cy="360" r="18" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="120" y="369" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="200" cy="360" r="28" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="200" y="369" font-size="26" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="280" cy="360" r="18" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="280" y="369" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="360" cy="360" r="28" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="360" y="369" font-size="26" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="120" cy="440" r="28" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="120" y="449" font-size="26" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="200" cy="440" r="18" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="200" y="449" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="280" cy="440" r="28" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="280" y="449" font-size="26" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="360" cy="440" r="18" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="360" y="449" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="110" cy="490" r="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="130" y="496" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Na<tspan font-size="75%" baseline-shift="45%">+</tspan> (smaller)</text>
+<circle cx="290" cy="490" r="18" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="316" y="496" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Cl<tspan font-size="75%" baseline-shift="45%">−</tspan> (larger)</text>
+<rect x="530" y="100" width="320" height="440" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="548" y="134" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">Ionic compounds</text>
+<text x="550" y="166" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Giant lattice</text>
+<text x="550" y="187.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">A regular, repeating pattern</text>
+<text x="550" y="209.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">of alternating positive and</text>
+<text x="550" y="230.79999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">negative ions.</text>
+<text x="550" y="264.4" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Held together by</text>
+<text x="550" y="286" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Strong electrostatic forces</text>
+<text x="550" y="307.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">between oppositely charged</text>
+<text x="550" y="329.20000000000005" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">ions, in all directions.</text>
+<text x="550" y="362.80000000000007" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">In 3D</text>
+<text x="550" y="384.4000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Each ion has six neighbours</text>
+<text x="550" y="406.0000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">of the opposite charge. The</text>
+<text x="550" y="427.60000000000014" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">slice shows four.</text>
+<text x="550" y="461.20000000000016" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Ratio</text>
+<text x="550" y="482.8000000000002" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">1 : 1, so the empirical</text>
+<text x="550" y="504.4000000000002" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">formula is NaCl. There are no</text>
+<text x="550" y="526.0000000000002" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">molecules.</text>
+<rect x="50" y="564" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="600" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The ions alternate in a regular pattern. The formula shows the simplest</text><text x="70" y="630" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">whole-number ratio of ions, not a molecule.</text>
+</svg>

@@ -70,12 +70,32 @@ These notes follow AQA A-level Psychology (7182), Version 1.4 (1 September 2025)
 | Holland (1967) | 37% of internals resisted to the end, 23% of externals | Locus of control |
 | Moscovici et al. (1969) | Consistent minority 8.42% "green" answers; inconsistent 1.25% | Consistency |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-social-influence--01-asch-variables.webp" width="900" height="482" alt="Bar chart of conformity in Asch's variations: about 31.8 percent with a group of three confederates and about 5.5 percent when one dissenter gave the right answer." loading="lazy">
+  <figcaption>Asch: group size and a dissenter.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-social-influence--02-milgram-variations.webp" width="900" height="682" alt="Bar chart of obedience to 450 volts: baseline 65 percent, new location 47.5, learner in same room 40, touch proximity 30, telephone orders 20.5, ordinary member of the public 20, and 10 percent when two confederates refused." loading="lazy">
+  <figcaption>Obedience in Milgram's baseline and variations.</figcaption>
+</figure>
+
 ## Must-know distinctions
 
 - **NSI versus ISI**: to be liked versus to be right. NSI leads to compliance; ISI to internalisation.
 - **Situational versus dispositional**: agentic state, legitimacy, proximity, location and uniform are situational; the Authoritarian Personality is dispositional.
 - **Conformity versus obedience**: conformity follows peers with no direct order; obedience follows an order from authority.
 - **Majority versus minority influence**: majorities often produce compliance; minorities, through consistency, commitment and flexibility, produce internalisation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-social-influence--03-resistance.webp" width="900" height="482" alt="Bar chart from Holland (1967): 37 percent of people with an internal locus of control refused to continue to the highest shock level, compared with 23 percent of those with an external locus." loading="lazy">
+  <figcaption>Locus of control and refusal in a Milgram-type procedure.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-social-influence--04-minority-influence.webp" width="900" height="542" alt="Bar chart from Moscovici: a consistent minority produced green answers on 8.42 percent of trials against 1.25 percent for an inconsistent minority, with the three features of minority influence: consistency, commitment and flexibility." loading="lazy">
+  <figcaption>Consistency makes a minority more influential.</figcaption>
+</figure>
 
 ## Mini essay plan: discuss the Authoritarian Personality as an explanation of obedience [16]
 

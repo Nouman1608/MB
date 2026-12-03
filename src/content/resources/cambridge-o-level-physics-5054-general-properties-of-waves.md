@@ -88,6 +88,11 @@ room.
 **Amplitude is measured from the middle**, not from crest to trough. A wave whose crests and
 troughs are 6.0 cm apart vertically has an amplitude of 3.0 cm.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-general-properties-of-waves--01-wave-features.webp" width="900" height="644" alt="A transverse wave drawn about a dashed mean position with five numbered crests. One wavelength is marked from crest to crest, the amplitude from the mean position to a crest, and a trough is labelled. The first crest to the fifth crest spans four wavelengths. Energy travels along the wave while the vibration is at right angles to it." loading="lazy">
+  <figcaption>Wavelength is crest to crest, amplitude is from the mean position; five crests span four wavelengths.</figcaption>
+</figure>
+
 ## Getting measurements from a diagram or data
 
 **Wavelength:** count complete waves, not crests. Between the first crest and the sixth crest

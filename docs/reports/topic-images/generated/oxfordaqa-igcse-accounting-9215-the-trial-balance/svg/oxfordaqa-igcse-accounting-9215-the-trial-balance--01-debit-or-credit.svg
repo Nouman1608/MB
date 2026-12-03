@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 687" width="900" height="687" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="687" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Debit or credit? The memory line</text>
+
+<rect x="40" y="110" width="400" height="400" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="240" y="152" font-size="24" font-weight="700" fill="#8a6d0d" text-anchor="middle">Debit column</text>
+<text x="70" y="194" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• Assets</text>
+<text x="70" y="224" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• Expenses</text>
+<text x="70" y="254" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• Drawings</text>
+<text x="70" y="284" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• Purchases</text>
+<text x="70" y="314" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• Sales returns</text>
+<text x="70" y="344" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• Opening inventory</text>
+<text x="70" y="404" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">The awkward ones:</text>
+<text x="70" y="436" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Discount allowed</text>
+<text x="70" y="466" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Carriage inwards and outwards</text>
+<text x="70" y="496" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Irrecoverable debts; loan interest paid</text>
+<rect x="460" y="110" width="400" height="400" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="660" y="152" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="middle">Credit column</text>
+<text x="490" y="194" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• Liabilities</text>
+<text x="490" y="224" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• Capital</text>
+<text x="490" y="254" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• Income</text>
+<text x="490" y="284" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• Sales</text>
+<text x="490" y="314" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">• Purchases returns</text>
+<text x="490" y="374" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">The awkward ones:</text>
+<text x="490" y="406" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Discount received</text>
+<text x="490" y="436" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Rent and commission received</text>
+<text x="490" y="466" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Accumulated depreciation; loan; overdraft</text>
+<rect x="40" y="535" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="571" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Put each balance in ONE column, then total both columns and compare.</text><text x="60" y="601" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A balance in the wrong column changes the difference by twice its value.</text><text x="60" y="631" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Missing capital = total debits − total credits (excluding capital), if the records are otherwise correct.</text>
+</svg>

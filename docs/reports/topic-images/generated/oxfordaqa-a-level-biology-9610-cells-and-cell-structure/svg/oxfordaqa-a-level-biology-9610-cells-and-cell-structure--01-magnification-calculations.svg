@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Magnification calculations</text>
+
+<rect x="40" y="90" width="820" height="60" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="450" y="128" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">magnification = size of image / size of object</text>
+<rect x="40" y="180" width="400" height="310" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="58" y="218" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Example 1: find the real size</text>
+<text x="58" y="258" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A cell in a photograph at x1,500 measures 45</text>
+<text x="58" y="282" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">mm across.</text>
+<text x="58" y="312" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Object size = image size / magnification</text>
+<text x="58" y="342" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">45 mm / 1,500 = 0.03 mm</text>
+<text x="58" y="372" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">0.03 mm x 1,000 = 30 µm</text>
+<rect x="58" y="428" width="364" height="44" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="240" y="457" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Real width = 30 µm</text>
+<rect x="460" y="180" width="400" height="310" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="478" y="218" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">Example 2: find the magnification</text>
+<text x="478" y="258" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A scale bar on an electron micrograph is 20</text>
+<text x="478" y="282" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">mm long and labelled 2 µm.</text>
+<text x="478" y="312" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Convert to the same unit: 2 µm = 0.002 mm</text>
+<text x="478" y="342" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Magnification = 20 mm / 0.002 mm</text>
+<rect x="478" y="428" width="364" height="44" rx="10" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="660" y="457" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="middle">Magnification = x10,000</text>
+<rect x="40" y="520" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Always convert to the same unit first</text><text x="60" y="586" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">1 mm = 1,000 µm, so a correct conversion usually earns its own mark.</text><text x="60" y="616" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Resolution, not magnification, limits the detail you can see.</text>
+</svg>

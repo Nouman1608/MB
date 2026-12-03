@@ -79,6 +79,11 @@ peak p.d.  = (peak-to-peak divisions ÷ 2) × Y-gain
 3. Multiply by the setting.
 4. Convert units (ms → s, µs → s) before finding a frequency or speed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-uses-of-an-oscilloscope--01-oscilloscope-screen.webp" width="900" height="678" alt="An oscilloscope screen with a grid of divisions and an alternating trace either side of the zero line. One cycle spans four divisions, giving the period as divisions times the timebase. The peak is measured in divisions from the centre line. A panel explains that p.d. equals divisions times the Y-gain, time equals divisions times the timebase, and frequency equals one over the period." loading="lazy">
+  <figcaption>p.d. = divisions × Y-gain; time = divisions × timebase; f = 1 ÷ T.</figcaption>
+</figure>
+
 ## Mini examples
 
 - Y-gain 0.5 V/div, peak 3.0 div above centre → peak p.d. = **1.5 V**.

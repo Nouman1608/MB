@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 659" width="900" height="659" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="659" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Five typical features of fair trade</text>
+
+<rect x="50" y="110" width="390" height="117.6" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="70" y="146" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Guaranteed minimum price</text>
+<text x="70" y="178" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Covers the producer’s costs, even</text>
+<text x="70" y="201.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">if the market price falls</text>
+<rect x="460" y="110" width="390" height="117.6" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="480" y="146" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="start">Premium</text>
+<text x="480" y="178" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Extra money for community projects</text>
+<text x="480" y="201.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">such as schools and clean water</text>
+<rect x="50" y="247.6" width="390" height="93.8" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="70" y="283.6" font-size="21" font-weight="700" fill="#2b5a9a" text-anchor="start">Safe conditions</text>
+<text x="70" y="315.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">No child or forced labour</text>
+<rect x="460" y="247.6" width="390" height="93.8" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="480" y="283.6" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">Long-term relationships</text>
+<text x="480" y="315.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Producers can plan ahead</text>
+<rect x="50" y="361.4" width="390" height="141.39999999999998" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="70" y="397.4" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Environmental care</text>
+<text x="70" y="429.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Support for greener farming</text>
+<rect x="460" y="361.4" width="390" height="141.39999999999998" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="480" y="397.4" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="start">Fair trade means</text>
+<text x="480" y="429.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Producers, often in poorer</text>
+<text x="480" y="453.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">countries, are paid a fair price</text>
+<text x="480" y="477" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">and work in decent conditions</text>
+<rect x="50" y="526.8" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="562.8" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Fair trade pays a fair price and gives decent working conditions.</text><text x="70" y="592.8" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">For a business: it attracts ethical customers, but purchase and certification costs are higher.</text>
+</svg>

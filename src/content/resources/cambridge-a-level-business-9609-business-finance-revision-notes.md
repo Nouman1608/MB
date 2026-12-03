@@ -85,6 +85,11 @@ Cash → inventory → sales on credit → trade receivables → cash.
 Gap (days) = inventory days + production days + customer credit days − supplier credit days.
 Finance needed ≈ gap × daily costs.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-business-finance--01-working-capital-cycle.webp" width="900" height="364" alt="A cycle of four steps: cash is spent on inventory, inventory is sold on credit, the sales become trade receivables, and receivables are collected as cash. The gap in days equals inventory days plus production days plus customer credit days minus supplier credit days, and finance needed is about the gap times daily costs." loading="lazy">
+  <figcaption>Cash goes round the cycle; the longer the gap, the more finance is needed.</figcaption>
+</figure>
+
 ## Too little against too much
 
 - Too little → missed payments, lost discounts, insolvency risk.

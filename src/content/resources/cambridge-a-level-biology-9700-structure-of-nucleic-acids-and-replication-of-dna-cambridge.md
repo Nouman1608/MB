@@ -139,6 +139,11 @@ Generation 4: 16 molecules; 2 hybrid, 14 light -> 12.5% hybrid
 
 If replication were conservative, generation 1 would show one heavy band and one light band, with no intermediate band. The single intermediate band after one generation rules this out.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-structure-of-nucleic-acids-and-replication-of-dna-cambridge--01-dna-replication-steps.webp" width="900" height="523" alt="Five boxes in order: hydrogen bonds break and the strands separate, and both are templates; free DNA nucleotides pair with exposed complementary bases; DNA polymerase forms phosphodiester bonds between adjacent new nucleotides; DNA ligase joins fragments of new DNA; the result is two molecules, each with one old and one new strand. A note says DNA polymerase adds only to the 3-prime end so each new strand is built 5-prime to 3-prime; the leading strand is made continuously and the lagging strand in short fragments joined by ligase." loading="lazy">
+  <figcaption>Replication gives two DNA molecules, each with one old and one new strand.</figcaption>
+</figure>
+
 ## 6.1.5 Structure of mRNA
 
 - A single polynucleotide strand, not a double helix.

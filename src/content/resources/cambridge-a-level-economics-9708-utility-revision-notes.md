@@ -65,6 +65,11 @@ Equi-marginal     MU(X) / P(X) = MU(Y) / P(Y) = ... and income fully spent
 
 Quick example: TU = 25, 45, 60, 70, 75. MU = 25, 20, 15, 10, 5.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-utility--01-tu-and-mu.webp" width="900" height="584" alt="Two aligned graphs. Marginal utility falls with each extra unit, crossing zero. Total utility rises while marginal utility is positive, reaches its maximum where marginal utility is zero, and falls when marginal utility is negative." loading="lazy">
+  <figcaption>TU rises while MU is positive, peaks where MU = 0 and falls when MU is negative.</figcaption>
+</figure>
+
 ## Finding the best bundle from a table
 
 1. Divide each unit's MU by its price.

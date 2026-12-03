@@ -51,6 +51,11 @@ Candidates are expected to use this understanding "to take relevant decisions". 
 
 Note that the business entity concept treats every type of entity as separate from its owners **for accounting purposes**, even though a sole trader and a partnership are not separate in law. The difference matters for liability: the accounts keep business and private items apart, but creditors of a sole trader can still claim the owner's private assets.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-types-of-business-entity--01-three-entities.webp" width="900" height="712" alt="Three panels comparing a sole trader, a partnership and a limited company on ownership, legal form, liability and continuity. Sole traders and partnerships are not separate from their owners in law and have unlimited liability; a limited company is a separate legal entity with liability limited to the amount agreed for shares." loading="lazy">
+  <figcaption>Only a limited company is separate in law; its owners have limited liability.</figcaption>
+</figure>
+
 ## Advantages and disadvantages from different viewpoints
 
 **Owners.** A sole trader keeps all profit and full control but carries all the risk and workload. Partners bring extra capital, skills and shared workload, but must share profit and may disagree; each partner is bound by the business decisions of the others. Shareholders in a limited company risk only their investment and can sell shares (easily, in the case of a plc), but small shareholders have little say, and directors may pursue their own interests.
@@ -70,6 +75,11 @@ Shortfall = 120 000 − 75 000 = $45 000
 Because liability is unlimited and joint, the creditors can claim the $45 000 from the partners' private assets. If Bea has no private assets, Ade may have to pay the whole $45 000.
 
 Had the business been a limited company, the shareholders would lose only what they had invested in shares. The creditors would bear the $45 000 loss, unless they had security or personal guarantees.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-types-of-business-entity--02-who-pays-on-failure.webp" width="900" height="662" alt="A business owes creditors 120,000 but its assets raise only 75,000, leaving a shortfall of 45,000. In a partnership the creditors can claim the 45,000 from the partners’ private assets; in a limited company the shareholders lose only their investment and the creditors bear the loss." loading="lazy">
+  <figcaption>Unlimited liability puts the shortfall on the partners; limited liability puts it on creditors.</figcaption>
+</figure>
 
 ### Worked example 2: advising on a change of entity
 
@@ -114,6 +124,11 @@ interest = 6 000 × 8% × 3 = $1 440, paid long after the need has passed
 For the inventory, an overdraft is cheaper and more flexible because interest stops when sales repay it. For the van, a secured loan or payment by instalments matches the five-year life of the asset; leasing would suit him if he prefers not to own it or wants maintenance included.
 
 **Trade credit has a cost too.** If a supplier offers a 2% discount for payment within 10 days on an invoice of $4 800, taking the full credit period gives up $96.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-types-of-business-entity--03-matching-finance.webp" width="900" height="632" alt="Ravi needs 6,000 for four months for inventory: an overdraft costs 240 interest while a three-year loan costs 1,440. For a 20,000 delivery van lasting five years, a secured loan or payment by instalments matches the life of the asset, and leasing is an alternative." loading="lazy">
+  <figcaption>Short-term needs suit short-term finance; long-term assets suit long-term finance.</figcaption>
+</figure>
 
 ## Common mistakes
 

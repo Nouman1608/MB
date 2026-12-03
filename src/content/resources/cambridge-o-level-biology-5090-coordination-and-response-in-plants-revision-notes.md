@@ -64,6 +64,11 @@ These notes condense subtopic **15.1 Coordination and response in plants** of Ca
 
 **Pattern for any answer:** stimulus, unequal auxin, unequal elongation, bending.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-coordination-and-response-in-plants--01-shoot-bending.webp" width="900" height="431" alt="Two columns of boxes joined by downward arrows. Light from one side: auxin collects on the shaded side of the shoot; cells on the shaded side elongate more; the shoot bends towards the light. Shoot on its side: auxin collects on the lower side of the shoot; cells on the lower side elongate more; the shoot bends upwards." loading="lazy">
+  <figcaption>In both cases the side with more auxin elongates more, so the shoot bends.</figcaption>
+</figure>
+
 ## The role of the tip
 
 - Remove the tip: no bending and little growth, because the auxin source is gone.

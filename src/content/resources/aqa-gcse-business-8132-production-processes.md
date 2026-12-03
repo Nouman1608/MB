@@ -99,6 +99,11 @@ Flow production makes large quantities of identical products continuously, with 
 
 Some businesses use both. A furniture maker might make standard chairs on a line and also take one-off commissions. In an exam, choose the method that fits the product and market described, and say why the other is less suitable.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-production-processes--01-job-flow.webp" width="900" height="631" alt="A table comparing job production with flow production. Job: one-off items to individual order, started when an order arrives, skilled varied labour, general purpose tools, high cost per unit, premium price, high flexibility. Flow: large volumes of identical items, continuous production ahead of demand, specialised repetitive tasks, production lines, low cost per unit, competitive price, low flexibility." loading="lazy">
+  <figcaption>Job production and flow production compared, with the kinds of waste that lean production aims to cut.</figcaption>
+</figure>
+
 ## Efficiency and lean production
 
 Efficiency means producing output with as few resources as possible: less time, fewer materials, less space, lower cost. One common measure is **productivity**, the output per worker in a given period.

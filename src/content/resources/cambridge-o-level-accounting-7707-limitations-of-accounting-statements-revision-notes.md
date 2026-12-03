@@ -67,6 +67,11 @@ The syllabus examples:
 
 Others: reputation, customer loyalty, competition, staff morale, environmental impact.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-limitations-of-accounting-statements--01-three-limitations.webp" width="900" height="492" alt="Three limitations of accounting statements. Historic cost: assets are recorded at cost less depreciation, not current value; old assets make the statement of financial position understate the business; low book values make ROCE look higher; rising prices make growth look larger than the real increase in business done. Accounting policies: depreciation method and rate, useful life of assets, inventory valuation, the allowance percentage and the limit for treating small items as expenses; different reasonable choices give different profits from the same transactions. Non-financial aspects: skill of the workforce, location, economic climate, and also reputation, customer loyalty, competition and staff morale; only items measurable in money are recorded. Consistency keeps one business’s trend reliable, but two businesses may still use different policies." loading="lazy">
+  <figcaption>Three reasons accounting statements give an incomplete picture: historic cost, accounting policies and non-financial aspects.</figcaption>
+</figure>
+
 ## Statements are also
 
 - **Historical**: they report the past, while users make decisions about the future.

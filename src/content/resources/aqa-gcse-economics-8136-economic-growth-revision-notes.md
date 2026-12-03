@@ -58,6 +58,11 @@ These notes condense **section 3.2.2.2 Economic growth** from the AQA GCSE Econo
 - Real GDP = 530 ÷ 1.02 = 519.6 billion; real growth = 3.9%.
 - Nominal GDP per capita in year 2 = 530 billion ÷ 25 million = 21,200.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-economic-growth--01-gdp-measures.webp" width="900" height="608" alt="Diagram showing nominal GDP divided by one plus the inflation rate to give real GDP, then divided by population to give real GDP per capita, with the growth rate formula beside it." loading="lazy">
+  <figcaption>Three measures of output: strip out inflation to get real GDP, then divide by population to get real GDP per capita.</figcaption>
+</figure>
+
 ## Why growth matters
 
 - Higher living standards on average.

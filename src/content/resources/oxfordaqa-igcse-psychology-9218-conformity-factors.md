@@ -77,6 +77,11 @@ little, perhaps because people begin to suspect the group is not judging indepen
 agreement, conformity dropped sharply. A large majority only has its full effect when it is
 **united**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-psychology-9218-conformity-factors--01-asch-group-size.webp" width="900" height="578" alt="Bar chart of approximate conformity in Asch’s study: about 37 percent in the baseline, 3 percent with one confederate, 13 percent with two and 32 percent with three, with little further rise after three." loading="lazy">
+  <figcaption>Conformity rose with the size of the unanimous majority, with little further increase beyond three.</figcaption>
+</figure>
+
 ## Social factor 2: anonymity
 
 **Finding.** In one variation, the confederates still answered aloud, but the real participant

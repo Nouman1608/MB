@@ -56,6 +56,11 @@ A trend over years shows improvement; a comparison with a similar business shows
 | Year-end date and season | Inventory, receivables, liquidity ratios |
 | Owner's pay | A sole trader's drawings are not an expense; a company's directors' salaries are |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-inter-business-comparison--01-factors-affecting-ratios.webp" width="900" height="738" alt="Factors that make two businesses’ ratios differ. Type of business: different trades have different normal margins and inventory turnover. Size: bulk buying at lower prices can raise the gross profit margin. Pricing policy: low prices in large volumes mean a low margin and fast turnover. Location: rent, wages and the prices customers accept vary by area. Owning or renting premises: owning adds assets to capital employed and depreciation to expenses, while renting adds rent to expenses only. Method of finance: loans add interest and owner’s capital pays none. Accounting policies: depreciation, inventory valuation and the allowance change profit and asset values. Age of non-current assets: old assets have a low book value, which raises ROCE. Credit policy: generous credit terms raise trade receivables days. Year-end date: inventory, receivables and cash differ at different points in a seasonal year." loading="lazy">
+  <figcaption>Ten factors that make the ratios of two businesses differ even when their trading is similar.</figcaption>
+</figure>
+
 ## Problems of inter-business comparison
 
 1. Different accounting policies, so the same trading gives different figures.

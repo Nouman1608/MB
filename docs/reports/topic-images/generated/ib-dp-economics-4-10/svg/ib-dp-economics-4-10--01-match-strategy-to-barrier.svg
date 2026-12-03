@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 758" width="900" height="758" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="758" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Step one: match the strategy to the barrier</text>
+
+<text x="50" y="106" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Barrier (from 4.9)</text>
+<text x="405" y="106" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Strategies that target it</text>
+<rect x="50" y="116" width="300" height="52" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="200" y="148" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Dependence on primary production</text>
+<line x1="354" y1="142" x2="396" y2="142" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="400" y="116" width="450" height="52" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="414" y="139" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Diversification; export promotion of manufactures; import</text>
+<text x="414" y="159" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">substitution (with care)</text>
+<rect x="50" y="178" width="300" height="52" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="200" y="210" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Low human capital</text>
+<line x1="354" y1="204" x2="396" y2="204" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="400" y="178" width="450" height="52" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="414" y="201" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Merit goods: education and health programmes; development</text>
+<text x="414" y="221" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">aid for schools and clinics</text>
+<rect x="50" y="240" width="300" height="52" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="200" y="272" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Lack of infrastructure</text>
+<line x1="354" y1="266" x2="396" y2="266" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="400" y="240" width="450" height="52" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="414" y="263" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Public infrastructure investment; World Bank project</text>
+<text x="414" y="283" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">lending; FDI in power or telecoms</text>
+<rect x="50" y="302" width="300" height="52" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="200" y="334" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Indebtedness</text>
+<line x1="354" y1="328" x2="396" y2="328" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="400" y="302" width="450" height="52" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="414" y="334" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Debt relief; IMF support; export growth to raise earnings</text>
+<rect x="50" y="364" width="300" height="52" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="200" y="396" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Weak banking and property rights</text>
+<line x1="354" y1="390" x2="396" y2="390" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="400" y="364" width="450" height="52" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="414" y="396" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Microfinance; mobile banking; land titling</text>
+<rect x="50" y="426" width="300" height="52" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="200" y="449" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Lack of access to international</text>
+<text x="200" y="469" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">markets</text>
+<line x1="354" y1="452" x2="396" y2="452" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="400" y="426" width="450" height="52" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="414" y="449" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Economic integration; trade agreements; infrastructure to</text>
+<text x="414" y="469" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">the border</text>
+<rect x="50" y="488" width="300" height="52" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="200" y="520" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Corruption and weak governance</text>
+<line x1="354" y1="514" x2="396" y2="514" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="400" y="488" width="450" height="52" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="414" y="520" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Institutional change: transparency, independent courts</text>
+<rect x="50" y="550" width="300" height="52" rx="10" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="200" y="582" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Gender inequality</text>
+<line x1="354" y1="576" x2="396" y2="576" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="400" y="550" width="450" height="52" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="414" y="573" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Women’s empowerment: education for girls, equal property</text>
+<text x="414" y="593" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">and credit rights</text>
+<rect x="50" y="630" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="666" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">No strategy is good or bad in the abstract: first ask which barrier it removes.</text><text x="70" y="696" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Matching first avoids praising a strategy that does not fit the country’s problem.</text>
+</svg>

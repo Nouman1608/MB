@@ -129,6 +129,11 @@ Leasing (spreading the cost of equipment), sale and leaseback of property, selli
 | Start-up with an untested idea | Owner's savings, crowd funding, business angel | Banks wary of risk; tests demand | Large bank loan |
 | Established plc, major takeover | Share issue, large loan | Needs very large sums | Overdraft |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-sources-of-finance--01-sources-compared.webp" width="900" height="732" alt="Table of seven sources of finance with type, advantages and disadvantages: retained profit, overdraft, debt factoring, bank loan, share capital, venture capital and crowd funding. Overdraft and debt factoring suit short-term needs; loans, share capital and venture capital suit long-term needs." loading="lazy">
+  <figcaption>Sources of finance compared: type, for and against.</figcaption>
+</figure>
+
 ## Factors in the decision
 
 - **Amount needed** and **time** over which it is needed.

@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-biology-9700-gene-control--01-lac-operon-two-states.webp",
+  "width": 900,
+  "height": 646,
+  "after": "## The lac operon in detail",
+  "alt": "Two columns of four steps each. Lactose absent: the repressor binds to the operator; RNA polymerase is blocked; there is no transcription of lacZ, lacY and lacA; no enzymes are made. Lactose present: lactose binds to the repressor; the repressor changes shape and leaves the operator; RNA polymerase transcribes all three genes as one mRNA; enzymes are made and lactose is taken up and hydrolysed. When lactose runs out the repressor rebinds and transcription stops.",
+  "caption": "The lac operon is switched off without lactose and on when lactose is present.",
+  "bytes": 95846
+ }
+]

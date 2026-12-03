@@ -36,6 +36,11 @@ A **food system** includes every stage from farm to plate and beyond: inputs (se
 
 Agriculture is the largest human use of land: crops and grazing together occupy a large share of the planet's habitable land. That is why food choices are central to biodiversity loss (Topic 3), water use (Topic 4) and greenhouse gas emissions (Topic 6).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-5-2--01-food-system.webp" width="900" height="660" alt="Eight numbered stages of the food system in order: inputs, production, processing, packaging, transport, retail, consumption and waste. A note says that reducing waste downstream reduces the land, water and fertiliser needed upstream. A lower panel gives two formulas: nitrogen use efficiency equals nitrogen in the harvest divided by nitrogen applied times 100, and surplus equals nitrogen applied minus nitrogen in the harvest." loading="lazy">
+  <figcaption>The food system runs from inputs to waste, and nitrogen use efficiency measures how much applied nitrogen reaches the harvest.</figcaption>
+</figure>
+
 ## Nitrogen: essential and leaky
 
 Nitrogen limits crop growth on most farms. The **Haber-Bosch process**, developed in the early twentieth century, made it possible to manufacture ammonia from atmospheric nitrogen on an industrial scale. Synthetic nitrogen fertiliser now supports a large part of global food production, but it is energy-intensive to make, and much of what is applied is not taken up by crops. The surplus is lost:

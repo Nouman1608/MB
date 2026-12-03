@@ -284,6 +284,8 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
     (function () {
       const app = document.getElementById('mb-practice-app');
       if (!app) return;
+      // D-557: scripted scrolls honour "reduce motion" (the stylesheet's scroll-behavior rule does not reach them).
+      const scrollMode = () => (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
 
       const els = {
         progress: document.getElementById('mb-practice-progress'),
@@ -472,7 +474,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
         applyMode();
         // Keyboard and screen-reader users land on the banner that says what changed.
         try { els.topicBanner.focus({ preventScroll: true }); } catch (e) {}
-        els.topicBanner.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        els.topicBanner.scrollIntoView({ behavior: scrollMode(), block: 'start' });
       }
 
       /**
@@ -686,7 +688,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
             const i = filtered.findIndex((f) => f.id === q.id);
             if (i >= 0) { index = i; render(); }
             else { clearTopic(); filtered = questions.slice(); index = questions.findIndex((f) => f.id === q.id); render(); }
-            els.card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            els.card.scrollIntoView({ behavior: scrollMode(), block: 'start' });
           });
           li.appendChild(btn);
           els.notebookList.appendChild(li);
@@ -762,7 +764,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
             const i = filtered.findIndex((f) => f.id === q.id);
             if (i >= 0) { index = i; render(); }
             else { clearTopic(); filtered = questions.slice(); index = questions.findIndex((f) => f.id === q.id); render(); }
-            els.card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            els.card.scrollIntoView({ behavior: scrollMode(), block: 'start' });
           });
           li.appendChild(btn);
           els.spacedList.appendChild(li);
@@ -864,7 +866,7 @@ const topicFilters = Object.fromEntries(Object.entries(topicFilterIndex(clientQu
           }
           els.diagWeak.appendChild(li);
         }
-        if (els.diagWrap.scrollIntoView) els.diagWrap.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        if (els.diagWrap.scrollIntoView) els.diagWrap.scrollIntoView({ behavior: scrollMode(), block: 'start' });
       }
 
       /**

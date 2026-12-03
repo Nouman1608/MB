@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-o-level-computer-science-2210-programming-concepts--01-three-loops.webp",
+  "width": 900,
+  "height": 560,
+  "after": "## Part 6: iteration",
+  "alt": "Three loop diagrams. FOR repeats the body a known number of times, here FOR i from 1 to 10. WHILE tests the condition first, so it may run zero times. REPEAT runs the body first and tests the condition last, so it runs at least once and stops when the condition is TRUE.",
+  "caption": "FOR has a known number of repeats; WHILE tests first; REPEAT tests last and stops when the condition is TRUE.",
+  "bytes": 80626
+ }
+]

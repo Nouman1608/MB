@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" width="900" height="690" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="690" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Sand dam: a local water scheme in Kitui, Kenya</text>
+
+<rect x="60" y="105" width="780" height="330" rx="0" fill="#eaf2f6" stroke="none" stroke-width="0"/>
+<polygon points="60,360 840,360 840,435 60,435" fill="#cbbf9f" stroke="#9c8f6e" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="150,360 330,322 520,296 520,360" fill="#efdfa8" stroke="#9c8f6e" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="205,360 330,338 520,322 520,360" fill="#a9c8e8" stroke="#2b5a9a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="260" cy="352" r="3.5" fill="#2b5a9a"/>
+<circle cx="310" cy="349" r="3.5" fill="#2b5a9a"/>
+<circle cx="360" cy="346" r="3.5" fill="#2b5a9a"/>
+<circle cx="410" cy="343" r="3.5" fill="#2b5a9a"/>
+<circle cx="460" cy="340" r="3.5" fill="#2b5a9a"/>
+<circle cx="500" cy="337" r="3.5" fill="#2b5a9a"/>
+<circle cx="285" cy="356" r="3.5" fill="#2b5a9a"/>
+<circle cx="385" cy="351" r="3.5" fill="#2b5a9a"/>
+<circle cx="440" cy="348" r="3.5" fill="#2b5a9a"/>
+<polygon points="520,280 550,280 550,395 520,395" fill="#9aa3ab" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<rect x="395" y="262" width="12" height="82" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="385" y="252" width="32" height="12" rx="3" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="80" y1="345" x2="140" y2="345" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/>
+<text x="70" y="328" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="start">River flows after rain</text>
+<text x="780" y="350" font-size="14" font-weight="700" fill="#4a5568" text-anchor="middle">Dry river bed</text>
+<text x="690" y="405" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">Bed rock</text>
+<text x="70" y="150" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Seasonal river bed in Kitui, Kenya:</text>
+<text x="70" y="172" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">rivers flow only after rain</text>
+<line x1="590" y1="306" x2="556" y2="306" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="598" y="301" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Small concrete wall</text><text x="598" y="320" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">built across the</text><text x="598" y="339" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">river bed</text>
+<line x1="260" y1="248" x2="260" y2="325" stroke="#8a6d0d" stroke-width="2.5" marker-end="url(#ahO)"/>
+<text x="190" y="212" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="start">Sand collects behind the wall</text>
+<text x="190" y="232" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="start">when the river flows</text>
+<text x="430" y="238" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">Well or pipe reaches the</text><text x="430" y="256" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">stored water in the dry</text><text x="430" y="274" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">season</text>
+<text x="300" y="387" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="middle">Water stored within the sand,</text>
+<text x="300" y="405" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="middle">protected from evaporation; sand filters it</text>
+<rect x="50" y="460" width="385" height="190" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="70" y="492" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Advantages</text>
+<text x="70" y="520" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Low cost</text>
+<text x="70" y="547" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Built and maintained by local people with</text><text x="70" y="566" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">simple tools</text>
+<text x="70" y="593" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Water close to home, saving women and</text><text x="70" y="612" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">children hours of walking</text>
+<text x="70" y="639" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Cleaner water, because sand filters it</text>
+<rect x="465" y="460" width="385" height="190" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="485" y="492" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">Disadvantages</text>
+<text x="485" y="520" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Needs a suitable river bed</text>
+<text x="485" y="547" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Can take years to fill with sand</text>
+<text x="485" y="574" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• Yields are limited and may not supply a</text><text x="485" y="593" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">large population</text>
+</svg>

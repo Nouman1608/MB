@@ -51,6 +51,11 @@ The order differs between ecosystems. On land, land-use change dominates; in the
 
 Why the distinction matters in an answer: a strategy that tackles only a direct driver often fails. A ban on logging in one forest can push clearance into another forest if demand for timber and farmland (the indirect driver) does not change. This is called **leakage**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-3-2--01-drivers.webp" width="900" height="630" alt="Indirect drivers (population, consumption, trade, technology, governance, value systems) make the direct drivers happen. The five direct drivers, ranked by IPBES in 2019 from largest to smallest: changes in land and sea use, direct exploitation of organisms, climate change, pollution, invasive alien species. Side boxes note that land-use change leads on land, direct exploitation leads in the oceans, and leakage shifts damage elsewhere when demand stays the same." loading="lazy">
+  <figcaption>Indirect drivers cause the five direct drivers, which IPBES ranked in 2019.</figcaption>
+</figure>
+
 ## How habitat change removes species
 
 Habitat loss is more than a smaller area. Three linked processes follow when a large habitat is broken into fragments:

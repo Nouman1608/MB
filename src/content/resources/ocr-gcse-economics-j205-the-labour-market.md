@@ -99,6 +99,11 @@ Employment change = (900 − 800) ÷ 800 × 100 = +12.5%
 - **Working conditions and non-wage benefits:** hours, safety, flexibility, holidays and job security.
 - **Size of the working population:** affected by migration, the age structure and how many people choose to work.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-the-labour-market--01-wage-determination.webp" width="900" height="556" alt="Labour market diagram with wage on the vertical axis. Downward-sloping demand for labour meets upward-sloping supply at the equilibrium wage W1. Below W1 there is a shortage of workers and wages rise; above W1 there is a surplus of workers and wages fall." loading="lazy">
+  <figcaption>The equilibrium wage is where the demand for labour equals the supply of labour.</figcaption>
+</figure>
+
 ## Explaining why pay differs between jobs
 
 Use the supply and demand framework for every comparison, not a list of opinions.

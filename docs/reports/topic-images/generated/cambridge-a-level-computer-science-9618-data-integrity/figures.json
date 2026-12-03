@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-computer-science-9618-data-integrity--01-validation-checks.webp",
+  "width": 900,
+  "height": 640,
+  "after": "## The validation checks",
+  "alt": "A table of validation checks with what each tests and a pseudocode idea. Range: between two limits, Mark >= 0 AND Mark <= 100. Limit: one limit only, Quantity >= 1. Length: number of characters, LENGTH(Code) = 6. Format: pattern of characters, check each MID(Code, Index, 1) against the pattern. Presence: not empty, Name <> \"\". Existence: found in a set of allowed values, linear search of a table or array. Check digit: last digit matches one calculated from the others, recalculate and compare.",
+  "caption": "Validation checks: range, limit, length, format, presence, existence and check digit.",
+  "bytes": 85772
+ }
+]

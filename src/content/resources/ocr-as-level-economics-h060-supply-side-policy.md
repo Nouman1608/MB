@@ -38,6 +38,11 @@ Measures are often grouped into two types.
 - **Market-based** (free-market) policies reduce the role of the state and sharpen incentives: privatisation, deregulation, tax cuts, benefit reform and labour market flexibility.
 - **Interventionist** policies use the state to fix market failures: spending on infrastructure, education, training and research, and subsidies.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-supply-side-policy--01-lras-shift.webp" width="900" height="648" alt="AD curve with a vertical LRAS1 that shifts right to LRAS2 after supply side policy, so equilibrium moves to higher real output Y2 and a lower price level P2. Cards group the supply side measures into market-based and interventionist, explain the diagram and give six evaluation words." loading="lazy">
+  <figcaption>Supply side policy raises productive capacity: LRAS shifts right, giving higher real output and a lower price level than with LRAS1.</figcaption>
+</figure>
+
 ## 2. Privatisation, deregulation and subsidies
 
 **Privatisation** is the transfer of state-owned firms to private ownership. The UK privatised many industries in the 1980s, including British Telecom in 1984 and British Gas in 1986. The argument is that the profit motive, pressure from shareholders and the threat of takeover push firms to cut costs and innovate. Against this, a privatised natural monopoly may simply become a private monopoly, needing regulation.

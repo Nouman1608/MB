@@ -88,6 +88,11 @@ Fe2+ + 2e- → Fe       reduction
 
 Electrons lost = electrons gained.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-redox--01-oxygen-and-electron-transfer.webp" width="900" height="670" alt="Core: in Fe2O3 plus 3CO gives 2Fe plus 3CO2, oxygen is transferred from iron(III) oxide to carbon monoxide. Fe2O3 loses oxygen so it is reduced; CO gains oxygen so it is oxidised. Extended: in Zn plus Fe2+ gives Zn2+ plus Fe, zinc loses two electrons, Zn gives Zn2+ plus 2e-, which is oxidation; Fe2+ plus 2e- gives Fe, which is reduction. OIL RIG: oxidation is loss, reduction is gain of electrons." loading="lazy">
+  <figcaption>Oxidation and reduction as oxygen transfer (Core) and as electron transfer (Extended).</figcaption>
+</figure>
+
 ## Is it redox? *(Extended)*
 
 Assign oxidation numbers to every element on both sides; a change means redox.

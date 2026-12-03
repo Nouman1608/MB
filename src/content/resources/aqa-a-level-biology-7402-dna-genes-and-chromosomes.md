@@ -100,6 +100,11 @@ In eukaryotes, much nuclear DNA does not code for polypeptides:
 
 Prokaryotic genes do not contain introns. In 3.4.2 you will see that introns are transcribed into pre-mRNA and then removed by splicing.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-dna-genes-and-chromosomes--01-exons-introns-repeats.webp" width="900" height="564" alt="A bar representing eukaryotic DNA. A gene at a fixed position, its locus, contains three exons separated by two introns. Non-coding multiple repeats lie between genes on either side. Exons code for amino acid sequences, introns are non-coding sequences within a gene, prokaryotic genes have no introns, and introns are removed from pre-mRNA, not from DNA." loading="lazy">
+  <figcaption>Within a gene, exons code and introns do not; non-coding repeats lie between genes.</figcaption>
+</figure>
+
 ## Worked example 2: gene length and polypeptide length
 
 A polypeptide has 150 amino acids (invented example). In a prokaryote, the coding sequence including a stop triplet is 150 × 3 + 3 = 453 bases. The equivalent eukaryotic gene is 1,860 bases long. If all the extra length is introns, how many bases of intron does it contain, and what percentage of the gene is exon?

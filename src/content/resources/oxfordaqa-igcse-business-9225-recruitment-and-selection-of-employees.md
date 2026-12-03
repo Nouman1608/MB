@@ -115,6 +115,11 @@ Hired as a percentage of interviewed      = 1 / 12 x 100 = 8.3% (to one decimal 
 
 The process takes time at each stage, so a business needs to plan its timing well before the post must be filled.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-recruitment-and-selection-of-employees--01-nine-stages.webp" width="900" height="726" alt="Nine numbered stages: 1 identify the vacancy; 2 prepare the job description and person specification; 3 advertise internally, externally or both; 4 receive applications (CV, letter or application form); 5 shortlist against the person specification; 6 select by interview, tests, presentation or work trial; 7 take up references and check qualifications; 8 offer the job and a contract; 9 induction." loading="lazy">
+  <figcaption>Recruitment attracts applicants and selection chooses between them, ending with induction.</figcaption>
+</figure>
+
 ## Benefits of an effective recruitment and selection process
 
 An effective process finds the right person for the job. The specification names these benefits.

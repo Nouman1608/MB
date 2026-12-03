@@ -50,6 +50,11 @@ Read the [Criterion A study guide](/resources/ib-myp-sciences-criterion-a-knowin
 - **5-6**: describe knowledge; solve familiar problems and suggest solutions in unfamiliar situations; analyse information.
 - **7-8**: explain knowledge; solve problems in familiar and unfamiliar situations; analyse and evaluate information.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-a-knowing-and-understanding--01-year-5-band-ladder.webp" width="900" height="682" alt="Table of Criterion A bands. Band 1-2: state, suggest solutions in familiar situations, interpret information. Band 3-4: outline, solve problems in familiar situations, interpret to make scientifically supported judgments. Band 5-6: describe, solve familiar problems and suggest solutions in unfamiliar situations, analyse information. Band 7-8: explain, solve in familiar and unfamiliar situations, analyse and evaluate information. An arrow shows the bands climbing." loading="lazy">
+  <figcaption>The strands stay the same; the command word and the situation get harder in each band.</figcaption>
+</figure>
+
 ## Key terms
 
 - **Unfamiliar situation**: a problem where the context or application is modified so that it is new to you.
@@ -83,6 +88,11 @@ For an explain question:
 
 Example: a sealed syringe is pushed in and the pressure rises. Claim: pressure increases. Idea: gas pressure comes from collisions of particles with the walls. Link: the same particles are in a smaller volume, so they hit the walls more often.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-a-knowing-and-understanding--02-claim-idea-link.webp" width="900" height="727" alt="Three boxes joined by arrows: Claim (the barrel of a pump warms up), Idea (compressing a gas does work on it, raising the kinetic energy of its particles) and Link (the piston pushes particles closer and makes them faster, so they hit the walls with more energy and warm the metal). Below, two pump barrels show eight particles spread out before and crowded closer after the piston is pushed in." loading="lazy">
+  <figcaption>Claim, idea, link turns a bare statement into a full explanation.</figcaption>
+</figure>
+
 ## Method 2: calculation
 
 1. Write the relationship (for example density = mass ÷ volume).
@@ -93,6 +103,11 @@ Example: a sealed syringe is pushed in and the pressure rises. Claim: pressure i
 Worked check: a block of 54.0 g with volume 24.0 cm³ has density 54.0 ÷ 24.0 = 2.25 g/cm³. A car at 12 m/s accelerating at 1.5 m/s² for 8.0 s reaches 12 + 1.5 × 8.0 = 24 m/s.
 
 Useful relationships from the guide's physics formula sheet include density = mass ÷ volume, force = mass × acceleration, v = u + at, pressure = force ÷ area, work = force × distance, power = work done ÷ time, current = charge ÷ time, voltage = current × resistance and wave speed = frequency × wavelength. Check the formula sheet your school gives you, because the sheet depends on the subject.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-a-knowing-and-understanding--03-calculation-method.webp" width="900" height="702" alt="Four-step calculation flow: write the relationship, substitute with units, calculate, answer with a unit. Worked example 1 finds a density of 2.25 grams per cubic centimetre from 54.0 g and 24.0 cubic centimetres. Worked example 2 finds a final speed of 24 metres per second from 12 + 1.5 times 8.0." loading="lazy">
+  <figcaption>Relationship, substitution, calculation, answer with a unit.</figcaption>
+</figure>
 
 ## Method 3: unfamiliar situations
 
@@ -113,6 +128,11 @@ Then write the idea first and the new context second.
 5. Give a judgment and say what extra evidence would settle it.
 
 A strong judgment sentence has a verdict, a reason and a limit. For example: "The claim is not supported, because plants respire at night and take in oxygen, but the effect of a few pot plants is too small to measure."
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-a-knowing-and-understanding--04-judging-a-claim.webp" width="900" height="752" alt="Five numbered steps for judging a claim, with the plants-in-the-bedroom example beside each: identify the claim, identify the scientific idea, test the claim against the idea, weigh up support and weaknesses, and state a judgment that the claim is not supported by the science." loading="lazy">
+  <figcaption>Five steps from claim to judgment, shown on the plants-at-night example.</figcaption>
+</figure>
 
 ## Must-know distinctions
 

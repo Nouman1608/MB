@@ -76,6 +76,11 @@ Her wants cost 1,150 cu but her income is 800 cu, a gap of 350 cu. She cannot ha
 
 **Worked example 4: a government.** A government's budget is 50 billion cu. Ministries ask for 72 billion cu in total. It must decide which requests to meet in full, which to cut, and which to refuse, or else raise taxes or borrow, which creates choices of its own.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-the-nature-of-the-economic-problem--01-scarcity-and-choice.webp" width="900" height="614" alt="Flow diagram. Finite resources and unlimited wants lead to scarcity, which forces choice, and every choice means giving something up, the opportunity cost. Below, four decision makers and what is scarce for each: consumers have limited income and time, workers have limited time, skills and energy, producers have limited land, labour, capital and finance, and governments have limited tax revenue and borrowing." loading="lazy">
+  <figcaption>Finite resources and unlimited wants create scarcity, which forces choice.</figcaption>
+</figure>
+
 ## 1.1.2 Economic goods and free goods
 
 **An economic good** is a good that is scarce: it takes scarce resources to produce, so producing it means giving up something else. It has an opportunity cost (section 1.3). Almost all goods and services are economic goods.

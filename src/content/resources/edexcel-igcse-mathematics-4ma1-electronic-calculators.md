@@ -58,6 +58,11 @@ answer      = 19.36 ÷ 5   = 3.872
 
 Typing `4.6² − 1.8 ÷ 2.3 + √7.29` with no brackets gives 23.077..., because only 1.8 is divided by 2.3. Writing the numerator and denominator values (19.36 and 5) in your working also earns a method mark if the final division goes wrong.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-electronic-calculators--01-wrong-entry-versus-correct.webp" width="900" height="630" alt="Five calculator examples, each showing the intended calculation, the wrong entry, the wrong result and the correct result: brackets missing gives 23.077 instead of 3.872, 32 ^ 2 ÷ 5 gives 204.8 instead of 4, −1.4⁴ gives −3.8416 instead of 3.8416, an unbracketed standard form entry gives 30 000 instead of 3 × 10⁸, and radian mode gives −0.988 instead of 0.5 for sin 30°." loading="lazy">
+  <figcaption>Wrong calculator entries and what they give, beside the correct results to learn as sanity values.</figcaption>
+</figure>
+
 ## Key idea 2: powers and roots keys
 
 | Key | Use | Example |

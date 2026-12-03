@@ -100,7 +100,7 @@ const kindsSentence = kinds.charAt(0).toUpperCase() + kinds.slice(1);
       {grid.rows.length > 0 && (
         <section aria-labelledby="grid-heading" class="mt-[clamp(32px,4vw,48px)]" data-past-paper-grid-section>
           <h2 id="grid-heading" class="m-0 text-[length:var(--text-h2)] font-bold leading-[1.08] tracking-[-0.025em] text-navy-800">Question papers and mark schemes</h2>
-          <p class="m-0 mt-3 max-w-[70ch] text-small leading-[1.6] text-ink-mute">
+          <p class="m-0 mt-3 max-w-measure text-small leading-[1.6] text-ink-mute">
             One row per exam series, one column per paper. A greyed entry has not been added to the library yet.
           </p>
           <PastPaperGrid grid={grid} caption={`${name} question papers and mark schemes by series and paper`} anchors />
@@ -110,7 +110,7 @@ const kindsSentence = kinds.charAt(0).toUpperCase() + kinds.slice(1);
       {supporting.length > 0 && (
         <section aria-labelledby="supporting-heading" class="mt-[clamp(32px,4vw,48px)]" data-past-paper-supporting>
           <h2 id="supporting-heading" class="m-0 text-[length:var(--text-h2)] font-bold leading-[1.08] tracking-[-0.025em] text-navy-800">{supportingHeading}</h2>
-          <p class="m-0 mt-3 max-w-[70ch] text-small leading-[1.6] text-ink-mute">
+          <p class="m-0 mt-3 max-w-measure text-small leading-[1.6] text-ink-mute">
             Documents published by {c.board} about each series. They are not past papers.
           </p>
           <ul class="m-0 mt-4 list-none border-y border-rule p-0">

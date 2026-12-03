@@ -71,6 +71,11 @@ A rule built on wrong data can still show method, but from Year 3 the top band n
 
 Testing a case you used to build the rule is not verification, because the rule was made to fit it. Choose a larger case, and work it out independently (by counting or drawing) before comparing with the rule.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-b-investigating-patterns--04-verify-justify-prove.webp" width="900" height="612" alt="Three steps of increasing strength. Verify tests the rule on a new case. Justify explains why the structure produces the rule. Prove gives an argument that works for every n." loading="lazy">
+  <figcaption>Verify, justify and prove give increasingly strong evidence for a rule.</figcaption>
+</figure>
+
 ## Investigation 1: squares on a grid (a cubic pattern)
 
 *How many squares of any size are there on an n × n grid?*
@@ -90,6 +95,11 @@ The first differences are the square numbers, and the third differences are cons
 
 **Justify**: a k × k square can start in any of (n − k + 1) positions across and (n − k + 1) down, so there are (n − k + 1)² squares of size k. As k runs from 1 to n, these are n², (n − 1)², …, 1², which is why the total is a sum of squares. The structure explains the pattern.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-b-investigating-patterns--01-squares-on-a-grid.webp" width="900" height="682" alt="A 3 by 3 grid with the whole grid and one 2 by 2 square outlined, counting nine 1 by 1, four 2 by 2 and one 3 by 3 square for a total of 14. A table of differences for n from 1 to 5 gives S as 1, 5, 14, 30, 55 with constant third differences of 2, so S equals n times n plus 1 times 2n plus 1, over 6." loading="lazy">
+  <figcaption>Counting by size and taking differences: constant third differences mean a cubic rule.</figcaption>
+</figure>
+
 ## Investigation 2: folding paper (an exponential pattern)
 
 *A sheet of paper is folded in half again and again. How many layers are there after n folds?*
@@ -103,6 +113,11 @@ The differences (1, 2, 4, 8) are not constant at any level, but the **ratio** is
 **Justify**: each fold places every existing layer on top of a copy of itself, so the number of layers doubles. Starting from 1 and doubling n times gives 2ⁿ.
 
 **Extend**: if the paper is 0.1 mm thick, the stack after n folds is 0.1 × 2ⁿ mm. After 7 folds that is 12.8 mm. A good investigation also notes the limit of the model: real paper becomes too thick and small to fold after a few folds, so the rule describes the idealised situation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-b-investigating-patterns--02-folding-paper.webp" width="900" height="662" alt="Bar chart of paper layers after 0 to 4 folds: 1, 2, 4, 8 and 16, with each bar twice the one before. The ratio is always 2, so L equals 2 to the power n." loading="lazy">
+  <figcaption>Layers double with every fold, so L = 2ⁿ.</figcaption>
+</figure>
 
 ## Investigation 3: a sum of fractions (a rational pattern)
 
@@ -125,6 +140,11 @@ S(n) = (1 − 1/2) + (1/2 − 1/3) + (1/3 − 1/4) + … + (1/n − 1/(n + 1))
 ```
 
 Every middle term cancels with the next one. This argument works for every n, so it is a proof, the strongest form of strand iii in Year 5.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-mathematics-assessment-criteria-b-investigating-patterns--03-telescoping-proof.webp" width="900" height="662" alt="The sum of 1 over k times k plus 1 written as differences, 1 minus a half, plus a half minus a third and so on. Neighbouring terms cancel, leaving 1 minus 1 over n plus 1, which equals n over n plus 1." loading="lazy">
+  <figcaption>Each middle term cancels, so S(n) = n/(n + 1) for every n.</figcaption>
+</figure>
 
 ## Writing up an investigation
 

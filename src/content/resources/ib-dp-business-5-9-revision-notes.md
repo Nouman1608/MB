@@ -57,6 +57,11 @@ These notes condense section 5.9, Management information systems, from Unit 5 of
 
 Capture (sensors, tills, websites), storage (databases, data centres, cloud), processing (analytics, mining, AI), presentation (dashboards, reports), decision. A weak link, such as poor-quality data at capture, spoils the decision at the end.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-5-9--01-data-to-decision-chain.webp" width="900" height="870" alt="Chain of five links from data to decisions: capture (sensors, tills, websites), storage (databases in data centres or the cloud), processing (analytics, data mining, artificial intelligence), presentation (dashboards and reports) and decision (by a manager or an automated system). Data are raw facts; information is processed data. A weakness in any link spoils the decision." loading="lazy">
+  <figcaption>Capture, storage, processing, presentation and decision: a weak link spoils the decision.</figcaption>
+</figure>
+
 ## Cyber risk in numbers
 
 Expected loss = probability of breach × cost of breach. Compare the expected loss without security spending with the expected loss plus the security cost.

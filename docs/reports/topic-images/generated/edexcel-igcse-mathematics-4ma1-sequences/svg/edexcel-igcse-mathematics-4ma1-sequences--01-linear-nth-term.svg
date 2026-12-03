@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="520" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Finding the nth term of a linear sequence</text>
+
+<text x="50" y="168" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">n</text>
+<text x="90" y="168" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">1</text>
+<rect x="48" y="198" rx="12" width="84" height="64" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/><text x="90" y="238.16" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">7</text>
+<line x1="136" y1="230" x2="192" y2="230" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="165" y="214" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">+ 3</text>
+<text x="240" y="168" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">2</text>
+<rect x="198" y="198" rx="12" width="84" height="64" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/><text x="240" y="238.16" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">10</text>
+<line x1="286" y1="230" x2="342" y2="230" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="315" y="214" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">+ 3</text>
+<text x="390" y="168" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">3</text>
+<rect x="348" y="198" rx="12" width="84" height="64" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/><text x="390" y="238.16" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">13</text>
+<line x1="436" y1="230" x2="492" y2="230" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="465" y="214" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">+ 3</text>
+<text x="540" y="168" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">4</text>
+<rect x="498" y="198" rx="12" width="84" height="64" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/><text x="540" y="238.16" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">16</text>
+<text x="620" y="220" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="start">…</text>
+<text x="670" y="218" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">d = 3</text>
+<text x="670" y="252" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">nth term: 3n + 4</text>
+<text x="50" y="388" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">n</text>
+<text x="90" y="388" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">1</text>
+<rect x="48" y="418" rx="12" width="84" height="64" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/><text x="90" y="458.16" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">20</text>
+<line x1="136" y1="450" x2="192" y2="450" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="165" y="434" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">− 3</text>
+<text x="240" y="388" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">2</text>
+<rect x="198" y="418" rx="12" width="84" height="64" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/><text x="240" y="458.16" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">17</text>
+<line x1="286" y1="450" x2="342" y2="450" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="315" y="434" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">− 3</text>
+<text x="390" y="388" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">3</text>
+<rect x="348" y="418" rx="12" width="84" height="64" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/><text x="390" y="458.16" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">14</text>
+<line x1="436" y1="450" x2="492" y2="450" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="465" y="434" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">− 3</text>
+<text x="540" y="388" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">4</text>
+<rect x="498" y="418" rx="12" width="84" height="64" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/><text x="540" y="458.16" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">11</text>
+<text x="620" y="440" font-size="26" font-weight="700" fill="#b5602e" text-anchor="start">…</text>
+<text x="670" y="438" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">d = −3</text>
+<text x="670" y="472" font-size="22" font-weight="700" fill="#b5602e" text-anchor="start">nth term: 23 − 3n</text>
+<text x="450" y="130" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">nth term of an arithmetic sequence = dn + (first term − d)</text>
+<text x="450" y="340" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">A decreasing sequence has a negative coefficient of n: 23 − 3n, not 3n − 23.</text>
+</svg>

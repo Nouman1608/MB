@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-mathematics-9709-complex-numbers--01-circle-locus-greatest-least.webp",
+  "width": 900,
+  "height": 600,
+  "after": "## Loci",
+  "alt": "Argand diagram with a circle of radius 2 centred at 3 + 4i. A dashed line from the origin O through the centre C has length 5. The point of the circle nearest O is at distance 5 minus 2, which is 3, and the furthest point is at distance 5 plus 2, which is 7.",
+  "caption": "On the circle |z − 3 − 4i| = 2, the least |z| is |OC| − 2 = 3 and the greatest is |OC| + 2 = 7.",
+  "bytes": 59188
+ }
+]

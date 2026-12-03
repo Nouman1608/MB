@@ -68,6 +68,11 @@ midpoint of (x₁, y₁) and (x₂, y₂) = ((x₁ + x₂)/2, (y₁ + y₂)/2)
 
 From a graph: two grid-exact points far apart, rise ÷ run using the axis scales.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-straight-line-graphs--01-gradient-kinds.webp" width="900" height="520" alt="Four graphs. A line that rises left to right has a positive gradient, found as rise divided by run. A line that falls left to right has a negative gradient. A horizontal line y = k has gradient 0. A vertical line x = k has an undefined gradient and is not of the form y = mx + c. Formulae: m equals y2 minus y1 over x2 minus x1; y equals mx plus c; for perpendicular lines the gradients multiply to minus 1." loading="lazy">
+  <figcaption>Gradient m = (y₂ − y₁)/(x₂ − x₁). Rising lines have positive gradient, falling lines negative, horizontal lines 0, vertical lines undefined.</figcaption>
+</figure>
+
 ## Finding an equation
 
 ```

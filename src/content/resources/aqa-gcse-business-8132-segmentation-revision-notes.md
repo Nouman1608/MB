@@ -65,6 +65,11 @@ Criteria can be combined, such as "city-dwelling 25 to 44 year olds on high inco
 - Members of a segment do not all behave alike, so assumptions can be wrong.
 - Segments change, so research must be repeated.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-segmentation--01-steps-and-criteria.webp" width="900" height="570" alt="Three steps: divide the market, choose the target segments, then design the marketing mix for each. The four criteria named in the specification are gender, age, location and income, with example segments for each." loading="lazy">
+  <figcaption>The three steps of segmentation and the four criteria in the specification, with example segments.</figcaption>
+</figure>
+
 ## Working with segment data
 
 | What you are asked | Method |

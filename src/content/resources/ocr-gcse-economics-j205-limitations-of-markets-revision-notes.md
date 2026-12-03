@@ -71,6 +71,11 @@ Recall notes for section 3.8 of OCR GCSE (9-1) Economics (J205, Version 2.0, Jun
 | Legislation and regulation | Mainly negative | Bans or limits harmful activity; can require beneficial activity |
 | Information provision | Both | Informs people of harms or benefits so they choose differently |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-limitations-of-markets--01-externalities-and-policies.webp" width="900" height="594" alt="Two columns. A negative externality leads to overproduction and is corrected by tax, legislation and regulation or information provision. A positive externality leads to underproduction and is corrected by subsidy, state provision or information provision." loading="lazy">
+  <figcaption>Negative externalities cause overproduction and positive externalities cause underproduction; each policy targets one of them.</figcaption>
+</figure>
+
 ## Methods
 
 | Task | Method |

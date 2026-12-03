@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">E-bike market: equilibrium and surplus</text>
+
+<polygon points="110,100 110,270 510,270" fill="#dce9e7" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="110,270 110,383.3333333333333 510,270" fill="#f2e7b8" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<line x1="110" y1="440" x2="810" y2="440" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="440" x2="110" y2="105" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="806" y="480" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity (thousand e-bikes a year)</text><text x="96" y="93" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price (cu)</text>
+<text x="102" y="275" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">1,000</text>
+<text x="102" y="105" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">2,000</text>
+<text x="510" y="462" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">500</text>
+<text x="102" y="403.3333333333333" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">333.3</text>
+<line x1="110" y1="270" x2="510" y2="270" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="510" y1="270" x2="510" y2="440" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M110,100 L750,372" fill="none" stroke="#2b5a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M110,383.3333333333333 L750,201.99999999999997" fill="none" stroke="#b5602e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="510" cy="270" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="500" y="300" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="end">E</text>
+<text x="756" y="377" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">D</text>
+<text x="756" y="206.99999999999997" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">S</text>
+<text x="124" y="200" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Consumer surplus</text>
+<text x="124" y="220" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">250 million cu</text>
+<text x="124" y="314" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Producer surplus</text>
+<text x="124" y="334" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">166.7 million cu</text>
+<rect x="50" y="500" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Qd = 1,000 − 0.5P and Qs = 0.75P − 250 give P = 1,000 cu, Q = 500 thousand.</text><text x="70" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Consumer surplus = ½ × 500 × (2,000 − 1,000) = 250 million cu.</text><text x="70" y="596" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Producer surplus = ½ × 500 × (1,000 − 333.3) = 166.7 million cu.</text>
+</svg>

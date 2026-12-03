@@ -89,6 +89,11 @@ The epithelial cells lining the ileum absorb glucose against its concentration g
 
 The energy comes indirectly from ATP: it is used to set up the sodium ion gradient, not to move glucose directly. Galactose is absorbed in the same way, and amino acids are absorbed by a similar sodium-dependent co-transport mechanism.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-digestion-and-absorption--01-glucose-cotransport.webp" width="900" height="742" alt="Three zones side by side: the lumen of the ileum, an epithelial cell and the blood. At the lumen side, sodium ions diffuse into the cell through a co-transporter protein and carry glucose in with them against its gradient. At the blood side, a sodium-potassium pump uses ATP to move sodium ions out of the cell into the blood, keeping sodium concentration low in the cell, and glucose leaves into the blood through a channel by facilitated diffusion. ATP is used indirectly to maintain the sodium gradient." loading="lazy">
+  <figcaption>ATP keeps the sodium gradient; the gradient moves glucose in through the co-transporter.</figcaption>
+</figure>
+
 ## Absorption of lipids: the role of micelles
 
 Monoglycerides and fatty acids are not very soluble in water. Micelles are tiny water-soluble structures formed from bile salts, monoglycerides and fatty acids.

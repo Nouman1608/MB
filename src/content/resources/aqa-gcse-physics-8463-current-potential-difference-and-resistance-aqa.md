@@ -135,6 +135,11 @@ At 6.0 V:  R = 6.0 ÷ 0.75 = 8.0 Ω
 The resistance has increased because the filament is hotter at the higher current. Notice that tripling the pd
 did not triple the current: that is what "non-linear" means.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-current-potential-difference-and-resistance-aqa--01-iv-graphs.webp" width="900" height="480" alt="Three I–V graphs with current on the vertical axis and potential difference on the horizontal axis. A resistor at constant temperature gives a straight line through the origin, so its resistance is constant. A filament lamp gives a curve through the origin that flattens at higher pd and is symmetrical in both directions, so its resistance increases with current. A diode gives almost zero current for negative pd and a steep rise after a small forward pd, so it has very high resistance in reverse." loading="lazy">
+  <figcaption>I–V graphs: resistor (straight line), filament lamp (flattening curve), diode (current one way only).</figcaption>
+</figure>
+
 ## Required practical 3: factors affecting resistance
 
 The specification names two parts: the **length of a wire at constant temperature**, and **combinations of

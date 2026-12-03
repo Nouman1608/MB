@@ -61,6 +61,11 @@ Condensed notes for sub-topic 3.2, Global supply chain management: types of chai
 | The enterprise | The bakery making bread |
 | Downstream | Delivery van; supermarket; customer |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-commerce-7100-global-supply-chain-management--01-chains-and-three-parts.webp" width="900" height="635" alt="A simple chain runs supplier, manufacturer, consumer. A complex chain runs supplier, agent, wholesaler, retailer, consumer; each link adds cost but does a job. Below, three parts: upstream (suppliers and activities before the business), the enterprise (the business itself, turning inputs into products) and downstream (distribution and selling after the business)." loading="lazy">
+  <figcaption>Simple and complex chains, and the three parts of supply chain management.</figcaption>
+</figure>
+
 ## Importance of suppliers
 
 Reliable delivery; right quality; fair prices; credit terms; extra supply when demand rises. Using more than one supplier lowers the risk of failure.

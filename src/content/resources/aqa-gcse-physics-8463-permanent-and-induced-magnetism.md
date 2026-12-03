@@ -133,6 +133,11 @@ pointing along the field direction.
 Iron filings sprinkled on paper over a magnet show the **shape** of the pattern quickly, but they do not show the
 **direction**. Only the compass method gives arrows.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-permanent-and-induced-magnetism--01-bar-magnet-field.webp" width="900" height="675" alt="The magnetic field of a bar magnet with the north pole on the left and the south pole on the right. Smooth field lines leave the north pole and curve round to enter the south pole, with arrows pointing from N to S, crowded together at the poles where the force is strongest and spread out further away; no lines cross. Like poles repel and unlike poles attract." loading="lazy">
+  <figcaption>Bar magnet field: lines run from N to S outside the magnet, crowded at the poles, never crossing.</figcaption>
+</figure>
+
 ## The Earth's magnetic field
 
 A **magnetic compass contains a small bar magnet**. Wherever you take it, away from other magnets, the needle

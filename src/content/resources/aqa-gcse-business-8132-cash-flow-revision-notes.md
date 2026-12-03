@@ -83,6 +83,11 @@ You will complete and interpret sections of a forecast, not construct a whole on
 
 Rule: match the solution to the **cause** and the **length** of the problem.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-cash-flow--01-forecast-rows.webp" width="900" height="602" alt="Net cash flow is cash inflows minus cash outflows. The closing balance is the opening balance plus net cash flow, and each month's closing balance becomes the next month's opening balance." loading="lazy">
+  <figcaption>The rows of a cash flow forecast: net cash flow is inflows minus outflows, and the closing balance is the opening balance plus net cash flow.</figcaption>
+</figure>
+
 ## Quick worked reminder
 
 | £ | May | Jun | Jul |

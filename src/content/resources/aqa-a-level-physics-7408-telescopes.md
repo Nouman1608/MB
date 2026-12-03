@@ -66,6 +66,11 @@ length = fₒ + fₑ = 1.23 m
 β = Mα = 36 × 2.27 × 10⁻⁴ = 8.2 × 10⁻³ rad
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-telescopes--01-refracting-telescope.webp" width="900" height="590" alt="Ray diagram of a refracting telescope in normal adjustment. Three parallel rays from a distant object make angle α with the axis and are focused by a long focal length objective onto one point in the shared focal plane, forming a real inverted image. A short focal length eyepiece, whose focal point coincides with the objective focal point, makes the rays emerge parallel at a larger angle β. The lens separation is fₒ plus fₑ." loading="lazy">
+  <figcaption>In normal adjustment the focal points of the objective and eyepiece coincide, the lens separation is fₒ + fₑ and the angular magnification is β/α = fₒ/fₑ.</figcaption>
+</figure>
+
 ## Reflectors, refractors and aberrations
 
 In the **Cassegrain** arrangement, parallel light strikes the parabolic concave primary mirror and converges towards its focus. Before reaching it, the light meets a small convex secondary mirror on the axis, which reflects it back down the tube, converging less steeply, through a hole in the centre of the primary to a focus just behind it, where the eyepiece (or detector) sits. The effective focal length is longer than the primary's, but the tube is short.

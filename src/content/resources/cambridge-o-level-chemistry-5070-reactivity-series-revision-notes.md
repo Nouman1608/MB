@@ -33,6 +33,11 @@ K > Na > Ca > Mg > Al > (C) > Zn > Fe > (H) > Cu > Ag > Au
 
 Potassium, sodium, calcium, magnesium, aluminium, **carbon**, zinc, iron, **hydrogen**, copper, silver, gold.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-reactivity-series--01-reactivity-order.webp" width="900" height="736" alt="The reactivity series from most reactive at the top to least reactive at the bottom: potassium, sodium, calcium, magnesium, aluminium, carbon, zinc, iron, hydrogen, copper, silver and gold. Carbon and hydrogen are non-metals shown in brackets. Metals above hydrogen give hydrogen with dilute acids. Metals below carbon can be extracted from their oxides by heating with carbon." loading="lazy">
+  <figcaption>Reactivity series K > Na > Ca > Mg > Al > (C) > Zn > Fe > (H) > Cu > Ag > Au.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

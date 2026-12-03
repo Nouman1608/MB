@@ -80,6 +80,11 @@ These notes condense section 3.13.6, Data communication systems, of the AQA AS a
 
 **AM and FM.** Carrier frequency from the fast oscillations; information frequency from the repeat of the envelope (AM) or of the frequency pattern (FM). FM needs more bandwidth but resists amplitude noise.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-data-communication-systems--01-radio-propagation.webp" width="900" height="720" alt="Diagram of the curved Earth with a transmitter. A ground wave follows the surface to a receiver. A sky wave goes up to the ionosphere and is reflected back down to a receiver beyond the horizon. Microwaves pass through the ionosphere in a straight line to a satellite on an up-link and return to a ground dish on a down-link." loading="lazy">
+  <figcaption>Long wavelengths travel as ground waves, short wavelengths as sky waves reflected by the ionosphere, and microwaves go in straight lines through the ionosphere to satellites.</figcaption>
+</figure>
+
 ## Quick-check numbers
 
 | Data | Result |

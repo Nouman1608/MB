@@ -59,6 +59,11 @@ Condensed recall for **7.1 Accounting concepts**: business entity, consistency, 
 
 **Quick figures.** Insurance of $1,800 paid on 1 October for 12 months, year end 31 December: expense $450 (3 months), prepaid $1,350. Electricity paid $2,100 includes $300 for last year; $500 for December is owing: expense 2,100 − 300 + 500 = **$2,300**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-accounting-concepts--01-concept-effects.webp" width="900" height="651" alt="Table of eight situations, the accounting concept involved and the effect on profit and on the statement of financial position. A private expense charged to the business is business entity: profit increases when corrected, drawings up and capital down. An expense owing at year end is matching: profit decreases, other payables. An expense paid in advance is matching: profit increases, other receivables. Income received in advance is matching or realisation: profit decreases, other payables. Inventory net realisable value below cost is prudence: profit decreases, inventory down. Goods ordered but not delivered recorded as sales is realisation: profit decreases, trade receivables down. A small item capitalised against policy is materiality: profit decreases, non-current assets down. A rise in the market value of premises is historic cost: no change." loading="lazy">
+  <figcaption>Match the situation to the concept, then state what changes in profit and in the statement of financial position.</figcaption>
+</figure>
+
 ## Look-alike pairs
 
 - **Matching vs realisation**: matching places revenue and expenses in the right period; realisation decides whether revenue has been earned at all.

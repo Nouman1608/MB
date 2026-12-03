@@ -114,6 +114,11 @@ The 9725 appendix gives:
 
 It shows how much profit each dollar of marketing generates, so campaigns of different sizes can be compared. Use the profit figure the question attributes to the marketing activities; if it gives extra revenue and a profit margin, calculate the profit first.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-marketing-objectives-and-plans-9725--01-marketing-plan.webp" width="900" height="535" alt="Three boxes joined by arrows. Marketing objectives: measurable targets such as sales volume, sales value, market share, customer retention and repeat sales, brand loyalty and sales per product, employee, region, store or customer. Marketing mix: decisions on product, price, promotion and place. Marketing budget: the money allocated to marketing activities. Below, return on marketing spending equals profit from marketing activities divided by marketing spend times 100." loading="lazy">
+  <figcaption>A 9725 marketing plan has three elements: objectives, the marketing mix and the budget. Return on marketing spending measures the result.</figcaption>
+</figure>
+
 ## Worked example 2: comparing two campaigns
 
 Kestrel ran two campaigns.

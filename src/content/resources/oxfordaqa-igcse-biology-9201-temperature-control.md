@@ -47,6 +47,11 @@ idea of a control system is in the [Homeostasis study guide](/resources/oxfordaq
 The specification says that the name of the centre in the brain (hypothalamus) is not required. Call it the
 **thermoregulatory centre**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-temperature-control--01-detecting-and-controlling.webp" width="900" height="624" alt="Receptors in the brain and skin send information to the thermoregulatory centre in the brain, which coordinates the effectors: sweat glands, muscle in skin blood vessel walls and skeletal muscles." loading="lazy">
+  <figcaption>Receptors, the thermoregulatory centre and the effectors.</figcaption>
+</figure>
+
 ## Detecting temperature
 
 Two sets of receptors supply information.
@@ -81,6 +86,11 @@ Interpretation: the room temperature changes by 25 °C but the core temperature 
 changes by 10.0 °C. This shows a control system keeping the **core** temperature relatively constant. The gap between core and
 skin is large in the cold, because less warm blood flows through the skin, and small in the warm, because more blood
 flows through the skin.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-temperature-control--02-core-and-skin.webp" width="900" height="646" alt="Paired bar chart of core and skin temperature at room temperatures of 10, 20 and 35 degrees Celsius: core 36.9, 37.0 and 37.2; skin 24.5, 31.0 and 34.5." loading="lazy">
+  <figcaption>Core and skin temperature at three room temperatures (the lesson’s invented data).</figcaption>
+</figure>
 
 ## If the core temperature is too high
 
@@ -142,6 +152,11 @@ of the hand is partly because the blood vessels in the skin constrict, so less w
 temperature is protected, but the hand is cold. This shows why temperature control is a trade-off: protecting the
 core means the surface cools.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-temperature-control--04-hand-in-cold-water.webp" width="900" height="632" alt="Line graph of finger skin temperature falling from 31.0 to 20.5 degrees Celsius over 15 minutes in ice-cold water, fastest in the first 5 minutes." loading="lazy">
+  <figcaption>Skin temperature of a hand in ice-cold water (the lesson’s invented data).</figcaption>
+</figure>
+
 ### Why shivering warms the body
 
 Shivering is rapid contraction of muscles. The contraction needs energy from respiration, and respiration transfers
@@ -175,6 +190,11 @@ say that blood vessels dilate or that more energy is transferred.
 | Energy transfer from skin to surroundings | Increases | Decreases |
 | Sweat | More sweat released; evaporation cools the body | Little sweat |
 | Muscles | Not involved | May shiver; respiration transfers energy that warms the body |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-temperature-control--03-hot-and-cold-skin.webp" width="900" height="656" alt="Two schematic skin sections: wide skin blood vessels and much energy transferred when too hot, narrow vessels and little energy transferred when too cold." loading="lazy">
+  <figcaption>Skin blood vessels dilate when too hot and constrict when too cold (schematic).</figcaption>
+</figure>
 
 ## Common mistakes
 

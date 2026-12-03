@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 727" width="900" height="727" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="727" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">One policy, two sides of the economy</text>
+
+<text x="155" y="128" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Policy</text>
+<text x="425" y="128" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Demand side (short run)</text>
+<text x="720" y="128" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Supply side (long run)</text>
+<rect x="50" y="145" width="210" height="82" rx="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="290" y="145" width="270" height="82" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<rect x="590" y="145" width="260" height="82" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="155" y="180" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="middle">More spending on rail</text>
+<text x="155" y="202" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="middle">infrastructure</text>
+<text x="425" y="180" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">AD rises through G and the</text>
+<text x="425" y="202" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">multiplier</text>
+<text x="720" y="180" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">Lower transport costs raise</text>
+<text x="720" y="202" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">productivity, shifting LRAS</text>
+<line x1="262" y1="186" x2="286" y2="186" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="562" y1="186" x2="586" y2="186" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="50" y="245" width="210" height="82" rx="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="290" y="245" width="270" height="82" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<rect x="590" y="245" width="260" height="82" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="155" y="291" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Cut in corporation tax</text>
+<text x="425" y="280" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">Retained profits may raise</text>
+<text x="425" y="302" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">investment, raising AD</text>
+<text x="720" y="280" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">A larger capital stock raises</text>
+<text x="720" y="302" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">capacity</text>
+<line x1="262" y1="286" x2="286" y2="286" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="562" y1="286" x2="586" y2="286" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="50" y="345" width="210" height="82" rx="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="290" y="345" width="270" height="82" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<rect x="590" y="345" width="260" height="82" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="155" y="391" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Training subsidies</text>
+<text x="425" y="380" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">Spending on training providers</text>
+<text x="425" y="402" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">raises AD slightly</text>
+<text x="720" y="380" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">Skills reduce structural</text>
+<text x="720" y="402" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">unemployment</text>
+<line x1="262" y1="386" x2="286" y2="386" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="562" y1="386" x2="586" y2="386" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="50" y="445" width="210" height="82" rx="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="290" y="445" width="270" height="82" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<rect x="590" y="445" width="260" height="82" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="155" y="491" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Cut in benefits</text>
+<text x="425" y="491" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">Lower consumption reduces AD</text>
+<text x="720" y="480" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">A stronger incentive to work may</text>
+<text x="720" y="502" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">raise labour supply</text>
+<line x1="262" y1="486" x2="286" y2="486" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="562" y1="486" x2="586" y2="486" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="50" y="565" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="601" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Many policies work through both demand and supply, at different speeds.</text><text x="70" y="631" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Government spending is supply-side only if it raises capacity.</text><text x="70" y="661" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A tax cut may be preferred if it improves incentives to work and invest, which affects AS.</text>
+</svg>

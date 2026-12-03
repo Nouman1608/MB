@@ -132,6 +132,11 @@ If Rydal normally sells 2,000 speakers abroad:
 
 So Rydal keeps its £100 price if it expects to lose fewer than 500 sales, and accepts the lower price if its customers are likely to switch to rivals. If Rydal imports its speaker drivers, the stronger pound also lowers its costs, which cushions the effect. These calculations are all in pounds; no currency conversion is needed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-globalisation--01-exchange-rates.webp" width="900" height="630" alt="A grid. When the pound strengthens, exporters find their products dearer abroad so sales may fall, or the price is cut and profit per item falls, while importers find imports cheaper so costs fall and profit per item may rise. When the pound weakens, exporters find products cheaper abroad so sales may rise, while importers find imports dearer so costs rise and profit per item may fall." loading="lazy">
+  <figcaption>The effect of a stronger or weaker pound on a UK exporter and a UK importer, with the SPICED memory aid.</figcaption>
+</figure>
+
 ## Exam technique
 
 - **Identify or state:** name a benefit, drawback or effect.

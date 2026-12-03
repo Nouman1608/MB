@@ -70,6 +70,11 @@ the direction in which the force acts.
 You may feel tired holding a bag still, but your muscles are using energy internally, not doing work on the
 bag.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-work-done-and-energy-transfer-aqa--01-three-checks.webp" width="900" height="565" alt="Three cases. A force with movement along its line of action does work, W equals F s. A force with no movement, such as holding a bag still, does no work because there is no displacement. A force with movement at right angles to it, such as carrying a bag across a level floor, does no work by that force. Work done is energy transferred, in joules, and 1 N m equals 1 J." loading="lazy">
+  <figcaption>Work is done only when the object moves along the force’s line of action: W = F s.</figcaption>
+</figure>
+
 ## 1 joule = 1 newton-metre
 
 One joule of work is done when a force of one newton causes a displacement of one metre. So:

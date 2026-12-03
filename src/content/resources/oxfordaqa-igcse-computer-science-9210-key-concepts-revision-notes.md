@@ -43,6 +43,11 @@ Explanations are in the [Key concepts study guide](/resources/oxfordaqa-igcse-co
 2. The server finds or builds the page and sends it back (the **response**).
 3. The browser displays the page.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-key-concepts--01-client-server-scripting.webp" width="900" height="606" alt="A client box (the user's computer and browser) on the left and a web server box on the right. Step 1: the browser sends a request to the server. Step 2: the server finds or builds the page and sends back a response. Step 3: the browser displays the page. A server-side script runs on the web server, generates the HTML and cannot be seen by the user. A client-side script runs in the browser, adds extra functionality and can be seen by the user. HTML gives the structure and CSS the style." loading="lazy">
+  <figcaption>A server-side script runs on the server and generates the page; a client-side script runs in the browser.</figcaption>
+</figure>
+
 ## HTML and CSS
 
 | | HTML | CSS |

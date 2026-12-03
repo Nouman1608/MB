@@ -82,6 +82,11 @@ Anthony Giddens' structuration theory holds that structures are both the medium 
 action (the **duality of structure**): people draw on rules and resources, and by doing so reproduce
 or change them. Use it to conclude an essay that has set structure against action.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-sociology-7192-theory-and-methods-3-3-2--01-two-axes.webp" width="900" height="518" alt="A grid with consensus and conflict as rows and structural and social action as columns. Functionalism is structural consensus; Marxism and most feminism are structural conflict; labelling theory is social action with conflict over the power to define." loading="lazy">
+  <figcaption>Placing a theory on both axes lets you criticise it precisely.</figcaption>
+</figure>
+
 ## Modernity and post-modernity
 
 **Modernity** describes industrial societies shaped by the Enlightenment belief that reason and
@@ -124,6 +129,11 @@ ethnic patterns in offending and victimisation are strong evidence that structur
 *Crime example:* official crime statistics show apparent "patterns", but Cicourel's work suggests the
 patterns partly reflect how agencies process cases, which is exactly the problem positivism faces.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-sociology-7192-theory-and-methods-3-3-2--02-sociology-and-science.webp" width="900" height="745" alt="Five positions on whether sociology is a science: the positivist inductive model, Popper’s falsificationism, Kuhn’s paradigms, realism, and the interpretivist objection, with a crime statistics example." loading="lazy">
+  <figcaption>Name what each view implies for sociology, not just the thinker.</figcaption>
+</figure>
+
 ## Subjectivity, objectivity and value freedom
 
 - **Classical positivism:** sociology can be objective and should guide progress.
@@ -140,6 +150,11 @@ patterns partly reflect how agencies process cases, which is exactly the problem
 *Crime example:* left realists explicitly took the side of working-class victims, while labelling
 theorists sided with those labelled as deviant. Both openly declared values, and their research
 questions differed as a result.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-sociology-7192-theory-and-methods-3-3-2--03-value-freedom.webp" width="900" height="764" alt="A table of five positions on values in sociology: classical positivism, Weber, 1950s value freedom, committed sociology and feminist or postmodernist reflexivity, with a crime example below." loading="lazy">
+  <figcaption>Each position says whether values can, or should, be kept out of research.</figcaption>
+</figure>
 
 ## Sociology and social policy
 
@@ -158,6 +173,11 @@ including "normal" behaviour such as why most people obey the law).
 
 Influence is limited by funding, electoral pressures, the ideology of the government of the day and
 the way research is reported.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-sociology-7192-theory-and-methods-3-3-2--04-sociology-and-policy.webp" width="900" height="847" alt="A table of six perspectives (positivist or functionalist, social democratic, Marxist, feminist, New Right or right realist, postmodernist), each with whether sociology should inform policy and a crime-related illustration." loading="lazy">
+  <figcaption>Each perspective gives a different answer on the link between sociology and policy.</figcaption>
+</figure>
 
 ## Worked example: planning a 20-mark essay
 

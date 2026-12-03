@@ -106,6 +106,11 @@ Causes link up: more people, so more grazing and wood cutting, so more erosion, 
 | Tree planting | Shelterbelts; protecting regrowing trees; Great Green Wall | Reduces wind, binds soil, provides fuel, fodder and shade |
 | Appropriate technology | Fuel-efficient stoves; solar cookers; hand-dug wells; rotating grazing | Cheap, local, easy to maintain; reduces pressure on land |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-hot-deserts--01-desertification-cycle.webp" width="900" height="697" alt="Cycle diagram: population growth leads to more grazing, fuel wood cutting and cultivation, then soil erosion, lower yields and people farming more land, which feeds back into more pressure on the land. Below: strategies of water and soil management and tree planting." loading="lazy">
+  <figcaption>The downward cycle of desertification and the strategies that break it, from the lesson.</figcaption>
+</figure>
+
 ## Example: the Sahel (check against your own notes)
 
 - Semi-arid belt south of the Sahara.

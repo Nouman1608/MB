@@ -61,6 +61,11 @@ Has the good's OWN price changed?
 - Substitute's price rises → demand for this good shifts right.
 - Complement's price rises → demand for this good shifts left.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-demand--01-movement-or-shift.webp" width="900" height="766" alt="Demand curve D with two points A and B showing a movement along the curve when the good's own price changes, and a second curve D1 to the right showing an increase in demand when another factor changes." loading="lazy">
+  <figcaption>A change in the good's own price moves along the curve; any other factor shifts the whole curve.</figcaption>
+</figure>
+
 ## Analysis chain for a shift
 
 ```

@@ -111,6 +111,11 @@ G2 + mitosis: 500 / 2 000 = 0.25 -> 0.25 x 20 = 5 h
 
 Cells in G2 and mitosis cannot be separated by DNA content alone, because both have doubled DNA; looking at chromosomes under a microscope would separate them.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-replication-and-division-of-nuclei-and-cells-cambridge--01-cell-cycle-phases.webp" width="900" height="605" alt="Cycle diagram of the cell cycle. G1: growth, protein synthesis including enzymes for replication, and organelles made. S: DNA replication, so one chromatid becomes two. G2: further growth and proteins for division, such as spindle proteins, made. Mitosis: nuclear division into two identical nuclei. Cytokinesis: the cytoplasm divides. An arrow returns to G1 in each daughter cell. DNA content per cell is 1 unit in G1, rises through S, is 2 units in G2 and mitosis, and is 1 unit in each daughter cell." loading="lazy">
+  <figcaption>The cell cycle runs G1, S, G2, mitosis and cytokinesis, then returns to G1.</figcaption>
+</figure>
+
 ## 5.1.4 Telomeres
 
 DNA polymerase can only add nucleotides to the 3′ end of a strand, so the very end of each new strand cannot be completely copied. A short length is lost from the end of every DNA molecule in every round of replication.

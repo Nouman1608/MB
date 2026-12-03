@@ -77,6 +77,11 @@ Growth = (920,000 - 800,000) / 800,000 x 100 = 15%
 
 Growth does not always bring profit, since costs may rise faster than revenue, so growth and profit objectives can conflict.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-setting-business-aims-and-objectives--01-market-share-and-growth.webp" width="900" height="582" alt="Two worked examples. Market share: sales of $2.4 million in a market worth $12 million is 2.4 divided by 12 times 100, which is 20%. Growth: sales rising from $800,000 to $920,000 is a rise of $120,000, which is 120,000 divided by 800,000 times 100, or 15%." loading="lazy">
+  <figcaption>Market share and growth are percentages: use the formula and show each step.</figcaption>
+</figure>
+
 ## Why objectives differ between businesses
 
 The specification names three reasons:

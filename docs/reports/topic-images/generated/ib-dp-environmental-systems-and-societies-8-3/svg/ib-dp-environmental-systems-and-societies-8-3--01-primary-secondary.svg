@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" width="900" height="680" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="680" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Primary and secondary air pollutants</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">What is emitted, what forms in the air, and when each peaks</text>
+<rect x="20" y="110" width="860" height="220" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="40" y="150" width="300" height="150" rx="12" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/><text x="190" y="190.35" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Primary pollutants</text><text x="190" y="218.35" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">emitted directly:</text><text x="190" y="246.35" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">PM, NOx, SO₂, CO,</text><text x="190" y="274.35" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">VOCs</text>
+<rect x="560" y="150" width="300" height="150" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="710" y="190.35" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Secondary pollutants</text><text x="710" y="218.35" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">formed in the air:</text><text x="710" y="246.35" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">tropospheric ozone,</text><text x="710" y="274.35" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">PANs, acids</text>
+<line x1="344" y1="225" x2="556" y2="225" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="450" y="205" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">reactions in the air</text>
+<text x="450" y="255" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">(sunlight for ozone)</text>
+<rect x="20" y="350" width="860" height="300" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="382" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">A day of urban air pollution</text>
+<line x1="60" y1="520" x2="840" y2="520" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="840" y="588" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">Time of day</text>
+<circle cx="140" cy="520" r="8" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="70" y="420" width="140" height="50" rx="12" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/><text x="140" y="451.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">NO₂ peaks</text>
+<line x1="140" y1="470" x2="140" y2="512" stroke="#4a5568" stroke-width="2"/>
+<text x="140" y="546" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Morning</text>
+<text x="140" y="564" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">rush hour</text>
+<circle cx="380" cy="520" r="8" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="310" y="420" width="140" height="50" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="380" y="451.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">ozone peaks</text>
+<line x1="380" y1="470" x2="380" y2="512" stroke="#4a5568" stroke-width="2"/>
+<text x="380" y="546" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Early afternoon</text>
+<circle cx="600" cy="520" r="8" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="530" y="420" width="140" height="50" rx="12" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/><text x="600" y="451.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">NO₂ peaks</text>
+<line x1="600" y1="470" x2="600" y2="512" stroke="#4a5568" stroke-width="2"/>
+<text x="600" y="546" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Evening</text>
+<text x="600" y="564" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">rush hour</text>
+<circle cx="770" cy="520" r="8" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="700" y="420" width="140" height="50" rx="12" fill="#cfdcee" stroke="#c9d6d4" stroke-width="2.5"/><text x="770" y="451.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">ozone falls</text>
+<line x1="770" y1="470" x2="770" y2="512" stroke="#4a5568" stroke-width="2"/>
+<text x="770" y="546" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Evening</text>
+<text x="450" y="616" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">In the evening, fresh NO removes ozone: NO + O₃ → NO₂ + O₂</text>
+</svg>

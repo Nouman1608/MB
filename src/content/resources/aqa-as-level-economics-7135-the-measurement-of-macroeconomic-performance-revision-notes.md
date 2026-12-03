@@ -87,6 +87,11 @@ Real per capita growth is roughly real growth - population growth
 - **Current account in money or as % of GDP**: a deficit that stays the same in money terms shrinks as a share of a growing economy.
 - **Index levels versus rates**: an index of 130 says prices are 30% above the base year, not that inflation is 30% this year.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-the-measurement-of-macroeconomic-performance--01-percentage-points.webp" width="900" height="612" alt="Two bars showing an inflation rate falling from 4 percent to 3 percent. This is a fall of 1 percentage point, which is a fall of 25 percent in the inflation rate. Prices are still rising, only more slowly." loading="lazy">
+  <figcaption>Inflation falling from 4% to 3% is a 1 percentage point fall, but prices still rise.</figcaption>
+</figure>
+
 ## Exam traps
 
 - "Inflation fell, so prices fell." Wrong unless inflation is negative.

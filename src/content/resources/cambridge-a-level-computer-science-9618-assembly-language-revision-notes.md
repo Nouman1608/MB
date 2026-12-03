@@ -75,6 +75,11 @@ These notes condense section 4.2 Assembly Language of the Cambridge Internationa
 | Indexed | Base address; IX is added | LDX 60 → address 61 → ACC = 4 |
 | Relative | Offset from the current instruction's address (or a base) | Lets code run wherever it is loaded |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-assembly-language--01-addressing-modes-traced.webp" width="900" height="680" alt="With memory address 60 holding 75, address 61 holding 4, address 75 holding 30 and IX equal to 1: LDM #60 loads 60; LDD 60 reads address 60 and loads 75; LDI 60 reads address 60 to get 75, then reads address 75 and loads 30; LDX 60 adds IX to give address 61 and loads 4." loading="lazy">
+  <figcaption>LDM, LDD, LDI and LDX on the same memory: ACC ends as 60, 75, 30 and 4.</figcaption>
+</figure>
+
 ## Two-pass assembler
 
 **Pass 1:** read lines, remove comments, count addresses, build the **symbol table** (labels and addresses), including forward references.

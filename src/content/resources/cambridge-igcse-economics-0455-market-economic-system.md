@@ -59,6 +59,11 @@ A **market economic system** is an economic system in which resources are alloca
 
 Every real country has some government provision, at least of defence, courts and police. Economies differ in how far they rely on markets. In many countries, everyday goods such as food, clothing and phones are allocated almost entirely by markets, while services such as schooling and roads are provided partly or wholly by the state. The question in an exam is usually how far a market system works well, not whether a country is a pure example.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-market-economic-system--01-features-and-three-questions.webp" width="900" height="640" alt="A definition of the market economic system above six feature boxes: private ownership, price mechanism, profit motive, consumer choice, competition and limited role for government. Below are the three questions: what is made is what earns a profit, how is the lowest-cost method, and for whom is those with income to pay." loading="lazy">
+  <figcaption>The six features of a market economic system and how it answers the three questions.</figcaption>
+</figure>
+
 ## 2.9.2 Advantages
 
 Each advantage follows from a feature. Explain it as a chain.

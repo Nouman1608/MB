@@ -83,6 +83,11 @@ These notes condense section 2.3 of the Cambridge O Level Statistics (4040) syll
 
 **Worked reminder.** A picture of a house is drawn 1.5 times as tall and 1.5 times as wide to show a 50% rise in prices. Its area is 1.5² = 2.25 times the original, suggesting a 125% rise.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-purpose-use-representation-advantages-disadvantages--01-doubled-picture.webp" width="900" height="668" alt="Two panels. On the left, a bag of rice is drawn once, then again twice as tall and twice as wide; dashed lines show that the larger bag has the area of four of the smaller ones, so sales look four times as large. On the right, the fair version shows equal-size bags, two against one, so the picture area matches the doubling." loading="lazy">
+  <figcaption>Doubling a picture’s height and width quadruples its area; equal-size symbols show a doubling fairly.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Reasons that fit any diagram: "it is clearer", "it is easier".

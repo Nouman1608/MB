@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 636" width="900" height="636" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="636" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Equilibrium, surplus and shortage</text>
+
+<line x1="110" y1="420" x2="750" y2="420" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="420" x2="110" y2="90" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="746" y="460" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity (per period)</text><text x="96" y="78" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price</text>
+<line x1="170" y1="140" x2="650" y2="380" stroke="#1e2a44" stroke-width="5" stroke-linecap="round"/>
+<line x1="170" y1="370" x2="650" y2="130" stroke="#1e2a44" stroke-width="5" stroke-linecap="round"/>
+<text x="662" y="392" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">D</text>
+<text x="662" y="134" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">S</text>
+<line x1="110" y1="255" x2="400" y2="255" stroke="#2e6b62" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="400" y1="255" x2="400" y2="420" stroke="#2e6b62" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="98" y="262" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="end">Pe</text>
+<text x="400" y="446" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Qe</text>
+<circle cx="400" cy="255" r="11" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="440" y="266" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">equilibrium</text>
+<line x1="110" y1="170" x2="570" y2="170" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<circle cx="230" cy="170" r="8" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="570" cy="170" r="8" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="230" y="194" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Qd</text>
+<text x="570" y="194" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Qs</text>
+<text x="400" y="156" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">Price above Pe: surplus</text>
+<line x1="110" y1="340" x2="570" y2="340" stroke="#2b5a9a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="230" cy="340" r="8" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="570" cy="340" r="8" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="230" y="364" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Qs</text>
+<text x="570" y="364" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Qd</text>
+<text x="412" y="400" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">Price below Pe: shortage</text>
+<rect x="50" y="478" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="514" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Equilibrium is where quantity demanded equals quantity supplied: Pe and Qe.</text><text x="70" y="544" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The gap between the two quantities at a disequilibrium price is the shortage or surplus.</text><text x="70" y="574" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">High price, surplus; low price, shortage. During adjustment neither curve shifts: only price changes.</text>
+</svg>

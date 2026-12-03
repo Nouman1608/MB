@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 667" width="900" height="667" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="667" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Country N: spending versus a tax cut</text>
+
+<line x1="60" y1="420" x2="840" y2="420" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="110" y="360" width="90" height="60" rx="0" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="155" y="350" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">10</text>
+<text x="155" y="444" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Spending: first</text>
+<text x="155" y="462" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">round 10</text>
+<rect x="235" y="180" width="90" height="240" rx="0" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="280" y="170" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">40</text>
+<text x="280" y="444" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Final effect:</text>
+<text x="280" y="462" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">up to 40</text>
+<rect x="510" y="375" width="90" height="45" rx="0" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="555" y="365" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">7.5</text>
+<text x="555" y="444" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Spent first</text>
+<text x="555" y="462" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">round 7.5</text>
+<rect x="635" y="240" width="90" height="180" rx="0" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="680" y="230" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">30</text>
+<text x="680" y="444" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Final effect:</text>
+<text x="680" y="462" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">up to 30</text>
+<line x1="205" y1="300" x2="232" y2="300" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="605" y1="330" x2="632" y2="330" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="218" y="284" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">× 4</text>
+<text x="618" y="314" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">× 4</text>
+<text x="225" y="112" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="middle">Option A: raise spending</text>
+<text x="225" y="136" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="middle">by 10 billion</text>
+<text x="625" y="112" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">Option B: cut income tax</text>
+<text x="625" y="136" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">by 10 billion</text>
+<text x="418" y="250" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">MPC 0.75, so</text>
+<text x="418" y="272" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">k = 1 ÷ (1 − 0.75)</text>
+<text x="418" y="294" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">= 4</text>
+<text x="418" y="330" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Values in billion</text>
+<rect x="50" y="505" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="541" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Spending: the whole 10 billion is an injection, so income rises by up to 10 × 4 = 40 billion.</text><text x="70" y="571" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Tax cut: households spend 0.75 × 10 = 7.5 billion first, so up to 7.5 × 4 = 30 billion.</text><text x="70" y="601" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Part of a tax cut is saved (or spent on imports) before it enters the flow.</text>
+</svg>

@@ -58,6 +58,11 @@ Mnemonic: **D**ense, **M**elt high, **V**ariable, **C**oloured, **C**atalyst.
 | Catalytic activity | Often catalysts | Not used as catalysts |
 | Reaction with cold water | Very slow (iron rusts) | Vigorous |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-transition-elements--01-iron-versus-sodium.webp" width="900" height="721" alt="Iron, a transition element, compared with sodium, a Group I metal. Melting point: iron 1538 °C, sodium 98 °C. Density: iron 7.87 g cm⁻³, sodium 0.97 g cm⁻³. Iron has more than one oxidation number (+2 and +3) and sodium only +1. Iron compounds are usually coloured, sodium compounds in solution are white or colourless. Iron is often a catalyst and sodium is not used as a catalyst." loading="lazy">
+  <figcaption>Iron has a far higher melting point and density than sodium, variable oxidation numbers and coloured compounds.</figcaption>
+</figure>
+
 ## Oxidation numbers: the method
 
 - Oxygen in compounds = −2; the total for a compound = 0; for an ion = its charge.

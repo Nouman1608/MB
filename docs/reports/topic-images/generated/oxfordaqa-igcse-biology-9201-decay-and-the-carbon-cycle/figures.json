@@ -1,0 +1,38 @@
+[
+ {
+  "file": "oxfordaqa-igcse-biology-9201-decay-and-the-carbon-cycle--01-conditions-for-decay.webp",
+  "width": 900,
+  "height": 592,
+  "after": "### Conditions for decay",
+  "alt": "Three cards for warm, moist and aerobic conditions with the reason each speeds decay, all leading to faster digestion of dead material by microorganisms.",
+  "caption": "Warm, moist and aerobic conditions speed up decay.",
+  "bytes": 107780
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-decay-and-the-carbon-cycle--02-composting-conditions.webp",
+  "width": 900,
+  "height": 632,
+  "after": "### Worked example 1: comparing four composting conditions",
+  "alt": "Bar chart of dry mass left after 28 days from 40.0 g: 12.0 g warm moist with air, 31.0 g waterlogged, 29.0 g cold moist with air, 34.0 g warm dry with air.",
+  "caption": "Dry mass left after 28 days in four composting conditions (the lesson’s invented data).",
+  "bytes": 83220
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-decay-and-the-carbon-cycle--03-carbon-cycle.webp",
+  "width": 900,
+  "height": 747,
+  "after": "## The carbon cycle",
+  "alt": "Diagram of the carbon cycle: photosynthesis moves carbon dioxide into plants and algae, feeding passes it to animals, death and waste pass it to microorganisms, and respiration and combustion return carbon dioxide to the air.",
+  "caption": "The carbon cycle: photosynthesis removes carbon dioxide; respiration and combustion return it.",
+  "bytes": 106234
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-decay-and-the-carbon-cycle--04-forest-carbon-budget.webp",
+  "width": 900,
+  "height": 652,
+  "after": "### Worked example 3: a carbon budget for a stable forest",
+  "alt": "Bars showing 640 units of carbon removed, 640 returned in a stable forest, and 670 returned when combustion rises by 30 units, adding 30 units to the atmosphere.",
+  "caption": "A stable forest balances removal and return; extra combustion adds 30 units a year.",
+  "bytes": 102168
+ }
+]

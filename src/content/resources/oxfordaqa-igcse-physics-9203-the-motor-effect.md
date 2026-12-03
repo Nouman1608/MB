@@ -64,6 +64,11 @@ Hold the thumb and first two fingers of your **left** hand at right angles to ea
 
 **Diagram conventions.** A wire coming out of the page is drawn as a dot (⊙). A wire going into the page is drawn as a cross (⊗). Field lines run from N to S.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-the-motor-effect--01-force-on-wire.webp" width="900" height="600" alt="A wire carrying current between the north and south poles of a magnet, with the field from left to right. On the left the current goes into the page and the force on the wire is downward. On the right the current comes out of the page and the force is upward." loading="lazy">
+  <figcaption>The force on a current-carrying wire is at right angles to both the field and the current.</figcaption>
+</figure>
+
 ## Worked example 1: three directions
 
 In each case the field runs from left to right across the page (N on the left, S on the right).

@@ -94,6 +94,11 @@ Rationalisation saves costs but may mean redundancies, lost skills and bad publi
 - At 6,000 units: A = £70,000 (£11.67 each); B = £54,000 (£9.00 each).
 - Equal where 10,000 + 10x = 42,000 + 2x, so **x = 4,000 units**. Below it A is cheaper; above it B is cheaper.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-increasing-efficiency-and-productivity--01-process-cost-crossover.webp" width="900" height="668" alt="Line chart of total cost against output for two processes. Process A has fixed costs of £10,000 and variable cost £10 per unit; process B has fixed costs of £42,000 and variable cost £2 per unit. The lines cross at 4,000 units. Below that A is cheaper; above it B is cheaper." loading="lazy">
+  <figcaption>Labour-intensive process A against capital-intensive process B: the lines cross at 4,000 units.</figcaption>
+</figure>
+
 ## Technology
 
 Automation and robotics; CAD/CAM; inventory and supply chain software; sensors for predictive maintenance; online ordering; booking apps and self-service. **Costs:** set-up cost, new skills, risk of breakdown or cyber attack, job-loss fears, loss of flexibility or personal service.

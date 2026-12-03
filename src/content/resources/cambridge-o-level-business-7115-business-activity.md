@@ -75,6 +75,11 @@ A business combines the factors of production to make goods and services that sa
 
 Not every business has profit as its purpose. A social enterprise or a public sector organisation may use the same resources mainly to meet a social need. The purpose question in an exam is answered by linking resources, output and the needs or wants that output satisfies.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-business-activity--01-core-chain.webp" width="900" height="628" alt="Six linked steps: unlimited wants plus limited resources equal scarcity; every choice has an opportunity cost; businesses specialise to use resources efficiently; they combine land, labour, capital and enterprise; goods and services satisfy needs and wants; added value equals selling price minus the cost of bought-in materials and components." loading="lazy">
+  <figcaption>The core chain of business activity, from scarcity to added value.</figcaption>
+</figure>
+
 ## Added value
 
 **Added value** is the difference between the selling price of a product and the cost of the bought-in materials and components used to make it.

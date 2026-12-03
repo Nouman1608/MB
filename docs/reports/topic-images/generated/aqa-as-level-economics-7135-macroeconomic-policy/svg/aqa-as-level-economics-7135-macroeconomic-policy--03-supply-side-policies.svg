@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Supply-side policies raise potential output</text>
+
+<line x1="60" y1="430" x2="360" y2="430" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="60" y1="430" x2="60" y2="140" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="356" y="470" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Real output</text><text x="46" y="128" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price level</text>
+<line x1="150" y1="430" x2="150" y2="160" stroke="#2b5a9a" stroke-width="4"/>
+<line x1="250" y1="430" x2="250" y2="160" stroke="#2e6b62" stroke-width="4"/>
+<text x="150" y="150" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">LRAS0</text>
+<text x="250" y="150" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">LRAS1</text>
+<line x1="158" y1="300" x2="242" y2="300" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="205" y="280" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Potential</text>
+<text x="205" y="330" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">output rises</text>
+<rect x="410" y="100" width="440" height="70" rx="10" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="424" y="124" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Education and training</text>
+<text x="424" y="144" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">More skilled, more productive workers; lower structural</text>
+<text x="424" y="162" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">unemployment</text>
+<rect x="410" y="178" width="440" height="70" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="424" y="202" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Income tax cuts</text>
+<text x="424" y="222" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Higher reward for working, so more people work or work</text>
+<text x="424" y="240" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">longer hours</text>
+<rect x="410" y="256" width="440" height="70" rx="10" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="424" y="280" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Corporation tax cuts</text>
+<text x="424" y="300" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Higher post-tax profit, so more investment in capital</text>
+<rect x="410" y="334" width="440" height="70" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="424" y="358" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Welfare reform</text>
+<text x="424" y="378" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Stronger incentive to move from benefits into work</text>
+<rect x="410" y="412" width="440" height="70" rx="10" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="424" y="436" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Industrial policy</text>
+<text x="424" y="456" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Support for particular sectors, research or infrastructure</text>
+<rect x="50" y="500" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Supply-side improvements often come from the private sector, independently of government.</text><text x="70" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Successful policies can lower unemployment, ease price rises and improve the current account.</text><text x="70" y="596" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Weaknesses: time lags, uncertain effects on behaviour, and costs to the government.</text>
+</svg>

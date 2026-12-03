@@ -62,6 +62,11 @@ Condensed notes on section **6.2 Environmental and ethical issues** of Cambridge
 
 Why it matters: businesses ignore external costs they do not pay, so pressure groups and laws push them back onto the business.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-environmental-and-ethical-issues--01-externalities.webp" width="900" height="530" alt="A business decision leads to three kinds of effect. A private cost is paid by the business itself, such as wages or materials. An external cost is a harmful effect on third parties, such as pollution affecting residents. An external benefit is a helpful effect on third parties, such as jobs for the local community." loading="lazy">
+  <figcaption>Externalities fall on third parties rather than on the business making the decision.</figcaption>
+</figure>
+
 ## Ways business contributes to sustainable development
 
 - Renewable energy, efficient machines, less waste, recycling.

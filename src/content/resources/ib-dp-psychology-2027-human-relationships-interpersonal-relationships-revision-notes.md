@@ -58,6 +58,11 @@ These notes condense the **interpersonal relationships** strand of the human rel
 - **Overall evaluation:** reductionist; most evidence is correlational outside the oxytocin experiments; effects depend on context.
 - **Concepts:** causality, measurement, perspective.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships-interpersonal-relationships--01-chemical-messengers.webp" width="900" height="812" alt="A table-style diagram of four chemical messengers with a study, a finding and a caution: oxytocin (Kosfeld et al. 2005), dopamine (Aron et al. 2005), testosterone (Dabbs et al. 1987) and pheromones (Wedekind et al. 1995)." loading="lazy">
+  <figcaption>Four chemical messengers, the study behind each and its main caution.</figcaption>
+</figure>
+
 ## Cognitive explanations
 
 | Explanation | Core claim | Evaluation |
@@ -70,6 +75,11 @@ These notes condense the **interpersonal relationships** strand of the human rel
 
 - **Concepts:** causality (bidirectional ambiguity), bias, measurement, perspective.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships-interpersonal-relationships--02-investment-model.webp" width="900" height="777" alt="Social exchange theory weighs rewards and costs against comparison levels. In Rusbult’s investment model, satisfaction and investment raise commitment while attractive alternatives lower it. Equity theory says partners are happiest when inputs and outputs seem fair." loading="lazy">
+  <figcaption>Satisfaction and investment raise commitment; attractive alternatives lower it.</figcaption>
+</figure>
+
 ## Communication and language
 
 - **Self-disclosure:** gradual, reciprocal sharing deepens a relationship (social penetration). In the fast-friends study (Aron et al., 1997), escalating personal questions produced greater closeness than small talk.
@@ -77,6 +87,11 @@ These notes condense the **interpersonal relationships** strand of the human rel
 - **Accommodation:** convergence signals liking.
 - **Digital communication:** less tone and body language, more chance of misreading, but easier to keep in touch.
 - **Evaluate:** observation has high ecological validity but participant reactivity and subjective coding; culture changes what counts as polite or direct.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships-interpersonal-relationships--03-communication.webp" width="900" height="647" alt="Four boxes summarise communication in relationships: self-disclosure (Altman and Taylor, Aron et al. 1997), Gottman’s four damaging conflict patterns, language style and accommodation, and digital communication." loading="lazy">
+  <figcaption>Self-disclosure, conflict patterns, language style and digital communication.</figcaption>
+</figure>
 
 ## Strategies for improving relationships
 
@@ -87,6 +102,11 @@ These notes condense the **interpersonal relationships** strand of the human rel
 | Structured self-disclosure | Social penetration | Closeness gains in lab tests | Unclear long-term effect |
 | Shared goals | Social identity and contact | Evidence from schools | Depends on equal status |
 | Anger management | Cognitive and social learning | Targets triggers and interpretations | Transfer to daily life varies |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships-interpersonal-relationships--04-improvement-strategies.webp" width="900" height="757" alt="A table-style diagram of five strategies for improving relationships, each linked to the explanation it is based on: communication training, attribution retraining, structured self-disclosure, shared goals and contact between groups, and anger management and social skills training." loading="lazy">
+  <figcaption>Each improvement strategy rests on an explanation.</figcaption>
+</figure>
 
 ## The class practical: a survey or questionnaire
 

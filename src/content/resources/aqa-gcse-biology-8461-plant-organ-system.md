@@ -62,6 +62,11 @@ The specification states: "Root hair cells are adapted for the efficient uptake 
 4. This pulls water up the xylem from the roots: the **transpiration stream**.
 5. Root hair cells take in more water from the soil by osmosis.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-plant-organ-system--01-transpiration-steps.webp" width="900" height="618" alt="A downward flow chart of five steps. One, water evaporates from mesophyll cells into the air spaces of the leaf. Two, water vapour diffuses out through open stomata. Three, water moves from the xylem into the mesophyll cells. Four, water is pulled up the xylem from the roots, which is the transpiration stream. Five, root hair cells take in more water by osmosis." loading="lazy">
+  <figcaption>Transpiration: evaporation from the leaf pulls water up the xylem, and root hair cells take in more water.</figcaption>
+</figure>
+
 ## Stomata and guard cells
 
 "The role of stomata and guard cells are to control gas exchange and water loss." Each stoma is a pore between two guard cells.

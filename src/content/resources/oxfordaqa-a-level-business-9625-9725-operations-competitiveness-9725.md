@@ -99,6 +99,11 @@ Lean production means cutting waste of all kinds: excess inventory, waiting, def
 
 The four support one another: standard methods make problems visible, teams and Kaizen fix them, and JIT works only when processes are reliable. **Difficulties**: dependence on suppliers, little buffer when things go wrong, training time, and the culture change needed for staff to suggest improvements.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-operations-competitiveness-9725--01-lean-chain.webp" width="900" height="565" alt="Three boxes joined by arrows. Standardised processes make problems visible. Teams and Kaizen fix the problems through small, frequent changes. Reliable processes then allow Just in Time with little inventory. Below, benefits are less waste, lower inventory costs, faster response and involved staff. Difficulties are reliance on suppliers, little buffer against disruption, training time and culture change." loading="lazy">
+  <figcaption>Lean production links standardised processes, teams and Kaizen, and JIT, with clear benefits and difficulties.</figcaption>
+</figure>
+
 ## Customer service
 
 Good service brings repeat sales, recommendations and the ability to charge more. To improve it, a firm can:

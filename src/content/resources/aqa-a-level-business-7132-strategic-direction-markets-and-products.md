@@ -79,6 +79,11 @@ New products in new markets. It can be **related** (new activity linked to the e
 - **Limits:** highest risk, because the business has no experience in the new market or product; requires large investment; risks losing focus; management may lack expertise; synergies may not materialise.
 - **Best when:** the existing market has little growth, and the business has the funds and risk tolerance for a bold move, or can buy an established firm.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-strategic-direction-markets-and-products--01-ansoff-matrix.webp" width="900" height="638" alt="The Ansoff matrix. Existing products in existing markets: market penetration, lowest risk. New products in existing markets: new product development. Existing products in new markets: market development. New products in new markets: diversification, highest risk." loading="lazy">
+  <figcaption>The Ansoff matrix: four options for strategic direction.</figcaption>
+</figure>
+
 ## Factors influencing the choice of markets and products
 
 | Factor | How it influences the choice |

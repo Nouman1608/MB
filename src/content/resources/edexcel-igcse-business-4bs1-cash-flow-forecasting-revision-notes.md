@@ -60,6 +60,11 @@ Definitions are standard teaching; the specification lists the terms without def
 
 Brackets show negatives: (2,000) means −2,000.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-cash-flow-forecasting--01-forecast-structure.webp" width="900" height="660" alt="Two month columns of a cash-flow forecast. Each shows total inflows, total outflows, net cash flow equals inflows minus outflows, opening balance, and closing balance equals opening balance plus net cash flow. An arrow shows Month 1 closing balance becoming Month 2 opening balance. A negative figure in brackets means the business is overdrawn." loading="lazy">
+  <figcaption>Net cash flow = inflows - outflows; closing balance = opening balance + net cash flow; each closing balance becomes the next opening balance.</figcaption>
+</figure>
+
 ## 4. Cash versus profit
 
 | | Cash | Profit |

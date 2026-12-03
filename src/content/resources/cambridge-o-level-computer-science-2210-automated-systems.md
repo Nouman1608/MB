@@ -119,6 +119,11 @@ ENDWHILE
 
 A motion sensor and a light sensor both feed a microprocessor. The microprocessor switches the lamp (the actuator) on only if motion is detected **and** it is dark. This shows that a system can use more than one sensor and combine readings.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-automated-systems--01-control-loop.webp" width="900" height="475" alt="A loop. A sensor measures a physical quantity, an analogue-to-digital converter changes the reading to digital, the microprocessor compares it with the stored value and decides, and an actuator carries out the action on the environment. The sensor then measures again, which is feedback." loading="lazy">
+  <figcaption>Sensor, microprocessor and actuator work as a loop: the sensor measures the result of the actuator's action again (feedback).</figcaption>
+</figure>
+
 ## Part 4: advantages and disadvantages
 
 For any automated system, the same general points apply. Always link them to the scenario.

@@ -76,6 +76,11 @@ prey rise → predators rise (later) → prey fall → predators fall (later) �
 - Predator numbers are usually lower than prey numbers.
 - Interpret graphs: give peak years and explain each change by food supply or predation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-organisation-of-an-ecosystem--01-predator-prey-cycle.webp" width="900" height="600" alt="A graph of population size against time with two wavy lines. The prey line peaks first and the predator line peaks later, with a time lag marked between the two peaks. The predator line is lower than the prey line. Text below reads prey rise, predators rise later, prey fall, predators fall later, then the cycle repeats." loading="lazy">
+  <figcaption>Prey numbers peak before predator numbers, and the predator line is usually lower.</figcaption>
+</figure>
+
 ## Cycling materials
 
 | Cycle | Key points |

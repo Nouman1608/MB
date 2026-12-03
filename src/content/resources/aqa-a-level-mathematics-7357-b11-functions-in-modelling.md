@@ -69,6 +69,11 @@ Now evaluate the model. Its maximum is at t = 4.05 (the vertex of the parabola),
 
 The lesson: a function that fits the data perfectly can still be a poor model outside the data range.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b11-functions-in-modelling--01-quadratic-fit.webp" width="900" height="624" alt="Graph of h = 2 + 8.1t − t² through five data points up to t = 4, continuing as a dashed curve that falls back to zero at about t = 8.3." loading="lazy">
+  <figcaption>The quadratic fits the sunflower data exactly but predicts the plant shrinking after week 4, so it is valid only for roughly 0 ≤ t ≤ 4.</figcaption>
+</figure>
+
 ## Finding the constants of a given model
 
 If the form of the model is given, use the data points to write simultaneous equations.
@@ -91,6 +96,11 @@ C = 4 + 100/n
 
 **Refinement.** Let the cost per item fall beyond a certain order size, or add a step in the fixed cost when a second machine is needed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b11-functions-in-modelling--02-reciprocal-cost.webp" width="900" height="612" alt="Graph of C = 4 + 100/n through the points (10, 14) and (50, 6), approaching 4 as n increases." loading="lazy">
+  <figcaption>Worked example 2: C = 4 + 100/n, a fixed cost of £100 plus £4 per item, with C approaching £4 for large n.</figcaption>
+</figure>
+
 ## Comparing two models
 
 A good comparison uses the data, then the behaviour outside the data.
@@ -111,6 +121,11 @@ Model B matches every point; Model A is out by 4 (about 7% of 58) at two points.
 
 Now extrapolate to x = 20. Model A gives 170 hundred; Model B gives 50 + 60 + 200 = 310 hundred. The two predictions differ by a factor of almost 2. B fits the past better, but nothing in four data points shows the growth will keep accelerating, and space or housing may limit it. A balanced comment: "Model B is more accurate for 0 ≤ x ≤ 6, but both predictions for x = 20 are unreliable because they are extrapolation; B's predicted growth would need checking against more data."
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b11-functions-in-modelling--03-two-models.webp" width="900" height="622" alt="Graph comparing a straight line model and a quadratic model against four population data points, diverging to 170 and 310 at x = 20." loading="lazy">
+  <figcaption>Model B matches all four data points, but the two models give 170 and 310 hundred at x = 20, so extrapolation is unreliable.</figcaption>
+</figure>
+
 ## A modulus model
 
 The modulus of a linear function (from B7) models a distance that decreases and then increases.
@@ -123,6 +138,11 @@ d = 40: 120 − 4t = ±40, so t = 20 or t = 40
 ```
 
 So she is within 40 m of the post for 20 seconds. The gradient magnitude, 4, means a speed of 4 m/s. Limitations: constant speed is assumed, including through the point where she passes the post, and the path is assumed to be a straight line through the post. A refinement could use different speeds before and after the post, which gives a V with arms of different steepness.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b11-functions-in-modelling--04-modulus-runner.webp" width="900" height="602" alt="V-shaped graph of d = |120 − 4t| reaching zero at t = 30 and equal to 40 at t = 20 and t = 40." loading="lazy">
+  <figcaption>The runner passes the post at t = 30 and is within 40 m of it between t = 20 and t = 40, a period of 20 seconds.</figcaption>
+</figure>
 
 ## Writing limitations and refinements that score
 

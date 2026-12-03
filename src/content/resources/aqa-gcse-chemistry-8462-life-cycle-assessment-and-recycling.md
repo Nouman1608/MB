@@ -54,6 +54,11 @@ There are four stages:
   **value judgements**, so **LCA is not a purely objective process**. Two people may give different weight to,
   say, a lost habitat compared with a carbon dioxide emission.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-life-cycle-assessment-and-recycling--01-lca-stages.webp" width="900" height="594" alt="Four stages of a life cycle assessment in a row, joined by arrows. 1: extracting and processing raw materials, with mining, quarrying, energy, water and habitat loss. 2: manufacturing and packaging, with energy, waste, pollution and packaging materials. 3: use and operation during its lifetime, with energy or water used and the number of uses. 4: disposal at the end of its life, with how long it lasts in the environment and recycling. A bar below says transport and distribution happen at every stage, using fuel and giving emissions." loading="lazy">
+  <figcaption>A life cycle assessment looks at raw materials, manufacture, use and disposal, with transport at every stage.</figcaption>
+</figure>
+
 ### Comparative LCAs
 
 LCAs should be done as a **comparison** of the impact on the environment of the stages in the life of a product,

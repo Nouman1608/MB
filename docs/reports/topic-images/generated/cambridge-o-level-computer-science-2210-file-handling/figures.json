@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-o-level-computer-science-2210-file-handling--01-file-handling-steps.webp",
+  "width": 900,
+  "height": 480,
+  "after": "## Part 2: the four file operations",
+  "alt": "Four steps in order: declare the variables, OPENFILE with a name and a mode, READFILE or WRITEFILE often in a loop, then CLOSEFILE. In READ mode data goes from the file into a variable and the file must already exist. In WRITE mode data goes from a variable into the file, a new file is created and old data is lost.",
+  "caption": "Open a file with a mode, read or write, then close it. READ needs an existing file; WRITE replaces old data.",
+  "bytes": 71618
+ }
+]

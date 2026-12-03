@@ -64,6 +64,11 @@ Two points earn marks that a bare definition misses:
 | Working out that repairs rose from 6% to 9% of revenue | Accounting | Analysing the summarised figures |
 | Advising Tamsin whether to replace six old kayaks | Accounting | Using the information for a decision |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-the-purpose-of-accounting--01-bookkeeping-and-profit.webp" width="900" height="582" alt="Table comparing book-keeping and accounting. Core job: recording transactions against using the records. Activities: source documents, books of prime entry, ledger posting, balancing and trial balance against adjustments, financial statements, analysis, interpretation and advice. Nature of work: routine, rule-based and detailed against judgement, summary and communication. Question answered: what happened, against what does it mean and what should be done. Output: up-to-date ledger accounts against statements, comparisons and recommendations. Profit equals revenue earned in a period minus expenses incurred in earning it; if expenses exceed revenue the result is a loss. Percentage change is the change divided by the old figure times 100; for example rent rising from 4,000 to 4,600 is a change of 600, which is 15 percent." loading="lazy">
+  <figcaption>Book-keeping records what happened; accounting uses the records to measure profit and advise.</figcaption>
+</figure>
+
 ## 2. Why profit and loss are measured
 
 **Profit** is the amount by which the revenue earned in a period is greater than the expenses incurred in earning it. A **loss** arises when expenses are greater than revenue. Both are measured for a stated period, usually a year.

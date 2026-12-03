@@ -22,6 +22,7 @@
  * source, link kind and course code only.
  */
 import { track } from './catalogue-client';
+import { scrollBehavior } from './motion';
 
 interface Q { id: string; qHtml: string; aHtml: string; marks: number; topicSlug: string; topicName: string; source: string; sourceTitle: string }
 interface Rec { t: string; u: string; k: 'learn' | 'practice' | 'review' }
@@ -92,7 +93,7 @@ function init(d: Data): void {
     show(attempt);
     renderQuestion();
     ($('diag-question') as HTMLElement).focus?.();
-    attempt.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    attempt.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
   });
   answerBox.addEventListener('input', () => { answers[index] = answerBox.value; });
   $('diag-prev').addEventListener('click', () => { if (index > 0) { index--; renderQuestion(); } });
@@ -157,7 +158,7 @@ function init(d: Data): void {
     renderResults();
     show(results);
     ($('diag-results-heading') as HTMLElement).focus();
-    results.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    results.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
   });
 
   function renderResults(): void {
@@ -300,6 +301,6 @@ function init(d: Data): void {
     startedOnce = false;
     timer.textContent = '0:00';
     show(intro);
-    intro.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    intro.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
   });
 }

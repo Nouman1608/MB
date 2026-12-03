@@ -72,6 +72,11 @@ Proofs are not required. The expectation results hold for any random variables; 
 
 **Poisson sum over time.** Calls at 1.2 per hour on line A and 0.8 per hour on line B give Po(2) per hour in total, and Po(6) over 3 hours.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-linear-combinations-of-random-variables-cambridge--01-difference-of-normals.webp" width="900" height="690" alt="A normal curve for A minus B with mean 3 and variance 9. The area to the right of 0 is shaded and equals 0.841. The value 0 lies one standard deviation below the mean, so z equals minus 1. Working shows A with distribution N(30, 4) and B with N(27, 5): means subtract and variances add, giving N(3, 9), and P(A greater than B) equals Phi(1) equals 0.841." loading="lazy">
+  <figcaption>For A ~ N(30, 4) and B ~ N(27, 5), A − B ~ N(3, 9), so P(A > B) = Φ(1) = 0.841.</figcaption>
+</figure>
+
 ## Setting up the combination
 
 | Words in the question | Combination |

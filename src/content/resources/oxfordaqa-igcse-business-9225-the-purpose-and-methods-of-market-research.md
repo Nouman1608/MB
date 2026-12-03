@@ -73,6 +73,11 @@ For the whole topic, see the [Marketing study guide](/resources/oxfordaqa-igcse-
 
 Many businesses use both: numbers to show what is happening and opinions to explain why.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-the-purpose-and-methods-of-market-research--01-source-and-type-of-research.webp" width="900" height="922" alt="Two pairs of research types. By source: primary research is first-hand (surveys, interviews, focus groups) and specific but costs more; secondary research uses existing information (government statistics, reports, websites, past sales) and is cheaper but may be old. By type: quantitative research gives numbers (questionnaires, sales data) that are easy to compare; qualitative research gives opinions and reasons (interviews, focus groups) in depth but is harder to analyse." loading="lazy">
+  <figcaption>Primary or secondary describes the source; quantitative or qualitative describes the type of data.</figcaption>
+</figure>
+
 ## Methods of market research
 
 | Method | Description | Benefits | Drawbacks |

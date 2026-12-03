@@ -50,6 +50,11 @@ Customers want a range to choose from: sizes, flavours, colours, times or option
 ### Convenience
 Customers want buying to be easy: a nearby location, long opening hours, quick service, online ordering, delivery or simple payment. Convenience often matters most when customers are short of time.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-customer-needs--01-need-signals.webp" width="900" height="434" alt="Table matching case clues to the key customer need. Students, tight budgets, value and cheaper rivals point to price. Complaints, reviews, special occasions and durability point to quality. Different tastes, sizes and dietary requirements point to choice. Busy workers, commuters, late hours and delivery point to convenience." loading="lazy">
+  <figcaption>Clues in a case study and the customer need they usually point to.</figcaption>
+</figure>
+
 ## Part 2: needs differ between customers and situations
 
 The same product can be bought for different reasons by different people. Even one customer can have different needs at different times: a parent buying a quick weekday dinner wants convenience and a low price; the same parent buying for a birthday wants quality and choice. A business that understands this can target the right needs at the right time.

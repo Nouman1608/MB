@@ -94,6 +94,11 @@ Memory trick for the three that spread or hide: **virus** needs a **host**; **wo
 | Phishing | Checking spelling, tone and URL |
 | Social engineering | Training, privacy settings, access levels |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-cyber-security--01-threats-and-solutions.webp" width="900" height="596" alt="Eight threats each linked to the solutions that help. Brute-force: strong passwords and two-step verification. Data interception: SSL and encryption. DDoS: firewall and proxy server. Hacking: firewall, authentication, access levels and updates. Malware: anti-malware, updates and firewall. Pharming: anti-malware and checking the URL. Phishing: checking spelling, tone and URL. Social engineering: training, privacy settings and access levels." loading="lazy">
+  <figcaption>Match each threat to the solutions that block it.</figcaption>
+</figure>
+
 ## Answer templates
 
 **Describe a threat (3 marks):** name it; say how it works; say what the attacker wants.

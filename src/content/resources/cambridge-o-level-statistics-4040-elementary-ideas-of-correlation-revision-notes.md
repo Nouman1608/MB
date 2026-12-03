@@ -84,6 +84,11 @@ Strength depends on scatter round the line, not on the gradient.
 - Effect: can weaken a real correlation or create a false one.
 - Remove only with evidence of an error; otherwise keep and comment.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-elementary-ideas-of-correlation--01-scatter-with-outlier.webp" width="900" height="738" alt="A scatter diagram of revision hours (horizontal axis, 0 to 14) against test mark (vertical axis, 0 to 80) for ten students. Nine crosses form a rising pattern from (2, 31) to (12, 68). One cross at (8, 18), marked as an outlier, lies far below the rest." loading="lazy">
+  <figcaption>Nine points rise in a narrow band (strong positive correlation); the point (8, 18) is an outlier.</figcaption>
+</figure>
+
 ## Curves and clusters
 
 - A clear curve (rising then falling) can give little or no **linear** correlation even though x and y are related. Say "no linear correlation, but a curved relationship".

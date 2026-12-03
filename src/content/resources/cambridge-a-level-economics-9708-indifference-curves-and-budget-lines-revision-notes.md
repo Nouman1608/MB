@@ -99,6 +99,11 @@ For a **price rise**, reverse every arrow: the substitution effect always reduce
 
 Price of X rises from 4 to 5 (income 200, Py 2, half of income spent on each good): A = 25 X, B = 22.36 X, C = 20 X. Substitution −2.64, income −2.36, total −5. Normal good.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-indifference-curves-and-budget-lines--01-price-rise-effects.webp" width="900" height="630" alt="Indifference curve diagram. Budget line BL1 touches IC1 at A (25 of X). After the price of X rises the budget line pivots in to BL2, touching lower curve IC2 at C (20 of X). A dashed line BLc, parallel to BL2 and tangent to IC1, touches at B (22.36 of X). A to B is the substitution effect of minus 2.64, B to C the income effect of minus 2.36, and A to C the price effect of minus 5." loading="lazy">
+  <figcaption>BLc is parallel to BL2 and tangent to IC1: A to B is the substitution effect, B to C the income effect.</figcaption>
+</figure>
+
 ## Limitations
 
 - Only two goods.

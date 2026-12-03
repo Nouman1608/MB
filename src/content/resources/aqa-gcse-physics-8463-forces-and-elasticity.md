@@ -115,6 +115,11 @@ The **limit of proportionality** is the point where the graph stops being a stra
 
 Check which way round the axes are before you use the gradient.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-forces-and-elasticity--01-force-extension.webp" width="900" height="490" alt="A force–extension graph with force on the vertical axis and extension on the horizontal axis. A straight line through the origin shows extension proportional to force up to the limit of proportionality, then the graph curves. The gradient of the straight section is the spring constant k, F equals k e, and the area under the line is the work done, equal to the energy stored, Ee equals half k e squared, valid up to the limit of proportionality." loading="lazy">
+  <figcaption>Force–extension: straight to the limit of proportionality; gradient = k; area under the line = energy stored.</figcaption>
+</figure>
+
 ## Elastic potential energy
 
 A force that stretches or compresses a spring does **work**, and **elastic potential energy** is stored in

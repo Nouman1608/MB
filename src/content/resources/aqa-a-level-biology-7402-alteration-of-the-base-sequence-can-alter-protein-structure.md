@@ -58,6 +58,11 @@ Work through the same chain every time:
 
 Steps 5 to 7 are where most marks are lost. Candidates write "the protein changes shape" without naming the bonds. Protein structure is covered in [lipids and protein structure](/resources/aqa-a-level-biology-lipids-and-protein-structure/).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-alteration-of-the-base-sequence-can-alter-protein-structure--01-mutation-chain.webp" width="900" height="838" alt="Flow chart of eight boxes joined by downward arrows: the base sequence in DNA changes; the mRNA codon changes; a different amino acid or a stop codon; the primary structure changes; a different R group forms different hydrogen bonds, ionic bonds or disulfide bridges; the tertiary structure changes; the active site or binding site changes shape; the substrate is no longer complementary, so there are fewer or no enzyme-substrate complexes." loading="lazy">
+  <figcaption>The chain to write: each arrow is usually a marking point.</figcaption>
+</figure>
+
 ## Reading strands correctly
 
 Questions often give the **template strand**, which is the strand RNA polymerase reads. mRNA is complementary to the template strand, so it has the same sequence as the other, **coding** strand, with U in place of T.

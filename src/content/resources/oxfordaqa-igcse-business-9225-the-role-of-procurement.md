@@ -84,6 +84,11 @@ For Kestrel, JIT costs $555 a month more. It would make sense only if other bene
 
 JIT is more suitable for businesses with reliable local suppliers, valuable or perishable stock, and steady demand, such as a restaurant that buys fresh ingredients daily. It is less suitable where suppliers are unreliable, are far away or where demand is unpredictable.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-the-role-of-procurement--01-bulk-against-jit.webp" width="900" height="602" alt="Bulk buying 1,200 units costs $6,000 plus $100 delivery, a total of $6,100. JIT with four deliveries costs 1,200 units at $5.40, $6,480, plus 4 deliveries at $100, $400, a total of $6,880. The extra cost of JIT is $780, less a saving on holding costs of $225, a net extra cost of $555 a month." loading="lazy">
+  <figcaption>Compare the extra cost of JIT with the holding costs it saves.</figcaption>
+</figure>
+
 ### Buffer stock
 
 **Buffer stock** is a minimum quantity of stock kept as a safety margin. If a delivery is late or demand is higher than expected, the buffer stock lets production or sales continue.

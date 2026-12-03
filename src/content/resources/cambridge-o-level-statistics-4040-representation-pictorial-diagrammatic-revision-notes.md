@@ -77,6 +77,11 @@ These notes condense section 2.2 of the Cambridge O Level Statistics (4040) syll
 - Linear scale under the diagram, labelled with units.
 - Two or more diagrams drawn above one common scale.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-representation-pictorial-diagrammatic--01-three-set-venn.webp" width="900" height="688" alt="A three-circle Venn diagram of 80 people and newspapers A, B and C. A only 20, B only 12, C only 15, A and B only 6, B and C only 5, A and C only 4, all three 6, and none 12 outside the circles. Readers of A total 36, readers of B total 29, and 15 read exactly two papers." loading="lazy">
+  <figcaption>Solving 62 + 3x = 80 gives x = 6 reading all three papers, so B only is 12; the eight regions add to 80.</figcaption>
+</figure>
+
 ## Worked reminders
 
 **Pie chart with a non-integer angle.** 33 votes: A 14, B 11, C 8. One vote = 360 ÷ 33 = 10.909...°. Angles 152.7°, 120.0°, 87.3° (total 360°). To the nearest degree: 153°, 120°, 87°, total 360°.

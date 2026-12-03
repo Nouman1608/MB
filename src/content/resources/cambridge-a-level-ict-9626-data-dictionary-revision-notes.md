@@ -54,6 +54,11 @@ These notes condense **section 10.3 Data dictionary** (Topic 10 Database and fil
 | Date and time | Dates and times of day | Date of birth, 09:30 |
 | Boolean / logical | Two values only | Yes/No, True/False |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-data-dictionary--01-data-types.webp" width="900" height="482" alt="A table of the eight data types: text, alphanumeric, integer, decimal, currency, percentage, date and time, and Boolean. Each row gives what the type is used for and an example, such as product code AB1234 for alphanumeric and Yes/No for Boolean." loading="lazy">
+  <figcaption>The eight data types named in the syllabus, what each is used for, and an example field.</figcaption>
+</figure>
+
 ## Choosing a data type: decision rules
 
 1. Will it be used in **calculations**? If no (phone number, postcode, product code), use **text or alphanumeric**.

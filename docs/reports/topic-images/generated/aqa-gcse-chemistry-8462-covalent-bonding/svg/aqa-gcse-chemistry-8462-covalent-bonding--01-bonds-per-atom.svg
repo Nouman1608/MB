@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 771" width="900" height="771" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="771" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">How many covalent bonds does each atom form?</text>
+
+<rect x="50" y="104" width="148" height="285" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="124" y="164" font-size="42" font-weight="700" fill="#2e6b62" text-anchor="middle">H</text>
+<text x="64" y="204" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Outer</text>
+<text x="64" y="223.5" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">electrons</text>
+<text x="64" y="243" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">1</text>
+<text x="64" y="262.5" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Needs</text>
+<text x="64" y="282" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">1 (to reach</text>
+<text x="64" y="301.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">2)</text>
+<rect x="64" y="333" width="120" height="42" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="124" y="361" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Usual bonds: 1</text>
+<rect x="213" y="104" width="148" height="285" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="287" y="164" font-size="42" font-weight="700" fill="#8a6d0d" text-anchor="middle">Cl</text>
+<text x="227" y="204" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="start">Outer</text>
+<text x="227" y="223.5" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="start">electrons</text>
+<text x="227" y="243" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">7</text>
+<text x="227" y="262.5" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="start">Needs</text>
+<text x="227" y="282" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">1</text>
+<rect x="227" y="333" width="120" height="42" rx="10" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="287" y="361" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Usual bonds: 1</text>
+<rect x="376" y="104" width="148" height="285" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="450" y="164" font-size="42" font-weight="700" fill="#2b5a9a" text-anchor="middle">O</text>
+<text x="390" y="204" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">Outer</text>
+<text x="390" y="223.5" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">electrons</text>
+<text x="390" y="243" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">6</text>
+<text x="390" y="262.5" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">Needs</text>
+<text x="390" y="282" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">2</text>
+<rect x="390" y="333" width="120" height="42" rx="10" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="450" y="361" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Usual bonds: 2</text>
+<rect x="539" y="104" width="148" height="285" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="613" y="164" font-size="42" font-weight="700" fill="#b5602e" text-anchor="middle">N</text>
+<text x="553" y="204" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Outer</text>
+<text x="553" y="223.5" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">electrons</text>
+<text x="553" y="243" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">5</text>
+<text x="553" y="262.5" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Needs</text>
+<text x="553" y="282" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">3</text>
+<rect x="553" y="333" width="120" height="42" rx="10" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="613" y="361" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Usual bonds: 3</text>
+<rect x="702" y="104" width="148" height="285" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="776" y="164" font-size="42" font-weight="700" fill="#2e6b62" text-anchor="middle">C</text>
+<text x="716" y="204" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Outer</text>
+<text x="716" y="223.5" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">electrons</text>
+<text x="716" y="243" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">4</text>
+<text x="716" y="262.5" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Needs</text>
+<text x="716" y="282" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">4</text>
+<rect x="716" y="333" width="120" height="42" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="776" y="361" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Usual bonds: 4</text>
+<rect x="50" y="425" width="800" height="190" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="70" y="459" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">One line = one shared pair of electrons</text>
+<line x1="120" y1="515" x2="200" y2="515" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="108" cy="515" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="212" cy="515" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="160" y="575" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Single bond</text>
+<text x="160" y="599" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">one shared pair</text>
+<line x1="390" y1="509" x2="470" y2="509" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="390" y1="521" x2="470" y2="521" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="378" cy="515" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="482" cy="515" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="430" y="575" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Double bond</text>
+<text x="430" y="599" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">two shared pairs</text>
+<line x1="660" y1="503" x2="740" y2="503" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="660" y1="515" x2="740" y2="515" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="660" y1="527" x2="740" y2="527" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="648" cy="515" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="752" cy="515" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="700" y="575" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Triple bond</text>
+<text x="700" y="599" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">three shared pairs</text>
+<rect x="50" y="639" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="675" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The number of bonds equals the number of electrons the atom needs to fill its</text><text x="70" y="705" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">outer shell. Check every diagram against this table.</text>
+</svg>

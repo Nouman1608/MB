@@ -129,6 +129,11 @@ Note the difference from margin: the margin on that unit is 9 ÷ 24 × 100 = 37.
 
 If a trader wants a 40% mark-up on a unit costing $50, the selling price is 50 + (40% × 50) = 50 + 20 = **$70**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-commerce-7100-finance-and-commercial-performance--01-margin-or-markup.webp" width="900" height="635" alt="A bar for a selling price of $24 split into cost $15 and profit $9. Gross profit margin divides the profit by revenue: 9 divided by 24 times 100 is 37.5%. Mark-up divides the profit by cost: 9 divided by 15 times 100 is 60%." loading="lazy">
+  <figcaption>Margin is based on revenue and mark-up is based on cost, so the same profit gives 37.5% and 60%.</figcaption>
+</figure>
+
 ## 5.4.3 Improving commercial performance
 
 | Aim | Methods |

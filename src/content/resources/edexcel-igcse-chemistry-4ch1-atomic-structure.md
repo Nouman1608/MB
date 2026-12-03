@@ -69,6 +69,11 @@ Three consequences are tested often:
 
 The nucleus is tiny compared with the whole atom; most of an atom's volume is the space occupied by the electrons.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-atomic-structure--01-inside-an-atom.webp" width="900" height="590" alt="A diagram of an aluminium atom with mass number 27. The nucleus holds 13 protons and 14 neutrons. Three shells hold 13 electrons arranged 2, 8 and 3. A table gives relative mass and charge: proton in the nucleus, mass 1, charge plus 1; neutron in the nucleus, mass 1, charge 0; electron in the shells, mass 1 over 1840, charge minus 1. Rules: protons equal the atomic number, neutrons equal mass number minus atomic number, electrons equal protons minus ion charge." loading="lazy">
+  <figcaption>An aluminium atom with its protons, neutrons and electrons, and the particle table.</figcaption>
+</figure>
+
 ## Atomic number, mass number and isotopes (1.16)
 
 | Term | Definition |

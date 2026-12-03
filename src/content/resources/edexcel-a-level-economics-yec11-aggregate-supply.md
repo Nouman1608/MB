@@ -59,6 +59,11 @@ In the short run, many costs are fixed by contracts: wage rates, rents and some 
 
 The rule: a change in the **price level** moves the economy along the curve. A change in **costs** shifts SRAS. A change in the **quantity or quality of resources** shifts LRAS.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-economics-yec11-aggregate-supply--01-sras-move-or-shift.webp" width="900" height="870" alt="Short-run aggregate supply diagram with the general price level on the vertical axis and real national output on the horizontal axis. A rise in the price level is shown as a movement up along the SRAS curve. A rise in costs is shown as a shift of the whole curve to the left." loading="lazy">
+  <figcaption>A price-level change moves along SRAS; a cost change shifts it.</figcaption>
+</figure>
+
 ## Short-run AS: the three named factors
 
 **Costs of raw materials and energy.** These enter the costs of almost every firm, through fuel, electricity, transport and materials.
@@ -112,6 +117,11 @@ The key Keynesian claim is that wages and prices do not adjust quickly downward,
 | AD rises near full capacity | Prices rise | Prices rise |
 | Implied policy focus | Supply-side policy to raise capacity | Demand-side policy can raise output when capacity is spare |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-economics-yec11-aggregate-supply--02-lras-classical-keynesian.webp" width="900" height="820" alt="Two long-run aggregate supply diagrams side by side. The classical LRAS is a vertical line at full-employment output. The Keynesian LRAS has three sections: horizontal at low output, upward sloping in the middle, and vertical at full capacity." loading="lazy">
+  <figcaption>Classical LRAS is vertical; Keynesian LRAS has three sections.</figcaption>
+</figure>
+
 ## Long-run AS: the six named factors
 
 | Factor | How it shifts LRAS |
@@ -136,6 +146,11 @@ LRAS shifts right by 5%. With AD unchanged, the price level falls and real outpu
 ### Factors that shift both curves
 
 New technology and higher productivity reduce unit costs straight away (SRAS right) and raise capacity (LRAS right). An energy price rise is usually treated as a short-run cost shock; if it lasts and makes some capital uneconomic to run, it can reduce capacity too. Saying which curve moves, and over what time, earns analysis marks.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-economics-yec11-aggregate-supply--03-lras-shift-factors.webp" width="900" height="890" alt="Long-run aggregate supply diagram showing a vertical LRAS curve shifting to the right to LRAS1, meaning higher capacity. A panel lists the six named factors: technology, productivity, education and skills, regulation and tax, demography and migration, and competition policy." loading="lazy">
+  <figcaption>Six named factors can shift LRAS to the right.</figcaption>
+</figure>
 
 ## Annotated model answer
 

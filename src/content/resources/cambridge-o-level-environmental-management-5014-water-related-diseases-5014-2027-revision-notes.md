@@ -59,6 +59,11 @@ Extra detail that helps explanations:
 - Sterilise male mosquitoes and release them.
 - Biological control, for example fish that eat larvae.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-water-related-diseases-5014-2027--01-malaria-control.webp" width="900" height="530" alt="Eight malaria control strategies in two groups. Personal protection stops a person being bitten or infected: nets, insect repellent, vaccination, antimalarial drugs. Vector control reduces the number of mosquitoes: cover or drain breeding areas, spray insecticides, release sterile males, biological control." loading="lazy">
+  <figcaption>Malaria control: four personal protection strategies and four vector control strategies.</figcaption>
+</figure>
+
 ## 3.3.3 Cholera control: four strategies
 
 - Handwashing with soap.

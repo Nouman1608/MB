@@ -67,6 +67,11 @@ For ³⁷₁₇Cl⁻:
 
 Hydrogen's three isotopes: ¹₁H (0 neutrons), ²₁H (1 neutron), ³₁H (2 neutrons).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-isotopes--01-hydrogen-isotopes.webp" width="900" height="606" alt="The three isotopes of hydrogen. Hydrogen-1, symbol 1 over 1 H, has 1 proton and 0 neutrons. Hydrogen-2, symbol 2 over 1 H, has 1 proton and 1 neutron. Hydrogen-3, symbol 3 over 1 H, has 1 proton and 2 neutrons. Each atom has 1 electron. Isotopes have the same number of protons and different numbers of neutrons; carbon-14 and nitrogen-14 are not isotopes because their proton numbers differ." loading="lazy">
+  <figcaption>The three isotopes of hydrogen differ only in their number of neutrons.</figcaption>
+</figure>
+
 ## Same chemical properties *(Extended only)*
 
 Three-link chain:

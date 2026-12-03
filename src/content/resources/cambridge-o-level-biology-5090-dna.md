@@ -108,6 +108,11 @@ The steps to learn are:
 
 So a change to the base sequence of a gene can change the order of amino acids, which can change the shape of the protein. If the shape changes, the protein may not work properly. This is the link to mutation, which is dealt with in the inheritance subtopic: sickle cell anaemia is caused by a change in a gene that changes the haemoglobin protein.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-dna--01-gene-to-function.webp" width="900" height="706" alt="Five boxes joined by downward arrows. A gene is a length of DNA with a sequence of bases. The sequence of bases determines the sequence of amino acids in the protein. The amino acid sequence determines the shape of the protein. The shape determines how the protein works, for example the active site of an enzyme. Proteins, including enzymes, control the activity of the cell." loading="lazy">
+  <figcaption>DNA controls cell function by controlling the production of proteins.</figcaption>
+</figure>
+
 ### Worked example 4: the chain of cause and effect
 
 *Explain how a gene controls the production of an enzyme such as amylase.*

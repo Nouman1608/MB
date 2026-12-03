@@ -70,6 +70,11 @@ Total surplus       = 28 cu
 
 The list of maximum prices, ranked from highest to lowest, is the demand curve in steps. The list of minimum prices, ranked from lowest to highest, is the supply curve. With many buyers and sellers the steps smooth into lines, and surplus becomes an **area**: consumer surplus is the area **below the demand curve and above the price**; producer surplus is the area **above the supply curve and below the price**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-consumer-and-producer-surplus--01-surplus-areas.webp" width="900" height="560" alt="Supply and demand diagram. Consumer surplus is the triangle below the demand curve and above the equilibrium price line, up to the quantity traded. Producer surplus is the triangle above the supply curve and below the price line. Each triangle is one half times base times height; total surplus is their sum." loading="lazy">
+  <figcaption>Consumer surplus lies between demand and price; producer surplus lies between price and supply.</figcaption>
+</figure>
+
 ## Significance
 
 - **Consumer surplus** measures the benefit consumers gain over and above what they pay. Changes in it show whether consumers are better or worse off after a market change, which is why it is used to judge policies and price changes.

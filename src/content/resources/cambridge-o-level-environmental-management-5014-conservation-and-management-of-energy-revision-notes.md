@@ -57,6 +57,11 @@ Whole-topic notes: [energy resources revision notes for 1.4 to 1.6](/resources/o
 **Use less**: reducing consumption, insulation, efficient devices, education, transport policies.
 **Supply or store differently**: exploiting existing resources, battery storage, new resources.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-conservation-and-management-of-energy--01-two-families-of-strategy.webp" width="900" height="538" alt="Two columns: five strategies that use less energy, and three strategies that supply or store energy differently, with the four new energy resources listed below." loading="lazy">
+  <figcaption>The eight strategies for managing energy resources sort into two families.</figcaption>
+</figure>
+
 ## New energy resources
 
 | Resource | Syllabus wording | Benefit | Limitation |

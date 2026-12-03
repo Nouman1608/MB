@@ -78,6 +78,11 @@ number after n cycles = 4ⁿ
 
 One explant could give 1024 plantlets in 20 weeks. That is how commercial growers make thousands of plants from one parent.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-cloning--01-micropropagation.webp" width="900" height="642" alt="Six-step flow from choosing a parent plant to transferring plantlets to compost." loading="lazy">
+  <figcaption>The six stages of micropropagation, from parent plant to full-size plants.</figcaption>
+</figure>
+
 ## 5.18B Why micropropagation is used commercially
 
 ### Advantages
@@ -109,6 +114,11 @@ after 6 cycles: 6⁶ = 46 656
 
 After 5 cycles there are 7776, which is less than 10 000. After 6 cycles there are 46 656, which is more than enough. So **6 cycles**, which take 6 × 4 = **24 weeks**. The nursery could also start with more than one explant to shorten this.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-cloning--02-plantlet-numbers.webp" width="900" height="666" alt="Bars for 6, 36, 216, 1296, 7776 and 46 656 shoots after 1 to 6 cycles, with a line at the 10 000 target." loading="lazy">
+  <figcaption>Six cycles are needed to pass 10 000 plantlets when each shoot gives 6 new shoots per cycle.</figcaption>
+</figure>
+
 ## 5.19B Cloning mammals: Dolly the sheep
 
 In animals, body cells cannot be grown into whole organisms as easily as plant cells, so a different method is used. It transfers a **diploid nucleus from a mature body cell** into an **egg cell that has had its own nucleus removed**.
@@ -135,6 +145,11 @@ The lamb is identical to **sheep B**, because its nucleus (and so its genes) cam
 - Uses: producing many copies of animals with desirable features (such as high milk yield), conservation of endangered species and research.
 - Concerns: low success rate (many embryos fail), cloned animals may have health problems, loss of genetic variation and ethical objections. The specification asks you to describe the method, so know the stages in order.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-cloning--03-dolly.webp" width="900" height="712" alt="Flow showing a donor cell nucleus placed in an enucleated egg, fused, grown to an embryo and carried by a surrogate to give Dolly." loading="lazy">
+  <figcaption>Nuclear transfer: Dolly is genetically identical to the donor of the nucleus.</figcaption>
+</figure>
+
 ## 5.20B Cloned transgenic animals and human proteins
 
 Some medicines are proteins that humans make naturally. They can be made by **transgenic** animals that carry a **human gene**.
@@ -157,6 +172,11 @@ An example is a protein used to treat a blood-clotting disorder or an inherited 
 1. Adding the gene to an animal by genetic engineering is difficult and does not work every time.
 2. When it works in one cell, that cell's nucleus can be cloned to produce many animals that all carry the gene.
 3. So the farmer gets a whole flock making the protein, without needing to repeat the difficult genetic engineering step each time.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-cloning--04-transgenic-clones.webp" width="900" height="642" alt="Six-step flow from inserting a human gene into a sheep cell to a herd of cloned animals making the protein in milk." loading="lazy">
+  <figcaption>How cloned transgenic animals produce a human protein in their milk.</figcaption>
+</figure>
 
 ## Comparing the three methods
 
