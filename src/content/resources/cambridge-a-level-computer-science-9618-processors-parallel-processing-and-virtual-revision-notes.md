@@ -72,6 +72,11 @@ Related: [Processors, parallel processing and virtual machines study guide](/res
 
 **Quick figures** (five stages): 10 instructions → 14 cycles against 50; 50 instructions → 54 cycles against 250.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-processors-parallel-processing-and-virtual--01-pipeline-ten-instructions.webp" width="900" height="676" alt="A grid of 10 instructions through the five pipeline stages IF, ID, OF, IE and WB. Each instruction starts one clock cycle after the one before, so all 10 finish in 14 cycles: 5 plus 10 minus 1. Without pipelining the same instructions would take 5 times 10, which is 50 cycles. No hazards are assumed." loading="lazy">
+  <figcaption>With no hazards, 10 instructions take 14 cycles in a five-stage pipeline instead of 50.</figcaption>
+</figure>
+
 ## Interrupt handling
 
 - **Without a pipeline (typical CISC)**: interrupt checked at the end of each fetch-execute cycle; a long multi-cycle instruction must finish first, so the response can be delayed. Then save registers → run the interrupt service routine → restore registers.

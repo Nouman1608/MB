@@ -102,6 +102,11 @@ Acellular means not made of cells. A virus has no cell-surface membrane, no cyto
 
 Some viruses also have a lipid envelope taken from the host's cell-surface membrane. HIV is an example, and its full structure is covered in 3.2.4. The attachment-protein idea links forward to immunology: the shape of the attachment protein is what an antibody or a vaccine targets.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-structure-of-prokaryotic-cells-and-viruses--01-identify-cell-or-virus.webp" width="900" height="707" alt="Three columns, each starting from what you see. A visible nucleus means a eukaryotic cell: linear DNA in the nucleus bound to histones, larger 80S ribosomes and membrane-bound organelles. No nucleus but ribosomes and a membrane means a prokaryotic cell: circular DNA free in the cytoplasm and not bound to proteins, smaller 70S ribosomes, a murein cell wall, and often plasmids, a capsule and flagella. No membrane, cytoplasm or ribosomes means a virus: acellular and non-living, with genetic material of DNA or RNA, a protein capsid and attachment proteins. Notes warn that size does not prove identity and that circular DNA in a eukaryotic cell may be mitochondrial or chloroplast DNA." loading="lazy">
+  <figcaption>Identify a cell or virus from a named structure, not from size alone.</figcaption>
+</figure>
+
 ## Annotated model answer
 
 **Question.** Compare the structure of a bacterium with that of a virus. **[4]**

@@ -92,6 +92,11 @@ A graph of **quantity of product against time** (or reactant against time):
 - The line becomes **less steep** as reactants are used up, so the rate falls.
 - The line becomes **flat** when one reactant is used up. The reaction has stopped.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-rate-of-reaction--01-rate-graph.webp" width="900" height="696" alt="Graph of quantity of product formed against time. The curve rises steeply at the start, where the rate is fastest, becomes less steep as reactants are used up, and goes flat when a reactant has run out. A side panel says a steeper line means a faster reaction, the rate falls as reactants are used up, mean rate is quantity of reactant used or product formed divided by time, in g/s or cm3/s." loading="lazy">
+  <figcaption>A rate graph: steepest at the start, flat when a reactant has run out.</figcaption>
+</figure>
+
 ### Worked example 4: rates over intervals
 
 | Time / s | 0 | 20 | 40 | 60 | 80 | 100 |

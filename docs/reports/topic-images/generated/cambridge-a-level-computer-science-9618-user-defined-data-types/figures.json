@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-computer-science-9618-user-defined-data-types--01-set-operations-venn.webp",
+  "width": 900,
+  "height": 660,
+  "after": "### Set",
+  "alt": "A Venn diagram of A = {2, 4, 6, 8} and B = {3, 6, 9}. Only in A: 2, 4 and 8. In both: 6. Only in B: 3 and 9. Union A union B is {2, 3, 4, 6, 8, 9}; intersection A intersect B is {6}; difference A minus B is {2, 4, 8}. 4 is a member of A and not a member of B.",
+  "caption": "With A = {2, 4, 6, 8} and B = {3, 6, 9}: union {2, 3, 4, 6, 8, 9}, intersection {6}, difference A − B = {2, 4, 8}.",
+  "bytes": 50822
+ }
+]

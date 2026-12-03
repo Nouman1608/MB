@@ -115,6 +115,11 @@ Where a predator depends heavily on one prey, the two populations can cycle: pre
 predators increase with a time lag, prey decline, then predators decline. Fur-trading records of
 snowshoe hare and Canada lynx in North America are the classic example of such linked cycles.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-2-1--01-j-and-s-curves.webp" width="900" height="650" alt="Two graphs of population size against time. The J-curve rises faster and faster, then crashes. The S-curve starts with a lag, rises exponentially, slows in a transitional phase and levels off at a plateau along a dashed line marked K, the carrying capacity." loading="lazy">
+  <figcaption>Unchecked growth gives a J-curve and a crash; density-dependent regulation gives an S-curve that levels off at K.</figcaption>
+</figure>
+
 ## Interactions in more depth
 
 - **Competitive exclusion:** two species with identical niches cannot coexist indefinitely; one

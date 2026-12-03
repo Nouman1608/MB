@@ -75,6 +75,11 @@ Deceleration = 20/30 = 0.667 m s⁻²
 
 Sketch the graph first, mark every known time and speed, and only then write the area equation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-kinematics-of-motion-in-a-straight-line-cambridge--01-velocity-time-graph.webp" width="900" height="644" alt="A velocity-time graph sketch with no scale: velocity rises in a straight line, stays constant along a horizontal section, then falls through zero to negative values. The gradient is acceleration, the area above the time axis is positive displacement, and the area below it is negative displacement but positive distance. A table gives the gradient of an s-t graph as velocity and of a v-t graph as acceleration, with the v-t area as displacement." loading="lazy">
+  <figcaption>On a v–t graph the gradient is acceleration and the area is displacement; area below the axis is negative displacement.</figcaption>
+</figure>
+
 ## Calculus with respect to time
 
 ```text

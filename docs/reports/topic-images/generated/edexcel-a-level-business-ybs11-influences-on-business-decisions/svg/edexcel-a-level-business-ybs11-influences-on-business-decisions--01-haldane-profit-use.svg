@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 652" width="900" height="652" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="652" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Haldane Plc: how $2.4m of profit is used</text>
+
+<rect x="100" y="96" width="20" height="20" rx="3" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="130" y="113" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Dividends</text>
+<rect x="520" y="96" width="20" height="20" rx="3" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="550" y="113" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Staff training and bonuses</text>
+<rect x="100" y="128" width="20" height="20" rx="3" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="130" y="145" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Community and environmental projects</text>
+<rect x="520" y="128" width="20" height="20" rx="3" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="550" y="145" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Retained for investment</text>
+<text x="100" y="178" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Shareholder model</text>
+<rect x="100" y="190" width="560" height="84" rx="0" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="380" y="240" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">$1,920,000</text>
+<rect x="660" y="190" width="140" height="84" rx="0" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="730" y="240" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">$480,000</text>
+<text x="100" y="318" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Stakeholder model</text>
+<rect x="100" y="330" width="350.00000000000006" height="84" rx="0" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="275" y="380" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">$1,200,000</text>
+<rect x="450.00000000000006" y="330" width="116.66666666666667" height="84" rx="0" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="508.33333333333337" y="380" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">$400,000</text>
+<rect x="566.6666666666667" y="330" width="87.50000000000001" height="84" rx="0" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="610.4166666666667" y="380" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">$300,000</text>
+<rect x="654.1666666666667" y="330" width="145.83333333333334" height="84" rx="0" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="727.0833333333334" y="380" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">$500,000</text>
+<text x="450" y="450" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Each bar totals $2,400,000</text>
+<rect x="50" y="490" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Haldane Plc made a profit for the year of $2.4m.</text><text x="70" y="556" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Under the stakeholder model, dividends are $720,000 lower, which is 37.5% less.</text><text x="70" y="586" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">In return, Haldane might gain a more motivated workforce and a better reputation.</text>
+</svg>

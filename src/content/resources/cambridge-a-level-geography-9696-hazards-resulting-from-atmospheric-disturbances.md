@@ -56,6 +56,11 @@ The [Topic 9 hazardous environments study guide](/resources/a-level-geography-96
 
 The **Saffir-Simpson scale** rates hurricanes from Category 1 (119-153 km per hour) to Category 5 (252 km per hour or more). Storms **decay** when they move over land (losing their moisture supply and gaining friction), over cooler water, or into strong wind shear.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-hazards-resulting-from-atmospheric-disturbances--01-cyclone-heat-engine.webp" width="900" height="580" alt="Flow diagram of cyclone development: warm sea evaporation, moist air converges and rises, condensation releases latent heat and warms the core, surface pressure falls, more air is drawn in and the cycle repeats. The Coriolis effect spins the inflow into a spiral and the eye forms. A strip below shows stages by sustained wind: depression below 63 km per hour, tropical storm 63 to 118, hurricane, typhoon or cyclone 119 and above." loading="lazy">
+  <figcaption>A tropical cyclone as a heat engine, with the wind-speed stages: below 63, 63-118, and 119 km per hour and above.</figcaption>
+</figure>
+
 ## Formation of tornadoes
 
 A tornado is a violently rotating column of air extending from a thunderstorm to the ground. Most strong tornadoes come from **supercells**, long-lived thunderstorms with a rotating updraught (**mesocyclone**). Formation needs:

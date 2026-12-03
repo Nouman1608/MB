@@ -69,6 +69,11 @@ Microorganisms are more active and digest materials faster in **warm, moist, aer
 If any of these is missing, decay is slower. A frozen, dry or waterlogged environment preserves dead material for a
 long time. Peat bogs are waterlogged and acidic with little oxygen, so decay is very slow and plant remains build up.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-decay-and-the-carbon-cycle--01-conditions-for-decay.webp" width="900" height="592" alt="Three cards for warm, moist and aerobic conditions with the reason each speeds decay, all leading to faster digestion of dead material by microorganisms." loading="lazy">
+  <figcaption>Warm, moist and aerobic conditions speed up decay.</figcaption>
+</figure>
+
 ### Worked example 1: comparing four composting conditions
 
 Invented data. Four sealed bags each held 40.0 g (dry mass) of identical grass clippings. After 28 days the dry mass remaining
@@ -93,6 +98,11 @@ Interpretation: the fastest decay is in the warm, moist, aerobic bag, and each m
 bag decays slowest, which shows that water is a limiting factor, and the waterlogged bag shows that oxygen matters. Because the
 only difference between the bags is the condition tested, the comparison is fair. The loss of mass is mostly carbon
 leaving as carbon dioxide from the respiration of the microorganisms, which links decay to the carbon cycle.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-decay-and-the-carbon-cycle--02-composting-conditions.webp" width="900" height="632" alt="Bar chart of dry mass left after 28 days from 40.0 g: 12.0 g warm moist with air, 31.0 g waterlogged, 29.0 g cold moist with air, 34.0 g warm dry with air." loading="lazy">
+  <figcaption>Dry mass left after 28 days in four composting conditions (the lesson’s invented data).</figcaption>
+</figure>
 
 ### Worked example 2: heat from decay
 
@@ -170,6 +180,11 @@ net change = 670 − 640 = +30 units added to the atmosphere each year
 The extra 30 units is not balanced by removal, so carbon dioxide builds up in the atmosphere. The link to human
 effects on the environment is developed in 3.3.4.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-decay-and-the-carbon-cycle--04-forest-carbon-budget.webp" width="900" height="652" alt="Bars showing 640 units of carbon removed, 640 returned in a stable forest, and 670 returned when combustion rises by 30 units, adding 30 units to the atmosphere." loading="lazy">
+  <figcaption>A stable forest balances removal and return; extra combustion adds 30 units a year.</figcaption>
+</figure>
+
 ### Worked example 4: tracing a carbon atom
 
 Invented stimulus. "A carbon atom in carbon dioxide in the air ends up as carbon dioxide again after passing through a
@@ -183,6 +198,11 @@ grass plant, a rabbit, a fox and decomposers. Describe the route."
 
 At every step there is a shorter route that returns carbon dioxide directly to the air, because the grass, rabbit and
 fox all respire. A complete answer states the route and notes that respiration returns carbon dioxide at each stage.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-decay-and-the-carbon-cycle--03-carbon-cycle.webp" width="900" height="747" alt="Diagram of the carbon cycle: photosynthesis moves carbon dioxide into plants and algae, feeding passes it to animals, death and waste pass it to microorganisms, and respiration and combustion return carbon dioxide to the air." loading="lazy">
+  <figcaption>The carbon cycle: photosynthesis removes carbon dioxide; respiration and combustion return it.</figcaption>
+</figure>
 
 ## Applying the principles
 

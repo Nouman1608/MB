@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 658" width="900" height="658" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="658" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The role of government: local, national, international</text>
+
+<rect x="30" y="96" width="270" height="380" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="46" y="134" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">Local</text>
+<text x="46" y="168" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Typical roles</text>
+<text x="46" y="194" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Waste collection,</text>
+<text x="46" y="218" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">local roads, parks</text>
+<text x="46" y="242" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Planning permission</text>
+<text x="46" y="266" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">and licences</text>
+<text x="46" y="340" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Best suited to</text>
+<text x="46" y="366" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">One area:</text>
+<text x="46" y="390" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">blocked drains, a</text>
+<text x="46" y="414" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">dangerous junction</text>
+<rect x="320" y="96" width="270" height="380" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="336" y="134" font-size="24" font-weight="700" fill="#8a6d0d" text-anchor="start">National</text>
+<text x="336" y="168" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Typical roles</text>
+<text x="336" y="194" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Law and defence</text>
+<text x="336" y="218" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Health and education</text>
+<text x="336" y="242" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Competition and safety law</text>
+<text x="336" y="266" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Taxes and benefits</text>
+<text x="336" y="290" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Managing the economy</text>
+<text x="336" y="340" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Best suited to</text>
+<text x="336" y="366" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">One rule everywhere:</text>
+<text x="336" y="390" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">food safety, defence,</text>
+<text x="336" y="414" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">a recession</text>
+<rect x="610" y="96" width="270" height="380" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/><text x="626" y="134" font-size="24" font-weight="700" fill="#2b5a9a" text-anchor="start">International</text>
+<text x="626" y="168" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Typical roles</text>
+<text x="626" y="194" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Trade agreements</text>
+<text x="626" y="218" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">WTO, IMF, World Bank</text>
+<text x="626" y="242" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Climate, pollution,</text>
+<text x="626" y="266" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">fish stocks, disease</text>
+<text x="626" y="290" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Aid</text>
+<text x="626" y="340" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Best suited to</text>
+<text x="626" y="366" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">Problems that cross</text>
+<text x="626" y="390" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">borders: a shared river,</text>
+<text x="626" y="414" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">climate, trade barriers</text>
+<rect x="30" y="500" width="840" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="50" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Many problems need more than one level working together.</text><text x="50" y="566" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A factory polluting a river that flows into a neighbouring country: the council inspects, the national</text><text x="50" y="596" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">government sets a legal limit, and the two countries agree joint limits.</text>
+</svg>

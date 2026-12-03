@@ -114,6 +114,11 @@ Estimated weekly customers     = 30 / 100 x 4,800 = 1,440 students
 
 This combines secondary data (the number of students) with primary data (the share who are interested). The estimate is only as good as both sources: if the government figure is out of date, or students overstate their intentions, the real number will differ.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-market-research--01-primary-and-secondary.webp" width="900" height="551" alt="Two cards. Primary research is new data collected for this purpose, by questionnaire or survey, interview, focus group or observation; it is up to date, specific and not seen by rivals, but costly and slow. Secondary research is existing data collected for another purpose, from competitor websites, government sources, market reports and trade magazines; it is cheaper and quicker with a wide view, but may be out of date, not specific and available to rivals." loading="lazy">
+  <figcaption>Primary research is tailored but costly; secondary research is cheaper but less specific.</figcaption>
+</figure>
+
 ## Analysing simple market research data
 
 You may be given a table and asked to calculate, compare and conclude. Use the same steps every time.

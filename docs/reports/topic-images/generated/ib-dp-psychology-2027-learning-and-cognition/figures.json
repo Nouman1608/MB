@@ -1,0 +1,38 @@
+[
+ {
+  "file": "ib-dp-psychology-2027-learning-and-cognition--01-simple-to-complex.webp",
+  "width": 900,
+  "height": 622,
+  "after": "## What the guide says the context is about",
+  "alt": "Four boxes ordered from simpler to most complex: conditioning, mental representations, social learning, and thinking and decision-making, with a strip noting attention, perception, memory and language as other processes.",
+  "caption": "The context runs from simple conditioning to complex thinking.",
+  "bytes": 132174
+ },
+ {
+  "file": "ib-dp-psychology-2027-learning-and-cognition--02-anchoring-bias.webp",
+  "width": 900,
+  "height": 567,
+  "after": "### Cognitive biases",
+  "alt": "Tversky and Kahneman 1974: a wheel stopping at 10 led to a median estimate of about 25, and a wheel stopping at 65 led to a median of about 45, for the percentage of African countries in the United Nations.",
+  "caption": "An irrelevant anchor shifted the estimates.",
+  "bytes": 90052
+ },
+ {
+  "file": "ib-dp-psychology-2027-learning-and-cognition--03-memory-models.webp",
+  "width": 900,
+  "height": 597,
+  "after": "## Cognitive processes",
+  "alt": "The multi-store model (sensory, short-term and long-term memory linked by attention and rehearsal) beside the working memory model (central executive, phonological loop, visuospatial sketchpad and the episodic buffer added in 2000).",
+  "caption": "Multi-store and working memory models compared.",
+  "bytes": 96438
+ },
+ {
+  "file": "ib-dp-psychology-2027-learning-and-cognition--04-loftus-palmer.webp",
+  "width": 900,
+  "height": 522,
+  "after": "## The class practical: an experiment",
+  "alt": "Loftus and Palmer 1974: the verb smashed gave a mean speed estimate of about 41 mph against about 34 mph for hit, and 32 per cent of the smashed group reported broken glass against 14 per cent of the hit group.",
+  "caption": "Question wording changed speed estimates and later recall.",
+  "bytes": 76124
+ }
+]

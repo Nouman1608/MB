@@ -89,6 +89,11 @@ As a business grows, the owner's many jobs are split into separate roles, and ea
 
 Match to need: speed, low cost, loyalty → internal. New skills, many posts, specialist → external.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-effective-recruitment--01-internal-v-external.webp" width="900" height="569" alt="Table comparing internal and external recruitment. Methods: staff noticeboard, email and internal website versus job websites, agencies, newspapers, social media and job centre. Internal is cheaper and quicker, with ability already known, motivates through promotion, brings no new skills and leaves another vacancy. External is dearer and slower, with ability less certain, may leave staff feeling overlooked, brings new skills and creates no extra vacancy." loading="lazy">
+  <figcaption>Internal against external recruitment, and which needs each one suits.</figcaption>
+</figure>
+
 ## Useful calculations (standard methods)
 
 - Cost per suitable applicant = cost of the method ÷ number of suitable applicants.

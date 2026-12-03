@@ -74,6 +74,11 @@ For your chosen country, have ready:
 - **Difficulties:** capital-intensive plants with few jobs and weak local linkages ("cathedrals in the desert"); patronage and organised crime in contracts; mountainous interior and distance from markets; continued brain drain; pollution, with a 2012 court order seizing parts of the Taranto plant.
 - **Judgement:** living standards and infrastructure improved; relative gap with the North persisted; growth poles did not create self-sustaining growth.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-the-management-of-regional-development--01-mezzogiorno-timeline.webp" width="900" height="565" alt="Timeline for Italy and the Mezzogiorno. 1950: the Cassa per il Mezzogiorno is set up for land reform, reclamation, irrigation, roads and water. Late 1950s onwards: growth poles, with state-controlled firms required to invest in the South. 1984: the Cassa is wound up after criticism of waste and political interference. 2012: a court orders parts of the Taranto steelworks seized over pollution." loading="lazy">
+  <figcaption>Italy and the Mezzogiorno: key dates in policy, from the Cassa in 1950 to the Taranto court order in 2012. Ticks are in date order, not to scale.</figcaption>
+</figure>
+
 ## Comparing two policies
 
 | | Italy (Mezzogiorno) | China (Western Development, see Topic 14 notes) |

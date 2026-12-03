@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 624" width="900" height="624" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="624" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Cost, revenue and profit: the method</text>
+
+<rect x="130" y="100" width="640" height="57" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="146" y="134" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">1. Variable cost = cost per unit x output</text>
+<line x1="450" y1="161" x2="450" y2="179" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="130" y="183" width="640" height="57" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="146" y="217" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">2. Total cost = fixed cost + variable cost</text>
+<line x1="450" y1="244" x2="450" y2="262" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="130" y="266" width="640" height="57" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="146" y="300" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">3. Average cost = total cost / output</text>
+<line x1="450" y1="327" x2="450" y2="345" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="130" y="349" width="640" height="57" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="146" y="383" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">4. Total revenue = price x quantity sold</text>
+<line x1="450" y1="410" x2="450" y2="428" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="130" y="432" width="640" height="85" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="146" y="466" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">5. Profit = total revenue - total cost</text><text x="146" y="496.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">If the answer is negative, state a loss.</text>
+<line x1="450" y1="521" x2="450" y2="539" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="130" y="543" width="640" height="57" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/><text x="146" y="577" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Check: profit = (AR - AC) x output</text>
+</svg>

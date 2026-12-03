@@ -57,6 +57,11 @@ At AS Level, HRM was about tasks: recruiting, training, dismissing. At A Level, 
 
 Many businesses run both. A common pattern is a **core** of permanent, well-trained staff treated in a soft way, surrounded by **peripheral** workers on temporary, zero hours or gig arrangements treated in a hard way. This keeps expertise while making labour cost flexible. The risk is a two-tier workforce in which peripheral staff feel little loyalty and customers notice the difference in service.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-human-resource-management-hrm-strategy--01-hard-and-soft.webp" width="900" height="539" alt="A table comparing hard and soft HRM: hard sees staff as a cost over a short horizon using flexible contracts, targets and monitoring, and suits low-skill work; soft sees staff as an asset over a long horizon using training, consultation and career paths, and suits scarce skills. Core staff are managed soft and peripheral staff hard." loading="lazy">
+  <figcaption>Hard HRM treats staff as a cost; soft HRM treats them as an asset.</figcaption>
+</figure>
+
 ## Flexible working contracts: making the decision
 
 Rather than learning eleven lists of pros and cons, judge any contract against four questions:

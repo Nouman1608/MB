@@ -57,6 +57,11 @@ Examiners reward answers that use theories as tools rather than reciting them. I
 
 **Vroom asks a different question.** The content theories ask *what* motivates. Vroom's expectancy theory asks *how* a person decides how much effort to give: will effort lead to performance, will performance lead to a reward, and is the reward valued? This makes Vroom useful for evaluating any scheme, because it shows where a scheme can break down even when the reward is attractive.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-motivation--01-theories-one-line.webp" width="900" height="620" alt="A table of six motivation theorists with their key idea and type: Taylor, Mayo, Maslow, Herzberg and McClelland are content theories, and Vroom is a process theory in which effort depends on expectancy times instrumentality times valence." loading="lazy">
+  <figcaption>Five content theories and one process theory, each in one line.</figcaption>
+</figure>
+
 ## Criticisms you can use in evaluation
 
 | Theory | Strength in practice | Limitation |

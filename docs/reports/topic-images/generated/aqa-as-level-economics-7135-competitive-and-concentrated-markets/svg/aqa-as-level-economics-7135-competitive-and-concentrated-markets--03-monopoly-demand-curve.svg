@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A monopolist raises price: output falls</text>
+
+<polygon points="460,200 660,280 460,280" fill="#f2e7b8" stroke="none"/>
+<line x1="110" y1="440" x2="810" y2="440" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="440" x2="110" y2="105" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="806" y="480" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity</text><text x="96" y="93" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price</text>
+<text x="102" y="285" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">4</text>
+<text x="102" y="205" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">6</text>
+<text x="460" y="464" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">700</text>
+<text x="660" y="464" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">1,100</text>
+<line x1="110" y1="200" x2="460" y2="200" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="110" y1="280" x2="660" y2="280" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="460" y1="200" x2="460" y2="440" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="660" y1="280" x2="660" y2="440" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<path d="M260,120 L810,340" fill="none" stroke="#2b5a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="816" y="345" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Demand</text>
+<circle cx="460" cy="200" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="660" cy="280" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="472" y="186" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Monopoly price 6, quantity 700</text>
+<text x="674" y="246" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Competitive price 4,</text>
+<text x="674" y="266" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">quantity 1,100</text>
+<text x="470" y="338" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Buyers who valued the good</text>
+<text x="470" y="356" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">at 4 to 6 no longer buy</text>
+<line x1="520" y1="320" x2="520" y2="292" stroke="#1e2a44" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="50" y="520" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Moving up the demand curve from a price of 4 to 6, quantity bought falls from 1,100 to 700.</text><text x="70" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Fewer resources go into the good than consumers want at the competitive price: a misallocation.</text><text x="70" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">At AS this uses a demand curve only; the theory-of-firm diagrams are not required.</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 657" width="900" height="657" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="657" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A maximum rent below equilibrium</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Invented city rental market</text>
+<line x1="110" y1="440" x2="810" y2="440" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="440" x2="110" y2="105" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="806" y="480" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Homes let</text><text x="96" y="93" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Monthly rent</text>
+<text x="102" y="285" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">800</text>
+<text x="102" y="245" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">1,000</text>
+<text x="302" y="462" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">600</text>
+<text x="430" y="462" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">1,000</text>
+<text x="686" y="462" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">1,800</text>
+<line x1="110" y1="240" x2="430" y2="240" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="430" y1="240" x2="430" y2="440" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="302" y1="280" x2="302" y2="440" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="686" y1="280" x2="686" y2="440" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<path d="M110,190 L814,300" fill="none" stroke="#2b5a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M110,340 L622,180" fill="none" stroke="#b5602e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="110" y1="280" x2="750" y2="280" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<text x="756" y="285" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Maximum rent 800</text>
+<circle cx="430" cy="240" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="302" cy="280" r="8" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="686" cy="280" r="8" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="418" y="270" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="end">E</text>
+<text x="820" y="305" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">D</text>
+<text x="628" y="185" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">S</text>
+<line x1="310" y1="310" x2="678" y2="310" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<line x1="678" y1="310" x2="310" y2="310" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text x="494" y="336" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Shortage of 1,200 homes</text>
+<rect x="50" y="495" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="531" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Qd = 5,000 − 4R and Qs = −1,000 + 2R: R = 1,000 and 1,000 homes are let.</text><text x="70" y="561" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A maximum rent of 800 raises Qd to 1,800 and cuts Qs to 600: a shortage of 1,200.</text><text x="70" y="591" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Unintended consequence: 400 fewer homes are let than before.</text>
+</svg>

@@ -98,6 +98,11 @@ Example: Mg(NO₃)₂ = 24 + 2 × 62 = **148**. CaCO₃ = 40 + 60 = **100**.
 **From data alone:** if 2.4 g of magnesium forms 4.0 g of oxide, then 0.6 g (a quarter)
 forms 1.0 g, and the oxygen used is 4.0 − 2.4 = 1.6 g.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-relative-masses-of-atoms-and-molecules--01-reacting-masses-proportion.webp" width="900" height="640" alt="Reacting masses for 2H2 plus O2 gives 2H2O. Using Ar of H as 1 and O as 16, 2 times 2 is 4 g of hydrogen and 2 times 18 is 36 g of water. The scale factor to 1 g of hydrogen is 1 divided by 4, which is 0.25. So 1 g of hydrogen gives 36 times 0.25, which is 9 g of water." loading="lazy">
+  <figcaption>4 g of hydrogen gives 36 g of water, so 1 g of hydrogen gives 9 g: scale by 0.25.</figcaption>
+</figure>
+
 ## "Show that" questions
 
 When the answer is given, every step must appear. For "Show that the Mr of Na₂CO₃ is

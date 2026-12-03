@@ -55,6 +55,11 @@ The same plant can therefore be a gain and a loss at once.
 | **Local businesses** | New customers (suppliers, services); technology spreads; more competition lifts standards | Local rivals lose sales or close; suppliers become dependent on one buyer; the MNC may import parts instead of buying locally |
 | **Local community and environment** | Better infrastructure; community projects; spending in local shops | Pollution, congestion, loss of land and farming; strain on housing and services; cultural change |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-global-industries-and-companies--01-nexus-motors-local-impact.webp" width="900" height="602" alt="Two panels for the Nexus Motors plant in Orvia. Gains: 1,500 jobs from a 120 million dollar plant, 80,000 dollars per job; wages of 9,000 dollars against a local average of 6,000 dollars, 50 percent above; 20 million dollars a year of parts bought from local suppliers. Costs: local rival Orvia Motors loses 15 percent of its 40 million dollar sales, 6 million dollars; a five-year tax holiday means the government gives up 25 million dollars." loading="lazy">
+  <figcaption>Nexus Motors in Orvia: the same plant brings gains and costs at the same time.</figcaption>
+</figure>
+
 ## Impact of MNCs on the national economy
 
 | Area | Possible benefits | Possible costs |

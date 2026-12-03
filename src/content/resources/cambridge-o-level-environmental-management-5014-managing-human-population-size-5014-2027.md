@@ -76,6 +76,11 @@ Governments control who may enter and leave, using visas, work permits, quotas a
 - *Benefits:* immigration of young workers can offset an ageing population quickly; limits can reduce pressure on services where growth is high.
 - *Limitations:* illegal migration continues where controls are hard to enforce; immigration can cause tension if services do not expand; for sending countries, emigration of young, skilled workers is a loss ("brain drain").
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-managing-human-population-size-5014-2027--01-strategies-and-factors.webp" width="900" height="665" alt="Five strategies for managing human population size, what each does, and the population factor it changes: contraception, population policies and education change birth rate; healthcare changes death rate first and birth rate later; control of migration changes migration." loading="lazy">
+  <figcaption>Each of the five strategies changes one population factor.</figcaption>
+</figure>
+
 ## Worked example: what slower growth means
 
 *The figures are invented for practice.* A country of 20 million is growing at 2.5% a year. A combination of contraception access and education reduces growth to 1.5% a year.

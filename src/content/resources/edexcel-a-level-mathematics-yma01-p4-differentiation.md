@@ -87,6 +87,11 @@ The gradient comes out in terms of t. To find a tangent or normal at a point, fi
 - Horizontal tangent: dy/dt = 0 (with dx/dt ≠ 0).
 - Vertical tangent: dx/dt = 0 (with dy/dt ≠ 0).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p4-differentiation--01-parametric-gradient.webp" width="900" height="720" alt="The curve x = 3t², y = 2t³ with its tangent at t = 2, the point (12, 16), where the gradient dy/dx = t equals 2, drawn to equal scales." loading="lazy">
+  <figcaption>For x = 3t², y = 2t³, dy/dx = (6t²) ÷ (6t) = t, so at t = 2 the gradient is 2 and the point is (12, 16).</figcaption>
+</figure>
+
 ## Worked example 2: a normal meets the curve again
 
 The curve C has parametric equations x = t², y = 2t. The normal to C at the point P, where t = 2, meets C again at Q. Find the coordinates of Q.

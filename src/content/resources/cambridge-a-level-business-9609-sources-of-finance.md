@@ -110,6 +110,11 @@ Internal finance is often described as "free", but each source has a cost.
 | A plc already heavily in debt needs $50 million to expand abroad | Share issue | Adding debt would raise interest costs and risk; shares need no repayment |
 | A new app developer with no profits or assets needs $500 000 | Venture capital | Banks unlikely to lend without security or a track record; investors accept risk for a share of future value |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-sources-of-finance--01-five-factors.webp" width="900" height="518" alt="Five factors for choosing a source of finance: cost, flexibility, control, use and existing debt, each with the question to ask. Below is the recommendation method: name the need, note the ownership form, rule out unavailable sources, test two options against the factors, choose one, and give one drawback." loading="lazy">
+  <figcaption>Test two options against the five factors before recommending one.</figcaption>
+</figure>
+
 ## Combining sources
 
 Large projects are often financed from more than one source. A hotel extension might be funded by a mortgage on the building, hire purchase for kitchen equipment and retained earnings for furnishings. Recommending a combination, matched to each element's use, is a strong evaluative point.

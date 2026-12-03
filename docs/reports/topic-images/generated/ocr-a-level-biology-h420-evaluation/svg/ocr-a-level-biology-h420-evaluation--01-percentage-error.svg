@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 642" width="900" height="642" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="642" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Percentage error in three worked measurements</text>
+
+<line x1="110" y1="400" x2="810" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="400" x2="110" y2="120" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="806" y="440" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end"></text><text x="96" y="108" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Percentage error / %</text>
+<line x1="110" y1="330" x2="800" y2="330" stroke="#c9d6d4" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="98" y="336" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">1</text>
+<line x1="110" y1="260" x2="800" y2="260" stroke="#c9d6d4" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="98" y="266" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">2</text>
+<line x1="110" y1="190" x2="800" y2="190" stroke="#c9d6d4" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="98" y="196" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">3</text>
+<rect x="170" y="225" width="130" height="175" rx="6" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="235" y="213" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">2.5 %</text>
+<text x="235" y="428" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Syringe</text>
+<text x="235" y="449" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">4.0 cm³</text>
+<rect x="395" y="370.6" width="130" height="29.4" rx="6" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="460" y="358.6" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">0.42 %</text>
+<text x="460" y="428" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Balance</text>
+<text x="460" y="449" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">2.40 g</text>
+<rect x="620" y="176" width="130" height="224" rx="6" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="685" y="164" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">3.2 %</text>
+<text x="685" y="428" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Mass change</text>
+<text x="685" y="449" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">0.31 g (two readings)</text>
+<rect x="40" y="480" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="516" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">percentage error = 2 × absolute uncertainty ÷ quantity measured × 100 %</text><text x="60" y="546" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">A difference of two readings has the uncertainties added: ±0.01 g on 0.31 g is 3.2 %.</text><text x="60" y="576" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">To lower the percentage error: use a smaller-uncertainty instrument, a larger quantity or a larger change.</text>
+</svg>

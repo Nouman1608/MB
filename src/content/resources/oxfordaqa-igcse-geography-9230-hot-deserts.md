@@ -130,6 +130,11 @@ These causes link up. Population growth leads to more grazing and more fuel wood
 
 Always check these against the examples in your own notes. Exam answers can use any suitable example, as long as it is specific.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-hot-deserts--01-desertification-cycle.webp" width="900" height="697" alt="Cycle diagram: population growth leads to more grazing, fuel wood cutting and cultivation, then soil erosion, lower yields and people farming more land, which feeds back into more pressure on the land. Below: strategies of water and soil management and tree planting." loading="lazy">
+  <figcaption>The downward cycle of desertification and the strategies that break it, from the lesson.</figcaption>
+</figure>
+
 ## Worked example: a 4-mark answer
 
 **Question:** Explain how overgrazing can lead to desertification. [4 marks]

@@ -79,6 +79,11 @@ NOT: output is the opposite of the single input.
 - If mark and space are both set by the same RC, changing C changes f but not the duty cycle.
 - Knowledge of a particular astable circuit or chip is not required.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-digital-signal-processing--01-counter-timing.webp" width="900" height="660" alt="Timing diagram for a three-stage binary counter with traces for the clock and the outputs Q₀, Q₁ and Q₂. Each output changes state on the falling edge of the signal before it, so Q₀ has half the clock frequency and Q₁ a quarter. The count below reads 0, 1, 2, 3, 4, 5, 6, 7 and then returns to 0." loading="lazy">
+  <figcaption>In a binary counter each output runs at half the frequency of the one before it; Q₀, Q₁ and Q₂ carry the weights 1, 2 and 4.</figcaption>
+</figure>
+
 ## Modulo-n reset table
 
 | Modulo | n in binary | AND these outputs |

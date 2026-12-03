@@ -67,6 +67,11 @@ still be shaped over time.
 | Normative | Group norms | Variation in effects between groups | Hard to separate media from other influences |
 | Cultural effects | Exposed over time | Gerbner; Philo, *Seeing and Believing* (1990) | Correlation, not proof of cause |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-models-of-media-effects--01-models-at-a-glance.webp" width="900" height="599" alt="The five models of media effects. A table with columns Model, Audience, Key evidence, Main limitation. Hypodermic syringe; Passive; Bandura’s experiments; propaganda fears; Ignores interpretation and context. Two-step flow; Social groups; The People’s Choice (1944), 1940 US election; Influencers blur the two steps. Uses and gratifications; Active; Four needs: diversion, relationships, identity, surveillance; Media may create the needs they meet. Normative; Group norms; Variation in effects between groups; Hard to separate media from other influences. Cultural effects; Exposed over time; Gerbner; Philo, Seeing and Believing (1990); Correlation, not proof of cause. Compare the models; do not just describe them in sequence. Link each model to the method that supports it." loading="lazy">
+  <figcaption>The five models of media effects compared.</figcaption>
+</figure>
+
 ## Key evidence in brief
 
 - **Cantril (1940), *The Invasion from Mars*:** reactions to Welles's 1938 *War of the Worlds*

@@ -41,6 +41,11 @@ For 3.2.1 and 3.2.2 together, see the [Photosynthesis, limiting factors and tran
 | Mineral ions | Enter | Roots (mostly) | Absorbed through root hairs |
 | Water vapour | Leaves | Leaves, mostly through stomata | Evaporation and diffusion |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-exchange-and-transport-in-plants--01-co2-route-into-leaf.webp" width="900" height="718" alt="Schematic leaf cross-section with a stoma between two guard cells, an arrow for carbon dioxide entering and one for oxygen leaving, and a five-step route from outside air to a chloroplast." loading="lazy">
+  <figcaption>The route of a carbon dioxide molecule into a leaf (schematic).</figcaption>
+</figure>
+
 ## Surface area features
 
 - **Roots**: root hairs increase the **surface area** for absorbing water and mineral ions.
@@ -58,6 +63,11 @@ water short    → guard cells lose water → stoma closes → water loss reduce
 
 - **Guard cells** surround each stoma and control its size.
 - The **stoma** is the pore, not the guard cells.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-exchange-and-transport-in-plants--02-guard-cells.webp" width="900" height="618" alt="Two schematic stomata seen from above: open when the plant has plenty of water, closed when water is lost faster than it is replaced." loading="lazy">
+  <figcaption>Guard cells open and close the stoma (schematic).</figcaption>
+</figure>
 
 ## Water loss
 
@@ -90,6 +100,11 @@ Worked reminder: a leaf falls from 3.20 g to 2.40 g. Percentage loss = 0.80 ÷ 3
 leaves pulls more water up.
 
 Worked reminder: dye rises 18 cm up a stem in 30 minutes. Speed = 18 ÷ 30 = **0.6 cm per minute**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-exchange-and-transport-in-plants--04-xylem-phloem.webp" width="900" height="692" alt="Comparison of xylem and phloem: what each carries, direction, cell structure and how the structure suits the function." loading="lazy">
+  <figcaption>Xylem and phloem compared.</figcaption>
+</figure>
 
 ## Model answers to learn
 

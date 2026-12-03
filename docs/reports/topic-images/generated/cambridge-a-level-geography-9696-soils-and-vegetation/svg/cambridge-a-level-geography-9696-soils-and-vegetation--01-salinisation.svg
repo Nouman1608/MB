@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" width="900" height="590" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="590" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">How salinisation happens</text>
+
+<rect x="30" y="200" width="480" height="210" rx="0" fill="#e6d3a3" stroke="#9c8f6e" stroke-width="2.5"/>
+<rect x="30" y="410" width="480" height="50" rx="0" fill="#cfe0f2" stroke="#9c8f6e" stroke-width="2.5"/>
+<rect x="30" y="300" width="480" height="34" rx="0" fill="#b8b8c2" stroke="#1e2a44" stroke-width="2"/>
+<text x="498" y="322" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">Calcrete and gypcrete form lower down</text>
+<rect x="30" y="188" width="480" height="12" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="498" y="180" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">Salt crust at the surface</text>
+<text x="44" y="442" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">Water table</text>
+<line x1="60" y1="404" x2="60" y2="214" stroke="#2b5a9a" stroke-width="4.5" marker-end="url(#ah)"/>
+<line x1="120" y1="404" x2="120" y2="214" stroke="#2b5a9a" stroke-width="4.5" marker-end="url(#ah)"/>
+<line x1="180" y1="404" x2="180" y2="214" stroke="#2b5a9a" stroke-width="4.5" marker-end="url(#ah)"/>
+<text x="498" y="372" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="end">Capillary rise carries dissolved salts</text>
+<line x1="60" y1="182" x2="60" y2="148" stroke="#b5602e" stroke-width="3.5" stroke-dasharray="6 6" marker-end="url(#ahR)"/>
+<line x1="120" y1="182" x2="120" y2="148" stroke="#b5602e" stroke-width="3.5" stroke-dasharray="6 6" marker-end="url(#ahR)"/>
+<line x1="180" y1="182" x2="180" y2="148" stroke="#b5602e" stroke-width="3.5" stroke-dasharray="6 6" marker-end="url(#ahR)"/>
+<text x="44" y="110" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Evaporation exceeds precipitation</text>
+<text x="44" y="130" font-size="14" font-weight="400" fill="#b5602e" text-anchor="start">Water evaporates, leaving the salts behind</text>
+<text x="540" y="130" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Salinisation in four steps</text>
+<circle cx="558" cy="180" r="16" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="558" y="186" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="588" y="185" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Evaporation exceeds</text><text x="588" y="207" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">precipitation, so water moves</text><text x="588" y="229" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">upward.</text>
+<circle cx="558" cy="272" r="16" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="558" y="278" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="588" y="277" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Capillary rise carries</text><text x="588" y="299" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">dissolved salts.</text>
+<circle cx="558" cy="342" r="16" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="558" y="348" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="588" y="347" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Water evaporates at the</text><text x="588" y="369" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">surface, leaving salts.</text>
+<circle cx="558" cy="412" r="16" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="558" y="418" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="588" y="417" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Salt crusts form; calcrete and</text><text x="588" y="439" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">gypcrete form lower down.</text>
+<rect x="540" y="472" width="330" height="112" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/><text x="554" y="504" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">Irrigation without drainage</text><text x="554" y="530.04" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Raises the water table and speeds</text><text x="554" y="551.16" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">this up.</text>
+</svg>

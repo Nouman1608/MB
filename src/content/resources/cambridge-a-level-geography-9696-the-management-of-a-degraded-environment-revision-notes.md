@@ -37,6 +37,11 @@ One degraded environment, showing:
 
 Problems are consequences of degradation. Issues are difficulties in fixing it. Keep them apart.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-the-management-of-a-degraded-environment--01-case-study-frame.webp" width="900" height="530" alt="Case-study frame in two groups. Degradation: causes (ranked human and physical causes) and problems (effects on health, livelihoods and ecosystems); problems are consequences of degradation. Response: attempted solutions (named programmes, dates, who led them) and issues (cost, governance, conflict, physical limits, maintenance); issues are difficulties in fixing it. Below, evaluation: a criteria-based judgement by place, group and time." loading="lazy">
+  <figcaption>Keep problems (consequences of degradation) separate from issues (difficulties in fixing it), then evaluate.</figcaption>
+</figure>
+
 ## Case-study template
 
 | Heading | Notes to prepare |

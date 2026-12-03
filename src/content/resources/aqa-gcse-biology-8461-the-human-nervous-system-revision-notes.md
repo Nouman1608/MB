@@ -54,6 +54,11 @@ stimulus → receptor → sensory neurone → CNS (relay neurone) → motor neur
 
 Effectors: **muscles contract** or **glands secrete hormones**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-the-human-nervous-system--01-reflex-pathway.webp" width="900" height="742" alt="A downward flow chart of seven boxes: stimulus, receptor, sensory neurone, CNS with a relay neurone, motor neurone, effector, and response. The effector is a muscle that contracts or a gland that secretes hormones." loading="lazy">
+  <figcaption>The nervous pathway: stimulus, receptor, sensory neurone, CNS, motor neurone, effector, response.</figcaption>
+</figure>
+
 ## Why reflexes matter
 
 Automatic and rapid → protect the body from harm (for example, withdrawing from heat or pain) before the brain

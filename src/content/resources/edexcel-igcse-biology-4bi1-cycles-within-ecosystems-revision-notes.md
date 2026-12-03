@@ -57,6 +57,11 @@ Key points:
 - Decomposers return carbon from dead material to the air. They also return mineral nutrients to the soil.
 - Fossil fuels are the remains of organisms from millions of years ago. Burning them returns that carbon to the air quickly.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-cycles-within-ecosystems--01-carbon-cycle.webp" width="900" height="692" alt="Carbon cycle: carbon dioxide in the air taken in by photosynthesis, passed to animals by feeding, and returned by respiration, decomposition and combustion." loading="lazy">
+  <figcaption>The carbon cycle: one process removes carbon dioxide and three add it.</figcaption>
+</figure>
+
 ## 4.11B Nitrogen cycle at a glance (Paper 2 only)
 
 | Group | Job | Change |
@@ -75,6 +80,16 @@ Key points:
 - Denitrifying bacteria work best in **waterlogged soil** with little oxygen. Nitrifying bacteria need oxygen.
 - The specification does **not** require the names of the bacteria.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-cycles-within-ecosystems--03-nitrogen-cycle.webp" width="900" height="707" alt="Nitrogen cycle: fixing bacteria turn nitrogen gas into ammonium compounds, nitrifying bacteria make nitrates, plants and animals use them, decomposers return ammonium and denitrifying bacteria return nitrogen gas." loading="lazy">
+  <figcaption>The nitrogen cycle, showing where each group of bacteria and the decomposers act.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-cycles-within-ecosystems--04-nitrogen-examples.webp" width="900" height="662" alt="Two chains: peas then wheat showing nitrogen fixing and nitrification, and a flooded field showing denitrification." loading="lazy">
+  <figcaption>Applying the nitrogen cycle: crop rotation and waterlogged soil.</figcaption>
+</figure>
+
 ## Two calculations to know
 
 **Net carbon uptake** = carbon taken in by photosynthesis − carbon released by respiration.
@@ -82,6 +97,11 @@ Example: 900 − 380 = 520 units.
 
 **Percentage retained** = net uptake ÷ carbon taken in × 100.
 Example: 520 ÷ 900 × 100 = 57.8%.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-cycles-within-ecosystems--02-carbon-budget.webp" width="900" height="612" alt="Bar of 900 carbon units split into 380 released by respiration and 520 net uptake, which is 57.8 percent." loading="lazy">
+  <figcaption>The woodland carbon budget: 900 taken in, 380 respired, 520 kept.</figcaption>
+</figure>
 
 ## Method in steps: describing a carbon atom's journey
 

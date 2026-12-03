@@ -65,6 +65,11 @@ ENDFUNCTION
 - **BYREF**: a reference (address) is passed; the parameter and the argument are the same location, so changes are seen by the caller. Use when a procedure must return one or more results. The argument must be a variable.
 - Swap needs BYREF on both parameters, or nothing changes for the caller.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-structured-programming--01-byval-versus-byref.webp" width="900" height="620" alt="BYVAL: a copy of the caller's variable is passed to the module's parameter, so the module cannot change the caller's variable; use it for inputs to the module. BYREF: a reference is passed, so the argument and the parameter are the same memory location and changes are seen by the caller; use it when a procedure must return one or more results, and the argument must be a variable." loading="lazy">
+  <figcaption>BYVAL passes a copy; BYREF makes the parameter and the argument the same location.</figcaption>
+</figure>
+
 ## Terminology
 
 | Term | Meaning |

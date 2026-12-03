@@ -73,6 +73,11 @@ Condensed notes for sub-topic **4.1 Capital and revenue expenditure and receipts
 
 **Quick check:** the profit effect and the asset effect are the same amount when only expenditure and non-current assets are involved.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-capital-and-revenue-expenditure-and-receipts--01-capital-or-revenue.webp" width="900" height="576" alt="Table comparing capital and revenue expenditure. Capital: buying or improving non-current assets, benefit over several accounting periods, examples include purchase price, delivery, installation, testing, legal fees on premises and extensions, recorded in a non-current asset account. Revenue: running the business day to day, benefit in the current period, examples include repairs, maintenance, fuel, insurance, wages, training, redecoration and goods for resale, recorded in an expense account. Improvement test: does it make the asset bigger, better or longer-lasting (capital), or keep it as it was (revenue)? Treating capital expenditure as revenue understates profit and non-current assets; treating revenue expenditure as capital overstates both. Example: a capital item of 5,000 expensed with depreciation at 20 percent understates profit and assets by 5,000 less 1,000, which is 4,000." loading="lazy">
+  <figcaption>Capital expenditure buys or improves assets; revenue expenditure runs the business. Mixing them up misstates profit and assets.</figcaption>
+</figure>
+
 ## Why the distinction matters
 
 - **Matching:** the cost of an asset is spread over the periods it helps to earn revenue.

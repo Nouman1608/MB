@@ -48,6 +48,11 @@ These notes condense subtopic **18.2 Genetic modification** of Cambridge O Level
 
 **Benefits:** identical to human insulin, large quantities, cheap, no need for animal pancreases.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-genetic-modification--01-insulin-steps.webp" width="900" height="746" alt="Six boxes joined by downward arrows. One: the human insulin gene is cut out of human DNA. Two: a bacterial plasmid is cut open. Three: the gene is inserted into the plasmid. Four: the plasmid is put into bacteria. Five: the bacteria are grown in a fermenter and reproduce rapidly. Six: the insulin is extracted and purified." loading="lazy">
+  <figcaption>Bacteria carrying the human insulin gene make human insulin.</figcaption>
+</figure>
+
 ## GM crops: the three examples
 
 | Gene inserted | Effect | Benefit |

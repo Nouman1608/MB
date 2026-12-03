@@ -70,6 +70,11 @@ Check: 1 + 3 + 5 + 7 + 9 + 11 = 36, so the probabilities total 1.
 
 A pattern helps you trust the counts: for X = k, the larger score is k when one die shows k and the other shows k or less, which gives 2k − 1 cells.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-probability-distribution-of-a-discrete-variable--01-larger-of-two-dice.webp" width="900" height="708" alt="A vertical line graph of the distribution of X, the larger score when two fair dice are rolled. P(X = 1) is 1/36, P(X = 2) is 3/36, P(X = 3) is 5/36, P(X = 4) is 7/36, P(X = 5) is 9/36 and P(X = 6) is 11/36, so the most likely value is 6." loading="lazy">
+  <figcaption>The larger of two dice: probabilities 1, 3, 5, 7, 9 and 11 out of 36, adding to 1; the most likely value is 6.</figcaption>
+</figure>
+
 ## Forming a distribution from a tree diagram
 
 When stages happen one after another, or when items are taken **without replacement**, a tree diagram organises the probabilities. Multiply along branches; add the branches that give the same value of X.

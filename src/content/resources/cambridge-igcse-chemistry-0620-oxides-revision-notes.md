@@ -45,6 +45,11 @@ Condensed notes for subtopic **7.2 Oxides**, Cambridge IGCSE Chemistry 0620, 202
 
 Rule of thumb: **non-metal → acidic; metal → basic**. Across a period, oxides change from basic to acidic as the elements change from metal to non-metal.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-oxides--01-oxide-types.webp" width="900" height="650" alt="Three oxide types. Acidic oxides are non-metal oxides such as SO2 and CO2 that react with bases or alkalis, for example CO2 plus 2NaOH gives Na2CO3 plus H2O. Basic oxides are metal oxides such as CuO and CaO that react with acids, for example CuO plus H2SO4 gives CuSO4 plus H2O. Amphoteric oxides (Extended) such as Al2O3 and ZnO react with acids and with bases, for example ZnO plus 2HCl gives ZnCl2 plus H2O. A test: reacts with acid only means basic; with aqueous NaOH only means acidic; with both means amphoteric." loading="lazy">
+  <figcaption>Acidic, basic and amphoteric oxides, and how reactions with acid and aqueous NaOH identify an unknown oxide.</figcaption>
+</figure>
+
 ## Quick classifier
 
 | Oxide | Element type | Classification |

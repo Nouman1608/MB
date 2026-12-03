@@ -83,6 +83,11 @@ figure in the statement of financial position.**
 - Uncredited deposits
 - Errors made by the bank
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-bank-reconciliation--01-sorting-and-layout.webp" width="900" height="722" alt="Bank reconciliation: compare, update the cash book, reconcile, then use the updated cash book figure in the statement of financial position. Items that update the cash book on the debit side (money in): credit transfers received, bank interest received, and errors that understated receipts or overstated payments. On the credit side (money out): bank charges, bank interest paid, standing orders and direct debits, dishonoured cheques. Items for the reconciliation statement only: unpresented cheques, uncredited deposits and errors made by the bank. Layout starting from the bank statement balance: add uncredited deposits, add bank errors that understated the balance, less unpresented cheques, giving the balance as per updated cash book." loading="lazy">
+  <figcaption>Which differences go into the cash book, which only into the reconciliation, and the layout from the bank statement balance.</figcaption>
+</figure>
+
 ## Layouts
 
 **Starting from the bank statement balance**

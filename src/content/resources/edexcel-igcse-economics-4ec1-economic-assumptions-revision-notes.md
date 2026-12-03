@@ -34,6 +34,11 @@ These notes condense section 1.1.2, Economic assumptions, of the Pearson Edexcel
 
 An assumption is a simplification used to build models and make predictions. It does not claim that everyone always behaves this way.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-economic-assumptions--01-assumption-to-curve.webp" width="900" height="648" alt="Two rows. Consumers aim to maximise their benefit, so with a lower price each unit of money buys more benefit and they buy more, which is why the demand curve slopes downwards. Businesses aim to maximise profit, so with a higher price each unit earns more and they offer more for sale, which is why the supply curve slopes upwards." loading="lazy">
+  <figcaption>The two assumptions explain why demand slopes down and supply slopes up.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
@@ -57,6 +62,11 @@ An assumption is a simplification used to build models and make predictions. It 
 
 **Evaluation points:** habits and copying can save time and effort; some goods give more benefit when others use them, such as a social media app.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-economic-assumptions--02-phone-plans.webp" width="900" height="608" alt="Bar comparison of two 12 month phone plans. Plan X at 18 a month with no upfront charge costs 216. Plan Y at 12 a month plus an 80 upfront charge costs 144 plus 80, which is 224, so 8 more over the year." loading="lazy">
+  <figcaption>The lower monthly price is not the lower total cost.</figcaption>
+</figure>
+
 ## Producers: three reasons they may not maximise profit
 
 | Reason (specification wording) | Recognise it when… | Invented example |
@@ -66,6 +76,11 @@ An assumption is a simplification used to build models and make predictions. It 
 | Complete charitable work | The firm gives money, goods or staff time to good causes | Donating surplus bread to a shelter |
 
 **Evaluation points:** customer care and charity can build loyalty and reputation, raising long-run profit; firms in fierce competition have less freedom to depart from profit maximisation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-economic-assumptions--03-profit-by-output.webp" width="900" height="828" alt="Bar chart of profit at outputs of 100 to 600 units: 150, 600, 750, 600, 150 and minus 600. Profit is highest at 300 units, total revenue is highest at 400 units where profit is 600, and sales without a loss are highest at 500 units where profit is 150." loading="lazy">
+  <figcaption>Profit, revenue and sales maximising give three different outputs.</figcaption>
+</figure>
 
 ## Reading a profit table: method
 

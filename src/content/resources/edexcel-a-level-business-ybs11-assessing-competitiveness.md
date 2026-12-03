@@ -113,6 +113,11 @@ ROCE             = operating profit / capital employed x 100
 
 Gearing has risen from 28.6% to 33.3% because Marlow borrowed to buy assets. A gearing below 50% is often called low-geared; a higher figure means more risk, since interest must be paid whatever the profit. Interest rose from $60,000 to $90,000, which is a sign of this. ROCE fell from 21.4% to 15.8%: the business employs $500,000 more capital but earns less operating profit. ROCE should be compared with interest rates and with rivals. If a bank loan costs 7%, 15.8% still leaves a margin, but the downward direction is a concern.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-assessing-competitiveness--01-marlow-ratios.webp" width="900" height="682" alt="Grouped bar chart of Marlow Components ratios. Gross profit margin 35.0 percent in Year 1 and 31.8 percent in Year 2. Profit for the year margin 13.5 percent and 9.8 percent. ROCE 21.4 percent and 15.8 percent. Gearing 28.6 percent and 33.3 percent." loading="lazy">
+  <figcaption>Marlow Components: the margins and ROCE fell from Year 1 to Year 2, while gearing rose.</figcaption>
+</figure>
+
 ## Interpreting ratios to make decisions
 
 A ratio has little meaning alone. Compare it with the business's own past, with rivals and with the industry average. Then ask what caused the change, what it implies for the business, and what the decision-makers should do. For Marlow, the evidence suggests an urgent need to control costs of sales (to restore margins), to manage working capital (inventory and receivables), and to be careful about further borrowing. A lender would be cautious about additional loans, while a supplier may tighten credit.

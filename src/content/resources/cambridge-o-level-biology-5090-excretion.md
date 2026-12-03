@@ -89,6 +89,11 @@ Urea is **toxic**, so it must be removed from the blood. The body cannot let it 
 
 *Why is the nitrogen part removed?* Carbohydrates and fats contain no nitrogen. The nitrogen-containing group cannot be stored or used in respiration, so it has to be converted into a substance that can be excreted safely. Urea is much less harmful than the alternative product of the first breakdown step, so it can be carried in the blood to the kidneys.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-excretion--01-urea-pathway.webp" width="900" height="658" alt="Five boxes joined by downward arrows. One: excess amino acids go to the liver. Two: the nitrogen-containing part is removed, which is deamination. Three: the nitrogen-containing part is made into urea. Four: urea is carried in the blood plasma to the kidneys. Five: the kidneys remove urea in the urine." loading="lazy">
+  <figcaption>Urea is made in the liver and removed by the kidneys.</figcaption>
+</figure>
+
 ### Worked example: tracing a data question
 
 *A scientist measured urea in blood vessels near the liver, after a meal rich in protein (illustrative units, mmol per dm cubed).*

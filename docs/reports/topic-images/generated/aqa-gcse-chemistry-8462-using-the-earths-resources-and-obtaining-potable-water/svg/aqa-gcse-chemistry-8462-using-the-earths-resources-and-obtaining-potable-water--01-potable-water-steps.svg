@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 637" width="900" height="637" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="637" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Producing potable water in the UK</text>
+
+<rect x="50" y="110" width="180" height="245" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="74" y="150" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">1</text>
+<text x="66" y="184" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Choose a fresh</text>
+<text x="66" y="206.1" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">water source</text>
+<text x="66" y="236.2" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Low in dissolved</text>
+<text x="66" y="256.45" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">salts, for</text>
+<text x="66" y="276.7" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">example a</text>
+<text x="66" y="296.95" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">reservoir, river</text>
+<text x="66" y="317.2" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">or aquifer</text>
+<line x1="233" y1="232.5" x2="254" y2="232.5" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="257" y="110" width="180" height="245" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="281" y="150" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">2</text>
+<text x="273" y="184" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">Filter beds</text>
+<text x="273" y="214.1" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Remove insoluble</text>
+<text x="273" y="234.35" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">solids</text>
+<line x1="440" y1="232.5" x2="461" y2="232.5" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="464" y="110" width="180" height="245" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="488" y="150" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">3</text>
+<text x="480" y="184" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">Sterilise</text>
+<text x="480" y="214.1" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Chlorine, ozone</text>
+<text x="480" y="234.35" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">or ultraviolet</text>
+<text x="480" y="254.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">light kill</text>
+<text x="480" y="274.85" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">microbes</text>
+<line x1="647" y1="232.5" x2="668" y2="232.5" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="671" y="110" width="180" height="245" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="695" y="150" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">4</text>
+<text x="687" y="184" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Potable water</text>
+<text x="687" y="214.1" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Safe to drink:</text>
+<text x="687" y="234.35" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">low dissolved</text>
+<text x="687" y="254.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">salts and</text>
+<text x="687" y="274.85" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">microbes. It is</text>
+<text x="687" y="295.1" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">not pure water.</text>
+<rect x="50" y="385" width="801" height="96" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="70" y="421" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Salty water: desalination is needed when fresh water is limited</text>
+<text x="70" y="453" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Methods: distillation or reverse osmosis. Both need large amounts of energy.</text>
+<rect x="50" y="505" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="541" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Ground water is the easiest source of potable water to obtain, then waste</text><text x="70" y="571" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">water; salt water is the hardest because of the energy needed.</text>
+</svg>

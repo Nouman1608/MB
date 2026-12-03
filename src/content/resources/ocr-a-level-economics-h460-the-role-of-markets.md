@@ -60,6 +60,11 @@ Demand reaches zero at P = 2,000, and supply starts at P = 250 ÷ 0.75 = 333.3.
 
 Consumer surplus is the area below demand and above price: the gap between what buyers would pay and what they do pay. Producer surplus is the area above supply and below price.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-the-role-of-markets--01-equilibrium-and-surplus.webp" width="900" height="662" alt="Supply and demand diagram for the e-bike market with price in currency units and quantity in thousands. Demand and supply meet at a price of 1,000 and a quantity of 500. Consumer surplus is the triangle above the price and below demand, 250 million cu. Producer surplus is the triangle below the price and above supply, 166.7 million cu." loading="lazy">
+  <figcaption>Consumer and producer surplus at the e-bike equilibrium.</figcaption>
+</figure>
+
 ### Step 3: elasticity at the equilibrium (2.6)
 
 For a straight line, PED = (change in Q ÷ change in P) × P ÷ Q.
@@ -74,6 +79,11 @@ Incomes in the city rise by 10%, and demand rises by 100 thousand at every price
 - At the old price, quantity demanded rises from 500 to 600, a 20% rise. **YED** = 20 ÷ 10 = **+2.0**: e-bikes are a normal good and income elastic.
 - New equilibrium: 1,100 − 0.5P = 0.75P − 250, so P = **1,080 cu** and Q = **560 thousand**.
 - The shift of demand causes an **extension** of supply along the supply curve, not a shift of supply.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-the-role-of-markets--02-rise-in-income.webp" width="900" height="662" alt="Supply and demand diagram where a rise in income shifts e-bike demand right from D0 to D1. The equilibrium moves from a price of 1,000 and quantity of 500 thousand to a price of 1,080 and quantity of 560 thousand, an extension along the supply curve." loading="lazy">
+  <figcaption>A rise in income shifts demand right and extends supply.</figcaption>
+</figure>
 
 ### Step 5: related markets (2.2, 2.3, 2.5)
 
@@ -104,6 +114,11 @@ Return to the original demand curve. Each e-bike used in place of a car reduces 
 
 This is a **positive consumption externality**: third parties gain, but buyers ignore that gain, so too few are bought.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-the-role-of-markets--03-positive-externality.webp" width="900" height="662" alt="Diagram of a positive consumption externality in the e-bike market. Marginal social benefit lies 200 cu above marginal private benefit. The market produces 500 thousand e-bikes, but the social optimum is 560 thousand at 1,080 cu. The small triangle between them is the welfare loss of 6 million cu." loading="lazy">
+  <figcaption>Buyers ignore the external benefit, so too few e-bikes are bought.</figcaption>
+</figure>
+
 ### Step 8: intervention and government failure (2.11)
 
 A subsidy of 200 cu per bike paid to producers shifts supply to Qs = 0.75(P + 200) − 250 = 0.75P − 100.
@@ -114,6 +129,11 @@ A subsidy of 200 cu per bike paid to producers shifts supply to Qs = 0.75(P + 20
 - Cost to the government = 200 × 560 thousand = **112 million cu** a year.
 
 **Government failure risks.** The 200 cu figure is an estimate. If the true external benefit were 100 cu, a 200 cu subsidy would push output past the social optimum and create a new welfare loss. The 112 million cu has an opportunity cost in other public spending. Some subsidised buyers would have bought an e-bike anyway, so part of the money changes no behaviour. Alternatives include information provision, regulation of car use, or building cycle lanes.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-the-role-of-markets--04-subsidy-and-cost.webp" width="900" height="662" alt="Diagram of a 200 cu subsidy to e-bike producers shifting supply down. The new equilibrium is a price of 880 cu paid by consumers and 560 thousand e-bikes, the social optimum. Producers receive 1,080 cu. The shaded rectangle shows the cost to government of 112 million cu a year." loading="lazy">
+  <figcaption>A 200 cu subsidy reaches the social optimum at a cost of 112 million cu a year.</figcaption>
+</figure>
 
 ### Step 9: information failure and public goods (2.9, 2.10)
 

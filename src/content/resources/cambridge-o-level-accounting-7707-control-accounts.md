@@ -98,6 +98,11 @@ customers and to suppliers from month to month.
 **Cash sales and cash purchases never enter a control account.** They do not
 pass through the customers' or suppliers' accounts.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-control-accounts--01-control-account-entries.webp" width="900" height="860" alt="Control account layouts. Sales ledger control account, debit side: balance b/d on debit balances, credit sales from the sales journal, dishonoured cheques from the cash book, interest on overdue accounts from the general journal, refunds to customers from the cash book, balance c/d on credit balances. Credit side: balance b/d on credit balances, sales returns from the sales returns journal, receipts from customers and cash discounts allowed from the cash book, irrecoverable debts and the contra with the purchases ledger from the general journal, balance c/d on debit balances. Purchases ledger control account, debit side: purchases returns from the purchases returns journal, payments to suppliers and cash discounts received from the cash book, contra with the sales ledger from the general journal. Credit side: credit purchases from the purchases journal, refunds from suppliers from the cash book, interest charged by suppliers from the general journal. Never in a control account: cash sales and purchases, trade discounts, the allowance for irrecoverable debts." loading="lazy">
+  <figcaption>The entries on each side of the sales ledger and purchases ledger control accounts, with the book each comes from.</figcaption>
+</figure>
+
 ## Worked example 1: sales ledger control account
 
 The following totals relate to Juma's sales ledger for 2027.

@@ -72,6 +72,11 @@ These notes condense sub-topic **3.3 Macroeconomic objectives** from the IB Dipl
 
 **Costs:** lost output, lower tax revenue, higher benefit spending, deskilling, inequality, health and social problems.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-3--02-types-of-unemployment.webp" width="900" height="638" alt="Four boxes: frictional, seasonal, structural and cyclical (demand-deficient) unemployment. The first three together make the natural rate of unemployment. Structural unemployment calls for supply-side measures such as retraining; cyclical unemployment calls for demand-side policy." loading="lazy">
+  <figcaption>The natural rate is frictional, seasonal and structural unemployment; cyclical unemployment is extra.</figcaption>
+</figure>
+
 ## Inflation summary
 
 - **Costs of inflation:** lower real value of fixed incomes; savers lose when interest rates lag; uncertainty deters investment; exports less competitive.
@@ -85,6 +90,11 @@ These notes condense sub-topic **3.3 Macroeconomic objectives** from the IB Dipl
 - **LRPC:** vertical at the natural rate of unemployment.
 - Pushing unemployment below the natural rate raises inflation expectations; SRPC shifts up; unemployment returns to the natural rate at higher inflation.
 - **Stagflation** (higher inflation and unemployment together) follows negative supply shocks.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-3--03-phillips-curves.webp" width="900" height="638" alt="Phillips curve diagram with unemployment on the horizontal axis and inflation on the vertical axis. A downward-sloping short-run curve SRPC1 and a vertical long-run curve at the natural rate. Pushing unemployment below the natural rate moves the economy up SRPC1 to higher inflation; expectations then shift the curve up to SRPC2, and unemployment returns to the natural rate at higher inflation." loading="lazy">
+  <figcaption>There is no lasting trade-off: unemployment returns to the natural rate at higher inflation.</figcaption>
+</figure>
 
 ## Government debt
 

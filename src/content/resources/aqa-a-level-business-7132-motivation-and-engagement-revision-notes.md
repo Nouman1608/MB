@@ -61,6 +61,11 @@ Higher productivity and quality; better customer service; less absence and turno
 | **Maslow** | Five levels of need: physiological, safety, social, esteem, self-actualisation; lower needs first | Match rewards to the level staff have reached | People do not always move in order; differs by person and culture |
 | **Herzberg** | Hygiene factors (pay, conditions, policy, supervision, security) prevent dissatisfaction; motivators (achievement, recognition, the work itself, responsibility, advancement) motivate | Get hygiene right, then add job enrichment and recognition | Based on professionals; pay motivates some people |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-motivation-and-engagement--01-maslow-herzberg.webp" width="900" height="618" alt="Two separate theories. Maslow’s five levels of need from base to top: physiological, safety, social, esteem, self-actualisation. Herzberg’s hygiene factors (pay, conditions, policy, supervision, security) prevent dissatisfaction; motivators (achievement, recognition, the work itself, responsibility, advancement) create motivation." loading="lazy">
+  <figcaption>Maslow’s five levels of need and Herzberg’s hygiene factors and motivators.</figcaption>
+</figure>
+
 ## Financial methods
 
 | Method | For | Against |

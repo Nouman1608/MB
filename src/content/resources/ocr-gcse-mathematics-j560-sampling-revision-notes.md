@@ -72,6 +72,11 @@ scale factor         = population size ÷ sample size
 
 The method gives every member an equal chance of selection. The sample that comes out might still look unusual by chance; that is not bias.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-sampling--01-random-sampling-steps.webp" width="900" height="590" alt="Five steps for a simple random sample: 1 get a full list of the population, the sampling frame; 2 number every member using the same number of digits; 3 generate random numbers; 4 ignore any number with no matching member and any repeat; 5 stop when you reach the sample size. The method gives every member an equal chance of selection. A sample that looks unusual by chance is not bias." loading="lazy">
+  <figcaption>Simple random sampling: list, number, draw random numbers, discard out-of-range and repeats, stop at the sample size.</figcaption>
+</figure>
+
 ## Bias: where it comes from
 
 | Cause | What goes wrong |

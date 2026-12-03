@@ -1,0 +1,29 @@
+[
+ {
+  "file": "cambridge-a-level-accounting-9706-the-accounting-system--01-source-to-trial-balance.webp",
+  "width": 900,
+  "height": 612,
+  "after": "## From source document to trial balance",
+  "alt": "Flow from source documents to books of prime entry, ledger accounts, trial balance and financial statements. Amira’s transactions are sorted into the cash book (items 1, 2, 5, 7 and 8), the sales journal (item 4, 1,800), the purchases journal (item 3, 2,400) and the purchases returns journal (item 6, 200).",
+  "caption": "Transactions pass through books of prime entry before reaching the ledger.",
+  "bytes": 120784
+ },
+ {
+  "file": "cambridge-a-level-accounting-9706-the-accounting-system--02-debit-credit-equation.webp",
+  "width": 900,
+  "height": 640,
+  "after": "## Double entry and the accounting equation",
+  "alt": "Two panels: assets, expenses and drawings are increased by a debit; liabilities, capital and income are increased by a credit. Below, the accounting equation: assets equal liabilities plus capital, and in a period assets equal liabilities plus opening capital plus income less expenses less drawings.",
+  "caption": "Which side increases which account, and the equation that always balances.",
+  "bytes": 99256
+ },
+ {
+  "file": "cambridge-a-level-accounting-9706-the-accounting-system--03-bank-and-trial-balance.webp",
+  "width": 900,
+  "height": 647,
+  "after": "## Worked example: Amira's first month",
+  "alt": "Amira’s bank account balanced at 6,700 and her trial balance at 31 March, with debits of 6,700, 3,000, 2,400 and 800 and credits of 10,000, 2,700 and 200, each side totalling 12,900.",
+  "caption": "The trial balance totals agree at 12,900.",
+  "bytes": 103514
+ }
+]

@@ -113,6 +113,11 @@ Comparing the firm's performance, processes or products with the best in the ind
 - *Limits:* it copies rather than leads, so the firm may only catch up; good comparison data may not be available; the practice may not suit the firm's culture; rivals may not share information.
 - *Example:* a firm's defect rate is 3.2% against 1.1% for the best-performing rival. On 500,000 units, the gap is 2.1% × 500,000 = 10,500 extra defective units; at £12 per defect, benchmarking identifies a potential saving of **£126,000**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-assessing-innovation--01-innovation-methods.webp" width="900" height="588" alt="Table comparing four ways of becoming an innovative organisation. Research and development: patentable, unique products, but expensive and uncertain. Kaizen: low cost and staff ideas, but small steps only. Intrapreneurship: uses staff creativity, but needs a risk-tolerant culture. Benchmarking: realistic targets, but copies rather than leads." loading="lazy">
+  <figcaption>Four ways of becoming an innovative organisation: value and limits.</figcaption>
+</figure>
+
 ## Protecting innovation and intellectual property
 
 **Intellectual property (IP)** is the creations of the mind that can be owned. Unprotected innovations can be copied, which wipes out the return on the investment.

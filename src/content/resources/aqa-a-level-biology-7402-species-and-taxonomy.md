@@ -90,6 +90,11 @@ Two rules define it: smaller groups are placed within larger groups, and there i
 
 The lowest taxon two species share tells you how closely related they are.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-species-and-taxonomy--01-taxonomic-hierarchy.webp" width="900" height="660" alt="Eight nested boxes, largest first: 1 domain, 2 kingdom, 3 phylum, 4 class, 5 order, 6 family, 7 genus and 8 species, each group inside the one before with no overlap. Notes say each group is a taxon, the lowest shared taxon shows the closest relationship, and a binomial is genus plus species, for example Homo sapiens, with the genus capitalised and the species in lower case." loading="lazy">
+  <figcaption>Phylogenetic classification is a hierarchy: smaller groups inside larger groups, with no overlap.</figcaption>
+</figure>
+
 ## Binomials
 
 Each species has a two-part scientific name: the genus, then the species. *Canis lupus*: genus *Canis*, species *lupus*.

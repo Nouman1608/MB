@@ -55,6 +55,11 @@ Related: [Algorithms study guide](/resources/cambridge-a-level-computer-science-
 
 **Binary search maximum comparisons**: 11 items → 4; 500 → 9; 1,000 → 10; 1,000,000 → 20.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-algorithms-19-1--01-binary-search-comparisons.webp" width="900" height="520" alt="Horizontal bars showing the maximum comparisons for a binary search: 11 items need 4, 500 items need 9, 1,000 items need 10 and 1,000,000 items need 20." loading="lazy">
+  <figcaption>Maximum comparisons for a binary search: 11 items 4, 500 items 9, 1,000 items 10, 1,000,000 items 20.</figcaption>
+</figure>
+
 ## Sorting
 
 **Bubble sort**: compare neighbours, swap if out of order; each pass puts the largest remaining item at the end; shorten each pass by one; stop when a pass makes no swaps (flag).

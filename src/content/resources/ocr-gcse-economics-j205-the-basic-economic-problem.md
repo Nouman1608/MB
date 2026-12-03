@@ -70,6 +70,11 @@ Most economies use a mix. A strong answer explains the trade-off: allocation by 
 
 **Applying the questions to a context (invented).** The town of Westmere has a disused railway yard. *What*: housing, a business park or a park? *How*: build with low-carbon materials at higher cost, or the cheapest methods? *For whom*: homes sold at market prices, or some kept at lower rents for key workers? Each answer uses the same scarce land and gives up the alternatives.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-the-basic-economic-problem--01-scarcity-to-opportunity-cost.webp" width="900" height="652" alt="Flow diagram: scarce resources and unlimited wants create the economic problem, which forces choices about what to produce, how to produce and for whom, and every choice has an opportunity cost, the next best alternative given up." loading="lazy">
+  <figcaption>Scarce resources and unlimited wants force choices, and each choice has an opportunity cost.</figcaption>
+</figure>
+
 ## Opportunity cost in practice
 
 Opportunity cost is the value of the **next best alternative** given up when a choice is made. Two rules keep answers accurate.

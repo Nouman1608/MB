@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 770" width="900" height="770" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="770" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Why most cells are small</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Surface area to volume ratio of spheres</text>
+<rect x="30" y="110" width="840" height="90" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="450" y="142" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">For a sphere of radius r</text>
+<text x="200" y="176" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">surface area = 4πr²</text>
+<text x="450" y="176" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">volume = (4/3)πr³</text>
+<text x="715" y="176" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">surface area ÷ volume = 3 ÷ r</text>
+<rect x="30" y="220" width="840" height="440" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="170" cy="510" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="3"/>
+<text x="170" y="570" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">radius 2 µm</text>
+<text x="170" y="602" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">SA ÷ V = 3 ÷ 2</text>
+<text x="170" y="632" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">= 1.5 µm⁻¹</text>
+<circle cx="400" cy="480" r="50" fill="#b5d3cf" stroke="#1e2a44" stroke-width="3"/>
+<text x="400" y="570" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">radius 5 µm</text>
+<text x="400" y="602" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">SA ÷ V = 3 ÷ 5</text>
+<text x="400" y="632" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">= 0.6 µm⁻¹</text>
+<circle cx="690" cy="430" r="100" fill="#b5d3cf" stroke="#1e2a44" stroke-width="3"/>
+<text x="690" y="570" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">radius 10 µm</text>
+<text x="690" y="602" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">SA ÷ V = 3 ÷ 10</text>
+<text x="690" y="632" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">= 0.3 µm⁻¹</text>
+<text x="450" y="262" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">Circles are drawn to scale. As radius rises, the ratio falls.</text>
+<rect x="30" y="680" width="840" height="60" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="717" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">A large cell has too little surface for its volume to exchange materials fast enough.</text>
+</svg>

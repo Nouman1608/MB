@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 490" width="900" height="490" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="490" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The three-core cable</text>
+
+<text x="150" y="112" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">Wire</text>
+<text x="380" y="112" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">Role</text>
+<text x="690" y="112" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">Potential</text>
+<rect x="40" y="130" width="820" height="90" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="95" cy="175" r="28" fill="#8b5a2b" stroke="#1e2a44" stroke-width="3"/>
+<text x="150" y="168" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Live</text>
+<text x="150" y="194" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">brown</text>
+<text x="380" y="182" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Carries the alternating pd from the supply</text>
+<text x="690" y="182" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">About 230 V</text>
+<rect x="40" y="250" width="820" height="90" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="95" cy="295" r="28" fill="#2b5a9a" stroke="#1e2a44" stroke-width="3"/>
+<text x="150" y="288" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Neutral</text>
+<text x="150" y="314" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">blue</text>
+<text x="380" y="302" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Completes the circuit</text>
+<text x="690" y="294" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">At or near earth</text>
+<text x="690" y="316" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">potential, 0 V</text>
+<rect x="40" y="370" width="820" height="90" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="95" cy="415" r="28" fill="#4f9a3c" stroke="#1e2a44" stroke-width="3"/>
+<path d="M72 406 L118 406 M70 415 L120 415 M72 424 L118 424" stroke="#d4b02e" stroke-width="6" fill="none"/>
+<text x="150" y="408" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Earth</text>
+<text x="150" y="434" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">green and yellow stripes</text>
+<text x="380" y="422" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Safety wire: current only if there is a fault</text>
+<text x="690" y="422" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">0 V</text>
+</svg>

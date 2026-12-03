@@ -50,6 +50,16 @@ Assumptions and logic → hypothesis → model → test against empirical eviden
 - Many variables change at once, so ceteris paribus rarely holds in real data.
 - Conclusions are therefore provisional and conditional.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-1-2--02-method-chain.webp" width="900" height="768" alt="Flow diagram. Assumptions and logic lead to a hypothesis and then a model. The model is tested against empirical evidence with ceteris paribus. The result is either supported for now, or refuted and so rejected or revised." loading="lazy">
+  <figcaption>From assumptions to a tested hypothesis: supported for now, or refuted and revised.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-1-2--03-restaurant-hypothesis-test.webp" width="900" height="778" alt="Bar chart of restaurant spending per household in Velsa: 1,200 velsi in year 1, 1,320 in year 2 and 1,150 in year 3, with incomes of 40,000, 42,000 and 44,100 velsi. From year 1 to 2 income rises 5% and spending 10%, supporting the hypothesis. From year 2 to 3 income rises 5% but spending falls about 12.9%, which may reflect other things changing." loading="lazy">
+  <figcaption>Year 3 seems to contradict the hypothesis, but ceteris paribus may not have held.</figcaption>
+</figure>
+
 ## Positive or normative: quick tests
 
 - Look for "should", "ought", "too", "fair", "unfair", "better", "worse": normative.
@@ -57,6 +67,11 @@ Assumptions and logic → hypothesis → model → test against empirical eviden
 - A false statement can still be positive.
 - A statement with numbers can still be normative ("should cut debt to 60% of GDP").
 - The same issue can produce both types.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-1-2--01-positive-or-normative.webp" width="900" height="743" alt="Two columns. Positive statements, which can be tested: unemployment in Velsa was 6.1% last year; if bus fares fall more people will travel by bus; the sugary drinks tax takes a larger share of income from poor households than rich ones. Normative statements, which contain a value judgement: inequality in Velsa is too high; the sugary drinks tax is unfair to poor households; Velsa’s government should keep inflation below 2%." loading="lazy">
+  <figcaption>Positive statements can be tested against evidence; normative statements contain a value judgement.</figcaption>
+</figure>
 
 ## Models: strengths and limits
 
@@ -80,6 +95,11 @@ Judge a model by how well it predicts or explains for the purpose, not by realis
 | 20th century | Money supply and inflation; rational expectations; economy returns to potential | Milton Friedman; Robert Lucas | Vertical LRAS |
 | 21st century | Biases and rules of thumb in decisions | Kahneman and Tversky; Thaler | Nudges (HL 2.4) |
 | 21st century | Economy within environmental limits; circular economy; the "doughnut" | Kate Raworth | Sustainability, 4.7 |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-1-2--04-economic-thought-eras.webp" width="900" height="758" alt="Four stacked boxes for four eras. 18th century: Adam Smith and laissez faire. 19th century: Say’s law, marginal analysis and Marx’s critique. 20th century: Keynes, then Friedman and Lucas. 21st century: behavioural economics, the circular economy and the doughnut." loading="lazy">
+  <figcaption>Economic ideas by era, each with a link to the course.</figcaption>
+</figure>
 
 ## Using 1.2 in evaluation across the course
 

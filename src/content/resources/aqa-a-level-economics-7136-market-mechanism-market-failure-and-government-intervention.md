@@ -54,6 +54,11 @@ willingness and ability to pay, not by need. It also asks whether extending mark
 desirable, using the example of a market for blood: paying donors changes the nature of the transaction and the
 motives of those who give.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-market-mechanism-market-failure-and-government-intervention--01-prices.webp" width="900" height="692" alt="Flow diagram. A drought cuts avocado supply, so the price rises. Three boxes show the functions of prices: rationing, where shoppers buy fewer; signalling, where the price rise tells producers and consumers about scarcity; and incentive, where growers in other regions plant more because it is profitable." loading="lazy">
+  <figcaption>The three functions of prices, shown with the avocado drought example.</figcaption>
+</figure>
+
 ## Step 2: name the failure
 
 Market failure occurs "whenever a market leads to a misallocation of resources". It is **complete** when a
@@ -102,6 +107,11 @@ private benefit is P = 80 − Q, marginal cost is P = 20 + Q, and each vaccinati
 so MSB is P = 100 − Q. The market gives 80 − Q = 20 + Q, **Q = 30**; the optimum is 100 − Q = 20 + Q,
 **Q = 40**. A subsidy of 20 per vaccination would close the gap.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-market-mechanism-market-failure-and-government-intervention--02-cement.webp" width="900" height="682" alt="Diagram of a negative production externality in the invented cement market. Demand is P = 100 minus Q, marginal private cost is P = 20 plus Q and marginal social cost is P = 40 plus Q. The market produces Q = 40 at P = 60 but the social optimum is Q = 30 at P = 70. The small triangle between them is the welfare loss of 100." loading="lazy">
+  <figcaption>The market over-produces cement by 10 units, a welfare loss of 100.</figcaption>
+</figure>
+
 ## Step 4: choose the intervention
 
 The specification lists "indirect taxation, subsidies, price controls, state provision and regulation, the
@@ -130,6 +140,11 @@ by investigating mergers and anti-competitive agreements; detailed knowledge of 
 Privatisation, regulation and deregulation each have arguments for and against; one risk the specification
 names is **regulatory capture**, when a regulator comes to serve the interests of the firms it regulates.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-market-mechanism-market-failure-and-government-intervention--03-max-rent.webp" width="900" height="677" alt="Supply and demand diagram for the invented rental market. Equilibrium is a rent of 20 and 300 homes. A maximum rent of 15 below equilibrium leaves quantity demanded at 350 and quantity supplied at 200, a shortage of 150 homes." loading="lazy">
+  <figcaption>A maximum price below equilibrium creates a shortage of 150 homes.</figcaption>
+</figure>
+
 ## Step 5: test for government failure
 
 Government failure occurs "when government intervention in the economy leads to a misallocation of resources".
@@ -147,6 +162,11 @@ Apply each to the cement tax:
 The specification's key point: "even when there is market failure, government intervention will not necessarily
 improve economic welfare." A strong conclusion compares the welfare loss from the failure with the likely cost of
 the government's mistakes.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-market-mechanism-market-failure-and-government-intervention--04-failure.webp" width="900" height="712" alt="Four boxes applying the sources of government failure to the cement tax: inadequate information about the true external cost, conflicting objectives such as cheap housebuilding, administrative costs of measuring emissions and collecting the tax, and unintended consequences such as production moving to a country with weaker rules." loading="lazy">
+  <figcaption>Each source of government failure applied to the cement tax.</figcaption>
+</figure>
 
 ## Common errors
 

@@ -100,6 +100,11 @@ In a stable community, predator and prey numbers **rise and fall in cycles**. Th
 When you interpret a graph, say which population peaks first, describe the **time lag**, and explain each
 change with a cause. The predator line is usually lower because there are fewer predators than prey.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-organisation-of-an-ecosystem--01-predator-prey-cycle.webp" width="900" height="600" alt="A graph of population size against time with two wavy lines. The prey line peaks first and the predator line peaks later, with a time lag marked between the two peaks. The predator line is lower than the prey line. Text below reads prey rise, predators rise later, prey fall, predators fall later, then the cycle repeats." loading="lazy">
+  <figcaption>Prey numbers peak before predator numbers, and the predator line is usually lower.</figcaption>
+</figure>
+
 ## How materials are cycled
 
 Many different materials cycle through the **abiotic and biotic components** of an ecosystem. All materials in

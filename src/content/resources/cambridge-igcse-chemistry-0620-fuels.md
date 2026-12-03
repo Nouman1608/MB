@@ -100,6 +100,11 @@ Fuel oil and lubricating oil have overlapping boiling ranges, and textbook diagr
 
 **Bitumen** is used for roads because it is very viscous and does not flow at road temperatures; **lubricating oil** is viscous enough to stay on moving parts. Linking the use to the property is a good way to remember the bottom of the column.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-fuels--01-fractionating-column.webp" width="900" height="720" alt="A fractionating column with eight fractions from top to bottom and their uses: refinery gas for heating and cooking, gasoline or petrol for cars, naphtha as chemical feedstock, kerosene or paraffin for jet fuel, diesel oil or gas oil for diesel engines, fuel oil for ships and home heating, lubricating oil for lubricants waxes and polishes, bitumen for making roads. The top is coolest with the shortest chains, lowest boiling point, most volatile and least viscous; the bottom is hottest with the longest chains, highest boiling point, least volatile and most viscous. Heated petroleum vapour enters at the bottom." loading="lazy">
+  <figcaption>The eight fractions of petroleum, top to bottom, with their uses and the trend in chain length, boiling point, volatility and viscosity.</figcaption>
+</figure>
+
 ## Worked example 1: applying the trend
 
 *Three fractions, X, Y and Z, are drawn off a fractionating column. X has the lowest boiling range, Z the highest. Which fraction is collected highest in the column, which is the most viscous, and which evaporates most readily at room temperature? Explain one of your choices.*

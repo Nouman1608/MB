@@ -77,6 +77,11 @@ WHILE SystemOn = TRUE DO
 ENDWHILE
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-automated-systems--01-control-loop.webp" width="900" height="475" alt="A loop. A sensor measures a physical quantity, an analogue-to-digital converter changes the reading to digital, the microprocessor compares it with the stored value and decides, and an actuator carries out the action on the environment. The sensor then measures again, which is feedback." loading="lazy">
+  <figcaption>Sensor, microprocessor and actuator work as a loop: the sensor measures the result of the actuator's action again (feedback).</figcaption>
+</figure>
+
 ## Matching sensor and actuator to a scenario
 
 | Scenario | Sensor | Action by actuator |

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 742" width="900" height="742" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="742" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Precision and accuracy are different</text>
+
+<text x="60" y="124" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Precise but inaccurate</text>
+<text x="390" y="124" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start"></text>
+<text x="60" y="146" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">close together, but away from the true value</text>
+<line x1="60" y1="184" x2="840" y2="184" stroke="#9c8f6e" stroke-width="3" stroke-linecap="round"/>
+<line x1="450" y1="156" x2="450" y2="214" stroke="#1e2a44" stroke-width="3" stroke-dasharray="6 6"/>
+<circle cx="290" cy="184" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="312" cy="184" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="334" cy="184" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="356" cy="184" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="378" cy="184" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="60" y="254" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Accurate on average but imprecise</text>
+<text x="460" y="254" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start"></text>
+<text x="60" y="276" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">widely spread around the true value</text>
+<line x1="60" y1="314" x2="840" y2="314" stroke="#9c8f6e" stroke-width="3" stroke-linecap="round"/>
+<line x1="450" y1="286" x2="450" y2="344" stroke="#1e2a44" stroke-width="3" stroke-dasharray="6 6"/>
+<circle cx="190" cy="314" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="262" cy="314" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="440" cy="314" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="520" cy="314" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="610" cy="314" r="9" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="60" y="384" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Precise and accurate</text>
+<text x="390" y="384" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start"></text>
+<text x="60" y="406" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">close together, around the true value</text>
+<line x1="60" y1="444" x2="840" y2="444" stroke="#9c8f6e" stroke-width="3" stroke-linecap="round"/>
+<line x1="450" y1="416" x2="450" y2="474" stroke="#1e2a44" stroke-width="3" stroke-dasharray="6 6"/>
+<circle cx="410" cy="444" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="430" cy="444" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="450" cy="444" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="470" cy="444" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="490" cy="444" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="450" y="490" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">true or accepted value</text>
+<rect x="60" y="550" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="586" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Precision: how close repeated results are to each other. The range is a quick measure.</text><text x="80" y="616" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Accuracy: how close a result is to the true value, judged with the percentage error.</text><text x="80" y="646" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">percentage error = (experimental − accepted) ÷ accepted × 100</text><text x="80" y="676" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Close-together results are precise; do not call them "accurate" unless they match the true value.</text>
+</svg>

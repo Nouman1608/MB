@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 693" width="900" height="693" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="693" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Alpha-particle scattering</text>
+
+<rect x="440" y="130" width="20" height="340" rx="0" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="450" y="118" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">thin gold foil</text>
+<rect x="50" y="200" width="90" height="160" rx="8" fill="#dfe5e8" stroke="#1e2a44" stroke-width="3"/>
+<text x="95" y="275" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">alpha</text>
+<text x="95" y="295" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">source</text>
+<line x1="150" y1="330" x2="790" y2="330" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="150" y1="375" x2="790" y2="375" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="150" y1="420" x2="790" y2="420" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<path d="M150 225 L395 225 Q448 222 470 190 L585 120" fill="none" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<path d="M150 262 L426 262 Q440 266 432 278 L255 322" fill="none" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<circle cx="450" cy="262" r="7" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="478" y="268" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">nucleus</text>
+<rect x="800" y="305" width="46" height="135" rx="6" fill="#c3ccd1" stroke="#1e2a44" stroke-width="3"/>
+<text x="823" y="462" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">movable</text>
+<text x="823" y="480" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">detector</text>
+<text x="540" y="316" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">most pass straight through</text>
+<text x="604" y="132" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">a few deflected through large angles</text>
+<text x="170" y="252" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">very few bounce back</text>
+<text x="60" y="150" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start" font-style="italic">all in a vacuum</text>
+<rect x="60" y="505" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="541" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">What each observation shows</text><text x="80" y="571" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Most pass straight through: the atom is mostly empty space and the nucleus is very small.</text><text x="80" y="601" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A few deflected through large angles: the nucleus is positively charged (repels alpha particles).</text><text x="80" y="631" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Very few bounce back: the nucleus contains most of the mass.</text>
+</svg>

@@ -38,6 +38,11 @@ Worked examples and explanations are in the [1.03 study guide](/resources/ocr-gc
 
 Inside any bracket, the whole order starts again.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-combining-arithmetic-operations--01-order-of-operations.webp" width="900" height="610" alt="A list in priority order: 1 brackets, innermost first, including fraction bars and root signs; 2 powers, roots and reciprocals; 3 multiplication and division, equal priority, left to right; 4 addition and subtraction, equal priority, left to right. Inside any bracket the whole order starts again." loading="lazy">
+  <figcaption>Brackets first, then powers and roots, then × and ÷, then + and −. Equal-priority operations go left to right.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning | Example |

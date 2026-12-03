@@ -1,0 +1,21 @@
+{
+ "page": "oxfordaqa-igcse-biology-9201-photosynthesis-revision-notes",
+ "placements": [
+  {
+   "src": "https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-photosynthesis--01-equation.webp",
+   "after": "## Equations"
+  },
+  {
+   "src": "https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-photosynthesis--02-greenhouse-day.webp",
+   "after": "## Over a day in a closed greenhouse"
+  },
+  {
+   "src": "https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-photosynthesis--03-uses-of-glucose.webp",
+   "after": "## Uses of glucose"
+  },
+  {
+   "src": "https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-photosynthesis--04-gas-syringe-rate.webp",
+   "after": "## Required practical: rate of photosynthesis"
+  }
+ ]
+}

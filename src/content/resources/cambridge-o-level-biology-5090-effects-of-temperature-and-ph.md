@@ -106,6 +106,11 @@ The syllabus names four ideas. A full explanation uses all of them.
 
 **At low temperature:** the rate is low because molecules have little kinetic energy and effective collisions are rare. The enzyme is not denatured, so warming it restores activity.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-effects-of-temperature-and-ph--01-temperature-curve.webp" width="900" height="560" alt="A graph of rate of reaction against temperature. The curve rises to a peak marked optimum, then falls. Below the optimum the rate rises because there is more kinetic energy and more effective collisions. Above the optimum the rate falls because the shape of the active site changes and the enzyme is denatured." loading="lazy">
+  <figcaption>Rate rises with temperature to the optimum, then falls as the enzyme is denatured.</figcaption>
+</figure>
+
 ## Explaining the pH effect
 
 - Each enzyme has an **optimum pH** at which its active site has the right shape for the substrate to fit.

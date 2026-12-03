@@ -47,6 +47,11 @@ Learning the four words is easy; showing them in a context is the skill. Suppose
 
 The functions are linked in a cycle. Control produces information that feeds the next round of planning. A manager who plans carefully but never checks results has no way to correct mistakes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-management--01-four-functions.webp" width="900" height="429" alt="A cycle of the four management functions: plan, organise, direct and control, with a one-line meaning for each. Results from control feed the next plan." loading="lazy">
+  <figcaption>The four functions form a cycle: control produces the results that feed the next plan.</figcaption>
+</figure>
+
 ## Fayol and Mintzberg compared
 
 Both describe what managers do, but from opposite directions.

@@ -1,0 +1,21 @@
+{
+  "page": "ocr-a-level-physics-h556-nature-of-quantities-revision-notes",
+  "placements": [
+    {
+      "src": "https://img.marlbridge.com/ocr-a-level-physics-h556-nature-of-quantities--01-scalars-and-vectors.webp",
+      "after": "## Examples to quote"
+    },
+    {
+      "src": "https://img.marlbridge.com/ocr-a-level-physics-h556-nature-of-quantities--02-walker-tip-to-tail.webp",
+      "after": "## Adding two vectors"
+    },
+    {
+      "src": "https://img.marlbridge.com/ocr-a-level-physics-h556-nature-of-quantities--03-change-in-velocity.webp",
+      "after": "## Subtracting vectors"
+    },
+    {
+      "src": "https://img.marlbridge.com/ocr-a-level-physics-h556-nature-of-quantities--04-resolving-components.webp",
+      "after": "## Resolving"
+    }
+  ]
+}

@@ -81,6 +81,11 @@ H - C - C - C - C - H
 
 The empirical formula is **CH₂**. If the relative molecular mass is 56, then the molecular formula is found by dividing: the empirical formula mass is 12 + 2 = 14, and 56 / 14 = 4, so the molecular formula is (CH₂)₄ = **C₄H₈**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-organic-chemistry-introduction--01-formula-types.webp" width="900" height="662" alt="A table of the five types of formula for propene, an alkene, and butane, an alkane. Empirical: CH2 and C2H5. Molecular: C3H6 and C4H10. General: CnH2n and CnH2n+2. Structural: CH2=CHCH3 and CH3CH2CH2CH3. Displayed formulae show every atom and bond: propene has a C=C double bond between the first two carbons with two hydrogens on the first, one on the second and three on the third; butane has four carbons in a row each with two hydrogens above and below, and a hydrogen at each end. Every carbon has 4 bonds. Drawing rules: carbon 4 bonds, hydrogen 1, oxygen 2, halogen 1." loading="lazy">
+  <figcaption>The five types of formula, for propene (alkene) and butane (alkane).</figcaption>
+</figure>
+
 ## Homologous series, functional groups and isomerism (4.3)
 
 A **homologous series** is a family of organic compounds with the **same functional group** and the **same general formula**, with similar chemical properties, and a gradual trend in physical properties (such as boiling point). Neighbouring members differ by one CH₂.

@@ -51,6 +51,11 @@ Carbon: atomic number 6, structure **2,4**. Four outer electrons → shares all 
 | Melting point | very high | very high |
 | Typical use | cutting tools, drill tips | pencils, lubricant, electrodes |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-structure-and-bonding-of-carbon--01-diamond-graphite.webp" width="900" height="726" alt="Two cards compare diamond and graphite. Diamond: each carbon atom bonded to 4 others in a 3D giant lattice, with no delocalised electrons; it is very hard, does not conduct electricity, has a very high melting point and is used in cutting tools and drill tips. Graphite: each carbon atom bonded to 3 others in flat layers of hexagons, with weak forces and no covalent bonds between layers and one delocalised electron per atom; it is soft and slippery, conducts electricity and heat, has a very high melting point and is used in pencils, lubricant and electrodes." loading="lazy">
+  <figcaption>Diamond has four bonds per atom in a 3D lattice; graphite has three bonds per atom in layers.</figcaption>
+</figure>
+
 ## Explanation chains
 
 ```

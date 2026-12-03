@@ -120,7 +120,7 @@ const faq = faqNode(faqs);
       <RegionFeeCard />
 
       <h2 class="m-0 mb-4 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Group, one-to-one or IB: how they compare</h2>
-      <p class="m-0 mb-5 max-w-[62ch] text-small leading-relaxed text-ink-mute">A monthly group fee and a per-class one-to-one fee are not directly comparable: one covers {PRICING_TERMS.classFormat.group.split(',')[1]?.trim() ?? 'three classes a week'} for a month, the other is one hour.</p>
+      <p class="m-0 mb-5 max-w-measure text-small leading-relaxed text-ink-mute">A monthly group fee and a per-class one-to-one fee are not directly comparable: one covers {PRICING_TERMS.classFormat.group.split(',')[1]?.trim() ?? 'three classes a week'} for a month, the other is one hour.</p>
       <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Comparison table, scrolls sideways on small screens">
         <table class="w-full min-w-[720px] border-collapse text-small leading-snug">
           <caption class="sr-only">How group classes, one-to-one classes and IB tuition are priced and run</caption>
@@ -184,23 +184,23 @@ const faq = faqNode(faqs);
       </div>
       <button type="button" hidden data-region-toggle="group-fee-table" aria-controls="group-fee-table" aria-expanded="true" class={toggleBtn}>See all regions</button>
       {REGION_PRICING.some(isIndicative) && (
-        <p class="m-0 mt-4 max-w-[62ch] text-label text-ink-mute">Rows marked "{PRICE_STATUS_LABEL.confirmed}" are not currency conversions. {INDICATIVE_NOTE} {GROUP_RATE_NOTE}</p>
+        <p class="m-0 mt-4 max-w-measure text-label text-ink-mute">Rows marked "{PRICE_STATUS_LABEL.confirmed}" are not currency conversions. {INDICATIVE_NOTE} {GROUP_RATE_NOTE}</p>
       )}
-      <p class="m-0 mt-6 max-w-[62ch] text-small leading-relaxed text-ink-mute">
+      <p class="m-0 mt-6 max-w-measure text-small leading-relaxed text-ink-mute">
         Don't see your country? {PRICING_TERMS.unsupportedRegionNote}
       </p>
-      <p class="m-0 mt-3 max-w-[62ch] text-small leading-relaxed text-ink-mute">
+      <p class="m-0 mt-3 max-w-measure text-small leading-relaxed text-ink-mute">
         Class times, boards taught and fees for families outside Pakistan are set out on the
         {' '}<a href="/international-tutoring/" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">international online tutoring page</a>.
       </p>
-      <p class="m-0 mt-3 max-w-[62ch] text-label text-ink-mute">Pricing last verified {PRICING_LAST_VERIFIED}, the most recent of the dates given in each section of this page. Group fees set by Marlbridge were last confirmed {PRICING_VERIFIED_DATE}; the Malaysia and Singapore group fees were set {D550_SET_DATE}. {PRICING_TERMS.notPermanentNote}</p>
+      <p class="m-0 mt-3 max-w-measure text-label text-ink-mute">Pricing last verified {PRICING_LAST_VERIFIED}, the most recent of the dates given in each section of this page. Group fees set by Marlbridge were last confirmed {PRICING_VERIFIED_DATE}; the Malaysia and Singapore group fees were set {D550_SET_DATE}. {PRICING_TERMS.notPermanentNote}</p>
     </Container>
   </Section>
 
   <Section surface="ivory" border>
     <Container>
       <h2 id="one-to-one-fees" class="m-0 mb-4 scroll-mt-24 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">One-to-one classes</h2>
-      <p class="m-0 mb-6 max-w-[62ch] text-small leading-relaxed text-ink-mute">
+      <p class="m-0 mb-6 max-w-measure text-small leading-relaxed text-ink-mute">
         One-to-one tuition is priced per class rather than per subject per month. The multi-subject and sibling discounts above do not apply to one-to-one classes. AP courses, OCR courses, and OxfordAQA Islamiyat and Pakistan Studies, are one-to-one only at their own fee: <a href="#one-to-one-only" class="underline decoration-teal-500 underline-offset-2">see below</a>.
       </p>
       <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
@@ -228,13 +228,13 @@ const faq = faqNode(faqs);
       </div>
       <button type="button" hidden data-region-toggle="one-to-one-fee-table" aria-controls="one-to-one-fee-table" aria-expanded="true" class={toggleBtn}>See all regions</button>
       <p class="m-0 mt-6 text-label text-ink-mute">{ONE_TO_ONE_TERMS.deliveryMode}</p>
-      <p class="m-0 mt-3 max-w-[62ch] text-label text-ink-mute">{ONE_TO_ONE_TERMS.conversionNote} {ONE_TO_ONE_RATE_NOTE}</p>
-      <p class="m-0 mt-3 max-w-[62ch] text-label text-ink-mute">Pakistan one-to-one fee last confirmed {ONE_TO_ONE_TERMS.verifiedDate}; US dollar one-to-one fee set {ONE_TO_ONE_TERMS.usdVerifiedDate}; Europe, Malaysia and Singapore one-to-one fees set {D550_SET_DATE}. {ONE_TO_ONE_TERMS.notPermanentNote}</p>
+      <p class="m-0 mt-3 max-w-measure text-label text-ink-mute">{ONE_TO_ONE_TERMS.conversionNote} {ONE_TO_ONE_RATE_NOTE}</p>
+      <p class="m-0 mt-3 max-w-measure text-label text-ink-mute">Pakistan one-to-one fee last confirmed {ONE_TO_ONE_TERMS.verifiedDate}; US dollar one-to-one fee set {ONE_TO_ONE_TERMS.usdVerifiedDate}; Europe, Malaysia and Singapore one-to-one fees set {D550_SET_DATE}. {ONE_TO_ONE_TERMS.notPermanentNote}</p>
 
       {/* Pricing-clarity round (29 Nov 2026): monthly examples so a per-class fee can be set beside a monthly group fee.
           Every amount is ONE_TO_ONE_PRICING x the class count (oneToOneMonthlyTotal); nothing is typed in. */}
       <h3 id="one-to-one-monthly" class="m-0 mb-3 mt-10 scroll-mt-24 text-large font-semibold leading-snug text-navy-800">One-to-one: sample monthly totals</h3>
-      <p class="m-0 mb-5 max-w-[62ch] text-small leading-relaxed text-ink-mute">{ONE_TO_ONE_SAMPLE_NOTE}</p>
+      <p class="m-0 mb-5 max-w-measure text-small leading-relaxed text-ink-mute">{ONE_TO_ONE_SAMPLE_NOTE}</p>
       <div class="overflow-x-auto" tabindex="0" role="group" aria-label="Table, scrolls sideways on small screens">
         <table id="one-to-one-monthly-table" data-region-table class="w-full min-w-[680px] border-collapse text-small">
           <caption class="sr-only">Sample monthly totals for one-to-one classes, by region: the per-class fee times the number of classes</caption>
@@ -269,14 +269,14 @@ const faq = faqNode(faqs);
         </table>
       </div>
       <button type="button" hidden data-region-toggle="one-to-one-monthly-table" aria-controls="one-to-one-monthly-table" aria-expanded="true" class={toggleBtn}>See all regions</button>
-      <p class="m-0 mt-3 max-w-[62ch] text-label text-ink-mute">Each total is the per-class fee in the table above times the number of classes. A total built from an indicative fee is indicative too. The multi-subject and sibling discounts do not apply to one-to-one classes.</p>
+      <p class="m-0 mt-3 max-w-measure text-label text-ink-mute">Each total is the per-class fee in the table above times the number of classes. A total built from an indicative fee is indicative too. The multi-subject and sibling discounts do not apply to one-to-one classes.</p>
     </Container>
   </Section>
 
   <Section surface="white" border>
     <Container>
       <h2 id="ib-fees" class="m-0 mb-4 scroll-mt-24 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">IB tuition</h2>
-      <p class="m-0 mb-6 max-w-[62ch] text-small leading-relaxed text-ink-mute">
+      <p class="m-0 mb-6 max-w-measure text-small leading-relaxed text-ink-mute">
         IB (Middle Years Programme and Diploma Programme) is priced differently from the rest of the site above: per class rather than per subject per month, and one-to-one only. The multi-subject and sibling discounts below do not apply to IB tuition.
       </p>
       <div class="mb-2 max-w-[420px] rounded-sm border border-rule bg-white p-6">
@@ -312,7 +312,7 @@ const faq = faqNode(faqs);
         </table>
       </div>
       <button type="button" hidden data-region-toggle="ib-fee-table" aria-controls="ib-fee-table" aria-expanded="true" class={toggleBtn}>See all regions</button>
-      <p class="m-0 mt-3 max-w-[62ch] text-label text-ink-mute">{IB_PRICING.unsupportedRegionNote} {IB_RATE_NOTE}</p>
+      <p class="m-0 mt-3 max-w-measure text-label text-ink-mute">{IB_PRICING.unsupportedRegionNote} {IB_RATE_NOTE}</p>
       <p class="m-0 mt-3 text-label text-ink-mute">Pakistan and US dollar IB fees last confirmed {IB_PRICING.verifiedDate}; Europe, Malaysia and Singapore IB fees set {D550_SET_DATE}.</p>
     </Container>
   </Section>
@@ -321,7 +321,7 @@ const faq = faqNode(faqs);
   <Section surface="white" border>
     <Container>
       <h2 id="one-to-one-only" class="m-0 mb-4 scroll-mt-24 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">AP®, OCR, and OxfordAQA Islamiyat and Pakistan Studies</h2>
-      <p class="m-0 mb-6 max-w-[62ch] text-small leading-relaxed text-ink-mute">
+      <p class="m-0 mb-6 max-w-measure text-small leading-relaxed text-ink-mute">
         These courses are taught one-to-one only, charged per class. There is no group option for them, and the multi-subject and sibling discounts do not apply.
       </p>
       <div class="mb-2 max-w-[420px] rounded-sm border border-rule bg-white p-6">
@@ -351,8 +351,8 @@ const faq = faqNode(faqs);
         </table>
       </div>
       <button type="button" hidden data-region-toggle="one-to-one-only-fee-table" aria-controls="one-to-one-only-fee-table" aria-expanded="true" class={toggleBtn}>See all regions</button>
-      <p class="m-0 mt-3 max-w-[62ch] text-label text-ink-mute">AP® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this website.</p>
-      <p class="m-0 mt-3 max-w-[62ch] text-label text-ink-mute">The Pakistan, Europe, Malaysia, Singapore and US dollar fees are set by Marlbridge. The other amounts are indicative conversions of the Pakistan fee; the exact fee is confirmed in writing before any payment. {ONE_TO_ONE_ONLY_RATE_NOTE}</p>
+      <p class="m-0 mt-3 max-w-measure text-label text-ink-mute">AP® is a trademark registered by the College Board, which is not affiliated with, and does not endorse, this website.</p>
+      <p class="m-0 mt-3 max-w-measure text-label text-ink-mute">The Pakistan, Europe, Malaysia, Singapore and US dollar fees are set by Marlbridge. The other amounts are indicative conversions of the Pakistan fee; the exact fee is confirmed in writing before any payment. {ONE_TO_ONE_ONLY_RATE_NOTE}</p>
       <p class="m-0 mt-3 text-label text-ink-mute">Pakistan and US dollar fees last confirmed {ONE_TO_ONE_ONLY_PRICING.verifiedDate}; Europe, Malaysia and Singapore fees set {D550_SET_DATE}.</p>
     </Container>
   </Section>
@@ -360,7 +360,7 @@ const faq = faqNode(faqs);
   <Section surface="white" border>
     <Container>
       <h2 class="m-0 mb-2 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Discounts and trial</h2>
-      <p class="m-0 mb-6 max-w-[62ch] text-small leading-relaxed text-ink-mute">The multi-subject and sibling discounts below combine if you qualify for both (added together, not applied one after the other) and apply to group classes only.</p>
+      <p class="m-0 mb-6 max-w-measure text-small leading-relaxed text-ink-mute">The multi-subject and sibling discounts below combine if you qualify for both (added together, not applied one after the other) and apply to group classes only.</p>
       <ul class="m-0 grid list-none gap-5 p-0 sm:grid-cols-3">
         <li class="m-0 rounded-sm border border-rule bg-white p-6">
           <p class="m-0 mb-2 mb-label text-teal-700">Multi-subject</p>
@@ -375,7 +375,7 @@ const faq = faqNode(faqs);
           <p class="m-0 text-body text-ink">{PRICING_TERMS.freeTrial}</p>
         </li>
       </ul>
-      <p class="m-0 mt-6 max-w-[62ch] text-small leading-relaxed text-ink-mute">
+      <p class="m-0 mt-6 max-w-measure text-small leading-relaxed text-ink-mute">
         <strong class="font-semibold text-ink">Qualify for both?</strong> The two discounts add together rather than applying one after the other. For example, {example.subjectCount} subjects in {example.region} at {formatFee(example.perSubject, example.currency)} {example.currency}/subject/month is {formatFee(example.beforeDiscount, example.currency)} {example.currency}/month before any discount. With both discounts ({combinedPercent}% combined), that becomes {formatFee(example.afterDiscount, example.currency)} {example.currency}/month.
       </p>
     </Container>

@@ -78,6 +78,11 @@ The central bank raises interest rates. Saving in pounds now earns more, so fore
 
 The quantity traded is unchanged because the curves moved by equal amounts in opposite directions, but the rate moved further than with one shift. Say which curve moves, which way and why, before stating the new rate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-exchange-rates--01-market-for-pounds.webp" width="900" height="661" alt="Supply and demand diagram for pounds with exchange rate on the vertical axis. The demand curve shifts right from D to D1, so the exchange rate rises and the pound appreciates. Side notes give the opposite case, where supply of pounds shifts right and the pound depreciates." loading="lazy">
+  <figcaption>Demand for pounds shifting right raises the exchange rate; supply shifting right lowers it.</figcaption>
+</figure>
+
 ## Calculating currency conversion
 
 The rule is simple: multiply to go from pounds into the other currency, divide to go back into pounds. Two harder versions appear in questions.

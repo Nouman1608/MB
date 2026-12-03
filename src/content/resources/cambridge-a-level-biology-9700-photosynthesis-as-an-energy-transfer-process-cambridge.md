@@ -114,6 +114,11 @@ In both, photoactivation of chlorophyll happens, electrons release energy along 
 
 In the stroma, **rubisco** fixes CO₂ by combining it with RuBP (5C), giving two GP (3C). GP is **reduced** to TP using reduced NADP and ATP; this is the step where energy from the light-dependent stage enters organic molecules. Most TP is used to **regenerate RuBP**, a step that uses ATP. The rest leaves the cycle: TP is used to make carbohydrates, lipids and amino acids, and GP is used to make some amino acids.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-photosynthesis-as-an-energy-transfer-process-cambridge--01-calvin-cycle-outline.webp" width="900" height="561" alt="Cycle diagram of the Calvin cycle in the stroma. Fixation: rubisco combines carbon dioxide with RuBP, a five-carbon compound, to give two GP, which are three-carbon compounds. Reduction: GP is reduced to TP, a three-carbon compound, using reduced NADP and ATP. Regeneration: RuBP is regenerated from TP using ATP, completing the cycle. Intermediates are used for amino acids from GP, and carbohydrates, lipids and amino acids from TP." loading="lazy">
+  <figcaption>The Calvin cycle: fixation, reduction and regeneration.</figcaption>
+</figure>
+
 ## Worked example 2: predicting the effect of a block
 
 *A chloroplast suspension is photosynthesising in bright light. The light is switched off. Predict and explain the changes in GP and RuBP over the next minute.*

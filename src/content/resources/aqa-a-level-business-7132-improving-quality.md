@@ -116,6 +116,11 @@ Penhallow Appliances makes 20,000 kettles a month. At present it relies on end-o
 
 **Saving** = £17,400 − £15,820 = **£1,580 a month**. The saving looks small, but it leaves out the lost sales and reputation damage from 70 fewer customers receiving faulty kettles each month, and the improved morale of staff who take responsibility for quality. The case also depends on the figures being right: if the defect rate fell only to 3%, the saving would be smaller. The £10,000 is also a recurring cost, so the business must be sure the improvement lasts.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-improving-quality--01-control-vs-assurance-cost.webp" width="900" height="543" alt="Table comparing monthly quality costs for 20,000 kettles. Quality control: inspection £8,000, rework £5,400, faulty kettles reaching customers £4,000, total £17,400. Quality assurance: prevention £10,000, inspection £3,000, rework £1,620, faulty kettles reaching customers £1,200, total £15,820." loading="lazy">
+  <figcaption>Quality control compared with quality assurance: monthly cost for 20,000 kettles.</figcaption>
+</figure>
+
 ## Quality in services
 
 Services are produced and consumed at the same moment, so a fault cannot be inspected out before the customer sees it. Quality control after the event is therefore weak in services, and quality assurance matters more. A hotel cannot "recall" a rude welcome. It must instead prevent the problem through recruitment, training, clear service standards, and well-designed processes such as quick check-in. Feedback from guests, reviews and mystery shoppers shows where the standard slips. Technology can help, for example by tracking waiting times, but staff attitude remains central.

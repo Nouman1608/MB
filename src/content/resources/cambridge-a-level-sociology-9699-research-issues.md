@@ -100,6 +100,11 @@ Bias is any systematic distortion that pushes findings away from the truth. The 
 
 **Trade-offs.** The concepts often pull against each other. Standardising a method raises reliability but may lower validity, because fixed questions can miss what matters to respondents. Covert observation can raise validity, because people act naturally, but it breaks informed consent. Small qualitative samples give depth but weak representativeness. Strong answers name the trade-off rather than treating any method as simply "good" or "bad".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-research-issues--01-five-concepts.webp" width="900" height="610" alt="Five concepts and their trade-offs. A table with columns Concept, Improved by, Trade-off. Validity; Rapport, natural settings, triangulation; Often lowers reliability and representativeness. Reliability; Standardised questions, pilot studies, coding frames; Fixed questions may lower validity. Objectivity; Standardisation, peer review, declaring values; Some argue full objectivity is impossible. Representativeness; Good frame, random or stratified sample, high response; Large samples usually mean less depth. Ethics; Consent, anonymity, overt methods; Overt methods may cause the Hawthorne effect. Valid means true; reliable means repeatable. A method can be reliable but invalid." loading="lazy">
+  <figcaption>Five concepts for judging research, what improves each and the trade-off.</figcaption>
+</figure>
+
 ## Worked example: applying 2.3 to a scenario
 
 *Scenario (practice): A researcher funded by a mobile phone company uses an online questionnaire, advertised on social media, to study how much time teenagers spend on their phones and whether it affects their schoolwork.*

@@ -90,6 +90,11 @@ A mark scheme for an estimate accepts a range of answers, but only when the assu
 
 Two traps. **Charge is not a base quantity**: the coulomb is derived, 1 C = 1 A s, because current is the base quantity. **Temperature in S.I. is in kelvin**: a temperature in °C must be converted (T/K = θ/°C + 273) before it goes into an equation such as pV = nRT, although a temperature *difference* is the same size in K and °C.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-physical-quantities-and-units--01-base-units.webp" width="900" height="672" alt="The six S.I. base quantities and units: mass in kilograms, length in metres, time in seconds, current in amperes, temperature in kelvin and amount of substance in moles. Two traps are flagged: charge is derived (1 C = 1 A s) and temperatures must be in kelvin, T/K = θ/°C + 273." loading="lazy">
+  <figcaption>Six base units; charge is derived, and temperatures go into equations in kelvin.</figcaption>
+</figure>
+
 ## Derived units (2.1.2(b)-(c))
 
 Every other unit is a product of powers of base units, found from a defining equation. Work from the simplest equation that contains the quantity.
@@ -120,6 +125,11 @@ units of G = (kg m s⁻²)(m²) / (kg × kg)
 
 The same method gives the base units of any constant: make it the subject, substitute base units, then collect the powers of each base unit separately.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-physical-quantities-and-units--02-derived-unit-chain.webp" width="900" height="572" alt="A chain of derived units with their defining equations and base units: newton kg m s⁻² from F = ma, joule kg m² s⁻² from W = Fx, watt kg m² s⁻³ from P = W/t, volt kg m² s⁻³ A⁻¹ from V = W/Q and ohm kg m² s⁻³ A⁻² from R = V/I. The worked example finds the units of G as m³ kg⁻¹ s⁻²." loading="lazy">
+  <figcaption>Each derived unit follows from a defining equation written in base units.</figcaption>
+</figure>
+
 ## Homogeneity (2.1.2(d))
 
 An equation is **homogeneous** when every term has the same base units. A correct physical equation must be homogeneous. A homogeneous equation can still be wrong, because pure numbers such as ½ or 2π have no units and are invisible to the check.
@@ -141,6 +151,11 @@ A student suggests that the energy E stored in a stretched spring is E = kx, whe
 
 kx has base units kg s⁻² × m = kg m s⁻², which is a force, not an energy (kg m² s⁻²). The equation is not homogeneous, so it is wrong. The correct form, E = ½kx², has units kg s⁻² × m² = kg m² s⁻²; the check confirms the power of x but cannot confirm the ½.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-physical-quantities-and-units--03-homogeneity-check.webp" width="900" height="612" alt="Two homogeneity checks of the energy stored in a spring. E = kx has base units kg m s⁻², which is a force, so it is not homogeneous and is wrong. E = ½kx² has base units kg m² s⁻², matching energy, so it is homogeneous; the check cannot confirm the ½." loading="lazy">
+  <figcaption>An equation must be homogeneous, but homogeneity alone does not prove it correct.</figcaption>
+</figure>
+
 ## Prefixes (2.1.2(e))
 
 | Prefix | Symbol | Factor | Prefix | Symbol | Factor |
@@ -161,6 +176,11 @@ A prefix belongs to the unit it is attached to, and a power on the unit applies 
 ```
 
 Upper and lower case matter: m is milli, M is mega; mm is millimetre, Mm would be megametre.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-physical-quantities-and-units--04-prefix-ladder.webp" width="900" height="557" alt="The ten S.I. prefixes in order of size: pico 10⁻¹², nano 10⁻⁹, micro 10⁻⁶, milli 10⁻³, centi 10⁻², deci 10⁻¹, kilo 10³, mega 10⁶, giga 10⁹ and tera 10¹². Worked conversions show that a power on the unit applies to the prefix as well, such as 0.20 mm² = 2.0 × 10⁻⁷ m²." loading="lazy">
+  <figcaption>A prefix belongs to its unit, so a power on the unit applies to the prefix too.</figcaption>
+</figure>
 
 ## Labelling axes and table columns (2.1.2(f))
 

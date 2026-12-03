@@ -95,6 +95,11 @@ The two variables `HeaterOn` and `WindowOpen` are sent to the heater and the win
 
 A light sensor on a lamp post measures the light level. When the level falls below a set value, the microprocessor signals a switch (actuator) to turn the lamp on. In the morning the level rises above a second value and the lamp is turned off. A motion sensor can be added so that the lamp brightens only when someone is nearby, which saves energy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-automated-systems--01-control-loop.webp" width="900" height="540" alt="A loop diagram. A sensor sends a reading to the microprocessor, which compares it with the stored value and sends a signal to the actuator if action is needed. The actuator carries out the action. A dashed arrow returns from the actuator to the sensor, showing that the sensor measures the effect and the loop repeats." loading="lazy">
+  <figcaption>An automated system works in a loop: sense, process, act, then sense again.</figcaption>
+</figure>
+
 ## Scenarios in the syllabus
 
 Be ready to apply the three parts to each scenario.

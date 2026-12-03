@@ -73,6 +73,11 @@ A student weighs 0.20 g of magnesium ribbon on a two-decimal-place balance by di
 3. The temperature change dominates. A thermometer reading to 0.1 °C (±0.05 °C per reading, ±0.10 °C for the change) gives 0.10 ÷ 6.0 × 100 = 1.7%.
 4. Using more magnesium in the same volume of acid would raise ΔT and reduce both percentages. Increasing the measured quantity is often the better improvement.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-2-2--01-apparatus-uncertainty.webp" width="900" height="607" alt="Three bars of percentage uncertainty: mass of 0.20 g by difference on a two-decimal-place balance is 5.0 per cent; a 6.0 degree temperature change on a thermometer with 1 degree divisions is 16.7 per cent; the same change on a thermometer reading to 0.1 degrees is 1.7 per cent. The temperature change dominates." loading="lazy">
+  <figcaption>The measurement with the largest percentage uncertainty is the one to improve.</figcaption>
+</figure>
+
 ## Heating: matching the heat source, statement (b)
 
 - **Water bath.** Cannot exceed about 100 °C and heats evenly: warming test-tubes in qualitative tests, or gentle heating of low-boiling organic liquids.
@@ -115,6 +120,11 @@ A student finds the concentration of a sodium hydroxide solution by titrating it
 
 State the direction of change in the reading *and* the answer.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-2-2--02-titration-step-effects.webp" width="900" height="710" alt="A table of seven titration and standard-solution steps, the reason for each, and the effect if it is missed: rinsing the burette with water makes the titre too large, an unrinsed pipette makes it too small, rinsing the conical flask with analyte makes it too large, drips and bubbles change the reading, parallax gives a systematic error, lost washings make the standard too dilute, and not inverting gives non-concordant titres." loading="lazy">
+  <figcaption>Know the reason for each step and which way its omission moves the titre.</figcaption>
+</figure>
+
 ## Preparation and purification: statements (d)(ii), (d)(iv), (g), (h) and (i)
 
 **Setting up glassware.** The specification asks for glassware set up "using retort stand and clamps". Clamp the flask neck and the condenser. Never heat a sealed system: a reflux condenser stays open at the top.
@@ -128,6 +138,11 @@ State the direction of change in the reading *and* the answer.
 ## Electrochemical cells, statement (j)
 
 A cell needs two half-cells, a **salt bridge** (lets ions move to complete the circuit; a wire would set up extra electrode reactions) and a **high-resistance voltmeter** (draws almost no current, so the reading is the cell potential). Clean metal electrodes with emery paper first.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-2-2--03-electrochemical-cell.webp" width="900" height="667" alt="Two half-cells, each a metal electrode in a beaker of solution, joined by a salt bridge shown as an inverted U dipping into both solutions. The electrodes are connected by wires through a high-resistance voltmeter at the top." loading="lazy">
+  <figcaption>A salt bridge completes the circuit and a high-resistance voltmeter reads the cell potential.</figcaption>
+</figure>
 
 ## Rates by two methods, statement (l)
 
@@ -145,6 +160,11 @@ Marble chips react with hydrochloric acid in an open flask on a balance. Carbon 
 2. Mean rate over the first 30 s = 0.24 ÷ 30 = **0.0080 g s⁻¹**.
 3. From 60 s to 90 s: 0.14 g ÷ 30 s = 0.0047 g s⁻¹. The rate falls as the acid is used up.
 4. Cotton wool in the neck stops acid spray, which would exaggerate the mass loss.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-2-2--04-mass-loss-rate.webp" width="900" height="632" alt="Graph of the mass of a flask against time falling from 152.40 g at 0 s to 152.16 g at 30 s, 151.98 g at 60 s and 151.84 g at 90 s. The first 30 s lose 0.24 g, a rate of 0.0080 g per second; from 60 to 90 s the flask loses 0.14 g, a rate of 0.0047 g per second, so the rate falls." loading="lazy">
+  <figcaption>The curve flattens as the acid is used up, so the rate falls.</figcaption>
+</figure>
 
 ## Handling hazardous substances, statement (k)
 

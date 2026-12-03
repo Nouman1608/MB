@@ -139,6 +139,11 @@ V = 52.0 − 40.0 = 12.0 cm³
 The syllabus specifies a solid **which sinks**. A floating solid would not be fully submerged, so
 the rise in level would not equal its whole volume.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-density--01-displacement-method.webp" width="900" height="624" alt="Three steps for the density of an irregular solid that sinks: find its dry mass m on an electronic balance, read the liquid level V1 in a measuring cylinder, then lower the stone on a thread and read the higher level V2. The rise V2 minus V1 is the volume, and density is m divided by V." loading="lazy">
+  <figcaption>Displacement method: the rise in the liquid level is the volume of the stone.</figcaption>
+</figure>
+
 ## Calculations that go beyond ρ = m ÷ V
 
 **Mass of air in a room.** A room measures 5.0 m × 4.0 m × 3.0 m; air has density 1.2 kg/m³.

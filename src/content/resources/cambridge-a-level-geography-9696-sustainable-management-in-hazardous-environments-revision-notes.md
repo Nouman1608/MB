@@ -64,6 +64,11 @@ A case study of some of the problems of sustainable management of a hazardous en
 - **Sendai priorities:** understand risk; strengthen governance; invest in risk reduction for resilience; enhance preparedness and build back better.
 - **Four tests:** effective, affordable, fair, resilient.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-sustainable-management-in-hazardous-environments--01-hazard-frameworks.webp" width="900" height="480" alt="The disaster management cycle as four stages in a loop: mitigation, preparedness, response and recovery. Beside it, three approaches: modify the event, modify vulnerability and modify the loss. Four tests for any solution: effective, affordable, fair and resilient." loading="lazy">
+  <figcaption>The disaster management cycle, the three approaches and the four tests for judging a solution.</figcaption>
+</figure>
+
 ## Case study 1: Montserrat
 
 - Soufrière Hills volcano erupting from July 1995.

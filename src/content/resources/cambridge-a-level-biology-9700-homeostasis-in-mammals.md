@@ -124,6 +124,11 @@ If glucose appears in urine, the blood glucose concentration was so high that th
 
 When blood water potential rises, the reverse happens: less ADH, aquaporins are taken back into vesicles, and a large volume of dilute urine forms.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-homeostasis-in-mammals--01-osmoregulation-adh.webp" width="900" height="650" alt="Two columns of five steps each. When blood water potential falls: osmoreceptors in the hypothalamus are stimulated; the posterior pituitary releases more ADH; aquaporins are inserted into collecting duct membranes; more water is reabsorbed by osmosis; a small volume of concentrated urine is produced. When blood water potential rises: osmoreceptors are less stimulated; less ADH is released; aquaporins are removed into vesicles; less water is reabsorbed; a large volume of dilute urine is produced." loading="lazy">
+  <figcaption>ADH adjusts water reabsorption in the collecting duct to match blood water potential.</figcaption>
+</figure>
+
 ## Glucagon as an example of cell signalling
 
 Glucagon is a peptide hormone and cannot cross the cell surface membrane. In a liver cell:

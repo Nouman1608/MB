@@ -49,6 +49,11 @@ An ethical framework sets out in advance the standards an accountant must meet, 
 
 **Choosing the principle.** Ask what went wrong at the centre of the situation. A dishonest figure points to integrity. A decision swayed by a relationship or by pressure points to objectivity. A mistake through lack of skill or care points to competence and due care. Information passed on points to confidentiality. Breaking the law or damaging trust in accountants points to professional behaviour. A single situation can breach more than one principle; give a separate reason for each.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-ethical-considerations--01-five-principles.webp" width="900" height="607" alt="The five fundamental principles of ethics for accountants. Integrity: being honest and straightforward; spot it when a figure or record is knowingly false. Objectivity: not letting bias, conflicts of interest or pressure override judgement; spot it when a decision is swayed by a relationship, bias or pressure. Professional competence and due care: having the knowledge and skill needed and working carefully; spot it when work is done without the right knowledge or proper care. Confidentiality: not disclosing or using work information unless there is a legal or professional duty; spot it when private information is passed on or misused. Professional behaviour: obeying laws and regulations and avoiding conduct that discredits the profession; spot it when the law is broken or the profession is brought into disrepute. One situation can breach several principles, so give a separate reason for each." loading="lazy">
+  <figcaption>The five principles, what each requires and the clue that points to each in a case.</figcaption>
+</figure>
+
 ## Five quick cases
 
 | Situation | Principle most clearly at risk | Reason |

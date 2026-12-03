@@ -119,6 +119,11 @@ From the completed diagram: number reading A = 20 + 6 + 4 + 6 = 36; number readi
 
 Write the region values in the diagram, not just in the working, when asked to complete it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-representation-pictorial-diagrammatic--01-three-set-venn.webp" width="900" height="688" alt="A three-circle Venn diagram of 80 people and newspapers A, B and C. A only 20, B only 12, C only 15, A and B only 6, B and C only 5, A and C only 4, all three 6, and none 12 outside the circles. Readers of A total 36, readers of B total 29, and 15 read exactly two papers." loading="lazy">
+  <figcaption>Solving 62 + 3x = 80 gives x = 6 reading all three papers, so B only is 12; the eight regions add to 80.</figcaption>
+</figure>
+
 ## Stem-and-leaf with three-digit data
 
 For values such as 142 g, the stem is the first two digits and the leaf is the last digit.

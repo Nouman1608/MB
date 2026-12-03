@@ -1,0 +1,25 @@
+<!-- Figures for ib-dp-computer-science-2014-dp-computer-science-2027-a3-normalisation. Upload the .webp files to https://img.marlbridge.com/ and paste each block after the heading shown. -->
+
+<!-- place after: ## Why normalise? The three anomalies -->
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a3-normalisation--01-three-anomalies.webp" width="900" height="658" alt="The flat student and course table with the repeated 10B and Mr Shah cells shaded, and the Ceramics course row shaded. Three cards explain the update anomaly (change every 10B row), the insertion anomaly (a new drama course cannot be added until a student enrols) and the deletion anomaly (deleting Lina Park removes the only record of Ceramics)." loading="lazy">
+  <figcaption>Repeating facts in one table causes update, insertion and deletion anomalies.</figcaption>
+</figure>
+
+<!-- place after: ## The key idea: functional dependency -->
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a3-normalisation--02-functional-dependencies.webp" width="900" height="592" alt="Dependency diagram: StudentID determines StudentName and FormGroup; FormGroup determines FormTutor; CourseCode determines CourseTitle and Teacher; the pair StudentID and CourseCode together determine Grade." loading="lazy">
+  <figcaption>The functional dependencies in the student and course table.</figcaption>
+</figure>
+
+<!-- place after: ## Second normal form (2NF) -->
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a3-normalisation--03-second-normal-form.webp" width="900" height="624" alt="The 1NF table with composite key StudentID and CourseCode is split into three tables: Student (StudentID, StudentName, FormGroup, FormTutor), Course (CourseCode, CourseTitle, Teacher) and Enrolment (StudentID, CourseCode, Grade), whose key fields are also foreign keys." loading="lazy">
+  <figcaption>2NF: each group of attributes moves to a table keyed by what it depends on.</figcaption>
+</figure>
+
+<!-- place after: ## Third normal form (3NF) -->
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a3-normalisation--04-third-normal-form.webp" width="900" height="696" alt="Final 3NF design of four tables: Form (FormGroup, FormTutor), Student (StudentID, StudentName, FormGroup), Enrolment (StudentID, CourseCode, Grade) and Course (CourseCode, CourseTitle, Teacher), linked by foreign keys. Changing a tutor is one update, a new course can be inserted before anyone enrols, and deleting an enrolment leaves the course." loading="lazy">
+  <figcaption>3NF removes the transitive dependency by moving FormTutor into its own Form table.</figcaption>
+</figure>

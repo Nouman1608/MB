@@ -80,6 +80,11 @@ relative light intensity ∝ 1 ÷ d²
 
 At twice the distance, the intensity is a quarter. At three times the distance, it is a ninth.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-investigation-of-limiting-factors--01-light-intensity-distance.webp" width="900" height="584" alt="Graph of relative light intensity against distance d from the lamp, following intensity proportional to one divided by d squared. The curve falls steeply: at distance 1 the intensity is 1, at twice the distance it is a quarter, and at three times the distance it is a ninth." loading="lazy">
+  <figcaption>Relative light intensity falls as 1 divided by the distance squared.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

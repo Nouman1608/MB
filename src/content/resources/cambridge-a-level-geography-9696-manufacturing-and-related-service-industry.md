@@ -69,6 +69,11 @@ Localised materials are found only in some places (ore, coal); ubiquitous materi
 
 *Evaluation:* the index assumes transport cost depends only on weight and distance. In practice cost per tonne-km falls with distance and varies by mode; break-of-bulk points such as ports can be cheaper than either the material site or the market, which is why many steelworks were built on coasts to receive imported ore.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-manufacturing-and-related-service-industry--01-material-index-lq.webp" width="900" height="560" alt="Two scales each divided at 1. Material index, weight of localised materials divided by weight of product: below 1 locate near the market, above 1 locate near the materials. Location quotient, percentage of a region’s jobs in an industry divided by the percentage of national jobs in that industry: below 1 the industry is under-represented in the region, above 1 it is concentrated in the region." loading="lazy">
+  <figcaption>Material index and location quotient: what a value below or above 1 means.</figcaption>
+</figure>
+
 ## The ten factors: points beyond definitions
 
 - **Land:** large, flat, cheap sites with room to expand; greenfield sites are often on the urban edge, while brownfield sites reuse old industrial land.

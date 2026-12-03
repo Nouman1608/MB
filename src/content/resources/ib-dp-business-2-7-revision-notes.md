@@ -72,6 +72,11 @@ Employers stronger: high unemployment, large stocks, work can move or be automat
 | Lockout | Employer | High | Lost output | Both sides harmed |
 | Closure | Employer | Final | Very high | Capacity and reputation lost |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-2-7--01-escalation-ladder.webp" width="900" height="805" alt="Escalation ladder with four steps. Step 1: collective bargaining for both sides. Step 2: employees work-to-rule, employer changes of contract. Step 3: employees strike action, employer threats of redundancies. Step 4: employer lockouts or closure. Below, conciliation and arbitration settle a current dispute, while participation and industrial democracy, no-strike agreements and single-union agreements prevent future disputes." loading="lazy">
+  <figcaption>Employee and employer approaches rise in pressure, and cost, step by step; resolution methods settle or prevent disputes.</figcaption>
+</figure>
+
 ## Resolution methods
 
 * **Conciliation**: helps the sides agree; nothing imposed. Best when both still want a deal.

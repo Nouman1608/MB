@@ -62,6 +62,11 @@ supply cut → storm weakens.
 
 **Season:** late summer and early autumn, when seas are warmest.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-tropical-cyclones-5014-2027--01-formation-conditions-and-chain.webp" width="900" height="586" alt="Three conditions for a tropical cyclone: latitude 5 to 30 degrees north or south, sea temperature at least 27 degrees Celsius, ocean depth at least 60 metres. Energy chain: warm sea, evaporation, moist air rises, condensation releases heat, lower pressure, more air drawn in, spiral due to the Earth's rotation, eye at the centre." loading="lazy">
+  <figcaption>Three formation conditions (5 to 30, 27, 60) and the energy chain that drives a tropical cyclone.</figcaption>
+</figure>
+
 ## Ten impacts, sorted by cause
 
 | Cause | Impacts |

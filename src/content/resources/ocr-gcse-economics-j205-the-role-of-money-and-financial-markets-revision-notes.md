@@ -70,6 +70,11 @@ Recall notes for section 2.8 of OCR GCSE (9-1) Economics (J205, Version 2.0, Jun
 
 **Bank or building society?** Both take deposits and lend. A bank is owned by shareholders and aims at profit; a building society is owned by its members and can return surpluses as better rates.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-the-role-of-money-and-financial-markets--01-four-jobs.webp" width="900" height="527" alt="Table of the four jobs of the financial sector: payments, linking savers and borrowers, funding big purchases and sharing risk, each with what it does and the main institution, plus a note that a building society is owned by its members." loading="lazy">
+  <figcaption>The financial sector handles payments, links savers and borrowers, funds big purchases and shares risk.</figcaption>
+</figure>
+
 ## Importance: quick evaluation grid
 
 | Group | Benefits | Risks or limits |

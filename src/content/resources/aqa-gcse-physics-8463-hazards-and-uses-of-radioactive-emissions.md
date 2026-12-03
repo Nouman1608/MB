@@ -92,6 +92,11 @@ corrected count-rate  = 25.5 − 0.70 = 24.8 counts/s
 If you skip the correction, a half-life read from the data comes out too long, because the count-rate
 never falls below the background level.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-hazards-and-uses-of-radioactive-emissions--01-background-radiation.webp" width="900" height="620" alt="Background radiation comes from natural sources, rocks including radon gas and cosmic rays from space, and man-made sources, fallout from nuclear weapons testing and from nuclear accidents. Location changes the dose, for example granite areas release more radon and high altitude has less air to absorb cosmic rays. Occupation also changes it, for airline crew, radiographers, nuclear power workers and miners." loading="lazy">
+  <figcaption>Background radiation: natural and man-made sources, and the location and occupation factors that change the dose.</figcaption>
+</figure>
+
 ## 4.4.3.2 Different half-lives
 
 Radioactive isotopes have a **very wide range of half-lives**, from fractions of a second to billions of

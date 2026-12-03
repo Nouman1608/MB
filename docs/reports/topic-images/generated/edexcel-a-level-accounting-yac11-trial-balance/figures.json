@@ -1,0 +1,38 @@
+[
+ {
+  "file": "edexcel-a-level-accounting-yac11-trial-balance--01-bank-account-to-column.webp",
+  "width": 900,
+  "height": 585,
+  "after": "## Step 1: balance each ledger account",
+  "alt": "The bank account of Corrin Print for March 2026. Debits: balance b/d 2,640, trade receivables 6,310, revenue 1,420 and balance c/d 670; credits: trade payables 4,980, wages 3,750, drawings 900 and rent 1,410; each side totals 11,040. The balance b/d of 670 sits on the credit side, an overdraft, so it goes in the credit column of the trial balance.",
+  "caption": "The side of the balance b/d decides the trial balance column.",
+  "bytes": 102996
+ },
+ {
+  "file": "edexcel-a-level-accounting-yac11-trial-balance--02-column-rules.webp",
+  "width": 900,
+  "height": 753,
+  "after": "## Step 2: put each balance in the right column",
+  "alt": "Two columns. Debit: assets, expenses, drawings, sales returns, carriage inwards and outwards, opening inventory. Credit: liabilities, income, capital, purchases returns, allowance for irrecoverable debts, provision for depreciation, rent and commission received, bank overdraft. Closing inventory is not in the trial balance.",
+  "caption": "Debit and credit columns, with the items that cause most errors.",
+  "bytes": 129958
+ },
+ {
+  "file": "edexcel-a-level-accounting-yac11-trial-balance--03-redraft-trial-balance.webp",
+  "width": 900,
+  "height": 707,
+  "after": "## Worked example 1: redrafting a trial balance",
+  "alt": "Six misplaced items in the Harlow Cycle Repairs draft trial balance: closing inventory 5,100 removed, sales returns 1,300 moved to debit, and purchases returns 900, allowance for irrecoverable debts 400, bank overdraft 1,750 and discount received 280 moved to credit. The draft totals of 185,760 and 176,600 become 178,630 on both sides.",
+  "caption": "Six corrections turn a trial balance that does not agree into one that does.",
+  "bytes": 115504
+ },
+ {
+  "file": "edexcel-a-level-accounting-yac11-trial-balance--04-what-it-proves.webp",
+  "width": 900,
+  "height": 703,
+  "after": "## 1.2.2 What a trial balance does and does not prove",
+  "alt": "What a trial balance does: checks the arithmetic of double entry, lists balances ready for the statements and shows that an error exists. What it cannot do: five limitations, including that some errors leave it agreeing, it does not locate errors, it is not a financial statement, it is drawn up before year-end adjustments and it covers one date only.",
+  "caption": "An agreeing trial balance checks the arithmetic, nothing more.",
+  "bytes": 129318
+ }
+]

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 602" width="900" height="602" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="602" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Worked example: min-max scaling</text>
+
+<text x="450" y="100" font-size="18" font-weight="700" fill="#4a5568" text-anchor="middle">Floor areas 50, 80, 120, 200 m²:  scaled = (x − min) ÷ (max − min)</text>
+<text x="620" y="150" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">Before: floor area in m²</text>
+<line x1="90" y1="200" x2="810" y2="200" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="90" cy="200" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="90" y="176" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">50</text>
+<circle cx="234" cy="200" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="234" y="176" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">80</text>
+<circle cx="426" cy="200" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="426" y="176" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">120</text>
+<circle cx="810" cy="200" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="810" y="176" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">200</text>
+<text x="620" y="290" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">After: scaled to 0 to 1</text>
+<line x1="90" y1="340" x2="810" y2="340" stroke="#2e6b62" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="90" cy="340" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="90" y="372" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">0</text>
+<line x1="90" y1="212" x2="90" y2="328" stroke="#4a5568" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="234" cy="340" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="234" y="372" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">0.2</text>
+<line x1="234" y1="212" x2="234" y2="328" stroke="#4a5568" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="426.24" cy="340" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="426.24" y="372" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">0.467</text>
+<line x1="426" y1="212" x2="426.24" y2="328" stroke="#4a5568" stroke-width="2" marker-end="url(#ah)"/>
+<circle cx="810" cy="340" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="810" y="372" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">1</text>
+<line x1="810" y1="212" x2="810" y2="328" stroke="#4a5568" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="60" y="410" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="446" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">min = 50, max = 200, max − min = 150.</text><text x="80" y="476" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">50 → 0.   80 → (80 − 50) ÷ 150 = 0.2.   120 → (120 − 50) ÷ 150 = 0.467 (3 s.f.).   200 → 1.</text><text x="80" y="506" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Features on very different scales can distort learning; scaling evens them out.</text><text x="80" y="536" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">"Normalisation" here is scaling, unrelated to database normalisation in A.3.</text>
+</svg>

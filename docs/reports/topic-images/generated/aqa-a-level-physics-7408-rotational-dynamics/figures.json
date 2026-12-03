@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-physics-7408-rotational-dynamics--01-rotation-graphs.webp",
+  "width": 900,
+  "height": 620,
+  "after": "## 3.11.1.3 Rotational motion and graphs",
+  "alt": "Left: graph of angular velocity ω against time t for uniform angular acceleration, a straight line from ω₁ to ω₂. Its gradient is the angular acceleration α and the area beneath it is the angular displacement θ. Right: graph of angular displacement θ against time; a curve whose gradient at any point, found from a tangent, is the angular velocity ω.",
+  "caption": "On an ω–t graph the gradient is α and the area is θ; on a θ–t graph the gradient is ω.",
+  "bytes": 56248
+ }
+]

@@ -200,7 +200,7 @@ const jsonLd = [...siteGraph(), webPageNode(path, fullTitle, description)];
         <div class="mx-auto max-w-[var(--container-site)]">
           {eyebrow && <p class="m-0 mb-3 mb-label text-teal-700">{eyebrow}</p>}
           {heading && <h1 class="m-0 mb-4 max-w-[26ch] text-[clamp(26px,3.6vw,40px)] font-semibold leading-[1.16] text-navy-900">{heading}</h1>}
-          {lead && <p class="m-0 max-w-[62ch] text-body leading-[1.65] text-ink-mute">{lead}</p>}
+          {lead && <p class="m-0 max-w-measure text-body leading-[1.65] text-ink-mute">{lead}</p>}
         </div>
       </section>
     )}

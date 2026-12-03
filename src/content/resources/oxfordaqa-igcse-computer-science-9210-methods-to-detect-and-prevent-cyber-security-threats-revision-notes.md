@@ -110,6 +110,11 @@ Patches and new versions are downloaded and installed automatically. They **fix 
 | A brute-force attack on a login page | Limit on attempts; CAPTCHA |
 | A short or default password | Strong password rules |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-methods-to-detect-and-prevent-cyber-security-threats--01-five-security-measures.webp" width="900" height="704" alt="A table of the five measures. Biometric measures check who the person is and address weak passwords and stolen devices. Password systems check who the person is and address unauthorised access. CAPTCHA tells humans from bots and addresses automated attacks and spam. Email confirmation confirms identity and the email address, showing the user controls the address. Automatic software updates fix vulnerabilities and address unpatched software." loading="lazy">
+  <figcaption>Match each measure to the job it does and the threat it addresses.</figcaption>
+</figure>
+
 ## Worked answers
 
 **Explain how CAPTCHA reduces spam. [2 marks]** It gives a test that a person can pass but a program cannot easily pass,

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Reconciling marginal and absorption profit</text>
+
+<line x1="60" y1="390" x2="840" y2="390" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="60" y="416" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start" font-style="italic">Axis starts at 140,000</text>
+<rect x="90" y="232.2857142857143" width="130" height="157.7142857142857" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="155" y="222.2857142857143" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">163,000</text>
+<text x="155" y="440" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Marginal costing</text>
+<text x="155" y="460" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">profit</text>
+<rect x="280" y="160.2857142857143" width="130" height="72" rx="4" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="345" y="150.2857142857143" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">+10,500</text>
+<text x="345" y="440" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Add fixed overhead</text>
+<text x="345" y="460" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">in closing</text>
+<text x="345" y="480" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">inventory</text>
+<rect x="470" y="160.2857142857143" width="130" height="154.28571428571425" rx="4" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="535" y="150.2857142857143" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">−22,500</text>
+<text x="535" y="440" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Less fixed</text>
+<text x="535" y="460" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">overhead in</text>
+<text x="535" y="480" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">opening inventory</text>
+<rect x="660" y="314.57142857142856" width="130" height="75.42857142857144" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="725" y="304.57142857142856" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">151,000</text>
+<text x="725" y="440" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Absorption costing</text>
+<text x="725" y="460" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">profit</text>
+<text x="450" y="108" font-size="18" font-weight="700" fill="#4a5568" text-anchor="middle">Kelsall Boards: from marginal to absorption profit ($)</text>
+<rect x="50" y="520" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Closing 700 × 15 = 10,500 is carried forward; opening 1,500 × 15 = 22,500 is released.</text><text x="70" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Inventory fell by 800 units, so absorption profit is 800 × 15 = 12,000 lower.</text><text x="70" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Start from one profit and adjust only for fixed overhead in inventory.</text>
+</svg>

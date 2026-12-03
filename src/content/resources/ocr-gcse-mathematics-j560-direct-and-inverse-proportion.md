@@ -61,6 +61,11 @@ Table R:  x  1   2   3        y/x: 5, 3.5, 3        neither
 
 Table R increases steadily, but it starts at 5, not 0, so y is not proportional to x. A straight-line graph of a direct proportion passes through the origin.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-direct-and-inverse-proportion--01-direct-inverse-graphs.webp" width="900" height="600" alt="Two graphs. Direct proportion y = kx is a straight line through the origin, and the ratio y over x is constant. Inverse proportion y = k over x is a curve that falls as x increases; dashed rectangles from the axes to two points on the curve have equal area, so the product xy is constant." loading="lazy">
+  <figcaption>Direct proportion: y = kx, so y/x is constant. Inverse proportion: y = k/x, so xy is constant.</figcaption>
+</figure>
+
 ## Direct proportion in context
 
 ### Equality of ratios and the unitary method

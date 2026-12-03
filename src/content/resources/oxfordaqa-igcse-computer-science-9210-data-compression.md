@@ -105,6 +105,11 @@ Bits needed:
 - Uncompressed in 7-bit ASCII: 6 characters × 7 bits = **42 bits**.
 - Bits saved: 42 - 9 = **33 bits**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-data-compression--01-huffman-tree-mamal.webp" width="900" height="658" alt="A Huffman tree for the word MAMMAL. The characters have frequencies M 3, A 2 and L 1. L and A are joined to make a node of 3, then M and that node are joined to make the root of 6. Left branches are 0 and right branches are 1, giving the codes M = 0, L = 10 and A = 11. Compressed size is 3 times 1 plus 2 times 2 plus 1 times 2, which is 9 bits. Uncompressed in 7-bit ASCII it is 6 times 7, which is 42 bits, so 33 bits are saved." loading="lazy">
+  <figcaption>The two lowest frequencies are joined each time; frequent characters end up with the shortest codes.</figcaption>
+</figure>
+
 ### Worked example 2: MISSISSIPPI
 
 The word has 11 characters.
@@ -191,6 +196,11 @@ The specification gives an example: the row 0000011100000011 becomes **5 0 3 1 6
 
 For a bitmap, the question may give several rows. Encode **each row separately**, as in the specification's wording
 "the frequency and value pairs for each row".
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-data-compression--02-run-length-encoding.webp" width="900" height="544" alt="The 16-bit row 0000011100000011 is split into runs: five 0s, three 1s, six 0s and two 1s. Each run becomes a frequency and data pair: 5 0, 3 1, 6 0 and 2 1. The row is stored as 5 0 3 1 6 0 2 1, eight numbers instead of 16 separate bits." loading="lazy">
+  <figcaption>Run length encoding stores each run as a frequency/data pair, so long runs shrink well.</figcaption>
+</figure>
 
 ### Decoding
 

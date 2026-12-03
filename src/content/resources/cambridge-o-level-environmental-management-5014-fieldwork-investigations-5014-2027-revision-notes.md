@@ -53,6 +53,11 @@ anomalies → conclusion → evaluate.**
 | Anomaly | A result that does not fit the pattern; give a reason, exclude or repeat |
 | Conclusion | Answers the aim with data; says if the hypothesis is supported |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-fieldwork-investigations-5014-2027--01-investigation-cycle.webp" width="900" height="638" alt="Ten steps of a fieldwork investigation in two rows: aim, hypothesis, plan, variables, collect with repeats and replicates, then record, analyse, anomalies, conclusion and evaluate." loading="lazy">
+  <figcaption>The investigation cycle in ten steps, with a one-line reminder for each.</figcaption>
+</figure>
+
 ## Sampling strategies (5.4.2-5.4.3)
 
 | | Random | Systematic |

@@ -57,6 +57,11 @@ Symmetry                                  ⁿCᵣ = ⁿCₙ₋ᵣ
 
 Gaps rule: k objects in a line create **k + 1 gaps** (including both ends).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-permutations-and-combinations--01-restriction-toolkit.webp" width="900" height="670" alt="Three panels. Must be together: glue two objects into one block, arrange the blocks, then multiply by the internal arrangements. No two adjacent: arrange the other objects first, then choose gaps; k objects in a line create k plus 1 gaps including both ends, shown with four objects and five gaps. Add or multiply: multiply for successive stages that happen together, add for mutually exclusive cases." loading="lazy">
+  <figcaption>Glue for &quot;together&quot;, use the k + 1 gaps for &quot;not adjacent&quot;, multiply for stages and add for exclusive cases.</figcaption>
+</figure>
+
 ## Add or multiply?
 
 - **Multiply** for successive stages that happen together: choose the men **and** choose the women.

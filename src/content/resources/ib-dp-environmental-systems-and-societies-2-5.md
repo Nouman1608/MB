@@ -112,6 +112,11 @@ have developed. Because inland dunes are older, the zonation in space records su
 5. **Carr woodland:** water-tolerant trees such as alder and willow, moving towards drier woodland if
    the ground continues to build up.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-2-5--01-two-seres.webp" width="900" height="580" alt="Two rows of stages. Psammosere, sand dune succession: embryo dunes with sea couch grass, yellow dunes with marram, grey dunes with mosses, lichens and flowering plants, dune slacks in wet hollows, then heath or woodland; going inland the pH falls and organic matter rises. Hydrosere, succession in fresh water: open water, sediment build-up, reed swamp, fen or marsh, then carr woodland with alder and willow." loading="lazy">
+  <figcaption>A psammosere and a hydrosere each pass through a sequence of stages from pioneers towards woodland.</figcaption>
+</figure>
+
 ## How succession works
 
 - **Facilitation:** early species change conditions in ways that allow later species to establish

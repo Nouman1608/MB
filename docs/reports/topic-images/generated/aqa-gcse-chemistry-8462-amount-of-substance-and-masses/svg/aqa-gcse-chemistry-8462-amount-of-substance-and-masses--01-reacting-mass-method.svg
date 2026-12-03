@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 652" width="900" height="652" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="652" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Reacting mass method (Higher tier only)</text>
+
+<rect x="50" y="100" width="800" height="78" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="86" cy="139" r="20" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="86" y="146" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="122" y="133.9" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Write and check the balanced</text>
+<text x="122" y="156" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">equation</text>
+<text x="470" y="144.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Mg + 2HCl → MgCl<tspan font-size="75%" baseline-shift="-22%">2</tspan> + H<tspan font-size="75%" baseline-shift="-22%">2</tspan></text>
+<line x1="86" y1="181" x2="86" y2="203" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="50" y="206" width="800" height="78" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<circle cx="86" cy="245" r="20" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="86" y="252" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="122" y="239.89999999999998" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">Moles of the known substance =</text>
+<text x="122" y="262" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">mass ÷ M<tspan font-size="75%" baseline-shift="-22%">r</tspan></text>
+<text x="470" y="250.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">6.0 ÷ 24 = 0.25 mol Mg</text>
+<line x1="86" y1="287" x2="86" y2="309" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="50" y="312" width="800" height="78" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="86" cy="351" r="20" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="86" y="358" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="122" y="345.9" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">Use the equation ratio to get</text>
+<text x="122" y="368" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">moles of the wanted substance</text>
+<text x="470" y="345.9" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Mg : MgCl<tspan font-size="75%" baseline-shift="-22%">2</tspan> = 1 : 1</text>
+<text x="470" y="368" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">so 0.25 mol MgCl<tspan font-size="75%" baseline-shift="-22%">2</tspan></text>
+<line x1="86" y1="393" x2="86" y2="415" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="50" y="418" width="800" height="78" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<circle cx="86" cy="457" r="20" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="86" y="464" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="122" y="451.9" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Mass of the wanted substance =</text>
+<text x="122" y="474" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">moles × M<tspan font-size="75%" baseline-shift="-22%">r</tspan></text>
+<text x="470" y="462.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">0.25 × 95 = 23.8 g MgCl<tspan font-size="75%" baseline-shift="-22%">2</tspan></text>
+<rect x="50" y="520" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Worked example: the mass of magnesium chloride made from 6.0 g of magnesium.</text><text x="70" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Convert to moles, use the ratio, convert back to mass.</text>
+</svg>

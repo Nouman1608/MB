@@ -72,6 +72,11 @@ Cube surface area to volume ratio: 1 cm cube is 6 : 1, 2 cm cube is 3 : 1, 3 cm 
 - Plants are supported by turgor pressure. If cells lose water, the plant wilts.
 - The cellulose wall stops a plant cell from bursting.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-diffusion-and-osmosis--01-osmosis-cells.webp" width="900" height="401" alt="A box labelled cell in a solution has three arrows leading to three outcomes. Surroundings with a higher water potential than the cell, such as pure water or a dilute solution: water moves in, a plant cell becomes turgid and an animal cell swells and may burst. Surroundings with the same water potential: no net movement of water, and no change to plant or animal cells. Surroundings with a lower water potential, such as a concentrated solution: water moves out, a plant cell becomes flaccid and then plasmolysed, and an animal cell shrinks." loading="lazy">
+  <figcaption>The direction of net water movement depends on the water potential outside the cell.</figcaption>
+</figure>
+
 ## Potato cylinder practical
 
 1. Cut cylinders of equal size and measure the start mass.

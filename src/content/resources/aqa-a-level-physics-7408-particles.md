@@ -100,6 +100,11 @@ In a **Feynman-style diagram**, time runs upwards; particle lines meet at vertic
 
 Only the weak interaction changes one quark flavour into another, and only the weak interaction involves neutrinos.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-particles--01-beta-minus-feynman.webp" width="900" height="650" alt="Feynman diagram with time running upwards. A neutron n enters at the bottom and a proton p leaves at the top. At the first vertex a W⁻ boson, drawn as a wavy line, is emitted. At the second vertex the W⁻ becomes an electron e⁻ and an electron antineutrino. The antineutrino arrow points towards the vertex. At quark level a down quark changes into an up quark." loading="lazy">
+  <figcaption>In β⁻ decay a neutron becomes a proton by emitting a W⁻ boson, which becomes an electron and an electron antineutrino; a down quark changes to an up quark.</figcaption>
+</figure>
+
 ## Classification
 
 Use a decision tree:

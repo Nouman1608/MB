@@ -132,6 +132,11 @@ Each measure tells a different story:
 
 A business can have a healthy gross margin but a poor operating margin if overheads are too high, or good operating profit but a poor result after paying heavy interest.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-setting-financial-objectives--01-three-levels-of-profit.webp" width="900" height="750" alt="Worked example of three levels of profit. Revenue £2,400,000 less cost of sales £1,440,000 gives gross profit £960,000, a 40 percent margin. Less operating expenses £720,000 gives operating profit £240,000, 10 percent. Less interest £40,000 gives profit before tax £200,000; tax at 20 percent is £40,000, leaving profit for the year of £160,000, 6.7 percent." loading="lazy">
+  <figcaption>Gross profit, operating profit and profit for the year, worked from revenue.</figcaption>
+</figure>
+
 ## Setting good financial objectives
 
 A good objective is specific, measurable and time-bound, and it considers:

@@ -149,6 +149,11 @@ dy/dx = 2ax − bx^(−2), at x = 1 : 2a − b = 4
 add            : 3a = 9  →  a = 3,  b = 2
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p1-differentiation--01-tangent-and-normal.webp" width="900" height="700" alt="The tangent of gradient 7 (y = 7x − 20) and the normal of gradient −1/7 (x + 7y − 60 = 0) to the curve y = x² − 4√x at the point (4, 8), drawn to equal scales and meeting at a right angle, with the four working steps listed alongside." loading="lazy">
+  <figcaption>The tangent and normal to y = x² − 4√x at x = 4: m = 7, tangent y = 7x − 20, normal x + 7y − 60 = 0.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Differentiating √x as ½x^(1/2) instead of ½x^(−1/2).

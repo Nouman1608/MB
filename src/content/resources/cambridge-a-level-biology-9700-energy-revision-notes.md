@@ -68,6 +68,11 @@ ATP is a short-term carrier, not a long-term store.
 
 **Why lipid is highest**: more hydrogen atoms per gram → more reduced NAD/FAD → more ATP by oxidative phosphorylation. Also needs more O₂, so lower RQ.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-energy--01-energy-values-and-rq.webp" width="900" height="604" alt="Two bar charts for carbohydrate, protein and lipid. Approximate energy per gram: carbohydrate 16 kilojoules, protein 17, lipid 39. Typical respiratory quotient: carbohydrate 1.0, protein 0.9, lipid 0.7. Lipid has the highest energy value because it has more hydrogen atoms per gram, giving more reduced NAD and FAD and more ATP, but it needs more oxygen so its RQ is lowest." loading="lazy">
+  <figcaption>Lipid releases most energy per gram and has the lowest RQ.</figcaption>
+</figure>
+
 ## RQ
 
 **Definition**: ratio of the number of molecules of CO₂ produced to the number of molecules of O₂ taken in, as a result of respiration.

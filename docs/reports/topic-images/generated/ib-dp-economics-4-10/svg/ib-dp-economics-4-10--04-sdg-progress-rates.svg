@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 678" width="900" height="678" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="678" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Progress towards the Sustainable Development Goals</text>
+
+<text x="450" y="100" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Open dot: 10 years ago. Filled dot: now.</text>
+<text x="50" y="135" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Primary school completion (Goal 4, quality education)</text>
+<line x1="210" y1="259" x2="650" y2="259" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="210" y="281" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">0%</text>
+<text x="320" y="281" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">25%</text>
+<text x="430" y="281" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">50%</text>
+<text x="540" y="281" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">75%</text>
+<text x="650" y="281" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">100%</text>
+<text x="196" y="177" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">Sundrel</text>
+<line x1="561.2" y1="171" x2="604.8" y2="171" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<circle cx="553.2" cy="171" r="8" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="614.8" cy="171" r="8" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="539.2" y="157" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">78</text>
+<text x="628.8" y="157" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">92</text>
+<text x="672" y="176" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="start">1.4 points a year</text>
+<text x="196" y="223" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">Varkos</text>
+<line x1="574.4000000000001" y1="217" x2="574" y2="217" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<circle cx="566.4000000000001" cy="217" r="8" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="584" cy="217" r="8" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="552.4000000000001" y="203" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">81</text>
+<text x="598" y="203" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">85</text>
+<text x="672" y="222" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">0.4 points a year</text>
+<text x="50" y="330" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Population with safely managed drinking water (Goal 6)</text>
+<line x1="210" y1="454" x2="650" y2="454" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="210" y="476" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">0%</text>
+<text x="320" y="476" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">25%</text>
+<text x="430" y="476" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">50%</text>
+<text x="540" y="476" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">75%</text>
+<text x="650" y="476" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">100%</text>
+<text x="196" y="372" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">Sundrel</text>
+<line x1="394" y1="366" x2="481.6" y2="366" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<circle cx="386" cy="366" r="8" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="491.6" cy="366" r="8" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="372" y="352" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">40</text>
+<text x="505.6" y="352" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">64</text>
+<text x="672" y="371" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="start">2.4 points a year</text>
+<text x="196" y="418" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">Varkos</text>
+<line x1="490.8" y1="412" x2="508" y2="412" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<circle cx="482.8" cy="412" r="8" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="518" cy="412" r="8" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="468.8" y="398" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">62</text>
+<text x="532" y="398" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">70</text>
+<text x="672" y="417" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">0.8 points a year</text>
+<rect x="50" y="520" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Compare change per year and allow for starting points, not just levels.</text><text x="70" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Sundrel started lower, has overtaken Varkos on schooling, but remains behind on water.</text><text x="70" y="616" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Indicators say nothing about the quality of schooling.</text>
+</svg>

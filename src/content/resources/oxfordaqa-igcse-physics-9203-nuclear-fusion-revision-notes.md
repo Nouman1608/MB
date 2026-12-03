@@ -68,6 +68,11 @@ These notes condense section 3.7.4 (Nuclear fusion) of the OxfordAQA Internation
 - ²₁H + ²₁H → ³₁H + Y: A = 4 − 3 = 1, Z = 2 − 1 = 1, so Y is a proton.
 - ³₂He + ³₂He → ⁴₂He + 2X: 6 − 4 = 2 and 4 − 2 = 2, shared between two particles, so each X is ¹₁H.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-nuclear-fusion--01-fusion-equation.webp" width="900" height="600" alt="The fusion of a hydrogen-2 nucleus and a hydrogen-3 nucleus to give a helium-4 nucleus and a neutron, drawn with protons and neutrons. The mass numbers balance, 2 plus 3 equals 4 plus 1, and the atomic numbers balance, 1 plus 1 equals 2 plus 0." loading="lazy">
+  <figcaption>In fusion the mass number and atomic number balance; the small decrease in actual mass becomes energy.</figcaption>
+</figure>
+
 ## Mass and energy: the key distinction
 
 | | Before fusion | After fusion |

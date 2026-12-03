@@ -56,6 +56,11 @@ f is continuous for x > 0 and changes sign, so the root lies in 2 < x < 3.
 
 Always state both values with their signs and write a conclusion sentence. The values alone earn only part of the credit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-numerical-solution-of-equations-cambridge-3--01-count-roots-two-graphs.webp" width="900" height="780" alt="Graphs of y equals x cubed and y equals 5x minus 1 meeting at three points, so x cubed minus 5x plus 1 equals 0 has three roots. A shaded band marks the root between 2 and 3, and another root is marked near 0.2016. The iteration x n plus 1 equals x n cubed plus 1 over 5 starting at 2 heads to about 0.2016, a different root." loading="lazy">
+  <figcaption>Sketching y = x³ and y = 5x − 1 shows three roots; the iteration (xₙ³ + 1)/5 from 2 reaches a different root, about 0.2016.</figcaption>
+</figure>
+
 ## Iteration and what it converges to
 
 Rearrange f(x) = 0 into x = F(x), then use xₙ₊₁ = F(xₙ). If the sequence converges to α, then α = F(α), so α is a root of the original equation.

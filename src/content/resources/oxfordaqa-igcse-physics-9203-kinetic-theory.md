@@ -90,6 +90,11 @@ With constant power, the **gradient** of a sloping section depends on the specif
 
 **Worked example 3 (latent heat from a graph).** A 200 W heater warms 0.50 kg of a solid. The graph is flat at the melting point for 400 s. Energy supplied during melting = P t = 200 × 400 = 80 000 J, so L_F = E ÷ m = 80 000 ÷ 0.50 = **1.6 × 10⁵ J/kg**. In practice some energy heats the surroundings, so this value is an overestimate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-kinetic-theory--01-heating-curve.webp" width="900" height="780" alt="Temperature-time graph for a substance heated at constant power. It rises as a solid, is flat at the melting point, rises as a liquid with a gentler slope, is flat for longer at the boiling point, then rises as a gas. Five numbered sections are described below the graph." loading="lazy">
+  <figcaption>The flat sections are changes of state, where energy overcomes forces between particles and the temperature stays constant.</figcaption>
+</figure>
+
 ## Required practical: cooling curves for stearic acid
 
 Stearic acid is melted in a boiling tube in hot water, then left to cool while its temperature is recorded at regular intervals. The curve falls quickly at first, levels off while the liquid freezes, then falls again as the solid cools.

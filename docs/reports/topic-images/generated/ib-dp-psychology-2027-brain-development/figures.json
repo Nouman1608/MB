@@ -1,0 +1,38 @@
+[
+ {
+  "file": "ib-dp-psychology-2027-brain-development--01-three-ideas.webp",
+  "width": 900,
+  "height": 572,
+  "after": "## Why brain development matters for the context",
+  "alt": "Three columns compare maturation (ordered change with age, mostly driven by genes), critical period (a limited window when experience is needed) and neuroplasticity (structure and function change with experience), each with its key question. A note explains that maturation sets a timetable, critical or sensitive periods say when experience matters most, and neuroplasticity shows how much change remains possible.",
+  "caption": "Keep maturation, critical periods and neuroplasticity separate and use each precisely.",
+  "bytes": 123470
+ },
+ {
+  "file": "ib-dp-psychology-2027-brain-development--02-maturation.webp",
+  "width": 900,
+  "height": 620,
+  "after": "## 1. Brain maturation",
+  "alt": "Three boxes name the processes of brain maturation: synaptogenesis, synaptic pruning and myelination. An arrow from sensory and motor areas, which mature earlier, leads to the prefrontal cortex, linked to planning, impulse control and judgement, which continues to mature into the early twenties. A note gives the worked example of a 7-year-old and a 16-year-old.",
+  "caption": "Regions mature at different rates; the prefrontal cortex continues into the early twenties.",
+  "bytes": 121656
+ },
+ {
+  "file": "ib-dp-psychology-2027-brain-development--03-critical-period-evidence.webp",
+  "width": 900,
+  "height": 882,
+  "after": "## 2. Critical periods",
+  "alt": "Definitions of critical period and sensitive period, followed by a table of evidence: Hubel and Wiesel kitten studies, the case of Genie, Johnson and Newport (1989) and the English and Romanian Adoptees study, each with what it found and its limit. A note concludes that evidence mostly supports sensitive periods rather than fixed deadlines.",
+  "caption": "Each piece of critical-period evidence comes with a limit: ethics, confounds or a spread of outcomes.",
+  "bytes": 212388
+ },
+ {
+  "file": "ib-dp-psychology-2027-brain-development--04-neuroplasticity-evidence.webp",
+  "width": 900,
+  "height": 776,
+  "after": "## 3. Neuroplasticity",
+  "alt": "A table of neuroplasticity evidence: Maguire et al. (2000) on London taxi drivers, Draganski et al. (2004) on learning to juggle, environmental enrichment in rats and recovery of language after early brain injury in children, each with its strength or caution. A note lists applications to development.",
+  "caption": "Experience changes the brain, but correlational and animal evidence needs caution.",
+  "bytes": 169902
+ }
+]

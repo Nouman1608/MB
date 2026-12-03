@@ -96,6 +96,11 @@ A 3D printer builds a solid object **layer by layer** from a digital design, for
 
 Digital sound data is converted to an analogue signal by a DAC and amplified. The varying current flows through a coil next to a magnet, making the coil and the attached cone vibrate. The vibrations create sound waves.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-input-and-output-devices--01-laser-printer.webp" width="900" height="640" alt="Six numbered steps for a laser printer. 1: the drum is given an electric charge. 2: a laser alters the charge on the drum to form the image of the page. 3: toner sticks to the charged image areas. 4: the toner is transferred to the paper. 5: the paper passes through a heated fuser, which melts the toner onto the page. 6: the drum charge is removed, ready for the next page." loading="lazy">
+  <figcaption>The laser printer sequence: charge the drum, form the image with a laser, attract toner, transfer it to paper, fuse it with heat.</figcaption>
+</figure>
+
 ## Sensors
 
 A sensor measures a physical property and sends the reading to a computer, usually as an analogue signal that is converted to digital. The syllabus list is:

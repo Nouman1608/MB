@@ -43,6 +43,11 @@ Points the guide makes about running them:
 - The examples listed in each context are **suggestions only**. Teachers may choose another practical if it relates to the context.
 - Students are encouraged to write a brief record of each practical: the aim, procedure, sampling technique, sample findings and ethical considerations. It is not assessed, but it helps with Paper 2 Section A and the internal assessment.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-class-practicals--01-four-practicals.webp" width="900" height="678" alt="Table of the four class practicals: interview for health and well-being (one participant or three to eight in a focus group), observation for human development (one participant), survey or questionnaire for human relationships (10 participants) and experiment for learning and cognition (five participants). A note lists the guide rules for running them." loading="lazy">
+  <figcaption>Each context has one required type of practical and a minimum sample for student-led work.</figcaption>
+</figure>
+
 ## The four methods
 
 ### Interview
@@ -63,6 +68,11 @@ A set of written questions answered by a sample. Closed questions give quantitat
 
 An experiment manipulates an **independent variable** and measures a **dependent variable**. A **true experiment** allocates participants randomly to conditions, so it supports causal claims. A **quasi-experiment** uses groups that already exist (for example two age groups), so the independent variable is not manipulated and causality is weaker. Guide examples: Loftus and Palmer (1974), Masuda and Nisbett (2001), Tversky and Kahneman (1974) and the Mozart effect work of Rauscher et al.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-class-practicals--02-four-methods.webp" width="900" height="580" alt="Four boxes compare interview, observation, survey or questionnaire and experiment, giving the variants, strengths and limitations of each. A true experiment allocates participants randomly and supports causal claims; a quasi-experiment uses existing groups and is weaker on causality." loading="lazy">
+  <figcaption>Know the variants, strengths and limitations of each method.</figcaption>
+</figure>
+
 ## Sampling techniques
 
 The research methodology section lists five. Be ready to describe each and give one advantage and one disadvantage.
@@ -72,6 +82,11 @@ The research methodology section lists five. Be ready to describe each and give 
 - **Stratified:** the population is divided into groups (strata) and each is sampled in proportion. Representative, but needs detailed information about the population.
 - **Random:** every member of the population has an equal chance of selection. Least biased, but needs a full list of the population and is often impractical.
 - **Snowball:** participants recruit others. Good for hard-to-reach groups, but the sample is not representative.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-class-practicals--03-sampling-techniques.webp" width="900" height="610" alt="Table of five sampling techniques (self-selected, opportunity, stratified, random and snowball), each with how it works, one advantage and one disadvantage." loading="lazy">
+  <figcaption>Five sampling techniques, each with one advantage and one disadvantage.</figcaption>
+</figure>
 
 ## Ethics in class practicals
 
@@ -101,6 +116,11 @@ How to prepare:
 3. For 1b, choose a concept (bias, causality, change, measurement, perspective or responsibility) and make at least two clear links to your practical.
 4. For 1c, plan similarities and differences between two methods: purpose, data type, sampling, ethics, validity, ability to show causality.
 5. For 1d, describe a procedure in an ordered sequence with enough detail that someone else could repeat it: participants and sampling, materials, instructions, consent and debrief, how data are collected and analysed.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-class-practicals--04-paper-2-section-a.webp" width="900" height="696" alt="The four Paper 2 Section A questions: 1a knowledge and understanding of the research methodology (4 marks), 1b application of a concept to the practical (4 marks), 1c compare and contrast (6 marks) and 1d design (6 marks), with how to prepare for each." loading="lazy">
+  <figcaption>Section A tests the method, not the topic: four questions, four skills.</figcaption>
+</figure>
 
 ## Worked example: comparing two methods
 

@@ -80,6 +80,11 @@ Rates falling: reverse each chain.
 
 Figures invented. A business has a £150,000 loan. The rate rises from 5% to 7%. Interest rises from £7,500 to £10,500, an extra £3,000 a year or £250 a month.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-the-economic-climate-on-businesses--01-interest-rate-chains.webp" width="900" height="655" alt="A rise in interest rates has three chains of effect. Borrowing businesses: interest payments rise so profit falls, cash flow is tighter and investment is delayed. Consumers: credit is dearer so fewer big purchases are made on credit, variable-rate mortgage payments rise leaving less to spend, and saving pays more. Businesses as customers: firms delay buying equipment and vehicles so their suppliers lose orders." loading="lazy">
+  <figcaption>The three chains of effect when interest rates rise: on borrowing businesses, on consumers and on suppliers of equipment.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

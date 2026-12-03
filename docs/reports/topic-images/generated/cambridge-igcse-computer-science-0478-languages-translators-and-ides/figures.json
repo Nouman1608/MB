@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-computer-science-0478-languages-translators-and-ides--01-translation-chain.webp",
+  "width": 900,
+  "height": 570,
+  "after": "## Translators: compiler and interpreter",
+  "alt": "Three rows. High-level language is translated by a compiler or an interpreter into machine code; a compiler translates the whole program at once and an interpreter one line at a time. Assembly language is translated by an assembler into machine code. Machine code needs no translator and is executed directly. Machine code is binary instructions that the processor can execute directly.",
+  "caption": "High-level code needs a compiler or interpreter, assembly language needs an assembler, and machine code is executed directly.",
+  "bytes": 81282
+ }
+]

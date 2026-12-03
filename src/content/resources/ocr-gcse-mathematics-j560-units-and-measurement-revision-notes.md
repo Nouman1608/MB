@@ -60,6 +60,11 @@ time    1 h = 60 min   1 min = 60 s   1 day = 24 h
 - Time: hours to minutes × 60; minutes to hours ÷ 60.
 - Money: convert both prices to one currency before comparing. If £1 = €1.15, multiply pounds by 1.15 to get euros, and divide euros by 1.15 to get pounds.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-units-and-measurement--01-length-area-volume.webp" width="900" height="640" alt="A grid of conversion factors. Length: 1 m = 100 cm, factor 100; 1 cm = 10 mm, factor 10. Area: 1 m² = 10 000 cm², factor 100 squared; 1 cm² = 100 mm², factor 10 squared. Volume: 1 m³ = 1 000 000 cm³, factor 100 cubed; 1 cm³ = 1000 mm³, factor 10 cubed. The area factor is the length factor squared and the volume factor is the length factor cubed. Going to a smaller unit multiply; to a larger unit divide." loading="lazy">
+  <figcaption>The area factor is the length factor squared and the volume factor is the length factor cubed: 1 m² = 10 000 cm², 1 m³ = 1 000 000 cm³.</figcaption>
+</figure>
+
 ## Compound units: the checklist
 
 **The three forms.**

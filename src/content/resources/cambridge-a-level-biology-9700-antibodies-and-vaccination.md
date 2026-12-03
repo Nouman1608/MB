@@ -95,6 +95,11 @@ The principle is again specificity: the antibody is given to bind a specific ant
 
 Mouse antibodies are non-self in humans and would trigger an immune response, so therapeutic antibodies are **humanised**: most of the molecule is altered to match human antibody sequences, keeping only the mouse parts that form the antigen-binding sites.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-antibodies-and-vaccination--01-hybridoma-five-steps.webp" width="900" height="451" alt="Five boxes in order: 1 inject a mouse with the antigen to stimulate B cells making the wanted antibody; 2 take B-lymphocytes from the spleen; 3 fuse them with myeloma cells to make hybridomas, because plasma cells cannot divide but myeloma cells divide indefinitely; 4 screen and select, since only some hybridomas make the right antibody; 5 clone and culture, then collect large amounts of identical antibody." loading="lazy">
+  <figcaption>The hybridoma method produces large amounts of identical monoclonal antibody.</figcaption>
+</figure>
+
 ## Four types of immunity
 
 | | Active (own lymphocytes make antibodies) | Passive (antibodies supplied from outside) |

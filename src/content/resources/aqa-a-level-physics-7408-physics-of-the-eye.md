@@ -116,6 +116,11 @@ u = 0.25 m, v = −1.2 m:  P = 1/0.25 + 1/(−1.2) = 4.00 − 0.83 = +3.2 D
 
 **Astigmatism.** The cornea (or lens) has different curvatures, and so different powers, in different planes, so lines in one orientation are focused while lines at right angles are blurred. It is corrected with a **cylindrical** lens, which has power in one plane only. A prescription for astigmatism therefore gives three values: a **spherical** power in dioptres, a **cylindrical** power in dioptres, and an **axis** in degrees (between 0° and 180°) giving the orientation of the cylinder. A question will show the layout it uses.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-physics-of-the-eye--01-myopia-correction.webp" width="900" height="670" alt="Two ray diagrams of an eye modelled as one converging lens in front of a retina. Top: in myopia, parallel rays from a distant object are focused to a point in front of the retina and then spread out, so the image on the retina is blurred. Bottom: a diverging lens placed in front of the eye spreads the rays slightly, so the eye lens focuses them exactly on the retina." loading="lazy">
+  <figcaption>In myopia the image forms in front of the retina; a diverging lens of negative power moves it back onto the retina.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Forgetting the minus sign for a virtual image or for a diverging lens.

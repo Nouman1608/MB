@@ -73,6 +73,11 @@ Group the runs: 8 W, 3 B, 12 W, 1 B. Stored as count–character pairs, with eac
 
 The file has shrunk from 24 bytes to 8 bytes, a saving of 16 bytes (two-thirds). Decoding reverses the process exactly, so nothing is lost.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-compression--01-rle-aaaabbbbbbc.webp" width="900" height="560" alt="The 11 characters AAAABBBBBBC form three runs: four A, six B and one C. Run-length encoding stores each run as a count and a value, giving 4A 6B 1C, which is 6 bytes instead of 11." loading="lazy">
+  <figcaption>Run-length encoding turns AAAABBBBBBC (11 bytes) into 4A 6B 1C (6 bytes).</figcaption>
+</figure>
+
 ### Worked example 2: when RLE makes things worse
 
 ```

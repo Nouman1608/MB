@@ -75,6 +75,11 @@ Worked reminder: a variable-rate loan of 60,000 (interest only) at 5% costs 3,00
 - Low confidence → precautionary saving, delayed purchases of durable goods, less borrowing.
 - Can change spending before income changes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-households--01-interest-rate-three-groups.webp" width="900" height="610" alt="The equation disposable income equals spending plus saving above three columns showing a higher rate of interest. New borrowers face dearer loans, so fewer loans and less spending. Borrowers on variable rates pay more on current debts, leaving less income to spend. Savers earn more, so more saving, though savers living on interest have more income to spend." loading="lazy">
+  <figcaption>A higher rate of interest affects new borrowers, borrowers on variable rates and savers differently.</figcaption>
+</figure>
+
 ## Other influences (credit if relevant)
 
 - Wealth, for example rising house values.

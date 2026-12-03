@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 530" width="900" height="530" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="530" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Reading numbers from a diagram</text>
+
+<line x1="100" y1="450" x2="540" y2="450" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="100" y1="450" x2="100" y2="110" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="536" y="490" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity</text><text x="86" y="98" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price</text>
+<line x1="100" y1="234" x2="385" y2="234" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="385" y1="234" x2="385" y2="450" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="100" y1="201.6" x2="347" y2="201.6" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="347" y1="201.6" x2="347" y2="450" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="90" y="239" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">40</text>
+<text x="90" y="206.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">46</text>
+<text x="347" y="472" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">260</text>
+<text x="391" y="472" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">300</text>
+<circle cx="385" cy="234" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="347" cy="201.6" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="401" y="226" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="start">original equilibrium</text>
+<text x="331" y="187.6" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">new equilibrium</text>
+<rect x="560" y="120" width="300" height="242" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="580" y="156" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Write the coordinates down first</text><text x="580" y="186" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Price: 6 / 40 = +15%</text><text x="580" y="216" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Quantity: −40 / 300 = −13.3%</text><text x="580" y="246" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Spending: 40 × 300 = 12,000</text><text x="580" y="276" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">then 46 × 260 = 11,960</text><text x="580" y="306" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Rough PED: −13.3 / 15 = −0.89,</text><text x="580" y="336" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">just inelastic</text>
+</svg>

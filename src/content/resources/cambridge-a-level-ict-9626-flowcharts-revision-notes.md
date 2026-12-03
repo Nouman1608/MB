@@ -87,6 +87,11 @@ Boxes in order: START; `total ← 0`; INPUT number; decision `number = 0?`; Yes 
 
 Inputs 4, 9, 2, 0 give totals 4, 13, 15 and the output is **15**. The 0 is not added because the decision sends the flow out of the loop first.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-flowcharts--01-total-until-zero.webp" width="900" height="560" alt="A flowchart. START, then total set to 0, then INPUT number. A decision asks whether number equals 0. If No, total becomes total plus number and the flow returns to INPUT number. If Yes, OUTPUT total and STOP. A trace table shows inputs 4, 9, 2 and 0 giving totals 4, 13 and 15, and the output is 15 because the 0 is not added." loading="lazy">
+  <figcaption>Totalling until zero: inputs 4, 9, 2 and 0 give totals 4, 13 and 15. The decision sends the 0 out of the loop, so the output is 15.</figcaption>
+</figure>
+
 ## Worked example: a three-way decision
 
 Problem: input an age and output "Free" for under 5, "Child" for 5 to 15 and "Adult" for 16 or more.

@@ -3,10 +3,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
+import { pathToFileURL } from 'node:url';
 import { keptReuseBlocks } from './reuse-blocks.mjs';
 
 const [, , mod, outRoot] = process.argv;
-const { slug, figures } = await import(path.resolve(mod));
+const { slug, figures } = await import(pathToFileURL(path.resolve(mod)).href);
 const dir = path.join(outRoot, slug);
 fs.mkdirSync(path.join(dir, 'svg'), { recursive: true });
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');

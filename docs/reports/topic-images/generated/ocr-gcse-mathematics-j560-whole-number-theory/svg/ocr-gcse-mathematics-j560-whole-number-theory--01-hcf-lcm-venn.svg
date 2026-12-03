@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 615" width="900" height="615" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="615" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">HCF and LCM on a Venn diagram</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Venn diagram of the prime factors of two numbers</text>
+<circle cx="375" cy="300" r="120" fill="#f2e7b8" fill-opacity="0.75" stroke="#8a6d0d" stroke-width="4"/>
+<circle cx="525" cy="300" r="120" fill="#dce9e7" fill-opacity="0.75" stroke="#2e6b62" stroke-width="4"/>
+<clipPath id="ov"><circle cx="375" cy="300" r="120"/></clipPath><circle cx="525" cy="300" r="120" fill="#b5602e" fill-opacity="0.35" clip-path="url(#ov)"/>
+<text x="330" y="160" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">first number</text>
+<text x="570" y="160" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">second number</text>
+<text x="330" y="296" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">only in</text>
+<text x="330" y="320" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">the first</text>
+<text x="450" y="296" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">shared</text>
+<text x="450" y="320" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">primes</text>
+<text x="570" y="296" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">only in</text>
+<text x="570" y="320" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">the second</text>
+<rect x="25" y="440" width="425" height="80" rx="14" fill="#f6e3d8" stroke="#b5602e" stroke-width="2.5"/><text x="237.5" y="462.12" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">HCF</text><text x="237.5" y="486.12" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">overlap: shared primes,</text><text x="237.5" y="510.12" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">lowest power of each</text>
+<rect x="465" y="440" width="410" height="80" rx="14" fill="#e6f1ef" stroke="#2e6b62" stroke-width="2.5"/><text x="670" y="462.12" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">LCM</text><text x="670" y="486.12" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">everything in both circles:</text><text x="670" y="510.12" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">every prime, highest power of each</text>
+<rect x="25" y="535" width="850" height="50" rx="14" fill="#eef3f2" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="566.8" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Check: HCF × LCM = the product of the two numbers.</text>
+</svg>

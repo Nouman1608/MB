@@ -98,6 +98,11 @@ Metals are therefore much better thermal conductors than non-metals such as plas
 The statement in the specification that "graphite is similar to metals in that it has delocalised electrons"
 links this subsection to graphite.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-metals-as-conductors--01-conduction-compared.webp" width="900" height="627" alt="Table comparing conduction. Metal: delocalised electrons are free to move, so it conducts electricity when solid and when molten. Ionic compound: ions are free to move only when molten or dissolved, so it conducts only then. Small molecules: no free charged particles, no conduction. Giant covalent structures such as diamond and silicon dioxide: no free charged particles, no conduction. Graphite: delocalised electrons, so it conducts." loading="lazy">
+  <figcaption>Metals and graphite conduct with delocalised electrons; ionic compounds conduct only when molten or dissolved.</figcaption>
+</figure>
+
 ## Uses linked to conduction
 
 | Use | Property used | Why a metal |

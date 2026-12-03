@@ -59,6 +59,11 @@ Each raw material has a source the specification names: **carbon dioxide from th
 is written over the arrow. Photosynthesis transfers energy from the environment into glucose, so the products
 store more chemical energy than the reactants.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-photosynthesis--01-equation.webp" width="900" height="596" alt="Carbon dioxide from the air and water from the soil, with light as the energy source, make glucose and oxygen; the symbol equation 6CO2 + 6H2O gives C6H12O6 + 6O2." loading="lazy">
+  <figcaption>Photosynthesis: sources of the raw materials, light over the arrow, and the products.</figcaption>
+</figure>
+
 ## Interacting limiting factors
 
 The specification says the factors **interact** and any one of them may limit the rate. The factor that is
@@ -89,6 +94,11 @@ Reasoning, one time at a time:
 
 The lesson for a grower: one factor does not limit all day. Adding carbon dioxide at midday would help;
 adding it at dawn would be wasted money.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-photosynthesis--02-greenhouse-day.webp" width="900" height="684" alt="Three small graphs of light, carbon dioxide and temperature at 06:00, 09:00, 12:00, 15:00 and 18:00 in a closed greenhouse, with light limiting at 06:00 and 18:00 and carbon dioxide at 12:00." loading="lazy">
+  <figcaption>A day in a closed greenhouse: the limiting factor changes (the lesson’s invented data).</figcaption>
+</figure>
 
 ## Greenhouse economics
 
@@ -131,6 +141,11 @@ Glucose contains carbon, hydrogen and oxygen only. Proteins also contain nitroge
 **nitrate ions** absorbed by the roots. This is why a plant in nitrate-poor soil grows poorly even in bright
 light.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-photosynthesis--03-uses-of-glucose.webp" width="900" height="618" alt="Glucose leading to five uses: respiration, insoluble starch for storage, fat or oil, cellulose and proteins." loading="lazy">
+  <figcaption>The uses of glucose in a plant.</figcaption>
+</figure>
+
 ## Planning the required practical
 
 The required practical is to **investigate how variables affect the rate of photosynthesis**. The specification
@@ -156,6 +171,11 @@ rate = 2.4 cm³ ÷ 8 min = 0.30 cm³ per minute
 ```
 
 The volume rises by the same amount every 2 minutes, so the rate is constant over this time.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-photosynthesis--04-gas-syringe-rate.webp" width="900" height="622" alt="Line graph of oxygen volume against time rising steadily from 0.0 to 2.4 cm³ in 8 minutes, giving a rate of 0.30 cm³ per minute." loading="lazy">
+  <figcaption>Oxygen collected in a gas syringe: a constant rate of 0.30 cm³ per minute.</figcaption>
+</figure>
 
 ## Common mistakes
 

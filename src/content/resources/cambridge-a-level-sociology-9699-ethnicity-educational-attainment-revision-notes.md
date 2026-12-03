@@ -70,6 +70,11 @@ There is no single "minority gap": some minority groups achieve above average an
 
 **Point:** the same pressures produce different responses depending on gender, peers and aims.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-ethnicity-educational-attainment--01-ethnicity-subcultures.webp" width="900" height="536" alt="Ethnicity and subcultures. A table with columns Study, Group, Finding. Fuller (1984); Black girls, London comprehensive; Pro-education, anti-school; used success to reject labels. Mac an Ghaill, Young, Gifted and Black (1988); Black and Asian students; “Rasta Heads” and “Warriors” resisted school; “Black Sisters” pro-education, anti-school. Sewell (1997); African-Caribbean boys; Conformists, innovators, retreators, rebels. The same pressures produce different responses, depending on gender, peers and aims. Pro-education, anti-school is not the same as anti-education." loading="lazy">
+  <figcaption>Studies of ethnicity and subcultures show different responses to school.</figcaption>
+</figure>
+
 ## Ethnicity, class and gender
 
 Three tests to apply:

@@ -35,6 +35,11 @@ These notes condense section 4.2, The macroeconomic aims of government, of the C
 | Balance of payments stability | No large, lasting current account deficit or surplus | Avoid foreign borrowing, asset sales and exchange-rate pressure |
 | Redistribution of income | Narrowing the gap between rich and poor | Reduce poverty; improve health, education and social stability |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-the-macroeconomic-aims-of-government--01-five-aims-measures.webp" width="900" height="703" alt="Five rows linking each macroeconomic aim to its usual measure: economic growth to the percentage change in real GDP, low unemployment to the unemployment rate, stable prices to the percentage change in a price index, balance of payments stability to the current account balance as a percentage of GDP, and redistribution of income to the gap between high and low incomes." loading="lazy">
+  <figcaption>Each macroeconomic aim has a usual measure.</figcaption>
+</figure>
+
 ## Formulae
 
 ```

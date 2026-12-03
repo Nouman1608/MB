@@ -68,6 +68,11 @@ The **long profile** is a smooth curve, steep near the source and gentle near th
 
 Discharge increases downstream as tributaries add water. Sediment gets smaller and rounder because of attrition.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-river-landscapes--01-long-and-cross-profiles.webp" width="900" height="782" alt="A river long profile curve from source to mouth, steep in the upper course and very gentle in the lower course, with three valley cross profiles: a narrow V-shape, a wider valley and a very wide flat floodplain." loading="lazy">
+  <figcaption>Long profile and valley cross profiles from the lesson (schematic, not to scale).</figcaption>
+</figure>
+
 ## Fluvial processes
 
 **Erosion.**
@@ -128,6 +133,11 @@ A storm hydrograph shows rainfall and discharge over time. Key features:
 - **Falling limb:** discharge decreases.
 
 A **flashy** hydrograph has a short lag time, a steep rising limb and a high peak. It is typical of steep, impermeable, urban or deforested catchments after heavy rain. A **flatter** hydrograph has a long lag time and a lower peak. It is typical of gentle, permeable, vegetated catchments.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-river-landscapes--02-storm-hydrograph.webp" width="900" height="697" alt="Storm hydrograph with peak rainfall marked and two discharge curves: a flashy one with a short lag time, steep rising limb and high peak, and a flatter one with a long lag time and lower peak." loading="lazy">
+  <figcaption>Hydrograph features and the two shapes in the lesson (schematic, no values).</figcaption>
+</figure>
 
 ## Flood management
 

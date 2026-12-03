@@ -1,0 +1,38 @@
+[
+ {
+  "file": "oxfordaqa-igcse-biology-9201-exchange-and-transport-in-plants--01-co2-route-into-leaf.webp",
+  "width": 900,
+  "height": 718,
+  "after": "## The route of a carbon dioxide molecule into a leaf",
+  "alt": "Schematic leaf cross-section with a stoma between two guard cells, an arrow for carbon dioxide entering and one for oxygen leaving, and a five-step route from outside air to a chloroplast.",
+  "caption": "The route of a carbon dioxide molecule into a leaf (schematic).",
+  "bytes": 122354
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-exchange-and-transport-in-plants--02-guard-cells.webp",
+  "width": 900,
+  "height": 618,
+  "after": "## Stomata and guard cells: a balancing act",
+  "alt": "Two schematic stomata seen from above: open when the plant has plenty of water, closed when water is lost faster than it is replaced.",
+  "caption": "Guard cells open and close the stoma (schematic).",
+  "bytes": 95826
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-exchange-and-transport-in-plants--03-leaf-water-loss.webp",
+  "width": 900,
+  "height": 622,
+  "after": "## Where is water lost? An experiment",
+  "alt": "Bar chart of percentage mass lost by four leaves in 24 hours: 35 % with no jelly, 32 % upper covered, 5.7 % lower covered, 1.3 % both covered.",
+  "caption": "Percentage mass lost by four leaves in 24 hours (the lesson’s invented data).",
+  "bytes": 75058
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-exchange-and-transport-in-plants--04-xylem-phloem.webp",
+  "width": 900,
+  "height": 692,
+  "after": "## Two transport systems",
+  "alt": "Comparison of xylem and phloem: what each carries, direction, cell structure and how the structure suits the function.",
+  "caption": "Xylem and phloem compared.",
+  "bytes": 120784
+ }
+]

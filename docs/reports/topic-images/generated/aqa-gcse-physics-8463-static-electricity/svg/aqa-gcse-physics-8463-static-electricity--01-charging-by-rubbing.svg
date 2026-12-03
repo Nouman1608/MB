@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 530" width="900" height="530" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="530" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Charging by rubbing</text>
+
+<rect x="110" y="150" width="220" height="110" rx="10" fill="#efe0a8" stroke="#1e2a44" stroke-width="3"/>
+<rect x="570" y="150" width="220" height="110" rx="10" fill="#dce9e7" stroke="#1e2a44" stroke-width="3"/>
+<text x="220" y="190" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Material A</text>
+<text x="680" y="190" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Material B</text>
+<text x="220" y="225" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">loses electrons</text>
+<text x="680" y="225" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">gains electrons</text>
+<line x1="345" y1="205" x2="555" y2="205" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/>
+<text x="450" y="190" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">electrons (negative)</text>
+<text x="450" y="238" font-size="15" font-weight="400" fill="#2b5a9a" text-anchor="middle">rubbed from A on to B</text>
+<text x="140" y="255" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<text x="190" y="255" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<text x="240" y="255" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<text x="290" y="255" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<text x="600" y="255" font-size="28" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<text x="650" y="255" font-size="28" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<text x="700" y="255" font-size="28" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<text x="750" y="255" font-size="28" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<text x="220" y="300" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Left with equal positive charge</text>
+<text x="680" y="300" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">Negatively charged</text>
+<rect x="40" y="335" width="820" height="170" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="370" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Only electrons move. Protons stay in the nuclei of atoms.</text>
+<text x="60" y="400" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Insulators keep the charge where it was rubbed on: static charge does not flow.</text>
+<text x="60" y="432" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Same type of charge: repel.   Different types: attract.</text>
+<text x="60" y="460" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Both are non-contact forces, stronger when the charged objects are closer.</text>
+<text x="60" y="488" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Rod and cloth rubbed together: charges equal in size and opposite in sign.</text>
+</svg>

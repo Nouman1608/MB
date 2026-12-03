@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 707" width="900" height="707" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="707" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The nitrogen cycle (Paper 2 only)</text>
+
+<rect x="40" y="100" width="820" height="64" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/><text x="450" y="128" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Nitrogen gas (N₂) in the air</text><text x="450" y="152" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">about 78% of the air: plants and animals cannot use it directly</text>
+<rect x="40" y="250" width="250" height="80" rx="14" fill="#efe3d6" stroke="#b5602e" stroke-width="3.5"/><text x="165" y="286" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Ammonium compounds</text><text x="165" y="310" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">in the soil</text>
+<rect x="620" y="250" width="240" height="80" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/><text x="740" y="286" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">Nitrates</text><text x="740" y="310" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">in the soil</text>
+<rect x="40" y="430" width="250" height="80" rx="14" fill="#e7ecd6" stroke="#2e6b62" stroke-width="3.5"/><text x="165" y="466" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Dead organisms</text><text x="165" y="490" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">and waste such as urea</text>
+<rect x="340" y="430" width="220" height="80" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3.5"/><text x="450" y="466" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">Animals</text><text x="450" y="490" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">proteins from amino acids</text>
+<rect x="620" y="430" width="240" height="80" rx="14" fill="#e2efd5" stroke="#3f6b2a" stroke-width="3.5"/><text x="740" y="466" font-size="18" font-weight="700" fill="#3f6b2a" text-anchor="middle">Plants</text><text x="740" y="490" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">amino acids and proteins</text>
+<line x1="110" y1="168" x2="110" y2="246" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="120" y="196" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">nitrogen-fixing bacteria</text><text x="120" y="213" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">(free in soil, or in</text><text x="120" y="230" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">legume root nodules)</text>
+<line x1="740" y1="246" x2="740" y2="168" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="732" y="196" font-size="14" font-weight="700" fill="#b5602e" text-anchor="end">denitrifying bacteria</text><text x="732" y="213" font-size="14" font-weight="700" fill="#b5602e" text-anchor="end">(waterlogged soil,</text><text x="732" y="230" font-size="14" font-weight="700" fill="#b5602e" text-anchor="end">little oxygen)</text>
+<line x1="294" y1="290" x2="616" y2="290" stroke="#8a6d0d" stroke-width="3.5" marker-end="url(#ahO)"/>
+<text x="455" y="278" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">nitrifying bacteria (need oxygen)</text>
+<line x1="740" y1="334" x2="740" y2="426" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="732" y="386" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="end">absorbed by roots</text>
+<line x1="616" y1="470" x2="564" y2="470" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="590" y="458" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">eaten</text>
+<line x1="336" y1="470" x2="294" y2="470" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="315" y="458" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">death</text>
+<line x1="160" y1="426" x2="160" y2="334" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="168" y="386" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">decomposers</text><rect x="40" y="545" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="581" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Four groups: nitrogen-fixing, nitrifying and denitrifying bacteria, plus decomposers.</text><text x="60" y="611" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Plants take up nitrate through their roots; they cannot take in nitrogen gas.</text><text x="60" y="641" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Use the group names: specific bacteria names are not required.</text>
+</svg>

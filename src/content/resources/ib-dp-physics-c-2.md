@@ -64,6 +64,11 @@ A **displacement–position** graph is a snapshot: every particle at one instant
 
 Common error: taking "λ" from the time graph. A time graph never shows a distance.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-physics-c-2--01-two-graphs.webp" width="900" height="612" alt="Two wave graphs side by side. The displacement-position snapshot has crests at 0.20, 0.80 and 1.40 metres, so the wavelength is 0.60 metres and the amplitude 4.0 millimetres. The displacement-time graph for one particle has maxima at 0.010 and 0.035 seconds, so the period is 0.025 seconds and the frequency 40 hertz. Wave speed is 24 metres per second." loading="lazy">
+  <figcaption>Wavelength comes from the position graph, period from the time graph.</figcaption>
+</figure>
+
 ## Particle speed is not wave speed
 
 Each particle oscillates about its equilibrium position. A particle at a crest or trough is momentarily **at rest**; a particle passing through equilibrium moves **fastest**. The wave speed, by contrast, is constant in a uniform medium.
@@ -75,6 +80,11 @@ v_max = ωA = 2πfA = 2π × 40 × 4.0 × 10⁻³ ≈ **1.0 m s⁻¹**
 while the pattern moves at 24 m s⁻¹. The two speeds are unrelated quantities.
 
 **Direction of particle motion.** On a snapshot, imagine the pattern shifted slightly in the direction of travel. A point that is about to receive a higher part of the profile is moving up. For a wave moving to the right, particles on the **leading** slope of a crest (in front of it) are moving up; particles behind the crest are moving down.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-physics-c-2--02-particle-vs-wave-speed.webp" width="900" height="602" alt="A snapshot of a wave moving right with arrows on particles showing their velocity. Particles at crests and troughs are momentarily at rest. Particles passing through equilibrium move fastest, up just in front of a crest and down just behind it. Maximum particle speed is about 1.0 metres per second while the wave moves at 24 metres per second." loading="lazy">
+  <figcaption>Particles move fastest at equilibrium; the pattern travels at a constant speed.</figcaption>
+</figure>
 
 ## Crossing into a new medium
 
@@ -96,6 +106,11 @@ The **source** sets the frequency; the **medium** sets the speed. So when a wave
 - λ in glass = v/f = 2.0 × 10⁸ / 5.0 × 10¹⁴ = 4.0 × 10⁻⁷ m = **400 nm**.
 
 The colour depends on frequency, so the light does not change colour in the glass even though its wavelength is shorter.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-physics-c-2--03-new-medium.webp" width="900" height="622" alt="A 500 hertz sound wave crossing from air into water. In air the speed is 340 metres per second and the wavelength 0.68 metres. In water the speed is 1500 metres per second and the wavelength 3.0 metres. The frequency is unchanged." loading="lazy">
+  <figcaption>At a boundary f is fixed and λ changes in proportion to v.</figcaption>
+</figure>
 
 ## The nature of sound
 
@@ -128,6 +143,11 @@ Use λ = c/f, then compare with the orders of magnitude (data booklet values, wi
 
 - λ = 3.0 × 10⁸ / 1.0 × 10¹⁰ = **0.030 m** → microwave.
 - λ = 3.0 × 10⁸ / 1.0 × 10¹⁸ = **3.0 × 10⁻¹⁰ m** → X-ray.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-physics-c-2--04-em-spectrum.webp" width="900" height="592" alt="The electromagnetic spectrum on a logarithmic wavelength scale from gamma rays and X-rays through ultraviolet, visible light, infrared and microwaves to radio waves. Two worked examples are marked: a wavelength of 0.030 metres is a microwave, and 3.0 times 10 to the minus 10 metres is an X-ray." loading="lazy">
+  <figcaption>Use λ = c ÷ f, then place the wavelength in the spectrum.</figcaption>
+</figure>
 
 ## Mechanical and EM waves compared
 

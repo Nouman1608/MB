@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Country N: opportunity cost on the boundary</text>
+
+<line x1="110" y1="450" x2="650" y2="450" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="450" x2="110" y2="110" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="646" y="490" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Food (million tonnes)</text><text x="96" y="98" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Machines (thousand)</text>
+<text x="110" y="472" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">0</text>
+<text x="206" y="472" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">10</text>
+<text x="302" y="472" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">20</text>
+<text x="398" y="472" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">30</text>
+<text x="494" y="472" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">40</text>
+<text x="590" y="472" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">50</text>
+<text x="100" y="395" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">10</text>
+<text x="100" y="335" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">20</text>
+<text x="100" y="275" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">30</text>
+<text x="100" y="215" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">40</text>
+<text x="100" y="155" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">50</text>
+<path d="M110,150 L206,162 L302,186 L398,228 L494,288 L590,450" fill="none" stroke="#2b5a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="302" y1="270" x2="302" y2="186" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="302" y1="260" x2="302" y2="200" stroke="#b5602e" stroke-width="2.5" marker-end="url(#ahR)"/>
+<circle cx="302" cy="270" r="8" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="302" y="300" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Inside: unemployed resources</text>
+<text x="288" y="232" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">+14 thousand machines,</text>
+<text x="288" y="250" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">no food lost</text>
+<circle cx="110" cy="150" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="206" cy="162" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="302" cy="186" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="398" cy="228" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="494" cy="288" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="590" cy="450" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="120" y="136" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">A</text>
+<text x="214" y="148" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">B</text>
+<text x="312" y="172" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">C</text>
+<text x="410" y="216" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">D</text>
+<text x="506" y="278" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">E</text>
+<text x="584" y="434" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">F</text>
+<rect x="675" y="150" width="195" height="275" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="691" y="180" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Opportunity cost</text>
+<text x="691" y="200" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">of food (thousand</text>
+<text x="691" y="218" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">machines per million t)</text>
+<text x="691" y="252" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">A to B</text>
+<text x="850" y="252" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="end">0.2</text>
+<text x="691" y="283" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">B to C</text>
+<text x="850" y="283" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="end">0.4</text>
+<text x="691" y="314" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">C to D</text>
+<text x="850" y="314" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="end">0.7</text>
+<text x="691" y="345" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">D to E</text>
+<text x="850" y="345" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="end">1.0</text>
+<text x="691" y="376" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">E to F</text>
+<text x="850" y="376" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="end">2.7</text>
+<text x="691" y="406" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">It rises with more food</text>
+<rect x="50" y="520" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Opportunity cost = machines given up for each extra million tonnes of food.</text><text x="70" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">It rises from 0.2 to 2.7, so the boundary is concave to the origin.</text><text x="70" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Moving from inside the boundary to C costs no food: idle resources have no opportunity cost.</text>
+</svg>

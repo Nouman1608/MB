@@ -83,6 +83,11 @@ Mini example: mean of 4 numbers is 10; a fifth number makes the mean 11. Fifth n
 
 Mini example: values 1, 2, 3 with frequencies 5, 8, 7 (Σf = 20). Running totals 5, 13, 20, so the 10th and 11th values are both 2 and the median is 2. Σfx = 5 + 16 + 21 = 42, so the mean is 42 ÷ 20 = 2.1. The mode is 2.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-statistical-measures--01-frequency-table-averages.webp" width="900" height="580" alt="Twenty values in order: five 1s, eight 2s and seven 3s. The 10th and 11th values are both 2 so the median is 2. Σfx = 5 + 16 + 21 = 42 so the mean is 42 ÷ 20 = 2.1, and the mode is 2." loading="lazy">
+  <figcaption>Values 1, 2, 3 with frequencies 5, 8, 7: median 2 (10th and 11th values), mean 42 ÷ 20 = 2.1, mode 2.</figcaption>
+</figure>
+
 ## Grouped data
 
 - Midpoint = (lower boundary + upper boundary) ÷ 2. Work it out for each class: unequal classes have different midpoints.

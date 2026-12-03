@@ -157,6 +157,11 @@ Dr                     Suspense                            Cr
 
 The account closes with no balance, so the five errors explain the whole difference. If a balance remained, at least one error would still be undiscovered.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-accounting-9215-correcting-errors--01-suspense-opens.webp" width="900" height="622" alt="Two cards showing how a suspense account opens. If the debit total of the trial balance is higher, for example debits 112,630 and credits 111,770, suspense opens as a credit of 860. If the credit total is higher, for example debits 58,240 and credits 58,540, suspense opens as a debit of 300. Errors are corrected through suspense until the balance is nil." loading="lazy">
+  <figcaption>Suspense opens on the side that makes the trial balance agree.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Using suspense for an error that did not affect the trial balance totals, such as commission or principle.

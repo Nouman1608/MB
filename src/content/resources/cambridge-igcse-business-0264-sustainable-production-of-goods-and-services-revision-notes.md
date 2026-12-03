@@ -46,6 +46,11 @@ All examples are invented. Money is in dollars.
 - **Fewer resources vs recycling:** fewer resources prevents waste; recycling deals with waste already made.
 - **Section 4.3 vs 6.3:** 4.3 is about how production is carried out; 6.3 is about environmental effects of business and legal controls.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-sustainable-production-of-goods-and-services--01-six-methods.webp" width="900" height="659" alt="Six cards for sustainable production methods. Renewable energy: power from sources naturally replaced, such as sun and wind. Fewer resources and less waste: the same output with less material, energy or water. Reusing: using an item again as it is. Recycling: turning waste into material for new products. Environmentally friendly products: do less harm in making, use or disposal. Environmentally friendly packaging: less packaging, or recyclable, compostable or recycled." loading="lazy">
+  <figcaption>The six sustainable production methods named in the syllabus.</figcaption>
+</figure>
+
 ## Advantages of becoming more sustainable
 
 - Lower running costs once energy, water and material use falls.

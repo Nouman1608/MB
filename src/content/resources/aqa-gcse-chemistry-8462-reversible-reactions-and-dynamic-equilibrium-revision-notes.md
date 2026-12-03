@@ -61,6 +61,11 @@ to test yourself use the
 - **Closed system**: nothing escapes. In an open container, gas escapes and the reaction goes to completion.
 - The position may lie to the **left** (mostly reactants) or the **right** (mostly products).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-reversible-reactions-and-dynamic-equilibrium--01-equilibrium-rates.webp" width="900" height="696" alt="Graph of rate of reaction against time. The forward reaction rate starts fastest and falls; the reverse reaction rate starts at zero and rises. At the time marked equilibrium reached they become equal and stay equal. A side panel says that at equilibrium the system is closed, both reactions continue so it is dynamic, the concentrations are constant but not necessarily equal, and the position may lie to the left with mostly reactants or to the right with mostly products." loading="lazy">
+  <figcaption>Dynamic equilibrium: the forward rate falls and the reverse rate rises until they are equal.</figcaption>
+</figure>
+
 ## Higher tier only: Le Chatelier's Principle
 
 If conditions of a system at equilibrium are changed, the system **counteracts the change**.

@@ -43,6 +43,11 @@ The syllabus lists nine steps. Treat them as a checklist for any planning questi
 
 The fieldwork requirements section adds three expectations that are easy to forget: a suitable **control** where appropriate, a **risk assessment** with safety precautions, and an appropriate **number and range** of values for the independent variable.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-fieldwork-investigations-5014-2027--01-investigation-cycle.webp" width="900" height="638" alt="Ten steps of a fieldwork investigation in two rows: aim, hypothesis, plan, variables, collect with repeats and replicates, then record, analyse, anomalies, conclusion and evaluate." loading="lazy">
+  <figcaption>The investigation cycle in ten steps, with a one-line reminder for each.</figcaption>
+</figure>
+
 ## Sampling strategies (5.4.2 and 5.4.3)
 
 You sample because counting every organism in a habitat is impossible.

@@ -61,6 +61,11 @@ Guides behaviour where there are no rules; motivates and retains staff; improves
 
 Match to the setting: role suits stable, regulated work; task suits changing, project work; power suits small entrepreneurial firms; person suits professional partnerships. Large firms usually contain a mix.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-managing-organisational-culture--01-handy-four-cultures.webp" width="900" height="598" alt="Handy’s four cultures. Power culture, a spider’s web: central leader, fast but depends on one person. Role culture, a Greek temple: roles and rules, stable but slow to change. Task culture, a net: project teams, flexible but hard to control. Person culture, a cluster of stars: individuals first, attracts specialists but hard to co-ordinate." loading="lazy">
+  <figcaption>Handy’s four cultures: features, strength and weakness.</figcaption>
+</figure>
+
 ## Influences on culture
 
 Founders and leaders; history; size and structure; ownership; industry and technology; national and local environment; recruitment and rewards; mergers and takeovers.

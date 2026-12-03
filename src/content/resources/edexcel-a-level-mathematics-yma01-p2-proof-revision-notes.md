@@ -60,6 +60,11 @@ These notes condense section 1 of Unit P2 (Pearson Edexcel International Advance
 
 Good places to look: 0, 1, negative numbers, fractions between 0 and 1, and the first value outside a pattern. For example, "x³ > x for all x > 0" fails at x = ½, since ⅛ < ½.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p2-proof--01-counter-example.webp" width="900" height="620" alt="The graphs of y = x and y = x³ for x > 0. At x = ½ the cube curve is at ⅛, below the line at ½, so the claim x³ > x for all x > 0 is false." loading="lazy">
+  <figcaption>A counter-example: x³ > x fails at x = ½, since ⅛ &lt; ½.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

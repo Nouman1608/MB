@@ -70,6 +70,11 @@ Most responses fall into a few families. Learning them lets you build an answer 
 
 **Economic change:** depends on the factor. Falling incomes: cheaper ranges, value promotion. Rising interest rates: reduce borrowing, delay expansion. Inflation: review prices and suppliers. Exchange rate changes: switch suppliers or target export markets.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-external-influences--01-responses-by-change.webp" width="900" height="571" alt="Table of nine external changes and possible business responses, covering new technology, payment methods, minimum wage, product rules, falling incomes, rising interest rates, inflation, a weaker pound and higher taxes on spending." loading="lazy">
+  <figcaption>Nine external changes and the responses a business might make to each.</figcaption>
+</figure>
+
 ## Judging a response: five tests
 
 To reach a supported judgement, test each response against five questions:

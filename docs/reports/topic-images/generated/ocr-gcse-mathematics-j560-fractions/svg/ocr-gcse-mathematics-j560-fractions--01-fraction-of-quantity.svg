@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 575" width="900" height="575" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="575" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A fraction of a quantity</text>
+
+<text x="450" y="150" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="middle">a/b of Q</text>
+<rect x="120" y="190" width="132" height="70" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/>
+<text x="186" y="233" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Q ÷ b</text>
+<rect x="252" y="190" width="132" height="70" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/>
+<text x="318" y="233" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Q ÷ b</text>
+<rect x="384" y="190" width="132" height="70" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/>
+<text x="450" y="233" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Q ÷ b</text>
+<rect x="516" y="190" width="132" height="70" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text x="582" y="233" font-size="21" font-weight="400" fill="#4a5568" text-anchor="middle">Q ÷ b</text>
+<rect x="648" y="190" width="132" height="70" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text x="714" y="233" font-size="21" font-weight="400" fill="#4a5568" text-anchor="middle">Q ÷ b</text>
+<path d="M120,176 L780,176" stroke="#4a5568" stroke-width="2.5" fill="none"/>
+<text x="780" y="168" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">Q</text>
+<line x1="124" y1="282" x2="512" y2="282" stroke="#2e6b62" stroke-width="5" stroke-linecap="round" />
+<text x="318" y="314" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">take a of the b equal parts: Q ÷ b × a</text>
+<text x="648" y="314" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">b equal parts in all</text>
+<rect x="30" y="330" width="275" height="130" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="167.5" y="376.76" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">“Of what is left”</text><text x="167.5" y="401.46" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">find what is left first,</text><text x="167.5" y="426.16" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">then take the fraction</text>
+<rect x="322" y="330" width="275" height="130" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="459.5" y="376.76" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Fraction greater than 1</text><text x="459.5" y="401.46" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">same method;</text><text x="459.5" y="426.16" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">the answer is bigger than Q</text>
+<rect x="614" y="330" width="256" height="130" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="742" y="376.76" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Whole from a part</text><text x="742" y="401.46" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">if a/b of N = P then</text><text x="742" y="426.16" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">N = P ÷ a/b = P × b/a</text>
+<rect x="30" y="485" width="840" height="60" rx="14" fill="#eef3f2" stroke="#2e6b62" stroke-width="2.5"/><text x="450" y="521.46" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Divide by b and multiply by a, in either order, to keep the numbers whole.</text>
+</svg>

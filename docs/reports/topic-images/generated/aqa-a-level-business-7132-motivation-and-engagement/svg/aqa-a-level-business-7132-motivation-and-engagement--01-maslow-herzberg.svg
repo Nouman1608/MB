@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 618" width="900" height="618" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="618" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Two theories of motivation</text>
+
+<text x="240" y="112" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">Maslow: five levels of need</text>
+<rect x="145" y="130" width="190" height="52" rx="10" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="240" y="163" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Self-actualisation</text>
+<rect x="115" y="192" width="250" height="52" rx="10" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="240" y="225" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Esteem</text>
+<rect x="85" y="254" width="310" height="52" rx="10" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="240" y="287" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Social</text>
+<rect x="55" y="316" width="370" height="52" rx="10" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="240" y="349" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Safety</text>
+<rect x="25" y="378" width="430" height="52" rx="10" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="240" y="411" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Physiological</text>
+<text x="240" y="460" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Lower needs first.</text>
+<text x="670" y="112" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">Herzberg: two factors</text>
+<rect x="500" y="130" width="340" height="140" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="670" y="162" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Hygiene factors</text><text x="670" y="188" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Pay, conditions, policy, supervision,</text><text x="670" y="210" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">security</text><text x="670" y="232" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Prevent dissatisfaction but do not</text><text x="670" y="254" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">motivate</text>
+<rect x="500" y="290" width="340" height="130" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="670" y="322" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Motivators</text><text x="670" y="348" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Achievement, recognition, the work</text><text x="670" y="370" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">itself, responsibility, advancement</text><text x="670" y="392" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Create satisfaction and motivation</text>
+<rect x="50" y="490" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Maslow and Herzberg are separate theories; apply each to the evidence in the case.</text><text x="70" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Pay is mostly a hygiene factor for Herzberg.</text>
+</svg>

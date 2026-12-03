@@ -59,6 +59,11 @@ ADP + Pi   -->  ATP + H2O      (condensation, ATP synthase, requires energy)
 
 Both are catalysed by enzymes, and the two enzymes have different names. ATP hydrolase splits ATP; ATP synthase makes it. The energy for resynthesis comes from respiration (in all cells) or from light in photosynthesis (in chloroplasts). These are the two settings the specification names.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-atp--01-atp-structure-reactions.webp" width="900" height="732" alt="Three rows each showing an adenine block and a ribose block followed by phosphate groups: the adenine RNA nucleotide has 1 phosphate group, ADP has 2 and ATP has 3. Below, hydrolysis (ATP + H2O gives ADP + Pi, catalysed by ATP hydrolase, a hydrolysis reaction that releases energy) is paired with resynthesis (ADP + Pi gives ATP + H2O, catalysed by ATP synthase, a condensation reaction that requires energy). Resynthesis happens during respiration and photosynthesis." loading="lazy">
+  <figcaption>ATP has three phosphate groups; hydrolysis releases energy and resynthesis requires it.</figcaption>
+</figure>
+
 ## Why cells use ATP rather than glucose
 
 Glucose stores far more energy per molecule than ATP releases on hydrolysis, so why not use glucose directly? These standard textbook reasons answer the question.

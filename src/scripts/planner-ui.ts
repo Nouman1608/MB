@@ -14,6 +14,7 @@
  *                                        browser's saved diagnostic results
  */
 import { loadCatalogue, loadCourse, courseLabel, track, type CatalogueEntry, type CourseDetail } from './catalogue-client';
+import { scrollBehavior } from './motion';
 import { generatePlan, kindLabel, fmt, type Plan, type PlanInput, type SubjectInput, type Session, type Link } from './planner-engine';
 
 const STORE_KEY = 'mb-revision-planner-v1';
@@ -499,7 +500,7 @@ function init(): void {
         has_unknown_date: state.subjects.some((s) => s.unknownDate),
         plan_fits: state.plan.fits,
       });
-      output.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      output.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
       ($('pl-plan-heading') as HTMLElement).focus({ preventScroll: true });
     } finally {
       btn.disabled = false;
@@ -508,7 +509,7 @@ function init(): void {
   });
 
   $('pl-print').addEventListener('click', () => window.print());
-  $('pl-regenerate').addEventListener('click', () => { form.scrollIntoView({ behavior: 'smooth' }); qSel.focus({ preventScroll: true }); });
+  $('pl-regenerate').addEventListener('click', () => { form.scrollIntoView({ behavior: scrollBehavior() }); qSel.focus({ preventScroll: true }); });
   $('pl-clear').addEventListener('click', () => {
     if (!window.confirm('Delete your saved subjects, ratings and plan from this browser?')) return;
     try { localStorage.removeItem(STORE_KEY); } catch { /* ignore */ }

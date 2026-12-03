@@ -80,6 +80,11 @@ Three explanations are usually compared:
 
 The best answers combine them: subsidence explains the thickness of reef rock on many oceanic atolls, while sea level change during the Pleistocene explains much of the present surface form.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-coral-reefs--01-darwin-subsidence.webp" width="900" height="580" alt="Three schematic cross-sections of a sinking island. In the first, a fringing reef grows from the shore with little or no lagoon. In the second, the island is smaller and a barrier reef is separated from it by a wide, deep lagoon. In the third, the island has sunk and an atoll is a ring of reef around a lagoon with no central island." loading="lazy">
+  <figcaption>Darwin’s subsidence theory: a fringing reef round a sinking island grows upward, becoming a barrier reef and then an atoll.</figcaption>
+</figure>
+
 ## Threats
 
 The syllabus names four groups.

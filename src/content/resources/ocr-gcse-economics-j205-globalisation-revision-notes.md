@@ -57,6 +57,11 @@ Condensed notes for section 4.4, Globalisation, of OCR GCSE (9-1) Economics (J20
 
 Exam habit: factor, then "so", then the effect on integration.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-globalisation--01-driving-factors.webp" width="900" height="556" alt="Table of six driving factors of globalisation (transport, ICT, trade liberalisation, multinationals, capital mobility, emerging economies) and how each one increases integration." loading="lazy">
+  <figcaption>Each driving factor links to globalisation through a step that makes trade or investment easier.</figcaption>
+</figure>
+
 ## Development indicators
 
 | Indicator | Typical measure | Limitation |

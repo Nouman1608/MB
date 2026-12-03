@@ -87,6 +87,11 @@ Practicals: stained sections (PAG1); stem dissected lengthways and across, for e
 4. Up the xylem: transpiration pull, cohesion, adhesion; water column under tension.
 5. Leaf: mesophyll cell walls → evaporation into air spaces → diffusion out through stomata.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-biology-h420-transport-in-plants--01-water-through-the-plant.webp" width="900" height="782" alt="Five numbered stages. 1: water enters root hair cells by osmosis. 2: it crosses the root cortex by the apoplast pathway through cell walls or the symplast pathway through cytoplasm. 3: at the endodermis a waterproof band blocks the apoplast so water enters the cytoplasm, and ions moved into the xylem lower its water potential. 4: transpiration pull, cohesion and adhesion draw a continuous water column up the xylem. 5: water evaporates from mesophyll cell walls and diffuses out through stomata." loading="lazy">
+  <figcaption>Water moves from the soil through the root and xylem to the air, pulled up by transpiration.</figcaption>
+</figure>
+
 ## Adaptations: 3.1.3(e)
 
 | Plant | Key features |

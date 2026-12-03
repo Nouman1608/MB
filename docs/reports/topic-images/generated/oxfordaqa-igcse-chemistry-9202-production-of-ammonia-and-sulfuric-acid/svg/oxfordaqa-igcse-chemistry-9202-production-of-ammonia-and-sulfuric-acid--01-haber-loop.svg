@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 646" width="900" height="646" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="646" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The Haber process as a loop</text>
+
+<rect x="50" y="110" width="230" height="110" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="165" y="137" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Raw materials</text>
+<text x="165" y="158.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">N₂ from the air</text>
+<text x="165" y="180.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">H₂ from natural gas</text>
+<text x="165" y="201.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">or other sources</text>
+<rect x="335" y="110" width="230" height="110" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="450" y="147.79999999999998" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Purify</text>
+<text x="450" y="169.39999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Impurities are removed</text>
+<text x="450" y="191" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">before the catalyst</text>
+<rect x="620" y="110" width="230" height="110" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="735" y="158.6" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Compress</text>
+<text x="735" y="180.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">About 200 atmospheres</text>
+<rect x="620" y="300" width="230" height="110" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="735" y="337.8" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">React</text>
+<text x="735" y="359.40000000000003" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Iron catalyst, about 450 °C</text>
+<text x="735" y="381" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">N₂(g) + 3H₂(g) ⇌ 2NH₃(g)</text>
+<rect x="335" y="300" width="230" height="110" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="450" y="348.59999999999997" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">Cool</text>
+<text x="450" y="370.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Ammonia liquefies</text>
+<rect x="50" y="300" width="230" height="110" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="165" y="337.8" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">Remove</text>
+<text x="165" y="359.40000000000003" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Liquid ammonia is</text>
+<text x="165" y="381" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">removed</text>
+<line x1="284" y1="165" x2="329" y2="165" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="569" y1="165" x2="614" y2="165" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="735" y1="224" x2="735" y2="294" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="616" y1="355" x2="571" y2="355" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="331" y1="355" x2="286" y2="355" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="450" y1="412" x2="450" y2="450" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="450" y1="450" x2="735" y2="450" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="735" y1="450" x2="735" y2="416" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="510" y="480" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Unreacted nitrogen and hydrogen are recycled</text>
+<rect x="50" y="514" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="550" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Only some of the nitrogen and hydrogen react because the reaction is</text><text x="70" y="580" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">reversible, so recycling lets the same gases go round again.</text>
+</svg>

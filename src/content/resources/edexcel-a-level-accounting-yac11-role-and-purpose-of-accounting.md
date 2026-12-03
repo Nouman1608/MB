@@ -40,6 +40,11 @@ The three verbs in 1.1.1 describe a sequence.
 
 **Bookkeeping** is the recording stage. **Accounting** includes it but goes further: it turns records into information. A business with perfect books but no analysis knows what happened but not what it means.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-role-and-purpose-of-accounting--01-record-analyse-communicate.webp" width="900" height="607" alt="Three stages: record (transactions entered in books of prime entry and the ledger, usually by a bookkeeper), analyse (balances summarised, adjusted and turned into totals, comparisons and ratios, usually by an accountant) and communicate (results presented in financial statements and reports). Bookkeeping is the recording stage; accounting includes it but goes further." loading="lazy">
+  <figcaption>Bookkeeping is the recording stage; accounting turns records into information.</figcaption>
+</figure>
+
 ## Financial accounting and management accounting
 
 Accounting serves two broad audiences, and the specification's two outcomes line up with them.
@@ -53,6 +58,11 @@ Accounting serves two broad audiences, and the specification's two outcomes line
 | Frequency | Usually annual | As often as managers need |
 
 In a small sole trader business the owner is both the main external user and the manager, so the same figures serve both purposes.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-role-and-purpose-of-accounting--02-financial-vs-management.webp" width="900" height="649" alt="Comparison table of financial accounting and management accounting by main users, content, time focus, format and frequency. Financial accounting is mainly external, past periods, standard formats and usually annual; management accounting is internal, used to plan the future, in any helpful format and as often as managers need." loading="lazy">
+  <figcaption>Financial and management accounting compared.</figcaption>
+</figure>
 
 ## Users and the figures they look at
 
@@ -80,6 +90,11 @@ To communicate well, information should be:
 - **timely**: available while it can still influence the decision.
 
 These qualities can pull against each other. Figures produced quickly (timely) may contain more estimates (less reliable). Historic cost figures are reliable because they come from invoices, but may be less relevant when prices have changed. Recognising such trade-offs is a source of evaluation marks.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-role-and-purpose-of-accounting--03-useful-information.webp" width="900" height="647" alt="Five qualities of useful information: relevant, reliable, comparable, understandable and timely. Two trade-offs: timely against reliable, because quick figures contain more estimates; and reliable against relevant, because historic cost figures come from invoices but may be less relevant when prices have changed." loading="lazy">
+  <figcaption>Five qualities of useful information, and where they conflict.</figcaption>
+</figure>
 
 ## Limits of accounting information
 
@@ -111,6 +126,11 @@ Effect on annual profit of buying                   = 7,200 − 5,000 = $2,200 h
 ```
 
 The accounting figures show that buying improves profit by $2,200 a year. They also show what they do not settle: buying uses $24,000 of cash at once, which might be needed for inventory; the business takes the risk of breakdowns and of the van being worth less than $4,000; hiring allows a larger van at short notice. A manager would combine the figures with these points before deciding. An answer that shows both the figures and their limits is what "evaluate" requires.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-role-and-purpose-of-accounting--04-buy-or-hire-van.webp" width="900" height="651" alt="Kestrel Crafts hire charge of 7,200 dollars a year compared with annual depreciation of 5,000 dollars if a 24,000 dollar van with residual value 4,000 and life 4 years is bought, so buying improves profit by 2,200 a year. Cash use, breakdown risk and flexibility are not settled by the figures." loading="lazy">
+  <figcaption>The figures favour buying by $2,200 a year, but do not settle the decision.</figcaption>
+</figure>
 
 ## Worked example 2: an annotated evaluation
 

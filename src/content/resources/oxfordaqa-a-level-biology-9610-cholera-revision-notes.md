@@ -50,6 +50,11 @@ These notes condense section 3.2.3 (Cholera) of the OxfordAQA International AS a
 
 **Remember:** the gradient's direction reverses. Normally water moves from lumen into the body; with the toxin it moves from body into lumen.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-cholera--01-gradient-reversal.webp" width="900" height="612" alt="Two panels comparing the gut lumen with the epithelial cells, whose water potential is minus 700 kPa. Before cholera the lumen is at minus 650 kPa, which is higher, so water moves into the body. During cholera the toxin raises chloride and sodium secretion and the lumen falls to minus 780 kPa, which is lower, so water moves out of the body into the lumen and causes watery diarrhoea. The values are illustrative." loading="lazy">
+  <figcaption>The toxin reverses the direction of water movement across the intestinal epithelium.</figcaption>
+</figure>
+
 ## Pathogen links (3.2.1)
 
 - Interface: digestive system, via contaminated water or food.

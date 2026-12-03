@@ -1,0 +1,38 @@
+[
+ {
+  "file": "aqa-a-level-mathematics-7357-b10-partial-fractions--01-identity-and-methods.webp",
+  "width": 900,
+  "height": 672,
+  "after": "## Why the method works",
+  "alt": "Identity (7x − 1)/((x + 1)(x − 2)) equals A/(x + 1) + B/(x − 2), leading to two methods: substituting values and comparing coefficients.",
+  "caption": "Because partial fractions form an identity, you can substitute the zeros of the factors or compare coefficients.",
+  "bytes": 105580
+ },
+ {
+  "file": "aqa-a-level-mathematics-7357-b10-partial-fractions--02-factorising-patterns.webp",
+  "width": 900,
+  "height": 652,
+  "after": "## Step 1 done carefully: factorising the denominator",
+  "alt": "Five denominators and their factorised forms, including a difference of two squares and a repeated factor.",
+  "caption": "Factorise the denominator fully, then expand your factors to check before going on.",
+  "bytes": 78740
+ },
+ {
+  "file": "aqa-a-level-mathematics-7357-b10-partial-fractions--03-substitute-zeros.webp",
+  "width": 900,
+  "height": 657,
+  "after": "## Factors with a negative x term",
+  "alt": "Substituting x = 1, −2 and −3 into an identity to find A = 1, B = 2 and C = −1.",
+  "caption": "Worked example 3: each substitution makes two terms vanish, leaving 1/(1 − x) + 2/(x + 2) − 1/(x + 3).",
+  "bytes": 86766
+ },
+ {
+  "file": "aqa-a-level-mathematics-7357-b10-partial-fractions--04-compare-coefficients.webp",
+  "width": 900,
+  "height": 632,
+  "after": "## When substitution is not enough: comparing coefficients",
+  "alt": "Comparing x coefficients and constants in 5x + 1 identical to A(2x + 1) + B to find A = 5/2 and B = −3/2.",
+  "caption": "Worked example 4: comparing coefficients gives A = 5/2 and B = −3/2, which are not integers.",
+  "bytes": 83262
+ }
+]

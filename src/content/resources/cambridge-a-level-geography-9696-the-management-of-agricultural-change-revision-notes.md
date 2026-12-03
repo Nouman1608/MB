@@ -57,6 +57,11 @@ Learn one thoroughly. Use the other only for brief comparison.
 - **Later reform:** separation of ownership, contract and management rights from the mid-2010s, so absent households can rent land to larger family farms and co-operatives.
 - **Remaining difficulties:** very small, scattered plots; ageing farm workforce as young people migrate; pollution from heavy fertiliser use; land cannot be sold or used as collateral.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-the-management-of-agricultural-change--01-china-timeline.webp" width="900" height="585" alt="Timeline for China. 1958: farming organised in large people’s communes. 1959 to 61: famine. 1978: eighteen households in Xiaogang divide collective land into household plots. Early 1980s: the Household Responsibility System spreads. 2006: national agricultural tax abolished. 2017: a further 30-year extension of contracts announced." loading="lazy">
+  <figcaption>China’s agricultural change: communes from 1958, Xiaogang in 1978 and national reform from the early 1980s. Ticks are in date order, not to scale.</figcaption>
+</figure>
+
 ## Evaluation criteria
 
 | Criterion | Short test |

@@ -37,6 +37,11 @@ These notes condense subtopic 7.1, Natural resources -- uses and management, fro
 - Markets price direct use values well and regulating services and non-use values poorly.
 - Hardin (1968) predicted overuse of open-access commons; Ostrom showed that communities with suitable rules can manage commons sustainably.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-7-1--01-stock-and-flows.webp" width="900" height="575" alt="A box for natural capital, the stock, has an arrow in labelled natural increase and an arrow out labelled harvest. The relation stock change equals natural increase minus harvest is shown. Three outcomes: harvest below natural increase and the stock grows; harvest equal to natural increase and the stock is steady, so use is sustainable; harvest above natural increase and the stock falls." loading="lazy">
+  <figcaption>A resource is used renewably only while the harvest stays within the natural increase of the stock.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

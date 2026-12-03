@@ -39,6 +39,11 @@ Three things matter for the examination.
 
 The guide recommends choosing three to four relevant concepts when you study each context. It also says concepts relate to each other: for example reductionism is linked to both bias and causality. A link between concepts is credited as long as you explain it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-concepts--01-six-concepts.webp" width="900" height="634" alt="Six boxes summarise the concepts of bias, causality, change, measurement, perspective and responsibility. A note explains how concepts are assessed: Paper 1 Section C (15 marks) and Paper 2 Section B (15 marks) reward explained links between concepts." loading="lazy">
+  <figcaption>Six concepts, assessed through explained links between them.</figcaption>
+</figure>
+
 ## Bias
 
 The guide defines a bias as a limitation in objective thinking: a tendency to see information through a "cognitive filter" of experience and preference. Bias has three main homes.
@@ -48,6 +53,11 @@ The guide defines a bias as a limitation in objective thinking: a tendency to se
 3. **In everyday thinking.** Cognitive biases such as anchoring, representativeness and availability affect decisions, especially when there is not enough time, information or motivation.
 
 Related terms in the guide: researcher, participant, sampling and confirmation bias; publication bias; gender and cultural bias; sampling techniques; determinism; cognitive biases; credibility, reflexivity and inter-rater reliability; positivism; reductionism and holism.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-concepts--02-bias-three-homes.webp" width="900" height="686" alt="Three columns show where bias is found: in the research process, in theories and approaches, and in everyday thinking. A table gives how researcher bias, sampling bias and publication bias change the picture." loading="lazy">
+  <figcaption>Bias appears in research, in theories and in everyday thinking.</figcaption>
+</figure>
 
 ## Causality
 
@@ -61,6 +71,11 @@ The key questions are about what a method allows you to claim.
 - **Significance** tells you how likely the result is if chance alone were operating. It does not tell you the effect is large or important.
 
 Related terms also include reductionism, complexity, agency and motivation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-concepts--03-causality-claims.webp" width="900" height="725" alt="Left: a correlation between variable A and variable B, where A may cause B or B may cause A (bidirectional ambiguity) and a third variable may explain both. Right: a true experiment, where an independent variable is manipulated and a dependent variable measured with extraneous variables controlled. A table defines internal validity, external validity, mundane realism and significance." loading="lazy">
+  <figcaption>A correlation shows a relationship; a true experiment is best placed to support a causal claim.</figcaption>
+</figure>
 
 ## Change
 
@@ -112,6 +127,11 @@ Take a short description (constructed for practice): "Researchers advertised a s
 - **Responsibility:** if the findings were published as advice, the public should be told about the uncertainty.
 
 Notice how each concept raises a different question about the same study, and how the answers support each other. That is the link between concepts the markbands reward.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-concepts--04-worked-example-links.webp" width="900" height="593" alt="A constructed practice study of sleep and exam marks is analysed through four concepts: bias (self-selected sample), causality (correlational, bidirectional ambiguity), measurement (self-reported hours) and responsibility (telling the public about uncertainty)." loading="lazy">
+  <figcaption>Each concept raises a different question about the same study.</figcaption>
+</figure>
 
 ## Common mistakes
 

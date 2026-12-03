@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="620" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Disproof by counter-example</text>
+
+<line x1="77" y1="560" x2="588.5" y2="560" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="110" y1="586.4" x2="110" y2="48.5" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="588.5" y="594" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">x</text>
+<text x="124" y="54.5" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">y</text>
+<clipPath id="c0"><rect x="60" y="110" width="520" height="470"/></clipPath><g clip-path="url(#c0)"><line x1="110" y1="560" x2="539" y2="131" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/><path d="M110.0,560.0L116.6,560.0L123.2,560.0L129.8,559.9L136.4,559.8L143.0,559.7L149.6,559.4L156.2,559.1L162.8,558.6L169.4,558.1L176.0,557.4L182.6,556.5L189.2,555.4L195.8,554.2L202.4,552.8L209.0,551.1L215.6,549.2L222.2,547.0L228.8,544.6L235.4,541.9L242.0,538.9L248.6,535.6L255.2,531.9L261.8,527.9L268.4,523.5L275.0,518.8L281.6,513.6L288.2,508.0L294.8,502.0L301.4,495.6L308.0,488.7L314.6,481.4L321.2,473.5L327.8,465.1L334.4,456.2L341.0,446.8L347.6,436.8L354.2,426.3L360.8,415.1L367.4,403.4L374.0,391.0L380.6,378.0L387.2,364.4L393.8,350.1L400.4,335.1L407.0,319.4L413.6,303.0L420.2,285.9L426.8,268.0L433.4,249.4L440.0,230.0L446.6,209.8L453.2,188.8L459.8,167.0L466.4,144.3L473.0,120.8" fill="none" stroke="#b5602e" stroke-width="4" stroke-linejoin="round"/></g>
+<text x="551" y="137" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">y = x</text>
+<text x="459.00000000000006" y="124.76999999999987" font-size="21" font-weight="700" fill="#b5602e" text-anchor="end">y = x<tspan dy="-0.42em" font-size="0.78em">3</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<line x1="275" y1="560" x2="275" y2="395" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="275" cy="395" r="9" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="275" cy="518.75" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="275" y="592" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">½</text>
+<text x="259" y="389" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="end" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">(½, ½)</text>
+<text x="291" y="546.75" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">(½, ⅛)</text>
+<text x="620" y="200" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Claim: x³ > x for all x > 0</text>
+<text x="620" y="262" font-size="21" font-weight="400" fill="#1e2a44" text-anchor="start">Try x = ½:</text>
+<text x="620" y="302" font-size="21" font-weight="400" fill="#1e2a44" text-anchor="start">x³ = ⅛ and x = ½</text>
+<text x="620" y="342" font-size="24" font-weight="700" fill="#b5602e" text-anchor="start">⅛ &lt; ½</text>
+<text x="620" y="400" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">So the claim is false.</text>
+<text x="620" y="436" font-size="19" font-weight="400" fill="#4a5568" text-anchor="start">One counter-example is</text>
+<text x="620" y="462" font-size="19" font-weight="400" fill="#4a5568" text-anchor="start">enough to disprove it.</text>
+</svg>

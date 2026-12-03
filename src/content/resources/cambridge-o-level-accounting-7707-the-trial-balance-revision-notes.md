@@ -88,6 +88,11 @@ debts.
 Memory aid: anything that **reduces** an asset (a provision or an allowance)
 sits opposite the asset, on the credit side.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-the-trial-balance--01-columns-and-hidden-errors.webp" width="900" height="737" alt="Trial balance summary. Debit column: assets; expenses including carriage inwards, carriage outwards and discount allowed; purchases, sales returns, drawings; opening inventory, cash and bank when in funds. Credit column: capital; liabilities such as trade payables, loans and bank overdraft; revenue and purchases returns; incomes such as rent received, commission received and discount received; provision for depreciation and allowance for irrecoverable debts. A balance in the wrong column creates a difference of twice its amount. Six errors do not affect the trial balance: omission, original entry, complete reversal, commission, principle and compensating." loading="lazy">
+  <figcaption>Which column each balance belongs in, the wrong-column check, and the six errors the totals cannot reveal.</figcaption>
+</figure>
+
 ## Amending a trial balance: method
 
 1. Check each item against the column rules above.

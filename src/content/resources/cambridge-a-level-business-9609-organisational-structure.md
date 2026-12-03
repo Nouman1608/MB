@@ -80,6 +80,11 @@ Many large organisations combine these, for example product divisions that each 
 
 **Matrix in practice.** A software firm creates a team to build a new payroll app, drawing a programmer, a designer, a marketer and an accountant from their departments. Each reports to their department head for professional standards and to the project manager for the app. This shares scarce skills and speeds innovation, but staff may receive conflicting instructions. It works best when the two managers agree priorities in advance and staff know who decides what.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-organisational-structure--01-types-of-structure.webp" width="900" height="521" alt="A table comparing four organisational structures, functional, tall, flat and matrix, with the advantages and disadvantages of each. For a given workforce, wider spans mean fewer levels." loading="lazy">
+  <figcaption>Each structure has a benefit and a cost: choose by what the business needs.</figcaption>
+</figure>
+
 ## Why and how structures change
 
 **Growth**: a business with one founder may start with everyone reporting to the owner. As staff numbers rise, the owner's span becomes unmanageable, so departments and managers are added. Further growth into new products or countries may lead to divisions.

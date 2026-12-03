@@ -82,6 +82,11 @@ A bus is a set of parallel wires that carries signals between components.
 
 7. The instruction is carried out. If data is needed from memory, its address goes into the MAR and the data arrives in the MDR. Calculations are done by the **ALU**, and results are placed in the **ACC**. The cycle then repeats.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-computer-architecture--01-fetch-stage.webp" width="900" height="540" alt="Diagram of the fetch stage. 1: the address in the PC is copied to the MAR. 2: the address is sent along the address bus to RAM, with a read signal on the control bus. 3: the instruction returns along the data bus into the MDR. 4: it is copied from the MDR into the CIR. 5: the PC is incremented by 1." loading="lazy">
+  <figcaption>The fetch stage: PC to MAR, address bus to RAM, data bus back to the MDR, MDR to CIR, then the PC is incremented.</figcaption>
+</figure>
+
 ## Worked example 1: tracing three instructions
 
 A short program is stored in RAM starting at address 20. Memory address 50 holds the value 7 and address 51 holds 5.

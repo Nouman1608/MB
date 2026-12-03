@@ -82,6 +82,11 @@ Customers change what they buy for several reasons. Identifying the **cause** le
 
 **Worked example 1 (invented business).** Kessler Stationers is a high-street shop whose sales have fallen 20% in two years as customers buy online, often more cheaply. Cutting prices to match online sellers is risky, because its shop costs are higher. A better response links to its strength: offering services online rivals cannot, such as printing, same-day pick-up and advice for school orders, plus a simple website so regular customers can order ahead. The response targets the cause (online competition) and the shop's advantage (being local).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-marketing-competition-and-the-customer--01-cause-and-response.webp" width="900" height="566" alt="Causes matched to responses. Customers want better quality: improve quality or design. Customers buy on price: cut costs to lower prices. Old product out of date: develop new products. Products similar to rivals’: branding, loyalty schemes and better service. Mass market crowded: target a niche or a new segment. Cause of falling sales unknown: carry out market research." loading="lazy">
+  <figcaption>A good response targets the cause of the problem.</figcaption>
+</figure>
+
 ## Niche and mass marketing
 
 **Mass marketing** sells the same product to most of the market with one marketing approach. **Niche marketing** targets a small, specific part of the market with a product designed for it.

@@ -59,6 +59,11 @@ Ask what is expensive to move or hard to find.
 
 Always check: transport links, room to expand, government help. Remember a grant is often paid once, while running costs recur every year.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-location-decisions--01-manufacturing-location.webp" width="900" height="596" alt="A manufacturer with inputs much heavier or bulkier than its output locates near raw materials. With bulky, heavy or fragile output it locates near the market. Needing scarce skills means locating where skilled labour is. Using huge amounts of energy or water means where utilities are reliable. A low-value, high-volume product gives most weight to land and wage costs." loading="lazy">
+  <figcaption>For a manufacturer, ask what is expensive to move or hard to find.</figcaption>
+</figure>
+
 ## Services: sort first, then choose
 
 | Service type | Example | Factors that matter most |

@@ -98,7 +98,7 @@ const promptTrialHref = `/trial/?course=${encodeURIComponent(courseKey)}${oneToO
         topic list verified {version.verifiedDate}.
       </p>
       {version.subtopicsCaveat && (
-        <p class="m-0 -mt-4 mb-8 max-w-[70ch] text-small text-ink-mute" data-subtopics-caveat>{version.subtopicsCaveat}</p>
+        <p class="m-0 -mt-4 mb-8 max-w-measure text-small text-ink-mute" data-subtopics-caveat>{version.subtopicsCaveat}</p>
       )}
 
       <ol class="m-0 list-none space-y-8 p-0">

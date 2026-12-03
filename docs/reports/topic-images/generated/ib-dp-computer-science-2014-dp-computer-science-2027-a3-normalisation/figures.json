@@ -1,0 +1,38 @@
+[
+ {
+  "file": "ib-dp-computer-science-2014-dp-computer-science-2027-a3-normalisation--01-three-anomalies.webp",
+  "width": 900,
+  "height": 658,
+  "after": "## Why normalise? The three anomalies",
+  "alt": "The flat student and course table with the repeated 10B and Mr Shah cells shaded, and the Ceramics course row shaded. Three cards explain the update anomaly (change every 10B row), the insertion anomaly (a new drama course cannot be added until a student enrols) and the deletion anomaly (deleting Lina Park removes the only record of Ceramics).",
+  "caption": "Repeating facts in one table causes update, insertion and deletion anomalies.",
+  "bytes": 142032
+ },
+ {
+  "file": "ib-dp-computer-science-2014-dp-computer-science-2027-a3-normalisation--02-functional-dependencies.webp",
+  "width": 900,
+  "height": 592,
+  "after": "## The key idea: functional dependency",
+  "alt": "Dependency diagram: StudentID determines StudentName and FormGroup; FormGroup determines FormTutor; CourseCode determines CourseTitle and Teacher; the pair StudentID and CourseCode together determine Grade.",
+  "caption": "The functional dependencies in the student and course table.",
+  "bytes": 89648
+ },
+ {
+  "file": "ib-dp-computer-science-2014-dp-computer-science-2027-a3-normalisation--03-second-normal-form.webp",
+  "width": 900,
+  "height": 624,
+  "after": "## Second normal form (2NF)",
+  "alt": "The 1NF table with composite key StudentID and CourseCode is split into three tables: Student (StudentID, StudentName, FormGroup, FormTutor), Course (CourseCode, CourseTitle, Teacher) and Enrolment (StudentID, CourseCode, Grade), whose key fields are also foreign keys.",
+  "caption": "2NF: each group of attributes moves to a table keyed by what it depends on.",
+  "bytes": 111356
+ },
+ {
+  "file": "ib-dp-computer-science-2014-dp-computer-science-2027-a3-normalisation--04-third-normal-form.webp",
+  "width": 900,
+  "height": 696,
+  "after": "## Third normal form (3NF)",
+  "alt": "Final 3NF design of four tables: Form (FormGroup, FormTutor), Student (StudentID, StudentName, FormGroup), Enrolment (StudentID, CourseCode, Grade) and Course (CourseCode, CourseTitle, Teacher), linked by foreign keys. Changing a tutor is one update, a new course can be inserted before anyone enrols, and deleting an enrolment leaves the course.",
+  "caption": "3NF removes the transitive dependency by moving FormTutor into its own Form table.",
+  "bytes": 124430
+ }
+]

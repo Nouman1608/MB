@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 652" width="900" height="652" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="652" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Observations: vague versus precise</text>
+
+<text x="40" y="120" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">Vague</text>
+<text x="300" y="120" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Precise</text>
+<rect x="40" y="140" width="220" height="52" rx="14" fill="#f6e4dc" stroke="#b5602e" stroke-width="2.5"/>
+<text x="150" y="173" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle" font-style="italic">"It went cloudy"</text>
+<line x1="262" y1="166" x2="296" y2="166" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="300" y="140" width="560" height="52" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="318" y="173" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">A white precipitate formed</text>
+<rect x="40" y="206" width="220" height="52" rx="14" fill="#f6e4dc" stroke="#b5602e" stroke-width="2.5"/>
+<text x="150" y="239" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle" font-style="italic">"It reacted"</text>
+<line x1="262" y1="232" x2="296" y2="232" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="300" y="206" width="560" height="52" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="318" y="239" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Effervescence; the gas turned limewater milky</text>
+<rect x="40" y="272" width="220" height="52" rx="14" fill="#f6e4dc" stroke="#b5602e" stroke-width="2.5"/>
+<text x="150" y="305" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle" font-style="italic">"It went green"</text>
+<line x1="262" y1="298" x2="296" y2="298" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="300" y="272" width="560" height="52" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="318" y="305" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">The solution changed from orange to green</text>
+<rect x="40" y="338" width="220" height="52" rx="14" fill="#f6e4dc" stroke="#b5602e" stroke-width="2.5"/>
+<text x="150" y="371" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle" font-style="italic">"It got hot"</text>
+<line x1="262" y1="364" x2="296" y2="364" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="300" y="338" width="560" height="52" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="318" y="371" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">The temperature rose from 20.5 °C to 27.0 °C</text>
+<rect x="40" y="404" width="220" height="52" rx="14" fill="#f6e4dc" stroke="#b5602e" stroke-width="2.5"/>
+<text x="150" y="437" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle" font-style="italic">"It dissolved"</text>
+<line x1="262" y1="430" x2="296" y2="430" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="300" y="404" width="560" height="52" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="318" y="437" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">The solid dissolved to give a colourless solution</text>
+<rect x="60" y="490" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">An observation records what you see, hear, feel or smell, not what you conclude.</text><text x="80" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">For a colour change, give the starting colour and the final colour.</text><text x="80" y="586" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">For a precipitate, give its colour and say that it is a precipitate.</text>
+</svg>

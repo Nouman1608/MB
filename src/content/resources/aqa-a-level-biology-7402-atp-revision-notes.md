@@ -45,6 +45,11 @@ ATP = **ribose + adenine + three phosphate groups**. It is a **nucleotide deriva
 
 Resynthesis happens during **respiration** (all cells) and **photosynthesis** (chloroplasts).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-atp--01-atp-structure-reactions.webp" width="900" height="732" alt="Three rows each showing an adenine block and a ribose block followed by phosphate groups: the adenine RNA nucleotide has 1 phosphate group, ADP has 2 and ATP has 3. Below, hydrolysis (ATP + H2O gives ADP + Pi, catalysed by ATP hydrolase, a hydrolysis reaction that releases energy) is paired with resynthesis (ADP + Pi gives ATP + H2O, catalysed by ATP synthase, a condensation reaction that requires energy). Resynthesis happens during respiration and photosynthesis." loading="lazy">
+  <figcaption>ATP has three phosphate groups; hydrolysis releases energy and resynthesis requires it.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

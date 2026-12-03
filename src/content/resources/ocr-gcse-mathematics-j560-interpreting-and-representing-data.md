@@ -46,6 +46,11 @@ The [sampling, charts, cumulative frequency and histograms guide](/resources/ocr
 
 A **vertical line chart** draws a thin line at each value, with height equal to its frequency. It suits discrete numbers because nothing lies between 2 goals and 3 goals. For goals per match with frequencies 0: 4, 1: 7, 2: 5, 3: 3, 4: 1, the tallest line is at 1, so 1 goal is the mode.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-interpreting-and-representing-data--01-which-chart.webp" width="900" height="590" alt="Four rows matching data to charts: categorical data uses a bar chart with gaps, a pie chart or a pictogram; ungrouped discrete data uses a vertical line chart or a bar chart; data over time uses a line graph with time on the horizontal axis; grouped continuous data, Higher tier, uses a histogram or a cumulative frequency graph." loading="lazy">
+  <figcaption>Choose the chart from the type of data: categorical, discrete, over time, or grouped continuous (Higher tier).</figcaption>
+</figure>
+
 ## Pie charts in both directions
 
 Constructing: angle = (frequency ÷ total) × 360°.

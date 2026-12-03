@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 632" width="900" height="632" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="632" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A routine for real-life tasks</text>
+
+<rect x="35" y="110" width="250" height="140" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="63" cy="140" r="16" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="63" y="146" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="87" y="146" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Understand the situation</text>
+<text x="271" y="172" font-size="13" font-weight="700" fill="#2e6b62" text-anchor="end">strand i</text>
+<text x="51" y="196" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">What is the real question?</text>
+<text x="51" y="216" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">What information matters,</text>
+<text x="51" y="236" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">and what can be ignored?</text>
+<rect x="325" y="110" width="250" height="140" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="353" cy="140" r="16" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="353" y="146" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="377" y="146" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">State assumptions</text>
+<text x="561" y="172" font-size="13" font-weight="700" fill="#2e6b62" text-anchor="end">strand i</text>
+<text x="341" y="196" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">What must I assume to</text>
+<text x="341" y="216" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">make the problem</text>
+<text x="341" y="236" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">solvable?</text>
+<rect x="615" y="110" width="250" height="140" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="643" cy="140" r="16" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="643" y="146" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="667" y="146" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Choose a strategy</text>
+<text x="851" y="172" font-size="13" font-weight="700" fill="#2e6b62" text-anchor="end">strand ii</text>
+<text x="631" y="196" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Which model fits: linear,</text>
+<text x="631" y="216" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">exponential, geometric,</text>
+<text x="631" y="236" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">statistical?</text>
+<rect x="615" y="290" width="250" height="140" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="643" cy="320" r="16" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="643" y="326" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="667" y="326" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Carry it out</text>
+<text x="851" y="352" font-size="13" font-weight="700" fill="#2e6b62" text-anchor="end">strand iii</text>
+<text x="631" y="376" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Is each step correct,</text>
+<text x="631" y="396" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">with units?</text>
+<rect x="325" y="290" width="250" height="140" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="353" cy="320" r="16" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="353" y="326" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<text x="377" y="326" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Check accuracy</text>
+<text x="561" y="352" font-size="13" font-weight="700" fill="#2e6b62" text-anchor="end">strand iv</text>
+<text x="341" y="376" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">How accurate is the input</text>
+<text x="341" y="396" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">data, and so the answer?</text>
+<text x="341" y="416" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">How should I round?</text>
+<rect x="35" y="290" width="250" height="140" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<circle cx="63" cy="320" r="16" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="63" y="326" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">6</text>
+<text x="87" y="326" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Judge the answer</text>
+<text x="271" y="352" font-size="13" font-weight="700" fill="#2e6b62" text-anchor="end">strand v</text>
+<text x="51" y="376" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Does it make sense?</text>
+<text x="51" y="396" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">What are the model’s</text>
+<text x="51" y="416" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">limits?</text>
+<line x1="289" y1="180" x2="321" y2="180" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<line x1="579" y1="180" x2="611" y2="180" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<line x1="740" y1="252" x2="740" y2="288" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<line x1="611" y1="360" x2="579" y2="360" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<line x1="321" y1="360" x2="289" y2="360" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<rect x="60" y="470" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="506" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Real tasks are open: you decide what matters and which mathematics to use.</text><text x="80" y="536" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Years 1 and 3 describe or explain; Year 5 asks you to justify.</text><text x="80" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">All prices, rates and measurements in the lesson’s examples are invented.</text>
+</svg>

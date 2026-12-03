@@ -61,11 +61,21 @@ MR and MC are the changes in TR and TC from the previous row.
 - **Average cost** falls while MC is below it and rises once MC is above it, so MC cuts AC at its minimum (11.00, between outputs 5 and 6).
 - This is the **short run**, because one factor, the kitchen, is fixed. In the **long run** Kestrel could build a second kitchen; whether its average cost then falls depends on economies and diseconomies of scale (below).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-business-objectives--01-average-and-marginal-cost.webp" width="900" height="612" alt="Line graph of Kestrel Kitchens average cost and marginal cost against output from 1 to 10 thousand meals a week. Marginal cost falls from 6 to 4 then rises to 24. Average cost falls from 30 to a lowest value of 11.00 between outputs 5 and 6, then rises to 14.30, with marginal cost cutting average cost at its minimum." loading="lazy">
+  <figcaption>Marginal cost cuts average cost at its minimum, between outputs 5 and 6.</figcaption>
+</figure>
+
 ## Reading the revenue side (3.3)
 
 - **Average revenue** equals price. **Marginal revenue** is below price because, to sell one more unit, the firm cuts the price on all units.
 - MR falls by 2 for every extra thousand meals, and TR is highest where MR approaches zero, at Q = 10.
 - **Profit** = TR − TC. A negative figure is a loss.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-business-objectives--02-average-and-marginal-revenue.webp" width="900" height="612" alt="Line graph of average revenue, which equals price and falls from 19 to 10, and marginal revenue, which falls by 2 each step from 19 to 1, against output from 1 to 10 thousand meals a week. At output 5, average revenue is 15 and marginal revenue is 11." loading="lazy">
+  <figcaption>Marginal revenue lies below average revenue because the price falls on all units.</figcaption>
+</figure>
 
 ## Choosing output under each objective (3.1)
 
@@ -83,6 +93,11 @@ MR and MC are the changes in TR and TC from the previous row.
 
 **Growth maximisation** has no single output rule. A firm aiming to grow may accept lower profit now, for example choosing output 6 or 7 to win market share, as long as it keeps enough profit to fund expansion. **Utility maximisation** by managers has no fixed rule either: output reflects what gives them pay, status or an easier working life.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-business-objectives--03-profit-and-objectives.webp" width="900" height="668" alt="Bar chart of Kestrel Kitchens profit at outputs 1 to 10: minus 11, 2, 12, 18, 20, 18, 11, minus 2, minus 20, minus 43 in thousands of pounds. Profit maximisation is at output 5, revenue maximisation with a profit floor of 15 at output 6, sales volume maximisation at output 7 and unconstrained revenue maximisation at output 10, which makes a loss of 43. A dashed line marks a profit target of 15." loading="lazy">
+  <figcaption>Each objective picks a different output from the same profit table.</figcaption>
+</figure>
+
 ## Accounting, normal and supernormal profit
 
 The table uses **accounting costs**: payments the firm actually makes. Economists add **normal profit**, the minimum return needed to keep the owner's resources in the business, which is an opportunity cost.
@@ -94,6 +109,11 @@ Suppose Kestrel's owner could earn £12 thousand a week running a rival firm.
 - Sales volume maximisation "subject to at least normal profit" now means accounting profit of at least 12. Output 7 (profit 11) no longer qualifies, so the answer becomes **6**.
 
 Always check whether a question's cost figures already include normal profit.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-business-objectives--04-normal-and-supernormal-profit.webp" width="900" height="592" alt="Bars of accounting profit at outputs 5, 6 and 7 compared with normal profit of 12. At output 5, profit of 20 is 12 normal profit plus 8 supernormal profit. Output 6 has profit of 18, above normal profit. Output 7 has profit of 11, below normal profit." loading="lazy">
+  <figcaption>Supernormal profit is accounting profit above normal profit.</figcaption>
+</figure>
 
 ## The principal-agent problem in the table
 

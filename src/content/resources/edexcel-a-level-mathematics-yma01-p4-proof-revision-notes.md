@@ -61,6 +61,11 @@ These notes condense section 1 of Unit P4 (Pearson Edexcel International Advance
 
 N need not itself be prime: 2 × 3 × 5 × 7 × 11 × 13 + 1 = 30031 = 59 × 509.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p4-proof--01-root-2-skeleton.webp" width="900" height="744" alt="Four steps of the proof that √2 is irrational: assume √2 = a/b in lowest terms; 2b² = a² so a is even, a = 2c; 4c² = 2b² so b² = 2c² and b is even; a and b share the factor 2, a contradiction, so √2 is irrational." loading="lazy">
+  <figcaption>The skeleton of the proof that √2 is irrational: assume √2 = a/b in lowest terms and reach a contradiction.</figcaption>
+</figure>
+
 ## Supporting facts you may need to prove on the way
 
 - If n² is even, then n is even (assume n odd: n² = 2(2k² + 2k) + 1 is odd).

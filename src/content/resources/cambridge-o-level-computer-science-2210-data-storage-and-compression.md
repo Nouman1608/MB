@@ -58,6 +58,11 @@ To go to a **larger** unit, divide by 1024 (or by 8 for bits to bytes). To go to
 
 Always check the order of magnitude. A MiB is bigger than a KiB, so a number of MiB should be smaller than the same amount in KiB.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-data-storage-and-compression--01-storage-unit-ladder.webp" width="900" height="552" alt="A rising staircase of storage units. A bit is 1 binary digit, a nibble is 4 bits, a byte is 8 bits, and then each of the kibibyte, mebibyte, gibibyte, tebibyte, pebibyte and exbibyte contains 1024 of the unit before it. Rules: use 1024, divide to go up a unit, multiply to go down, and divide bits by 8 to get bytes." loading="lazy">
+  <figcaption>Storage units: 8 bits in a byte, then 1024 of the previous unit each time.</figcaption>
+</figure>
+
 ## Part 2: calculating the size of an image file
 
 An image is a grid of pixels, and each pixel needs a number of bits equal to the colour depth. So:

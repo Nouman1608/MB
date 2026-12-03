@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" width="900" height="690" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="690" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The first four alkanes</text>
+
+<rect x="40" y="100" width="400" height="240" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="136" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">methane  CH<tspan xml:space="preserve" dy="0.26em" font-size="78%">4</tspan></text>
+<line x1="240.0" y1="211.0" x2="240.0" y2="187.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="240.0" y1="245.0" x2="240.0" y2="269.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="240" cy="170" r="13.64" fill="none"/>
+<text x="240" y="177.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="240" cy="286" r="13.64" fill="none"/>
+<text x="240" y="293.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="223.0" y1="228.0" x2="195.0" y2="228.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="178" cy="228" r="13.64" fill="none"/>
+<text x="178" y="235.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="257.0" y1="228.0" x2="285.0" y2="228.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="302" cy="228" r="13.64" fill="none"/>
+<text x="302" y="235.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="240" cy="228" r="16.12" fill="none"/>
+<text x="240" y="237.36" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<text x="240" y="324" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">structural formula: CH<tspan xml:space="preserve" dy="0.26em" font-size="78%">4</tspan></text>
+<rect x="460" y="100" width="400" height="240" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="480" y="136" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">ethane  C<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">6</tspan></text>
+<line x1="629.0" y1="211.0" x2="629.0" y2="187.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="629.0" y1="245.0" x2="629.0" y2="269.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="629" cy="170" r="13.64" fill="none"/>
+<text x="629" y="177.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="629" cy="286" r="13.64" fill="none"/>
+<text x="629" y="293.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="646.0" y1="228.0" x2="674.0" y2="228.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="691.0" y1="211.0" x2="691.0" y2="187.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="691.0" y1="245.0" x2="691.0" y2="269.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="691" cy="170" r="13.64" fill="none"/>
+<text x="691" y="177.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="691" cy="286" r="13.64" fill="none"/>
+<text x="691" y="293.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="612.0" y1="228.0" x2="584.0" y2="228.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="567" cy="228" r="13.64" fill="none"/>
+<text x="567" y="235.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="708.0" y1="228.0" x2="736.0" y2="228.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="753" cy="228" r="13.64" fill="none"/>
+<text x="753" y="235.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="629" cy="228" r="16.12" fill="none"/>
+<text x="629" y="237.36" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="691" cy="228" r="16.12" fill="none"/>
+<text x="691" y="237.36" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<text x="660" y="324" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">structural formula: CH<tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="-0.203em">CH</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan></text>
+<rect x="40" y="360" width="400" height="240" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="396" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">propane  C<tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">8</tspan></text>
+<text x="420" y="396" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="end">Extended</text>
+<line x1="178.0" y1="471.0" x2="178.0" y2="447.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="178.0" y1="505.0" x2="178.0" y2="529.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="178" cy="430" r="13.64" fill="none"/>
+<text x="178" y="437.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="178" cy="546" r="13.64" fill="none"/>
+<text x="178" y="553.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="195.0" y1="488.0" x2="223.0" y2="488.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="240.0" y1="471.0" x2="240.0" y2="447.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="240.0" y1="505.0" x2="240.0" y2="529.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="240" cy="430" r="13.64" fill="none"/>
+<text x="240" y="437.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="240" cy="546" r="13.64" fill="none"/>
+<text x="240" y="553.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="257.0" y1="488.0" x2="285.0" y2="488.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="302.0" y1="471.0" x2="302.0" y2="447.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="302.0" y1="505.0" x2="302.0" y2="529.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="302" cy="430" r="13.64" fill="none"/>
+<text x="302" y="437.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="302" cy="546" r="13.64" fill="none"/>
+<text x="302" y="553.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="161.0" y1="488.0" x2="133.0" y2="488.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="116" cy="488" r="13.64" fill="none"/>
+<text x="116" y="495.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="319.0" y1="488.0" x2="347.0" y2="488.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="364" cy="488" r="13.64" fill="none"/>
+<text x="364" y="495.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="178" cy="488" r="16.12" fill="none"/>
+<text x="178" y="497.36" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="240" cy="488" r="16.12" fill="none"/>
+<text x="240" y="497.36" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="302" cy="488" r="16.12" fill="none"/>
+<text x="302" y="497.36" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<text x="240" y="584" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">structural formula: CH<tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="-0.203em">CH</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">CH</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan></text>
+<rect x="460" y="360" width="400" height="240" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="480" y="396" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">butane  C<tspan xml:space="preserve" dy="0.26em" font-size="78%">4</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">10</tspan></text>
+<text x="840" y="396" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="end">Extended</text>
+<line x1="567.0" y1="471.0" x2="567.0" y2="447.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="567.0" y1="505.0" x2="567.0" y2="529.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="567" cy="430" r="13.64" fill="none"/>
+<text x="567" y="437.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="567" cy="546" r="13.64" fill="none"/>
+<text x="567" y="553.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="584.0" y1="488.0" x2="612.0" y2="488.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="629.0" y1="471.0" x2="629.0" y2="447.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="629.0" y1="505.0" x2="629.0" y2="529.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="629" cy="430" r="13.64" fill="none"/>
+<text x="629" y="437.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="629" cy="546" r="13.64" fill="none"/>
+<text x="629" y="553.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="646.0" y1="488.0" x2="674.0" y2="488.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="691.0" y1="471.0" x2="691.0" y2="447.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="691.0" y1="505.0" x2="691.0" y2="529.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="691" cy="430" r="13.64" fill="none"/>
+<text x="691" y="437.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="691" cy="546" r="13.64" fill="none"/>
+<text x="691" y="553.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="708.0" y1="488.0" x2="736.0" y2="488.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="753.0" y1="471.0" x2="753.0" y2="447.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="753.0" y1="505.0" x2="753.0" y2="529.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="753" cy="430" r="13.64" fill="none"/>
+<text x="753" y="437.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="753" cy="546" r="13.64" fill="none"/>
+<text x="753" y="553.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="550.0" y1="488.0" x2="522.0" y2="488.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="505" cy="488" r="13.64" fill="none"/>
+<text x="505" y="495.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="770.0" y1="488.0" x2="798.0" y2="488.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="815" cy="488" r="13.64" fill="none"/>
+<text x="815" y="495.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="567" cy="488" r="16.12" fill="none"/>
+<text x="567" y="497.36" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="629" cy="488" r="16.12" fill="none"/>
+<text x="629" y="497.36" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="691" cy="488" r="16.12" fill="none"/>
+<text x="691" y="497.36" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="753" cy="488" r="16.12" fill="none"/>
+<text x="753" y="497.36" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<text x="660" y="584" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">structural formula: CH<tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="-0.203em">CH</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">CH</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">CH</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan></text>
+<text x="450" y="636" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">General formula C<tspan xml:space="preserve" dy="0.26em" font-size="78%">n</tspan><tspan xml:space="preserve" dy="-0.203em">H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2n+2</tspan><tspan xml:space="preserve" dy="-0.203em"> · single covalent bonds only · saturated</tspan></text>
+<text x="450" y="662" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Core: name and draw methane and ethane. Extended: unbranched alkanes up to four carbons.</text>
+</svg>

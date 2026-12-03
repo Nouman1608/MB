@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 770" width="900" height="770" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="770" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Lambda phage: two cycles</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">After attachment and injection, the DNA follows one of two paths</text>
+<rect x="30" y="108" width="840" height="96" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="450" y="135.65" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Shared stages</text><text x="450" y="162.65" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">1  Attachment: the tail binds a receptor protein on the bacterium</text><text x="450" y="189.65" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">2  Injection: the DNA passes through the tail; the empty capsid stays outside</text>
+<line x1="240" y1="204" x2="240" y2="236" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="660" y1="204" x2="660" y2="236" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="230" y="228" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start"></text>
+<rect x="30" y="240" width="410" height="46" rx="12" fill="#b5602e"/>
+<text x="235" y="272" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">Lytic cycle</text>
+<rect x="30" y="304" width="410" height="58" rx="12" fill="#f3ddd0" stroke="#b5602e" stroke-width="2.5"/><text x="235" y="326.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Host enzymes and ribosomes make</text><text x="235" y="350.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">capsid proteins and viral enzymes</text>
+<circle cx="54" cy="333" r="17" fill="#b5602e"/><text x="54" y="339.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<line x1="235" y1="362" x2="235" y2="392" stroke="#b5602e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="30" y="392" width="410" height="58" rx="12" fill="#f3ddd0" stroke="#b5602e" stroke-width="2.5"/><text x="235" y="414.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Viral DNA is replicated</text><text x="235" y="438.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">many times</text>
+<circle cx="54" cy="421" r="17" fill="#b5602e"/><text x="54" y="427.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<line x1="235" y1="450" x2="235" y2="480" stroke="#b5602e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="30" y="480" width="410" height="58" rx="12" fill="#f3ddd0" stroke="#b5602e" stroke-width="2.5"/><text x="235" y="502.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">New capsids assemble and</text><text x="235" y="526.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">DNA is packaged into them</text>
+<circle cx="54" cy="509" r="17" fill="#b5602e"/><text x="54" y="515.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<line x1="235" y1="538" x2="235" y2="568" stroke="#b5602e" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="30" y="568" width="410" height="58" rx="12" fill="#f3ddd0" stroke="#b5602e" stroke-width="2.5"/><text x="235" y="590.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Cell wall broken down; the cell bursts</text><text x="235" y="614.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">(lyses), releasing many new phages</text>
+<circle cx="54" cy="597" r="17" fill="#b5602e"/><text x="54" y="603.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<rect x="30" y="660" width="410" height="70" rx="12" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/><text x="235" y="688.45" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Host cell destroyed;</text><text x="235" y="713.45" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">new virions released soon after infection</text>
+<rect x="460" y="240" width="410" height="46" rx="12" fill="#2e6b62"/>
+<text x="665" y="272" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">Lysogenic cycle</text>
+<rect x="460" y="304" width="410" height="58" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="665" y="326.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Viral DNA inserted into the bacterial</text><text x="665" y="350.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">chromosome: now a prophage</text>
+<circle cx="484" cy="333" r="17" fill="#2e6b62"/><text x="484" y="339.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<line x1="665" y1="362" x2="665" y2="392" stroke="#2e6b62" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="460" y="392" width="410" height="58" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="665" y="414.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">A viral repressor protein keeps the</text><text x="665" y="438.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">lytic-cycle genes switched off</text>
+<circle cx="484" cy="421" r="17" fill="#2e6b62"/><text x="484" y="427.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<line x1="665" y1="450" x2="665" y2="480" stroke="#2e6b62" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="460" y="480" width="410" height="58" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="665" y="502.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Prophage copied with the chromosome</text><text x="665" y="526.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">each time the bacterium divides</text>
+<circle cx="484" cy="509" r="17" fill="#2e6b62"/><text x="484" y="515.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<line x1="665" y1="538" x2="665" y2="568" stroke="#2e6b62" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="460" y="568" width="410" height="58" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="665" y="590.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Damage (e.g. UV light) causes induction:</text><text x="665" y="614.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">prophage cut out, lytic cycle begins</text>
+<circle cx="484" cy="597" r="17" fill="#2e6b62"/><text x="484" y="603.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<rect x="460" y="660" width="410" height="70" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/><text x="665" y="688.45" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Host cell survives and divides;</text><text x="665" y="713.45" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">no new virions until induction</text>
+</svg>

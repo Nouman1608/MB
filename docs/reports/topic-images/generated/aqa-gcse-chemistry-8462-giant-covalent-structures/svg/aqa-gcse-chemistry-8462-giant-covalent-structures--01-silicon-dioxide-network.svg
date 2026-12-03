@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 676" width="900" height="676" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="676" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Silicon dioxide: a giant covalent structure</text>
+
+<rect x="50" y="100" width="470" height="420" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Silicon dioxide (part of the network)</text>
+<line x1="170" y1="225" x2="240" y2="225" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="280" y1="225" x2="350" y2="225" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="170" y1="350" x2="240" y2="350" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="280" y1="350" x2="350" y2="350" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="150" y1="245" x2="150" y2="330" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="260" y1="245" x2="260" y2="330" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="370" y1="245" x2="370" y2="330" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="130" y1="225" x2="96" y2="225" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="390" y1="225" x2="424" y2="225" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="130" y1="350" x2="96" y2="350" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="390" y1="350" x2="424" y2="350" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="150" y1="205" x2="150" y2="171" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="150" y1="370" x2="150" y2="404" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="260" y1="205" x2="260" y2="171" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="260" y1="370" x2="260" y2="404" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="370" y1="205" x2="370" y2="171" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="370" y1="370" x2="370" y2="404" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="82" y1="225" x2="58" y2="225" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="438" y1="225" x2="462" y2="225" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="82" y1="350" x2="58" y2="350" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="438" y1="350" x2="462" y2="350" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="150" y1="157" x2="150" y2="133" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="150" y1="418" x2="150" y2="442" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="260" y1="157" x2="260" y2="133" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="260" y1="418" x2="260" y2="442" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="370" y1="157" x2="370" y2="133" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="370" y1="418" x2="370" y2="442" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<circle cx="205" cy="225" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="205" y="231" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="315" cy="225" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="315" y="231" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="205" cy="350" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="205" y="356" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="315" cy="350" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="315" y="356" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="150" cy="287.5" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="150" y="293.5" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="260" cy="287.5" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="260" y="293.5" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="370" cy="287.5" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="370" y="293.5" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="96" cy="225" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="96" y="231" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="424" cy="225" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="424" y="231" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="96" cy="350" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="96" y="356" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="424" cy="350" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="424" y="356" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="150" cy="171" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="150" y="177" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="150" cy="404" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="150" y="410" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="260" cy="171" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="260" y="177" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="260" cy="404" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="260" y="410" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="370" cy="171" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="370" y="177" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="370" cy="404" r="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="370" y="410" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="150" cy="225" r="20" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="150" y="232" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">Si</text>
+<circle cx="150" cy="350" r="20" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="150" y="357" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">Si</text>
+<circle cx="260" cy="225" r="20" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="260" y="232" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">Si</text>
+<circle cx="260" cy="350" r="20" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="260" y="357" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">Si</text>
+<circle cx="370" cy="225" r="20" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="370" y="232" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">Si</text>
+<circle cx="370" cy="350" r="20" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="370" y="357" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">Si</text>
+<text x="70" y="468" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">A 2D diagram shows only a small part. The real</text>
+<text x="70" y="488.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">structure is three-dimensional and continues in</text>
+<text x="70" y="508.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">all directions.</text>
+<rect x="550" y="100" width="300" height="420" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="568" y="134" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">Silicon dioxide, SiO<tspan font-size="75%" baseline-shift="-22%">2</tspan></text>
+<text x="570" y="166" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Bonding</text>
+<text x="570" y="187.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Each Si is bonded to 4 O;</text>
+<text x="570" y="209.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">each O is bonded to 2 Si.</text>
+<text x="570" y="242.79999999999998" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Why SiO<tspan font-size="75%" baseline-shift="-22%">2</tspan></text>
+<text x="570" y="264.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">4 ÷ 2 = 2 oxygen atoms for</text>
+<text x="570" y="286" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">each silicon atom.</text>
+<text x="570" y="319.6" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Found in</text>
+<text x="570" y="341.20000000000005" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Sand and quartz.</text>
+<text x="570" y="374.80000000000007" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Melting point</text>
+<text x="570" y="396.4000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">1710 °C</text>
+<text x="570" y="430.0000000000001" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Conducts?</text>
+<text x="570" y="451.60000000000014" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">No</text>
+<rect x="50" y="544" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="580" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">All the atoms are linked by strong covalent bonds, which must be broken to melt</text><text x="70" y="610" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">it.</text>
+</svg>

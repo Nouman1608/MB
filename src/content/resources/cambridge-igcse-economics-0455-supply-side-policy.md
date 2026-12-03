@@ -46,6 +46,11 @@ Fiscal and monetary policy mainly change **spending** in the economy. Supply-sid
 
 A good answer says which route the question is about. A tax cut explained only as "people spend more" is a demand-side explanation; explained as "people work more hours and firms invest more" it is supply-side.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-supply-side-policy--01-ppc-shift.webp" width="900" height="638" alt="Production possibility diagram with an inner curve PPC1 and a dashed outer curve PPC2, with an arrow showing the outward shift, next to a list of the six supply-side measures: education and training, labour market reforms, lower direct taxes, deregulation, incentives to work and invest, and privatisation." loading="lazy">
+  <figcaption>Successful supply-side policy shifts the production possibility curve outwards.</figcaption>
+</figure>
+
 ## 4.5.2 The six measures in depth
 
 ### 1. Education and training

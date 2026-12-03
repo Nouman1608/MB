@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="520" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Reading a gradient: the consumption function</text>
+
+<line x1="110" y1="470" x2="530" y2="470" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="470" x2="110" y2="110" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="526" y="510" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">National income, Y (cu billion)</text><text x="96" y="98" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Consumption, C</text>
+<text x="110" y="489" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">0</text>
+<text x="195" y="489" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">100</text>
+<text x="98" y="390" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">100</text>
+<text x="280" y="489" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">200</text>
+<text x="98" y="305" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">200</text>
+<text x="365" y="489" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">300</text>
+<text x="98" y="220" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">300</text>
+<text x="450" y="489" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">400</text>
+<text x="98" y="135" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">400</text>
+<line x1="110" y1="470" x2="450" y2="130" stroke="#4a5568" stroke-width="2.5" stroke-linecap="round"/>
+<text x="460" y="135" font-size="18" font-weight="700" fill="#4a5568" text-anchor="start">C = Y</text>
+<line x1="110" y1="436" x2="450" y2="164" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<text x="464" y="171" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">C</text>
+<line x1="195" y1="368" x2="280" y2="368" stroke="#2e6b62" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="280" y1="368" x2="280" y2="300" stroke="#2e6b62" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="237.5" y="392" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">ΔY = 100</text>
+<text x="290" y="339" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">ΔC = 80</text>
+<circle cx="110" cy="436" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="195" cy="368" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="280" cy="300" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="365" cy="232" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="450" cy="164" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="96" y="441" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">intercept 40</text>
+<text x="270" y="284" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">C = Y at Y = 200</text>
+<rect x="560" y="150" width="320" height="212" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="580" y="186" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Country C: income, consumption</text><text x="580" y="216" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Gradient = ΔC / ΔY</text><text x="580" y="246" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">= 80 / 100 = 0.8</text><text x="580" y="276" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">This is the marginal propensity</text><text x="580" y="306" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">to consume (MPC).</text><text x="580" y="336" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Choose two points far apart.</text>
+</svg>

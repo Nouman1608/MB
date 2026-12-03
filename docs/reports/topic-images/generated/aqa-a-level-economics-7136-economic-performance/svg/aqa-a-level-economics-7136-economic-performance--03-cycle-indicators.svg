@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 757" width="900" height="757" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="757" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Reading the economic cycle from indicators</text>
+
+<line x1="110" y1="330" x2="810" y2="330" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="330" x2="110" y2="110" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="806" y="370" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Time</text><text x="96" y="98" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Real GDP</text>
+<line x1="110" y1="235" x2="790" y2="201" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="792" y="193" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">Trend</text>
+<path d="M180,169.5 L190,169.3 L200,169.9 L210,171 L220,172.9 L230,175.3 L240,178.3 L250,181.9 L260,186 L270,190.6 L280,195.5 L290,200.8 L300,206.3 L310,212.1 L320,218 L330,224 L340,230 L350,235.9 L360,241.7 L370,247.2 L380,252.5 L390,257.4 L400,262 L410,266.1 L420,269.7 L430,272.7 L440,275.1 L450,277 L460,278.1 L470,278.7 L480,278.5 L490,277.7 L500,276.1 L510,274 L520,271.1 L530,267.7 L540,263.7 L550,259.1 L560,254 L570,248.4 L580,242.5 L590,236.2 L600,229.7 L610,222.9 L620,216 L630,209 L640,202 L650,195.1 L660,188.3 L670,181.8 L680,175.5 L690,169.6 L700,164 L710,158.9 L720,154.3 L730,150.3 L740,146.9 L750,144 L760,141.9 L770,140.3 L780,139.5 L790,139.3" fill="none" stroke="#2b5a9a" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="180" y="147.5" font-size="18" font-weight="700" fill="#d4b02e" text-anchor="middle">Boom</text>
+<text x="380" y="194.7823281293004" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Downturn</text>
+<text x="480" y="310.5" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Recession</text>
+<text x="590" y="166.01923527740547" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">Recovery</text>
+<rect x="50" y="385" width="190" height="190" rx="14" fill="#ffffff" stroke="#d4b02e" stroke-width="2.5"/>
+<text x="66" y="414" font-size="17" font-weight="700" fill="#d4b02e" text-anchor="start">Boom</text>
+<text x="66" y="440" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Output gap: positive,</text>
+<text x="66" y="462" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">widening</text>
+<text x="66" y="484" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Unemployment: low,</text>
+<text x="66" y="506" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">falling</text>
+<text x="66" y="528" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Inflation: rising</text>
+<rect x="255" y="385" width="190" height="190" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="271" y="414" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Downturn</text>
+<text x="271" y="440" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Growth: slowing,</text>
+<text x="271" y="462" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">below trend</text>
+<text x="271" y="484" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Output gap: narrowing</text>
+<text x="271" y="506" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Unemployment: starting</text>
+<text x="271" y="528" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">to rise</text>
+<rect x="460" y="385" width="190" height="190" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="476" y="414" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Recession</text>
+<text x="476" y="440" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Growth: negative</text>
+<text x="476" y="462" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Output gap: negative,</text>
+<text x="476" y="484" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">widening</text>
+<text x="476" y="506" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Unemployment: rising</text>
+<text x="476" y="528" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Inflation: falling</text>
+<rect x="665" y="385" width="190" height="190" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="681" y="414" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">Recovery</text>
+<text x="681" y="440" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Growth: positive,</text>
+<text x="681" y="462" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">rising</text>
+<text x="681" y="484" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Output gap: negative</text>
+<text x="681" y="506" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">but narrowing</text>
+<text x="681" y="528" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Unemployment: high,</text>
+<text x="681" y="550" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">then falling</text>
+<rect x="50" y="595" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="631" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Use real GDP, inflation, unemployment and investment to identify the phase.</text><text x="70" y="661" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Unemployment usually lags output: firms hesitate to hire until sure of the recovery.</text><text x="70" y="691" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Boom: investment strong. Downturn: investment falling. Recession: weak. Recovery: picking up.</text>
+</svg>

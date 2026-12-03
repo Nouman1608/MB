@@ -54,6 +54,11 @@ Condensed notes for sub-section 3.7.5 Magnetic fields of the AQA AS and A-level 
 - Faster particle → larger radius, **same period**.
 - **Cyclotron**: two hollow semicircular electrodes in a uniform B; fixed-frequency alternating p.d. accelerates particles at each gap crossing; they spiral outwards.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-magnetic-fields--01-circular-path-in-field.webp" width="900" height="620" alt="A positively charged particle moves anticlockwise on a circular path in a uniform magnetic field that points into the page, shown by crosses. At the bottom of the circle its velocity v points right and the force F points up towards the centre. The force is perpendicular to the velocity, so the speed is constant. The radius is r = mv/BQ." loading="lazy">
+  <figcaption>A magnetic force perpendicular to the velocity does no work, so a charged particle keeps a constant speed and moves in a circle of radius r = mv/BQ.</figcaption>
+</figure>
+
 ## 3.7.5.3 Flux and flux linkage: recall
 
 - Φ = BA when B is normal to A; flux linkage = NΦ.

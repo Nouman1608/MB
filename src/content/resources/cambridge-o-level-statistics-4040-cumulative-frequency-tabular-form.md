@@ -98,6 +98,11 @@ Marks out of 50 grouped as 0–9, 10–19, 20–29, ... are whole numbers. Label
 
 Classes 0–19, 20–39, 40–59 years, with ages in completed years, have upper boundaries 20, 40 and 60. Label them "under 20", "under 40", "under 60".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-cumulative-frequency-tabular-form--01-cumulative-polygon.webp" width="900" height="738" alt="A cumulative frequency polygon for the masses of 80 eggs. Points are plotted at the upper class boundaries: 45 g with 0 eggs, 50 g with 4, 55 g with 18, 60 g with 45, 65 g with 68, 70 g with 77 and 75 g with 80. A guide line at 62 g reads about 54 eggs, from the interpolation 45 plus two fifths of 23, which is 54.2." loading="lazy">
+  <figcaption>Points sit at the upper boundaries, starting from (45, 0); a reading at 62 g gives about 54 eggs lighter than 62 g.</figcaption>
+</figure>
+
 ## Cumulative percentages
 
 A cumulative percentage is the cumulative frequency divided by n and multiplied by 100. It lets you compare two distributions with different totals at the same boundary, and it reads directly as a percentile at that boundary: 85% of the eggs are lighter than 65 g.

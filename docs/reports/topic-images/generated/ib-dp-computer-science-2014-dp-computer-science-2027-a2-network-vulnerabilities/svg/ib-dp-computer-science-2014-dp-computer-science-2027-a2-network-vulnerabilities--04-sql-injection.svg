@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 642" width="900" height="642" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="642" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Worked example: SQL injection and its fix</text>
+
+<text x="450" y="100" font-size="18" font-weight="700" fill="#4a5568" text-anchor="middle">A login form builds its query by joining strings</text>
+<rect x="30" y="125" width="840" height="74" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="50" y="156" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start" xml:space="preserve">query &lt;- "SELECT * FROM Users WHERE name = '" + inputName + "'"</text>
+<text x="50" y="184" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">The query is built directly from what the user types</text>
+<line x1="450" y1="202" x2="450" y2="232" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="30" y="236" width="400" height="64" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="230" y="262.9" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Normal name typed</text><text x="230" y="285" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">treated as a value</text>
+<rect x="470" y="236" width="400" height="64" rx="12" fill="#f6e4dc" stroke="#b5602e" stroke-width="3"/><text x="670" y="262.9" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">User types:  ' OR '1'='1</text><text x="670" y="285" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">treated as SQL code</text>
+<rect x="470" y="320" width="400" height="74" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="484" y="348" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start" xml:space="preserve">SELECT * FROM Users</text>
+<text x="484" y="372" font-family="'DejaVu Sans Mono', Consolas, monospace" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start" xml:space="preserve">WHERE name = '' OR '1'='1'</text>
+<line x1="670" y1="396" x2="670" y2="420" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<rect x="470" y="424" width="400" height="50" rx="12" fill="#f6e4dc" stroke="#b5602e" stroke-width="3"/><text x="670" y="454.25" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">'1'='1' is always true: every row returned</text>
+<rect x="30" y="320" width="400" height="154" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="230" y="352" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Countermeasure</text>
+<text x="50" y="382" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Parameterised query: the structure and</text>
+<text x="50" y="406" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">the input are sent separately, so input</text>
+<text x="50" y="430" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">is only ever a value, never SQL.</text>
+<text x="50" y="454" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Validate input as a second layer.</text>
+<rect x="60" y="510" width="780" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="546" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Treat user input as data, never as code.</text><text x="80" y="576" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Validating input (rejecting unexpected characters or lengths) adds a second layer.</text>
+</svg>

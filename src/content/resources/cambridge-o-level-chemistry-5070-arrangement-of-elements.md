@@ -86,6 +86,11 @@ Transition elements sit outside this rule: they form ions of more than one charg
 
 Ion charge lets you write formulae for compounds of elements you have not met. An element in Group II combines with an element in Group VII in the ratio 1 : 2 (charges 2+ and 1−), so strontium chloride is SrCl₂. A Group III element with a Group VI element gives a 2 : 3 ratio, as in Al₂O₃.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-arrangement-of-elements--01-period-3-groups-and-ions.webp" width="900" height="766" alt="Period 3 laid out as a table: sodium (Group I, ion Na+), magnesium (II, Mg2+), aluminium (III, Al3+), silicon (IV, no simple ion), phosphorus (V, P3−), sulfur (VI, S2−), chlorine (VII, Cl−) and argon (VIII, no simple ion). Sodium, magnesium and aluminium are metals; silicon to argon are non-metals, and argon is a noble gas. Below, formula patterns from balancing group charges: I + VII gives AB such as NaCl; II + VII gives AB₂ such as MgCl₂; I + VI gives A₂B such as Na₂O; II + VI gives AB such as MgO; III + VII gives AB₃ such as AlCl₃; III + VI gives A₂B₃ such as Al₂O₃." loading="lazy">
+  <figcaption>Period 3 by group, with the ion each group forms and the formulae from balancing group charges.</figcaption>
+</figure>
+
 ## Why a group shares chemical properties
 
 Chemical reactions involve the outer electrons. Elements in the same group have the **same number of outer-shell electrons**, so they lose, gain or share the same number of electrons and form compounds with the same formula type. Lithium, sodium and potassium all react with water in the same way:

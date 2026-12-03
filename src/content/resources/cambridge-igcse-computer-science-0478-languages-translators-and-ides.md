@@ -131,6 +131,11 @@ A student is writing a game. They test it often and change small parts. Which tr
 1. While writing, an **interpreter** lets the student run the program straight away. If there is an error, it stops at the line and reports it. There is no waiting for the whole game to compile.
 2. When the game is finished, a **compiler** produces an executable file. Customers run it without needing the source code, and it runs faster.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-languages-translators-and-ides--01-translation-chain.webp" width="900" height="570" alt="Three rows. High-level language is translated by a compiler or an interpreter into machine code; a compiler translates the whole program at once and an interpreter one line at a time. Assembly language is translated by an assembler into machine code. Machine code needs no translator and is executed directly. Machine code is binary instructions that the processor can execute directly." loading="lazy">
+  <figcaption>High-level code needs a compiler or interpreter, assembly language needs an assembler, and machine code is executed directly.</figcaption>
+</figure>
+
 ## Integrated development environments (IDEs)
 
 An **IDE** is a software package that gives a programmer the tools needed to write, test and correct programs in one place. The syllabus lists seven common functions.

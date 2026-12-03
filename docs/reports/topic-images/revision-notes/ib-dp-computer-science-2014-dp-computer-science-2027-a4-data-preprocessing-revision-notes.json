@@ -1,0 +1,21 @@
+{
+  "page": "ib-dp-computer-science-2014-dp-computer-science-2027-a4-data-preprocessing-revision-notes",
+  "placements": [
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a4-data-preprocessing--01-four-jobs.webp",
+      "after": "## The four jobs"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a4-data-preprocessing--02-mean-imputation.webp",
+      "after": "## Calculations to practise"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a4-data-preprocessing--03-min-max-scaling.webp",
+      "after": "## Calculations to practise"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a4-data-preprocessing--04-encoding-categories.webp",
+      "after": "## Encoding at a glance"
+    }
+  ]
+}

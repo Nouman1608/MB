@@ -82,6 +82,11 @@ peak 0.80 V → −17.6 V predicted; the output cannot pass the rails,
 
 Clipping distorts the waveform. To amplify the larger signal without distortion, reduce R_f or the input amplitude.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-operational-amplifier--01-inverting-amplifier.webp" width="900" height="630" alt="Circuit diagram of an inverting op-amp amplifier. The input voltage V_in passes through R_in to the inverting input, which is a virtual earth at about 0 V. The non-inverting input is connected to 0 V. The feedback resistor R_f runs from the inverting input to the output V_out. The same current I flows through R_in and R_f, so V_out/V_in = −R_f/R_in." loading="lazy">
+  <figcaption>In the inverting amplifier the inverting input is a virtual earth and the same current flows through R_in and R_f, giving V_out/V_in = −R_f/R_in.</figcaption>
+</figure>
+
 ## Non-inverting amplifier
 
 **Circuit.** The input goes straight to the non-inverting input. A potential divider of R_f (output to V₋) and R₁ (V₋ to 0 V) feeds a fraction of the output back to V₋.

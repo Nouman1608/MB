@@ -42,6 +42,11 @@ Two consequences follow from the table:
 - An **atom is neutral**, because it has equal numbers of protons (+) and electrons (−).
 - The **mass of an atom** depends on its protons and neutrons; electrons add almost nothing.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-atomic-structure-and-the-periodic-table--01-lithium-atom-particles.webp" width="900" height="710" alt="A lithium-7 atom, proton number 3 and mass number 7. The nucleus contains 3 protons and 4 neutrons; there are 2 electrons on the first shell and 1 on the second, so the configuration is 2,1 and neutrons = 7 − 3 = 4. A table gives proton charge +1, mass 1, in the nucleus; neutron charge 0, mass 1, in the nucleus; electron charge −1, mass 1/1840, in the shells." loading="lazy">
+  <figcaption>Lithium-7: 3 protons, 4 neutrons, electrons 2,1, with the relative charge and mass of each particle.</figcaption>
+</figure>
+
 ## Proton number and mass number
 
 - **Proton number** (atomic number), Z: the number of protons in the nucleus of an atom.

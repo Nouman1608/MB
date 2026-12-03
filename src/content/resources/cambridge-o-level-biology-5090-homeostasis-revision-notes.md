@@ -64,6 +64,11 @@ The value is not perfectly fixed. It varies slightly above and below the set poi
 | Effector | Carries out the corrective response |
 | Response | Reverses the change |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-homeostasis--01-feedback-parts.webp" width="900" height="244" alt="Five boxes joined by arrows from left to right. Change: the condition moves away from the set point. Receptor: detects the change from the set point. Control centre: compares the value with the set point. Effector: carries out the corrective response. Response: reverses the change. Below, a note says the condition returns to the set point and the response reduces." loading="lazy">
+  <figcaption>Negative feedback reverses a change and returns the condition to the set point.</figcaption>
+</figure>
+
 ## Negative feedback in steps
 
 **If the condition rises above the set point:**

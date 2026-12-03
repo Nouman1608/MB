@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 726" width="900" height="726" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="726" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">What does iron need to rust?</text>
+
+<rect x="50" y="100" width="255" height="470" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="68" y="134" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">Tube 1</text>
+<rect x="322" y="100" width="255" height="470" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="340" y="134" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">Tube 2</text>
+<rect x="595" y="100" width="255" height="470" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="613" y="134" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">Tube 3</text>
+<path d="M137.5,268 L137.5,348 A40,40 0 0 0 217.5,348 L217.5,268 Z" fill="#bcd7ee"/><path d="M137.5,188 L137.5,348 A40,40 0 0 0 217.5,348 L217.5,188" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="177.5" y1="208" x2="177.5" y2="338" stroke="#7d8590" stroke-width="7" stroke-linecap="round"/>
+<rect x="166.5" y="202" width="22" height="8" rx="2" fill="#7d8590" stroke="#1e2a44" stroke-width="1.5"/>
+<line x1="177.5" y1="278" x2="177.5" y2="338" stroke="#b5602e" stroke-width="9" stroke-linecap="round"/>
+<text x="177.5" y="176" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">open to the air</text>
+<path d="M409.5,268 L409.5,348 A40,40 0 0 0 489.5,348 L489.5,268 Z" fill="#bcd7ee"/><path d="M409.5,188 L409.5,348 A40,40 0 0 0 489.5,348 L489.5,188" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<rect x="411.5" y="268" width="76" height="16" rx="0" fill="#e4c76a" stroke="#e4c76a" stroke-width="1"/>
+<line x1="449.5" y1="228" x2="449.5" y2="358" stroke="#7d8590" stroke-width="7" stroke-linecap="round"/>
+<rect x="438.5" y="222" width="22" height="8" rx="2" fill="#7d8590" stroke="#1e2a44" stroke-width="1.5"/>
+<text x="449.5" y="176" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">boiled water, oil layer</text>
+<path d="M682.5,188 L682.5,348 A40,40 0 0 0 762.5,348 L762.5,188" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<rect x="678.5" y="174" width="88" height="20" rx="4" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="722.5" y1="200" x2="722.5" y2="298" stroke="#7d8590" stroke-width="7" stroke-linecap="round"/>
+<rect x="711.5" y="194" width="22" height="8" rx="2" fill="#7d8590" stroke="#1e2a44" stroke-width="1.5"/>
+<circle cx="696.5" cy="366" r="5" fill="#ffffff" stroke="#4a5568" stroke-width="1.5"/>
+<circle cx="705.5" cy="358" r="5" fill="#ffffff" stroke="#4a5568" stroke-width="1.5"/>
+<circle cx="714.5" cy="366" r="5" fill="#ffffff" stroke="#4a5568" stroke-width="1.5"/>
+<circle cx="723.5" cy="358" r="5" fill="#ffffff" stroke="#4a5568" stroke-width="1.5"/>
+<circle cx="732.5" cy="366" r="5" fill="#ffffff" stroke="#4a5568" stroke-width="1.5"/>
+<circle cx="741.5" cy="358" r="5" fill="#ffffff" stroke="#4a5568" stroke-width="1.5"/>
+<circle cx="750.5" cy="366" r="5" fill="#ffffff" stroke="#4a5568" stroke-width="1.5"/>
+<text x="722.5" y="160" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">sealed with a bung</text>
+<text x="177.5" y="472" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Air and water</text>
+<text x="177.5" y="504" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">Rusts</text>
+<text x="449.5" y="472" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Water but no air</text>
+<text x="449.5" y="504" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">No rust</text>
+<text x="722.5" y="472" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Air but no water</text>
+<text x="722.5" y="504" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">No rust</text>
+<text x="722.5" y="412" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">calcium chloride</text>
+<rect x="50" y="594" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="630" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Both air (oxygen) and water are needed. Calcium chloride absorbs moisture; oil</text><text x="70" y="660" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">stops air dissolving back into boiled water.</text>
+</svg>

@@ -32,6 +32,11 @@ The shared [inter-business comparison, interested parties and limitations guide]
 
 Financial statements are a careful record, but they are a record of past transactions, measured in money, using methods the business has chosen. Each of those features is useful and each creates a limitation. The three factors in 6.5 match them: historic cost (the past), accounting policies (the methods chosen) and non-financial aspects (what money cannot measure).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-limitations-of-accounting-statements--01-three-limitations.webp" width="900" height="492" alt="Three limitations of accounting statements. Historic cost: assets are recorded at cost less depreciation, not current value; old assets make the statement of financial position understate the business; low book values make ROCE look higher; rising prices make growth look larger than the real increase in business done. Accounting policies: depreciation method and rate, useful life of assets, inventory valuation, the allowance percentage and the limit for treating small items as expenses; different reasonable choices give different profits from the same transactions. Non-financial aspects: skill of the workforce, location, economic climate, and also reputation, customer loyalty, competition and staff morale; only items measurable in money are recorded. Consistency keeps one business’s trend reliable, but two businesses may still use different policies." loading="lazy">
+  <figcaption>Three reasons accounting statements give an incomplete picture: historic cost, accounting policies and non-financial aspects.</figcaption>
+</figure>
+
 ## 1. Historic cost
 
 Under the historic cost concept, assets are recorded at what they cost, less depreciation, not at what they are worth today.

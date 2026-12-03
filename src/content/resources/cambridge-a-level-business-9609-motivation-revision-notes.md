@@ -62,6 +62,11 @@ High labour turnover, high absence, falling quality, more complaints, low produc
 - **McClelland**: achievement, affiliation and power needs vary between individuals.
 - **Vroom**: effort depends on expectancy × instrumentality × valence; if one is zero, so is motivation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-motivation--01-theories-one-line.webp" width="900" height="620" alt="A table of six motivation theorists with their key idea and type: Taylor, Mayo, Maslow, Herzberg and McClelland are content theories, and Vroom is a process theory in which effort depends on expectancy times instrumentality times valence." loading="lazy">
+  <figcaption>Five content theories and one process theory, each in one line.</figcaption>
+</figure>
+
 ## How they connect
 
 - Taylor (economic person) **vs** Mayo (social person).

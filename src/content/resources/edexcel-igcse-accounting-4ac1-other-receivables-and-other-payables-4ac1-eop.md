@@ -69,6 +69,11 @@ In the statement of financial position the items are grouped:
 
 The effect on profit, compared with using the trial balance figures unchanged: −1,120 − 640 + 1,920 − 500 + 400 = **+60**. Small net figures like this hide large separate adjustments, which is why each one is worked on its own line.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-other-receivables-and-other-payables-4ac1-eop--01-three-reminders.webp" width="900" height="614" alt="Three adjustments and a grouping example. Electricity: paid 4,200, opening owing 350, closing owing 410, so the expense is 4,200 less 350 plus 410, which is 4,260, and the closing 410 is an other payable. Insurance: 1,800 paid on 1 September for 12 months, 150 a month, 4 months used so the expense is 600 and the other receivable is 1,200. Rent received: 9,600 received including 800 for next year, so income is 8,800 and the other payable is 800. Grouping: insurance prepaid 1,200 and interest due 150 give other receivables of 1,350; wages owing 900 and rent received in advance 800 give other payables of 1,700." loading="lazy">
+  <figcaption>Work out the expense or income for the year; the other receivable or other payable is the balance left over.</figcaption>
+</figure>
+
 ## 3. Ledger accounts when the balance changes side
 
 Paper 2 can give an opening balance of one kind and a closing balance of the other. The ledger account handles both if you remember which side each balance sits on.

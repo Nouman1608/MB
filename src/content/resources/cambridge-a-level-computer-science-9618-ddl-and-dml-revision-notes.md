@@ -129,6 +129,11 @@ ORDER BY Product.Name;
 
 Result: **Pad 1**, then **Pen 7**. Writing out the joined rows first, as in step 1, avoids most reading errors.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-ddl-and-dml--01-join-group-by-trace.webp" width="900" height="626" alt="The query selects Product.Name and SUM(Sale.Qty) from Sale joined to Product, grouped and ordered by name. PRODUCT holds P01 Pen 1.20 and P02 Pad 2.50; SALE holds 1 P01 3, 2 P02 1 and 3 P01 4. Stage 1, the join, gives Pen 3, Pad 1, Pen 4. Stage 2, GROUP BY, puts the Pen rows 3 and 4 together and Pad 1 alone. Stage 3, SUM, gives Pen 7 and Pad 1. Stage 4, ORDER BY name, gives Pad 1 then Pen 7." loading="lazy">
+  <figcaption>Tracing an INNER JOIN with GROUP BY and SUM: the result is Pad 1, then Pen 7.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

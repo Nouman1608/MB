@@ -39,6 +39,11 @@ nothing is Higher tier only. For explanations use the
 - Experiment: nails in (1) air and water: rusts; (2) boiled water with oil: no air, no rust; (3) dry with calcium
   chloride: no water, no rust.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-using-materials--01-rusting-experiment.webp" width="900" height="726" alt="Three test tubes, each with an iron nail. Tube 1: nail in water, open to the air, with air and water: the nail rusts. Tube 2: nail in boiled water with a layer of oil on top, so water but no air: no rust. Tube 3: nail in a sealed tube with calcium chloride, so air but no water: no rust. Both air (oxygen) and water are needed for rusting." loading="lazy">
+  <figcaption>Rusting needs both air and water: only the nail in tube 1 rusts.</figcaption>
+</figure>
+
 ## Prevention
 
 | Method | How | Example |

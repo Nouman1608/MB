@@ -77,6 +77,11 @@ cementation.
 **Also needed to read a diagram (not in the 1.1.2 list):** melting (rock → magma) and metamorphism (heat
 and/or pressure → metamorphic rock).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-formation-of-rocks-5014-2027--01-rock-cycle-processes.webp" width="900" height="624" alt="The sedimentary order of rock cycle processes: weathering, erosion, transportation, deposition, sedimentation, compaction, cementation. Crystallisation makes igneous rock from cooling magma or lava; melting turns rock to magma; metamorphism under heat and/or pressure makes metamorphic rock." loading="lazy">
+  <figcaption>The eight rock cycle processes. Seven act in order to make sedimentary rock; crystallisation makes igneous rock.</figcaption>
+</figure>
+
 ## Permeability
 
 - **Definition:** the ability of water to pass through the pore spaces of rock and soil.

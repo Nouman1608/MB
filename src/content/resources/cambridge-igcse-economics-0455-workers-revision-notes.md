@@ -86,6 +86,11 @@ Y pays more per month but less per hour.
 - Arrows show direction of change.
 - A minimum wage is a horizontal line above W; show the gap between quantity supplied and quantity demanded.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-workers--01-labour-market.webp" width="900" height="698" alt="Labour market diagram with wage rate on the vertical axis and quantity of labour on the horizontal axis. Demand D slopes down and supply S slopes up, crossing at wage W and quantity Q. A rise in demand shifts D right to D1, raising the wage to W1 and employment to Q1." loading="lazy">
+  <figcaption>A rise in demand for labour raises both the wage and employment.</figcaption>
+</figure>
+
 ## 3.3.3 Differences in earnings
 
 | Comparison | Key causes |

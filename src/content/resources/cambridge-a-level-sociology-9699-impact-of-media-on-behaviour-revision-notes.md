@@ -72,6 +72,11 @@ other variables (family, peers, poverty).
 **Moral panic about violent media:** "video nasties" and the Video Recordings Act 1984; Barker's
 *The Video Nasties* (1984) argued the campaign had little evidence.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-impact-of-media-on-behaviour--01-violent-media-evidence.webp" width="900" height="656" alt="Violent media: the evidence. A table with columns Study, Method, Finding, Evaluation. Belson (1978); Large interview survey of London boys; Heavier viewers of TV violence reported more serious violence; Correlation; relies on recall. Bandura (1960s); Laboratory experiments; Children imitated aggression against a doll; Artificial; short-term. Feshbach and Singer (1971); Field study in residential institutions; Boys shown aggressive TV were less aggressive; Supports catharsis; hard to control. Hagell and Newburn (1994); Comparison of young offenders and other young people; No special preference for violent programmes; less access to TV and video; Challenges a direct link. St Helena natural experiment; Before-and-after study of television’s arrival; No rise in anti-social behaviour; Small, close-knit community. Problems in the debate: defining violence; direction of cause; artificial settings; time scale; other variables (family, peers, poverty)." loading="lazy">
+  <figcaption>Studies of violent media and behaviour, with an evaluation of each.</figcaption>
+</figure>
+
 ## Media and crime
 
 - **Distortion:** Felson's dramatic fallacy; Jewkes's news values (threshold, predictability,

@@ -76,6 +76,11 @@ These notes condense section 3.1.6 (Living organisms vary) of the OxfordAQA Inte
 
 **Same mean, different spread.** Sample A (42, 45, 47, 44, 46, 43, 48, 45, 44, 46) and sample B (38, 52, 45, 41, 49, 36, 54, 45, 47, 43) both have a mean of 45.0 mm. The SD of A is about 1.8 mm and the SD of B is about 5.8 mm. B is much more variable.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-living-organisms-vary--01-same-mean-different-spread.webp" width="900" height="632" alt="Two bell-shaped normal distribution curves of leaf length in millimetres, both centred on a mean of 45.0 mm. Sample A is tall and narrow with a standard deviation of about 1.8 mm and a range of 42 to 48 mm. Sample B is low and wide with a standard deviation of about 5.8 mm and a range of 36 to 54 mm. A panel says to comment on spread as well as the mean, that about 68 percent of values lie within one standard deviation and about 95 percent within two, and that for B the mean plus or minus two standard deviations gives about 33 to 57 mm." loading="lazy">
+  <figcaption>Two samples with the same mean can have very different spread.</figcaption>
+</figure>
+
 ## Interpreting two samples
 
 1. Compare means.

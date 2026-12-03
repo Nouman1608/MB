@@ -53,6 +53,11 @@ These notes condense section 2.4 of the Cambridge O Level Statistics (4040) syll
 | Stem-and-leaf | Count leaves | Key and units |
 | Box-and-whisker | Quarters of the data | Shows quartiles, not the mean or n |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-interpretation-data-tabular-pictorial-diagrammatic--01-comparative-pies.webp" width="900" height="708" alt="Two comparative pie charts of housing. Town A has 4500 homes, a circle of radius 6 cm, with a flats sector of 100 degrees, which is 1250 flats or 27.8 percent. Town B has 2000 homes, a smaller circle of radius 4 cm, with a flats sector of 144 degrees, which is 800 flats or 40 percent. Town B has the higher proportion of flats but Town A has more flats." loading="lazy">
+  <figcaption>Angles compare shares; with the totals they compare amounts. Town B has the larger share of flats, Town A the larger number.</figcaption>
+</figure>
+
 ## Worked reminders
 
 **Total from a known sector.** A 75° sector represents 30 people. Then 1° represents 0.4 people, and the total is 360 × 0.4 = 144.

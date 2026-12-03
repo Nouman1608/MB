@@ -77,6 +77,11 @@ current. Half-equations for the fuel cell are not required at 0620.
 in a **2 : 1** ratio by moles, and therefore by volume for gases at the same temperature
 and pressure. 4 g of hydrogen (2 mol) gives 36 g of water (2 mol).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-hydrogen-oxygen-fuel-cells--01-fuel-cell-and-comparison.webp" width="900" height="600" alt="A hydrogen-oxygen fuel cell: hydrogen, supplied continuously, and oxygen, usually from air, go in; electricity and water, the only chemical product, come out; 2H2 plus O2 gives 2H2O with no flame. A table compares a fuel cell, a battery and burning hydrogen: reactants supplied continuously, fixed amount inside, supplied continuously; energy out mainly as electricity, electricity, heat; stops when the fuel supply stops, the reactants are used up, the fuel supply stops." loading="lazy">
+  <figcaption>A hydrogen–oxygen fuel cell makes electricity with water as the only chemical product; compared with a battery and with burning.</figcaption>
+</figure>
+
 ## The petrol engine for comparison
 
 A petrol engine burns petrol (a mixture of hydrocarbons) inside the engine. The heat makes

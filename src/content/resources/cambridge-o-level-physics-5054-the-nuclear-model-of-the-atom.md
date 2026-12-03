@@ -101,6 +101,11 @@ were deflected through large angles, which shows they were repelled by a
 strong force. Like charges repel, so the nucleus must be positively
 charged."
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-the-nuclear-model-of-the-atom--01-alpha-scattering.webp" width="900" height="693" alt="Alpha particles from a source hit a thin gold foil in a vacuum, with a movable detector. Most pass straight through, a few are deflected through large angles by the small positively charged nucleus, and very few bounce back. A panel explains that this shows the atom is mostly empty space, the nucleus is small and positively charged, and it holds most of the mass." loading="lazy">
+  <figcaption>Alpha scattering: most pass straight through, a few are deflected, very few bounce back.</figcaption>
+</figure>
+
 ## 5.1.2 The nucleus
 
 The nucleus is made of **protons and neutrons**, together called

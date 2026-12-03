@@ -59,6 +59,11 @@ These notes condense section 12.4, Separation and purification, of the Cambridge
 | Fractionating column | many condensations and re-evaporations; separates liquids with close boiling points |
 | Temperature constant, then rises | one fraction finished; change the receiver |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-separation-and-purification--01-simple-distillation.webp" width="900" height="736" alt="Simple distillation apparatus. A flask of boiling solution is heated from below. A thermometer in the neck has its bulb level with the side arm, so it measures the temperature of the vapour that is distilling. The side arm leads to a sloping condenser with cooling water entering at the bottom end and leaving at the top end, so the condenser fills completely with cold water. Condensed liquid, the distillate, drips into a beaker at the lower end of the condenser." loading="lazy">
+  <figcaption>Simple distillation: thermometer bulb at the side arm; water in at the bottom of the condenser, out at the top.</figcaption>
+</figure>
+
 ## Choosing a method
 
 ```

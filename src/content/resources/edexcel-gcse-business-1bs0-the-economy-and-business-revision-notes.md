@@ -56,6 +56,11 @@ The impact of the economic climate on businesses: unemployment, changing levels 
 | Pound weakens | Exports cheaper abroad, so sales abroad rise | Imports dearer | Exporters |
 | Pound strengthens | Exports dearer abroad | Imports cheaper | Importers |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-the-economy-and-business--01-effects-at-a-glance.webp" width="900" height="640" alt="Table of eight economic changes with the typical effect on sales, the typical effect on costs and who may gain: rising unemployment, rising consumer income, rising inflation, rising interest rates, rising taxes on income, rising taxes on profits, a weaker pound and a stronger pound." loading="lazy">
+  <figcaption>Eight economic changes, their typical effect on sales and costs, and who may gain.</figcaption>
+</figure>
+
 ## Questions to ask about the business
 
 1. Luxury or essential?

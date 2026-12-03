@@ -60,6 +60,11 @@ A change in the price level is a **movement along** AD. Any other change in spen
 
 Consumption is usually the largest component, so a fall in consumer confidence can shift AD substantially even if nothing else changes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-2--01-ad-slope-and-shift.webp" width="900" height="638" alt="Graph with price level on the vertical axis and real output on the horizontal axis. A downward-sloping AD1 curve with a movement along it caused by a change in the price level, and a parallel AD2 curve to the right showing a shift. Beside it, three reasons for the downward slope: the wealth effect, the interest rate effect and the international trade effect." loading="lazy">
+  <figcaption>A price level change moves along AD; any other change in spending shifts it.</figcaption>
+</figure>
+
 ## Short-run aggregate supply
 
 SRAS shows the real output firms are willing to produce at each price level when **wages and other resource prices are fixed**. It slopes upwards: if the price level rises while wages are fixed, profit per unit rises and firms expand output.
@@ -88,6 +93,11 @@ SRAS **shifts** when firms' costs change:
 
 Increases in the **quantity or quality of factors of production** (labour force growth, education and training, new capital), **better technology**, and **improved institutions** such as secure property rights or more efficient markets. These raise potential output and are the basis of long-run growth.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-2--02-two-views-of-lras.webp" width="900" height="613" alt="Two graphs. In the monetarist and new classical view, LRAS is vertical at potential output Yp, so a rise in AD from AD1 to AD2 only raises the price level from P1 to P2. In the Keynesian view, the AS curve is horizontal, then upward sloping, then vertical at full employment output Yf." loading="lazy">
+  <figcaption>The vertical LRAS of the monetarist/new classical view and the three-section Keynesian AS curve.</figcaption>
+</figure>
+
 ## Solving an AD-AS equilibrium from data
 
 Brenmar's schedules, with real output in billions of brens:
@@ -108,6 +118,11 @@ Brenmar's schedules, with real output in billions of brens:
 
 **Step 4: interpret.** Output now exceeds potential by 530 - 520 = **10**: the policy has turned a recessionary gap into an **inflationary gap**, and the price level has risen by (115 - 110) / 110 × 100 ≈ **4.5%**. A smaller boost to AD would have closed the gap with less inflation. This shows why the size of a demand shift matters, not just its direction.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-2--03-brenmar-equilibrium.webp" width="900" height="688" alt="AD-AS graph for Brenmar with LRAS vertical at potential output 520. AD1 and SRAS meet at price level 110 and output 500, a recessionary gap of 20. After spending rises by 50 at every price level, AD2 and SRAS meet at price level 115 and output 530, an inflationary gap of 10." loading="lazy">
+  <figcaption>Brenmar: a rise in AD turns a recessionary gap of 20 into an inflationary gap of 10.</figcaption>
+</figure>
+
 ## Recessionary gap: two explanations
 
 **Monetarist/new classical view.** In a recessionary gap, unemployment is above its natural rate. Over time, workers accept lower money wages and resource prices fall. Firms' costs fall, so SRAS shifts right. The price level falls and output rises until the economy returns to long-run equilibrium at potential output. The economy **self-corrects**, so there is limited need for intervention.
@@ -115,6 +130,11 @@ Brenmar's schedules, with real output in billions of brens:
 **Keynesian view.** Money wages rarely fall because of contracts, minimum wage laws and worker resistance. The economy can stay in equilibrium on the horizontal section of the Keynesian AS curve, below full employment, for a long time. Without a rise in AD, the gap persists, which is the case for government action.
 
 **Inflationary gap (monetarist/new classical):** output above potential bids up wages and resource prices, so SRAS shifts left until output returns to potential at a higher price level.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-2--04-recessionary-gap-two-views.webp" width="900" height="718" alt="Two columns of linked boxes. Monetarist and new classical: unemployment above its natural rate, workers accept lower wages, costs fall and SRAS shifts right, the price level falls and output returns to potential. Keynesian: wages rarely fall, the economy can stay below full employment, the gap persists without a rise in AD, which is the case for government action." loading="lazy">
+  <figcaption>The monetarist/new classical economy self-corrects; the Keynesian economy can stay in a recessionary gap.</figcaption>
+</figure>
 
 ## Drawing the diagrams
 

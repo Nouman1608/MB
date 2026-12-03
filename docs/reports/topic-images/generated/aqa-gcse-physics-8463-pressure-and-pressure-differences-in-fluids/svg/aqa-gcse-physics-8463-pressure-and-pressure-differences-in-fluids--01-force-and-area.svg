@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="610" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Pressure: force and area</text>
+
+<rect x="30" y="110" width="400" height="340" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="230" y="145" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">Small area</text><rect x="50" y="330" width="360" height="40" fill="#cbbf9f" stroke="#1e2a44" stroke-width="3"/><rect x="205" y="270" width="50" height="60" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/><line x1="230" y1="200" x2="230" y2="266" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/><text x="246" y="230" font-size="24" font-weight="700" fill="#2b5a9a" text-anchor="start">F</text><line x1="205" y1="386" x2="255" y2="386" stroke="#1e2a44" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/><text x="230" y="414" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">area A</text><text x="230" y="436" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">larger pressure</text>
+<rect x="470" y="110" width="400" height="340" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="670" y="145" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Large area</text><rect x="490" y="330" width="360" height="40" fill="#cbbf9f" stroke="#1e2a44" stroke-width="3"/><rect x="550" y="270" width="240" height="60" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/><line x1="670" y1="200" x2="670" y2="266" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/><text x="686" y="230" font-size="24" font-weight="700" fill="#2b5a9a" text-anchor="start">F</text><line x1="550" y1="386" x2="790" y2="386" stroke="#1e2a44" stroke-width="2.5" marker-start="url(#ah)" marker-end="url(#ah)"/><text x="670" y="414" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">area A</text><text x="670" y="436" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">smaller pressure</text>
+<text x="230" y="170" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">knife edge, drawing pin,</text>
+<text x="230" y="188" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">stiletto heel</text>
+<text x="670" y="170" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">snowshoe, tractor tyre,</text>
+<text x="670" y="188" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">wide rucksack strap</text>
+<rect x="40" y="470" width="820" height="110" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="508" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">p = F ÷ A</text>
+<text x="230" y="508" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">pressure (Pa) = force normal to the surface (N) ÷ area (m²);  1 Pa = 1 N/m²</text>
+<text x="60" y="546" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Same force, smaller area: larger pressure.  Same force, larger area: smaller pressure.</text>
+<text x="60" y="570" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Fluid pressure acts normal (at right angles) to every surface it touches, in every direction.</text>
+</svg>

@@ -68,6 +68,11 @@ to tertiary consumers (10 %) = 45 kJ
 The figures fall by a factor of 10 at each step, so there is very little energy left by the fourth level. This is
 the main reason why food chains seldom have more than four or five stages.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-energy-transferred-in-ecosystems--01-energy-down-the-chain.webp" width="900" height="592" alt="Five boxes falling in size: 4.5 million kJ of light, 45 000 kJ stored by producers (1 %), then 4 500, 450 and 45 kJ at 10 % per step." loading="lazy">
+  <figcaption>Energy along a food chain, using the lesson’s meadow example.</figcaption>
+</figure>
+
 ## Why only about 10 % passes on
 
 Only approximately **10 % of the biomass** from each trophic level is transferred to the level above. The
@@ -99,6 +104,11 @@ percentage in respiration = 520 ÷ 1 000 × 100 = 52 %
 
 The 13 % that is stored is the part that is available to the next consumer, so it is close to the "about 10 %"
 figure. Both of the specification's reasons appear here: waste materials (35 %) and respiration (52 %).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-energy-transferred-in-ecosystems--02-sheep-energy-budget.webp" width="900" height="582" alt="A bar splitting 1 000 kJ eaten by a sheep into 350 kJ in waste, 520 kJ in respiration and 130 kJ stored in new body material." loading="lazy">
+  <figcaption>Where the energy in grass goes: waste, respiration and growth.</figcaption>
+</figure>
 
 ### Worked example 3: testing the 10 % rule with biomass data
 
@@ -148,6 +158,11 @@ The bar for the top level is only about a millimetre long, so a scale that works
 smallest barely visible. Say so on your drawing. This is typical of real data and illustrates the rapid fall in
 biomass.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-energy-transferred-in-ecosystems--03-pyramid-of-biomass.webp" width="900" height="542" alt="Pyramid of biomass with bars of 8.0 cm for 4 000 kg of producers, 0.96 cm for 480 kg of primary consumers and 0.104 cm for 52 kg of secondary consumers." loading="lazy">
+  <figcaption>Bar lengths at 1 cm per 500 kg: the top bar is about a millimetre.</figcaption>
+</figure>
+
 ### Interpreting a pyramid
 
 - A pyramid that narrows quickly shows a large loss of biomass at each stage.
@@ -180,6 +195,11 @@ Another way to improve efficiency is to reduce the energy an animal loses. Keepi
 are warm and restricted in movement means less energy goes to respiration for movement and for keeping warm, so more
 is stored in growth. You may be asked to evaluate this idea: the benefit is faster growth, and a possible
 disadvantage is animal welfare.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-energy-transferred-in-ecosystems--04-crops-or-beef.webp" width="900" height="572" alt="Fourteen people fed by eating a crop directly compared with one person fed when the same crop is fed to cattle first." loading="lazy">
+  <figcaption>Eating the crop directly feeds about ten times as many people from the same land.</figcaption>
+</figure>
 
 ## Common mistakes
 

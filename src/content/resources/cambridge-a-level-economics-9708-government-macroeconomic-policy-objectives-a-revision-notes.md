@@ -72,6 +72,11 @@ Condensed notes for **section 10.1 Government macroeconomic policy objectives** 
 | Sustainability | Emissions, resource use, environmental quality | Compare the growth of emissions with the growth of output |
 | Redistribution | Gini coefficient, poverty rates | Separate income (flow) from wealth (stock) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-government-macroeconomic-policy-objectives-a--01-objectives-indicators.webp" width="900" height="700" alt="Table of seven macroeconomic objectives with the indicator to quote and what a strong answer adds: inflation, balance of payments, unemployment, growth, development, sustainability and redistribution. A note contrasts overheating (high inflation, low unemployment, large deficit) with slump (low inflation, high unemployment, weak growth)." loading="lazy">
+  <figcaption>Each of the seven objectives has its own indicator, and a strong answer compares it with a benchmark.</figcaption>
+</figure>
+
 ## Useful calculations
 
 ```

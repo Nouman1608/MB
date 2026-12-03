@@ -72,6 +72,11 @@ The tertiary stage adds the largest share in this example because retail include
 
 **Classifying tricky cases.** Classify by the **activity**, not the firm. A farm that grows strawberries is primary; if it also runs a farm shop, the shop is tertiary. A mining company's drilling is primary, but its head-office accountants provide a service. In the exam, say which activity you are classifying.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-the-role-of-markets--01-three-sectors.webp" width="900" height="450" alt="Three boxes joined by arrows: the primary sector extracts or grows natural resources, the secondary sector manufactures and constructs, and the tertiary sector provides services. A note says to classify the activity, not the whole firm." loading="lazy">
+  <figcaption>Primary, secondary and tertiary activities are linked in a chain of production.</figcaption>
+</figure>
+
 ## Factor markets and product markets
 
 - **Product markets** are where goods and services are bought and sold: households buy, firms sell.

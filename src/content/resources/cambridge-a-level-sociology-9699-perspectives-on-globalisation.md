@@ -81,6 +81,11 @@ An essay that notes this unevenness can argue that "who benefits" depends on whi
 
 **Postmodernist.** Zygmunt Bauman, in *Globalization: The Human Consequences* (1998), contrasted **tourists**, who can move freely by choice, with **vagabonds**, who are either stuck in place or forced to move. Globalisation brings freedom for the mobile and insecurity for the immobile. Postmodernists also stress the fragmentation of identity and the decline of grand narratives. **Benefit:** those with the resources to choose mobility and identity.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-perspectives-on-globalisation--01-six-perspectives.webp" width="900" height="751" alt="Six perspectives on who benefits. A table with columns Perspective, Key idea, Names, Who benefits. Globalist; Globalisation is real and transformative; trade spreads growth; Ohmae; Bhagwati, In Defense of Globalization (2004); Consumers, export sectors, integrating countries. Sceptic; Overstated; trade concentrated in a Triad (Europe, North America, Japan); pre-1914 economy similarly open in some respects; Hirst and Thompson; National policies still decide. Transformationalist; Real, uneven, open-ended; states change role; Held et al. (1999); Varies by country, class, region. Marxist; Capitalist expansion led by a transnational capitalist class; Sklair (2001): corporate, state, technical, consumerist fractions; Harvey (2005); Economic elites. Feminist; Global feminisation of flexible, low-paid labour; care chains; Standing (1989); Hochschild; Enloe; Employers, richer consumers; women gain income on unequal terms. Postmodernist; Freedom for the mobile, insecurity for the immobile; fragmented identity; Bauman (1998): tourists and vagabonds; Those able to choose mobility. Compare the perspectives and reach a judgement; do not just list them." loading="lazy">
+  <figcaption>Six perspectives on who benefits from globalisation.</figcaption>
+</figure>
+
 ## Building a 35-mark argument on "who benefits"
 
 A strong essay structure:

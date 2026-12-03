@@ -113,6 +113,11 @@ On the diagram, draw MPB = MSB sloping down, MPC sloping up, and MSC parallel ab
 
 Notice that the government methods listed in topic 2.8 of the AS specification line up with these causes. When you explain an intervention, start from the cause it is designed to fix.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-market-failure--01-causes-and-interventions.webp" width="900" height="737" alt="Table-style diagram with three columns linked by arrows: cause, result and typical intervention. External cost leads to overproduction or overconsumption and taxation, regulation or tradable permits. External benefit leads to underproduction or underconsumption and subsidies or government expenditure. Missing market, poor information, market power and price instability are also matched to results and interventions." loading="lazy">
+  <figcaption>Each cause of market failure has a typical result and a matching intervention.</figcaption>
+</figure>
+
 ## 6. Does market failure justify intervention?
 
 Market failure shows that the market outcome can be improved, not that government action will improve it.

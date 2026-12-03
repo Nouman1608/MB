@@ -71,6 +71,11 @@ Distance; language; methods of payment; documentation; transport; customs duties
 
 Example ($ million): goods exports 340, goods imports 395, service exports 210, service imports 150, income inflow 20. Balance of Trade = −55; services = +60; Balance of Payments = −55 + 60 + 20 = +25.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-commerce-7100-international-trade--01-balance-of-payments.webp" width="900" height="640" alt="A bar chart in $ million. Balance of Trade is 340 minus 395, which is minus 55, a deficit. Balance on services is 210 minus 150, which is plus 60. Net income and investment flowing in is plus 20. Balance of Payments is minus 55 plus 60 plus 20, which is plus 25, a surplus." loading="lazy">
+  <figcaption>Add the balance on services and net income to the Balance of Trade to reach the Balance of Payments.</figcaption>
+</figure>
+
 ## Trading blocs
 
 | Advantages | Disadvantages |

@@ -75,6 +75,11 @@ The two sides are always equal because every asset has been provided by someone:
 
 When a question lists individual items, total the assets and the liabilities first, taking care with items such as an overdraft.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-the-accounting-equation--01-equation-and-effects.webp" width="900" height="848" alt="The accounting equation: assets equal liabilities plus owner’s equity. Assets are resources owned that bring benefit; liabilities are amounts owed to someone other than the owner; owner’s equity is assets minus liabilities. Effects of transactions: the owner paying money into the bank raises assets and equity; buying equipment on credit raises assets and liabilities; buying inventory by bank transfer raises one asset and lowers another; a bank loan raises assets and liabilities; paying a supplier lowers assets and liabilities; paying an expense lowers assets and equity; the owner taking cash for private use lowers assets and equity. Closing equity equals opening equity plus capital introduced plus profit minus drawings." loading="lazy">
+  <figcaption>The equation, its three parts, how common transactions change them and the link to equity over a period.</figcaption>
+</figure>
+
 ## 3. Applying the equation to transactions
 
 Every transaction changes at least two items, and the equation still balances afterwards. Sunita starts Marigold Tailoring on 1 May by paying 15,000 of her own money into a business bank account.

@@ -108,6 +108,11 @@ At the **endodermis**, a waterproof band in the cell walls (the Casparian strip)
 
 **Out of the leaf.** Water moves from xylem into mesophyll cells, evaporates from their cell walls into the air spaces, and diffuses out through stomata down a water vapour concentration gradient.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-biology-h420-transport-in-plants--01-water-through-the-plant.webp" width="900" height="782" alt="Five numbered stages. 1: water enters root hair cells by osmosis. 2: it crosses the root cortex by the apoplast pathway through cell walls or the symplast pathway through cytoplasm. 3: at the endodermis a waterproof band blocks the apoplast so water enters the cytoplasm, and ions moved into the xylem lower its water potential. 4: transpiration pull, cohesion and adhesion draw a continuous water column up the xylem. 5: water evaporates from mesophyll cell walls and diffuses out through stomata." loading="lazy">
+  <figcaption>Water moves from the soil through the root and xylem to the air, pulled up by transpiration.</figcaption>
+</figure>
+
 ## Adaptations to water availability (e)
 
 | Plant | Habitat | Adaptations |

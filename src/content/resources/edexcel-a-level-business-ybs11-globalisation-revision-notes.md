@@ -90,6 +90,11 @@ Tariff revenue          = tariff per unit x units imported
 - **Winners:** local producers, government (tariffs). **Losers:** consumers, importers, exporters facing retaliation.
 - **Business responses:** produce inside the market (FDI), use other markets, lobby.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-globalisation--01-tariff-washing-machines.webp" width="900" height="692" alt="Bar chart of washing machine prices. The local machine costs 230 dollars. The import costs 200 dollars before the tariff. A 20 percent tariff adds 40 dollars, so the import costs 240 dollars, 10 dollars more than the local machine." loading="lazy">
+  <figcaption>A 20% tariff lifts the import from $200 to $240, above the local machine at $230.</figcaption>
+</figure>
+
 ## Trading blocs
 
 | Bloc | Notes |

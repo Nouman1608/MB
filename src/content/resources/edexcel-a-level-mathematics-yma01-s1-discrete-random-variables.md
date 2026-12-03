@@ -85,6 +85,11 @@ p(x) = F(x) − F(x − 1) = [x(x + 1) − (x − 1)x]/30 = 2x/30 = x/15
 
 **(c) Find P(X = 3) and P(X > 2).** P(X = 3) = 3/15 = 1/5. P(X > 2) = 1 − F(2) = 1 − 6/30 = 4/5.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-s1-discrete-random-variables--01-from-f-to-p.webp" width="900" height="670" alt="Two charts for a variable taking the values 1, 2 and 3 with F(x) = (x² + kx)/12. Setting F(3) = 1 gives k = 1. The cumulative values are F(1) = 2/12, F(2) = 6/12 and F(3) = 12/12, and the probabilities are p(1) = 2/12, p(2) = 4/12 and p(3) = 6/12, so E(X) = 7/3." loading="lazy">
+  <figcaption>F(x) = (x² + kx)/12 with F(3) = 1 gives k = 1; then p(1) = 2/12, p(2) = 4/12, p(3) = 6/12 and E(X) = 7/3.</figcaption>
+</figure>
+
 ## Expectation and variance
 
 ```

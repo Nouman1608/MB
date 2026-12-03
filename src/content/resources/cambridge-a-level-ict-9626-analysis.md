@@ -126,6 +126,11 @@ The clinic uses paper cards and a diary. The owner wants a computer system.
 
 Notice how each specification answers a different question from the same research.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-analysis--01-three-specifications.webp" width="900" height="590" alt="Four research methods (questionnaire, interview, observation, document analysis) lead to recording the findings as specifications. Three specifications follow: the user requirements specification says what the users need, the system specification says with what hardware and software, and the design specification says how to build it." loading="lazy">
+  <figcaption>Analysis researches the situation, then records the findings as three specifications: what, with what and how.</figcaption>
+</figure>
+
 ## Common errors
 
 - Writing "a questionnaire is cheap" without linking to the scenario, such as many users in different places.

@@ -50,6 +50,11 @@ For a manufacturer the key question is usually **where are the costs lowest for 
 
 Other factors still matter. Transport links (roads, ports, rail) affect both inputs and deliveries. Room to expand avoids a costly move later. Government grants can make an area attractive, but a grant is often a one-off payment, while higher transport costs continue every year.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-location-decisions--01-manufacturing-location.webp" width="900" height="596" alt="A manufacturer with inputs much heavier or bulkier than its output locates near raw materials. With bulky, heavy or fragile output it locates near the market. Needing scarce skills means locating where skilled labour is. Using huge amounts of energy or water means where utilities are reliable. A low-value, high-volume product gives most weight to land and wage costs." loading="lazy">
+  <figcaption>For a manufacturer, ask what is expensive to move or hard to find.</figcaption>
+</figure>
+
 ## Service businesses: three different situations
 
 Services cannot be stored and are often consumed where they are produced, so the main question becomes **where can the business reach its customers?** It helps to sort services into three types.

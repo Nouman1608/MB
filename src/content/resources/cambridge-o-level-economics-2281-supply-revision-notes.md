@@ -50,6 +50,11 @@ Ask: **did the product's own price change, or something else?**
 
 A cause and its effect cannot both be the same price. "The price of rice rose, so the supply of rice increased" is wrong: the rise in price gives an extension of supply.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-supply--01-movement-or-shift.webp" width="900" height="658" alt="Supply diagram with price on the vertical axis and quantity supplied on the horizontal axis. Curve S1 slopes up. A movement from point A to point B along S1 is an extension caused by a rise in the product’s own price. A parallel curve S2 to the right of S1 shows an increase in supply caused by a change in a condition of supply." loading="lazy">
+  <figcaption>An own-price change moves along the curve; any other change shifts it.</figcaption>
+</figure>
+
 ## Why the curve slopes upwards
 
 - A higher price raises the revenue from each unit, so producing more becomes worthwhile.

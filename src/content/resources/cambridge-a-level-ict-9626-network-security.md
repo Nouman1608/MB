@@ -138,6 +138,11 @@ A firewall controls traffic entering and leaving a network using rules. Configur
 
 No single method is enough. Good security uses several layers, so that if one fails, others still protect.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-network-security--01-threat-to-defence.webp" width="900" height="436" alt="A table matching threats to defences. Brute force: long varied password, lock-out after failed attempts, two-factor authentication. DoS and botnet: firewall filtering, extra capacity, patching devices, anti-malware. Malware: anti-malware, updates, not opening unknown attachments. SQL injection: validate input, parameterised queries, least privilege. Insiders: access rights, logs, physical security. Poor policies: written policy, training, audits." loading="lazy">
+  <figcaption>Each network threat matched to its defences.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Describing a threat only by its name ("malware steals data") without saying how it works.

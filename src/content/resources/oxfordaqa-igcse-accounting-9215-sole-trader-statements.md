@@ -45,6 +45,11 @@ Recap with the [sole trader statements revision notes](/resources/oxfordaqa-igcs
 
 Two pairs cause most errors. **Carriage inwards** is a cost of buying goods, so it goes in cost of sales; **carriage outwards** is a cost of delivering to customers, so it is an expense. **Discount allowed** is an expense; **discount received** is income.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-accounting-9215-sole-trader-statements--01-where-items-go.webp" width="900" height="614" alt="Two columns showing where trial balance items go. Income statement: revenue less returns inwards at the top; cost of sales; other income such as discount, rent and commission received after gross profit; and expenses. Statement of financial position: non-current assets, current assets, current liabilities, then non-current liabilities and the capital section. Carriage inwards is in cost of sales, carriage outwards is an expense, discount allowed is an expense and discount received is income." loading="lazy">
+  <figcaption>Each trial balance item belongs in one place in the income statement or statement of financial position.</figcaption>
+</figure>
+
 ## Closing off ledger accounts
 
 At the year end, each income and expense account is closed by transferring the amount for the year to the income statement. Any accrual or prepayment is carried down as a balance. Three examples from Lakeside Hardware, owned by Amara Osei, year ended 31 March 2026:

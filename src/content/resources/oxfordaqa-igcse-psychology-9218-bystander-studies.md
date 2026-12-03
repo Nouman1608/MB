@@ -152,6 +152,11 @@ rival team's supporter. This supports **similarity to the victim** as a factor.
 | Ecological validity | Lower | High | Fairly high |
 | Control | High | Lower | Moderate |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-psychology-9218-bystander-studies--01-key-results.webp" width="900" height="682" alt="Two bar charts. In the smoke study 75 percent of participants alone reported the smoke, 10 percent with two passive confederates, and in 38 percent of three-participant groups someone reported it. In the subway study the cane victim received spontaneous help in 62 of 65 trials and the drunk victim in 19 of 38." loading="lazy">
+  <figcaption>Latané and Darley’s smoke study and Piliavin’s subway study: the headline results.</figcaption>
+</figure>
+
 ## Worked example: describing a study for full marks
 
 **Question.** Describe Piliavin's subway study. [4]

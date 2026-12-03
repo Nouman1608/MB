@@ -75,6 +75,11 @@ PB is the full distance from P, not the chord AB.
 
 Formal proofs are not required, but these reasons are.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-circle-properties--01-angle-at-centre-twice.webp" width="900" height="580" alt="A circle with centre O. Lines from O to points A and B make an angle of 70 degrees. Lines from point P on the circle to A and B make an angle of 35 degrees on the same arc AB." loading="lazy">
+  <figcaption>Higher tier only: the angle at the centre is twice the angle at the circumference, so an angle of 35° at the circumference gives 70° at the centre.</figcaption>
+</figure>
+
 ## Quick chains
 
 - Angle at circumference 35° → centre 70°.

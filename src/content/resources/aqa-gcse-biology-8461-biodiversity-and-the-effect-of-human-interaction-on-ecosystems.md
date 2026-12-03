@@ -77,6 +77,11 @@ caused.
 **Pollution kills plants and animals, which can reduce biodiversity.** When you explain a pollution example,
 finish the chain with **fewer species** or **fewer organisms**, not just "it damages the environment".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-biodiversity-and-the-effect-of-human-interaction-on-ecosystems--01-human-impact-chain.webp" width="900" height="642" alt="A downward flow chart of five boxes. Rapid human population growth and a higher standard of living lead to more resources used and more waste produced. That leads to more pollution unless waste is handled properly. Pollution kills plants and animals, with sources listed for water, air and land. The last box says biodiversity can fall." loading="lazy">
+  <figcaption>More people and a higher standard of living mean more waste, so more pollution and possibly lower biodiversity.</figcaption>
+</figure>
+
 ## Land use
 
 Humans reduce the amount of land available for other animals and plants by **building, quarrying, farming and

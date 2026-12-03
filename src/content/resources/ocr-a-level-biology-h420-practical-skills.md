@@ -63,6 +63,11 @@ This guide covers learning outcomes 1.2.1(a) to (j) of the OCR A Level Biology A
 | (4) Makes and records observations | Makes accurate observations; obtains accurate, precise and sufficient data; records them methodically with units and conventions |
 | (5) Researches, references and reports | Uses appropriate software and tools to process data, carry out research and report findings; cites sources of information |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-biology-h420-practical-skills--01-cpac-competencies.webp" width="900" height="842" alt="Five numbered rows listing the CPAC competencies and what each asks: 1 follows written procedures, 2 applies investigative approaches when using instruments and equipment, 3 safely uses a range of equipment and materials, 4 makes and records observations, and 5 researches, references and reports. A panel states that the Practical Endorsement needs at least 12 practical activities, assessed by the teacher against CPAC as a pass or not." loading="lazy">
+  <figcaption>The teacher judges the five competencies across at least 12 practical activities.</figcaption>
+</figure>
+
 ## Independent thinking (a)
 
 Independent thinking means that you decide how to approach a problem rather than simply following a list of steps. In practice you might:

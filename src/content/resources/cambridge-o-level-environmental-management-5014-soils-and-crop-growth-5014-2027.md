@@ -117,6 +117,11 @@ reasons it is a good medium for crop growth, and each one is explained by its co
 5. **Easy to cultivate**: it is neither sticky like clay nor loose like sand, so it is easy to plough and
    plant.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-soils-and-crop-growth-5014-2027--01-sand-clay-loam.webp" width="900" height="442" alt="Three columns comparing sand, clay and loam for particles, pores, drainage, water holding, air, nutrients and cultivation." loading="lazy">
+  <figcaption>Sand, clay and loam compared. Loam combines the good features of both.</figcaption>
+</figure>
+
 ## Weather, seasons and growing conditions
 
 **Weather** is "the day-to-day conditions of the atmosphere in a location": temperature, rainfall,

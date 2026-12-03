@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 847" width="900" height="847" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="847" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Nine accounting concepts and conventions</text>
+
+<rect x="40" y="100" width="260" height="180" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="54" y="130" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Going concern</text>
+<text x="54" y="156" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Assume the business will continue</text><text x="54" y="175" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">for the foreseeable future</text>
+<text x="54" y="218" font-size="13" font-weight="700" fill="#b5602e" text-anchor="start">Typical breach</text>
+<text x="54" y="238" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">Cost less depreciation when</text><text x="54" y="257" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">closure is planned</text>
+<rect x="320" y="100" width="260" height="180" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="334" y="130" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Prudence</text>
+<text x="334" y="156" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Do not overstate assets or</text><text x="334" y="175" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">profit, or understate liabilities</text><text x="334" y="194" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">or expenses</text>
+<text x="334" y="218" font-size="13" font-weight="700" fill="#b5602e" text-anchor="start">Typical breach</text>
+<text x="334" y="238" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">Inventory above its net</text><text x="334" y="257" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">realisable value</text>
+<rect x="600" y="100" width="260" height="180" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="614" y="130" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Accruals</text>
+<text x="614" y="156" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Match income and expenses to the</text><text x="614" y="175" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">period they relate to</text>
+<text x="614" y="218" font-size="13" font-weight="700" fill="#b5602e" text-anchor="start">Typical breach</text>
+<text x="614" y="238" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">Rent received in advance counted</text><text x="614" y="257" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">as this year’s income</text>
+<rect x="40" y="295" width="260" height="180" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="54" y="325" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="start">Consistency</text>
+<text x="54" y="351" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Use the same policies from period</text><text x="54" y="370" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">to period</text>
+<text x="54" y="413" font-size="13" font-weight="700" fill="#b5602e" text-anchor="start">Typical breach</text>
+<text x="54" y="433" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">Changing depreciation method each</text><text x="54" y="452" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">year to improve profit</text>
+<rect x="320" y="295" width="260" height="180" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="334" y="325" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="start">Historic cost</text>
+<text x="334" y="351" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Record assets at the price paid</text>
+<text x="334" y="413" font-size="13" font-weight="700" fill="#b5602e" text-anchor="start">Typical breach</text>
+<text x="334" y="433" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">Revaluing inventory to selling</text><text x="334" y="452" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">price</text>
+<rect x="600" y="295" width="260" height="180" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="614" y="325" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="start">Materiality</text>
+<text x="614" y="351" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Strict treatment only where an</text><text x="614" y="370" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">item could affect users’</text><text x="614" y="389" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">decisions</text>
+<text x="614" y="413" font-size="13" font-weight="700" fill="#b5602e" text-anchor="start">Typical breach</text>
+<text x="614" y="433" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">Capitalising a $40 calculator</text>
+<rect x="40" y="490" width="260" height="180" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="54" y="520" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Money measurement</text>
+<text x="54" y="546" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Record only items that can be</text><text x="54" y="565" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">measured reliably in money</text>
+<text x="54" y="608" font-size="13" font-weight="700" fill="#b5602e" text-anchor="start">Typical breach</text>
+<text x="54" y="628" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">Adding a value for staff loyalty</text>
+<rect x="320" y="490" width="260" height="180" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="334" y="520" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Realisation</text>
+<text x="334" y="546" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Recognise revenue when goods or</text><text x="334" y="565" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">services are provided and the</text><text x="334" y="584" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">right to payment arises</text>
+<text x="334" y="608" font-size="13" font-weight="700" fill="#b5602e" text-anchor="start">Typical breach</text>
+<text x="334" y="628" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">Goods on sale or return recorded</text><text x="334" y="647" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">as sales</text>
+<rect x="600" y="490" width="260" height="180" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="614" y="520" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Business entity</text>
+<text x="614" y="546" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Record only the business’s</text><text x="614" y="565" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">transactions</text>
+<text x="614" y="608" font-size="13" font-weight="700" fill="#b5602e" text-anchor="start">Typical breach</text>
+<text x="614" y="628" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">Owner’s private bills paid as</text><text x="614" y="647" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">business expenses</text>
+<rect x="40" y="690" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="726" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Each concept has one rule and one typical way of breaking it.</text><text x="60" y="756" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">In an exam, name one concept per item and match it to the scenario.</text><text x="60" y="786" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Define the concept, then apply it to the item in the question.</text>
+</svg>

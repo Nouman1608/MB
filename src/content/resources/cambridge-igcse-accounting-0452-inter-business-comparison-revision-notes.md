@@ -52,6 +52,11 @@ Condensed recall for **6.3 Inter-business comparison**. The syllabus asks for tw
 
 **Quick illustration.** Two cafés each have revenue of $200,000 and identical trading. Café A owns its building; Café B pays rent of $18,000. Café B's profit margin is 18,000 ÷ 200,000 × 100 = **9 percentage points** lower, with no difference in how well either is run.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-inter-business-comparison--01-factors-and-steps.webp" width="900" height="818" alt="Four steps for comparing two businesses: calculate the same ratio for both using the syllabus formulas, compare which is higher and by how much, explain the gap with a factor from the case, and qualify by stating a problem and giving a judgement. A table lists nine factors, what to say and the ratios each moves: type of goods or service moves gross profit margin and inventory turnover; pricing policy moves gross profit margin and profit margin; size and buying power moves gross profit margin and trade payables days; location moves profit margin; cash or credit sales moves trade receivables days and the acid test; method of finance moves ROCE and profit for the year; owned or rented premises moves profit margin and ROCE; age of non-current assets moves ROCE and profit margin; accounting policies move profit margin, ROCE and the current ratio. Example: two cafés each with revenue of 200,000; Café B pays rent of 18,000, so its profit margin is 9 percentage points lower." loading="lazy">
+  <figcaption>Calculate, compare, explain with a factor, then qualify with a problem and a judgement.</figcaption>
+</figure>
+
 ## Problems of inter-business comparison
 
 - **Information not available**: sole traders and partnerships do not publish accounts; summaries may omit credit sales, credit purchases or opening inventory.

@@ -49,6 +49,11 @@ These notes condense **3.2.2 How the macroeconomy works** of AQA AS Economics (7
 - Injections > withdrawals: national income rises. Withdrawals > injections: national income falls. Equal: equilibrium.
 - Equilibrium can be below full employment income.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-how-the-macroeconomy-works--01-circular-flow.webp" width="900" height="652" alt="Circular flow diagram. Households and firms are joined by two arrows: incomes for factor services flowing from firms to households, and spending on firms output flowing from households to firms. Withdrawals of saving, taxation and imports leave the flow from households. Injections of investment, government spending and exports enter the flow at firms. Injections above withdrawals raise national income, withdrawals above injections lower it, and equilibrium is where they are equal." loading="lazy">
+  <figcaption>The circular flow, with withdrawals leaving and injections entering.</figcaption>
+</figure>
+
 ## 3.2.2.2 AD/AS analysis
 
 - Price level change = movement along AD and AS.
@@ -57,6 +62,11 @@ These notes condense **3.2.2 How the macroeconomy works** of AQA AS Economics (7
 - Growth in capacity = LRAS shifts right.
 - AD/AS diagrams show changes in the price level, demand-deficient (cyclical) unemployment and growth.
 - Global events (world recession, commodity prices) act through exports (AD) or costs (SRAS).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-how-the-macroeconomy-works--02-adas-shocks.webp" width="900" height="657" alt="Two aggregate demand and supply diagrams with a vertical LRAS line. In the first, aggregate demand shifts left, so real output falls below normal capacity and the price level falls. In the second, short-run aggregate supply shifts left, so the price level rises and real output falls." loading="lazy">
+  <figcaption>A negative demand-side shock and a negative supply-side shock.</figcaption>
+</figure>
 
 ## 3.2.2.3 Determinants of AD
 

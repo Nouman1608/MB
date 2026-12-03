@@ -64,6 +64,11 @@ The specification says specific motivational theories (it names Maslow) will **n
 3. What does this group of workers value?
 4. Can the business afford it?
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-motivating-employees--01-financial-non-financial.webp" width="900" height="693" alt="Two columns. Financial methods: salary, wage, commission and profit sharing. Non-financial methods: styles of management, training, greater responsibility and fringe benefits. Each is shown with how it works or why it motivates." loading="lazy">
+  <figcaption>Financial methods (salary, wage, commission, profit sharing) and non-financial methods (management style, training, responsibility, fringe benefits).</figcaption>
+</figure>
+
 ## Calculations to practise
 
 - **Monthly salary** = yearly salary ÷ 12. £31,200 ÷ 12 = £2,600.

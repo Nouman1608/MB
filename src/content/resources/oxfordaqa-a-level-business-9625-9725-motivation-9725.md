@@ -80,6 +80,11 @@ Herzberg separated **hygiene factors** (pay, working conditions, supervision, co
 | Key method | Piece rate, close supervision | Meet each level in turn | Enrich jobs once hygiene factors are sound |
 | Best suits | Routine, measurable tasks | Explaining why needs change | Designing jobs |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-motivation-9725--01-maslow-methods.webp" width="900" height="645" alt="Maslow five levels shown as a stepped pyramid, with the methods that fit each. Self-actualisation: job enrichment and empowerment, which are Herzberg motivators. Esteem: recognition and promotion, also motivators. Social: teamwork. Safety: secure contracts and safe conditions, which are Herzberg hygiene factors. Basic is the bottom level. Notes below say to meet the lowest unmet need first, that pay is a hygiene factor, and that Taylor links to piece rate and commission." loading="lazy">
+  <figcaption>Maslow's five levels with the motivation methods that fit each, and how Herzberg and Taylor connect.</figcaption>
+</figure>
+
 ## Financial methods, costed
 
 **Worked example 1: introducing piece rate.** At Corriemoor Packaging, a packer earns an hourly wage of $15 for a 40-hour week and packs 1,000 units, of which 1% are faulty. The firm switches to piece rate of $0.55 per unit. Output rises to 1,200 units a week, but faults rise to 4%.

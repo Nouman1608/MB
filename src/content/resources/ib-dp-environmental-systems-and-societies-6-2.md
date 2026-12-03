@@ -123,6 +123,11 @@ CO₂ + H₂O → H₂CO₃ → H⁺ + HCO₃⁻
 
 The extra hydrogen ions also combine with carbonate ions, reducing the carbonate that corals, molluscs and some plankton need to build shells and skeletons. Acidification is caused by CO₂ itself, not by warming, so measures that reflect sunlight without cutting CO₂ would not stop it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-6-2--01-acidification-chain.webp" width="900" height="620" alt="Carbon dioxide dissolves in the ocean. CO2 plus H2O forms carbonic acid, H2CO3, which releases hydrogen ions and bicarbonate, H+ and HCO3-. More hydrogen ions mean the pH falls, and hydrogen ions also combine with carbonate ions, leaving less carbonate for shells and skeletons. Acidification is caused by dissolved CO2 itself, not by warming." loading="lazy">
+  <figcaption>Dissolved CO2 forms carbonic acid, which lowers ocean pH and reduces the carbonate available for shells.</figcaption>
+</figure>
+
 ## Impacts: uneven and interacting
 
 Impacts are shaped by **exposure** (being in harm's way), **sensitivity** (how strongly a system is affected) and **adaptive capacity** (the ability to cope).

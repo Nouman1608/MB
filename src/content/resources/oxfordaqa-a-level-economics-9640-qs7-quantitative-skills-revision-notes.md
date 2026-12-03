@@ -73,6 +73,11 @@ real per head growth           = (1 + money growth) / (1 + inflation) / (1 + pop
 - Index with 2020 = 100; 2018 index 94; a 2018 wage of 470 = 470 / 94 x 100 = 500 in 2020 prices.
 - Nominal GDP up 8%, prices up 5%, population up 2%: real GDP per head = 1.08 / 1.05 / 1.02 - 1 = +0.8%.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-economics-9640-qs7-quantitative-skills--01-index-from-inflation.webp" width="900" height="612" alt="Bar chart of a price index with year 1 equal to 100, built by multiplying growth factors: year 2 is 102.00 after 2.0 per cent inflation, year 3 is 107.61 after 5.5 per cent, year 4 is 116.22 after 8.0 per cent and year 5 is 120.29 after 3.5 per cent. A note shows a pension rising from 900 to 1,050 is 872.9 in year 1 prices, a real fall of 3.0 per cent although the money rise is 16.7 per cent." loading="lazy">
+  <figcaption>Multiply the growth factors to build the index, then divide by it to get real values.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Dividing by the index of the year you are converting into, rather than the year the value belongs to.

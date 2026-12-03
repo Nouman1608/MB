@@ -118,6 +118,11 @@ Now suppose the key 3 was sent in an unencrypted email and intercepted. The atta
 
 A common pattern is a "discuss which method" question. A good answer states that asymmetric encryption is more secure for sending to a new recipient because no secret key has to be sent, while symmetric encryption is quicker for large volumes of data once both sides already share a key securely.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-encryption--01-symmetric-vs-asymmetric.webp" width="900" height="740" alt="Two columns of steps. Symmetric encryption: one secret key is shared by sender and receiver, the sender encrypts the plaintext with the key, the ciphertext is sent and the receiver decrypts with the same key. Its weakness is that the key must be sent first and could be intercepted. Asymmetric encryption: the receiver creates a key pair, shares the public key with the sender, the sender encrypts with the receiver's public key, the ciphertext is sent and the receiver decrypts with their own private key, which never travels." loading="lazy">
+  <figcaption>Symmetric encryption uses one shared key; asymmetric encryption uses a public key to encrypt and the receiver's private key to decrypt.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - **"Encryption stops data being intercepted."** It does not. Interception can still happen; the ciphertext is meaningless without the key.

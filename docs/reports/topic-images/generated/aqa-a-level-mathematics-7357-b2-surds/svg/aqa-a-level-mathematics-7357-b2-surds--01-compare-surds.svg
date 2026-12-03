@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Comparing surds without a calculator</text>
+
+<text x="450" y="108" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Which is larger, 3√5 or 4√3?</text>
+<rect x="60" y="140" width="360" height="100" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="240" y="183" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">3√5</text><text x="240" y="209" font-size="22" font-weight="400" fill="#4a5568" text-anchor="middle">= √(9 × 5) = √45</text>
+<rect x="480" y="140" width="360" height="100" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="660" y="183" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">4√3</text><text x="660" y="209" font-size="22" font-weight="400" fill="#4a5568" text-anchor="middle">= √(16 × 3) = √48</text>
+<text x="240" y="275" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">k√n = √(k²n): move k inside</text>
+<text x="660" y="275" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">k√n = √(k²n): move k inside</text>
+<line x1="100" y1="380" x2="800" y2="380" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="800" y="416" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">number under the root</text>
+<line x1="300" y1="368" x2="300" y2="392" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<line x1="540" y1="368" x2="540" y2="392" stroke="#8a6d0d" stroke-width="4" stroke-linecap="round"/>
+<text x="300" y="350" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="middle">45</text>
+<text x="540" y="350" font-size="24" font-weight="700" fill="#8a6d0d" text-anchor="middle">48</text>
+<text x="300" y="420" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">3√5</text>
+<text x="540" y="420" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">4√3</text>
+<text x="450" y="468" font-size="23" font-weight="700" fill="#b5602e" text-anchor="middle">48 > 45, so 4√3 is larger</text>
+<rect x="60" y="500" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Move every coefficient back inside the root and compare the numbers under the roots.</text><text x="80" y="566" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Write each comparison step, such as √45 against √48, when told “without a calculator”.</text><text x="80" y="596" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Unlike surds cannot be added: √3 + √5 is not √8.</text>
+</svg>

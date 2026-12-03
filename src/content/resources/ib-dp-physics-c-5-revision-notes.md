@@ -52,6 +52,11 @@ These notes cover sub-topic C.5, Doppler effect, in theme C of the IB *Physics g
 
 **Key idea:** wave speed in the medium never changes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-physics-c-5--01-moving-source-wavefronts.webp" width="900" height="782" alt="Wavefront diagram for a source moving to the right. Four circular wavefronts are each centred where the source was when it emitted them, so they bunch up ahead of the source (shorter wavelength, observer A hears a higher frequency) and spread out behind it (longer wavelength, observer B hears a lower frequency)." loading="lazy">
+  <figcaption>Ahead of a moving source wavefronts bunch up; behind it they spread out.</figcaption>
+</figure>
+
 ## Light (SL and HL)
 
 ```
@@ -67,6 +72,16 @@ These notes cover sub-topic C.5, Doppler effect, in theme C of the IB *Physics g
 3. Sign: + receding (red), − approaching (blue).
 4. v = c × |Δλ|/λ.
 5. All lines shift by the same fraction; periodic back-and-forth shift = orbital motion.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-physics-c-5--02-spectral-line-shift.webp" width="900" height="682" alt="Three visible spectra with dark hydrogen absorption lines. In the laboratory spectrum the lines are at their rest positions. For a star approaching, all lines move towards shorter wavelengths (blueshift); for a star receding they move towards longer wavelengths (redshift). Each line shifts by the same fraction of its wavelength." loading="lazy">
+  <figcaption>Approach shifts the whole line pattern to shorter wavelength; recession to longer.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-physics-c-5--03-orbiting-star-line.webp" width="900" height="592" alt="Graph of observed wavelength against time for a spectral line of rest wavelength 500.00 nanometres, swinging regularly between 499.88 and 500.12 nanometres. The alternating blueshift and redshift shows the star is orbiting another body, with a maximum line-of-sight speed of 7.2 times 10 to the 4 metres per second." loading="lazy">
+  <figcaption>A line swinging blue and red either side of rest means the star is orbiting.</figcaption>
+</figure>
 
 ## HL only: sound and mechanical waves
 
@@ -86,6 +101,11 @@ Moving observer:  f′ = f (v ± uo)/v     (+ approaching, − receding)
 2. Divide one by the other to cancel f.
 3. Solve for the speed.
 4. Substitute back to find f.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-physics-c-5--04-train-two-readings.webp" width="900" height="612" alt="A train sounding its horn passes a stationary listener, who hears 560 hertz as it approaches and 480 hertz as it recedes. Using v = 340 metres per second and dividing the two Doppler equations gives a train speed of about 26 metres per second and a horn frequency of about 517 hertz." loading="lazy">
+  <figcaption>Dividing the approach and recession equations removes f.</figcaption>
+</figure>
 
 ## Must-know distinctions
 

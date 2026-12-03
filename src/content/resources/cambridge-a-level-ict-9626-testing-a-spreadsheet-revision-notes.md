@@ -98,6 +98,11 @@ For a pay formula with 12 pounds an hour and time-and-a-half after 40 hours, the
 
 If a test gives a different value, the **difference** often points to the fault. A result of 492 for 41 hours is 6 less than expected, meaning the overtime multiplier of 1.5 was left out.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-testing-a-spreadsheet--01-pay-expected-results.webp" width="900" height="635" alt="A line graph of expected pay against hours worked at 12 pounds an hour with time-and-a-half after 40 hours. The line rises at 12 pounds an hour to 480 pounds at 40 hours, then more steeply at 18 pounds an hour to 840 pounds at 60 hours. A table gives 20 hours as 240 pounds, 40 hours as 480, 41 hours as 498 and 60 hours as 840. A result of 492 for 41 hours would mean the overtime multiplier was left out." loading="lazy">
+  <figcaption>Expected pay at £12 an hour with time-and-a-half after 40 hours: 20 hours £240, 40 hours £480, 41 hours £498, 60 hours £840.</figcaption>
+</figure>
+
 ## Worked plan extract: validation on hours (0 to 60)
 
 | No. | Tests | Data | Type | Expected result |

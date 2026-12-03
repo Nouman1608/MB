@@ -81,6 +81,11 @@ Price $20; variable cost $8; fixed costs $18,000.
 
 Break-even = 1,500 units. Expected sales 2,200: margin of safety = 2,200 - 1,500 = 700 units (31.8%). Profit = 700 x $12 = $8,400.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-financial-terms-and-calculations--01-break-even-chart.webp" width="900" height="712" alt="Break-even chart with output in units on the horizontal axis and money on the vertical axis. The fixed costs line is flat at $18,000, the total costs line starts at $18,000 and rises, and the revenue line starts at zero and rises more steeply. They cross at the break-even point of 1,500 units and $30,000. Left of it is a loss and right of it is a profit. At expected sales of 2,200 units the margin of safety is 700 units and profit is $8,400." loading="lazy">
+  <figcaption>Read break-even output where revenue crosses total costs; the margin of safety is the gap to expected output.</figcaption>
+</figure>
+
 ## What moves break-even?
 
 | Change | Break-even |

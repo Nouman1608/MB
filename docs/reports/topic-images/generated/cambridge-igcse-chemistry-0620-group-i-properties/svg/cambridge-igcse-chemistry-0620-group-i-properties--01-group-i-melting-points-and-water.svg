@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="650" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Group I: lithium, sodium and potassium</text>
+
+<rect x="40" y="100" width="430" height="520" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="255" y="136" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Melting point down the group</text>
+<line x1="100" y1="500" x2="100" y2="190" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="100" y1="500" x2="440" y2="500" stroke="#1e2a44" stroke-width="3"/>
+<line x1="94" y1="500" x2="100" y2="500" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="88" y="505" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">0</text>
+<line x1="94" y1="340" x2="100" y2="340" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="88" y="345" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">100</text>
+<line x1="94" y1="180" x2="100" y2="180" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="88" y="185" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">200</text>
+<text x="106" y="166" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">melting point / °C</text>
+<rect x="122" y="210.39999999999998" width="44" height="289.6" rx="2" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="144" y="202.39999999999998" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">181</text>
+<text x="144" y="524" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Li</text>
+<rect x="186" y="343.2" width="44" height="156.8" rx="2" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="208" y="335.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">98</text>
+<text x="208" y="524" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Na</text>
+<rect x="250" y="399.2" width="44" height="100.80000000000001" rx="2" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="272" y="391.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">63</text>
+<text x="272" y="524" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">K</text>
+<rect x="314" y="437.6" width="44" height="62.400000000000006" rx="2" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="336" y="429.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">39</text>
+<text x="336" y="524" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Rb</text>
+<rect x="378" y="455.2" width="44" height="44.800000000000004" rx="2" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="400" y="447.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">28</text>
+<text x="400" y="524" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Cs</text>
+<rect x="70" y="546" width="20" height="20" rx="4" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2"/>
+<text x="98" y="562" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Rb and Cs: values from the prediction table</text>
+<rect x="490" y="100" width="370" height="520" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="675" y="136" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Reaction with cold water</text>
+<rect x="510" y="160" width="310" height="88" rx="10" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="526" y="212" font-size="28" font-weight="700" fill="#2e6b62" text-anchor="start">Li</text>
+<text x="580" y="194" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">floats, fizzes steadily,</text>
+<text x="580" y="215.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">slowly disappears</text>
+<rect x="510" y="258" width="310" height="88" rx="10" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="526" y="310" font-size="28" font-weight="700" fill="#2e6b62" text-anchor="start">Na</text>
+<text x="580" y="292" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">floats, melts into a ball,</text>
+<text x="580" y="313.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">darts about, fizzes</text>
+<text x="580" y="335.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">rapidly</text>
+<rect x="510" y="356" width="310" height="88" rx="10" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="526" y="408" font-size="28" font-weight="700" fill="#2e6b62" text-anchor="start">K</text>
+<text x="580" y="390" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">floats, melts, fizzes</text>
+<text x="580" y="411.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">violently; hydrogen burns</text>
+<text x="580" y="433.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">with a lilac flame</text>
+<text transform="rotate(-90 852 300)" x="852" y="300" font-size="15" font-weight="700" text-anchor="middle" fill="#b5602e">reactivity increases</text>
+<line x1="835" y1="160" x2="835" y2="440" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text x="675" y="478" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2Na + 2H<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O → 2NaOH + H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="675" y="510" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">metal + water → metal hydroxide + hydrogen</text>
+<text x="675" y="538" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Down the group the melting point</text>
+<text x="675" y="559.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">decreases and the reactivity increases</text>
+<text x="675" y="581.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">(arrow).</text>
+</svg>

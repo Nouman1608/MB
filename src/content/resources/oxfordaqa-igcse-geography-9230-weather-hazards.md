@@ -64,6 +64,11 @@ Because of the Earth's rotation (Coriolis effect), winds are deflected to the ri
 
 This pattern explains world climates. Rising air at the equator brings rainforests. Sinking air at about 30° brings hot deserts. It also helps to explain where tropical storms form and the paths they take.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-weather-hazards--01-circulation-cells.webp" width="900" height="617" alt="Cross-section of the northern hemisphere atmospheric circulation from equator to pole: Hadley, Ferrel and Polar cells, rising air at 0 and 60 degrees, sinking air at 30 degrees and the pole, with trade winds, westerlies and polar easterlies at the surface and the pressure and weather at each latitude." loading="lazy">
+  <figcaption>The three-cell circulation model: pressure belts, surface winds and weather (schematic).</figcaption>
+</figure>
+
 ## Global distribution of tropical storms
 
 Tropical storms form over oceans between roughly **5° and 30° north and south** of the equator. They are not found on the equator itself, nor beyond about 30° except when they are drifting poleward as they weaken.

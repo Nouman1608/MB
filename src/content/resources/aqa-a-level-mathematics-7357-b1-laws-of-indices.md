@@ -45,6 +45,11 @@ Because (aᵐ)ⁿ = aᵐⁿ in either order, a^(m/n) can be found as the root of
 
 Textbooks state the laws for a > 0, and there is a good reason. With a negative base, equivalent fractions in the index can give different answers. (−8)^(1/3) = −2, since (−2)³ = −8. But 1/3 = 2/6, and ⁶√((−8)²) = ⁶√64 = 2. Root and power no longer agree, and (−4)^(1/2) is not a real number at all. So when you rewrite, say, √x as x^(1/2), you are assuming x ≥ 0. A question that writes "x > 0" is telling you the laws are safe to use.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b1-laws-of-indices--01-index-meanings.webp" width="900" height="632" alt="Four index meanings with the reason for each, and 27 to the power 2/3 worked by root first and power first, both giving 9." loading="lazy">
+  <figcaption>The index meanings are chosen to keep aᵐ × aⁿ = aᵐ⁺ⁿ true, so 27^(2/3) = 9 whichever route you take.</figcaption>
+</figure>
+
 ## Skill 1: writing expressions in the form kxⁿ
 
 Before you can differentiate or integrate, each term must be a single power of x with a numerical coefficient. The method is to split the fraction over its denominator, then deal with each term on its own.
@@ -73,6 +78,11 @@ Two traps live in this skill.
 ```
 
 So k = 16 and n = 1/6. Use a common denominator of 6 for the indices: 4/6 − 3/6 = 1/6.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b1-laws-of-indices--02-kxn-form.webp" width="900" height="632" alt="Three-step working turning (8x)^(2/3) times 4 over root x into 16 x to the power 1/6." loading="lazy">
+  <figcaption>Worked example 2: split the bracket, multiply coefficients, subtract indices, giving k = 16 and n = 1/6.</figcaption>
+</figure>
 
 ## Skill 2: factorising fractional powers
 
@@ -121,6 +131,11 @@ x^(1/3) = −1  gives  x = (−1)³ = −1
 
 Check x = −1: (−1)^(2/3) = ((−1)^(1/3))² = 1, and 1 − 3(−1) − 4 = 0.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b1-laws-of-indices--03-fractional-power-quadratic.webp" width="900" height="612" alt="Graph of y = u squared minus 3u minus 4 crossing the u axis at u = −1 and u = 4, with the substitution steps giving x = 64 and x = −1." loading="lazy">
+  <figcaption>Substituting u = x^(1/3) turns the equation into a quadratic with roots u = 4 and u = −1, so x = 64 or x = −1.</figcaption>
+</figure>
+
 ## Skill 4: index equations with different bases
 
 Sometimes the bases do not match, but they can be combined with (ab)ⁿ = aⁿbⁿ read backwards.
@@ -149,6 +164,11 @@ To compare roots of different orders, raise both numbers to a power that clears 
 ```
 
 Both numbers are positive, and raising positive numbers to the same positive power keeps their order, so ³√3 is larger. State that reason: it is what turns a calculation into an argument.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b1-laws-of-indices--04-compare-roots.webp" width="900" height="632" alt="Bar chart showing the sixth powers of root 2 and cube root 3 as 8 and 9." loading="lazy">
+  <figcaption>Raising both numbers to the power 6 gives 8 and 9, so ³√3 is larger than √2.</figcaption>
+</figure>
 
 ## Common mistakes
 

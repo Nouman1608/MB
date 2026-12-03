@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 577" width="900" height="577" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="577" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Disposal of an asset by part exchange</text>
+
+<rect x="40" y="100" width="570" height="242" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="325" y="132" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Disposal account: old van</text><line x1="52" y1="148" x2="598" y2="148" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><line x1="325" y1="148" x2="325" y2="328" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><text x="56" y="170" font-size="13" font-weight="700" fill="#2e6b62" text-anchor="start">Dr</text><text x="341" y="170" font-size="13" font-weight="700" fill="#b5602e" text-anchor="start">Cr</text><text x="56" y="198" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Vans (cost of old van)</text><text x="311" y="198" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">30,000</text><text x="341" y="198" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Provision for depreciation</text><text x="596" y="198" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">18,000</text><text x="341" y="228" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Vans (part-exchange allowance)</text><text x="596" y="228" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">8,000</text><text x="341" y="258" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Loss on disposal</text><text x="596" y="258" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">4,000</text><line x1="52" y1="276" x2="598" y2="276" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><text x="311" y="304" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">30,000</text><text x="596" y="304" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">30,000</text>
+<rect x="630" y="100" width="230" height="130" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="745" y="130" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Loss on disposal</text>
+<text x="745" y="160" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">Carrying amount</text>
+<text x="745" y="182" font-size="14.5" font-weight="700" fill="#1e2a44" text-anchor="middle">30,000 − 18,000 = 12,000</text>
+<text x="745" y="206" font-size="14.5" font-weight="700" fill="#b5602e" text-anchor="middle">12,000 − 8,000 = $4,000</text>
+<rect x="630" y="246" width="230" height="150" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="745" y="276" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">New van recorded at</text>
+<text x="745" y="312" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">$36,000</text>
+<text x="745" y="342" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">= allowance 8,000</text>
+<text x="745" y="364" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="middle">+ bank 28,000</text>
+<rect x="40" y="420" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="456" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The allowance is the old van’s sale proceeds and part payment for the new van.</text><text x="60" y="486" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Recording only the cash paid understates the asset and the later depreciation.</text><text x="60" y="516" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A large loss suggests under-depreciation; a large profit suggests over-depreciation.</text>
+</svg>

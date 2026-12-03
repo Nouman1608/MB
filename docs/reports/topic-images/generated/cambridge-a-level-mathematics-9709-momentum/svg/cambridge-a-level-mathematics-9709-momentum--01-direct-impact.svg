@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 676" width="900" height="676" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="676" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Conservation of momentum in a direct impact</text>
+
+<line x1="60" y1="128" x2="140" y2="128" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text x="150" y="134" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">choose a positive direction</text>
+<rect x="40" y="146" width="820" height="130" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="172" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Before</text>
+<text x="200" y="172" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">A behind B, both moving in the positive direction</text>
+<rect x="40" y="296" width="820" height="130" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="322" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">After: they coalesce</text>
+<text x="600" y="322" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">one body of mass m₁ + m₂</text>
+<rect x="40" y="446" width="820" height="130" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="472" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">After: they bounce apart</text>
+<text x="400" y="472" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">A cannot end up faster than B in the positive direction</text>
+<rect x="250" y="210" width="90" height="62" rx="8" fill="#efdfa8" stroke="#1e2a44" stroke-width="3"/><text x="295" y="250" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">m₁</text>
+<rect x="390" y="210" width="110" height="62" rx="8" fill="#b5d3cf" stroke="#1e2a44" stroke-width="3"/><text x="445" y="250" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">m₂</text>
+<line x1="270" y1="196" x2="340" y2="196" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/><text x="305" y="186" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">u₁</text>
+<line x1="420" y1="196" x2="490" y2="196" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/><text x="455" y="186" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">u₂</text>
+<rect x="290" y="360" width="210" height="62" rx="8" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/><text x="395" y="400" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">(m₁ + m₂)</text>
+<line x1="350" y1="346" x2="420" y2="346" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/><text x="385" y="336" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">V</text>
+<rect x="250" y="510" width="90" height="62" rx="8" fill="#efdfa8" stroke="#1e2a44" stroke-width="3"/><text x="295" y="550" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">m₁</text>
+<rect x="390" y="510" width="110" height="62" rx="8" fill="#b5d3cf" stroke="#1e2a44" stroke-width="3"/><text x="445" y="550" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">m₂</text>
+<line x1="270" y1="496" x2="340" y2="496" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/><text x="305" y="486" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">v₁</text>
+<line x1="420" y1="496" x2="490" y2="496" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/><text x="455" y="486" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">v₂</text>
+<text x="560" y="232" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">m₁u₁ + m₂u₂</text>
+<text x="560" y="258" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">is the total momentum</text>
+<text x="540" y="388" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">m₁u₁ + m₂u₂ = (m₁ + m₂)V</text>
+<text x="540" y="538" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂</text>
+<text x="450" y="640" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Write every velocity with its sign, enter unknowns as +v, then interpret the sign of each answer.</text>
+</svg>

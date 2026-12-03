@@ -62,6 +62,11 @@ The defining feature of the Von Neumann architecture is the **stored program con
 - **Data bus**: carries instructions and data between memory and the MDR, in **both** directions.
 - **Control bus**: carries signals such as memory read, memory write and clock pulses, in **both** directions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-computer-architecture--01-cpu-registers-and-buses.webp" width="900" height="596" alt="Block diagram of the CPU containing the control unit, the arithmetic logic unit, the accumulator and the program counter, memory address register, memory data register and current instruction register. Three buses join the CPU to main memory: the address bus carries addresses one way from the CPU to memory, and the data bus and control bus work in both directions." loading="lazy">
+  <figcaption>The CPU's registers and the three buses that link it to main memory.</figcaption>
+</figure>
+
 ## One instruction, every step
 
 Suppose the PC holds **150**, and memory address 150 holds the instruction **ADD 240**. Address 240 holds the value **25**, and the ACC already holds **17**.

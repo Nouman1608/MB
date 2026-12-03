@@ -68,6 +68,11 @@ Close the gap by recruiting, training internal staff, redeploying, improving ret
 
 **Quick example:** 60 staff, 20% turnover expected, 70 needed next year. Leavers 12; remaining 48; recruit 22.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-human-resource-objectives-9725--01-workforce-plan.webp" width="900" height="520" alt="Three steps in a column. Step 1, expected leavers equals current staff times expected labour turnover. Step 2, staff remaining equals current staff minus expected leavers. Step 3, recruitment need equals staff required minus staff remaining. A fourth box gives the skill gap as skilled staff required minus skilled staff now less skilled leavers. A side panel lists ways to close the gap: recruiting, training internal staff, redeploying, improving retention, and redundancies if overstaffed." loading="lazy">
+  <figcaption>The workforce plan method: work out leavers, staff remaining and the recruitment need, then close any gap.</figcaption>
+</figure>
+
 ## Value and limits of HR planning
 
 - **Value:** staff ready on time; avoids rushed hiring and overstaffing; time to train internally; links HR to the corporate plan.

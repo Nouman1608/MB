@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-computer-science-0478-cyber-security--01-threats-and-solutions.webp",
+  "width": 900,
+  "height": 650,
+  "after": "## The solutions",
+  "alt": "Seven threats each linked to solutions. Brute-force: strong passwords, two-step verification and limited attempts. Data interception: SSL. DDoS: firewall and proxy server. Hacking: firewall, authentication, access levels and automatic updates. Malware: anti-malware and automatic updates. Phishing: check the URL of a link and check spelling and tone. Pharming: check the URL of a link.",
+  "caption": "Matching each cyber security threat to the solutions that help against it.",
+  "bytes": 96002
+ }
+]

@@ -130,6 +130,11 @@ A larger sample is usually more representative, but takes longer. A sample that 
 
 Stratified sampling calculation: 600 ÷ 1 000 × 50 = 30; 300 ÷ 1 000 × 50 = 15; 100 ÷ 1 000 × 50 = 5. The numbers add up to 50.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-numerical-skills--01-stratified-sampling.webp" width="900" height="602" alt="Bar diagram of stratified sampling: zones of 600, 300 and 100 homes give sample sizes of 30, 15 and 5, totalling 50, with a note on systematic sampling (every 30th of 1 200 households for a sample of 40)." loading="lazy">
+  <figcaption>Stratified and systematic sampling, using the lesson’s own numbers.</figcaption>
+</figure>
+
 ## Control groups and reliability
 
 A **control** keeps other variables the same so that you test only one factor. For example, to test whether soil moisture differs with slope angle, measure on the same day and at the same depth with the same equipment. A **control group** is an area or sample where the factor of interest is absent, used for comparison.

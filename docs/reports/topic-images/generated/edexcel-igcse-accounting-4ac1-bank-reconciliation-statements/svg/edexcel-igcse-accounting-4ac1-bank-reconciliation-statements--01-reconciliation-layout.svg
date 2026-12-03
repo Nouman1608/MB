@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 496" width="900" height="496" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="496" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Reconciling the cash book to the bank statement</text>
+
+<rect x="40" y="100" width="400" height="300" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/><text x="240" y="138" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Balance in funds</text>
+<rect x="60" y="150" width="360" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="74" y="179" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Updated cash book</text>
+<text x="406" y="179" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">3,140</text>
+<rect x="60" y="204" width="360" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="74" y="233" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Add unpresented cheques</text>
+<text x="406" y="233" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">860</text>
+<rect x="60" y="258" width="360" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="74" y="287" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Less uncredited lodgement</text>
+<text x="406" y="287" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">(1,200)</text>
+<rect x="60" y="320" width="360" height="48" rx="10" fill="#f2e7b8" stroke="#2e6b62" stroke-width="3"/>
+<text x="74" y="352" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Bank statement</text>
+<text x="406" y="352" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">2,800</text>
+<rect x="460" y="100" width="400" height="300" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/><text x="660" y="138" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">Overdraft</text>
+<rect x="480" y="150" width="360" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="494" y="179" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Updated cash book</text>
+<text x="826" y="179" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">(900)</text>
+<rect x="480" y="204" width="360" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="494" y="233" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Add unpresented cheques</text>
+<text x="826" y="233" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">400</text>
+<rect x="480" y="258" width="360" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="494" y="287" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Less uncredited lodgement</text>
+<text x="826" y="287" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">(650)</text>
+<rect x="480" y="320" width="360" height="48" rx="10" fill="#ffffff" stroke="#8a6d0d" stroke-width="3"/>
+<text x="494" y="352" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Bank statement</text>
+<text x="826" y="352" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">(1,150)</text>
+<text x="40" y="436" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Items that go on the statement: unpresented cheques, uncredited lodgements, bank errors.</text>
+<text x="40" y="462" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Update the cash book first: bank charges, direct debits, credit transfers, dishonoured cheques.</text>
+</svg>

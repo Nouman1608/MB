@@ -48,6 +48,11 @@ These notes condense overarching theme **OT3 Mathematical modelling** (OT3.1 to 
 4. **Evaluate**: compare with data; check extremes; is it good enough? (OT3.4).
 5. **Refine** the weakest assumption and repeat.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-ot3-mathematical-modelling--01-modelling-cycle.webp" width="900" height="662" alt="Four-stage modelling cycle: formulate, solve and use, interpret, evaluate and refine, with an arrow returning to the start." loading="lazy">
+  <figcaption>The modelling cycle: formulate, solve and use, interpret, then evaluate and refine, repeating if needed.</figcaption>
+</figure>
+
 ## Assumptions bank (OT3.5)
 
 | Area | Assumption | Effect if false |
@@ -65,6 +70,11 @@ These notes condense overarching theme **OT3 Mathematical modelling** (OT3.1 to 
 
 **Assumption statement formula:** *what* is assumed + *what it allows* + *its effect on predictions*.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-ot3-mathematical-modelling--04-binomial-assumptions.webp" width="900" height="662" alt="Flow from the binomial model X ~ B(20, 0.85), through its four assumptions, to P(X ≥ 18) = 0.405 and an evaluation of independence." loading="lazy">
+  <figcaption>The binomial model rests on four assumptions; independence is the doubtful one when seeds share a tray.</figcaption>
+</figure>
+
 ## Interpreting parameters (OT3.3)
 
 | Model | Parameter | Meaning |
@@ -78,6 +88,11 @@ These notes condense overarching theme **OT3 Mathematical modelling** (OT3.1 to 
 
 *Worked reminder:* T = 20 + 70e^(−kt), T = 60 at t = 5 → k = (1/5) ln(7/4) = **0.112**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-ot3-mathematical-modelling--02-cooling-drink.webp" width="900" height="622" alt="Graph of T = 20 + 70e^(−kt) falling from 90 degrees towards 20 degrees, with the model value 33.1 and the observed 36 degrees at 15 minutes." loading="lazy">
+  <figcaption>The cooling model approaches room temperature but never falls below it; a reading of 36 °C at 15 minutes shows one constant k does not fit both readings.</figcaption>
+</figure>
+
 ## Evaluating a model (OT3.4)
 
 1. Compare prediction with observation: how big is the error, and which way?
@@ -86,6 +101,11 @@ These notes condense overarching theme **OT3 Mathematical modelling** (OT3.1 to 
 4. Name the weakest assumption and suggest a refinement.
 
 *Worked reminder:* dropped ball, 20 m, no air resistance → t = 2.02 s; observed 2.3 s → model too fast → air resistance not negligible; fitted a = 2 × 20/2.3² = **7.56 m s⁻²**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-ot3-mathematical-modelling--03-dropped-ball.webp" width="900" height="622" alt="Distance fallen against time for a dropped ball, with the no-air-resistance model reaching 20 metres at 2.02 seconds and a fitted model reaching it at 2.3 seconds." loading="lazy">
+  <figcaption>The model predicts 2.02 s for a 20 m drop, shorter than the observed 2.3 s; fitting a = 7.56 m s⁻² is a crude refinement.</figcaption>
+</figure>
 
 ## Choosing suitable inputs (OT3.2)
 

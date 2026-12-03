@@ -154,6 +154,11 @@ When evaluating GM crops, give possible benefits (higher yields, improved nutrit
 concerns some people have (effects on wild plants and insects, or on human health, which some argue have not been
 fully tested).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-food-production--01-mycoprotein-steps.webp" width="900" height="401" alt="Four boxes joined by arrows from left to right. The fungus Fusarium is given glucose syrup. It is grown with oxygen in aerobic conditions. The biomass is harvested. It is purified into food that is protein-rich and suitable for vegetarians. A note below explains that oxygen is supplied so the fungus can respire aerobically, transferring enough energy for rapid growth of biomass." loading="lazy">
+  <figcaption>Mycoprotein: Fusarium grown on glucose syrup with oxygen, then harvested and purified.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Defining food security as "having healthy food". It is having **enough** food to feed a population.

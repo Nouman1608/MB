@@ -90,6 +90,11 @@ Intense rivalry leads to price wars, heavy advertising and rapid product launche
 
 Substitutes are different products that meet the same need, for example video calls instead of business flights. The threat is high when substitutes offer a similar benefit at a lower price or higher quality and the cost of switching is low. Substitutes put a ceiling on the prices an industry can charge.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-external-environment-competitive-environment--01-five-forces.webp" width="900" height="838" alt="Diagram of Porter’s five forces around industry rivalry: threat of new entrants above, supplier power to the left, buyer power to the right and threat of substitutes below, each with when it is stronger." loading="lazy">
+  <figcaption>Porter’s five forces and when each is stronger.</figcaption>
+</figure>
+
 ## Summary table
 
 | Force | High when | Effect on industry profit | Typical response |

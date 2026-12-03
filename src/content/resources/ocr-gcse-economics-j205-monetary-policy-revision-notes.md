@@ -55,6 +55,11 @@ Recall notes for section 3.6 of OCR GCSE (9-1) Economics (J205, Version 2.0, Jun
 
 Bank Rate changes → lenders change loan, mortgage and savings rates → households and firms change borrowing, saving, spending and investment → total demand changes → output, jobs and prices respond.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-monetary-policy--01-bank-rate-route.webp" width="900" height="661" alt="Five-step chain: Bank Rate changes, lenders change their loan, mortgage and savings rates, households and firms change borrowing, saving, spending and investment, total demand changes, and output, jobs and prices respond." loading="lazy">
+  <figcaption>Monetary policy works step by step from Bank Rate to total demand and then to output, jobs and prices.</figcaption>
+</figure>
+
 ## Rate rise in one line per objective
 
 - **Growth** slows, as spending and investment fall.

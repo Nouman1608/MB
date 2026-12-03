@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Marlow Components: four ratios in Year 1 and Year 2</text>
+
+<line x1="60" y1="440" x2="850" y2="440" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<rect x="300" y="96" width="22" height="22" rx="3" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="330" y="114" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Year 1</text>
+<rect x="450" y="96" width="22" height="22" rx="3" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="480" y="114" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Year 2</text>
+<rect x="85" y="160" width="66" height="280" rx="3" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<rect x="155" y="185.6" width="66" height="254.4" rx="3" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="118" y="150" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">35.0%</text>
+<text x="188" y="175.6" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">31.8%</text>
+<text x="153" y="468" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Gross profit margin</text>
+<text x="153" y="490" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">fell</text>
+<rect x="280" y="332" width="66" height="108" rx="3" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<rect x="350" y="361.6" width="66" height="78.4" rx="3" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="313" y="322" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">13.5%</text>
+<text x="383" y="351.6" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">9.8%</text>
+<text x="348" y="468" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Profit for year margin</text>
+<text x="348" y="490" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">fell</text>
+<rect x="475" y="268.8" width="66" height="171.2" rx="3" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<rect x="545" y="313.6" width="66" height="126.4" rx="3" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="508" y="258.8" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">21.4%</text>
+<text x="578" y="303.6" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">15.8%</text>
+<text x="543" y="468" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">ROCE</text>
+<text x="543" y="490" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">fell</text>
+<rect x="670" y="211.2" width="66" height="228.8" rx="3" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<rect x="740" y="173.60000000000002" width="66" height="266.4" rx="3" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="703" y="201.2" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">28.6%</text>
+<text x="773" y="163.60000000000002" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">33.3%</text>
+<text x="738" y="468" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Gearing</text>
+<text x="738" y="490" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">rose</text>
+<rect x="60" y="520" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Marlow Components, Year 1 to Year 2.</text><text x="80" y="586" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Margins and ROCE fell while gearing rose from 28.6% to 33.3%.</text><text x="80" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Revenue grew 10%, but cost of sales grew 15.4%, so the margins fell.</text>
+</svg>

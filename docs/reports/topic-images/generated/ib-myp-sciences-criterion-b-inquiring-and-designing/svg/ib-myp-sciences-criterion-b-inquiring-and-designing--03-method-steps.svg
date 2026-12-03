@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 664" width="900" height="664" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="664" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Strand iv: the method, step by step</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Dissolving time at 10, 20, 30, 40 and 50 °C</text>
+<rect x="60" y="118" width="170" height="130" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="82" cy="142" r="14" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="82" y="148" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="72" y="174" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Put on eye</text>
+<text x="72" y="194" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">protection; check</text>
+<text x="72" y="214" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">the work area</text>
+<text x="72" y="234" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">is clear</text>
+<line x1="232" y1="177" x2="257" y2="177" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="260" y="118" width="170" height="130" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="282" cy="142" r="14" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="282" y="148" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="272" y="174" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Prepare water at</text>
+<text x="272" y="194" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">each target</text>
+<text x="272" y="214" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">temperature, using</text>
+<text x="272" y="234" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">a thermometer</text>
+<line x1="432" y1="177" x2="457" y2="177" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="460" y="118" width="170" height="130" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="482" cy="142" r="14" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="482" y="148" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="472" y="174" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Measure 100 cm³</text>
+<text x="472" y="194" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">in a cylinder; pour</text>
+<text x="472" y="214" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">into a clean beaker;</text>
+<text x="472" y="234" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">check temperature</text>
+<line x1="632" y1="177" x2="657" y2="177" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="660" y="118" width="170" height="130" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="682" cy="142" r="14" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="682" y="148" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="672" y="174" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Drop one tablet</text>
+<text x="672" y="194" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">in and start the</text>
+<text x="672" y="214" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">stopwatch at once</text>
+<rect x="60" y="288" width="170" height="130" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="82" cy="312" r="14" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="82" y="318" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<text x="72" y="344" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Stop the stopwatch</text>
+<text x="72" y="364" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">when no solid</text>
+<text x="72" y="384" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">remains; record the</text>
+<text x="72" y="404" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">time in seconds</text>
+<line x1="232" y1="347" x2="257" y2="347" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="260" y="288" width="170" height="130" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="282" cy="312" r="14" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="282" y="318" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">6</text>
+<text x="272" y="344" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Repeat steps 3 to 5</text>
+<text x="272" y="364" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">two more times,</text>
+<text x="272" y="384" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">using a clean</text>
+<text x="272" y="404" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">beaker each time</text>
+<line x1="432" y1="347" x2="457" y2="347" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="460" y="288" width="170" height="130" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="482" cy="312" r="14" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="482" y="318" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">7</text>
+<text x="472" y="344" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Repeat steps 2 to 6</text>
+<text x="472" y="364" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">for 20, 30 and</text>
+<text x="472" y="384" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">40 °C</text>
+<line x1="632" y1="347" x2="657" y2="347" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="660" y="288" width="170" height="130" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="682" cy="312" r="14" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="682" y="318" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">8</text>
+<text x="672" y="344" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Clear up; wipe</text>
+<text x="672" y="364" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">spills at once</text>
+<text x="672" y="384" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">(the floor may be</text>
+<text x="672" y="404" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">slippery)</text>
+<path d="M745 248 L745 270 L145 270 L145 284" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="60" y="442" width="780" height="182" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="478" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A top-band method is logical, complete and safe, and names its equipment.</text><text x="80" y="508" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Safety: pour carefully, wear eye protection (fizzing can splash), no eating or</text><text x="80" y="538" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">drinking in the laboratory, and wash hands afterwards.</text><text x="80" y="568" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Reaching the temperature before adding the tablet means it always starts right;</text><text x="80" y="598" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">timing from pouring, not from dropping the tablet, would add random delays.</text>
+</svg>

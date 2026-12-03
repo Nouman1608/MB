@@ -94,6 +94,11 @@ Three points examiners look for:
 - **A residue is not only something left on filter paper.** The solid left in an evaporating basin, and the liquid left in the flask after distillation, are also residues.
 - **A filtrate can be a solution.** It has passed through the filter, but it may still contain dissolved solutes. Filtering salty water through paper does not remove the salt.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-experimental-design--01-residue-and-filtrate-flow.webp" width="900" height="710" alt="Flow chart. A mixture of salt, sand and water, stirred, is filtered. The residue is the sand that stays on the filter. The filtrate is the salt solution, in which the solute is salt and the solvent is water. Evaporating the filtrate leaves a second residue, the salt. The filtrate goes through; the residue remains. The same experiment produces two different residues." loading="lazy">
+  <figcaption>Filtering salt, sand and water gives a sand residue and a salt-solution filtrate; evaporating that leaves a salt residue.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Writing "pipette" when the question asks for a variable volume; a volumetric pipette delivers one volume only.

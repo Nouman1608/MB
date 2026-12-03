@@ -68,6 +68,11 @@ The syllabus names three **environmental challenges**:
 
 A "describe" answer should give the problem **and** its cause: "plastics are non-biodegradable, so they remain in landfill sites for many years" is worth more than "plastics fill up landfill".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-polymers--01-addition-polymerisation-of-ethene.webp" width="900" height="620" alt="Three ethene molecules, each a C=C double bond with four hydrogens, join by addition polymerisation: each C=C opens and the molecules link into a long chain of carbon atoms each with two hydrogens, poly(ethene). The equation is n CH2=CH2 gives a chain of CH2 CH2 units repeated n times. The monomer must have a C=C and the polymer is the only product." loading="lazy">
+  <figcaption>Addition polymerisation: ethene monomers join through their C=C bonds to make poly(ethene).</figcaption>
+</figure>
+
 ## Repeat units of addition polymers *(Extended)*
 
 The **repeat unit** is the smallest section of the chain that repeats. For an addition polymer it contains the same atoms as the monomer, with the C=C turned into C–C and a bond extending out of each side.

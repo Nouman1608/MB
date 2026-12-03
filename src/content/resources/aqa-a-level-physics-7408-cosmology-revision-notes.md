@@ -56,6 +56,11 @@ Condensed notes for sub-section 3.9.3 Cosmology of the AQA AS and A-level Physic
 - **Evidence 1 – cosmological microwave background radiation**: black-body radiation at about 2.7 K, nearly uniform from all directions; radiation from the early Universe stretched by expansion.
 - **Evidence 2 – hydrogen and helium**: about 3 : 1 by mass, matching fusion predicted in the hot early Universe.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-cosmology--01-hubble-graph.webp" width="900" height="650" alt="Graph of recession speed v in km per second against distance d in megaparsecs for distant galaxies. The points lie close to a straight dashed line through the origin, so v is proportional to d. The gradient of the line, marked as Δv over Δd, is the Hubble constant H." loading="lazy">
+  <figcaption>A graph of v against d for distant galaxies is a straight line through the origin; its gradient is Hubble's constant H.</figcaption>
+</figure>
+
 ## 3.9.3.3 Quasars: recall
 
 - Most distant measurable objects.

@@ -1,0 +1,47 @@
+[
+ {
+  "file": "ib-dp-psychology-bias-in-research--01-bias-versus-error.webp",
+  "width": 900,
+  "height": 632,
+  "after": "## What bias means",
+  "alt": "Two targets. Random error shows scattered results around the centre, so results are less precise. Bias shows results clustered consistently away from the centre. Bias can come from participants, the researcher or the study design.",
+  "caption": "Random error is scatter; bias is a consistent push in one direction.",
+  "bytes": 82522
+ },
+ {
+  "file": "ib-dp-psychology-bias-in-research--02-participant-bias.webp",
+  "width": 900,
+  "height": 674,
+  "after": "## Participant bias",
+  "alt": "Table of six participant biases with what happens and how to reduce each: demand characteristics, social desirability, acquiescence, dominant respondent, sensitivity bias and placebo effect.",
+  "caption": "Participant biases and how to reduce them.",
+  "bytes": 138002
+ },
+ {
+  "file": "ib-dp-psychology-bias-in-research--03-researcher-bias.webp",
+  "width": 900,
+  "height": 773,
+  "after": "## Researcher bias",
+  "alt": "Table of seven researcher biases with what happens and how to reduce each: confirmation bias, expectancy effects, leading questions, question order, sampling bias, biased reporting and cultural bias.",
+  "caption": "Researcher biases and how to reduce them.",
+  "bytes": 158652
+ },
+ {
+  "file": "ib-dp-psychology-bias-in-research--04-reflexivity.webp",
+  "width": 900,
+  "height": 577,
+  "after": "## Reflexivity: the key qualitative tool",
+  "alt": "Two kinds of reflexivity: personal (the researcher's background and beliefs) and epistemological (how the design shaped the findings). Reflexivity is recorded in a research diary and makes possible bias visible without removing it.",
+  "caption": "Reflexivity makes possible bias visible.",
+  "bytes": 126462
+ },
+ {
+  "file": "ib-dp-psychology-bias-in-research--05-paper-3-example.webp",
+  "width": 900,
+  "height": 618,
+  "after": "## Worked example: an HL Paper 3 answer",
+  "alt": "Worked example linking details of a study of teachers' stress to risks of bias and strategies: staff room setting and social desirability, painful subject and sensitivity bias, former-teacher researcher and confirmation bias, online forum recruitment and sampling bias.",
+  "caption": "Each study detail points to a risk and a strategy.",
+  "bytes": 146680
+ }
+]

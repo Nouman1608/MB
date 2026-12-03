@@ -1,0 +1,29 @@
+[
+ {
+  "file": "ib-dp-economics-1-1--01-ppc-from-data.webp",
+  "width": 900,
+  "height": 688,
+  "after": "### Building the curve from data",
+  "alt": "Production possibilities curve for Marnova with solar panels in thousands on the horizontal axis and rice in thousand tonnes on the vertical axis. Points A (0, 200), B (20, 190), C (40, 165), D (60, 125), E (80, 70) and F (100, 0) lie on a curve bowed outwards. The point (60, 100) is inside the curve and (40, 180) is outside it.",
+  "caption": "Marnova: a PPC bowed outwards, with an attainable point inside the curve and an unattainable point outside it.",
+  "bytes": 92790
+ },
+ {
+  "file": "ib-dp-economics-1-1--02-ppc-shifts.webp",
+  "width": 900,
+  "height": 798,
+  "after": "### Shifts, movements and pivots",
+  "alt": "Four small PPC diagrams. An outward shift of the whole curve from more or better resources or technology. A pivot outwards along one axis from better technology in one industry. An inward shift from a loss of resources. A movement from a point inside the curve towards the curve as unemployed workers find jobs.",
+  "caption": "Shifts and pivots change what an economy can produce; actual growth is a movement towards the curve.",
+  "bytes": 115142
+ },
+ {
+  "file": "ib-dp-economics-1-1--03-circular-flow-leakages-injections.webp",
+  "width": 900,
+  "height": 628,
+  "after": "## The circular flow in depth",
+  "alt": "Circular flow diagram. Households and firms exchange spending on output and factor incomes. Leakages of saving, taxes and imports leave the flow. Injections of investment, government spending and exports enter it. In the Marnova example leakages are 250 and injections 265, so income tends to grow.",
+  "caption": "Leakages leave the circular flow and injections enter it; the totals decide whether income grows or shrinks.",
+  "bytes": 101208
+ }
+]

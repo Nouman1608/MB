@@ -78,6 +78,11 @@ Faults found **after** delivery usually cost more than faults found in productio
 | Responsibility | Inspectors | All employees |
 | Cost pattern | Ongoing inspection plus cost of faulty items | Higher set-up cost, lower cost of faults later |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-achieving-quality-production--01-control-v-assurance.webp" width="900" height="500" alt="Two columns compare quality control with quality assurance. Control aims to detect faults, with checks at stages or the end, inspectors responsible, and ongoing inspection plus the cost of faulty items. Assurance aims to prevent faults, throughout the process, with all employees responsible, a higher set-up cost and a lower cost of faults later." loading="lazy">
+  <figcaption>Control finds faults; assurance stops them happening.</figcaption>
+</figure>
+
 ## Calculating the cost of poor quality
 
 ```

@@ -65,6 +65,11 @@ These notes cover section 3.1.1.3, Weather hazards, of the OxfordAQA Internation
 - Winds are deflected right in the north and left in the south.
 - Trade winds: north-east in the north, south-east in the south.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-weather-hazards--01-circulation-cells.webp" width="900" height="617" alt="Cross-section of the northern hemisphere atmospheric circulation from equator to pole: Hadley, Ferrel and Polar cells, rising air at 0 and 60 degrees, sinking air at 30 degrees and the pole, with trade winds, westerlies and polar easterlies at the surface and the pressure and weather at each latitude." loading="lazy">
+  <figcaption>The three-cell circulation model: pressure belts, surface winds and weather (schematic).</figcaption>
+</figure>
+
 ## Distribution
 
 - Between about **5° and 30° north and south** of the equator.

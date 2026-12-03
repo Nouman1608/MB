@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Country L: market rate versus PPP</text>
+
+<rect x="215" y="112" width="470" height="60" rx="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="450" y="150" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Country L: GDP per capita 600,000 local units</text>
+<line x1="215" y1="142" x2="32" y2="142" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="32" y1="142" x2="32" y2="430" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="32" y1="275" x2="48" y2="275" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="50" y="215" width="370" height="125" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="66" y="247" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">Market exchange rate</text>
+<text x="66" y="277" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">40 local units per US dollar</text>
+<rect x="450" y="247" width="105" height="60" rx="0" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="567" y="285" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">15,000 dollars</text>
+<line x1="32" y1="430" x2="48" y2="430" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="50" y="370" width="370" height="125" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="66" y="402" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">PPP rate</text>
+<text x="66" y="432" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">If a basket costing 1 dollar in the USA</text>
+<text x="66" y="453" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">costs 20 local units in Country L,</text>
+<text x="66" y="474" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">the PPP rate is 20 local units per dollar</text>
+<rect x="450" y="402" width="210" height="60" rx="0" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="672" y="440" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">30,000 dollars</text>
+<rect x="50" y="520" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Market exchange rates do not reflect what money buys locally.</text><text x="70" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The PPP figure is the better guide to living standards, because it adjusts for the cost of living.</text><text x="70" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">At market rates 600,000 ÷ 40 = 15,000 dollars; at PPP the lesson gives 30,000 dollars.</text>
+</svg>

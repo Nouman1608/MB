@@ -1,0 +1,11 @@
+[
+ {
+  "file": "edexcel-a-level-mathematics-yma01-p2-algebra-and-functions--01-quotient-by-inspection.webp",
+  "width": 900,
+  "height": 678,
+  "after": "## Long division by a linear expression",
+  "alt": "A coefficient-matching table for f(x) = 2x³ − 3x² − 11x + 6 with factor (x − 3). Expanding (x − 3)(2x² + Bx − 2) gives coefficients 2, B − 6, −2 − 3B and 6. Matching the x² term gives B − 6 = −3, so B = 3, and the x term checks: −2 − 3(3) = −11.",
+  "caption": "Shortcut by inspection: matching coefficients of (x − 3)(2x² + Bx − 2) with 2x³ − 3x² − 11x + 6 gives B = 3.",
+  "bytes": 61652
+ }
+]

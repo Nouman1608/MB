@@ -70,6 +70,11 @@ Condensed recall for subtopic 5.1 of Cambridge O Level Chemistry 5070. For expla
 
 Reading values: ΔH = product energy − reactant energy. Ea = peak energy − reactant energy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-exothermic-and-endothermic-reactions--01-reaction-pathway-diagrams.webp" width="900" height="730" alt="Two reaction pathway diagrams with energy on the vertical axis and progress of reaction on the horizontal axis. Exothermic: the reactant line is high on the left, one smooth hump rises above it, and the product line is lower on the right; Ea is an arrow from the reactant line up to the top of the hump and ΔH is a downward arrow from reactants to products, so ΔH is negative and surroundings get hotter. A second, lower hump marks a catalyst with the same ΔH. Endothermic: the product line is higher than the reactant line, ΔH is an upward arrow and positive, and surroundings get colder." loading="lazy">
+  <figcaption>Exothermic and endothermic pathways: Ea from the reactants to the top of the hump, ΔH from reactants to products.</figcaption>
+</figure>
+
 ## Bond energy method
 
 ```

@@ -69,6 +69,11 @@ Simple distillation obtains a **solvent from a solution**, for example pure wate
 
 **Why it works:** the solvent has a much lower boiling point than the dissolved solid.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-separation-and-purification--01-simple-distillation.webp" width="900" height="556" alt="Simple distillation apparatus. A flask of solution is heated; the thermometer bulb is level with the side arm to measure the vapour temperature. The vapour passes down a sloping condenser; cooling water enters at the bottom of the jacket and leaves at the top. The distillate, pure solvent, drips into a beaker and the dissolved solid stays in the flask." loading="lazy">
+  <figcaption>Simple distillation: thermometer bulb level with the side arm, condenser water in at the bottom and out at the top.</figcaption>
+</figure>
+
 ### (e) Fractional distillation
 
 Fractional distillation separates **miscible liquids with different boiling points**, such as ethanol (boiling point 78 °C) and water (100 °C).

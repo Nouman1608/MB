@@ -74,6 +74,11 @@ Training for **new starters**: site layout, health and safety, policies, introdu
 - **Off the job:** skills nobody has, new technology, high-risk work, recognised qualifications.
 - **Both:** off the job for the specialist skill, then on the job to apply it to the business's own products.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-training--01-on-off-the-job.webp" width="900" height="613" alt="A table comparing on-the-job and off-the-job training. On-the-job is at the workplace, low cost, the trainee does real work but the trainer's output falls, and it covers only skills the business already has. Off-the-job is away from the workplace, costs more, the trainee produces nothing while away, and it can bring in new skills." loading="lazy">
+  <figcaption>On-the-job and off-the-job training compared on where, examples, cost, output, relevance and new skills.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Definition |

@@ -86,6 +86,11 @@ atomic numbers: 94 = 56 + x   →   x = 38 (strontium)
   escape without causing fission.
 - The energy released per second follows the number of fissions per second.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-nuclear-fission-and-fusion--01-chain-reactions.webp" width="900" height="600" alt="Chain reactions by generation. In a controlled chain reaction on average one neutron per fission goes on to cause another fission, so the number of fissions stays at 1, 1, 1, 1 and energy is released steadily in a reactor. In an uncontrolled chain reaction each fission causes two more, so the numbers double, 1, 2, 4, 8, and energy is released very rapidly, as in a nuclear weapon." loading="lazy">
+  <figcaption>Chain reactions: a controlled reaction stays steady; an uncontrolled one grows (1, 2, 4, 8).</figcaption>
+</figure>
+
 ## Controlled vs uncontrolled
 
 | | Reactor | Weapon |

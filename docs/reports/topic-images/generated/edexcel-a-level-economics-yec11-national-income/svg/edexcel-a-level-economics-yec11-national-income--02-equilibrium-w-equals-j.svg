@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 800" width="900" height="800" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="800" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Equilibrium income: W = J</text>
+
+<line x1="130" y1="560" x2="690" y2="560" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="130" y1="560" x2="130" y2="120" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="686" y="624" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">National income Y</text>
+<text x="118" y="108" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Injections, withdrawals</text>
+<text x="118" y="269" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">450</text>
+<text x="118" y="249.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">480</text>
+<text x="514" y="590" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">1500</text>
+<text x="552" y="590" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">1600</text>
+<line x1="130" y1="560" x2="624" y2="183.79999999999995" stroke="#b5602e" stroke-width="4.5"/>
+<line x1="130" y1="263" x2="624" y2="263" stroke="#2b5a9a" stroke-width="4.5"/>
+<line x1="130" y1="243.2" x2="624" y2="243.2" stroke="#2e6b62" stroke-width="4" stroke-dasharray="10 7"/>
+<text x="625.3" y="189.79999999999995" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">W = 0.3Y</text>
+<text x="390" y="287" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">J = 450</text>
+<text x="195" y="233.2" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">J&#8321; = 480</text>
+<line x1="520" y1="263" x2="520" y2="560" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="520" cy="263" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="546" y1="243.2" x2="546" y2="560" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="546" cy="243.2" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="60" y="640" width="780" height="130" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="80" y="676" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Equilibrium is where W = J. Here I + G + X = 450, so 0.3Y = 450 and Y = 1500.</text>
+<text x="80" y="706" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Government spending rises by 30: J = 480, 0.3Y = 480, Y = 1600.</text>
+<text x="80" y="736" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Income rises by 100 for an injection of 30: a multiplier of 1 ÷ 0.3 = 3.33.</text>
+</svg>

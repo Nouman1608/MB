@@ -118,6 +118,11 @@ Fixed costs stay at $2,400 even in a quiet month, so the loss is $600. The more 
 
 **Worked example 3: how a forecast can mislead.** Naledi's plan forecasts 3,000 loaves a month. The actual figure is 2,200 loaves, a shortfall of 800 loaves, or 26.7% below plan (800 / 3,000). Revenue is 2,200 x $3 = $6,600, variable costs are 2,200 x $1.20 = $2,640 and total costs are $5,040, so profit is $1,560. This is $1,440 below the planned $3,000. A plan that assumed too many sales would have caused problems if she had borrowed money on the basis of the forecast. A good plan includes a cautious scenario as well as a hopeful one.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-business-planning--01-loaf-profit-or-loss.webp" width="900" height="675" alt="Bar chart of revenue and total costs for a bakery. At 1,000 loaves revenue is $3,000 and total costs $3,600, a loss of $600. At 2,200 loaves revenue is $6,600 and total costs $5,040, a profit of $1,560. At 3,000 loaves revenue is $9,000 and total costs $6,000, a profit of $3,000." loading="lazy">
+  <figcaption>The same fixed costs and price give a loss at low sales and a growing profit as sales rise.</figcaption>
+</figure>
+
 ## Using the plan
 
 Once a business has started, the plan is used to:

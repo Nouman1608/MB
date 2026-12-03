@@ -49,6 +49,11 @@ These notes condense section **17.2 Natural and artificial selection** of the Ca
 - Directional: changing environment (example: antibiotic resistance).
 - Disruptive: two different niches or backgrounds favour two extremes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-natural-and-artificial-selection--01-forces-of-selection.webp" width="900" height="650" alt="Three panels each show a bell-shaped distribution of a trait before selection (dashed) and after selection (solid). Stabilising selection favours intermediates: the mean is unchanged and variation is reduced, as in human birth mass in a stable environment. Directional selection favours one extreme: the mean shifts and variation may fall, as in antibiotic resistance in a changing environment. Disruptive selection favours both extremes: the population may split into two peaks and variation is increased, when two niches or backgrounds favour two extremes. The curves are schematic." loading="lazy">
+  <figcaption>Stabilising, directional and disruptive selection change the distribution of a trait in different ways.</figcaption>
+</figure>
+
 ### Chance effects
 
 | Effect | What happens | Result |

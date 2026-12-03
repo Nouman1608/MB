@@ -116,6 +116,16 @@ A good graph has these features.
 
 For this data, a line graph of mean time against temperature gives a curve that falls steeply and then flattens. A graph of rate against temperature gives a curve that rises more steeply as the temperature goes up.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-c-processing-and-evaluating--01-results-table-anomaly.webp" width="900" height="616" alt="Results table of dissolving times for five water temperatures with three trials each, mean time and rate. At 40 degrees Celsius the third trial of 66 seconds is highlighted as an anomaly and excluded, giving a mean of 40.5 seconds. Means are 146, 95, 61, 40.5 and 27 seconds, and rates are 6.85, 10.5, 16.4, 24.7 and 37.0 times 10 to the minus 3 per second." loading="lazy">
+  <figcaption>Mark the anomaly, exclude it from the mean, then convert means to rates.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-c-processing-and-evaluating--02-time-and-rate-graphs.webp" width="900" height="662" alt="Two line graphs against water temperature from 10 to 50 degrees Celsius. Mean dissolving time falls from 146 seconds to 27 seconds as a curve that is steep at first and then flattens. Rate rises from 6.85 to 37.0 times 10 to the minus 3 per second as a curve that gets steeper." loading="lazy">
+  <figcaption>The same results as a falling time curve and a rising rate curve.</figcaption>
+</figure>
+
 ## Strand ii: interpret data and explain results
 
 Interpreting has three parts: **describe the pattern, use numbers, explain with science**.
@@ -127,6 +137,11 @@ Interpreting has three parts: **describe the pattern, use numbers, explain with 
 - Explanation: at higher temperatures the water particles have more kinetic energy. They move faster, hit the tablet more often and with more energy, and so the reaction and dissolving happen more quickly. This agrees with the collision idea used in the hypothesis.
 
 The 5.4 comes from 37.0 ÷ 6.85 = 5.40. Always check your arithmetic.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-c-processing-and-evaluating--03-pattern-numbers-science.webp" width="900" height="586" alt="Three cards for interpreting results. Pattern: mean time fell from 146 to 27 seconds as temperature rose from 10 to 50 degrees Celsius. Numbers: drops of 85 and 34 seconds, and a rate about 5.4 times larger. Science: particles have more kinetic energy, so they hit the tablet more often and with more energy." loading="lazy">
+  <figcaption>Interpretation has three parts: pattern, numbers, scientific explanation.</figcaption>
+</figure>
 
 ## Strand iii: evaluate the hypothesis
 

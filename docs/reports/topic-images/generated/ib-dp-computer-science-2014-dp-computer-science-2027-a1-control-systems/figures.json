@@ -1,0 +1,38 @@
+[
+ {
+  "file": "ib-dp-computer-science-2014-dp-computer-science-2027-a1-control-systems--01-closed-loop.webp",
+  "width": 900,
+  "height": 652,
+  "after": "## Open-loop and closed-loop control",
+  "alt": "Block diagram of a closed-loop control system. A set point feeds a controller; the sensor sends its measurement to the controller, which decides and sends a signal to the actuator, which acts on the physical process. A feedback path returns from the process to the sensor so the result of the output is measured again.",
+  "caption": "In closed-loop control the sensor measures the result of the output and the loop repeats.",
+  "bytes": 79874
+ },
+ {
+  "file": "ib-dp-computer-science-2014-dp-computer-science-2027-a1-control-systems--02-adc-dac-path.webp",
+  "width": 900,
+  "height": 522,
+  "after": "## What is a control system?",
+  "alt": "Signal path from sensor to actuator: the sensor produces an analogue signal, an ADC converts it to binary, the controller processes it, a DAC converts it back to analogue where the actuator needs that, and the actuator produces physical action.",
+  "caption": "An ADC sits between an analogue sensor and the processor; a DAC may be needed on the output side.",
+  "bytes": 80388
+ },
+ {
+  "file": "ib-dp-computer-science-2014-dp-computer-science-2027-a1-control-systems--03-tolerance-band.webp",
+  "width": 900,
+  "height": 552,
+  "after": "## The control loop as an algorithm",
+  "alt": "Number line of temperature with a set point of 21 degrees Celsius and a tolerance band from 20.5 to 21.5 degrees. Below 20.5 the heater is switched on, above 21.5 it is switched off, and inside the band no change is made.",
+  "caption": "The tolerance band stops rapid switching of the heater around the set point.",
+  "bytes": 89860
+ },
+ {
+  "file": "ib-dp-computer-science-2014-dp-computer-science-2027-a1-control-systems--04-greenhouse.webp",
+  "width": 900,
+  "height": 602,
+  "after": "## Worked example: a greenhouse",
+  "alt": "Greenhouse control system: a soil-moisture sensor and a temperature sensor feed a controller, which drives a water pump and a vent motor. A feedback line returns from the outputs to the sensors so the result is measured again.",
+  "caption": "The greenhouse controller reads both sensors, switches the pump or vent motor, and reads again.",
+  "bytes": 104458
+ }
+]

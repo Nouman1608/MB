@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 778" width="900" height="778" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="778" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Ionic bonding: transfer and charge balance</text>
+
+<rect x="50" y="100" width="800" height="262" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="132" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Sodium sulfide, Na<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">S: two Na atoms each give one electron to one S atom</tspan></text>
+<path d="M122,194 L110,194 L110,270 L122,270" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M198,194 L210,194 L210,270 L198,270" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text xml:space="preserve" x="160" y="243" font-size="32" font-weight="700" fill="#1e2a44" text-anchor="middle">Na</text>
+<text xml:space="preserve" x="218" y="202" font-size="28" font-weight="700" fill="#b5602e" text-anchor="start">+</text>
+<path d="M702,194 L690,194 L690,270 L702,270" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M778,194 L790,194 L790,270 L778,270" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text xml:space="preserve" x="740" y="243" font-size="32" font-weight="700" fill="#1e2a44" text-anchor="middle">Na</text>
+<text xml:space="preserve" x="798" y="202" font-size="28" font-weight="700" fill="#b5602e" text-anchor="start">+</text>
+<path d="M370,154 L358,154 L358,310 L370,310" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M530,154 L542,154 L542,310 L530,310" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="450" cy="232" r="62" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<text xml:space="preserve" x="450" y="243" font-size="32" font-weight="700" fill="#1e2a44" text-anchor="middle">S</text>
+<path d="M469,170 L479,180 M469,180 L479,170" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<circle cx="507" cy="208" r="6" fill="#1e2a44"/>
+<path d="M502,251 L512,261 M502,261 L512,251" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M469,284 L479,294 M469,294 L479,284" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M421,284 L431,294 M421,294 L431,284" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<circle cx="393" cy="256" r="6" fill="#1e2a44"/>
+<path d="M388,203 L398,213 M388,213 L398,203" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M421,170 L431,180 M421,180 L431,170" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<text xml:space="preserve" x="550" y="182" font-size="28" font-weight="700" fill="#2b5a9a" text-anchor="start">2−</text>
+<line x1="240" y1="252" x2="346" y2="252" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="660" y1="252" x2="554" y2="252" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="293" y="280" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">1 e<tspan xml:space="preserve" dy="-6" font-size="11.7">−</tspan></text>
+<text xml:space="preserve" x="607" y="280" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">1 e<tspan xml:space="preserve" dy="-6" font-size="11.7">−</tspan></text>
+<circle cx="88" cy="340" r="6" fill="#1e2a44"/>
+<text xml:space="preserve" x="102" y="346" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">electron from sodium</text>
+<path d="M295,335 L305,345 M295,345 L305,335" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<text xml:space="preserve" x="314" y="346" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">sulfur's own electron</text>
+<text xml:space="preserve" x="560" y="346" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">2 electrons lost = 2 electrons gained</text>
+<rect x="50" y="384" width="800" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="411" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Compound</text>
+<text xml:space="preserve" x="312" y="411" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Ions</text>
+<text xml:space="preserve" x="512" y="411" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Ratio</text>
+<text xml:space="preserve" x="662" y="411" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Formula</text>
+<rect x="50" y="430" width="800" height="40.4" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="456" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Magnesium chloride</text>
+<text xml:space="preserve" x="312" y="456" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Mg<tspan xml:space="preserve" dy="-6.4" font-size="12.48">2+</tspan><tspan xml:space="preserve" dy="6.4">, Cl</tspan><tspan xml:space="preserve" dy="-6.4" font-size="12.48">−</tspan></text>
+<text xml:space="preserve" x="512" y="456" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">1 : 2</text>
+<text xml:space="preserve" x="662" y="456" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">MgCl<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan></text>
+<rect x="50" y="475.4" width="800" height="40.4" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="501.4" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Sodium sulfide</text>
+<text xml:space="preserve" x="312" y="501.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Na<tspan xml:space="preserve" dy="-6.4" font-size="12.48">+</tspan><tspan xml:space="preserve" dy="6.4">, S</tspan><tspan xml:space="preserve" dy="-6.4" font-size="12.48">2−</tspan></text>
+<text xml:space="preserve" x="512" y="501.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">2 : 1</text>
+<text xml:space="preserve" x="662" y="501.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Na<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">S</tspan></text>
+<rect x="50" y="520.8" width="800" height="40.4" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="546.8" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Aluminium oxide</text>
+<text xml:space="preserve" x="312" y="546.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Al<tspan xml:space="preserve" dy="-6.4" font-size="12.48">3+</tspan><tspan xml:space="preserve" dy="6.4">, O</tspan><tspan xml:space="preserve" dy="-6.4" font-size="12.48">2−</tspan></text>
+<text xml:space="preserve" x="512" y="546.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">2 : 3</text>
+<text xml:space="preserve" x="662" y="546.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Al<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">O</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan></text>
+<rect x="50" y="566.1999999999999" width="800" height="40.4" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="592.1999999999999" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Magnesium nitride</text>
+<text xml:space="preserve" x="312" y="592.1999999999999" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Mg<tspan xml:space="preserve" dy="-6.4" font-size="12.48">2+</tspan><tspan xml:space="preserve" dy="6.4">, N</tspan><tspan xml:space="preserve" dy="-6.4" font-size="12.48">3−</tspan></text>
+<text xml:space="preserve" x="512" y="592.1999999999999" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">3 : 2</text>
+<text xml:space="preserve" x="662" y="592.1999999999999" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Mg<tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2">N</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan></text>
+<rect x="50" y="633.5999999999999" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="665.5999999999999" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Each ion is drawn in square brackets with its charge outside, top right. Total positive</text>
+<text xml:space="preserve" x="70" y="691.5999999999999" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">charge = total negative charge. The ionic bond is the strong electrostatic attraction</text>
+<text xml:space="preserve" x="70" y="717.5999999999999" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">between oppositely charged ions.</text>
+</svg>

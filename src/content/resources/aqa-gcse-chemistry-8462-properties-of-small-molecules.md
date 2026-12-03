@@ -104,6 +104,11 @@ carbon atom in the molecule. The same idea explains
 why crude oil can be separated by fractional distillation: the fractions with bigger molecules boil at higher
 temperatures.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-properties-of-small-molecules--01-small-molecules-forces.webp" width="900" height="686" alt="Left: four small molecules, each two atoms joined by a thick line for a strong covalent bond that is not broken, with dashed lines between the molecules for weak intermolecular forces that are overcome on melting and boiling. Right: boiling points of alkanes in degrees Celsius: methane −162, ethane −89, propane −42, butane −1, pentane 36, rising as the molecules get bigger." loading="lazy">
+  <figcaption>Small molecules: weak intermolecular forces are overcome when they melt or boil; boiling points rise with molecular size.</figcaption>
+</figure>
+
 ## No electrical conductivity
 
 To conduct, a substance needs charged particles that can move. Molecules have **no overall electric charge**:

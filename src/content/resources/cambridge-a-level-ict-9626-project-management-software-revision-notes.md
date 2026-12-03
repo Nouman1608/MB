@@ -48,6 +48,11 @@ These notes condense **section 15.2 Project management software** (Topic 15 Proj
 
 **Two ways to classify:** where it runs (desktop, web-based, mobile) and who uses it (personal, single-user, collaborative). A product can be in both groups, such as a web-based collaborative tool.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-project-management-software--01-two-ways-to-classify.webp" width="900" height="584" alt="Two groups. Where it runs: desktop (installed on a computer), mobile (an app on a phone or tablet) and web-based (runs in a browser, data on the provider's servers). Who uses it: personal (one person's own tasks), single-user (a full package for one manager) and collaborative (many users on one plan). A product can be in both groups, such as a web-based collaborative tool." loading="lazy">
+  <figcaption>Project management software is classified by where it runs and by who uses it; one product can be in both groups.</figcaption>
+</figure>
+
 ## Uses: recall
 
 | Use | What the software does |

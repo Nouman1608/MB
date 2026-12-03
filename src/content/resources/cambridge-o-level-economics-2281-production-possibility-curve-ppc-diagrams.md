@@ -95,6 +95,11 @@ At G, Talvia could move to C and gain 36 thousand consumer goods (176 − 140) w
 
 Point H could become attainable only if the PPC shifts outwards (section 1.4.4).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-production-possibility-curve-ppc-diagrams--01-points-and-shift.webp" width="900" height="686" alt="Production possibility curve PPC1 bowed outwards, with Good X on the horizontal axis and Good Y on the vertical axis. Point A lies on the curve, showing full and efficient use of resources. Point B lies inside the curve, showing unemployed or inefficiently used resources. Point C lies outside the curve, which is not attainable with current resources and technology. A dashed curve PPC2 further out shows an outward shift in productive capacity." loading="lazy">
+  <figcaption>On the curve is efficient, inside is wasteful, outside is unattainable until the curve shifts out.</figcaption>
+</figure>
+
 ## 1.4.3 Movements along the curve and opportunity cost
 
 A movement along the curve means reallocating fully employed resources from one good to the other. The amount of one good given up is the opportunity cost of the extra units of the other.

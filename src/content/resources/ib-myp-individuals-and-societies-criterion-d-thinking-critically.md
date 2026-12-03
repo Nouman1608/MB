@@ -104,6 +104,11 @@ The question is: *How far did factory work improve the lives of families in the 
 
 **Comparing them.** Both agree that the mill provided regular wages. They disagree about conditions. Source A is more reliable on conditions because it is based on observation by someone who gains nothing from the mill, and it is more detailed. Source B is useful for showing the employer's point of view.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-d-thinking-critically--01-opvl-source-analysis.webp" width="900" height="812" alt="The four OPVL questions, origin, purpose, value and limitations, each linked to the answer for Source A, an invented inspector's report from 1842. Origin: a government inspector who visited and counted. Purpose: to inform the government. Value: specific, checkable detail and a balanced view. Limitations: one visit and some second-hand information." loading="lazy">
+  <figcaption>OPVL applied to a source: origin, purpose, value and limitations.</figcaption>
+</figure>
+
 ## Strand iv: perspectives and implications
 
 A perspective is the way someone looks at something, shaped by their position and interests. To **interpret** perspectives you identify them, explain why they hold them and say what follows.
@@ -117,6 +122,11 @@ A perspective is the way someone looks at something, shaped by their position an
 
 "Implications" are the results of a view for people or events, for example: if child labour is limited, factory output may fall in the short term and families may lose income, but children's health and schooling could improve in the long term.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-d-thinking-critically--02-perspectives-and-implications.webp" width="900" height="672" alt="A table of four perspectives on factory work: mill owner, government inspector, working family and doctor or reformer. For each it gives why they hold the view and the implication, for example the mill owner resists regulation and stresses jobs and wages." loading="lazy">
+  <figcaption>Each perspective has reasons behind it and implications that follow from it.</figcaption>
+</figure>
+
 ## Strand ii: synthesising information into an argument
 
 A strong argument has a clear **claim**, **evidence from more than one source**, **reasoning** that links evidence to the claim, and an acknowledgement of **counter-views**.
@@ -126,6 +136,11 @@ A strong argument has a clear **claim**, **evidence from more than one source**,
 "Factory work improved some aspects of family life in Hartwell, but at a high cost to health. Both the inspector and the owner agree that mill families received regular wages, and the inspector adds that these families were better fed than those depending on farm work (Source A). This suggests a real gain in income and food security. However, the inspector also found 140 children working shifts of fourteen hours and reported coughs among workers, which shows that the gains came with serious harm. The owner's claim that workers were well housed (Source B) has no evidence, and he benefits from presenting the mill well, so it should be treated with caution. Taken together, the evidence suggests that factory work raised incomes but harmed health, especially for children, so the improvement was partial and unequal."
 
 Notice how it **synthesises**: it combines two sources to reach a new conclusion, weighs their reliability, and ends with a judgment that is qualified ("partial and unequal").
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-d-thinking-critically--03-building-an-argument.webp" width="900" height="866" alt="A flow from a claim about factory work in Hartwell, through evidence from two invented sources, to reasoning and a qualified conclusion that the improvement was partial and unequal. Source A, the inspector, gives regular wages and better food but also child labour and coughs. Source B, the mill owner, gives no evidence and benefits from the mill." loading="lazy">
+  <figcaption>Synthesis: combine evidence from more than one source into a qualified conclusion.</figcaption>
+</figure>
 
 ## Strand i: discussing concepts, issues, models and theories
 
@@ -141,6 +156,11 @@ Criterion D also asks you to discuss ideas, not only sources. A concept (for exa
 **Visual sources.** For a cartoon or a map, describe what it shows, then analyse the message, origin and purpose, the audience and the techniques used, and comment on its value and limitations as evidence.
 
 **Data sources.** For a graph or table, quote figures, describe the trend, give a reason, and say what the data does not show (for example the causes, or years outside the range).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-d-thinking-critically--04-discussing-ideas.webp" width="900" height="651" alt="Four steps for discussing an idea: define it, explain the arguments for it with evidence, explain the arguments against with evidence, then weigh up and conclude. Below are tips for visual sources such as cartoons and maps, and for data sources such as graphs and tables." loading="lazy">
+  <figcaption>Discuss an idea in four steps: define, argue for, argue against, weigh up.</figcaption>
+</figure>
 
 ## How Criterion D is examined
 

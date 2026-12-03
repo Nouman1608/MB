@@ -130,19 +130,19 @@ const h2 = 'm-0 mb-4 text-[length:var(--text-h2)] font-semibold leading-[1.16] t
         </div>
       </section>
 
-      <p class="m-0 mt-8 max-w-[72ch] rounded-sm border border-gold-500 bg-ivory px-5 py-4 text-small leading-[1.6]">
+      <p class="m-0 mt-8 max-w-measure rounded-sm border border-gold-500 bg-ivory px-5 py-4 text-small leading-[1.6]">
         <strong class="text-navy-800">Want a teacher?</strong> Marlbridge teaches {visible} one-to-one online, {ONE_TO_ONE_ONLY_PRICING.symbol} {ONE_TO_ONE_ONLY_PRICING.perClass.toLocaleString('en-US')} per class in {ONE_TO_ONE_ONLY_PRICING.region}{usdFee && <> or {usdFee.symbol} {usdFee.perClass.toLocaleString('en-US')} per class in {usdFee.region.toLowerCase()}</>}, and the first class is free.
         <a href="/programs/ap/" class="underline decoration-teal-500 underline-offset-2">About AP tuition</a> · <a href="/trial/?program=ap&amp;format=one-to-one&amp;source=resource" class="underline decoration-teal-500 underline-offset-2">Request a free trial</a>
       </p>
 
       <section aria-labelledby="roadmap" class="mt-[clamp(48px,6vw,80px)]">
         <h2 id="roadmap" class={h2}>Unit roadmap</h2>
-        <p class="m-0 mb-6 max-w-[72ch] text-body leading-[1.65] text-ink-mute">
+        <p class="m-0 mb-6 max-w-measure text-body leading-[1.65] text-ink-mute">
           {roadmapIntro} {weightingIntro} Marlbridge has written resources for {coveredTopics} of {topicCount} topics so far; the rest are planned and marked as such.
           {bcOnlyCount > 0 && ` ${bcOnlyCount} topics are BC only.`}
         </p>
         {flashcardTotal > 0 && (
-          <p class="m-0 mb-6 max-w-[72ch] text-body leading-[1.65]"><a href={apFlashcardsPath(c.slug)} class="font-medium text-navy-800 underline decoration-teal-500 underline-offset-2">{visible} flashcards</a>: {flashcardTotal} cards, one set per unit, to test yourself on every topic.</p>
+          <p class="m-0 mb-6 max-w-measure text-body leading-[1.65]"><a href={apFlashcardsPath(c.slug)} class="font-medium text-navy-800 underline decoration-teal-500 underline-offset-2">{visible} flashcards</a>: {flashcardTotal} cards, one set per unit, to test yourself on every topic.</p>
         )}
         <ol class="m-0 list-none space-y-4 p-0">
           {c.units.map((u) => (
@@ -180,7 +180,7 @@ const h2 = 'm-0 mb-4 text-[length:var(--text-h2)] font-semibold leading-[1.16] t
       {examSkills.length > 0 && (
         <section aria-labelledby="exam-skills" class="mt-[clamp(48px,6vw,80px)]">
           <h2 id="exam-skills" class={h2}>Exam skills</h2>
-          <p class="m-0 mb-5 max-w-[72ch] text-body leading-[1.65] text-ink-mute">Guides that apply across every unit: what each task verb asks you to do, and how to set out answers so every step of your reasoning is visible.</p>
+          <p class="m-0 mb-5 max-w-measure text-body leading-[1.65] text-ink-mute">Guides that apply across every unit: what each task verb asks you to do, and how to set out answers so every step of your reasoning is visible.</p>
           <ul class="m-0 list-none space-y-3 p-0">
             {examSkills.map((r) => (
               <li class="m-0 rounded-sm border border-rule bg-white px-[clamp(16px,2vw,24px)] py-4">
@@ -208,7 +208,7 @@ const h2 = 'm-0 mb-4 text-[length:var(--text-h2)] font-semibold leading-[1.16] t
       <h2 class={h2}>Questions</h2>
       <div class="max-w-[80ch]"><FAQ items={faqs} /></div>
       <h2 class={`${h2} mt-[clamp(40px,5vw,64px)]`}>Official sources</h2>
-      <p class="m-0 mb-3 max-w-[72ch] text-small leading-[1.6] text-ink-mute">Everything on this page about the course structure and exam was checked against these College Board documents on {formatDay(new Date(`${c.checkedOn}T00:00:00Z`))}. Always check them for later changes.</p>
+      <p class="m-0 mb-3 max-w-measure text-small leading-[1.6] text-ink-mute">Everything on this page about the course structure and exam was checked against these College Board documents on {formatDay(new Date(`${c.checkedOn}T00:00:00Z`))}. Always check them for later changes.</p>
       <ul class="m-0 list-disc space-y-1 ps-5 text-small">
         {sources.map((s) => <li><a href={s.url} rel="noopener" class="underline decoration-teal-500 underline-offset-2">{s.title}</a></li>)}
       </ul>

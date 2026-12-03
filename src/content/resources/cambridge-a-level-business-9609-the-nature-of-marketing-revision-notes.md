@@ -74,6 +74,11 @@ New range → operations capacity, finance for development. Premium segment → 
 
 Change in share → **percentage points**. Change in a firm's sales → **per cent**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-the-nature-of-marketing--01-share-and-growth-formulas.webp" width="900" height="408" alt="A table of three marketing formulas: market share equals the firm's sales divided by market sales times 100; market growth equals this year minus last year divided by last year times 100; and sales needed for a target share equals target share times forecast market size." loading="lazy">
+  <figcaption>Quote a change in share in percentage points and a change in sales in per cent.</figcaption>
+</figure>
+
 ## Implications of share and growth
 
 - Sales up, share down → rivals growing faster; review the marketing mix.

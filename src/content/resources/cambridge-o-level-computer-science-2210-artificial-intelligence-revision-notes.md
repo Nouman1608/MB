@@ -87,6 +87,11 @@ Answers "yellow leaves" and "soil wet" make the inference engine output "too muc
 | Stores more facts than one person | No common sense outside the subject |
 | Can be used by non-experts | Needs experts to build and update it |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-artificial-intelligence--01-expert-system-components.webp" width="900" height="587" alt="Diagram of an expert system. The user answers questions at the interface, which passes them to the inference engine. The inference engine searches the knowledge base of facts and applies the rule base of IF-THEN rules, then the conclusion goes back through the interface to the user." loading="lazy">
+  <figcaption>An expert system has four parts: interface, inference engine, knowledge base and rule base.</figcaption>
+</figure>
+
 ## Machine learning
 
 - The program **adapts its own processes and/or data** automatically.

@@ -88,6 +88,11 @@ Quick route: if the total is 90, each item is worth 4 degrees; if 120, 3 degrees
 
 Choose a convenient length (10 cm for percentages gives 1 cm per 10%). Example: 40%, 25%, 20%, 15% give 4.0, 2.5, 2.0 and 1.5 cm.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-graphical-skills--01-pie-and-divided-bar.webp" width="900" height="747" alt="A pie chart of 120 land plots with angles 144, 90, 72 and 54 degrees for residential, commercial, industrial and open space, and below it a 10 cm divided bar with sections 4.0, 2.5, 2.0 and 1.5 cm." loading="lazy">
+  <figcaption>The lesson’s worked example: 120 plots, 3° each, and the same data as a 10 cm divided bar.</figcaption>
+</figure>
+
 ## Maps
 
 | Map | Remember |

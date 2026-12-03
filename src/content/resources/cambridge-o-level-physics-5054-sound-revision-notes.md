@@ -58,6 +58,11 @@ echo distance        d = (v × t) / 2      (t = time for there and back)
   (or consecutive rarefactions).
 - Energy travels; the particles stay about fixed positions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-sound--01-longitudinal-wave.webp" width="900" height="658" alt="Rows of particles showing a longitudinal sound wave, with bunched regions labelled compression and spread-out regions labelled rarefaction. The wavelength is marked from one compression to the next. A pressure curve below peaks at each compression. The particles vibrate parallel to the direction in which the wave and its energy travel." loading="lazy">
+  <figcaption>Sound is a longitudinal wave: compressions (high pressure) and rarefactions (low pressure).</figcaption>
+</figure>
+
 ## Vacuum experiment (bell jar)
 
 1. Electric bell inside a bell jar, hung on soft supports.

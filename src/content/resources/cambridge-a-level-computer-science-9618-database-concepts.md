@@ -94,6 +94,11 @@ The school's rules: each pupil can learn several instruments; each lesson is one
 
 On an E-R diagram each entity is a rectangle, joined by a line; with crow's-foot notation, the "many" end of the line splits into three. For the school you would draw PUPIL —< LESSON >— TEACHER, with a plain line between TEACHER and ROOM. The foreign key always goes in the table at the "many" end: LESSON holds PupilID and TeacherID.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-database-concepts--01-many-to-many-link-table.webp" width="900" height="600" alt="Top: PUPIL and TEACHER joined by a many-to-many line with a crow's foot at each end, which cannot be stored directly. Bottom: the relationship is resolved with a link table, LESSON, between them. Each of PUPIL and TEACHER has a one-to-many relationship with LESSON, with the crow's foot at the LESSON end, and LESSON holds a foreign key to each." loading="lazy">
+  <figcaption>A many-to-many relationship between pupils and teachers is resolved with a LESSON link table giving two one-to-many relationships.</figcaption>
+</figure>
+
 ## Normalisation
 
 Normalisation is the process of organising data into tables so that each fact is stored once and every non-key attribute depends on the key, the whole key and nothing but the key.

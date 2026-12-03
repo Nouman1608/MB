@@ -56,6 +56,11 @@ The four reasons named in the syllabus:
 
 Note: you will not be asked to construct a statement, but you must read one, calculate from it and make decisions with it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-profit-and-loss--01-statement-lines.webp" width="900" height="602" alt="Three steps. Revenue is money earned from sales: price per unit times units sold. Take away cost of sales to get gross profit, the profit from trading before other running costs. Take away expenses to get profit, what remains after all costs. Cost of sales is the cost of the goods sold; expenses are wages, rent, advertising and utilities." loading="lazy">
+  <figcaption>Revenue minus cost of sales gives gross profit; minus expenses gives profit.</figcaption>
+</figure>
+
 ## Formulae (from the syllabus)
 
 ```

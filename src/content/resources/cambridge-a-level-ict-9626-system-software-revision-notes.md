@@ -65,6 +65,11 @@ Compilers · interpreters · linkers · device drivers · operating systems · u
 - **Interpreters:** distribute the same source code; each system has its own interpreter for the language, which turns the source into that system's machine code as it runs.
 - **Cross compilers:** keep one source; on the host, compile a separate executable for each target system, then distribute the right executable to each.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-system-software--01-one-program-different-systems.webp" width="900" height="660" alt="Two methods. Interpreters: the same source code is distributed, and each system has its own interpreter that turns the source into that system's machine code as the program runs. Cross compilers: one source is kept; on the host system a cross compiler produces a separate executable for each target system, and the right executable is distributed to each." loading="lazy">
+  <figcaption>Interpreters distribute the same source code; cross compilers build a separate executable for each target system.</figcaption>
+</figure>
+
 ## Linkers: recall
 
 - Join separately compiled modules and library routines into one executable.

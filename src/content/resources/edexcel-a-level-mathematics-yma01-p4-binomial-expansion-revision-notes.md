@@ -66,6 +66,11 @@ Example: (8 + 3x)^(1/3) = 2(1 + 3x/8)^(1/3) = 2(1 + x/8 − x²/64 + …) = 2 + 
 
 Example: (5 − 2x)⁻³ is valid for |x| < 5/2.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p4-binomial-expansion--01-expansion-and-validity.webp" width="900" height="730" alt="The expansion (8 + 3x)^(1/3) = 2(1 + 3x/8)^(1/3) = 2 + x/4 − x²/32 + …, and a number line showing it is valid for |x| &lt; 8/3, with open circles at −8/3 and 8/3." loading="lazy">
+  <figcaption>(8 + 3x)^(1/3) = 2 + x/4 − x²/32 + …, valid for |x| &lt; 8/3.</figcaption>
+</figure>
+
 ## Rational functions
 
 1. Split into partial fractions. Only linear denominator factors are needed in P4, repeated or not. If the numerator's degree equals or exceeds the denominator's, divide first.

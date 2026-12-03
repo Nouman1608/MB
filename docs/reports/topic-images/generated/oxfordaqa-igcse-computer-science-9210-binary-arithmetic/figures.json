@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-igcse-computer-science-9210-binary-arithmetic--01-logical-shifts.webp",
+  "width": 900,
+  "height": 568,
+  "after": "## Binary shifts",
+  "alt": "The 8-bit pattern 0000 0101 (5) shifted left by 3 places becomes 0010 1000 (40), which is 5 times 8; three zeros enter on the right. Shifting 0010 1000 right by 3 places gives 0000 0101 again, which is 40 divided by 8. Empty places are filled with 0 and bits shifted off the end are lost.",
+  "caption": "A left shift by n multiplies by 2 to the power n; a right shift by n divides by 2 to the power n and keeps the whole-number part.",
+  "bytes": 65134
+ }
+]

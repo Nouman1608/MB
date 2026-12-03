@@ -86,6 +86,11 @@ Profit        = 85,000 - 67,000      =  18,000
 
 You may be asked to work backwards. If you are told revenue is $204,000 and gross profit is $85,000, then cost of sales = 204,000 - 85,000 = $119,000. If you are told profit is $18,000 and expenses are $67,000, gross profit = 18,000 + 67,000 = $85,000.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-profit-and-loss--01-statement-lines.webp" width="900" height="602" alt="Three steps. Revenue is money earned from sales: price per unit times units sold. Take away cost of sales to get gross profit, the profit from trading before other running costs. Take away expenses to get profit, what remains after all costs. Cost of sales is the cost of the goods sold; expenses are wages, rent, advertising and utilities." loading="lazy">
+  <figcaption>Revenue minus cost of sales gives gross profit; minus expenses gives profit.</figcaption>
+</figure>
+
 ## Making decisions from a statement
 
 ### Worked example 2: a supplier raises prices

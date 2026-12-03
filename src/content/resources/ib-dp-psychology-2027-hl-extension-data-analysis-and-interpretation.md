@@ -58,6 +58,11 @@ The guide also says the related terms in the research methodology section (resea
 
 Always check the axes, units, sample size, the scale of the y-axis and what the error bars mean before interpreting.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-data-analysis-and-interpretation--01-choosing-displays.webp" width="900" height="697" alt="Six cards describe data displays: frequency table, bar graph, histogram, line graph, scatterplot, and box and whisker plot, each with what it is used for and what to look for." loading="lazy">
+  <figcaption>What each display is used for and what to look for.</figcaption>
+</figure>
+
 ## Descriptive statistics
 
 Descriptive statistics summarise the data you have.
@@ -92,6 +97,11 @@ Using the median of each half of the data:
 
 The middle half of Group A (16 to 19) sits higher than the middle half of Group B (13 to 16). The interquartile range is 3 in both groups. A common rule marks as an outlier any value more than 1.5 times the interquartile range above the upper quartile; here 19 plus 4.5 is 23.5, so 26 is flagged as an outlier.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-data-analysis-and-interpretation--02-box-plots.webp" width="900" height="667" alt="Horizontal box plots for Group A and Group B from the worked example. Group A runs from 14 to 19 with median 17.5 and an outlier at 26 beyond the fence of 23.5. Group B runs from 10 to 18 with median 14.5. Both have an interquartile range of 3." loading="lazy">
+  <figcaption>Box plots for the worked example: Group A has an outlier at 26.</figcaption>
+</figure>
+
 ## Distributions
 
 - A **normal distribution** is symmetrical and bell-shaped, with mean, median and mode close together.
@@ -113,6 +123,11 @@ A **correlation coefficient** (r) measures the strength and direction of a linea
 Eight students reported their hours of daily social media use (1, 2, 2, 3, 4, 5, 6, 7) and their well-being score (78, 75, 72, 70, 65, 60, 58, 52). The mean hours are 3.75 and the mean score is 66.25. The correlation coefficient is **r = -0.99**, a very strong negative relationship. Squared, this is 0.99, so the two variables share nearly all their variation in this small sample.
 
 But interpretation matters more than the number. The sample is only eight students. The relationship says nothing about **cause**: low well-being may lead to more use, or a third variable may affect both. A scatterplot should be checked, because one outlier can create or hide a correlation and a curved relationship gives a low r even when the variables are related.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-data-analysis-and-interpretation--03-correlation-scatter.webp" width="900" height="722" alt="Scatterplot of eight students: hours of daily social media use against well-being score, showing a strong downward pattern with r = -0.99. A guide to the size of r and the meaning of r squared is shown beside it." loading="lazy">
+  <figcaption>A strong negative correlation in a small sample says nothing about cause.</figcaption>
+</figure>
 
 ## Inferential statistics
 
@@ -142,6 +157,11 @@ Thematic analysis finds patterns of meaning in qualitative data such as intervie
 6. **Reporting:** write the analysis with extracts as evidence.
 
 **Credibility** in thematic analysis comes from reflexivity (the researcher examining their own influence), triangulation, a second coder (inter-rater reliability), checking interpretations with participants and keeping an audit trail. **Transferability** depends on a detailed description of the context.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-data-analysis-and-interpretation--04-thematic-analysis.webp" width="900" height="622" alt="Six numbered boxes show the stages of thematic analysis: familiarisation, coding, searching for themes, reviewing themes, defining and naming themes, and reporting." loading="lazy">
+  <figcaption>The six stages of thematic analysis.</figcaption>
+</figure>
 
 ## Interpreting data in Paper 3
 

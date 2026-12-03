@@ -85,6 +85,11 @@ Potency narrows as development proceeds.
 - Low ratio: too little membrane for the volume's needs; longer diffusion distance to the centre.
 - Doubling the linear size halves the ratio.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-biology-2-b2-3--01-sa-to-v-spheres.webp" width="900" height="770" alt="Three spheres drawn to scale. Radius 2 micrometres has a surface area to volume ratio of 3 divided by 2, which is 1.5 per micrometre. Radius 5 micrometres gives 0.6 per micrometre. Radius 10 micrometres gives 0.3 per micrometre. The ratio falls as the sphere grows." loading="lazy">
+  <figcaption>The surface area to volume ratio of a sphere is 3 ÷ r, so it falls as the cell gets larger.</figcaption>
+</figure>
+
 ## B2.3.7: raising the ratio
 
 | Strategy | Example | Effect |

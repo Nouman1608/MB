@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 686" width="900" height="686" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="686" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">PPC: under, on and beyond the curve</text>
+
+<line x1="110" y1="430" x2="750" y2="430" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="430" x2="110" y2="90" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="746" y="470" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Good X</text><text x="96" y="78" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Good Y</text>
+<path d="M110,150 C130,151.66666666666666 190,152.5 230,160 C270,167.5 311.6666666666667,176.66666666666666 350,195 C388.3333333333333,213.33333333333334 425,230.83333333333334 460,270 C495,309.1666666666667 543.3333333333334,403.3333333333333 560,430" fill="none" stroke="#1e2a44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path stroke-dasharray="12 8" d="M110,95 C133.33333333333334,96.66666666666667 201.66666666666666,97.16666666666667 250,105 C298.3333333333333,112.83333333333333 353.3333333333333,122 400,142 C446.6666666666667,162 490,177 530,225 C570,273 621.6666666666666,395.8333333333333 640,430" fill="none" stroke="#b5602e" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="170" y="146" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">PPC1</text>
+<text x="250" y="84" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">PPC2</text>
+<line x1="552" y1="396" x2="600" y2="396" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<circle cx="350" cy="195" r="10" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="368" y="190" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">A</text>
+<circle cx="250" cy="330" r="10" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="268" y="336" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">B</text>
+<circle cx="542" cy="330" r="10" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="558" y="336" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">C</text>
+<rect x="50" y="498" width="800" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="534" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A on the curve: all resources fully and efficiently used.</text><text x="70" y="564" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">B under the curve: unemployed or inefficiently used resources.</text><text x="70" y="594" font-size="17" font-weight="400" fill="#2b5a9a" text-anchor="start">C beyond the curve: not attainable now; needs an outward shift (more or better resources).</text><text x="70" y="624" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Moving along the curve gives up one good for the other; an outward shift raises capacity.</text>
+</svg>

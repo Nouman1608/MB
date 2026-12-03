@@ -36,6 +36,11 @@ Ask one question: **has a new substance, with a different chemical formula, been
 
 Every other clue (a gas, a colour change, a temperature change, how easy it is to reverse) is evidence that helps you answer that one question. None of them is the test on its own.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-physical-and-chemical-changes--01-physical-or-chemical-test.webp" width="900" height="710" alt="A decision diagram. The test: has a new substance with a different formula been formed? If no, the change is physical: no new substance, only arrangement, spacing or movement changes; examples are iodine subliming on warming, molten wax setting, sodium chloride melting and mixing iron filings and sulfur. If yes, the change is chemical: new substances form and bonds within particles are broken and made; examples are burning methane, magnesium in hydrochloric acid, iron rusting and heating iron with sulfur." loading="lazy">
+  <figcaption>Has a new substance with a different formula formed? No: physical. Yes: chemical.</figcaption>
+</figure>
+
 ## Differences you can describe
 
 The outcome asks you to **describe the differences**. These are the points that earn credit:

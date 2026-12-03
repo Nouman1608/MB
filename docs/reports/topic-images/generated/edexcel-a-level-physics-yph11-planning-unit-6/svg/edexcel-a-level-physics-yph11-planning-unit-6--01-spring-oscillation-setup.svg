@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 752" width="900" height="752" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="752" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Planning: oscillating mass on a spring</text>
+
+<rect x="60" y="470" width="780" height="18" rx="0" fill="#cbbf9f" stroke="#9c8f6e" stroke-width="2.5"/>
+<rect x="184" y="150" width="14" height="320" rx="0" fill="#9aa6ad" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="184" y="150" width="250" height="14" rx="0" fill="#9aa6ad" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="130" y="450" width="120" height="20" rx="4" fill="#c3ccd1" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="190" y="512" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Stand held by a G-clamp</text>
+<path d="M400 164 L400 174 L422 179.88888888888889 L378 191.66666666666666 L422 203.44444444444446 L378 215.22222222222223 L422 227 L378 238.77777777777777 L422 250.55555555555554 L378 262.33333333333337 L422 274.1111111111111 L400 280 L400 290" fill="none" stroke="#2b5a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="400" y1="290" x2="400" y2="308" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<rect x="362" y="308" width="76" height="14" rx="0" fill="#9aa6ad" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="366" y="322" width="68" height="16" rx="0" fill="#c3ccd1" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="366" y="340" width="68" height="16" rx="0" fill="#c3ccd1" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="366" y="358" width="68" height="16" rx="0" fill="#c3ccd1" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="440" y1="376" x2="650" y2="376" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="6 6"/>
+<rect x="694" y="250" width="12" height="220" rx="0" fill="#9aa6ad" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="678" y="369" width="44" height="14" rx="4" fill="#efdfa8" stroke="#8a6d0d" stroke-width="2.5"/>
+<line x1="678" y1="376" x2="642" y2="376" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<text x="700" y="190" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">Fiducial marker</text>
+<text x="700" y="211" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">(pin in a cork, level with</text>
+<text x="700" y="229" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">the equilibrium position)</text>
+<line x1="300" y1="376" x2="300" y2="422" stroke="#2e6b62" stroke-width="2.5" marker-end="url(#ahT)"/>
+<line x1="300" y1="376" x2="300" y2="330" stroke="#2e6b62" stroke-width="2.5" marker-end="url(#ahT)"/>
+<text x="286" y="382" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="end">about 2 cm</text>
+<text x="450" y="215" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">Steel spring</text>
+<text x="450" y="322" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">100 g hanger + 100 g</text>
+<text x="450" y="343" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">slotted masses</text>
+<text x="450" y="266" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Pull down about 2 cm,</text>
+<text x="450" y="285" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">release; oscillates vertically</text>
+<rect x="60" y="560" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="596" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Start and stop the stopwatch as the hanger passes the marker; count "zero" at the start.</text><text x="80" y="626" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">T² = (4π² ÷ k) m, so T² against m is a straight line.</text><text x="80" y="656" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">20 oscillations of 0.100 kg (k = 25 N m⁻¹) take about 7.9 s: 0.2 s of reaction time is 2.5%.</text><text x="80" y="686" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Repeat each timing three times and take the mean; check the masses on a balance.</text>
+</svg>

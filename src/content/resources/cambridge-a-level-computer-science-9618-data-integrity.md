@@ -108,6 +108,11 @@ ENDFUNCTION
 
 An existence check is a linear search of the allowed values; if the search reaches the end without a match, the value is rejected.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-data-integrity--01-validation-checks.webp" width="900" height="640" alt="A table of validation checks with what each tests and a pseudocode idea. Range: between two limits, Mark >= 0 AND Mark &lt;= 100. Limit: one limit only, Quantity >= 1. Length: number of characters, LENGTH(Code) = 6. Format: pattern of characters, check each MID(Code, Index, 1) against the pattern. Presence: not empty, Name &lt;> &quot;&quot;. Existence: found in a set of allowed values, linear search of a table or array. Check digit: last digit matches one calculated from the others, recalculate and compare." loading="lazy">
+  <figcaption>Validation checks: range, limit, length, format, presence, existence and check digit.</figcaption>
+</figure>
+
 ## Check digits
 
 A **check digit** is calculated from the other digits of a code and appended to it. When the code is entered, the computer recalculates the digit; if it differs, the code is rejected. Check digits are designed to catch the typing errors people make most: one wrong digit, and two digits swapped (transposition).

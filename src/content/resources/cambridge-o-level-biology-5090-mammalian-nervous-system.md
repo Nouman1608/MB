@@ -81,6 +81,11 @@ The reflex is quick because the path is short and has only a few neurones and sy
 
 A second example is the pupil of the eye getting smaller in bright light. The receptors are in the retina and the effector is a muscle in the iris. This is dealt with in the sense organs subtopic.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-mammalian-nervous-system--01-reflex-arc.webp" width="900" height="297" alt="Seven boxes in two rows joined by arrows in order. Stimulus, then receptor which detects the stimulus, then sensory neurone which carries the impulse to the CNS, then relay neurone which passes the impulse across the CNS. Second row: motor neurone which carries the impulse away from the CNS, then effector which is a muscle or a gland, then response, for example a muscle contracts." loading="lazy">
+  <figcaption>The impulse follows the same sequence in every reflex arc.</figcaption>
+</figure>
+
 ## Synapses
 
 Neurones do not touch. Between the end of one neurone and the start of the next there is a tiny gap, and the junction is a **synapse**.

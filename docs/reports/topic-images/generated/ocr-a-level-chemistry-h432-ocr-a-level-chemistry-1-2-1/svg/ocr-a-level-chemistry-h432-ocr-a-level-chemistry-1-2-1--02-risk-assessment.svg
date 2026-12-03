@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 718" width="900" height="718" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="718" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Risk assessment: hazard, risk, control</text>
+
+<text x="50" y="128" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Hazard</text>
+<text x="340" y="128" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="start">Risk</text>
+<text x="600" y="128" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Control measure</text>
+<text x="40" y="152" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Concentrated hydrochloric acid</text>
+<rect x="40" y="162" width="250" height="62" rx="14" fill="#f6e4dc" stroke="#b5602e" stroke-width="2.5"/>
+<text x="54" y="198" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Corrosive; irritant vapour</text>
+<rect x="330" y="162" width="230" height="62" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="344" y="188" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Burns to skin or eyes;</text>
+<text x="344" y="210" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">breathing in fumes</text>
+<rect x="590" y="162" width="270" height="62" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="604" y="188" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Eye protection and gloves;</text>
+<text x="604" y="210" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">use in a fume cupboard</text>
+<line x1="292" y1="193" x2="326" y2="193" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="562" y1="193" x2="586" y2="193" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="40" y="252" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">2-methylpropan-2-ol and the product</text>
+<rect x="40" y="262" width="250" height="62" rx="14" fill="#f6e4dc" stroke="#b5602e" stroke-width="2.5"/>
+<text x="54" y="298" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Flammable liquids</text>
+<rect x="330" y="262" width="230" height="62" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="344" y="298" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Fire if near a flame</text>
+<rect x="590" y="262" width="270" height="62" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="604" y="298" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">No naked flames nearby</text>
+<line x1="292" y1="293" x2="326" y2="293" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="562" y1="293" x2="586" y2="293" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="40" y="352" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Shaking in a separating funnel</text>
+<rect x="40" y="362" width="250" height="62" rx="14" fill="#f6e4dc" stroke="#b5602e" stroke-width="2.5"/>
+<text x="54" y="398" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Pressure builds up</text>
+<rect x="330" y="362" width="230" height="62" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="344" y="388" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Stopper forced out,</text>
+<text x="344" y="410" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">spraying acid</text>
+<rect x="590" y="362" width="270" height="62" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="604" y="388" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Invert and open the tap often;</text>
+<text x="604" y="410" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">point away from people</text>
+<line x1="292" y1="393" x2="326" y2="393" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="562" y1="393" x2="586" y2="393" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="40" y="452" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Washing with sodium hydrogencarbonate</text>
+<rect x="40" y="462" width="250" height="62" rx="14" fill="#f6e4dc" stroke="#b5602e" stroke-width="2.5"/>
+<text x="54" y="498" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Carbon dioxide produced</text>
+<rect x="330" y="462" width="230" height="62" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="344" y="498" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Pressure build-up</text>
+<rect x="590" y="462" width="270" height="62" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="604" y="498" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Release pressure frequently</text>
+<line x1="292" y1="493" x2="326" y2="493" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="562" y1="493" x2="586" y2="493" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="60" y="556" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="592" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Preparing 2-chloro-2-methylpropane from 2-methylpropan-2-ol and concentrated HCl (PAG5).</text><text x="80" y="622" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A hazard has the potential to cause harm; a risk is the chance of harm from the way you work.</text><text x="80" y="652" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A good control is specific to its hazard: "use a fume cupboard because of the irritant vapour".</text>
+</svg>

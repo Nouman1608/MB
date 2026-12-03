@@ -82,6 +82,11 @@ Cumulative causation begins with one or more advantages that attract the first i
 
 The same logic works in reverse in a declining region: job losses cut spending, tax revenue and services, encouraging more out-migration. This downward spiral is why peripheral decline can be hard to reverse.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-regional-development-within-countries--01-cumulative-causation.webp" width="900" height="550" alt="Flow chart of cumulative causation. In a growth region an initial advantage leads to new industry, jobs and in-migration, the multiplier effect, agglomeration economies, higher tax revenue, better infrastructure and skills, and more investment, and the cycle repeats. In a declining region the logic runs in reverse: job losses, less spending, lower tax revenue, poorer services and out-migration." loading="lazy">
+  <figcaption>Cumulative causation: the cycle builds in a growth region and works in reverse in a declining one.</figcaption>
+</figure>
+
 ## Spread and backwash effects
 
 | Backwash effects (harm the periphery) | Spread effects (help the periphery) |

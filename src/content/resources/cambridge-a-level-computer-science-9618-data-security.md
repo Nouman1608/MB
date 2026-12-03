@@ -70,6 +70,11 @@ A strong answer makes the link: protecting the system protects the data, because
 
 The key difference between the last two: phishing needs the user to **act on a message**; pharming redirects the user even when they **type the correct address** themselves.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-data-security--01-threats-and-measures.webp" width="900" height="660" alt="Five threats and the methods that restrict each. Virus: anti-virus updated regularly, do not open unexpected attachments, scan removable media. Spyware: anti-spyware, a firewall blocking unknown outgoing connections, on-screen keypads or two-step login. Hacker: firewall, strong passwords with lockout after failed attempts, keep software updated, access rights, encryption. Phishing: user training, email filtering, two-step authentication. Pharming: check for a secure connection and the correct address, anti-virus to remove the redirecting code, a trusted DNS service." loading="lazy">
+  <figcaption>Each threat is restricted by a combination of methods, not one measure alone.</figcaption>
+</figure>
+
 ## How each measure works, and what it cannot do
 
 ### User accounts and passwords

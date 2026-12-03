@@ -56,6 +56,11 @@ The concept of quality and its importance in:
 | Goods example | Testing a sample from each production run | Supplier standards and worker self-checks |
 | Service example | Mystery shoppers; checking a cleaned room | Service standards and staff training |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-managing-quality--01-qc-v-qa.webp" width="900" height="493" alt="Table comparing quality control and quality assurance. Aim: find faults versus prevent faults. When: end of process or set stages versus every stage from suppliers onwards. Who: inspectors or managers versus every worker. Waste: faults found after resources are used versus fewer faults made. Set-up cost: lower versus higher. Goods example: testing a sample of each run versus supplier standards and worker self-checks. Service example: mystery shoppers versus service standards and staff training." loading="lazy">
+  <figcaption>Quality control finds faults; quality assurance prevents them at every stage.</figcaption>
+</figure>
+
 ## Quality in services
 
 - Produced while the customer is present, so faults cannot be removed before the customer sees them.

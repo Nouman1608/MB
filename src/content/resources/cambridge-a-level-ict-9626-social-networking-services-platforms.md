@@ -53,6 +53,11 @@ A **social networking service or platform** is an online service that lets users
 
 Email is on the list because it is a way to communicate and form groups, though it is less open and less immediate than other services. Other social media, such as photo and video sharing sites, work in similar ways.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-social-networking-services-platforms--01-platform-types.webp" width="900" height="484" alt="A table of six platform types with a description and key feature. Chat room: many users talking live in a shared space; real time. Instant messaging: private live messages; delivery notices, groups, calls. Email: messages stored on a server; formal record and attachments. Forum: threads of posts and replies; searchable and lasting. Blog: dated posts by one author with comments; long-form writing. Microblog: very short public posts; fast and widely shared." loading="lazy">
+  <figcaption>Six types of social networking platform, each with a one-line description and key feature.</figcaption>
+</figure>
+
 ## Uses
 
 **By individuals:** keeping in touch with family and friends, making new contacts, joining groups with a shared interest, sharing photographs and news, exchanging ideas, and finding information.

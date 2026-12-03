@@ -51,6 +51,11 @@ The syllabus asks you to describe the function of the kidney simply, as removing
 
 On a diagram the kidneys sit on either side of the backbone, towards the back of the abdomen. Each has a ureter leaving it. The two ureters run down to the bladder, which sits low in the abdomen. A single urethra leaves the bottom of the bladder. A blood vessel carrying blood to each kidney (the renal artery) and one carrying blood away (the renal vein) are also drawn on many diagrams. Blood entering the kidney contains urea. Blood leaving it has far less.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-urinary-system--01-urinary-organs.webp" width="900" height="220" alt="Four boxes joined by arrows from left to right showing the route of urine. Kidneys, two of them, remove urea and excess salts and water from the blood as urine. Ureters, two of them, carry urine from the kidneys to the bladder. The bladder stores urine. The urethra carries urine from the bladder out of the body." loading="lazy">
+  <figcaption>Urine flows from the kidneys through the ureters, bladder and urethra.</figcaption>
+</figure>
+
 ## The liver: where urea comes from
 
 The kidney removes urea, but the liver makes it. This part of the specification links two organs, so be clear about who does what.

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 667" width="900" height="667" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="667" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Country C: the multiplier round by round</text>
+
+<line x1="60" y1="440" x2="840" y2="440" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="80" y="380" width="80" height="60" rx="0" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="120" y="370" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">20</text>
+<text x="120" y="466" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Injection</text>
+<rect x="190" y="392" width="80" height="48" rx="0" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="230" y="382" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">16</text>
+<text x="230" y="466" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Spent</text>
+<rect x="300" y="401.6" width="80" height="38.400000000000006" rx="0" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="340" y="391.6" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">12.8</text>
+<text x="340" y="466" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Spent</text>
+<rect x="410" y="409.28" width="80" height="30.72" rx="0" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="450" y="399.28" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">10.24</text>
+<text x="450" y="466" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Spent</text>
+<text x="545" y="420" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">...</text>
+<line x1="580" y1="330" x2="650" y2="330" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="615" y="312" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Sum of</text>
+<text x="615" y="350" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">rounds</text>
+<rect x="680" y="140" width="130" height="300" rx="0" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="745" y="130" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">100</text>
+<text x="745" y="466" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Total change in income</text>
+<text x="130" y="150" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Extra government spending 20 billion, MPC = 0.8</text>
+<text x="130" y="176" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">k = 1 ÷ (1 − 0.8) = 5, so 20 × 5 = 100 billion</text>
+<rect x="50" y="505" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="541" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Each round, 0.8 of the income received is spent: 16, then 12.8, then 10.24 and so on.</text><text x="70" y="571" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The successive rounds add up to 100 billion. All values in billion.</text><text x="70" y="601" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">With an MPC of 0.6, k = 2.5 and the same 20 billion adds only 50 billion.</text>
+</svg>

@@ -44,6 +44,11 @@ Titration has two uses at O Level: finding an unknown concentration (the calcula
 | Indicator | shows the end-point | changes colour sharply at neutralisation |
 | Small funnel | fills the burette | removed before reading, as drips from it would change the reading |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-acid-base-titrations--01-titration-apparatus.webp" width="900" height="740" alt="A burette holding acid stands above a conical flask on a white tile. The flask holds 25.0 cm³ of alkali measured with a volumetric pipette plus 2 to 3 drops of indicator. The burette is read at eye level at the bottom of the meniscus. A table lists indicators when acid is added to alkali: methyl orange is red in acid, yellow in alkali and changes yellow to orange at the end-point; thymolphthalein is colourless in acid, blue in alkali and changes blue to colourless; universal indicator is not used because it changes gradually with no sharp end-point." loading="lazy">
+  <figcaption>Titration set-up and the two indicators: stop at the first permanent colour change.</figcaption>
+</figure>
+
 ## A full method, with technique points
 
 1. **Rinse the pipette** with a little of the alkali it will measure, then fill it using a pipette filler until the bottom of the meniscus sits on the line. Rinsing with the solution, not water, stops the solution being diluted by drops left inside.

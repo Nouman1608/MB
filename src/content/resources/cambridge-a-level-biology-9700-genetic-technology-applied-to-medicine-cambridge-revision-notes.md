@@ -85,6 +85,11 @@ Risk: vector inserted near a cell-division gene → leukaemia in some early tria
 | Inserts into chromosomes; inherited by daughter cells | Usually stays separate; lasts in non-dividing cells | Fuses with membrane; no virus |
 | Risk of disrupting genes | Low immune response | Less efficient |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-genetic-technology-applied-to-medicine-cambridge--01-scid-gene-therapy-steps.webp" width="900" height="465" alt="Four boxes in order: remove bone marrow stem cells; insert the normal ADA allele using a retrovirus or lentivirus vector; grow the cells and return them; the stem cells give lymphocytes that make ADA. A note gives the risk: the vector inserted near a cell-division gene caused leukaemia in some early trial patients." loading="lazy">
+  <figcaption>SCID gene therapy inserts a normal ADA allele into bone marrow stem cells.</figcaption>
+</figure>
+
 ## Social and ethical issues (19.2.4)
 
 - **Screening for**: early diagnosis, prevention, informed choices.

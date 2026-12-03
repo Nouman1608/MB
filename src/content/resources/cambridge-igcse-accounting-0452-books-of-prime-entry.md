@@ -71,6 +71,11 @@ The **general journal** records each entry with the debit first, the credit inde
         Purchase of repair stand on credit
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-books-of-prime-entry--01-posting-rules.webp" width="900" height="685" alt="Table of posting rules. Sales journal: debit each customer, credit sales for the total. Purchases journal: credit each supplier, debit purchases. Sales returns journal: credit each customer, debit sales returns. Purchases returns journal: debit each supplier, credit purchases returns. Cash book debit side: credit the account named in details. Cash book credit side: debit the account named in details. Discount allowed column: credit each customer, debit discount allowed for the total. Discount received column: debit each supplier, credit discount received. Petty cash book: debit each analysis column total to its expense. General journal: post each debit and credit as written. Memory aid: the journals list amounts owed; the cash book lists money that moves." loading="lazy">
+  <figcaption>Each book of prime entry posts its individual entries one way and its total the other.</figcaption>
+</figure>
+
 ## 3. The cash book and its dual function
 
 The cash book is a **book of prime entry**, because receipts and payments are first recorded in it, and it is also the **ledger account** for cash and for bank, because its balances are those accounts' balances. No separate cash or bank account is kept in the nominal ledger.

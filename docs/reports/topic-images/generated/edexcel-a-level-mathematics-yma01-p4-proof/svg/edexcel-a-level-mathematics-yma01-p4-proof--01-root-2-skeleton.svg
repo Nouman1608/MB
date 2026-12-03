@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 744" width="900" height="744" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="744" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Proof by contradiction: √2 is irrational</text>
+
+<rect x="40" y="120" width="820" height="112" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="86" cy="176" r="26" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="86" y="185" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="140" y="160" font-size="18" font-weight="700" fill="#4a5568" text-anchor="start">Assume the opposite</text>
+<text x="140" y="202" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Assume √2 = a/b, in lowest terms.</text>
+<line x1="450" y1="235" x2="450" y2="261" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="40" y="264" width="820" height="112" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="86" cy="320" r="26" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="86" y="329" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="140" y="304" font-size="18" font-weight="700" fill="#4a5568" text-anchor="start">Argue correctly from it</text>
+<text x="140" y="346" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">2b<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan> = a<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan>, so a<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan> is even, so a is even: a = 2c.</text>
+<line x1="450" y1="379" x2="450" y2="405" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="40" y="408" width="820" height="112" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="86" cy="464" r="26" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="86" y="473" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="140" y="448" font-size="18" font-weight="700" fill="#4a5568" text-anchor="start">Keep going</text>
+<text x="140" y="490" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">4c<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan> = 2b<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan>, so b<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan> = 2c<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan>, so b<tspan dy="-0.42em" font-size="0.78em">2</tspan><tspan dy="0.42em">&#8203;</tspan> is even and b is even.</text>
+<line x1="450" y1="523" x2="450" y2="549" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="40" y="552" width="820" height="112" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="86" cy="608" r="26" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="86" y="617" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="140" y="592" font-size="18" font-weight="700" fill="#4a5568" text-anchor="start">Reach something impossible</text>
+<text x="140" y="634" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">a and b share the factor 2: this contradicts lowest terms.</text>
+<text x="450" y="714" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="middle">So the assumption is false: √2 is irrational.</text>
+</svg>

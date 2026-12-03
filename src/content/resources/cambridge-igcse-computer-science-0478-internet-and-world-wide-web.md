@@ -123,6 +123,11 @@ A student types `https://www.example.org/science/atoms.html`.
 
 Note that the DNS is used to find the **address of the server**. It does not store the web pages.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-internet-and-world-wide-web--01-page-retrieval.webp" width="900" height="610" alt="A sequence diagram with a web browser, a DNS and a web server. 1: the user enters the URL https://www.example.org/science/atoms.html. 2: the browser sends the domain name www.example.org to the DNS. 3: the DNS returns the IP address 203.0.113.25, asking another DNS if it does not know it. 4: the browser sends a request for /science/atoms.html to 203.0.113.25. 5: the web server sends the HTML back. 6: the browser renders the HTML and shows the page." loading="lazy">
+  <figcaption>Retrieving a page: the DNS turns the domain name into an IP address, the web server returns HTML, and the browser renders it.</figcaption>
+</figure>
+
 ## Cookies
 
 A **cookie** is a small text file that a website stores on the user's device through the browser. It lets the website remember information about the user.

@@ -111,6 +111,11 @@ PF = (−2, 0, −2),  distance = √8 = 2√2
 
 The same F also gives the reflection of P in the line: P′ = 2F − P = (1, 1, −2).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-vectors--01-foot-of-perpendicular.webp" width="900" height="640" alt="Scale diagram in the plane containing the origin O and the line l, r equals (3i plus j plus 2k) plus t(i minus j). The line runs horizontally. F, the foot of the perpendicular from O, is at (2, 2, 2) when t equals minus 1, and OF is perpendicular to l with length the square root of 12, which is 2 root 3. The point (3, 1, 2) at t equals 0 lies further along the line." loading="lazy">
+  <figcaption>The closest point on l to O is the foot F = (2, 2, 2), found from OF.(1, −1, 0) = 0; the distance is √12 = 2√3.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Using position vectors instead of direction vectors to find the angle between two lines.

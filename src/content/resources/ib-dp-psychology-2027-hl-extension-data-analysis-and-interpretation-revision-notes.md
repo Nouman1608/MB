@@ -52,6 +52,11 @@ Also expected: the research methodology terms (reliability, validity, generalisa
 | Median, quartiles, spread, outliers | Box and whisker plot |
 | Exact counts | Frequency table |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-data-analysis-and-interpretation--01-choosing-displays.webp" width="900" height="697" alt="Six cards describe data displays: frequency table, bar graph, histogram, line graph, scatterplot, and box and whisker plot, each with what it is used for and what to look for." loading="lazy">
+  <figcaption>What each display is used for and what to look for.</figcaption>
+</figure>
+
 ## Descriptive statistics
 
 | Measure | How | Strength | Weakness |
@@ -79,6 +84,11 @@ Also expected: the research methodology terms (reliability, validity, generalisa
 - Points beyond the whiskers = outliers.
 - Compare medians first, then the size of the boxes (spread), then overlap.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-data-analysis-and-interpretation--02-box-plots.webp" width="900" height="667" alt="Horizontal box plots for Group A and Group B from the worked example. Group A runs from 14 to 19 with median 17.5 and an outlier at 26 beyond the fence of 23.5. Group B runs from 10 to 18 with median 14.5. Both have an interquartile range of 3." loading="lazy">
+  <figcaption>Box plots for the worked example: Group A has an outlier at 26.</figcaption>
+</figure>
+
 ## Correlation coefficient
 
 | r | Interpretation |
@@ -95,6 +105,11 @@ Also expected: the research methodology terms (reliability, validity, generalisa
 - Check the scatterplot for outliers and curved patterns.
 
 **Quick example (constructed).** Eight students: hours online 2 to 9 and well-being 55 to 40. r = -0.94, so r squared = 0.88. Strong negative association, but only eight students, and no cause.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-data-analysis-and-interpretation--03-correlation-scatter.webp" width="900" height="722" alt="Scatterplot of eight students: hours of daily social media use against well-being score, showing a strong downward pattern with r = -0.99. A guide to the size of r and the meaning of r squared is shown beside it." loading="lazy">
+  <figcaption>A strong negative correlation in a small sample says nothing about cause.</figcaption>
+</figure>
 
 ## Inferential statistics
 
@@ -114,6 +129,11 @@ Also expected: the research methodology terms (reliability, validity, generalisa
 6. Report with extracts.
 
 Credibility: reflexivity, triangulation, second coder, member checking, audit trail. Bias: researcher expectations, confirmation bias. Transferability: describe context in detail.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-data-analysis-and-interpretation--04-thematic-analysis.webp" width="900" height="622" alt="Six numbered boxes show the stages of thematic analysis: familiarisation, coding, searching for themes, reviewing themes, defining and naming themes, and reporting." loading="lazy">
+  <figcaption>The six stages of thematic analysis.</figcaption>
+</figure>
 
 ## The Paper 3 routine
 

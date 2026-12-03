@@ -117,6 +117,11 @@ Hydrogencarbonate ions (HCO₃⁻) diffuse out of the red blood cell into the pl
 
 pCO₂ in the alveoli is low, so carbon dioxide diffuses out of the plasma. HCO₃⁻ re-enter red blood cells (and Cl⁻ leave), combine with H⁺ released from haemoglobinic acid, and carbonic anhydrase converts the carbonic acid back to carbon dioxide and water. Carbaminohaemoglobin also releases its carbon dioxide. With the H⁺ removed, haemoglobin's affinity for oxygen rises and it loads oxygen.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-transport-of-oxygen-and-carbon-dioxide-cambridge--01-carbon-dioxide-five-routes.webp" width="900" height="541" alt="A table of five steps for carbon dioxide transport. Step 1, red blood cell: carbon dioxide and water form carbonic acid, catalysed by carbonic anhydrase. Step 2, red blood cell: carbonic acid forms hydrogen ions and hydrogencarbonate ions. Step 3, red blood cell: hydrogen ions combine with haemoglobin to form haemoglobinic acid, oxygen is released and pH is buffered. Step 4, red blood cell: carbon dioxide combines with the amine groups of haemoglobin to form carbaminohaemoglobin. Step 5, plasma: hydrogencarbonate ions are carried in solution, which is most of the carbon dioxide, and some carbon dioxide is dissolved. The chloride shift: hydrogencarbonate ions diffuse out of the red blood cell into plasma and chloride ions diffuse in to balance the charge." loading="lazy">
+  <figcaption>Most carbon dioxide is carried as hydrogencarbonate ions in the plasma.</figcaption>
+</figure>
+
 ## The Bohr shift
 
 **Describe**: at higher partial pressures of carbon dioxide, the dissociation curve moves **to the right**. At any pO₂, haemoglobin is less saturated.

@@ -60,6 +60,11 @@ Condensed notes for section 4.1, *Gender equality and experiences of family life
 | Name | Equal pay and anti-discrimination law as evidence | Delphy and Leonard (1992) | Ansley (1972); Benston (1969) |
 | Criticism | Legal equality is not real equality | Treats men and women as uniform; ignores change | Gender inequality also exists outside capitalism |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-gender-equality-family-life--01-three-feminist-perspectives.webp" width="900" height="550" alt="Three feminist perspectives on the family. A table with columns Liberal, Radical, Marxist feminist. Cause; Socialisation, attitudes, laws; Patriarchy; Capitalism. Change?; Real, gradual progress; Little; Limited under capitalism. Remedy; Reform: equal pay, parental leave; Overturn patriarchal structures; End capitalism and gender roles. Name; Equal pay and anti-discrimination law as evidence; Delphy and Leonard (1992); Ansley (1972); Benston (1969). Criticism; Legal equality is not real equality; Treats men and women as uniform; ignores change; Gender inequality also exists outside capitalism. Name the strand: do not write “feminists think…”." loading="lazy">
+  <figcaption>Liberal, radical and Marxist feminists explain family inequality differently.</figcaption>
+</figure>
+
 ## Conjugal roles: the debate
 
 **Towards equality**

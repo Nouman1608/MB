@@ -104,6 +104,11 @@ Drawbacks: high cost; skilled maintenance; job losses; stops if systems fail.
 
 An RDC combines goods from many suppliers; cold storage keeps fresh and frozen goods safe; automated sorting and voice picking prepare shop orders; one mixed delivery goes to each shop. The chain gains lower transport costs, fewer errors and fewer empty shelves.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-commerce-7100-warehousing--01-supermarket-rdc.webp" width="900" height="605" alt="Goods from many suppliers arrive at a regional distribution centre, which has cold storage for fruit, dairy and frozen foods, automated sorting with scanners and conveyors, and voice picking with headsets. Mixed loads then go to 60 shops, one delivery each instead of dozens. The chain gains lower transport and labour costs, fewer errors and better availability, but loses flexibility if the system fails and must pay for expensive equipment." loading="lazy">
+  <figcaption>One distribution centre combines, stores, sorts and delivers for all 60 shops.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **Bonded means duty-free forever.** It is delayed.

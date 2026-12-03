@@ -72,6 +72,16 @@ Profit = TR - TC    (negative = loss)
 
 **3.1.3.5** AR is the firm's demand curve because AR = price, and the demand curve shows the price at which each quantity can be sold. The most profitable output is where TR - TC is largest.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-production-costs-and-revenue--01-labour-productivity.webp" width="900" height="612" alt="Two bars for a bakery. Before: 8 workers bake 400 loaves an hour, 50 loaves per worker. After new ovens: 8 workers bake 480 loaves an hour, 60 loaves per worker. An arrow shows a rise of 10, which is a productivity rise of 20 percent." loading="lazy">
+  <figcaption>Labour productivity rises from 50 to 60 loaves per worker: a 20% rise.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-production-costs-and-revenue--04-lrac-curve.webp" width="900" height="722" alt="A long-run average cost curve that falls where economies of scale outweigh diseconomies, is flat across a range of outputs, then rises where diseconomies of scale dominate." loading="lazy">
+  <figcaption>The LRAC curve falls, flattens and then rises as diseconomies take over.</figcaption>
+</figure>
+
 ## AS limits
 
 - No marginal cost or marginal revenue: find the best output by comparing profit at each level.

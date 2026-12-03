@@ -73,6 +73,11 @@ Re-order quantity = maximum level − buffer stock (if each delivery arrives exa
 Usage per period  = fall in inventory ÷ number of periods
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-inventory-and-supply-chain-management-9725--01-inventory-chart.webp" width="900" height="612" alt="An inventory control chart with time on the horizontal axis and inventory level on the vertical axis. Inventory falls steadily from the maximum level. An order is placed at the re-order level. Inventory keeps falling during the lead time and reaches the buffer stock level just as the delivery arrives, lifting inventory back to the maximum. The re-order quantity is the rise from buffer stock to maximum level." loading="lazy">
+  <figcaption>On an inventory control chart, lead time is read across, and levels and quantities are read up.</figcaption>
+</figure>
+
 ## Worked example 1: completing a chart
 
 Pellow Garden Centre sells 300 bags of compost a week. It keeps a buffer stock of 400 bags, its maximum level is 1,900 bags and its supplier's lead time is 2 weeks.

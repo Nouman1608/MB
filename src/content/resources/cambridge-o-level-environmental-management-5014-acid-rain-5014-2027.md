@@ -46,6 +46,11 @@ Sulfur dioxide and oxides of nitrogen **react with oxygen and water vapour in th
 
 Even unpolluted rain is slightly acidic, because carbon dioxide dissolves in it, but acid rain is distinctly more acidic. The pH scale is logarithmic, so each fall of one pH unit means ten times the acidity.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-acid-rain-5014-2027--01-acid-rain-formation-and-strategies.webp" width="900" height="759" alt="Flow diagram: sulfur dioxide from burning fossil fuels containing sulfur compounds and from volcanic gases, and oxides of nitrogen from vehicle engines, react with oxygen and water vapour in the atmosphere to form acid rain; flue-gas desulfurisation removes sulfur dioxide, catalytic converters and transport policies reduce oxides of nitrogen." loading="lazy">
+  <figcaption>Two gases, their sources, the reaction in the atmosphere and what each strategy removes.</figcaption>
+</figure>
+
 ## The six impacts
 
 | Impact | What happens | Why |

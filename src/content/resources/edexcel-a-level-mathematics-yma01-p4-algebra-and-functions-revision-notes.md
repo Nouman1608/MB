@@ -52,6 +52,11 @@ Quadratic factors such as (x² + 4) in the denominator are outside this specific
 
 **Repeated factor.** (x + 5)/(x + 1)² ≡ A/(x + 1) + B/(x + 1)²: x + 5 ≡ A(x + 1) + B. Comparing x terms: A = 1. x = −1: B = 4. Answer 1/(x + 1) + 4/(x + 1)².
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p4-algebra-and-functions--01-distinct-factors-method.webp" width="900" height="784" alt="Four steps for 3/((x − 1)(x + 2)): write A/(x − 1) + B/(x + 2); multiply through to get 3 ≡ A(x + 2) + B(x − 1); substitute x = 1 to get A = 1 and x = −2 to get B = −1; so the answer is 1/(x − 1) − 1/(x + 2)." loading="lazy">
+  <figcaption>Partial fractions with distinct factors: 3/((x − 1)(x + 2)) ≡ 1/(x − 1) − 1/(x + 2).</figcaption>
+</figure>
+
 ## Improper fractions
 
 For (polynomial of degree 2)/(product of two linear factors), the polynomial part is a constant equal to the ratio of the x² coefficients. For degree 3 over degree 2, the polynomial part is linear, Ax + B.

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 688" width="900" height="688" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="688" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Marnova: the PPC built from data</text>
+
+<line x1="110" y1="440" x2="750" y2="440" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="440" x2="110" y2="110" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="746" y="480" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Solar panels (thousands)</text><text x="96" y="98" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Rice (thousand tonnes)</text>
+<text x="222" y="462" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">20</text>
+<text x="334" y="462" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">40</text>
+<text x="446" y="462" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">60</text>
+<text x="558" y="462" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">80</text>
+<text x="670" y="462" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">100</text>
+<text x="94" y="295" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">100</text>
+<text x="94" y="145" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">200</text>
+<path d="M110,140 C128.66666666666666,142.5 184.66666666666666,146.25 222,155 C259.3333333333333,163.75 296.6666666666667,176.25 334,192.5 C371.3333333333333,208.75 408.6666666666667,228.75 446,252.5 C483.3333333333333,276.25 520.6666666666666,303.75 558,335 C595.3333333333334,366.25 651.3333333333334,422.5 670,440" fill="none" stroke="#2e6b62" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="110" cy="140" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="124" y="128" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">A (0, 200)</text>
+<circle cx="222" cy="155" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="236" y="143" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">B (20, 190)</text>
+<circle cx="334" cy="192.5" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="318" y="220.5" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">C (40, 165)</text>
+<circle cx="446" cy="252.5" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="460" y="240.5" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">D (60, 125)</text>
+<circle cx="558" cy="335" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="572" y="323" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">E (80, 70)</text>
+<circle cx="670" cy="440" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="684" y="428" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">F (100, 0)</text>
+<circle cx="446" cy="290" r="9" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="430" y="314" font-size="16" font-weight="700" fill="#b5602e" text-anchor="end">Inside: (60, 100)</text>
+<line x1="446" y1="290" x2="446" y2="252.5" stroke="#b5602e" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="334" cy="170" r="9" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="348" y="158" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">Outside: (40, 180)</text>
+<rect x="50" y="500" width="800" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">On the curve: all resources fully and efficiently used.</text><text x="70" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Inside (60, 100): D shows 125 is possible, so 125 - 100 = 25 thousand tonnes wasted.</text><text x="70" y="596" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Outside (40, 180): C shows only 165 is possible, so it is unattainable.</text><text x="70" y="626" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">C to E gains 40 thousand panels and gives up 165 - 70 = 95 thousand tonnes of rice.</text>
+</svg>

@@ -86,6 +86,11 @@ Links: [4AC1 Accounting course hub](/boards/edexcel/igcse/accounting/), [printab
 
 Receivables: opening 12,000; credit sales 45,500; receipts 41,300; discount allowed 600; returns inwards 900; contra 350. Closing balance: 57,500 − 43,150 = 14,350 debit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-control-accounts--01-receivables-control.webp" width="900" height="532" alt="Trade receivables control account. Debit side: opening debit balances 12,000 and credit sales from the sales day book 45,500, total 57,500. Credit side: receipts from customers 41,300, discount allowed 600, returns inwards 900, contra 350, and closing debit balances carried down 14,350 as the balancing figure, total 57,500." loading="lazy">
+  <figcaption>Totals from the books go into the control account; the closing balance is the balancing figure.</figcaption>
+</figure>
+
 ## Reconciling with the ledger list
 
 | Type of error | What to correct |

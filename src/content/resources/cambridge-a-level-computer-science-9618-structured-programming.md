@@ -87,6 +87,11 @@ Parameters belong to the definition; arguments belong to the call. The arguments
 
 Use BYVAL when the module only needs to read a value; this protects the caller's data. Use BYREF when a procedure must send results back, for example when it updates two or more values, as a procedure has no return value.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-structured-programming--01-byval-versus-byref.webp" width="900" height="620" alt="BYVAL: a copy of the caller's variable is passed to the module's parameter, so the module cannot change the caller's variable; use it for inputs to the module. BYREF: a reference is passed, so the argument and the parameter are the same memory location and changes are seen by the caller; use it when a procedure must return one or more results, and the argument must be a variable." loading="lazy">
+  <figcaption>BYVAL passes a copy; BYREF makes the parameter and the argument the same location.</figcaption>
+</figure>
+
 ## Writing efficient pseudocode
 
 "Write efficient pseudocode" means solving the problem without unnecessary work. Typical improvements an examiner credits:

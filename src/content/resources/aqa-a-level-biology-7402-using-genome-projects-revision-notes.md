@@ -75,6 +75,11 @@ Worked reminder (invented): 3,200 predicted proteins; 240 likely surface protein
 
 Why "potential" antigens? A predicted protein may not be made in large amounts, may not be exposed, or may not trigger a protective response. It must be tested.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-using-genome-projects--01-vaccine-antigen-steps.webp" width="900" height="658" alt="Five boxes joined by downward arrows: sequence the pathogen genome; predict the proteome; pick proteins likely to be on the pathogen surface so antibodies can reach them; keep those with the same sequence in all strains; produce the candidates and test them for an immune response. A note explains that the antigens are only potential because a predicted protein may not be made in large amounts, may not be exposed or may not trigger a protective response." loading="lazy">
+  <figcaption>From genome to vaccine candidates: sequence, predict the proteome, select, then test.</figcaption>
+</figure>
+
 ## Why the genome does not give the proteome in complex organisms
 
 - Most DNA is non-coding, so genes are hard to locate.

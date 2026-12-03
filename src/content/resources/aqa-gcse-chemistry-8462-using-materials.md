@@ -57,6 +57,11 @@ Leave for several days and compare. Only tube 1 has both air and water, and only
 had the dissolved oxygen driven out, and the oil layer stops air dissolving back in. The experiment is a
 **fair test** if the nails and temperature are the same. Salt in the water in tube 1 speeds up rusting.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-using-materials--01-rusting-experiment.webp" width="900" height="726" alt="Three test tubes, each with an iron nail. Tube 1: nail in water, open to the air, with air and water: the nail rusts. Tube 2: nail in boiled water with a layer of oil on top, so water but no air: no rust. Tube 3: nail in a sealed tube with calcium chloride, so air but no water: no rust. Both air (oxygen) and water are needed for rusting." loading="lazy">
+  <figcaption>Rusting needs both air and water: only the nail in tube 1 rusts.</figcaption>
+</figure>
+
 ### Preventing corrosion
 
 | Method | How it works | Example |

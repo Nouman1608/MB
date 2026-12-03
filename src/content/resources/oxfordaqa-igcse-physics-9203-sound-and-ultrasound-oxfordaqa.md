@@ -94,6 +94,11 @@ distance to the reflector = speed x (echo time / 2)
 
 The specification's equation is s = v × t. Write which time you are using: the total echo time gives the total path; half of it gives the distance to the reflector.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-sound-and-ultrasound-oxfordaqa--01-echo-ranging.webp" width="900" height="690" alt="A source and detector sends a pulse to a boundary and receives the echo. Below, a trace shows the transmitted pulse and the later, smaller echo, with the echo time marked between them. The distance to the boundary is the speed multiplied by the echo time, divided by two." loading="lazy">
+  <figcaption>The echo travels to the boundary and back, so the distance is speed × echo time ÷ 2.</figcaption>
+</figure>
+
 ## Ultrasound (P)
 
 Ultrasound is sound with a frequency above the upper limit of human hearing, above about 20 000 Hz. It is produced by **electronic systems**: an electrical signal at the chosen frequency drives a transducer that vibrates and sends out ultrasound waves. Because the wavelength of ultrasound is short, its beam can be directed narrowly and it shows fine detail.

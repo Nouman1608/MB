@@ -77,6 +77,11 @@ Bile salts are not enzymes, and they do not break bonds. They emulsify lipids: t
 
 The mass of lipid is unchanged, but the area available to lipase has risen a hundredfold. Bile salts then help again during absorption, by forming micelles.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-digestion-and-absorption--01-emulsification.webp" width="900" height="712" alt="A large lipid droplet of diameter 1.0 mm is emulsified by bile salts into many small droplets of diameter 0.01 mm. Three boxes work out the effect: (1.0 divided by 0.01) cubed gives 10 to the power 6 small droplets, each has one ten-thousandth of the original surface area, so the total surface area is 100 times the original. A panel says the mass of lipid is unchanged but lipase, which acts only at the droplet surface, has 100 times more area, and that bile salts are not enzymes." loading="lazy">
+  <figcaption>Emulsifying 1.0 mm droplets into 0.01 mm droplets multiplies the surface area for lipase by 100.</figcaption>
+</figure>
+
 ## The ileum: three principles
 
 Rather than listing features, sort them by the principle they serve. This structure suits "explain how the ileum is adapted" questions.

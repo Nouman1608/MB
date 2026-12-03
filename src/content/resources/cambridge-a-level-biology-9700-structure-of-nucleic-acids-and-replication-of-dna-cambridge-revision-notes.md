@@ -108,6 +108,11 @@ T = 31% -> A = 31% -> C + G = 38% -> C = G = 19%
 
 Conservative replication would give heavy + light after one generation, not intermediate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-structure-of-nucleic-acids-and-replication-of-dna-cambridge--01-dna-replication-steps.webp" width="900" height="523" alt="Five boxes in order: hydrogen bonds break and the strands separate, and both are templates; free DNA nucleotides pair with exposed complementary bases; DNA polymerase forms phosphodiester bonds between adjacent new nucleotides; DNA ligase joins fragments of new DNA; the result is two molecules, each with one old and one new strand. A note says DNA polymerase adds only to the 3-prime end so each new strand is built 5-prime to 3-prime; the leading strand is made continuously and the lagging strand in short fragments joined by ligase." loading="lazy">
+  <figcaption>Replication gives two DNA molecules, each with one old and one new strand.</figcaption>
+</figure>
+
 ## 6.1.5 mRNA
 
 Single strand; ribose; uracil not thymine; complementary to the template strand of one gene; shorter than DNA; read in codons.

@@ -101,6 +101,11 @@ Condensed notes for section 2.1, *Types of data, methods and research design*, o
 - Snowball reaches hidden groups but is unrepresentative.
 - Opportunity is quick but the least representative.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-types-of-data-methods-research-design--01-research-design-steps.webp" width="900" height="640" alt="Research design in eight steps. 1. Strategy: Survey, case study, ethnography, experiment or mixed 2. Question or hypothesis: Open question (interpretivist) or testable prediction (positivist) 3. Operationalisation: Define indicators, such as measuring religiosity by attendance, prayer and belief 4. Sampling frame: School registers, membership lists, electoral rolls 5. Sampling technique: Random, systematic, stratified, quota, snowball, opportunity 6. Pilot study: Tests wording, timing, access and ethics 7. Conducting: Consent, anonymity, consistent procedures 8. Interpreting: Patterns, alternative explanations, limits of the sample The frame is the list; the sample is drawn from it. A hypothesis must be testable." loading="lazy">
+  <figcaption>The eight steps of research design.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **"All secondary data is numbers."** Diaries and websites are secondary and qualitative.

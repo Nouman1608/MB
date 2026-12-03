@@ -64,6 +64,11 @@ These notes cover section 3.1.4.2, River landscapes, of the OxfordAQA Internatio
 
 Long profile: a smooth concave curve. Discharge increases downstream.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-river-landscapes--01-long-and-cross-profiles.webp" width="900" height="782" alt="A river long profile curve from source to mouth, steep in the upper course and very gentle in the lower course, with three valley cross profiles: a narrow V-shape, a wider valley and a very wide flat floodplain." loading="lazy">
+  <figcaption>Long profile and valley cross profiles from the lesson (schematic, not to scale).</figcaption>
+</figure>
+
 ## Processes
 
 | Erosion | Transport | Deposition |
@@ -115,6 +120,11 @@ Long profile: a smooth concave curve. Discharge increases downstream.
 - **Flashy** (short lag, steep rising limb, high peak): steep, impermeable, urban or deforested catchments.
 - **Flatter** (long lag, low peak): gentle, permeable, vegetated catchments.
 - Lag time = time of peak discharge minus time of peak rainfall.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-river-landscapes--02-storm-hydrograph.webp" width="900" height="697" alt="Storm hydrograph with peak rainfall marked and two discharge curves: a flashy one with a short lag time, steep rising limb and high peak, and a flatter one with a long lag time and lower peak." loading="lazy">
+  <figcaption>Hydrograph features and the two shapes in the lesson (schematic, no values).</figcaption>
+</figure>
 
 ## Flood management
 

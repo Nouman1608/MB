@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ib-dp-business-5-9--01-data-to-decision-chain.webp",
+  "width": 900,
+  "height": 870,
+  "after": "## From data to decisions",
+  "alt": "Chain of five links from data to decisions: capture (sensors, tills, websites), storage (databases in data centres or the cloud), processing (analytics, data mining, artificial intelligence), presentation (dashboards and reports) and decision (by a manager or an automated system). Data are raw facts; information is processed data. A weakness in any link spoils the decision.",
+  "caption": "Capture, storage, processing, presentation and decision: a weak link spoils the decision.",
+  "bytes": 110242
+ }
+]

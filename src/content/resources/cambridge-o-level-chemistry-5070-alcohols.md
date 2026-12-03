@@ -62,6 +62,11 @@ C2H4 + H2O → C2H5OH
 
 Conditions: **300 °C**, **6000 kPa (60 atm)** and an **acid catalyst**. This is an addition reaction, so ethanol is the only product. The process runs **continuously**: ethene and steam are fed in and ethanol is removed without stopping.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-alcohols--01-two-routes-to-ethanol.webp" width="900" height="796" alt="Two cards compare the manufacture of ethanol. Fermentation: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂; 25 to 35 °C; atmospheric pressure; yeast catalyst; absence of oxygen and aqueous glucose; renewable raw material from plants; slow; dilute impure product that is distilled; tanks stopped and restarted; low energy cost. Steam and ethene: C₂H₄ + H₂O → C₂H₅OH; 300 °C; 6000 kPa (60 atm); acid catalyst; non-renewable petroleum raw material; fast; pure ethanol; continuous operation; high energy cost." loading="lazy">
+  <figcaption>Fermentation and steam + ethene compared: conditions, raw material, rate, product and cost.</figcaption>
+</figure>
+
 ## Comparing the two methods
 
 | Factor | Fermentation | Steam + ethene |

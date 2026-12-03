@@ -100,6 +100,11 @@ These notes condense learning outcomes 1.1.2(a) to (c) of the OCR A Level Biolog
 - A rate based on time uses 1 ÷ time. A reaction taking 20 s is faster than one taking 40 s.
 - Potometer: bubble moves 36 mm in 3.0 min in a capillary of radius 0.5 mm. Volume = π × 0.5² × 36 = 28.3 mm³, so the rate is 9.4 mm³ min⁻¹ (0.0094 cm³ min⁻¹).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-biology-h420-implementing--01-unit-conversions.webp" width="900" height="662" alt="Five conversion arrows: millimetres to micrometres multiply by 1000, cubic centimetres to cubic millimetres multiply by 1000, cubic decimetres to cubic centimetres multiply by 1000, grams to milligrams multiply by 1000, and minutes to seconds multiply by 60. A panel notes that a smaller unit gives a bigger number, that a rate is the change in quantity divided by time, and that a unit must always be written." loading="lazy">
+  <figcaption>Going to a smaller unit multiplies; a smaller unit always gives a bigger number.</figcaption>
+</figure>
+
 ## Recording data: 1.1.2(c)
 
 **Observations**

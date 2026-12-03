@@ -55,6 +55,11 @@ Ask in this order:
 
 Judge by **what the spending produced**, never by the name of the account it was posted to. Wages for building an extension are capital. Carriage on a new machine is capital. Training staff to use a new machine is revenue.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-accounting-9215-capital-and-revenue--01-four-tests.webp" width="900" height="687" alt="Four numbered tests for classifying a payment. 1 Does it buy or create a non-current asset: capital. 2 Is it a cost of getting that asset ready for use: capital. 3 Does it improve the asset or only restore it: an improvement is capital, a repair is revenue. 4 Is the benefit used up within the period: revenue. Judge by what the spending produced, not by the account name." loading="lazy">
+  <figcaption>Work through the four tests in order to classify a payment.</figcaption>
+</figure>
+
 ## Where each item goes
 
 | Category | Ledger account | Financial statement |

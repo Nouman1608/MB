@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 642" width="900" height="642" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="642" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Country G: a weighted price index</text>
+
+<text x="50" y="130" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Country G basket: weight × price index (base year = 100)</text>
+<text x="50" y="182" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Food</text>
+<text x="50" y="202" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">weight 30, index 108</text>
+<rect x="230" y="164" width="226.8" height="44" rx="0" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="468.8" y="193" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">30 × 108 = 3,240</text>
+<text x="50" y="244" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Housing</text>
+<text x="50" y="264" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">weight 40, index 104</text>
+<rect x="230" y="226" width="291.20000000000005" height="44" rx="0" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="533.2" y="255" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">40 × 104 = 4,160</text>
+<text x="50" y="306" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Transport</text>
+<text x="50" y="326" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">weight 20, index 95</text>
+<rect x="230" y="288" width="133" height="44" rx="0" fill="#8a6d0d" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="375" y="317" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">20 × 95 = 1,900</text>
+<text x="50" y="368" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Leisure</text>
+<text x="50" y="388" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">weight 10, index 110</text>
+<rect x="230" y="350" width="77.00000000000001" height="44" rx="0" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="319" y="379" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">10 × 110 = 1,100</text>
+<line x1="50" y1="418" x2="850" y2="418" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="50" y="452" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Total 10,400</text>
+<text x="230" y="452" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">10,400 ÷ 100 = 104.0: prices are on average 4% higher than in the base year</text>
+<rect x="50" y="480" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="516" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Weighted index = sum of (weight × index) ÷ sum of weights = 10,400 ÷ 100 = 104.0.</text><text x="70" y="546" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Leisure prices rose most (10%) but carry a small weight, so they add little to the overall figure.</text><text x="70" y="576" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Housing rose less (4%) but has the largest weight.</text>
+</svg>

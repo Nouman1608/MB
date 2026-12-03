@@ -1,0 +1,38 @@
+[
+ {
+  "file": "ib-dp-psychology-risk-and-protective-factors--01-risk-and-protective.webp",
+  "width": 900,
+  "height": 624,
+  "after": "## Definitions",
+  "alt": "A risk factor increases the likelihood of a health problem; a protective factor reduces it or reduces the harm done by a risk factor. Factors can be biological, psychological or social, linking to the biopsychosocial model.",
+  "caption": "Risk and protective factors act at biological, psychological and social levels.",
+  "bytes": 113520
+ },
+ {
+  "file": "ib-dp-psychology-risk-and-protective-factors--02-two-routes.webp",
+  "width": 900,
+  "height": 592,
+  "after": "## Two routes from a factor to illness",
+  "alt": "A risk or protective factor can affect health through a behavioural pathway, changing what people do, or a physiological pathway, changing the body directly, such as chronic stress keeping the HPA axis active and high cortisol suppressing parts of the immune response.",
+  "caption": "Say which pathway a study supports.",
+  "bytes": 102286
+ },
+ {
+  "file": "ib-dp-psychology-risk-and-protective-factors--03-studies-at-a-glance.webp",
+  "width": 900,
+  "height": 583,
+  "after": "## Protective factor: social ties (Berkman and Syme, 1979)",
+  "alt": "Three studies: Felitti et al. (1998) on adverse childhood experiences as a risk factor; Cohen, Tyrrell and Smith (1991) on stress and the common cold; Berkman and Syme (1979) on social ties as a protective factor over nine years.",
+  "caption": "Two risk-factor studies and one protective-factor study.",
+  "bytes": 120914
+ },
+ {
+  "file": "ib-dp-psychology-risk-and-protective-factors--04-buffering-hypothesis.webp",
+  "width": 900,
+  "height": 576,
+  "after": "## The buffering hypothesis",
+  "alt": "Cohen and Wills (1985): social support may have a main effect, beneficial at all levels of stress, or a buffering effect, protecting mainly when stress is high. Both occur: being part of a network has a general benefit, while having someone to rely on in a crisis acts as a buffer.",
+  "caption": "Main effect and buffering effect of social support.",
+  "bytes": 87884
+ }
+]

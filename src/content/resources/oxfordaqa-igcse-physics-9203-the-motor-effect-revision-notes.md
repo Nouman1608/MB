@@ -49,6 +49,11 @@ These notes condense section **3.6.4 The motor effect** (statements a to d) of t
 
 Diagram symbols: ⊙ = current out of the page; ⊗ = current into the page.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-the-motor-effect--01-force-on-wire.webp" width="900" height="600" alt="A wire carrying current between the north and south poles of a magnet, with the field from left to right. On the left the current goes into the page and the force on the wire is downward. On the right the current comes out of the page and the force is upward." loading="lazy">
+  <figcaption>The force on a current-carrying wire is at right angles to both the field and the current.</figcaption>
+</figure>
+
 ## Direction table (field from left to right)
 
 | Current | Force |

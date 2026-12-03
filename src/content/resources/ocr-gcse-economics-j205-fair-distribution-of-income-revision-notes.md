@@ -62,6 +62,11 @@ State which meaning you are using when you judge fairness.
 
 **The feedback loop:** wealth → rent, interest, dividends → more saving → more wealth. Debt does the reverse: interest payments drain income. So wealth is usually shared **more unequally** than income.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-fair-distribution-of-income--01-income-wealth-loop.webp" width="900" height="579" alt="Income is a flow of money over a period and wealth is a stock of assets at a point in time. A loop shows wealth producing rent, interest and dividends, which allow more saving and so more wealth, while debt does the reverse." loading="lazy">
+  <figcaption>Wealth produces income that can be saved into more wealth, while debt drains income.</figcaption>
+</figure>
+
 ## Methods
 
 | Task | Method |

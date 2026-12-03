@@ -99,6 +99,11 @@ Model: a 10 mm by 10 mm gut wall (100 mm squared) carrying 2000 cylindrical vill
 | Capillaries (then hepatic portal vein to liver) | Glucose, amino acids, ions, water-soluble vitamins, water |
 | Lacteal (lymph) | Fatty acids and glycerol |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-absorption-and-assimilation--01-two-routes.webp" width="900" height="466" alt="A box labelled villus has two arrows leading from it. One arrow goes to the capillaries, which absorb glucose, amino acids, ions, water-soluble vitamins and water; these are then carried by the hepatic portal vein to the liver. The other arrow goes to the lacteal, which absorbs fatty acids and glycerol; these pass into the lymph, not the hepatic portal vein." loading="lazy">
+  <figcaption>Glucose and amino acids use the capillaries; fatty acids and glycerol use the lacteal.</figcaption>
+</figure>
+
 ## Short model answers
 
 **Explain how the structure of a villus is adapted for absorption.** Its wall is one cell thick, so the diffusion distance is short. It has microvilli, which increase the surface area. It has capillaries, which carry away glucose and amino acids and keep the concentration gradient steep. It has a lacteal for fatty acids and glycerol.

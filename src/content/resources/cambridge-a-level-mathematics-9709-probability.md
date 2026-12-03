@@ -75,6 +75,11 @@ If A and B are exclusive and both have non-zero probability, they **cannot** be 
 
 *Annotation:* the conclusion must quote the comparison. "They are independent because the dice do not affect each other" is wrong here; A and B are both about the same throw of the first die, and independence has to be shown numerically.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-probability--01-exclusive-vs-independent.webp" width="900" height="650" alt="Two Venn diagrams side by side. For exclusive events, circles A and B do not overlap: both cannot happen, P(A and B) is 0, and knowing B makes A impossible. For independent events the circles can overlap: both can happen unless one has probability 0, P(A and B) equals P(A) times P(B), and knowing B leaves P(A) unchanged. Two events with non-zero probabilities cannot be both exclusive and independent." loading="lazy">
+  <figcaption>Exclusive events cannot both happen; independent events leave each other’s probability unchanged.</figcaption>
+</figure>
+
 ## Tree diagrams and conditional probability
 
 A tree diagram multiplies along branches (for successive events) and adds across complete paths (for exclusive outcomes). Second-stage branches carry conditional probabilities, so they can differ from one first-stage branch to another.

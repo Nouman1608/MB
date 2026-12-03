@@ -40,6 +40,11 @@ These are condensed notes for section 1.1, *The nature of the economic problem* 
 
 Finite resources + unlimited wants → scarcity → choice → every choice means giving something up (the link to opportunity cost in section 1.3).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-the-nature-of-the-economic-problem--01-scarcity-and-choice.webp" width="900" height="614" alt="Flow diagram. Finite resources and unlimited wants lead to scarcity, which forces choice, and every choice means giving something up, the opportunity cost. Below, four decision makers and what is scarce for each: consumers have limited income and time, workers have limited time, skills and energy, producers have limited land, labour, capital and finance, and governments have limited tax revenue and borrowing." loading="lazy">
+  <figcaption>Finite resources and unlimited wants create scarcity, which forces choice.</figcaption>
+</figure>
+
 ## Why each side of the problem holds
 
 **Resources are finite because:**

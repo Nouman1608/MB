@@ -54,6 +54,11 @@ Condensed notes for syllabus section 6.1, Automated systems: how sensors, microp
 | 4 | Actuator | Carries out the action |
 | 5 | Sensor | Measures the effect and the loop repeats |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-automated-systems--01-control-loop.webp" width="900" height="540" alt="A loop diagram. A sensor sends a reading to the microprocessor, which compares it with the stored value and sends a signal to the actuator if action is needed. The actuator carries out the action. A dashed arrow returns from the actuator to the sensor, showing that the sensor measures the effect and the loop repeats." loading="lazy">
+  <figcaption>An automated system works in a loop: sense, process, act, then sense again.</figcaption>
+</figure>
+
 ## Scenario bank
 
 | Scenario | Sensor | Actuator |

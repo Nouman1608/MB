@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 677" width="900" height="677" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="677" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">When concepts pull in different directions</text>
+
+<rect x="40" y="105" width="150" height="56" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="115" y="140" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Prudence</text>
+<circle cx="215" cy="133" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="215" y="138" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">v</text>
+<rect x="240" y="105" width="150" height="56" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="315" y="140" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Accruals</text>
+<line x1="396" y1="133" x2="424" y2="133" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="436" y="127" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Where doubt about future revenue is serious, prudence</text><text x="436" y="148" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">usually wins and the cost is expensed.</text>
+<rect x="40" y="187" width="150" height="56" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="115" y="222" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Prudence</text>
+<circle cx="215" cy="215" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="215" y="220" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">v</text>
+<rect x="240" y="187" width="150" height="56" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="315" y="222" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Consistency</text>
+<line x1="396" y1="215" x2="424" y2="215" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="436" y="209" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">A change of policy is acceptable if it gives a more</text><text x="436" y="230" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">appropriate view and its effect is disclosed.</text>
+<rect x="40" y="269" width="150" height="56" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="115" y="304" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Historic cost</text>
+<circle cx="215" cy="297" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="215" y="302" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">v</text>
+<rect x="240" y="269" width="150" height="56" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="315" y="304" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Relevance</text>
+<line x1="396" y1="297" x2="424" y2="297" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="436" y="291" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Land at its original cost is objective but may be far</text><text x="436" y="312" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">below today’s value, so less useful to a lender.</text>
+<rect x="40" y="351" width="150" height="56" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="115" y="386" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Prudence</text>
+<circle cx="215" cy="379" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="215" y="384" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">v</text>
+<rect x="240" y="351" width="150" height="56" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="315" y="386" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Neutrality</text>
+<line x1="396" y1="379" x2="424" y2="379" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="436" y="373" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Prudence does not allow deliberate understatement;</text><text x="436" y="394" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">excessive allowances mislead as much as overstatement.</text>
+<rect x="40" y="433" width="150" height="56" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="115" y="468" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Materiality</text>
+<circle cx="215" cy="461" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="215" y="466" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">v</text>
+<rect x="240" y="433" width="150" height="56" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="315" y="468" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Completeness</text>
+<line x1="396" y1="461" x2="424" y2="461" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="436" y="455" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Expensing small items keeps records simple, but some</text><text x="436" y="476" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">long-lasting items are not shown as assets.</text>
+<rect x="40" y="520" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Explaining the tension between two concepts is good analysis.</text><text x="60" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Prudence is not permission to understate profit.</text><text x="60" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Consistency does not forbid a justified, disclosed change.</text>
+</svg>

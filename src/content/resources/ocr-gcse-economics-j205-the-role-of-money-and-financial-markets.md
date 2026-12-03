@@ -68,6 +68,11 @@ The financial sector is the set of institutions that handle money for others. Fo
 
 **Insurance companies** pool risk. Suppose 10,000 households each pay a £150 home insurance premium, a pool of £1.5 million. If about 100 of them make a claim of £12,000 on average, the insurer pays out £1.2 million and keeps the rest for its costs and profit. No single household could afford to rebuild alone, but together they can.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-the-role-of-money-and-financial-markets--01-four-jobs.webp" width="900" height="527" alt="Table of the four jobs of the financial sector: payments, linking savers and borrowers, funding big purchases and sharing risk, each with what it does and the main institution, plus a note that a building society is owned by its members." loading="lazy">
+  <figcaption>The financial sector handles payments, links savers and borrowers, funds big purchases and shares risk.</figcaption>
+</figure>
+
 ## How different interest rates affect saving, borrowing and investment
 
 The interest rate is the reward for saving and the price of borrowing. There is never one rate: savings rates are below loan rates, a mortgage secured on a house is usually cheaper than an unsecured credit card, and a fixed rate stays the same for an agreed period while a variable rate moves with the central bank's rate.

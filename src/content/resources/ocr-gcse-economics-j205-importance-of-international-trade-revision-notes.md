@@ -82,6 +82,11 @@ Ten workers each, split 5/5 with no trade: total **40 food and 40 machines**. Sp
 | Customs union | Removed | Common | No |
 | Single market | Removed | Common | Yes |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-importance-of-international-trade--01-levels-of-agreement.webp" width="900" height="435" alt="Table comparing a free trade agreement, a customs union and a single market on barriers between members, external tariff, and shared rules with free movement." loading="lazy">
+  <figcaption>A customs union adds a common external tariff, and a single market adds shared rules and free movement.</figcaption>
+</figure>
+
 ## The EU and the UK: facts to know
 
 - The EU has **27** member countries.

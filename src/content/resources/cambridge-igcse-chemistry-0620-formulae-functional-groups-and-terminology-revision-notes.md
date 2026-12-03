@@ -67,6 +67,11 @@ Condensed for revision. For the full explanation and worked examples, use the [f
 
 **Functional group:** an atom or group of atoms that determines the chemical properties of a homologous series.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-formulae-functional-groups-and-terminology--01-general-formulae-and-groups.webp" width="900" height="580" alt="A table of homologous series. Alkanes: CnH2n+2, check C2H6 ethane. Alkenes: CnH2n, functional group C=C, check C2H4 ethene. Alcohols: CnH2n+1OH, functional group –OH, check C2H5OH ethanol. Carboxylic acids: CnH2n+1COOH, functional group –COOH, check C2H5COOH propanoic acid, which has 3 carbons because the total is n plus 1. Hydrogen equals 2C plus 2 for an alkane and 2C for an alkene." loading="lazy">
+  <figcaption>General formulae and functional groups of the series in 11.1, with the n = 2 check.</figcaption>
+</figure>
+
 ## Homologous series
 
 **Core definition:** a family of similar compounds with similar chemical properties due to the presence of the same functional group.

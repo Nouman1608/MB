@@ -39,6 +39,11 @@ Use the process to locate a failure:
 - Not read, not trusted, overloaded: a **receiver** problem.
 - Nobody checked: a **feedback** problem.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-business-communication--01-process-and-failure.webp" width="900" height="516" alt="A six-step flow: sender, message, method, channel, receiver and feedback. Each step is paired with its typical failure: badly worded message, wrong medium, delayed or changed on the way, not read or trusted or overloaded, and nobody checked. Anything that distorts the message is noise." loading="lazy">
+  <figcaption>Locate a communication failure by finding which step of the process broke down.</figcaption>
+</figure>
+
 ## 7.2.1 When communication is essential
 
 Justify each with the cost of failure:

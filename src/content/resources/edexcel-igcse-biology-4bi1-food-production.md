@@ -80,6 +80,11 @@ net gain = 1920 − 600 = £1320
 
 The grower gains £1320 per season, so the extra investment is worth it. Always compare the extra income with the extra cost.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-food-production--01-glasshouse-cost.webp" width="900" height="640" alt="Bars comparing 3.2 kg and 4.8 kg of tomatoes per plant, and extra income of 1920 pounds, extra cost of 600 pounds and net gain of 1320 pounds." loading="lazy">
+  <figcaption>The glasshouse worked example: extra yield, extra income and net gain.</figcaption>
+</figure>
+
 ## 5.3 Fertiliser
 
 Crops take minerals from the soil. When a crop is harvested, the minerals in it are removed, so soil becomes less fertile. A **fertiliser** is a substance added to soil to supply the minerals plants need.
@@ -154,6 +159,11 @@ percentage increase = (20 − 8) ÷ 8 × 100 = 150%
 
 The rate rises to a peak at 35 °C, because enzymes work faster, then drops at 45 °C because the enzymes begin to denature. The peak lies near 35 °C, but with only four temperatures the exact optimum is not shown.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-food-production--02-yeast-bubbles.webp" width="900" height="642" alt="Bar chart of yeast bubbles per minute: 8 at 15 degrees, 20 at 25, 46 at 35 and 12 at 45." loading="lazy">
+  <figcaption>Bubbles per minute for yeast at four temperatures, peaking near 35 °C.</figcaption>
+</figure>
+
 ## 5.7 Bacteria and yoghurt
 
 Yoghurt is made from milk by the bacterium *Lactobacillus*.
@@ -165,6 +175,11 @@ Yoghurt is made from milk by the bacterium *Lactobacillus*.
 5. The lactic acid lowers the pH, which makes the milk proteins clump together (curdle), so the milk thickens and tastes sour. The low pH also stops the growth of many other bacteria.
 
 Heating before adding the bacteria ensures that only the wanted bacteria grow. The warm temperature gives the bacterial enzymes a good rate.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-food-production--03-yoghurt-steps.webp" width="900" height="642" alt="Six-step flow from heating milk to adding Lactobacillus, lactic acid lowering the pH and the milk thickening into yoghurt." loading="lazy">
+  <figcaption>How Lactobacillus turns milk into yoghurt.</figcaption>
+</figure>
 
 ## 5.8 The industrial fermenter
 
@@ -189,6 +204,11 @@ A **fermenter** is a large vessel in which microorganisms are grown in large num
 ```
 
 The fast doubling shows why good conditions are important: nutrients and oxygen are used up quickly.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-food-production--04-fermenter.webp" width="900" height="642" alt="Diagram of an industrial fermenter with stirring paddles, sterile air inlet, cooling water jacket and labels for nutrients, pH and temperature." loading="lazy">
+  <figcaption>An industrial fermenter and why each condition is controlled.</figcaption>
+</figure>
 
 ## 5.9B Fish farming (Paper 2 only)
 

@@ -54,6 +54,11 @@ Condensed recall for **11.6 Alcohols**, Cambridge IGCSE Chemistry 0620 (2026–2
 
 After fermentation: filter off the yeast, then concentrate the ethanol by **fractional distillation**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-alcohols--01-two-routes-to-ethanol.webp" width="900" height="590" alt="Table comparing two routes to ethanol. Fermentation: aqueous glucose, 25 to 35 degrees Celsius, normal pressure, yeast catalyst, absence of oxygen, C6H12O6 gives 2C2H5OH plus 2CO2, by-product carbon dioxide. Ethene and steam: 300 degrees Celsius, 6000 kPa (60 atm), acid catalyst, C2H4 plus H2O gives C2H5OH, no by-product because addition gives one product." loading="lazy">
+  <figcaption>Fermentation and the catalytic addition of steam to ethene compared; both make ethanol.</figcaption>
+</figure>
+
 ## Combustion
 
 ```

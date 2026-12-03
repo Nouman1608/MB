@@ -63,6 +63,11 @@ Notes: machinery is depreciated at 20% a year by the reducing balance method; ve
 
 Check each row: 21,600 + 7,680 = 29,280, and 18,000 + 9,000 = 27,000. The commonest Paper 2 slip is to take 20% of 60,000 for the machinery. That gives 12,000, which is the right answer only in the first year of a reducing balance asset.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-depreciation-4ac1-eop--01-depreciation-reminders.webp" width="900" height="624" alt="Three depreciation calculations. Reducing balance at 25 percent: machinery cost 50,000, provision 18,000, carrying value 32,000; charge 25 percent of 32,000 is 8,000; new provision 26,000; new carrying value 24,000. Disposal: cost 15,000, depreciation to date 9,600, carrying value 5,400, sold for 6,100, so profit on disposal of 700. Part-year policy: a machine costing 9,600 bought on 1 May with a 31 December year end owned 8 months, charge 9,600 times 10 percent times 8 over 12 is 640." loading="lazy">
+  <figcaption>Reducing balance, disposal profit and a part-year charge in figures.</figcaption>
+</figure>
+
 ## 2. Explaining a cause for a named asset (5.2 a)
 
 A question may ask why one asset in the scenario loses value. Pick the cause that fits the asset and say what happens to it.

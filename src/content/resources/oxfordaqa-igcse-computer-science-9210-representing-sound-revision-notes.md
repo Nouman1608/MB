@@ -58,6 +58,11 @@ guide](/resources/oxfordaqa-igcse-computer-science-9210-representing-sound/).
 Example: 4 samples a second, 3 bits each. Amplitudes 3, 6, 7, 4, 1, 0, 2, 5 are stored as 011 110 111 100 001 000
 010 101, which is 8 × 3 = 24 bits.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-representing-sound--01-sampling-example.webp" width="900" height="612" alt="A sound wave is sampled at regular intervals and eight amplitudes are recorded on a scale of 0 to 7: 3, 6, 7, 4, 1, 0, 2 and 5. Each is stored as a 3-bit binary number: 011, 110, 111, 100, 001, 000, 010 and 101. The stored data is 8 samples times 3 bits, which is 24 bits for two seconds of sound at 4 samples a second. File size in bits is the sampling rate times the sample resolution times the seconds." loading="lazy">
+  <figcaption>Each sample is the amplitude at one point in time, rounded and stored as a binary number.</figcaption>
+</figure>
+
 ## Effect of the settings
 
 | Setting | Quality | File size |

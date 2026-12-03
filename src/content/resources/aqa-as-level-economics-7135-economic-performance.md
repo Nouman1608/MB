@@ -60,6 +60,11 @@ Actual 2,050, potential 2,000:  +50 / 2,000 = +2.5% (positive gap)
 
 **Shocks.** Demand-side shocks (a fall in export demand during a world recession) and supply-side shocks (a jump in world energy prices) both move domestic economic activity away from trend.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-economic-performance--01-output-gaps.webp" width="900" height="692" alt="Two groups of bars comparing potential and actual real GDP, with the vertical axis starting at 1,900. First group: potential 2,000 and actual 1,940, a negative output gap of minus 3 percent. Second group: potential 2,000 and actual 2,050, a positive output gap of plus 2.5 percent." loading="lazy">
+  <figcaption>A negative gap of −3% and a positive gap of +2.5% around potential output of 2,000.</figcaption>
+</figure>
+
 ## 3.2.3.2 Employment and unemployment
 
 **The two UK measures.**
@@ -84,6 +89,11 @@ The two can differ: some unemployed people do not claim benefits, and the benefi
 
 **The rest of the world** affects UK employment through exports (a recession abroad cuts jobs in exporting firms), through competition from imports, and through firms moving production abroad.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-economic-performance--02-types-of-unemployment.webp" width="900" height="697" alt="Four cards for types of unemployment. Seasonal: jobs that exist only at certain times of year, remedy diversifying local industries. Frictional: time spent moving between jobs, supply side, remedy better job information. Structural: decline of an industry or a skills or location mismatch, supply side, remedy retraining and help with moving. Cyclical: too little aggregate demand in a downturn, demand side, remedy raising aggregate demand." loading="lazy">
+  <figcaption>Each type of unemployment has its own cause and remedy.</figcaption>
+</figure>
+
 ## 3.2.3.3 Inflation and deflation
 
 - **Inflation**: a sustained rise in the general price level. **Deflation**: a falling price level. **Disinflation**: a falling rate of inflation, with prices still rising.
@@ -105,6 +115,11 @@ With GDP of 2,000 bn: -40 / 2,000 = -2.0% of GDP
 
 Influences named in the specification: **productivity, inflation, the exchange rate and economic activity in other countries**. Higher productivity and lower inflation than rivals make exports more competitive; a higher exchange rate makes exports dearer and imports cheaper; faster growth abroad raises demand for exports. You need only know that the current account is one part of the balance of payments, not the other parts.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-economic-performance--03-current-account.webp" width="900" height="622" alt="A waterfall chart of the current account in billions. Trade in goods is minus 60, trade in services is plus 45, primary income is minus 10 and secondary income is minus 15. The balance is minus 40 billion, a deficit." loading="lazy">
+  <figcaption>The four parts of the current account add up to a deficit of 40 bn.</figcaption>
+</figure>
+
 ## 3.2.3.5 Conflicts and output gaps
 
 The output gap links the objectives:
@@ -113,6 +128,11 @@ The output gap links the objectives:
 - **Positive gap**: resources are stretched, so unemployment is low, but wages and prices are pushed up, and strong demand draws in imports.
 
 Expanding AD to close a negative gap cuts unemployment but, as the gap closes, raises inflation and imports: the short-run conflicts. Policies to **reconcile** them include timing demand-side policy so the gap closes gradually, and using supply-side policies to raise potential output so that growth does not create a positive gap. In the long run, rising productivity lets growth, low unemployment and price stability coexist.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-economic-performance--04-output-gaps-and-conflicts.webp" width="900" height="567" alt="Two columns comparing output gaps. A negative output gap means spare capacity, unemployment above its normal level and weak inflationary pressure. A positive output gap means stretched resources, low unemployment, wages and prices pushed up and strong demand drawing in imports. An arrow shows that expanding aggregate demand closes the gap, lowering unemployment but raising inflation and imports." loading="lazy">
+  <figcaption>Closing a negative gap with higher demand helps unemployment but raises inflation and imports.</figcaption>
+</figure>
 
 ## Annotated model paragraph
 

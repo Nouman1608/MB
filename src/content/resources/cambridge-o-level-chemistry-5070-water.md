@@ -130,6 +130,11 @@ Two points are worth understanding rather than memorising.
 
 Each mark pairs a named stage with its purpose. Writing "the water is filtered and chlorinated to clean it" names two stages but gives no purpose, so it scores little.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-water--01-water-treatment-order.webp" width="900" height="736" alt="Flow chart of water treatment in order. River or reservoir, then sedimentation, where large insoluble solids settle out; then filtration through sand and gravel, which removes smaller insoluble particles; then carbon, which removes tastes and odours; then chlorination, which kills microbes; then the domestic supply. Filtration cannot remove dissolved substances, and chlorine kills microbes but does not remove them." loading="lazy">
+  <figcaption>Water treatment in order: sedimentation, filtration, carbon, chlorination.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Reversing the colour changes. Copper(II) sulfate goes **white to blue**; cobalt(II) chloride goes **blue to pink**. Using hydrated (already blue) copper(II) sulfate gives no change.

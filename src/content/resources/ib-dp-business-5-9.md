@@ -53,6 +53,11 @@ Analytics is often grouped by the question it answers: what happened (descriptiv
 
 **Big data** is usually described by its volume, the velocity at which it arrives and its variety (numbers, text, images, location). Ordinary spreadsheets cannot handle it, which is why big data relies on the critical infrastructures the guide names.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-5-9--01-data-to-decision-chain.webp" width="900" height="870" alt="Chain of five links from data to decisions: capture (sensors, tills, websites), storage (databases in data centres or the cloud), processing (analytics, data mining, artificial intelligence), presentation (dashboards and reports) and decision (by a manager or an automated system). Data are raw facts; information is processed data. A weakness in any link spoils the decision." loading="lazy">
+  <figcaption>Capture, storage, processing, presentation and decision: a weak link spoils the decision.</figcaption>
+</figure>
+
 ## Weighing cyber risk with numbers
 
 Cybercrime includes hacking, ransomware, phishing and data theft. Cybersecurity is the set of measures that protect systems: staff training, access controls, encryption, backups and monitoring. Managers often weigh security spending with expected values.

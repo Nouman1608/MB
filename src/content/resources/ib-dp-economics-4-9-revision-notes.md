@@ -77,6 +77,16 @@ These notes condense sub-topic **4.9 Barriers to economic growth and/or economic
 
 **Worked reminder.** Exports are 8.0 billion, with tea 70% (5.6 billion). Debt service is 2.0 billion, a ratio of 2.0 ÷ 8.0 × 100 = **25%**. Tea prices fall 30%: tea earnings 5.6 × 0.7 = 3.92, so exports fall to 6.32 billion and the debt service ratio rises to 2.0 ÷ 6.32 × 100 ≈ **31.6%**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-4-9--01-poverty-trap-cycle.webp" width="900" height="618" alt="A cycle of four boxes. Low income leads to low saving and low tax revenue, which leads to low investment in physical and human capital, then to low productivity, and back to low income." loading="lazy">
+  <figcaption>The poverty trap: low income, low saving and tax revenue, low investment, low productivity.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-4-9--02-household-poverty-trap-numbers.webp" width="900" height="688" alt="A Quorvia farming family earns 1,200 quors, spends 1,150 and saves 50. An irrigation pump costing 400 raises income by 250 a year. Saving 50 a year takes 8 years. A 20% loan costs 80 a year, leaving a gain of 170, but the bank refuses because the family has no registered land title to offer as collateral." loading="lazy">
+  <figcaption>Low income, a weak banking system and missing property rights together trap the household.</figcaption>
+</figure>
+
 ## Significance criteria
 
 1. **Scale:** how many people or how much output?
@@ -88,6 +98,11 @@ These notes condense sub-topic **4.9 Barriers to economic growth and/or economic
 A strong judgement often separates the **root** barrier (usually institutional) from the most **urgent** one (often debt or price exposure).
 
 **Sentence frame:** "The most significant barrier in [country] is [X], because it [causes Y and Z / affects most people]; however, [W] is more urgent in the short term because [data point]."
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-4-9--04-significance-criteria.webp" width="900" height="748" alt="Table of five criteria for judging the significance of barriers: scale, root or symptom, reversibility, vulnerability and time horizon, each with a question to ask and a Quorvia example." loading="lazy">
+  <figcaption>Five criteria for judging how significant a barrier is, with Quorvia examples.</figcaption>
+</figure>
 
 ## Exam traps
 

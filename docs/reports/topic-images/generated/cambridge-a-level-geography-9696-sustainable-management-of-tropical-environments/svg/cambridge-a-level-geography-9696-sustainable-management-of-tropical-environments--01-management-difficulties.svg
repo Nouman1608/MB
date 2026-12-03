@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 596" width="900" height="596" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="596" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Why management is difficult</text>
+
+<rect x="30" y="100" width="420" height="470" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<rect x="30" y="100" width="420" height="46" rx="12" fill="#2e6b62" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="240" y="131" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">Physical</text>
+<circle cx="56" cy="171" r="9" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="78" y="176" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Nutrients are in the biomass, so cleared</text><text x="78" y="197" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">soils lose fertility within a few years</text>
+<circle cx="56" cy="231" r="9" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="78" y="236" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Bare soils under heavy rain: leaching,</text><text x="78" y="257" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">erosion, laterite crusts</text>
+<circle cx="56" cy="291" r="9" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="78" y="296" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Secondary forest takes decades to regain</text><text x="78" y="317" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">structure</text>
+<circle cx="56" cy="351" r="9" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="78" y="356" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Rainfall varies, so safe stocking levels</text><text x="78" y="377" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">change from year to year</text>
+<circle cx="56" cy="411" r="9" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="78" y="416" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Balance depends on fire and grazing: too</text><text x="78" y="437" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">much or too little changes it</text>
+<circle cx="56" cy="528" r="9" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="74" y="534" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Rainforest</text>
+<circle cx="190" cy="528" r="9" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="208" y="534" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Savanna</text>
+<rect x="470" y="100" width="400" height="470" rx="12" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<rect x="470" y="100" width="400" height="46" rx="12" fill="#b5602e" stroke="#b5602e" stroke-width="2.5"/>
+<text x="670" y="131" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">Human</text>
+<circle cx="494" cy="171" r="5" fill="#b5602e"/>
+<text x="512" y="176" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Poverty makes short-term use rational</text>
+<circle cx="494" cy="210" r="5" fill="#b5602e"/>
+<text x="512" y="215" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Insecure land rights discourage long-term</text><text x="512" y="236" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">care</text>
+<circle cx="494" cy="270" r="5" fill="#b5602e"/>
+<text x="512" y="275" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Global demand rewards conversion</text>
+<circle cx="494" cy="309" r="5" fill="#b5602e"/>
+<text x="512" y="314" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Remote areas are hard to police</text>
+<circle cx="494" cy="348" r="5" fill="#b5602e"/>
+<text x="512" y="353" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Interests conflict: governments,</text><text x="512" y="374" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">companies, farmers, indigenous peoples,</text><text x="512" y="395" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">conservationists</text>
+<circle cx="494" cy="429" r="5" fill="#b5602e"/>
+<text x="512" y="434" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Wildlife damages crops and livestock</text>
+</svg>

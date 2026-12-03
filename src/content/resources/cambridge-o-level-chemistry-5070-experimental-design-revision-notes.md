@@ -92,6 +92,11 @@ residue      filtrate
 
 The same experiment produces two different residues. "Residue" describes what stays behind in a process, not one particular substance.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-experimental-design--01-residue-and-filtrate-flow.webp" width="900" height="710" alt="Flow chart. A mixture of salt, sand and water, stirred, is filtered. The residue is the sand that stays on the filter. The filtrate is the salt solution, in which the solute is salt and the solvent is water. Evaporating the filtrate leaves a second residue, the salt. The filtrate goes through; the residue remains. The same experiment produces two different residues." loading="lazy">
+  <figcaption>Filtering salt, sand and water gives a sand residue and a salt-solution filtrate; evaporating that leaves a salt residue.</figcaption>
+</figure>
+
 ## Key terms beyond the definitions
 
 | Term | Meaning |

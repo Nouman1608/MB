@@ -90,6 +90,11 @@ at c:  x = x₁ + (c − c₁)/(c₂ − c₁) × (x₂ − x₁)
 
 **Worked reminder.** At 30 minutes, Group A's percentage graph reads 60% and Group B's reads 40%. So 60% of A but only 40% of B took 30 minutes or less: Group B tended to take longer.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-cumulative-frequency-graphical-form--01-two-polygons.webp" width="900" height="728" alt="Two cumulative percentage polygons on one grid, lifetime in hours from 200 to 1200 against cumulative percentage failed. Factory X passes through 10 percent at 400 hours, 35 at 600, 70 at 800, 95 at 1000 and 100 at 1200. Factory Y passes through 5, 20, 50, 85 and 100 at the same times. Guide lines at 700 hours read 52.5 percent for X and 35 percent for Y, so Y is to the right of X." loading="lazy">
+  <figcaption>At 700 hours 52.5% of Factory X bulbs but only 35% of Factory Y bulbs have failed, so Y lasts longer.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Plotting at midpoints.

@@ -55,6 +55,11 @@ Condensed notes for AQA A-level Biology (7402) section **3.7.3 Evolution may lea
 
 Classic stabilising example: human birth mass.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-evolution-may-lead-to-speciation--01-types-of-selection.webp" width="900" height="664" alt="Three small graphs of number of individuals against phenotype, each with a dashed curve before selection and a solid curve after. Stabilising selection, in a stable environment, selects against the extremes and gives a narrower peak with the same centre. Directional selection, in a changing environment, favours one extreme and the peak shifts sideways. Disruptive selection, with two or more niches, favours both extremes and gives two peaks." loading="lazy">
+  <figcaption>Stabilising: narrower peak, same centre. Directional: peak shifts. Disruptive: two peaks.</figcaption>
+</figure>
+
 ## Genetic drift
 
 - Change in allele frequency by **chance**, not advantage.

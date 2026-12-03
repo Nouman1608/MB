@@ -65,6 +65,11 @@ All five channels reduce **total demand**. With less spending, firms face less p
 
 These two cases show why higher rates reduce both consumer spending and investment.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-monetary-policy--01-five-channels.webp" width="900" height="738" alt="Diagram: a rise in Bank Rate works through five channels (borrowing, saving, business investment, confidence and house prices, and the exchange rate). All reduce total demand, so demand-pull inflation slows." loading="lazy">
+  <figcaption>A higher Bank Rate works through five channels; each one reduces total demand and so slows demand-pull inflation.</figcaption>
+</figure>
+
 ## Who gains and who loses from higher interest rates
 
 | Group | Effect of a rise |

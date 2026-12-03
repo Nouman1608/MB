@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 556" width="900" height="556" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="556" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Driving factors of globalisation</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Exam habit: factor, then "so", then the effect on integration</text>
+<rect x="20" y="100" width="270" height="44.5" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="155" y="128" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Driving factor</text>
+<rect x="298" y="100" width="570" height="44.5" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="583" y="128" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">So: how it increases integration</text>
+<rect x="20" y="152.5" width="270" height="62.24000000000001" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="32" y="177.3" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Cheaper, faster transport</text>
+<rect x="298" y="152.5" width="570" height="62.24000000000001" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="310" y="177.3" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Moving goods costs less, so producing far from the customer</text>
+<text x="310" y="198.42000000000002" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">becomes profitable</text>
+<rect x="20" y="222.74" width="270" height="62.24000000000001" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="32" y="247.54000000000002" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Information and</text>
+<text x="32" y="268.66" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">communication technology</text>
+<rect x="298" y="222.74" width="570" height="62.24000000000001" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="310" y="247.54000000000002" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Firms manage suppliers worldwide, sell online and offshore</text>
+<text x="310" y="268.66" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">services</text>
+<rect x="20" y="292.98" width="270" height="41.120000000000005" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="32" y="317.78000000000003" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Trade liberalisation</text>
+<rect x="298" y="292.98" width="570" height="41.120000000000005" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="310" y="317.78000000000003" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Fewer tariffs and quotas make trade cheaper</text>
+<rect x="20" y="342.1" width="270" height="62.24000000000001" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="32" y="366.90000000000003" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Multinational companies</text>
+<rect x="298" y="342.1" width="570" height="62.24000000000001" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="310" y="366.90000000000003" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Each stage of production placed where it is cheapest, spreading</text>
+<text x="310" y="388.02000000000004" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">capital and technology</text>
+<rect x="20" y="412.34000000000003" width="270" height="41.120000000000005" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="32" y="437.14000000000004" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Freer movement of capital</text>
+<rect x="298" y="412.34000000000003" width="570" height="41.120000000000005" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="310" y="437.14000000000004" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Fewer limits make it easier to invest abroad</text>
+<rect x="20" y="461.46000000000004" width="270" height="62.24000000000001" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="32" y="486.26000000000005" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Rising incomes in emerging</text>
+<text x="32" y="507.38000000000005" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">economies</text>
+<rect x="298" y="461.46000000000004" width="570" height="62.24000000000001" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="310" y="486.26000000000005" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">New markets and new suppliers</text>
+</svg>

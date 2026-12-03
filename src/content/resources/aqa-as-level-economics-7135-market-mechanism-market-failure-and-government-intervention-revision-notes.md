@@ -66,6 +66,16 @@ These notes condense **3.1.5 The market mechanism, market failure and government
 
 **3.1.5.9** Sources: inadequate information, conflicting objectives, administrative costs. Results: new distortions and unintended consequences.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-market-mechanism-market-failure-and-government-intervention--01-three-functions-of-prices.webp" width="900" height="577" alt="Three cards for the functions of prices, each with a sudden rise in demand for electric bicycles as the example. Signalling: price changes tell buyers and sellers conditions have changed, so rising prices show producers consumers want more bicycles. Incentive: higher prices raise potential profit, so firms expand output and new firms enter. Rationing: higher prices limit demand to the quantity available, so buyers who value bicycles less drop out." loading="lazy">
+  <figcaption>Prices signal, give incentives and ration: shown for a rise in demand for electric bicycles.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-market-mechanism-market-failure-and-government-intervention--04-public-goods.webp" width="900" height="682" alt="Flow chart showing that a pure public good is non-rival and non-excludable, which creates the free-rider problem because people can benefit without paying, so a private firm cannot raise enough revenue and the good is not provided, a complete market failure. A side panel explains quasi-public goods, where one characteristic weakens, such as a road with a toll or encrypted television broadcasting." loading="lazy">
+  <figcaption>Non-rival and non-excludable goods suffer the free-rider problem.</figcaption>
+</figure>
+
 ## Calculations to practise
 
 ```

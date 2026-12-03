@@ -66,6 +66,11 @@ A strong answer links an impact on organisms to a wider effect, for example oile
 - **Risk assessments** identify hazards before they cause harm, such as storm routes, corroding pipes or busy shipping lanes, and plan how to reduce them and respond if they occur.
 - **Regular maintenance** of platforms, pipelines, tankers and refineries finds corrosion, worn valves and weak joints before they fail.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-oil-pollution-5014-2027--01-prevention-and-minimising.webp" width="900" height="416" alt="Two columns. Prevention stops oil escaping: MARPOL, double-hulled tankers, risk assessments, regular maintenance. Minimising impacts reduces damage after a spill: improved navigation systems, booms and sorbents, detergent sprays, skimmers, controlled burning." loading="lazy">
+  <figcaption>Prevention stops oil escaping; minimising impacts reduces the damage after a spill.</figcaption>
+</figure>
+
 ## Minimising the impacts of oil spills
 
 These strategies reduce the damage once oil is escaping, or reduce the chance of a ship causing a spill on a dangerous route.

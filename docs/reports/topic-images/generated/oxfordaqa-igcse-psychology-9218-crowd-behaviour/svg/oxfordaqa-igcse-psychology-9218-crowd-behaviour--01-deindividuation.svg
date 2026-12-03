@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 472" width="900" height="472" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="472" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Deindividuation in a crowd</text>
+
+<rect x="50" y="120" width="250" height="60" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="175" y="146" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Anonymity</text>
+<text x="175" y="166" font-size="12" font-weight="400" fill="#4a5568" text-anchor="middle">masks, uniforms, darkness, crowd</text>
+<rect x="50" y="200" width="250" height="60" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="175" y="226" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">High arousal</text>
+<text x="175" y="246" font-size="12" font-weight="400" fill="#4a5568" text-anchor="middle">noise, excitement, alcohol</text>
+<rect x="350" y="140" width="200" height="100" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="450" y="175" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Deindividuation</text>
+<text x="450" y="197" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">loss of self-awareness</text>
+<text x="450" y="215" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle">and personal responsibility</text>
+<line x1="302" y1="150" x2="348" y2="175" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="302" y1="230" x2="348" y2="205" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="600" y="120" width="250" height="70" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="725" y="146" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Antisocial norms</text>
+<text x="725" y="168" font-size="12" font-weight="400" fill="#4a5568" text-anchor="middle">Zimbardo: hooded students gave</text>
+<text x="725" y="183" font-size="12" font-weight="400" fill="#4a5568" text-anchor="middle">shocks for about twice as long</text>
+<rect x="600" y="210" width="250" height="70" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="725" y="236" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Prosocial norms</text>
+<text x="725" y="258" font-size="12" font-weight="400" fill="#4a5568" text-anchor="middle">Johnson and Downing: nurse-like</text>
+<text x="725" y="273" font-size="12" font-weight="400" fill="#4a5568" text-anchor="middle">uniforms led to fewer shocks</text>
+<line x1="552" y1="175" x2="598" y2="155" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<line x1="552" y1="205" x2="598" y2="245" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="50" y="310" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="346" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Deindividuation makes people follow the norms of the situation or group.</text><text x="70" y="376" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Diener et al. (1976): anonymous trick-or-treaters in groups most often took extra sweets.</text><text x="70" y="406" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Mann (1981): baiting was more likely when crowds were large, in the dark and far away.</text>
+</svg>

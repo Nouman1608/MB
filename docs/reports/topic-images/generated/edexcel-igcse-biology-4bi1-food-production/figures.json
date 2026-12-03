@@ -1,0 +1,38 @@
+[
+ {
+  "file": "edexcel-igcse-biology-4bi1-food-production--01-glasshouse-cost.webp",
+  "width": 900,
+  "height": 640,
+  "after": "### Worked example 1: cost and benefit",
+  "alt": "Bars comparing 3.2 kg and 4.8 kg of tomatoes per plant, and extra income of 1920 pounds, extra cost of 600 pounds and net gain of 1320 pounds.",
+  "caption": "The glasshouse worked example: extra yield, extra income and net gain.",
+  "bytes": 86268
+ },
+ {
+  "file": "edexcel-igcse-biology-4bi1-food-production--02-yeast-bubbles.webp",
+  "width": 900,
+  "height": 642,
+  "after": "### Worked example 3: reading results",
+  "alt": "Bar chart of yeast bubbles per minute: 8 at 15 degrees, 20 at 25, 46 at 35 and 12 at 45.",
+  "caption": "Bubbles per minute for yeast at four temperatures, peaking near 35 °C.",
+  "bytes": 88590
+ },
+ {
+  "file": "edexcel-igcse-biology-4bi1-food-production--03-yoghurt-steps.webp",
+  "width": 900,
+  "height": 642,
+  "after": "## 5.7 Bacteria and yoghurt",
+  "alt": "Six-step flow from heating milk to adding Lactobacillus, lactic acid lowering the pH and the milk thickening into yoghurt.",
+  "caption": "How Lactobacillus turns milk into yoghurt.",
+  "bytes": 112006
+ },
+ {
+  "file": "edexcel-igcse-biology-4bi1-food-production--04-fermenter.webp",
+  "width": 900,
+  "height": 642,
+  "after": "## 5.8 The industrial fermenter",
+  "alt": "Diagram of an industrial fermenter with stirring paddles, sterile air inlet, cooling water jacket and labels for nutrients, pH and temperature.",
+  "caption": "An industrial fermenter and why each condition is controlled.",
+  "bytes": 110132
+ }
+]

@@ -79,6 +79,11 @@ Formula: defect rate (%) = faulty items / total items x 100.
 
 Example: 3% of 180,000 units faulty = 5,400; at $18 each, the cost is $97,200 a year.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-the-concept-of-quality--01-cost-of-defects.webp" width="900" height="652" alt="A factory makes 180,000 units a year with a 3% defect rate. That is 3 faulty units in every 100, or 5,400 faulty units. At $18 each, the cost is $97,200 a year." loading="lazy">
+  <figcaption>Work from the defect rate to the number of faulty units and then to the cost.</figcaption>
+</figure>
+
 ## TQM
 
 - **Everyone** is responsible for quality, in every department.

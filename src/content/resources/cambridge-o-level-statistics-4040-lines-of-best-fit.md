@@ -88,6 +88,11 @@ Check through the overall mean point: x̄ = 55 ÷ 10 = 5.5 and ȳ = 310 ÷ 10 = 
 
 Two errors are common here. Splitting the data in the order given, before sorting by x, gives the wrong halves. Finding the mean of the y values of each half but the median of the x values mixes measures.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-lines-of-best-fit--01-semi-averages.webp" width="900" height="728" alt="A scatter diagram of hours of typing practice against errors for ten students, with a falling line of best fit y equals 50.36 minus 3.52x. The lower half of the data has mean point (3, 39.8) and the upper half has mean point (8, 22.2); the line joins them and passes through the overall mean point (5.5, 31)." loading="lazy">
+  <figcaption>Semi-averages: the line joins (3, 39.8) and (8, 22.2) and passes through the overall mean point (5.5, 31).</figcaption>
+</figure>
+
 ## Deriving y = mx + c from a drawn line
 
 When a line has already been drawn, read two points **on the line**, far apart, preferably where the line crosses grid lines exactly. Use the line, not data points, because data points rarely lie on it.

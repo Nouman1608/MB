@@ -79,6 +79,11 @@ A block contains:
 
 Blocks are linked **in order** into a chain. A new block is always added at the **end**. **Copies** of the chain are held on **many computers**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-digital-currency--01-blockchain-links.webp" width="900" height="534" alt="Three blocks in a row. Each block holds transactions, a time stamp, its own hash and the hash of the previous block. An arrow shows each block hash being stored in the next block. If an old block is altered, its hash changes and no longer matches the hash stored in the next block, so the change is detected, and other copies still hold the original." loading="lazy">
+  <figcaption>Each block stores the hash of the block before it, so changing an old block breaks the chain.</figcaption>
+</figure>
+
 ## Why the records cannot be altered
 
 1. Change any data in an old block.

@@ -41,6 +41,11 @@ Marking points: **chemical reactions**; **all living cells** (including plants, 
 | Site | Cells | Lungs and thorax |
 | Result | Energy released | Oxygen supplied; carbon dioxide removed |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-respiration--01-not-breathing.webp" width="900" height="457" alt="A box says do not confuse, the two words do not mean the same thing. Two arrows lead to two boxes. Respiration: chemical reactions, in the cells, that release energy from glucose. Breathing: movement of air into and out of the lungs, in the lungs and chest, which brings in oxygen and removes carbon dioxide." loading="lazy">
+  <figcaption>Respiration happens in cells; breathing is the movement of air in the lungs.</figcaption>
+</figure>
+
 ## Uses of energy
 
 | Use | Example |

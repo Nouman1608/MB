@@ -64,6 +64,11 @@ bronchioles, alveoli.
 
 **Answer order**: muscles → volume → pressure → air movement.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-breathing--01-inhale-exhale-chain.webp" width="900" height="682" alt="Two columns of five linked boxes: inhaling (muscles contract, thorax volume increases, pressure falls, air enters) and exhaling (muscles relax, volume decreases, pressure rises, air leaves)." loading="lazy">
+  <figcaption>The order for describing breathing: muscles, volume, pressure, air movement.</figcaption>
+</figure>
+
 ## The bell-jar model
 
 | Model part | Represents |
@@ -78,6 +83,11 @@ bronchioles, alveoli.
 - **Limits**: rigid jar cannot model rib movement; sheet is pulled from outside, not contracted; no alveoli or
   gas exchange.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-breathing--02-bell-jar.webp" width="900" height="647" alt="Schematic bell jar with a Y-shaped tube, two balloons and a rubber sheet pulled down, labelled as thorax, trachea and bronchi, lungs and diaphragm." loading="lazy">
+  <figcaption>The bell-jar model and what each part represents.</figcaption>
+</figure>
+
 ## Alveoli
 
 - **Very large surface area** (very many tiny sacs).
@@ -88,6 +98,11 @@ bronchioles, alveoli.
 
 Worked reminder: many small spheres have far more surface area than one large sphere of the same total volume;
 1000 spheres of radius 0.1 cm have 10 times the area of one sphere of radius 1 cm.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-breathing--03-alveoli-surface-area.webp" width="900" height="648" alt="One sphere of radius 1 cm beside 1000 spheres of radius 0.1 cm with the same total volume, and bars showing surface areas of 12.6 and 126 square centimetres." loading="lazy">
+  <figcaption>Many small sacs give about ten times the surface area (the lesson’s worked example).</figcaption>
+</figure>
 
 ## Inhaled and exhaled air (typical approximate values)
 
@@ -107,6 +122,11 @@ minute**.
 |---|---|
 | Negative pressure | Lowers the pressure around the chest, so air is **drawn** into the lungs |
 | Positive pressure | **Forces** air into the lungs at above atmospheric pressure |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-breathing--04-ventilators.webp" width="900" height="662" alt="Comparison of negative and positive pressure ventilators: what each does, where the pressure changes and whether it resembles normal breathing." loading="lazy">
+  <figcaption>Negative and positive pressure ventilators compared.</figcaption>
+</figure>
 
 ## Model answers to learn
 

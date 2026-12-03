@@ -69,6 +69,11 @@ East coasts at the same latitudes are wetter because onshore trades bring moist 
 - **Rain shadow:** rain on the windward side; descending air warms and dries on the lee.
 - **Continentality:** moisture lost before air reaches the interior.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-hot-arid-and-semi-arid-climates--01-rain-shadow-causes.webp" width="900" height="597" alt="Cross-section of a rain shadow: moist air rises over mountains and rain falls on the windward side, then descending air warms and dries on the lee side, giving a rain shadow desert. Below, three other causes of aridity: pressure and winds, where sinking air warms and dries and an inversion caps convection; cold currents, where stable cool air gives fog not rain; and continentality, where moisture is lost before air reaches the interior." loading="lazy">
+  <figcaption>Rain shadow, plus the other causes of aridity in one line each.</figcaption>
+</figure>
+
 ## Temperature and rainfall variation
 
 - **Diurnal range** often above 20°C in air, more at the surface: clear skies, little latent heat use by day, free longwave loss by night.

@@ -81,6 +81,11 @@ Time and cost · inaccurate forecasts · rigidity (missed opportunities) · budg
 - Profit variance = sum of revenue and cost variances (F adds, A subtracts).
 - Always label F or A.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-budgets--01-variance-rules.webp" width="900" height="539" alt="A table of variance rules. Revenue above budget or costs below budget are favourable and raise profit. Revenue below budget or costs above budget are adverse and lower profit. The profit variance is the sum of the revenue and cost variances, and every variance must be labelled F or A." loading="lazy">
+  <figcaption>Revenue above budget and costs below budget are favourable; the opposite is adverse.</figcaption>
+</figure>
+
 ## Worked reminder: a variance table
 
 A shop budgets revenue $40 000, stock $22 000 and wages $9 000. Actual: revenue $38 500, stock $21 200, wages $9 400.

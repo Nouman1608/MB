@@ -51,6 +51,11 @@ It works because of three facts:
 
 In natural selection, the environment decides which organisms survive and reproduce. In selective breeding, **humans decide**. The characteristics chosen are those useful to humans, and not necessarily those that help the organism survive in the wild.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-selective-breeding--02-why-it-works.webp" width="900" height="642" alt="Variation, genes and breeding the best, then a comparison of natural selection decided by the environment and selective breeding decided by humans." loading="lazy">
+  <figcaption>Why selective breeding works, and who decides in natural selection and in selective breeding.</figcaption>
+</figure>
+
 ## The steps of selective breeding
 
 The same four steps apply to plants and animals.
@@ -73,6 +78,11 @@ Over time, the average value of the characteristic in the population shifts in t
 5. Repeat for many seasons. Eventually most plants have heavy ears and strong stems.
 
 Notice that the answer names the characteristic, the selection, the breeding and the repetition. Those four ideas earn the marks.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-selective-breeding--01-four-steps.webp" width="900" height="522" alt="Four steps: decide the characteristic, select parents, breed them, select the best offspring and repeat for many generations." loading="lazy">
+  <figcaption>The four steps of selective breeding, repeated over many generations.</figcaption>
+</figure>
 
 ## 5.10 Plants with desired characteristics
 
@@ -128,6 +138,11 @@ mean increase per generation = 960 ÷ 3 = 320 litres
 
 The herd's mean yield rose by 19.2% in three generations, an average of 320 litres per generation. Divide by the original value for a percentage change, and by the number of generations for the mean change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-selective-breeding--03-milk-yield.webp" width="900" height="642" alt="Bar chart of mean milk yield rising from 5000 litres to 5300, 5620 and 5960 litres over three generations." loading="lazy">
+  <figcaption>Mean milk yield over three generations: a 19.2% increase, 320 litres per generation on average.</figcaption>
+</figure>
+
 ## Advantages and disadvantages
 
 ### Advantages
@@ -154,6 +169,11 @@ The herd's mean yield rose by 19.2% in three generations, an average of 320 litr
 **Risk:** the plants are very similar genetically. If a new disease appears, and the variety is not resistant, all of the crop could be lost.
 
 **Conclusion:** the decision is good for yield in the short term but risky. Growing more than one variety, or keeping some variation, would reduce the risk.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-selective-breeding--04-pros-cons.webp" width="900" height="627" alt="Two columns listing the advantages and disadvantages of selective breeding, with an evaluation of growing one wheat variety." loading="lazy">
+  <figcaption>Advantages and disadvantages of selective breeding, with the one-variety wheat evaluation.</figcaption>
+</figure>
 
 ## Comparing selective breeding with natural selection
 

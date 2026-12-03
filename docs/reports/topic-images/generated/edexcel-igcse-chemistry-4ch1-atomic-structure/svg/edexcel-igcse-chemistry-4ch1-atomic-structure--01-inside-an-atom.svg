@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" width="900" height="590" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="590" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Inside an atom</text>
+
+<rect x="50" y="100" width="400" height="450" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="250" y="132" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Aluminium atom (mass number 27)</text>
+<circle cx="250" cy="314" r="60" fill="none" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="271" cy="258" r="5" fill="#2b5a9a"/><circle cx="229" cy="370" r="5" fill="#2b5a9a"/>
+<circle cx="250" cy="314" r="110" fill="none" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="316" cy="226" r="5" fill="#2b5a9a"/><circle cx="359" cy="298" r="5" fill="#2b5a9a"/><circle cx="338" cy="380" r="5" fill="#2b5a9a"/><circle cx="266" cy="423" r="5" fill="#2b5a9a"/><circle cx="184" cy="402" r="5" fill="#2b5a9a"/><circle cx="141" cy="330" r="5" fill="#2b5a9a"/><circle cx="162" cy="248" r="5" fill="#2b5a9a"/><circle cx="234" cy="205" r="5" fill="#2b5a9a"/>
+<circle cx="250" cy="314" r="160" fill="none" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="378" cy="218" r="5" fill="#2b5a9a"/><circle cx="269" cy="473" r="5" fill="#2b5a9a"/><circle cx="103" cy="251" r="5" fill="#2b5a9a"/>
+<circle cx="250" cy="314" r="36" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="250" y="312" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">13 p</text>
+<text x="250" y="332" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">14 n</text>
+<text x="250" y="508" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Nucleus: 13 protons and 14 neutrons</text>
+<text x="250" y="532" font-size="16" font-weight="400" fill="#2b5a9a" text-anchor="middle">Shells: 13 electrons, arranged 2,8,3</text>
+<text x="480" y="128" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Relative mass and relative charge</text>
+<rect x="480" y="146" width="370" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="494" y="173" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Particle</text>
+<text x="599" y="173" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Position</text>
+<text x="699" y="173" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Mass</text>
+<text x="784" y="173" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Charge</text>
+<rect x="480" y="192" width="370" height="42.4" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="494" y="220" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Proton</text>
+<text x="599" y="220" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Nucleus</text>
+<text x="699" y="220" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">1</text>
+<text x="784" y="220" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">+1</text>
+<rect x="480" y="240.4" width="370" height="42.4" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="494" y="268.4" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Neutron</text>
+<text x="599" y="268.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Nucleus</text>
+<text x="699" y="268.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">1</text>
+<text x="784" y="268.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">0</text>
+<rect x="480" y="288.8" width="370" height="42.4" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="494" y="316.8" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Electron</text>
+<text x="599" y="316.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Shells</text>
+<text x="699" y="316.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">1/1840</text>
+<text x="784" y="316.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">−1</text>
+<rect x="480" y="363.2" width="370" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="500" y="399.2" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Counting particles</text><text x="500" y="429.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">protons = atomic number</text><text x="500" y="459.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">neutrons = mass number − atomic number</text><text x="500" y="489.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">electrons = protons − ion charge</text>
+</svg>

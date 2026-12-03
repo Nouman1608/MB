@@ -40,6 +40,11 @@ A proof by contradiction of a statement S has four steps:
 
 The method works because a correct chain of reasoning cannot lead from a true statement to a false one. If the conclusion is impossible, the starting assumption must be false.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p4-proof--01-root-2-skeleton.webp" width="900" height="744" alt="Four steps of the proof that √2 is irrational: assume √2 = a/b in lowest terms; 2b² = a² so a is even, a = 2c; 4c² = 2b² so b² = 2c² and b is even; a and b share the factor 2, a contradiction, so √2 is irrational." loading="lazy">
+  <figcaption>The skeleton of the proof that √2 is irrational: assume √2 = a/b in lowest terms and reach a contradiction.</figcaption>
+</figure>
+
 ## Writing the negation
 
 Most lost marks in unfamiliar proofs come from step 1.

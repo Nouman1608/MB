@@ -45,6 +45,11 @@ Exam answers improve as soon as these are kept separate. "Phishing is a vulnerab
 "staff who have not been trained to recognise phishing are a vulnerability that a phishing email
 exploits" is precise.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a2-network-vulnerabilities--01-three-terms.webp" width="900" height="572" alt="Three linked cards: a vulnerability is a weakness that could be exploited (example: staff not trained to recognise phishing); a threat is something that could exploit it (example: a phishing email); a countermeasure removes the weakness or reduces the harm (example: user training)." loading="lazy">
+  <figcaption>A threat exploits a vulnerability; a countermeasure removes or reduces it.</figcaption>
+</figure>
+
 ## Vulnerabilities and the threats that exploit them
 
 ### Malware
@@ -130,6 +135,16 @@ be decrypted with the matching private key, so the public key can be shared open
 underlies HTTPS, uses asymmetric encryption and certificates to authenticate the server and agree a
 shared key, then uses fast symmetric encryption for the rest of the session.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a2-network-vulnerabilities--03-encryption.webp" width="900" height="602" alt="Symmetric encryption uses one shared key to encrypt and decrypt, which is fast but the key must be shared safely. Asymmetric encryption uses a public key to encrypt and the matching private key to decrypt. TLS uses asymmetric encryption and certificates to authenticate the server and agree a shared key, then fast symmetric encryption for the rest of the session." loading="lazy">
+  <figcaption>TLS uses asymmetric encryption to set up the session, then symmetric encryption to protect it.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a2-network-vulnerabilities--02-threat-countermeasure.webp" width="900" height="754" alt="Eight threat and countermeasure pairs: interception and man-in-the-middle with encryption; brute force and phishing with multi-factor authentication; worms and known flaws with patching; SQL injection with parameterised queries and validation; ransomware with offline backups; insider threats with least privilege; social engineering with user training; scanning and DoS with intrusion detection and prevention." loading="lazy">
+  <figcaption>Each countermeasure answers specific threats; combine several in layers.</figcaption>
+</figure>
+
 ## Defence in depth
 
 No single countermeasure is enough. A firewall does not stop a user who types their password into a
@@ -172,6 +187,11 @@ Because `'1'='1'` is always true, every row is returned. The countermeasure is a
 query**, in which the database receives the query structure and the user's input separately, so the
 input can only ever be treated as a value, never as SQL. Validating input (rejecting unexpected
 characters or lengths) adds a second layer.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a2-network-vulnerabilities--04-sql-injection.webp" width="900" height="642" alt="A login query is built by joining strings. Typing a normal name is treated as a value, but typing ' OR '1'='1 changes the query so the always-true condition returns every row. A parameterised query sends structure and input separately so input is only ever a value, and input validation adds a second layer." loading="lazy">
+  <figcaption>A parameterised query stops typed input from being treated as SQL.</figcaption>
+</figure>
 
 ## Common mistakes
 

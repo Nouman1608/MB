@@ -42,6 +42,11 @@ Net revenue − cost of sales                  = gross profit
 
 A **service business** has no cost of sales: fees + other income − expenses = profit for the year.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-accounting-9215-sole-trader-statements--01-where-items-go.webp" width="900" height="614" alt="Two columns showing where trial balance items go. Income statement: revenue less returns inwards at the top; cost of sales; other income such as discount, rent and commission received after gross profit; and expenses. Statement of financial position: non-current assets, current assets, current liabilities, then non-current liabilities and the capital section. Carriage inwards is in cost of sales, carriage outwards is an expense, discount allowed is an expense and discount received is income." loading="lazy">
+  <figcaption>Each trial balance item belongs in one place in the income statement or statement of financial position.</figcaption>
+</figure>
+
 ## Statement of financial position layout
 
 ```

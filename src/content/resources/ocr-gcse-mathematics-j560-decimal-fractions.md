@@ -70,6 +70,11 @@ Short division gives the decimal for any fraction. When a remainder repeats, the
 
 A dot is written over a single recurring digit; for a block, dots go over its first and last digits. In words, 4/7 is "0.571428 recurring". Dividing by 7 can produce at most six different non-zero remainders, so the block has at most six digits.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-decimal-fractions--01-terminating-recurring.webp" width="900" height="590" alt="Two panels. Left: simplify the fraction, then look at the prime factors of the denominator; only 2 and 5 means a terminating decimal, any other prime means a recurring decimal. Right: four steps to turn a recurring decimal into a fraction, for Higher tier only: let x equal the decimal, multiply by 10 to the power n where n is the block length, multiply again if non-repeating digits come first, then subtract and solve." loading="lazy">
+  <figcaption>A simplified fraction terminates only if its denominator has prime factors 2 and 5 alone. The four-step method turns a recurring decimal into a fraction (Higher tier).</figcaption>
+</figure>
+
 ## Recurring decimals to fractions (Higher tier only)
 
 Call the decimal x. Multiply by a power of 10 so that the recurring parts line up, then subtract.

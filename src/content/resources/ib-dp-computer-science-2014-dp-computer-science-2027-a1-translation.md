@@ -50,6 +50,11 @@ high-level (or assembly) code into a form the machine can execute.
 | Assembly language | `LDA price` (mnemonics) | Assembler |
 | Machine code | `10110100 ...` | Executed directly |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-translation--01-translation-levels.webp" width="900" height="602" alt="Three levels of code: a high-level language statement (total = price * quantity) translated by a compiler or interpreter, assembly language (LDA price) translated by an assembler, and machine code (binary) executed directly by the CPU. Notes beside it describe the benefits of high-level languages and the drawbacks of writing machine code." loading="lazy">
+  <figcaption>High-level and assembly code must be translated into machine code the CPU can execute.</figcaption>
+</figure>
+
 ## The three kinds of translator
 
 ### Compiler
@@ -95,6 +100,11 @@ corresponds to one machine-code instruction, so the translation is almost one-to
 | Needed to run the program | Only the executable | The interpreter and the source |
 | Source code protection | Good: only the executable is shared | Weak: source usually shared |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-translation--02-compiler-v-interpreter.webp" width="900" height="732" alt="Two flow diagrams. A compiler translates the whole source program once into an executable, which can then be run many times. An interpreter translates and executes the source one statement at a time on every run, repeating for the next statement, and produces no executable." loading="lazy">
+  <figcaption>A compiler translates once before running; an interpreter translates statement by statement every run.</figcaption>
+</figure>
+
 ## Bytecode, virtual machines and just-in-time compilation
 
 Modern languages often combine the two approaches.
@@ -111,6 +121,11 @@ that execute often, such as the body of a busy loop, and compiles those parts in
 code. Later executions use the fast native code. JIT gives some of the speed of compilation while
 keeping the portability of bytecode, at the cost of a slower start and extra memory use.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-translation--03-bytecode-jit.webp" width="900" height="622" alt="Flow from source code, compiled once to bytecode, run by a virtual machine on the real hardware. The virtual machine passes busy parts of the program to a JIT compiler, which produces native code for fast later runs. The same bytecode runs on any platform with a JVM." loading="lazy">
+  <figcaption>Source is compiled to bytecode, run by a virtual machine, and hot parts are JIT-compiled to native code.</figcaption>
+</figure>
+
 ## Worked example: why a loop exposes the difference
 
 A program contains a loop that runs 1,000,000 times with four statements in its body.
@@ -124,6 +139,11 @@ A program contains a loop that runs 1,000,000 times with four statements in its 
 
 This is why a compute-heavy simulation is usually compiled or JIT-compiled, while a short script that
 a teacher changes every lesson is comfortably interpreted.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-translation--04-loop-translations.webp" width="900" height="562" alt="Three cards for a loop of four statements run 1,000,000 times. An interpreter translates each statement every time, making 4,000,000 translations. A compiler translates the four statements once before the run. A JIT notices the loop is hot, compiles it, and the remaining iterations run as native code." loading="lazy">
+  <figcaption>An interpreter re-translates a loop body every iteration; a compiler translates it once.</figcaption>
+</figure>
 
 ## Worked example: an annotated model answer
 

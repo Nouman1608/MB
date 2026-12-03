@@ -104,6 +104,11 @@ Kinetic energy depends on v². For the same braking force, the braking distance 
 
 This is the physics behind statement b's note: for a given braking force, a greater speed gives a greater stopping distance. To stop a faster vehicle in the **same** distance, the braking force must be larger, which raises the risks of overheating and skidding.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-safety-in-public-transport--01-stopping-distance.webp" width="900" height="620" alt="Two bars compared. At speed v the thinking distance and the braking distance are each one unit long. At twice the speed the thinking distance is twice as long and the braking distance four times as long. The total of the two is the stopping distance." loading="lazy">
+  <figcaption>Doubling the speed doubles the thinking distance but makes the braking distance four times longer.</figcaption>
+</figure>
+
 ## Thinking distance and reaction time
 
 Thinking distance is the distance travelled during the driver's reaction time, before the brakes act. The vehicle is still at its original speed, so:

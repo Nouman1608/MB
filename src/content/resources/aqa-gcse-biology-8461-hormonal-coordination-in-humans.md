@@ -81,6 +81,11 @@ Person Q starts higher, keeps rising to 13.5 and is still 12.4 at 120 minutes: g
 the blood, consistent with diabetes. The data alone cannot show which type; you would need to know whether insulin
 is being produced.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-hormonal-coordination-in-humans--01-blood-glucose.webp" width="900" height="488" alt="Two columns of boxes joined by down arrows. When blood glucose is too high, the pancreas releases insulin, glucose moves from the blood into cells, and in liver and muscle cells excess glucose is converted to glycogen for storage. When blood glucose is too low, which is Higher tier only, the pancreas releases glucagon, glycogen is converted into glucose, and glucose is released into the blood." loading="lazy">
+  <figcaption>Insulin lowers high blood glucose; glucagon (Higher tier only) raises low blood glucose.</figcaption>
+</figure>
+
 ## 4.5.3.3 Water and nitrogen balance (Biology only)
 
 **Uncontrolled losses:** water leaves via the **lungs** when we breathe out; water, ions and urea are lost from the

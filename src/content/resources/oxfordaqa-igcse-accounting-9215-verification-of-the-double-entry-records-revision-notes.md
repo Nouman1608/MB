@@ -60,6 +60,11 @@ BANK RECONCILIATION STATEMENT
 
 Agreement supports the records. A difference proves there is an error (or, for the bank, a timing difference still to be explained).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-accounting-9215-verification-of-the-double-entry-records--01-four-techniques.webp" width="900" height="682" alt="Four rows showing what each verification technique compares. Trial balance: total of debit balances against total of credit balances. Receivables ledger control account: totals from the sales journal, cash book, sales returns journal and general journal against the total of customer balances. Payables ledger control account: totals from the purchases journal, cash book, purchases returns journal and general journal against the total of supplier balances. Bank reconciliation: the cash book bank columns against the bank statement." loading="lazy">
+  <figcaption>Each technique compares two independently produced records.</figcaption>
+</figure>
+
 ## What each one is good at
 
 | Technique | Strength | Limitation |

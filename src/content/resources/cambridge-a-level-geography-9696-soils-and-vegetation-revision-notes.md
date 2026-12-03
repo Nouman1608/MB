@@ -77,6 +77,11 @@ Condensed recall for **10.3 Soils and vegetation** (Cambridge 9696, Paper 3, Hot
 
 Irrigation without drainage raises the water table and speeds this up (Indus basin; Aral Sea region). Remedies: drainage, leaching, drip irrigation, salt-tolerant crops, lined canals.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-soils-and-vegetation--01-salinisation.webp" width="900" height="590" alt="Cross-section of desert soil above a water table. Capillary rise carries dissolved salts upward, water evaporates at the surface leaving a salt crust, and calcrete and gypcrete form lower down. Four numbered steps: evaporation exceeds precipitation so water moves upward; capillary rise carries dissolved salts; water evaporates at the surface leaving salts; salt crusts form and calcrete and gypcrete form lower down. Irrigation without drainage raises the water table and speeds this up." loading="lazy">
+  <figcaption>Salinisation in four steps: evaporation exceeds precipitation, so water and dissolved salts rise by capillary action and are left at the surface.</figcaption>
+</figure>
+
 ## Desertification recall
 
 - **Natural:** drought, rainfall variability, climate change, wind and storm erosion.

@@ -119,6 +119,11 @@ The DTM describes how birth and death rates change as a country develops.
 
 Death rates fall first because of better food, water, sanitation and medicine. Birth rates fall later as incomes rise, more women get education, more people move to cities and contraception becomes available.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-global-variations-economic-development--01-dtm-stages.webp" width="900" height="640" alt="Schematic Demographic Transition Model graph. Birth rate stays high through stages 1 and 2, then falls to low and very low. Death rate falls fast in stage 2, stays low in stages 3 and 4 and rises slightly in stage 5. Below each stage: growth and typical development." loading="lazy">
+  <figcaption>The DTM: stage by stage, with the lesson’s link to development (levels only, not real data).</figcaption>
+</figure>
+
 ## Causes of uneven development
 
 **Physical.** Climate extremes such as drought, hazards such as earthquakes and cyclones, a lack of natural resources, tropical diseases such as malaria, poor soils, and being landlocked (no sea port) can all hold back development.

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 577" width="900" height="577" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="577" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The three functions of prices</text>
+
+<rect x="30" y="100" width="270" height="320" rx="14" fill="#ffffff" stroke="#b5d3cf" stroke-width="2.5"/>
+<rect x="30" y="100" width="270" height="50" rx="14" fill="#dce9e7" stroke="#b5d3cf" stroke-width="2.5"/>
+<text x="165" y="134" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Signalling</text>
+<text x="48" y="182" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">What it does</text>
+<text x="48" y="208" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Price changes tell buyers and</text>
+<text x="48" y="230" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">sellers that conditions</text>
+<text x="48" y="252" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">have changed</text>
+<text x="48" y="300" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">A sudden rise in demand for</text>
+<text x="48" y="318" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">electric bicycles</text>
+<text x="48" y="346" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Rising prices show producers</text>
+<text x="48" y="368" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">that consumers want more</text>
+<text x="48" y="390" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">bicycles</text>
+<rect x="315" y="100" width="270" height="320" rx="14" fill="#ffffff" stroke="#d4b02e" stroke-width="2.5"/>
+<rect x="315" y="100" width="270" height="50" rx="14" fill="#f2e7b8" stroke="#d4b02e" stroke-width="2.5"/>
+<text x="450" y="134" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Incentive</text>
+<text x="333" y="182" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">What it does</text>
+<text x="333" y="208" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Higher prices raise potential</text>
+<text x="333" y="230" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">profit, encouraging more</text>
+<text x="333" y="252" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">supply</text>
+<text x="333" y="300" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">A sudden rise in demand for</text>
+<text x="333" y="318" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">electric bicycles</text>
+<text x="333" y="346" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Firms expand output and</text>
+<text x="333" y="368" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">new firms enter</text>
+<rect x="600" y="100" width="270" height="320" rx="14" fill="#ffffff" stroke="#b5d3cf" stroke-width="2.5"/>
+<rect x="600" y="100" width="270" height="50" rx="14" fill="#dce9e7" stroke="#b5d3cf" stroke-width="2.5"/>
+<text x="735" y="134" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Rationing</text>
+<text x="618" y="182" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">What it does</text>
+<text x="618" y="208" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Higher prices limit demand to</text>
+<text x="618" y="230" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">the quantity available</text>
+<text x="618" y="300" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">A sudden rise in demand for</text>
+<text x="618" y="318" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">electric bicycles</text>
+<text x="618" y="346" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Buyers who value bicycles</text>
+<text x="618" y="368" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">less drop out</text>
+<rect x="50" y="445" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="481" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Through these functions the price mechanism answers what to produce, how to produce</text><text x="70" y="511" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">and for whom, without central direction.</text>
+</svg>

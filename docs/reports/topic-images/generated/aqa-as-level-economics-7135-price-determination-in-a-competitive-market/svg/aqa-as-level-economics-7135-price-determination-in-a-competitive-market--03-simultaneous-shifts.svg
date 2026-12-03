@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 657" width="900" height="657" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="657" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Both curves shift at once</text>
+
+<text x="230" y="108" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Demand rises and supply rises</text>
+<text x="230" y="130" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Quantity rises; price uncertain</text>
+<line x1="40" y1="435" x2="410" y2="435" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="40" y1="435" x2="40" y2="155" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="406" y="475" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity</text><text x="26" y="143" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price</text>
+<path d="M40,190 L340,430" fill="none" stroke="#2b5a9a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M40,410 L340,170" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M110,190 L400,422" fill="none" stroke="#2e6b62" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M75,410 L375,170" fill="none" stroke="#8a6d0d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="40" y1="300" x2="177.5" y2="300" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="177.5" y1="300" x2="177.5" y2="435" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="40" y1="286" x2="230" y2="286" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="230" y1="286" x2="230" y2="435" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<circle cx="177.5" cy="300" r="8" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="230" cy="286" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="48" y="180" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">D0</text>
+<text x="118" y="180" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">D1</text>
+<text x="310" y="164" font-size="16" font-weight="700" fill="#b5602e" text-anchor="end">S0</text>
+<text x="383" y="175" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">S1</text>
+<text x="680" y="108" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Demand rises and supply falls</text>
+<text x="680" y="130" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Price rises; quantity uncertain</text>
+<line x1="490" y1="435" x2="860" y2="435" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="490" y1="435" x2="490" y2="155" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="856" y="475" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Quantity</text><text x="476" y="143" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price</text>
+<path d="M490,190 L790,430" fill="none" stroke="#2b5a9a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M490,410 L790,170" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M540,190 L840,430" fill="none" stroke="#2e6b62" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M490,386 L760,170" fill="none" stroke="#8a6d0d" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="490" y1="300" x2="627.5" y2="300" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="627.5" y1="300" x2="627.5" y2="435" stroke="#4a5568" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="490" y1="268" x2="637.5" y2="268" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="637.5" y1="268" x2="637.5" y2="435" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<circle cx="627.5" cy="300" r="8" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="637.5" cy="268" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="498" y="180" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">D0</text>
+<text x="548" y="180" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">D1</text>
+<text x="800" y="184" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">S0</text>
+<text x="750" y="164" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="end">S1</text>
+<rect x="50" y="495" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="531" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">One of price or quantity is certain; the other depends on the size of the shifts.</text><text x="70" y="561" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Left diagram drawn with the larger demand shift, so price rises; a larger supply shift would lower it.</text><text x="70" y="591" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">In a data question, use the figures to decide which shift was larger.</text>
+</svg>

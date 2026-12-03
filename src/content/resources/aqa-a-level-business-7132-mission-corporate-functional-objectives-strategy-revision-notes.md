@@ -56,6 +56,11 @@ Condensed notes on section **3.7.1 Mission, corporate objectives, functional obj
 
 Test of quality: each level must be consistent with the one above and with its neighbours.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-mission-corporate-functional-objectives-strategy--01-mission-to-tactics.webp" width="900" height="688" alt="The cascade from mission to tactics: mission (why we exist), corporate objectives (what we want overall), strategy (how, over years), functional objectives (what each department must achieve) and tactics (what we do this month)." loading="lazy">
+  <figcaption>The cascade from mission to tactics.</figcaption>
+</figure>
+
 ## Influences on mission
 
 | Influence | Effect |

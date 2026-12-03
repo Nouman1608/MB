@@ -38,6 +38,11 @@ These notes condense subtopic 8.3, Urban air pollution, from Topic 8 of IB DP En
 - SO₂ and NOx form sulfuric and nitric acids downwind: wet and dry acid deposition, a transboundary problem.
 - Evaluate controls against a guideline or baseline, and consider who pays and what is displaced.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-8-3--01-primary-secondary.webp" width="900" height="680" alt="Primary pollutants (PM, NOx, SO2, CO, VOCs) are emitted directly and, through reactions in the air, give secondary pollutants (tropospheric ozone, PANs, acids) formed in the air. A time-of-day line shows NO2 peaking at the morning and evening rush hours, ozone peaking in the early afternoon, and ozone falling in the evening when fresh NO removes it: NO plus O3 gives NO2 plus O2." loading="lazy">
+  <figcaption>Primary pollutants are emitted; secondary ones form in the air, and NO2 and ozone peak at different times of day.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

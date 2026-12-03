@@ -114,6 +114,11 @@ Mardale Joinery needs two apprentices trained to use a computer-controlled cutti
 
 The two methods cost almost the same: £3,000 against £3,020. The deciding factors are therefore not money. The supplier's trainers know the machine in detail and the apprentices are trained in 1 week instead of 4. On the other hand, the senior joiner can show how the machine is used on Mardale's own products. A reasonable judgement is off the job for the first two, after which they can train others on the job.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-training--01-on-off-the-job.webp" width="900" height="613" alt="A table comparing on-the-job and off-the-job training. On-the-job is at the workplace, low cost, the trainee does real work but the trainer's output falls, and it covers only skills the business already has. Off-the-job is away from the workplace, costs more, the trainee produces nothing while away, and it can bring in new skills." loading="lazy">
+  <figcaption>On-the-job and off-the-job training compared on where, examples, cost, output, relevance and new skills.</figcaption>
+</figure>
+
 ## Choosing a method for different businesses
 
 The specification asks you to evaluate which type suits different businesses. Use the case to decide.

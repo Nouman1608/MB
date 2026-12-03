@@ -41,6 +41,11 @@ Condensed notes for **3.1.8 Inorganic ions**, AQA AS and A-level Biology (7401/7
 | Na⁺ | Concentration gradient drives co-transport of glucose and amino acids | Absorption in the ileum (3.3.3); nerve impulses (3.6.2, A-level) |
 | PO₄³⁻ | Component of nucleotides and of ATP | DNA and RNA (3.1.5); ATP (3.1.6); phospholipids (3.1.3) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-inorganic-ions--01-four-ions.webp" width="900" height="760" alt="Four panels. Hydrogen ions determine pH and affect protein shape, with lower pH meaning higher hydrogen ion concentration. Iron ions are part of the haem group of haemoglobin and each haem binds one oxygen molecule. Sodium ions have a concentration gradient that drives co-transport of glucose and amino acids. Phosphate ions are a component of nucleotides and ATP, and phospholipids have a phosphate-containing head." loading="lazy">
+  <figcaption>Four ions, four roles: pH, oxygen binding in haemoglobin, co-transport and phosphate in nucleotides and ATP.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

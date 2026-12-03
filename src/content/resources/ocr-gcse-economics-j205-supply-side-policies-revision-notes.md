@@ -52,6 +52,11 @@ Recall notes for section 3.7 of OCR GCSE (9-1) Economics (J205, Version 2.0, Jun
 | Capital and technology | Infrastructure, research grants, tax relief for investment |
 | Incentives and markets | Lower income or corporation tax, less red tape, more competition |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-supply-side-policies--01-three-groups.webp" width="900" height="496" alt="Table of three groups of supply side policy: labour force, capital and technology, and incentives and markets, with examples of each, and a note that supply side policy shifts capacity in the long run while fiscal and monetary policy shift demand in the short run." loading="lazy">
+  <figcaption>Supply side policies aim to raise productive capacity through people, capital and technology, or incentives.</figcaption>
+</figure>
+
 ## Policy → objective
 
 | Objective | How supply side policy helps |

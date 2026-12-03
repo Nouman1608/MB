@@ -63,6 +63,11 @@ The three states and their transitions:
 
 There is no direct Blocked → Running transition: a process whose event has occurred must wait in the ready queue like any other.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-purposes-of-an-operating-system-os--01-process-states.webp" width="900" height="600" alt="Three process states. Ready moves to Running when the scheduler selects the process. Running moves back to Ready when the time slice ends (timer interrupt) or on pre-emption. Running moves to Blocked when the process requests I/O or waits for an event. Blocked moves to Ready when the event completes (interrupt). A process never moves from Blocked straight to Running." loading="lazy">
+  <figcaption>Ready, Running and Blocked: four transitions, and never Blocked to Running.</figcaption>
+</figure>
+
 ## Scheduling routines in action
 
 **Pre-emptive** routines can take the processor away from a running process (round robin, shortest remaining time). **Non-pre-emptive** routines let a process run until it finishes or blocks (first come first served, shortest job first).

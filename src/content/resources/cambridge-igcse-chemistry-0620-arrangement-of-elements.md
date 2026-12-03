@@ -75,6 +75,11 @@ Evidence for "metallic character" that you can quote:
 
 The change is gradual rather than sudden. Silicon, in the middle of the period, is a non-metal with a giant covalent structure.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-arrangement-of-elements--01-period-3-groups-and-ions.webp" width="900" height="560" alt="Period 3 elements with electronic configuration, group and usual ion: Na 2,8,1 Group I 1+; Mg 2,8,2 Group II 2+; Al 2,8,3 Group III 3+; Si 2,8,4 Group IV no usual ion; P 2,8,5 Group V 3-; S 2,8,6 Group VI 2-; Cl 2,8,7 Group VII 1-; Ar 2,8,8 Group VIII no usual ion. An arrow shows metal to non-metal from left to right." loading="lazy">
+  <figcaption>Period 3: the last number of the configuration is the group, and the ion charge follows from the group.</figcaption>
+</figure>
+
 ## Group number and ion charge
 
 Atoms lose or gain electrons to reach a full outer shell, like a noble gas. Elements on the left lose their few outer electrons; elements on the right gain the few they need.

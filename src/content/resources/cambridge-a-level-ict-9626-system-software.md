@@ -80,6 +80,11 @@ A company writes a stock-checking program in a high-level language. It must run 
 
 A full answer names the translator for each device and explains why, linking to the device's limitations.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-system-software--01-one-program-different-systems.webp" width="900" height="660" alt="Two methods. Interpreters: the same source code is distributed, and each system has its own interpreter that turns the source into that system's machine code as the program runs. Cross compilers: one source is kept; on the host system a cross compiler produces a separate executable for each target system, and the right executable is distributed to each." loading="lazy">
+  <figcaption>Interpreters distribute the same source code; cross compilers build a separate executable for each target system.</figcaption>
+</figure>
+
 ## Linkers
 
 Large programs are written as separate modules, often by different programmers, and they use ready-written **library routines** (for example for printing or maths). Each module is compiled to object code separately. A **linker** joins these object code files and the library routines into a **single executable**, connecting each call in one module to the routine it refers to in another.

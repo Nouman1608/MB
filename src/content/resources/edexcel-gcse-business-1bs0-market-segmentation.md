@@ -85,6 +85,11 @@ Students and young professionals have the same number of interested people, but 
 
 The figures are estimates from research, so their reliability should be checked (1.2.2).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-market-segmentation--01-valuing-a-segment.webp" width="900" height="330" alt="Three steps for valuing a segment. Size: 3,000 households. Interested customers: 3,000 times 8 per cent equals 240 households. Segment value: 240 times £25 equals £6,000 a month. Compare the value of segments, not just their size." loading="lazy">
+  <figcaption>Valuing a segment: 3,000 households, 8% interested, £25 a month each is worth £6,000 a month.</figcaption>
+</figure>
+
 ## Part 4: market mapping in more depth
 
 A **market map** is a diagram with two axes, each showing a feature customers care about. Existing businesses or products are placed on it according to where they sit on each feature. The specification says a map is used to identify **a gap in the market** and **the competition**.

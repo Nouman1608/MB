@@ -62,6 +62,11 @@ Share of flats: A = 100/360 = 27.8%, B = 144/360 = 40%
 
 Conclusion: a higher proportion of homes in Town B are flats (40% against about 28%), but Town A has more flats in number (1250 against 800). Both statements are true; the question tells you which is wanted ("proportion" or "number").
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-interpretation-data-tabular-pictorial-diagrammatic--01-comparative-pies.webp" width="900" height="708" alt="Two comparative pie charts of housing. Town A has 4500 homes, a circle of radius 6 cm, with a flats sector of 100 degrees, which is 1250 flats or 27.8 percent. Town B has 2000 homes, a smaller circle of radius 4 cm, with a flats sector of 144 degrees, which is 800 flats or 40 percent. Town B has the higher proportion of flats but Town A has more flats." loading="lazy">
+  <figcaption>Angles compare shares; with the totals they compare amounts. Town B has the larger share of flats, Town A the larger number.</figcaption>
+</figure>
+
 ## Reading bar-type charts
 
 - **Bar and dual bar charts**: read heights from the scale; for a dual chart, compare within each pair and across pairs.

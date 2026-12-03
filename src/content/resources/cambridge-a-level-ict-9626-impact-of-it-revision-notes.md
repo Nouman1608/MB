@@ -82,6 +82,11 @@ For a six-mark "discuss" question on one area:
 
 **Words that earn marks:** "because", "so that", "which means", "as a result", "however", "whereas".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-impact-of-it--01-technology-change-benefit-cost.webp" width="900" height="592" alt="A five-step chain for a discuss answer, using healthcare. Technology: electronic records. Change: any doctor can see the whole history. Benefit: treatment is quicker and safer for patients. Cost: records held centrally are a target for hackers, so patient privacy is at risk. Judgement: the benefits are worth having if access is controlled and logged." loading="lazy">
+  <figcaption>A model discuss chain for healthcare: technology, change, benefit, cost, then a judgement.</figcaption>
+</figure>
+
 ## Key words
 
 | Term | Meaning |

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 542" width="900" height="542" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="542" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A pyramid of biomass drawn to scale</text>
+
+<rect x="445.84" y="150" width="8.32" height="50" rx="2" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="36" y="172" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Secondary consumers</text>
+<text x="36" y="192" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">52 kg</text>
+<text x="468.16" y="181" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">0.104 cm (about 1 mm)</text>
+<rect x="411.6" y="220" width="76.8" height="50" rx="2" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="36" y="242" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Primary consumers</text>
+<text x="36" y="262" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">480 kg</text>
+<text x="502.4" y="251" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">0.96 cm</text>
+<rect x="130" y="290" width="640" height="50" rx="2" fill="#6f9a52" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="36" y="312" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Producers</text>
+<text x="36" y="332" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">4 000 kg</text>
+<text x="784" y="321" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">8.0 cm</text>
+<text x="450" y="118" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Scale: 1 cm = 500 kg. Length = biomass ÷ scale. Dry mass per hectare.</text>
+<rect x="40" y="380" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="416" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Bars have equal heights, are centred on a line, with producers at the base.</text><text x="60" y="446" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Transfers: 480 ÷ 4 000 × 100 = 12 %, then 52 ÷ 480 × 100 = 10.8 %.</text><text x="60" y="476" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The top bar is only about a millimetre: say so on your drawing. It shows mass, not numbers.</text>
+</svg>

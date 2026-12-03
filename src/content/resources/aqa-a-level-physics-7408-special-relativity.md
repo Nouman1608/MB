@@ -120,6 +120,11 @@ time = 6.0/2.97 × 10⁸ = 20.2 ns
 Newtonian: v = √(2E_k/m₀) = 1.03 × 10⁹ m s⁻¹ = 3.4c (impossible)
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-special-relativity--01-mass-energy-graphs.webp" width="900" height="640" alt="Left: graph of mass against speed. The curve is flat at the rest mass m₀ at low speed and rises towards infinity as v approaches c, shown by a dashed asymptote. Right: graph of kinetic energy against speed. The relativistic curve follows the dashed classical curve ½m₀v² at low speed, then rises steeply towards infinity as v approaches c." loading="lazy">
+  <figcaption>Mass and kinetic energy both rise without limit as v approaches c; at low speed the kinetic energy matches ½m₀v².</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Using the dilated time where the proper time belongs, or vice versa: proper time is measured where the events happen at the same place, and is the shorter.

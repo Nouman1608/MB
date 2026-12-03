@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 672" width="900" height="672" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="672" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Strand v: a logical structure for written tasks</text>
+
+<rect x="80" y="100" width="740" height="62" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="124" cy="131" r="18" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="124" y="138" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="160" y="138" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Aim</text>
+<text x="470" y="137" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">the question in your own words</text>
+<line x1="124" y1="164" x2="124" y2="174" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="80" y="176" width="740" height="62" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="124" cy="207" r="18" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="124" y="214" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="160" y="214" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Information and assumptions</text>
+<text x="470" y="204" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">what is given, what you assume,</text>
+<text x="470" y="226" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">and the variables you define</text>
+<line x1="124" y1="240" x2="124" y2="250" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="80" y="252" width="740" height="62" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="124" cy="283" r="18" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="124" y="290" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="160" y="290" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Method</text>
+<text x="470" y="280" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">numbered steps, each with</text>
+<text x="470" y="302" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">its working beside it</text>
+<line x1="124" y1="316" x2="124" y2="326" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="80" y="328" width="740" height="62" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="124" cy="359" r="18" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="124" y="366" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="160" y="366" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Results</text>
+<text x="470" y="365" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">a table or graph that collects them</text>
+<line x1="124" y1="392" x2="124" y2="402" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="80" y="404" width="740" height="62" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<circle cx="124" cy="435" r="18" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="124" y="442" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<text x="160" y="442" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Conclusion</text>
+<text x="470" y="432" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">a sentence that answers the aim, with</text>
+<text x="470" y="454" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">units and a sensible degree of accuracy</text>
+<rect x="60" y="510" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="546" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A logical structure lets a reader find anything quickly.</text><text x="80" y="576" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Headings, numbered steps and labelled diagrams (“see Table 1”) all help.</text><text x="80" y="606" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Long blocks of calculation with no words between them do not.</text>
+</svg>

@@ -138,6 +138,11 @@ injured stranger in a supporter's shirt combines a large crowd (reducing help) w
 possible similarity (increasing help). A strong answer identifies each factor separately, explains
 the mechanism for each, and then judges which is likely to dominate in that scenario.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-psychology-9218-bystander-intervention-factors--01-factors-by-step.webp" width="900" height="590" alt="Grid of the four bystander factors against the five decision steps. Presence of others affects interpreting and accepting responsibility; cost of helping affects deciding; similarity to the victim affects accepting responsibility and deciding; expertise affects interpreting, accepting responsibility and knowing how." loading="lazy">
+  <figcaption>Each factor works at particular steps of Latané and Darley’s decision model.</figcaption>
+</figure>
+
 ## Worked example: applying the factors
 
 **Question.** Jamal is walking through a crowded shopping centre when an elderly woman trips and

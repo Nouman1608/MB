@@ -36,6 +36,11 @@ These notes condense section **3.10.2 Physics of the ear** of the AQA AS and A-l
 
 Why the pressure gain matters: air and the cochlear fluid have very different acoustic impedances, so without it about 99.9% of the sound energy would be reflected at the fluid boundary. The **Eustachian tube** keeps the air pressure equal on both sides of the eardrum.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-physics-of-the-ear--01-ear-chain.webp" width="900" height="650" alt="Flow chart of eight boxes joined by arrows in two rows. The pinna collects sound, the auditory canal guides it to the eardrum, which vibrates at the sound frequency. The ossicles lever the vibration, so force rises slightly and amplitude falls. The oval window has a much smaller area than the eardrum, so pressure rises greatly. Pressure waves pass through the cochlear fluid to the basilar membrane, which vibrates most at a position set by the frequency. Hair cells there send impulses along the auditory nerve." loading="lazy">
+  <figcaption>Sound passes from the pinna to the eardrum, ossicles and oval window, where pressure rises greatly, then through the cochlear fluid to the basilar membrane and hair cells.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

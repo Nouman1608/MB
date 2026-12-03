@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 692" width="900" height="692" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="692" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Output gaps: actual against potential real GDP</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Invented figures from the lesson</text>
+<line x1="60" y1="440" x2="840" y2="440" stroke="#1e2a44" stroke-width="3"/>
+<rect x="110" y="270" width="110" height="170" fill="#ffffff" stroke="#1e2a44" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="260" y="372" width="110" height="68" fill="#b5602e" stroke="#1e2a44" stroke-width="3"/>
+<text x="165" y="260" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Potential 2,000</text>
+<text x="315" y="362" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Actual 1,940</text>
+<text x="240" y="470" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Negative output gap</text>
+<text x="240" y="496" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">−60 ÷ 2,000 = −3%</text>
+<rect x="510" y="270" width="110" height="170" fill="#ffffff" stroke="#1e2a44" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="660" y="185" width="110" height="255" fill="#2e6b62" stroke="#1e2a44" stroke-width="3"/>
+<text x="565" y="260" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Potential 2,000</text>
+<text x="715" y="175" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Actual 2,050</text>
+<text x="640" y="470" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Positive output gap</text>
+<text x="640" y="496" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">+50 ÷ 2,000 = +2.5%</text>
+<text x="450" y="135" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Vertical axis starts at 1,900 so the gaps can be seen</text>
+<rect x="50" y="530" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="566" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Output gap (%) = (actual real GDP − potential real GDP) ÷ potential × 100.</text><text x="70" y="596" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A negative gap means output is below potential, not that output is falling.</text><text x="70" y="626" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A positive gap means real GDP is above the economy’s productive potential.</text>
+</svg>

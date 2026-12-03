@@ -84,6 +84,11 @@ A project returns 8%. Borrowing at 6.5%: worth doing. Borrowing at 8.5%: not wor
 
 1 euro = 0.85 pounds becomes 1 euro = 0.80 pounds (the pound appreciates). A 400-euro European import falls from 340 to **320** pounds; a 170-pound UK export rises from 200 to **212.50** euros.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-monetary-policy--01-transmission-mechanism.webp" width="900" height="609" alt="Flow diagram. A rise in Bank Rate works through five channels: borrowing costs up (consumption and investment fall), saving rewarded (consumption falls), asset prices down (consumption falls), expected returns versus cost (investment falls) and currency appreciation (net exports fall). The result is that AD shifts left, so inflation and output are lower than they would have been. A cut reverses every arrow." loading="lazy">
+  <figcaption>A rise in Bank Rate reduces consumption, investment and net exports through five channels, shifting AD left.</figcaption>
+</figure>
+
 ## Money market diagram
 
 - Vertical axis: interest rate. Horizontal axis: quantity of money.

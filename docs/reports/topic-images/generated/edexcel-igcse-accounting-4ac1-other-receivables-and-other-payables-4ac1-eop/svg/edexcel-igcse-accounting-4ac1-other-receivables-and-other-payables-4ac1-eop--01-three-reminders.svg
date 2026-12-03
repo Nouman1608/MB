@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 614" width="900" height="614" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="614" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Other receivables and other payables in figures</text>
+
+<rect x="40" y="100" width="820" height="116" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="60" y="132" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="start">Electricity (expense owing)</text>
+<text x="60" y="160" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Paid 4,200; opening owing 350; closing owing 410</text>
+<text x="60" y="186" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Expense 4,200 − 350 + 410 = 4,260</text>
+<text x="840" y="186" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="end">Closing owing 410 is an other payable</text>
+<rect x="40" y="230" width="820" height="116" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="60" y="262" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Insurance (expense prepaid)</text>
+<text x="60" y="290" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">1,800 paid 1 September for 12 months; year end 31 December</text>
+<text x="60" y="316" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">150 a month; 4 months used: expense 600</text>
+<text x="840" y="316" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="end">Other receivable 1,200</text>
+<rect x="40" y="360" width="820" height="116" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="60" y="392" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="start">Rent received (income in advance)</text>
+<text x="60" y="420" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">9,600 received, includes 800 for next year</text>
+<text x="60" y="446" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Income 9,600 − 800 = 8,800</text>
+<text x="840" y="446" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="end">Other payable 800</text>
+<rect x="40" y="490" width="820" height="100" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="522" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">In the statement of financial position, group them but never net one total against the other</text>
+<text x="60" y="552" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Other receivables: insurance prepaid 1,200 + interest due 150 = 1,350 (current assets)</text>
+<text x="60" y="576" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Other payables: wages owing 900 + rent received in advance 800 = 1,700 (current liabilities)</text>
+</svg>

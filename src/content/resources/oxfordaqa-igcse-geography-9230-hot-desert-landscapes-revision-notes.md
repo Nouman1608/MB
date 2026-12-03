@@ -84,6 +84,11 @@ Rainfall is rare but intense. The ground is hard and dry, so most of it runs off
 
 Types of dune: **barchan** (crescent, horns point downwind), **seif/linear** (ridge parallel to wind), **star** (arms; changing winds).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-hot-desert-landscapes--01-wind-transport-and-dune.webp" width="900" height="632" alt="Cross-section of a sand dune with wind blowing left to right, showing creep, saltation and suspension, a gentle windward slope, the crest and a steeper slip face, and three cards on how grains move." loading="lazy">
+  <figcaption>Surface creep, saltation and suspension, and the parts of a dune (a schematic, not to scale).</figcaption>
+</figure>
+
 ## Landforms made by water
 
 | Landform | Description | Formation |
@@ -92,6 +97,11 @@ Types of dune: **barchan** (crescent, horns point downwind), **seif/linear** (ri
 | Alluvial fan | Fan-shaped deposit at the mouth of a valley | Flood leaves a narrow valley, spreads, slows, sinks in; drops load, with boulders first |
 | Badlands | Maze of gullies and ridges in soft rock, almost no plants | Rapid runoff from storms erodes bare soft rock |
 | Salt lake (playa) | Flat basin with salt crust | Temporary lake forms in a basin with no outlet; water evaporates and leaves salts |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-hot-desert-landscapes--02-alluvial-fan.webp" width="900" height="692" alt="Plan view of an alluvial fan: a flash flood leaves a wadi at the foot of the mountains, spreads out and drops boulders near the apex and finer material further out." loading="lazy">
+  <figcaption>How a flash flood builds an alluvial fan: boulders near the apex, finer material further out (schematic).</figcaption>
+</figure>
 
 ## Development: opportunities and challenges
 

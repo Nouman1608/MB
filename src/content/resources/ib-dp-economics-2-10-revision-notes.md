@@ -48,6 +48,11 @@ These notes condense **2.10 Market failure: asymmetric information**, which is *
 | Jobs case | Employer cannot see ability when hiring | Employee shirks when effort is unobserved |
 | Credit case | Riskier borrowers accept high interest rates | Borrower takes bigger risks with the loan |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-2-10--01-before-or-after-the-deal.webp" width="900" height="648" alt="Timeline around a transaction. Before the transaction, adverse selection involves a hidden characteristic such as quality or risk type, for example insurance buyers who know their health better than the insurer. After the transaction, moral hazard involves a hidden action such as effort or care, for example an insured person who takes less care." loading="lazy">
+  <figcaption>Adverse selection happens before the deal and concerns hidden characteristics; moral hazard happens after it and concerns hidden actions.</figcaption>
+</figure>
+
 ## Method: the unravelling chain
 
 1. The uninformed side cannot tell types apart, so charges one average price.
@@ -58,11 +63,21 @@ These notes condense **2.10 Market failure: asymmetric information**, which is *
 
 **Worked reminder.** 70 careful drivers (expected claim 300 tals) and 30 risky drivers (expected claim 1,300 tals). Average premium = (70 × 300 + 30 × 1,300) / 100 = (21,000 + 39,000) / 100 = **600 tals**. If careful drivers will pay at most 450, they leave, the premium rises to 1,300, and only risky drivers stay insured.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-2-10--02-adverse-selection-unravelling.webp" width="900" height="688" alt="Bar chart for Talvane health insurance. Low-risk people have an expected cost of 500 tals and would pay at most 700. High-risk people have an expected cost of 2,000 tals and would pay at most 2,300. A single premium of 1,100 is above what low-risk people will pay, so they leave and the premium rises to 2,000." loading="lazy">
+  <figcaption>One premium for everyone drives out the low-risk group, and the premium then rises to 2,000 tals.</figcaption>
+</figure>
+
 ## Method: moral hazard with an excess
 
 Expected cost to the insured = probability of loss × amount the insured pays + cost of taking care (if any). Compare careful and careless choices.
 
 **Worked reminder.** Loss 2,000; probability 3% with care, 10% without; care costs 30. Excess of 500: careless 0.10 × 500 = 50; careful 30 + 0.03 × 500 = 45. Care is cheaper, so the excess removes the moral hazard. With no excess, careless costs 0 and careful costs 30, so care is not taken.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-2-10--03-moral-hazard-excess.webp" width="900" height="653" alt="Two bar charts for rental e-scooters in Talvane. With full cover and no excess, the firm’s expected repair cost is 30 tals if the rider parks carefully and 120 tals if carelessly. With a 400-tal excess, the rider’s expected cost is 32 tals if careless and 18 tals if careful, so the rider parks carefully." loading="lazy">
+  <figcaption>An excess makes the rider bear part of the cost of carelessness, which reduces moral hazard.</figcaption>
+</figure>
 
 ## Responses at a glance
 
@@ -75,6 +90,11 @@ Expected cost to the insured = probability of loss × amount the insured pays + 
 | Disclosure laws | Government: legislation | Adverse selection | Hard to enforce; complex fine print |
 | Compulsory insurance | Government: legislation | Adverse selection | Low risks subsidise high risks |
 | Ratings, inspection reports, labels | Government: information | Adverse selection | May be ignored or out of date |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-2-10--04-responses-map.webp" width="900" height="628" alt="Four boxes under two headings. Private responses: signalling and screening. Government responses: legislation and regulation, covering licensing, mandatory disclosure and compulsory insurance, and provision of information, such as hygiene ratings and energy-efficiency labels." loading="lazy">
+  <figcaption>Private and government responses to asymmetric information, matched to the problem they solve.</figcaption>
+</figure>
 
 ## Building an evaluation paragraph
 

@@ -35,6 +35,11 @@ These notes condense section 4.5, Supply-side policy, of the Cambridge IGCSE Eco
 | Speed | Months | Often years |
 | Main risk | Inflation if spending outruns capacity | Slow results; possible inequality |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-supply-side-policy--01-ppc-shift.webp" width="900" height="638" alt="Production possibility diagram with an inner curve PPC1 and a dashed outer curve PPC2, with an arrow showing the outward shift, next to a list of the six supply-side measures: education and training, labour market reforms, lower direct taxes, deregulation, incentives to work and invest, and privatisation." loading="lazy">
+  <figcaption>Successful supply-side policy shifts the production possibility curve outwards.</figcaption>
+</figure>
+
 ## The six measures named in the syllabus
 
 | Measure | What the government does | Chain to capacity |

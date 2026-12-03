@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The short-run and long-run Phillips curves</text>
+
+<line x1="130" y1="440" x2="610" y2="440" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="130" y1="440" x2="130" y2="130" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="606" y="480" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Unemployment rate</text><text x="116" y="118" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Inflation rate</text>
+<line x1="330" y1="440" x2="330" y2="140" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<text x="330" y="128" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Long-run Phillips curve</text>
+<text x="330" y="480" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Natural rate</text>
+<path d="M190,293.3 L209.5,321.9 L229,339.3 L248.5,350.9 L268,359.3 L287.5,365.6 L307,370.5 L326.5,374.4 L346,377.6 L365.5,380.3 L385,382.5 L404.5,384.5 L424,386.2 L443.5,387.7 L463,389 L482.5,390.1 L502,391.2 L521.5,392.1 L541,393 L560.5,393.7 L580,394.4 L599.5,395.1" fill="none" stroke="#2b5a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M190,203.3 L209.5,231.9 L229,249.3 L248.5,260.9 L268,269.3 L287.5,275.6 L307,280.5 L326.5,284.4 L346,287.6 L365.5,290.3 L385,292.5 L404.5,294.5 L424,296.2 L443.5,297.7 L463,299 L482.5,300.1 L502,301.2 L521.5,302.1 L541,303 L560.5,303.7 L580,304.4 L599.5,305.1" fill="none" stroke="#b5602e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="555" y="383.52941176470586" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">SRPC</text>
+<text x="555" y="293.52941176470586" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">SRPC shifted up</text>
+<line x1="320" y1="373" x2="240" y2="345" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="236" y1="330" x2="318" y2="291" stroke="#b5602e" stroke-width="2.5" marker-end="url(#ahR)"/>
+<circle cx="330" cy="375" r="11" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="230" cy="340" r="11" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="330" cy="285" r="11" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="344" y="405" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">1</text>
+<text x="200" y="366" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">2</text>
+<text x="344" y="273" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">3</text>
+<rect x="640" y="150" width="225" height="275" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="654" y="184" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">1  Start at the natural rate.</text>
+<text x="654" y="217" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">2  Raising AD takes</text>
+<text x="654" y="240" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">    unemployment below it;</text>
+<text x="654" y="263" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">    inflation rises.</text>
+<text x="654" y="296" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">3  Workers expect the</text>
+<text x="654" y="319" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">    inflation and demand</text>
+<text x="654" y="342" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">    higher wages. The</text>
+<text x="654" y="365" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">    SRPC shifts up and</text>
+<text x="654" y="388" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">    unemployment drifts back</text>
+<text x="654" y="411" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">    to the natural rate.</text>
+<rect x="50" y="520" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">In the short run there is a trade-off between unemployment and inflation.</text><text x="70" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Repeating the push leaves the long-run curve vertical at the natural rate.</text><text x="70" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">In the long run there is no trade-off: the long-run Phillips curve is not downward sloping.</text>
+</svg>

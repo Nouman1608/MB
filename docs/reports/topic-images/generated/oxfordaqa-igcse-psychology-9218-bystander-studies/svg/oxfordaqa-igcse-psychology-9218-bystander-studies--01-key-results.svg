@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Two key results on bystander behaviour</text>
+
+<text x="50" y="112" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Latané and Darley (1968): smoke study</text>
+<text x="50" y="134" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">Reported the smoke</text>
+<text x="50" y="168" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Alone</text>
+<text x="50" y="188" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">75% of participants</text>
+<rect x="340" y="150" width="450" height="40" rx="5" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="802" y="178" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">75%</text>
+<text x="50" y="226" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">With two passive confederates</text>
+<text x="50" y="246" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">10% of participants</text>
+<rect x="340" y="208" width="60" height="40" rx="5" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="412" y="236" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">10%</text>
+<text x="50" y="284" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Three naive participants</text>
+<text x="50" y="304" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">in 38% of groups, someone reported</text>
+<rect x="340" y="266" width="228" height="40" rx="5" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="580" y="294" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">38%</text>
+<text x="50" y="358" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Piliavin (1969): subway study</text>
+<text x="50" y="380" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">Trials in which the victim received spontaneous help</text>
+<text x="50" y="414" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Cane victim</text>
+<rect x="340" y="396" width="476.92307692307696" height="40" rx="5" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<rect x="340" y="396" width="500" height="40" rx="5" fill="none" stroke="#c9d6d4" stroke-width="2"/>
+<text x="804.9230769230769" y="424" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="end">62 of 65 trials</text>
+<text x="50" y="472" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Drunk victim</text>
+<rect x="340" y="454" width="250" height="40" rx="5" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<rect x="340" y="454" width="500" height="40" rx="5" fill="none" stroke="#c9d6d4" stroke-width="2"/>
+<text x="578" y="482" font-size="17" font-weight="700" fill="#b5602e" text-anchor="end">19 of 38 trials</text>
+<rect x="50" y="520" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Smoke: passive others made people misread the smoke (pluralistic ignorance).</text><text x="70" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Subway: higher cost of helping a drunk victim meant less help.</text><text x="70" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Subway: larger groups did not help less, because the emergency was unambiguous.</text>
+</svg>

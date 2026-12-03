@@ -43,6 +43,11 @@ Two points about how they relate:
 
 In this topic **capital** means physical and technological resources, not money. Money pays for capital, but it is not itself a factor that produces goods.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-factors-of-production--01-four-factors.webp" width="900" height="680" alt="Four factors of production. Land: natural resources and the sites a business uses. Labour: people’s physical and mental effort and skills. Capital: man-made resources such as equipment, machinery, vehicles, tools and software. Enterprise: organises the other factors, makes decisions and takes the risk. They work together and can partly replace one another; capital here means equipment and technology, not money. Capital-intensive: a high proportion of capital relative to labour. Labour-intensive: a high proportion of labour relative to capital. Judge from the balance of costs, not the size of the business." loading="lazy">
+  <figcaption>The four factors of production, and the two ways of mixing them: capital-intensive and labour-intensive.</figcaption>
+</figure>
+
 ## Capital-intensive and labour-intensive activities
 
 - A **capital-intensive** activity uses a high proportion of capital relative to labour, so spending on machinery and technology makes up a large part of costs.

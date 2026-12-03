@@ -66,6 +66,11 @@ These notes condense section 11.5, Alkenes, of the Cambridge O Level Chemistry 5
 | After shaking | **colourless** | **orange** (no change) |
 | Why | bromine adds across C=C | no C=C to react |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-alkenes--01-bromine-test.webp" width="900" height="700" alt="Two rows of test tubes show the aqueous bromine test. Top row: an alkene, which contains C=C. An orange aqueous bromine tube is shaken and becomes colourless, because bromine adds across the C=C bond. Bottom row: an alkane, which has no C=C. The orange tube stays orange after shaking, because there is no C=C to react." loading="lazy">
+  <figcaption>Aqueous bromine turns colourless with an alkene and stays orange with an alkane.</figcaption>
+</figure>
+
 ## Addition reactions
 
 ```

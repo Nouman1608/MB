@@ -57,6 +57,11 @@ Full explanations, a leakage table and a model answer are in the [2.3.4 study gu
 | Measured per period | Measured at a moment |
 | Saving turns income into wealth | Wealth earns income, and can be run down to fund spending |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-economics-yec11-national-income--01-circular-flow-j-w.webp" width="900" height="650" alt="Circular flow diagram. Households and firms exchange spending on output and factor incomes. Withdrawals (saving, taxation, imports) leak out from households. Injections (investment, government spending, exports) enter at firms. A net injection raises income; a net withdrawal lowers it." loading="lazy">
+  <figcaption>Withdrawals leave the flow and injections enter it; income adjusts until they match.</figcaption>
+</figure>
+
 ## Item 2: injections and withdrawals
 
 ```
@@ -69,6 +74,11 @@ J = W  →  income stable (equilibrium)
 **Why the flow settles.** Withdrawals rise with income; injections do not depend mainly on current domestic income. After a net injection, income rises until withdrawals have risen to match injections.
 
 **Equilibrium income with a fixed withdrawal share.** If W = MPW × Y, then equilibrium is Y = J ÷ MPW.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-economics-yec11-national-income--02-equilibrium-w-equals-j.webp" width="900" height="800" alt="Graph with national income on the horizontal axis. A rising line W = 0.3Y crosses a flat line J = 450 at Y = 1500. After injections rise to 480 the new equilibrium is Y = 1600, a rise of 100 for an injection of 30." loading="lazy">
+  <figcaption>Equilibrium where W = J: an injection of 30 raises income by 100.</figcaption>
+</figure>
 
 ## Item 3: equilibrium real output
 
@@ -108,6 +118,11 @@ The two forms agree when MPC is the share of extra income spent on domestic outp
 - Open economies with a high MPM and economies with high tax rates have small multipliers.
 - The effect on **real** output depends on spare capacity; near full capacity more of the effect is inflation.
 - Time lags and uncertain propensities make the final size hard to predict.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-economics-yec11-national-income--03-multiplier-rounds.webp" width="900" height="660" alt="Bar chart of three multiplier rounds. Round 1 is 100, split 50 spent on domestic output and 50 withdrawn. Round 2 is 50 and round 3 is 25, each half of the last. Total income rises by 200, twice the injection." loading="lazy">
+  <figcaption>Each round is half the size of the last, so a 100 injection raises income by 200.</figcaption>
+</figure>
 
 ## Exam traps
 

@@ -67,6 +67,11 @@ The cloud is offered at three common levels.
 
 A **public cloud** is shared by many customers. A **private cloud** is used by a single organisation, in its own premises or rented. A **hybrid cloud** combines both, for example keeping confidential data in a private cloud and using a public cloud for extra capacity.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-cloud-computing--01-service-and-deployment-types.webp" width="900" height="590" alt="Two columns. Service types: SaaS is a finished application through a browser, such as web email; PaaS is a platform to build and run applications; IaaS is virtual servers, storage and networks that a company rents. Deployment types: a public cloud is shared by many customers, a private cloud is used by one organisation, and a hybrid cloud combines public and private." loading="lazy">
+  <figcaption>Cloud service types (SaaS, PaaS, IaaS) and deployment types (public, private, hybrid).</figcaption>
+</figure>
+
 ## Uses of cloud computing
 
 **By individuals:**

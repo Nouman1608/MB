@@ -48,6 +48,11 @@ The specification's own examples make a reliable checklist. For any law, ask:
 
 Then add the benefits, because complying is not only a cost. A business that treats staff fairly and keeps them safe often gains through motivation, lower staff turnover and a better reputation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-legislation--01-impact-grid.webp" width="900" height="594" alt="A grid of four laws: minimum wage, the Equality Act, health and safety, and consumer law. For each, it shows the cost to the business, the training needs and the consequences of failure to comply." loading="lazy">
+  <figcaption>The impact of four laws on a business: cost, training needs and the consequences of failing to comply.</figcaption>
+</figure>
+
 ## Employment law
 
 ### National minimum wage and living wage

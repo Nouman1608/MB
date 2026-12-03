@@ -70,6 +70,11 @@ efficiency = useful power out / total power in
 
 **Sankey diagrams (g).** Input on the left; useful output straight on; wasted output bends away. Output widths add up to the input width.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-energy-transfers-conservation-and-dissipation--01-pendulum-energy.webp" width="900" height="640" alt="A simple pendulum swung to each side. At the highest points kinetic energy is zero and gravitational potential energy is a maximum; at the lowest point kinetic energy is a maximum and potential energy a minimum. The height h above the lowest point is marked." loading="lazy">
+  <figcaption>A pendulum swaps gravitational potential energy and kinetic energy; dissipation makes the swing die away.</figcaption>
+</figure>
+
 ## Sankey method
 
 1. Choose a scale, for example 1 mm to 10 J.

@@ -84,6 +84,11 @@ largest error (level at or below) → just under one step, 0.30 V
 
 When the receiver converts back, 1.95 V becomes 6 × 0.30 = 1.80 V. That 0.15 V difference is the quantisation error for that sample, and it cannot be recovered.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-analogue-and-digital-signals--01-sampling-quantising.webp" width="900" height="670" alt="A smooth analogue voltage curve against time is sampled at regular intervals. Each sample, shown as a yellow dot on the curve, is rounded to the nearest of four horizontal quantisation levels, shown as an open dot. The vertical gap between two levels is the step size." loading="lazy">
+  <figcaption>Conversion samples the signal at regular intervals and rounds each sample to one of 2ⁿ levels; the sampling rate sets detail in time and the number of bits sets detail in voltage.</figcaption>
+</figure>
+
 ## What controls the quality of conversion
 
 **Sampling rate.** To reproduce a signal component of frequency f, you must sample at **least twice per cycle**, so the sampling rate must be at least 2f. Sampling more slowly loses the fast changes completely, and a sampled high-frequency wave can be reconstructed as a false, lower frequency. A higher sampling rate captures faster changes, so the reconstructed waveform follows the original more closely.

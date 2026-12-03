@@ -181,6 +181,11 @@ OUTPUT "Total ", Total, " passes ", Passes, " average ", Total / 5
 
 For the marks 62, 45, 50, 78 and 39 the total is 274, the number of passes is 3 and the average is 54.8.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-programming-concepts--01-three-loops.webp" width="900" height="560" alt="Three loop diagrams. FOR repeats the body a known number of times, here FOR i from 1 to 10. WHILE tests the condition first, so it may run zero times. REPEAT runs the body first and tests the condition last, so it runs at least once and stops when the condition is TRUE." loading="lazy">
+  <figcaption>FOR has a known number of repeats; WHILE tests first; REPEAT tests last and stops when the condition is TRUE.</figcaption>
+</figure>
+
 ## Part 7: string handling
 
 | Routine | Returns | Example |

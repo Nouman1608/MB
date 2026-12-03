@@ -1,0 +1,38 @@
+[
+ {
+  "file": "aqa-a-level-mathematics-7357-ot2-mathematical-problem-solving--01-problem-solving-cycle.webp",
+  "width": 900,
+  "height": 677,
+  "after": "## OT2.6 The cycle: specify, collect, process, interpret, repeat",
+  "alt": "Four-stage problem-solving cycle applied to a pen against a wall, with a first answer of 450 square metres and a corrected answer of 400 square metres.",
+  "caption": "Worked example 3 follows the cycle twice: the first pass gives 450 m², interpreting it shows the 20 m wall was missed, and the second pass gives 400 m².",
+  "bytes": 102446
+ },
+ {
+  "file": "aqa-a-level-mathematics-7357-ot2-mathematical-problem-solving--02-recognising-structure.webp",
+  "width": 900,
+  "height": 637,
+  "after": "## OT2.1 Recognising structure",
+  "alt": "Clues for recognising structure beside a bar chart showing S23 = 966 and S24 = 1032 against a target of 1000 people.",
+  "caption": "Spotting an arithmetic series gives 23.5 rows, and the whole-number interpretation gives 24 rows because S₂₃ = 966 is below 1000.",
+  "bytes": 93476
+ },
+ {
+  "file": "aqa-a-level-mathematics-7357-ot2-mathematical-problem-solving--03-trapezium-overestimate.webp",
+  "width": 900,
+  "height": 637,
+  "after": "## OT2.5 Evaluating accuracy and limitations",
+  "alt": "Graph of y = e to the power x squared from 0 to 1 with four trapezia whose top edges lie above the curve.",
+  "caption": "The curve is convex, so the four trapezia lie above it and the estimate of 1.491 is an overestimate.",
+  "bytes": 78606
+ },
+ {
+  "file": "aqa-a-level-mathematics-7357-ot2-mathematical-problem-solving--04-velocity-time-diagram.webp",
+  "width": 900,
+  "height": 612,
+  "after": "## OT2.7 Diagrams, including in mechanics",
+  "alt": "Velocity–time graph rising to 15 metres per second in 6 seconds, constant for 20 seconds, then falling to rest in 4 seconds, with areas 45, 300 and 30.",
+  "caption": "The distance travelled is the area under the graph: 45 + 300 + 30 = 375 m.",
+  "bytes": 71234
+ }
+]

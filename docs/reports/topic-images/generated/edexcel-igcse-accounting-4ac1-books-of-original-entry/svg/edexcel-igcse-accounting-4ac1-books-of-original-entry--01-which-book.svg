@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="620" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Which book of original entry?</text>
+
+<text x="40" y="120" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">Transaction</text>
+<text x="560" y="120" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">First recorded in</text>
+<rect x="40" y="136" width="470" height="52" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="56" y="169" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Credit sale of goods</text>
+<line x1="518" y1="162" x2="552" y2="162" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="560" y="136" width="300" height="52" rx="10" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="710" y="169" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Sales day book</text>
+<rect x="40" y="198" width="470" height="52" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="56" y="231" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Credit purchase of goods for resale</text>
+<line x1="518" y1="224" x2="552" y2="224" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="560" y="198" width="300" height="52" rx="10" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="710" y="231" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Purchases day book</text>
+<rect x="40" y="260" width="470" height="52" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="56" y="293" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Goods returned by a customer</text>
+<line x1="518" y1="286" x2="552" y2="286" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="560" y="260" width="300" height="52" rx="10" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="710" y="293" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Sales returns book</text>
+<rect x="40" y="322" width="470" height="52" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="56" y="355" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Goods returned to a supplier</text>
+<line x1="518" y1="348" x2="552" y2="348" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="560" y="322" width="300" height="52" rx="10" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="710" y="355" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Purchases returns book</text>
+<rect x="40" y="384" width="470" height="52" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="56" y="417" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Any cash or bank receipt or payment</text>
+<line x1="518" y1="410" x2="552" y2="410" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="560" y="384" width="300" height="52" rx="10" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="710" y="417" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Cash book</text>
+<rect x="40" y="446" width="470" height="52" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="56" y="479" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Small cash expense from the float</text>
+<line x1="518" y1="472" x2="552" y2="472" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="560" y="446" width="300" height="52" rx="10" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="710" y="479" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Petty cash book</text>
+<rect x="40" y="508" width="470" height="52" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="56" y="530" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Non-current asset on credit, opening entries,</text>
+<text x="56" y="550" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">goods taken by owner, write-offs, corrections</text>
+<line x1="518" y1="534" x2="552" y2="534" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="560" y="508" width="300" height="52" rx="10" fill="#f3d9c8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="710" y="541" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Journal</text>
+<text x="40" y="592" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Day books hold credit transactions only; cash sales and purchases go straight to the cash book.</text>
+</svg>

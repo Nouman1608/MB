@@ -96,6 +96,11 @@ Formulae and critical-value tables are provided in the assessment where needed. 
 - Spearman: Σd² = 68, n = 6 → rₛ = 1 − 408 ÷ 210 = −0.94; critical 0.886 → significant negative correlation.
 - t-test: means 12.14 and 13.16, s = 0.32 and 0.29, n = 5 each → t = 5.3, 8 d.f., critical 2.31 → significant.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-biology-h420-analysis--01-choosing-a-test.webp" width="900" height="702" alt="Three cards for the chi-squared test, the Student’s t-test and Spearman’s rank correlation. Each lists what it is used for, an example, how to find the degrees of freedom and a worked result: chi-squared 0.27 against a critical value of 3.84 is not significant, t of 5.3 against 2.31 is significant, and Spearman’s rank of −0.94 against 0.886 is a significant negative correlation. A panel states that a calculated value at or above the critical value at p = 0.05 means the null hypothesis is rejected." loading="lazy">
+  <figcaption>Match the test to the data, then compare the calculated value with the critical value at p = 0.05.</figcaption>
+</figure>
+
 ## Graphs: 1.1.3(d)
 
 | Data | Graph |

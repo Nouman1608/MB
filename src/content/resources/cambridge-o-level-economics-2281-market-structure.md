@@ -122,6 +122,11 @@ A **natural monopoly** arises where one firm can supply the whole market at a lo
 - **Exploiting suppliers and workers**: as the only buyer of some inputs, it may pay low prices or wages.
 - **Profits may not be passed on**: economies of scale only help consumers if lower costs lead to lower prices.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-market-structure--01-competition-and-monopoly.webp" width="900" height="530" alt="Two columns. In a competitive market there are many firms with small shares, price is low, quality is high, choice is wide and profit is low in the long run because entry competes it away. In a monopoly there is one seller or one dominant seller, no close substitutes, barriers to entry, the firm is a price maker and high profit can last. A panel lists barriers to entry: legal, high start-up costs, economies of scale, control of resources or outlets, and brand loyalty and advertising." loading="lazy">
+  <figcaption>Competition keeps price and profit down; barriers to entry let a monopoly keep both up.</figcaption>
+</figure>
+
 ## Judging a monopoly
 
 A strong answer weighs the advantages against the disadvantages in the case given:

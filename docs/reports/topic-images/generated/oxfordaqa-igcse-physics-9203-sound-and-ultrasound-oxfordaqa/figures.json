@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-igcse-physics-9203-sound-and-ultrasound-oxfordaqa--01-echo-ranging.webp",
+  "width": 900,
+  "height": 690,
+  "after": "## Echoes",
+  "alt": "A source and detector sends a pulse to a boundary and receives the echo. Below, a trace shows the transmitted pulse and the later, smaller echo, with the echo time marked between them. The distance to the boundary is the speed multiplied by the echo time, divided by two.",
+  "caption": "The echo travels to the boundary and back, so the distance is speed × echo time ÷ 2.",
+  "bytes": 64398
+ }
+]

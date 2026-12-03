@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 652" width="900" height="652" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="652" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Changes of state</text>
+
+<rect x="40" y="200" width="170" height="230" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="125" y="232" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Solid</text>
+<circle cx="80" cy="255" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="110" cy="255" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="140" cy="255" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="170" cy="255" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="80" cy="285" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="110" cy="285" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="140" cy="285" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="170" cy="285" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="80" cy="315" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="110" cy="315" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="140" cy="315" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="170" cy="315" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="80" cy="345" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="110" cy="345" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="140" cy="345" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="170" cy="345" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="125" y="376" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Regular arrangement,</text>
+<text x="125" y="396" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">touching</text>
+<text x="125" y="416" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Vibrate in place</text>
+<rect x="360" y="200" width="170" height="230" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="445" y="232" font-size="21" font-weight="700" fill="#2b5a9a" text-anchor="middle">Liquid</text>
+<circle cx="397" cy="260" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="425" cy="256" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="455" cy="258" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="483" cy="264" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="405" cy="286" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="433" cy="284" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="465" cy="290" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="493" cy="292" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="401" cy="314" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="429" cy="312" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="459" cy="318" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="487" cy="320" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="415" cy="340" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="445" cy="344" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="475" cy="344" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="445" y="376" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Random arrangement,</text>
+<text x="445" y="396" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">touching</text>
+<text x="445" y="416" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Slide past each other</text>
+<rect x="680" y="200" width="170" height="230" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="765" y="232" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="middle">Gas</text>
+<circle cx="710" cy="260" r="10" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="785" cy="250" r="10" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="817" cy="290" r="10" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="735" cy="300" r="10" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="775" cy="320" r="10" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="707" cy="340" r="10" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="805" cy="348" r="10" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="765" y="376" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Random, far apart</text>
+<text x="765" y="396" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Fast, in all directions</text>
+<line x1="216" y1="265" x2="354" y2="265" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="285" y="250" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">melting</text>
+<line x1="354" y1="340" x2="216" y2="340" stroke="#2b5a9a" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="285" y="366" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">freezing</text>
+<line x1="536" y1="265" x2="674" y2="265" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="605" y="232" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">boiling /</text>
+<text x="605" y="250" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">evaporating</text>
+<line x1="674" y1="340" x2="536" y2="340" stroke="#2b5a9a" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="605" y="366" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">condensing</text>
+<line x1="125" y1="198" x2="125" y2="150" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="125" y1="150" x2="765" y2="150" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="765" y1="150" x2="765" y2="194" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="445" y="140" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">sublimation (solid to gas)</text>
+<rect x="50" y="452" width="800" height="44" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<line x1="70" y1="474" x2="110" y2="474" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<text x="120" y="480" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Energy taken in</text>
+<line x1="300" y1="474" x2="340" y2="474" stroke="#2b5a9a" stroke-width="4" stroke-linecap="round"/>
+<text x="350" y="480" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Energy given out (freezing, condensing)</text>
+<rect x="50" y="520" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Evaporation happens at the surface below the boiling point; boiling happens</text><text x="70" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">throughout the liquid at the boiling point.</text>
+</svg>

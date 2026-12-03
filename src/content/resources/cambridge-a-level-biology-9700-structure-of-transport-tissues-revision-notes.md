@@ -96,6 +96,11 @@ pith on drawing = 22 × 2.4 = 52.8 mm ≈ 53 mm
 - Companion cell nucleus and ribosomes → **make proteins** for the sieve tube element.
 - Plasmodesmata → sucrose passes **directly** into the sieve tube element.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-structure-of-transport-tissues--01-three-transport-cells.webp" width="900" height="559" alt="A table comparing three cells. Xylem vessel element: not living when mature, no nucleus, no cytoplasm, walls thickened with lignin and with pits, end walls absent or reduced, no notable organelles, pits to neighbouring vessels. Sieve tube element: living, no nucleus, a thin layer of cytoplasm at the edge, thin cellulose walls, end walls with sieve plates with pores, few organelles, plasmodesmata to the companion cell. Companion cell: living, a large nucleus, dense cytoplasm, thin cellulose walls, normal end walls, many mitochondria and ribosomes, plasmodesmata to the sieve tube element." loading="lazy">
+  <figcaption>The three transport cells differ in contents, walls, end walls and connections.</figcaption>
+</figure>
+
 ## What each microscope shows
 
 - **Light micrograph, TS**: xylem as large, thick-walled, empty outlines; phloem as smaller, thin-walled cells with tiny dense companion cells.

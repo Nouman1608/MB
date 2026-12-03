@@ -51,6 +51,11 @@ For full explanations and worked examples, read the [cloning study guide](/resou
 5. Cells divide by mitosis; shoots and roots form (plantlets).
 6. Move the plantlets to compost and acclimatise them.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-cloning--01-micropropagation.webp" width="900" height="642" alt="Six-step flow from choosing a parent plant to transferring plantlets to compost." loading="lazy">
+  <figcaption>The six stages of micropropagation, from parent plant to full-size plants.</figcaption>
+</figure>
+
 ## 5.18B Advantages and disadvantages
 
 | Advantages | Disadvantages |
@@ -60,6 +65,11 @@ For full explanations and worked examples, read the [cloning study guide](/resou
 | Possible all year round | Contamination can ruin a whole batch |
 | Can give disease-free plants | |
 | Saves rare species | |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-cloning--02-plantlet-numbers.webp" width="900" height="666" alt="Bars for 6, 36, 216, 1296, 7776 and 46 656 shoots after 1 to 6 cycles, with a line at the 10 000 target." loading="lazy">
+  <figcaption>Six cycles are needed to pass 10 000 plantlets when each shoot gives 6 new shoots per cycle.</figcaption>
+</figure>
 
 ## 5.19B Cloning a mammal (Dolly)
 
@@ -72,6 +82,11 @@ For full explanations and worked examples, read the [cloning study guide](/resou
 
 Three sheep are involved: the **nucleus donor** (the clone looks like this one), the **egg donor** (gives only the egg cytoplasm) and the **surrogate** (carries the embryo).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-cloning--03-dolly.webp" width="900" height="712" alt="Flow showing a donor cell nucleus placed in an enucleated egg, fused, grown to an embryo and carried by a surrogate to give Dolly." loading="lazy">
+  <figcaption>Nuclear transfer: Dolly is genetically identical to the donor of the nucleus.</figcaption>
+</figure>
+
 ## 5.20B Cloned transgenic animals
 
 1. A human gene is put into an animal cell by genetic engineering.
@@ -79,6 +94,11 @@ Three sheep are involved: the **nucleus donor** (the clone looks like this one),
 3. Each animal carries the human gene and makes the **human protein**, usually in its milk.
 4. The protein is extracted and purified for use as a medicine.
 5. Cloning gives a herd of identical animals, so the supply is large and reliable.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-cloning--04-transgenic-clones.webp" width="900" height="642" alt="Six-step flow from inserting a human gene into a sheep cell to a herd of cloned animals making the protein in milk." loading="lazy">
+  <figcaption>How cloned transgenic animals produce a human protein in their milk.</figcaption>
+</figure>
 
 ## Two calculations to know
 

@@ -47,6 +47,11 @@ These notes condense section 2.2 (Organizational structure) of the IB *Business 
 * Bureaucracy and centralization often go together.
 * A matrix structure adds a second reporting line across the hierarchy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-2-2--01-tall-and-flat-structures.webp" width="900" height="640" alt="Two schematic organization trees. A tall structure has many levels with narrow spans of control and a longer chain of command. A flat structure has few levels with wide spans of control and a shorter chain of command. Notes say delayering removes levels, decentralization depends on delegation, bureaucracy goes with centralization, and a matrix adds a second reporting line." loading="lazy">
+  <figcaption>Tall and flat structures: levels, span of control and chain of command move together.</figcaption>
+</figure>
+
 ## Chart calculations (AO4)
 
 * **Span of control**: count only direct reports.
@@ -95,6 +100,11 @@ Method: change, then demand, then compare two structures, then judge with a cond
 * Flexible labour force: part-time, temporary or seasonal staff.
 
 Benefits: lower fixed labour cost, quick changes in capacity. Limits: weaker loyalty outside the core, contract management, job-security concerns.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-2-2--02-shamrock-organization.webp" width="900" height="535" alt="Handy's Shamrock Organization with three leaves. The core is permanent, highly skilled staff and managers. The contractual fringe is outside firms and specialists paid for results. The flexible labour force is part-time, temporary or seasonal workers. Benefits are lower fixed labour cost and quick changes in capacity; limits are weaker loyalty outside the core, contracts to manage and job-security concerns." loading="lazy">
+  <figcaption>The Shamrock: core, contractual fringe and flexible labour force, with its benefits and limits.</figcaption>
+</figure>
 
 ## Exam traps
 

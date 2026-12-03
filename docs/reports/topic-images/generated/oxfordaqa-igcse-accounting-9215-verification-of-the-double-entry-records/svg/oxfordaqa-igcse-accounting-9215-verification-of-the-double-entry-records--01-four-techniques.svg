@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The four verification techniques: what is compared</text>
+
+<text x="60" y="134" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">Technique</text>
+<text x="275" y="134" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">One record</text>
+<text x="690" y="134" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">Compared with</text>
+<rect x="40" y="146" width="820" height="80" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="56" y="191" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start">Trial balance</text>
+<text x="275" y="192" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Total of debit balances</text>
+<text x="655" y="193" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">vs</text>
+<text x="690" y="192" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Total of credit balances</text>
+<rect x="40" y="238" width="820" height="80" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="56" y="272" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Receivables ledger</text>
+<text x="56" y="294" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">control account</text>
+<text x="275" y="272" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Totals from the sales journal, cash book,</text>
+<text x="275" y="293" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">sales returns journal, general journal</text>
+<text x="655" y="285" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">vs</text>
+<text x="690" y="272" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Total of the individual</text>
+<text x="690" y="293" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">customer balances</text>
+<rect x="40" y="330" width="820" height="80" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="56" y="364" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">Payables ledger</text>
+<text x="56" y="386" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">control account</text>
+<text x="275" y="364" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Totals from the purchases journal, cash book,</text>
+<text x="275" y="385" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">purchases returns journal, general journal</text>
+<text x="655" y="377" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">vs</text>
+<text x="690" y="364" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Total of the individual</text>
+<text x="690" y="385" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">supplier balances</text>
+<rect x="40" y="422" width="820" height="80" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="56" y="467" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">Bank reconciliation</text>
+<text x="275" y="468" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Cash book (bank columns)</text>
+<text x="655" y="469" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">vs</text>
+<text x="690" y="468" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Bank statement</text>
+<rect x="40" y="530" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="566" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Agreement supports the records; a difference proves there is an error.</text><text x="60" y="596" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">For the bank, a difference may also be a timing difference still to be explained.</text><text x="60" y="626" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Control accounts are memorandum records: they sit outside the double entry.</text>
+</svg>

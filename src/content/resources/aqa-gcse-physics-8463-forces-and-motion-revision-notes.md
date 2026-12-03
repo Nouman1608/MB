@@ -89,6 +89,11 @@ a = 6.0 / 3.0 = **2.0 m/s²**; distance (HT, trapezium area) = ½ × (4.0 + 10.0
 
 On a velocity–time graph: a curve with falling gradient that levels off.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-forces-and-motion--01-terminal-velocity.webp" width="900" height="470" alt="A velocity–time graph for a falling object. The curve rises with falling gradient and levels off at a first terminal velocity where drag equals weight. When a parachute opens, drag is greater than weight and the object decelerates to a second, lower terminal velocity where drag again equals weight." loading="lazy">
+  <figcaption>Terminal velocity: the resultant force is zero when drag equals weight; a parachute gives a new, lower terminal velocity.</figcaption>
+</figure>
+
 ## Newton's laws in one line each
 
 1. Zero resultant force → no change in velocity (stays still, or same speed and direction).
@@ -126,6 +131,11 @@ thinking distance doubles to 18 m and braking distance becomes four times as lon
 ```
 v = √(2 × 9.8 × distance fallen)      then  t = v / 9.8
 ```
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-forces-and-motion--02-stopping-distance.webp" width="900" height="520" alt="Stopping distance is thinking distance plus braking distance. Thinking distance increases with speed and with tiredness, drugs, alcohol and distractions. Braking distance increases with speed squared, on wet or icy roads and with worn brakes or tyres, so doubling the speed makes the braking distance four times as long." loading="lazy">
+  <figcaption>Stopping distance = thinking distance + braking distance; doubling speed gives four times the braking distance.</figcaption>
+</figure>
 
 ## Exam traps
 

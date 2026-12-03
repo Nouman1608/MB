@@ -38,6 +38,11 @@ Two research problems are named.
 
 The concept of **perspective** is central, including Indigenous perspectives on health and well-being.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-culture--01-levels-and-research-problems.webp" width="900" height="747" alt="Three boxes show the levels psychologists consider: local culture, the culture a person is enculturated into, and global culture. Cultural diffusion leads to questions about globalisation and health, identity and relationships. Below, two research problems are named: the ecological fallacy and imposed etic bias." loading="lazy">
+  <figcaption>Three cultural levels, and the two research problems the guide names.</figcaption>
+</figure>
+
 ## Areas of inquiry in each context
 
 | Context | Areas of inquiry printed in the guide |
@@ -49,6 +54,11 @@ The concept of **perspective** is central, including Indigenous perspectives on 
 
 These are examples. In Paper 3 the sources will reflect one extension inside one context, for example the role of culture in group dynamics.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-culture--02-areas-of-inquiry.webp" width="900" height="667" alt="Four boxes list the areas of inquiry the guide prints for culture in the contexts of health and well-being, human development, human relationships, and learning and cognition." loading="lazy">
+  <figcaption>Areas of inquiry for the culture extension in each of the four contexts.</figcaption>
+</figure>
+
 ## Tools you need from the content section
 
 The sociocultural approach terms in the guide are your main tools for this extension.
@@ -58,6 +68,11 @@ The sociocultural approach terms in the guide are your main tools for this exten
 - **Enculturation.** The learning of one's own culture's norms from childhood.
 - **Models of acculturation.** Berry's model describes four strategies for people adapting to a new culture: integration, assimilation, separation and marginalisation. The learning objective links acculturation strategies to behaviour and mental health.
 - **Social identity theory** and **cognitive dissonance** are also listed terms.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-culture--03-etic-emic-berry.webp" width="900" height="622" alt="Etic means comparing cultures with the same measures and emic means studying a culture from the inside. An arrow from etic leads to imposed etic bias, where a measure from one culture is used as if it applied in another. Below are Berry’s four acculturation strategies: integration, assimilation, separation and marginalisation." loading="lazy">
+  <figcaption>Etic and emic approaches, imposed etic bias and Berry’s four strategies.</figcaption>
+</figure>
 
 ## Example evidence by context
 
@@ -104,6 +119,11 @@ A researcher gave the same questionnaire on preference for working alone to 200 
 - **Limitation of the conclusion:** the sample is students, so "people in country X" overgeneralises; the ecological fallacy also applies to individuals.
 - **Bias:** the questionnaire was written in one language and translated, which may be imposed etic.
 - **Better conclusion:** among these university students, those in country X reported a stronger preference for working alone, but the finding may not apply to others.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-hl-extension-culture--04-checking-a-claim.webp" width="900" height="744" alt="A constructed example. Mean scores out of 10 for preference for working alone were 7.2 in country X and 5.4 in country Y. The claim that people in country X prefer to work alone is checked for data analysis, limitation of the sample and bias from translation, leading to a more careful conclusion about these university students." loading="lazy">
+  <figcaption>Checking a cross-cultural claim for data, sample and bias.</figcaption>
+</figure>
 
 ## Common mistakes
 

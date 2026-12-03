@@ -136,6 +136,11 @@ new σ    = |−1| × 1.8 = 1.8
 
 The spread is unchanged because reversing the order does not change the distances between scores.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-effect-of-adding-or-multiplying-by-a-constant--01-reversed-scale.webp" width="900" height="688" alt="Two number lines from 1 to 10. The first shows ratings x with mean 6.3 and a shaded band of one standard deviation, 1.8, either side. The second shows reversed ratings y equals 11 minus x, with mean 4.7 and a band of the same width, standard deviation 1.8. The mean moves from 6.3 to 4.7 but the spread is unchanged." loading="lazy">
+  <figcaption>y = 11 − x reflects the mean (6.3 becomes 4.7) but leaves the standard deviation at 1.8.</figcaption>
+</figure>
+
 ## Transforming the totals
 
 **Worked example 4.** For ten values, Σx = 50 and Σx² = 310. Each value is transformed by y = 3x − 2. Find the mean and standard deviation of y.

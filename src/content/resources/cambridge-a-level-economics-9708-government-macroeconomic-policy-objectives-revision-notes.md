@@ -81,6 +81,11 @@ These notes condense section **5.1 Government macroeconomic policy objectives** 
 
 **Two routes to growth.** When there is spare capacity, raising AD lifts actual output towards what the economy can already produce. Once capacity is fully used, sustained growth needs the capacity itself to rise, which is why supply-side policy and capital spending matter for the growth objective over the long run.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-government-macroeconomic-policy-objectives--01-problem-to-policy.webp" width="900" height="700" alt="Five problems matched to policies and their main effect. Demand-pull inflation above target: contractionary fiscal or monetary policy, AD shifts left. Cyclical unemployment in a downturn: expansionary fiscal or monetary policy, AD shifts right. Slow growth with spare capacity: expansionary demand-side policy, AD shifts right. Slow growth of capacity: supply-side policy, LRAS shifts right. Structural unemployment from a skills mismatch: supply-side measures such as training, LRAS shifts right." loading="lazy">
+  <figcaption>Diagnose the cause of the problem first, then choose the policy that targets it.</figcaption>
+</figure>
+
 ## Reading indicator data
 
 - Compare each figure with the **target** if one is given (for example, a 2% inflation target with a band of one point either side means 1% to 3% is on target).

@@ -59,12 +59,22 @@ These notes condense the **group behaviour** strand of the human relationships c
 - **Evaluate:** strategies are not always chosen freely; people use different strategies in different settings; evidence is correlational and self-reported, so the direction of cause is unclear.
 - **Concepts:** change, perspective, responsibility (avoid stigma).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships-group-behaviour--01-berry-acculturation.webp" width="900" height="667" alt="A two by two grid of Berry’s model. Keeping own culture and contact with the new culture gives integration; keeping own culture without contact gives separation; not keeping own culture but having contact gives assimilation; neither gives marginalisation. Each cell has the lesson’s example." loading="lazy">
+  <figcaption>Berry’s four acculturation strategies from two questions.</figcaption>
+</figure>
+
 ## Conformity
 
 - **Asch:** a clear majority gave the wrong line answer. About a third of critical responses conformed, about three-quarters of participants conformed at least once, and an ally reduced conformity.
 - **Sherif:** a group norm formed in an ambiguous judgement task, which is informational influence.
 - **Evaluate:** controlled, repeated, but artificial and low stakes; American student samples; deception. Bond and Smith (1996) found more conformity in collectivist cultures.
 - **Concepts:** causality, bias, measurement, responsibility.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships-group-behaviour--02-conformity.webp" width="900" height="730" alt="Normative influence (going along to be liked) and informational influence (going along because the group seems to know better) are contrasted, with Asch’s line experiments, Sherif’s autokinetic effect study and the Bond and Smith meta-analysis on culture." loading="lazy">
+  <figcaption>Normative and informational influence, with Asch, Sherif and Bond and Smith.</figcaption>
+</figure>
 
 ## Cultural dimensions
 
@@ -81,6 +91,11 @@ These notes condense the **group behaviour** strand of the human relationships c
 - **Evaluate:** artificial, possible demand characteristics, little about individual differences; ethical issues in the camp study.
 - **Concepts:** change, causality, bias.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships-group-behaviour--03-social-identity-theory.webp" width="900" height="707" alt="Social identity theory: categorisation, identification and comparison lead to in-group favouritism and sometimes hostility to the out-group. Tajfel’s minimal group studies and Sherif’s Robbers Cave study are summarised below." loading="lazy">
+  <figcaption>Three SIT processes, the minimal group studies and Robbers Cave.</figcaption>
+</figure>
+
 ## Compliance techniques
 
 | Technique | Mechanism | Evaluation point |
@@ -91,6 +106,11 @@ These notes condense the **group behaviour** strand of the human relationships c
 
 - **Applying to change group behaviour:** a pledge first, then a rota for recycling.
 - **Concepts:** change, responsibility (manipulation, informed consent).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-human-relationships-group-behaviour--04-compliance-techniques.webp" width="900" height="682" alt="Four compliance techniques shown as two-step sequences: foot-in-the-door (small request then larger), door-in-the-face (large request refused then smaller), low-ball (agreement then raised cost) and that’s-not-all (offer improved before answering)." loading="lazy">
+  <figcaption>Four compliance techniques as two-step sequences.</figcaption>
+</figure>
 
 ## Social learning
 

@@ -124,6 +124,11 @@ percentage = 0.24 ÷ 312.40 × 100 = 0.077 %
 
 The change is small but consistent with the xylem being under greater tension during the afternoon, when transpiration is fastest.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-transport-mechanisms--01-cohesion-tension-chain.webp" width="900" height="385" alt="Four boxes in order, then a note of two supports: water evaporates from mesophyll cell walls; water is drawn from leaf xylem to replace it; pressure at the top of the xylem falls so the column is under tension; cohesion, the hydrogen bonds between water molecules, lets the whole column be pulled up. Supports: adhesion, the hydrogen bonds between water and cellulose, supports the column, and lignin stops the vessels collapsing." loading="lazy">
+  <figcaption>Evaporation from the leaf creates tension that pulls a cohesive water column up the xylem.</figcaption>
+</figure>
+
 ## Xerophytes: annotated drawings
 
 A **label** names a feature; an **annotation** explains how it reduces water loss. Every annotation should mention the **water vapour gradient**, the **distance for diffusion** or the **surface area** for evaporation.

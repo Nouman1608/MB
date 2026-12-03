@@ -148,6 +148,11 @@ Total potential across the three segments = **£3,000,000**. Young professionals
 
 **Analysis.** Young professionals are the best segment on revenue, even though students are the largest group, because they buy more often and spend more. Fenwick might target young professionals with a mid-price tracker with advanced features, positioned as "the smart choice for busy people". Before deciding, it should check costs, since a segment with high revenue potential may also be expensive to reach and have strong competitors. Retired people might be a later niche with a simpler product. The numbers are estimates from research, so they carry the uncertainty discussed in the [markets and customers guide](/resources/aqa-a-level-business-7132-understanding-markets-and-customers/).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-segmentation-targeting-positioning--01-segment-revenue-potential.webp" width="900" height="528" alt="Table of revenue potential for three segments of a wearable tracker market. Students: 120,000 people, 10 percent buy, £60 spend, £720,000. Young professionals: 80,000, 15 percent, £150, £1,800,000. Retired people: 50,000, 8 percent, £120, £480,000." loading="lazy">
+  <figcaption>Revenue potential of three segments: size × proportion expected to buy × average spend.</figcaption>
+</figure>
+
 ## Linking to the marketing mix
 
 Positioning is delivered through the mix. A premium position needs high-quality product design, a higher price, selective distribution and an upmarket promotional style. If these elements send mixed messages, such as a "luxury" brand sold in discount shops with constant price cuts, customers become confused and the position weakens. Section 3.3.4 covers the mix.

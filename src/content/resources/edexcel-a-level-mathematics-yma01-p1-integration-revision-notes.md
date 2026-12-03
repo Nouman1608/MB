@@ -80,6 +80,11 @@ Raise the power by 1; divide by the new power; one + c for the whole answer.
 
 Given f″(x): integrate twice, with c₁ then c₂, using one condition for each.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p1-integration--01-family-of-curves.webp" width="900" height="650" alt="A family of parabolas y = 3x² − 4x + c, each a vertical translation of the others, with the highlighted member through the point (1, 3). Since dy/dx = 6x − 4, substituting (1, 3) gives c = 4, so y = 3x² − 4x + 4." loading="lazy">
+  <figcaption>dy/dx = 6x − 4 gives the family y = 3x² − 4x + c; the point (1, 3) fixes c = 4, one particular curve.</figcaption>
+</figure>
+
 ## Worked reminders
 
 - ∫(8x³ − 6x + 5) dx = 2x⁴ − 3x² + 5x + c.

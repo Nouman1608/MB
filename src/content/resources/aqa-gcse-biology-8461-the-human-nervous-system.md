@@ -78,6 +78,11 @@ after you have already moved.
 > In a reflex the impulse passes through a relay neurone in the spinal cord, so there are few synapses on the
 > pathway [1]. The conscious part of the brain is not involved, so no time is spent processing and deciding [1].
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-the-human-nervous-system--01-reflex-pathway.webp" width="900" height="742" alt="A downward flow chart of seven boxes: stimulus, receptor, sensory neurone, CNS with a relay neurone, motor neurone, effector, and response. The effector is a muscle that contracts or a gland that secretes hormones." loading="lazy">
+  <figcaption>The nervous pathway: stimulus, receptor, sensory neurone, CNS, motor neurone, effector, response.</figcaption>
+</figure>
+
 ## Required practical 7: reaction time
 
 The specification requires you to **plan and carry out an investigation into the effect of a factor on human

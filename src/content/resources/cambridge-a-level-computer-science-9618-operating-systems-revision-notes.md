@@ -57,6 +57,11 @@ These notes condense section 5.1 Operating Systems of the Cambridge Internationa
 | Hardware management | Device drivers; handles interrupts; buffers and queues (e.g. print queue); detects new devices |
 | Process management | Schedules processes for multitasking; allocates resources; handles interrupts; keeps processes separate; stops one process monopolising the processor |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-operating-systems--01-five-management-tasks.webp" width="900" height="700" alt="The operating system manages the hardware and provides services and an interface through five tasks. Memory management allocates and frees memory, protects each process's memory and tracks free and used locations. File management covers the directory structure, create, open, save, copy, move, rename and delete, access rights and naming. Security management covers user accounts and authentication, access rights, security updates, a firewall and logs of access. Hardware management covers device drivers, interrupts, buffers and queues and detecting new devices. Process management schedules processes for multitasking, allocates resources and stops one process monopolising the processor." loading="lazy">
+  <figcaption>An operating system carries out memory, file, security, hardware and process management.</figcaption>
+</figure>
+
 ## Utility software
 
 | Utility | One-line purpose |

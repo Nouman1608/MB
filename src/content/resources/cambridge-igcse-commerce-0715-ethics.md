@@ -80,6 +80,11 @@ Ethical behaviour can raise costs, for example by paying higher prices to suppli
 | Reliable supply of quality goods from committed producers | Certification and checking cost money |
 | Staff feel proud | Only some products carry a label, so choice is limited |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-commerce-0715-ethics--01-fair-trade-features.webp" width="900" height="659" alt="Cards listing five typical features of fair trade: a guaranteed minimum price that covers the producer’s costs even if the market price falls; a premium for community projects such as schools and clean water; safe conditions with no child or forced labour; long-term relationships so producers can plan ahead; and environmental care. A sixth card defines fair trade as producers, often in poorer countries, being paid a fair price and working in decent conditions." loading="lazy">
+  <figcaption>Fair trade combines a fair price with safe conditions and long-term support.</figcaption>
+</figure>
+
 ## What are the ethical issues in commerce?
 
 The syllabus names two: **misleading advertising** and **harmful disposal of products**.
