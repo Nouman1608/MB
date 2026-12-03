@@ -101,6 +101,11 @@ Structural details of all three are not required.
 - A wall alone does not decide it: state the material (murein, cellulose or chitin) if it is given.
 - Circular DNA in a eukaryotic cell may be mitochondrial or chloroplast DNA, not evidence of a prokaryote.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-structure-of-prokaryotic-cells-and-viruses--01-identify-cell-or-virus.webp" width="900" height="707" alt="Three columns, each starting from what you see. A visible nucleus means a eukaryotic cell: linear DNA in the nucleus bound to histones, larger 80S ribosomes and membrane-bound organelles. No nucleus but ribosomes and a membrane means a prokaryotic cell: circular DNA free in the cytoplasm and not bound to proteins, smaller 70S ribosomes, a murein cell wall, and often plasmids, a capsule and flagella. No membrane, cytoplasm or ribosomes means a virus: acellular and non-living, with genetic material of DNA or RNA, a protein capsid and attachment proteins. Notes warn that size does not prove identity and that circular DNA in a eukaryotic cell may be mitochondrial or chloroplast DNA." loading="lazy">
+  <figcaption>Identify a cell or virus from a named structure, not from size alone.</figcaption>
+</figure>
+
 ## Exam traps
 
 - "No organelles": wrong. Ribosomes are present. Say "no membrane-bound organelles".

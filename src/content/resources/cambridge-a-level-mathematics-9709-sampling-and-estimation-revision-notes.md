@@ -34,6 +34,11 @@ Condensed recall for section **6.4 Sampling and estimation** of Paper 6. For ful
 5. Unbiased estimates: x̄ for μ, and s² = (Σx² − (Σx)²/n)/(n − 1) for σ².
 6. Confidence intervals: x̄ ± z σ/√n for a mean; p̂ ± z√(p̂(1 − p̂)/n) for a proportion from a large sample.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-sampling-and-estimation--01-sample-mean-distribution.webp" width="900" height="700" alt="Two bell curves centred on the same mean mu. The wider curve is X, normal with variance sigma squared. The narrower, taller curve is the sample mean, normal with variance sigma squared over n, so its standard deviation sigma over root n is the standard error. The curves are drawn for n equal to 4 only to show the narrowing. Text notes that the result is exact for a normal X, and approximate for large n by the Central Limit Theorem." loading="lazy">
+  <figcaption>The sample mean has the same centre as X but standard deviation σ/√n.</figcaption>
+</figure>
+
 ## Random numbers in one routine
 
 Number the population (for 650 people: 001 to 650). Take digits from a random number table in groups of three. Keep a group only if it is in range and not already used. Stop when the sample is complete. Knowledge of named methods such as quota or stratified sampling is not required by the syllabus, so do not spend exam time on them.

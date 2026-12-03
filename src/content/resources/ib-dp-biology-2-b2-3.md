@@ -103,6 +103,11 @@ For a sphere of radius r:
 
 Doubling the radius halves the ratio. A large cell has too little surface for its volume: it cannot take in oxygen and nutrients, or remove waste and heat, fast enough. Exchange also takes longer because materials must diffuse further to reach the centre.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-biology-2-b2-3--01-sa-to-v-spheres.webp" width="900" height="770" alt="Three spheres drawn to scale. Radius 2 micrometres has a surface area to volume ratio of 3 divided by 2, which is 1.5 per micrometre. Radius 5 micrometres gives 0.6 per micrometre. Radius 10 micrometres gives 0.3 per micrometre. The ratio falls as the sphere grows." loading="lazy">
+  <figcaption>The surface area to volume ratio of a sphere is 3 ÷ r, so it falls as the cell gets larger.</figcaption>
+</figure>
+
 ## B2.3.7 Raising the ratio without shrinking
 
 Cells that exchange a lot use three strategies: **flattening**, **microvilli** and **invagination** (infolding of the membrane). The guide's examples are red blood cells (flattened, biconcave discs) and proximal convoluted tubule cells in the kidney (microvilli on the side facing the filtrate, and infoldings on the opposite side).

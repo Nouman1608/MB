@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 596" width="900" height="596" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="596" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Balancing an equation step by step</text>
+
+<text x="450" y="124" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Aluminium burns in oxygen to form aluminium oxide</text>
+<rect x="40" y="150" width="820" height="112" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<circle cx="80" cy="206" r="22" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="80" y="214" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="130" y="216" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="start">Al + O<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> → Al</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan></text>
+<text x="560" y="198" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">O: 2 on the left, 3 on the right</text>
+<text x="560" y="230" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">lowest common multiple is 6</text>
+<line x1="450" y1="264" x2="450" y2="278" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="40" y="280" width="820" height="112" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="80" cy="336" r="22" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="80" y="344" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="130" y="346" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="start">Al + 3O<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> → 2Al</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan></text>
+<text x="560" y="328" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">O: 6 = 6</text>
+<text x="560" y="360" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">Al: 1 on the left, 4 on the right</text>
+<line x1="450" y1="394" x2="450" y2="408" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="40" y="410" width="820" height="112" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="80" cy="466" r="22" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="80" y="474" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="130" y="476" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="start">4Al + 3O<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> → 2Al</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan></text>
+<text x="560" y="458" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Al: 4 = 4</text>
+<text x="560" y="490" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">O: 6 = 6, so the equation is balanced</text>
+<text x="450" y="566" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Fix oxygen first with the lowest common multiple, then the metal. Change coefficients only, never subscripts.</text>
+</svg>

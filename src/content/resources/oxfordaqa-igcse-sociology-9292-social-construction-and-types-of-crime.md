@@ -44,6 +44,11 @@ driving slightly over a speed limit, are so common that many people do not see t
 Deviance can also be positive in the sense of breaking norms in admired ways, as when campaigners
 broke unjust laws that were later changed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-social-construction-and-types-of-crime--01-crime-and-deviance.webp" width="900" height="712" alt="Two overlapping circles. Deviance breaks the norms of a group or society and may attract informal sanctions such as disapproval. Crime breaks the criminal law and can be punished by the state. Queue-jumping is deviant but not criminal; driving slightly over a speed limit is so common that many people do not see it as deviant." loading="lazy">
+  <figcaption>Crime and deviance overlap but are not the same.</figcaption>
+</figure>
+
 ## What "socially constructed" means
 
 To say crime and deviance are **socially constructed** is to say that they are not fixed qualities of
@@ -71,6 +76,11 @@ Using England and Wales as an example:
 Each change shows the law following, or leading, shifts in values. Apply the same reasoning to a
 society you know.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-social-construction-and-types-of-crime--02-social-construction-evidence.webp" width="900" height="769" alt="Timeline of changes in England and Wales: sexual acts between men in private partly decriminalised and the breathalyser introduced in 1967, rape within marriage confirmed as a crime in 1991, and smoking in enclosed public places banned in England in 2007. Below, differences between societies: alcohol prohibited in some countries such as Saudi Arabia, and cannabis legalised nationally in Uruguay in 2013 and Canada in 2018." loading="lazy">
+  <figcaption>Crime is socially constructed: it changes over time and differs between societies.</figcaption>
+</figure>
+
 ### Labelling and moral panics
 
 **Becker** argued that deviance is created when a label is successfully applied: rule-makers decide
@@ -86,6 +96,11 @@ deviance seem larger and more organised than it was, and could increase it, a pr
 
 Moral panics show social construction in action: a society's reaction shapes what is seen as a
 serious problem.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-social-construction-and-types-of-crime--03-moral-panic.webp" width="900" height="735" alt="Cohen studied clashes between mods and rockers at English seaside resorts in 1964. The media exaggerated and distorted events, predicted further trouble and made the groups' clothes and scooters symbols of a threat. The public, police and courts responded with alarm, a moral panic, and the reaction made the deviance seem larger and more organised, called deviancy amplification." loading="lazy">
+  <figcaption>Cohen: exaggeration, prediction and symbolisation lead to a moral panic and deviancy amplification.</figcaption>
+</figure>
 
 ### Who constructs crime?
 
@@ -123,6 +138,11 @@ serious problem.
 - **"Victimless"** is in quotation marks in the specification because the label is disputed: critics
   argue that drug use or illegal gambling can harm families and communities.
 - **Cybercrime** crosses national borders, which makes investigation and prosecution difficult.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-social-construction-and-types-of-crime--04-eight-types-of-crime.webp" width="900" height="576" alt="Eight types of crime with definitions and examples: violent, property, cybercrime, white-collar, corporate, state, green or environmental, and so-called victimless crime." loading="lazy">
+  <figcaption>The eight types of crime in the specification, with examples.</figcaption>
+</figure>
 
 ## Worked example 1: a short-answer question
 

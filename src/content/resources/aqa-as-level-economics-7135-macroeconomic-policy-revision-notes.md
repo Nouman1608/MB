@@ -54,6 +54,11 @@ These notes condense **3.2.4 Macroeconomic policy** of AQA AS Economics (7135), 
 - **Depreciation**: exports cheaper, imports dearer, so AD rises, jobs rise, inflation tends to rise, the current account may improve (more so with price elastic demand for exports and imports).
 - AS does not require how interest rates or exchange rates are determined.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-macroeconomic-policy--01-bank-rate-transmission.webp" width="900" height="707" alt="Flow chart of how a rise in bank rate works. Bank rate rises, so commercial banks raise loan and mortgage rates, so borrowing is dearer and saving more rewarding. This lowers consumption and investment, and also tends to raise the exchange rate so exports are dearer, imports cheaper and net exports fall. Aggregate demand shifts left, demand-pull pressure eases and inflation falls back towards the target." loading="lazy">
+  <figcaption>The transmission chain from a rise in bank rate to lower inflation.</figcaption>
+</figure>
+
 ## 3.2.4.2 Fiscal policy
 
 - Macro functions: AD, growth, jobs, inflation. Micro functions: market failures, incentives, redistribution.
@@ -85,6 +90,11 @@ Example: debt 900, deficit 45 -> debt 945
 - Effects: lower (especially structural) unemployment, slower price rises, better current account through competitiveness.
 - Many improvements come from the private sector: productivity, innovation, investment.
 - Limits: long time lags, uncertain responses to incentives, costs to the budget.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-macroeconomic-policy--03-supply-side-policies.webp" width="900" height="662" alt="A diagram with a vertical long-run aggregate supply curve shifting right from LRAS0 to LRAS1, labelled potential output rises, beside a list of five supply-side policies and their intended routes: education and training, income tax cuts, corporation tax cuts, welfare reform and industrial policy." loading="lazy">
+  <figcaption>Supply-side policies aim to shift LRAS to the right.</figcaption>
+</figure>
 
 ## Exam traps
 

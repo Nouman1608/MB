@@ -64,6 +64,11 @@ A buyer with a complaint should act in steps, moving up only if the earlier step
 7. **Take legal action** through a court or small claims procedure. This is a last resort because it takes time and money.
 8. **Warn others.** Writing an honest review or telling friends may put pressure on the seller, but the buyer must stick to the facts.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-commerce-7100-consumer-protection--01-complaint-steps.webp" width="900" height="640" alt="A staircase of seven numbered steps: keep proof of purchase, contact the seller, make a formal written complaint, use the guarantee or contact the manufacturer, contact a consumer organisation, ask the card provider for a refund, and take legal action as a last resort." loading="lazy">
+  <figcaption>Move on to the next step only if the earlier step fails to solve the problem.</figcaption>
+</figure>
+
 ## Actions by sellers to resolve complaints
 
 Sellers want to keep their customers and their reputation, so they should deal with complaints fairly and quickly.

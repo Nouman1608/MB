@@ -82,6 +82,11 @@ Each offspring has six alleles at these loci, and each allele is a capital with 
 
 Even with only three genes, the distribution is already bell-shaped with most plants in the middle. With more genes, and with the environment adding variation within each genotype, the classes merge into the **continuous, normal distribution** seen in real populations.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-variation--01-additive-polygenes.webp" width="900" height="610" alt="Bar chart of the proportion, out of 64, of offspring from a cross of AaBbCc with AaBbCc, by number of contributing alleles. With 0 to 6 contributing alleles the proportions are 1, 6, 15, 20, 15, 6 and 1, forming a symmetrical bell shape with the highest bar at 3 contributing alleles." loading="lazy">
+  <figcaption>Many genes with small additive effects give a bell-shaped spread of phenotypes.</figcaption>
+</figure>
+
 ## The t-test
 
 ### When to use it

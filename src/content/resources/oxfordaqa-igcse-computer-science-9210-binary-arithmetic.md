@@ -141,6 +141,11 @@ you will usually be asked to show the shifted pattern, and you should show the l
 | Left by n places | Bits move left; n zeros enter on the right; bits that pass the left end are lost | Multiplies by 2ⁿ (provided no 1 is lost) |
 | Right by n places | Bits move right; n zeros enter on the left; bits that pass the right end are lost | Divides by 2ⁿ, ignoring any remainder |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-binary-arithmetic--01-logical-shifts.webp" width="900" height="568" alt="The 8-bit pattern 0000 0101 (5) shifted left by 3 places becomes 0010 1000 (40), which is 5 times 8; three zeros enter on the right. Shifting 0010 1000 right by 3 places gives 0000 0101 again, which is 40 divided by 8. Empty places are filled with 0 and bits shifted off the end are lost." loading="lazy">
+  <figcaption>A left shift by n multiplies by 2 to the power n; a right shift by n divides by 2 to the power n and keeps the whole-number part.</figcaption>
+</figure>
+
 ## When are binary shifts used?
 
 The specification wants you to describe situations where shifts are used. The main idea is that a shift is a fast, simple

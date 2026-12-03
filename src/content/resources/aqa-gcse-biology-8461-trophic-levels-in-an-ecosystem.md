@@ -66,6 +66,11 @@ enzymes digest large insoluble molecules outside the decomposer. **Small soluble
 into the microorganism.** This is different from a consumer, which takes food inside its body before digesting
 it. Decomposers feed on every trophic level, so they are not given a level number in a food chain.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-trophic-levels-in-an-ecosystem--01-trophic-levels.webp" width="900" height="587" alt="Four stacked bars, wider at the bottom. Level 1 is producers: plants and algae, which make their own food. Level 2 is primary consumers: herbivores. Level 3 is secondary consumers: carnivores that eat herbivores. Level 4 is tertiary consumers: carnivores that eat other carnivores. Arrows point upward between the levels and are labelled about 10 percent of biomass passes up. A note says each level has less biomass than the one below, so it supports fewer organisms." loading="lazy">
+  <figcaption>Trophic levels: about 10% of biomass passes up from one level to the next.</figcaption>
+</figure>
+
 ## Pyramids of biomass
 
 **Biomass** is the mass of living material. A pyramid of biomass represents the **relative amount of biomass in

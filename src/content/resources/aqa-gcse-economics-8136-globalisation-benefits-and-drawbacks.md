@@ -70,6 +70,11 @@ A **multinational company (MNC)** is a firm with operations in more than one cou
 
 Lower trade barriers through free-trade agreements, the growth of large emerging economies with low labour costs, and easier movement of money between countries have all helped.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-globalisation-benefits-and-drawbacks--01-causes-features.webp" width="900" height="752" alt="Diagram: new technology, multinational companies and other factors lead to the features of globalisation, which leave economies interdependent." loading="lazy">
+  <figcaption>Technology, multinational companies and lower barriers drive globalisation, which makes economies interdependent.</figcaption>
+</figure>
+
 ## Benefits and drawbacks for developed countries such as the UK
 
 | Group | Benefits | Drawbacks |

@@ -82,6 +82,11 @@ Check the atoms: four carbons, eight hydrogens (three, two and three), two oxyge
 
 **Mass balance.** Ethanol (46) + ethanoic acid (60) = 106, and ethyl ethanoate (88) + water (18) = 106. The masses balance, as they must.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-esters--01-esterification.webp" width="900" height="586" alt="The esterification equation: ethanoic acid, CH3COOH, plus ethanol, CH3CH2OH, in equilibrium with ethyl ethanoate, CH3COOCH2CH3, plus water, H2O, with a concentrated sulfuric acid catalyst. The alcohol gives the first word of the name, ethyl, and the acid gives the second word, ethanoate. Ethyl ethanoate is C4H8O2 with Mr 88. The yield is below 100 percent because the reaction is reversible and some product is lost on separation." loading="lazy">
+  <figcaption>Ethanoic acid and ethanol form ethyl ethanoate and water.</figcaption>
+</figure>
+
 ## Naming esters and working backwards (4.41C)
 
 An ester's name has two words. The **first word** comes from the **alcohol** (the alkyl group on the oxygen). The **second word** comes from the **acid** (the -oate part).

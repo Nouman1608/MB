@@ -50,6 +50,11 @@ Each influence has two parts to every answer: the **effect** (what happens to co
 
 The 6% cost rise has produced a 24% fall in profit, because profit is a small fraction of the cost base. Responses include raising prices (if demand is inelastic), switching suppliers, agreeing fixed-price contracts, cutting waste or improving productivity. Each has a risk: higher prices can lose customers, and cheaper timber could harm quality. High inflation also makes planning harder and encourages wage claims.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-external-influences--01-inflation-profit.webp" width="900" height="512" alt="Bar diagram. Brannock Joinery spends 240,000 dollars a year on timber and timber prices rise 6 percent, adding 14,400 dollars. Profit of 60,000 falls to 45,600, a fall of 24 percent." loading="lazy">
+  <figcaption>A 6% rise in timber costs removes 24% of profit.</figcaption>
+</figure>
+
 ## Exchange rates
 
 An **exchange rate** is the price of one currency in terms of another. If a currency **appreciates**, it buys more foreign currency; if it **depreciates**, it buys less.
@@ -66,6 +71,11 @@ Now consider an importer. Brannock buys EUR 60,000 of fittings. At $1 = EUR 0.90
 
 Responses include invoicing in the home currency, hedging through forward contracts, buying materials from home suppliers, or producing in the country where the business sells. The effect on a particular firm depends on whether it exports, imports or both, and on how much its prices are tied to the foreign currency.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-external-influences--02-exchange-rates.webp" width="900" height="652" alt="Two bar charts for a dollar depreciating from 0.90 to 0.80 euros per dollar. An exporter selling a cabinet for 120 euros receives 133.33 dollars then 150 dollars. An importer paying 60,000 euros for fittings pays 66,667 dollars then 75,000 dollars." loading="lazy">
+  <figcaption>Depreciation lifts export receipts and raises import costs.</figcaption>
+</figure>
+
 ## Interest rates
 
 The **interest rate** is the cost of borrowing and the reward for saving. A rise in rates raises the cost of loans and overdrafts, and reduces consumer spending, especially on big items bought on credit.
@@ -79,6 +89,11 @@ A business with high borrowing (a highly geared firm) feels this most. Responses
 **Taxation** includes corporation tax on profits, income tax and VAT or sales taxes. Higher corporation tax leaves less profit to reinvest: on a pre-tax profit of $80,000, a rate of 25% takes $20,000, but 28% takes $22,400, leaving $57,600 instead of $60,000. Higher income tax cuts consumers' disposable income and spending. Higher sales taxes raise prices and may reduce demand.
 
 **Government spending** can create demand for businesses. A new road scheme helps construction firms, and extra health spending helps medical suppliers. Cuts have the reverse effect. Responses include widening the customer base, targeting government contracts, adjusting pricing or cutting costs.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-external-influences--03-interest-and-tax.webp" width="900" height="592" alt="Left: interest on a 200,000 dollar loan is 8,000 dollars at 4 percent and 12,000 dollars at 6 percent. Right: tax on 80,000 dollars of profit takes 20,000 at 25 percent, leaving 60,000, and 22,400 at 28 percent, leaving 57,600." loading="lazy">
+  <figcaption>Higher interest rates and tax rates both cut what the firm keeps.</figcaption>
+</figure>
 
 ## The business cycle
 
@@ -110,6 +125,11 @@ Competition affects a business through three features of its rivals.
 **Worked example 4.** In a market worth $10m, shares are 30%, 24%, 18%, 14% and 14%. The leader's sales are 30% x 10m = $3.0m and the smallest rival's are $1.4m. The leader is more than twice the size of either small rival, so a price war by the leader would be hard for smaller firms to follow.
 
 **Ways for a small business to compete:** target a niche market; offer excellent personal service; differentiate by quality or design; build local reputation; use flexibility and speed to respond to customers; use online selling to reach more customers at low cost; form partnerships or buying groups.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-external-influences--04-market-shares.webp" width="900" height="482" alt="A bar split into five market shares of a 10 million dollar market: 30, 24, 18, 14 and 14 percent, worth 3.0, 2.4, 1.8, 1.4 and 1.4 million dollars. The leader is more than twice the size of either smallest rival." loading="lazy">
+  <figcaption>The leader is over twice the size of the smallest rivals.</figcaption>
+</figure>
 
 ## Common mistakes
 

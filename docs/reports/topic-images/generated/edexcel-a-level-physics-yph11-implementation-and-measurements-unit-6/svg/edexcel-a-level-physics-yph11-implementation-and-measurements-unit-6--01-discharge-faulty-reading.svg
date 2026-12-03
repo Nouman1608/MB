@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 762" width="900" height="762" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="762" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Capacitor discharge: finding the faulty reading</text>
+
+<line x1="130" y1="480" x2="820" y2="480" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="130" y1="480" x2="130" y2="100" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="816" y="520" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">t / s</text><text x="116" y="88" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">ln (V / V)</text>
+<text x="130" y="506" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">0</text>
+<text x="230" y="506" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">10</text>
+<text x="330" y="506" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">20</text>
+<text x="430" y="506" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">30</text>
+<text x="530" y="506" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">40</text>
+<text x="630" y="506" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">50</text>
+<text x="730" y="506" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">60</text>
+<text x="118" y="390" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">0.5</text>
+<text x="118" y="295" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">1.0</text>
+<text x="118" y="200" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">1.5</text>
+<line x1="130" y1="139.51999999999998" x2="730" y2="367.33000000000004" stroke="#2b5a9a" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="130" cy="139.51999999999998" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="230" cy="178.09000000000003" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="430" cy="253.70999999999998" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="530" cy="291.52" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="630" cy="329.33" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="730" cy="367.33000000000004" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="330" cy="233.57000000000002" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="330" cy="215.52000000000004" r="9" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<line x1="330" y1="221.57000000000002" x2="330" y2="229.52000000000004" stroke="#2e6b62" stroke-width="2.5" marker-end="url(#ahT)"/>
+<text x="312" y="267.57000000000005" font-size="16" font-weight="700" fill="#b5602e" text-anchor="end">recorded 1.297</text>
+<text x="350" y="201.52000000000004" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">expected 1.392 (V = 4.02 V, not 3.66 V)</text>
+<text x="724" y="413.33000000000004" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="end">gradient −0.0200 s⁻¹</text>
+<rect x="60" y="570" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="606" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">ln V should fall by about 0.200 every 10 s. The steps either side of 20 s are 0.292 and 0.106.</text><text x="80" y="636" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The 20 s reading was probably taken about 5 s late: repeat it, do not delete it.</text><text x="80" y="666" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">With 20 s corrected, RC = 1 ÷ 0.0200 = 50.0 s. Units: V / V, ln (V / V), time constant in s.</text><text x="80" y="696" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A data logger removes the delay between calling a time and reading the meter.</text>
+</svg>

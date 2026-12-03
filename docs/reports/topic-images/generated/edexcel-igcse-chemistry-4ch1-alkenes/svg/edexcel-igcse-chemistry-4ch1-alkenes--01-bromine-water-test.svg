@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="560" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The bromine water test</text>
+
+<rect x="50" y="100" width="390" height="340" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="245" y="138" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Alkane</text>
+<path d="M90,220 L90,315 A35,35 0 0 0 160,315 L160,220 Z" fill="#d98a35"/><path d="M90,170 L90,315 A35,35 0 0 0 160,315 L160,170" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<text x="125" y="382" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Bromine water</text>
+<text x="125" y="404" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">orange-brown</text>
+<line x1="185" y1="260" x2="265" y2="260" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="225" y="244" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">shake</text>
+<path d="M285,220 L285,315 A35,35 0 0 0 355,315 L355,220 Z" fill="#d98a35"/><path d="M285,170 L285,315 A35,35 0 0 0 355,315 L355,170" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<text x="320" y="382" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">No change</text>
+<text x="320" y="404" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">stays orange-brown</text>
+<rect x="460" y="100" width="390" height="340" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="655" y="138" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Alkene</text>
+<path d="M500,220 L500,315 A35,35 0 0 0 570,315 L570,220 Z" fill="#d98a35"/><path d="M500,170 L500,315 A35,35 0 0 0 570,315 L570,170" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<text x="535" y="382" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Bromine water</text>
+<text x="535" y="404" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">orange-brown</text>
+<line x1="595" y1="260" x2="675" y2="260" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="635" y="244" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">shake</text>
+<path d="M695,220 L695,315 A35,35 0 0 0 765,315 L765,220 Z" fill="#f9fbfb"/><path d="M695,170 L695,315 A35,35 0 0 0 765,315 L765,170" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<text x="730" y="382" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Decolourised</text>
+<text x="730" y="404" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">orange-brown to colourless</text>
+<rect x="50" y="464" width="800" height="64" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="450" y="489.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">CH₂=CH₂ + Br₂ → CH₂Br-CH₂Br     (1,2-dibromoethane)</text>
+<text x="450" y="512.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Bromine adds across the C=C, so the colour is lost.</text>
+</svg>

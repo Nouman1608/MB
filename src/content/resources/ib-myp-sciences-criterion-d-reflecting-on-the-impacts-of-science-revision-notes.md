@@ -64,6 +64,11 @@ Read the [Criterion D study guide](/resources/ib-myp-sciences-criterion-d-reflec
 | Cultural | patterns of knowledge, behaviour, beliefs, shared attitudes, values and practices | traditions, values, identity |
 | Environmental | circumstances, objects or conditions by which one is surrounded | pollution, resources, habitats, climate |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-d-reflecting-on-the-impacts-of-science--01-seven-factors.webp" width="900" height="642" alt="Seven cards, one for each Criterion D factor, with the question to ask: moral (does this fit what the society thinks is right), ethical (can the actions be justified by reasoning), social (who gains, who loses, who is treated fairly), economic (what does it cost and who pays or earns), political (what laws, policies or decisions are involved), cultural (how does it affect traditions and values) and environmental (what effect does it have on air, water, land and living things). An eighth card advises picking one main factor and developing it." loading="lazy">
+  <figcaption>One question for each of the seven factors; develop one or two in depth.</figcaption>
+</figure>
+
 ## Method: applying and evaluating
 
 1. **Issue**: state the problem in one sentence.
@@ -80,6 +85,16 @@ Read the [Criterion D study guide](/resources/ib-myp-sciences-criterion-d-reflec
 - "This leads to ..., because ..., which affects ..."
 - "On the other hand, ..."
 - "Taking everything into account, ... is justified provided that ..."
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-d-reflecting-on-the-impacts-of-science--02-reverse-osmosis.webp" width="900" height="692" alt="Diagram of reverse osmosis. A pump pushes on a chamber of concentrated seawater, which is separated by a partially permeable membrane from a chamber of fresh water. Water molecules pass through the membrane to the fresh water side while salt ions are held back. A brine waste stream leaves from the seawater side and fresh water is collected from the other side." loading="lazy">
+  <figcaption>Pressure above the osmotic pressure forces water through the membrane, leaving brine behind.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-sciences-criterion-d-reflecting-on-the-impacts-of-science--03-weighing-up.webp" width="900" height="777" alt="Evaluation of a desalination plant. Benefits: a reliable supply for the whole city and a secure supply that protects businesses and jobs. Harms: brine raising salinity near the outlet, fossil-fuel energy raising carbon dioxide emissions, and costs that could raise water bills. Ways to reduce the harms: dilute brine through diffusers far from the shore and use renewable energy. Alternatives: repairing leaks, recycling water and reducing demand. Judgment: justified if combined with renewable energy, a well-designed brine outlet, leak repair and conservation." loading="lazy">
+  <figcaption>Weigh benefits against harms and alternatives, then reach a judgment with a condition.</figcaption>
+</figure>
 
 ## Command terms for Criterion D
 

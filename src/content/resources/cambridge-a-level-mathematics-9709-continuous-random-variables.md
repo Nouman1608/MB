@@ -88,6 +88,11 @@ P(X < 1) = (3/32)[2x² − x³/3]₀¹ = (3/32)(2 − 1/3) = 5/32
 
 *Annotation:* expand the integrand before integrating. Trying to integrate x(4 − x) without expanding is the usual source of errors in the first mark.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-continuous-random-variables--01-density-mean-median.webp" width="900" height="700" alt="Graph of the density function f of x equals one half of (2 minus x) on 0 to 2, a straight line falling from 1 to 0. The area from 0 to 1 is shaded and equals three quarters. Dashed lines mark the median, about 0.586, and the mean, two thirds. Working below finds k equal to one half, variance 2 over 9, and the median 2 minus root 2." loading="lazy">
+  <figcaption>For f(x) = ½(2 − x) on 0 ≤ x ≤ 2: P(X &lt; 1) = 3/4, mean 2/3, median 2 − √2 ≈ 0.586 (mean > median for a decreasing f).</figcaption>
+</figure>
+
 ## Worked example 2: an infinite domain
 
 The syllabus example is f(x) = 3/x⁴ for x ≥ 1, and 0 otherwise. Improper integrals are handled by integrating to an upper limit and letting it grow; in practice, terms such as 1/x³ simply tend to 0.

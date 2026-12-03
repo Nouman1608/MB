@@ -56,6 +56,11 @@ national income = national output = national expenditure
 
 **Full employment income** is the level of national income at which the economy's resources are fully employed. Equilibrium and full employment income need not be the same: the flow can settle at a level of income with many workers unemployed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-how-the-macroeconomy-works--01-circular-flow.webp" width="900" height="652" alt="Circular flow diagram. Households and firms are joined by two arrows: incomes for factor services flowing from firms to households, and spending on firms output flowing from households to firms. Withdrawals of saving, taxation and imports leave the flow from households. Injections of investment, government spending and exports enter the flow at firms. Injections above withdrawals raise national income, withdrawals above injections lower it, and equilibrium is where they are equal." loading="lazy">
+  <figcaption>The circular flow, with withdrawals leaving and injections entering.</figcaption>
+</figure>
+
 ## 3.2.2.2 AD/AS analysis
 
 - A change in the **price level** is a movement along AD and along AS.
@@ -72,6 +77,11 @@ national income = national output = national expenditure
 | Positive supply-side | Fall in world commodity prices | SRAS right: lower price level, higher output |
 
 Use the diagram the specification names: an AD/AS diagram can show changes in the price level, **demand-deficient (cyclical) unemployment** (output below normal capacity because AD is too low) and economic growth.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-how-the-macroeconomy-works--02-adas-shocks.webp" width="900" height="657" alt="Two aggregate demand and supply diagrams with a vertical LRAS line. In the first, aggregate demand shifts left, so real output falls below normal capacity and the price level falls. In the second, short-run aggregate supply shifts left, so the price level rises and real output falls." loading="lazy">
+  <figcaption>A negative demand-side shock and a negative supply-side shock.</figcaption>
+</figure>
 
 ## 3.2.2.3 What determines aggregate demand
 
@@ -109,6 +119,11 @@ multiplier = 100 / 40 = 2.5
 Working backwards: if the multiplier is still 2.5 and the government wants national income to rise by 150 bn, it needs an initial injection of 150 / 2.5 = 60 bn. A fall in exports of 12 bn would, with the same multiplier, reduce national income by 12 x 2.5 = 30 bn.
 
 **Evaluating the multiplier.** A large multiplier makes changes in AD powerful. Its effect on real output depends on spare capacity: near full capacity, more of the extra spending raises prices rather than output. The full effect takes time to work through.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-how-the-macroeconomy-works--03-multiplier.webp" width="900" height="617" alt="A government spends an extra 40 billion on rail building and national income rises by 100 billion, a multiplier of 2.5. Working backwards with the same multiplier, a 150 billion rise in income needs an initial injection of 60 billion, and a 12 billion fall in exports reduces national income by 30 billion." loading="lazy">
+  <figcaption>A 40 bn injection raises national income by 100 bn: a multiplier of 2.5.</figcaption>
+</figure>
 
 ## 3.2.2.5 Short-run aggregate supply
 

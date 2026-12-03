@@ -56,6 +56,11 @@ These notes condense section 3.2.11 (Mutation and cancer) of the OxfordAQA Inter
 
 **Sequence to function:** new amino acid sequence → different primary structure → may change folding and tertiary structure → for an enzyme, active site shape may change → substrate no longer fits.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-mutation-and-cancer--01-predicting-mutations.webp" width="900" height="787" alt="The original mRNA AUG UUC GGA CAU UGG AAA UAA codes Met-Phe-Gly-His-Trp-Lys. Four mutations are traced. Substituting GGA with GGU still codes Gly, so there is no change. Substituting CAU with CGU gives Arg instead of His, so one amino acid changes. Substituting UGG with UGA gives a stop codon, so the chain ends early as Met-Phe-Gly-His. Deleting the fourth base shifts the reading frame so every amino acid after Met changes, giving Met-Ser-Asp-Ile-Gly-Asn. A panel says a substitution affects at most one codon while a deletion shifts the reading frame." loading="lazy">
+  <figcaption>Substitutions change at most one codon; a deletion shifts the reading frame and changes everything after it.</figcaption>
+</figure>
+
 ## Tumours (3.2.11.2)
 
 | | Benign | Malignant |

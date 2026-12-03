@@ -111,6 +111,11 @@ Eight participants recalled 12, 15, 9, 14, 10, 13, 11 and 16 middle words.
 - Ratio of more than 13 : 13 or fewer = 3 : 5.
 - Estimate check: values cluster around 12-13, so a mean of 12.5 is sensible.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-psychology-9218-maths-skills-data-handling--01-worked-example.webp" width="900" height="650" alt="Bar chart of words recalled by eight participants: 12, 15, 9, 14, 10, 13, 11 and 16, with a dashed line at the mean of 12.5. Three bars above 13 are shaded, giving 3/8, which is 0.375 or 37.5 percent." loading="lazy">
+  <figcaption>The eight scores in the worked example: mean 12.5 words, and 3 of 8 recalled more than 13.</figcaption>
+</figure>
+
 ## Checklist for any calculation
 
 - Is the **total** right (for example, participants × trials)?

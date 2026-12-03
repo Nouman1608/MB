@@ -90,6 +90,11 @@ CH3CH=CH2 + Br2 → CH3CHBr-CH2Br (1,2-dibromopropane)
 - The colour is lost because bromine adds across the double bond and is used up.
 - The test works at room temperature by shaking the sample with the bromine water.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-alkenes--01-bromine-water-test.webp" width="900" height="560" alt="Two test tubes of orange-brown bromine water are shaken with a sample. With an alkane the tube stays orange-brown, so there is no change. With an alkene the tube goes from orange-brown to colourless, so the bromine water is decolourised. The equation shows ethene reacting with bromine: CH2=CH2 plus Br2 gives CH2Br-CH2Br, 1,2-dibromoethane. Bromine adds across the C=C, so the colour is lost." loading="lazy">
+  <figcaption>Only the alkene decolourises bromine water, because bromine adds across the double bond.</figcaption>
+</figure>
+
 ## Calculation pattern
 
 1. Moles = mass / Mr.

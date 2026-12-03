@@ -60,6 +60,11 @@ A 3 MiB image is sent in packets that each carry a 1 KiB payload.
 
 Each packet has its own header and trailer, so the total amount transmitted is more than 3 MiB. If packet 1500 is damaged, only that one packet has to be sent again.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-types-and-methods-of-data-transmission--01-packet-structure.webp" width="900" height="455" alt="A packet drawn as a header, a payload and a trailer. The header holds the destination address, the packet number and the originator's address. The payload is the actual data. The trailer marks the end and can hold error-checking data. The destination address lets routers forward the packet, the packet number lets the receiver reorder packets, and the originator's address tells the receiver who sent it." loading="lazy">
+  <figcaption>A packet has a header (destination address, packet number, originator's address), a payload and a trailer.</figcaption>
+</figure>
+
 ## Packet switching
 
 The syllabus lists five points, and an answer that covers them in order scores well.
@@ -71,6 +76,11 @@ The syllabus lists five points, and an answer that covers them in order scores w
 5. **Once the last packet has arrived**, the packets are **reordered** using their packet numbers to rebuild the original data.
 
 The benefit is efficient use of the network: no single route is reserved for one conversation, and traffic can avoid broken or congested links. The cost is that the receiver must wait for every packet and do the work of reordering.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-types-and-methods-of-data-transmission--02-packet-switching.webp" width="900" height="490" alt="A sender splits data into packets. Three possible routes, each through routers, lead to the receiver. Each packet may take a different route controlled by routers, packets may arrive out of order, and when the last packet arrives the receiver reorders them using their packet numbers." loading="lazy">
+  <figcaption>In packet switching, packets travel by different routes and are reordered at the destination.</figcaption>
+</figure>
 
 ## Serial and parallel transmission
 

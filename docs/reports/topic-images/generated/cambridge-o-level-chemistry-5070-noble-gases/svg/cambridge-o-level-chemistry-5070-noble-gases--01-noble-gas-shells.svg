@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 716" width="900" height="716" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="716" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Noble gases: why they are unreactive</text>
+
+<rect x="50" y="100" width="256" height="300" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="178" y="130" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Helium: 2</text>
+<circle cx="178" cy="258" r="34" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="178" cy="258" r="20" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="178" y="263.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">He</text>
+<circle cx="178" cy="224" r="5" fill="#1e2a44"/>
+<circle cx="178" cy="292" r="5" fill="#1e2a44"/>
+<text xml:space="preserve" x="178" y="388" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">full outer shell</text>
+<rect x="322" y="100" width="256" height="300" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="450" y="130" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Neon: 2,8</text>
+<circle cx="450" cy="258" r="34" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="450" cy="258" r="64" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="450" cy="258" r="20" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="450" y="263.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Ne</text>
+<circle cx="450" cy="224" r="5" fill="#1e2a44"/>
+<circle cx="450" cy="292" r="5" fill="#1e2a44"/>
+<circle cx="474" cy="199" r="5" fill="#1e2a44"/>
+<circle cx="509" cy="234" r="5" fill="#1e2a44"/>
+<circle cx="509" cy="282" r="5" fill="#1e2a44"/>
+<circle cx="474" cy="317" r="5" fill="#1e2a44"/>
+<circle cx="426" cy="317" r="5" fill="#1e2a44"/>
+<circle cx="391" cy="282" r="5" fill="#1e2a44"/>
+<circle cx="391" cy="234" r="5" fill="#1e2a44"/>
+<circle cx="426" cy="199" r="5" fill="#1e2a44"/>
+<text xml:space="preserve" x="450" y="388" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">full outer shell</text>
+<rect x="594" y="100" width="256" height="300" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="722" y="130" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Argon: 2,8,8</text>
+<circle cx="722" cy="258" r="34" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="722" cy="258" r="64" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="722" cy="258" r="94" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="722" cy="258" r="20" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="722" y="263.04" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Ar</text>
+<circle cx="722" cy="224" r="5" fill="#1e2a44"/>
+<circle cx="722" cy="292" r="5" fill="#1e2a44"/>
+<circle cx="746" cy="199" r="5" fill="#1e2a44"/>
+<circle cx="781" cy="234" r="5" fill="#1e2a44"/>
+<circle cx="781" cy="282" r="5" fill="#1e2a44"/>
+<circle cx="746" cy="317" r="5" fill="#1e2a44"/>
+<circle cx="698" cy="317" r="5" fill="#1e2a44"/>
+<circle cx="663" cy="282" r="5" fill="#1e2a44"/>
+<circle cx="663" cy="234" r="5" fill="#1e2a44"/>
+<circle cx="698" cy="199" r="5" fill="#1e2a44"/>
+<circle cx="722" cy="164" r="5" fill="#1e2a44"/>
+<circle cx="788" cy="192" r="5" fill="#1e2a44"/>
+<circle cx="816" cy="258" r="5" fill="#1e2a44"/>
+<circle cx="788" cy="324" r="5" fill="#1e2a44"/>
+<circle cx="722" cy="352" r="5" fill="#1e2a44"/>
+<circle cx="656" cy="324" r="5" fill="#1e2a44"/>
+<circle cx="628" cy="258" r="5" fill="#1e2a44"/>
+<circle cx="656" cy="192" r="5" fill="#1e2a44"/>
+<text xml:space="preserve" x="722" y="388" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">full outer shell</text>
+<rect x="50" y="420" width="800" height="130" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<rect x="70" y="440" width="200" height="90" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="170" y="489.4" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Full outer shell</text>
+<line x1="272" y1="485" x2="314" y2="485" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="316" y="440" width="250" height="90" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="441" y="468.875" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">No tendency to lose,</text>
+<text xml:space="preserve" x="441" y="489.125" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">gain or share</text>
+<text xml:space="preserve" x="441" y="509.375" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">electrons</text>
+<line x1="568" y1="485" x2="610" y2="485" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="612" y="440" width="220" height="90" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="722" y="478.59999999999997" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Unreactive</text>
+<text xml:space="preserve" x="722" y="500.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">monatomic: single atoms</text>
+<rect x="50" y="572" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="604" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Helium has two outer electrons, not eight: its only shell is full. Only weak forces act</text>
+<text xml:space="preserve" x="70" y="630" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">between the separate atoms, so the boiling points are very low and the noble gases are gases</text>
+<text xml:space="preserve" x="70" y="656" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">at r.t.p.</text>
+</svg>

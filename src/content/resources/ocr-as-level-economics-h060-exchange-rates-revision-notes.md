@@ -77,6 +77,11 @@ These notes condense topic 4.2 **Exchange rates** from The global context in Com
 
 Diagram checklist: vertical axis "price of the currency in [other currency]", horizontal axis "quantity of the currency", D slopes down, S slopes up, original and new equilibrium rates marked.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-exchange-rates--01-floating-exchange-rate.webp" width="900" height="617" alt="Demand and supply diagram for a currency, with the vertical axis showing the price of the currency in another currency. Demand shifts right from D to D1, so the exchange rate rises from R1 to R2, an appreciation. Cards explain what shifts demand and supply and the effect on the rate." loading="lazy">
+  <figcaption>In a floating system demand for and supply of the currency set the rate; a rightward shift of demand raises it (appreciation).</figcaption>
+</figure>
+
 ## Fixed system: defending the peg
 
 | Pressure at the peg | Central bank action | Reserves |

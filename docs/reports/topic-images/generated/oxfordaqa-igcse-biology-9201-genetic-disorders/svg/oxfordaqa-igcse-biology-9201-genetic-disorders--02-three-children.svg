@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 572" width="900" height="572" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="572" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A family of three: carrier parents</text>
+
+<text x="450" y="116" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Two carriers (Cc × Cc): each child has a 3/4 chance of being unaffected</text>
+<circle cx="200" cy="176" r="22" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="200" y="183" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">3/4</text>
+<text x="200" y="222" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">child 1 not affected</text>
+<text x="325" y="184" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">×</text>
+<circle cx="450" cy="176" r="22" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="450" y="183" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">3/4</text>
+<text x="450" y="222" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">child 2 not affected</text>
+<text x="575" y="184" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">×</text>
+<circle cx="700" cy="176" r="22" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="700" y="183" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">3/4</text>
+<text x="700" y="222" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">child 3 not affected</text>
+<text x="450" y="270" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">None of three affected: (3/4)³ = 27/64 = 0.42</text>
+<rect x="130" y="292" width="270" height="54" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<rect x="400" y="292" width="370" height="54" rx="4" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="265" y="326" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">27/64 = 0.42</text>
+<text x="585" y="326" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">37/64 = 0.58</text>
+<text x="265" y="370" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">no child affected</text>
+<text x="585" y="370" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">at least one affected: 1 − 27/64</text>
+<rect x="40" y="410" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="446" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The births are independent, so we multiply the probabilities.</text><text x="60" y="476" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">One child: 1/4. Yet three children are more likely than not to include an affected child.</text><text x="60" y="506" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Adding the probabilities, instead of multiplying, is a common mistake.</text>
+</svg>

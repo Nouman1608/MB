@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" width="900" height="660" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="660" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Gears</text>
+
+<circle cx="250" cy="320" r="50" fill="#f2e7b8" stroke="#1e2a44" stroke-width="3"/><circle cx="250" cy="320" r="57" fill="none" stroke="#1e2a44" stroke-width="14" stroke-dasharray="13.774675481124477 13.774675481124477"/>
+<circle cx="414" cy="320" r="100" fill="#dce9e7" stroke="#1e2a44" stroke-width="3"/><circle cx="414" cy="320" r="107" fill="none" stroke="#1e2a44" stroke-width="14" stroke-dasharray="13.446016557364315 13.446016557364315"/>
+<text x="250" y="328" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">driver</text>
+<text x="414" y="328" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">driven</text>
+<text x="250" y="410" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">smaller</text>
+<text x="414" y="460" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">larger (more teeth)</text>
+<path d="M210 220 A 70 70 0 0 1 290 220" fill="none" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<path d="M464 170 A 80 80 0 0 0 364 170" fill="none" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="250" y="200" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">clockwise</text>
+<text x="414" y="148" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">anticlockwise</text>
+<rect x="40" y="480" width="820" height="150" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="514" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Meshing gears turn in opposite directions. The forces at the teeth are equal and opposite.</text>
+<text x="60" y="544" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Moment on each gear = force at the teeth × that gear’s radius.</text>
+<text x="60" y="574" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Larger driven gear: larger moment, turns slower.   Smaller driven gear: smaller moment, turns faster.</text>
+<text x="60" y="604" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Ratio of moments = ratio of radii = ratio of numbers of teeth (ignoring friction).</text>
+</svg>

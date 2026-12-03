@@ -104,6 +104,11 @@ A scarce material can be replaced by another that does the same job: plastic wat
 or composite materials in place of some metals. The alternative must perform well enough and cost little
 enough, and it should not itself be scarce: many plastics are made from petroleum, another finite resource.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-sustainable-management-of-rocks-ores--01-seven-strategies.webp" width="900" height="560" alt="The seven sustainable management strategies: reduce and reuse; recycling, which needs accessibility, ease and education; increased efficiency of extraction; avoiding resource depletion; legislation, which needs enforcement; enforcement; use of alternative materials." loading="lazy">
+  <figcaption>Seven strategies for sustainable management of resources, and which ones depend on each other.</figcaption>
+</figure>
+
 ## How the strategies work together
 
 | Strategy | Works best when combined with | Why |

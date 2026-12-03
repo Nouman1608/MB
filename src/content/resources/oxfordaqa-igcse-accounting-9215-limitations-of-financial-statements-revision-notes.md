@@ -77,6 +77,11 @@ These notes condense the section 3.5 statement "The limitations of financial sta
 3. **Inflation**: revenue up 10% while prices rose 15% means volume fell by about 4%.
 4. **Owner's reward**: a sole trader's 20% profit margin can match a company's 4% once a director's salary is allowed for.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-accounting-9215-limitations-of-financial-statements--01-two-distortions.webp" width="900" height="602" alt="Two panels. Receivable days: receivables of 30,000 give 30 days using total revenue of 365,000 but 50 days using credit revenue of 219,000. ROCE: two courier businesses with profit of 36,000 have capital employed of 120,000 for Swift Parcels, giving 30 percent, and 240,000 for Metro Dispatch, giving 15 percent, because Swift has old depreciated vans." loading="lazy">
+  <figcaption>The same figures give different ratios depending on revenue used and asset age.</figcaption>
+</figure>
+
 ## Which limitation suits which user?
 
 - **Lender**: future cash to repay; security; management experience.

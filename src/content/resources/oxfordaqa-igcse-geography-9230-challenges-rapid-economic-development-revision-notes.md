@@ -99,6 +99,11 @@ Example: Foxconn assembling products for Apple in Shenzhen and Zhengzhou.
 - **Belt and Road Initiative (2013):** funds ports, railways and roads abroad.
 - Tensions: trade disputes with the USA, including tariffs from 2018.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-challenges-rapid-economic-development--01-opening-up-timeline.webp" width="900" height="732" alt="Timeline of China’s opening up: reforms in 1978, special economic zones from 1980, WTO entry in 2001, Belt and Road in 2013 and tariffs from 2018, with the one-child policy 1979 to 2015 as a bar below." loading="lazy">
+  <figcaption>Key dates in China’s economic development, from the lesson. The ticks are in date order, not to scale.</figcaption>
+</figure>
+
 ## Aid
 
 | Type | Meaning |

@@ -60,6 +60,11 @@ Memory hook: **B**usinesses **S**ell **M**ore, **M**inus **C**ostly errors.
 - How to find out what they want: market research (3.5.3).
 - How to act on it: the marketing mix (3.5.4).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-identifying-and-understanding-customers--01-five-reasons.webp" width="900" height="745" alt="Five reasons a business identifies and understands its customers, with the chain to write for each: provide a product or service customers will buy, increase sales, select the correct marketing mix, avoid costly mistakes, and be competitive." loading="lazy">
+  <figcaption>The specification's five reasons for identifying and understanding customers, each with the chain of reasoning to write.</figcaption>
+</figure>
+
 ## Quick calculations
 
 Questions on this section sometimes use simple figures to show the effect of meeting or missing a need.

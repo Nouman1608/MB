@@ -79,6 +79,11 @@ Useful critical values: 0.674 (0.75), 1.282 (0.90), 1.645 (0.95), 1.960 (0.975),
 
 **Approximation to an exact count.** X ~ B(90, 0.5): np = nq = 45, so use N(45, 22.5). P(X = 45) ≈ P(44.5 < Y < 45.5), z = ±0.105, giving 2Φ(0.105) − 1 ≈ 0.0836.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-the-normal-distribution--01-probability-between.webp" width="900" height="690" alt="A bell curve for X distributed N(12, 3 squared), with the region between 10 and 15 shaded. The z-values are minus 0.667 at 10 and 1 at 15, and the shaded probability is about 0.589. Working shows the standardisation and that a sample of 300 is expected to contain about 177 such values." loading="lazy">
+  <figcaption>For X ~ N(12, 3²), P(10 &lt; X &lt; 15) ≈ 0.589, from z = −0.667 and z = 1.</figcaption>
+</figure>
+
 ## Presentation that earns the method mark
 
 Write the standardisation with numbers, for example P(Z > (75 − 65)/8), then the z-value, then Φ(z) from the tables, then the final probability. A calculator answer with no standardisation shown may lose the method mark.

@@ -75,6 +75,11 @@ Hazards often link together. An earthquake can cause a tsunami and landslides; a
 
 A simple form is: risk = (hazard × vulnerability) ÷ capacity to cope. You are not asked to calculate it, but use it to organise your answers.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-natural-hazards--01-hazard-risk-factors.webp" width="900" height="707" alt="Three columns of factors: the nature of the hazard, vulnerability and capacity to cope. The first two raise hazard risk (plus signs) and greater capacity to cope lowers it (minus sign)." loading="lazy">
+  <figcaption>The three sets of factors behind hazard risk, from the lesson.</figcaption>
+</figure>
+
 ## Factors affecting hazard risk
 
 ### Physical (the hazard itself)

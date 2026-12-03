@@ -65,6 +65,11 @@ Condensed recall for **7.2 Ethical considerations**: the need for an ethical fra
 
 **Quick figures.** Draft profit $52,000. An unrecorded December repair bill of $2,600 is moved into next year to impress a lender. Correct profit is $49,400, so profit is overstated by 2,600 ÷ 49,400 × 100 = **5.26%**. Principles: integrity (misleading figures); professional behaviour (misleading a lender). Concept: matching.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-ethical-considerations--01-principles-and-method.webp" width="900" height="553" alt="Table of the five fundamental principles and the test for each. Integrity: is it honest? Objectivity: is the judgement free from influence? Professional competence and due care: competence is having the skill, due care is applying it carefully and on time. Confidentiality: disclose only with proper authority, such as the client's permission or a legal requirement; using information for personal gain is also a breach. Professional behaviour: breaking the law or damaging the profession's reputation. Below, a four-step scenario method: facts, principle, consequence, action." loading="lazy">
+  <figcaption>Name the principle each fact threatens, then follow facts, principle, consequence and action.</figcaption>
+</figure>
+
 ## Significance to stakeholders and society
 
 | Group | Benefit of ethical accounting |

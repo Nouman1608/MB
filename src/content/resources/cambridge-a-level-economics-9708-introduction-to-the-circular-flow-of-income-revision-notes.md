@@ -69,6 +69,11 @@ Equilibrium:   S + T + M = I + G + X   (open economy)
 
 **Mini example (invented, billion cu).** S 45, T 80, M 65 (leakages 190); I 50, G 85, X 70 (injections 205). Injections exceed leakages by 15, so national income rises.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-introduction-to-the-circular-flow-of-income--01-leakages-injections.webp" width="900" height="670" alt="Circular flow diagram. Households and firms exchange consumer spending and factor incomes. Leakages (saving, taxation, imports) leave the flow from households; injections (investment, government spending, exports) enter at firms. Equilibrium is where S + T + M equals I + G + X. If injections exceed leakages national income rises; if leakages exceed injections it falls." loading="lazy">
+  <figcaption>National income rises when injections exceed leakages, falls when leakages exceed injections, and is steady when they are equal.</figcaption>
+</figure>
+
 ## Tracing events
 
 - **Export boom:** X rises -> injections > leakages -> firms raise output -> income rises -> S, T and M rise -> new, higher equilibrium.

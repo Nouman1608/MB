@@ -40,6 +40,11 @@ Learning ranges from simple to sophisticated.
 
 Other processes are **attention, perception, memory and language**. To investigate one, scientists build a model, study how biological, cultural and environmental factors affect it and then, if the model is valid, design improvements.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-learning-and-cognition--01-simple-to-complex.webp" width="900" height="622" alt="Four boxes ordered from simpler to most complex: conditioning, mental representations, social learning, and thinking and decision-making, with a strip noting attention, perception, memory and language as other processes." loading="lazy">
+  <figcaption>The context runs from simple conditioning to complex thinking.</figcaption>
+</figure>
+
 ## Thinking and learning
 
 The guide lists five areas of study with learning objectives.
@@ -52,6 +57,11 @@ You need the role of one or more cognitive biases in decision-making. The conten
 - **Confirmation bias:** seeking or favouring information that supports an existing belief. Wason's 2-4-6 task (1960) is the classic demonstration: participants tested only triples that fitted their own rule instead of trying to disprove it.
 
 Both are explained by the dual processing model: fast, automatic judgements take shortcuts (heuristics) that sometimes produce systematic errors.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-learning-and-cognition--02-anchoring-bias.webp" width="900" height="567" alt="Tversky and Kahneman 1974: a wheel stopping at 10 led to a median estimate of about 25, and a wheel stopping at 65 led to a median of about 45, for the percentage of African countries in the United Nations." loading="lazy">
+  <figcaption>An irrelevant anchor shifted the estimates.</figcaption>
+</figure>
 
 ### Conditioning
 
@@ -97,11 +107,21 @@ Because the guide lets you choose, a good approach is to build all five areas ar
 
 **Potential for improving.** Strategies include mnemonics, elaborative rehearsal, spaced practice (spreading learning over time), retrieval practice (testing yourself) and, for eyewitnesses, the cognitive interview. Evaluate each: what evidence supports it and does it transfer outside the laboratory?
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-learning-and-cognition--03-memory-models.webp" width="900" height="597" alt="The multi-store model (sensory, short-term and long-term memory linked by attention and rehearsal) beside the working memory model (central executive, phonological loop, visuospatial sketchpad and the episodic buffer added in 2000)." loading="lazy">
+  <figcaption>Multi-store and working memory models compared.</figcaption>
+</figure>
+
 ## The class practical: an experiment
 
 Table 5 of the guide requires an **experiment (true or quasi-)** in this context, with a minimum of five participants for a student-led practical. The guide suggests these as examples only: Loftus and Palmer (1974), Masuda and Nisbett (2001), Tversky and Kahneman (1974) and the music and memory (Mozart effect) work of Rauscher et al. You may choose a different experiment as long as it relates to learning and cognition. Remember that Paper 2 Section A asks about the research method, not the topic.
 
 For the Mozart effect, the well-known first report was in 1993 (Rauscher, Shaw and Ky) and found a short-lived improvement in spatial reasoning after listening to Mozart; later attempts to replicate it were mixed. This is a good example of replication and publication bias.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-learning-and-cognition--04-loftus-palmer.webp" width="900" height="522" alt="Loftus and Palmer 1974: the verb smashed gave a mean speed estimate of about 41 mph against about 34 mph for hit, and 32 per cent of the smashed group reported broken glass against 14 per cent of the hit group." loading="lazy">
+  <figcaption>Question wording changed speed estimates and later recall.</figcaption>
+</figure>
 
 ## Linking the concepts
 

@@ -67,6 +67,11 @@ Links: [amount of substance practice questions](/resources/oxfordaqa-igcse-chemi
 
 Mass of element in a sample = % by mass × mass of sample ÷ 100. Example: 500 g of copper(II) oxide contains (63.5 ÷ 79.5) × 500 = 399 g of copper, to 3 significant figures.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-use-of-amount-of-substance-in-relation-to-masses-of-pure--01-three-formula-methods.webp" width="900" height="738" alt="Three cards and a worked example. Relative formula mass: Mᵣ is the sum of the Aᵣ of all atoms in the formula, brackets multiply everything inside them, and Mᵣ has no units. Percentage by mass: the percentage of an element is its Aᵣ times the number of its atoms, divided by Mᵣ, times 100. Empirical formula: divide each mass or percentage by Aᵣ, divide by the smallest answer, and make whole numbers; the molecular formula is the empirical formula times Mᵣ divided by the empirical formula mass. Worked example: in NH₄NO₃, Mᵣ is 80 and the 2 nitrogen atoms contribute 28, so the percentage of nitrogen is 28 ÷ 80 × 100 = 35.0%." loading="lazy">
+  <figcaption>Mᵣ, percentage by mass and empirical formula, with nitrogen in NH₄NO₃ worked through.</figcaption>
+</figure>
+
 ## Empirical formula ratios that need scaling
 
 | Ratio after dividing by smallest | Multiply all by | Example |

@@ -65,6 +65,11 @@ Benefits of layering:
 
 A key point for the Internet and Link layers: the **IP addresses** in a packet stay the same from source to destination, but the **hardware addresses** in the frame change at every hop, because each frame only travels to the next device.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-protocols--01-encapsulation-down-the-stack.webp" width="900" height="700" alt="Four rows, one per TCP/IP layer. The application layer holds application data. The transport layer adds a header with port numbers and sequence numbers, making a segment. The internet layer adds source and destination IP addresses, making a packet. The link layer adds hardware (MAC) addresses, making a frame. Going up the stack each layer removes its header; IP addresses stay the same end to end while hardware addresses change at every hop." loading="lazy">
+  <figcaption>Each layer adds its header on the way down: segment, packet, frame.</figcaption>
+</figure>
+
 ## The application protocols in depth
 
 ### HTTP

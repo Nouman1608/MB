@@ -46,6 +46,11 @@ The specification's examples range from 5x + 8 = 12 and 7(x + 3) = 5x − 8 to (
 
 Each step keeps the equation balanced: whatever you do to one side, you do to the whole of the other side.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-linear-equations--01-solve-and-check.webp" width="900" height="580" alt="The equation 7 − 3x = 2x + 22 solved in steps: add 3x to give 7 = 5x + 22, subtract 22 to give −15 = 5x, divide by 5 to give x = −3, then a check in the original equation giving 16 on both sides." loading="lazy">
+  <figcaption>Collect, divide, then check in the original equation: 7 − 3x = 2x + 22 gives x = −3, and both sides equal 16.</figcaption>
+</figure>
+
 ## Worked examples: brackets and unknowns on both sides
 
 **Worked example 1.** Solve 3(2x − 1) − 2(x + 4) = 9.

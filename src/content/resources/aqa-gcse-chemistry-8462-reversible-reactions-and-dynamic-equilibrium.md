@@ -103,6 +103,11 @@ flask, the reverse reaction cannot occur, and the reaction goes to completion in
 An equilibrium may lie far to the **right** (mostly products) or far to the **left** (mostly reactants), and
 the point depends on the conditions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-reversible-reactions-and-dynamic-equilibrium--01-equilibrium-rates.webp" width="900" height="696" alt="Graph of rate of reaction against time. The forward reaction rate starts fastest and falls; the reverse reaction rate starts at zero and rises. At the time marked equilibrium reached they become equal and stay equal. A side panel says that at equilibrium the system is closed, both reactions continue so it is dynamic, the concentrations are constant but not necessarily equal, and the position may lie to the left with mostly reactants or to the right with mostly products." loading="lazy">
+  <figcaption>Dynamic equilibrium: the forward rate falls and the reverse rate rises until they are equal.</figcaption>
+</figure>
+
 ## 4.6.2.4 Le Chatelier's Principle (Higher tier only)
 
 The amounts of all the reactants and products at equilibrium depend on the **conditions**. **Le Chatelier's

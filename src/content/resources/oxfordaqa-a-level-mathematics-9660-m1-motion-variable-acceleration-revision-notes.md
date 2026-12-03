@@ -39,6 +39,11 @@ These notes condense **M1.2 Motion in a straight line with variable acceleration
 | Slowing down | v and a have opposite signs |
 | Boundary condition | A known value, such as s = 0 when t = 0, used to find a constant |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-motion-variable-acceleration--03-speeding-slowing.webp" width="900" height="582" alt="Velocity-time graph of v equals (t minus 2) times (t minus 4) for t from 0 to 5, coloured by whether the speed is decreasing or increasing in each interval. The velocity is minus 1 at t equals 3." loading="lazy">
+  <figcaption>Worked example 2: speed falls on 0 to 2 and 3 to 4 (v and a opposite signs) and rises on 2 to 3 and after 4.</figcaption>
+</figure>
+
 ## The rules of P1 calculus you need
 
 ```
@@ -48,6 +53,11 @@ d/dt (tⁿ) = n tⁿ⁻¹                for rational n
 ```
 
 No exponential, logarithmic or trigonometric functions appear in M1.2 problems.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-motion-variable-acceleration--01-calculus-chain.webp" width="900" height="492" alt="Chain showing displacement s equals t to the fourth minus 8 t cubed plus 18 t squared, differentiated to velocity v equals 4t times (t minus 3) squared, differentiated to acceleration a equals 12 times (t minus 1) times (t minus 3). Integrating goes back up the chain with a constant each time." loading="lazy">
+  <figcaption>Differentiate to go down the chain; integrate, adding a constant, to go up.</figcaption>
+</figure>
 
 ## Methods
 
@@ -66,6 +76,16 @@ No exponential, logarithmic or trigonometric functions appear in M1.2 problems.
 **Return to the start.** Solve s = 0 for t > 0. A quadratic factor with negative discriminant has no real roots.
 
 **From acceleration.** Integrate twice, fixing one constant with a velocity condition and the other with a displacement condition.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-motion-variable-acceleration--02-repeated-root.webp" width="900" height="702" alt="Velocity-time graph of v equals 4t times (t minus 3) squared for t from 0 to 4. It rises to 16 metres per second at t equals 1, falls to touch the time axis at t equals 3 without crossing it, then rises again." loading="lazy">
+  <figcaption>Worked example 1: v touches zero at t = 3 but never goes negative, so the particle does not turn round.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-motion-variable-acceleration--04-displacement-distance.webp" width="900" height="682" alt="Displacement-time graph of s equals t cubed minus 9 t squared plus 24 t for t from 0 to 5. The particle reaches 20 metres at t equals 2, falls back to 16 metres at t equals 4 and returns to 20 metres at t equals 5, so the distance is 28 metres and the displacement is 20 metres." loading="lazy">
+  <figcaption>Worked example 5: split at the sign changes of v; distance 20 + 4 + 4 = 28 m, displacement 20 m.</figcaption>
+</figure>
 
 ## Worked checks
 

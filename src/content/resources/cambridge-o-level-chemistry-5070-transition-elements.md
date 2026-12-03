@@ -55,6 +55,11 @@ The clearest way to show these properties is a comparison with Group I.
 
 The transition metals melt at temperatures more than ten times higher on the Celsius scale and are roughly eight to ten times as dense. Their atoms are packed closely in a giant metallic lattice with strong attraction between the positive ions and the delocalised electrons, so a great deal of energy is needed to melt them. A useful exam phrase is "high density and high melting point **compared with Group I metals**": the comparison makes the description precise.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-transition-elements--01-iron-versus-sodium.webp" width="900" height="721" alt="Iron, a transition element, compared with sodium, a Group I metal. Melting point: iron 1538 °C, sodium 98 °C. Density: iron 7.87 g cm⁻³, sodium 0.97 g cm⁻³. Iron has more than one oxidation number (+2 and +3) and sodium only +1. Iron compounds are usually coloured, sodium compounds in solution are white or colourless. Iron is often a catalyst and sodium is not used as a catalyst." loading="lazy">
+  <figcaption>Iron has a far higher melting point and density than sodium, variable oxidation numbers and coloured compounds.</figcaption>
+</figure>
+
 ## (c): variable oxidation numbers
 
 A Group I metal always has oxidation number +1 in its compounds and a Group II metal always +2. A transition element can have **more than one** oxidation number, so it forms more than one ion or more than one series of compounds. That is why their names carry **Roman numerals** (subtopic 6.4).

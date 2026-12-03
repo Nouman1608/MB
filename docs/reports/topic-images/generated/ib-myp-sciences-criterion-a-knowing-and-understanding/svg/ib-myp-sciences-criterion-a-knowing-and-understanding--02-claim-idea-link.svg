@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 727" width="900" height="727" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="727" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Strand i: claim, idea, link</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Why does a bicycle pump get warm?</text>
+<rect x="60" y="115" width="240" height="236" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="76" y="145" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Claim</text><text x="76" y="173" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">What happens:</text><text x="76" y="195" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">the barrel of the pump</text><text x="76" y="217" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">warms up.</text>
+<rect x="330" y="115" width="240" height="236" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="346" y="145" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Idea</text><text x="346" y="173" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">The scientific concept:</text><text x="346" y="195" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">compressing a gas does</text><text x="346" y="217" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">work on it, raising the</text><text x="346" y="239" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">kinetic energy of its</text><text x="346" y="261" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">particles.</text>
+<rect x="600" y="115" width="240" height="236" rx="14" fill="#f6e4dc" stroke="#c9d6d4" stroke-width="2.5"/><text x="616" y="145" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Link</text><text x="616" y="173" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">How the idea causes the</text><text x="616" y="195" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">claim: the piston pushes</text><text x="616" y="217" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">particles closer and</text><text x="616" y="239" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">makes them faster. They</text><text x="616" y="261" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">hit the walls with more</text><text x="616" y="283" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">energy and pass it to</text><text x="616" y="305" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">the metal, so the barrel</text><text x="616" y="327" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">temperature rises.</text>
+<line x1="303" y1="233" x2="327" y2="233" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="573" y1="233" x2="597" y2="233" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<path d="M90 420 L90 540 L210 540 L210 420" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
+<rect x="94" y="430" width="112" height="10" rx="2" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="150" y1="430" x2="150" y2="396" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="128" y1="396" x2="172" y2="396" stroke="#1e2a44" stroke-width="5" stroke-linecap="round"/>
+<circle cx="110" cy="460" r="5.5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="148" cy="490" r="5.5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="182" cy="456" r="5.5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="124" cy="520" r="5.5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="172" cy="528" r="5.5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="190" cy="495" r="5.5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="106" cy="490" r="5.5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="152" cy="515" r="5.5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="230" y="460" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Before:</text>
+<text x="230" y="484" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">particles spread out</text>
+<text x="230" y="508" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">in the full barrel</text>
+<path d="M500 420 L500 540 L620 540 L620 420" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
+<rect x="504" y="490" width="112" height="10" rx="2" fill="#9c8f6e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="560" y1="490" x2="560" y2="456" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="538" y1="456" x2="582" y2="456" stroke="#1e2a44" stroke-width="5" stroke-linecap="round"/>
+<circle cx="518" cy="515" r="5.5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="542" cy="528" r="5.5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="566" cy="514" r="5.5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="590" cy="528" r="5.5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="530" cy="506" r="5.5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="554" cy="506" r="5.5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="578" cy="506" r="5.5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="602" cy="514" r="5.5" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="640" y="460" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Piston pushed in:</text>
+<text x="640" y="484" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">particles closer</text>
+<text x="640" y="508" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">and faster</text>
+<rect x="60" y="565" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="601" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A band 3-4 answer, "the air is squashed so it gets hot", only outlines the knowledge.</text><text x="80" y="631" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The answer above explains, because it gives the cause at particle level.</text><text x="80" y="661" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Some warmth also comes from friction between the piston and the barrel.</text>
+</svg>

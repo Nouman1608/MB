@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 627" width="900" height="627" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="627" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">What carries the charge?</text>
+
+<rect x="50" y="104" width="800" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="64" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Substance</text>
+<text x="314" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Free-moving charged particles</text>
+<text x="614" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Conducts electricity?</text>
+<rect x="50" y="150" width="800" height="43.8" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="178" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Metal</text>
+<text x="314" y="178" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Delocalised electrons</text>
+<text x="614" y="178" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Yes, solid and molten</text>
+<rect x="50" y="199.8" width="800" height="67.6" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="227.8" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Ionic compound</text>
+<text x="314" y="227.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Ions, only when molten or</text>
+<text x="314" y="251.60000000000002" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">dissolved</text>
+<text x="614" y="227.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Only when molten or</text>
+<text x="614" y="251.60000000000002" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">dissolved</text>
+<rect x="50" y="273.4" width="800" height="43.8" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="301.4" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Small molecules</text>
+<text x="314" y="301.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">None</text>
+<text x="614" y="301.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">No</text>
+<rect x="50" y="323.2" width="800" height="91.39999999999999" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="351.2" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Giant covalent</text>
+<text x="64" y="375" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">(diamond, silicon</text>
+<text x="64" y="398.79999999999995" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">dioxide)</text>
+<text x="314" y="351.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">None</text>
+<text x="614" y="351.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">No</text>
+<rect x="50" y="420.59999999999997" width="800" height="43.8" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="64" y="448.59999999999997" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Graphite</text>
+<text x="314" y="448.59999999999997" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Delocalised electrons</text>
+<text x="614" y="448.59999999999997" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Yes</text>
+<rect x="50" y="494.4" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="530.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Metals conduct because delocalised electrons carry the electrical charge</text><text x="70" y="560.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">through the metal and transfer thermal energy. The positive ions stay in place.</text>
+</svg>

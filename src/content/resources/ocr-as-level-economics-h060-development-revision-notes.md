@@ -65,6 +65,11 @@ Simplified HDI with goalposts of 20 to 85 years, 0 to 18 years of schooling and 
 | Industrialising | Secondary grows | Farm productivity releases labour; investment in factories |
 | High income | Tertiary dominates | Demand for services rises with income; manufacturing moves abroad |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-development--01-structural-change.webp" width="900" height="574" alt="Three cards left to right under an arrow labelled rising income per head. Low income: the primary sector dominates because most labour is needed to grow food. Industrialising: the secondary sector grows as farm productivity releases labour and investment goes into factories. High income: the tertiary sector dominates as demand for services rises with income and manufacturing moves abroad. A box defines the primary, secondary and tertiary sectors." loading="lazy">
+  <figcaption>As income per head rises, the main sector shifts from primary to secondary to tertiary.</figcaption>
+</figure>
+
 ## Growth and sustainable development
 
 - **Supports:** funds health, education and clean water; reduces poverty; pays for cleaner technology.

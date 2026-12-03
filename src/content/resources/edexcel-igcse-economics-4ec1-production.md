@@ -60,6 +60,11 @@ Factors of production are the resources used to produce goods and services. Ever
 
 Two classifications cause most errors: **money is not capital** in this sense, and **a salaried manager supplies labour**, whereas the person who bears the risk of the venture supplies enterprise.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-production--01-fishing-factors.webp" width="900" height="790" alt="Four factors of production classified for a fishing business. Land: the fish stocks in the sea, a natural resource. Labour: the crew of six, human effort. Capital: two boats, nets and a freezer unit, man-made goods used in production. Enterprise: the owner who borrowed money and decides where to fish, who organises the factors and takes the risk. A 40 000 bank loan is not itself a factor; money is used to buy capital." loading="lazy">
+  <figcaption>Money is not capital; the risk-taker supplies enterprise.</figcaption>
+</figure>
+
 ### The factors work together
 
 No factor produces on its own. Fish in the sea (land) are worth nothing to the market until a crew (labour) with boats (capital) catches them, organised by someone willing to risk their money (enterprise). This is why an exam answer about a shortage of one factor should explain how it limits the use of the others.
@@ -81,6 +86,11 @@ A bar of chocolate passes through all three sectors:
 3. **Tertiary:** a lorry firm transports the bars, a supermarket sells them and a bank provides the supermarket's payment system.
 
 Classify by the **activity**, not the product. Extracting crude oil is primary; refining it into petrol is secondary; selling petrol at a filling station is tertiary. Construction is secondary because it turns materials into a building, and transport is tertiary because it is a service.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-production--02-chocolate-sectors.webp" width="900" height="620" alt="A bar of chocolate passes through three sectors: primary, where farmers grow cocoa beans; secondary, where a factory roasts the beans and moulds the bars; tertiary, where a lorry firm, supermarket and bank provide transport, sale and payment. Crude oil follows the same rule: extraction is primary, refining into petrol is secondary and selling it at a filling station is tertiary." loading="lazy">
+  <figcaption>Classify by the activity carried out, not by the product.</figcaption>
+</figure>
 
 ## How the sectors change over time (point c)
 
@@ -119,6 +129,11 @@ A sector's share of employment can fall while its output rises. If farms mechani
 - In Country E, the secondary share fell by 26 − 18 = **8 percentage points** and the tertiary share rose by 10 points: services are growing while manufacturing shrinks.
 
 Now suppose Country D's total employment rose from 30 million to 45 million. Primary workers changed from 0.55 × 30 = 16.5 million to 0.40 × 45 = 18.0 million: the **number** rose by 1.5 million, or (18.0 − 16.5) ÷ 16.5 × 100 = **9.1%**, even though the **share** fell. Always check whether a question is about shares or numbers.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-production--03-employment-shares.webp" width="900" height="738" alt="Stacked bars of employment shares. Country D, developing: year 1 is 55 percent primary, 20 percent secondary and 25 percent tertiary; year 20 is 40, 28 and 32. Country E, developed: year 1 is 4, 26 and 70; year 20 is 2, 18 and 80." loading="lazy">
+  <figcaption>Developing economies industrialise; developed economies shift towards services.</figcaption>
+</figure>
 
 ### Exceptions to the pattern
 

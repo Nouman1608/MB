@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 596" width="900" height="596" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="596" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Chlorine substitution of methane</text>
+
+<rect x="50" y="100" width="800" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<line x1="130" y1="260" x2="130" y2="216" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="130" y1="260" x2="130" y2="304" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="130" y1="260" x2="86" y2="260" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="130" y1="260" x2="174" y2="260" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="130" cy="216" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="130" y="222.12" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="130" cy="304" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="130" y="310.12" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="86" cy="260" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="86" y="266.12" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="174" cy="260" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="174" y="266.12" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="130" cy="260" r="17" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="130" y="266.12" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<text xml:space="preserve" x="130" y="360" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">methane</text>
+<text xml:space="preserve" x="130" y="382" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.2" font-size="12.48">4</tspan></text>
+<text xml:space="preserve" x="212" y="266" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="start">+</text>
+<line x1="268" y1="260" x2="316" y2="260" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="268" cy="260" r="19" fill="#d9ecc8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="268" y="266.12" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<circle cx="316" cy="260" r="19" fill="#d9ecc8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="316" y="266.12" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<text xml:space="preserve" x="292" y="360" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">chlorine</text>
+<text xml:space="preserve" x="292" y="382" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Cl<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan></text>
+<line x1="360" y1="260" x2="450" y2="260" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="405" y="240" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">UV light</text>
+<line x1="540" y1="260" x2="540" y2="216" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="540" y1="260" x2="540" y2="304" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="540" y1="260" x2="496" y2="260" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="540" y1="260" x2="584" y2="260" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="540" cy="216" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="540" y="222.12" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="540" cy="304" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="540" y="310.12" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="496" cy="260" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="496" y="266.12" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="584" cy="260" r="19" fill="#d9ecc8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="584" y="266.12" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<circle cx="540" cy="260" r="17" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="540" y="266.12" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<text xml:space="preserve" x="540" y="360" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">chloromethane</text>
+<text xml:space="preserve" x="540" y="382" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2">Cl</tspan></text>
+<text xml:space="preserve" x="638" y="266" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="start">+</text>
+<line x1="724" y1="260" x2="772" y2="260" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="724" cy="260" r="15" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="724" y="266.12" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="772" cy="260" r="19" fill="#d9ecc8" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="772" y="266.12" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<text xml:space="preserve" x="748" y="360" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">hydrogen chloride</text>
+<text xml:space="preserve" x="748" y="382" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">HCl</text>
+<text xml:space="preserve" x="450" y="140" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">CH<tspan xml:space="preserve" dy="4.2" font-size="16.38">4</tspan><tspan xml:space="preserve" dy="-4.2"> + Cl</tspan><tspan xml:space="preserve" dy="4.2" font-size="16.38">2</tspan><tspan xml:space="preserve" dy="-4.2"> → CH</tspan><tspan xml:space="preserve" dy="4.2" font-size="16.38">3</tspan><tspan xml:space="preserve" dy="-4.2">Cl + HCl</tspan></text>
+<text xml:space="preserve" x="450" y="168" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Substitution: one H is replaced by one Cl (monosubstitution)</text>
+<rect x="50" y="452" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="484" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">The other product is always HCl. UV light provides the activation energy, so there is no</text>
+<text xml:space="preserve" x="70" y="510" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">reaction in the dark. Atoms are shown as lettered circles; each carbon forms four single</text>
+<text xml:space="preserve" x="70" y="536" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">bonds.</text>
+</svg>

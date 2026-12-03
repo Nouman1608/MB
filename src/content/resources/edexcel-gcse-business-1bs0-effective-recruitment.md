@@ -114,6 +114,11 @@ The team leader post pays £26,500 a year. Hadley has three options.
 
 The website is the cheapest external option per suitable applicant, but someone at Hadley must read 70 applications. The agency is expensive but saves managers' time. Internal recruitment is cheapest and quick, and an existing employee already knows the warehouse, but only if one of the four internal applicants meets the essential criteria.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-effective-recruitment--01-internal-v-external.webp" width="900" height="569" alt="Table comparing internal and external recruitment. Methods: staff noticeboard, email and internal website versus job websites, agencies, newspapers, social media and job centre. Internal is cheaper and quicker, with ability already known, motivates through promotion, brings no new skills and leaves another vacancy. External is dearer and slower, with ability less certain, may leave staff feeling overlooked, brings new skills and creates no extra vacancy." loading="lazy">
+  <figcaption>Internal against external recruitment, and which needs each one suits.</figcaption>
+</figure>
+
 ## Exam technique
 
 - **Explain** (no context): fact plus two expansion points. "Internal recruitment fills a vacancy from existing staff. The business already knows the candidate's ability, so there is less risk of appointing someone unsuitable."

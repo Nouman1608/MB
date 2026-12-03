@@ -54,6 +54,11 @@ Condensed notes on section **3.8.1 Strategic direction: choosing which markets t
 | **Existing markets** | Market penetration (lowest risk) | New product development |
 | **New markets** | Market development | Diversification (highest risk) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-strategic-direction-markets-and-products--01-ansoff-matrix.webp" width="900" height="638" alt="The Ansoff matrix. Existing products in existing markets: market penetration, lowest risk. New products in existing markets: new product development. Existing products in new markets: market development. New products in new markets: diversification, highest risk." loading="lazy">
+  <figcaption>The Ansoff matrix: four options for strategic direction.</figcaption>
+</figure>
+
 ## The four options
 
 | Option | Value | Limits | Suits when |

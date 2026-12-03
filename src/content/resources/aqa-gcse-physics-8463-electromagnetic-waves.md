@@ -71,6 +71,11 @@ f = 100 MHz = 100 × 10⁶ Hz = 1.00 × 10⁸ Hz
 λ = v / f = 3.0 × 10⁸ / 1.00 × 10⁸ = 3.0 m
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-electromagnetic-waves--01-em-spectrum.webp" width="900" height="400" alt="The electromagnetic spectrum from radio, microwave, infrared, visible light (red to violet), ultraviolet, X-rays to gamma rays, running from long wavelength and low frequency to short wavelength and high frequency. Uses are listed under each group, such as TV and radio, satellite communications and cooking, heaters and infrared cameras, fibre optic communications, energy efficient lamps and sun tanning, and medical imaging and treatments. All travel at the same speed in a vacuum or air." loading="lazy">
+  <figcaption>The electromagnetic spectrum: from radio (long wavelength, low frequency) to gamma rays (short wavelength, high frequency).</figcaption>
+</figure>
+
 ## 4.6.2.2 Refraction and how materials respond
 
 **Refraction ray diagrams (both tiers).** Draw the normal where the ray meets the boundary. Entering a

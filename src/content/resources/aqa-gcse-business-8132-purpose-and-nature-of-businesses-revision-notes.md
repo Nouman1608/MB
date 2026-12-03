@@ -37,6 +37,11 @@ These notes condense section 3.1.1, The purpose and nature of businesses, of the
 - Characteristics describe what an entrepreneur is like; objectives describe what they want.
 - The environment keeps changing through technology, the economic situation, legislation and environmental expectations.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-purpose-and-nature-of-businesses--01-spotting-the-reason.webp" width="900" height="647" alt="Clue words in a case and the reason for starting a business each points to. Makes, builds, bakes: producing goods. Repairs, teaches, cleans, advises: supplying services. Buys from producers and delivers to shops: distributing products. Nobody else offers it locally: fulfilling a business opportunity. Profits fund a cause or a free service to the community: providing a good or service to benefit others." loading="lazy">
+  <figcaption>Clue words in a case study matched to the five reasons for starting a business.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Definition |

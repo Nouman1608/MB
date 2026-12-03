@@ -57,6 +57,11 @@ These notes condense the **development of self** strand of the human development
 - **Evaluate:** artificial procedure; temperament and culture affect classification; mostly American samples; determinism is too strong because people change.
 - **Concepts:** causality, measurement, bias, change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-development-of-self--01-attachment.webp" width="900" height="812" alt="A chain from early relationships to an internal working model to later relationships and self-concept. A table gives the three Strange Situation patterns (securely attached, insecure-avoidant, insecure-resistant) with behaviour on reunion and the link to self. A note gives Harlow, the Minnesota Longitudinal Study and limits." loading="lazy">
+  <figcaption>Early attachment builds an internal working model that carries into the self.</figcaption>
+</figure>
+
 ## Enculturation of social norms
 
 - **Mechanisms:** observation, reinforcement, instruction, language, school.
@@ -65,6 +70,11 @@ These notes condense the **development of self** strand of the human development
 - **Evaluate:** helpful for explaining variation; the contrast is a simplification; individuals vary; globalisation mixes messages; etic questionnaires can impose Western meanings.
 - **Do not confuse** with acculturation (change after contact between cultures).
 - **Concepts:** perspective, bias, measurement.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-development-of-self--02-enculturation-self.webp" width="900" height="758" alt="Enculturation is defined as learning your own culture. Markus and Kitayama (1991) contrast an independent self in many Western, individualist settings with an interdependent self in many East Asian and other collectivist settings. Four mechanisms are shown: social learning, reinforcement, instruction and language." loading="lazy">
+  <figcaption>Enculturation shapes what it means to have a self.</figcaption>
+</figure>
 
 ## Peer influence
 
@@ -80,6 +90,11 @@ These notes condense the **development of self** strand of the human development
 - **Evaluate:** experiments show a causal effect; selection effects (we choose similar friends); Western samples; lab tasks may not predict real behaviour.
 - **Concepts:** causality, change, responsibility.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-development-of-self--03-peer-influence.webp" width="900" height="668" alt="Four ways peers influence the self: social comparison, conformity and acceptance, social learning and looking-glass processes. A table gives Gardner and Steinberg (2005) and group socialisation theory with their cautions. A note gives a worked example of a fourteen-year-old who stops drawing." loading="lazy">
+  <figcaption>Peers influence the self through comparison, conformity, learning and looking-glass processes.</figcaption>
+</figure>
+
 ## Childhood experiences
 
 - **Adversity (Felitti et al., 1998):** more adverse childhood experiences linked to more health and emotional difficulties. Retrospective and correlational.
@@ -88,6 +103,11 @@ These notes condense the **development of self** strand of the human development
 - **Protective factors:** a supportive adult, good friends and opportunities reduce harm.
 - **Evaluate:** longitudinal designs are strong; confounds such as income and genes; memory bias; ethics of researching distress.
 - **Concepts:** causality, change, responsibility, measurement.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-development-of-self--04-childhood-experiences.webp" width="900" height="632" alt="A table of evidence on childhood experiences: Felitti and colleagues (1998) on adverse childhood experiences, early deprivation and recovery, and Mischel delay of gratification with the smaller link found by Watts, Duncan and Quan (2018). A note interprets the evidence and lists limits." loading="lazy">
+  <figcaption>Childhood experiences matter, but temperament, later relationships and confounds all play a part.</figcaption>
+</figure>
 
 ## Linking the four areas
 

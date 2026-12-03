@@ -51,6 +51,11 @@ A good plan is not eight separate boxes. Each section depends on the ones before
 
 If the market research is weak, the sales estimate is a guess, so the revenue forecast, the profit forecast and the cash-flow forecast are all guesses too. This is a powerful point in an Evaluate answer: a plan is only as reliable as the research behind it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-business-plans--01-plan-sections.webp" width="900" height="522" alt="Table of the eight sections of a business plan and the question each answers: business idea, aims and objectives, target market, forecast revenue cost and profit, cash-flow forecast, sources of finance, location and marketing mix." loading="lazy">
+  <figcaption>The eight sections of a business plan and the question each one answers.</figcaption>
+</figure>
+
 ## How a plan minimises risk
 
 Risk is the chance that the business fails or loses money. Planning reduces it in four practical ways.

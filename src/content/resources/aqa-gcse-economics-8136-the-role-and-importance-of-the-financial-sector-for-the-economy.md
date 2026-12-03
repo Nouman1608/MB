@@ -46,6 +46,11 @@ Savers have money they do not need now; borrowers need money now and will repay 
 
 Without this, savings would sit idle and many worthwhile investments would never happen.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-the-role-and-importance-of-the-financial-sector-for-the-economy--01-intermediation.webp" width="900" height="671" alt="Diagram: savers pass deposits to banks and building societies, which lend to borrowers. The institutions collect deposits, assess borrowers, spread risk, and pay and charge interest." loading="lazy">
+  <figcaption>Banks and building societies sit between savers and borrowers: they collect, assess, lend, spread risk and charge more interest than they pay.</figcaption>
+</figure>
+
 ## The main agents
 
 | Institution | Owned by | Main role |

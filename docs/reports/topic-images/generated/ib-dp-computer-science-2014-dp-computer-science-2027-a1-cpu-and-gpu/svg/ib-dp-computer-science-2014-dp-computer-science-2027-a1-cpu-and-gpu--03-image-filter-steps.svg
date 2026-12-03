@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 567" width="900" height="567" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="567" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Worked example: why the image filter goes to the GPU</text>
+
+<text x="450" y="100" font-size="19" font-weight="700" fill="#4a5568" text-anchor="middle">Brightness change on a 1920 × 1080 image: 2,073,600 pixels</text>
+<text x="450" y="128" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle" font-style="italic">Simplified model: every core processes one pixel per step</text>
+<text x="194" y="190" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">8-core CPU</text>
+<rect x="210" y="160" width="620" height="50" rx="4" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="520" y="193" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">259,200 steps</text>
+<text x="194" y="272" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">2048-core GPU</text>
+<rect x="210" y="242" width="4" height="50" rx="2" fill="#2e6b62" stroke="#2e6b62" stroke-width="3"/>
+<text x="228" y="275" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">1013 steps (1012.5, rounded up)</text>
+<text x="450" y="340" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle" font-style="italic">Bars drawn to the same scale</text>
+<rect x="60" y="375" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="411" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">CPU: 2,073,600 ÷ 8 = 259,200.   GPU: 2,073,600 ÷ 2048 = 1012.5, so 1013 steps.</text><text x="80" y="441" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The GPU needs roughly 256 times fewer steps. The core counts are illustrative.</text><text x="80" y="471" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Faster CPU steps narrow the gap; copying the image to and from the GPU adds a transfer cost.</text><text x="80" y="501" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">If each pixel depends on its updated left neighbour, the CPU is the better choice.</text>
+</svg>

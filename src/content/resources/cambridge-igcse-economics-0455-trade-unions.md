@@ -92,6 +92,11 @@ Unions try to protect jobs by:
 
 Unions lobby governments, campaign publicly and give evidence to official inquiries. They may press for a higher minimum wage, stronger health and safety laws, limits on working hours, better public services or measures to reduce unemployment.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-trade-unions--01-roles-of-unions.webp" width="900" height="515" alt="A trade union box connected to three role boxes. Collective bargaining covers wages, working hours and working conditions. Protecting employment covers redundancies, retraining, representing members in disputes and campaigning for safety. Influencing government policy covers the minimum wage, health and safety laws, public services and policies to cut unemployment." loading="lazy">
+  <figcaption>The three roles of a trade union.</figcaption>
+</figure>
+
 ## 3.4.3 Union strength
 
 A union is strong when the employer cannot easily carry on without its members.

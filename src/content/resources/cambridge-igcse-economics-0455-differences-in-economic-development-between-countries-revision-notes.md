@@ -68,6 +68,11 @@ Moving workers from the low-productivity sector to a higher one raises the avera
 - Better education → higher productivity **and** lower birth rates → faster rise in income per head.
 - Better healthcare → fewer days lost to illness → more output per worker per year.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-differences-in-economic-development-between-countries--01-cycle-and-chain.webp" width="900" height="550" alt="Cycle of four boxes: low income leads to low saving, then low investment, then low productivity, which leads back to low income. Below is a second chain: low income, little tax revenue, few schools and clinics, poor skills and health, low productivity." loading="lazy">
+  <figcaption>Low income can trap a country in a cycle of low saving, investment and productivity.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

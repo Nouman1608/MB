@@ -86,6 +86,16 @@ adds 100 to cost and MP posters to output.
 This is the short run: at least one factor, the press, is fixed. In the **long run** all factors can vary, so
 the workshop could buy a second press.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-production-costs-and-revenue--01-cost-curves.webp" width="900" height="682" alt="Graph of the print workshop with output on the horizontal axis and cost per poster on the vertical axis. Average total cost falls from 15.00 at 20 posters to a lowest value of 5.00 between 120 and 140 posters and then rises to 5.33 at 150. Marginal cost falls to 2.50 at 90 posters then rises to 5.00 at 140 and 10.00 at 150, cutting average total cost at its minimum." loading="lazy">
+  <figcaption>Marginal cost cuts average total cost at its minimum.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-production-costs-and-revenue--02-diminishing-returns.webp" width="900" height="682" alt="Bar chart of marginal product for six workers at the print workshop: 20, 30, 40, 30, 20 and 10 posters. Marginal product rises for the first three workers and falls from the fourth, which is diminishing returns. Marginal cost under the bars is 5.00, 3.33, 2.50, 3.33, 5.00 and 10.00." loading="lazy">
+  <figcaption>Falling marginal product from the fourth worker means rising marginal cost.</figcaption>
+</figure>
+
 ## From short run to long run
 
 | | Short run | Long run |
@@ -142,6 +152,11 @@ A firm with market power faces a downward-sloping demand curve. An invented exam
 - **TR is at its maximum where MR = 0** (at 6 units here). While MR is positive, TR rises; when MR is negative,
   TR falls.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-production-costs-and-revenue--03-ar-mr-tr.webp" width="900" height="677" alt="Graph of average revenue and marginal revenue for a firm with market power. Average revenue falls from 10 at 1 unit to 5 at 6 units. Marginal revenue falls from 10 to 0 at 6 units, always below average revenue. Total revenue is at its maximum of 30 where marginal revenue is zero." loading="lazy">
+  <figcaption>MR lies below AR, and total revenue is highest where MR = 0.</figcaption>
+</figure>
+
 ## Profit
 
 Profit = TR − TC. Economists include **normal profit** in costs: it is the minimum return needed to keep the
@@ -162,6 +177,11 @@ reduces profit. This is the MC = MR reasoning used in 3.1.5.
 
 The **role of profit** in a market economy: it signals where consumers want resources, rewards risk-taking,
 provides funds for investment, and attracts new firms into profitable markets.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-production-costs-and-revenue--04-profit-at-price-6.webp" width="900" height="667" alt="Graph of the print workshop marginal cost with a price line at 6.00. At 140 posters marginal cost is 5.00, below the price, so the fifth worker adds to profit. The sixth worker adds posters at a marginal cost of 10.00, above the price, and reduces profit. A table shows profit of 120 at 120 posters, 140 at 140 posters and 100 at 150 posters." loading="lazy">
+  <figcaption>At a price of 6.00, profit is highest at 140 posters.</figcaption>
+</figure>
 
 ## Technological change
 

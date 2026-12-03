@@ -64,6 +64,11 @@ Whole-topic overview: [Topic 3 Hardware revision notes](/resources/o-level-compu
 | `C3` | `1100 0011` | 195 |
 | `FF` | `1111 1111` | 255 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-network-hardware--01-mac-address-structure.webp" width="900" height="505" alt="The MAC address 00:1A:2B:3C:4D:5E drawn as six pairs of hexadecimal digits. The first three pairs are the manufacturer code and the last three are the serial code. Twelve hex digits of four bits each make 48 bits. A comparison says a MAC address is given by the manufacturer at manufacture and identifies the device, while an IP address is given by the network when the device connects and identifies where the device is." loading="lazy">
+  <figcaption>A MAC address is 12 hex digits (48 bits): manufacturer code, then serial code.</figcaption>
+</figure>
+
 ## IP address in brief
 
 - Identifies a device's **location** on a network so data can be sent to it.

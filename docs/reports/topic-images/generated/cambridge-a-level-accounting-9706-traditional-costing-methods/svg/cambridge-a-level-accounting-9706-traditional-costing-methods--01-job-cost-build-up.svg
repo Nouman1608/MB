@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 632" width="900" height="632" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="632" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Costing a service job: collect, absorb, add profit</text>
+
+<rect x="100" y="170" width="232.14285714285717" height="70" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="216.07142857142858" y="213" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">1,040</text>
+<rect x="332.14285714285717" y="170" width="53.57142857142858" height="70" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="358.92857142857144" y="213" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">240</text>
+<rect x="385.7142857142857" y="170" width="214.2857142857143" height="70" rx="4" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="492.8571428571429" y="213" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">960</text>
+<rect x="600" y="170" width="200" height="70" rx="4" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="700" y="213" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">896</text>
+<line x1="100" y1="152" x2="600" y2="152" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="100" y1="152" x2="100" y2="164" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="600" y1="152" x2="600" y2="164" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="350" y="142" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Total cost 2,240</text>
+<line x1="100" y1="258" x2="800" y2="258" stroke="#b5602e" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="800" y1="258" x2="800" y2="246" stroke="#b5602e" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="100" y1="258" x2="100" y2="246" stroke="#b5602e" stroke-width="2.5" stroke-linecap="round"/>
+<text x="450" y="288" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Price 3,136</text>
+<rect x="100" y="376" width="22" height="18" rx="3" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="132" y="392" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Direct labour</text>
+<rect x="460" y="376" width="22" height="18" rx="3" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="492" y="392" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Direct expenses</text>
+<rect x="100" y="410" width="22" height="18" rx="3" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="132" y="426" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Overheads absorbed</text>
+<rect x="460" y="410" width="22" height="18" rx="3" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="492" y="426" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Mark-up 40%</text>
+<text x="100" y="350" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">Halden Design, Job 214 ($)</text>
+<rect x="50" y="470" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="506" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Labour: 12 h × 45.00 = 540 plus 20 h × 25.00 = 500. Overheads: 32 h × 30.00 = 960.</text><text x="70" y="536" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Mark-up is a percentage of COST: 40% of 2,240 = 896, so the price is 3,136.</text><text x="70" y="566" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A 40% margin (on selling price) would give 2,240 ÷ 0.60 = 3,733.33: read which one is asked.</text>
+</svg>

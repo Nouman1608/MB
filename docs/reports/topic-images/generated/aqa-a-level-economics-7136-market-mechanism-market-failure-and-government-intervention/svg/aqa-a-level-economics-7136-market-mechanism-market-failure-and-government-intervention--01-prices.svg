@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 692" width="900" height="692" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="692" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The price mechanism: an avocado drought</text>
+
+<rect x="300" y="115" width="300" height="54" rx="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="450" y="148" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">A drought cuts avocado supply</text>
+<line x1="450" y1="171" x2="450" y2="208" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="350" y="212" width="200" height="50" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="450" y="244" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">The price rises</text>
+<line x1="450" y1="264" x2="180" y2="318" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="50" y="322" width="260" height="215" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="180" y="354" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">Rationing</text>
+<text x="66" y="386" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">A higher price reduces quantity</text>
+<text x="66" y="408" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">demanded, so a scarce good goes</text>
+<text x="66" y="430" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">to those most willing and able</text>
+<text x="66" y="452" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">to pay.</text>
+<text x="66" y="490" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">Shoppers buy fewer.</text>
+<line x1="450" y1="264" x2="450" y2="318" stroke="#8a6d0d" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="320" y="322" width="260" height="215" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="450" y="354" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">Signalling</text>
+<text x="336" y="386" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">A rising price tells producers</text>
+<text x="336" y="408" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">that consumers want more, and</text>
+<text x="336" y="430" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">tells consumers the good is</text>
+<text x="336" y="452" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">becoming scarcer.</text>
+<text x="336" y="490" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="start">The price rise is the</text>
+<text x="336" y="511" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="start">signal.</text>
+<line x1="450" y1="264" x2="720" y2="318" stroke="#2e6b62" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="590" y="322" width="260" height="215" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="720" y="354" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Incentive</text>
+<text x="606" y="386" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">A higher price raises expected</text>
+<text x="606" y="408" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">profit, encouraging firms to</text>
+<text x="606" y="430" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">move resources into producing</text>
+<text x="606" y="452" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">more.</text>
+<text x="606" y="490" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Growers in other regions</text>
+<text x="606" y="511" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">plant more.</text>
+<rect x="50" y="560" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="596" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Prices ration, signal and give incentives, which coordinates buyers and sellers.</text><text x="70" y="626" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The mechanism is impersonal: it allocates by willingness and ability to pay, not by need.</text>
+</svg>

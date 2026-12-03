@@ -46,6 +46,11 @@ These notes condense section 4.1 of the Cambridge O Level Statistics (4040) syll
 5. Check the last total equals n.
 6. If needed, add a cumulative percentage row: total ÷ n × 100.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-cumulative-frequency-tabular-form--01-cumulative-polygon.webp" width="900" height="738" alt="A cumulative frequency polygon for the masses of 80 eggs. Points are plotted at the upper class boundaries: 45 g with 0 eggs, 50 g with 4, 55 g with 18, 60 g with 45, 65 g with 68, 70 g with 77 and 75 g with 80. A guide line at 62 g reads about 54 eggs, from the interpolation 45 plus two fifths of 23, which is 54.2." loading="lazy">
+  <figcaption>Points sit at the upper boundaries, starting from (45, 0); a reading at 62 g gives about 54 eggs lighter than 62 g.</figcaption>
+</figure>
+
 ## Translating the wording (whole-number data)
 
 | Phrase | Read as | From the table |

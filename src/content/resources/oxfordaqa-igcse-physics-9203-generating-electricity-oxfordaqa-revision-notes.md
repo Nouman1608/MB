@@ -62,6 +62,11 @@ pd is a maximum when the coil sides cut field lines fastest (coil plane parallel
 
 **Power stations (f).** Turbines turn wire coils between magnets. Fuel or nuclear: heat → steam → turbine → generator. Wind and hydro: moving air or water turns the turbine directly.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-generating-electricity-oxfordaqa--01-alternator-dynamo.webp" width="900" height="560" alt="Two pd-time graphs. The alternator gives an alternating wave that crosses zero, one full cycle for one turn of the coil. The dynamo gives humps that all lie on one side of zero, two humps for one turn of the coil." loading="lazy">
+  <figcaption>An alternator gives ac that crosses zero; a dynamo gives dc humps that never cross zero.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

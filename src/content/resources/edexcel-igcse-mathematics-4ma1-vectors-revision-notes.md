@@ -106,6 +106,11 @@ Examples: 3(2, −1) = (6, −3). (4, 1) − (−2, 5) = (6, −4). |(6, −8)| 
 
 →CD is a multiple of →AB, so CD is parallel to AB, and CD is three times as long. Two lines of working, then one sentence giving the conclusion and the reason: that is the shape of every vector proof at this level.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-vectors--01-vector-proof-parallel.webp" width="900" height="560" alt="Points O, A, B, C and D with OA = a, OB = b, OC = 3a and OD = 3b. The vector AB equals b − a and the vector CD equals 3(b − a), so CD is parallel to AB and three times as long." loading="lazy">
+  <figcaption>Higher tier only: →AB = b − a and →CD = 3(b − a) = 3→AB, so CD is parallel to AB and three times as long.</figcaption>
+</figure>
+
 ## Simplifying
 
 Collect **a** terms and **b** terms: 2**a** + 3**b** − ½**a** − **b** = 1½**a** + 2**b**. Factorise to show parallel: 3**a** − 6**b** = 3(**a** − 2**b**).

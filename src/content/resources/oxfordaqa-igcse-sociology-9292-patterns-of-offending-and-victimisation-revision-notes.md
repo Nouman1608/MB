@@ -51,6 +51,11 @@ How crime is measured is condensed in the [research methods (Paper 2) revision n
 - **Chivalry thesis:** Pollak (1950): leniency to women. Counter: **double deviance**.
 - **Liberation thesis:** Adler (1975): more freedom, more female crime (disputed).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-patterns-of-offending-and-victimisation--01-gender-patterns.webp" width="900" height="738" alt="Gender patterns. Offending: men are the large majority of recorded offenders and prisoners; women offend less and more often commit property offences. Victimisation: women are far more likely to suffer domestic abuse and sexual violence; men more often suffer public violence by strangers. Explanations: Connell on hegemonic masculinity, Heidensohn on the social control of women, Pollak on the chivalry thesis with the double deviance criticism, and Adler on the disputed liberation thesis." loading="lazy">
+  <figcaption>Gender: the offending and victimisation patterns, and four named explanations.</figcaption>
+</figure>
+
 ### Social class
 
 - **Strain:** Merton (1938): goals without legitimate means → **innovation**.
@@ -59,11 +64,21 @@ How crime is measured is condensed in the [research methods (Paper 2) revision n
 - **Marxist:** selective law enforcement; crimes of the powerful under-recorded.
 - **Labelling:** Cicourel (1968): the "typical delinquent" as working class.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-patterns-of-offending-and-victimisation--02-social-class-explanations.webp" width="900" height="693" alt="Social class and offending. Working-class people are over-represented in official statistics for street and property crime, while white-collar and corporate crime are under-recorded. Explanations: Merton on strain and innovation, Albert Cohen on status frustration and subcultures, Hirschi on social bonds, the Marxist view of selective policing, and Cicourel on labelling." loading="lazy">
+  <figcaption>Social class: five explanations of the pattern in official statistics.</figcaption>
+</figure>
+
 ### Age
 
 - Peer groups and status-seeking.
 - Fewer commitments, less to lose (Hirschi).
 - Visibility in public; police attention; youth moral panics (Stanley Cohen).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-patterns-of-offending-and-victimisation--03-age-crime-curve.webp" width="900" height="640" alt="An illustrative curve, not real data, of recorded offending by age: it rises to a peak in the late teens and early twenties then falls with age. Three explanations: peer groups and status, less to lose as commitments grow, and visibility and policing, including moral panics focused on youth." loading="lazy">
+  <figcaption>The age-crime curve: highest in the late teens and early twenties (illustrative shape).</figcaption>
+</figure>
 
 ### Ethnicity
 
@@ -74,6 +89,11 @@ How crime is measured is condensed in the [research methods (Paper 2) revision n
 - **Socio-economic disadvantage** and **marginalisation**.
 - Over-representation in the criminal justice system of England and Wales examined in the **Lammy
   Review** (2017).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-patterns-of-offending-and-victimisation--04-ethnicity-explanations.webp" width="900" height="676" alt="Over-representation of some minority ethnic groups in stop and search, arrests and prison is explained by institutional racism (the Macpherson Report 1999), stereotyping and moral panics (Hall and colleagues 1978, Gilroy), socio-economic disadvantage and marginalisation." loading="lazy">
+  <figcaption>Ethnicity: the criminal justice pattern and four explanations.</figcaption>
+</figure>
 
 ## Evaluation points
 

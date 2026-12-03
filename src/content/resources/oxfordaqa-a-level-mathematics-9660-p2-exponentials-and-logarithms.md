@@ -64,6 +64,11 @@ For any sketch, find and label three things: the intercepts with the axes, the e
 
 The curve rises from the bottom left, crosses the x-axis at x = −ln 1.5, passes through (0, 1) and levels off below y = 3. The exact x-intercept, −ln(3/2), is the form an examiner expects unless a decimal is asked for.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-p2-exponentials-and-logarithms--02-sketch-3-minus-2e.webp" width="900" height="642" alt="Sketch of y equals 3 minus 2 e to the minus x. It passes through (0, 1) and crosses the x-axis at minus ln 1.5, about minus 0.405, rising towards the horizontal asymptote y equals 3." loading="lazy">
+  <figcaption>Worked example 1: intercepts (0, 1) and (−ln 1.5, 0), asymptote y = 3.</figcaption>
+</figure>
+
 ### Worked example 2: y = ln(3x − 6)
 
 - **Domain**: ln needs a positive input, so 3x − 6 > 0 and x > 2.
@@ -72,6 +77,11 @@ The curve rises from the bottom left, crosses the x-axis at x = −ln 1.5, passe
 - **Right-hand behaviour**: y increases without limit, but slowly.
 
 There is no y-intercept, because x = 0 is outside the domain. Students who draw the curve crossing the y-axis have ignored the domain.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-p2-exponentials-and-logarithms--03-sketch-ln.webp" width="900" height="652" alt="Sketch of y equals ln of (3x minus 6). The domain is x greater than 2, with a vertical asymptote at x equals 2. The curve crosses the x-axis at x equals 7 over 3 and does not cross the y-axis." loading="lazy">
+  <figcaption>Worked example 2: domain x > 2, asymptote x = 2, x-intercept 7/3.</figcaption>
+</figure>
 
 ## 3. ln x as the inverse of eˣ
 
@@ -94,6 +104,11 @@ f⁻¹(x) = ½ ln(x + 3)
 ```
 
 The range of f is f(x) > −3, because e²ˣ > 0. That range becomes the domain of the inverse: x > −3. The graph of f has a horizontal asymptote y = −3, and the graph of f⁻¹ has the vertical asymptote x = −3, as a reflection in y = x should.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-p2-exponentials-and-logarithms--01-inverse-graphs.webp" width="900" height="682" alt="Graphs of y equals e to the x and y equals ln x, reflections of each other in the dashed line y equals x. Key points are (0, 1) and (1, e) on e to the x, and (1, 0) and (e, 1) on ln x." loading="lazy">
+  <figcaption>eˣ and ln x are inverses: their graphs are reflections in y = x.</figcaption>
+</figure>
 
 ## 4. Equations that need a substitution
 
@@ -166,6 +181,11 @@ t = 10:  55 = 20 + 70e^(−10k)
 ```
 
 The model predicts the tea reaches 30 °C when 70e⁻ᵏᵗ = 10, so t = 10 ln 7/ln 2 ≈ 28.1 minutes. The temperature gap above the room halves every 10 minutes: 70, 35, 17.5 and so on.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-p2-exponentials-and-logarithms--04-cooling-model.webp" width="900" height="662" alt="Graph of theta equals 20 plus 70 e to the minus kt for cooling tea. The temperature starts at 90 degrees Celsius, is 55 degrees after 10 minutes, reaches 30 degrees after about 28.1 minutes and approaches the room temperature of 20 degrees." loading="lazy">
+  <figcaption>Worked example 7: the temperature gap halves every 10 minutes (70, 35, 17.5), approaching 20 °C.</figcaption>
+</figure>
 
 ### Judging a model
 

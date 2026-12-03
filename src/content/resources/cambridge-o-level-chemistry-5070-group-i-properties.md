@@ -64,6 +64,11 @@ Lithium, sodium and potassium can be cut with a knife, unlike iron or copper. Fr
 
 All three melt below the boiling point of water at 100 °C except lithium. This is why sodium is seen to **melt into a ball** on water: the heat released by the reaction is enough to melt it. Lithium does not melt on water because its melting point is higher and its reaction slower.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-group-i-properties--01-group-i-data.webp" width="900" height="741" alt="Two bar charts and a table for lithium, sodium and potassium. Melting points: lithium 181 °C, sodium 98 °C, potassium 63 °C, decreasing down the group. Densities: lithium 0.53, sodium 0.97 and potassium 0.86 g cm⁻³, increasing as a general trend. Reaction with cold water: lithium fizzes steadily, floats and slowly disappears; sodium melts into a ball, darts about and fizzes rapidly; potassium is very vigorous and the hydrogen burns with a lilac flame." loading="lazy">
+  <figcaption>Group I data for Li, Na and K: melting point, density and reaction with cold water.</figcaption>
+</figure>
+
 ## Trend 2: increasing density
 
 | Metal | Density / g cm⁻³ |

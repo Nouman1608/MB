@@ -35,6 +35,11 @@ Read the [Criterion C study guide](/resources/ib-myp-individuals-and-societies-c
 - Maximum 8, in bands 1-2, 3-4, 5-6 and 7-8.
 - In the on-screen examination: Communicating task 12 marks for Criterion C, plus 8 marks in the Thinking critically task, so 20 of the 80 marks. Response types listed: creative writing, blog, article, letter, presentation, poster or infographic, speech.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-c-communicating--01-three-strands.webp" width="900" height="665" alt="Three columns for the Criterion C strands: i style for audience and purpose, ii structure for the specified format, and iii documenting sources with a recognised convention. Under each is the top-band wording: completely appropriate style, completely appropriate to the format, and consistently documents using a recognised convention." loading="lazy">
+  <figcaption>Criterion C rewards style, structure and documentation that fit the task completely and consistently.</figcaption>
+</figure>
+
 ## Band words (Year 5)
 
 | Band | Style | Structure | Sources |
@@ -64,6 +69,11 @@ Write the answers at the top of your plan.
 
 Match the style to the audience: a council committee needs a formal tone, a class blog can be informal, a talk to younger children needs simple words and clear examples.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-c-communicating--02-formal-and-informal-style.webp" width="900" height="661" alt="A table comparing formal and informal style in vocabulary, sentences, person, tone and devices. Formal writing uses precise subject terms, longer sentences, the third person and a measured tone. Informal writing uses everyday words, shorter sentences, first and second person and a friendly tone." loading="lazy">
+  <figcaption>Choose formal or informal style to suit the audience and purpose.</figcaption>
+</figure>
+
 ## Purpose words and what they need
 
 - **Inform**: facts, clear order, neutral tone.
@@ -83,6 +93,11 @@ Match the style to the audience: a council committee needs a formal tone, a clas
 | Presentation | title slide, one idea per slide, key words, visuals, summary and sources slides |
 | Poster or infographic | title, headed sections, short facts, labelled visuals, sources |
 | Creative writing | setting, viewpoint, sequence, descriptive detail, purposeful ending |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-c-communicating--03-letter-and-speech-structure.webp" width="900" height="710" alt="Two vertical flows of steps. A letter runs from sender and date, greeting, opening paragraph, body paragraphs, closing request to sign-off. A speech runs from greeting, attention-grabbing opening, clear points with signposts, rhetorical devices to a strong ending and call to action." loading="lazy">
+  <figcaption>Each format has its own conventions: a letter and a speech compared.</figcaption>
+</figure>
 
 ## Structuring ideas
 
@@ -106,6 +121,11 @@ Match the style to the audience: a council committee needs a formal tone, a clas
 
 In the text: "Cycling to school increased after the new lane opened (Okafor, 2023)."
 Reference list: Okafor, T. (2023) *Cycling in small towns*. Nairobi: Savannah Books.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-c-communicating--04-citations-and-reference-list.webp" width="900" height="625" alt="A sentence with two in-text citations, Mensah 2021 and Millbrook Council 2022, each with an arrow to its matching entry in the reference list below. The sources are invented for the example." loading="lazy">
+  <figcaption>Every in-text citation matches a complete entry in the reference list.</figcaption>
+</figure>
 
 ## Judging a source quickly
 

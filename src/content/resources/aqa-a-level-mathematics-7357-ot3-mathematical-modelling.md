@@ -46,6 +46,11 @@ OT3.2 and OT3.3 apply both to a model you are given and to one you construct or 
 3. **Interpret (OT3.3)**: turn outputs into statements about the situation, with units.
 4. **Evaluate and refine (OT3.4)**: compare with reality; identify the assumption most responsible for any mismatch; change it and repeat.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-ot3-mathematical-modelling--01-modelling-cycle.webp" width="900" height="662" alt="Four-stage modelling cycle: formulate, solve and use, interpret, evaluate and refine, with an arrow returning to the start." loading="lazy">
+  <figcaption>The modelling cycle: formulate, solve and use, interpret, then evaluate and refine, repeating if needed.</figcaption>
+</figure>
+
 ## Model 1: a cooling drink (exponential)
 
 A cup of tea is made at 90 °C in a room at 20 °C. After 5 minutes it is at 60 °C.
@@ -73,6 +78,11 @@ k = (1/5) ln(7/4) = **0.112** (3 s.f.).
 
 The model is still appropriate for a rough answer ("drinkable after about 10 minutes"), but not for precise times.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-ot3-mathematical-modelling--02-cooling-drink.webp" width="900" height="622" alt="Graph of T = 20 + 70e^(−kt) falling from 90 degrees towards 20 degrees, with the model value 33.1 and the observed 36 degrees at 15 minutes." loading="lazy">
+  <figcaption>The cooling model approaches room temperature but never falls below it; a reading of 36 °C at 15 minutes shows one constant k does not fit both readings.</figcaption>
+</figure>
+
 ## Model 2: a dropped ball (kinematics)
 
 A ball is dropped from rest from a window 20 m above the ground.
@@ -91,6 +101,11 @@ Then constant acceleration applies: s = ut + ½at² with u = 0, a = 9.8.
 
 **Refine.** Treat the acceleration as an unknown constant a and fit it to the data: 20 = ½a(2.3)², so a = 7.56 m s⁻². This is a crude refinement, because air resistance actually increases with speed, so the acceleration is not constant; but it gives a better prediction for similar balls dropped from similar heights.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-ot3-mathematical-modelling--03-dropped-ball.webp" width="900" height="622" alt="Distance fallen against time for a dropped ball, with the no-air-resistance model reaching 20 metres at 2.02 seconds and a fitted model reaching it at 2.3 seconds." loading="lazy">
+  <figcaption>The model predicts 2.02 s for a 20 m drop, shorter than the observed 2.3 s; fitting a = 7.56 m s⁻² is a crude refinement.</figcaption>
+</figure>
+
 ## Model 3: germinating seeds (binomial)
 
 A packet says 85% of seeds germinate. A gardener plants 20 seeds in a tray.
@@ -107,6 +122,11 @@ A packet says 85% of seeds germinate. A gardener plants 20 seeds in a tray.
 **Interpret.** There is roughly a 40% chance that at least 18 of the 20 seeds germinate, so the gardener should not rely on getting 18 seedlings from 20 seeds.
 
 **Evaluate.** Seeds in the same tray share soil, water and temperature, so if conditions are poor, many fail together. This breaks the independence assumption, and the real variation will be larger than the model suggests. The 85% figure may also apply to ideal conditions only. Sowing seeds in several trays, in different places, would make independence more reasonable.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-ot3-mathematical-modelling--04-binomial-assumptions.webp" width="900" height="662" alt="Flow from the binomial model X ~ B(20, 0.85), through its four assumptions, to P(X ≥ 18) = 0.405 and an evaluation of independence." loading="lazy">
+  <figcaption>The binomial model rests on four assumptions; independence is the doubtful one when seeds share a tray.</figcaption>
+</figure>
 
 ## OT3.5 Assumptions: say what and why
 

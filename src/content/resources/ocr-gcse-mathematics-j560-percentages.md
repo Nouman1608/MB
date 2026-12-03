@@ -109,6 +109,11 @@ multiplier = 204 ÷ 240 = 0.85
 
 A multiplier of 1.3 is a 30% increase; 0.92 is an 8% decrease; 2 is a 100% increase.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-percentages--01-multiplier-triangle.webp" width="900" height="640" alt="A formula triangle with new at the top and original and multiplier below, so new equals original times multiplier. Three question types: find the new value, new equals original times multiplier; find the percentage change, multiplier equals new divided by original; find the original value, original equals new divided by multiplier. An increase of r percent has multiplier 1 plus r over 100; a decrease has multiplier 1 minus r over 100." loading="lazy">
+  <figcaption>new = original × multiplier. Decide which value you know, then multiply or divide. Increase r%: × (1 + r/100); decrease r%: × (1 − r/100).</figcaption>
+</figure>
+
 ## Original value problems
 
 If you know the value **after** a change, divide by the multiplier.

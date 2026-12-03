@@ -71,6 +71,11 @@ Neither captures hidden unemployment or underemployment.
 | Cyclical | Low aggregate demand | Expansionary fiscal or monetary policy | Yes |
 | Seasonal | Predictable changes in demand during the year | Rarely a policy target | No |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-employment-unemployment--01-labour-force-and-types.webp" width="900" height="641" alt="Diagram showing the labour force as employed plus unemployed, with economically inactive people outside it, the unemployment rate formula, and four cards for frictional, structural, cyclical and seasonal unemployment with their causes, remedies and whether more aggregate demand helps." loading="lazy">
+  <figcaption>The unemployment rate is unemployed divided by the labour force; the four types differ in cause and in whether more aggregate demand helps.</figcaption>
+</figure>
+
 ## Consequences of unemployment
 
 - **Individuals:** lost income, skill loss, poorer health, lower future earnings.

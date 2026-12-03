@@ -96,6 +96,11 @@ Worked reminder: l = 0.75 m, μ = 2.4 × 10⁻³ kg m⁻¹, T = 60 N. √(T/μ) 
 
 **Microwaves and sound**: a reflector sets up a stationary wave; a probe or microphone finds minima (nodes) λ/2 apart. Count several spacings and divide to reduce uncertainty.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-progressive-and-stationary-waves--01-string-harmonics.webp" width="900" height="640" alt="Three stationary-wave patterns on a string fixed at both ends, drawn as envelopes with nodes marked by dots. The first harmonic has one loop with l = λ/2 and frequency f₁. The second has two loops with f₂ = 2f₁. The third has three loops with f₃ = 3f₁. The nodes at the ends are marked and the middle of the first loop is an antinode." loading="lazy">
+  <figcaption>On a string fixed at both ends, harmonic n has n loops, wavelength 2l/n and frequency n times the first harmonic.</figcaption>
+</figure>
+
 ## Required practical 1
 
 **Method in steps**

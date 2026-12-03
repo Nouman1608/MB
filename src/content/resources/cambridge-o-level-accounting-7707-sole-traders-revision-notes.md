@@ -117,6 +117,11 @@ Current liabilities: trade payables; other payables; bank overdraft
 | Goods for own use $X | Purchases −X | Drawings +X |
 | Private bill paid by business $X | Expense −X | Drawings +X |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-sole-traders--01-adjustments-quick-table.webp" width="900" height="617" alt="How each year-end adjustment of X affects the two statements. Depreciation: expense up X, accumulated depreciation up X. Wages owing: wages up X, other payables up X. Rent prepaid: rent down X, other receivables up X. Commission owed to the business: income up X, other receivables up X. Rent received in advance: income down X, other payables up X. Debt written off: expense up X, trade receivables down X. Allowance increased: expense up X, allowance deduction up X. Goods taken for own use: purchases down X, drawings up X. Private bill paid by the business: expense down X, drawings up X. Capital equals opening capital plus capital introduced plus profit minus drawings." loading="lazy">
+  <figcaption>How each year-end adjustment changes the statement of profit or loss and the statement of financial position.</figcaption>
+</figure>
+
 ## Effect of a change in one balance
 
 Follow the double entry to both statements. Example: closing inventory

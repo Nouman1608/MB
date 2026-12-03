@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 787" width="900" height="787" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="787" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Predicting the outcome of a mutation</text>
+
+<rect x="40" y="90" width="820" height="80" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="125" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Original mRNA:  AUG UUC GGA CAU UGG AAA UAA</text>
+<text x="60" y="155" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">Polypeptide:  Met-Phe-Gly-His-Trp-Lys</text>
+<text x="170" y="203" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">Mutation</text>
+<text x="470" y="203" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">New codons</text>
+<text x="750" y="203" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">Result</text>
+<rect x="40" y="215" width="260" height="88" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="170" y="250" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Substitution</text>
+<text x="170" y="279" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">codon 3, GGA to GGU</text>
+<rect x="320" y="215" width="300" height="88" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/>
+<text x="470" y="265" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Gly is still coded</text>
+<rect x="640" y="215" width="220" height="88" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="750" y="244" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">No change to the</text>
+<text x="750" y="265" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">polypeptide (degenerate</text>
+<text x="750" y="285" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">code)</text>
+<line x1="300" y1="259" x2="318" y2="259" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="620" y1="259" x2="638" y2="259" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="40" y="315" width="260" height="88" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="170" y="350" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">Substitution</text>
+<text x="170" y="379" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">codon 4, CAU to CGU</text>
+<rect x="320" y="315" width="300" height="88" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/>
+<text x="470" y="365" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Arg instead of His</text>
+<rect x="640" y="315" width="220" height="88" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="750" y="354" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">One amino acid changes;</text>
+<text x="750" y="375" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">the rest are the same</text>
+<line x1="300" y1="359" x2="318" y2="359" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="620" y1="359" x2="638" y2="359" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="40" y="415" width="260" height="88" rx="12" fill="#f6e3d6" stroke="#b5602e" stroke-width="3"/>
+<text x="170" y="450" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Substitution</text>
+<text x="170" y="479" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">codon 5, UGG to UGA</text>
+<rect x="320" y="415" width="300" height="88" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/>
+<text x="470" y="465" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Stop codon</text>
+<rect x="640" y="415" width="220" height="88" rx="12" fill="#f6e3d6" stroke="#b5602e" stroke-width="3"/>
+<text x="750" y="454" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Chain ends early:</text>
+<text x="750" y="475" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Met-Phe-Gly-His</text>
+<line x1="300" y1="459" x2="318" y2="459" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="620" y1="459" x2="638" y2="459" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="40" y="515" width="260" height="88" rx="12" fill="#f6e3d6" stroke="#b5602e" stroke-width="3"/>
+<text x="170" y="550" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Deletion</text>
+<text x="170" y="579" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">fourth base (first U of UUC)</text>
+<rect x="320" y="515" width="300" height="88" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/>
+<text x="470" y="565" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">AUG UCG GAC AUU GGA AAU AA...</text>
+<rect x="640" y="515" width="220" height="88" rx="12" fill="#f6e3d6" stroke="#b5602e" stroke-width="3"/>
+<text x="750" y="544" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Every amino acid after</text>
+<text x="750" y="565" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Met changes:</text>
+<text x="750" y="585" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Met-Ser-Asp-Ile-Gly-Asn</text>
+<line x1="300" y1="559" x2="318" y2="559" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="620" y1="559" x2="638" y2="559" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="40" y="625" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="661" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A substitution affects at most one codon</text><text x="60" y="691" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A deletion shifts the reading frame, so every triplet after it changes.</text><text x="60" y="721" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Method: split into triplets, make the change, re-split from the start, translate, compare.</text>
+</svg>

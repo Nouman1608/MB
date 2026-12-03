@@ -88,6 +88,11 @@ A **statistic** is a random variable calculated from the sample values alone, co
 
 A statistic varies from sample to sample, so it has a probability distribution of its own. That distribution is the **sampling distribution** of the statistic: a list (or formula) of every value the statistic can take, with its probability.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-s2-samples--01-largest-of-three.webp" width="900" height="730" alt="A bar chart of the sampling distribution of the largest value L in a sample of three from a population of 1, 2 and 3, equally likely: P(L = 1) = 1/27, P(L = 2) = 7/27 and P(L = 3) = 19/27, using P(L ≤ m) = (m/3)³." loading="lazy">
+  <figcaption>Largest value L in samples of size 3 from 1, 2, 3 (equally likely): P(L = 1) = 1/27, P(L = 2) = 7/27, P(L = 3) = 19/27.</figcaption>
+</figure>
+
 ## Worked example 2: mean and median of a sample of three
 
 A large population of counters is such that 60% show the number 1 and 40% show the number 5. A random sample of three counters is taken. Find the sampling distributions of the median M and the mean X̄.

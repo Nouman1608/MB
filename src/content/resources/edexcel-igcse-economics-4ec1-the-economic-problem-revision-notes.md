@@ -45,6 +45,11 @@ Unlimited wants → finite resources → not all wants can be met → choices mu
 
 Scarcity is permanent and affects rich and poor economies alike. It applies to time as well as goods.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-economic-problem--01-scarcity-chain.webp" width="900" height="628" alt="A four step chain. Wants are unlimited. Resources are finite. So not every want can be satisfied, which is scarcity. So choices must be made about which wants to meet and which to leave unmet." loading="lazy">
+  <figcaption>Scarcity leads to choice, and choice leads to opportunity cost.</figcaption>
+</figure>
+
 ## Opportunity cost by agent
 
 | Agent | Example (invented) | Opportunity cost | Effect |
@@ -54,6 +59,11 @@ Scarcity is permanent and affects rich and poor economies alike. It applies to t
 | Government | Builds a road rather than a hospital | The hospital | Every project means another is not funded, or taxes rise |
 
 **Rule:** opportunity cost is **one** option, the next best, not the total of all options.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-economic-problem--04-farmer-opportunity-cost.webp" width="900" height="598" alt="Bars showing the profit from 50 hectares: maize 12 000, beans 15 000 and grazing 7 500. Planting maize has an opportunity cost of the next best alternative, the beans worth 15 000." loading="lazy">
+  <figcaption>The opportunity cost of maize is the beans, the next best alternative.</figcaption>
+</figure>
 
 ## PPF: what each feature shows
 
@@ -68,6 +78,11 @@ Scarcity is permanent and affects rich and poor economies alike. It applies to t
 | Pivot on one axis | Change affecting only one good |
 | Bowed-out shape | Increasing opportunity cost |
 | Straight line | Constant opportunity cost |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-economic-problem--02-ppf-country-r.webp" width="900" height="658" alt="Production possibility frontier for Country R with cars on the horizontal axis and wheat on the vertical axis, both in thousands. Points V, W, X, Y and Z on the curve are at 0 cars and 50 wheat, 5 and 45, 10 and 36, 15 and 22, and 20 and 0. A point at 10 cars and 30 wheat is inside the curve, showing unemployed resources. A point at 15 cars and 30 wheat is outside the curve and unobtainable." loading="lazy">
+  <figcaption>Inside the PPF: unemployed resources. Outside: unobtainable.</figcaption>
+</figure>
 
 ## Calculating opportunity cost from a PPF
 
@@ -96,6 +111,11 @@ Opportunity cost per unit = units of good B given up ÷ units of good A gained.
 **Chain for any cause:** cause → change in quantity or quality of resources → change in productive potential → PPF shifts.
 
 **Link to remember:** producing more capital goods now costs consumer goods today, but can shift the PPF outwards later.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-economic-problem--03-ppf-shifts.webp" width="900" height="658" alt="A production possibility curve PPF1 with a dashed outer curve PPF2 for positive growth and a dashed inner curve PPF3 for negative growth. Positive causes: investment in capital goods, education and training, new technology, discovery of natural resources and immigration of workers. Negative causes: natural disasters or war, emigration of skilled workers and depletion of resources." loading="lazy">
+  <figcaption>Positive growth shifts the PPF outwards; negative growth shifts it inwards.</figcaption>
+</figure>
 
 ## Exam traps
 

@@ -55,6 +55,11 @@ These notes cover **section 3.2.3.4 Policies to correct positive and negative ex
 | **Negative externality** | Indirect tax; charge for use; minimum price | Ban; limits and standards; fines | Health warnings; campaigns |
 | **Positive externality** | Subsidy | State provision; compulsory use; minimum standards | Campaigns that promote the benefits |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-policies-to-correct-positive-and-negative-externalities--01-policy-matrix.webp" width="900" height="571" alt="Two columns: for a negative externality (over-production) policies change the price, the rules or the information, such as indirect tax, limits and bans, and warnings; for a positive externality (under-consumption) they include subsidy, state provision and promotion campaigns." loading="lazy">
+  <figcaption>Every policy makes the decision-maker face the social value: change the price, change the rules or change the information.</figcaption>
+</figure>
+
 ## Strengths and weaknesses at a glance
 
 | Policy | Strength | Weakness |

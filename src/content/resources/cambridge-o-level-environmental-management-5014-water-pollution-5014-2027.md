@@ -73,6 +73,11 @@ The full eutrophication sequence is:
 
 Organic content from sewage adds a shortcut: bacteria start decomposing the organic matter directly, so oxygen falls even before any algal bloom appears.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-water-pollution-5014-2027--01-eutrophication-chain.webp" width="900" height="646" alt="Eutrophication chain: fertiliser leaching or sewage, nutrient enrichment, algal bloom, light blocked, plants die, algae die, bacteria decompose dead matter using oxygen, fish die. Beside it, bioaccumulation is a rising concentration in one organism over time and biomagnification is a multiplying concentration up a food chain." loading="lazy">
+  <figcaption>The eutrophication chain, with the difference between bioaccumulation and biomagnification.</figcaption>
+</figure>
+
 ## Strategies for improving water quality
 
 - **Improved sanitation**: toilets, latrines and sewers that keep human waste away from water sources. Latrines should be sited away from and downhill of wells.

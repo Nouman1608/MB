@@ -97,6 +97,11 @@ Dunmore sells electrical goods to trade customers on credit. In Year 2 it opened
 
 Current assets are inventory + receivables + cash: 900 + 800 + 200 = 1,900 and 1,140 + 1,110 + 30 = 2,280. Earnings per share = profit for the year ÷ shares: 720 ÷ 4,000 = $0.18 and 675 ÷ 4,000 = $0.169.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-analysis-of-published-accounts--01-ratio-formulas.webp" width="900" height="854" alt="A table of the twelve ratios in section 10.2 with the formula and the unit of each: current ratio, acid test, gross profit margin, profit margin, ROCE, inventory turnover, receivables and payables days, gearing, dividend yield, dividend cover and P/E ratio. Capital employed is issued shares plus reserves plus non-current liabilities." loading="lazy">
+  <figcaption>The twelve ratios: write the formula first, then give the unit.</figcaption>
+</figure>
+
 ## Interpreting the results
 
 **Liquidity: hidden weakness.** The current ratio is unchanged, which looks reassuring. But the make-up of current assets has worsened: cash fell from 200 to 30 while inventory and receivables rose. The acid test has slipped below 1 : 1. Dunmore now relies on collecting receivables and selling stock to pay its debts. Lesson: always look behind an unchanged ratio.

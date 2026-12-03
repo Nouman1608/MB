@@ -89,6 +89,11 @@ Condensed notes for syllabus section 3.2. For full explanations and a worked mod
 5. Fuser heats the paper so the toner melts on.
 6. Drum charge is removed, ready for the next page.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-input-and-output-devices--01-laser-printer.webp" width="900" height="640" alt="Six numbered steps for a laser printer. 1: the drum is given an electric charge. 2: a laser alters the charge on the drum to form the image of the page. 3: toner sticks to the charged image areas. 4: the toner is transferred to the paper. 5: the paper passes through a heated fuser, which melts the toner onto the page. 6: the drum charge is removed, ready for the next page." loading="lazy">
+  <figcaption>The laser printer sequence: charge the drum, form the image with a laser, attract toner, transfer it to paper, fuse it with heat.</figcaption>
+</figure>
+
 ## Sensor pairs that are easy to confuse
 
 | If the scenario measures... | Choose | Not |

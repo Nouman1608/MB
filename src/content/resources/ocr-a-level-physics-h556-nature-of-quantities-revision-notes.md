@@ -49,6 +49,11 @@ Quick recall for section 2.3, Nature of quantities, of the OCR Advanced GCE in P
 
 Remember: pressure, energy and current are scalars.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-nature-of-quantities--01-scalars-and-vectors.webp" width="900" height="772" alt="Two columns: scalars (distance, speed, mass, time, temperature, energy, work, power, pressure, density, volume, charge) and vectors (displacement, velocity, weight and every other force, acceleration, momentum, electric and gravitational field strength). A runner completing one lap of a 400 metre track has travelled a distance of 400 metres but a displacement of zero." loading="lazy">
+  <figcaption>Scalars have magnitude only; vectors also have direction.</figcaption>
+</figure>
+
 ## Adding two vectors
 
 | Case | Method |
@@ -62,11 +67,21 @@ Remember: pressure, energy and current are scalars.
 - Range of the resultant of a and b: from |a − b| to a + b.
 - Interior angle in the triangle = 180° − angle between the vectors drawn from one point.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-nature-of-quantities--02-walker-tip-to-tail.webp" width="900" height="682" alt="Vector triangle for a walker who goes 5.0 kilometres due north and then 3.0 kilometres on a bearing of 060 degrees. The interior angle between the legs is 120 degrees, the resultant is 7.0 kilometres, and it lies 21.8 degrees east of north." loading="lazy">
+  <figcaption>Vectors add tip to tail; the resultant joins the start to the finish.</figcaption>
+</figure>
+
 ## Subtracting vectors
 
 - a − b = a + (−b): reverse b, then add tip to tail.
 - Change in velocity: Δv = v − u. A change of direction at constant speed still gives a non-zero Δv.
 - Two equal speeds at angle φ apart: |Δv| = 2v sin(φ/2).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-nature-of-quantities--03-change-in-velocity.webp" width="900" height="602" alt="Vector diagram for a car travelling at 20 metres per second east and then 20 metres per second at 60 degrees north of east. Adding the reverse of u to v gives a change in velocity of 20 metres per second pointing 30 degrees west of north, because the triangle is equilateral." loading="lazy">
+  <figcaption>To find v − u, add v and the reverse of u.</figcaption>
+</figure>
 
 ## Resolving
 
@@ -77,6 +92,11 @@ Remember: pressure, energy and current are scalars.
 
 - On a slope at θ: W sin θ down the slope, W cos θ into the slope.
 - Components of perpendicular directions are independent of each other.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-nature-of-quantities--04-resolving-components.webp" width="900" height="622" alt="Left: a vector F at angle theta to the x-axis resolved into Fx = F cos theta and Fy = F sin theta. Right: a block on a slope inclined at theta, with its weight W resolved into W sin theta down the slope and W cos theta into the slope." loading="lazy">
+  <figcaption>Next to the angle use cos; opposite the angle use sin.</figcaption>
+</figure>
 
 ## Adding several vectors
 

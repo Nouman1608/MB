@@ -66,6 +66,11 @@ The knock-on effect is weaker when people save much of any extra income, or when
 
 Some changes happen without any decision. In a recession, unemployment rises, so benefit spending increases and income tax and VAT receipts fall. This supports spending just when demand is weak. In a boom the reverse happens. Other changes are **deliberate**, announced in the Budget, such as a new road programme or a change to income tax rates.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-fiscal-policy--01-spending-chain.webp" width="900" height="674" alt="Chain diagram: government spends more on new rail lines, construction firms win contracts and hire workers, workers spend their wages in shops and restaurants, those firms sell more and may hire more staff, so total income and expenditure rise by more than the first round of spending." loading="lazy">
+  <figcaption>Expansionary fiscal policy: each round of spending becomes income for someone else, so total income and expenditure rise by more than the first round.</figcaption>
+</figure>
+
 ## Using fiscal policy to meet objectives
 
 | Objective | Fiscal policy | How it helps |

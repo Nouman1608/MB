@@ -106,6 +106,11 @@ The intron lengths need not be multiples of three; only the joined exons must ke
 
 **The role of ribosomes.** They hold the mRNA and two tRNAs in position so that codons and anticodons pair correctly, and they allow peptide bonds to form between the amino acids.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-dna-and-protein-synthesis--01-dna-to-polypeptide.webp" width="900" height="804" alt="Flow from DNA template strand through transcription by RNA polymerase to pre-mRNA in eukaryotes, then splicing (introns removed, exons joined) to mRNA, which leaves the nucleus through a nuclear pore, then translation at the ribosome where tRNA anticodons pair with codons and peptide bonds form to give a polypeptide. In prokaryotes transcription gives mRNA directly. A table shows the base pairing: DNA template A, T, C, G gives mRNA codon U, A, G, C and tRNA anticodon A, U, C, G." loading="lazy">
+  <figcaption>From DNA to polypeptide, with the base-pairing chain: template, codon and anticodon.</figcaption>
+</figure>
+
 ## Worked example 2: working backwards from tRNA (invented data)
 
 The anticodons of the tRNAs used, in order, were UAC, CGA, GGU. Find the mRNA and the DNA template strand.

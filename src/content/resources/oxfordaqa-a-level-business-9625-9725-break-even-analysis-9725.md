@@ -83,6 +83,11 @@ Examiners give charts as well as figures. Read them in this order:
 
 For Tallowmere, the total-cost line starts at £5,400 and reaches £10,440 at 2,100 bars, a rise of £5,040 over 2,100 bars, which gives £2.40 a bar. That is the method you use when a question gives only the chart.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-break-even-analysis-9725--01-break-even-chart.webp" width="900" height="670" alt="A break-even chart. The revenue line starts at the origin and rises steeply. The total-cost line starts at the fixed-cost level and rises more slowly. They cross at the break-even point. To the left the gap between the lines is a loss; to the right it is a profit. The horizontal gap from break-even output to actual output is the margin of safety." loading="lazy">
+  <figcaption>On a break-even chart, profit or loss is the vertical gap between revenue and total costs, and the margin of safety is the horizontal gap from break-even to actual output.</figcaption>
+</figure>
+
 ## Manipulating the chart: what-if changes
 
 "Manipulate" means showing what happens to the lines, the break-even output and the margin of safety when one figure changes. Change **one** figure at a time and recalculate from contribution.

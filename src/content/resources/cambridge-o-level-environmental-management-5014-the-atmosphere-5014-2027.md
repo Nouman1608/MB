@@ -82,6 +82,11 @@ The syllabus lists five steps. Learn them in order.
 
 The important word in step 4 is *re-emitted*: greenhouse gases absorb radiation and send energy back towards the surface. They do not act as a solid lid or a mirror. Without the natural greenhouse effect, the average surface temperature would be well below freezing and most life as we know it could not exist. The problem studied in sub-topic 4.2 is the **enhanced** greenhouse effect, caused by extra greenhouse gases from human activities, not the natural effect itself.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-the-atmosphere-5014-2027--01-natural-greenhouse-effect.webp" width="900" height="570" alt="Diagram of the natural greenhouse effect: solar radiation from the Sun passes through the atmosphere (1) and is absorbed by land and oceans (2); some is reflected by clouds back into space (3); some is absorbed and re-emitted back to the surface by greenhouse gases and clouds (4); the Earth is kept warm enough to support life (5)." loading="lazy">
+  <figcaption>The five steps of the natural greenhouse effect. Key verbs: passes through, absorbed, reflected, re-emitted.</figcaption>
+</figure>
+
 ## Worked example 1: gases in a room
 
 *A practice calculation using the syllabus percentages.* A classroom measures 7 m by 6 m by 3 m.

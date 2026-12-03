@@ -43,6 +43,11 @@ These notes condense content item 2.2.2 Price from Topic 2.2 Making marketing de
 | Promotional pricing | A temporary price cut or deal |
 | Price-sensitive | Customers whose buying changes a lot when price changes |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-price--01-pricing-strategies.webp" width="900" height="492" alt="Table of six pricing strategies: penetration, price skimming, competitive, cost-plus, psychological and promotional pricing, each with its meaning. Below it, a cost-plus example: unit cost £2.40 plus a 75% mark-up of £1.80 gives a price of £4.20." loading="lazy">
+  <figcaption>The six pricing strategies, with a cost-plus calculation: unit cost £2.40 plus a 75% mark-up gives £4.20.</figcaption>
+</figure>
+
 ## Formulae and quick methods
 
 These are standard forms; only revenue = price × quantity appears in Appendix 3.

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="580" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Halogen displacement reactions</text>
+
+<rect x="50" y="100" width="800" height="42" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="66" y="128" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Halogen added</text>
+<text x="256" y="128" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">to KCl</text>
+<text x="461" y="128" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">to KBr</text>
+<text x="666" y="128" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">to KI</text>
+<rect x="50" y="148" width="800" height="68" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="66" y="188" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Chlorine water</text>
+<text x="256" y="188" font-size="20" font-weight="400" fill="#4a5568" text-anchor="start">—</text>
+<circle cx="473" cy="182" r="12" fill="#e8892b" stroke="#1e2a44" stroke-width="2"/>
+<text x="495" y="178" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Orange</text>
+<text x="495" y="200" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">(Br₂ formed)</text>
+<circle cx="678" cy="182" r="12" fill="#7a4a24" stroke="#1e2a44" stroke-width="2"/>
+<text x="700" y="178" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Brown</text>
+<text x="700" y="200" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">(I₂ formed)</text>
+<rect x="50" y="222" width="800" height="68" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="66" y="262" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Bromine water</text>
+<text x="256" y="262" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">No reaction</text>
+<text x="461" y="262" font-size="20" font-weight="400" fill="#4a5568" text-anchor="start">—</text>
+<circle cx="678" cy="256" r="12" fill="#7a4a24" stroke="#1e2a44" stroke-width="2"/>
+<text x="700" y="252" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Brown</text>
+<text x="700" y="274" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">(I₂ formed)</text>
+<rect x="50" y="296" width="800" height="68" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="66" y="336" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Iodine solution</text>
+<text x="256" y="336" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">No reaction</text>
+<text x="461" y="336" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">No reaction</text>
+<text x="666" y="336" font-size="20" font-weight="400" fill="#4a5568" text-anchor="start">—</text>
+<rect x="50" y="388" width="800" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="424" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Chlorine is more reactive than bromine, which is more reactive than iodine.</text><text x="70" y="454" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Cl₂ + 2KBr → 2KCl + Br₂</text><text x="70" y="484" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Cl₂ + 2KI → 2KCl + I₂</text><text x="70" y="514" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Br₂ + 2KI → 2KBr + I₂</text>
+</svg>

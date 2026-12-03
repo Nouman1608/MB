@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-physics-7408-periodic-motion--01-shm-graphs.webp",
+  "width": 900,
+  "height": 625,
+  "after": "## SHM: phase, timing and the defining equation",
+  "alt": "Three stacked graphs against time over one period T for simple harmonic motion starting at x = +A. Displacement x follows A cos ωt. Velocity v is a quarter cycle ahead of x with maximum ωA at x = 0. Acceleration a is in antiphase with x with maximum ω²A at x = ±A.",
+  "caption": "Starting from x = +A, velocity is a quarter cycle ahead of displacement and acceleration is in antiphase with it.",
+  "bytes": 59570
+ }
+]

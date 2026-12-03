@@ -84,6 +84,11 @@ Added value can also be shown as a percentage of the selling price:
 
 A business can increase added value by raising the price customers will pay (through branding, design or service) or by cutting the cost of its inputs. Added value is not the same as profit: it must still cover wages, rent and other overheads before anything is left as profit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-setting-operational-objectives--01-six-objectives.webp" width="900" height="644" alt="Table of six operational objectives with aim, how each is measured and its risk: costs, quality, speed of response, flexibility, environmental and added value." loading="lazy">
+  <figcaption>The six operational objectives: aim, measure and risk.</figcaption>
+</figure>
+
 ## Worked example: Alderbank Furniture
 
 Alderbank makes three products. Operations records the following.

@@ -72,6 +72,11 @@ has the worked moth data and an annotated speciation answer.
 - Present: caused by one species, over centuries; recovery after past events took millions of
   years.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-3-1--01-mass-extinctions.webp" width="900" height="620" alt="A time line in millions of years ago. End-Ordovician about 444 Ma: glaciation and sea-level fall. Late Devonian about 372 Ma: ocean oxygen loss and climate change. End-Permian about 252 Ma: Siberian Traps volcanism, the largest known. End-Triassic about 201 Ma: volcanism as Pangaea split. End-Cretaceous about 66 Ma: asteroid impact plus volcanism." loading="lazy">
+  <figcaption>The five mass extinctions, with approximate dates and the main causes given in the notes.</figcaption>
+</figure>
+
 ## Method in steps: explaining speciation
 
 ```

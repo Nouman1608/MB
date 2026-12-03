@@ -92,6 +92,11 @@ If most of a population is vaccinated, the pathogen has few people it can infect
 
 If the proportion vaccinated falls, more people can catch the disease, and outbreaks can happen again.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-immunity--01-vaccination.webp" width="900" height="580" alt="Four boxes joined by downward arrows. One: weakened pathogens, or their antigens, are given. Two: the antigens stimulate lymphocytes, which produce antibodies. Three: memory cells are produced, giving long-term immunity. Later infection: the memory cells make antibodies quickly, so the person does not become ill." loading="lazy">
+  <figcaption>Vaccination produces memory cells that give long-term immunity.</figcaption>
+</figure>
+
 ## Passive immunity
 
 **Passive immunity is a short-term defence against a pathogen by antibodies acquired from another individual.** The person does not make the antibodies. The syllabus limits this to two examples:

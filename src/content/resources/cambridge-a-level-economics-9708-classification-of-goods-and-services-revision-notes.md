@@ -43,6 +43,11 @@ Ask the questions in this order.
 
 Step 3 is a separate test from steps 1 and 2. A good can be a private good and a merit good at once (a vaccination, a university course).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-classification-of-goods-and-services--01-sorting-test.webp" width="900" height="730" alt="Flowchart. Test 1: is the good scarce? If not, it is a free good with no opportunity cost. If scarce, test 2 asks whether non-payers can be excluded and whether one person's use reduces what is left. Excludable and rival is a private good; non-excludable and non-rival is a public good; one property only is not a public good. Test 3 is separate: consumers who underestimate the benefit make a merit good, those who underestimate the harm make a demerit good, otherwise there is no information problem." loading="lazy">
+  <figcaption>Sorting test: scarcity, then the two public-good properties, then a separate information test.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning to learn |

@@ -72,6 +72,11 @@ So any constant acceleration question can also be done from a sketch. When a que
 
 **Velocity against speed.** When a particle changes direction, its velocity becomes negative. On a velocity–time graph the line crosses the time axis. On a speed–time graph that part is reflected above the axis, making a V shape. Area below the axis on a velocity–time graph counts negatively in displacement but positively in distance.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-m1-kinematics-straight-line--01-velocity-time-areas.webp" width="900" height="600" alt="A velocity–time graph: a straight line from (0, 12) to (8, −4) crossing the time axis at t = 6. The area above the axis is a triangle of area 36; the area below is a triangle of area 4. Displacement is 32 m and distance travelled is 40 m." loading="lazy">
+  <figcaption>A velocity–time line from (0, 12) to (8, −4): the gradient gives the acceleration −2 m s⁻², the areas give displacement 32 m and distance 40 m.</figcaption>
+</figure>
+
 ## Worked example 1: three points and two unknowns
 
 A particle moves along a straight line with constant acceleration. It passes A, B and C in that order. It takes 2 s to go from A to B, a distance of 24 m, and 2 s to go from B to C, a distance of 36 m. Find its acceleration and its speed at A and at C.

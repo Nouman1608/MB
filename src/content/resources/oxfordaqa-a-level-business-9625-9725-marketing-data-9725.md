@@ -47,6 +47,11 @@ Every business and figure here is invented.
 
 You are not asked to calculate a correlation coefficient or a confidence interval; you are asked to understand and use them.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-marketing-data-9725--01-research-methods.webp" width="900" height="580" alt="Two panels and a row of three boxes. Primary research, new data collected first-hand: surveys or questionnaires, interviews, focus groups, observations. Secondary research, data that already exists: websites and social media, academic journals, government publications, media articles. The boxes below name the data types (qualitative and quantitative), the samples (random, stratified and quota) and what the choice depends on (cost, time required and reliability)." loading="lazy">
+  <figcaption>The primary and secondary research methods named in the specification, with data types, samples and the influences on choice.</figcaption>
+</figure>
+
 ## Start from the decision, not the method
 
 Research is worth paying for only if it reduces the risk of a decision. So the first question in any case is: **what does the business need to know, and how sure does it need to be?**

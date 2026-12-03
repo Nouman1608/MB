@@ -70,6 +70,11 @@ c = VIt/(mΔθ) = (12 × 4.0 × 200)/(1.0 × 10.4) = 9.2 × 10² J kg⁻¹ K⁻�
 
 A random error, such as reading the thermometer at slightly different moments, scatters repeat values; a systematic error, such as heat loss or a thermometer that reads consistently high, shifts every value in the same direction. Questions often ask you to identify one of each and suggest a remedy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-thermal-physics--01-heating-curve.webp" width="900" height="650" alt="Graph of temperature against energy supplied at constant power. The line rises in three sloping sections for solid, liquid and gas, separated by two flat plateaus where the state changes. On the slopes Q = mcΔθ and on the plateaus Q = ml. A shallower slope means a larger specific heat capacity." loading="lazy">
+  <figcaption>On a heating curve at constant power the slopes obey Q = mcΔθ and the plateaus, where the state changes and the temperature is constant, obey Q = ml.</figcaption>
+</figure>
+
 ## Ideal gases
 
 The three gas laws are **experimental** relationships for a fixed mass of gas. They combine into pV/T = constant, and the constant depends on the amount of gas, giving pV = nRT. Always use kelvin: T (K) = θ (°C) + 273.

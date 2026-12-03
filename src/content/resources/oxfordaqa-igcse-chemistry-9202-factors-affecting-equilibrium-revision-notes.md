@@ -65,6 +65,11 @@ Links: [factors affecting equilibrium practice questions](/resources/oxfordaqa-i
 
 Example: 2NO₂(g) ⇌ N₂O₄(g), forward exothermic. Heating → more brown NO₂. Cooling → more colourless N₂O₄.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-factors-affecting-equilibrium--01-temperature-and-pressure.webp" width="900" height="671" alt="The equilibrium 2NO₂(g) ⇌ N₂O₄(g) with the forward reaction exothermic. NO₂ is a brown gas and its formation is the endothermic backward reaction; N₂O₄ is colourless and its formation is the exothermic forward reaction. Temperature: heating favours the endothermic direction, giving more brown NO₂ and a darker mixture; cooling favours the exothermic direction, giving more colourless N₂O₄ and a paler mixture. Pressure: higher pressure favours the side with fewer gas molecules, lower pressure the side with more, and equal numbers of gas molecules on each side means no effect on yield." loading="lazy">
+  <figcaption>Heating favours the endothermic direction; higher pressure favours the side with fewer gas molecules.</figcaption>
+</figure>
+
 ## Pressure: count gas molecules
 
 | Reaction | Left | Right | Higher pressure gives |

@@ -70,6 +70,11 @@ CuO(s) + H2SO4(aq) → CuSO4(aq) + H2O(l)
 5. Leave to cool so crystals form. *The salt is less soluble when cold.*
 6. Filter off the crystals, wash with a little cold distilled water and dry between filter papers. *Washing removes the remaining solution; drying gently keeps the water of crystallisation.*
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-preparation-of-salts--01-excess-solid-method.webp" width="900" height="700" alt="The excess-solid method as seven steps with purposes: warm the acid to speed up the reaction; add solid until some remains to make sure all the acid reacts; filter to remove the excess solid; heat the filtrate until saturated to concentrate the solution; leave to cool so crystals form as solubility falls; filter and wash with a little cold distilled water to remove remaining solution; dry between filter papers or in a low oven to remove surface water without losing water of crystallisation. The acid has all reacted when fizzing stops for a metal, effervescence stops for a carbonate, or the solid stops dissolving for a base." loading="lazy">
+  <figcaption>The excess-solid method for a soluble salt, with the purpose of each step.</figcaption>
+</figure>
+
 ## Method 2: excess metal
 
 **Example: zinc sulfate from zinc.**

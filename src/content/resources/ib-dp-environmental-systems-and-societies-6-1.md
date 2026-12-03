@@ -77,6 +77,11 @@ temperature    = 24 − 71.5 = −47.5 °C
 
 **Interpretation.** The average lapse rate explains why mountain tops are cold even in the tropics and why biomes change with altitude as they do with latitude. Actual rates vary with humidity and weather: moist rising air cools more slowly because condensation releases latent heat.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-6-1--01-atmosphere-layers.webp" width="900" height="665" alt="Four stacked layers, top to bottom. Thermosphere, above the mesosphere: temperature rises with height because it absorbs high-energy solar radiation. Mesosphere, about 50 to 80-85 km: temperature falls with height; little ozone and very thin air. Stratosphere, about 12 to 50 km: temperature rises with height because ozone absorbs UV. Troposphere, surface to about 12 km: temperature falls with height because it is heated from the ground and rising air expands and cools. The mesopause, stratopause and tropopause separate the layers." loading="lazy">
+  <figcaption>Temperature alternately falls and rises through the four layers, and the boundaries are the tropopause, stratopause and mesopause.</figcaption>
+</figure>
+
 ## Pressure and density
 
 Air is compressible, so it is densest at the surface, where it is squeezed by the weight of air above. Pressure falls with height: roughly half the mass of the atmosphere lies below about 5.5 km, and about 90% lies within the lowest 16 km or so. Consequences:

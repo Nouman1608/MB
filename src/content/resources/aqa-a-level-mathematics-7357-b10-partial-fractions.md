@@ -58,6 +58,11 @@ In general, a denominator of degree n needs n unknown constants. (x + 1)(x − 2
 
 The fraction you start with is **proper**: the numerator (constant or linear) has a lower degree than the denominator. Each partial fraction must be proper too, so over a linear factor the numerator is a constant.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b10-partial-fractions--01-identity-and-methods.webp" width="900" height="672" alt="Identity (7x − 1)/((x + 1)(x − 2)) equals A/(x + 1) + B/(x − 2), leading to two methods: substituting values and comparing coefficients." loading="lazy">
+  <figcaption>Because partial fractions form an identity, you can substitute the zeros of the factors or compare coefficients.</figcaption>
+</figure>
+
 ## Step 1 done carefully: factorising the denominator
 
 Many errors start here. Look for these patterns.
@@ -97,6 +102,11 @@ Result: 1/x − 1/(x − 3) + 5/(x − 3)²
 
 Check with x = 1: the left side is 11/(1 × 4) = 11/4, and the right side is 1 + 1/2 + 5/4 = 11/4.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b10-partial-fractions--02-factorising-patterns.webp" width="900" height="652" alt="Five denominators and their factorised forms, including a difference of two squares and a repeated factor." loading="lazy">
+  <figcaption>Factorise the denominator fully, then expand your factors to check before going on.</figcaption>
+</figure>
+
 ## Factors with a negative x term
 
 Leave a factor such as (1 − x) as it is. Substitute the value that makes it zero, x = 1, exactly as before.
@@ -112,6 +122,11 @@ Result: 1/(1 − x) + 2/(x + 2) − 1/(x + 3)
 ```
 
 Check with x = 0: 10/6 = 5/3, and 1 + 1 − 1/3 = 5/3. If you prefer, 1/(1 − x) can be written −1/(x − 1); both are correct, but keep the form the question uses.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b10-partial-fractions--03-substitute-zeros.webp" width="900" height="657" alt="Substituting x = 1, −2 and −3 into an identity to find A = 1, B = 2 and C = −1." loading="lazy">
+  <figcaption>Worked example 3: each substitution makes two terms vanish, leaving 1/(1 − x) + 2/(x + 2) − 1/(x + 3).</figcaption>
+</figure>
 
 ## When substitution is not enough: comparing coefficients
 
@@ -130,6 +145,11 @@ Result: 5/(2(2x + 1)) − 3/(2(2x + 1)²)
 Write fractional constants tidily: (5/2)/(2x + 1) is clearer as 5/(2(2x + 1)). Do not "round" a constant to an integer to make it look nicer.
 
 A mixed approach is usually fastest: substitute the easy values, then compare the coefficient of the highest power (or the constant term) for whatever is left.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b10-partial-fractions--04-compare-coefficients.webp" width="900" height="632" alt="Comparing x coefficients and constants in 5x + 1 identical to A(2x + 1) + B to find A = 5/2 and B = −3/2." loading="lazy">
+  <figcaption>Worked example 4: comparing coefficients gives A = 5/2 and B = −3/2, which are not integers.</figcaption>
+</figure>
 
 ## Checking your answer
 

@@ -100,6 +100,11 @@ T½ = 0.69 × 4.95 = 3.4 s
 
 Charge and discharge a capacitor through a resistor, recording V (or I) at regular intervals, by data logger or with a stopwatch for large RC. For discharge, ln V = ln V₀ − t/RC, so a graph of **ln V against t** is a straight line of gradient −1/RC. This log-linear plot uses every reading, not just one point, and makes non-exponential behaviour easy to spot. Choose R and C so that RC is long enough (tens of seconds) for manual timing.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-capacitance--01-charge-discharge-curves.webp" width="900" height="595" alt="Two graphs of charge Q against time t. Charging: Q rises exponentially towards Q₀ = Cε and has reached 63% of Q₀ after one time constant RC. Discharging: Q falls exponentially from Q₀ and leaves 37% after one RC. Both are effectively complete after about 5RC." loading="lazy">
+  <figcaption>Charging and discharging through a resistor are exponential: after 1 RC the charge is 63% of its final value on charging and 37% of its starting value on discharging.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Forgetting to convert μF, nF or pF and kΩ.

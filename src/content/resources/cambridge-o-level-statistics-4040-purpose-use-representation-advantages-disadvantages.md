@@ -97,6 +97,11 @@ A disadvantage can come from the way a form is used.
 - **Comparative pie charts drawn the same size** for different totals, hiding the difference in size.
 - **Uneven scales**, for example steps of 10 then 50 on the same axis.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-purpose-use-representation-advantages-disadvantages--01-doubled-picture.webp" width="900" height="668" alt="Two panels. On the left, a bag of rice is drawn once, then again twice as tall and twice as wide; dashed lines show that the larger bag has the area of four of the smaller ones, so sales look four times as large. On the right, the fair version shows equal-size bags, two against one, so the picture area matches the doubling." loading="lazy">
+  <figcaption>Doubling a picture’s height and width quadruples its area; equal-size symbols show a doubling fairly.</figcaption>
+</figure>
+
 ## Worked example 1: choosing and justifying
 
 Two families record how they spend their monthly income. Family A spends 2400 units of currency and Family B spends 6000. The aim is to compare how each family divides its spending between food, housing, transport and other.

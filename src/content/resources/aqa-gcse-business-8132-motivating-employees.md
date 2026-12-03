@@ -122,6 +122,11 @@ There is no single best method. Use these factors from the case:
 
 The answer avoids pay, because the case says pay is not the problem.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-motivating-employees--01-financial-non-financial.webp" width="900" height="693" alt="Two columns. Financial methods: salary, wage, commission and profit sharing. Non-financial methods: styles of management, training, greater responsibility and fringe benefits. Each is shown with how it works or why it motivates." loading="lazy">
+  <figcaption>Financial methods (salary, wage, commission, profit sharing) and non-financial methods (management style, training, responsibility, fringe benefits).</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Naming Maslow or another theorist instead of applying a method.

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 756" width="900" height="756" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="756" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Why alloys are harder than pure metals</text>
+
+<rect x="50" y="100" width="390" height="440" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Pure metal</text>
+<rect x="460" y="100" width="390" height="440" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="478" y="134" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">Alloy</text>
+<circle cx="100" cy="225" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="162" cy="225" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="224" cy="225" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="286" cy="225" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="348" cy="225" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="100" cy="285" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="162" cy="285" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="224" cy="285" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="286" cy="285" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="348" cy="285" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="100" cy="345" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="162" cy="345" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="224" cy="345" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="286" cy="345" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="348" cy="345" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="510" cy="225" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="572" cy="225" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="634" cy="217" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="696" cy="225" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="758" cy="225" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="510" cy="285" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="566" cy="285" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="634" cy="285" r="27" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<circle cx="702" cy="285" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="758" cy="285" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="510" cy="345" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="572" cy="345" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="634" cy="353" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="696" cy="345" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="758" cy="345" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<line x1="82" y1="164" x2="250" y2="164" stroke="#8a6d0d" stroke-width="4" marker-end="url(#ahO)"/>
+<text x="264" y="170" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">slide</text>
+<text x="492" y="170" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">layers cannot slide easily</text>
+<text x="70" y="400" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">• Atoms are all the same size</text>
+<text x="70" y="425.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">• Regular layers</text>
+<text x="70" y="451" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">• Layers slide easily</text>
+<text x="70" y="476.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">• Soft: can be bent and shaped</text>
+<text x="480" y="400" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">• Atoms of different sizes</text>
+<text x="480" y="425.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">• Distorted layers</text>
+<text x="480" y="451" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">• Layers slide with difficulty</text>
+<text x="480" y="476.5" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">• Harder</text>
+<rect x="50" y="564" width="800" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="600" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Different-sized atoms distort the layers, so the layers cannot slide over each</text><text x="70" y="630" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">other easily.</text><text x="70" y="660" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Alloys are mixtures, not compounds. Brass: copper and zinc. Bronze: copper and</text><text x="70" y="690" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">tin. Steel: iron and a small amount of carbon.</text>
+</svg>

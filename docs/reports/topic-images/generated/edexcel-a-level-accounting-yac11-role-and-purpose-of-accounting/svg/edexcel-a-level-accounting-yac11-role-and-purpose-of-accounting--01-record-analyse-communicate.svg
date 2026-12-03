@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 607" width="900" height="607" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="607" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Record, analyse, communicate</text>
+
+<rect x="40" y="110" width="250" height="220" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="165" y="150" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="middle">Record</text>
+<text x="58" y="190" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Each transaction is entered in</text><text x="58" y="212" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">the books of prime entry and</text><text x="58" y="234" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">the ledger using double entry</text>
+<rect x="58" y="280" width="214" height="34" rx="8" fill="#ffffff" stroke="#2e6b62" stroke-width="2"/>
+<text x="165" y="303" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Usually: Bookkeeper</text>
+<line x1="294" y1="220" x2="321" y2="220" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="325" y="110" width="250" height="220" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="450" y="150" font-size="24" font-weight="700" fill="#8a6d0d" text-anchor="middle">Analyse</text>
+<text x="343" y="190" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Balances are summarised into a</text><text x="343" y="212" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">trial balance, adjusted and</text><text x="343" y="234" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">turned into totals,</text><text x="343" y="256" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">comparisons and ratios</text>
+<rect x="343" y="280" width="214" height="34" rx="8" fill="#ffffff" stroke="#8a6d0d" stroke-width="2"/>
+<text x="450" y="303" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Usually: Accountant</text>
+<line x1="579" y1="220" x2="606" y2="220" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="610" y="110" width="250" height="220" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3.5"/>
+<text x="735" y="150" font-size="24" font-weight="700" fill="#2b5a9a" text-anchor="middle">Communicate</text>
+<text x="628" y="190" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Results are presented in</text><text x="628" y="212" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">financial statements and</text><text x="628" y="234" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">reports that suit the reader</text>
+<rect x="628" y="280" width="214" height="34" rx="8" fill="#ffffff" stroke="#2b5a9a" stroke-width="2"/>
+<text x="735" y="303" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Usually: Accountant</text>
+<line x1="40" y1="352" x2="290" y2="352" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<text x="165" y="378" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Bookkeeping</text>
+<line x1="40" y1="396" x2="860" y2="396" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<text x="450" y="424" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Accounting: includes bookkeeping but goes further, turning records into information</text>
+<rect x="40" y="450" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="486" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A business with perfect books but no analysis knows what happened, not what it means.</text><text x="60" y="516" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The three verbs in outcome 1.1.1 describe a sequence.</text><text x="60" y="546" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Do not treat bookkeeping and accounting as the same thing.</text>
+</svg>

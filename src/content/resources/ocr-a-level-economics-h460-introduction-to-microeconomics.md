@@ -45,6 +45,11 @@ Scarcity exists because wants are unlimited while the resources to satisfy them 
 
 **Worked example 1: a town council (invented).** A council has 6.0 million currency units (cu) of capital spending. A new library costs 4.0 million, a flood barrier 3.5 million and a sports hall 2.0 million. It cannot afford all three (9.5 million). It can afford the library and the sports hall (6.0 million), or the flood barrier and the sports hall (5.5 million, leaving 0.5 million unused), but not the library and the barrier together (7.5 million). Choosing the library and sports hall means the barrier is forgone. The evaluation question is not whether to choose but on what basis: expected benefit per cu, who benefits, and the risk the barrier would have reduced.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-introduction-to-microeconomics--01-council-capital-choices.webp" width="900" height="642" alt="Four bars comparing capital spending combinations for a town council with a 6.0 million cu budget. Library plus sports hall costs 6.0 and fits. Flood barrier plus sports hall costs 5.5 and fits with 0.5 unused. Library plus flood barrier costs 7.5 and does not fit. All three cost 9.5 and do not fit." loading="lazy">
+  <figcaption>Scarcity forces a choice: the library and sports hall mean the flood barrier is forgone.</figcaption>
+</figure>
+
 ## 2. Evaluating rationality
 
 The specification asks you to evaluate **rationality as a way of understanding the behaviour of economic agents**. The assumption is that agents weigh costs and benefits and choose the option that best meets their objective: households maximise utility, firms maximise profit, and governments maximise social welfare.
@@ -92,6 +97,11 @@ The incentive worked because the reward was clear, immediate and large relative 
 - **unintended consequences**: a reward per item returned can encourage fraud if bottles from outside the scheme can be claimed;
 - the **availability of alternatives**: people respond to a tax on a product only if substitutes exist.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-introduction-to-microeconomics--02-bottle-deposit-incentive.webp" width="900" height="656" alt="Three before and after bar pairs for a 0.20 cu bottle deposit. The return rate rises from 55 to 80 percent. Bottles returned out of 10 million a year rise from 5.5 million to 8.0 million. Unreturned deposits fall from 0.9 million cu to 0.4 million cu." loading="lazy">
+  <figcaption>A clear, immediate, large incentive raised the return rate by 25 percentage points.</figcaption>
+</figure>
+
 ## 5. Efficiency and evaluating allocation in different systems
 
 **Productive efficiency** means producing at the lowest possible cost, so the economy is on its PPC. **Allocative efficiency** means producing the combination of goods that best matches what society wants: no reallocation could make someone better off without making someone else worse off. A point on the PPC can be productively efficient yet allocatively inefficient if it produces too much of a good people value little.
@@ -101,6 +111,11 @@ When evaluating systems, judge each against both kinds of efficiency and against
 - **Market systems** use prices as signals and profit as an incentive, which pushes firms towards productive efficiency. Allocation reflects willingness *and ability* to pay, so it can neglect people on low incomes and under-provide some goods.
 - **Planned systems** can direct resources to priorities and share output more equally, but planners lack the price signals that reveal consumers' wants, and weak incentives can reduce productive efficiency.
 - **Mixed systems** combine the two. The live debate in any real economy is the *degree* of state involvement in particular markets, such as health or energy, not the choice between pure systems.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-introduction-to-microeconomics--03-ppc-efficiency.webp" width="900" height="652" alt="A production possibility curve for Good A and Good B with three points. Point X is on the curve with much of Good A, so productively efficient but allocatively inefficient if A is valued little. Point Y is on the curve with a mix that matches what society wants. Point Z is inside the curve and is not productively efficient." loading="lazy">
+  <figcaption>On the PPC is productively efficient; only the right mix is also allocatively efficient.</figcaption>
+</figure>
 
 ## 6. Opportunity cost and its usefulness
 
@@ -119,6 +134,11 @@ When evaluating systems, judge each against both kinds of efficiency and against
 - The next best alternative can be hard to identify and harder to value, especially for non-market items such as leisure or environmental quality.
 - Valuations are subjective; two agents may disagree on the same opportunity cost.
 - Agents often ignore it in practice, which links back to the limits of rationality.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-economics-h460-introduction-to-microeconomics--04-opportunity-cost-car-park.webp" width="900" height="632" alt="Two bars for a firm's staff car park. The accounting records show a cost of 0. The opportunity cost, the rent forgone from a developer, is 50,000 cu a year. If staff value the parking at less than that, the firm gains by renting the land and paying a travel allowance." loading="lazy">
+  <figcaption>Opportunity cost reveals a cost the accounts do not record.</figcaption>
+</figure>
 
 ## Common mistakes
 

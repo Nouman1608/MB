@@ -43,6 +43,11 @@ The stages are the same as in topic 1. What changes is who, or what, does each s
 
 The key difference is that one entry by a person replaces several copying steps. This explains most of the advantages, and also why some errors survive.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-accounting-9215-computers-in-accounting--01-manual-vs-computerised.webp" width="900" height="638" alt="Table comparing manual and computerised recording. Book of prime entry: written by hand, or recorded when the invoice is entered. Ledger posting: copied by hand to two accounts, or both sides posted automatically. Balancing: by hand, or instant. Trial balance: may not agree, or always agrees. Control accounts: prepared separately, or built in. Financial statements: prepared by hand, or produced at the click of a report." loading="lazy">
+  <figcaption>One entry by a person replaces several manual copying steps.</figcaption>
+</figure>
+
 ## Which errors software prevents, and which it cannot
 
 Accounting software posts the same amount to a debit and a credit from a single entry, and it does the arithmetic. So the trial balance always agrees. Look at what that means for the errors you met in topic 2.

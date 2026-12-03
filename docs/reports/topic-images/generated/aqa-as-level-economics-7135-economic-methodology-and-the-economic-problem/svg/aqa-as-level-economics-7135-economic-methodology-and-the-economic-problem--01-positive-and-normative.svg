@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 602" width="900" height="602" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="602" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Positive or normative? An extract from Westford</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Invented extract about cheaper bus fares</text>
+<rect x="40" y="110" width="400" height="300" rx="14" fill="#ffffff" stroke="#b5d3cf" stroke-width="2.5"/>
+<rect x="40" y="110" width="400" height="70" rx="14" fill="#dce9e7" stroke="#b5d3cf" stroke-width="2.5"/>
+<text x="240" y="142" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Positive</text>
+<text x="240" y="166" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">can be tested against evidence</text>
+<text x="64" y="220" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">“Bus use in Westford rose by 6%”</text>
+<text x="64" y="272" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">“Car journeys into the centre</text>
+<text x="64" y="294" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">fell slightly.”</text>
+<text x="64" y="345" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Checkable against passenger data.</text>
+<rect x="460" y="110" width="400" height="300" rx="14" fill="#ffffff" stroke="#d4b02e" stroke-width="2.5"/>
+<rect x="460" y="110" width="400" height="70" rx="14" fill="#f2e7b8" stroke="#d4b02e" stroke-width="2.5"/>
+<text x="660" y="142" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Normative</text>
+<text x="660" y="166" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">contains a value judgement</text>
+<text x="484" y="220" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">“the subsidy is money well spent”</text>
+<text x="484" y="272" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">“taxpayers who never take the bus</text>
+<text x="484" y="294" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">should not have to pay for it.”</text>
+<text x="484" y="345" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Cannot be settled by facts alone.</text>
+<rect x="50" y="440" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="476" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Quote the exact words and give the reason it is positive or normative.</text><text x="70" y="506" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Both sides might accept the 6% figure; the disagreement is about how much weight</text><text x="70" y="536" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">each value deserves (cleaner air and help for people without cars, or fairness to taxpayers).</text>
+</svg>

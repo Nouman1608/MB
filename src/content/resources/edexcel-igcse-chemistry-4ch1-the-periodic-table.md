@@ -78,6 +78,11 @@ atomic number 6 -> carbon
 
 To describe a configuration in words, or as a shell diagram, show the nucleus with the electrons in rings: 2 on the first ring, up to 8 on the second and third. For calcium, 2,8,8,2, the fourth ring has two electrons.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-the-periodic-table--01-configuration-period-group.webp" width="900" height="708" alt="Two atom diagrams. Aluminium, atomic number 13, has configuration 2,8,3 in three shells, so it is in Period 3, and its 3 outer electrons put it in Group 3. Potassium, atomic number 19, has configuration 2,8,8,1 in four shells, so it is in Period 4, and its 1 outer electron puts it in Group 1. Rule: period equals the number of shells, group equals the outer electrons for Groups 1 to 7, and Group 0 has a full outer shell." loading="lazy">
+  <figcaption>Read the period from the number of shells and the group from the outer electrons.</figcaption>
+</figure>
+
 ## Metals and non-metals by position (1.21)
 
 A stepped line runs from boron down to the bottom right of the table. Elements to the left of it, including the central block, are metals. Elements to its right are non-metals. Hydrogen is a non-metal.

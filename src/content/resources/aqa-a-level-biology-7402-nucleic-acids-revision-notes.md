@@ -94,6 +94,11 @@ Only four bases and a repeating backbone, while proteins use twenty amino acids.
 4. DNA polymerase joins adjacent nucleotides by condensation (phosphodiester bonds).
 5. Two molecules form, each with one original and one new strand.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-nucleic-acids--01-dna-replication.webp" width="900" height="652" alt="Five numbered steps: helicase unwinds the double helix; helicase breaks hydrogen bonds between complementary bases so the strands separate; free DNA nucleotides pair with exposed bases on both template strands; DNA polymerase joins adjacent nucleotides by condensation, forming phosphodiester bonds; two molecules form, each with one original and one new strand. A diagram shows a parent double strand giving two new molecules, each made of one original strand and one new strand." loading="lazy">
+  <figcaption>Replication in order: helicase unwinds, nucleotides pair, DNA polymerase joins; each new molecule keeps one original strand.</figcaption>
+</figure>
+
 ## Density bands (¹⁴N and ¹⁵N)
 
 | Model | Heavy to light, generation 1 | Heavy to light, generation 2 |

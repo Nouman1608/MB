@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-computer-science-9618-introduction-to-abstract-data-types-adt--01-stack-and-queue.webp",
+  "width": 900,
+  "height": 650,
+  "after": "## Queue",
+  "alt": "Two structures. A stack is last in, first out: items are pushed onto and popped from the top only. A queue is first in, first out: items are enqueued at the rear and dequeued from the front. Pushing onto a full stack is overflow and popping an empty stack is underflow.",
+  "caption": "A stack is LIFO (push and pop at the top); a queue is FIFO (enqueue at the rear, dequeue from the front).",
+  "bytes": 54622
+ }
+]

@@ -60,6 +60,11 @@ A model answer would say: "A horse and a donkey are different species because al
 
 Now compare two dogs of different breeds, such as a poodle and a spaniel. They can breed and their puppies are fertile, so they belong to the same species. Differences in size, coat or colour inside a species do not make new species.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-concept-and-use-of-a-classification-system--01-species-test.webp" width="900" height="498" alt="A box asks: can they breed, and are the offspring fertile? Two arrows lead to two examples. A horse and a donkey can breed and the offspring is a mule; mules are sterile, so they are different species. Different breeds of dog can breed and the offspring are fertile, so they are one species." loading="lazy">
+  <figcaption>Mating alone does not make two organisms the same species; the offspring must be fertile.</figcaption>
+</figure>
+
 ## The binomial system of naming species
 
 Everyday names change from place to place. The bird called a robin in Britain is a different species from the bird called a robin in North America. Scientists therefore use an **internationally agreed** system, the **binomial system**. Every species receives a scientific name made up of **two parts**:

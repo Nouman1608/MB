@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 758" width="900" height="758" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="758" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Forms of carbon</text>
+
+<rect x="50" y="104" width="800" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="210" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Form</text>
+<text x="380" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Structure</text>
+<text x="700" y="131" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Bonds per atom</text>
+<rect x="50" y="152" width="800" height="84" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<polygon points="120,190 108,197 96,190 96,176 108,169 120,176" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="144,190 132,197 120,190 120,176 132,169 144,176" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="108,211 96,218 84,211 84,197 96,190 108,197" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="132,211 120,218 108,211 108,197 120,190 132,197" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="156,211 144,218 132,211 132,197 144,190 156,197" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="210" y="200" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Graphene</text>
+<text x="380" y="189" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">One layer of hexagonal rings (a</text>
+<text x="380" y="212" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">single layer of graphite)</text>
+<text x="700" y="201" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">3</text>
+<rect x="50" y="242" width="800" height="84" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="120" cy="284" r="30" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<ellipse cx="120" cy="284" rx="30" ry="10" fill="none" stroke="#2e6b62" stroke-width="2" stroke-dasharray="5 4"/>
+<polygon points="128,279 120,283 112,279 112,270 120,265 128,270" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="115,300 108,304 101,300 101,292 108,288 115,292" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="139,300 132,304 125,300 125,292 132,288 139,292" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="210" y="290" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">C<tspan font-size="75%" baseline-shift="-22%">60</tspan> fullerene</text>
+<text x="380" y="279" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Hollow sphere of 60 carbon</text>
+<text x="380" y="302" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">atoms: a molecule</text>
+<text x="700" y="291" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">3</text>
+<rect x="50" y="332" width="800" height="84" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<path d="M98,348 L98,400 A22,8 0 0 0 142,400 L142,348" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<ellipse cx="120" cy="348" rx="22" ry="8" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text x="210" y="380" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Carbon nanotube</text>
+<text x="380" y="369" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Hollow cylinder with a very high</text>
+<text x="380" y="392" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">length to diameter ratio</text>
+<text x="700" y="381" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">3</text>
+<rect x="50" y="422" width="800" height="84" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<path d="M86,448 L100,436 L152,436 L138,448 Z" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M86,470 L100,458 L152,458 L138,470 Z" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M86,492 L100,480 L152,480 L138,492 Z" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="210" y="470" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Graphite</text>
+<text x="380" y="470" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Layers of hexagonal rings</text>
+<text x="700" y="471" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">3</text>
+<rect x="50" y="512" width="800" height="84" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<line x1="120" y1="554" x2="94" y2="530" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="120" y1="554" x2="146" y2="530" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="120" y1="554" x2="94" y2="578" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="120" y1="554" x2="146" y2="578" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="94" cy="530" r="8" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="146" cy="530" r="8" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="94" cy="578" r="8" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="146" cy="578" r="8" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="120" cy="554" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="210" y="560" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Diamond</text>
+<text x="380" y="560" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">3D network</text>
+<text x="700" y="561" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">4</text>
+<rect x="50" y="626" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="662" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The icons are simplified sketches, not accurate structures. Graphene, graphite</text><text x="70" y="692" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">and fullerenes have three bonds per carbon atom; diamond has four.</text>
+</svg>

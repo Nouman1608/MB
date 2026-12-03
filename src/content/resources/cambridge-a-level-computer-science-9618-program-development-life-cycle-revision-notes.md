@@ -46,6 +46,11 @@ Related: [Program Development Life Cycle study guide](/resources/cambridge-a-lev
 | Testing | Does it work and meet the requirements? | Completed test plan, faults fixed |
 | Maintenance | Keep it working and useful | Corrected, adapted or improved versions |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-program-development-life-cycle--01-five-stages-and-outputs.webp" width="900" height="690" alt="The five stages in order, each with its key question and output. Analysis: what must the program do? Output: requirement specification. Design: how will it do it? Output: structure charts, algorithms, data structures, interface designs and a test plan. Coding: build it. Output: commented source code. Testing: does it work and meet the requirements? Output: completed test plan and faults fixed. Maintenance: keep it working and useful. Output: corrected, adapted or improved versions." loading="lazy">
+  <figcaption>Analysis, design, coding, testing and maintenance, with the question each answers and what it produces.</figcaption>
+</figure>
+
 ## The three models compared
 
 | | Waterfall | Iterative | RAD |

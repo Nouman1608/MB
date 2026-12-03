@@ -50,6 +50,11 @@ These notes cover **hormones and pheromones**, which fit the **chemical messenge
 | MHC | major histocompatibility complex: immune-system genes that influence body odour |
 | Intranasal administration | giving a hormone by nasal spray, as in oxytocin studies |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-hormones-and-pheromones--01-how-hormones-act.webp" width="900" height="621" alt="A hormone is released by an endocrine gland into the bloodstream, which carries it to target cells with matching receptors. Three example hormones: cortisol, linked to the stress response and memory; oxytocin, linked to bonding and trust; testosterone, linked to dominance and aggression." loading="lazy">
+  <figcaption>Hormones travel in the blood to target cells with matching receptors.</figcaption>
+</figure>
+
 ## Hormone studies
 
 | Study | What was done | Finding | Use it for |
@@ -58,6 +63,16 @@ These notes cover **hormones and pheromones**, which fit the **chemical messenge
 | Kosfeld et al. (2005) | men given oxytocin or placebo by nasal spray, then a trust game with real money, plus a control game against a computer | oxytocin group transferred more to a human trustee; no effect against the computer | oxytocin and trust |
 | De Dreu et al. (2011) | oxytocin or placebo before choices about in-group and out-group members | oxytocin increased in-group favouritism | shows oxytocin's effect depends on context |
 | Nave, Camerer and McCullough (2015) | critical review of oxytocin and trust research | replications have been inconsistent | evaluation of Kosfeld |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-hormones-and-pheromones--02-cortisol-memory.webp" width="900" height="639" alt="Newcomer et al. (1999): healthy adults took high-dose cortisol, low-dose cortisol or a placebo for four days. The high-dose group recalled less of a prose passage than the placebo group; the low-dose group showed no clear impairment; memory returned to normal when treatment stopped." loading="lazy">
+  <figcaption>High-dose cortisol impaired recall, and the effect was reversible.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-hormones-and-pheromones--03-oxytocin-trust.webp" width="900" height="630" alt="Kosfeld et al. (2005): participants given oxytocin by nasal spray transferred more money to a human trustee than those given a placebo, but oxytocin made no difference when playing against a computer that returned money at random." loading="lazy">
+  <figcaption>The computer condition showed the effect was about trust, not risk.</figcaption>
+</figure>
 
 ## Pheromone studies
 
@@ -68,6 +83,11 @@ These notes cover **hormones and pheromones**, which fit the **chemical messenge
 | Wedekind et al. (1995) | women preferred the T-shirt odour of men with dissimilar MHC genes; reversed in women on oral contraceptives | odour preference is not proof of a pheromone; could involve learning |
 | Hare et al. (2017) | androstadienone and estratetraenol did not change judgements of gender or attractiveness of faces | challenges the two best-known candidate chemicals |
 | Wyatt (2015) | review argues no human pheromone has been identified | candidate molecules were chosen without first isolating an active chemical |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-hormones-and-pheromones--04-pheromone-evidence.webp" width="900" height="692" alt="Four pieces of evidence on human pheromones: McClintock (1971) menstrual synchrony, later not replicated; Stern and McClintock (1998) cycle changes; Wedekind et al. (1995) odour preferences linked to MHC genes; Hare et al. (2017) two candidate chemicals had no effect. Wyatt (2015) argued no human pheromone has been identified." loading="lazy">
+  <figcaption>Some findings fit human chemical signalling, but the case remains unproven.</figcaption>
+</figure>
 
 ## Evaluation toolkit
 

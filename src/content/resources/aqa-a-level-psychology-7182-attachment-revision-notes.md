@@ -66,6 +66,16 @@ These notes follow AQA A-level Psychology (7182), Version 1.4 (1 September 2025)
 | English and Romanian Adoptees project | Late adoption (after about 6 months) linked to disinhibited attachment and lower ability | Institutionalisation |
 | Hazan and Shaver (1987) | Secure adults reported longer-lasting, happier relationships | Internal working model; adult relationships |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-attachment--03-44-thieves.webp" width="900" height="592" alt="Stacked bars for Bowlby's 44 thieves study. Of 14 affectionless psychopaths, 12 had prolonged early separation and 2 did not. Of the other 30 thieves, 5 had prolonged separation and 25 did not." loading="lazy">
+  <figcaption>Prolonged early separation in Bowlby's 44 thieves study.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-attachment--02-learning-theory-v-bowlby.webp" width="900" height="632" alt="Two columns comparing learning theory, where attachment comes from feeding through classical and operant conditioning, with Bowlby's monotropic theory, where attachment is innate, with monotropy, social releasers, a critical period and the internal working model." loading="lazy">
+  <figcaption>Learning theory and Bowlby's monotropic theory side by side.</figcaption>
+</figure>
+
 ## Strange Situation in one table
 
 | Behaviour measured | Secure | Insecure-avoidant | Insecure-resistant |
@@ -74,6 +84,11 @@ These notes follow AQA A-level Psychology (7182), Version 1.4 (1 September 2025)
 | Stranger anxiety | Moderate | Low | High |
 | Separation anxiety | Moderate | Low | High |
 | Reunion | Seeks comfort, soothed quickly | Little response or avoids | Seeks and resists contact |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-attachment--01-strange-situation-types.webp" width="900" height="642" alt="Bar chart of the share of Ainsworth's sample in each attachment type: secure about two-thirds, insecure-avoidant about a fifth and insecure-resistant about an eighth, with the typical behaviour of each type." loading="lazy">
+  <figcaption>Ainsworth's three attachment types and how common each was.</figcaption>
+</figure>
 
 ## Must-know distinctions
 

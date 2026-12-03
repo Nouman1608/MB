@@ -127,6 +127,11 @@ Convert **0101 1110**: 0101 is 5 and 1110 is E, so the answer is **5E**.
 There is no arithmetic across the whole byte. This is why hexadecimal is convenient. If a number has fewer than
 eight bits, add zeros on the left so that each group has four bits.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-converting-between-number-bases--01-binary-to-hex-nibbles.webp" width="900" height="670" alt="The byte 1110 1101 has its place values 128, 64, 32, 16, 8, 4, 2, 1 written above the bits. It is split into two nibbles. 1110 is 8 plus 4 plus 2, which is 14, hexadecimal E. 1101 is 8 plus 4 plus 1, which is 13, hexadecimal D. The answer is ED, and a decimal check gives 14 times 16 plus 13, which is 237, the same as 128 plus 64 plus 32 plus 8 plus 4 plus 1." loading="lazy">
+  <figcaption>Split a byte into two nibbles and convert each one; ED checks out as 237 in decimal.</figcaption>
+</figure>
+
 ## Method 4: hexadecimal to binary
 
 Convert each hex digit into a four-bit group and join the groups.

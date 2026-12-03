@@ -183,7 +183,7 @@ const trialHref = `/trial/?course=${encodeURIComponent(courseId)}&source=diagnos
 
       <div id="diag-mark" hidden>
         <h2 tabindex="-1" id="diag-mark-heading" class="m-0 mb-2 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Mark your answers</h2>
-        <p class="m-0 mb-6 max-w-[68ch] text-small text-ink-mute">Compare each answer with the worked answer and choose the marks you would honestly award. <strong class="text-ink">These marks are self-assessed.</strong> Each mark point is shown in square brackets, like [1].</p>
+        <p class="m-0 mb-6 max-w-measure text-small text-ink-mute">Compare each answer with the worked answer and choose the marks you would honestly award. <strong class="text-ink">These marks are self-assessed.</strong> Each mark point is shown in square brackets, like [1].</p>
         <ol id="diag-mark-list" class="m-0 grid list-none gap-5 p-0"></ol>
         <div id="diag-mark-error" role="alert" class="mt-4 hidden rounded-sm border border-error-200 bg-error-50 p-4 text-small text-error"></div>
         <button type="button" id="diag-finish" class="mt-6 inline-flex min-h-11 items-center justify-center rounded-sm bg-navy-800 px-7 py-3.5 text-small font-medium text-ivory hover:bg-navy-700">See my results</button>
@@ -192,7 +192,7 @@ const trialHref = `/trial/?course=${encodeURIComponent(courseId)}&source=diagnos
       <div id="diag-results" hidden>
         <h2 tabindex="-1" id="diag-results-heading" class="m-0 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Your results</h2>
         <p id="diag-total" class="m-0 mt-2 text-small text-ink"></p>
-        <p class="m-0 mt-2 max-w-[70ch] text-small text-ink-mute">A limited study diagnostic from your own marking of {questions.length} questions, one or two per topic. It shows where to look first. It is not a predicted grade.</p>
+        <p class="m-0 mt-2 max-w-measure text-small text-ink-mute">A limited study diagnostic from your own marking of {questions.length} questions, one or two per topic. It shows where to look first. It is not a predicted grade.</p>
         <div class="mt-6 grid gap-6 lg:grid-cols-[1.4fr_1fr]">
           <div>
             <h3 class="m-0 mb-3 text-body font-semibold text-navy-800">Topics</h3>

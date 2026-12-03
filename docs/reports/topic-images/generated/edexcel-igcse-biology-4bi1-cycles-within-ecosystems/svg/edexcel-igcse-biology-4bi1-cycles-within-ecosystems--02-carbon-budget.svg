@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 612" width="900" height="612" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="612" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A woodland carbon budget</text>
+
+<text x="450" y="106" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Woodland plants in one year: carbon units</text>
+<line x1="90" y1="164" x2="810" y2="164" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text x="450" y="152" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Taken in by photosynthesis: 900</text>
+<rect x="90" y="190" width="304" height="90" rx="6" fill="#f3d9c8" stroke="#b5602e" stroke-width="3.5"/>
+<rect x="394" y="190" width="416" height="90" rx="6" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="242" y="232" font-size="28" font-weight="700" fill="#b5602e" text-anchor="middle">380</text>
+<text x="242" y="260" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">released by respiration</text>
+<text x="602" y="232" font-size="28" font-weight="700" fill="#2e6b62" text-anchor="middle">520</text>
+<text x="602" y="260" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">net uptake: new plant tissue</text>
+<line x1="602" y1="286" x2="602" y2="340" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="432" y="344" width="340" height="76" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/><text x="602" y="369" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">57.8% stays in the plant</text><text x="602" y="393" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">520 ÷ 900 × 100: growth, then food for</text><text x="602" y="411" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">animals and decomposers</text><rect x="40" y="450" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="486" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Net uptake = 900 − 380 = 520 units.</text><text x="60" y="516" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Some of the new tissue passes to animals and decomposers when leaves fall or are eaten.</text><text x="60" y="546" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A growing forest is a store of carbon; if net uptake is zero, the woodland is in balance.</text>
+</svg>

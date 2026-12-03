@@ -1,0 +1,38 @@
+[
+ {
+  "file": "edexcel-igcse-economics-4ec1-relationships-between-objectives-and-policies--01-policy-direction-table.webp",
+  "width": 900,
+  "height": 628,
+  "after": "## Why the objectives pull against each other",
+  "alt": "Table of policy direction against five objectives. Expansionary policy, raising spending: growth rises, unemployment falls, inflation rises, the current account worsens and environmental pressure increases. Contractionary policy, cutting spending: growth slows, unemployment rises, inflation falls, the current account improves and environmental pressure eases.",
+  "caption": "Policies that change total spending move several objectives at once.",
+  "bytes": 94834
+ },
+ {
+  "file": "edexcel-igcse-economics-4ec1-relationships-between-objectives-and-policies--02-interest-rate-rise.webp",
+  "width": 900,
+  "height": 684,
+  "after": "## Monetary policy and the trade-offs",
+  "alt": "Before and after bars for Country M after the interest rate rises from 2 percent to 4 percent. Inflation falls from 6.0 to 3.5 percent, real GDP growth from 4.0 to 1.5 percent, unemployment rises from 4.0 to 5.5 percent and the current account moves from minus 3.0 to minus 2.0 percent of GDP.",
+  "caption": "Lower inflation and a smaller deficit came at the cost of growth and jobs.",
+  "bytes": 99260
+ },
+ {
+  "file": "edexcel-igcse-economics-4ec1-relationships-between-objectives-and-policies--03-energy-tax-inflation.webp",
+  "width": 900,
+  "height": 598,
+  "after": "## Fiscal policy and the trade-offs",
+  "alt": "An environmental tax in Country K raises energy prices by 8 percent. Energy has a 10 percent weight in the consumer price index, so the contribution to inflation is 0.10 times 8, which is 0.8 percentage points. Inflation rises from 2.0 percent to about 2.8 percent against a 2 percent target.",
+  "caption": "An environmental tax improves the environment but adds to inflation.",
+  "bytes": 91662
+ },
+ {
+  "file": "edexcel-igcse-economics-4ec1-relationships-between-objectives-and-policies--04-choosing-a-policy.webp",
+  "width": 900,
+  "height": 778,
+  "after": "## Choosing a policy: the questions that decide",
+  "alt": "Five questions for choosing a policy: what is the main problem, what kind of inflation is it, how much spare capacity is there, how fast must it work, and can policies be combined into a policy mix.",
+  "caption": "Five questions decide which policy a government should choose.",
+  "bytes": 143642
+ }
+]

@@ -39,6 +39,11 @@ Increasing wavelength: the same list read from right to left.
 
 Memory hook: infrared sits just below red, ultraviolet just beyond violet.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-electromagnetic-spectrum--01-spectrum-order.webp" width="900" height="588" alt="The seven regions of the electromagnetic spectrum in order from radio, microwaves, infrared, visible, ultraviolet and X-rays to gamma rays, with an arrow showing frequency increasing to the right and wavelength increasing to the left. Each region shows two uses. Heating harm is marked for microwaves and infrared, and ionising harm for ultraviolet, X-rays and gamma rays. All travel at 3.0 times 10 to the 8 metres per second in a vacuum." loading="lazy">
+  <figcaption>Order of the regions: frequency rises one way, wavelength the other; all share one speed in a vacuum.</figcaption>
+</figure>
+
 ## Speed
 
 - In a vacuum: **3.0 × 10⁸ m/s** for every region.

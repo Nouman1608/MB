@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 670" width="900" height="670" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="670" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Choosing a conservation approach</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">In situ, ex situ and storage of germ plasm compared</text>
+<rect x="30" y="120" width="270" height="440" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<rect x="30" y="120" width="270" height="52" rx="12" fill="#2e6b62"/>
+<text x="165" y="154" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">In situ</text>
+<text x="48" y="212" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">EXAMPLES</text>
+<text x="48" y="240" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Nature reserves, rewilding,</text>
+<text x="48" y="264" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">restoring degraded habitat</text>
+<line x1="48" y1="298" x2="282" y2="298" stroke="#c9d6d4" stroke-width="2"/>
+<text x="48" y="332" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">BEST WHEN</text>
+<text x="48" y="360" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The habitat can be protected</text>
+<text x="48" y="384" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">and the species can live wild</text>
+<line x1="48" y1="418" x2="282" y2="418" stroke="#c9d6d4" stroke-width="2"/>
+<text x="48" y="452" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">LIMITATION</text>
+<text x="48" y="480" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Needs large areas</text>
+<text x="48" y="504" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">and enforcement</text>
+<rect x="315" y="120" width="270" height="440" rx="12" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<rect x="315" y="120" width="270" height="52" rx="12" fill="#8a6d0d"/>
+<text x="450" y="154" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">Ex situ</text>
+<text x="333" y="212" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">EXAMPLES</text>
+<text x="333" y="240" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Zoos, botanic gardens,</text>
+<text x="333" y="264" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">captive breeding</text>
+<line x1="333" y1="298" x2="567" y2="298" stroke="#c9d6d4" stroke-width="2"/>
+<text x="333" y="332" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">BEST WHEN</text>
+<text x="333" y="360" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Wild population is tiny</text>
+<text x="333" y="384" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">or the habitat is gone</text>
+<line x1="333" y1="418" x2="567" y2="418" stroke="#c9d6d4" stroke-width="2"/>
+<text x="333" y="452" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">LIMITATION</text>
+<text x="333" y="480" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Small captive populations lose</text>
+<text x="333" y="504" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">genetic diversity; animals may</text>
+<text x="333" y="528" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">not survive release</text>
+<rect x="600" y="120" width="270" height="440" rx="12" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<rect x="600" y="120" width="270" height="52" rx="12" fill="#2b5a9a"/>
+<text x="735" y="154" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">Storage of germ plasm</text>
+<text x="618" y="212" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">EXAMPLES</text>
+<text x="618" y="240" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Seed banks, frozen sperm,</text>
+<text x="618" y="264" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">eggs or tissue</text>
+<line x1="618" y1="298" x2="852" y2="298" stroke="#c9d6d4" stroke-width="2"/>
+<text x="618" y="332" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">BEST WHEN</text>
+<text x="618" y="360" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Insurance against extinction;</text>
+<text x="618" y="384" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">plants with long-lived seeds</text>
+<line x1="618" y1="418" x2="852" y2="418" stroke="#c9d6d4" stroke-width="2"/>
+<text x="618" y="452" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">LIMITATION</text>
+<text x="618" y="480" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Does not protect the</text>
+<text x="618" y="504" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">ecosystem or behaviour</text>
+<rect x="30" y="580" width="840" height="56" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="450" y="614" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">No single approach works for every case, so the guide stresses the need for several.</text>
+</svg>

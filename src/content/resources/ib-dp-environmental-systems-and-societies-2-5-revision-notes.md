@@ -74,6 +74,11 @@ has the worked transect and disturbance data.
 - Old-field succession: annual weeds → perennials → shrubs → woodland.
 - Climate change can alter the possible climax or trigger a regime shift.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-2-5--01-two-seres.webp" width="900" height="580" alt="Two rows of stages. Psammosere, sand dune succession: embryo dunes with sea couch grass, yellow dunes with marram, grey dunes with mosses, lichens and flowering plants, dune slacks in wet hollows, then heath or woodland; going inland the pH falls and organic matter rises. Hydrosere, succession in fresh water: open water, sediment build-up, reed swamp, fen or marsh, then carr woodland with alder and willow." loading="lazy">
+  <figcaption>A psammosere and a hydrosere each pass through a sequence of stages from pioneers towards woodland.</figcaption>
+</figure>
+
 ## Method in steps: describing transect data
 
 ```

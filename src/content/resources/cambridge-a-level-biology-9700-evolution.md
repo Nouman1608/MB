@@ -109,6 +109,11 @@ The finches of the Galápagos Islands are the standard illustration: populations
 
 In both cases, the barrier to gene flow is not physical distance. Once gene flow is reduced, the same processes as in allopatric speciation (mutation, selection, drift) drive the gene pools apart.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-evolution--01-allopatric-speciation.webp" width="900" height="523" alt="Six boxes in order show allopatric speciation: a geographical barrier such as a river, sea, mountains or habitat fragmentation; no gene flow; different mutations in each population; different conditions giving different selection pressures so different alleles are selected; genetic drift, especially in small populations; after many generations the populations cannot interbreed to produce fertile offspring, so they are new species. A note says sympatric speciation in the same area begins with reduced gene flow through ecological or behavioural differences and then follows the same chain." loading="lazy">
+  <figcaption>Allopatric speciation: a barrier stops gene flow and the populations diverge into new species.</figcaption>
+</figure>
+
 ## Annotated model answer
 
 *Explain how a population of beetles living in a forest could become two species after the forest is split by a wide area of farmland.* **[5]**

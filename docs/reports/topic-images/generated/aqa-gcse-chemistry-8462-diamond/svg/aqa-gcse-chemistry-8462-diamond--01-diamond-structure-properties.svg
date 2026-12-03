@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 656" width="900" height="656" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="656" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Diamond: structure explains properties</text>
+
+<rect x="50" y="100" width="340" height="430" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Diamond (carbon, C)</text>
+<line x1="145" y1="200" x2="112" y2="167" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="145" y1="200" x2="145" y2="154" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="145" y1="200" x2="99" y2="200" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="220" y1="275" x2="145" y2="200" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="295" y1="200" x2="328" y2="167" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="295" y1="200" x2="295" y2="154" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="295" y1="200" x2="341" y2="200" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="220" y1="275" x2="295" y2="200" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="145" y1="350" x2="112" y2="383" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="145" y1="350" x2="145" y2="396" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="145" y1="350" x2="99" y2="350" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="220" y1="275" x2="145" y2="350" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="295" y1="350" x2="328" y2="383" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="295" y1="350" x2="295" y2="396" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="295" y1="350" x2="341" y2="350" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="220" y1="275" x2="295" y2="350" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<circle cx="145" cy="200" r="17" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text x="145" y="206" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="295" cy="200" r="17" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text x="295" y="206" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="145" cy="350" r="17" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text x="145" y="356" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="295" cy="350" r="17" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text x="295" y="356" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="220" cy="275" r="19" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="220" y="282" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<text x="70" y="432" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Each carbon atom is bonded to</text>
+<text x="70" y="452.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">four others.</text>
+<text x="70" y="472.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Dashed lines: the network</text>
+<text x="70" y="492.75" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">continues; a 2D drawing shows</text>
+<text x="70" y="513" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">only part of it.</text>
+<rect x="420" y="100" width="430" height="130" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="438" y="134" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">Very hard</text>
+<text x="440" y="166" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Each atom is held by four strong</text>
+<text x="440" y="189.46" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">covalent bonds in a rigid 3D network.</text>
+<rect x="420" y="248" width="430" height="130" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="438" y="282" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">Very high melting point</text>
+<text x="440" y="314" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Many strong covalent bonds must be</text>
+<text x="440" y="337.46" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">broken, needing a very large amount of</text>
+<text x="440" y="360.91999999999996" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">energy.</text>
+<rect x="420" y="396" width="430" height="130" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="438" y="430" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">Does not conduct electricity</text>
+<text x="440" y="462" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">All outer electrons are used in bonds,</text>
+<text x="440" y="485.46" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">so no delocalised electrons or ions</text>
+<text x="440" y="508.91999999999996" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">are free to move.</text>
+<rect x="50" y="554" width="800" height="62" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="590" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Diamond is a giant covalent structure. It is an element, not a compound.</text>
+</svg>

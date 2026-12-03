@@ -72,6 +72,11 @@ Draw AD with the **price level** on the vertical axis and **real output** (real 
 
 A change in the price level causes a **movement along** the AD curve. It is wrong to say "higher prices shift AD to the left": that would count the same effect twice.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-aggregate-demand-ad--01-ad-movement-and-shift.webp" width="900" height="648" alt="Downward-sloping aggregate demand curve AD on axes of price level and real output, with points A and B showing a movement along the curve when the price level changes, and a second curve AD1 to the right showing a shift. Cards list why AD slopes downwards (wealth, interest rate and international trade effects)." loading="lazy">
+  <figcaption>A change in the price level moves along AD; a change in a component of AD not caused by the price level shifts the whole curve.</figcaption>
+</figure>
+
 ## 4. Shifts in the AD curve
 
 AD **shifts** when any component changes for a reason other than the price level.

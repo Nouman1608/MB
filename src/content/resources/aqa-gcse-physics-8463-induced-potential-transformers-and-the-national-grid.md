@@ -110,6 +110,11 @@ rotations per second = 1 / 0.040 = 25
 
 At 50 rotations per second, each cycle takes 0.020 s, and the peak p.d. is higher.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-induced-potential-transformers-and-the-national-grid--02-alternator-dynamo.webp" width="900" height="520" alt="Two p.d. against time graphs. An alternator gives a.c., a wave above and below the axis, using slip rings and brushes. A dynamo gives d.c., humps all on one side of the axis, using a split-ring commutator. Faster rotation gives a higher peak p.d. and more cycles per second." loading="lazy">
+  <figcaption>Alternator (slip rings, a.c.) and dynamo (split-ring commutator, d.c.) outputs.</figcaption>
+</figure>
+
 ## 4.7.3.3 Microphones
 
 A moving-coil microphone uses the generator effect to turn **pressure variations in sound waves** into
@@ -167,6 +172,11 @@ Ip = 9.0 / 230 = 0.039 A (2 s.f.)
 ```
 
 Stepping the p.d. **down** steps the current **up** by the same factor, and the reverse.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-induced-potential-transformers-and-the-national-grid--01-transformer.webp" width="900" height="540" alt="A transformer: an a.c. input drives a primary coil with np turns on an iron core, a changing magnetic field runs round the core, and the secondary coil with ns turns gives the output. The turns ratio gives Vp over Vs equals np over ns, and for a 100 percent efficient transformer Vs times Is equals Vp times Ip. Step-up has more secondary turns, step-down fewer; steady d.c. induces nothing." loading="lazy">
+  <figcaption>Transformer: Vp ÷ Vs = np ÷ ns and Vs × Is = Vp × Ip; it needs a changing (a.c.) input.</figcaption>
+</figure>
 
 ## Transmission at high potential difference
 

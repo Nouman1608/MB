@@ -63,6 +63,11 @@ Condensed for revision. For the full explanation and worked examples, use the [a
 | Composition | fixed (one element) | can vary |
 | Hardness and strength | lower | higher |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-alloys-and-their-properties--01-pure-metal-and-alloy.webp" width="900" height="690" alt="Two particle diagrams. A pure metal has atoms all the same size in regular layers that can slide over each other. An alloy has some atoms of a different size mixed in, which disrupt the layers so they can no longer slide over each other (Extended). Alloys can be harder and stronger than the pure metal." loading="lazy">
+  <figcaption>Atoms of a different size in an alloy disrupt the layers, so alloys can be harder and stronger than the pure metal.</figcaption>
+</figure>
+
 ## Suggesting a use for an unfamiliar alloy
 
 Questions may give data for an alloy you have not met. Use this frame:

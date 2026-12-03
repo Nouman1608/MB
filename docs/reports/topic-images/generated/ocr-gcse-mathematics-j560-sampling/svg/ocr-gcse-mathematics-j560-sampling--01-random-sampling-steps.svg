@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" width="900" height="590" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="590" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Simple random sampling</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Five steps</text>
+<circle cx="60" cy="159" r="22" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="60" y="166.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<rect x="100" y="125" width="470" height="68" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="335" y="152.8" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">Get a full list of the population</text><text x="335" y="178.8" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">(the sampling frame).</text>
+<line x1="335" y1="195" x2="335" y2="213" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<circle cx="60" cy="249" r="22" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="60" y="256.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<rect x="100" y="215" width="470" height="68" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="335" y="242.8" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">Number every member, using the same</text><text x="335" y="268.8" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">number of digits (001, 002, …).</text>
+<line x1="335" y1="285" x2="335" y2="303" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<circle cx="60" cy="339" r="22" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="60" y="346.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<rect x="100" y="305" width="470" height="68" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="335" y="345.8" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">Generate random numbers.</text>
+<line x1="335" y1="375" x2="335" y2="393" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<circle cx="60" cy="429" r="22" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="60" y="436.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<rect x="100" y="395" width="470" height="68" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="335" y="422.8" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">Ignore any number with no matching</text><text x="335" y="448.8" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">member, and any repeat.</text>
+<line x1="335" y1="465" x2="335" y2="483" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<circle cx="60" cy="519" r="22" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="60" y="526.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<rect x="100" y="485" width="470" height="68" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="335" y="525.8" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">Stop when you reach the sample size.</text>
+<rect x="610" y="125" width="265" height="150" rx="14" fill="#e6f1ef" stroke="#2e6b62" stroke-width="2.5"/><text x="742.5" y="181.76" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">The result</text><text x="742.5" y="206.46" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">Every member has an</text><text x="742.5" y="231.16" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">equal chance of selection.</text>
+<rect x="610" y="295" width="265" height="150" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="742.5" y="339.41" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Not bias</text><text x="742.5" y="364.11" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">A sample that looks</text><text x="742.5" y="388.81" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">unusual by chance is not</text><text x="742.5" y="413.51" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">bias.</text>
+</svg>

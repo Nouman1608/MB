@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 612" width="900" height="612" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="612" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">HL: finding a source speed from two readings</text>
+
+<line x1="60" y1="200" x2="840" y2="200" stroke="#9c8f6e" stroke-width="3" stroke-linecap="round"/>
+<line x1="60" y1="350" x2="840" y2="350" stroke="#9c8f6e" stroke-width="3" stroke-linecap="round"/>
+<rect x="140" y="140" width="110" height="56" rx="8" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<rect x="222" y="140" width="28" height="56" rx="8" fill="#c3ccd1" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="168" cy="200" r="9" fill="#7a7f86"/><circle cx="222" cy="200" r="9" fill="#7a7f86"/>
+<line x1="262" y1="168" x2="340" y2="168" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<circle cx="640" cy="182" r="11" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="640" y1="193" x2="640" y2="226" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<text x="450" y="130" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Approaching: listener hears 560 Hz</text>
+<circle cx="260" cy="332" r="11" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="260" y1="343" x2="260" y2="376" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<rect x="540" y="290" width="110" height="56" rx="8" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<rect x="540" y="290" width="28" height="56" rx="8" fill="#c3ccd1" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="568" cy="350" r="9" fill="#7a7f86"/><circle cx="622" cy="350" r="9" fill="#7a7f86"/>
+<line x1="655" y1="318" x2="740" y2="318" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="450" y="280" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">Receding: listener hears 480 Hz</text>
+<rect x="60" y="420" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="456" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">v = 340 m s⁻¹.  Approach: 560 = f v ÷ (v − uₛ).  Recession: 480 = f v ÷ (v + uₛ).</text><text x="80" y="486" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Divide the equations to remove f:  560 ÷ 480 = (340 + uₛ) ÷ (340 − uₛ).</text><text x="80" y="516" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">7(340 − uₛ) = 6(340 + uₛ), so 13 uₛ = 340 and uₛ ≈ 26 m s⁻¹.</text><text x="80" y="546" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Then f = 560 × (340 − 26.2) ÷ 340 ≈ 517 Hz. Sign check: approaching always gives f′ > f.</text>
+</svg>

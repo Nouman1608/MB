@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 624" width="900" height="624" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="624" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Second normal form: removing partial dependencies</text>
+
+<rect x="30" y="120" width="840" height="64" rx="12" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/><text x="450" y="147.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">1NF table: one row per student-course pair, composite key (StudentID, CourseCode)</text><text x="450" y="168" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">StudentName, FormGroup, FormTutor depend on StudentID only; CourseTitle, Teacher on CourseCode only</text>
+<line x1="450" y1="188" x2="450" y2="214" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="470" y="208" font-size="14" font-weight="700" fill="#b5602e" text-anchor="start">remove partial dependencies</text>
+<rect x="30" y="224" width="240" height="208" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<rect x="30" y="224" width="240" height="44" rx="12" fill="#2e6b62"/>
+<text x="150" y="254" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Student</text>
+<text x="50" y="294" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">StudentID</text>
+<text x="50" y="326" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">StudentName</text>
+<text x="50" y="358" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">FormGroup</text>
+<text x="50" y="390" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">FormTutor</text>
+<text x="150" y="422" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">key: StudentID</text>
+<rect x="330" y="224" width="240" height="176" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<rect x="330" y="224" width="240" height="44" rx="12" fill="#2e6b62"/>
+<text x="450" y="254" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Course</text>
+<text x="350" y="294" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">CourseCode</text>
+<text x="350" y="326" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">CourseTitle</text>
+<text x="350" y="358" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Teacher</text>
+<text x="450" y="390" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">key: CourseCode</text>
+<rect x="630" y="224" width="240" height="176" rx="12" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<rect x="630" y="224" width="240" height="44" rx="12" fill="#2e6b62"/>
+<text x="750" y="254" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Enrolment</text>
+<text x="650" y="294" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">StudentID</text>
+<text x="854" y="294" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="end">FK</text>
+<text x="650" y="326" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">CourseCode</text>
+<text x="854" y="326" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="end">FK</text>
+<text x="650" y="358" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Grade</text>
+<text x="750" y="390" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">key: StudentID + CourseCode</text>
+<rect x="60" y="462" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="498" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A table is in 2NF when every non-key attribute depends on the whole primary key.</text><text x="80" y="528" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">In Enrolment, StudentID and CourseCode form the key and are also foreign keys (FK).</text><text x="80" y="558" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Only Grade depends on the whole key.</text>
+</svg>

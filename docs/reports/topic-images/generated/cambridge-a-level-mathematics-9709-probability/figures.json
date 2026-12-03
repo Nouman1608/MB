@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-mathematics-9709-probability--01-exclusive-vs-independent.webp",
+  "width": 900,
+  "height": 650,
+  "after": "## Exclusive and independent events",
+  "alt": "Two Venn diagrams side by side. For exclusive events, circles A and B do not overlap: both cannot happen, P(A and B) is 0, and knowing B makes A impossible. For independent events the circles can overlap: both can happen unless one has probability 0, P(A and B) equals P(A) times P(B), and knowing B leaves P(A) unchanged. Two events with non-zero probabilities cannot be both exclusive and independent.",
+  "caption": "Exclusive events cannot both happen; independent events leave each other’s probability unchanged.",
+  "bytes": 90036
+ }
+]

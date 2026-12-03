@@ -48,6 +48,11 @@ For straight lines, each is a triangle: **one half x base (quantity) x height (p
 
 **Worked recall (invented market).** Demand meets the price axis at 40 cu, supply meets it at 4 cu, and equilibrium is a price of 16 cu with 60 units traded. Consumer surplus = 1/2 x (40 - 16) x 60 = 720 cu. Producer surplus = 1/2 x (16 - 4) x 60 = 360 cu. Total surplus = 1/2 x (40 - 4) x 60 = 1,080 cu, which checks the sum.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-consumer-and-producer-surplus--01-surplus-areas.webp" width="900" height="560" alt="Supply and demand diagram. Consumer surplus is the triangle below the demand curve and above the equilibrium price line, up to the quantity traded. Producer surplus is the triangle above the supply curve and below the price line. Each triangle is one half times base times height; total surplus is their sum." loading="lazy">
+  <figcaption>Consumer surplus lies between demand and price; producer surplus lies between price and supply.</figcaption>
+</figure>
+
 ## Significance
 
 - Consumer surplus measures consumers' **net benefit**; a change in it shows whether consumers gain or lose from a market change.

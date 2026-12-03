@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 652" width="900" height="652" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="652" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Generator potential and the threshold</text>
+
+<text x="98" y="406" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">0</text>
+<text x="98" y="356" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">+5</text>
+<text x="98" y="306" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">+10</text>
+<text x="98" y="256" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">+15</text>
+<text x="98" y="206" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="end">+20</text>
+<rect x="160" y="360" width="90" height="40" rx="4" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="205" y="350" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">+4 mV</text>
+<text x="205" y="426" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">1 kPa</text>
+<rect x="290" y="310" width="90" height="90" rx="4" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="335" y="300" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">+9 mV</text>
+<text x="335" y="426" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">2 kPa</text>
+<rect x="420" y="250" width="90" height="150" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="465" y="240" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">+15 mV</text>
+<text x="465" y="426" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">3 kPa</text>
+<rect x="550" y="190" width="90" height="210" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="595" y="180" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">+21 mV</text>
+<text x="595" y="426" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">4 kPa</text>
+<rect x="680" y="180" width="90" height="220" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="725" y="170" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">+22 mV</text>
+<text x="725" y="426" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">5 kPa</text>
+<line x1="110" y1="400" x2="830" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="400" x2="110" y2="120" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="826" y="440" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end"></text><text x="96" y="108" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Generator potential / mV</text>
+<text x="470" y="462" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Pressure on the corpuscle</text>
+<line x1="110" y1="250" x2="820" y2="250" stroke="#b5602e" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="124" y="216" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">threshold: +15 mV needed</text>
+<text x="124" y="238" font-size="16" font-weight="400" fill="#b5602e" text-anchor="start">(-70 mV to -55 mV)</text>
+<text x="205" y="310" font-size="15" font-weight="400" fill="#2b5a9a" text-anchor="middle">below threshold:</text>
+<text x="205" y="330" font-size="15" font-weight="400" fill="#2b5a9a" text-anchor="middle">no action potential</text>
+<rect x="40" y="490" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Reading the bars</text><text x="60" y="556" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">At 3 kPa the threshold is just reached; at 4 kPa action potentials are more frequent.</text><text x="60" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">From 4 to 5 kPa the rise is only +1 mV, because nearly all the sodium channels are already open.</text>
+</svg>

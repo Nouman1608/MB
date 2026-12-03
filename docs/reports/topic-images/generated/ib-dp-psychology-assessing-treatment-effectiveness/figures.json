@@ -1,0 +1,47 @@
+[
+ {
+  "file": "ib-dp-psychology-assessing-treatment-effectiveness--01-efficacy-effectiveness.webp",
+  "width": 900,
+  "height": 442,
+  "after": "## Efficacy and effectiveness",
+  "alt": "Efficacy means whether a treatment works under ideal, controlled conditions; effectiveness means whether it works in ordinary clinical practice. A treatment can show strong efficacy and weaker effectiveness.",
+  "caption": "Efficacy is tested under ideal conditions; effectiveness in practice.",
+  "bytes": 83234
+ },
+ {
+  "file": "ib-dp-psychology-assessing-treatment-effectiveness--02-outcome-measures.webp",
+  "width": 900,
+  "height": 567,
+  "after": "## How effectiveness is measured",
+  "alt": "Four outcome measures (response, remission, relapse, drop-out) and the reason trials need a comparison group: spontaneous remission and regression to the mean. Comparisons include placebo, wait-list control, treatment as usual or another active treatment.",
+  "caption": "Outcome measures and why trials need comparison groups.",
+  "bytes": 128808
+ },
+ {
+  "file": "ib-dp-psychology-assessing-treatment-effectiveness--03-tads-design.webp",
+  "width": 900,
+  "height": 567,
+  "after": "## A four-arm trial: TADS (2004)",
+  "alt": "TADS 2004: adolescents aged 12 to 17 with major depressive disorder were randomly allocated for 12 weeks to fluoxetine, CBT, fluoxetine with CBT, or a placebo pill. The combination gave the greatest improvement; fluoxetine beat placebo; CBT alone was not clearly better than placebo at 12 weeks.",
+  "caption": "TADS compared a drug, a therapy, both and a placebo.",
+  "bytes": 118380
+ },
+ {
+  "file": "ib-dp-psychology-assessing-treatment-effectiveness--04-hollon-relapse.webp",
+  "width": 900,
+  "height": 512,
+  "after": "## Relapse as an outcome: Hollon et al. (2005)",
+  "alt": "Hollon et al. 2005: patients who responded to cognitive therapy and then stopped were less likely to relapse than those who responded to medication and were switched to placebo, and about as likely to stay well as those who continued medication.",
+  "caption": "Relapse after treatment ends can favour cognitive therapy.",
+  "bytes": 83578
+ },
+ {
+  "file": "ib-dp-psychology-assessing-treatment-effectiveness--05-sources-of-bias.webp",
+  "width": 900,
+  "height": 617,
+  "after": "## Sources of bias in treatment research",
+  "alt": "Five sources of bias in treatment research: publication bias, researcher allegiance, attrition, sampling and culture, each with a short explanation.",
+  "caption": "Five sources of bias to name when evaluating treatment studies.",
+  "bytes": 136876
+ }
+]

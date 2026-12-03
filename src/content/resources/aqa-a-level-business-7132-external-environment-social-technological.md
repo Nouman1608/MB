@@ -128,6 +128,11 @@ Archie Carroll described four layers of responsibility, with the economic base s
 
 **Using the pyramid.** It helps judge how far a business is going. A company that pays its staff only what the law requires meets the legal layer; one that pays a living wage beyond the minimum is acting ethically. Evaluation points: it can be criticised for putting economic responsibilities first, and the layers often overlap in practice.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-external-environment-social-technological--01-carroll-pyramid.webp" width="900" height="658" alt="Carroll’s CSR pyramid from base to top: economic (be profitable), legal (obey the law), ethical (do what is right and fair beyond the law) and philanthropic (contribute to society, such as donations or volunteering)." loading="lazy">
+  <figcaption>Carroll’s CSR pyramid, from base to top.</figcaption>
+</figure>
+
 ### Pressures for socially responsible behaviour
 
 Pressures come from **customers** (boycotts, buying choices), **employees**, **pressure groups** and **social media**, **investors**, **government and regulation**, and **competitors** who market their ethical credentials. The strength of the pressure depends on how visible the business is, how easily customers can switch, and how serious the issue is.

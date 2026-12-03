@@ -48,6 +48,11 @@ These are condensed notes for section 1.2, *The factors of production* (1.2.1 de
 
 Memory line: **L**and–**R**ent, **L**abour–**W**ages, **C**apital–**I**nterest, **E**nterprise–**P**rofit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-the-factors-of-production--01-factors-and-rewards.webp" width="900" height="620" alt="Four cards for the factors of production with a quick test and the reward. Land is provided by nature and earns rent. Labour is human effort and earns wages. Capital is made by people and used to make something else and earns interest. Enterprise organises the other factors and bears the risk and earns profit." loading="lazy">
+  <figcaption>Land earns rent, labour wages, capital interest and enterprise profit.</figcaption>
+</figure>
+
 ## The nature of each factor in one line
 
 - **Land:** fixed in total amount; quality can be improved; renewable (forests, fish) or non-renewable (oil, minerals).

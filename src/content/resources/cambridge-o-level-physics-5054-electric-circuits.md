@@ -138,6 +138,11 @@ the total — catch most arithmetic slips.
 supply, even though the new branch is itself a resistor. Each branch is
 an extra path for charge.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-electric-circuits--01-series-parallel-rules.webp" width="900" height="560" alt="Two circuit diagrams side by side. In the series circuit a cell, R1 and R2 are in one loop: the current is the same everywhere, the p.d. shares add to the supply, and R equals R1 plus R2. In the parallel circuit R1 and R2 are on separate branches: branch currents I1 and I2 add to the total current I, the p.d. is the same across each branch, and one over R equals one over R1 plus one over R2." loading="lazy">
+  <figcaption>Series: same current, p.d.s add. Parallel: same p.d., currents add.</figcaption>
+</figure>
+
 ## 4.3.3 Sensors and potential dividers
 
 **NTC thermistor.** As temperature **rises**, its resistance **falls**.

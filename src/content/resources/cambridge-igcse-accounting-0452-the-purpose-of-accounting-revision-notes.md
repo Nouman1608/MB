@@ -52,6 +52,11 @@ This content underpins the whole course: a question on almost any later topic ca
 
 **One owner, both jobs:** in a small business the owner may do both. The distinction is between two kinds of work.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-the-purpose-of-accounting--01-bookkeeping-and-profit.webp" width="900" height="582" alt="Table comparing book-keeping and accounting. Core job: recording transactions against using the records. Activities: source documents, books of prime entry, ledger posting, balancing and trial balance against adjustments, financial statements, analysis, interpretation and advice. Nature of work: routine, rule-based and detailed against judgement, summary and communication. Question answered: what happened, against what does it mean and what should be done. Output: up-to-date ledger accounts against statements, comparisons and recommendations. Profit equals revenue earned in a period minus expenses incurred in earning it; if expenses exceed revenue the result is a loss. Percentage change is the change divided by the old figure times 100; for example rent rising from 4,000 to 4,600 is a change of 600, which is 15 percent." loading="lazy">
+  <figcaption>Book-keeping records what happened; accounting uses the records to measure profit and advise.</figcaption>
+</figure>
+
 ## Measuring profit and loss
 
 **Profit** = revenue earned in a period - expenses incurred in earning it. If expenses exceed revenue, the result is a **loss**. The period must always be stated.

@@ -85,6 +85,11 @@ Working for the overdrawn column: -900 + 700 - 1,100 = -1,300, an overdraft of 1
 
 Starting from the bank statement instead, reverse every sign: less unpresented cheques, add uncredited deposits.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-bank-reconciliation--01-sort-and-layout.webp" width="900" height="498" alt="Two boxes sort the differences. Into the cash book: bank charges, interest paid, direct debits and standing orders are credits; interest received and credit transfers received are debits. Into the reconciliation statement: unpresented cheques, uncredited deposits and bank errors reported to the bank. Below, the layout starting from the updated cash book. Account in credit: 3,500, add unpresented cheques 700, less uncredited deposits 1,100, gives a bank statement balance of 3,100. Account overdrawn: (900), add 700, less 1,100, gives (1,300)." loading="lazy">
+  <figcaption>Update the cash book for what the business did not know, then reconcile the timing items and bank errors.</figcaption>
+</figure>
+
 ## Purpose of a bank reconciliation
 
 - Explains the difference between the two balances.

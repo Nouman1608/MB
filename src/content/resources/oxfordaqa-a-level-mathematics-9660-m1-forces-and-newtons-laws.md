@@ -85,6 +85,11 @@ Horizontal: 260 − 136 = 50a   ->   a = 2.48 m s⁻²
 
 Without the crane, R = 490 N, F = 196 N and a = 1.28 m s⁻². Using μmg automatically would give the wrong answer.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-forces-and-newtons-laws--01-crate-vertical-pull.webp" width="900" height="722" alt="Force diagram of a 50 kg crate on a rough floor: weight 490 N down, normal reaction 340 N up, crane cable 150 N up, rope tension 260 N to the right and friction 136 N to the left, giving an acceleration of 2.48 m per second squared." loading="lazy">
+  <figcaption>Worked example 3: the 150 N upward pull reduces R to 340 N, so friction is 136 N, not 196 N.</figcaption>
+</figure>
+
 ## Lifts in several stages
 
 **Worked example 4.** A parcel of mass 4 kg hangs from a spring balance fixed to the ceiling of a lift. The lift starts from rest, accelerates upwards at 0.6 m s⁻² for 3 s, moves at constant speed for 8 s, then decelerates at 0.9 m s⁻² to rest. Find the balance reading in each stage and the total distance travelled.
@@ -101,6 +106,11 @@ Distance = ½ × 1.8 × 3 + 1.8 × 8 + ½ × 1.8 × 2 = 2.7 + 14.4 + 1.8 = 18.9 
 
 Decelerating while moving up gives the same reading as accelerating downwards: what matters is the direction of the acceleration, not of the velocity.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-forces-and-newtons-laws--02-lift-three-stages.webp" width="900" height="672" alt="Speed-time graph for a lift: accelerating at 0.6 metres per second squared for 3 seconds to 1.8 metres per second, constant speed for 8 seconds, then decelerating at 0.9 metres per second squared. Balance readings are 41.6 newtons, 39.2 newtons and 35.6 newtons. Total distance 18.9 metres." loading="lazy">
+  <figcaption>The balance reading in each stage and the distance from the area under the graph (18.9 m).</figcaption>
+</figure>
+
 ## Three bodies in a line
 
 **Worked example 5.** An engine of mass 40 000 kg pulls two trucks, each of mass 15 000 kg, along a straight level track. The couplings are light and horizontal. The driving force is 49 000 N, and resistances are 4000 N on the engine and 1500 N on each truck. Find the acceleration and the tension in each coupling.
@@ -114,6 +124,11 @@ Check, engine: 49 000 − 4000 − 21 000 = 24 000 = 40 000 × 0.6 ✓
 ```
 
 Start from the back: the rear truck has only one unknown tension. The coupling nearer the engine carries more tension because it pulls more mass.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-m1-forces-and-newtons-laws--03-train-tensions.webp" width="900" height="662" alt="An engine of mass 40 000 kg pulling two trucks of mass 15 000 kg each. Driving force 49 000 newtons, resistances 4000, 1500 and 1500 newtons, acceleration 0.6 metres per second squared, coupling tensions 21 000 newtons and 10 500 newtons." loading="lazy">
+  <figcaption>Whole system first for a, then one body at a time from the back to find each tension.</figcaption>
+</figure>
 
 ## Ropes cannot push
 

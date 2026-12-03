@@ -139,6 +139,11 @@ Al + 3O2 → 2Al2O3        O: 6 = 6; Al: 1 left, 4 right
 
 Fixing oxygen first with the lowest common multiple, then the metal, avoids going round in circles.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-formulae--01-balancing-aluminium-oxide.webp" width="900" height="596" alt="Three steps balancing aluminium burning in oxygen. Step 1: Al plus O2 gives Al2O3; oxygen is 2 on the left and 3 on the right, so use the lowest common multiple, 6. Step 2: Al plus 3O2 gives 2Al2O3; oxygen is 6 and 6, aluminium is 1 on the left and 4 on the right. Step 3: 4Al plus 3O2 gives 2Al2O3; aluminium 4 equals 4 and oxygen 6 equals 6, so it is balanced." loading="lazy">
+  <figcaption>Balancing 4Al + 3O₂ → 2Al₂O₃: fix oxygen with the lowest common multiple, then balance the metal.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Writing "Cl" or "O" for the elements in an equation instead of Cl₂ and O₂.

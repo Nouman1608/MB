@@ -82,6 +82,11 @@ These notes condense ESS subtopic 5.2, Agriculture and food. Explanations and wo
 | Organic | No synthetic fertiliser or pesticide | Lower yields, so more land |
 | Polyculture | Several crops together | Harder to mechanise |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-5-2--01-food-system.webp" width="900" height="660" alt="Eight numbered stages of the food system in order: inputs, production, processing, packaging, transport, retail, consumption and waste. A note says that reducing waste downstream reduces the land, water and fertiliser needed upstream. A lower panel gives two formulas: nitrogen use efficiency equals nitrogen in the harvest divided by nitrogen applied times 100, and surplus equals nitrogen applied minus nitrogen in the harvest." loading="lazy">
+  <figcaption>The food system runs from inputs to waste, and nitrogen use efficiency measures how much applied nitrogen reaches the harvest.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

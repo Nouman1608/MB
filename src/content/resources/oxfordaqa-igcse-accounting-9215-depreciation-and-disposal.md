@@ -75,6 +75,11 @@ Straight line leaves 600, the residual value, after three years. Reducing balanc
 
 A quick check for reducing balance: net book value after n years = cost × (1 − rate)ⁿ. Here 9,600 × 0.5 × 0.5 × 0.5 = 1,200.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-accounting-9215-depreciation-and-disposal--01-two-methods.webp" width="900" height="642" alt="Bar chart comparing annual depreciation on equipment costing 9,600. Straight line charges 3,000 in each of three years. Reducing balance at 50 percent charges 4,800, 2,400 and 1,200. Straight line leaves 600 after three years and reducing balance leaves 1,200." loading="lazy">
+  <figcaption>Straight line is level at 3,000; reducing balance starts at 4,800 and falls.</figcaption>
+</figure>
+
 ## Part-year policies
 
 A question will state one of two policies, and you must follow it exactly:

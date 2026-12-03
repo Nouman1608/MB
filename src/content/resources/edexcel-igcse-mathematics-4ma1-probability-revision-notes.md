@@ -106,6 +106,11 @@ A fair coin is tossed and a fair spinner numbered 1, 2, 3 is spun. Systematic li
 
 Mini example: 5 red and 2 blue, two taken without replacement. P(both blue) = 2/7 × 1/6 = 2/42 = 1/21.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-probability--01-tree-without-replacement.webp" width="900" height="630" alt="A tree diagram for taking two items without replacement from 5 red and 2 blue. First branches R 5/7 and B 2/7. After a red the second branches are R 4/6 and B 2/6; after a blue they are R 5/6 and B 1/6. The outcomes are RR 10/21, RB 5/21, BR 5/21 and BB 1/21." loading="lazy">
+  <figcaption>Higher tier only: with 5 red and 2 blue taken without replacement, P(both blue) = 2/7 × 1/6 = 2/42 = 1/21; each pair of branches adds to 1.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Probabilities written as ratios.

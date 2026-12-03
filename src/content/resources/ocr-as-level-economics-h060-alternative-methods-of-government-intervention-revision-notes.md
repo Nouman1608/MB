@@ -52,6 +52,11 @@ These notes condense the specification's list of government interventions: "taxa
 | Buffer stock | Band with floor and ceiling; agency buys at floor, sells at ceiling |
 | Permits | Vertical supply of permits at the cap; permit price set by demand for permits |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-alternative-methods-of-government-intervention--01-indirect-tax-and-diagram-rules.webp" width="900" height="685" alt="Supply and demand diagram. An indirect tax shifts the supply curve S up to S plus tax, raising the price buyers pay from P1 to Pb and cutting quantity from Q1 to Q2. Price kept by sellers Ps lies below P1. A shaded rectangle shows tax revenue as tax per unit times the new quantity. A card summarises what moves for subsidies, maximum and minimum prices, buffer stocks and permits." loading="lazy">
+  <figcaption>An indirect tax shifts supply up by the tax per unit; tax revenue is the tax per unit times the new quantity.</figcaption>
+</figure>
+
 ## Worked reminders
 
 Market: Qd = 120 − 4P and Qs = 6P − 30. Equilibrium P = £15, Q = 60.

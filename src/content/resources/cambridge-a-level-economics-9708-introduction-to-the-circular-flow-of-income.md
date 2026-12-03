@@ -63,6 +63,11 @@ The money flow is the one the model is named after. In the simplest economy, eve
 
 A **leakage** is income that is not passed on as spending on domestic output. An **injection** is spending on domestic output that does not come from households' current income.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-introduction-to-the-circular-flow-of-income--01-leakages-injections.webp" width="900" height="670" alt="Circular flow diagram. Households and firms exchange consumer spending and factor incomes. Leakages (saving, taxation, imports) leave the flow from households; injections (investment, government spending, exports) enter at firms. Equilibrium is where S + T + M equals I + G + X. If injections exceed leakages national income rises; if leakages exceed injections it falls." loading="lazy">
+  <figcaption>National income rises when injections exceed leakages, falls when leakages exceed injections, and is steady when they are equal.</figcaption>
+</figure>
+
 ## Classifying transactions
 
 Applied questions often describe a transaction and ask how it enters the flow. Ask: does money **leave** the circle of spending on domestic output, **enter** it from outside household consumption, or simply **circulate** within it?

@@ -89,6 +89,11 @@ The evidence is that all three metals:
     so size must be controlled for a fair comparison
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-group-1-alkali-metals--01-group-1-trend.webp" width="900" height="602" alt="Three rows going down Group 1 with an arrow showing reactivity increases. Lithium, electrons 2,1: fizzes steadily with water and tarnishes slowly in air. Sodium, electrons 2,8,1: fizzes rapidly and melts into a ball with water, and tarnishes quickly in air. Potassium, electrons 2,8,8,1: violent with water with a lilac flame and possible sparks, and tarnishes almost at once in air. Down the group there are more shells and more shielding, so the outer electron is lost more easily." loading="lazy">
+  <figcaption>Reactivity of the alkali metals increases down the group.</figcaption>
+</figure>
+
 ## Predicting other alkali metals (2.3)
 
 Rubidium and caesium come below potassium. Continue each trend and keep the family pattern.

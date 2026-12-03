@@ -130,6 +130,11 @@ is strongest, and spread out with distance. When drawing it, include
 several lines on each side, arrows pointing from N to S on every line, and
 closer spacing near the poles.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-simple-magnetism-and-magnetic-fields--01-bar-magnet-field.webp" width="900" height="678" alt="Magnetic field lines of a bar magnet. Smooth curved lines with arrows leave the north pole, loop round outside the magnet and enter the south pole. The lines are crowded together near the poles, where the field is strongest, and spread out further away. The lines never cross." loading="lazy">
+  <figcaption>Bar-magnet field: lines leave N and enter S, crowded where the field is strongest.</figcaption>
+</figure>
+
 ## Plotting the field
 
 **Method 1: plotting compass.** This shows both the pattern and the

@@ -97,6 +97,11 @@ Corner Crust Pizza employs 8 staff on the legal minimum hourly rate. Each works 
 
 Corner Crust must pay this; it cannot choose not to. Its options are to accept lower profit, raise prices, cut staff hours or find savings elsewhere. Each option affects a stakeholder group, which is a useful link to 1.5.1.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-legislation-and-business--01-principles-actions.webp" width="900" height="464" alt="Table of six legal principles and the business action each requires. Quality: choose reliable suppliers, check goods and describe products accurately. Consumer rights: a returns and complaints process, budget for refunds and train staff. Recruitment: fair adverts and selection based on ability. Pay: at least the legal minimum, accurate and on time. Discrimination: equal treatment in hiring, pay, training and promotion. Health and safety: risk assessments, safe equipment, training and protective clothing." loading="lazy">
+  <figcaption>Quality and consumer rights come from consumer law; recruitment, pay, discrimination and health and safety from employment law.</figcaption>
+</figure>
+
 ## The impact of legislation: cost
 
 Complying costs money in two ways:

@@ -59,6 +59,11 @@ Limited liability means a shareholder can lose only the amount paid, or agreed t
 | In the statement of financial position | Equity | Non-current liability (current liability once repayable within a year) |
 | In the income statement | Dividends are not an expense | Interest is an expense |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-accounting-9215-business-organisations-compared--01-share-or-loan-capital.webp" width="900" height="662" alt="Two-column comparison of share capital and loan capital. Share capital: provided by shareholders who become owners; dividends paid only if directors decide and there are profits; not normally repaid; ordinary shareholders vote; shown as equity; dividends are not an expense. Loan capital: provided by lenders who are not owners; interest must be paid whether or not there is a profit; repaid on an agreed date; no vote; shown as a non-current liability; interest is an expense." loading="lazy">
+  <figcaption>Shareholders are owners paid dividends; lenders are paid compulsory interest.</figcaption>
+</figure>
+
 ## How ownership looks in each set of accounts
 
 The clearest way to see the differences is to compare the bottom part of each statement of financial position. These three businesses are invented.

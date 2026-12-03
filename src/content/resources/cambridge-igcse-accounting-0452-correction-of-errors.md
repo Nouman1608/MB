@@ -53,6 +53,11 @@ Errors are never rubbed out or overwritten. They are corrected by a **journal en
 
 The complete reversal needs **twice** the amount: 300 removes the wrong entry and another 300 makes the right one. None of these corrections touches a suspense account, because the trial balance totals were equal.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-correction-of-errors--01-three-step-method.webp" width="900" height="588" alt="Three steps for a correcting entry. Step 1, what was done: debit Motor vehicles 250, credit Bank 250. Step 2, what should have been done: debit Repairs 250, credit Bank 250. Step 3, the correction is the difference: debit Repairs 250, credit Motor vehicles 250. This is for a payment of 250 for repairs that was debited to motor vehicles. A table gives the correction amount: a complete reversal needs twice the amount; an entry on the wrong side of one account only needs twice the amount through suspense; a wrong figure in one account only needs the difference between the two figures through suspense; an original entry error needs the difference between the two accounts used, with no suspense. Example: a credit sale of 690 debited to the customer and debited to sales is corrected by credit Sales 1,380 and debit Suspense 1,380. After all corrections the suspense account must have no balance." loading="lazy">
+  <figcaption>Write what was done, what should have been done, and the correcting journal is the difference.</figcaption>
+</figure>
+
 ## 2. The suspense account
 
 If the trial balance does not agree and the errors cannot be found at once, the difference is entered in a **suspense account** so that the trial balance totals agree and the financial statements can be drafted. The balance is placed on the side of the **smaller** total. It is a temporary measure: once each error is found and corrected, the suspense account must have no balance left.

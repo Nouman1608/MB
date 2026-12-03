@@ -59,6 +59,11 @@ These notes condense section 4.2 (Marketing planning) of the IB *Business manage
 
 Measurable; substantial; accessible; distinct; growing or stable. Value of a segment = number of buyers × average spend.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-4-2--01-segmentation-bases-and-tests.webp" width="900" height="616" alt="Four segmentation bases: demographic (age, gender, income, family size, occupation), geographic (country, region, urban or rural, climate), psychographic (lifestyle, values, personality, interests) and behavioural (usage rate, occasion, benefits sought, loyalty). Five tests for a segment: measurable, substantial, accessible, distinct, and growing or stable. Segment value equals number of buyers times average spend." loading="lazy">
+  <figcaption>Four ways to segment a market and five tests of whether a segment is worth targeting.</figcaption>
+</figure>
+
 ## Targeting choices
 
 | Choice | Strength | Weakness |

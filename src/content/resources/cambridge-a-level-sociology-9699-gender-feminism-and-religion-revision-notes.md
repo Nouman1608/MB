@@ -76,6 +76,11 @@ paragraph, see the [gender, feminism and religion study guide](/resources/cambri
 **Evaluation hook:** all six show that inequality is socially produced, so it can change. Radical
 feminists read them as a patriarchal core; liberal and within-faith feminists as distortions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-gender-feminism-and-religion--01-six-explanations-inequality.webp" width="900" height="615" alt="Six explanations of inequality in religion. A table with columns Type, Example. Organisational; Leadership roles reserved for men. Textual and interpretive; Texts written, translated and interpreted mainly by men. Theological imagery; God as Father or King; male prophets and founders. Ritual and purity; Restrictions linked to menstruation or childbirth. Religious law and family; Marriage, divorce, inheritance and dress rules. Historical; Armstrong: female deities before male-dominated monotheism. All six show that inequality is socially produced, so it can change. Radical feminists read them as a patriarchal core; liberal and within-faith feminists as distortions." loading="lazy">
+  <figcaption>Six ways religion produces gender inequality.</figcaption>
+</figure>
+
 ## Moves towards equality
 
 - **Church of England:** women priests from 1994; first woman bishop 2015.

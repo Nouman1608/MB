@@ -97,6 +97,11 @@ Ionic solids shatter because a shifted layer puts like charges next to each othe
 - Number of electrons balances the total ion charge.
 - A key or labels: "positive ion" and "delocalised electron".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-metallic-bonding--01-metallic-lattice-electron-sea.webp" width="900" height="710" alt="A diagram of metallic bonding in sodium: three rows of four positive Na⁺ ions in a regular lattice with 12 delocalised electrons in the spaces between the ions, one per ion, so the total electron charge equals the total ion charge. The electrons are free to move, so the metal conducts when solid and when molten. The ions are in layers that slide under force while the electrons still attract the ions, so the bonding is not broken and the metal is malleable and ductile." loading="lazy">
+  <figcaption>Metallic bonding: positive ions in layers with a sea of delocalised electrons between them.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

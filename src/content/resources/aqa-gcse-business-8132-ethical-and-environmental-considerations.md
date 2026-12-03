@@ -39,6 +39,11 @@ The specification defines the key idea: "Ethical behaviour requires businesses t
 
 Like every part of Topic 2, these influences should be linked to the four functional areas: operations, human resources, marketing and finance.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-ethical-and-environmental-considerations--01-three-parts-trade-off.webp" width="900" height="600" alt="The three parts of the specification: ethical considerations, environmental considerations and sustainability. Below, the trade-off method: action, then cost or lost sales, then benefit gained, then net effect on profit, then a judgement for this business." loading="lazy">
+  <figcaption>The three parts of the specification and the trade-off method: action, cost, benefit, net effect on profit, then a judgement.</figcaption>
+</figure>
+
 ## Ethics: fair and honest in the eyes of stakeholders
 
 Ethics is about what is right, not only what is legal. A business can obey every law and still act in a way its stakeholders think unfair. Because the specification's test is what stakeholders consider fair and honest, start every ethics answer by naming the stakeholder affected.

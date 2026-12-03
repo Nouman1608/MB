@@ -48,11 +48,11 @@ const onTrialPage = Astro.url.pathname.startsWith('/trial');
           against the navy header without competing visually with the
           existing ivory "Explore Programs" button. */}
       {/* D-342 -- "Portal Login" opens the school management portal
-          (learnerspreschool.cloud). One link for admins, teachers and
+          (portal.marlbridge.com). One link for admins, teachers and
           students: the portal routes by role after sign-in. Outlined so
           it does not compete with the gold trial CTA, which stays the
           single highlighted action. */}
-      <a href="https://portal.marlbridge.com/login" class="hidden rounded-sm border-2 border-navy-rule px-5 py-2.5 text-small font-semibold text-white hover:border-teal-300 hover:text-white lg:inline-flex leading-[1.43]">Portal Login</a>
+      <a href="https://portal.marlbridge.com/login" title="Portal for students, teachers and school admins" class="hidden rounded-sm border-2 border-on-navy-mute/60 px-5 py-2.5 text-small font-semibold text-white hover:border-teal-300 hover:text-white lg:inline-flex leading-[1.43]">Portal Login</a>
       {/* D-443: ?source=header and data-cta so leads and clicks from the header are counted apart from the trial page itself.
           Audit round 3 (D1): one trial button for every screen size, labelled "Free trial class". It used to be two links
           (a desktop "Free Trial Class" and a phone "Free trial", data-cta "header-trial-mobile"), one hidden by CSS at each
@@ -65,7 +65,7 @@ const onTrialPage = Astro.url.pathname.startsWith('/trial');
         aria-label="Open menu"
         aria-expanded="false"
         aria-controls="mobile-menu"
-        class="flex h-11 w-11 flex-col items-center justify-center gap-[5px] rounded-sm border border-navy-rule lg:hidden"
+        class="flex h-11 w-11 flex-col items-center justify-center gap-[5px] rounded-sm border border-on-navy-mute/60 lg:hidden"
       >
         <span class="block h-[1.5px] w-[18px] bg-ivory"></span>
         <span class="block h-[1.5px] w-[18px] bg-ivory"></span>

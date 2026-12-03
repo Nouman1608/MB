@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 602" width="900" height="602" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="602" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A modulus model of a runner</text>
+
+<rect x="340" y="300" width="220" height="80" rx="0" fill="#f2e7b8" stroke="none" stroke-width="0"/>
+<line x1="98" y1="380" x2="824" y2="380" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="120" y1="396" x2="120" y2="108" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="824" y="366" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">t (seconds)</text>
+<text x="132" y="114" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">d (metres)</text>
+<text x="230" y="402" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">10</text>
+<text x="340" y="402" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">20</text>
+<text x="450" y="402" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">30</text>
+<text x="560" y="402" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">40</text>
+<text x="670" y="402" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">50</text>
+<text x="780" y="402" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">60</text>
+<path d="M120.0,140.0L125.5,144.0L131.0,148.0L136.5,152.0L142.0,156.0L147.5,160.0L153.0,164.0L158.5,168.0L164.0,172.0L169.5,176.0L175.0,180.0L180.5,184.0L186.0,188.0L191.5,192.0L197.0,196.0L202.5,200.0L208.0,204.0L213.5,208.0L219.0,212.0L224.5,216.0L230.0,220.0L235.5,224.0L241.0,228.0L246.5,232.0L252.0,236.0L257.5,240.0L263.0,244.0L268.5,248.0L274.0,252.0L279.5,256.0L285.0,260.0L290.5,264.0L296.0,268.0L301.5,272.0L307.0,276.0L312.5,280.0L318.0,284.0L323.5,288.0L329.0,292.0L334.5,296.0L340.0,300.0L345.5,304.0L351.0,308.0L356.5,312.0L362.0,316.0L367.5,320.0L373.0,324.0L378.5,328.0L384.0,332.0L389.5,336.0L395.0,340.0L400.5,344.0L406.0,348.0L411.5,352.0L417.0,356.0L422.5,360.0L428.0,364.0L433.5,368.0L439.0,372.0L444.5,376.0L450.0,380.0L455.5,376.0L461.0,372.0L466.5,368.0L472.0,364.0L477.5,360.0L483.0,356.0L488.5,352.0L494.0,348.0L499.5,344.0L505.0,340.0L510.5,336.0L516.0,332.0L521.5,328.0L527.0,324.0L532.5,320.0L538.0,316.0L543.5,312.0L549.0,308.0L554.5,304.0L560.0,300.0L565.5,296.0L571.0,292.0L576.5,288.0L582.0,284.0L587.5,280.0L593.0,276.0L598.5,272.0L604.0,268.0L609.5,264.0L615.0,260.0L620.5,256.0L626.0,252.0L631.5,248.0L637.0,244.0L642.5,240.0L648.0,236.0L653.5,232.0L659.0,228.0L664.5,224.0L670.0,220.0L675.5,216.0L681.0,212.0L686.5,208.0L692.0,204.0L697.5,200.0L703.0,196.0L708.5,192.0L714.0,188.0L719.5,184.0L725.0,180.0L730.5,176.0L736.0,172.0L741.5,168.0L747.0,164.0L752.5,160.0L758.0,156.0L763.5,152.0L769.0,148.0L774.5,144.0L780.0,140.0" fill="none" stroke="#b5602e" stroke-width="4" stroke-linejoin="round"/>
+<line x1="120" y1="300" x2="780" y2="300" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="450" cy="380" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="340" cy="300" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="560" cy="300" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="450" y="430" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">passes the post at t = 30</text>
+<text x="142" y="292" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">d = 40</text>
+<text x="326" y="326" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">t = 20</text>
+<text x="574" y="326" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">t = 40</text>
+<text x="560" y="180" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">d = |120 − 4t|</text>
+<text x="450" y="288" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">within 40 m for 20 s</text>
+<rect x="60" y="440" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="476" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A modulus of a linear function models a distance that decreases and then increases.</text><text x="80" y="506" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The gradient magnitude, 4, means a speed of 4 m/s, assumed constant through the post.</text><text x="80" y="536" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Refinement: different speeds before and after the post (arms of different steepness).</text>
+</svg>

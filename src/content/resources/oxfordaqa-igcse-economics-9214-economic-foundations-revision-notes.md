@@ -66,6 +66,11 @@ Quick recall for section 3.1.1 Economic foundations (3.1.1.1 Economic activity, 
 
 A change for one group passes to the others. Example chain: income tax cut → consumers spend more → producers sell more and hire more → more wages → more spending; government revenue per person falls but other tax revenue may rise.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-economics-9214-economic-foundations--01-economic-groups.webp" width="900" height="622" alt="Diagram of consumers, producers and government. Consumers send spending and labour to producers, who send goods and services and income back. Producers and consumers pay taxes to the government. The government provides spending and rules to producers and public services, benefits and pensions to consumers." loading="lazy">
+  <figcaption>Money, goods, taxes and services flow in both directions between the three groups.</figcaption>
+</figure>
+
 ## 3.1.1.2 Factors of production
 
 | Factor | Examples | Reward |
@@ -80,6 +85,11 @@ Points that earn the mark:
 - An economic resource is **scarce** and has **alternative uses**, so using it has an opportunity cost.
 - **Money is not capital** in this sense; it pays for resources.
 - One person can supply two factors: a self-employed plumber gives labour and enterprise, earning wages and profit.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-economics-9214-economic-foundations--02-factors-of-production.webp" width="900" height="662" alt="Four cards for the factors of production with an example and reward each: land earns rent, labour earns wages, capital earns interest and enterprise earns profit. Money saved in a bank is not a factor of production." loading="lazy">
+  <figcaption>Land, labour, capital and enterprise earn rent, wages, interest and profit.</figcaption>
+</figure>
 
 ## 3.1.1.3 Making choices
 
@@ -96,6 +106,11 @@ Steps for a cost-benefit question:
 Mini example: a bus company can spend 50,000 on a new route (net benefit 18,000), new ticket machines (net benefit 12,000) or staff training (net benefit 9,000). It picks the new route; the opportunity cost is the ticket machines, 12,000.
 
 Opportunity cost exists even without money: an hour of sport costs an hour of revision.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-economics-9214-economic-foundations--03-opportunity-cost-field.webp" width="900" height="582" alt="Bar chart of the net benefit of three uses of one field: growing vegetables 3,500, running a summer campsite 2,200 and renting the field 2,800. Vegetables are best, and the opportunity cost of growing them is the next best alternative, renting, at 2,800." loading="lazy">
+  <figcaption>The opportunity cost of the best option is the next best alternative: 2,800.</figcaption>
+</figure>
 
 ## Analysis and evaluation prompts
 

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 736" width="900" height="736" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="736" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Treating the domestic water supply</text>
+
+<rect x="50" y="100" width="800" height="470" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="70" y="122" width="360" height="58" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="88" y="158" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start">River or reservoir</text>
+<line x1="250" y1="182" x2="250" y2="195" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="70" y="196" width="360" height="58" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="88" y="221" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Sedimentation</text>
+<text xml:space="preserve" x="88" y="243" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">large insoluble solids settle out</text>
+<line x1="250" y1="256" x2="250" y2="269" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="70" y="270" width="360" height="58" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="88" y="295" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Filtration (sand and gravel)</text>
+<text xml:space="preserve" x="88" y="317" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">smaller insoluble particles removed</text>
+<line x1="250" y1="330" x2="250" y2="343" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="70" y="344" width="360" height="58" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="88" y="369" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Carbon</text>
+<text xml:space="preserve" x="88" y="391" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">tastes and odours removed</text>
+<line x1="250" y1="404" x2="250" y2="417" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="70" y="418" width="360" height="58" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="88" y="443" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Chlorination</text>
+<text xml:space="preserve" x="88" y="465" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">microbes killed</text>
+<line x1="250" y1="478" x2="250" y2="491" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="70" y="492" width="360" height="58" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="88" y="528" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start">Domestic supply</text>
+<rect x="500" y="200" width="330" height="150" rx="12" fill="#fdf3e7" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="518" y="232" font-size="15.5" font-weight="700" fill="#b5602e" text-anchor="start">Not removed</text>
+<text xml:space="preserve" x="518" y="253.7" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Filtration cannot remove dissolved</text>
+<text xml:space="preserve" x="518" y="275.4" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">substances.</text>
+<text xml:space="preserve" x="518" y="297.09999999999997" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Chlorine kills microbes but does</text>
+<text xml:space="preserve" x="518" y="318.79999999999995" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">not remove them.</text>
+<rect x="50" y="592" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="624" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Carbon does not kill microbes; chlorine does not remove tastes and odours. Tap water is</text>
+<text xml:space="preserve" x="70" y="650" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">treated to be safe to drink, not to be pure; distilled water is used in practical work</text>
+<text xml:space="preserve" x="70" y="676" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">because it has fewer chemical impurities.</text>
+</svg>

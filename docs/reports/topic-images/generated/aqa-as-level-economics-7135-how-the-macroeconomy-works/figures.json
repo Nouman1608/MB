@@ -1,0 +1,29 @@
+[
+ {
+  "file": "aqa-as-level-economics-7135-how-the-macroeconomy-works--01-circular-flow.webp",
+  "width": 900,
+  "height": 652,
+  "after": "## 3.2.2.1 The circular flow of income",
+  "alt": "Circular flow diagram. Households and firms are joined by two arrows: incomes for factor services flowing from firms to households, and spending on firms output flowing from households to firms. Withdrawals of saving, taxation and imports leave the flow from households. Injections of investment, government spending and exports enter the flow at firms. Injections above withdrawals raise national income, withdrawals above injections lower it, and equilibrium is where they are equal.",
+  "caption": "The circular flow, with withdrawals leaving and injections entering.",
+  "bytes": 88938
+ },
+ {
+  "file": "aqa-as-level-economics-7135-how-the-macroeconomy-works--02-adas-shocks.webp",
+  "width": 900,
+  "height": 657,
+  "after": "## 3.2.2.2 AD/AS analysis",
+  "alt": "Two aggregate demand and supply diagrams with a vertical LRAS line. In the first, aggregate demand shifts left, so real output falls below normal capacity and the price level falls. In the second, short-run aggregate supply shifts left, so the price level rises and real output falls.",
+  "caption": "A negative demand-side shock and a negative supply-side shock.",
+  "bytes": 105992
+ },
+ {
+  "file": "aqa-as-level-economics-7135-how-the-macroeconomy-works--03-multiplier.webp",
+  "width": 900,
+  "height": 617,
+  "after": "### Worked example",
+  "alt": "A government spends an extra 40 billion on rail building and national income rises by 100 billion, a multiplier of 2.5. Working backwards with the same multiplier, a 150 billion rise in income needs an initial injection of 60 billion, and a 12 billion fall in exports reduces national income by 30 billion.",
+  "caption": "A 40 bn injection raises national income by 100 bn: a multiplier of 2.5.",
+  "bytes": 84464
+ }
+]

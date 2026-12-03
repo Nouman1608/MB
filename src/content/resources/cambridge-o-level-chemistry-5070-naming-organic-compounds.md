@@ -47,6 +47,11 @@ The stem counts **every** carbon in the longest chain, including the carbon in a
 | 3 | propane CH₃CH₂CH₃ | propene CH₃CH=CH₂ | propan-1-ol CH₃CH₂CH₂OH; propan-2-ol CH₃CH(OH)CH₃ | propanoic acid CH₃CH₂COOH |
 | 4 | butane CH₃CH₂CH₂CH₃ | but-1-ene CH₃CH₂CH=CH₂; but-2-ene CH₃CH=CHCH₃ | butan-1-ol CH₃CH₂CH₂CH₂OH; butan-2-ol CH₃CH₂CH(OH)CH₃ | butanoic acid CH₃CH₂CH₂COOH |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-naming-organic-compounds--01-stems-endings-list.webp" width="900" height="653" alt="A name is built from a stem, a position number and an ending. Stems: meth- 1 carbon, eth- 2, prop- 3, but- 4. Endings: -ane alkane, -ene alkene, -ol alcohol, -oic acid carboxylic acid. Table of names by number of carbons: 1 carbon: methane, no alkene, methanol, methanoic acid. 2: ethane, ethene, ethanol, ethanoic acid. 3: propane, propene, propan-1-ol and propan-2-ol, propanoic acid. 4: butane, but-1-ene and but-2-ene, butan-1-ol and butan-2-ol, butanoic acid." loading="lazy">
+  <figcaption>Stems and endings, and the names of unbranched compounds with one to four carbons.</figcaption>
+</figure>
+
 ## Position numbers
 
 A number shows which carbon atom carries the functional group.

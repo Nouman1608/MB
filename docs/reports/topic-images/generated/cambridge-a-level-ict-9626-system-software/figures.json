@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-ict-9626-system-software--01-one-program-different-systems.webp",
+  "width": 900,
+  "height": 660,
+  "after": "## How a high-level program runs on different computer systems",
+  "alt": "Two methods. Interpreters: the same source code is distributed, and each system has its own interpreter that turns the source into that system's machine code as the program runs. Cross compilers: one source is kept; on the host system a cross compiler produces a separate executable for each target system, and the right executable is distributed to each.",
+  "caption": "Interpreters distribute the same source code; cross compilers build a separate executable for each target system.",
+  "bytes": 89782
+ }
+]

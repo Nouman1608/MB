@@ -68,6 +68,11 @@ Find the domain of the cartesian function from the possible x values, and the ra
 
 Example: x = t², y = t⁴ + 1 for all real t. Eliminating t gives y = x² + 1. But x = t² cannot be negative, so the curve is only the right-hand half, x ≥ 0. Without the domain, the answer describes a different curve.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p4-coordinate-geometry--01-domain-and-range.webp" width="900" height="660" alt="The parametric curve x = 1 − 2 cos t, y = 3 sin² t for 0 ≤ t ≤ π: an arch from (−1, 0) at t = 0, through (1, 3) at t = π/2, to (3, 0) at t = π. Its cartesian equation is y = 3 − 3(1 − x)²/4, with domain −1 ≤ x ≤ 3 and range 0 ≤ y ≤ 3." loading="lazy">
+  <figcaption>x = 1 − 2 cos t, y = 3 sin²t for 0 ≤ t ≤ π: the domain is −1 ≤ x ≤ 3 and the range is 0 ≤ y ≤ 3.</figcaption>
+</figure>
+
 ## Worked example 1: a circle in parametric form
 
 A curve has parametric equations x = 3 + 2 cos t, y = −1 + 2 sin t, for 0 ≤ t ≤ π. Find a cartesian equation and describe the curve.

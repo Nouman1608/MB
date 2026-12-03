@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-business-7132-managing-strategic-implementation--01-network-analysis-steps.webp",
+  "width": 900,
+  "height": 733,
+  "after": "### Calculating",
+  "alt": "Four steps of network analysis: forward pass to find earliest start and finish times; backward pass to find latest finish times; total float equals latest finish time minus duration minus earliest start time; the critical path is the zero-float activities, the longest path.",
+  "caption": "Network analysis: forward pass, backward pass, total float and the critical path.",
+  "bytes": 104788
+ }
+]

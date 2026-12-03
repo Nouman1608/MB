@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" width="900" height="690" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="690" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Why alloys are harder than pure metals</text>
+
+<rect x="40" y="100" width="400" height="520" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="460" y="100" width="400" height="520" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="240" y="136" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Pure metal</text>
+<text x="660" y="136" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">Alloy</text>
+<circle cx="106" cy="220" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="172" cy="220" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="238" cy="220" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="304" cy="220" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="370" cy="220" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="106" cy="286" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="172" cy="286" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="238" cy="286" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="304" cy="286" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="370" cy="286" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="106" cy="352" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="172" cy="352" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="238" cy="352" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="304" cy="352" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="370" cy="352" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="106" cy="418" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="172" cy="418" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="238" cy="418" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="304" cy="418" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="370" cy="418" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="526" cy="215.00054784584816" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="592" cy="224.20764517002164" r="28" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="658" cy="217.89237255365234" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="724" cy="217.10550923464146" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="790" cy="222.29370661885184" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="526" cy="286.3271430429663" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="592" cy="284.293123135014" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="658" cy="288.5205301807823" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="724" cy="288.55074840856287" r="28" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="790" cy="286.4285027158579" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="526" cy="353.84514542429014" r="28" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="592" cy="353.3591460447568" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="658" cy="355.1675742278656" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="724" cy="349.4200477369223" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="790" cy="350.74231445311676" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="526" cy="420.07901353346136" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="592" cy="419.98045688540697" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="658" cy="413.5388730347803" r="28" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="724" cy="419.83909555284265" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="790" cy="417.6789566262993" r="20" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="86" y1="172" x2="394" y2="172" stroke="#1e2a44" stroke-width="3" marker-start="url(#ah)" marker-end="url(#ah)"/>
+<text x="240" y="160" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">layers can slide over each other</text>
+<text x="70" y="490" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">All atoms the same size, in regular</text>
+<text x="70" y="511.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">layers: an element with fixed</text>
+<text x="70" y="533.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">composition; lower hardness and</text>
+<text x="70" y="554.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">strength.</text>
+<text x="490" y="490" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">A mixture of a metal with other</text>
+<text x="490" y="511.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">elements: composition can vary; higher</text>
+<text x="490" y="533.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">hardness and strength.</text>
+<rect x="70" y="646" width="20" height="20" rx="4" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<text x="98" y="662" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">atoms of the metal</text>
+<rect x="300" y="646" width="20" height="20" rx="4" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<text x="328" y="662" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">atoms of a different size</text>
+<text x="490" y="556" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Extended: the different-sized atoms</text>
+<text x="490" y="577.6" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">disrupt the layers, so they can no</text>
+<text x="490" y="599.2" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">longer slide over each other.</text>
+</svg>

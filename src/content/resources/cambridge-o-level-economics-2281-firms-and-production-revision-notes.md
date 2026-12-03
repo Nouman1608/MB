@@ -58,6 +58,11 @@ Labour cost per unit = wage per hour ÷ output per hour.
 
 High wages can still mean low costs if productivity is high enough. If wages and productivity both rise by 10%, cost per unit is unchanged.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-firms-and-production--01-wage-and-productivity.webp" width="900" height="606" alt="Labour cost per unit equals wage per hour divided by output per hour. A wage of 4 dollars an hour with 5 units an hour gives 80 cents per unit. A wage of 20 dollars an hour with 40 units an hour gives 50 cents per unit. Bars show the higher-wage, higher-productivity case has the lower cost per unit." loading="lazy">
+  <figcaption>A higher wage can still give a lower labour cost per unit when productivity is higher.</figcaption>
+</figure>
+
 ## Choosing a method
 
 | Reason | Labour-intensive | Capital-intensive |

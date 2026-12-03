@@ -54,6 +54,11 @@ Quality is relative to price: a cheap product can be good quality if it does wha
 | Advantages | Simple and quick to set up; stops faulty goods reaching customers; gives fault data; little change for staff | Fewer faults made, so less waste; consistent quality; staff involved and responsible; protects reputation |
 | Disadvantages | Waste already made; inspectors add cost but not value; samples can miss faults; staff may leave quality to inspectors | Costly and slow to set up; needs all staff to cooperate; results take time; some checks still needed |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-quality-of-goods-and-services--01-control-vs-assurance.webp" width="900" height="719" alt="Table comparing quality control and quality assurance. Control checks products to find and remove faults, after production or at checkpoints, by inspectors or supervisors, by inspecting finished items or a sample. Assurance organises every stage to prevent faults, throughout the process, by every employee, through training, procedures, checklists and supplier checks. Choose control for a small workshop with simple products or a tight budget. Choose assurance for food or medicine, services, costly rejects or a brand built on reliability." loading="lazy">
+  <figcaption>Control detects faults at the end; assurance prevents them at every stage.</figcaption>
+</figure>
+
 ## Services
 
 - Services are produced as the customer receives them, so faults cannot be removed before the customer sees them.

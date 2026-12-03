@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 666" width="900" height="666" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="666" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">From monomer to polymer</text>
+
+<rect x="50" y="100" width="800" height="330" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="134" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Addition polymerisation of ethene</text>
+<line x1="130" y1="265" x2="210" y2="265" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="130" y1="275" x2="210" y2="275" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="130" y1="215" x2="130" y2="270" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="130" y1="270" x2="130" y2="325" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<circle cx="130" cy="210" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="130" y="216" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">H</text>
+<circle cx="130" cy="330" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="130" y="336" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">H</text>
+<line x1="210" y1="215" x2="210" y2="270" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="210" y1="270" x2="210" y2="325" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<circle cx="210" cy="210" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="210" y="216" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">H</text>
+<circle cx="210" cy="330" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="210" y="336" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">H</text>
+<circle cx="130" cy="270" r="17" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text x="130" y="276" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="210" cy="270" r="17" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text x="210" y="276" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<text x="170" y="390" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Monomer: ethene, C=C</text>
+<line x1="260" y1="270" x2="390" y2="270" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text x="325" y="254" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">n molecules</text>
+<line x1="430" y1="270" x2="650" y2="270" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="500" y1="215" x2="500" y2="325" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<circle cx="500" cy="210" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="500" y="216" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">H</text>
+<circle cx="500" cy="330" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="500" y="336" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">H</text>
+<line x1="580" y1="215" x2="580" y2="325" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<circle cx="580" cy="210" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="580" y="216" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">H</text>
+<circle cx="580" cy="330" r="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="580" y="336" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">H</text>
+<circle cx="500" cy="270" r="17" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text x="500" y="276" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="580" cy="270" r="17" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text x="580" y="276" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<path d="M460,170 L440,170 L440,370 L460,370" fill="none" stroke="#b5602e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M620,170 L640,170 L640,370 L620,370" fill="none" stroke="#b5602e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="648" y="388" font-size="26" font-weight="700" fill="#b5602e" text-anchor="start" font-style="italic">n</text>
+<text x="540" y="420" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Polymer: poly(ethene), repeating unit in brackets</text>
+<text x="50" y="470" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The double bond opens and each monomer links to the next. No other molecule is</text>
+<text x="50" y="493.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">formed, so the repeating unit has the same atoms as the monomer. The polymer</text>
+<text x="50" y="517.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">has no C=C bond left.</text>
+<rect x="50" y="564" width="800" height="62" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="600" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Equation: n CH<tspan font-size="75%" baseline-shift="-22%">2</tspan>=CH<tspan font-size="75%" baseline-shift="-22%">2</tspan> → ( –CH<tspan font-size="75%" baseline-shift="-22%">2</tspan>–CH<tspan font-size="75%" baseline-shift="-22%">2</tspan>– )<tspan font-size="75%" baseline-shift="-22%">n</tspan></text>
+</svg>

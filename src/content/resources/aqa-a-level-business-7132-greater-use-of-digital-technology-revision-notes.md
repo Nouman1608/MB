@@ -59,6 +59,11 @@ Competition; customer expectations; cost pressure; cheaper and cloud-based techn
 | Big data | Understand customers; target marketing; forecast demand | Cost; data quality; privacy law; security |
 | Data mining | Finds patterns: churn, fraud, product links | Needs skills; correlation is not cause; misuse of personal data |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-greater-use-of-digital-technology--01-digital-forms.webp" width="900" height="558" alt="Table comparing four forms of digital technology. Automation: lower unit cost but high cost and redundancies. E-commerce: wider market but price comparison and returns costs. Big data: understand customers but data quality and privacy law. Data mining: finds patterns but needs skills and correlation is not cause." loading="lazy">
+  <figcaption>Four forms of digital technology: main value and main limits.</figcaption>
+</figure>
+
 ## Useful calculations
 
 - Orders = visitors × conversion rate. Revenue = orders × average spend.

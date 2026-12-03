@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="600" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Direct and inverse proportion</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Ratio y/x constant, or product xy constant</text>
+<rect x="25" y="125" width="420" height="440" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="235" y="165" font-size="25" font-weight="700" fill="#2e6b62" text-anchor="middle">Direct: y = kx</text>
+<line x1="90" y1="450" x2="410" y2="450" stroke="#1e2a44" stroke-width="3" stroke-linecap="round" /><line x1="90" y1="450" x2="90" y2="210" stroke="#1e2a44" stroke-width="3" stroke-linecap="round" /><path d="M398,443 L410,450 L398,457" fill="none" stroke="#1e2a44" stroke-width="3"/><path d="M83,222 L90,210 L97,222" fill="none" stroke="#1e2a44" stroke-width="3"/><text x="410" y="476" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">x</text><text x="76" y="218" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">y</text>
+<line x1="90" y1="450" x2="370" y2="226" stroke="#2e6b62" stroke-width="5" stroke-linecap="round" />
+<line x1="170" y1="450" x2="170" y2="386" stroke="#4a5568" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 7"/>
+<line x1="90" y1="386" x2="170" y2="386" stroke="#4a5568" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 7"/>
+<circle cx="170" cy="386" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<line x1="290" y1="450" x2="290" y2="290" stroke="#4a5568" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 7"/>
+<line x1="90" y1="290" x2="290" y2="290" stroke="#4a5568" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 7"/>
+<circle cx="290" cy="290" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="235" y="500" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">the ratio y/x is constant</text>
+<text x="235" y="532" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">twice as many cost twice as much</text>
+<rect x="455" y="125" width="420" height="440" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="665" y="165" font-size="25" font-weight="700" fill="#b5602e" text-anchor="middle">Inverse: y = k/x</text>
+<line x1="520" y1="450" x2="840" y2="450" stroke="#1e2a44" stroke-width="3" stroke-linecap="round" /><line x1="520" y1="450" x2="520" y2="210" stroke="#1e2a44" stroke-width="3" stroke-linecap="round" /><path d="M828,443 L840,450 L828,457" fill="none" stroke="#1e2a44" stroke-width="3"/><path d="M513,222 L520,210 L527,222" fill="none" stroke="#1e2a44" stroke-width="3"/><text x="840" y="476" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">x</text><text x="506" y="218" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">y</text>
+<polyline points="556,272.22 560,290 564,304.55 568,316.67 572,326.92 576,335.71 580,343.33 584,350 588,355.88 592,361.11 596,365.79 600,370 604,373.81 608,377.27 612,380.43 616,383.33 620,386 624,388.46 628,390.74 632,392.86 636,394.83 640,396.67 644,398.39 648,400 652,401.52 656,402.94 660,404.29 664,405.56 668,406.76 672,407.89 676,408.97 680,410 684,410.98 688,411.9 692,412.79 696,413.64 700,414.44 704,415.22 708,415.96 712,416.67 716,417.35 720,418 724,418.63 728,419.23 732,419.81 736,420.37 740,420.91 744,421.43 748,421.93 752,422.41 756,422.88 760,423.33 764,423.77 768,424.19 772,424.6 776,425 780,425.38 784,425.76 788,426.12 792,426.47 796,426.81 800,427.14 804,427.46 808,427.78 812,428.08 816,428.38" fill="none" stroke="#b5602e" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="520" y="370" width="80" height="80" fill="none" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="8 7"/>
+<circle cx="600" cy="370" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<rect x="520" y="410" width="160" height="40" fill="none" stroke="#4a5568" stroke-width="2.5" stroke-dasharray="8 7"/>
+<circle cx="680" cy="410" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="665" y="500" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">the product xy is constant</text>
+<text x="665" y="532" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">more workers or pumps: less time</text>
+</svg>

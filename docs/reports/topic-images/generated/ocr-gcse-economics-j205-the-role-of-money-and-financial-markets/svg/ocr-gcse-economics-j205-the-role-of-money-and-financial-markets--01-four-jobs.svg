@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 527" width="900" height="527" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="527" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The four jobs of the financial sector</text>
+
+<rect x="20" y="100" width="220" height="44.5" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="130" y="128" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Job</text>
+<rect x="248" y="100" width="420" height="44.5" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="458" y="128" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">What it does</text>
+<rect x="676" y="100" width="200" height="44.5" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="776" y="128" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Main institution</text>
+<rect x="20" y="152.5" width="220" height="72.88" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="32" y="182.1" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Payments</text>
+<rect x="248" y="152.5" width="420" height="72.88" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="260" y="182.1" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Accounts, cards and transfers move wages,</text>
+<text x="260" y="204.54" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">bills and taxes</text>
+<rect x="676" y="152.5" width="200" height="72.88" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="688" y="182.1" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Banks</text>
+<rect x="20" y="233.38" width="220" height="72.88" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="32" y="262.98" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Linking savers and</text>
+<text x="32" y="285.42" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">borrowers</text>
+<rect x="248" y="233.38" width="420" height="72.88" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="260" y="262.98" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Deposits from savers are lent to others</text>
+<rect x="676" y="233.38" width="200" height="72.88" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="688" y="262.98" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Banks and building</text>
+<text x="688" y="285.42" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">societies</text>
+<rect x="20" y="314.26" width="220" height="72.88" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="32" y="343.86" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Funding big</text>
+<text x="32" y="366.3" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">purchases</text>
+<rect x="248" y="314.26" width="420" height="72.88" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="260" y="343.86" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A mortgage spreads the cost of a home over</text>
+<text x="260" y="366.3" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">many years</text>
+<rect x="676" y="314.26" width="200" height="72.88" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="688" y="343.86" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Building societies</text>
+<text x="688" y="366.3" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">and banks</text>
+<rect x="20" y="395.14" width="220" height="72.88" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="32" y="424.74" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Sharing risk</text>
+<rect x="248" y="395.14" width="420" height="72.88" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="260" y="424.74" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Premiums from many people pay the claims of</text>
+<text x="260" y="447.18" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">the few</text>
+<rect x="676" y="395.14" width="200" height="72.88" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="688" y="424.74" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Insurance companies</text><text x="450" y="510.02" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">A building society is mutual: owned by its members, not by shareholders.</text>
+</svg>

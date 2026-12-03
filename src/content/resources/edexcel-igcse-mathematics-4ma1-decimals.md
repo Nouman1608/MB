@@ -124,6 +124,11 @@ When the repeat starts straight after the point, the shortcut "block over that m
 
 The same method shows a surprising fact: if x = 0.999…, then 10x = 9.999…, so 9x = 9 and x = 1. So 0.9̇ and 1 are the same number.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-decimals--01-recurring-decimal-to-fraction.webp" width="900" height="580" alt="Working: 100x = 45.454545… and x = 0.454545… are subtracted, the repeating tails cancel, so 99x = 45 and x = 45/99 = 5/11." loading="lazy">
+  <figcaption>Higher tier only: for 0.4545… multiply by 100, subtract x, and simplify: 99x = 45, so x = 45/99 = 5/11.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Thinking 0.45 > 0.5 because 45 > 5. Pad first: 0.45 < 0.50.

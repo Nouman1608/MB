@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-computer-science-9618-compression--01-rle-aaaabbbbbbc.webp",
+  "width": 900,
+  "height": 560,
+  "after": "### Worked example 1: text",
+  "alt": "The 11 characters AAAABBBBBBC form three runs: four A, six B and one C. Run-length encoding stores each run as a count and a value, giving 4A 6B 1C, which is 6 bytes instead of 11.",
+  "caption": "Run-length encoding turns AAAABBBBBBC (11 bytes) into 4A 6B 1C (6 bytes).",
+  "bytes": 53082
+ }
+]

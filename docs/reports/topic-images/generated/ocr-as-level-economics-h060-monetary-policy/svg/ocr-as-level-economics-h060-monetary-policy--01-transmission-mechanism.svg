@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 609" width="900" height="609" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="609" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">How a rise in Bank Rate works</text>
+
+<rect x="300" y="104" width="300" height="54" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="450" y="139" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Bank Rate rises</text>
+<rect x="20" y="226" width="166" height="142" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="36" y="257.3" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Borrowing</text><text x="36" y="278.55" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">costs up</text><text x="36" y="304.8" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Mortgages and</text><text x="36" y="324.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">loans dearer.</text>
+<line x1="450" y1="164" x2="103" y2="220" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="28" y="404" width="150" height="36" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="103" y="428" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">C falls, I falls</text>
+<line x1="103" y1="370" x2="103" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="194" y="226" width="166" height="142" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="210" y="257.3" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Saving</text><text x="210" y="278.55" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">rewarded</text><text x="210" y="304.8" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Households save</text><text x="210" y="324.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">more.</text>
+<line x1="450" y1="164" x2="277" y2="220" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="202" y="404" width="150" height="36" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="277" y="428" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">C falls</text>
+<line x1="277" y1="370" x2="277" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="368" y="226" width="166" height="142" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="384" y="257.3" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Asset prices</text><text x="384" y="278.55" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">down</text><text x="384" y="304.8" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Lower wealth and</text><text x="384" y="324.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">confidence.</text>
+<line x1="450" y1="164" x2="451" y2="220" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="376" y="404" width="150" height="36" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="451" y="428" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">C falls</text>
+<line x1="451" y1="370" x2="451" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="542" y="226" width="166" height="142" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="558" y="257.3" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Expected</text><text x="558" y="278.55" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">returns</text><text x="558" y="299.8" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">versus cost</text><text x="558" y="326.05" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Fewer profitable</text><text x="558" y="345.85" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">projects.</text>
+<line x1="450" y1="164" x2="625" y2="220" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="550" y="404" width="150" height="36" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="625" y="428" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">I falls</text>
+<line x1="625" y1="370" x2="625" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="716" y="226" width="166" height="142" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="732" y="257.3" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Currency</text><text x="732" y="278.55" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">appreciates</text><text x="732" y="304.8" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Exports dearer,</text><text x="732" y="324.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">imports cheaper.</text>
+<line x1="450" y1="164" x2="799" y2="220" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="724" y="404" width="150" height="36" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="799" y="428" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">X - M falls</text>
+<line x1="799" y1="370" x2="799" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="20" y="428" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start"></text>
+<rect x="150" y="478" width="600" height="107" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="166" y="512.9" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">AD shifts left</text><text x="166" y="544.35" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Inflation and output are lower than they would have been. A cut</text><text x="166" y="565.47" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">reverses every arrow.</text>
+<line x1="103" y1="444" x2="370" y2="472" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="277" y1="444" x2="410" y2="472" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="451" y1="444" x2="450" y2="472" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="625" y1="444" x2="490" y2="472" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<line x1="799" y1="444" x2="530" y2="472" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+</svg>

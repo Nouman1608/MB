@@ -158,6 +158,11 @@ telephone number are stored once, in Customer.
 
 A foreign key has the **same data type** as the primary key that it refers to.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-database-design--01-bike-hire-design.webp" width="900" height="592" alt="Three tables. Bike has BikeID (primary key, underlined), Type and DailyPrice. Customer has CustomerID (primary key), Forename, Surname and Telephone. Hire has HireID (primary key), BikeID and CustomerID (both foreign keys, shaded), HireDate and NumberOfDays. Lines join Hire.BikeID to Bike.BikeID and Hire.CustomerID to Customer.CustomerID, so Hire links bikes to customers." loading="lazy">
+  <figcaption>A link table (Hire) holds a foreign key for each of the two tables it connects.</figcaption>
+</figure>
+
 ## Worked example 2: a swimming club
 
 **Scenario.** A club records the name and telephone number of each coach. It records each swimmer's name, date of birth

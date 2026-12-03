@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="620" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Three motivation theories</text>
+
+<rect x="30" y="125" width="230" height="400" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="48" y="159" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Taylor</text><text x="48" y="189" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Workers want money.</text><text x="48" y="216" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start"></text><text x="48" y="243" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Pay for output;</text><text x="48" y="270" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">pay is central</text><text x="48" y="297" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">as the motivator.</text>
+<rect x="280" y="125" width="300" height="400" rx="14" fill="#dbe6f4" stroke="#2b5a9a" stroke-width="3"/>
+<text x="430" y="160" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Maslow</text>
+<rect x="300" y="180" width="260" height="50" rx="10" fill="#f2e7b8" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="430" y="212" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Self-actualisation</text>
+<rect x="300" y="242" width="260" height="50" rx="10" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="430" y="274" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Esteem</text>
+<rect x="300" y="304" width="260" height="50" rx="10" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="430" y="336" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Social</text>
+<rect x="300" y="366" width="260" height="50" rx="10" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="430" y="398" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Safety</text>
+<rect x="300" y="428" width="260" height="50" rx="10" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="430" y="460" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Physiological</text>
+<text x="430" y="505" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">the hierarchy of needs, top to bottom</text>
+<rect x="600" y="125" width="270" height="400" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="618" y="159" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Herzberg</text><text x="618" y="189" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Hygiene factors</text><text x="618" y="214" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Pay</text><text x="618" y="239" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Working conditions</text><text x="618" y="264" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Job security</text><text x="618" y="289" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Company policy</text><text x="618" y="314" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Supervision</text><text x="618" y="339" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start"></text><text x="618" y="364" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Motivators</text><text x="618" y="389" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Achievement</text><text x="618" y="414" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Recognition</text><text x="618" y="439" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Responsibility</text><text x="618" y="464" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">The work itself</text><text x="618" y="489" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Advancement</text>
+<text x="30" y="570" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">Hygiene factors cause dissatisfaction if poor but do not motivate if good;</text><text x="30" y="596" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">motivators in the job itself create motivation.</text>
+</svg>

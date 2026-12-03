@@ -47,6 +47,11 @@ Percentage rise in quantity = 200 / 800 x 100 = 25%
 Percentage rise in price = 0.50 / 2.50 x 100 = 20%
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-supply--01-movement-or-shift.webp" width="900" height="668" alt="Supply diagram with price on the vertical axis and quantity supplied on the horizontal axis. Curve S1 slopes up. A movement from point A to point B along S1 is an extension in supply caused by a rise in the own price; B to A is a contraction. S2 to the right of S1 shows an increase in supply and S3 to the left shows a decrease in supply." loading="lazy">
+  <figcaption>A change in the product’s own price moves along the supply curve; any other change shifts it.</figcaption>
+</figure>
+
 ## 2.4.3 Individual and market supply
 
 - **Market supply** = the sum of every firm's quantity supplied at each price.

@@ -71,6 +71,11 @@ The syllabus groups software in two ways: by **where it runs** and by **who uses
 - *Advantages:* shared, up-to-date plan; less time spent collecting updates; better communication; decisions are recorded.
 - *Disadvantages:* needs user accounts, training and an internet connection; costs per user; data can be changed by mistake; permissions must be set carefully; too many notifications can be distracting.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-project-management-software--01-two-ways-to-classify.webp" width="900" height="584" alt="Two groups. Where it runs: desktop (installed on a computer), mobile (an app on a phone or tablet) and web-based (runs in a browser, data on the provider's servers). Who uses it: personal (one person's own tasks), single-user (a full package for one manager) and collaborative (many users on one plan). A product can be in both groups, such as a web-based collaborative tool." loading="lazy">
+  <figcaption>Project management software is classified by where it runs and by who uses it; one product can be in both groups.</figcaption>
+</figure>
+
 ## Uses for supporting projects
 
 ### Supporting planning

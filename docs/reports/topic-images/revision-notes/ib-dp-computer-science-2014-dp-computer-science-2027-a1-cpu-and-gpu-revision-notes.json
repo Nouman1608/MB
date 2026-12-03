@@ -1,0 +1,21 @@
+{
+  "page": "ib-dp-computer-science-2014-dp-computer-science-2027-a1-cpu-and-gpu-revision-notes",
+  "placements": [
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-cpu-and-gpu--01-design-aims.webp",
+      "after": "## Side-by-side comparison"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-cpu-and-gpu--02-branch-divergence.webp",
+      "after": "## Side-by-side comparison"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-cpu-and-gpu--03-image-filter-steps.webp",
+      "after": "## Simplified step count (illustrative figures)"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-cpu-and-gpu--04-offloading.webp",
+      "after": "## How they cooperate"
+    }
+  ]
+}

@@ -68,6 +68,11 @@ The standard formula and definitions here are common teaching; the specification
 - Hygiene: pay, working conditions, job security, company policy, supervision, relations with colleagues.
 - Motivators: achievement, recognition, responsibility, the work itself, advancement.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-motivation-and-rewards--01-three-theories.webp" width="900" height="620" alt="Three columns. Taylor: workers want money; pay for output, with pay central as the motivator. Maslow’s hierarchy of needs from top to bottom: self-actualisation, esteem, social, safety, physiological. Herzberg: hygiene factors are pay, working conditions, job security, company policy and supervision; motivators are achievement, recognition, responsibility, the work itself and advancement. Hygiene factors cause dissatisfaction if poor but do not motivate if good; motivators in the job itself create motivation." loading="lazy">
+  <figcaption>Taylor, Maslow and Herzberg in one view (specification 2.4.1).</figcaption>
+</figure>
+
 ## 4. Methods matched to theory
 
 | Method | Type | Theory link | Watch out for |

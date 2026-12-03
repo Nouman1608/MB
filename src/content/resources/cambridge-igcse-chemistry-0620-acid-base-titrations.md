@@ -81,6 +81,11 @@ The **end-point** is when the indicator **just changes colour permanently**, sho
 
 A **rough titration** is done first, adding solution quickly to find the approximate end-point. It usually overshoots, so it is not used in the mean.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-acid-base-titrations--01-titration-and-end-point.webp" width="900" height="620" alt="Left: a burette above a conical flask standing on a white tile. The burette adds the acid and the flask holds an exact volume of alkali from the volumetric pipette plus indicator. Right: end-point colour changes. Acid added to alkali: thymolphthalein blue to colourless, methyl orange yellow to orange. Alkali added to acid: thymolphthalein colourless to blue, methyl orange red to orange." loading="lazy">
+  <figcaption>Titration apparatus and the end-point colour changes of thymolphthalein and methyl orange; always give both colours.</figcaption>
+</figure>
+
 ## Worked example 1: processing titration results
 
 | | Rough | Run 1 | Run 2 | Run 3 |

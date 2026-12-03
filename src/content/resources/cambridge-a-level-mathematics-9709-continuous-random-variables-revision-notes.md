@@ -87,6 +87,11 @@ Then check f(x) ≥ 0 across the interval.
 
 **Clipped limits.** For the same f, P(X > 1.5) = (1/2)[2x − x²/2] from 1.5 to 2 = (1/2)(2 − 1.875) = 1/16, while P(X > 3) = 0 because 3 is outside the interval.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-continuous-random-variables--01-density-mean-median.webp" width="900" height="700" alt="Graph of the density function f of x equals one half of (2 minus x) on 0 to 2, a straight line falling from 1 to 0. The area from 0 to 1 is shaded and equals three quarters. Dashed lines mark the median, about 0.586, and the mean, two thirds. Working below finds k equal to one half, variance 2 over 9, and the median 2 minus root 2." loading="lazy">
+  <figcaption>For f(x) = ½(2 − x) on 0 ≤ x ≤ 2: P(X &lt; 1) = 3/4, mean 2/3, median 2 − √2 ≈ 0.586 (mean > median for a decreasing f).</figcaption>
+</figure>
+
 ## Validity check in two lines
 
 To show that a given function is **not** a valid density function, one failure is enough: either find a value of x in the interval where f(x) < 0, or show that the total area is not 1. To show that a function **is** valid, both conditions must be shown. For f(x) = (2x − 1)/4 on 0 ≤ x ≤ 2, f(0) = −1/4 already rules it out.

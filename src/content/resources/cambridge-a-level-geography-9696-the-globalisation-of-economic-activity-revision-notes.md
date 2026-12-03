@@ -93,6 +93,11 @@ Reverse flows now matter: Tata Motors (India) bought Jaguar Land Rover in 2008; 
 
 **Causes:** wage gaps, ICT, containerisation, skilled graduates, incentives, focus on core work. **Host impacts:** jobs, skills, exports; low wages, dependence, urban concentration. **Source impacts:** cheaper goods, profits; job losses and regional decline.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-the-globalisation-of-economic-activity--01-relocation-matrix.webp" width="900" height="520" alt="Two by two grid. Same country and same firm: in-house. Same country and another firm: domestic outsourcing. Another country and same firm: captive offshoring. Another country and another firm: offshore outsourcing." loading="lazy">
+  <figcaption>Relocation matrix: in-house, domestic outsourcing, captive offshoring and offshore outsourcing.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Calling contracting "FDI".

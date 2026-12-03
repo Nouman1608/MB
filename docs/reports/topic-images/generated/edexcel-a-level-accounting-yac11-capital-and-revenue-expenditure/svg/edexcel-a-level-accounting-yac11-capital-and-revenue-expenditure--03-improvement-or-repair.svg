@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 673" width="900" height="673" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="673" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Improvement or repair?</text>
+
+<rect x="40" y="105" width="400" height="275" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="240" y="140" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Improvement: capital</text>
+<text x="240" y="166" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle" font-style="italic">Beyond the original condition, if it:</text>
+<rect x="70" y="180" width="340" height="32" rx="8" fill="#ffffff" stroke="#2e6b62" stroke-width="2"/>
+<text x="240" y="202" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="middle">extends the useful life</text>
+<rect x="70" y="220" width="340" height="32" rx="8" fill="#ffffff" stroke="#2e6b62" stroke-width="2"/>
+<text x="240" y="242" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="middle">increases capacity</text>
+<rect x="70" y="260" width="340" height="32" rx="8" fill="#ffffff" stroke="#2e6b62" stroke-width="2"/>
+<text x="240" y="282" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="middle">improves quality of output</text>
+<rect x="70" y="300" width="340" height="32" rx="8" fill="#ffffff" stroke="#2e6b62" stroke-width="2"/>
+<text x="240" y="322" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="middle">cuts running costs significantly</text>
+<text x="240" y="362" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Example: a larger engine to carry heavier loads</text>
+<rect x="460" y="105" width="400" height="275" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="660" y="140" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="middle">Repair: revenue</text>
+<text x="660" y="186" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Restoring an asset to how it was,</text><text x="660" y="212" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">however expensive, is revenue</text><text x="660" y="238" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">expenditure.</text>
+<rect x="490" y="300" width="340" height="50" rx="8" fill="#ffffff" stroke="#8a6d0d" stroke-width="2"/>
+<text x="660" y="321" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Example: a $9,000 engine overhaul that</text>
+<text x="660" y="340" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">only returns a lorry to normal condition</text>
+<text x="40" y="418" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">When one invoice covers both, split it: builder’s bill of $12,000</text>
+<rect x="40" y="434" width="300" height="56" rx="8" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="190" y="458" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Repairing damaged roof</text>
+<text x="190" y="479" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">$4,500 revenue</text>
+<rect x="340" y="434" width="520" height="56" rx="8" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="600" y="458" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Adding a storage loft</text>
+<text x="600" y="479" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">$7,500 capital</text>
+<rect x="40" y="516" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="552" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Spending on an existing asset is capital only if it improves it beyond its original condition.</text><text x="60" y="582" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Test each invoice line separately.</text><text x="60" y="612" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Restoring an asset to how it was is always a repair.</text>
+</svg>

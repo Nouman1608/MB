@@ -68,6 +68,11 @@ volume (dm3) = volume (cm3) / 1000
 | Mass of MgCl₂ from 6.0 g Mg (Mg + 2HCl → MgCl₂ + H₂) | 6.0 ÷ 24 = 0.25 mol; × 95 = 23.8 g |
 | Molecules in 0.40 mol | 0.40 × 6.02 × 10²³ = 2.4 × 10²³ |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-amount-of-substance-and-masses--01-reacting-mass-method.webp" width="900" height="652" alt="Four numbered steps joined by downward arrows, Higher tier only. Step 1: write and check the balanced equation, Mg + 2HCl → MgCl₂ + H₂. Step 2: moles of the known substance equal mass divided by Mᵣ, 6.0 ÷ 24 = 0.25 mol of magnesium. Step 3: use the equation ratio, Mg to MgCl₂ is 1 to 1, so 0.25 mol of MgCl₂. Step 4: mass of the wanted substance equals moles times Mᵣ, 0.25 × 95 = 23.8 g of MgCl₂." loading="lazy">
+  <figcaption>Reacting mass method (Higher tier only): 6.0 g Mg gives 23.8 g MgCl₂.</figcaption>
+</figure>
+
 ## Balancing from masses (HT only)
 
 Convert each mass to moles, divide all by the smallest, and write the ratio as whole numbers.

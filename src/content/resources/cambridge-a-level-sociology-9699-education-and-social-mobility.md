@@ -65,6 +65,11 @@ The concepts let you apply 5.2 to any country: ask when selection happens, how r
 
 **Evaluating Saunders.** Critics reply that "ability" measured in childhood is itself shaped by class, so controlling for it may hide class influence rather than remove it. See [intelligence and educational attainment](/resources/cambridge-a-level-sociology-9699-intelligence-educational-attainment/) for the measurement debate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-education-and-social-mobility--01-meritocracy-evidence-grid.webp" width="900" height="599" alt="Is the system meritocratic?. A table with columns Supports meritocracy, Challenges meritocracy. Saunders, Unequal but Fair? (1996): ability and effort predicted outcomes better than class in a British cohort; Halsey, Heath and Ridge, Origins and Destinations (1980): service-class boys far more likely to reach university. Mass schooling and wider higher education; Brown (1990): parentocracy, wealth plus parental wishes. Anonymous marking and anti-discrimination law; Collins, The Credential Society (1979): credentials filter for status culture. Functionalist role allocation; Bourdieu: schools reward cultural capital as if it were ability. Meritocracy: rewards allocated by ability plus effort (Young, 1958). Counter to Saunders: childhood ability is shaped by class, so controlling for it can hide class effects." loading="lazy">
+  <figcaption>Evidence for and against the claim that education is meritocratic.</figcaption>
+</figure>
+
 ## Why does background affect educational outcomes? Primary and secondary effects
 
 Raymond Boudon, in *Education, Opportunity and Social Inequality* (1974), separated two ways class shapes education.

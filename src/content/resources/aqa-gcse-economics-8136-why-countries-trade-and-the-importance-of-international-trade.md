@@ -66,6 +66,11 @@ Avaland and Borland each have 10 workers. In a day, one worker can produce:
 
 Both countries have more of at least one good and less of none. This is the core argument for trade.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-why-countries-trade-and-the-importance-of-international-trade--01-gains-method.webp" width="900" height="626" alt="Four-step method: work out output without trade, work out output with specialisation, compare the totals, then show a swap that leaves both countries better off." loading="lazy">
+  <figcaption>The four steps for showing that specialisation and trade raise output and leave both countries better off.</figcaption>
+</figure>
+
 ## The wider benefits of trade
 
 - **Access to goods and resources not available at home**, such as tropical crops or minerals the country does not have.

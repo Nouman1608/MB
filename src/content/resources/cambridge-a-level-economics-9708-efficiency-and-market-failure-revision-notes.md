@@ -63,6 +63,11 @@ Condensed notes for **section 7.3 Efficiency and market failure** (A Level, Camb
 
 **Why MC = AC at minimum AC:** MC below AC pulls AC down; MC above AC pulls it up.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-efficiency-and-market-failure--01-efficiency-conditions.webp" width="900" height="610" alt="Cost diagram with a U-shaped average cost curve and a marginal cost curve that cuts it at its lowest point. At that output, marginal cost equals average cost (productive efficiency). A price equal to marginal cost is allocative efficiency; in the long run in perfect competition price, marginal cost and minimum average cost are all equal." loading="lazy">
+  <figcaption>MC cuts AC at its minimum (productive efficiency); P = MC is allocative efficiency.</figcaption>
+</figure>
+
 ## Short run versus long run in perfect competition
 
 ```

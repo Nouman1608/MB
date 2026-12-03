@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 692" width="900" height="692" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="692" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Strand i: reverse osmosis desalination</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">How science is applied to a water shortage</text>
+<rect x="130" y="150" width="320" height="200" rx="0" fill="#d6e4f2" stroke="#1e2a44" stroke-width="3"/>
+<rect x="450" y="150" width="320" height="200" rx="0" fill="#eef7f7" stroke="#1e2a44" stroke-width="3"/>
+<line x1="450" y1="150" x2="450" y2="350" stroke="#9c8f6e" stroke-width="7" stroke-dasharray="10 6"/>
+<text x="450" y="136" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">partially permeable membrane</text>
+<text x="290" y="178" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Seawater</text>
+<text x="290" y="200" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">concentrated solution of salts</text>
+<text x="610" y="178" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Fresh water</text>
+<rect x="112" y="156" width="18" height="188" rx="4" fill="#9c8f6e" stroke="#1e2a44" stroke-width="3"/>
+<line x1="46" y1="250" x2="108" y2="250" stroke="#b5602e" stroke-width="6" marker-end="url(#ahR)"/>
+<text x="46" y="232" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">pump</text>
+<circle cx="165" cy="265" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="215" cy="320" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="255" cy="245" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="285" cy="300" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="330" cy="325" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="345" cy="255" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="372" cy="290" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="405" cy="330" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="300" cy="335" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="175" cy="335" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="180" cy="285" r="5.5" fill="#9cc3e8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="235" cy="285" r="5.5" fill="#9cc3e8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="290" cy="265" r="5.5" fill="#9cc3e8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="240" cy="330" r="5.5" fill="#9cc3e8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="350" cy="305" r="5.5" fill="#9cc3e8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="388" cy="250" r="5.5" fill="#9cc3e8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="225" cy="300" r="5.5" fill="#9cc3e8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="205" cy="240" r="5.5" fill="#9cc3e8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="585" cy="235" r="5.5" fill="#9cc3e8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="640" cy="290" r="5.5" fill="#9cc3e8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="700" cy="250" r="5.5" fill="#9cc3e8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="740" cy="310" r="5.5" fill="#9cc3e8" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="610" cy="335" r="5.5" fill="#9cc3e8" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="400" y1="215" x2="520" y2="215" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="400" y1="265" x2="520" y2="265" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="400" y1="315" x2="520" y2="315" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="260" y1="350" x2="260" y2="406" stroke="#8a6d0d" stroke-width="4" marker-end="url(#ahO)"/>
+<text x="260" y="430" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">brine: concentrated</text>
+<text x="260" y="450" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">waste stream</text>
+<line x1="640" y1="350" x2="640" y2="406" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<text x="640" y="430" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">fresh water collected</text>
+<circle cx="372" cy="380" r="5.5" fill="#9cc3e8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="386" y="385" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">water molecule</text>
+<circle cx="372" cy="404" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="386" y="409" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">salt ion (held back)</text>
+<rect x="60" y="500" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A pump raises the pressure on the seawater above its osmotic pressure.</text><text x="80" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">This forces water molecules through the membrane in the opposite direction to natural osmosis.</text><text x="80" y="596" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Water passes through; most salt ions are held back.</text><text x="80" y="626" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Port Merrow (a fictional coastal city) is short of fresh water: this is how the plant works.</text>
+</svg>

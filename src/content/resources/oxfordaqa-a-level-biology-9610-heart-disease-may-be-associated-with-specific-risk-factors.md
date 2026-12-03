@@ -47,6 +47,11 @@ Atheroma is lipid-containing material within the wall of an artery. A useful seq
 
 Narrowing increases resistance to flow, which can raise blood pressure further and so promote more damage. This is why atheroma tends to worsen over time.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-heart-disease-may-be-associated-with-specific-risk-factors--01-atheroma-to-infarction.webp" width="900" height="650" alt="A flow diagram. Atheroma develops in four steps: the endothelium is damaged, lipids including cholesterol and white blood cells build up in the artery wall, a fibrous plaque forms and bulges into the lumen, and the lumen narrows and the wall loses elasticity. Two consequences follow: an aneurysm, where the weakened wall bulges and may burst, and thrombosis, where a clot forms on the atheroma and may block the artery or a smaller one. A thrombus in a coronary artery interrupts blood flow, so cardiac muscle gets no oxygen or glucose, makes too little ATP and dies, which is a myocardial infarction." loading="lazy">
+  <figcaption>Atheroma raises the risk of aneurysm and thrombosis; a thrombus in a coronary artery causes myocardial infarction.</figcaption>
+</figure>
+
 ## From atheroma to aneurysm and thrombosis
 
 The specification asks for the link between atheroma and the increased risk of two events.

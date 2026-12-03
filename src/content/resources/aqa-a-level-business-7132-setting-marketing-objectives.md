@@ -82,6 +82,11 @@ The two can move in different directions. A discount campaign may raise volume w
 
 **Sales growth** is the same calculation for one firm's sales. Comparing the two is revealing. If a market grows 10% and a firm's sales grow 17%, the firm is winning customers from rivals. If the firm's sales grow 6% in the same market, it is growing but losing ground.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-setting-marketing-objectives--01-growth-and-share.webp" width="900" height="508" alt="Three cases comparing sales growth with market growth. Sales growth above market growth means market share is rising. Equal means share is steady. Below means sales rise but share falls." loading="lazy">
+  <figcaption>Sales growth compared with market growth shows what happens to market share.</figcaption>
+</figure>
+
 ### Market share
 
 **Market share** is the proportion of total market sales that one firm holds:

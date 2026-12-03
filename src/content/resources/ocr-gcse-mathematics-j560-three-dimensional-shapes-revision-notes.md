@@ -71,6 +71,11 @@ check (flat faces only):         faces + vertices − edges = 2
 
 A face count alone does not identify a solid: 8 faces could be a hexagonal prism (18 edges) or a heptagonal pyramid (14 edges).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-three-dimensional-shapes--01-faces-edges-vertices.webp" width="900" height="635" alt="A triangular prism with 5 faces, 9 edges and 6 vertices, and a square-based pyramid with 5 faces, 8 edges and 5 vertices; hidden edges are dashed. For a prism with an n-sided cross-section there are n + 2 faces, 3n edges and 2n vertices. For a pyramid with an n-sided base there are n + 1 faces, 2n edges and n + 1 vertices. For solids with flat faces only, faces plus vertices minus edges equals 2." loading="lazy">
+  <figcaption>Counting formulae: prism n + 2, 3n, 2n; pyramid n + 1, 2n, n + 1 (faces, edges, vertices). Faces + vertices − edges = 2 for flat-faced solids.</figcaption>
+</figure>
+
 ## Views of common solids
 
 | Solid | Plan | Front | Side |

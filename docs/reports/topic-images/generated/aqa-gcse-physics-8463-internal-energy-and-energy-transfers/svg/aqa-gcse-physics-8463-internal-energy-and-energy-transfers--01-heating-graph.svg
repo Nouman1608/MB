@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="520" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Heating graph</text>
+
+<line x1="140" y1="440" x2="640" y2="440" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="140" y1="440" x2="140" y2="140" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="640" y="476" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Time (steady heating)</text>
+<text x="130" y="126" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Temperature</text>
+<polyline points="150.0,420.0 230.0,340.0 290.0,340.0 400.0,250.0 540.0,250.0 620.0,180.0" fill="none" stroke="#b5602e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="140" y1="340" x2="230" y2="340" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="140" y1="250" x2="400" y2="250" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="132" y="344" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">melting point</text>
+<text x="132" y="254" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">boiling point</text>
+<text x="146" y="368" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">solid</text>
+<text x="238" y="362" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">melting</text>
+<text x="340" y="336" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">liquid</text>
+<text x="420" y="272" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">boiling (longer flat part)</text>
+<text x="532" y="200" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">gas</text>
+<rect x="680" y="130" width="200" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="780" y="162" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Reading it</text>
+<text x="696" y="200" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Sloping part</text>
+<text x="696" y="222" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">one state warming</text>
+<text x="696" y="244" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">ΔE = m c Δθ</text>
+<text x="696" y="296" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Flat part</text>
+<text x="696" y="318" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">change of state at</text>
+<text x="696" y="338" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">constant temperature</text>
+<text x="696" y="362" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">E = m L</text>
+<text x="696" y="410" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">Steeper slope: smaller</text>
+<text x="696" y="430" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">specific heat capacity</text>
+</svg>

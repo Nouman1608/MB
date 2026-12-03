@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 778" width="900" height="778" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="778" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Why countries specialise</text>
+
+<rect x="50" y="115" width="800" height="80" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="70" y="140" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Specialisation at national level</text>
+<text x="70" y="163" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">A country concentrates its resources on a limited range of goods and services, exports</text>
+<text x="70" y="185" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">some and imports much of the rest.</text>
+<rect x="50" y="205" width="390" height="112" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/><text x="66" y="235" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">1. Superior resource allocation</text><text x="66" y="259" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Using a country’s land, labour, capital</text><text x="66" y="280" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">and enterprise where they produce most.</text>
+<rect x="460" y="205" width="390" height="112" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="476" y="235" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">2. Cheaper production methods</text><text x="476" y="259" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Better technology, economies of scale,</text><text x="476" y="280" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">skills built up over time, cheaper inputs.</text>
+<text x="450" y="352" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Abundant resource and typical specialism</text>
+<rect x="50" y="370" width="380" height="44" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="70" y="399" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Fertile land and suitable climate</text>
+<line x1="436" y1="392" x2="468" y2="392" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="472" y="370" width="378" height="44" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="492" y="399" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Crops such as fruit and coffee</text>
+<rect x="50" y="424" width="380" height="44" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="70" y="453" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Mineral deposits</text>
+<line x1="436" y1="446" x2="468" y2="446" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="472" y="424" width="378" height="44" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="492" y="453" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Mining and metal exports</text>
+<rect x="50" y="478" width="380" height="44" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="70" y="507" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Skilled, educated labour</text>
+<line x1="436" y1="500" x2="468" y2="500" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="472" y="478" width="378" height="44" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="492" y="507" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Software, medicines, financial services</text>
+<rect x="50" y="532" width="380" height="44" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="70" y="561" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Large lower-wage labour force</text>
+<line x1="436" y1="554" x2="468" y2="554" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="472" y="532" width="378" height="44" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="492" y="561" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Clothing, assembly work</text>
+<rect x="50" y="586" width="380" height="44" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="70" y="615" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Natural and historic attractions</text>
+<line x1="436" y1="608" x2="468" y2="608" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="472" y="586" width="378" height="44" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="492" y="615" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Tourism</text>
+<rect x="50" y="650" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="686" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A country may have either basis or both.</text><text x="70" y="716" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Endowments change: education creates skilled labour; mines run out.</text>
+</svg>

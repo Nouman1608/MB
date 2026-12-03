@@ -52,6 +52,11 @@ These notes condense section 8 of Unit P2 (Pearson Edexcel International Advance
 
 **Mini example.** Area between y = x² − 3x and the x-axis from x = 0 to x = 4. The curve crosses the axis at x = 3. ∫₀³ (x² − 3x) dx = 9 − 27/2 = −9/2, so that piece has area 9/2. ∫₃⁴ (x² − 3x) dx = (64/3 − 24) − (−9/2) = 11/6. Total area = 9/2 + 11/6 = 19/3. A single integral from 0 to 4 would give −8/3, which is not an area.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p2-integration--01-split-at-the-root.webp" width="900" height="690" alt="The curve y = x² − 3x from x = 0 to x = 4, crossing the x-axis at x = 3. The region below the axis from 0 to 3 has area 9/2 and the region above the axis from 3 to 4 has area 11/6, so the total area is 19/3. A single integral from 0 to 4 would give −8/3." loading="lazy">
+  <figcaption>The area between y = x² − 3x and the x-axis from 0 to 4 is split at x = 3: 9/2 + 11/6 = 19/3.</figcaption>
+</figure>
+
 ## Trapezium rule
 
 ∫ₐᵇ y dx ≈ (h/2)[y₀ + yₙ + 2(y₁ + ... + yₙ₋₁)], with h = (b − a)/n.

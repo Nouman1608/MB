@@ -83,6 +83,11 @@ Lister et al. (2003): new media are digital, interactive, hypertextual and virtu
 **Evaluation:** the boundary is blurred (newspapers online, broadcasters streaming); Chadwick's
 hybrid media system.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-traditional-media-and-new-media--01-old-versus-new.webp" width="900" height="577" alt="Traditional media versus new media. A table with columns Traditional, New. One-to-many; Many-to-many. Professional producers; Professional plus user-generated. Editors as gatekeepers; Algorithms and users as gatekeepers. Scheduled; On demand. National; Global. Easier to regulate; Harder to regulate. Lister et al. (2003): new media are digital, interactive, hypertextual and virtual. The boundary is blurred: newspapers online, broadcasters streaming." loading="lazy">
+  <figcaption>Traditional media and new media compared.</figcaption>
+</figure>
+
 ## Who controls?
 
 | Answer | Argument | Example or source |

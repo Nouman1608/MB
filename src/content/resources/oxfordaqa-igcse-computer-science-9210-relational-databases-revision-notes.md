@@ -72,6 +72,11 @@ guide](/resources/oxfordaqa-igcse-computer-science-9210-relational-databases/).
 - AuthorID in Book is a **foreign key**, linking each book to its author.
 - A record in Book: B03, Paper Birds, 3, 2012. A field in Book: Title.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-relational-databases--01-author-book-foreign-key.webp" width="900" height="614" alt="An Author table with AuthorID, AuthorName and Country holds 1 Okafor Nigeria, 2 Lindqvist Sweden and 3 Tanaka Japan. A Book table with BookID, Title, AuthorID and Year holds four of its records: B01 River Road by author 1 in 2015, B02 Cold Harbour by author 2 in 2018, B03 Paper Birds by author 3 in 2012 and B04 The Long Dry by author 1 in 2019. Lines join each Book AuthorID, the foreign key, to the matching primary key in the Author table. AuthorID 1 is used by two books, so the author details are stored once." loading="lazy">
+  <figcaption>AuthorID in Book is a foreign key: each value matches the primary key of a record in Author.</figcaption>
+</figure>
+
 ## Data types
 
 | Type | Holds | Example |

@@ -61,6 +61,11 @@ Extremely slow: soil creep. Slow: earthflow, some slumps. Rapid: mudflow, debris
 - **Reduce shear strength:** weathering, lost root cohesion, rising pore-water pressure, saturated clays.
 - **Human:** deforestation, road cuttings, loading slopes, leaking pipes, poor drainage, quarrying, reservoir filling.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-hazards-resulting-from-mass-movements--01-balance-of-forces.webp" width="900" height="590" alt="A block on a slope with a downslope arrow for shear stress, the driving force, and an upslope arrow for shear strength, the resisting force. Two boxes list ways to raise shear stress and ways to lower shear strength. The factor of safety is resisting forces divided by driving forces: above 1 the slope is stable, at 1 or below it fails." loading="lazy">
+  <figcaption>Mass movement is a balance of forces: shear stress against shear strength. Factor of safety = resisting forces ÷ driving forces.</figcaption>
+</figure>
+
 ## Examples at a glance
 
 | Event | Type and cause | Point to remember |

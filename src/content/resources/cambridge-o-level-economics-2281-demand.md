@@ -88,6 +88,11 @@ A change in the **good's own price** causes a **movement along** the existing de
 
 If the price then rises from 2 cu to 3 cu, quantity demanded falls from 280 to 220: a **contraction** of 60 cups.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-demand--01-movement-or-shift.webp" width="900" height="628" alt="Demand diagram with price on the vertical axis and quantity demanded on the horizontal axis. Curve D1 slopes down. A movement from point A to point B along D1 is an extension caused by a fall in the good’s own price. A parallel curve D2 to the right of D1 shows an increase in demand caused by a change in a condition of demand." loading="lazy">
+  <figcaption>An own-price change moves along the curve; any other change shifts it.</figcaption>
+</figure>
+
 ## 2.3.3 Individual and market demand
 
 **Individual demand** is the demand of one consumer. **Market demand** is the total demand of all consumers in the market at each price. It is found by **aggregation**: adding the quantities demanded by every consumer at each price.

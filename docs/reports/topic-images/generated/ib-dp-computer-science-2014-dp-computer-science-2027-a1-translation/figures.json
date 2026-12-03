@@ -1,0 +1,38 @@
+[
+ {
+  "file": "ib-dp-computer-science-2014-dp-computer-science-2027-a1-translation--01-translation-levels.webp",
+  "width": 900,
+  "height": 602,
+  "after": "## Why translation is needed",
+  "alt": "Three levels of code: a high-level language statement (total = price * quantity) translated by a compiler or interpreter, assembly language (LDA price) translated by an assembler, and machine code (binary) executed directly by the CPU. Notes beside it describe the benefits of high-level languages and the drawbacks of writing machine code.",
+  "caption": "High-level and assembly code must be translated into machine code the CPU can execute.",
+  "bytes": 102214
+ },
+ {
+  "file": "ib-dp-computer-science-2014-dp-computer-science-2027-a1-translation--02-compiler-v-interpreter.webp",
+  "width": 900,
+  "height": 732,
+  "after": "## Compiler and interpreter compared",
+  "alt": "Two flow diagrams. A compiler translates the whole source program once into an executable, which can then be run many times. An interpreter translates and executes the source one statement at a time on every run, repeating for the next statement, and produces no executable.",
+  "caption": "A compiler translates once before running; an interpreter translates statement by statement every run.",
+  "bytes": 127644
+ },
+ {
+  "file": "ib-dp-computer-science-2014-dp-computer-science-2027-a1-translation--03-bytecode-jit.webp",
+  "width": 900,
+  "height": 622,
+  "after": "## Bytecode, virtual machines and just-in-time compilation",
+  "alt": "Flow from source code, compiled once to bytecode, run by a virtual machine on the real hardware. The virtual machine passes busy parts of the program to a JIT compiler, which produces native code for fast later runs. The same bytecode runs on any platform with a JVM.",
+  "caption": "Source is compiled to bytecode, run by a virtual machine, and hot parts are JIT-compiled to native code.",
+  "bytes": 108788
+ },
+ {
+  "file": "ib-dp-computer-science-2014-dp-computer-science-2027-a1-translation--04-loop-translations.webp",
+  "width": 900,
+  "height": 562,
+  "after": "## Worked example: why a loop exposes the difference",
+  "alt": "Three cards for a loop of four statements run 1,000,000 times. An interpreter translates each statement every time, making 4,000,000 translations. A compiler translates the four statements once before the run. A JIT notices the loop is hot, compiles it, and the remaining iterations run as native code.",
+  "caption": "An interpreter re-translates a loop body every iteration; a compiler translates it once.",
+  "bytes": 107970
+ }
+]

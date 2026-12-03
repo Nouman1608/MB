@@ -88,6 +88,11 @@ point: A = 0.10 × 10⁻⁶ = 1.0 × 10⁻⁷ m²   p = 15 / 1.0 × 10⁻⁷ = 1
 The force is the same at both ends, but the pressure at the point is a thousand times larger, so the point
 pierces the board while the head does not hurt your thumb.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-pressure-and-pressure-differences-in-fluids--01-force-and-area.webp" width="900" height="610" alt="The same force F pressing a block with a small area and a block with a large area onto a surface. The small area gives a larger pressure, as with a knife edge or drawing pin; the large area gives a smaller pressure, as with snowshoes or a tractor tyre. Pressure p equals force F divided by area A, in pascals, and acts normal to the surface." loading="lazy">
+  <figcaption>p = F ÷ A: the same force on a smaller area gives a larger pressure.</figcaption>
+</figure>
+
 ## 4.5.5.1.2 Pressure in a liquid (Higher tier only)
 
 The pressure due to a column of liquid is:

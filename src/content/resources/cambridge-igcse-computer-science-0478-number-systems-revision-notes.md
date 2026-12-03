@@ -104,6 +104,11 @@ Hex 9E → 1001 1110 → 128 + 16 + 8 + 4 + 2 = 158
 −1 in two's complement: 00000001 → 11111110 → 11111111
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-number-systems--01-denary-binary-hex.webp" width="900" height="590" alt="Denary 300 equals 256 plus 32 plus 8 plus 4. In 16-bit binary it is 0000 0001 0010 1100, with 1s under the place values 256, 32, 8 and 4. Splitting into nibbles from the right gives 0001, 0010 and 1100, which are the hex digits 1, 2 and C, so denary 300 is hexadecimal 12C." loading="lazy">
+  <figcaption>Denary 300 as 16-bit binary, then grouped into nibbles to give hexadecimal 12C.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

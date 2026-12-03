@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 602" width="900" height="602" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="602" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Subtracting vectors: a change in velocity</text>
+
+<line x1="450" y1="340" x2="450" y2="220" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="458" y="226" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">north</text>
+<line x1="450" y1="340" x2="647" y2="340" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/>
+<line x1="450" y1="340" x2="548" y2="169.79491924311228" stroke="#2e6b62" stroke-width="5" marker-end="url(#ahT)"/>
+<line x1="550" y1="166.79491924311228" x2="353" y2="166.79491924311228" stroke="#4a5568" stroke-width="4" marker-end="url(#ah)" stroke-dasharray="10 7"/>
+<line x1="450" y1="340" x2="353" y2="171.79491924311228" stroke="#b5602e" stroke-width="6" marker-end="url(#ahR)"/>
+<line x1="650" y1="336" x2="554" y2="174.79491924311228" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="6 6"/>
+<circle cx="450" cy="340" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="550" y="372" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">u = 20 m s⁻¹, east</text>
+<text x="622" y="233.39745962155615" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">v = 20 m s⁻¹,</text>
+<text x="622" y="255.39745962155615" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">60° north of east</text>
+<text x="450" y="152.79491924311228" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">−u: 20 m s⁻¹ west</text>
+<text x="342" y="273.39745962155615" font-size="21" font-weight="700" fill="#b5602e" text-anchor="end">Δv = v − u</text>
+<text x="342" y="297.39745962155615" font-size="18" font-weight="700" fill="#b5602e" text-anchor="end">20 m s⁻¹</text>
+<path d="M502 340 A52 52 0 0 0 476 294.9666790032092" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="512" y="326" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">60°</text>
+<path d="M450 250 A90 90 0 0 0 405 262.0577136594005" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="420" y="234" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">30°</text>
+<rect x="60" y="410" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="446" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">a − b = a + (−b): reverse u, then add v and −u tip to tail.</text><text x="80" y="476" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">|Δv|² = 20² + 20² − 2(20)(20) cos 60° = 400, so |Δv| = 20 m s⁻¹.</text><text x="80" y="506" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The triangle is equilateral, so Δv points 30° west of north.</text><text x="80" y="536" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The speed did not change, but the velocity did, so the car accelerated.</text>
+</svg>

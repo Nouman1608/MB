@@ -81,6 +81,11 @@ during baking. In alcoholic drinks, the ethanol is the product that is wanted.
 dioxide and water. In anaerobic respiration the products, lactic acid or ethanol, still contain energy that has
 not been transferred. That is the reason the energy transferred is so much smaller.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-respiration--01-respiration-equations.webp" width="900" height="426" alt="A table comparing three types of respiration. Aerobic: glucose plus oxygen gives carbon dioxide plus water, needs oxygen, transfers much more energy. Anaerobic in muscles: glucose gives lactic acid, does not need oxygen, transfers much less energy. Anaerobic in plants and yeast: glucose gives ethanol plus carbon dioxide, does not need oxygen, transfers much less energy." loading="lazy">
+  <figcaption>Aerobic respiration needs oxygen and transfers much more energy than anaerobic respiration.</figcaption>
+</figure>
+
 ## 4.4.2.2 The response to exercise as a chain
 
 During exercise the body reacts to the **increased demand for energy**:

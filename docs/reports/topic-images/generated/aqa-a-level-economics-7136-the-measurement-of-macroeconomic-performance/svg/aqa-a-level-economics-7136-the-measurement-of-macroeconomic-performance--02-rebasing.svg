@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 647" width="900" height="647" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="647" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Rebasing a price index to 2022 = 100</text>
+
+<text x="335" y="140" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2020</text>
+<text x="485" y="140" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2021</text>
+<text x="635" y="140" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">2022</text>
+<text x="785" y="140" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2023</text>
+<text x="50" y="205" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Price index</text>
+<text x="50" y="226" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">2020 = 100</text>
+<text x="50" y="345" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Rebased</text>
+<text x="50" y="366" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">2022 = 100</text>
+<rect x="270" y="170" width="130" height="70" rx="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="335" y="214" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">100</text>
+<line x1="335" y1="244" x2="335" y2="304" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="270" y="308" width="130" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="335" y="352" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">89.3</text>
+<rect x="420" y="170" width="130" height="70" rx="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="485" y="214" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">104</text>
+<line x1="485" y1="244" x2="485" y2="304" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="420" y="308" width="130" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="485" y="352" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">92.9</text>
+<rect x="570" y="170" width="130" height="70" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="635" y="214" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">112</text>
+<line x1="635" y1="244" x2="635" y2="304" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="570" y="308" width="130" height="70" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="635" y="352" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">100</text>
+<rect x="720" y="170" width="130" height="70" rx="12" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="785" y="214" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">117</text>
+<line x1="785" y1="244" x2="785" y2="304" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="720" y="308" width="130" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="785" y="352" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">104.5</text>
+<text x="50" y="282" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">÷ 112 × 100</text>
+<rect x="570" y="405" width="280" height="52" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="710" y="428" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">2022 to 2023: 5 ÷ 112 × 100</text>
+<text x="710" y="447" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">= 4.5%, not 5%</text>
+<rect x="50" y="485" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="521" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The percentage change between two non-base years is not the difference in index points.</text><text x="70" y="551" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">To rebase, divide each value by the new base year value (112) and multiply by 100.</text><text x="70" y="581" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Rebasing helps when comparing series that have different base years.</text>
+</svg>

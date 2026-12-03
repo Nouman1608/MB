@@ -81,6 +81,11 @@ The **upper bound** is written with "<", because a value exactly equal to it wou
 
 **Discrete data.** When a quantity can only be a whole number, the bounds are whole numbers. If 12 500 people attended a concert, to the nearest 100, then the smallest possible number is 12 450 and the largest is 12 549.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-degree-of-accuracy--01-error-intervals.webp" width="900" height="640" alt="Two number lines. The first shows 4.6 kg to 1 decimal place with a filled dot at 4.55 and an open dot at 4.65, so 4.55 ≤ m &lt; 4.65. The second shows 70 cm to the nearest 10 cm with a filled dot at 65 and an open dot at 75, so 65 ≤ l &lt; 75." loading="lazy">
+  <figcaption>Error intervals LB ≤ x &lt; UB: 4.6 kg to 1 d.p. lies in 4.55 ≤ m &lt; 4.65, and 70 cm to the nearest 10 cm lies in 65 ≤ l &lt; 75.</figcaption>
+</figure>
+
 ## Estimation (1.8 D)
 
 Round every number to **1 significant figure**, then calculate. The specification says this is the method, so show the rounded numbers.

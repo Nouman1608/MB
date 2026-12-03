@@ -77,6 +77,11 @@ Condensed notes on section **3.7.4 Analysing the external environment to assess 
 5. **Flexibility**: can prices, methods or location change?
 6. **Opportunity**: can compliance become a selling point?
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-external-environment-political-legal-change--01-six-questions.webp" width="900" height="578" alt="Six questions for assessing a political or legal change: scale, timing, certainty, who is affected, flexibility and opportunity." loading="lazy">
+  <figcaption>Six questions for assessing a change in the political or legal environment.</figcaption>
+</figure>
+
 ## Business responses
 
 - Comply and budget for the cost.

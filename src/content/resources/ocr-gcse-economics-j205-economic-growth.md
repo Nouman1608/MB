@@ -101,6 +101,11 @@ Growth comes from having **more** resources or using them **better**. Sort the s
 
 **Analysis point.** A bigger workforce raises total GDP but not necessarily GDP per capita. Investment, technology and education raise output **per worker**, so they lift living standards most.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-economic-growth--01-six-determinants.webp" width="900" height="378" alt="Two-column table sorting the six determinants of economic growth: more resources (investment in capital, larger workforce, natural resources found) and better use of resources (changes in technology, education and training, government policies)." loading="lazy">
+  <figcaption>Determinants of growth either add resources or help an economy use them better.</figcaption>
+</figure>
+
 ## Costs and benefits, and sustainability
 
 The specification asks you to judge growth against three kinds of sustainability.

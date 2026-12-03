@@ -111,6 +111,11 @@ The leader changes how followers see their work, raising their commitment to a s
 | "Staff obey him because he controls the bonus" | Power and influence (reward) |
 | "She persuaded staff to believe in a new future for the firm" | Transformational |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-leadership--01-five-theories.webp" width="900" height="623" alt="A table of five leadership theory types with the key claim and an example to quote for each: trait, behavioural with the Blake and Mouton grid, contingency with Fiedler, power and influence with French and Raven, and transformational with Bass." loading="lazy">
+  <figcaption>Match each leadership theory to its key claim and the example to quote.</figcaption>
+</figure>
+
 ## 7.3.3 Emotional intelligence (EQ)
 
 Goleman popularised the idea that leaders need emotional intelligence as well as technical ability. The syllabus names four competencies. Learn them as **two about yourself** and **two about other people**:

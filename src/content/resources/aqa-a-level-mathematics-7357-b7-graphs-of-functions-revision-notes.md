@@ -52,6 +52,11 @@ These notes condense content statement **B7** of AQA A-level Mathematics (7357),
 
 *Reminder.* Touches at (3, 0), crosses at (−1, 0), passes through (0, 18), cubic: y = a(x − 3)²(x + 1), 18 = 9a, so a = 2.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b7-graphs-of-functions--01-root-multiplicity.webp" width="900" height="627" alt="Three small graphs of a single, squared and cubed factor at a root: crossing, touching and crossing with a flat section." loading="lazy">
+  <figcaption>The power of a factor controls the behaviour at its root: odd powers cross the axis, even powers touch it.</figcaption>
+</figure>
+
 ## Modulus of a linear function
 
 - y = |ax + b| is a V with vertex (−b/a, 0), arms of gradient ±a, y-intercept |b|.
@@ -60,6 +65,11 @@ These notes condense content statement **B7** of AQA A-level Mathematics (7357),
 - **Modulus inequality, both sides moduli:** square, then solve the quadratic inequality.
 
 *Reminder.* |x + 1| = |x − 5| gives (x + 1)² = (x − 5)², so 12x = 24 and x = 2: the vertical line midway between the vertices.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b7-graphs-of-functions--03-modulus-both-sides.webp" width="900" height="607" alt="Graphs of y = |x − 3| and y = |2x + 1| meeting at x = −4 and x = 2/3, with the regions where the first is below the second shaded." loading="lazy">
+  <figcaption>The two V-shapes meet at x = −4 and x = 2/3, so |x − 3| &lt; |2x + 1| for x &lt; −4 or x > 2/3.</figcaption>
+</figure>
 
 ## y = a/x and y = a/x²
 
@@ -78,6 +88,11 @@ These notes condense content statement **B7** of AQA A-level Mathematics (7357),
 - A repeated root means the graphs touch (a tangent point).
 - A line with a hyperbola gives a quadratic: use the discriminant, then exclude x = 0.
 - To show the number of roots of a hard equation, rearrange into two sketchable curves and count crossings; give a reason for each region.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b7-graphs-of-functions--04-tangent-repeated-root.webp" width="900" height="612" alt="Graph of y = 4/x² and the line y = x + 3, crossing at (1, 4) and touching at (−2, 1)." loading="lazy">
+  <figcaption>A repeated root of 4/x² = x + 3 at x = −2 means the line touches the curve at (−2, 1) instead of crossing it.</figcaption>
+</figure>
 
 ## Proportion tests from data
 

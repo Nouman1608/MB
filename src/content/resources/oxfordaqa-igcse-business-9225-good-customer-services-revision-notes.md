@@ -94,6 +94,11 @@ Compare the **cost** of the service (staff, training, equipment) with the **bene
 
 Example: help line costs $30,000. Benefits: 300 fewer returns x $50 = $15,000, plus 100 customers kept x $240 = $24,000. Total $39,000, so net benefit $9,000.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-good-customer-services--01-help-line-worth-it.webp" width="900" height="572" alt="Bars comparing a help line cost of $30,000 a year with benefits of $39,000: $15,000 from 300 fewer returns at $50 each and $24,000 from 100 customers kept at $240 each. Net benefit is $9,000 a year." loading="lazy">
+  <figcaption>Compare the cost of providing a service with the returns saved and the customers kept.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Good service is more than politeness: include knowledge, speed, problem solving and after-sales help.

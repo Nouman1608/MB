@@ -37,6 +37,11 @@ Condensed notes for **section 6.3 Current account of the balance of payments** (
 
 **Sign rule:** follow the money. Money in = credit (+). Money out = debit (−).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-current-account-of-the-balance-of-payments--01-four-components.webp" width="900" height="650" alt="Four columns for trade in goods, trade in services, primary income and secondary income, each with a credit example (money in) and a debit example (money out). Below, goods balance plus services balance gives the goods and services balance, and goods and services plus primary income plus secondary income gives the current account balance." loading="lazy">
+  <figcaption>Money in is a credit, money out is a debit; the four balances add up to the current account balance.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -33,6 +33,11 @@ For full explanations and worked examples, use the
 
 **Has a new substance formed?** Yes → chemical change. No → physical change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-physical-and-chemical-changes--01-physical-or-chemical.webp" width="900" height="716" alt="A decision diagram. The question is: has a new substance formed? If yes it is a chemical change: bonds broken, atoms rearranged, bonds made and new particles form; evidence includes gas given off, a precipitate, a permanent colour change, a temperature change from the reaction and light given out; examples include combustion, neutralisation, displacement, thermal decomposition, cracking, fermentation, electrolysis and rusting. If no it is a physical change: same particles with a new arrangement, spacing or movement; examples include melting, boiling, condensing, sublimation, dissolving, filtration, crystallisation, distillation and chromatography. Mass is conserved in both." loading="lazy">
+  <figcaption>One test separates the two kinds of change: has a new substance formed?</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

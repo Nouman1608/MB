@@ -61,6 +61,11 @@ findings guide policy.
 - A forecast ("the tax will cut smoking by 5%") is positive.
 - A report of opinion ("many voters say the tax is unfair") is positive.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-economic-methodology-and-the-economic-problem--01-positive-and-normative.webp" width="900" height="602" alt="Two columns sorting statements from an invented extract about bus fares in Westford. Positive statements, which can be tested against evidence: bus use rose by 6 percent, and car journeys into the centre fell slightly. Normative statements, which contain a value judgement: the subsidy is money well spent, and taxpayers who never take the bus should not have to pay for it." loading="lazy">
+  <figcaption>Sorting the Westford extract into positive and normative statements.</figcaption>
+</figure>
+
 ## Value judgements
 
 - Decisions rest on **predicted consequences** (positive) and **moral and political judgements** (normative).
@@ -84,6 +89,11 @@ findings guide policy.
 - Money is **not** a factor; it buys factors.
 - **Environment is scarce:** non-renewable resources run out; renewable ones (groundwater, fish) can be overused.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-economic-methodology-and-the-economic-problem--02-factors-in-a-cafe.webp" width="900" height="562" alt="Four cards applying the factors of production to a seaside cafe. Land: the seafront site and the water and energy it draws on. Labour: baristas, cooks and cleaners. Capital: coffee machines, ovens, tables and the delivery bike. Enterprise: the owner, who organised the other factors and risked savings." loading="lazy">
+  <figcaption>The four factors of production applied to a seaside café.</figcaption>
+</figure>
+
 ## Scarcity and opportunity cost
 
 - Scarcity → choice → opportunity cost.
@@ -101,6 +111,16 @@ findings guide policy.
 - **Inward shift:** permanent loss of resources.
 - **Productively efficient:** all points on the boundary.
 - **Allocatively efficient:** only the mix that best matches society's wants.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-economic-methodology-and-the-economic-problem--03-straight-line-boundary.webp" width="900" height="662" alt="A straight-line production possibility boundary for Country Z with rice in thousand tonnes on the vertical axis and cotton on the horizontal axis. The line runs from 600 of rice at the top to 300 of cotton on the axis. Moving from 200 to 250 of cotton costs 100 of rice, so one tonne of cotton costs two tonnes of rice." loading="lazy">
+  <figcaption>A straight boundary means constant opportunity cost: 1 tonne of cotton costs 2 tonnes of rice.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-economic-methodology-and-the-economic-problem--04-movements-on-the-boundary.webp" width="900" height="692" alt="Six small production possibility diagrams. Switching land between crops is a movement along the boundary. A drought is a point inside the boundary. New irrigation is an outward shift of the whole boundary. A new cotton seed pivots the boundary outwards on the cotton axis. Permanent flooding is an inward shift. A curved boundary shows the opportunity cost of cotton rising." loading="lazy">
+  <figcaption>Which movement to show on a production possibility diagram.</figcaption>
+</figure>
 
 ## Opportunity cost calculation
 

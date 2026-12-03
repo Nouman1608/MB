@@ -126,6 +126,11 @@ balanced:                      W = 200 N
 When the plank balances, the upward force from the pivot equals the total weight: 200 + 200 = 400 N. Balanced
 objects have balanced moments **and** balanced forces.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-moments-levers-and-gears--01-principle-of-moments.webp" width="900" height="575" alt="A beam balanced on a pivot. Force F1 acts downwards at distance d1 on the left and turns the beam anticlockwise; force F2 acts downwards at distance d2 on the right and turns it clockwise. Moment is force times perpendicular distance from the pivot, M equals F d, and when balanced F1 d1 equals F2 d2, so total clockwise moment equals total anticlockwise moment." loading="lazy">
+  <figcaption>Principle of moments: when balanced, clockwise moments equal anticlockwise moments (F₁d₁ = F₂d₂).</figcaption>
+</figure>
+
 ## Levers
 
 A **simple lever** transmits the rotational effect of a force. A small force applied far from the pivot
@@ -181,6 +186,11 @@ three turns of the 12-tooth gear.
 
 A bicycle in a low gear uses a small front gear driving a larger rear gear, which gives a larger moment at
 the back wheel for climbing a hill.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-moments-levers-and-gears--02-gears.webp" width="900" height="660" alt="A small driver gear meshing with a larger driven gear, turning in opposite directions. A larger driven gear receives a larger moment but turns more slowly; a smaller driven gear receives a smaller moment but turns faster. The ratio of moments equals the ratio of radii and of numbers of teeth." loading="lazy">
+  <figcaption>Gears: a larger driven gear gets a larger moment but turns more slowly, in the opposite direction.</figcaption>
+</figure>
 
 ## Common mistakes
 

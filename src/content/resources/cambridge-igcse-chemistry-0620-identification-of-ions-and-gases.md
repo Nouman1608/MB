@@ -129,6 +129,11 @@ Dip a clean flame-test wire into the sample and hold it in a hot Bunsen flame; n
 
 A flame test is the syllabus method for **sodium, potassium, lithium and barium** ions, which are not among the cations tested with sodium hydroxide and ammonia. Calcium and copper(II) can be confirmed by both methods.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-identification-of-ions-and-gases--01-gas-and-flame-tests.webp" width="900" height="590" alt="Gas tests: ammonia turns damp red litmus paper blue; carbon dioxide turns limewater milky; chlorine bleaches damp litmus paper; hydrogen pops with a lighted splint; oxygen relights a glowing splint; sulfur dioxide turns acidified potassium manganate(VII) from purple to colourless. Flame test colours: lithium red, sodium yellow, potassium lilac, calcium orange-red, barium light green, copper blue-green." loading="lazy">
+  <figcaption>Gas tests and flame test colours for the ions and gases on the 0620 list.</figcaption>
+</figure>
+
 ## Worked example 1: identifying an unknown salt
 
 *Solution W gives these results. (1) Aqueous sodium hydroxide: white precipitate, dissolves in excess. (2) Aqueous ammonia: white precipitate, does not dissolve in excess. (3) Dilute nitric acid then aqueous silver nitrate: yellow precipitate. Identify W.*

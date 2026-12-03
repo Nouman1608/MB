@@ -146,6 +146,11 @@ Adjustment is not always quick. A disequilibrium price can persist when:
 
 A lasting shortage brings queues, waiting lists and resale at higher prices. A lasting surplus brings unsold stock, storage costs and waste.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-price-determination--01-equilibrium-disequilibrium.webp" width="900" height="708" alt="Demand and supply diagram. D slopes down and S slopes up and cross at equilibrium point E with equilibrium price Pe and quantity Qe. At price P1 below Pe, quantity demanded Qd is greater than quantity supplied Qs, giving a shortage. At price P2 above Pe, quantity supplied Qs is greater than quantity demanded Qd, giving a surplus." loading="lazy">
+  <figcaption>Below the equilibrium price there is a shortage; above it there is a surplus; the quantity traded is the smaller of the two.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Calling a price below equilibrium a surplus. Low price, too few sellers: shortage.

@@ -134,6 +134,11 @@ rates fall, the pathogen can again find enough non-immune people to spread, and 
 
 Saying only "herd immunity protects the baby" names the idea but does not explain it, so it would score little.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-communicable-diseases--01-vaccination-chain.webp" width="900" height="618" alt="A downward flow chart of five steps. One, a dead or inactive pathogen is injected. Two, white blood cells are stimulated to make the correct antibodies. Three, the same pathogen enters the body later. Four, white blood cells respond quickly with the correct antibodies. Five, the pathogen is destroyed before illness develops." loading="lazy">
+  <figcaption>Vaccination: the first exposure uses a dead or inactive pathogen, so a later infection is met with a fast response.</figcaption>
+</figure>
+
 ## Antibiotics and painkillers
 
 **Antibiotics**, such as penicillin, help to cure **bacterial** disease by killing infective bacteria inside

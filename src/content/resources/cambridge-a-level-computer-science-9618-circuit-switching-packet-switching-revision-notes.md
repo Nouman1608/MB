@@ -35,6 +35,11 @@ Related: [Circuit switching and packet switching study guide](/resources/cambrid
 
 Every benefit and drawback follows from this. Reserving gives guarantees but wastes capacity; not reserving shares capacity but removes guarantees.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-circuit-switching-packet-switching--01-circuit-versus-packet.webp" width="900" height="730" alt="Two columns. Circuit switching: establish the circuit by reserving the whole path, transfer data along it, then release it. Packet switching: split the message into packets, add a header to each, send each packet independently, each router reads the destination IP and forwards using its routing table, packets may arrive out of order, and the destination checks, reorders, re-requests missing packets and reassembles the message." loading="lazy">
+  <figcaption>Circuit switching reserves a path first; packet switching splits the message and sends each packet separately.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

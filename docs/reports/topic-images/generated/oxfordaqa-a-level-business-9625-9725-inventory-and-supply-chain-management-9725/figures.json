@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-business-9625-9725-inventory-and-supply-chain-management-9725--01-inventory-chart.webp",
+  "width": 900,
+  "height": 612,
+  "after": "## Reading an inventory control chart",
+  "alt": "An inventory control chart with time on the horizontal axis and inventory level on the vertical axis. Inventory falls steadily from the maximum level. An order is placed at the re-order level. Inventory keeps falling during the lead time and reaches the buffer stock level just as the delivery arrives, lifting inventory back to the maximum. The re-order quantity is the rise from buffer stock to maximum level.",
+  "caption": "On an inventory control chart, lead time is read across, and levels and quantities are read up.",
+  "bytes": 66626
+ }
+]

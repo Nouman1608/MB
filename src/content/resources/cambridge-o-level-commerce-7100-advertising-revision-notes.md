@@ -92,6 +92,11 @@ Factors: business type, competitors, cost, nature of product, new or old product
 
 **Loss leader.** Cost $0.80, sold at $0.70: loss $0.10 per tin; 5,000 tins = $500 loss.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-commerce-7100-advertising--01-cost-per-person.webp" width="900" height="570" alt="Two bars compare cost per person reached. Television: $12,000 divided by 400,000 people is $0.03 each. Social media: $3,000 divided by 150,000 people is $0.02 each." loading="lazy">
+  <figcaption>Divide the cost by the number of people reached to compare media.</figcaption>
+</figure>
+
 ## Model answers to learn
 
 **Why use television for a national launch?** It reaches a very large audience with sound and moving pictures, so many people hear about the product at the same time. It is expensive, so it suits products with a large market.

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="610" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The order of operations</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Highest priority first</text>
+<rect x="110" y="130" width="680" height="80" rx="14" fill="#e6f1ef" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="163.8" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">Brackets</text><text x="450" y="189.8" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">innermost first; includes fraction bars and root signs</text>
+<circle cx="70" cy="170" r="24" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="70" y="178.64" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<line x1="450" y1="212" x2="450" y2="224" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="110" y="226" width="680" height="80" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="272.8" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">Powers, roots, reciprocals</text>
+<circle cx="70" cy="266" r="24" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="70" y="274.64" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<line x1="450" y1="308" x2="450" y2="320" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="110" y="322" width="680" height="80" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="355.8" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">× and ÷</text><text x="450" y="381.8" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">equal priority: work left to right</text>
+<circle cx="70" cy="362" r="24" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="70" y="370.64" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<line x1="450" y1="404" x2="450" y2="416" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="110" y="418" width="680" height="80" rx="14" fill="#efdfa8" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="451.8" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">+ and −</text><text x="450" y="477.8" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">equal priority: work left to right</text>
+<circle cx="70" cy="458" r="24" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="70" y="466.64" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<rect x="110" y="520" width="680" height="56" rx="14" fill="#eef3f2" stroke="#2e6b62" stroke-width="2.5"/><text x="450" y="555.14" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Inside any bracket, the whole order starts again.</text>
+</svg>

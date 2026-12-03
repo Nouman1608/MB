@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 622" width="900" height="622" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="622" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Transition elements: colours and catalysts</text>
+
+<rect x="40" y="100" width="440" height="42" rx="10" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="260" y="126.95" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Coloured compounds (the metals are not coloured)</text>
+<rect x="40" y="152" width="440" height="52" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="72" cy="178" r="18" fill="#3f7fd0" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="104" y="185" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">CuSO<tspan xml:space="preserve" dy="0.26em" font-size="78%">4</tspan><tspan xml:space="preserve" dy="-0.203em">·5H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O / Cu</tspan><tspan xml:space="preserve" dy="-0.379em" font-size="78%">2+</tspan><tspan xml:space="preserve" dy="0.296em">(aq)</tspan></text>
+<text x="460" y="185" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="end">blue</text>
+<rect x="40" y="212" width="440" height="52" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="72" cy="238" r="18" fill="#4aa564" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="104" y="245" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">CuCO<tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan></text>
+<text x="460" y="245" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="end">green</text>
+<rect x="40" y="272" width="440" height="52" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="72" cy="298" r="18" fill="#f0a5c0" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="104" y="305" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">CoCl<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">·6H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O</tspan></text>
+<text x="460" y="305" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="end">pink</text>
+<rect x="40" y="332" width="440" height="52" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="72" cy="358" r="18" fill="#6fae7a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="104" y="365" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Fe(OH)<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> precipitate</tspan></text>
+<text x="460" y="365" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="end">green</text>
+<rect x="40" y="392" width="440" height="52" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="72" cy="418" r="18" fill="#a5522a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="104" y="425" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Fe(OH)<tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="-0.203em"> precipitate</tspan></text>
+<text x="460" y="425" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="end">red-brown</text>
+<rect x="40" y="452" width="440" height="52" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="72" cy="478" r="18" fill="#7b2fa0" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="104" y="485" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">KMnO<tspan xml:space="preserve" dy="0.26em" font-size="78%">4</tspan><tspan xml:space="preserve" dy="-0.203em"> solution</tspan></text>
+<text x="460" y="485" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="end">purple</text>
+<rect x="500" y="100" width="360" height="42" rx="10" fill="#8a6d0d" stroke="#8a6d0d" stroke-width="2"/>
+<text x="680" y="127.65" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Catalysts</text>
+<rect x="500" y="152" width="360" height="106" rx="10" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2"/>
+<text x="520" y="186" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Iron</text>
+<text x="840" y="186" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">element</text>
+<text x="520" y="222" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Haber process (ammonia)</text>
+<rect x="500" y="268" width="360" height="106" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="520" y="302" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Nickel</text>
+<text x="840" y="302" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">element</text>
+<text x="520" y="338" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">hydrogenation of alkenes</text>
+<rect x="500" y="384" width="360" height="106" rx="10" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2"/>
+<text x="520" y="418" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Vanadium(V) oxide</text>
+<text x="840" y="418" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">compound</text>
+<text x="520" y="454" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Contact process (SO<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> → SO</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="-0.203em">)</tspan></text>
+<rect x="40" y="536" width="820" height="56" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="450" y="571" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Transition elements: high densities, high melting points, coloured compounds, often catalysts.</text>
+</svg>

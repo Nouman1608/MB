@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="640" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">From primary to secondary energy</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Every conversion loses energy as heat</text>
+<rect x="20" y="110" width="860" height="400" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="40" y="150" width="220" height="110" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="150" y="176" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Primary energy</text><text x="150" y="200" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">found in nature:</text><text x="150" y="224" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">coal, oil, gas,</text><text x="150" y="248" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">sunlight, wind</text>
+<rect x="350" y="150" width="200" height="110" rx="12" fill="#cfdcee" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="187" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Conversion</text><text x="450" y="212" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">e.g. a thermal</text><text x="450" y="237" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">power station</text>
+<rect x="640" y="150" width="220" height="110" rx="12" fill="#d5e6c6" stroke="#c9d6d4" stroke-width="2.5"/><text x="750" y="176" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Secondary energy</text><text x="750" y="200" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">a carrier made from</text><text x="750" y="224" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">primary energy: electricity,</text><text x="750" y="248" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">refined fuels, hydrogen</text>
+<line x1="262" y1="205" x2="348" y2="205" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="552" y1="205" x2="638" y2="205" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="450" y1="264" x2="450" y2="340" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<rect x="310" y="345" width="280" height="70" rx="12" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="374.5" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Waste heat</text><text x="450" y="399.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">every conversion loses some</text>
+<path d="M592,380 L760,380 L760,440" fill="none" stroke="#2e6b62" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ahT)" stroke-dasharray="9 7"/>
+<rect x="640" y="445" width="220" height="50" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="750" y="465.25" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Combined heat and power:</text><text x="750" y="485.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">uses the waste heat</text>
+<rect x="20" y="530" width="860" height="80" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="578" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Efficiency (%) = useful output ÷ input × 100</text>
+</svg>

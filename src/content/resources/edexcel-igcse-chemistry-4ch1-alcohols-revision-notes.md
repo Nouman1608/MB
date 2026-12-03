@@ -85,6 +85,11 @@ These notes condense sub-topic 4(e) Alcohols (points 4.29C to 4.33C) of the Pear
 - **About 30 °C:** below this the enzymes work slowly; above about 40 °C the enzymes denature and the yeast stops working.
 - Use an airlock to let carbon dioxide out and keep air out.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-alcohols--01-ethanol-two-routes.webp" width="900" height="785" alt="A table comparing two ways to make ethanol. Hydration of ethene: C2H4 plus H2O in equilibrium with C2H5OH, phosphoric acid catalyst, about 300 degrees Celsius, 60 to 70 atmospheres, non-renewable ethene from crude oil, fast, continuous, pure product. Fermentation of glucose: C6H12O6 forms 2 C2H5OH plus 2 CO2, enzymes in yeast, about 30 degrees Celsius, atmospheric pressure, renewable sugar from plants, slow, batch process, dilute product that needs distillation." loading="lazy">
+  <figcaption>Hydration of ethene and fermentation of glucose compared.</figcaption>
+</figure>
+
 ## Calculation pattern
 
 1. Moles = mass / Mr (ethanol 46, glucose 180, ethene 28).

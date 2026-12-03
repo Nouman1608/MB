@@ -130,6 +130,11 @@ China itself received loans and technical help from other governments and the Wo
 | Better housing, electricity and consumer goods | Air and water pollution harm health |
 | Improved transport and communications | Loss of traditional neighbourhoods and ways of life |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-challenges-rapid-economic-development--01-opening-up-timeline.webp" width="900" height="732" alt="Timeline of China’s opening up: reforms in 1978, special economic zones from 1980, WTO entry in 2001, Belt and Road in 2013 and tariffs from 2018, with the one-child policy 1979 to 2015 as a bar below." loading="lazy">
+  <figcaption>Key dates in China’s economic development, from the lesson. The ticks are in date order, not to scale.</figcaption>
+</figure>
+
 ## Worked example: a 6-mark answer
 
 **Question:** Assess the effects of economic development on the quality of life of people in a country you have studied. [6 marks]

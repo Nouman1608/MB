@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 626" width="900" height="626" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="626" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Noble gases have full outer shells</text>
+
+<rect x="40" y="100" width="260" height="390" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="170" y="136" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Helium (proton number 2)</text>
+<circle cx="170" cy="280" r="40" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="170" cy="280" r="26" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="170" y="286.48" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">He</text>
+<circle cx="170" cy="240" r="5" fill="#b5602e"/>
+<circle cx="170" cy="320" r="5" fill="#b5602e"/>
+<text x="170" y="428" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Configuration 2</text>
+<text x="170" y="456" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">full outer shell of two</text>
+<rect x="320" y="100" width="260" height="390" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="136" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Neon (proton number 10)</text>
+<circle cx="450" cy="280" r="40" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="450" cy="280" r="70" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="450" cy="280" r="26" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="450" y="286.48" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Ne</text>
+<circle cx="450" cy="240" r="5" fill="#1e2a44"/>
+<circle cx="450" cy="320" r="5" fill="#1e2a44"/>
+<circle cx="477" cy="215" r="5" fill="#b5602e"/>
+<circle cx="515" cy="253" r="5" fill="#b5602e"/>
+<circle cx="515" cy="307" r="5" fill="#b5602e"/>
+<circle cx="477" cy="345" r="5" fill="#b5602e"/>
+<circle cx="423" cy="345" r="5" fill="#b5602e"/>
+<circle cx="385" cy="307" r="5" fill="#b5602e"/>
+<circle cx="385" cy="253" r="5" fill="#b5602e"/>
+<circle cx="423" cy="215" r="5" fill="#b5602e"/>
+<text x="450" y="428" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Configuration 2,8</text>
+<text x="450" y="456" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">full outer shell of eight</text>
+<rect x="600" y="100" width="260" height="390" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="730" y="136" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Argon (proton number 18)</text>
+<circle cx="730" cy="280" r="40" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="730" cy="280" r="70" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="730" cy="280" r="100" fill="none" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="730" cy="280" r="26" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="730" y="286.48" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Ar</text>
+<circle cx="730" cy="240" r="5" fill="#1e2a44"/>
+<circle cx="730" cy="320" r="5" fill="#1e2a44"/>
+<circle cx="757" cy="215" r="5" fill="#1e2a44"/>
+<circle cx="795" cy="253" r="5" fill="#1e2a44"/>
+<circle cx="795" cy="307" r="5" fill="#1e2a44"/>
+<circle cx="757" cy="345" r="5" fill="#1e2a44"/>
+<circle cx="703" cy="345" r="5" fill="#1e2a44"/>
+<circle cx="665" cy="307" r="5" fill="#1e2a44"/>
+<circle cx="665" cy="253" r="5" fill="#1e2a44"/>
+<circle cx="703" cy="215" r="5" fill="#1e2a44"/>
+<circle cx="730" cy="180" r="5" fill="#b5602e"/>
+<circle cx="801" cy="209" r="5" fill="#b5602e"/>
+<circle cx="830" cy="280" r="5" fill="#b5602e"/>
+<circle cx="801" cy="351" r="5" fill="#b5602e"/>
+<circle cx="730" cy="380" r="5" fill="#b5602e"/>
+<circle cx="659" cy="351" r="5" fill="#b5602e"/>
+<circle cx="630" cy="280" r="5" fill="#b5602e"/>
+<circle cx="659" cy="209" r="5" fill="#b5602e"/>
+<text x="730" y="428" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Configuration 2,8,8</text>
+<text x="730" y="456" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">full outer shell of eight</text>
+<rect x="40" y="510" width="820" height="86" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="450" y="538" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Group VIII: unreactive, monatomic gases. A full outer shell means no tendency to</text>
+<text x="450" y="559.6" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">lose, gain or share electrons.</text>
+<text x="450" y="578" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Outer-shell electrons are shown in red.</text>
+</svg>

@@ -96,6 +96,11 @@ Mr O2 = 32
 mass = 0.20 x 32 = 6.4 g
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-volumes-of-gases--01-mass-moles-gas-volume.webp" width="900" height="652" alt="Higher tier only. Three boxes in a row: mass in grams, moles, and gas volume in dm³. Arrows above run left to right: divide by Mᵣ to go from mass to moles, and multiply by 24 to go from moles to volume. Arrows below run right to left: divide by 24 and multiply by Mᵣ. Example: 4.4 g of CO₂ is 0.10 mol, which is 2.4 dm³. One mole of any gas has a volume of 24 dm³ at room temperature and pressure, 20 °C and 1 atmosphere." loading="lazy">
+  <figcaption>Mass, moles and gas volume (Higher tier only): 4.4 g of CO₂ is 0.10 mol, which is 2.4 dm³.</figcaption>
+</figure>
+
 ## From a balanced equation
 
 The coefficients in a balanced equation give the ratio of moles. For gases, equal moles occupy equal volumes, so

@@ -56,6 +56,11 @@ For full explanations and worked examples, read the [feeding relationships study
 - An animal in a food web can occupy **two levels** if it eats from two chains.
 - Decomposers act on every level.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-feeding-relationships--01-trophic-levels.webp" width="900" height="567" alt="Food chain of grass, grasshopper, frog, snake and hawk labelled with trophic levels, with decomposers acting on every level." loading="lazy">
+  <figcaption>A food chain labelled with trophic levels; arrows point from food to feeder.</figcaption>
+</figure>
+
 ## 4.7 Chains, webs and pyramids
 
 ### Reading a food web
@@ -74,6 +79,11 @@ For full explanations and worked examples, read the [feeding relationships study
 
 - Use **dry mass** for biomass because water content varies.
 - The bottom bar is always the producers.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-feeding-relationships--02-biomass-pyramid.webp" width="900" height="592" alt="Pyramid of biomass with grass 8000 kg at the base, rabbits 800 kg and foxes 40 kg at the top." loading="lazy">
+  <figcaption>A pyramid of biomass for the meadow example.</figcaption>
+</figure>
 
 ## 4.8 Substances and energy
 
@@ -97,6 +107,16 @@ Why energy is lost:
 - Birds and mammals lose heat to keep warm.
 
 Result: food chains have **four or five** trophic levels at most.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-feeding-relationships--03-ten-percent-rule.webp" width="900" height="594" alt="Energy falls from 20 000 kJ in grass to 2000 kJ in the grasshopper and 200 kJ in the frog, with about 90 percent lost at each step." loading="lazy">
+  <figcaption>The 10% rule applied along grass, grasshopper and frog, with the reasons for the loss.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-feeding-relationships--04-calf-energy.webp" width="900" height="562" alt="Bar of 100 energy units split into 40 lost in faeces, 45 in respiration, 5 in urine and 10 for growth." loading="lazy">
+  <figcaption>The calf energy budget: 10 of 100 units remain for growth.</figcaption>
+</figure>
 
 ## Two calculations to know
 

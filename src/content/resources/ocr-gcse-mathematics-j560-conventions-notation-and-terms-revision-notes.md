@@ -75,6 +75,11 @@ These notes condense section 8.01, Conventions, notation and terms, of OCR GCSE 
 - Reflex angle at a point = 360° − the angle inside.
 - Triangle ABC: side a = BC (opposite A), b = CA, c = AB.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-conventions-notation-and-terms--01-angle-types.webp" width="900" height="575" alt="Four angle diagrams: acute, between 0 and 90 degrees; right, 90 degrees, marked with a small square; obtuse, between 90 and 180 degrees; reflex, between 180 and 360 degrees. A note says angle ABC has its vertex at B and that a reflex angle at a point is 360 degrees minus the angle inside." loading="lazy">
+  <figcaption>Acute, right, obtuse and reflex angles. The vertex is the middle letter of an angle name.</figcaption>
+</figure>
+
 ## Shape names
 
 ```

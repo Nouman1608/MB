@@ -47,6 +47,11 @@ All people and figures are invented.
 - Scarcity: permanent; affects every person and country; cannot be removed.
 - Shortage: a market situation where people want more than is available at the current price; usually temporary.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-the-nature-of-the-economic-problem--01-scarcity-and-choice.webp" width="900" height="762" alt="Flow diagram. Finite resources and unlimited wants both lead to scarcity, which leads to choice, because not every want can be met and something is given up. A note contrasts scarcity, which is permanent, with a shortage, which is a temporary market situation." loading="lazy">
+  <figcaption>Finite resources and unlimited wants create scarcity, which forces choices.</figcaption>
+</figure>
+
 ## The problem in four contexts (1.1.1)
 
 For each, name the **limited resource**, the **competing wants** and the **choice**.

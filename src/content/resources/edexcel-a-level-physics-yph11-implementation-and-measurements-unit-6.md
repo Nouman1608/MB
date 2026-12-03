@@ -76,6 +76,11 @@ The student writes: "Time constant = 50.0 s⁻¹."
 
 With the 20 s point corrected, the gradient −0.0200 s⁻¹ gives RC = 1 ÷ 0.0200 = **50.0 s**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-implementation-and-measurements-unit-6--01-discharge-faulty-reading.webp" width="900" height="762" alt="Graph of ln (V / V) against time for a capacitor discharge from 0 to 60 seconds. Six points lie on a straight line with gradient minus 0.0200 per second. The 20 second point was recorded as 1.297 but should be 1.392, so the reading was probably taken about 5 seconds late and should be repeated." loading="lazy">
+  <figcaption>The 20 s point is off the line: repeat it, do not delete it.</figcaption>
+</figure>
+
 ## The specification's two named techniques
 
 ### Using set squares to measure the diameter of a cylinder
@@ -86,11 +91,21 @@ Method: lay the cylinder on its side against a metre rule fixed to the bench. Pl
 
 Why it helps: the set squares transfer each edge of the curved surface straight down to the scale at right angles, so the reading is taken at the widest point and without parallax. Repeating at different orientations checks whether the cylinder is truly circular.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-implementation-and-measurements-unit-6--02-set-squares-diameter.webp" width="900" height="752" alt="End view of a cylinder lying against a metre rule. Two set squares touch its widest points and drop the edges onto the scale at 112.0 and 187.5 millimetres, giving a diameter of 75.5 millimetres without parallax." loading="lazy">
+  <figcaption>Set squares carry each edge straight down to the scale: d = 75.5 mm.</figcaption>
+</figure>
+
 ### Using a marker for timing oscillations
 
 A student timing a pendulum or a mass on a spring by watching for "the top of the swing" starts and stops the stopwatch inconsistently, because the object is momentarily stationary there. A **fiducial marker**, such as a pin in a cork clamped at the equilibrium position, gives a fixed point that the object passes at its highest speed, so the instant is sharp.
 
 Combine it with timing many oscillations: if a student times 5 oscillations of period 0.80 s (4.0 s) with a reaction-time uncertainty of 0.2 s, the uncertainty is 5%; timing 20 oscillations (16.0 s) with the same 0.2 s reduces it to 1.25%. Count "zero" as the timer starts, so that 20 is counted at the end of the 20th oscillation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-physics-yph11-implementation-and-measurements-unit-6--03-fiducial-marker-timing.webp" width="900" height="812" alt="Displacement-time curve of an oscillating mass. At the top of the swing the mass is nearly still, so the start instant is vague; at the equilibrium position it moves fastest, so a fiducial marker there gives a sharp instant. Bars show that timing 20 oscillations cuts the reaction-time uncertainty from 5 percent to 1.25 percent." loading="lazy">
+  <figcaption>Time from the equilibrium position, and time many oscillations.</figcaption>
+</figure>
 
 ## A short checklist for unseen methods
 

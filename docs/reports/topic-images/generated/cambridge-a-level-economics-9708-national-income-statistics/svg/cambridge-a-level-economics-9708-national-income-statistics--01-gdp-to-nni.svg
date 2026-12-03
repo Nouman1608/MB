@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 672" width="900" height="672" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="672" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">From GDP to NNI at basic prices</text>
+
+<text x="450" y="118" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Bar heights are illustrative, not to scale</text>
+<line x1="30" y1="440" x2="870" y2="440" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<rect x="30" y="200" width="96" height="240" rx="3" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="78" y="464" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">GDP at</text>
+<text x="78" y="481" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">market</text>
+<text x="78" y="498" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">prices</text>
+<line x1="126" y1="200" x2="135" y2="200" stroke="#4a5568" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="135" y="178" width="96" height="22" rx="3" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="183" y="464" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">Plus net</text>
+<text x="183" y="481" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">primary</text>
+<text x="183" y="498" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">income</text>
+<line x1="231" y1="178" x2="240" y2="178" stroke="#4a5568" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="240" y="178" width="96" height="262" rx="3" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="288" y="464" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">GNI at</text>
+<text x="288" y="481" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">market</text>
+<text x="288" y="498" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">prices</text>
+<line x1="336" y1="178" x2="345" y2="178" stroke="#4a5568" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="345" y="178" width="96" height="50" rx="3" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="393" y="464" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">Less</text>
+<text x="393" y="481" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">depreciation</text>
+<line x1="441" y1="228" x2="450" y2="228" stroke="#4a5568" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="450" y="228" width="96" height="212" rx="3" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="498" y="464" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">NNI at</text>
+<text x="498" y="481" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">market</text>
+<text x="498" y="498" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">prices</text>
+<line x1="546" y1="228" x2="555" y2="228" stroke="#4a5568" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="555" y="228" width="96" height="40" rx="3" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="603" y="464" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">Less taxes</text>
+<text x="603" y="481" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">on products</text>
+<line x1="651" y1="268" x2="660" y2="268" stroke="#4a5568" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="660" y="256" width="96" height="12" rx="3" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="708" y="464" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">Plus</text>
+<text x="708" y="481" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">subsidies</text>
+<text x="708" y="498" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">on products</text>
+<line x1="756" y1="256" x2="765" y2="256" stroke="#4a5568" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="765" y="256" width="96" height="184" rx="3" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="813" y="464" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">NNI at</text>
+<text x="813" y="481" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">basic</text>
+<text x="813" y="498" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">prices</text>
+<rect x="30" y="516" width="840" height="134" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="50" y="550" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">GNI = GDP + net primary income from abroad (received from abroad minus paid abroad)</text>
+<text x="50" y="580" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">NNI = GNI - depreciation   (gross becomes net)</text>
+<text x="50" y="610" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Basic prices = market prices - taxes on products + subsidies on products</text>
+<text x="50" y="638" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Net primary income can be negative, so GNI can be below GDP.</text>
+</svg>

@@ -124,6 +124,11 @@ The method does not change. 5/3 of 4.2 kg is 4.2 ÷ 3 × 5 = 1.4 × 5 = **7 kg**
 
 If 3/8 of a number is 27, then the number × 3/8 = 27, so the number is 27 ÷ 3/8 = 27 × 8/3 = **72**. In words: 1/8 is 27 ÷ 3 = 9, so the whole is 9 × 8 = 72.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-fractions--01-fraction-of-quantity.webp" width="900" height="575" alt="A bar for the quantity Q split into b equal parts, each worth Q divided by b, with a of the parts shaded: a over b of Q equals Q divided by b times a. Three boxes: for of what is left, find what is left first; for a fraction greater than 1 the answer is bigger than Q; to find the whole from a part, N equals P divided by a over b, which is P times b over a." loading="lazy">
+  <figcaption>a/b of Q: divide Q into b equal parts and take a of them. Work backwards from a part P with N = P × b/a.</figcaption>
+</figure>
+
 ## One quantity as a fraction of another
 
 Write "part over whole", in the **same units**, then simplify.

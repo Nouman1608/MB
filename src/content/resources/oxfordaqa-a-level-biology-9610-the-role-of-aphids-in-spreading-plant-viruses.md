@@ -72,6 +72,11 @@ A vector solves both problems. An aphid moves between plants, and its stylets pi
 
 **Winged females and spread over distance.** Some aphid species produce winged females, which migrate to new host plants and start colonies there. Wingless aphids spread a virus within a plant or to neighbouring plants; winged females can carry it to plants in other parts of a field or to other fields. Each new colony can then spread the virus to the plants around it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-the-role-of-aphids-in-spreading-plant-viruses--01-transmission-chain.webp" width="900" height="502" alt="Five boxes in a row show how an aphid spreads a plant virus. 1 Infected plant: the aphid feeds and virus particles enter its stylets and gut. 2 The aphid moves, walking or flying if it is a winged female. 3 Healthy plant: the stylets enter the phloem and the virus is introduced. 4 Spread inside: the virus is carried in the phloem sap around the plant. 5 Symptoms: host cells replicate the virus and symptoms appear. A panel says winged females migrate to new host plants and start colonies, spreading the virus over longer distances, and that phloem sap is under high pressure so it is forced into the aphid gut." loading="lazy">
+  <figcaption>Aphids pass virus particles from an infected plant into the phloem of a healthy one.</figcaption>
+</figure>
+
 ## Experimental evidence: aphids as phloem samplers
 
 The specification asks you to analyse and interpret evidence from experiments on the movement of organic substances in the phloem. Aphids provide a classic technique.

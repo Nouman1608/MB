@@ -73,6 +73,11 @@ Memory aid for the eight groups (the writer's own): **S**hareholders, **E**mploy
 | Business v suppliers | Lower prices paid mean lower supplier income |
 | Business v pressure groups | Greener or fairer methods may cost more |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-business-stakeholders--01-typical-conflicts.webp" width="900" height="380" alt="Table of five typical stakeholder conflicts and their trade-offs. Shareholders versus employees: higher wages mean less profit. Shareholders versus customers: lower prices or better quality mean less profit per sale. Managers versus local community: expansion brings growth but also noise and traffic. Business versus suppliers: lower prices paid mean lower supplier income. Business versus pressure groups: greener or fairer methods may cost more." loading="lazy">
+  <figcaption>Five typical conflicts between stakeholder groups and the trade-off behind each.</figcaption>
+</figure>
+
 ## Ways to handle conflict
 
 - Prioritise the most influential group, or the one with most at stake.

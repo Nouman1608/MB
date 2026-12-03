@@ -47,6 +47,11 @@ These notes condense the market economy part of topic 1.2 **The allocation of re
 | How to produce | Cost-minimising methods, because lower costs mean higher profit |
 | For whom | Those able to pay, which depends on income and wealth |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-the-market-economy--01-market-economy-questions.webp" width="900" height="780" alt="A table showing how a market economy answers the three questions: what to produce is decided by consumer spending and the profit motive, how to produce by cost-minimising methods, and for whom by ability to pay. Two cards list the strengths (information, incentives, choice, responsiveness) and weaknesses (missing goods, externalities, information, inequality, market power, instability) of a market economy." loading="lazy">
+  <figcaption>A market economy answers what, how and for whom through prices and profit; its strengths come with six weaknesses.</figcaption>
+</figure>
+
 ## Strengths: point and chain
 
 - **Information:** prices summarise the wants of millions, so resources move without a planner.

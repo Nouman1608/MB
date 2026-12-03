@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Adding vectors tip to tail: a walker</text>
+
+<line x1="380" y1="460" x2="380" y2="110" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="372" y="114" font-size="18" font-weight="700" fill="#4a5568" text-anchor="end">N</text>
+<line x1="380" y1="460" x2="380" y2="204" stroke="#2b5a9a" stroke-width="5" marker-end="url(#ah)"/>
+<line x1="380" y1="200" x2="512.0999629903724" y2="123.99999999999999" stroke="#2e6b62" stroke-width="5" marker-end="url(#ahT)"/>
+<line x1="380" y1="460" x2="512.0999629903724" y2="127.99999999999999" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<circle cx="380" cy="460" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="362" y="330" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="end">5.0 km due north</text>
+<text x="531.0999629903724" y="127.99999999999999" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">3.0 km on a bearing of 060°</text>
+<text x="450" y="330" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">resultant R = 7.0 km</text>
+<path d="M380 238 A38 38 0 0 0 412.9089653438087 181" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="424" y="224" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">120°</text>
+<path d="M380 380 A80 80 0 0 1 409.70942684401876 385.72113384952695" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="436" y="378" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">α = 21.8°</text>
+<rect x="60" y="490" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Interior angle between the legs, tip to tail: 180° − 60° = 120°.</text><text x="80" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">R² = 5.0² + 3.0² − 2(5.0)(3.0) cos 120° = 49, so R = 7.0 km.</text><text x="80" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Sine rule: sin α ÷ 3.0 = sin 120° ÷ 7.0, so α = 21.8° east of north.</text><text x="80" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The resultant displacement is 7.0 km on a bearing of about 022°.</text>
+</svg>

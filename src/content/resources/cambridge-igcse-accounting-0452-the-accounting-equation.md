@@ -99,6 +99,11 @@ After every line, assets equal liabilities plus equity: at the end, 26,950 = 7,2
 
 **Checking the individual balances.** Inventory 2,500 + 1,200 - 800 - 300 = 2,600; receivables 1,300 - 900 = 400; bank 6,500 - 450 + 900 + 5,000 - 2,000 = 9,950; equipment 14,000. Total 26,950. Payables 3,000 + 1,200 - 2,000 = 2,200; loan 5,000. Total 7,200.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-the-accounting-equation--01-transaction-effects.webp" width="900" height="830" alt="The accounting equation: assets equal liabilities plus owner's equity, and this holds after every transaction. Table of effects. Owner pays capital into the bank: assets up, equity up. Buys inventory on credit: assets up, liabilities up. Buys equipment for cash: assets up and down, no change in total. Customer pays what they owe: assets up and down, no change in total. Pays a supplier: assets down, liabilities down. Pays an expense such as rent: assets down, equity down. Sells goods above cost on credit: assets up by the profit, equity up by the profit. Owner takes cash or goods: assets down, equity down. Receives a long-term loan: assets up, liabilities up. Loan used to pay off an overdraft: liabilities up and down, no change in total. Example: goods costing 600 sold on credit for 1,000; inventory falls by 600, trade receivables rise by 1,000, assets rise by 400 and owner's equity rises by 400, the profit." loading="lazy">
+  <figcaption>Every transaction keeps assets equal to liabilities plus owner's equity; only profit, not the selling price, goes into equity.</figcaption>
+</figure>
+
 ## 4. Finding a missing figure
 
 ### Worked example 2: owner's equity from a list of balances

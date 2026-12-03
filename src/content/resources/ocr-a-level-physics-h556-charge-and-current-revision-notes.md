@@ -39,6 +39,11 @@ Quick recall for section 4.1, Charge and current, of the OCR Advanced GCE in Phy
 | Mean drift velocity | Average velocity of charge carriers along a conductor |
 | Number density n | Number of free charge carriers per unit volume, m⁻³ |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-charge-and-current--01-charge-from-it-graph.webp" width="900" height="682" alt="Graph of current against time. Current rises uniformly from 0 to 0.40 amperes in 5.0 seconds, then stays at 0.40 amperes until 15.0 seconds. The triangle under the rising part has area 1.0 coulomb and the rectangle has area 4.0 coulombs, so the total charge is 5.0 coulombs." loading="lazy">
+  <figcaption>Charge is the area under a current-time graph: 1.0 C + 4.0 C = 5.0 C.</figcaption>
+</figure>
+
 ## Equations
 
 | Equation | Notes |
@@ -56,6 +61,11 @@ Quick recall for section 4.1, Charge and current, of the OCR Advanced GCE in Phy
 - **Electrolytes**: positive and negative ions move in opposite directions; their contributions add.
 - Ion charge = (number of electrons lost or gained) × e, so Cu²⁺ carries 3.2 × 10⁻¹⁹ C.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-charge-and-current--02-charge-carriers.webp" width="900" height="612" alt="Two panels. In a metal wire, delocalised electrons drift towards the positive terminal while conventional current is drawn from positive to negative. In an electrolyte, positive ions move to the cathode and negative ions move to the anode, and both contribute to the current." loading="lazy">
+  <figcaption>Metals carry current with electrons; electrolytes with positive and negative ions.</figcaption>
+</figure>
+
 ## Kirchhoff's first law in steps
 
 1. Mark every current with an arrow, guessing unknown directions.
@@ -64,12 +74,22 @@ Quick recall for section 4.1, Charge and current, of the OCR Advanced GCE in Phy
 4. A negative result means the true direction is opposite to the guess.
 5. Justify with conservation of charge: charge does not build up at a junction.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-charge-and-current--03-kirchhoff-junctions.webp" width="900" height="632" alt="Circuit diagram with two junctions. At P a current of 5.0 amperes arrives and splits into 2.2 amperes leaving and 2.8 amperes going to Q. At Q a current of 1.9 amperes leaves, so the assumed branch current I1 works out as minus 0.9 amperes, meaning 0.9 amperes flows out of Q." loading="lazy">
+  <figcaption>Apply Kirchhoff's first law at one junction at a time; a negative answer means the other direction.</figcaption>
+</figure>
+
 ## Drift velocity in steps
 
 1. Convert the area to m² (A = πd²/4, d in m).
 2. Write n and e (or q).
 3. v = I/(Ane).
 4. Check the size: in metals, typically fractions of a millimetre per second.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-charge-and-current--04-drift-velocity-anev.webp" width="900" height="552" alt="A wire of cross-sectional area A with charge carriers drifting at speed v. The shaded length vt is the part of the wire whose carriers all cross a plane in time t. Its volume Avt contains nAvt carriers, a charge nAvte, giving I = Anev." loading="lazy">
+  <figcaption>In time t every carrier in a length vt of wire crosses a plane, giving I = Anev.</figcaption>
+</figure>
 
 ## Proportion with I = Anev
 

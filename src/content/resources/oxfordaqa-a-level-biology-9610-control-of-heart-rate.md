@@ -66,6 +66,11 @@ Cardiac muscle is **myogenic**, which means that it contracts and relaxes withou
 
 **Worked example 2: heart rate from a count.** Five peaks are counted in a 4.0 s recording. The rate is 5 per 4.0 s, so per minute it is 5 x (60 / 4.0) = 75 beats per minute.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-control-of-heart-rate--01-beat-in-order.webp" width="900" height="556" alt="A left-to-right chain of six boxes showing the path of one heartbeat: the sinoatrial node starts the wave, the atria contract together, the atrioventricular node delays the wave, the bundle of His carries it down the septum, Purkinje tissue spreads it through the ventricle walls, and the ventricles contract. A note says a non-conducting layer between atria and ventricles makes the AVN the only route, and that the delay lets the ventricles fill. It also gives heart rate as 60 divided by the R-R interval, so 0.8 s gives 75 beats per minute." loading="lazy">
+  <figcaption>The wave passes SAN, atria, AVN, bundle of His, Purkinje tissue, ventricles.</figcaption>
+</figure>
+
 ## Controlling the rate
 
 The heart rate changes to meet the body's needs. At rest, it is lower; in exercise, it is higher. The change is controlled by the **medulla oblongata**, a region of the brain, which has a centre for cardiac control. The centre receives information from receptors and sends signals through the **autonomic nervous system** (which is involuntary and has two parts) to the heart, where the SAN is the effector that changes its rate.

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="640" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Reacting masses by proportion</text>
+
+<text x="450" y="134" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">2H<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> + O</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> → 2H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O</tspan></text>
+<text x="450" y="162" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Ar: H = 1, O = 16, so Mr of H<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> = 2 and Mr of H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O = 18</tspan></text>
+<text x="190" y="214" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">hydrogen</text>
+<text x="710" y="214" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="middle">water</text>
+<rect x="40" y="230" width="300" height="110" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="190" y="284" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">4 g</text>
+<text x="190" y="316" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">2 × 2 (coefficient × Mr)</text>
+<rect x="560" y="230" width="300" height="110" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="710" y="284" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">36 g</text>
+<text x="710" y="316" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">2 × 18 (coefficient × Mr)</text>
+<line x1="350" y1="285" x2="550" y2="285" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="250" y="372" width="400" height="56" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="450" y="408" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">scale factor = 1 ÷ 4 = 0.25</text>
+<line x1="190" y1="346" x2="190" y2="440" stroke="#8a6d0d" stroke-width="4" marker-end="url(#ahO)"/>
+<line x1="710" y1="346" x2="710" y2="440" stroke="#8a6d0d" stroke-width="4" marker-end="url(#ahO)"/>
+<rect x="40" y="456" width="300" height="110" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="190" y="510" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">1 g</text>
+<text x="190" y="542" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">mass given</text>
+<rect x="560" y="456" width="300" height="110" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="710" y="510" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">9 g</text>
+<text x="710" y="542" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">36 × 0.25 = 9</text>
+<line x1="350" y1="511" x2="550" y2="511" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text x="450" y="610" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Scale factor = mass given ÷ mass in the equation. Unknown mass = equation mass × scale factor.</text>
+</svg>

@@ -63,6 +63,11 @@ Otherwise, soluble salt   → acid + EXCESS solid:
 
 Check the product too: if it is insoluble (e.g. CaSO₄ from CaCO₃ + H₂SO₄), it coats the solid and stops the reaction.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-preparation-of-salts--01-choosing-salt-method.webp" width="900" height="774" alt="A decision chart for preparing a salt. Is the salt insoluble? If yes, use precipitation: mix two soluble solutions, then filter, wash with distilled water and dry, for example lead(II) nitrate and sodium sulfate for lead(II) sulfate. If no, is it a sodium, potassium or ammonium salt? If yes, use titration: acid and alkali with indicator, then repeat without indicator and crystallise, for example aqueous ammonia and dilute sulfuric acid for ammonium sulfate. If no, it is another soluble salt: use an acid with an excess of a metal that is not sodium, potassium or copper, an insoluble base or an insoluble carbonate, then filter, evaporate to the point of crystallisation, cool, filter, wash and dry." loading="lazy">
+  <figcaption>Choosing a method: precipitation for insoluble salts, titration for Na, K and NH₄ salts, otherwise acid plus excess solid.</figcaption>
+</figure>
+
 ## Excess-solid method: steps and reasons
 
 1. Warm acid → faster reaction.

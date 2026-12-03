@@ -187,6 +187,11 @@ tan θ = 15 / 80  →  θ = 10.6° east of north
 A scale drawing should agree with the calculation to within the precision of the ruler and
 protractor; examiners accept small differences.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-physical-quantities-and-measurement-techniques--01-perpendicular-vectors.webp" width="900" height="580" alt="Two perpendicular vectors a and b drawn tip to tail with the resultant R as the hypotenuse of a right-angled triangle and the angle theta at the start. A panel gives R equals the square root of a squared plus b squared, tan theta equals opposite over adjacent, and the steps of a scale drawing." loading="lazy">
+  <figcaption>Resultant of two perpendicular vectors: R = √(a² + b²), with direction from tan θ.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Reading only the sleeve of a micrometer, or forgetting the half-millimetre mark.

@@ -81,6 +81,11 @@ A rich country can have a higher death rate than a poor one because of its older
 | Notch | Low births, emigration, war or disease |
 | Female side wider at the top | Women live longer |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-population--01-reading-a-pyramid.webp" width="900" height="653" alt="Two population pyramids. The first has a wide base narrowing quickly, showing a young, fast-growing population with high birth and death rates. The second has a narrow base and a wide middle and top, showing an ageing population with a low birth rate and long life expectancy. Notes explain a narrow base, a bulge and a notch." loading="lazy">
+  <figcaption>The shape of a population pyramid shows the birth rate and age structure.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

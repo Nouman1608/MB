@@ -84,6 +84,11 @@ The specification fixes the band names, so use its exact wording.
 
 The band boundaries matter: pH 3 is "strongly acidic", not "weakly acidic", on this specification.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-acids-alkalis-and-titrations--01-ph-scale-and-indicators.webp" width="900" height="676" alt="A coloured pH scale from 0 to 14 running from red through orange, yellow and green at 7 to blue and purple. Brackets mark pH 0 to 3 as strongly acidic, 4 to 6 weakly acidic, 7 neutral, 8 to 10 weakly alkaline and 11 to 14 strongly alkaline. A table lists indicator colours: litmus is red in acid and blue in alkali, phenolphthalein is colourless in acid and pink in alkali, and methyl orange is red in acid and yellow in alkali." loading="lazy">
+  <figcaption>The pH bands and the colours of the three single indicators.</figcaption>
+</figure>
+
 ## Hydrogen ions, hydroxide ions and neutralisation (2.31, 2.32)
 
 In aqueous solution an **acid is a source of hydrogen ions, H⁺(aq)**, and an **alkali is a source of hydroxide ions, OH⁻(aq)**. For example, hydrochloric acid supplies H⁺ and Cl⁻ ions; sodium hydroxide solution supplies Na⁺ and OH⁻ ions.

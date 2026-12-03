@@ -75,6 +75,16 @@ produced by acts of definition and recording.
 **Theory and methods:** perspective shapes method, but practical factors and triangulation
 (Willis, 1977) blur the link.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-sociology-7192-theory-and-methods-3-1-3--01-research-design-flow.webp" width="900" height="1276" alt="A seven-step flow: choose a topic, review existing work, form a hypothesis or research question, operationalise concepts, sample, pilot, then collect, analyse and report." loading="lazy">
+  <figcaption>Research design links a research question to the data collected.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-sociology-7192-theory-and-methods-3-1-3--02-sampling-techniques.webp" width="900" height="810" alt="A table of six sampling techniques (simple random, systematic, stratified random, quota, snowball and opportunity), each with how it works and its main issue." loading="lazy">
+  <figcaption>Each sampling technique has a characteristic weakness to name in an answer.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |
@@ -96,6 +106,11 @@ produced by acts of definition and recording.
 | Hard and soft statistics | Fairly complete counts versus counts shaped by reporting and recording |
 | Triangulation | Checking findings with a second method |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-sociology-7192-theory-and-methods-3-1-3--03-observation-types.webp" width="900" height="540" alt="A two-by-two grid of observation: participant or non-participant against overt or covert, with an example in each of the first row and a typical situation in the second." loading="lazy">
+  <figcaption>Participant or not, and overt or covert, are two separate dimensions.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **Wrong question type.** The Paper 1 Theory and Methods question does not need an education
@@ -109,6 +124,11 @@ produced by acts of definition and recording.
 - **One point, developed.** In an "outline and explain two" answer, a second reason that repeats the
   first in new words earns little.
 - **Name studies accurately.** Whyte was overt; Patrick and Humphreys were covert.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-sociology-7192-theory-and-methods-3-1-3--04-pet-factors.webp" width="900" height="595" alt="Three columns: practical factors (time, cost, funding, access, researcher characteristics, skills), ethical factors (BSA guidance on consent, confidentiality, harm, vulnerable groups) and theoretical factors (reliability, validity, representativeness, perspective)." loading="lazy">
+  <figcaption>Use the three PET headings to explain any choice of method, and say which way they push it.</figcaption>
+</figure>
 
 ## Self-test
 

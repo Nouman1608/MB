@@ -54,6 +54,11 @@ Whole-topic notes: [energy resources revision notes for 1.4 to 1.6](/resources/o
 
 Five key words: **remains, no oxygen, burial, heat and pressure, millions of years**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-energy-resources-5014-2027--01-fossil-fuel-formation.webp" width="900" height="657" alt="Two step-by-step chains. Coal: swamp plants die, waterlogged low-oxygen ground stops full decay, peat builds up, buried under sediment, heat and pressure over millions of years give coal. Oil and gas: marine organisms die, sink into mud on the sea bed, buried without oxygen, heat and pressure over millions of years give oil and gas, which rise through permeable rock and are trapped under impermeable rock." loading="lazy">
+  <figcaption>Fossil fuel formation chains. Five key words: remains, no oxygen, burial, heat and pressure, millions of years.</figcaption>
+</figure>
+
 ## Classification
 
 | Renewable (non-finite) | Non-renewable (finite) |

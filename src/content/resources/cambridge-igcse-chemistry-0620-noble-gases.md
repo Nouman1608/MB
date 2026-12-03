@@ -49,6 +49,11 @@ Within proton numbers 1 to 20 you need three configurations:
 
 Each one has a **full outer shell**. Helium is the exception to "eight outer electrons": its only shell is the first, which is full with two.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-noble-gases--01-he-ne-ar-shells.webp" width="900" height="626" alt="Electron shell diagrams of three noble gases. Helium, proton number 2, has configuration 2, a full outer shell of two. Neon, proton number 10, has configuration 2,8. Argon, proton number 18, has configuration 2,8,8. Each has a full outer shell, so noble gases are unreactive, monatomic gases in Group VIII with no tendency to lose, gain or share electrons." loading="lazy">
+  <figcaption>Helium (2), neon (2,8) and argon (2,8,8) each have a full outer shell, which is why they are unreactive.</figcaption>
+</figure>
+
 ## Unreactive: the explanation
 
 Atoms of other elements react by losing, gaining or sharing electrons. They do this in a way that gives them a full outer shell, the same arrangement as a noble gas. A noble gas atom **already** has a full outer shell, so it has no tendency to lose, gain or share electrons. That is why the noble gases are unreactive.

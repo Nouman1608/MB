@@ -125,6 +125,11 @@ The syllabus lists ten solutions. For each one, know what it does and which thre
 | Phishing | Checking spelling, tone and the URL attached to a link |
 | Social engineering | Staff training, access levels, privacy settings |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-computer-science-2210-cyber-security--01-threats-and-solutions.webp" width="900" height="596" alt="Eight threats each linked to the solutions that help. Brute-force: strong passwords and two-step verification. Data interception: SSL and encryption. DDoS: firewall and proxy server. Hacking: firewall, authentication, access levels and updates. Malware: anti-malware, updates and firewall. Pharming: anti-malware and checking the URL. Phishing: checking spelling, tone and URL. Social engineering: training, privacy settings and access levels." loading="lazy">
+  <figcaption>Match each threat to the solutions that block it.</figcaption>
+</figure>
+
 ## Worked example
 
 **Question:** A bank customer receives an email that claims to be from her bank and asks her to click a link to confirm her password. Name the threat and describe **two** ways she can tell that it is not genuine. [3]

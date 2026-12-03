@@ -59,6 +59,11 @@ More greenhouse gas molecules mean more long wavelength radiation is absorbed an
 temperature rises. Say "**absorb and re-radiate long wavelength (infrared) radiation**". Do not say the gases
 "trap heat like a blanket" without the wavelength idea, and do not mix this up with the ozone layer.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-carbon-dioxide-and-methane-as-greenhouse-gases--01-greenhouse-effect.webp" width="900" height="696" alt="Diagram of the greenhouse effect with five numbered steps. 1: short wavelength radiation from the Sun passes through the atmosphere to the Earth’s surface. 2: the surface absorbs it and warms. 3: the surface emits long wavelength infrared radiation upwards. 4: the layer of greenhouse gases absorbs some of it. 5: the gases re-radiate it in all directions, some back down to the surface, so the Earth is warmer. The greenhouse gases are water vapour, carbon dioxide and methane." loading="lazy">
+  <figcaption>Short wavelength radiation in, long wavelength infrared out, and greenhouse gases send some of it back.</figcaption>
+</figure>
+
 ## 4.9.2.2 Human activities that increase greenhouse gases
 
 Some human activities increase the amount of **carbon dioxide** and **methane** in the atmosphere. You must recall

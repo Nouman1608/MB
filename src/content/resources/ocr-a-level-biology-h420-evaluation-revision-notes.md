@@ -107,6 +107,11 @@ percentage error = 2 × absolute uncertainty ÷ quantity measured × 100 %
 
 **Lowering the percentage error:** use a smaller-uncertainty instrument, use a larger quantity, or measure a larger change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-biology-h420-evaluation--01-percentage-error.webp" width="900" height="642" alt="Bar chart of percentage error for three measurements from the worked examples: a syringe measuring 4.0 cm³ gives 2.5 percent, a balance measuring 2.40 g gives 0.42 percent, and the 0.31 g difference between two balance readings gives 3.2 percent. A panel gives the formula, 2 times the absolute uncertainty divided by the quantity measured times 100 percent, and notes that a small change measured gives a large percentage error." loading="lazy">
+  <figcaption>A small change measured, such as 0.31 g, gives a large percentage error.</figcaption>
+</figure>
+
 ## Improvements: 1.1.4(e)
 
 Pattern: **weakness, effect, improvement.**

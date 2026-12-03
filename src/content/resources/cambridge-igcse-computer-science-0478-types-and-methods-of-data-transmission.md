@@ -57,6 +57,11 @@ to be sent again, not the whole file.
 
 In an exam, "the header contains the address" is not enough for full marks; name the three items.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-types-and-methods-of-data-transmission--01-packet-structure.webp" width="900" height="570" alt="A packet is drawn as three blocks. The header holds the destination address, the packet number and the originator's address. The payload is the actual data, a part of the file or message. The trailer marks the end of the packet and may hold error-checking data. Data is broken down into packets so that only a lost or damaged packet needs resending." loading="lazy">
+  <figcaption>A packet has a header, a payload and a trailer.</figcaption>
+</figure>
+
 ## Packet switching
 
 Packet switching is the method used to send packets across a network such as the internet. Describe it as a

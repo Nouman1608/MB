@@ -69,6 +69,11 @@ Condensed notes on section **3.4.1 Setting operational objectives** of AQA A-lev
 | Environmental | Reduce harm: energy, waste, emissions | Waste %, carbon output | May raise short-run costs |
 | Added value | Widen the gap between price and input cost | £ or % added value | Not the same as profit |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-setting-operational-objectives--01-six-objectives.webp" width="900" height="644" alt="Table of six operational objectives with aim, how each is measured and its risk: costs, quality, speed of response, flexibility, environmental and added value." loading="lazy">
+  <figcaption>The six operational objectives: aim, measure and risk.</figcaption>
+</figure>
+
 ## Added value formulas
 
 - **Added value** = selling price − cost of bought-in inputs

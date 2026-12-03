@@ -121,6 +121,11 @@ Most of the 8% rise was higher prices, not more output. A saver earning 4% inter
 
 The key is what happens to **output** alongside the price level. *Original extract:* "Retail sales grew strongly, unemployment fell to a ten-year low and prices rose 5%." Rising output and falling unemployment with rising prices point to **demand-pull**. *Contrast:* "World oil prices doubled; manufacturing output fell and prices rose 5%." Falling output with rising prices points to **cost-push**. Both can operate at once, and a rise in prices can lead workers to press for higher wages, which raises costs further.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-price-stability--01-demand-pull-cost-push.webp" width="900" height="660" alt="Two AD and SRAS diagrams. In demand-pull inflation the AD curve shifts right, so real output and the price level both rise. In cost-push inflation the SRAS curve shifts left, so the price level rises and real output falls." loading="lazy">
+  <figcaption>Demand-pull is an AD shift right with output up; cost-push is an SRAS shift left with output down.</figcaption>
+</figure>
+
 ## Consequences of inflation
 
 | Who | Likely effect |

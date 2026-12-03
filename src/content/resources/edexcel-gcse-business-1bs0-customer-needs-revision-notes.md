@@ -54,6 +54,11 @@ These notes condense content item 1.2.1, Customer needs, from Topic 1.2 Spotting
 | Different tastes, sizes, dietary requirements | Choice |
 | Busy workers, commuters, late hours, delivery | Convenience |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-customer-needs--01-need-signals.webp" width="900" height="434" alt="Table matching case clues to the key customer need. Students, tight budgets, value and cheaper rivals point to price. Complaints, reviews, special occasions and durability point to quality. Different tastes, sizes and dietary requirements point to choice. Busy workers, commuters, late hours and delivery point to convenience." loading="lazy">
+  <figcaption>Clues in a case study and the customer need they usually point to.</figcaption>
+</figure>
+
 ### Trade-offs
 - Better quality, more choice or more convenience usually raise costs.
 - Higher costs push prices up, which conflicts with the price need.

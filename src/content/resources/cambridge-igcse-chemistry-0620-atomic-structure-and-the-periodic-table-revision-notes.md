@@ -61,6 +61,11 @@ A central **nucleus** containing **protons** and **neutrons**, surrounded by **e
 
 In a symbol such as ²⁷₁₃Al³⁺: top number 27 is the mass number, bottom number 13 is the proton number, top-right 3+ is the charge. Particles: 13 protons, 14 neutrons, 10 electrons.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-atomic-structure-and-the-periodic-table--01-aluminium-ion-symbol-and-shells.webp" width="900" height="570" alt="The symbol of the aluminium ion with mass number 27, proton number 13 and charge 3+. It has 13 protons, 14 neutrons (27 minus 13) and 10 electrons (13 minus 3). A shell diagram shows a nucleus of 13 protons and 14 neutrons with 2 electrons in the first shell and 8 in the second, configuration 2,8." loading="lazy">
+  <figcaption>Reading the symbol of Al³⁺: 13 protons, 14 neutrons and 10 electrons arranged 2,8.</figcaption>
+</figure>
+
 ## Filling shells (proton numbers 1 to 20)
 
 First shell 2 → second shell 8 → third shell 8 → fourth shell the rest.

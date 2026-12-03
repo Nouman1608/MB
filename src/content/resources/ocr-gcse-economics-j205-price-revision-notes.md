@@ -55,6 +55,11 @@ Price above equilibrium → surplus → unsold stock, price falls
 
 **Worked reminder.** At £8, demand is 500 and supply 300: shortage of **200**, so price rises. At £10, demand is 400 and supply 400: equilibrium.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-price--01-equilibrium.webp" width="900" height="622" alt="Supply and demand diagram with equilibrium price P1 and quantity Q1. At a price below P1 there is a shortage and price rises; at a price above P1 there is a surplus and price falls." loading="lazy">
+  <figcaption>Market forces push price towards the level where demand equals supply.</figcaption>
+</figure>
+
 ## The price mechanism
 
 | Function | Meaning |

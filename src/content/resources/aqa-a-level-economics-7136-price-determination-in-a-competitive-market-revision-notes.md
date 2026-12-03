@@ -52,6 +52,11 @@ All figures are invented.
 | XED | %Δ quantity demanded of X ÷ %Δ price of Y | > 0 substitutes; < 0 complements; 0 unrelated |
 | PES | %Δ quantity supplied ÷ %Δ price | < 1 inelastic; > 1 elastic |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-price-determination-in-a-competitive-market--04-yed-and-xed-values.webp" width="900" height="667" alt="Two number lines. Income elasticity of demand: bus travel at minus 0.4 is an inferior good, while bread at plus 0.3 and restaurant meals at plus 1.8 are normal goods. Cross elasticity of demand: games consoles and games at minus 1.3 are strong complements, umbrellas and bread at 0 are unrelated, and tea and coffee at plus 0.6 are substitutes but not close ones." loading="lazy">
+  <figcaption>The sign of YED and XED identifies the type of good or relationship.</figcaption>
+</figure>
+
 ## PED and total revenue
 
 | PED (ignoring sign) | Price rises | Price falls |
@@ -75,6 +80,11 @@ All figures are invented.
 - **Excess demand** (shortage) pushes price up; **excess supply** (surplus) pushes price down.
 - Assumptions: many buyers and sellers, prices free to adjust, good information, ceteris paribus.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-price-determination-in-a-competitive-market--01-excess-demand.webp" width="900" height="682" alt="Supply and demand diagram for the invented helmet market in Country H. Demand and supply meet at a price of 10 and a quantity of 700 helmets a week. At a price of 8, quantity demanded is 800 and quantity supplied is 500, an excess demand of 300 helmets, so the price would be bid up." loading="lazy">
+  <figcaption>At a price below equilibrium there is excess demand, which pushes the price up.</figcaption>
+</figure>
+
 ## Two curves shifting
 
 | Shift | Certain | Uncertain |
@@ -84,12 +94,22 @@ All figures are invented.
 | D right, S left | price up | quantity |
 | D left, S right | price down | quantity |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-price-determination-in-a-competitive-market--02-two-shifts.webp" width="900" height="622" alt="Three small supply and demand diagrams for the helmet market starting from a price of 10 and quantity of 700. When demand rises, price rises to 12 and quantity to 900. When supply rises, price falls to 8 and quantity rises to 800. When both shift right together, price stays at 10 and quantity rises to 1,000." loading="lazy">
+  <figcaption>A demand shift, a supply shift and both together in the helmet market.</figcaption>
+</figure>
+
 ## Which effect dominates
 
 - Demand shift + inelastic supply → mostly a **price** change.
 - Demand shift + elastic supply → mostly a **quantity** change.
 - Supply shift + inelastic demand → mostly a **price** change; revenue moves with price.
 - Supply shift + elastic demand → mostly a **quantity** change; revenue moves against price.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-price-determination-in-a-competitive-market--03-elasticity-and-shifts.webp" width="900" height="587" alt="Two diagrams of the same rightward demand shift. With inelastic, steep supply the shift mainly raises price. With elastic, flat supply it mainly raises quantity." loading="lazy">
+  <figcaption>The same demand shift mainly raises price if supply is inelastic, and quantity if it is elastic.</figcaption>
+</figure>
 
 ## Related markets (3.1.3.6)
 

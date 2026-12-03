@@ -90,6 +90,11 @@ Reminder: 2% of 15,000 orders wrong at 30 each costs 0.02 × 15,000 × 30 = 9,00
 
 Reminder: through three levels each losing 20%, 0.8 × 0.8 × 0.8 = 0.512, so about half the detail arrives.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-internal-and-external-communication--01-process-and-barriers.webp" width="900" height="660" alt="Five boxes in a chain: sender, message, method, receiver, feedback, with a dashed arrow from feedback back to the sender showing whether the message was understood. Below, barriers grouped by where they arise: sender, jargon or an unclear message; method, wrong method or technology failure; receiver, information overload, not listening or a different first language; organisation, too many levels or staff in different places; attitude, distrust between staff and managers." loading="lazy">
+  <figcaption>The five parts of communication and where barriers arise.</figcaption>
+</figure>
+
 ## Small and large businesses
 
 - Paper 1 (small): mostly face to face; fewer levels; owner can check understanding directly; limited money for IT systems.

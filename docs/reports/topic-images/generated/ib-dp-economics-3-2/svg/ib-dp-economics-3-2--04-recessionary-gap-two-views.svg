@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 718" width="900" height="718" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="718" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A recessionary gap: two explanations</text>
+
+<text x="250" y="112" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">Monetarist / new classical: self-corrects</text>
+<text x="650" y="112" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">Keynesian: can persist</text>
+<rect x="50" y="130" width="395" height="80" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/><text x="247.5" y="162" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Unemployment above its natural rate</text>
+<line x1="247" y1="212" x2="247" y2="238" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="50" y="242" width="395" height="80" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/><text x="247.5" y="274" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Workers accept lower money wages; resource</text><text x="247.5" y="298" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">prices fall</text>
+<line x1="247" y1="324" x2="247" y2="350" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="50" y="354" width="395" height="80" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/><text x="247.5" y="386" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Firms’ costs fall: SRAS shifts right</text>
+<line x1="247" y1="436" x2="247" y2="462" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="50" y="466" width="395" height="80" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/><text x="247.5" y="498" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Price level falls and output rises back to</text><text x="247.5" y="522" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">potential</text>
+<rect x="455" y="130" width="395" height="80" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="652.5" y="162" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Money wages rarely fall: contracts,</text><text x="652.5" y="186" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">minimum wage laws, worker resistance</text>
+<line x1="652" y1="212" x2="652" y2="238" stroke="#8a6d0d" stroke-width="3" marker-end="url(#ahO)"/>
+<rect x="455" y="242" width="395" height="80" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="652.5" y="274" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Equilibrium can stay on the horizontal</text><text x="652.5" y="298" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">section, below full employment</text>
+<line x1="652" y1="324" x2="652" y2="350" stroke="#8a6d0d" stroke-width="3" marker-end="url(#ahO)"/>
+<rect x="455" y="354" width="395" height="80" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="652.5" y="386" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Without a rise in AD the gap persists</text>
+<line x1="652" y1="436" x2="652" y2="462" stroke="#8a6d0d" stroke-width="3" marker-end="url(#ahO)"/>
+<rect x="455" y="466" width="395" height="80" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="652.5" y="498" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">The case for government action</text>
+<rect x="50" y="590" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="626" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Both start from unemployment above the natural rate and output below potential.</text><text x="70" y="656" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">They differ on whether money wages and prices fall: that decides whether AD policy is needed.</text>
+</svg>

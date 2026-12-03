@@ -88,6 +88,11 @@ Long run:      pressure to cut costs → new methods → lower prices sustained
 
 **Worked reminder.** Top four firms sell £45m, £30m, £15m and £10m in a £125m market. Four-firm ratio = 100 ÷ 125 × 100 = **80%**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-competition--01-market-structures.webp" width="900" height="486" alt="Table comparing competitive markets, oligopoly and monopoly on number of firms, control over price, ease of entry and type of competition." loading="lazy">
+  <figcaption>The more concentrated the market, the more control over price and the harder entry becomes.</figcaption>
+</figure>
+
 ## Impact of competition
 
 | | Benefits | Costs |

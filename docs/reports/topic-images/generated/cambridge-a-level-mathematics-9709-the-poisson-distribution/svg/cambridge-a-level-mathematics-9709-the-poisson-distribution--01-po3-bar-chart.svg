@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="700" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The Poisson distribution with mean 3</text>
+
+<line x1="100" y1="350" x2="800" y2="350" stroke="#dfe8e6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="90" y="355" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">0.05</text>
+<line x1="100" y1="300" x2="800" y2="300" stroke="#dfe8e6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="90" y="305" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">0.10</text>
+<line x1="100" y1="250" x2="800" y2="250" stroke="#dfe8e6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="90" y="255" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">0.15</text>
+<line x1="100" y1="200" x2="800" y2="200" stroke="#dfe8e6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="90" y="205" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">0.20</text>
+<line x1="100" y1="150" x2="800" y2="150" stroke="#dfe8e6" stroke-width="1.5" stroke-linecap="round"/>
+<text x="90" y="155" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">0.25</text>
+<line x1="100" y1="400" x2="800" y2="400" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<rect x="110.81818181818181" y="350.2129316321361" width="42" height="49.787068367863924" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="131.8181818181818" y="426" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">0</text>
+<rect x="174.45454545454544" y="250.63879489640817" width="42" height="149.36120510359183" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="195.45454545454544" y="426" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<rect x="238.09090909090912" y="175.95819234461226" width="42" height="224.04180765538774" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="259.0909090909091" y="426" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<rect x="301.72727272727275" y="175.95819234461226" width="42" height="224.04180765538774" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="322.72727272727275" y="426" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<rect x="365.3636363636364" y="231.96864425845916" width="42" height="168.03135574154084" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="386.3636363636364" y="426" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<rect x="429" y="299.18118655507556" width="42" height="100.81881344492444" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="450" y="426" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<rect x="492.63636363636374" y="349.5905932775378" width="42" height="50.40940672246222" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="513.6363636363637" y="426" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">6</text>
+<rect x="556.2727272727273" y="378.3959685475162" width="42" height="21.60403145248381" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="577.2727272727273" y="426" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">7</text>
+<rect x="619.9090909090909" y="391.8984882053186" width="42" height="8.101511794681414" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="640.9090909090909" y="426" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">8</text>
+<rect x="683.5454545454545" y="397.2994960684395" width="42" height="2.7005039315604904" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="704.5454545454545" y="426" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">9</text>
+<rect x="747.1818181818182" y="399.18984882053184" width="42" height="0.8101511794681642" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="768.1818181818182" y="426" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">10</text>
+<text x="131.8181818181818" y="338.2129316321361" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">0.0498</text>
+<text x="195.45454545454544" y="238.63879489640817" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">0.149</text>
+<text x="793.6363636363636" y="452" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">r (number of events)</text>
+<text x="793.6363636363636" y="170" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="end">X ~ Po(3)</text>
+<text x="793.6363636363636" y="194" font-size="16" font-weight="400" fill="#4a5568" text-anchor="end">P(X = r)</text>
+<rect x="60" y="474" width="780" height="196" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="80" y="508" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">P(X = r) = e^(−λ) λʳ / r!,  and the mean and variance are both λ.</text>
+<text x="80" y="540" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Faults at 0.6 per metre: in 5 m the mean is 3, so P(no faults in 5 m) = e⁻³ = 0.0498.</text>
+<text x="80" y="572" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">B(120, 0.025): n = 120 &gt; 50 and np = 3 &lt; 5, so use Po(3).</text>
+<text x="80" y="602" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Then P(X = 1) ≈ 3e⁻³ = 0.149.</text>
+<text x="80" y="642" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Gold bars: P(X = 0) = 0.0498 and P(X = 1) = 0.149, as calculated above.</text>
+</svg>

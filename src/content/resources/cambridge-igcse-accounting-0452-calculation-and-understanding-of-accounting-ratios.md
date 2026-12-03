@@ -69,6 +69,11 @@ The groups: the first four are **profitability** ratios, the current and acid
 test ratios are **liquidity** ratios, and the four turnover ratios are
 **efficiency** ratios.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-calculation-and-understanding-of-accounting-ratios--01-ten-formulas.webp" width="900" height="642" alt="Table of the ten syllabus ratios with formulas and units. Profitability: gross profit margin is gross profit divided by revenue times 100; mark-up is gross profit divided by cost of sales times 100; profit margin is profit for the year divided by revenue times 100; return on capital employed is profit for the year before interest divided by capital employed times 100. Liquidity: current ratio is current assets divided by current liabilities; acid test ratio is current assets less inventory divided by current liabilities. Efficiency: rate of inventory turnover is cost of sales divided by average inventory, in times; inventory turnover is average inventory divided by cost of sales times 365, in days; trade receivables turnover is trade receivables divided by credit sales times 365; trade payables turnover is trade payables times 365 divided by credit purchases. Capital employed is issued shares plus reserves plus non-current liabilities." loading="lazy">
+  <figcaption>The ten formulas by group, with the unit each answer is given in.</figcaption>
+</figure>
+
 ## Choosing the right figures
 
 - **Profit for the year before interest** (ROCE) is profit for the year with the

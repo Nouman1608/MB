@@ -81,6 +81,11 @@ A multiplier turns a percentage change into one multiplication.
 
 A multiplier above 1 means growth and a multiplier between 0 and 1 means decay. Repeating the same change n times means multiplying by the multiplier n times, which is the same as multiplying by the multiplier to the power n.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-discrete-growth-and-decay--01-multipliers.webp" width="900" height="530" alt="A chain from A0 to A1 to A2 to An, each step multiplying by m, giving An equals A0 times m to the power n. Below: increase by r percent is multiply by 1 plus r over 100; decrease by r percent is multiply by 1 minus r over 100; the same change n times is multiply by the multiplier to the power n. Never add percentages applied one after another; to work backwards divide the final value by the multiplier to the power n." loading="lazy">
+  <figcaption>One multiplier per interval: repeat it n times with a power, and divide by the same power to work backwards.</figcaption>
+</figure>
+
 ## Compound interest step by step
 
 With compound interest, each year's interest is added on before the next year's interest is worked out. A table makes the steps visible and earns method marks.

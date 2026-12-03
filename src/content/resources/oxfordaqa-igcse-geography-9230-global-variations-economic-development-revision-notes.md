@@ -94,6 +94,11 @@ These notes cover section 3.2.2.1, Global variations in levels of economic devel
 
 Death rates fall first (food, water, medicine). Birth rates fall later (education for women, urban living, contraception, higher income).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-global-variations-economic-development--01-dtm-stages.webp" width="900" height="640" alt="Schematic Demographic Transition Model graph. Birth rate stays high through stages 1 and 2, then falls to low and very low. Death rate falls fast in stage 2, stays low in stages 3 and 4 and rises slightly in stage 5. Below each stage: growth and typical development." loading="lazy">
+  <figcaption>The DTM: stage by stage, with the lesson’s link to development (levels only, not real data).</figcaption>
+</figure>
+
 ## Causes of uneven development
 
 | Type | Examples |

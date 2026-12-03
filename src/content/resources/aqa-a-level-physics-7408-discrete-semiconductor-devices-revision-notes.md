@@ -59,6 +59,11 @@ These notes condense section **3.13.1 Discrete semiconductor devices** of the AQ
 - Switch: load between supply and drain; source to 0 V; fully on gives small V_DS.
 - Sensor control: potential divider (LDR or thermistor plus resistor) sets V_GS. Swap positions to reverse the action.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-discrete-semiconductor-devices--01-mosfet-characteristic.webp" width="900" height="650" alt="Graph of drain current I_D against gate-source voltage V_GS for an N-channel enhancement MOSFET. I_D is zero while V_GS is below the threshold voltage V_th because there is no channel. Above V_th a channel forms and I_D rises with V_GS." loading="lazy">
+  <figcaption>A MOSFET is off while V_GS is below the threshold voltage V_th; above it a channel forms and the drain current rises with V_GS.</figcaption>
+</figure>
+
 ## Zener summary
 
 - Reverse biased, in series with a resistor; output across the zener.

@@ -57,6 +57,11 @@ Test yourself: [managing biodiversity practice questions](/resources/cambridge-o
 
 **Memory hook:** "Protect it, store it, police it."
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-managing-biodiversity-5014-2027--01-ten-strategies-sorted.webp" width="900" height="549" alt="The ten biodiversity conservation strategies sorted into three groups: in the wild (sustainable harvesting, sustainable forestry, national parks and reserves, wildlife corridors, ecotourism), away from the wild (seed banks, zoos and captive breeding) and rules and priorities (international cooperation against animal trade, regulation of trade in vulnerable and endangered species, classifying threat level)." loading="lazy">
+  <figcaption>Protect it, store it, police it: the ten strategies in three groups.</figcaption>
+</figure>
+
 ## What each type protects
 
 | Type | Species | Genetic resources | Habitats |

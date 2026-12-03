@@ -51,6 +51,11 @@ King     Philip   Came    Over    For      Good    Soup
 - Going down, groups get **smaller** and members **share more features**.
 - Two organisms that share a **lower** level are **more closely related**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-classification-of-living-organisms--01-seven-levels.webp" width="900" height="700" alt="Seven stacked boxes that get narrower going down: kingdom, phylum, class, order, family, genus and species. Beside them the memory sentence King Philip Came Over For Good Soup gives the first word for each level. An arrow points down and a note says groups get smaller and members share more features going down." loading="lazy">
+  <figcaption>The seven Linnaean levels, from kingdom down to species, with the memory sentence.</figcaption>
+</figure>
+
 ## Binomial names
 
 - Two parts: **genus** then **species** (for example *Homo sapiens*).

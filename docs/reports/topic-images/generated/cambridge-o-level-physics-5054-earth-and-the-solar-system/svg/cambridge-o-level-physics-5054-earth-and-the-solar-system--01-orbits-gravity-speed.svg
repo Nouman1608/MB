@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 782" width="900" height="782" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="782" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Why planets orbit the Sun</text>
+
+<circle cx="270" cy="340" r="100" fill="none" stroke="#9c8f6e" stroke-width="2.5" stroke-dasharray="3 7"/>
+<circle cx="270" cy="340" r="190" fill="none" stroke="#9c8f6e" stroke-width="2.5" stroke-dasharray="3 7"/>
+<circle cx="270" cy="340" r="34" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="270" y="346" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Sun</text>
+<circle cx="270" cy="240" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="270" cy="150" r="12" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="270" y1="254" x2="270" y2="300" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<line x1="270" y1="164" x2="270" y2="188" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<line x1="286" y1="240" x2="366" y2="240" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<line x1="286" y1="150" x2="328" y2="150" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<text x="284" y="278" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">gravity</text>
+<text x="284" y="188" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">gravity</text>
+<text x="374" y="246" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start" font-style="italic">v</text>
+<text x="336" y="156" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start" font-style="italic">v</text>
+<rect x="520" y="130" width="340" height="365" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="542" y="168" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Why a planet orbits</text>
+<text x="542" y="193" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The Sun’s gravitational attraction</text>
+<text x="542" y="218" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">acts towards the Sun.</text>
+<text x="542" y="243" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start"></text>
+<text x="542" y="268" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">It acts at right angles to the</text>
+<text x="542" y="293" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">motion, so it changes the</text>
+<text x="542" y="318" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">direction, not the speed.</text>
+<text x="542" y="343" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start"></text>
+<text x="542" y="368" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Further from the Sun:</text>
+<text x="542" y="393" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">• the Sun’s field is weaker</text>
+<text x="542" y="418" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">• orbital speed is lower</text>
+<text x="542" y="443" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">• the path is longer, so the</text>
+<text x="542" y="468" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">  period is much longer</text>
+<rect x="60" y="590" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="626" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Eight planets, in order from the Sun</text><text x="80" y="656" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Mercury, Venus, Earth, Mars  |  asteroid belt (between Mars and Jupiter)</text><text x="80" y="686" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">then Jupiter, Saturn, Uranus, Neptune</text><text x="80" y="716" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Orbits and arrow lengths are schematic, not to scale.</text>
+</svg>

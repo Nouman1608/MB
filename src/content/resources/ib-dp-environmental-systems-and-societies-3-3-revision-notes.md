@@ -79,6 +79,11 @@ These notes condense ESS subtopic 3.3, Conservation and regeneration. Read the [
 - Example: grey wolves reintroduced to Yellowstone in 1995; links to elk behaviour and riverside vegetation recovery are still debated.
 - Evaluate with: aim, evidence, time scale, costs and conflicts, choice of baseline, judgement.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-3-3--01-reserve-design.webp" width="900" height="660" alt="Left: a circular reserve with a lighter outer ring labelled edge and a darker inner circle labelled core. The radius and edge depth are marked, and the formula core area equals pi times radius minus edge depth, all squared. A circle has the shortest boundary and the largest core for equal area. Right: reserves act as habitat islands, so they should be large, close together and joined by corridors." loading="lazy">
+  <figcaption>A compact shape keeps more core habitat, and reserves work best when large, close together and joined by corridors.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

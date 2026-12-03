@@ -63,6 +63,11 @@ Different readers need different documents. Always ask: **who reads it, and what
 | What does this system cost and offer? | Marketing |
 | How do I restore the system from a backup? | Technical |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-documentation--01-which-document.webp" width="900" height="696" alt="Five questions matched to four documents. What did the client ask for: requirements and design documentation. What does the customer table look like, and how do I restore the system from a backup: technical documentation. How do I change my password: user documentation. What does this system cost and offer: marketing documentation. Each document lists its reader." loading="lazy">
+  <figcaption>Each question is answered by the document written for that reader: requirements and design, technical, user or marketing.</figcaption>
+</figure>
+
 ## Worked example
 
 A hospital installs a new appointments system.

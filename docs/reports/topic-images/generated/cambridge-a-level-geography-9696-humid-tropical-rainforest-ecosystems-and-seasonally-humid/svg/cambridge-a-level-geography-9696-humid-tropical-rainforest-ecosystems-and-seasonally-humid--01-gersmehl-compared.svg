@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 556" width="900" height="556" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="556" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Gersmehl diagrams compared</text>
+
+<rect x="30" y="100" width="410" height="400" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="235" y="138" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Rainforest</text>
+<line x1="283.1" y1="283.6" x2="337.4" y2="344.2" stroke="#2e6b62" stroke-width="7" marker-end="url(#ahT)"/>
+<line x1="339.0" y1="375.0" x2="148.3" y2="375.0" stroke="#2e6b62" stroke-width="7" marker-end="url(#ahT)"/>
+<line x1="123.7" y1="354.2" x2="176.7" y2="295.0" stroke="#2e6b62" stroke-width="7" marker-end="url(#ahT)"/>
+<circle cx="235" cy="230" r="66" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="365" cy="375" r="20" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="105" cy="375" r="22" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="157" y="236" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">Biomass</text>
+<text x="365" y="419" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Litter</text>
+<text x="105" y="421" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Soil</text>
+<text x="235" y="462" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Large, fast flows</text>
+<text x="235" y="486" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Mycorrhizae speed uptake</text>
+<rect x="460" y="100" width="410" height="400" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="665" y="138" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">Savanna</text>
+<line x1="695.7" y1="264.3" x2="772.5" y2="349.9" stroke="#8a6d0d" stroke-width="3" marker-end="url(#ahO)"/>
+<line x1="769.0" y1="375.0" x2="586.7" y2="375.0" stroke="#8a6d0d" stroke-width="3" marker-end="url(#ahO)"/>
+<line x1="564.4" y1="342.2" x2="629.2" y2="270.0" stroke="#8a6d0d" stroke-width="3" marker-end="url(#ahO)"/>
+<circle cx="665" cy="230" r="40" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="795" cy="375" r="20" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="535" cy="375" r="38" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="613" y="236" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">Biomass</text>
+<text x="795" y="419" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Litter</text>
+<text x="535" y="437" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Soil</text>
+<text x="665" y="462" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Smaller, seasonal flows</text>
+<text x="665" y="486" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Fire returns nutrients as ash; some nitrogen lost</text>
+<text x="450" y="534" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Circle size shows the size of the store and arrow width the size of the flow: relative sizes only, not to scale.</text>
+</svg>

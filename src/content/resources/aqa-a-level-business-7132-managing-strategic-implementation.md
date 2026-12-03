@@ -117,6 +117,11 @@ The structure sets out who is responsible for what, who reports to whom and how 
 3. **Total float = LFT − duration − EST.**
 4. **Critical path:** the activities with zero float, forming a path from start to finish.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-managing-strategic-implementation--01-network-analysis-steps.webp" width="900" height="733" alt="Four steps of network analysis: forward pass to find earliest start and finish times; backward pass to find latest finish times; total float equals latest finish time minus duration minus earliest start time; the critical path is the zero-float activities, the longest path." loading="lazy">
+  <figcaption>Network analysis: forward pass, backward pass, total float and the critical path.</figcaption>
+</figure>
+
 ### Worked example: opening a new store
 
 Nine activities (durations in weeks):

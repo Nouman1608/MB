@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" width="900" height="690" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="690" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Indicators and the pH scale</text>
+
+<text x="450" y="128" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Universal indicator colours and pH</text>
+<rect x="60" y="150" width="52" height="64" rx="0" fill="#d9453a" stroke="#1e2a44" stroke-width="2"/>
+<text x="86" y="191" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">0</text>
+<rect x="112" y="150" width="52" height="64" rx="0" fill="#d9453a" stroke="#1e2a44" stroke-width="2"/>
+<text x="138" y="191" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="164" y="150" width="52" height="64" rx="0" fill="#d9453a" stroke="#1e2a44" stroke-width="2"/>
+<text x="190" y="191" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="216" y="150" width="52" height="64" rx="0" fill="#e8923a" stroke="#1e2a44" stroke-width="2"/>
+<text x="242" y="191" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<rect x="268" y="150" width="52" height="64" rx="0" fill="#e8923a" stroke="#1e2a44" stroke-width="2"/>
+<text x="294" y="191" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<rect x="320" y="150" width="52" height="64" rx="0" fill="#f2d84a" stroke="#1e2a44" stroke-width="2"/>
+<text x="346" y="191" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<rect x="372" y="150" width="52" height="64" rx="0" fill="#f2d84a" stroke="#1e2a44" stroke-width="2"/>
+<text x="398" y="191" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">6</text>
+<rect x="424" y="150" width="52" height="64" rx="0" fill="#6fae5b" stroke="#1e2a44" stroke-width="2"/>
+<text x="450" y="191" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+<rect x="476" y="150" width="52" height="64" rx="0" fill="#4f86d4" stroke="#1e2a44" stroke-width="2"/>
+<text x="502" y="191" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
+<rect x="528" y="150" width="52" height="64" rx="0" fill="#4f86d4" stroke="#1e2a44" stroke-width="2"/>
+<text x="554" y="191" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">9</text>
+<rect x="580" y="150" width="52" height="64" rx="0" fill="#4f86d4" stroke="#1e2a44" stroke-width="2"/>
+<text x="606" y="191" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">10</text>
+<rect x="632" y="150" width="52" height="64" rx="0" fill="#7b4fa8" stroke="#1e2a44" stroke-width="2"/>
+<text x="658" y="191" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">11</text>
+<rect x="684" y="150" width="52" height="64" rx="0" fill="#7b4fa8" stroke="#1e2a44" stroke-width="2"/>
+<text x="710" y="191" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">12</text>
+<rect x="736" y="150" width="52" height="64" rx="0" fill="#7b4fa8" stroke="#1e2a44" stroke-width="2"/>
+<text x="762" y="191" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">13</text>
+<rect x="788" y="150" width="52" height="64" rx="0" fill="#7b4fa8" stroke="#1e2a44" stroke-width="2"/>
+<text x="814" y="191" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">14</text>
+<path d="M63,224 L63,234 L213,234 L213,224" fill="none" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="138" y="258" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">red</text>
+<text x="138" y="280" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">strongly acidic</text>
+<path d="M219,224 L219,234 L421,234 L421,224" fill="none" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="320" y="258" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">orange / yellow</text>
+<text x="320" y="280" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">weakly acidic</text>
+<path d="M427,224 L427,234 L473,234 L473,224" fill="none" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="450" y="258" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">green</text>
+<text x="450" y="280" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">neutral</text>
+<path d="M479,224 L479,234 L629,234 L629,224" fill="none" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="554" y="258" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">blue</text>
+<text x="554" y="280" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">weakly alkaline</text>
+<path d="M635,224 L635,234 L837,234 L837,224" fill="none" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="736" y="258" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">purple</text>
+<text x="736" y="280" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">strongly alkaline</text>
+<text x="450" y="330" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Lower pH: higher H<tspan xml:space="preserve" dy="-0.379em" font-size="78%">+</tspan><tspan xml:space="preserve" dy="0.296em"> concentration. pH above 7: higher OH</tspan><tspan xml:space="preserve" dy="-0.379em" font-size="78%">−</tspan><tspan xml:space="preserve" dy="0.296em"> concentration.</tspan></text>
+<rect x="40" y="360" width="820" height="40" rx="10" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="450" y="386.65" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Other indicators</text>
+<text x="60" y="428" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">Indicator</text>
+<text x="340" y="428" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">In acid</text>
+<text x="600" y="428" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">In alkali</text>
+<rect x="40" y="440" width="820" height="48" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="472" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Litmus</text>
+<rect x="340" y="452" width="24" height="24" rx="4" fill="#d9453a" stroke="#1e2a44" stroke-width="2"/>
+<text x="374" y="471" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">red</text>
+<rect x="600" y="452" width="24" height="24" rx="4" fill="#4f86d4" stroke="#1e2a44" stroke-width="2"/>
+<text x="634" y="471" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">blue</text>
+<rect x="40" y="494" width="820" height="48" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="526" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Thymolphthalein</text>
+<rect x="340" y="506" width="24" height="24" rx="4" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="374" y="525" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">colourless</text>
+<rect x="600" y="506" width="24" height="24" rx="4" fill="#4f86d4" stroke="#1e2a44" stroke-width="2"/>
+<text x="634" y="525" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">blue</text>
+<rect x="40" y="548" width="820" height="48" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="580" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Methyl orange</text>
+<rect x="340" y="560" width="24" height="24" rx="4" fill="#d9453a" stroke="#1e2a44" stroke-width="2"/>
+<text x="374" y="579" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">red</text>
+<rect x="600" y="560" width="24" height="24" rx="4" fill="#f2d84a" stroke="#1e2a44" stroke-width="2"/>
+<text x="634" y="579" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">yellow</text>
+<text x="450" y="636" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Neutralisation: H<tspan xml:space="preserve" dy="-0.379em" font-size="78%">+</tspan><tspan xml:space="preserve" dy="0.296em">(aq) + OH</tspan><tspan xml:space="preserve" dy="-0.379em" font-size="78%">−</tspan><tspan xml:space="preserve" dy="0.296em">(aq) → H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O(l)</tspan></text>
+<text x="450" y="662" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Universal indicator gives a pH value; the others only show acid or alkali.</text>
+</svg>

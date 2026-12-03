@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 647" width="900" height="647" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="647" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The bell-jar model of the thorax</text>
+
+<path d="M190,120 L190,150 L110,170 L110,330 L310,330 L310,170 L230,150 L230,120" fill="#eef5f4" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="210" y1="90" x2="210" y2="200" stroke="#1e2a44" stroke-width="5" stroke-linecap="round"/>
+<line x1="210" y1="200" x2="160" y2="240" stroke="#1e2a44" stroke-width="5" stroke-linecap="round"/>
+<line x1="210" y1="200" x2="260" y2="240" stroke="#1e2a44" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="160" cy="270" rx="30" ry="38" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<ellipse cx="260" cy="270" rx="30" ry="38" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<line x1="100" y1="330" x2="320" y2="330" stroke="#b5602e" stroke-width="8" stroke-linecap="round"/>
+<line x1="210" y1="336" x2="210" y2="366" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="210" y1="366" x2="210" y2="400" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text x="230" y="392" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">pulled down</text>
+<text x="210" y="436" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle" font-style="italic">Schematic drawing, not to scale</text>
+<rect x="440" y="198" width="420" height="56" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="456" y="232" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Bell jar</text>
+<text x="650" y="232" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">= thorax</text>
+<line x1="438" y1="226" x2="318" y2="230" stroke="#4a5568" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="440" y="122" width="420" height="56" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="456" y="156" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Y-shaped tube</text>
+<text x="650" y="156" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">= trachea and bronchi</text>
+<line x1="438" y1="150" x2="221" y2="135" stroke="#4a5568" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="440" y="272" width="420" height="56" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="456" y="306" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Two balloons</text>
+<text x="650" y="306" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">= lungs</text>
+<line x1="438" y1="300" x2="298" y2="280" stroke="#4a5568" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="440" y="348" width="420" height="56" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="456" y="382" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Rubber sheet</text>
+<text x="650" y="382" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">= diaphragm</text>
+<line x1="438" y1="376" x2="328" y2="330" stroke="#4a5568" stroke-width="2" marker-end="url(#ah)"/>
+<text x="440" y="440" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Sheet pulled down: volume up, pressure down,</text>
+<text x="440" y="460" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">air flows in, balloons inflate</text>
+<rect x="40" y="485" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="521" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The model shows inhalation: pulling the sheet down increases the volume in the jar.</text><text x="60" y="551" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Limit 1: the jar is rigid, so it cannot show the ribcage moving up and out.</text><text x="60" y="581" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Limit 2: the sheet is pulled by hand; the real diaphragm flattens by muscle contraction.</text>
+</svg>

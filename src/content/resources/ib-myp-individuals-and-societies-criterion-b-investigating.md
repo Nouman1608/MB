@@ -41,6 +41,11 @@ The objective is "Investigating". Students develop systematic research skills an
 
 Criterion B has a maximum of 8, in bands 1-2, 3-4, 5-6 and 7-8.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-b-investigating--01-four-strands.webp" width="900" height="622" alt="Four connected boxes for the Criterion B strands: i formulate a research question and justify its relevance, ii formulate and follow an action plan, iii use research methods to collect and record information, iv evaluate the process and results. A dashed arrow from the methods box back to the action plan shows that plans can be revised depending on findings." loading="lazy">
+  <figcaption>The four strands of Criterion B run from question to evaluation; plans can be revised.</figcaption>
+</figure>
+
 ## How the Year 5 bands change
 
 | Band | i Question | ii Action plan | iii Methods and information | iv Evaluation |
@@ -85,6 +90,11 @@ The strong version names a place, a time period and three aspects. It is focused
 
 **Justifying relevance.** Give reasons, supported by evidence. For the top band the evidence should be appropriate, for example: "Tourism is the largest employer in the region according to the regional statistics office. Newspaper reports suggest that residents are concerned about housing costs. The question links to the unit on the impacts and management of tourism." Describe why the question matters, to whom, and what the evidence shows.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-b-investigating--02-sharpening-a-question.webp" width="900" height="851" alt="Four research questions about tourism in the fictional town of Seabridge, getting narrower from too broad, to not focused, to better, to stronger. The strongest names a place, a time period (since 2010) and three aspects: jobs, housing costs and crowding." loading="lazy">
+  <figcaption>A strong question names a place, a time period and the aspects to investigate.</figcaption>
+</figure>
+
 ## Strand ii: an action plan you follow
 
 A comprehensive action plan covers **what, how, where, when and why**.
@@ -101,6 +111,11 @@ A comprehensive action plan covers **what, how, where, when and why**.
 
 **Following the plan.** The guide says plans can be revised depending on findings. Keep a log: what you did, what changed and why. If only 25 of 40 questionnaires were returned, say so and explain what you did next.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-b-investigating--03-seabridge-action-plan.webp" width="900" height="608" alt="An action plan for the Seabridge investigation. Four sub-questions on visitor numbers, jobs, housing costs and crowding lead to a five-week timeline: write questions and request interviews, gather secondary data, questionnaires and observation, analyse, write up." loading="lazy">
+  <figcaption>Sub-questions shape the methods and a week-by-week timeline.</figcaption>
+</figure>
+
 ## Strand iii: collecting and recording information
 
 Use methods that match the sub-questions, and **vary** them so that findings can be compared.
@@ -116,6 +131,11 @@ Use methods that match the sub-questions, and **vary** them so that findings can
 **Recording.** Keep a log of each source: who, what, when, where and why you used it. Take notes in a table with columns such as source, key information, origin and purpose, and link to a sub-question. Record quotations exactly and mark page numbers or URLs. Collect only information that helps answer the question; irrelevant material should not be recorded.
 
 **Questionnaire tip.** Write neutral questions: "How has the number of visitors affected your daily life?" is better than "Don't you think too many visitors cause problems?". Use some closed questions that can be counted and some open ones that gather reasons.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-b-investigating--04-methods-and-limits.webp" width="900" height="844" alt="A table of five research methods, what each is good for and what to watch out for, followed by a neutral questionnaire question next to a leading question to avoid." loading="lazy">
+  <figcaption>Each method suits a different kind of evidence and has its own risks.</figcaption>
+</figure>
 
 ## Strand iv: evaluating the process and results
 

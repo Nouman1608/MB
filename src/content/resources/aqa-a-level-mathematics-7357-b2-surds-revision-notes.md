@@ -65,6 +65,11 @@ There is no rule for √(a + b) or √a + √b.
 
 *Reminder.* 5/(2√3 − √2) = 5(2√3 + √2)/(12 − 2) = (2√3 + √2)/2.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b2-surds--02-two-surd-denominator.webp" width="900" height="657" alt="Working that multiplies top and bottom of (root 6 + root 2)/(root 6 − root 2) by the conjugate to get 2 + root 3." loading="lazy">
+  <figcaption>Multiplying by the conjugate gives a numerator of 8 + 4√3 over a denominator of 4, so the result is 2 + √3.</figcaption>
+</figure>
+
 ## Method: solving an equation with surd coefficients
 
 1. Collect the x terms on one side and everything else on the other.
@@ -82,9 +87,19 @@ To find √(m + n√c), set it equal to x + y√c, square, and solve x² + cy² 
 
 *Reminder.* (3 + √2)² = 11 + 6√2, so √(11 + 6√2) = 3 + √2.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b2-surds--03-equate-parts.webp" width="900" height="657" alt="Flow showing (a + b root 3) squared expanded, rational and surd parts equated, giving a = 5 and b = −1." loading="lazy">
+  <figcaption>Equating rational and surd parts gives a = 5 and b = −1, so √(28 − 10√3) = 5 − √3.</figcaption>
+</figure>
+
 ## Comparing
 
 Move coefficients inside: 5√2 = √50 and 4√3 = √48, so 5√2 is larger. For sums, square both (if both are positive): (√3 + √5)² = 8 + 2√15 and (√2 + √6)² = 8 + 2√12, so √3 + √5 is larger.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b2-surds--01-compare-surds.webp" width="900" height="662" alt="Number line showing 3 root 5 written as root 45 and 4 root 3 written as root 48, so 4 root 3 is larger." loading="lazy">
+  <figcaption>Moving coefficients inside the root turns 3√5 and 4√3 into √45 and √48, so 4√3 is larger.</figcaption>
+</figure>
 
 ## Exam traps
 

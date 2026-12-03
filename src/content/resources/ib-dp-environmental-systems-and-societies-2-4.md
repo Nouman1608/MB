@@ -98,6 +98,11 @@ evaporation and so reduce the water actually available to plants.
 Adaptation answers earn marks only when the feature is linked to the factor: "needle leaves have a
 small surface area, so they lose less water when the soil is frozen".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-2-4--01-biome-factor-adaptation.webp" width="900" height="740" alt="A three-column table for seven land biomes. Tropical rainforest: light at ground level and poor soils; emergents, drip tips, buttress roots and epiphytes. Hot desert: water; deep or wide roots, succulence, small or spiny leaves and nocturnal animals. Tundra: cold, short season and permafrost; low cushion plants, shallow roots, thick fur and migration. Boreal forest: cold and acidic soils; needles, evergreen and conical shape. Temperate deciduous forest: winter cold; leaf fall and hibernation. Tropical grassland: drought and fire; deep roots, thick bark and migration following rain. Temperate grassland: summer drought; deep dense roots and growth from the base." loading="lazy">
+  <figcaption>Each biome has a main limiting factor, and its typical adaptations are linked to that factor.</figcaption>
+</figure>
+
 ## Productivity and biodiversity across biomes
 
 NPP is highest where light, warmth and water are all plentiful for most of the year (tropical

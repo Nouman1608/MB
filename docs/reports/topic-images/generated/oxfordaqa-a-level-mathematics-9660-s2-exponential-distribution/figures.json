@@ -1,0 +1,38 @@
+[
+ {
+  "file": "oxfordaqa-a-level-mathematics-9660-s2-exponential-distribution--01-poisson-link.webp",
+  "width": 900,
+  "height": 562,
+  "after": "## 1. When the model applies",
+  "alt": "A timeline of events from a Poisson process. The number of events in an interval of length t is Poisson with mean lambda t, and the gap between consecutive events is exponential with parameter lambda.",
+  "caption": "Counts in an interval are Poisson(λt); the gap between consecutive events is Exp(λ).",
+  "bytes": 88782
+ },
+ {
+  "file": "oxfordaqa-a-level-mathematics-9660-s2-exponential-distribution--02-pdf-area.webp",
+  "width": 900,
+  "height": 632,
+  "after": "### Worked example 1",
+  "alt": "Graph of the exponential pdf f of x equals 0.25 e to the minus 0.25x with the area between x equals 2 and x equals 6 shaded. That area is the probability P of 2 less than X less than 6, which is 0.383.",
+  "caption": "Worked example 1: for X ~ Exp(0.25), the shaded area P(2 < X < 6) = 0.383.",
+  "bytes": 58052
+ },
+ {
+  "file": "oxfordaqa-a-level-mathematics-9660-s2-exponential-distribution--03-median-quartiles.webp",
+  "width": 900,
+  "height": 632,
+  "after": "### Worked example 2",
+  "alt": "Graph of the exponential pdf with rate 0.4 split into four bands of 25 percent each by the lower quartile 0.719, the median 1.73 and the upper quartile 3.47 kilometres. The mean 2.5 kilometres lies to the right of the median.",
+  "caption": "Worked example 2: Exp(0.4) has q₁ = 0.719, median 1.73, mean 2.5 and q₃ = 3.47 km.",
+  "bytes": 73662
+ },
+ {
+  "file": "oxfordaqa-a-level-mathematics-9660-s2-exponential-distribution--04-no-memory.webp",
+  "width": 900,
+  "height": 632,
+  "after": "### Worked example 4: given that",
+  "alt": "Survivor function P of X greater than x equals e to the minus 0.1x. The conditional probability P of X greater than 8 given X greater than 3 is e to the minus 0.8 divided by e to the minus 0.3, which is e to the minus 0.5, 0.607, equal to P of X greater than 5.",
+  "caption": "Worked example 4: P(X > 8 | X > 3) = e^(−0.5) = P(X > 5); time already waited does not matter.",
+  "bytes": 82938
+ }
+]

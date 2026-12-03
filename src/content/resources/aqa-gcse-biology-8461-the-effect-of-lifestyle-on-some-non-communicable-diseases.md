@@ -64,6 +64,11 @@ Risk factors come in two kinds:
 
 **6. Carcinogens, including ionising radiation, and cancer.** Carcinogens damage the DNA in cells, which can make cells divide uncontrollably and form tumours.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-the-effect-of-lifestyle-on-some-non-communicable-diseases--01-six-named-effects.webp" width="900" height="642" alt="A table of six lifestyle factors, the disease or effect each causes and how. Diet, smoking and exercise affect cardiovascular disease. Obesity leads to type 2 diabetes because body cells stop responding properly to insulin. Alcohol affects liver and brain function. Smoking causes lung disease and lung cancer through tar. Smoking and alcohol in pregnancy harm unborn babies. Carcinogens, including ionising radiation, cause cancer by damaging DNA." loading="lazy">
+  <figcaption>Six named effects of lifestyle factors on non-communicable diseases.</figcaption>
+</figure>
+
 ## From correlation to causal mechanism
 
 Data showing that a factor and a disease rise together is a **correlation**. Scientists accept that the factor **causes** the disease when they also have:

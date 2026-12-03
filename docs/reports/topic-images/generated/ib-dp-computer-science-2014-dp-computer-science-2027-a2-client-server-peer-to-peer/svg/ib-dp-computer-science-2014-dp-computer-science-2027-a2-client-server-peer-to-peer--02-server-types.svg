@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 627" width="900" height="627" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="627" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">HL: the function of servers</text>
+
+<text x="450" y="100" font-size="18" font-weight="700" fill="#4a5568" text-anchor="middle">Each type of server provides one kind of service</text>
+<rect x="30" y="125" width="270" height="92" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="46" y="161" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Web server</text>
+<text x="46" y="187" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">sends web pages to browsers</text>
+<rect x="318" y="125" width="270" height="92" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="334" y="161" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="start">File server</text>
+<text x="334" y="187" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">stores shared files, controls</text>
+<text x="334" y="205" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">access</text>
+<rect x="606" y="125" width="270" height="92" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="622" y="161" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Database server</text>
+<text x="622" y="187" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">stores data, processes queries</text>
+<rect x="30" y="233" width="270" height="92" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="46" y="269" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="start">Email server</text>
+<text x="46" y="295" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">receives, stores, forwards</text>
+<text x="46" y="313" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">email</text>
+<rect x="318" y="233" width="270" height="92" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="334" y="269" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">DNS server</text>
+<text x="334" y="295" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">domain name to IP address</text>
+<rect x="606" y="233" width="270" height="92" rx="12" fill="#f6e4dc" stroke="#b5602e" stroke-width="3"/>
+<text x="622" y="269" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">DHCP server</text>
+<text x="622" y="295" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">gives joining devices an IP</text>
+<text x="622" y="313" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">address</text>
+<rect x="30" y="341" width="270" height="92" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="46" y="377" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Print server</text>
+<text x="46" y="403" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">queues print jobs for printers</text>
+<rect x="318" y="341" width="270" height="92" rx="12" fill="#f6e4dc" stroke="#b5602e" stroke-width="3"/>
+<text x="334" y="377" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Proxy server</text>
+<text x="334" y="403" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">filters content, caches pages</text>
+<rect x="606" y="341" width="270" height="92" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="622" y="377" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Application server</text>
+<text x="622" y="403" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">runs application logic for</text>
+<text x="622" y="421" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">many clients</text>
+<rect x="60" y="465" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="501" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Three ideas link all server types: centralisation, concurrency and availability.</text><text x="80" y="531" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A server needs enough processing power, memory and bandwidth for many clients at once.</text><text x="80" y="561" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">If a server fails the service stops, so important services use backups or load balancing.</text>
+</svg>

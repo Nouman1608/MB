@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="600" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Velocity–time graph from (0, 12) to (8, −4)</text>
+
+<path d="M130.0,340.0L130.0,124.0L610.0,340.0Z" fill="#dce9e7" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M610.0,340.0L770.0,412.0L770.0,340.0Z" fill="#f2e7b8" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="110" y1="340" x2="860" y2="340" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="130" y1="457" x2="130" y2="88" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="860" y="328" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">t</text>
+<text x="146" y="98" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">v</text>
+<line x1="130" y1="124" x2="770" y2="412" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<circle cx="130" cy="124" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="610" cy="340" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="770" cy="412" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="146" y="118" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">(0, 12)</text>
+<text x="624" y="326" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">(6, 0)</text>
+<text x="788" y="418" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">(8, −4)</text>
+<text x="234" y="275.2" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">area ½ × 6 × 12 = 36</text>
+<text x="722" y="444" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">area ½ × 2 × 4 = 4</text>
+<text x="60" y="500" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">Gradient: (−4 − 12) ÷ 8 = −2, so the acceleration is −2 m s<tspan dy="-0.42em" font-size="0.78em">−2</tspan><tspan dy="0.42em">&#8203;</tspan>. At rest at t = 6.</text>
+<text x="60" y="534" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">Displacement: 36 − 4 = 32 m (area below the axis is subtracted).</text>
+<text x="60" y="568" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Distance travelled: 36 + 4 = 40 m (area below the axis is added).</text>
+</svg>

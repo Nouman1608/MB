@@ -72,6 +72,11 @@ Competition can attract or repel. Some businesses gain from being near rivals: c
 
 Location costs include rent or purchase price, business rates, utilities, transport of goods in and out, and wages. Costs tend to be highest where demand is highest, so a busy high street usually costs more than an industrial estate. The real question is whether the extra sales a site brings are bigger than its extra costs.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-business-location--01-five-factors.webp" width="900" height="752" alt="Five factor boxes: proximity to the market, availability of raw materials, labour, competition and costs, each with the kind of business it pulls hardest on. Three rules of thumb: customers come to the business so the market dominates; inputs heavier than the product so raw materials dominate; sold online and posted so costs and labour dominate." loading="lazy">
+  <figcaption>The five location factors in the specification, who feels each most, and three rules of thumb that are only a starting point.</figcaption>
+</figure>
+
 ## How the factors pull against each other
 
 The factors rarely point to the same site. The most common conflicts are:

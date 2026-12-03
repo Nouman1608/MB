@@ -32,6 +32,11 @@ Condensed notes for **3.1.7 Water**, AQA AS and A-level Biology (7401/7402), fir
 - δ+ hydrogen of one molecule attracts δ− oxygen of another: a **hydrogen bond**.
 - Each hydrogen bond is **weak**, but there are **many**, constantly breaking and re-forming.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-water--01-water-hydrogen-bonds.webp" width="900" height="719" alt="Two water molecules, each with an oxygen carrying a slight negative charge and two hydrogens carrying slight positive charges. A dashed hydrogen bond joins a hydrogen of one molecule to the oxygen of the other; each hydrogen bond is weak but there are many, constantly breaking and re-forming. A table lists the five properties with cause and importance: metabolite, solvent, relatively high heat capacity, relatively large latent heat of vaporisation and strong cohesion." loading="lazy">
+  <figcaption>Polar water molecules form many weak hydrogen bonds, which explains its five properties.</figcaption>
+</figure>
+
 ## The five specification properties
 
 | Property | Cause | Biological importance |

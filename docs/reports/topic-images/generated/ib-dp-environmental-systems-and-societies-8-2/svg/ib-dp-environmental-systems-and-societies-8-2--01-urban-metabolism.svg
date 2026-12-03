@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="540" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Urban metabolism</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">A city treated like an organism</text>
+<rect x="20" y="110" width="860" height="400" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="130" y="142" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Inputs</text>
+<text x="770" y="142" font-size="21" font-weight="700" fill="#b5602e" text-anchor="middle">Outputs</text>
+<rect x="310" y="175" width="280" height="250" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="261.1" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">The city</text><text x="450" y="293.1" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">takes in resources,</text><text x="450" y="325.1" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">transforms them</text><text x="450" y="357.1" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">and releases wastes</text>
+<rect x="40" y="170" width="180" height="50" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="130" y="202" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Water</text>
+<line x1="222" y1="195" x2="308" y2="195" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="40" y="232" width="180" height="50" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="130" y="264" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Food</text>
+<line x1="222" y1="257" x2="308" y2="257" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="40" y="294" width="180" height="50" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="130" y="326" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Energy</text>
+<line x1="222" y1="319" x2="308" y2="319" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="40" y="356" width="180" height="50" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="130" y="388" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Materials</text>
+<line x1="222" y1="381" x2="308" y2="381" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="680" y="170" width="180" height="50" rx="12" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/><text x="770" y="202" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Wastewater</text>
+<line x1="592" y1="195" x2="678" y2="195" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<rect x="680" y="232" width="180" height="50" rx="12" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/><text x="770" y="264" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Waste heat</text>
+<line x1="592" y1="257" x2="678" y2="257" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<rect x="680" y="294" width="180" height="50" rx="12" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/><text x="770" y="326" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Leaks</text>
+<line x1="592" y1="319" x2="678" y2="319" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<rect x="680" y="356" width="180" height="50" rx="12" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/><text x="770" y="388" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Other wastes</text>
+<line x1="592" y1="381" x2="678" y2="381" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="450" y="462" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Quantify each flow to find the losses.</text>
+<text x="450" y="488" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Leaks, wastewater and waste heat can be reduced or reused by planning.</text>
+</svg>

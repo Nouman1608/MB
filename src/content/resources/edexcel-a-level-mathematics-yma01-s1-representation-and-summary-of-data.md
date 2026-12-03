@@ -104,6 +104,11 @@ Sxx = Σx² − (Σx)²/n        variance = Sxx/n = Σx²/n − x̄²        sd 
 
 The two forms are the same calculation. Keep at least four significant figures for x̄ before squaring it; rounding x̄ first is the commonest source of a wrong variance.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-s1-representation-and-summary-of-data--01-combined-groups.webp" width="900" height="750" alt="Group 1 (n = 10, mean 12, sd 3) and group 2 (n = 15, mean 14, sd 2) are first turned back into sums: Σx = 120 and 210, Σx² = 1530 and 3000. Adding gives n = 25, Σx = 330 and Σx² = 4530, so the mean is 13.2, the variance is 6.96 and the standard deviation is 2.64." loading="lazy">
+  <figcaption>Combining two groups: rebuild Σx and Σx² for each, add them, then find the combined mean 13.2, variance 6.96 and sd 2.64.</figcaption>
+</figure>
+
 ## Coding
 
 If y = (x − a)/b, then

@@ -56,6 +56,11 @@ In the early twentieth century, Hans Geiger and Ernest Marsden, working with Ern
 
 **Why the foil must be thin.** In thin foil, each alpha particle meets only a few layers of atoms, so a large deflection can be traced to a single close encounter with one nucleus.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-atomic-structure--01-alpha-scattering.webp" width="900" height="620" alt="Alpha particles from a source are fired at a thin metal foil. Most pass straight through, some are deflected slightly, and very few bounce back off a tiny nucleus. These show the atom is mostly empty space, the positive charge is concentrated in a small region, and the tiny nucleus holds the positive charge and nearly all the mass." loading="lazy">
+  <figcaption>Each observation in the alpha scattering experiment leads to one conclusion about the atom.</figcaption>
+</figure>
+
 ## Particles in the atom (statements c and d)
 
 | Particle | Where | Relative mass | Relative charge |

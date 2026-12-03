@@ -91,6 +91,11 @@ system at work.
 4. Effectors respond: sweat glands, skin blood vessels, or muscles.
 5. The temperature returns towards normal.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-temperature-control--01-detecting-and-controlling.webp" width="900" height="624" alt="Receptors in the brain and skin send information to the thermoregulatory centre in the brain, which coordinates the effectors: sweat glands, muscle in skin blood vessel walls and skeletal muscles." loading="lazy">
+  <figcaption>Receptors, the thermoregulatory centre and the effectors.</figcaption>
+</figure>
+
 ## Hot and cold in one picture
 
 | Question | If too hot | If too cold |
@@ -101,12 +106,22 @@ system at work.
 | What else happens? | More sweat; evaporation cools the body | Muscles may shiver; respiration transfers energy |
 | What must be done about water? | Take in more fluid to replace sweat | Nothing extra |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-temperature-control--03-hot-and-cold-skin.webp" width="900" height="656" alt="Two schematic skin sections: wide skin blood vessels and much energy transferred when too hot, narrow vessels and little energy transferred when too cold." loading="lazy">
+  <figcaption>Skin blood vessels dilate when too hot and constrict when too cold (schematic).</figcaption>
+</figure>
+
 ## Reading data
 
 - A table of core and skin temperature at different room temperatures: the core stays almost the same, the skin
   changes a lot. This shows control of the **core**.
 - A graph of skin temperature falling in cold water: calculate the rate of fall from the change divided by the time.
 - Fluid questions: lost minus replaced gives the shortfall.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-temperature-control--02-core-and-skin.webp" width="900" height="646" alt="Paired bar chart of core and skin temperature at room temperatures of 10, 20 and 35 degrees Celsius: core 36.9, 37.0 and 37.2; skin 24.5, 31.0 and 34.5." loading="lazy">
+  <figcaption>Core and skin temperature at three room temperatures (the lesson’s invented data).</figcaption>
+</figure>
 
 ## Model answers to learn
 

@@ -1,0 +1,38 @@
+[
+ {
+  "file": "edexcel-igcse-biology-4bi1-cloning--01-micropropagation.webp",
+  "width": 900,
+  "height": 642,
+  "after": "## 5.17B Micropropagation (tissue culture)",
+  "alt": "Six-step flow from choosing a parent plant to transferring plantlets to compost.",
+  "caption": "The six stages of micropropagation, from parent plant to full-size plants.",
+  "bytes": 128896
+ },
+ {
+  "file": "edexcel-igcse-biology-4bi1-cloning--02-plantlet-numbers.webp",
+  "width": 900,
+  "height": 666,
+  "after": "## 5.18B Why micropropagation is used commercially",
+  "alt": "Bars for 6, 36, 216, 1296, 7776 and 46 656 shoots after 1 to 6 cycles, with a line at the 10 000 target.",
+  "caption": "Six cycles are needed to pass 10 000 plantlets when each shoot gives 6 new shoots per cycle.",
+  "bytes": 87018
+ },
+ {
+  "file": "edexcel-igcse-biology-4bi1-cloning--03-dolly.webp",
+  "width": 900,
+  "height": 712,
+  "after": "## 5.19B Cloning mammals: Dolly the sheep",
+  "alt": "Flow showing a donor cell nucleus placed in an enucleated egg, fused, grown to an embryo and carried by a surrogate to give Dolly.",
+  "caption": "Nuclear transfer: Dolly is genetically identical to the donor of the nucleus.",
+  "bytes": 111640
+ },
+ {
+  "file": "edexcel-igcse-biology-4bi1-cloning--04-transgenic-clones.webp",
+  "width": 900,
+  "height": 642,
+  "after": "## 5.20B Cloned transgenic animals and human proteins",
+  "alt": "Six-step flow from inserting a human gene into a sheep cell to a herd of cloned animals making the protein in milk.",
+  "caption": "How cloned transgenic animals produce a human protein in their milk.",
+  "bytes": 137020
+ }
+]

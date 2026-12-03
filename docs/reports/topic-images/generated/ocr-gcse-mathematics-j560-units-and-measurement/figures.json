@@ -1,0 +1,11 @@
+[
+ {
+  "file": "ocr-gcse-mathematics-j560-units-and-measurement--01-length-area-volume.webp",
+  "width": 900,
+  "height": 640,
+  "after": "## Converting standard units",
+  "alt": "A grid of conversion factors. Length: 1 m = 100 cm, factor 100; 1 cm = 10 mm, factor 10. Area: 1 m² = 10 000 cm², factor 100 squared; 1 cm² = 100 mm², factor 10 squared. Volume: 1 m³ = 1 000 000 cm³, factor 100 cubed; 1 cm³ = 1000 mm³, factor 10 cubed. The area factor is the length factor squared and the volume factor is the length factor cubed. Going to a smaller unit multiply; to a larger unit divide.",
+  "caption": "The area factor is the length factor squared and the volume factor is the length factor cubed: 1 m² = 10 000 cm², 1 m³ = 1 000 000 cm³.",
+  "bytes": 74368
+ }
+]

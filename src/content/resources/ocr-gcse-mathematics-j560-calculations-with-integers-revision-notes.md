@@ -64,6 +64,11 @@ several factors  →  count the negatives: even → +, odd → −
 
 Settle the sign, then work with the sizes only.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-calculations-with-integers--01-sign-rules.webp" width="900" height="580" alt="Two panels. Adding and subtracting: plus plus a and minus minus a mean move right; plus minus a and minus plus a mean move left. Multiplying and dividing: same signs give a positive, different signs give a negative; with several factors an even number of negatives gives a positive and an odd number a negative." loading="lazy">
+  <figcaption>Rewrite each pair of signs, then move along the number line. For × and ÷, same signs give a positive and different signs a negative.</figcaption>
+</figure>
+
 ## Written methods: the checklist
 
 **Column addition and subtraction.** Line up units under units. In subtraction, exchange from the next column when the top digit is smaller. Across zeros, exchange from the first non-zero digit: in 5 000 − 1 784, the 5 thousands becomes 4 thousands, 9 hundreds, 9 tens and 10 units.

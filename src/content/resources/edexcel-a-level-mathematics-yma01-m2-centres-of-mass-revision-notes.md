@@ -65,6 +65,11 @@ Use symmetry to write down one coordinate without working, and say which axis of
 
 **Example:** a 10 by 6 rectangle with a semicircle of radius 3 attached along one 6 cm side. Areas 60 and 9π/2 = 14.14. The semicircle's centre of mass is 4/π = 1.27 beyond that side. X̄ = (60 × 5 + 14.14 × 11.27)/74.14 = 6.20 from the far side.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-m2-centres-of-mass--01-rectangle-and-semicircle.webp" width="900" height="770" alt="A 10 by 6 rectangle with a semicircle of radius 3 attached along one 6 cm side. The rectangle has area 60 and its centre of mass is 5 from the far side; the semicircle has area 9π/2 = 14.14 and its centre of mass is 11.27 from the far side. The whole lamina has its centre of mass 6.20 from the far side." loading="lazy">
+  <figcaption>A composite lamina: X̄ = (60 × 5 + 14.14 × 11.27) ÷ 74.14 = 6.20 from the far side.</figcaption>
+</figure>
+
 ## Frameworks (wire shapes)
 
 - Each rod or arc has mass proportional to its **length**.

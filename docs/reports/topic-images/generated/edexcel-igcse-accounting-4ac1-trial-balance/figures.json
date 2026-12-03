@@ -1,0 +1,11 @@
+[
+ {
+  "file": "edexcel-igcse-accounting-4ac1-trial-balance--01-columns-and-tests.webp",
+  "width": 900,
+  "height": 680,
+  "after": "## Step 2: placing each balance",
+  "alt": "Trial balance summary. Debit column DEAD: expenses, assets, drawings. Credit column CLIC: liabilities, income, capital. A missing capital figure is found by difference: debits 84,600 less credits other than capital 31,950 gives capital of 52,650. Error tests: a balance equal to the difference was omitted; a balance equal to half the difference is in the wrong column; a difference divisible by 9 suggests transposed digits. Worked check: debits 40,600, credits 41,500, difference 900, fixed by adding wages of 900 to the debits.",
+  "caption": "Which column each balance goes in, finding a missing capital figure, and reading the size of a difference.",
+  "bytes": 111214
+ }
+]

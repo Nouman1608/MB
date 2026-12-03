@@ -84,6 +84,11 @@ Holiday buyers are the largest segment by value, but they spend little each, buy
 
 Applying the tests: the open-water segment is measurable, accessible through clubs and online communities, distinct in its needs, and growing. It is not substantial for a large retailer, but it may be substantial enough for a small specialist.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-4-2--01-segmentation-bases-and-tests.webp" width="900" height="616" alt="Four segmentation bases: demographic (age, gender, income, family size, occupation), geographic (country, region, urban or rural, climate), psychographic (lifestyle, values, personality, interests) and behavioural (usage rate, occasion, benefits sought, loyalty). Five tests for a segment: measurable, substantial, accessible, distinct, and growing or stable. Segment value equals number of buyers times average spend." loading="lazy">
+  <figcaption>Four ways to segment a market and five tests of whether a segment is worth targeting.</figcaption>
+</figure>
+
 ## Targeting: one segment or several?
 
 | Choice | Meaning | Suits |

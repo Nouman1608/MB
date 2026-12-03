@@ -97,6 +97,11 @@ frequency = frequency density × class width
 - Part of a class: frequency ≈ width of the part × frequency density.
 - Finding a missing scale: use a bar whose frequency is known. If a bar of width 10 represents 24, its density is 2.4.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-graphical-representation-of-data--01-histogram-frequency-density.webp" width="900" height="560" alt="A histogram bar of class width 10 and height 2.4 on a frequency density axis, with area 24 representing the frequency, and the rule frequency density = frequency divided by class width." loading="lazy">
+  <figcaption>Higher tier only: frequency density = frequency ÷ class width, so a bar of width 10 that represents a frequency of 24 has height 2.4 and area 24.</figcaption>
+</figure>
+
 ## Higher tier only: cumulative frequency diagrams
 
 - Running totals in a table.

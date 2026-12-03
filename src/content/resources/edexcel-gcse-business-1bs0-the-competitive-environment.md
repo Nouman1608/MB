@@ -52,6 +52,11 @@ A strength or weakness only means something when compared with other businesses 
 
 A competitor can be strong on one factor and weak on another. Low prices often come with a narrower range or less service; high quality often comes with a higher price.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-the-competitive-environment--01-five-factors.webp" width="900" height="452" alt="Table of the five factors for comparing competitors with a question for each: price, quality, location, product range and customer service. Below, a market share example: a café selling 900 of a town's 5,000 coffees a week has 900 divided by 5,000 times 100, which is 18 per cent." loading="lazy">
+  <figcaption>The five competitor factors in the specification, with a market share calculation.</figcaption>
+</figure>
+
 ## Part 2: building a competitor grid
 
 A grid scores each competitor on each factor, so that strengths and weaknesses can be compared at a glance. The scores are judgements, so they should be based on evidence and treated with care.

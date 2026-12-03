@@ -46,6 +46,11 @@ Finite resources + unlimited wants → choice → using a resource one way means
 
 **Worked reminder.** A town council (invented) can spend 5 million cu on one of: a sports centre (chosen), a library, a new bus route, a park. If the council ranked the library second, the opportunity cost is **the library**, not the library, bus route and park together.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-opportunity-cost--01-next-best-alternative.webp" width="900" height="560" alt="Diagram ranking four options. The first-ranked option is the one chosen and the second-ranked option, the next best alternative, is the opportunity cost. The third and fourth options are not counted. Side panels give the goods formula, opportunity cost of one unit of X equals the amount of Y given up divided by the amount of X gained, say the two directions are reciprocals, and say money cost is not opportunity cost." loading="lazy">
+  <figcaption>Only the next best alternative is the opportunity cost.</figcaption>
+</figure>
+
 ## Calculating opportunity cost in goods
 
 Opportunity cost of 1 unit of X = amount of Y given up ÷ amount of X gained.

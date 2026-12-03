@@ -73,6 +73,11 @@ Other measures count if you show the link to productivity or capacity, for examp
 - **Vertical:** the whole line moves right, from full-capacity output Yf1 to Yf2.
 - **Three sections:** the upward-sloping and vertical sections move right; the economy reaches full capacity at a higher output.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-supply-side-policy-as--01-lras-shift.webp" width="900" height="560" alt="AD and AS diagram. A vertical LRAS shifts right from full-capacity output Yf1 to Yf2 and SRAS shifts right from SRAS1 to SRAS2. With AD unchanged, equilibrium moves to higher real output Y2 and a lower price level P2." loading="lazy">
+  <figcaption>A supply-side measure shifts LRAS right (Yf1 to Yf2); with SRAS too, output rises and the price level falls.</figcaption>
+</figure>
+
 ## AD/AS outcomes
 
 | Situation | Real output | Price level | Employment |

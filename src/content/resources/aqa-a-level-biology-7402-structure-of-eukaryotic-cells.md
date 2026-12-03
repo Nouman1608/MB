@@ -84,6 +84,11 @@ Organelles rarely act alone. Three sequences are worth knowing as chains:
 - **Destroying a pathogen:** the cell engulfs the pathogen in a vesicle → lysosomes fuse with it → hydrolytic enzymes break it down. You will meet this in phagocytosis (3.2.4).
 - **Powering the cell:** mitochondria resynthesise ATP in aerobic respiration (3.1.6), supplying energy for protein synthesis, active transport and movement.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-structure-of-eukaryotic-cells--01-organelle-chains.webp" width="900" height="681" alt="A secretion chain: nucleus, ribosomes on rough ER, endoplasmic reticulum, vesicle, Golgi apparatus, Golgi vesicle, cell-surface membrane. Below, three boxes count membranes: two for the nucleus, mitochondrion and chloroplast; one for the Golgi apparatus, Golgi vesicles, lysosomes, rough ER, smooth ER and vacuole; none for ribosomes. A note says a pathogen engulfed in a vesicle is digested by hydrolytic enzymes when lysosomes fuse with it." loading="lazy">
+  <figcaption>Secretion runs nucleus to cell-surface membrane; structures have two, one or no membranes.</figcaption>
+</figure>
+
 ## Applying the list to specialised cells
 
 The specification asks you to explain adaptations. Use the same pattern each time: **feature → organelle's function → why the cell needs it**.

@@ -56,6 +56,11 @@ These notes condense **section 2.4 Custom-written software and off-the-shelf sof
 | Adaptability | Fixed core; may lack needed features and include unneeded ones | Built to exact needs; can be changed later, at a cost |
 | Time (extra) | Available immediately | Months to analyse, write and test |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-custom-written-and-off-the-shelf-software--01-criteria-comparison.webp" width="900" height="508" alt="A table comparing off-the-shelf and custom-written software on testing, support, cost, adaptability and time. Off-the-shelf software is tested by a huge user base, has generic support, is low cost per user, has a fixed core and is available immediately. Custom-written software is tested only by the developer and client, has tailored support, costs a lot upfront, is built to exact needs and takes months." loading="lazy">
+  <figcaption>Off-the-shelf and custom-written software compared on testing, support, cost, adaptability and time.</figcaption>
+</figure>
+
 ## Proprietary versus open-source
 
 | | Proprietary | Open-source |

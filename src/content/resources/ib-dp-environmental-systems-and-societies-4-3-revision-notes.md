@@ -75,6 +75,11 @@ surplus yield = r × N × (1 − N ÷ K)
 - **Recirculating systems**: land-based tanks, filtered water reused; no escapes; high energy use.
 - **Feed substitution**: plant, algal or insect protein instead of fishmeal.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-4-3--01-surplus-yield.webp" width="900" height="690" alt="A graph of surplus yield against stock size N. The curve rises from zero, peaks at half the carrying capacity, where the maximum sustainable yield equals r times K divided by 4, then falls to zero at K. A dashed line shows the same surplus at a small stock and a large stock, and notes that the larger stock is safer." loading="lazy">
+  <figcaption>Surplus yield peaks at half of K, and the same surplus can come from a small or a large stock.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

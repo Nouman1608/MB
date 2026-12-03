@@ -108,6 +108,11 @@ When you are given data:
 
 **Wage-price spiral.** If prices rise and workers win pay rises to keep up, firms' costs rise, so they raise prices again. Expectations turn a one-off cost shock into lasting inflation. This is why central banks act early.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-price-stability--01-causes-of-inflation.webp" width="900" height="488" alt="Table of four causes of inflation and their triggers: demand-pull, cost-push, imported inflation and expectations, with a note on the wage-price spiral." loading="lazy">
+  <figcaption>Inflation can start from demand, costs, import prices or expectations.</figcaption>
+</figure>
+
 ## Consequences for the four named groups
 
 | Group | Losers | Winners |

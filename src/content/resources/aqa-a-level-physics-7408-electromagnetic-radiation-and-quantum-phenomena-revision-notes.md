@@ -71,6 +71,11 @@ Graph of Ek(max) against f: straight line, gradient h, f-intercept f₀, extrapo
 
 Worked reminder: 220 nm light on a metal with ϕ = 4.10 eV. E = 9.04 × 10⁻¹⁹ J = 5.65 eV, so Ek(max) = **1.55 eV** and Vs = **1.55 V**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-electromagnetic-radiation-and-quantum-phenomena--01-photoelectric-graph.webp" width="900" height="645" alt="Graph of maximum kinetic energy of photoelectrons against light frequency. A straight line starts at the threshold frequency f₀ on the frequency axis and rises with gradient h. Extrapolated back as a dashed line it meets the energy axis at minus the work function ϕ. No electrons are emitted below f₀." loading="lazy">
+  <figcaption>The photoelectric graph of Ek(max) against f is a straight line with gradient h, frequency intercept f₀ and an extrapolated energy intercept of −ϕ.</figcaption>
+</figure>
+
 ## Collisions and excitation
 
 - An electron with kinetic energy K can excite an atom if K ≥ the level gap; it keeps K − gap.

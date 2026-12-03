@@ -79,6 +79,11 @@ Proof               n, 2n, 2n + 1, n + 1; simplify; conclude in words
 
 The sign inside the bracket is the opposite of the x-coordinate: (x + 4)² is smallest when x = −4.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-algebraic-manipulation--01-completed-square-turning-points.webp" width="900" height="590" alt="Three parabolas with their turning points marked: y = (x − 3)² + 5 has a minimum at (3, 5), y = 15 − 2(x − 2)² has a maximum at (2, 15) and y = (x + 4)² − 13 has a minimum at (−4, −13)." loading="lazy">
+  <figcaption>Higher tier only: the turning point of a completed-square form, read from the bracket and the constant.</figcaption>
+</figure>
+
 ## Choosing a factorising method
 
 1. Is there a common factor? Take it out first: 3x² − 12x − 36 = 3(x² − 4x − 12) = 3(x − 6)(x + 2).

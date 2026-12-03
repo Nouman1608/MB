@@ -116,6 +116,11 @@ Average cost rose by 6 per unit. Lindqvist found that each factory ordered its o
 
 **Limits of growth** are wider than cost. Even before diseconomies set in, growth can be limited by the size of the market (there may not be enough customers), the finance available, and the owner's wish to keep control or a manageable workload.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-economies-and-diseconomies-of-scale--01-atc-curve.webp" width="900" height="690" alt="Sketch graph of average total cost against output. The curve falls, labelled economies of scale, because average total cost falls as output rises, then rises again, labelled diseconomies. A panel lists three causes of diseconomies: communication (more layers slow messages), co-ordination and control (many sites and departments), and motivation (staff feel distant). A box states average total cost equals total cost divided by output; internal economies are falls in average total cost as the business’s own output increases, and external economies are falls due to factors outside the business." loading="lazy">
+  <figcaption>Average total cost falls with economies of scale and rises with diseconomies; the three causes of diseconomies are shown on the right. The curve is a sketch, not data.</figcaption>
+</figure>
+
 ## Using the ideas in an evaluation
 
 When a case asks whether a business should grow, weigh:

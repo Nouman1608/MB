@@ -131,6 +131,11 @@ With 3,000 customers a year: 4 x 3,000 = 12,000 extra profit
 
 The advantage holds only while customers believe the tour is worth 10 more. If the rival hires trained guides, the premium may disappear while the extra 6 cost remains.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-quality--01-quality-chain.webp" width="900" height="640" alt="A five-step chain: higher quality, fewer problems for customers, better reviews and repeat purchases, higher sales or a higher price, more revenue and possibly profit. It works only if customers notice the quality, value it and cannot easily get it from a rival. Below, two approaches. Quality control: checking output against the standard and removing or correcting items that fail, usually by inspectors; it finds faults after they happen. Total quality management: every employee is responsible for quality, faults are prevented at source with an aim of zero defects, and each stage treats the next as its internal customer." loading="lazy">
+  <figcaption>Quality control and TQM, and the chain from higher quality to competitive advantage (5.4.1).</figcaption>
+</figure>
+
 ## 8. Annotated model answer
 
 *Question (Analyse, 6 marks): Kestrel Kettles (Worked example 1) has cut its return rate. Analyse how better quality may help Kestrel Kettles gain a competitive advantage.*

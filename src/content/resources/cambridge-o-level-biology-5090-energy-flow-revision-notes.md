@@ -60,6 +60,11 @@ These notes condense subtopic **19.1 Energy flow** of Cambridge O Level Biology 
 
 **Result:** food chains usually have fewer than five trophic levels, because there is too little energy left to support another level.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-energy-flow--01-energy-losses.webp" width="900" height="292" alt="A box labelled energy at one trophic level has five arrows to five ways energy is lost rather than passed on: lost as heat in respiration; parts not eaten, such as bones, roots and shells; food not digested and lost in faeces; energy lost in excretion; and dead organisms passing to decomposers. Only about 10 per cent of the energy passes to the next trophic level." loading="lazy">
+  <figcaption>Five losses explain why only about 10 per cent of energy passes on.</figcaption>
+</figure>
+
 ## Eating plants or livestock
 
 | Route | Trophic levels | Energy available to humans |

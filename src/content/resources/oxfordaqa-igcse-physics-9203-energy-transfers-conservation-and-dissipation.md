@@ -76,6 +76,11 @@ v^2 = 2.352, so v = 1.53 m/s, about 1.5 m/s
 
 The mass cancels out: any bob released from 0.12 m would reach the same speed, if nothing is dissipated.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-energy-transfers-conservation-and-dissipation--01-pendulum-energy.webp" width="900" height="640" alt="A simple pendulum swung to each side. At the highest points kinetic energy is zero and gravitational potential energy is a maximum; at the lowest point kinetic energy is a maximum and potential energy a minimum. The height h above the lowest point is marked." loading="lazy">
+  <figcaption>A pendulum swaps gravitational potential energy and kinetic energy; dissipation makes the swing die away.</figcaption>
+</figure>
+
 ## Conservation: energy cannot be created or destroyed
 
 Statement c is the principle behind every calculation in this section. The total energy after a change equals the total before. If a question says some energy is "wasted", that energy still exists; it has been dissipated, usually by heating the surroundings.

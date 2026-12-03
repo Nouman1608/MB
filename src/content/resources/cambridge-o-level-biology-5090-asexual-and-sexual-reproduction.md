@@ -81,6 +81,11 @@ There are several reasons, which are dealt with in the inheritance topic: meiosi
 | Variation | None | Present |
 | Speed | Usually fast | Usually slower |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-asexual-and-sexual-reproduction--01-comparison.webp" width="900" height="455" alt="A box labelled reproduction has two arrows leading to two boxes. Asexual reproduction has one parent, no gametes and no fertilisation, uses mitosis, and the offspring are genetically identical clones with no variation. Sexual reproduction usually has two parents, with haploid gametes and fertilisation, uses meiosis to make gametes, and the offspring are genetically different, so there is variation." loading="lazy">
+  <figcaption>Asexual reproduction gives clones; sexual reproduction gives variation.</figcaption>
+</figure>
+
 ## Advantages and disadvantages
 
 The syllabus asks you to **discuss** both. A discussion gives points on both sides, and you should say something about the idea, not just list a word.

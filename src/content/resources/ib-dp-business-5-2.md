@@ -53,6 +53,11 @@ Ask two questions about any product or service.
 
 The grid explains why the methods exist. As volume rises, the cost of equipment and set-up can be spread over more units. As variety rises, the business needs flexible equipment and skilled labour. Mass customization is the attempt to have both: high volume from standard modules, and variety from the way modules are combined.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-5-2--01-volume-variety-grid.webp" width="900" height="676" alt="Grid of operations methods by volume and variety. High volume with low variety is mass or flow production; high volume with high variety is mass customization. Medium volume is batch production. Low volume with high variety is job production; low volume with low variety is small batches of a standard item." loading="lazy">
+  <figcaption>Volume and variety place each operations method.</figcaption>
+</figure>
+
 ## Factors that decide the method
 
 When a question asks which method suits a business, test each option against these factors and use evidence from the case.

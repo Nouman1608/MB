@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 778" width="900" height="778" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="778" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Testing a hypothesis: restaurant spending in Velsa</text>
+
+<text x="450" y="96" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Hypothesis: a rise in household income, ceteris paribus, raises spending on restaurant meals</text>
+<line x1="120" y1="540" x2="780" y2="540" stroke="#1e2a44" stroke-width="3"/>
+<rect x="180" y="300" width="120" height="240" rx="0" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="240" y="288" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">1,200</text>
+<text x="240" y="568" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Year 1</text>
+<text x="240" y="592" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Income 40,000</text>
+<rect x="390" y="276" width="120" height="264" rx="0" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="450" y="264" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">1,320</text>
+<text x="450" y="568" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Year 2</text>
+<text x="450" y="592" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Income 42,000</text>
+<rect x="600" y="310" width="120" height="230" rx="0" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="660" y="298" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">1,150</text>
+<text x="660" y="568" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Year 3</text>
+<text x="660" y="592" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Income 44,100</text>
+<text x="450" y="126" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Restaurant spending per household (velsi)</text>
+<rect x="175" y="145" width="300" height="86" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="325" y="176" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Year 1 to 2: supports</text><text x="325" y="202" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Income +5%, spending +10%</text>
+<rect x="520" y="145" width="300" height="86" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="670" y="176" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Year 2 to 3: seems to refute</text><text x="670" y="202" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Income +5%, spending about -12.9%</text>
+<rect x="50" y="620" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="656" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Before refuting it, check whether ceteris paribus held.</text><text x="70" y="686" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Suppose a health scare closed many restaurants in year 3: other things were not equal.</text><text x="70" y="716" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The fall then says nothing clear about income; look for more data, such as regions without closures.</text>
+</svg>

@@ -47,6 +47,11 @@ These notes condense section 3.4, Trade unions, of the Cambridge IGCSE Economics
 2. **Protecting employment:** resist redundancies, seek retraining, represent members in disputes, campaign for safety.
 3. **Influencing government policy:** lobby for minimum wage rises, employment and safety laws, public services, policies to cut unemployment.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-trade-unions--01-roles-of-unions.webp" width="900" height="515" alt="A trade union box connected to three role boxes. Collective bargaining covers wages, working hours and working conditions. Protecting employment covers redundancies, retraining, representing members in disputes and campaigning for safety. Influencing government policy covers the minimum wage, health and safety laws, public services and policies to cut unemployment." loading="lazy">
+  <figcaption>The three roles of a trade union.</figcaption>
+</figure>
+
 ## Bargaining in numbers
 
 ```

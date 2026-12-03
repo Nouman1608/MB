@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 642" width="900" height="642" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="642" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Dairy herd: mean milk yield after selective breeding</text>
+
+<line x1="100" y1="400" x2="580" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="100" y1="400" x2="100" y2="110" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="576" y="440" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end"></text><text x="86" y="98" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Mean milk yield (litres per cow per year)</text>
+<text x="340" y="452" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Generation of selective breeding</text>
+<text x="90" y="405" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">0</text>
+<text x="90" y="311" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">2000</text>
+<text x="90" y="217" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">4000</text>
+<text x="90" y="123" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">6000</text>
+<rect x="134" y="165" width="72" height="235" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="170" y="155" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">5000</text>
+<text x="170" y="426" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">start</text>
+<rect x="244" y="150.9" width="72" height="249.1" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="280" y="140.9" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">5300</text>
+<text x="280" y="426" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<rect x="354" y="135.86" width="72" height="264.14" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="390" y="125.86000000000001" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">5620</text>
+<text x="390" y="426" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<rect x="464" y="119.88" width="72" height="280.12" rx="4" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="500" y="109.88" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">5960</text>
+<text x="500" y="426" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<rect x="630" y="130" width="230" height="120" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="745" y="160" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Percentage increase</text>
+<text x="745" y="190" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">960 ÷ 5000 × 100</text>
+<text x="745" y="224" font-size="24" font-weight="700" fill="#8a6d0d" text-anchor="middle">= 19.2%</text>
+<rect x="630" y="270" width="230" height="120" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="745" y="300" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Mean increase per generation</text>
+<text x="745" y="330" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">960 ÷ 3</text>
+<text x="745" y="366" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="middle">= 320 litres</text><rect x="40" y="480" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="516" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Total increase = 5960 − 5000 = 960 litres over three generations.</text><text x="60" y="546" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Percentage change: divide by the original. Mean change: divide by the generations.</text><text x="60" y="576" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The herd’s mean yield rose by 19.2%, an average of 320 litres per generation.</text>
+</svg>

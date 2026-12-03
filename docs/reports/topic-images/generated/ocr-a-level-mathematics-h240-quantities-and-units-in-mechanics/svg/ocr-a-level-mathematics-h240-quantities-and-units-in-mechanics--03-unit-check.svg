@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 612" width="900" height="612" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="612" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Checking an equation with units</text>
+
+<text x="450" y="100" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Distance d to stop from speed v with deceleration a</text>
+<rect x="50" y="120" width="390" height="290" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="245" y="162" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">d = v² ÷ (2a)</text>
+<text x="245" y="210" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">(m s⁻¹)² ÷ (m s⁻²)</text>
+<text x="245" y="250" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">= m² s⁻² ÷ m s⁻²</text>
+<text x="245" y="290" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">= m</text>
+<circle cx="245" cy="340" r="22" fill="#2e6b62"/>
+<text x="245" y="349" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">✓</text>
+<text x="245" y="381" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">consistent: a length</text>
+<rect x="460" y="120" width="390" height="290" rx="16" fill="#f7e1d6" stroke="#b5602e" stroke-width="3.5"/>
+<text x="655" y="162" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">d = v ÷ (2a)</text>
+<text x="655" y="210" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">(m s⁻¹) ÷ (m s⁻²)</text>
+<text x="655" y="250" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">= s</text>
+<text x="655" y="290" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle"></text>
+<circle cx="655" cy="340" r="22" fill="#b5602e"/>
+<text x="655" y="349" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">✗</text>
+<text x="655" y="381" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">not a length: must be wrong</text>
+<rect x="50" y="450" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="486" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Numbers such as 2 and ½ have no unit, so a unit check cannot spot a wrong numerical factor.</text><text x="70" y="516" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">It does catch many slips: every term in a valid equation has the same unit.</text><text x="70" y="546" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Pendulum: T = 2π√(l ÷ g). l ÷ g = m ÷ m s⁻² = s², and √(s²) = s, a time. Consistent.</text>
+</svg>

@@ -41,6 +41,11 @@ A **programming paradigm** is a style of programming: a way of thinking about an
 
 Imperative and low-level code tell the computer **how**; declarative code states **what** is true and leaves the search to the language.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-programming-paradigms--01-matching-paradigm-to-task.webp" width="900" height="620" alt="Four tasks with the suitable paradigm and the reason. Controlling a device register bit by bit: low-level, because it gives direct access to memory addresses and registers. A short calculation script: imperative, a clear step-by-step method. A large system with many kinds of related item: object-oriented, for encapsulation, inheritance and reuse. Answering questions from a set of known relationships: declarative, with facts and rules queried with goals." loading="lazy">
+  <figcaption>Low-level, imperative, object-oriented and declarative paradigms matched to the tasks they suit.</figcaption>
+</figure>
+
 ## Low-level programming: the addressing modes in memory
 
 The syllabus instruction set has one general-purpose register, the accumulator (ACC), and an index register (IX). Take this memory and IX = 2:

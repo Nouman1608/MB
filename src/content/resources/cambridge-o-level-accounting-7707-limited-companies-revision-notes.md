@@ -63,6 +63,11 @@ These notes condense section **5.3 Limited companies** of the Cambridge O Level 
 | New shares issued for cash | Never | Added to share capital | Higher share capital and bank |
 | Debentures | Never | Never | Non-current liabilities |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-limited-companies--01-where-each-item-goes.webp" width="900" height="695" alt="Limited company: where each item goes. Debenture interest for the year is a finance cost in the statement of profit or loss, with any unpaid part in other payables. Dividends paid never appear in the statement of profit or loss; they are deducted from retained earnings and lower the bank. Profit for the year is the final line of the statement of profit or loss and is added to retained earnings. A transfer to general reserve never appears in the statement of profit or loss; it moves from retained earnings to general reserve. New shares issued for cash are added to share capital and raise bank. Debentures are non-current liabilities. Chains: profit from operations is gross profit minus expenses; profit for the year is profit from operations minus finance costs; closing retained earnings are the opening balance plus profit for the year minus the transfer to general reserve minus the preference and ordinary dividends; closing equity is opening equity plus shares issued plus profit for the year minus dividends." loading="lazy">
+  <figcaption>Where company items appear in each statement, and the chains for profit, retained earnings and equity.</figcaption>
+</figure>
+
 ## The chains to memorise
 
 **Profit:** gross profit - expenses = profit from operations; profit from operations - finance costs = profit for the year.

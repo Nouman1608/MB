@@ -54,6 +54,11 @@ then practise with the
 The particles that carry the charge are **ions**. In metals the particles that carry the charge are
 **electrons**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-properties-of-ionic-compounds--01-ionic-conduction-states.webp" width="900" height="676" alt="Three panels showing positive and negative ions. Solid: ions fixed in a regular lattice, so the compound does not conduct. Molten: ions scattered and free to move, so it conducts. In aqueous solution: ions scattered and free to move, so it conducts." loading="lazy">
+  <figcaption>Ionic compounds conduct when molten or dissolved, because the ions are free to move; solid ionic compounds do not.</figcaption>
+</figure>
+
 ## Sodium chloride model
 
 - Sodium ions (Na⁺) and chloride ions (Cl⁻) alternate in a regular 3D pattern.

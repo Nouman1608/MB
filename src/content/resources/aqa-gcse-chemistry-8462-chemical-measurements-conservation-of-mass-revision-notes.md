@@ -85,6 +85,11 @@ Ar values used: H 1, C 12, N 14, O 16, Na 23, Mg 24, Al 27, S 32, Cl 35.5, Ca 40
 
 Particle model: gas particles spread out and leave the container, so their mass is not on the balance.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-chemical-measurements-conservation-of-mass--01-mass-changes-open-closed.webp" width="900" height="656" alt="Three panels. Metal burns in air: oxygen from the air enters an open crucible, so the mass goes up as the oxide forms. Metal carbonate heated: carbon dioxide gas leaves the open crucible, so the mass goes down. Closed flask: nothing can escape, so the mass stays the same." loading="lazy">
+  <figcaption>Mass changes in open containers are a gas joining or leaving; a closed flask keeps the same mass.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -56,6 +56,11 @@ total Q  = 5.0 C
 electrons = Q / e = 5.0 / (1.6 × 10⁻¹⁹) = 3.1 × 10¹⁹
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-charge-and-current--01-charge-from-it-graph.webp" width="900" height="682" alt="Graph of current against time. Current rises uniformly from 0 to 0.40 amperes in 5.0 seconds, then stays at 0.40 amperes until 15.0 seconds. The triangle under the rising part has area 1.0 coulomb and the rectangle has area 4.0 coulombs, so the total charge is 5.0 coulombs." loading="lazy">
+  <figcaption>Charge is the area under a current-time graph: 1.0 C + 4.0 C = 5.0 C.</figcaption>
+</figure>
+
 ## Quantised charge (4.1.1(c)-(d))
 
 An electron carries −e and a proton +e, with e = 1.6 × 10⁻¹⁹ C. An object becomes charged by gaining or losing electrons, so its net charge is always Q = ±Ne with N a whole number. An ion that has lost two electrons, such as Cu²⁺, carries +2e = +3.2 × 10⁻¹⁹ C.
@@ -86,6 +91,11 @@ I = 0.128 + 0.128 = 0.26 A
 
 Forgetting the factor of 2, or subtracting the two contributions, are the usual mistakes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-charge-and-current--02-charge-carriers.webp" width="900" height="612" alt="Two panels. In a metal wire, delocalised electrons drift towards the positive terminal while conventional current is drawn from positive to negative. In an electrolyte, positive ions move to the cathode and negative ions move to the anode, and both contribute to the current." loading="lazy">
+  <figcaption>Metals carry current with electrons; electrolytes with positive and negative ions.</figcaption>
+</figure>
+
 ## Kirchhoff's first law (4.1.1(g))
 
 **The sum of the currents entering any point in a circuit equals the sum of the currents leaving that point.** It is a consequence of conservation of charge: charge is not created or destroyed, and in a steady state it does not build up at a junction, so each second the charge that arrives must leave.
@@ -102,6 +112,11 @@ Q: 2.8 + I₁ = 1.9          →  I₁ = −0.9 A
 ```
 
 The negative sign shows that the branch at Q carries 0.9 A **out** of Q, not in.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-charge-and-current--03-kirchhoff-junctions.webp" width="900" height="632" alt="Circuit diagram with two junctions. At P a current of 5.0 amperes arrives and splits into 2.2 amperes leaving and 2.8 amperes going to Q. At Q a current of 1.9 amperes leaves, so the assumed branch current I1 works out as minus 0.9 amperes, meaning 0.9 amperes flows out of Q." loading="lazy">
+  <figcaption>Apply Kirchhoff's first law at one junction at a time; a negative answer means the other direction.</figcaption>
+</figure>
 
 ## Mean drift velocity (4.1.2(a)-(b))
 
@@ -131,6 +146,11 @@ The drift velocity is about a seventh of a millimetre per second. A lamp still l
 | A, n | current doubled | v doubles |
 
 In wires joined in **series** the current is the same in each, so a thinner wire, or a material with a smaller n, has a larger drift velocity.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-physics-h556-charge-and-current--04-drift-velocity-anev.webp" width="900" height="552" alt="A wire of cross-sectional area A with charge carriers drifting at speed v. The shaded length vt is the part of the wire whose carriers all cross a plane in time t. Its volume Avt contains nAvt carriers, a charge nAvte, giving I = Anev." loading="lazy">
+  <figcaption>In time t every carrier in a length vt of wire crosses a plane, giving I = Anev.</figcaption>
+</figure>
 
 ## Conductors, semiconductors and insulators (4.1.2(c))
 

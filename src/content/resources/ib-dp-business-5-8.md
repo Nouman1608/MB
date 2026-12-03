@@ -62,6 +62,11 @@ Total R&D spending = 80,000 + 250,000 + 600,000 + 600,000 = **1,530,000** for on
 
 What this shows: the successful product has to earn enough to pay for the 39 failures as well as itself. That is why R&D spending is certain but the return is uncertain, and why judging R&D on a single project can mislead. A firm that cut the prototype stage to save money might launch more failures, which cost far more after launch.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-5-8--01-rd-pipeline.webp" width="900" height="790" alt="Funnel of six stages that narrows from idea generation, through screening, concept testing, prototype development and test marketing, to full launch. Weaker ideas are dropped at each stage. Most ideas fail, so the few launched products must cover the cost of the failures." loading="lazy">
+  <figcaption>The R&amp;D pipeline: six stages, with weaker ideas dropped at each one.</figcaption>
+</figure>
+
 ## What drives R&D spending
 
 | Factor | Effect on R&D |

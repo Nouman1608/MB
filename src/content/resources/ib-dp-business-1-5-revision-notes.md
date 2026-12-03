@@ -64,6 +64,11 @@ These notes condense section 1.5 (Growth and evolution) of the IB *Business mana
 - **Motivation**: staff feel remote; absence and staff turnover rise.
 - **External**: congestion, higher local rents and wages, competition for skilled staff.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-1-5--01-unit-cost-and-scale.webp" width="900" height="703" alt="Schematic graph of unit cost against output. The curve falls as output rises, labelled economies of scale, then rises beyond some point, labelled diseconomies of scale. Side panels list why unit cost falls (purchasing and technical economies) and why it rises (communication, coordination, motivation and external diseconomies)." loading="lazy">
+  <figcaption>Unit cost falls with economies of scale and rises beyond some point because of diseconomies.</figcaption>
+</figure>
+
 ## Growth or staying small
 
 | Reasons to grow | Reasons to stay small |
@@ -92,6 +97,11 @@ These notes condense section 1.5 (Growth and evolution) of the IB *Business mana
 *Reminder.* A joint venture costing 3.0m that earns 0.6m a year for the firm recovers its outlay in 5 years.
 
 **Franchisee check:** profit = gross profit − royalty − other costs; subtract the up-front fee in year one. Compare with the independent option.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-1-5--02-growth-methods.webp" width="900" height="750" alt="Diagram contrasting internal (organic) growth using the firm's own resources with external (inorganic) growth involving another business. The external methods are merger, acquisition or takeover, joint venture, strategic alliance and franchising, each with a one-line definition." loading="lazy">
+  <figcaption>Internal growth uses the firm's own resources; external growth involves another business, in five forms.</figcaption>
+</figure>
 
 ## Exam traps
 

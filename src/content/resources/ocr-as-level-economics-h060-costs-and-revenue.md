@@ -88,6 +88,11 @@ In most firms AVC eventually rises as output approaches the capacity of the fixe
 
 Each cut of £1 adds 100 hires. TR rises by £800, then £600, £400 and £200, then stops rising and finally falls by £200. Per extra hire, MR is £8, £6, £4, £2, £0 and −£2.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-costs-and-revenue--01-cost-and-revenue-curves.webp" width="900" height="510" alt="Two diagrams. Left: short-run average fixed cost (AFC) falling continuously, average variable cost (AVC) constant at first then rising as the fixed factor becomes crowded, and average cost (AC) U-shaped above AVC, with AC equal to AFC plus AVC. Right: a downward-sloping average revenue (AR) curve, the demand curve, with marginal revenue (MR) below it reaching zero at the output where demand is unit elastic and total revenue is greatest." loading="lazy">
+  <figcaption>AFC falls as output rises, AVC eventually rises and AC is U-shaped; AR is the demand curve with MR below it, and TR is greatest where MR = 0.</figcaption>
+</figure>
+
 ## 4. PED and total revenue
 
 The table shows the AS rule at work. Between £7 and £6, price falls by 14.3% and hires rise by 25%, so PED = 25 ÷ −14.3 = **−1.75**: demand is elastic and TR rises (£2,800 to £3,000). Between £5 and £4, price falls by 20% and hires rise by 16.7%, so PED = **−0.83**: demand is inelastic and TR falls (£3,000 to £2,800).

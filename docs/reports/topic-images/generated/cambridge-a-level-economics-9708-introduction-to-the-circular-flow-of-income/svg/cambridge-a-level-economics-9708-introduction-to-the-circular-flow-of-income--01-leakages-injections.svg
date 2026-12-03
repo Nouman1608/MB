@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 670" width="900" height="670" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="670" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Leakages and injections in the circular flow</text>
+
+<rect x="60" y="130" width="240" height="90" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="180" y="182.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Households</text>
+<rect x="600" y="130" width="240" height="90" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="720" y="182.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Firms</text>
+<line x1="310" y1="156" x2="590" y2="156" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="450" y="146" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Consumer spending</text>
+<line x1="590" y1="196" x2="310" y2="196" stroke="#8a6d0d" stroke-width="3.5" marker-end="url(#ahO)"/>
+<text x="450" y="222" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Factor incomes</text>
+<line x1="180" y1="224" x2="180" y2="318" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="198" y="280" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Leakage</text>
+<rect x="60" y="326" width="240" height="70" rx="14" fill="#efdfa8" stroke="#c9d6d4" stroke-width="2.5"/><text x="180" y="368" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Leakages</text>
+<text x="180" y="424" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Saving S, taxation T, imports M</text>
+<rect x="600" y="326" width="240" height="70" rx="14" fill="#efdfa8" stroke="#c9d6d4" stroke-width="2.5"/><text x="720" y="368" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Injections</text>
+<line x1="720" y1="322" x2="720" y2="228" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="738" y="280" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Injection</text>
+<text x="720" y="424" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Investment I, government G, exports X</text>
+<line x1="310" y1="361" x2="590" y2="361" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="450" y="350" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Via banks, government, abroad</text>
+<rect x="60" y="462" width="780" height="176" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="80" y="496" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Equilibrium: S + T + M = I + G + X (only the totals must be equal)</text>
+<text x="80" y="528" font-size="16" font-weight="400" fill="#2e6b62" text-anchor="start">Injections > leakages: spending exceeds income paid out, firms raise output, national income rises.</text>
+<text x="80" y="556" font-size="16" font-weight="400" fill="#b5602e" text-anchor="start">Leakages > injections: spending falls short of income paid out, output falls, national income falls.</text>
+<text x="80" y="584" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Leakages or injections change until they are equal; income stops changing at equilibrium.</text>
+<text x="80" y="612" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Equilibrium is not a judgement of welfare: it can occur with high unemployment.</text>
+</svg>

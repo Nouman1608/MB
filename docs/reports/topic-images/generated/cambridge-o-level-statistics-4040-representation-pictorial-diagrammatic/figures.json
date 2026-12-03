@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-o-level-statistics-4040-representation-pictorial-diagrammatic--01-three-set-venn.webp",
+  "width": 900,
+  "height": 688,
+  "after": "## Venn diagrams with an unknown",
+  "alt": "A three-circle Venn diagram of 80 people and newspapers A, B and C. A only 20, B only 12, C only 15, A and B only 6, B and C only 5, A and C only 4, all three 6, and none 12 outside the circles. Readers of A total 36, readers of B total 29, and 15 read exactly two papers.",
+  "caption": "Solving 62 + 3x = 80 gives x = 6 reading all three papers, so B only is 12; the eight regions add to 80.",
+  "bytes": 62778
+ }
+]

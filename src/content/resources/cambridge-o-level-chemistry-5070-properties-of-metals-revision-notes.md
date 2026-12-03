@@ -75,6 +75,11 @@ Condensed recall for Cambridge O Level Chemistry 5070 subtopic **9.1 Properties 
 | Copper | No | No | No | Black coating of CuO |
 | Silver, gold | No | No | No | No |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-properties-of-metals--01-metal-reactions-grid.webp" width="900" height="865" alt="A table of metals against reagents. Potassium and sodium: vigorous with cold water, steam too dangerous, violent with dilute HCl (not done), burn in oxygen. Calcium: steady fizzing with cold water, vigorous with dilute HCl, burns. Magnesium: very slow with cold water, fast with white glow in steam, fast fizzing with dilute HCl, bright white flame in oxygen. Zinc: no reaction with cold water, reacts with steam when heated, steady fizzing with HCl, forms oxide. Iron: no reaction with cold water (rusts slowly), reacts with steam when heated, slow fizzing with HCl, sparks as iron wool. Copper: no reaction with water, steam or HCl, black coating of CuO in oxygen. Silver and gold: no reaction. Below, general products: dilute acid gives salt and hydrogen, cold water a hydroxide and hydrogen, steam an oxide and hydrogen, oxygen an oxide." loading="lazy">
+  <figcaption>Which metals react with cold water, steam, dilute hydrochloric acid and oxygen, and the general products.</figcaption>
+</figure>
+
 ## Salt formulae from metal + acid
 
 | Metal (ion) | With HCl | With H₂SO₄ |

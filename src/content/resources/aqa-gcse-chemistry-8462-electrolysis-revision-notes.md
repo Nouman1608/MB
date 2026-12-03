@@ -54,6 +54,11 @@ the [electrolysis study guide](/resources/aqa-gcse-chemistry-8462-electrolysis/)
 | ZnCl₂ | zinc | chlorine |
 | Al₂O₃ | aluminium | oxygen |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-electrolysis--01-electrolysis-cell.webp" width="900" height="736" alt="Diagram of an electrolysis cell: a beaker of electrolyte with two inert electrodes joined by wires to a power supply. The left electrode is the cathode, connected to the negative terminal, where the metal forms; a positive ion moves towards it. The right electrode is the anode, connected to the positive terminal, where the non-metal forms; a negative ion moves towards it. A side panel says the electrolyte is a molten or dissolved ionic compound whose ions are free to move, cations go to the cathode, anions go to the anode, inert electrodes are graphite or platinum, and PANIC means Positive Anode, Negative Is Cathode." loading="lazy">
+  <figcaption>Electrolysis: cations go to the cathode (−), anions go to the anode (+).</figcaption>
+</figure>
+
 ## Extraction of aluminium
 
 - Electrolysis is used for metals **too reactive** to be reduced by carbon, or that react with carbon.

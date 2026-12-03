@@ -72,6 +72,11 @@ Example: sell goods for $10,000 on 60 days' credit; costs paid $6,000. Profit $4
 
 A profitable business can run out of cash; a business can have cash but make a loss (for example after taking a loan).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-cash-flow--01-profit-without-cash.webp" width="900" height="622" alt="A sale of $10,000 on 60 days of credit with $6,000 of costs paid. Before the customer pays, profit is $10,000 minus $6,000, which is $4,000, but cash is $0 minus $6,000, which is minus $6,000, until the customer pays." loading="lazy">
+  <figcaption>Credit sales make profit and cash different: profit is recorded at the sale, cash arrives later.</figcaption>
+</figure>
+
 ## Why cash matters
 
 - Pay wages, suppliers, rent and tax on time.

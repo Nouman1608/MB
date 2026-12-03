@@ -99,6 +99,11 @@ Suppose a licensing rule limits repairs to 60 a week. At Q = 60 buyers would pay
 
 On a diagram, shade consumer surplus above the price, producer surplus below it, and the triangle between the curves from 60 to 80 as the welfare loss.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-productive-and-allocative-efficiency--01-two-efficiencies.webp" width="900" height="566" alt="Two diagrams. Left: a U-shaped average cost curve with productive efficiency at its lowest point. Right: demand (marginal benefit) and supply (marginal cost) with consumer surplus above the price and producer surplus below it at the efficient output, with total surplus at its maximum at the efficient quantity." loading="lazy">
+  <figcaption>Productive efficiency is at the lowest point of AC; allocative efficiency is where price equals marginal cost and total surplus is greatest.</figcaption>
+</figure>
+
 ## 4. One without the other
 
 The two kinds of efficiency are independent:

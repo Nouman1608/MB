@@ -66,6 +66,11 @@ exterior angle of a triangle       = sum of the two interior opposite angles
 
 Write the full fact as the reason. "Z angles" or "F angles" do not earn the reason mark.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-angles--01-parallel-line-angles.webp" width="900" height="590" alt="Three diagrams of two parallel lines crossed by a transversal. The shaded alternate angles (Z shape) are equal. The shaded corresponding angles (F shape) are equal. The shaded co-interior angles (C shape) add up to 180 degrees." loading="lazy">
+  <figcaption>Alternate and corresponding angles are equal; co-interior angles add up to 180°. Quote the full fact as the reason.</figcaption>
+</figure>
+
 ## Why the triangle sum is 180°
 
 Draw a line through one vertex parallel to the opposite side. Two alternate pairs copy the other two angles up to that vertex, where the three angles sit on a straight line: 180°.

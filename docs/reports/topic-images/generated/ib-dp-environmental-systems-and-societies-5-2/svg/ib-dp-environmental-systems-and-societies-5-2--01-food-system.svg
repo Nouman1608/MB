@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" width="900" height="660" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="660" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The food system</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Impacts occur at every stage, not only on the farm</text>
+<rect x="20" y="110" width="860" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="140" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">The food system: every stage from farm to plate and beyond</text>
+<rect x="40" y="170" width="175" height="70" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/><text x="127.5" y="212" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Inputs</text>
+<circle cx="58" cy="172" r="17" fill="#1e2a44"/><text x="58" y="178.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="255" y="170" width="175" height="70" rx="12" fill="#d5e6c6" stroke="#c9d6d4" stroke-width="2.5"/><text x="342.5" y="212" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Production</text>
+<circle cx="273" cy="172" r="17" fill="#1e2a44"/><text x="273" y="178.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="470" y="170" width="175" height="70" rx="12" fill="#d5e6c6" stroke="#c9d6d4" stroke-width="2.5"/><text x="557.5" y="212" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Processing</text>
+<circle cx="488" cy="172" r="17" fill="#1e2a44"/><text x="488" y="178.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<rect x="685" y="170" width="175" height="70" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="772.5" y="212" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Packaging</text>
+<circle cx="703" cy="172" r="17" fill="#1e2a44"/><text x="703" y="178.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<rect x="40" y="300" width="175" height="70" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="127.5" y="342" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Transport</text>
+<circle cx="58" cy="302" r="17" fill="#1e2a44"/><text x="58" y="308.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<rect x="255" y="300" width="175" height="70" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/><text x="342.5" y="342" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Retail</text>
+<circle cx="273" cy="302" r="17" fill="#1e2a44"/><text x="273" y="308.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<rect x="470" y="300" width="175" height="70" rx="12" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/><text x="557.5" y="342" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Consumption</text>
+<circle cx="488" cy="302" r="17" fill="#1e2a44"/><text x="488" y="308.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+<rect x="685" y="300" width="175" height="70" rx="12" fill="#efc9bd" stroke="#c9d6d4" stroke-width="2.5"/><text x="772.5" y="342" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Waste</text>
+<circle cx="703" cy="302" r="17" fill="#1e2a44"/><text x="703" y="308.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
+<line x1="217" y1="205" x2="252" y2="205" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="432" y1="205" x2="467" y2="205" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="647" y1="205" x2="682" y2="205" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="217" y1="335" x2="252" y2="335" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="432" y1="335" x2="467" y2="335" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="647" y1="335" x2="682" y2="335" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<path d="M772,242 L772,271 L127,271 L127,298" fill="none" stroke="#1e2a44" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#ah)"/>
+<text x="450" y="418" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Reducing waste downstream reduces the land, water and fertiliser needed upstream.</text>
+<rect x="20" y="460" width="860" height="170" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="492" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Nitrogen use efficiency</text>
+<text x="450" y="534" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">NUE (%) = N in harvest ÷ N applied × 100</text>
+<text x="450" y="570" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Surplus = N applied − N in harvest</text>
+<text x="450" y="606" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Surplus nitrogen is lost as nitrate, nitrous oxide and ammonia.</text>
+</svg>

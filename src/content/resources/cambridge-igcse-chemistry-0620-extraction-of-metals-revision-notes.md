@@ -60,6 +60,11 @@ Condensed for revision. For the full explanation and worked examples, use the [e
 - **Slag:** calcium silicate; formed by basic CaO neutralising acidic SiO₂.
 - **Products:** molten iron at the bottom; molten slag floats on it; waste gases out of the top.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-extraction-of-metals--01-blast-furnace.webp" width="900" height="640" alt="A blast furnace. Hematite, coke and limestone go in at the top and waste gases leave at the top; hot air enters near the bottom. Molten iron collects at the bottom with molten slag floating on it. Five stages: coke burns to give heat and carbon dioxide (C plus O2 gives CO2); carbon dioxide is reduced by coke to carbon monoxide (C plus CO2 gives 2CO); carbon monoxide reduces iron(III) oxide to iron (Fe2O3 plus 3CO gives 2Fe plus 3CO2); limestone decomposes to calcium oxide (CaCO3 gives CaO plus CO2); calcium oxide and sand form slag (CaO plus SiO2 gives CaSiO3). The equations are Extended." loading="lazy">
+  <figcaption>The blast furnace: raw materials in, five stages, and molten iron with slag floating on it at the bottom.</figcaption>
+</figure>
+
 ## Aluminium
 
 **Core:** main ore **bauxite**; extracted by **electrolysis**.

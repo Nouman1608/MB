@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 649" width="900" height="649" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="649" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Financial and management accounting</text>
+
+<rect x="190" y="100" width="330" height="46" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="355" y="130" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Financial accounting (1.1.1)</text>
+<rect x="530" y="100" width="330" height="46" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="695" y="130" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">Management accounting (1.1.2)</text>
+<rect x="40" y="156" width="140" height="58" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="110" y="191" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Main users</text>
+<rect x="190" y="156" width="330" height="58" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2"/>
+<text x="204" y="182" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Mainly external: owners, lenders,</text><text x="204" y="201" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">suppliers, tax authorities</text>
+<rect x="530" y="156" width="330" height="58" rx="10" fill="#ffffff" stroke="#8a6d0d" stroke-width="2"/>
+<text x="544" y="182" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Internal: managers</text>
+<rect x="40" y="222" width="140" height="58" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="110" y="257" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Content</text>
+<rect x="190" y="222" width="330" height="58" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2"/>
+<text x="204" y="248" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Financial statements of the whole</text><text x="204" y="267" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">business</text>
+<rect x="530" y="222" width="330" height="58" rx="10" fill="#ffffff" stroke="#8a6d0d" stroke-width="2"/>
+<text x="544" y="248" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Costings, budgets, forecasts, product</text><text x="544" y="267" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">or department figures</text>
+<rect x="40" y="288" width="140" height="58" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="110" y="323" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Time focus</text>
+<rect x="190" y="288" width="330" height="58" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2"/>
+<text x="204" y="314" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Past periods</text>
+<rect x="530" y="288" width="330" height="58" rx="10" fill="#ffffff" stroke="#8a6d0d" stroke-width="2"/>
+<text x="544" y="314" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Past results used to plan the future</text>
+<rect x="40" y="354" width="140" height="58" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="110" y="389" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Format</text>
+<rect x="190" y="354" width="330" height="58" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2"/>
+<text x="204" y="380" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Standard formats; IAS terms</text>
+<rect x="530" y="354" width="330" height="58" rx="10" fill="#ffffff" stroke="#8a6d0d" stroke-width="2"/>
+<text x="544" y="380" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Whatever helps the decision</text>
+<rect x="40" y="420" width="140" height="58" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="110" y="455" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Frequency</text>
+<rect x="190" y="420" width="330" height="58" rx="10" fill="#ffffff" stroke="#2e6b62" stroke-width="2"/>
+<text x="204" y="446" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Usually annual</text>
+<rect x="530" y="420" width="330" height="58" rx="10" fill="#ffffff" stroke="#8a6d0d" stroke-width="2"/>
+<text x="544" y="446" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">As often as managers need</text>
+<rect x="40" y="492" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="528" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Accounting serves two broad audiences, and the two outcomes line up with them.</text><text x="60" y="558" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">In a small sole trader business the owner is both main external user and manager.</text><text x="60" y="588" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The same figures then serve both purposes.</text>
+</svg>

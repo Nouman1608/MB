@@ -57,6 +57,11 @@ A business closes owing 180,000. Selling its assets raises 110,000, leaving 70,0
 
 Limited liability is why investors are more willing to buy shares, and why a growing business often becomes a company.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-types-of-organisations--01-owners-and-liability.webp" width="900" height="630" alt="Table of five forms of business. Sole trader: one owner, unlimited liability. Partnership: two or more owners, unlimited liability. Private limited company: chosen shareholders, limited liability. Public limited company: public shareholders, limited liability. Public corporation: owned by the state, liability not borne by individuals. Unlimited liability means owners can be made to pay business debts from personal assets; limited liability means shareholders can lose only the money they invested." loading="lazy">
+  <figcaption>Owners and liability for sole traders, partnerships, companies and public corporations.</figcaption>
+</figure>
+
 ## 3. Ownership and control
 
 In a sole trader business the owner is also the manager. In a company, shareholders **own** the business and elect directors who **control** it day to day. Votes usually follow shares, so whoever holds more than half the shares can usually control decisions.

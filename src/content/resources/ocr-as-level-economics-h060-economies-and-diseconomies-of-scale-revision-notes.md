@@ -71,6 +71,11 @@ These notes condense **Economies and diseconomies of scale** for the OCR *AS Lev
 - Diseconomies: congestion, rising land rents, competition for skilled workers.
 - Diagram: external economies shift the **whole LRAC curve down**; internal economies are a movement **along** LRAC.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-economies-and-diseconomies-of-scale--01-lrac-and-mes.webp" width="900" height="648" alt="U-shaped long-run average cost curve LRAC. Economies of scale lie on the falling part and diseconomies on the rising part, with the minimum efficient scale (MES) at the lowest point. A second curve LRAC1 lies below it to show that external economies shift the whole curve down. Cards list internal economies, internal diseconomies and external effects." loading="lazy">
+  <figcaption>Internal economies are a movement along LRAC to the minimum efficient scale; external economies shift the whole LRAC curve down.</figcaption>
+</figure>
+
 ## Worked reminders
 
 **Volume and surface.** A cube with 3 m sides has surface area 54 m² and capacity 27 m³: 2 m² of material per m³, compared with 6 m² per m³ for a 1 m cube.

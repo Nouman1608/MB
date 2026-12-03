@@ -133,6 +133,11 @@ Each iteration at least halves the list, so 13 items need at most 4 iterations.
 - **First-fit decreasing:** sort into decreasing order first (a question may ask you to use a named sort), then apply first-fit.
 - **Full-bin packing:** use inspection to find combinations that fill bins exactly, then first-fit the rest.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-d1-algorithms--01-bin-packing.webp" width="900" height="886" alt="Two rows of bins of capacity 10 packing the items 8, 5, 9, 4, 7, 3, 6, 2, 5, 1. First-fit gives six bins: 8 and 2; 5, 4 and 1; 9; 7 and 3; 6; 5. First-fit decreasing gives five full bins: 9 and 1; 8 and 2; 7 and 3; 6 and 4; 5 and 5." loading="lazy">
+  <figcaption>Bin packing the items 8, 5, 9, 4, 7, 3, 6, 2, 5, 1 into bins of capacity 10: first-fit uses 6 bins, first-fit decreasing uses 5, which equals the lower bound of 5.</figcaption>
+</figure>
+
 ## Worked example 5: when first-fit decreasing is not optimal
 
 Pieces of length 3, 7, 5, 3, 6, 4, 5, 3 metres are cut from 12-metre lengths.

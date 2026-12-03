@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 602" width="900" height="602" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="602" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Why real pipelines fall short: hazards</text>
+
+<rect x="30" y="120" width="270" height="320" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<rect x="30" y="120" width="270" height="52" rx="14" fill="#2b5a9a"/>
+<text x="165" y="154" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">Data hazard</text>
+<text x="46" y="212" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">An instruction needs a result</text>
+<text x="46" y="242" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">an earlier one has not yet</text>
+<text x="46" y="272" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">produced.</text>
+<text x="46" y="302" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">B: total &lt;- price * quantity</text>
+<text x="46" y="332" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">C: total &lt;- total + delivery</text>
+<rect x="42" y="362" width="246" height="58" rx="10" fill="#f4f6f6" stroke="#2b5a9a" stroke-width="2"/>
+<text x="165" y="398" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">Fix: stall or forwarding</text>
+<rect x="318" y="120" width="270" height="320" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<rect x="318" y="120" width="270" height="52" rx="14" fill="#b5602e"/>
+<text x="453" y="154" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">Control hazard</text>
+<text x="334" y="212" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">A branch changes the PC, but</text>
+<text x="334" y="242" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">the next instructions are</text>
+<text x="334" y="272" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">already fetched. If the branch</text>
+<text x="334" y="302" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">is taken they are the wrong</text>
+<text x="334" y="332" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">ones and are flushed.</text>
+<rect x="330" y="362" width="246" height="58" rx="10" fill="#f4f6f6" stroke="#b5602e" stroke-width="2"/>
+<text x="453" y="398" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Fix: branch prediction</text>
+<rect x="606" y="120" width="270" height="320" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<rect x="606" y="120" width="270" height="52" rx="14" fill="#8a6d0d"/>
+<text x="741" y="154" font-size="21" font-weight="700" fill="#ffffff" text-anchor="middle">Structural hazard</text>
+<text x="622" y="212" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Two stages need the same</text>
+<text x="622" y="242" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">hardware in the same cycle,</text>
+<text x="622" y="272" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">for example fetching an</text>
+<text x="622" y="302" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">instruction and loading data</text>
+<text x="622" y="332" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">from memory at once.</text>
+<rect x="618" y="362" width="246" height="58" rx="10" fill="#f4f6f6" stroke="#8a6d0d" stroke-width="2"/>
+<text x="741" y="398" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">One must wait</text>
+<text x="450" y="100" font-size="18" font-weight="700" fill="#4a5568" text-anchor="middle">Three situations stop each instruction starting one cycle after the last</text>
+<rect x="60" y="470" width="780" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="506" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The ideal count k + (n − 1) assumes every instruction can start one cycle after the last.</text><text x="80" y="536" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Always state the consequence of a hazard: a stall, or a flush of instructions already fetched.</text>
+</svg>

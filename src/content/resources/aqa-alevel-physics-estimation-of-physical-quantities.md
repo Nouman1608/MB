@@ -50,6 +50,11 @@ An **order of magnitude** is a power of ten used to give a rough sense of the sc
 
 For example, a result of 3.4 x 10^5 has order of magnitude 10^6, not 10^5, since 3.4 is closer to 10 than to 1 on the relevant power-of-ten scale (the crossover point is at √10 ≈ 3.16, so a leading figure above that rounds up to the next power of ten -- which is also why 8 x 10^5 is order 10^6). This matters because two very different-looking numbers can still share an order of magnitude -- 2 x 10^5 and 3 x 10^5 are both order 10^5 -- while a number just the other side of the boundary jumps to a different order of magnitude entirely, even when it is not much larger: 4 x 10^6 is order 10^7, a different order of magnitude from 8 x 10^5's order 10^6, even though it is only five times as large. Estimation questions are marked on getting the power of ten right, not on how close the leading digit is.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-alevel-physics-estimation-of-physical-quantities--01-order-of-magnitude.webp" width="900" height="640" alt="A logarithmic scale with marks at 10⁵ J, 10⁶ J and 10⁷ J and crossover marks at 3.16 × 10⁵ and 3.16 × 10⁶. The kinetic energy of a motorway car, ½ × 1200 × 30² = 5.4 × 10⁵ J, sits above the 3.16 × 10⁵ crossover, so its order of magnitude is 10⁶ J." loading="lazy">
+  <figcaption>On a log scale an estimate above 3.16 × 10ⁿ has order of magnitude 10ⁿ⁺¹: 5.4 × 10⁵ J is of order 10⁶ J.</figcaption>
+</figure>
+
 ## Estimating physical quantities
 
 Students are expected to be able to estimate approximate values of physical quantities to the nearest order of magnitude — for example, the mass of an adult human (~10² kg), the diameter of an atom (~10⁻¹⁰ m), or the speed of a walking person (~1 m s⁻¹). These estimates rely on everyday experience and general physics knowledge rather than precise measurement.

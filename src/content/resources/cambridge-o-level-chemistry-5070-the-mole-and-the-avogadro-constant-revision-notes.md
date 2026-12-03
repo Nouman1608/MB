@@ -64,6 +64,11 @@ Conversions: cm³ ÷ 1000 = dm³. One mole of gas at r.t.p. = 24 dm³ = 24 000 c
 
 For a limiting reactant, do step 1 for both reactants, then ask how much of the second each would need. The one that runs out first decides step 2.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-the-mole-and-the-avogadro-constant--01-mole-conversions.webp" width="900" height="710" alt="A hub diagram with amount in moles at the centre linked to four quantities. Amount = mass in grams ÷ molar mass. Number of particles = amount × 6.02 × 10²³. Gas volume in dm³ at r.t.p. = amount × 24. Concentration in mol/dm³ = amount ÷ volume in dm³. The three-step method: convert to moles, use the ratio from the balanced equation, then convert back into the quantity asked for. One mole of any gas at r.t.p. is 24 dm³, which is 24 000 cm³." loading="lazy">
+  <figcaption>Amount in moles links mass, particles, gas volume and concentration.</figcaption>
+</figure>
+
 ## Quick conversions worth memorising
 
 - 1 mol of a diatomic gas such as O₂ contains 6.02 × 10²³ molecules but 1.204 × 10²⁴ atoms.

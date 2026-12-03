@@ -59,6 +59,11 @@ A **translation** moves every point of a shape by the same vector.
 
 To undo a translation, use the **opposite vector**: if a shape is moved by (5, −4), the inverse translation is (−5, 4).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-maths-8300-vectors--01-translation-vector.webp" width="900" height="662" alt="Coordinate grid showing point A at (2, 1) translated to point B at (7, minus 3). The move is 5 right and 4 down, so the translation vector is the column vector (5, minus 4)." loading="lazy">
+  <figcaption>The vector from A to B is B − A = (5, −4).</figcaption>
+</figure>
+
 ## Adding and subtracting vectors (G25)
 
 Add or subtract column vectors **entry by entry**.
@@ -73,6 +78,11 @@ Add or subtract column vectors **entry by entry**.
 **The triangle law.** For any points A, B, C: AB + BC = AC. So the journey from A to C directly equals the journey via B.
 
 **Example 4.** AB = (4, 1) and BC = (−1, 5). Then AC = AB + BC = **(3, 6)** and CA = −AC = **(−3, −6)**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-maths-8300-vectors--02-triangle-law.webp" width="900" height="662" alt="Three points A, B and C with AB equal to (4, 1) and BC equal to (minus 1, 5). The direct journey AC equals AB plus BC, which is (3, 6). The reverse vector CA is (minus 3, minus 6)." loading="lazy">
+  <figcaption>The triangle law: AB + BC = AC.</figcaption>
+</figure>
 
 ## Multiplying by a scalar (G25)
 
@@ -107,6 +117,11 @@ Many questions give a shape and label two sides with vectors, such as **a** and 
 **Example 7.** In a triangle OAB, OA = **a** and OB = **b**. Then AB = AO + OB = −**a** + **b** = **b** − **a**. If M is the midpoint of AB, then AM = ½(**b** − **a**), and
 
 OM = OA + AM = **a** + ½(**b** − **a**) = ½**a** + ½**b** = ½(**a** + **b**).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-maths-8300-vectors--03-parallelogram-vectors.webp" width="900" height="662" alt="Parallelogram ABCD with AB equal to p and AD equal to q. The diagonal AC equals p plus q, the diagonal BD equals q minus p, DC equals p and BC equals q." loading="lazy">
+  <figcaption>In a parallelogram AC = p + q, BD = q − p, DC = p and BC = q.</figcaption>
+</figure>
 
 ## Higher tier only: geometric arguments and proofs (G25)
 
@@ -144,6 +159,11 @@ So M lies on BD and is its midpoint. The diagonals bisect each other.
 2. Find the vectors you need by a route, simplifying carefully.
 3. Compare them and state the relationship (scalar multiple, equal, parallel).
 4. Write a conclusion in words: "so the lines are parallel" or "so P, Q, R are collinear".
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-maths-8300-vectors--04-midpoint-theorem.webp" width="900" height="712" alt="Triangle OAB with OA equal to a and OB equal to b. M is the midpoint of OA and N is the midpoint of OB. MN equals a half of b minus a, which is half of AB, so MN is parallel to AB and half its length." loading="lazy">
+  <figcaption>The midpoint theorem: MN = ½AB, so MN is parallel to AB.</figcaption>
+</figure>
 
 ## Vectors and coordinates
 

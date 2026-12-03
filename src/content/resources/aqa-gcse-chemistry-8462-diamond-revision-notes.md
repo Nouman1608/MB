@@ -63,6 +63,11 @@ then practise with the [diamond practice questions](/resources/aqa-gcse-chemistr
 | Very high melting point | Many strong covalent bonds must be broken, needing a very large amount of energy |
 | No electrical conduction | All outer electrons are used in bonds, so no delocalised electrons or ions are free to move |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-diamond--01-diamond-structure-properties.webp" width="900" height="656" alt="Left: a 2D diagram of part of the diamond structure, one carbon atom bonded to four others with dashed lines showing the network continues. Right: three properties and their explanations. Very hard, because each atom is held by four strong covalent bonds in a rigid 3D network. Very high melting point, because many strong covalent bonds must be broken, needing a very large amount of energy. Does not conduct electricity, because all outer electrons are used in bonds so no delocalised electrons or ions are free to move." loading="lazy">
+  <figcaption>Diamond: four covalent bonds per carbon atom in a rigid 3D network explain its properties.</figcaption>
+</figure>
+
 ## Diamond and graphite
 
 | | Diamond | Graphite |

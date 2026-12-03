@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 624" width="900" height="624" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="624" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The four preprocessing jobs</text>
+
+<text x="450" y="100" font-size="18" font-weight="700" fill="#4a5568" text-anchor="middle">Preprocessing happens before training</text>
+<rect x="20" y="130" width="196" height="230" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="118" y="170" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">1  Clean</text>
+<text x="36" y="212" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• missing values</text>
+<text x="36" y="240" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• duplicates</text>
+<text x="36" y="268" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• inconsistent formats</text>
+<text x="36" y="296" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• invalid values</text>
+<text x="36" y="324" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• outliers</text>
+<line x1="218" y1="245" x2="238" y2="245" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="240" y="130" width="196" height="230" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="338" y="170" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="middle">2  Transform</text>
+<text x="256" y="212" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• scale numeric features</text>
+<text x="256" y="240" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• encode categories</text>
+<line x1="438" y1="245" x2="458" y2="245" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="460" y="130" width="196" height="230" rx="14" fill="#f6e4dc" stroke="#b5602e" stroke-width="3"/>
+<text x="558" y="170" font-size="21" font-weight="700" fill="#b5602e" text-anchor="middle">3  Select</text>
+<text x="476" y="212" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• keep relevant features</text>
+<text x="476" y="240" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• drop redundant ones</text>
+<text x="476" y="268" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• drop leaking ones</text>
+<line x1="658" y1="245" x2="678" y2="245" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="680" y="130" width="196" height="230" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="778" y="170" font-size="21" font-weight="700" fill="#2b5a9a" text-anchor="middle">4  Split</text>
+<text x="696" y="212" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• training set</text>
+<text x="696" y="240" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• validation set</text>
+<text x="696" y="268" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">• test set</text>
+<rect x="20" y="392" width="860" height="40" rx="10" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="450" y="419" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Model trained on the prepared data</text>
+<line x1="450" y1="364" x2="450" y2="388" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="60" y="462" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="498" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Real data is messy: blank cells, wrong units, duplicates, mixed "Male" and "M".</text><text x="80" y="528" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A learning algorithm treats all of this as genuine pattern: garbage in, garbage out.</text><text x="80" y="558" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A model can only learn from what it is given.</text>
+</svg>

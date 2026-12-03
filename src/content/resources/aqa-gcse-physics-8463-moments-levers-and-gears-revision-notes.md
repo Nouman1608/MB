@@ -82,6 +82,11 @@ Where must a 1.5 N weight go on the right?
 - A uniform beam's weight acts at its **midpoint** (its centre of mass).
 - If the pivot is not at the midpoint, include the beam's weight as a moment.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-moments-levers-and-gears--01-principle-of-moments.webp" width="900" height="575" alt="A beam balanced on a pivot. Force F1 acts downwards at distance d1 on the left and turns the beam anticlockwise; force F2 acts downwards at distance d2 on the right and turns it clockwise. Moment is force times perpendicular distance from the pivot, M equals F d, and when balanced F1 d1 equals F2 d2, so total clockwise moment equals total anticlockwise moment." loading="lazy">
+  <figcaption>Principle of moments: when balanced, clockwise moments equal anticlockwise moments (F₁d₁ = F₂d₂).</figcaption>
+</figure>
+
 ## Levers
 
 | Lever | Pivot | Effort | Load |
@@ -112,6 +117,11 @@ Where must a 1.5 N weight go on the right?
 
 *Worked reminder.* A 10-tooth gear drives a 40-tooth gear. The driven gear receives **4 times** the moment
 and turns at **¼** of the speed, in the opposite direction.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-moments-levers-and-gears--02-gears.webp" width="900" height="660" alt="A small driver gear meshing with a larger driven gear, turning in opposite directions. A larger driven gear receives a larger moment but turns more slowly; a smaller driven gear receives a smaller moment but turns faster. The ratio of moments equals the ratio of radii and of numbers of teeth." loading="lazy">
+  <figcaption>Gears: a larger driven gear gets a larger moment but turns more slowly, in the opposite direction.</figcaption>
+</figure>
 
 ## Exam traps
 

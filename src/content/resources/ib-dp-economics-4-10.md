@@ -60,6 +60,11 @@ No strategy is good or bad in the abstract. The first question is always: **whic
 
 Matching first prevents the most common weakness in 4.10 answers: praising a strategy that does not address the country's actual problem.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-4-10--01-match-strategy-to-barrier.webp" width="900" height="758" alt="Eight rows linking a barrier to the strategies that target it: primary dependence to diversification and export promotion; low human capital to merit goods and development aid; lack of infrastructure to public investment, World Bank lending and FDI; indebtedness to debt relief and IMF support; weak banking and property rights to microfinance and land titling; lack of market access to integration and trade agreements; corruption to institutional change; gender inequality to women’s empowerment." loading="lazy">
+  <figcaption>Choose the strategy by asking which barrier it removes.</figcaption>
+</figure>
+
 ## Inward FDI: measuring the net gain
 
 A foreign electronics firm opens an assembly plant in Sundrel. To attract it, Sundrel offers a tax holiday worth 5 million sunds a year in forgone revenue.
@@ -79,6 +84,11 @@ Net gain to Sundrel = about 24 million sunds a year
 ```
 
 The calculation shows why **linkages** matter: local purchases of 12 million are worth more to Sundrel than the plant's retained profit. Further benefits that the numbers do not capture include skills and technology transfer. Limitations: most profit leaves, the firm may relocate when the tax holiday ends, and the plant may use capital-intensive methods that create few jobs. FDI is most valuable where it builds links with local suppliers and trains local workers.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-4-10--02-fdi-net-gain.webp" width="900" height="628" alt="Waterfall chart of a foreign electronics plant in Sundrel, in million sunds a year. Wages 9, local inputs 12 and retained profit 8 add to 29. The tax holiday costs 5. The net gain is about 24." loading="lazy">
+  <figcaption>Net gain from FDI: money retained in Sundrel, less the tax holiday, is about 24 million sunds a year.</figcaption>
+</figure>
 
 ## Aid: what kind, for what barrier?
 
@@ -105,6 +115,11 @@ Left after interest and repaying the 500 = 720 - 90 - 500 = 130 sunds
 
 The loan pays for itself within a year and leaves her with a productive asset. Limitations: microloans are small, interest rates can be high, repayments may start before income rises, and they suit trading activities more than larger-scale industry. Mobile banking lowers the cost of saving and receiving payments, especially in rural areas.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-4-10--03-microfinance-loan.webp" width="900" height="628" alt="Waterfall chart of a market trader’s loan in Sundrel. Extra income over the year is 720 sunds. Interest of 90 and repaying the 500 loan leave 130 sunds." loading="lazy">
+  <figcaption>The 500-sund microloan pays for itself within a year and leaves 130 sunds.</figcaption>
+</figure>
+
 ## Market-oriented versus interventionist approaches
 
 | | Market-oriented | Interventionist |
@@ -127,6 +142,11 @@ The United Nations adopted 17 Sustainable Development Goals in 2015, with a targ
 - Sundrel improved by 1.4 percentage points a year on schooling and 2.4 on water; Varkos by 0.4 and 0.8.
 - Sundrel started lower and has now overtaken Varkos on schooling, but remains behind on water.
 - A judgement should note that rapid early gains are often easier than the last steps to universal coverage, and that indicators say nothing about the quality of schooling.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-4-10--04-sdg-progress-rates.webp" width="900" height="678" alt="Two dumbbell charts comparing Sundrel and Varkos. Primary school completion: Sundrel 78% to 92%, 1.4 points a year; Varkos 81% to 85%, 0.4 points a year. Safely managed drinking water: Sundrel 40% to 64%, 2.4 points a year; Varkos 62% to 70%, 0.8 points a year." loading="lazy">
+  <figcaption>Sundrel is improving faster than Varkos on both indicators, from lower starting points.</figcaption>
+</figure>
 
 ## Common mistakes
 

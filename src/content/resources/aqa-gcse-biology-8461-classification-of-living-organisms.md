@@ -77,6 +77,11 @@ A memory sentence for the order: **K**ing **P**hilip **C**ame **O**ver **F**or *
 The rule: **the lower the level two organisms share, the more closely related they are.** Count down from the
 top until the names differ.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-classification-of-living-organisms--01-seven-levels.webp" width="900" height="700" alt="Seven stacked boxes that get narrower going down: kingdom, phylum, class, order, family, genus and species. Beside them the memory sentence King Philip Came Over For Good Soup gives the first word for each level. An arrow points down and a note says groups get smaller and members share more features going down." loading="lazy">
+  <figcaption>The seven Linnaean levels, from kingdom down to species, with the memory sentence.</figcaption>
+</figure>
+
 ## Binomial names
 
 The binomial system gives every species a two-part name: the **genus** followed by the **species**. The lion is

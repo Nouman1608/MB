@@ -104,6 +104,11 @@ Learn the ones marked No. The area of a circle is needed for the ends of a cylin
 - Curved surface area = πrl. Total surface area = πrl + πr².
 - Worked values for r = 5, h = 12: l = 13, V = 100π = 314 cm³, curved area = 65π = 204 cm², total area = 90π = 283 cm².
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-3d-shapes-and-volume--01-cone-slant-height.webp" width="900" height="560" alt="A cone with radius 5, vertical height 12 and slant height 13, with the volume, curved area and total area formulae and values." loading="lazy">
+  <figcaption>Cone with r = 5 and h = 12 (Higher tier only): l = 13, volume 100π ≈ 314 cm³, curved area 65π ≈ 204 cm², total area 90π ≈ 283 cm².</figcaption>
+</figure>
+
 ## Spheres and hemispheres (Higher tier only)
 
 | Quantity | Sphere | Hemisphere |

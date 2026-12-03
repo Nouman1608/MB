@@ -40,6 +40,11 @@ The [financial documents and accounts analysis study guide](/resources/edexcel-i
 
 Appendix 4 also gives gross profit = revenue − cost of sales and operating profit = gross profit − other operating expenses. The first four are **profitability** ratios; the last two are **liquidity** ratios.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-accounts-analysis--01-six-ratios.webp" width="900" height="700" alt="Six ratio cards. Profitability ratios written as percentages: gross profit margin is gross profit divided by revenue times 100; operating profit margin is operating profit divided by revenue times 100; markup is profit per item divided by cost per item times 100; ROCE is operating profit divided by capital employed times 100. Liquidity ratios written as x to 1: current ratio is current assets divided by current liabilities; acid test ratio is current assets minus inventory, divided by current liabilities. Supporting lines: gross profit equals revenue minus cost of sales, and operating profit equals gross profit minus other operating expenses." loading="lazy">
+  <figcaption>The six Appendix 4 ratios: four profitability ratios written as percentages and two liquidity ratios written as x : 1.</figcaption>
+</figure>
+
 ## Rearranging the formulae
 
 Exam questions sometimes give the ratio and ask for a figure.

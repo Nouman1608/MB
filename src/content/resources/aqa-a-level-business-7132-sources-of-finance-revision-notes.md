@@ -69,6 +69,11 @@ Condensed notes on section **3.5.3 Making financial decisions: sources of financ
 | Venture capital | External, long | Large sums; expertise | Loss of ownership; investor expects exit and high return |
 | Crowd funding | External | No bank; tests demand; publicity | Target may fail; time and marketing effort; ideas made public |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-sources-of-finance--01-sources-compared.webp" width="900" height="732" alt="Table of seven sources of finance with type, advantages and disadvantages: retained profit, overdraft, debt factoring, bank loan, share capital, venture capital and crowd funding. Overdraft and debt factoring suit short-term needs; loans, share capital and venture capital suit long-term needs." loading="lazy">
+  <figcaption>Sources of finance compared: type, for and against.</figcaption>
+</figure>
+
 ## Worked examples to remember
 
 - **Factoring:** invoices £80,000; advance 85% = **£68,000**; fee 2.5% = **£2,000**; balance **£10,000** paid later.

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 780" width="900" height="780" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="780" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Reading rate graphs</text>
+
+<rect x="40" y="100" width="820" height="400" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<line x1="110" y1="450" x2="110" y2="130" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="110" y1="450" x2="830" y2="450" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="126" y="140" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">volume of gas (or mass lost)</text>
+<text x="826" y="482" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">time</text>
+<path d="M110,450.0 L118,409.3 L126,375.2 L134,346.7 L142,322.8 L150,302.8 L158,286.0 L166,272.0 L174,260.3 L182,250.5 L190,242.3 L198,235.4 L206,229.6 L214,224.8 L222,220.8 L230,217.4 L238,214.5 L246,212.2 L254,210.2 L262,208.5 L270,207.1 L278,206.0 L286,205.0 L294,204.2 L302,203.5 L310,202.9 L318,202.5 L326,202.1 L334,201.7 L342,201.4 L350,201.2 L358,201.0 L366,200.8 L374,200.7" fill="none" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<path d="M110,450.0 L118,437.0 L126,424.7 L134,413.0 L142,402.0 L150,391.5 L158,381.5 L166,372.1 L174,363.2 L182,354.7 L190,346.7 L198,339.0 L206,331.8 L214,325.0 L222,318.5 L230,312.3 L238,306.5 L246,301.0 L254,295.7 L262,290.8 L270,286.0 L278,281.6 L286,277.3 L294,273.3 L302,269.5 L310,265.9 L318,262.5 L326,259.2 L334,256.2 L342,253.2 L350,250.5 L358,247.9 L366,245.4 L374,243.0 L382,240.8 L390,238.7 L398,236.7 L406,234.7 L414,232.9 L422,231.2 L430,229.6 L438,228.1 L446,226.6 L454,225.2 L462,223.9 L470,222.7 L478,221.5 L486,220.4 L494,219.3 L502,218.3 L510,217.4 L518,216.5 L526,215.6 L534,214.8 L542,214.0 L550,213.3 L558,212.6 L566,212.0 L574,211.3 L582,210.7 L590,210.2 L598,209.7 L606,209.2 L614,208.7 L622,208.2 L630,207.8 L638,207.4 L646,207.0 L654,206.7 L662,206.3 L670,206.0 L678,205.7 L686,205.4 L694,205.1 L702,204.8 L710,204.6 L718,204.3 L726,204.1 L734,203.9 L742,203.7 L750,203.5 L758,203.3 L766,203.2 L774,203.0 L782,202.8 L790,202.7 L798,202.5 L806,202.4" fill="none" stroke="#2b5a9a" stroke-width="5" stroke-linecap="round"/>
+<circle cx="380" cy="200.6196880441666" r="7" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<text x="380" y="178.5" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">finished</text>
+<text x="440" y="158" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">steeper: faster</text>
+<text x="440" y="178" font-size="15" font-weight="400" fill="#b5602e" text-anchor="start">(e.g. powder, warmer, catalyst)</text>
+<text x="530" y="290" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">less steep: slower</text>
+<text x="530" y="312" font-size="15" font-weight="400" fill="#2b5a9a" text-anchor="start">(e.g. lumps, cooler)</text>
+<text x="690" y="340" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">same final volume:</text>
+<text x="690" y="360" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">same amount of limiting reactant</text>
+<text x="450" y="524" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Gradient = rate: steepest at the start, flat when the limiting reactant has run out.</text>
+<text x="60" y="566" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">New curve is…</text>
+<text x="380" y="566" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">It means…</text>
+<rect x="40" y="580" width="820" height="38" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="606" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Steeper, same final level</text>
+<text x="380" y="606" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">faster, same amount of limiting reactant</text>
+<rect x="40" y="624" width="820" height="38" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="650" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Less steep, same final level</text>
+<text x="380" y="650" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">slower, same amount of limiting reactant</text>
+<rect x="40" y="668" width="820" height="38" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="694" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Lower final level</text>
+<text x="380" y="694" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">less limiting reactant used</text>
+<rect x="40" y="712" width="820" height="38" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="738" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Higher final level</text>
+<text x="380" y="738" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">more limiting reactant used</text>
+</svg>

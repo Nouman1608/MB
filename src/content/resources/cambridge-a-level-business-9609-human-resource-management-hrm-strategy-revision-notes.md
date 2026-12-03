@@ -47,6 +47,11 @@ HR approach should follow competitive strategy:
 
 **Core and periphery:** permanent core staff managed "soft"; temporary, zero hours or gig workers managed "hard". Gains: keeps expertise and flexes cost. Risks: two-tier workforce, low loyalty at the edge, uneven service.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-human-resource-management-hrm-strategy--01-hard-and-soft.webp" width="900" height="539" alt="A table comparing hard and soft HRM: hard sees staff as a cost over a short horizon using flexible contracts, targets and monitoring, and suits low-skill work; soft sees staff as an asset over a long horizon using training, consultation and career paths, and suits scarce skills. Core staff are managed soft and peripheral staff hard." loading="lazy">
+  <figcaption>Hard HRM treats staff as a cost; soft HRM treats them as an asset.</figcaption>
+</figure>
+
 ## Choosing a flexible contract: four tests
 
 1. Demand pattern: steady, seasonal or unpredictable?

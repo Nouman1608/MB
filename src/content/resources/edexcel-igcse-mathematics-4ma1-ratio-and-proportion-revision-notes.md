@@ -45,6 +45,11 @@ These notes condense **section 1.7, Ratio and proportion**, of the Pearson Edexc
 - **Combine** a : b and b : c by scaling until the shared middle term matches.
 - **Changing ratio:** let one part = k, write the new ratio as an equation, solve for k.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-ratio-and-proportion--01-sharing-in-a-ratio.webp" width="900" height="625" alt="A bar of 11 equal parts, each worth 6, split into 4 parts (24) and 7 parts (42) to share 66 in the ratio 4 : 7, with a table showing how to start when given the total, one share or the difference." loading="lazy">
+  <figcaption>Share 66 in the ratio 4 : 7: 11 parts, 1 part = 6, shares 24 and 42. Starting from one share (56) or the difference (18) gives the same part values.</figcaption>
+</figure>
+
 ## Condensed recall: proportion (1.7 C, D)
 
 - **Direct proportion:** the ratio of the two quantities is constant; one doubles when the other doubles.

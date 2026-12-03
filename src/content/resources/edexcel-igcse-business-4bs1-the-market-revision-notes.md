@@ -74,6 +74,11 @@ Ways to build relationships and loyalty: after-sales service, handling complaint
 
 **Worked reminder.** A market grows from 450,000 to 540,000 (20%). A firm's sales grow from 36,000 to 45,000 (25%). Share: 36,000 ÷ 450,000 × 100 = 8.0%, then 45,000 ÷ 540,000 × 100 = **8.3%**. Share rose because the firm grew faster than the market.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-the-market--01-market-share-rule.webp" width="900" height="610" alt="Market share as a percentage equals business sales divided by total market sales times 100. Comparing the firm’s growth rate with the market’s: if the firm grows faster than the market, market share rises; if it grows at the same rate, market share is unchanged; if it grows slower, market share falls even though sales rose." loading="lazy">
+  <figcaption>Market share rises, stays the same or falls depending on whether the firm grows faster than, level with, or slower than the market.</figcaption>
+</figure>
+
 ## 6. Niche versus mass
 
 | | Niche | Mass |

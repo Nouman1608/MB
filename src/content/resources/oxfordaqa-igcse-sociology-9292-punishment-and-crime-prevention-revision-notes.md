@@ -43,6 +43,11 @@ and the [formal and informal social control revision notes](/resources/oxfordaqa
 **Conflicts between aims:** retribution may demand a harsh sentence that harms rehabilitation; a
 short sentence may neither deter nor reform.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-punishment-and-crime-prevention--01-aims-of-punishment.webp" width="900" height="596" alt="Six aims of punishment with examples. Retribution: a long sentence for a serious violent offence. Deterrence: publicised heavy fines. Rehabilitation: education, training or drug treatment in prison. Incapacitation: imprisonment or driving bans. Reparation: compensation or unpaid community work. Denunciation: a court formally condemning the offence in sentencing." loading="lazy">
+  <figcaption>Six aims of punishment, each with an example.</figcaption>
+</figure>
+
 ## Types of punishment
 
 - Fines and compensation orders.
@@ -65,6 +70,11 @@ short sentence may neither deter nor reform.
 - **Feminist:** double deviance for women who break gender norms; domestic abuse historically treated
   less seriously.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-punishment-and-crime-prevention--02-foucault-panopticon.webp" width="900" height="612" alt="A circle of cells around a central tower, Bentham's panopticon, where inmates can always be watched without knowing when. Foucault argued punishment moved from public physical spectacles such as executions to discipline, controlling the mind through constant observation, so that people who might be watched at any time begin to watch themselves." loading="lazy">
+  <figcaption>Foucault: the panopticon as a model of discipline through observation.</figcaption>
+</figure>
+
 ## Types of policing
 
 | Type | Key idea | Main criticism |
@@ -75,6 +85,11 @@ short sentence may neither deter nor reform.
 | Intelligence-led / predictive | Data used to target places and people | Data may reproduce bias |
 | Situational crime prevention | Reduce opportunities by design (Clarke) | Displacement |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-punishment-and-crime-prevention--03-types-of-policing.webp" width="900" height="751" alt="Five types of policing with their main idea and a point for evaluation: policing by consent, community policing, zero-tolerance policing, intelligence-led and predictive policing, and situational crime prevention." loading="lazy">
+  <figcaption>Five types of policing and a point of evaluation for each.</figcaption>
+</figure>
+
 ## Surveillance
 
 - Forms: CCTV, number-plate recognition, facial recognition, online monitoring, data from phones and
@@ -82,6 +97,11 @@ short sentence may neither deter nor reform.
 - **Zuboff,** *The Age of Surveillance Capitalism* (2019): companies collect behavioural data to
   predict and influence behaviour for profit; control extends beyond the state.
 - Debates: prevention or detection; displacement; privacy and power; unequal targeting.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-punishment-and-crime-prevention--04-surveillance-debates.webp" width="900" height="611" alt="Surveillance includes CCTV, number-plate recognition, facial recognition, monitoring of online activity and data from phones, cards and apps. Zuboff argued technology companies collect data to predict and influence behaviour for profit. Four debates: effectiveness, displacement, privacy and power, and inequality." loading="lazy">
+  <figcaption>Forms of surveillance, Zuboff's argument and four debates.</figcaption>
+</figure>
 
 ## Key terms
 

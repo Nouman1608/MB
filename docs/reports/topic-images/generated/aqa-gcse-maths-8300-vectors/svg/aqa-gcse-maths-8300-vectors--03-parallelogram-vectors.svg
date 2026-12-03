@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Vectors in a parallelogram</text>
+
+<polygon points="160,410 480,410 580,190 260,190" fill="#dce9e7" stroke="none"/>
+<line x1="160" y1="410" x2="472" y2="410" stroke="#2e6b62" stroke-width="4.5" marker-end="url(#ahT)"/>
+<line x1="160" y1="410" x2="256" y2="198" stroke="#8a6d0d" stroke-width="4.5" marker-end="url(#ahO)"/>
+<line x1="260" y1="190" x2="580" y2="190" stroke="#2e6b62" stroke-width="3" stroke-linecap="round"/>
+<line x1="480" y1="410" x2="580" y2="190" stroke="#8a6d0d" stroke-width="3" stroke-linecap="round"/>
+<line x1="160" y1="410" x2="572" y2="195" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)" stroke-dasharray="10 7"/>
+<line x1="480" y1="410" x2="267" y2="194" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)" stroke-dasharray="10 7"/>
+<circle cx="160" cy="410" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="480" cy="410" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="580" cy="190" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="260" cy="190" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="142" y="438" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">A</text>
+<text x="488" y="438" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">B</text>
+<text x="594" y="186" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">C</text>
+<text x="242" y="180" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">D</text>
+<text x="320" y="444" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">AB = p</text>
+<text x="192" y="300" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="end">AD = q</text>
+<text x="420" y="176" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">DC = p</text>
+<text x="552" y="300" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start">BC = q</text>
+<rect x="630" y="130" width="230" height="220" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="646" y="166" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Standard results</text>
+<text x="646" y="202" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">AC = p + q</text>
+<text x="646" y="238" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">BD = −p + q = q − p</text>
+<text x="646" y="274" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">DC = p</text>
+<text x="646" y="306" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="start">BC = q</text>
+<rect x="60" y="500" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Find a route along known vectors: along an arrow adds it, against an arrow subtracts it.</text><text x="80" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">AC = AB + BC = p + q (since BC = AD = q).   BD = BA + AD = −p + q.</text><text x="80" y="596" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Opposite sides are equal and parallel, so DC = p and BC = q.</text>
+</svg>

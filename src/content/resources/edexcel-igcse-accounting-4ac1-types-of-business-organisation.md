@@ -66,6 +66,11 @@ Examiners test characteristics by asking about ownership, aim, finance, liabilit
 - **Shared profit.** Every dollar of profit is split, so a partner's share can fall even when the firm grows.
 - **Continuity.** When a partner leaves or dies, the partnership in its old form ends and must be re-formed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-types-of-business-organisation--01-sole-trader-v-partnership.webp" width="900" height="616" alt="Comparison table. Owners: sole trader one, partnership two or more. Liability: sole trader unlimited, partners personally responsible for the firm’s debts. Profit: all to the owner for a sole trader, shared in the agreed ratio for a partnership. Continuity: sole trader ends if the owner stops, partnership must be re-formed when a partner leaves or dies. Key document: none for a sole trader, a partnership agreement for a partnership. Example figures: a sole trader profit of 30,000 is kept by the owner; a partnership profit of 45,000 shared 3 to 2 gives 27,000 and 18,000; debts of 60,000 against assets of 42,000 leave a shortfall of 18,000 falling on the owner or the partners." loading="lazy">
+  <figcaption>How sole traders and partnerships differ, with the profit-sharing and liability figures.</figcaption>
+</figure>
+
 ## Worked example: should a sole trader take a partner?
 
 Imani Okafor runs Okafor Garden Design as a sole trader. Profit for last year was 36,000. Her friend Tomasz Wieczorek, a qualified landscape architect, offers to join as a partner, bringing 20,000 of capital. They forecast profit of 54,000 a year, shared 2 : 1 in Imani's favour.

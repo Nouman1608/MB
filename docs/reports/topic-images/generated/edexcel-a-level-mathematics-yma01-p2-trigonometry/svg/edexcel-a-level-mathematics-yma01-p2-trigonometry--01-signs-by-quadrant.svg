@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" width="900" height="720" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="720" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Signs of sin, cos and tan by quadrant</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Angles measured anticlockwise from the positive x-axis, in degrees</text>
+<rect x="450" y="150" width="300" height="250" rx="0" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="600" y="222" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">First quadrant</text>
+<text x="600" y="258" font-size="20" font-weight="400" fill="#4a5568" text-anchor="middle">0° to 90°</text>
+<text x="600" y="318" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">positive:</text>
+<text x="600" y="354" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="middle">sin, cos, tan</text>
+<rect x="150" y="150" width="300" height="250" rx="0" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="300" y="222" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Second quadrant</text>
+<text x="300" y="258" font-size="20" font-weight="400" fill="#4a5568" text-anchor="middle">90° to 180°</text>
+<text x="300" y="318" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">positive:</text>
+<text x="300" y="354" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="middle">sin only</text>
+<rect x="150" y="400" width="300" height="250" rx="0" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="300" y="472" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Third quadrant</text>
+<text x="300" y="508" font-size="20" font-weight="400" fill="#4a5568" text-anchor="middle">180° to 270°</text>
+<text x="300" y="568" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">positive:</text>
+<text x="300" y="604" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="middle">tan only</text>
+<rect x="450" y="400" width="300" height="250" rx="0" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="600" y="472" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Fourth quadrant</text>
+<text x="600" y="508" font-size="20" font-weight="400" fill="#4a5568" text-anchor="middle">270° to 360°</text>
+<text x="600" y="568" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">positive:</text>
+<text x="600" y="604" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="middle">cos only</text>
+<line x1="120" y1="400" x2="800" y2="400" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="450" y1="680" x2="450" y2="114" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="762" y="434" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">0° / 360°</text>
+<text x="140" y="388" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">180°</text>
+<text x="462" y="124" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">90°</text>
+<text x="462" y="676" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">270°</text>
+</svg>

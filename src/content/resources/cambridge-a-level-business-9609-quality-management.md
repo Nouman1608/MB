@@ -67,6 +67,11 @@ A useful way to show the importance of quality is to split quality-related costs
 
 The central argument of quality management is that money spent on **prevention** usually saves more in failure costs. External failure is especially damaging because it includes lost future sales that never appear in the accounts.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-quality-management--01-cost-of-quality.webp" width="900" height="500" alt="Four groups of quality cost. Prevention (training, design, supplier standards) and appraisal (inspection, testing) are the costs of stopping and finding faults. Internal failure (scrap, rework, downtime) and external failure (refunds, guarantee repairs, lost customers) are the costs of faults. External failure is the most damaging." loading="lazy">
+  <figcaption>Spending on prevention usually saves more than it costs in failure.</figcaption>
+</figure>
+
 ## Quality control: impact on a business
 
 Quality control relies on **inspection and testing** of output. Two choices shape its impact:

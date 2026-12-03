@@ -54,6 +54,11 @@ An aim says where the owner wants the business to go; objectives are the measura
 
 Non-financial objectives can be made measurable too. Independence and control might become "keep 100% ownership for the first three years"; challenge might become "open a second stall by year 3".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-business-aims-and-objectives--01-useful-objective.webp" width="900" height="376" alt="An objective is useful when it says what is measured, has a target figure and has a time limit. Weak: increase sales. Useful: increase sales revenue by 10 per cent by the end of next year. An aim is a long-term general goal; an objective is a specific measurable target with a time limit." loading="lazy">
+  <figcaption>Three tests of a useful objective, with a weak and a useful example.</figcaption>
+</figure>
+
 ## Part 2: checking progress with figures
 
 ### Worked example: Bellhaven Bakery

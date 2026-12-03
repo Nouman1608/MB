@@ -40,6 +40,11 @@ Kinetic energy              ½mv²                        (always ≥ 0)
 Loss of kinetic energy      KE before − KE after
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-momentum--01-direct-impact.webp" width="900" height="676" alt="Three rows showing two bodies A and B on a line with a chosen positive direction. Before: A of mass m1 and velocity u1 behind B of mass m2 and velocity u2. After coalescing: one body of mass m1 plus m2 with velocity V, so m1 u1 plus m2 u2 equals m1 plus m2 times V. After bouncing apart: velocities v1 and v2, so m1 u1 plus m2 u2 equals m1 v1 plus m2 v2. A cannot end up faster than B in the positive direction." loading="lazy">
+  <figcaption>Momentum before equals momentum after, with every velocity signed against a chosen positive direction.</figcaption>
+</figure>
+
 ## The four-step routine
 
 1. **Sketch** both bodies before and after, with masses and velocities labelled.

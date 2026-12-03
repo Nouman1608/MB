@@ -103,6 +103,11 @@ Poor customer service reverses each one: lost customers, bad reviews that spread
 
 Customer service is especially important for small businesses competing with large ones, which may have lower prices. A local hardware shop cannot match a national chain on price, but it can know its customers by name, give expert advice and order specific items.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-the-sales-process--01-five-parts.webp" width="900" height="490" alt="Table of the five parts of the sales process with an example and a benefit for each: product knowledge, speed and efficiency, customer engagement, responses to feedback and post-sales service." loading="lazy">
+  <figcaption>The five parts of the sales process, each with an example and its benefit to the business.</figcaption>
+</figure>
+
 ## Linking the parts together
 
 Examiners reward answers that show the parts affect each other. Product knowledge makes service faster (staff do not need to look things up). Feedback reveals where speed or knowledge is weak. Good post-sales service generates positive feedback and repeat sales. The overall aim of the sales process is a satisfied customer who comes back.

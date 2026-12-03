@@ -152,6 +152,11 @@ A student added 0.060 g of magnesium ribbon to excess dilute hydrochloric acid a
 
 The final volume is consistent with the equation: 0.060 g ÷ 24 g/mol = 0.0025 mol Mg, giving 0.0025 mol H₂, which occupies 0.0025 × 24 000 = 60 cm³ at room temperature and pressure.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-rate-of-reaction--01-rate-graph-curves.webp" width="900" height="780" alt="A graph of volume of gas against time with two curves that finish at the same final volume. The steeper curve is faster, for example powder, warmer or with a catalyst. The less steep curve is slower, for example lumps or cooler. Both reach the same final volume because the amount of limiting reactant is the same. The gradient is the rate: steepest at the start and flat when the limiting reactant has run out. A table gives what a steeper, less steep, lower or higher final level means." loading="lazy">
+  <figcaption>Gradient is rate; a steeper curve with the same final level is faster, and the final level shows how much limiting reactant was used.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - **Saying particles collide "more" instead of "more frequently".** Rate depends on collisions per second; write "more frequent collisions" or "more collisions per second".

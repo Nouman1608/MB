@@ -53,6 +53,11 @@ These notes condense sub-topic **3.2 Variations in economic activity: aggregate 
 | G | Government decision to spend more |
 | X - M | Higher foreign incomes; depreciation; lower trade barriers abroad |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-2--01-ad-slope-and-shift.webp" width="900" height="638" alt="Graph with price level on the vertical axis and real output on the horizontal axis. A downward-sloping AD1 curve with a movement along it caused by a change in the price level, and a parallel AD2 curve to the right showing a shift. Beside it, three reasons for the downward slope: the wealth effect, the interest rate effect and the international trade effect." loading="lazy">
+  <figcaption>A price level change moves along AD; any other change in spending shifts it.</figcaption>
+</figure>
+
 ## SRAS in brief
 
 - Slopes upwards because wages and resource prices are fixed in the short run.
@@ -69,6 +74,16 @@ These notes condense sub-topic **3.2 Variations in economic activity: aggregate 
 | Role for AD policy | Limited; affects only prices in the long run | Important when there is spare capacity |
 
 **LRAS shifts right** with more or better factors of production, better technology and improved institutions.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-2--02-two-views-of-lras.webp" width="900" height="613" alt="Two graphs. In the monetarist and new classical view, LRAS is vertical at potential output Yp, so a rise in AD from AD1 to AD2 only raises the price level from P1 to P2. In the Keynesian view, the AS curve is horizontal, then upward sloping, then vertical at full employment output Yf." loading="lazy">
+  <figcaption>The vertical LRAS of the monetarist/new classical view and the three-section Keynesian AS curve.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-3-2--04-recessionary-gap-two-views.webp" width="900" height="718" alt="Two columns of linked boxes. Monetarist and new classical: unemployment above its natural rate, workers accept lower wages, costs fall and SRAS shifts right, the price level falls and output returns to potential. Keynesian: wages rarely fall, the economy can stay below full employment, the gap persists without a rise in AD, which is the case for government action." loading="lazy">
+  <figcaption>The monetarist/new classical economy self-corrects; the Keynesian economy can stay in a recessionary gap.</figcaption>
+</figure>
 
 ## Method: equilibrium from a table
 

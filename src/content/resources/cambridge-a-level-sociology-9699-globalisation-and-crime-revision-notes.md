@@ -87,6 +87,11 @@ well-resourced offenders.
   such as the sinking of the *Rainbow Warrior* (1985).
 - *Probo Koala* toxic waste dumped in Abidjan (2006): harm exported to a poorer country.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-globalisation-and-crime--01-trafficking-act-means-purpose.webp" width="900" height="429" alt="Human trafficking: act, means, purpose. Act: Recruit, transport, transfer, harbour, receive Means: Force, coercion, abduction, fraud, deception, abuse of power or vulnerability Purpose: Sexual exploitation, forced labour, slavery, organ removal Children: “means” not required. Not the same as smuggling, which ends on arrival; trafficking is ongoing exploitation." loading="lazy">
+  <figcaption>Human trafficking combines an act, a means and a purpose of exploitation.</figcaption>
+</figure>
+
 ## Who benefits?
 
 | Perspective | Argument | Limitation |

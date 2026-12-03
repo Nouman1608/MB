@@ -64,6 +64,11 @@ The answer is **−10**. Work strictly from left to right and rewrite each doubl
 
 **Differences in context.** "The difference between" two values is the distance between them on the number line. A freezer is at −18 °C and the kitchen is at 21 °C. The difference is 21 − (−18) = 21 + 18 = **39 degrees**. Counting through zero gives the same answer: 18 degrees up to 0, then 21 more.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-calculations-with-integers--01-sign-rules.webp" width="900" height="580" alt="Two panels. Adding and subtracting: plus plus a and minus minus a mean move right; plus minus a and minus plus a mean move left. Multiplying and dividing: same signs give a positive, different signs give a negative; with several factors an even number of negatives gives a positive and an odd number a negative." loading="lazy">
+  <figcaption>Rewrite each pair of signs, then move along the number line. For × and ÷, same signs give a positive and different signs a negative.</figcaption>
+</figure>
+
 ## Multiplying and dividing directed numbers
 
 The sign rules follow from patterns. Multiply −3 by 2, 1, 0, −1, −2: the answers are −6, −3, 0, then must continue to 3 and 6, because each step adds 3. So a negative times a negative is positive.

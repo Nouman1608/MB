@@ -57,6 +57,11 @@ societies and changes over time.
 A single value can produce different norms in different societies. Respect for elders may be shown
 by standing when they enter, by using a special form of address, or by caring for them at home.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-culture-and-sociological-imagination--01-values-and-norms.webp" width="900" height="578" alt="A value, respect for elders, is shown put into practice as three different norms: standing when elders enter, using a special form of address, and caring for elders at home. Values are broad beliefs; norms are specific expected rules, and one value can produce different norms in different societies." loading="lazy">
+  <figcaption>One value can be put into practice through different norms.</figcaption>
+</figure>
+
 ### Status and roles
 
 - **Status** is a position in a social group or society, such as daughter, teacher, prefect or chief.
@@ -66,6 +71,11 @@ by standing when they enter, by using a special form of address, or by caring fo
   expected to be fair, prepared and in control.
 - **Role conflict** occurs when the demands of two roles clash: a working parent whose child is ill
   on the day of an important meeting.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-culture-and-sociological-imagination--02-status-role-conflict.webp" width="900" height="659" alt="A status is a position such as daughter, teacher, prefect or chief, and a role is the set of behaviours expected of it. Ascribed status is given at birth, such as sex, caste or a royal title; achieved status is earned, such as a qualification, job or sporting title. Role conflict is when two roles clash, such as a working parent with an ill child on the day of an important meeting." loading="lazy">
+  <figcaption>Status is the position; the role is the behaviour expected of it.</figcaption>
+</figure>
 
 ### Stereotypes
 
@@ -87,6 +97,11 @@ society, several ethnic groups live side by side. Members of a minority ethnic g
 distinct language, religion, food, festivals and family norms, while also taking part in the
 mainstream culture of school and work. Young people in such groups may combine elements of both,
 creating new, **hybrid** identities (a term the specification uses in 3.2.1.5).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-culture-and-sociological-imagination--03-subculture-in-wider-culture.webp" width="900" height="672" alt="A smaller oval labelled subculture sits inside a larger box labelled the wider culture of the society, showing that a subculture shares some different norms and values but still shares much of the wider culture. Examples are youth subcultures, occupational groups and religious communities; ethnic groups may keep distinct language, religion and food while taking part in school and work, creating hybrid identities." loading="lazy">
+  <figcaption>A subculture differs in some norms but is not separate from the wider culture.</figcaption>
+</figure>
 
 ## The sociological imagination
 
@@ -121,6 +136,11 @@ The same move can be made with many topics on the course:
 
 This links Paper 2 to Paper 1: the same reasoning explains attainment gaps (3.1.2.4) and family
 change (3.1.1.3).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-culture-and-sociological-imagination--04-troubles-and-issues.webp" width="900" height="662" alt="Mills distinguished personal troubles from public issues. One person out of work in a large city may be a personal trouble explained by their skills or luck; millions out of work across a country is a public issue rooted in the economy that needs a collective response. A student leaving school early can be seen either way." loading="lazy">
+  <figcaption>The sociological imagination links personal troubles to public issues.</figcaption>
+</figure>
 
 ## Worked example 1: a short-answer question
 

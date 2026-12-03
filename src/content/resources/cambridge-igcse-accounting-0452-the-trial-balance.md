@@ -66,6 +66,11 @@ The rule is simple: an account's balance goes on the side on which the account u
 | Irrecoverable debts | Debit | An expense |
 | Drawings | Debit | Reduces capital |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-the-trial-balance--01-balances-and-amending.webp" width="900" height="646" alt="Two lists of trial balance entries. Debit balances: non-current assets at cost, opening inventory, trade and other receivables, bank in funds and cash, purchases and sales returns, all expenses including carriage inwards and outwards, discount allowed, irrecoverable debts, drawings. Credit balances: capital, loans, trade and other payables, bank overdraft, sales and purchases returns, all income such as rent received and commission received, discount received, provision for depreciation, allowance for irrecoverable debts. Below, amending a draft: debit total 48,900 and credit total 47,700 differ by 1,200; one balance on the wrong side makes the difference twice its value, so look for 600; discount received of 600 shown as a debit is moved to the credit side, giving debit 48,300 and credit 48,300." loading="lazy">
+  <figcaption>Know which side each balance belongs on; one balance on the wrong side makes the totals differ by twice its value.</figcaption>
+</figure>
+
 ## 3. Worked example 1: preparing a trial balance
 
 Esther's balances at 30 June 2027 are listed below. Capital is not given; it is the figure that makes the totals agree, as it would be if every other balance is correct.

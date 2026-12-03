@@ -64,6 +64,11 @@ These notes follow AQA A-level Psychology (7182), Version 1.4 (1 September 2025)
 
 Jahoda's criteria: positive self-attitude; self-actualisation; autonomy; resistance to stress; accurate perception of reality; environmental mastery.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-clinical-psychology-and-mental-health--01-definitions.webp" width="900" height="612" alt="Four cards summarising the definitions of abnormality: statistical infrequency, deviation from social norms, failure to function adequately and deviation from ideal mental health, each with one limitation." loading="lazy">
+  <figcaption>The four definitions of abnormality and one limitation of each.</figcaption>
+</figure>
+
 ## Characteristics
 
 | | Behavioural | Emotional | Cognitive |
@@ -79,6 +84,21 @@ Jahoda's criteria: positive self-attitude; self-actualisation; autonomy; resista
 | Phobias | Two-process model (Mowrer) | Watson and Rayner (1920): Little Albert's conditioned fear of a white rat | Systematic desensitisation (Wolpe); flooding |
 | Depression | Beck's negative triad; Ellis's ABC model | Negative thinking linked to depression | CBT: challenge irrational thoughts; Ellis's D (dispute) and E (effective belief); homework |
 | OCD | Genetic (family and twin studies, polygenic) and neural (low serotonin, orbitofrontal cortex) | Lewis (1936): 37% of patients had a parent with OCD; Nestadt et al. (2010): MZ 68%, DZ 31% | SSRIs such as fluoxetine; tricyclics such as clomipramine if SSRIs fail |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-clinical-psychology-and-mental-health--02-two-process-model.webp" width="900" height="562" alt="Flow diagram of the two-process model. Acquisition: a neutral stimulus paired with an unconditioned stimulus becomes a conditioned stimulus producing fear. Maintenance: avoiding the stimulus reduces anxiety, which is negative reinforcement, so avoidance is repeated." loading="lazy">
+  <figcaption>Mowrer's two-process model: acquisition and maintenance.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-clinical-psychology-and-mental-health--03-sd-and-flooding.webp" width="900" height="572" alt="Two panels comparing systematic desensitisation, with relaxation and an anxiety hierarchy climbed step by step, and flooding, with immediate exposure to the most frightening situation until the fear subsides." loading="lazy">
+  <figcaption>Systematic desensitisation compared with flooding.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-psychology-7182-clinical-psychology-and-mental-health--04-beck-and-ellis.webp" width="900" height="607" alt="Beck's negative triad of negative views about the self, the world and the future, and Ellis's ABC model: an activating event, a belief and a consequence." loading="lazy">
+  <figcaption>Beck's negative triad and Ellis's ABC model.</figcaption>
+</figure>
 
 ## Must-know distinctions
 

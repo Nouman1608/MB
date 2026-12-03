@@ -52,6 +52,11 @@ Rule: solve "divisor = 0" and substitute that value.
 
 **Shortcut by inspection.** For a factor (x − 3) of 2x³ − 3x² − 11x + 6, the quotient is 2x² + Bx − 2 (leading term 2x³ ÷ x, constant 6 ÷ (−3)). Matching x² terms: B − 6 = −3, so B = 3.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p2-algebra-and-functions--01-quotient-by-inspection.webp" width="900" height="678" alt="A coefficient-matching table for f(x) = 2x³ − 3x² − 11x + 6 with factor (x − 3). Expanding (x − 3)(2x² + Bx − 2) gives coefficients 2, B − 6, −2 − 3B and 6. Matching the x² term gives B − 6 = −3, so B = 3, and the x term checks: −2 − 3(3) = −11." loading="lazy">
+  <figcaption>Shortcut by inspection: matching coefficients of (x − 3)(2x² + Bx − 2) with 2x³ − 3x² − 11x + 6 gives B = 3.</figcaption>
+</figure>
+
 ## Factorising a cubic: the routine
 
 1. Try x = ±1, ±2, ±3, ... (factors of the constant term); for a leading coefficient other than 1, also try fractions such as ±½ and ±⅓.

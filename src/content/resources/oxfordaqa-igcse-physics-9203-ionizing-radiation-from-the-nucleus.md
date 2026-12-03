@@ -66,6 +66,11 @@ Change both to rates per minute before subtracting.
 
 The link between the rows is energy: each ionisation takes energy from the radiation. Alpha particles ionise so strongly that they lose their energy within a few centimetres of air. Gamma rays ionise weakly, so they travel a long way before losing their energy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-ionizing-radiation-from-the-nucleus--01-alpha-beta-gamma.webp" width="900" height="610" alt="Three radiation sources at the left. Alpha is stopped by paper, beta passes paper but is stopped by a few millimetres of aluminium, and gamma passes both and is reduced, not stopped, by thick lead. Below, alpha is a helium nucleus with strongest ionising power, beta a fast electron from the nucleus with moderate ionising power, and gamma electromagnetic radiation with weakest ionising power." loading="lazy">
+  <figcaption>The more strongly ionising the radiation, the less penetrating it is.</figcaption>
+</figure>
+
 ## Nuclear equations (statement f)
 
 In every nuclear equation, the **mass numbers** on each side add to the same total, and so do the **atomic numbers**. Use ⁴₂He for an alpha particle and ⁰₋₁e for a beta particle.

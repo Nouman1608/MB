@@ -66,6 +66,11 @@ A protein cannot simply drift out of the membrane, because that would expose its
 
 The carbohydrate chains of glycolipids and glycoproteins together form a carbohydrate-rich layer on the outside of the cell. None is on the cytoplasmic face.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-fluid-mosaic-membranes--01-fluid-mosaic-positions.webp" width="900" height="712" alt="Schematic of a cell surface membrane with the outside of the cell at the top and cytoplasm below. Two rows of phospholipids have hydrophilic heads facing outwards on both surfaces and hydrophobic tails forming the core. Numbered labels mark: 1 phospholipid heads, 2 phospholipid tails, 3 a transmembrane protein spanning the bilayer, 4 an extrinsic protein on one surface, 5 cholesterol between phospholipids in both layers, 6 a glycoprotein with its carbohydrate chain on the outer surface only, and 7 a glycolipid in the outer layer only with its carbohydrate chain outside." loading="lazy">
+  <figcaption>Cholesterol lies in both layers; glycolipids and glycoprotein carbohydrate chains are on the outer surface only.</figcaption>
+</figure>
+
 ## 4.1.3 Roles of the components
 
 | Role | Components responsible | How |

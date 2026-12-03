@@ -1,0 +1,6 @@
+{ "page": "ocr-a-level-mathematics-h240-statistical-sampling-revision-notes", "placements": [
+ { "src": "https://img.marlbridge.com/ocr-a-level-mathematics-h240-statistical-sampling--01-population-frame-sample.webp", "after": "## Sample or census?" },
+ { "src": "https://img.marlbridge.com/ocr-a-level-mathematics-h240-statistical-sampling--02-variability-vs-bias.webp", "after": "## Bias versus variability" },
+ { "src": "https://img.marlbridge.com/ocr-a-level-mathematics-h240-statistical-sampling--03-simple-random-sample.webp", "after": "## Simple random sampling: describe it fully" },
+ { "src": "https://img.marlbridge.com/ocr-a-level-mathematics-h240-statistical-sampling--04-methods-to-critique.webp", "after": "## Critique-only methods" }
+] }

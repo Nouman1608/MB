@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 582" width="900" height="582" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="582" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Criterion A: a chain of three strands</text>
+
+<rect x="50" y="120" width="250" height="130" rx="14" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="70" y="156" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">Strand i</text>
+<text x="70" y="190" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Select appropriate</text>
+<text x="70" y="216" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">mathematics, in familiar</text>
+<text x="70" y="242" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">and unfamiliar situations</text>
+<text x="54" y="292" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">What the teacher looks for</text>
+<text x="54" y="316" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">A method that suits the</text>
+<text x="54" y="340" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">problem, often named</text>
+<text x="54" y="364" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">in the first line</text>
+<line x1="306" y1="185" x2="319" y2="185" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<rect x="325" y="120" width="250" height="130" rx="14" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="345" y="156" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">Strand ii</text>
+<text x="345" y="190" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Apply the selected</text>
+<text x="345" y="216" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">mathematics</text>
+<text x="345" y="242" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">successfully</text>
+<text x="329" y="292" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">What the teacher looks for</text>
+<text x="329" y="316" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">The method carried through</text>
+<text x="329" y="340" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">with no errors in algebra,</text>
+<text x="329" y="364" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">arithmetic or notation</text>
+<line x1="581" y1="185" x2="594" y2="185" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<rect x="600" y="120" width="250" height="130" rx="14" fill="#f3dccb" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="620" y="156" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">Strand iii</text>
+<text x="620" y="190" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Solve problems</text>
+<text x="620" y="216" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">correctly in a variety</text>
+<text x="620" y="242" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">of contexts</text>
+<text x="604" y="292" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">What the teacher looks for</text>
+<text x="604" y="316" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">A correct final answer, in</text>
+<text x="604" y="340" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">the form and units the</text>
+<text x="604" y="364" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">question needs</text>
+<text x="450" y="106" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Criterion A is marked out of 8</text>
+<rect x="60" y="420" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="456" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A wrong choice at strand i usually breaks strands ii and iii.</text><text x="80" y="486" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A correct choice with a slip in strand ii still shows understanding.</text><text x="80" y="516" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">An answer on its own gives the teacher evidence for strand iii only.</text>
+</svg>

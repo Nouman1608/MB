@@ -47,6 +47,11 @@ Warm, moist air rises rapidly from the sea surface. As it rises it cools and the
 
 Because sea temperatures are highest in late summer and early autumn, that is when most tropical cyclones occur in each hemisphere.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-tropical-cyclones-5014-2027--01-formation-conditions-and-chain.webp" width="900" height="586" alt="Three conditions for a tropical cyclone: latitude 5 to 30 degrees north or south, sea temperature at least 27 degrees Celsius, ocean depth at least 60 metres. Energy chain: warm sea, evaporation, moist air rises, condensation releases heat, lower pressure, more air drawn in, spiral due to the Earth's rotation, eye at the centre." loading="lazy">
+  <figcaption>Three formation conditions (5 to 30, 27, 60) and the energy chain that drives a tropical cyclone.</figcaption>
+</figure>
+
 ## Worked example 1: applying the conditions
 
 A question gives data for four ocean locations and asks which could produce a tropical cyclone. *The data are invented for practice.*

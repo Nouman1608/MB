@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="700" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">External factors: from factor to decision</text>
+
+<text x="190" y="128" font-size="18" font-weight="700" fill="#4a5568" text-anchor="start">What changes</text>
+<text x="550" y="128" font-size="18" font-weight="700" fill="#4a5568" text-anchor="start">Decisions it can lead to</text>
+<rect x="30" y="175" width="150" height="44" rx="22" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="105" y="202.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Social</text>
+<rect x="190" y="145" width="330" height="104" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/>
+<text x="206" y="187" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Tastes, lifestyles, age make-up</text>
+<text x="206" y="215" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">of the population, ethics</text>
+<line x1="522" y1="197" x2="546" y2="197" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="550" y="145" width="320" height="104" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/>
+<text x="566" y="187" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">New or changed products,</text>
+<text x="566" y="215" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">new target markets</text>
+<rect x="30" y="290" width="150" height="44" rx="22" fill="#dbe6f4" stroke="#2b5a9a" stroke-width="2.5"/><text x="105" y="317.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Technological</text>
+<rect x="190" y="260" width="330" height="104" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/>
+<text x="206" y="302" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">New equipment, software and</text>
+<text x="206" y="330" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">ways to sell and communicate</text>
+<line x1="522" y1="312" x2="546" y2="312" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="550" y="260" width="320" height="104" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/>
+<text x="566" y="302" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Automation, online selling,</text>
+<text x="566" y="330" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">retraining staff</text>
+<rect x="30" y="405" width="150" height="44" rx="22" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/><text x="105" y="432.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Environmental</text>
+<rect x="190" y="375" width="330" height="104" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/>
+<text x="206" y="417" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Concern about pollution, waste,</text>
+<text x="206" y="445" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">resources and climate</text>
+<line x1="522" y1="427" x2="546" y2="427" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="550" y="375" width="320" height="104" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/>
+<text x="566" y="417" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Greener packaging,</text>
+<text x="566" y="445" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">energy saving</text>
+<rect x="30" y="520" width="150" height="44" rx="22" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/><text x="105" y="547.95" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Political</text>
+<rect x="190" y="490" width="330" height="104" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/>
+<text x="206" y="532" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Government policies on tax,</text>
+<text x="206" y="560" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">spending, laws and trade; elections</text>
+<line x1="522" y1="542" x2="546" y2="542" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="550" y="490" width="320" height="104" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/>
+<text x="566" y="532" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Location, pricing, timing of</text>
+<text x="566" y="560" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">investment, entering a country</text>
+<text x="30" y="645" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">A complete point has three links: the factor, its effect on the business</text><text x="30" y="671" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">(cost, demand, reputation, risk), and the decision.</text>
+</svg>

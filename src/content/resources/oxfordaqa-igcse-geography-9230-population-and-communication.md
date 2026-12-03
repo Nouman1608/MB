@@ -72,6 +72,11 @@ Growth is fastest in LICs, especially in sub-Saharan Africa and parts of South A
 
 Death rates fall first and birth rates fall later, which is why growth can be rapid for a time.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-population-and-communication--01-world-population.webp" width="900" height="657" alt="Graph of world population milestones: 1 billion about 1800, 2 billion in the late 1920s, 3 billion about 1960, 7 billion in 2011 and 8 billion in 2022, with a dashed line for the projected peak of around 10 billion later this century." loading="lazy">
+  <figcaption>World population milestones from the lesson, with the projected peak.</figcaption>
+</figure>
+
 ## Impacts of population change
 
 | Type | Impact |

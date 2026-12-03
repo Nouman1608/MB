@@ -85,6 +85,11 @@ Read three things:
 3. **The size of the gap** between reactants and products: the larger the gap, the more
    energy is transferred.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-exothermic-and-endothermic-reactions--01-pathway-diagrams.webp" width="900" height="630" alt="Two reaction pathway diagrams of energy against progress of reaction. Exothermic: the products are below the reactants, delta H is negative and the temperature of the surroundings increases. Endothermic: the products are above the reactants, delta H is positive and the temperature of the surroundings decreases. In both, one hump with the activation energy Ea shown from the reactants up to the peak (Supplement labels)." loading="lazy">
+  <figcaption>Exothermic and endothermic pathway diagrams; the ΔH and Ea labels are Supplement.</figcaption>
+</figure>
+
 ## Drawing a pathway diagram (Supplement)
 
 1. Draw and label the axes: **energy** (vertical), **progress of reaction** (horizontal).

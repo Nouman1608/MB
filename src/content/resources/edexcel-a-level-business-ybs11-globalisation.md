@@ -104,6 +104,11 @@ Countries and businesses **specialise** in the products they make most efficient
 
 **Impact on businesses.** Local producers gain sales, but may become less efficient without competition. Importers and consumers pay more. Exporters may face retaliation: other countries may impose their own tariffs. Firms that use imported materials face higher costs. Businesses may respond by setting up production inside the protected market (FDI), finding another market or lobbying for change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-globalisation--01-tariff-washing-machines.webp" width="900" height="692" alt="Bar chart of washing machine prices. The local machine costs 230 dollars. The import costs 200 dollars before the tariff. A 20 percent tariff adds 40 dollars, so the import costs 240 dollars, 10 dollars more than the local machine." loading="lazy">
+  <figcaption>A 20% tariff lifts the import from $200 to $240, above the local machine at $230.</figcaption>
+</figure>
+
 ## Trading blocs
 
 A **trading bloc** is a group of countries that agree to reduce or remove trade barriers among themselves. The forms include free trade areas, customs unions and single markets. The specification names three examples.

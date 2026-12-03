@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 622" width="900" height="622" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="622" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Fractions, decimals and percentages on one line</text>
+
+<rect x="100" y="220" width="700" height="20" rx="6" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<line x1="100" y1="208" x2="100" y2="252" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="100" cy="230" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="100" y="188" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="middle">0</text>
+<text x="100" y="286" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">0</text>
+<text x="100" y="326" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">0%</text>
+<line x1="187.5" y1="208" x2="187.5" y2="252" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="187.5" cy="230" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="187.5" y="188" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="middle">1/8</text>
+<text x="187.5" y="286" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">0.125</text>
+<text x="187.5" y="326" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">12.5%</text>
+<line x1="275" y1="208" x2="275" y2="252" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="275" cy="230" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="275" y="188" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="middle">1/4</text>
+<text x="275" y="286" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">0.25</text>
+<text x="275" y="326" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">25%</text>
+<line x1="362.5" y1="208" x2="362.5" y2="252" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="362.5" cy="230" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="362.5" y="188" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="middle">3/8</text>
+<text x="362.5" y="286" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">0.375</text>
+<text x="362.5" y="326" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">37.5%</text>
+<line x1="450" y1="208" x2="450" y2="252" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="450" cy="230" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="450" y="188" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="middle">1/2</text>
+<text x="450" y="286" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">0.5</text>
+<text x="450" y="326" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">50%</text>
+<line x1="625" y1="208" x2="625" y2="252" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="625" cy="230" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="625" y="188" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="middle">3/4</text>
+<text x="625" y="286" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">0.75</text>
+<text x="625" y="326" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">75%</text>
+<line x1="800" y1="208" x2="800" y2="252" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="800" cy="230" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="800" y="188" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="middle">1</text>
+<text x="800" y="286" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">1</text>
+<text x="800" y="326" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">100%</text>
+<text x="60" y="150" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Fraction above, decimal then percentage below</text>
+<rect x="60" y="400" width="780" height="182" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="436" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Three ways of writing one number: learn the common equivalents.</text><text x="80" y="466" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">7/25 = 28/100 = 0.28 = 28%</text><text x="80" y="496" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">3/40 = 75/1000 = 0.075 = 7.5%</text><text x="80" y="526" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">11/20 = 55/100 = 0.55 = 55%</text><text x="80" y="556" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">If the denominator is a factor of 10, 100 or 1,000, scale it up. Otherwise use short division.</text>
+</svg>

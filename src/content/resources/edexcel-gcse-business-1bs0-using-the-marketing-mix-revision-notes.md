@@ -51,6 +51,11 @@ Always trace at least two steps.
 - **Heavy promotion** → demand rises → place must have stock and coverage → product must match the claims → price must cover the cost of the campaign.
 - **Move online only** → no shop costs but delivery costs → price may change → promotion must move online → packaging must protect the product in transit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-using-the-marketing-mix--01-knock-on-chains.webp" width="900" height="504" alt="Two chains. Product up-market leads to higher unit cost, then higher price, then promotion must justify the price, then place must match with upmarket outlets. Price cut leads to lower profit per unit, then costs must fall, then simpler product or packaging, then promotion stresses value, then place in high-volume outlets." loading="lazy">
+  <figcaption>A change to one element knocks on to the others: trace at least two steps.</figcaption>
+</figure>
+
 ## Building competitive advantage with each element
 
 | Element | Source of advantage | How rivals might respond |

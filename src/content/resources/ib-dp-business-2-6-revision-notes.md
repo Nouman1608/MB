@@ -49,6 +49,11 @@ These notes condense section 2.6 (Communication) of the IB *Business management 
 | Visual | Diagrams, charts, posters, demonstrations | Crosses language barriers | Limited detail |
 | Digital | Email, intranet, messaging apps, video calls | Fast; reaches many places | Overload; access problems; misread tone |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-2-6--01-four-dimensions.webp" width="900" height="606" alt="Four dimensions for describing a communication method. Formality: formal or informal. Medium: written, oral, visual or digital. Direction: vertical or horizontal. Flow: one-way or two-way, where two-way lets the receiver reply so understanding can be checked." loading="lazy">
+  <figcaption>Formality, medium, direction and flow describe any communication method.</figcaption>
+</figure>
+
 ## Choosing a method (AO3)
 
 1. Take criteria from the case: urgency, sensitivity, complexity, audience size and location, need for a record, need for feedback, language and culture.

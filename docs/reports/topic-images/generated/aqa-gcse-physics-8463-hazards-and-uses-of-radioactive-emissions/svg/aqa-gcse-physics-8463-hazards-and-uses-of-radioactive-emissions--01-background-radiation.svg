@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="620" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Sources of background radiation</text>
+
+<rect x="330" y="120" width="240" height="70" rx="10" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/>
+<text x="450" y="163" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Background radiation</text>
+<text x="450" y="210" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">around us all of the time</text>
+<rect x="40" y="250" width="400" height="160" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="284" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Natural sources</text>
+<text x="60" y="316" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">•  Rocks, including radon gas</text>
+<text x="80" y="342" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">released from some rocks</text>
+<text x="60" y="372" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">•  Cosmic rays from space</text>
+<rect x="460" y="250" width="400" height="160" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="480" y="284" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Man-made sources</text>
+<text x="480" y="316" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">•  Fallout from nuclear weapons</text>
+<text x="500" y="342" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">testing</text>
+<text x="480" y="372" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">•  Fallout from nuclear accidents</text>
+<line x1="380" y1="232" x2="300" y2="248" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<line x1="520" y1="232" x2="600" y2="248" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<rect x="40" y="430" width="820" height="160" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="464" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">What changes the dose</text>
+<text x="60" y="496" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Location: granite areas release more radon; at high altitude there is less air to absorb cosmic rays.</text>
+<text x="60" y="524" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Occupation: airline crew (hours at altitude, more cosmic rays); radiographers and nuclear power workers</text>
+<text x="60" y="548" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">(near radioactive sources); miners (underground, surrounded by rock).</text>
+<text x="60" y="576" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Radiation dose: measure of the risk of harm; 1000 mSv = 1 Sv.</text>
+</svg>

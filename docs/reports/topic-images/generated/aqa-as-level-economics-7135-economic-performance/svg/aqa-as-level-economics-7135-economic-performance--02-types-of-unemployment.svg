@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 697" width="900" height="697" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="697" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Types of unemployment and their remedies</text>
+
+<rect x="40" y="100" width="400" height="195" rx="14" fill="#ffffff" stroke="#b5d3cf" stroke-width="2.5"/>
+<rect x="40" y="100" width="400" height="46" rx="14" fill="#dce9e7" stroke="#b5d3cf" stroke-width="2.5"/>
+<text x="240" y="132" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Seasonal</text>
+<text x="58" y="180" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Cause</text>
+<text x="128" y="180" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Jobs that exist only at certain times of year</text>
+<text x="58" y="216" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Side</text>
+<text x="128" y="216" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Regular seasonal pattern in</text>
+<text x="128" y="236" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">demand for labour</text>
+<text x="58" y="272" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Remedy</text>
+<text x="128" y="272" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Diversifying local industries</text>
+<rect x="460" y="100" width="400" height="195" rx="14" fill="#ffffff" stroke="#d4b02e" stroke-width="2.5"/>
+<rect x="460" y="100" width="400" height="46" rx="14" fill="#f2e7b8" stroke="#d4b02e" stroke-width="2.5"/>
+<text x="660" y="132" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Frictional</text>
+<text x="478" y="180" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Cause</text>
+<text x="548" y="180" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Time spent moving between jobs</text>
+<text x="478" y="216" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Side</text>
+<text x="548" y="216" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Supply side</text>
+<text x="478" y="252" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Remedy</text>
+<text x="548" y="252" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Better job information</text>
+<rect x="40" y="315" width="400" height="195" rx="14" fill="#ffffff" stroke="#d4b02e" stroke-width="2.5"/>
+<rect x="40" y="315" width="400" height="46" rx="14" fill="#f2e7b8" stroke="#d4b02e" stroke-width="2.5"/>
+<text x="240" y="347" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Structural</text>
+<text x="58" y="395" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Cause</text>
+<text x="128" y="395" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Decline of an industry; skills</text>
+<text x="128" y="415" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">or location mismatch</text>
+<text x="58" y="451" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Side</text>
+<text x="128" y="451" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Supply side</text>
+<text x="58" y="487" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Remedy</text>
+<text x="128" y="487" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Retraining, help with moving</text>
+<rect x="460" y="315" width="400" height="195" rx="14" fill="#ffffff" stroke="#b5d3cf" stroke-width="2.5"/>
+<rect x="460" y="315" width="400" height="46" rx="14" fill="#dce9e7" stroke="#b5d3cf" stroke-width="2.5"/>
+<text x="660" y="347" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Cyclical</text>
+<text x="478" y="395" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Cause</text>
+<text x="548" y="395" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Too little AD in a downturn</text>
+<text x="478" y="431" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Side</text>
+<text x="548" y="431" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Demand side</text>
+<text x="478" y="467" font-size="14" font-weight="700" fill="#4a5568" text-anchor="start">Remedy</text>
+<text x="548" y="467" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Raising AD</text>
+<rect x="50" y="535" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="571" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The right policy depends on the cause, so decide the type from the data first.</text><text x="70" y="601" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Example: 1.6 million unemployed in a labour force of 34 million gives a rate of 4.7%.</text><text x="70" y="631" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Unemployment rate = number unemployed ÷ labour force × 100.</text>
+</svg>

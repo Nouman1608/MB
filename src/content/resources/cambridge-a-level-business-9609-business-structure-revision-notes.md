@@ -75,6 +75,11 @@ Condensed notes for **1.2 Business structure** in Cambridge International AS & A
 | Joint venture | Depends on the structure | Shared by partners | Shared | A specific project needing combined resources |
 | Social enterprise | Depends on the legal form | Trading income, grants | Varies | A social or environmental mission |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-business-structure--01-eight-forms.webp" width="900" height="764" alt="A table of the eight forms of ownership: sole trader, partnership, private limited company, public limited company, franchise, co-operative, joint venture and social enterprise, with the liability, control and best-suited use of each." loading="lazy">
+  <figcaption>Eight forms of ownership compared on liability, control and what each suits best.</figcaption>
+</figure>
+
 ## Appropriateness: five questions
 
 Risk → finance needed → control wanted → aims → expertise. Use them to justify a recommendation.

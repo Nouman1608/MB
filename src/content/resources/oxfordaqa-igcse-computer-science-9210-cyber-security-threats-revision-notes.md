@@ -44,6 +44,11 @@ guide](/resources/oxfordaqa-igcse-computer-science-9210-cyber-security-threats/)
 The processes, practices and technologies designed to **protect networks, computers, programs and data** from
 **attack, damage or unauthorised access**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-cyber-security-threats--01-threat-overview.webp" width="900" height="726" alt="Three columns list the threats. Social engineering: blagging, phishing, pharming and shouldering. Malware: virus, which copies itself; trojan, disguised as genuine software; spyware, which secretly records activity; and adware, which shows unwanted adverts. Other weaknesses: weak passwords, default passwords, misconfigured access rights, removable media, and unpatched or outdated software. A band below explains that penetration testing is authorised attempts to find weaknesses, either internal (with knowledge of the system) or external (with no knowledge of credentials)." loading="lazy">
+  <figcaption>The threats in section 3.6.1, and penetration testing as the authorised way to find weaknesses first.</figcaption>
+</figure>
+
 ## Social engineering
 
 **Social engineering** is manipulating people so that they give up confidential information.

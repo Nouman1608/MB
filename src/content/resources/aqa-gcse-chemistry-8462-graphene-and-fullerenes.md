@@ -129,6 +129,11 @@ of its bonding are the properties behind these uses.
 | C₆₀ fullerene | Hollow sphere | 3 | Not needed for the specification | Molecules |
 | Carbon nanotube | Hollow cylinder | 3 | Yes | Molecules |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-graphene-and-fullerenes--01-forms-of-carbon.webp" width="900" height="758" alt="Table of forms of carbon with a simple sketch for each. Graphene: one layer of hexagonal rings, three bonds per carbon atom. C60 fullerene: a hollow sphere of 60 carbon atoms, a molecule, three bonds per atom. Carbon nanotube: a hollow cylinder with a very high length to diameter ratio, three bonds per atom. Graphite: layers of hexagonal rings, three bonds per atom. Diamond: a 3D network, four bonds per atom." loading="lazy">
+  <figcaption>Graphene, fullerenes and graphite have three bonds per carbon atom; diamond has four.</figcaption>
+</figure>
+
 ## Worked examples
 
 ### Worked example 1: recognising a form from a description

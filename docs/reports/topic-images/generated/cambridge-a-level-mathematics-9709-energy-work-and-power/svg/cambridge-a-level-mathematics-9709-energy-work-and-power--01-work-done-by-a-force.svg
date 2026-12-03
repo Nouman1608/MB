@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 870" width="900" height="870" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="870" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Which forces do work?</text>
+
+<line x1="60" y1="470" x2="560" y2="470" stroke="#9c8f6e" stroke-width="5" stroke-linecap="round"/>
+<rect x="150" y="390" width="150" height="80" rx="6" fill="#efdfa8" stroke="#1e2a44" stroke-width="3"/>
+<text x="162" y="458" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">block</text>
+<line x1="225" y1="430" x2="413.4049701864681" y2="430" stroke="#2e6b62" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="413.4049701864681" y1="430" x2="413.4049701864681" y2="298.0774196392594" stroke="#4a5568" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="225" y1="430" x2="413.4049701864681" y2="298.0774196392594" stroke="#b5602e" stroke-width="5" marker-end="url(#ahR)"/>
+<path d="M295,430 A70,70 0 0 0 282.34064310022944,389.8496494554268" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="303" y="416" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">θ</text>
+<text x="423.4049701864681" y="294.0774196392594" font-size="22" font-weight="700" fill="#b5602e" text-anchor="start">F</text>
+<text x="427.4049701864681" y="370.03870981962973" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">F sin θ</text>
+<text x="427.4049701864681" y="392.03870981962973" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">(no work)</text>
+<text x="349.20248509323403" y="456" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">F cos θ</text>
+<line x1="150" y1="505" x2="520" y2="505" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<text x="335" y="534" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">displacement d</text>
+<rect x="580" y="140" width="280" height="250" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="600" y="178" font-size="26" font-weight="700" fill="#b5602e" text-anchor="start">W = F d cos θ</text>
+<text x="600" y="212" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">θ is the angle between the</text>
+<text x="600" y="234" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">force and the displacement.</text>
+<text x="600" y="272" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Only the component along</text>
+<text x="600" y="294" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">the motion, F cos θ, does work.</text>
+<text x="600" y="332" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Units: joules (J) for work,</text>
+<text x="600" y="354" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">watts (W) for power.</text>
+<rect x="60" y="568" width="780" height="38" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="80" y="594" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Force</text>
+<text x="500" y="594" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Work done during the motion</text>
+<rect x="60" y="606" width="780" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="80" y="631" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Driving force or tension along the motion</text>
+<text x="500" y="631" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">F d (positive)</text>
+<rect x="60" y="644" width="780" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="80" y="669" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Force at θ to the motion</text>
+<text x="500" y="669" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">F d cos θ</text>
+<rect x="60" y="682" width="780" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="80" y="707" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Friction or resistance</text>
+<text x="500" y="707" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">F d done against it</text>
+<rect x="60" y="720" width="780" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="80" y="745" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Normal reaction</text>
+<text x="500" y="745" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">none (perpendicular to motion)</text>
+<rect x="60" y="758" width="780" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="80" y="783" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Weight, horizontal motion</text>
+<text x="500" y="783" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">none</text>
+<rect x="60" y="796" width="780" height="38" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="80" y="821" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Weight, motion through vertical height h</text>
+<text x="500" y="821" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">mgh, appearing as a change in PE</text>
+</svg>

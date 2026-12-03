@@ -43,6 +43,11 @@ These notes condense section 5.2, Operations methods, from Unit 5 of the IB *Bus
 
 Moving up the volume scale lowers cost per unit because fixed costs are spread. Moving up the variety scale needs flexibility: skilled labour, adaptable machines or modular design.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-5-2--01-volume-variety-grid.webp" width="900" height="676" alt="Grid of operations methods by volume and variety. High volume with low variety is mass or flow production; high volume with high variety is mass customization. Medium volume is batch production. Low volume with high variety is job production; low volume with low variety is small batches of a standard item." loading="lazy">
+  <figcaption>Volume and variety place each operations method.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Working definition |

@@ -44,6 +44,11 @@ Every mark in this subtopic follows one pattern:
 
 For example: "Aluminium is used to make aircraft because it has a low density, so the aircraft is lighter and needs less fuel to fly." The syllabus requires the first three parts; the "which means" clause is what turns a recalled fact into an explanation, and it is what earns credit in "explain" and "suggest" questions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-uses-of-metals--01-densities-and-pairings.webp" width="900" height="859" alt="Bar chart of densities in g cm⁻³: aluminium 2.70, iron 7.87 (about 2.9 times aluminium) and copper 8.96 (about 3.3 times aluminium). Below, the four required pairings: aluminium for aircraft because of low density; aluminium for overhead electrical cables because of low density and good electrical conductivity; aluminium for food containers because of resistance to corrosion; copper for electrical wiring because of good electrical conductivity and ductility." loading="lazy">
+  <figcaption>Densities of aluminium, iron and copper, and the four metal–use–property pairings.</figcaption>
+</figure>
+
 ## (a) Aluminium for aircraft: low density
 
 Density is mass per unit volume. A low-density metal gives a light structure for a given size.

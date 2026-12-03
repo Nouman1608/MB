@@ -72,6 +72,11 @@ Check: (2 × 256) + (14 × 16) + 14 = 512 + 224 + 14 = 750
 
 Always check a conversion by converting back; it takes seconds and catches most slips.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-data-representation--01-conversion-214.webp" width="900" height="600" alt="The denary value 214 written in binary as 11010110 with place values 128, 64, 32, 16, 8, 4, 2 and 1. The place values with a 1 add up as 128 + 64 + 16 + 4 + 2 = 214. Grouping the bits in fours gives 1101, which is hexadecimal D, and 0110, which is 6, so 214 is &amp;D6. Check: 13 times 16 plus 6 is 214." loading="lazy">
+  <figcaption>214 in binary and hexadecimal: 11010110 = &amp;D6, and 13 × 16 + 6 = 214.</figcaption>
+</figure>
+
 ## Binary Coded Decimal (BCD)
 
 In BCD each **denary digit** is stored as its own 4-bit binary code. The number as a whole is not converted.

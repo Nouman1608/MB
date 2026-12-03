@@ -42,6 +42,11 @@ The whole topic is summarised in the [Data Transmission revision notes](/resourc
 | Payload | The actual data |
 | Trailer | Marks the end of the packet; may hold error-checking data |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-types-and-methods-of-data-transmission--01-packet-structure.webp" width="900" height="570" alt="A packet is drawn as three blocks. The header holds the destination address, the packet number and the originator's address. The payload is the actual data, a part of the file or message. The trailer marks the end of the packet and may hold error-checking data. Data is broken down into packets so that only a lost or damaged packet needs resending." loading="lazy">
+  <figcaption>A packet has a header, a payload and a trailer.</figcaption>
+</figure>
+
 ## Packet switching (six-step sequence)
 
 ```

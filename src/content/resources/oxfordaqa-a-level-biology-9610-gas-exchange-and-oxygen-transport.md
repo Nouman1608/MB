@@ -58,6 +58,11 @@ A small organism, for example a single-celled organism, has a large ratio, so di
 - **Body shape.** Flat or thin shapes (such as a flatworm or a leaf) keep a high ratio. Compact shapes in cold climates reduce heat loss.
 - **Systems.** Large organisms develop specialised exchange surfaces and a **mass transport** system, which moves substances in bulk over long distances, for example a circulatory system carrying oxygen.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-gas-exchange-and-oxygen-transport--01-cube-ratio.webp" width="900" height="632" alt="Four cubes drawn to scale with sides of 1, 2, 4 and 8 cm. Their surface areas are 6, 24, 96 and 384 square centimetres and their volumes 1, 8, 64 and 512 cubic centimetres, giving surface area to volume ratios of 6 to 1, 3 to 1, 1.5 to 1 and 0.75 to 1. A panel explains that doubling the side multiplies surface area by 4 and volume by 8 so the ratio halves, which is why large organisms need exchange surfaces and mass transport." loading="lazy">
+  <figcaption>Doubling the side multiplies surface area by 4 and volume by 8, so the ratio halves.</figcaption>
+</figure>
+
 ## Gas exchange systems
 
 All gas exchange surfaces share features: a **large surface area**, a **thin** barrier, a **steep concentration gradient** (maintained by ventilation or blood flow) and, for a living tissue, moisture to dissolve gases.

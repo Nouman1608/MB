@@ -98,6 +98,11 @@ Count finishes as 2.
 
 Start `Highest ← Marks[1]`, loop from 2 to the upper bound and replace `Highest` whenever `Marks[Index]` is bigger. For 12, 18, 9, 20, 15 the answer is 20.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-arrays--01-highest-trace.webp" width="900" height="520" alt="An array Marks with five elements, 12, 18, 9, 20 and 15, indexed 1 to 5. A second row shows the value of Highest as the loop goes along: 12, then 18, 18, 20 and 20. Highest is replaced at 18 and at 20, and the final answer is 20." loading="lazy">
+  <figcaption>Finding the highest value: start with Marks[1] and replace Highest whenever a bigger value is found.</figcaption>
+</figure>
+
 ## Linear search outline
 
 1. Set `Found ← FALSE` and `Index ← 1`.

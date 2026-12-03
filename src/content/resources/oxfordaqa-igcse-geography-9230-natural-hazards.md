@@ -109,6 +109,11 @@ Some textbooks write it as risk = (hazard × vulnerability) ÷ capacity to cope.
 - **Infrastructure.** Good roads, hospitals and communications speed up rescue and recovery.
 - **Aid and international links.** Outside help can reduce long-term harm, though it takes time to arrive.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-natural-hazards--01-hazard-risk-factors.webp" width="900" height="707" alt="Three columns of factors: the nature of the hazard, vulnerability and capacity to cope. The first two raise hazard risk (plus signs) and greater capacity to cope lowers it (minus sign)." loading="lazy">
+  <figcaption>The three sets of factors behind hazard risk, from the lesson.</figcaption>
+</figure>
+
 ## Worked example: comparing the risk in two places
 
 The figures below are **illustrative**, made up to show the method. They do not describe real countries.

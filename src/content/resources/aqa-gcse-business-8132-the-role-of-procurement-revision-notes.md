@@ -74,6 +74,11 @@ These notes condense section 3.3.2 The role of procurement of the AQA GCSE Busin
 
 Figures invented. A shop uses 600 units a month. Buying monthly at £2.50 each with one £30 delivery costs £1,530; storage adds £120, total £1,650. Buying weekly (4 orders) at £2.70 each with four £20 deliveries costs £1,620 + £80 = £1,700; storage adds £20, total £1,720. Monthly buying is £70 cheaper, but ties up more cash.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-the-role-of-procurement--01-jit-jic.webp" width="900" height="570" alt="A table comparing just in time with just in case stock management. JIT holds very little stock, lowering holding costs but needing frequent deliveries and risking production stopping if a delivery is late. JIC holds buffer stock, meeting unexpected demand but with holding costs and the risk of damaged, out-of-date or unsold stock." loading="lazy">
+  <figcaption>Just in time and just in case stock management compared on stock held, benefit, cost, risk and when each suits.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

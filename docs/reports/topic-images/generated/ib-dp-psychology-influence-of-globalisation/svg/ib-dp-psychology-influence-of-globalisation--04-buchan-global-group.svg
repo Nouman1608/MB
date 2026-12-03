@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 654" width="900" height="654" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="654" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Global identity and cooperation</text>
+
+<rect x="300" y="110" width="300" height="70" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="450" y="138" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Each participant has money</text>
+<text x="450" y="162" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">public goods game, six countries</text>
+<line x1="360" y1="182" x2="175" y2="226" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="50" y="230" width="250" height="90" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3.5"/>
+<text x="175" y="266" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">Keep it</text>
+<text x="175" y="294" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">for themselves</text>
+<line x1="450" y1="182" x2="450" y2="226" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<rect x="325" y="230" width="250" height="90" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="450" y="266" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Local group</text>
+<text x="450" y="294" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">contribute to the local group</text>
+<line x1="540" y1="182" x2="725" y2="226" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<rect x="600" y="230" width="250" height="90" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3.5"/>
+<text x="725" y="266" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">Global group</text>
+<text x="725" y="294" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">members from several countries</text>
+<rect x="50" y="345" width="800" height="60" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="3"/>
+<text x="450" y="382" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">More exposure to globalisation: tended to contribute more to the global group</text><rect x="50" y="436" width="800" height="182" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="472" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Buchan and colleagues (2009)</text><text x="70" y="502" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Real choices about money, so it measures behaviour, not just attitudes, in very different</text><text x="70" y="532" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">societies.</text><text x="70" y="562" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Limits: an artificial economic game, and “exposure to globalisation” may be tied to</text><text x="70" y="592" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">education or income.</text>
+</svg>

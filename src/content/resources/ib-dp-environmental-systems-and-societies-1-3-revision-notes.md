@@ -77,6 +77,11 @@ subtopic but not its learning outcomes, so check the scope with your teacher.
 - Limits: short baselines, uncertain predictions, developer-funded, cumulative impacts missed,
   economic interests may dominate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-1-3--01-eia-sequence.webp" width="900" height="610" alt="Eight numbered boxes in order: screening, scoping, baseline, prediction on the top row, then mitigation, report and consultation, decision and monitoring on the second row. A panel below lists the limits of an EIA: short baselines, uncertain predictions, developer-funded, cumulative impacts missed, and economic interests that may dominate." loading="lazy">
+  <figcaption>An EIA runs from screening to monitoring, and each stage has limits worth evaluating.</figcaption>
+</figure>
+
 ## Method in steps: footprint questions
 
 ```

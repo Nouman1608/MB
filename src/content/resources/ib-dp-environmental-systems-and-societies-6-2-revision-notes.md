@@ -96,6 +96,11 @@ CO₂ + H₂O → H₂CO₃ → H⁺ + HCO₃⁻
 - Health: heat stress, spread of disease vectors.
 - Lowest emitters per person often most vulnerable → climate justice.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-6-2--01-acidification-chain.webp" width="900" height="620" alt="Carbon dioxide dissolves in the ocean. CO2 plus H2O forms carbonic acid, H2CO3, which releases hydrogen ions and bicarbonate, H+ and HCO3-. More hydrogen ions mean the pH falls, and hydrogen ions also combine with carbonate ions, leaving less carbonate for shells and skeletons. Acidification is caused by dissolved CO2 itself, not by warming." loading="lazy">
+  <figcaption>Dissolved CO2 forms carbonic acid, which lowers ocean pH and reduces the carbonate available for shells.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

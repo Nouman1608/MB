@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" width="900" height="590" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="590" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Which step does each factor affect?</text>
+
+<text x="450" y="104" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">Latané and Darley’s five steps: a “no” at any step means no help</text>
+<rect x="303" y="116" width="104" height="64" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="355" y="140" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">1. Notice</text>
+<rect x="413" y="116" width="104" height="64" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="465" y="140" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">2. Interpret as</text>
+<text x="465" y="160" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">emergency</text>
+<rect x="523" y="116" width="104" height="64" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="575" y="140" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">3. Accept</text>
+<text x="575" y="160" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">responsibility</text>
+<rect x="633" y="116" width="104" height="64" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="685" y="140" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">4. Know how</text>
+<text x="685" y="160" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">to help</text>
+<rect x="743" y="116" width="104" height="64" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="795" y="140" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">5. Decide</text>
+<text x="795" y="160" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">to help</text>
+<rect x="50" y="190" width="800" height="48" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="64" y="212" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Presence of others</text>
+<text x="64" y="230" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">social</text>
+<circle cx="465" cy="214" r="11" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="575" cy="214" r="11" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="50" y="246" width="800" height="48" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="64" y="268" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Cost of helping</text>
+<text x="64" y="286" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">social</text>
+<circle cx="795" cy="270" r="11" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="50" y="302" width="800" height="48" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="64" y="324" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Similarity to victim</text>
+<text x="64" y="342" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">dispositional</text>
+<circle cx="575" cy="326" r="11" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="795" cy="326" r="11" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="50" y="358" width="800" height="48" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="64" y="380" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Expertise</text>
+<text x="64" y="398" font-size="13" font-weight="400" fill="#4a5568" text-anchor="start">dispositional</text>
+<circle cx="465" cy="382" r="11" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="575" cy="382" r="11" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="685" cy="382" r="11" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="50" y="428" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="464" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Effect on helping</text><text x="70" y="494" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Presence of others: less and slower help. Cost of helping: high cost, less or indirect help.</text><text x="70" y="524" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Similarity to victim: more help for “one of us”. Expertise: more help, with less risk.</text>
+</svg>

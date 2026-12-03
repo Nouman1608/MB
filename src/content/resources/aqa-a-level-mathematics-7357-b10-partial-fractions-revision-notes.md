@@ -57,6 +57,11 @@ These notes condense content statement **B10** of AQA A-level Mathematics (7357)
 5. **Compare coefficients** (often x² or the constant term) for any constant still unknown.
 6. **Check** with a fresh value of x.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b10-partial-fractions--01-identity-and-methods.webp" width="900" height="672" alt="Identity (7x − 1)/((x + 1)(x − 2)) equals A/(x + 1) + B/(x − 2), leading to two methods: substituting values and comparing coefficients." loading="lazy">
+  <figcaption>Because partial fractions form an identity, you can substitute the zeros of the factors or compare coefficients.</figcaption>
+</figure>
+
 ## Factorising patterns
 
 | Spot | Example |
@@ -67,6 +72,11 @@ These notes condense content statement **B10** of AQA A-level Mathematics (7357)
 | Common factor then quadratic | x³ − x² − 6x = x(x − 3)(x + 2) |
 | Negative x² | 3 + 2x − x² = (3 − x)(1 + x) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b10-partial-fractions--02-factorising-patterns.webp" width="900" height="652" alt="Five denominators and their factorised forms, including a difference of two squares and a repeated factor." loading="lazy">
+  <figcaption>Factorise the denominator fully, then expand your factors to check before going on.</figcaption>
+</figure>
+
 ## Worked reminders
 
 *Two factors.* (x + 11)/((x − 3)(x + 4)): x + 11 ≡ A(x + 4) + B(x − 3); x = 3 gives A = 2, x = −4 gives B = −1. Result: 2/(x − 3) − 1/(x + 4).
@@ -74,6 +84,11 @@ These notes condense content statement **B10** of AQA A-level Mathematics (7357)
 *Repeated factor alone.* (3x − 1)/(x − 2)²: 3x − 1 ≡ A(x − 2) + B, so A = 3 and B = 5. Result: 3/(x − 2) + 5/(x − 2)².
 
 *Fractional constants.* (x + 2)/((2x + 1)(x − 1)): x = 1 gives 3 = 3B, B = 1; x = −1/2 gives 3/2 = A(−3/2), A = −1. Result: −1/(2x + 1) + 1/(x − 1). Constants can also be fractions; leave them exact.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b10-partial-fractions--04-compare-coefficients.webp" width="900" height="632" alt="Comparing x coefficients and constants in 5x + 1 identical to A(2x + 1) + B to find A = 5/2 and B = −3/2." loading="lazy">
+  <figcaption>Worked example 4: comparing coefficients gives A = 5/2 and B = −3/2, which are not integers.</figcaption>
+</figure>
 
 ## Exam traps
 

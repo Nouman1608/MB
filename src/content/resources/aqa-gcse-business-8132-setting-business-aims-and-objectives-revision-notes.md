@@ -36,6 +36,11 @@ These notes condense section 3.1.3, Setting business aims and objectives, of the
 - Objectives can conflict, so businesses must prioritise.
 - Success can be measured in ways other than profit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-setting-business-aims-and-objectives--01-objectives-by-stage.webp" width="900" height="629" alt="Typical objectives by stage. Start-up: survival. Growing: growth, then market share. Large and established: becoming the dominant business, international expansion, increasing shareholder value, ethical and environmental considerations. An aim is a long-term goal; an objective is a specific, measurable target." loading="lazy">
+  <figcaption>Typical objectives for start-up, growing and large established businesses, with the difference between an aim and an objective.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Definition |

@@ -41,6 +41,11 @@ Learn the mean and variance; check your copy of the formulae booklet to see whet
 
 The model is appropriate when there is a fixed, finite set of outcomes and a physical or procedural reason to treat them as equally likely: a fair die, a fair spinner with equal sectors, a ticket drawn at random from a numbered set, or a computer choosing a whole number at random.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-s1-discrete-distributions--01-uniform-one-to-six.webp" width="900" height="650" alt="A bar chart of the discrete uniform distribution on 1 to 6 with every bar equal to 1/6 and the mean 3.5 marked halfway between 3 and 4. For n = 6, E(X) = (n + 1)/2 = 3.5 and Var(X) = (n² − 1)/12 = 35/12." loading="lazy">
+  <figcaption>The discrete uniform distribution on 1, 2, …, 6: each probability is 1/6, E(X) = 3.5 and Var(X) = 35/12.</figcaption>
+</figure>
+
 ## Cumulative probabilities
 
 Because each value has the same probability, counting replaces adding:

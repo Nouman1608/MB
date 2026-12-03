@@ -1,0 +1,21 @@
+{
+  "page": "ib-dp-computer-science-2014-dp-computer-science-2027-a2-client-server-peer-to-peer-revision-notes",
+  "placements": [
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a2-client-server-peer-to-peer--01-two-models.webp",
+      "after": "## Client-server versus P2P"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a2-client-server-peer-to-peer--02-server-types.webp",
+      "after": "## HL: server functions"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a2-client-server-peer-to-peer--04-proxy-server.webp",
+      "after": "## HL: server functions"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a2-client-server-peer-to-peer--03-office-scenario.webp",
+      "after": "## Deciding in a scenario: four questions"
+    }
+  ]
+}

@@ -50,6 +50,11 @@ up a unit: ÷ 1024        down a unit: × 1024        bits ↔ bytes: ÷ 8 or ×
 | 1 PiB | 1024 TiB |
 | 1 EiB | 1024 PiB |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-data-storage-and-compression--01-storage-units.webp" width="900" height="610" alt="Storage units in order: nibble equals 4 bits, byte equals 8 bits, KiB equals 1024 bytes, MiB equals 1024 KiB, GiB equals 1024 MiB, TiB equals 1024 GiB, PiB equals 1024 TiB and EiB equals 1024 PiB. Going up one unit divides by 1024, going down multiplies by 1024, and bits to bytes divides by 8." loading="lazy">
+  <figcaption>Storage units: each step from KiB upwards is 1024 times the one before.</figcaption>
+</figure>
+
 ## File-size formulas (answers in BITS)
 
 ```

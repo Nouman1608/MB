@@ -79,6 +79,11 @@ The figures simplify reality (the grower has its own bought-in inputs, such as s
 
 This is useful in "explain" answers. A problem in one sector rarely stays there. For example, a strike by lorry drivers (tertiary) can leave beans unsold on farms (primary) and stop production at the factory (secondary).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-economic-sectors--01-chain-of-production.webp" width="900" height="542" alt="Three linked stages. Primary: a grower harvests cocoa beans worth 2.80 dollars, value added 2.80. Secondary: a maker turns the beans into chocolate bars worth 9.50 dollars, value added 9.50 minus 2.80 equals 6.70. Tertiary: shops sell the bars to the public for 14.00 dollars, value added 14.00 minus 9.50 equals 4.50." loading="lazy">
+  <figcaption>Each sector in the chain of production adds value (Tamberlin Cocoa example).</figcaption>
+</figure>
+
 ## Classifying by ownership: private and public sectors
 
 ### What decides the sector

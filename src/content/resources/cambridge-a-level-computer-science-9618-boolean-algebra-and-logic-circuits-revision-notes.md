@@ -69,6 +69,11 @@ Related: [Boolean algebra and logic circuits study guide](/resources/cambridge-a
 - Full adder = two half adders + one OR gate (OR of the two carries).
 - n-bit adder = n full adders chained, carry out to the next carry in.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-boolean-algebra-and-logic-circuits--01-full-adder-from-half-adders.webp" width="900" height="500" alt="A full adder circuit. Inputs A and B enter half adder 1, whose sum A XOR B passes into half adder 2 together with the carry in Cin. Half adder 2 gives the sum output S. The carry from half adder 1 (A AND B) and the carry from half adder 2 ((A XOR B) AND Cin) are the two inputs of an OR gate, which gives the carry out Cout." loading="lazy">
+  <figcaption>A full adder is two half adders plus one OR gate that combines their carries.</figcaption>
+</figure>
+
 ## Flip-flops
 
 **SR (cross-coupled NOR gates)**

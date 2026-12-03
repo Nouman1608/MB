@@ -57,6 +57,11 @@ Unlike the binomial, there is no upper limit to r. "At least" probabilities ther
 
 The mean scales in proportion to the length of the interval. That step is the first thing to do in any Poisson question that changes the interval, and it is often worth a mark on its own.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-the-poisson-distribution--01-po3-bar-chart.webp" width="900" height="700" alt="Bar chart of P(X = r) for X distributed Poisson with mean 3, for r from 0 to 10. The bar at r equals 0, with height e to the minus 3 which is 0.0498, and the bar at r equals 1, with height 3e to the minus 3 which is 0.149, are highlighted. Working shows a rate of 0.6 faults per metre over 5 metres giving mean 3, and Po(3) as the approximation to B(120, 0.025)." loading="lazy">
+  <figcaption>X ~ Po(3): P(X = 0) = e⁻³ = 0.0498 and P(X = 1) = 3e⁻³ = 0.149.</figcaption>
+</figure>
+
 ## When is a Poisson model suitable?
 
 A Poisson distribution models the number of events in a fixed interval when the events occur:

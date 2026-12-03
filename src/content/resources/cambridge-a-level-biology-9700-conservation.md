@@ -127,6 +127,11 @@ Many endangered mammals breed poorly in captivity, or the best genetic matches l
 
 **Advantages**: one female's eggs can give many offspring; the genetic mother can produce more eggs instead of spending months pregnant; animals that will not mate, or live far apart, can still breed; frozen gametes increase genetic diversity. **Limits**: costly, low success rates, and little is known about the reproductive biology of many rare species.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-conservation--01-assisted-reproduction-steps.webp" width="900" height="533" alt="Seven boxes in order: 1 hormones to stimulate many follicles in the female; 2 collect eggs; 3 collect sperm or thaw frozen sperm; 4 IVF, fertilising in a dish; 5 culture embryos for a few days; 6 embryo transfer into a hormone-prepared uterus, or freeze the embryos; 7 surrogacy, where the embryo is carried by another female of the same or a closely related species. The reasons are more offspring per valuable female, breeding animals that will not or cannot mate, and adding genetic diversity using stored gametes." loading="lazy">
+  <figcaption>Assisted reproduction gives more offspring per valuable female and can add genetic diversity.</figcaption>
+</figure>
+
 ## Invasive alien species (18.3.5)
 
 An **alien** species has been introduced, deliberately or accidentally, outside its natural range. It is **invasive** if it spreads and harms native species, ecosystems or the economy. Reasons to control them:

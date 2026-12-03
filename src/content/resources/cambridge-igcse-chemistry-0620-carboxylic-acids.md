@@ -54,6 +54,11 @@ H — C — C — O — H
 
 The carbon in –COOH counts in the name: propanoic acid has **three** carbons, not three plus one.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-carboxylic-acids--01-ethanoic-acid-and-ester.webp" width="900" height="650" alt="Displayed formula of ethanoic acid, CH3COOH, with the carboxyl group –COOH highlighted: a C=O double bond and an O–H on the same carbon. Below, the displayed formula of ethyl ethanoate (Extended), CH3COOCH2CH3, with the ester linkage –COO– highlighted. Carboxylic acid plus alcohol gives ester plus water with an acid catalyst." loading="lazy">
+  <figcaption>Ethanoic acid contains –COOH; ethyl ethanoate (Extended) contains the ester linkage –COO–.</figcaption>
+</figure>
+
 ## Reactions of ethanoic acid (Core)
 
 Ethanoic acid reacts like other acids, but because the **ethanoate ion, CH₃COO⁻**, carries a single negative charge, salt formulae follow the same rules as for nitrates or chlorides.

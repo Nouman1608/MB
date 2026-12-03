@@ -79,6 +79,11 @@ Ask what the business wants and what it has.
 | Lacks a skill or product another firm has | No | Yes |
 | Is cautious about risk | Yes | No |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-business-growth--01-organic-v-external.webp" width="900" height="442" alt="Table comparing organic and external growth. Organic: slower, lower risk, cost spread over time, owners keep control, builds on existing strengths, limited by finance and demand. External: faster, higher risk, large sum at once, control may be shared in a merger, brings new products skills customers and locations, but risks culture clash, job losses and being harder to manage." loading="lazy">
+  <figcaption>Organic growth against external growth: speed, risk, cost, control, gains and problems.</figcaption>
+</figure>
+
 ## The public limited company (plc)
 
 A growing business may convert to a plc so that it can sell shares to the public on the stock market.

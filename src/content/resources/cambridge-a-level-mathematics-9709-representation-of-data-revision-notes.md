@@ -58,6 +58,11 @@ Box-and-whisker plot = lowest value, lower quartile, median, upper quartile, hig
 | age in completed years | 20–29 | 20 to 30 | 10 |
 | inequality form | 10 ≤ t < 15 | 10 to 15 | 5 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-representation-of-data--01-class-boundaries.webp" width="900" height="650" alt="Four class intervals drawn as bars with their true boundaries. Data recorded to the nearest whole unit and written 10 to 14 has boundaries 9.5 to 14.5 and width 5. Nearest 0.1, written 2.0 to 2.4, has boundaries 1.95 to 2.45 and width 0.5. Age in completed years, written 20 to 29, has boundaries 20 to 30 and width 10. Inequality form 10 up to but not including 15 has boundaries 10 to 15 and width 5." loading="lazy">
+  <figcaption>The way the data was recorded decides the true class boundaries, and so the class width.</figcaption>
+</figure>
+
 ## Cumulative frequency routine
 
 1. Cumulative totals at each **upper boundary**; start at (lowest boundary, 0).

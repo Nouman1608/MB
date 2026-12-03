@@ -38,6 +38,11 @@ An external factor is one outside the business's control: it cannot stop it, onl
 
 A complete point has three links: the factor, its effect on the business (cost, demand, reputation, risk), and the decision.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-external-factors--01-factor-to-decision.webp" width="900" height="700" alt="Four rows linking an external factor to what changes and the decisions it can lead to. Social: tastes, lifestyles, age make-up of the population and ethics, leading to new or changed products and new target markets. Technological: new equipment, software and ways to sell and communicate, leading to automation, online selling and retraining staff. Environmental: concern about pollution, waste, resources and climate, leading to greener packaging and energy saving. Political: government policies on tax, spending, laws and trade, and elections, leading to location, pricing, timing of investment and entering a country. A complete point has three links: the factor, its effect on the business, and the decision." loading="lazy">
+  <figcaption>The four external factors in 1.7.1: what changes and the decisions each can lead to.</figcaption>
+</figure>
+
 ## 2. Social factors
 
 Social change works mainly through demand.

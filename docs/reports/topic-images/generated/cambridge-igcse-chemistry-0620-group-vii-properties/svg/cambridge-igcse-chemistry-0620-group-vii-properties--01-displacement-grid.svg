@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="640" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Halogen displacement reactions</text>
+
+<text x="450" y="128" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Halogen added to a colourless aqueous halide</text>
+<rect x="290" y="150" width="182" height="44" rx="10" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="381" y="179" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Cl<tspan xml:space="preserve" dy="-0.379em" font-size="78%">−</tspan><tspan xml:space="preserve" dy="0.296em">(aq)</tspan></text>
+<rect x="480" y="150" width="182" height="44" rx="10" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="571" y="179" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Br<tspan xml:space="preserve" dy="-0.379em" font-size="78%">−</tspan><tspan xml:space="preserve" dy="0.296em">(aq)</tspan></text>
+<rect x="670" y="150" width="182" height="44" rx="10" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="761" y="179" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">I<tspan xml:space="preserve" dy="-0.379em" font-size="78%">−</tspan><tspan xml:space="preserve" dy="0.296em">(aq)</tspan></text>
+<rect x="40" y="204" width="242" height="90" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="56" y="246" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="start">Cl<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="56" y="274" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">pale yellow-green gas</text>
+<rect x="290" y="204" width="182" height="90" rx="10" fill="#e8e8e8" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="381" y="258" font-size="26" font-weight="400" fill="#4a5568" text-anchor="middle">—</text>
+<rect x="480" y="204" width="182" height="90" rx="10" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="504" y="234" width="30" height="30" rx="6" fill="#e8923a" stroke="#1e2a44" stroke-width="2"/>
+<text x="546" y="257" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">orange</text>
+<rect x="670" y="204" width="182" height="90" rx="10" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="694" y="234" width="30" height="30" rx="6" fill="#8a5a2b" stroke="#1e2a44" stroke-width="2"/>
+<text x="736" y="257" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">brown</text>
+<rect x="40" y="304" width="242" height="90" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="56" y="346" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="start">Br<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="56" y="374" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">red-brown liquid</text>
+<rect x="290" y="304" width="182" height="90" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="381" y="358" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">no reaction</text>
+<rect x="480" y="304" width="182" height="90" rx="10" fill="#e8e8e8" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="571" y="358" font-size="26" font-weight="400" fill="#4a5568" text-anchor="middle">—</text>
+<rect x="670" y="304" width="182" height="90" rx="10" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="694" y="334" width="30" height="30" rx="6" fill="#8a5a2b" stroke="#1e2a44" stroke-width="2"/>
+<text x="736" y="357" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">brown</text>
+<rect x="40" y="404" width="242" height="90" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="56" y="446" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="start">I<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="56" y="474" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">grey-black solid</text>
+<rect x="290" y="404" width="182" height="90" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="381" y="458" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">no reaction</text>
+<rect x="480" y="404" width="182" height="90" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="571" y="458" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">no reaction</text>
+<rect x="670" y="404" width="182" height="90" rx="10" fill="#e8e8e8" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="761" y="458" font-size="26" font-weight="400" fill="#4a5568" text-anchor="middle">—</text>
+<text x="450" y="536" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">A halogen displaces any halide below it in the group.</text>
+<text x="450" y="572" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">Cl<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> + 2KBr → 2KCl + Br</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">        Br</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> + 2KI → 2KBr + I</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="450" y="608" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Product colours in solution: bromine orange, iodine brown. The halide solutions start colourless.</text>
+</svg>

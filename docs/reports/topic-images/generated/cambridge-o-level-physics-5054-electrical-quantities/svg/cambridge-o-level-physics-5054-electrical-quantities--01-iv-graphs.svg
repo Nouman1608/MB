@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 593" width="900" height="593" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="593" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">I–V graphs for three components</text>
+
+<rect x="30" y="100" width="270" height="345" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="165" y="138" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Fixed resistor</text>
+<line x1="55" y1="280" x2="275" y2="280" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="165" y1="380" x2="165" y2="180" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="273" y="308" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">V</text><text x="177" y="194" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">I</text>
+<rect x="315" y="100" width="270" height="345" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="138" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Filament lamp</text>
+<line x1="340" y1="280" x2="560" y2="280" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="450" y1="380" x2="450" y2="180" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="558" y="308" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">V</text><text x="462" y="194" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">I</text>
+<rect x="600" y="100" width="270" height="345" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="735" y="138" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle">Diode</text>
+<line x1="625" y1="280" x2="845" y2="280" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="735" y1="380" x2="735" y2="180" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="843" y="308" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">V</text><text x="747" y="194" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">I</text>
+<line x1="75" y1="365" x2="255" y2="195" stroke="#2e6b62" stroke-width="5" stroke-linecap="round"/>
+<polyline points="355.0,357.7 360.0,357.1 365.0,356.4 370.0,355.6 375.0,354.5 380.0,353.2 385.0,351.6 390.0,349.6 395.0,347.2 400.0,344.4 405.0,340.9 410.0,336.9 415.0,332.1 420.0,326.6 425.0,320.4 430.0,313.4 435.0,305.7 440.0,297.5 445.0,288.9 450.0,280.0 455.0,271.1 460.0,262.5 465.0,254.3 470.0,246.6 475.0,239.6 480.0,233.4 485.0,227.9 490.0,223.1 495.0,219.1 500.0,215.6 505.0,212.8 510.0,210.4 515.0,208.4 520.0,206.8 525.0,205.5 530.0,204.4 535.0,203.6 540.0,202.9 545.0,202.3" fill="none" stroke="#b5602e" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="635.0,283.0 735.0,283.0 735.0,283.0 737.0,282.8 739.0,282.5 741.0,282.2 743.0,281.8 745.0,281.4 747.0,280.9 749.0,280.4 751.0,279.8 753.0,279.1 755.0,278.3 757.0,277.3 759.0,276.3 761.0,275.1 763.0,273.7 765.0,272.1 767.0,270.3 769.0,268.3 771.0,266.0 773.0,263.3 775.0,260.2 777.0,256.7 779.0,252.8 781.0,248.2 783.0,243.0 785.0,237.0 787.0,230.2 789.0,222.5 791.0,213.6 793.0,203.5 795.0,191.9 797.0,178.6" fill="none" stroke="#2b5a9a" stroke-width="5" stroke-linejoin="round"/>
+<text x="165" y="404" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Straight line through the origin</text>
+<text x="165" y="426" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">Resistance constant</text>
+<text x="450" y="404" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">S-shaped, flattening at high V</text>
+<text x="450" y="426" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Resistance rises as it heats</text>
+<text x="735" y="404" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Near-zero current in reverse</text>
+<text x="735" y="426" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">Steep rise in the forward direction</text>
+<rect x="60" y="465" width="780" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="501" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">R = V ÷ I at a point on the graph, using that point’s readings.</text><text x="80" y="531" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Ohm’s law (I proportional to V) holds for a metallic conductor only at constant temperature.</text>
+</svg>

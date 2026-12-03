@@ -55,6 +55,11 @@ The syllabus divides malaria control into two groups. It helps to ask of each st
 - **Sterilising male mosquitoes**: large numbers of males are made sterile and released. Females that mate with them lay eggs that do not hatch, so the next generation is smaller.
 - **Biological control**: using a natural enemy, such as fish that eat mosquito larvae in ponds, or bacteria that are toxic to larvae.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-water-related-diseases-5014-2027--01-malaria-control.webp" width="900" height="530" alt="Eight malaria control strategies in two groups. Personal protection stops a person being bitten or infected: nets, insect repellent, vaccination, antimalarial drugs. Vector control reduces the number of mosquitoes: cover or drain breeding areas, spray insecticides, release sterile males, biological control." loading="lazy">
+  <figcaption>Malaria control: four personal protection strategies and four vector control strategies.</figcaption>
+</figure>
+
 ## Strategies to control cholera
 
 Cholera is a bacterial disease spread when water or food is contaminated with faeces from an infected person. It causes severe diarrhoea and dehydration. Control aims to break the route from faeces to mouth.

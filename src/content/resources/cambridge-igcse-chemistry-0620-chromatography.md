@@ -49,6 +49,11 @@ The word **soluble** in the syllabus is important: a substance that does not dis
 
 The finished paper is the **chromatogram**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-chromatography--01-chromatography-setup-and-rf.webp" width="900" height="590" alt="Left: a beaker with a lid containing a strip of chromatography paper with a pencil baseline and a spot above the solvent level. Right: a developed chromatogram with the baseline, a spot 4.5 centimetres above it and the solvent front 10.0 centimetres above it, so Rf equals 4.5 divided by 10.0 which is 0.45 (Extended). Rf has no units and lies between 0 and 1." loading="lazy">
+  <figcaption>Paper chromatography set-up, and the Rf calculation (Extended) from distances measured from the baseline.</figcaption>
+</figure>
+
 ## Interpreting chromatograms (Core)
 
 ### Pure or impure?

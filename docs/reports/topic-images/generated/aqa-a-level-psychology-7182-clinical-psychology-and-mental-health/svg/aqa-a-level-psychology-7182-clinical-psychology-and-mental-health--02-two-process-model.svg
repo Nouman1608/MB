@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 562" width="900" height="562" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="562" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The two-process model of phobias</text>
+
+<text x="50" y="118" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">1. Acquisition: classical conditioning</text>
+<rect x="50" y="135" width="220" height="70" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="160" y="165" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Neutral stimulus</text>
+<text x="160" y="188" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">e.g. white rat</text>
+<text x="300" y="178" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<rect x="330" y="135" width="240" height="70" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="450" y="165" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Unconditioned stimulus</text>
+<text x="450" y="188" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">e.g. loud noise: fear</text>
+<line x1="575" y1="170" x2="625" y2="170" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="630" y="135" width="220" height="70" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="740" y="165" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Conditioned stimulus</text>
+<text x="740" y="188" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">produces fear alone</text>
+<text x="50" y="250" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">2. Maintenance: operant conditioning</text>
+<rect x="50" y="270" width="180" height="70" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/>
+<text x="140" y="300" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Avoid the</text>
+<text x="140" y="322" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">phobic stimulus</text>
+<line x1="234" y1="305" x2="261" y2="305" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="265" y="270" width="180" height="70" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/>
+<text x="355" y="300" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Anxiety</text>
+<text x="355" y="322" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">is reduced</text>
+<line x1="449" y1="305" x2="476" y2="305" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="480" y="270" width="180" height="70" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="570" y="300" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Negative</text>
+<text x="570" y="322" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">reinforcement</text>
+<line x1="664" y1="305" x2="691" y2="305" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="695" y="270" width="180" height="70" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="3"/>
+<text x="785" y="300" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Avoidance</text>
+<text x="785" y="322" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">repeated</text>
+<text x="450" y="372" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">The person never meets the stimulus without harm, so the fear is never unlearned.</text>
+<rect x="50" y="400" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="436" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Little Albert (Watson and Rayner, 1920): rat paired with a loud noise; fear generalised.</text><text x="70" y="466" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Mowrer (1960): classical conditioning acquires the phobia; operant conditioning maintains it.</text><text x="70" y="496" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Limitation: not everyone with a phobia remembers a frightening experience.</text>
+</svg>

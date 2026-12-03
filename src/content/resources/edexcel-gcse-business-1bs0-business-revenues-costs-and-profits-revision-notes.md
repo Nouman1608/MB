@@ -76,6 +76,11 @@ Price £24, variable cost £9, fixed costs £4,500 a month, budget 420 items.
 | Margin of safety | 420 − 300 | 120 items (£2,880) |
 | Profit check | 120 × 15 | £1,800 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-business-revenues-costs-and-profits--01-break-even-diagram.webp" width="900" height="768" alt="Break even diagram for Garnet Glassworks with output in items per month on the horizontal axis and money on the vertical axis. The revenue line starts at zero and rises more steeply than the total costs line, which starts at the fixed costs of £4,500. The lines cross at the break even point of 300 items and £7,200. The budget is 420 items, so the margin of safety is 120 items, worth £2,880." loading="lazy">
+  <figcaption>Garnet Glassworks breaks even at 300 items (£7,200); budgeting 420 items gives a margin of safety of 120 items.</figcaption>
+</figure>
+
 ## What each change does
 
 | Change | Diagram | Break even | Margin of safety |

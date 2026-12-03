@@ -79,6 +79,11 @@ All three "yes" means work is done by that force. Any "no" means it is not.
 | Waiter carrying a tray across a level room (his upward push) | No: the motion is at right angles to the force |
 | Gravity on a ball falling from a shelf | Yes: the ball moves downwards, along the force |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-work-done-and-energy-transfer-aqa--01-three-checks.webp" width="900" height="565" alt="Three cases. A force with movement along its line of action does work, W equals F s. A force with no movement, such as holding a bag still, does no work because there is no displacement. A force with movement at right angles to it, such as carrying a bag across a level floor, does no work by that force. Work done is energy transferred, in joules, and 1 N m equals 1 J." loading="lazy">
+  <figcaption>Work is done only when the object moves along the force’s line of action: W = F s.</figcaption>
+</figure>
+
 ## Energy transfer when work is done
 
 **Work done = energy transferred.** Always name the stores.

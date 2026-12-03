@@ -75,6 +75,11 @@ Hard engineering gives a fixed line and predictable protection for high-value la
 | Mangrove and saltmarsh restoration | Vegetation slows water, traps sediment and dissipates waves | Takes years to establish; can fail if sediment supply is low |
 | Cliff drainage and regrading | Lowers pore-water pressure and slope angle, reducing slumping | Does not stop marine erosion at the base |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-sustainable-management-of-coasts--01-hard-soft-engineering.webp" width="900" height="610" alt="Two columns. Hard engineering: sea wall, revetment, rock armour, gabions, groynes, offshore breakwater or reef, and surge barrier, each with a one-line note. Soft engineering: beach nourishment, recycling and reprofiling, dune regeneration, managed realignment, mangrove and saltmarsh restoration, and cliff drainage and regrading, each with a one-line note." loading="lazy">
+  <figcaption>Hard and soft engineering methods with a one-line recall of each.</figcaption>
+</figure>
+
 ## Policy: deciding where to defend
 
 Engineering choices are made within a wider plan. In England and Wales, **Shoreline Management Plans** are drawn up for sediment cells and sub-cells. Each stretch is given one of four policies:

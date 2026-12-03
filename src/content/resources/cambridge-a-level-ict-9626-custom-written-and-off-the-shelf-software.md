@@ -76,6 +76,11 @@ Many organisations use both: off-the-shelf software for general tasks and custom
 
 Off-the-shelf software is available immediately. Custom-written software can take months to analyse, write and test, which delays the benefits.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-custom-written-and-off-the-shelf-software--01-criteria-comparison.webp" width="900" height="508" alt="A table comparing off-the-shelf and custom-written software on testing, support, cost, adaptability and time. Off-the-shelf software is tested by a huge user base, has generic support, is low cost per user, has a fixed core and is available immediately. Custom-written software is tested only by the developer and client, has tailored support, costs a lot upfront, is built to exact needs and takes months." loading="lazy">
+  <figcaption>Off-the-shelf and custom-written software compared on testing, support, cost, adaptability and time.</figcaption>
+</figure>
+
 ## Worked example 1: comparing costs over five years
 
 Corvane Freight (invented) has 50 office users.

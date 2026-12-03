@@ -58,6 +58,11 @@ These notes condense content item 2.1.1, Business growth, in Topic 2.1 (Growing 
 | Gains | Builds on existing strengths | New products, skills, customers, locations |
 | Problems | Limited by finance and demand | Culture clash, job losses, harder to manage |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-business-growth--01-organic-v-external.webp" width="900" height="442" alt="Table comparing organic and external growth. Organic: slower, lower risk, cost spread over time, owners keep control, builds on existing strengths, limited by finance and demand. External: faster, higher risk, large sum at once, control may be shared in a merger, brings new products skills customers and locations, but risks culture clash, job losses and being harder to manage." loading="lazy">
+  <figcaption>Organic growth against external growth: speed, risk, cost, control, gains and problems.</figcaption>
+</figure>
+
 ## Routes to organic growth
 
 - New products: innovation, R&D (costly, uncertain, but can create an advantage).

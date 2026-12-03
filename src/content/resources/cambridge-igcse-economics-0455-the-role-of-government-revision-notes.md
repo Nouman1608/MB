@@ -65,6 +65,11 @@ These notes condense section 4.1, The role of government, of the Cambridge IGCSE
 | National | Controls national taxes, laws and policy | Defence, courts, national economic policy, welfare, health and education funding |
 | International | Can tackle cross-border problems | Trade agreements, aid, pollution and fishing agreements, disease control |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-the-role-of-government--01-three-levels.webp" width="900" height="515" alt="Three boxes for the levels of government with typical roles. Local: waste collection, local roads, parks, planning permission and licensing. National: defence, courts, national economic policy, welfare benefits and funding for health and education. International: trade agreements, aid, pollution and fishing agreements and disease control. Below are three questions for choosing the level." loading="lazy">
+  <figcaption>Local, national and international government have different typical roles.</figcaption>
+</figure>
+
 ## Choosing the level: three questions
 
 1. How far does the problem spread?

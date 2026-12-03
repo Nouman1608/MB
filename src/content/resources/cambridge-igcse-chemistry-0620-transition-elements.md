@@ -84,6 +84,11 @@ The syllabus wording has two parts: transition elements act as catalysts **as el
 
 A catalyst increases the rate of a reaction and is unchanged at the end (6.2). Using a transition element catalyst lets an industrial process run at an acceptable rate without needing such a high temperature, which saves energy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-transition-elements--01-colours-and-catalysts.webp" width="900" height="622" alt="Coloured compounds of transition elements: CuSO4.5H2O and Cu2+(aq) blue, CuCO3 green, CoCl2.6H2O pink, Fe(OH)2 precipitate green, Fe(OH)3 precipitate red-brown, KMnO4 solution purple. Catalysts: iron, an element, in the Haber process for ammonia; nickel, an element, for hydrogenation of alkenes; vanadium(V) oxide, a compound, in the Contact process converting SO2 to SO3. Transition elements have high densities, high melting points, coloured compounds and are often catalysts." loading="lazy">
+  <figcaption>Coloured compounds and named catalysts of the transition elements; always name the process with the catalyst.</figcaption>
+</figure>
+
 ## Variable oxidation numbers (Supplement)
 
 A Group I metal always forms a 1+ ion. A transition element can form ions with **different** oxidation numbers. The syllabus example is iron:

@@ -1,0 +1,21 @@
+{
+ "page": "oxfordaqa-igcse-biology-9201-breathing-revision-notes",
+ "placements": [
+  {
+   "src": "https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-breathing--01-inhale-exhale-chain.webp",
+   "after": "## Inhaling and exhaling"
+  },
+  {
+   "src": "https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-breathing--02-bell-jar.webp",
+   "after": "## The bell-jar model"
+  },
+  {
+   "src": "https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-breathing--03-alveoli-surface-area.webp",
+   "after": "## Alveoli"
+  },
+  {
+   "src": "https://img.marlbridge.com/oxfordaqa-igcse-biology-9201-breathing--04-ventilators.webp",
+   "after": "## Mechanical ventilators (B)"
+  }
+ ]
+}

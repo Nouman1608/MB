@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="580" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Averages from a frequency table</text>
+
+<text x="450" y="140" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">20 values in order: 5 ones, 8 twos, 7 threes</text>
+<rect x="50" y="240" width="40" height="56" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<text x="70" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="70" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">1</text>
+<rect x="90" y="240" width="40" height="56" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<text x="110" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="110" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">2</text>
+<rect x="130" y="240" width="40" height="56" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<text x="150" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="150" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">3</text>
+<rect x="170" y="240" width="40" height="56" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<text x="190" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="190" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">4</text>
+<rect x="210" y="240" width="40" height="56" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<text x="230" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="230" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">5</text>
+<rect x="250" y="240" width="40" height="56" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2"/>
+<text x="270" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="270" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">6</text>
+<rect x="290" y="240" width="40" height="56" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2"/>
+<text x="310" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="310" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">7</text>
+<rect x="330" y="240" width="40" height="56" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2"/>
+<text x="350" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="350" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">8</text>
+<rect x="370" y="240" width="40" height="56" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2"/>
+<text x="390" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="390" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">9</text>
+<rect x="410" y="240" width="40" height="56" rx="0" fill="#f2e7b8" stroke="#b5602e" stroke-width="5"/>
+<text x="430" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="430" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">10</text>
+<rect x="450" y="240" width="40" height="56" rx="0" fill="#f2e7b8" stroke="#b5602e" stroke-width="5"/>
+<text x="470" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="470" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">11</text>
+<rect x="490" y="240" width="40" height="56" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2"/>
+<text x="510" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="510" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">12</text>
+<rect x="530" y="240" width="40" height="56" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2"/>
+<text x="550" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="550" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">13</text>
+<rect x="570" y="240" width="40" height="56" rx="0" fill="#f6e2d6" stroke="#1e2a44" stroke-width="2"/>
+<text x="590" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="590" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">14</text>
+<rect x="610" y="240" width="40" height="56" rx="0" fill="#f6e2d6" stroke="#1e2a44" stroke-width="2"/>
+<text x="630" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="630" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">15</text>
+<rect x="650" y="240" width="40" height="56" rx="0" fill="#f6e2d6" stroke="#1e2a44" stroke-width="2"/>
+<text x="670" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="670" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">16</text>
+<rect x="690" y="240" width="40" height="56" rx="0" fill="#f6e2d6" stroke="#1e2a44" stroke-width="2"/>
+<text x="710" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="710" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">17</text>
+<rect x="730" y="240" width="40" height="56" rx="0" fill="#f6e2d6" stroke="#1e2a44" stroke-width="2"/>
+<text x="750" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="750" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">18</text>
+<rect x="770" y="240" width="40" height="56" rx="0" fill="#f6e2d6" stroke="#1e2a44" stroke-width="2"/>
+<text x="790" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="790" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">19</text>
+<rect x="810" y="240" width="40" height="56" rx="0" fill="#f6e2d6" stroke="#1e2a44" stroke-width="2"/>
+<text x="830" y="277" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="830" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">20</text>
+<line x1="53" y1="320" x2="247" y2="320" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/><line x1="53" y1="312" x2="53" y2="328" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/><line x1="247" y1="312" x2="247" y2="328" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/><text x="150" y="354" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">1 × 5 = 5</text>
+<line x1="253" y1="320" x2="567" y2="320" stroke="#8a6d0d" stroke-width="4" stroke-linecap="round"/><line x1="253" y1="312" x2="253" y2="328" stroke="#8a6d0d" stroke-width="4" stroke-linecap="round"/><line x1="567" y1="312" x2="567" y2="328" stroke="#8a6d0d" stroke-width="4" stroke-linecap="round"/><text x="410" y="354" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">2 × 8 = 16</text>
+<line x1="573" y1="320" x2="847" y2="320" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/><line x1="573" y1="312" x2="573" y2="328" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/><line x1="847" y1="312" x2="847" y2="328" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/><text x="710" y="354" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">3 × 7 = 21</text>
+<text x="450" y="196" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">the 10th and 11th values are both 2, so the median is 2</text>
+<rect x="60" y="430" width="780" height="120" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="90" y="470" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Σfx = 5 + 16 + 21 = 42, Σf = 20, so the mean = 42 ÷ 20 = 2.1</text>
+<text x="90" y="504" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Mode = 2: the value with the highest frequency (8), not the frequency itself.</text>
+<text x="90" y="534" font-size="18" font-weight="400" fill="#4a5568" text-anchor="start">Median: running totals 5, 13, 20 locate the middle values.</text>
+</svg>
