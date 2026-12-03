@@ -202,7 +202,7 @@ const jsonLd = [
       {isTeacher && (
         <section aria-labelledby="teacher-trial" class="mt-8 border-t border-rule pt-8">
           <h2 id="teacher-trial" class="m-0 text-large font-semibold tracking-[-0.015em] text-navy-800">Study with {d.name.split(' ')[0]}</h2>
-          <p class="m-0 mt-3 max-w-[62ch] text-body leading-[1.65] text-ink-mute">
+          <p class="m-0 mt-3 max-w-measure text-body leading-[1.65] text-ink-mute">
             {PRICING_TERMS.freeTrial} Your request will say you asked for {d.name.split(' ')[0]}. We will tell you honestly whether {d.name.split(' ')[0]} has room at your level and time — we cannot guarantee a specific teacher in advance, but we will tell you who it is before the class is scheduled. {PRICING_TERMS.enquiryResponse.summary}
           </p>
           {/* D-330: what the next step involves and costs, from the canonical pricing data.
