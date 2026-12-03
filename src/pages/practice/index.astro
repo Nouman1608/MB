@@ -60,7 +60,7 @@ const diagnostics = DIAGNOSTIC_SETS.map((d) => ({ ...d, spec: specs.find((s) => 
   <Section surface="white">
     <Container>
       <h2 class="m-0 mb-2 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Test my knowledge: 10-minute diagnostics</h2>
-      <p class="m-0 mb-5 max-w-[68ch] text-small text-ink-mute">Four to six short questions across a syllabus, then worked answers and a list of topics to practise. You mark yourself; it is a study check, not a predicted grade. <a href="/diagnostics/" class="font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">See all diagnostics by qualification →</a></p>
+      <p class="m-0 mb-5 max-w-measure text-small text-ink-mute">Four to six short questions across a syllabus, then worked answers and a list of topics to practise. You mark yourself; it is a study check, not a predicted grade. <a href="/diagnostics/" class="font-medium text-navy-800 underline decoration-teal-500 underline-offset-2 hover:text-teal-700">See all diagnostics by qualification →</a></p>
       <ul class="m-0 mb-12 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-3">
         {diagnostics.map((d) => (
           <li class="m-0">

@@ -52,14 +52,14 @@ const generatedAt = new Date().toISOString().slice(0, 10);
     <Container>
       <p class="mb-2 text-small font-medium uppercase tracking-wide text-ink-mute leading-[1.43]">Internal — not linked from the site</p>
       <h1 class="m-0 mb-3 text-headline font-semibold text-navy-900">Practice-question gap dashboard</h1>
-      <p class="mb-8 max-w-[68ch] text-navy-700">
+      <p class="mb-8 max-w-measure text-navy-700">
         For each of the five flagship specifications, every official syllabus subtopic and how many
         parsed practice questions currently map to it. A subtopic with <strong>zero</strong> questions
         is a gap; 1–2 questions is flagged as thin but not counted as a gap. Generated at build time
         from the live question bank and the official syllabus topic taxonomy — this reflects exactly
         what's in the repo right now, nothing cached or manually maintained. Built {generatedAt}.
       </p>
-      <p class="mb-8 max-w-[68ch] rounded-lg border border-rule bg-ivory p-4 text-small text-ink-mute leading-[1.43]">
+      <p class="mb-8 max-w-measure rounded-lg border border-rule bg-ivory p-4 text-small text-ink-mute leading-[1.43]">
         Two things this number deliberately does <em>not</em> fold in silently — both shown per spec
         below instead: subtopics under a topic that's only recorded name-only in the syllabus data
         (no subtopic breakdown exists yet to measure against), and subtopics under a topic where a
@@ -154,7 +154,7 @@ const generatedAt = new Date().toISOString().slice(0, 10);
               <summary class="cursor-pointer text-small font-semibold uppercase tracking-wide text-navy-700 leading-[1.43]">
                 Topic-tagged only, not subtopic-level ({r.topicOnlyTagged.length} resource file{r.topicOnlyTagged.length === 1 ? '' : 's'})
               </summary>
-              <p class="mt-2 max-w-[68ch] text-label text-ink-mute leading-[1.333]">
+              <p class="mt-2 max-w-measure text-label text-ink-mute leading-[1.333]">
                 Real questions exist for these topics, but the resource file's frontmatter doesn't say
                 which subtopic — so the subtopics under these topics are excluded from both the gap
                 list and the coverage count above, rather than being guessed at either way.
@@ -172,7 +172,7 @@ const generatedAt = new Date().toISOString().slice(0, 10);
               <summary class="cursor-pointer text-small font-semibold uppercase tracking-wide text-navy-700 leading-[1.43]">
                 No subtopic taxonomy recorded ({r.topicsWithoutTaxonomy.length} topic{r.topicsWithoutTaxonomy.length === 1 ? '' : 's'})
               </summary>
-              <p class="mt-2 max-w-[68ch] text-label text-ink-mute leading-[1.333]">
+              <p class="mt-2 max-w-measure text-label text-ink-mute leading-[1.333]">
                 The official syllabus topic data records these topics by name only — no subtopic
                 breakdown has been researched yet — so there's nothing to measure a subtopic-level gap
                 against for them.
@@ -187,7 +187,7 @@ const generatedAt = new Date().toISOString().slice(0, 10);
         </div>
       ))}
 
-      <p class="mt-4 max-w-[68ch] text-label text-ink-mute leading-[1.333]">
+      <p class="mt-4 max-w-measure text-label text-ink-mute leading-[1.333]">
         Scope: only the five flagship specifications carry practice-question data at all (see
         FLAGSHIP_DEFINITIONS in src/utils/academic/index.ts) — this dashboard can't show a gap for any
         other syllabus because there's no practice-question bank for one to be measured against. A

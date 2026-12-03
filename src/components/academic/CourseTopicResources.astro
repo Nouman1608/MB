@@ -96,19 +96,19 @@ const placeholder = exampleTerms.length ? `e.g. ${exampleTerms.join(', ')}` : 'a
       {data.total} free {data.total === 1 ? 'resource' : 'resources'}{record && <>, {covered} of {record.topics.length} {papersAsTopics ? (record.topics.length === 1 ? 'paper' : 'papers') : (record.topics.length === 1 ? 'topic' : 'topics')} covered</>}{listedMoreThanOnce > 0 && <> ({listedMoreThanOnce} {listedMoreThanOnce === 1 ? 'is' : 'are'} listed under more than one topic, so {linkCount} links appear below)</>}
     </p>
   </div>
-  <p class="m-0 mt-3 max-w-[70ch] text-body leading-[1.6] text-ink-mute">
+  <p class="m-0 mt-3 max-w-measure text-body leading-[1.6] text-ink-mute">
     {record
       ? <>Each topic below is {isMyp ? <>a heading from Marlbridge's summary of the IB's <a href={record.sourceUrl} rel="nofollow noopener" class="underline decoration-teal-500 underline-offset-2">subject brief</a></> : <>from the <a href={record.sourceUrl} rel="nofollow noopener" class="underline decoration-teal-500 underline-offset-2">official {board} document</a> for {officialTitle}</>}, with its study guides, revision notes and practice questions together. Everything here is for <strong class="font-semibold text-navy-800">{courseLabel}</strong> only.</>
       : <>The free study guides, revision notes and practice questions for <strong class="font-semibold text-navy-800">{courseLabel}</strong>. Topic-by-topic listing appears once the syllabus topics are confirmed against the awarding body's document.</>}
   </p>
-  {sharedNotes.map((n) => <p class="m-0 mt-2 max-w-[70ch] text-small leading-[1.6] text-ink-mute" data-shared-resources set:html={n} />)}
+  {sharedNotes.map((n) => <p class="m-0 mt-2 max-w-measure text-small leading-[1.6] text-ink-mute" data-shared-resources set:html={n} />)}
   <ul class="m-0 mt-4 flex list-none flex-wrap gap-x-5 gap-y-2 p-0 text-small" aria-label="How resources are grouped">
     {(['learn', 'review', 'practice'] as const).map((k) => (
       <li class={`m-0 flex items-center gap-1.5 font-semibold ${MODE[k].text}`}><ModeIcon kind={k} size={18} /><span>{MODE[k].mode}<span class="font-normal text-ink-mute"> with {MODE[k].label.toLowerCase()}</span></span></li>
     ))}
   </ul>
   {record?.subtopicsCaveat && (
-    <p class="m-0 mt-3 max-w-[70ch] rounded-sm border-l-2 border-gold-500 pl-3 text-small leading-[1.6] text-ink-mute" data-subtopics-caveat>{record.subtopicsCaveat}</p>
+    <p class="m-0 mt-3 max-w-measure rounded-sm border-l-2 border-gold-500 pl-3 text-small leading-[1.6] text-ink-mute" data-subtopics-caveat>{record.subtopicsCaveat}</p>
   )}
 
   {tools.length > 0 && (

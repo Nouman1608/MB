@@ -31,7 +31,7 @@ const maxCount = Math.max(...E.grades.map((g) => g.count));
 ---
 <Section surface={surface} labelledby="academy-results-heading" border>
   <Container>
-    <div class="max-w-[68ch]">
+    <div class="max-w-measure">
       <SectionHeading id="academy-results-heading" eyebrow={`Results from ${E.sourceName}`} scale="lg" font="display">
         The grades students actually got.
       </SectionHeading>

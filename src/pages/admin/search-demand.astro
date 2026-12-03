@@ -59,7 +59,7 @@ import Container from '../../components/layout/Container.astro';
           Refresh now
         </button>
       </div>
-      <p class="mb-8 max-w-[68ch] text-navy-700">
+      <p class="mb-8 max-w-measure text-navy-700">
         Live data pulled from the Search Console API for <code>sc-domain:marlbridge.com</code> into this
         project's own database, refreshed automatically once a day and on demand via the button above.
         Opportunity scoring is the same deterministic, explainable function the CSV-import report uses
@@ -166,7 +166,7 @@ import Container from '../../components/layout/Container.astro';
         </div>
       </div>
 
-      <p class="mt-8 max-w-[68ch] text-label text-ink-mute leading-[1.333]">
+      <p class="mt-8 max-w-measure text-label text-ink-mute leading-[1.333]">
         Row caps and window sizes (per-run: last 7 days re-fetched, up to 1,000 rows/day/dimension) are
         documented in <code>functions/_lib/gsc-refresh.ts</code>. This is a real cap, not a claim of
         exhaustive coverage — see that file for why the caps were set where they are.

@@ -38,7 +38,7 @@ const published = workshops.filter((w) => !isDraft(w));
   <Section surface="white" spacing="md">
     <Container>
       {rows.length === 0 ? (
-        <p class="m-0 max-w-[62ch] rounded-sm border border-dashed border-rule bg-ivory p-6 text-small text-ink-mute">No workshops are scheduled right now. In the meantime, the <a href="/revision-planner/" class="underline decoration-teal-500 underline-offset-2">revision planner</a> and <a href="/practice/" class="underline decoration-teal-500 underline-offset-2">free practice</a> are open to everyone.</p>
+        <p class="m-0 max-w-measure rounded-sm border border-dashed border-rule bg-ivory p-6 text-small text-ink-mute">No workshops are scheduled right now. In the meantime, the <a href="/revision-planner/" class="underline decoration-teal-500 underline-offset-2">revision planner</a> and <a href="/practice/" class="underline decoration-teal-500 underline-offset-2">free practice</a> are open to everyone.</p>
       ) : (
         <ul class="m-0 grid list-none gap-4 p-0" data-workshop-list>
           {rows.map(({ w, teacher, ends }) => (
