@@ -102,6 +102,11 @@ earth wire is needed.
 - Fuses and breakers in live so that, when they act, the appliance is
   isolated from live.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-practical-electricity--01-live-neutral-earth.webp" width="900" height="638" alt="Wiring diagram of an appliance with a metal case. The live wire runs through a fuse and a switch to the heating element, the neutral wire completes the circuit, and the earth wire connects to the metal case. A panel explains that the switch and fuse belong in the live wire, and that if the live wire touches the case a very large current flows to earth, the fuse melts and the case is no longer live." loading="lazy">
+  <figcaption>Fuse and switch in the live wire; the earth wire protects the metal case.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -98,6 +98,11 @@ Rice in invented Country N: Qd = 800 − 40P and Qs = 60P − 200, giving P = $1
 
 In case A the two shifts are equal, so the price pressure from each cancels out. In case B both shifts push the price up, so price must rise; the sales result depends on which shift is larger, and here the demand shift wins. Learn the rule: when demand and supply move in the **same** direction, sales are certain and price is uncertain; when they move in **opposite** directions, price is certain and sales are uncertain.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-price-changes--01-four-single-shifts.webp" width="900" height="820" alt="Four small demand and supply diagrams. An increase in demand creates a shortage at the old price, so price and sales both rise. A decrease in demand creates a surplus, so price and sales both fall. An increase in supply creates a surplus, so price falls and sales rise. A decrease in supply creates a shortage, so price rises and sales fall." loading="lazy">
+  <figcaption>Each single shift gives a clear effect on price and on sales.</figcaption>
+</figure>
+
 ## Wider consequences of a price change
 
 The syllabus asks for consequences for equilibrium price and sales; good answers then follow the effects outwards.

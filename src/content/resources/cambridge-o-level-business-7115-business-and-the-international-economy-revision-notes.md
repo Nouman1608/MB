@@ -92,6 +92,11 @@ Cheaper transport; the internet and better communications; fewer trade barriers;
 
 A firm that both imports inputs and exports products feels both effects; the net result depends on which is bigger.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-business-7115-business-and-the-international-economy--01-exchange-rate-effects.webp" width="900" height="414" alt="Two columns compare a home currency depreciation with an appreciation. After depreciation, an exporter is cheaper abroad and more competitive, so sales and profit may rise, while an importer faces dearer imports, so costs rise. After appreciation, an exporter is dearer abroad and sales may fall, while an importer finds imports cheaper, so costs fall." loading="lazy">
+  <figcaption>Depreciation helps exporters and hurts importers; appreciation does the opposite.</figcaption>
+</figure>
+
 ## Exam traps
 
 - A quota does not raise revenue; a tariff does.

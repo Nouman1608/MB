@@ -72,6 +72,11 @@ Limitations of MSY in practice:
 - MSY treats one species in isolation and ignores its role in the food web, including as prey for seabirds and marine mammals.
 - Many managers now aim for catches below MSY to leave a safety margin (a precautionary approach).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-4-3--01-surplus-yield.webp" width="900" height="690" alt="A graph of surplus yield against stock size N. The curve rises from zero, peaks at half the carrying capacity, where the maximum sustainable yield equals r times K divided by 4, then falls to zero at K. A dashed line shows the same surplus at a small stock and a large stock, and notes that the larger stock is safer." loading="lazy">
+  <figcaption>Surplus yield peaks at half of K, and the same surplus can come from a small or a large stock.</figcaption>
+</figure>
+
 ## How fishing changes food webs
 
 - **Fishing down the food web.** Daniel Pauly and colleagues showed in the late 1990s that, as large predatory fish were depleted, global catches shifted towards species from lower trophic levels. The average trophic level of landings fell.

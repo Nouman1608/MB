@@ -84,6 +84,11 @@ While a pure substance is melting or boiling, the energy supplied is used to ove
 the particles, not to make them move faster. So the temperature stays the same until the whole sample has
 changed state. A heating curve therefore has flat sections at the melting point and the boiling point.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-three-states-of-matter--01-particle-model-changes-of-state.webp" width="900" height="666" alt="Three panels of particles drawn as small spheres. Solid: a regular pattern, touching, particles vibrate about fixed positions. Liquid: touching with no regular pattern, particles move around each other. Gas: far apart with no pattern, particles move quickly in all directions. Below, arrows show melting from solid to liquid with energy taken in and freezing back with energy given out, at the melting point; and boiling from liquid to gas with energy taken in and condensing back with energy given out, at the boiling point. The temperature stays constant during a change of state." loading="lazy">
+  <figcaption>Particle model of solid, liquid and gas, and the four changes of state with the energy flow.</figcaption>
+</figure>
+
 ## What decides the melting point and boiling point
 
 The amount of energy needed to change a substance from solid to liquid, and from liquid to gas, depends on

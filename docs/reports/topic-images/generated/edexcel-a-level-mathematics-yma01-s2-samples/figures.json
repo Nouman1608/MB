@@ -1,0 +1,11 @@
+[
+ {
+  "file": "edexcel-a-level-mathematics-yma01-s2-samples--01-largest-of-three.webp",
+  "width": 900,
+  "height": 730,
+  "after": "## Statistics and sampling distributions",
+  "alt": "A bar chart of the sampling distribution of the largest value L in a sample of three from a population of 1, 2 and 3, equally likely: P(L = 1) = 1/27, P(L = 2) = 7/27 and P(L = 3) = 19/27, using P(L ≤ m) = (m/3)³.",
+  "caption": "Largest value L in samples of size 3 from 1, 2, 3 (equally likely): P(L = 1) = 1/27, P(L = 2) = 7/27, P(L = 3) = 19/27.",
+  "bytes": 46726
+ }
+]

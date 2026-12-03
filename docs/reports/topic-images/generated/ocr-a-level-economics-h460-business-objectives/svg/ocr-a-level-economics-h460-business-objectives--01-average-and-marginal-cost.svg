@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 612" width="900" height="612" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="612" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Kestrel Kitchens: average and marginal cost</text>
+
+<line x1="100" y1="310" x2="820" y2="310" stroke="#c9d6d4" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="92" y="315" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">10</text>
+<line x1="100" y1="220" x2="820" y2="220" stroke="#c9d6d4" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="92" y="225" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">20</text>
+<line x1="100" y1="130" x2="820" y2="130" stroke="#c9d6d4" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="92" y="135" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">30</text>
+<text x="92" y="405" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">0</text>
+<line x1="100" y1="400" x2="820" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="100" y1="400" x2="100" y2="110" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="816" y="440" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Output Q (thousand meals a week)</text><text x="86" y="98" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Cost (£ thousand)</text>
+<text x="130" y="424" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">1</text>
+<text x="200" y="424" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">2</text>
+<text x="270" y="424" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">3</text>
+<text x="340" y="424" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">4</text>
+<text x="410" y="424" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">5</text>
+<text x="480" y="424" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">6</text>
+<text x="550" y="424" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">7</text>
+<text x="620" y="424" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">8</text>
+<text x="690" y="424" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">9</text>
+<text x="760" y="424" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">10</text>
+<path d="M130,130 L200,247 L270,283 L340,296.5 L410,301 L480,301 L550,297.13 L620,289.75 L690,281.02 L760,271.29999999999995" fill="none" stroke="#2b5a9a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M130,346 L200,364 L270,355 L340,337 L410,319 L480,301 L550,274 L620,238 L690,211 L760,184" fill="none" stroke="#b5602e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="130" cy="130" r="5" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="200" cy="247" r="5" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="270" cy="283" r="5" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="340" cy="296.5" r="5" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="410" cy="301" r="5" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="480" cy="301" r="5" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="550" cy="297.13" r="5" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="620" cy="289.75" r="5" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="690" cy="281.02" r="5" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="760" cy="271.29999999999995" r="5" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="130" cy="346" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="200" cy="364" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="270" cy="355" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="340" cy="337" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="410" cy="319" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="480" cy="301" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="550" cy="274" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="620" cy="238" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="690" cy="211" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="760" cy="184" r="5" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="150" y="124" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">AC</text>
+<text x="772" y="190" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">MC</text>
+<text x="772" y="276" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">AC</text>
+<line x1="445" y1="372" x2="445" y2="312" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="445" y="392" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">AC lowest: 11.00, between outputs 5 and 6</text>
+<rect x="50" y="450" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="486" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Fixed costs are 24 a week. MC falls from 6 to 4, then rises.</text><text x="70" y="516" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Diminishing returns raise MC from the third thousand meals onwards.</text><text x="70" y="546" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">AC falls while MC is below it and rises once MC is above it.</text>
+</svg>

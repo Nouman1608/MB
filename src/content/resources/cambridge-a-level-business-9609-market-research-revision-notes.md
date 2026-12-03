@@ -53,6 +53,11 @@ Condensed notes for **3.2 Market research** (Cambridge International AS & A Leve
 
 Objective → secondary data first → primary methods for gaps → sample → analyse, judge reliability, act.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-market-research--01-research-plan.webp" width="900" height="425" alt="A five-step research plan: set the objective, use secondary data first, use primary methods for the gaps, choose the sample, then analyse the data, judge its reliability and act. Data is analysed by quoting a figure, manipulating it and interpreting it for the decision." loading="lazy">
+  <figcaption>Plan research from the objective, using secondary data before primary methods.</figcaption>
+</figure>
+
 ## Primary methods at a glance
 
 | Method | Strength | Weakness |

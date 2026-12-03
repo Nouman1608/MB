@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 725" width="900" height="725" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="725" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Acids, alkalis and indicators</text>
+
+<rect x="50" y="100" width="800" height="190" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="132" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Universal indicator: lower pH means more H<tspan xml:space="preserve" dy="-7.2" font-size="14.04">+</tspan><tspan xml:space="preserve" dy="7.2">, so more acidic</tspan></text>
+<defs><linearGradient id="uiA" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#d8352a"/><stop offset="1" stop-color="#f2d83a"/></linearGradient><linearGradient id="uiB" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#3a6fd0"/><stop offset="1" stop-color="#7a3fa8"/></linearGradient></defs>
+<rect x="90" y="160" width="330" height="48" fill="url(#uiA)" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="420" y="160" width="60" height="48" fill="#4aa84a" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="480" y="160" width="330" height="48" fill="url(#uiB)" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="255" y="238" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">below 7: acidic</text>
+<text xml:space="preserve" x="255" y="260" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">red / orange / yellow</text>
+<text xml:space="preserve" x="450" y="238" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">pH 7</text>
+<text xml:space="preserve" x="450" y="260" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">green: neutral</text>
+<text xml:space="preserve" x="645" y="238" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">above 7: alkaline</text>
+<text xml:space="preserve" x="645" y="260" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">blue / purple</text>
+<rect x="50" y="312" width="800" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="339" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Indicator</text>
+<text xml:space="preserve" x="312" y="339" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Acid</text>
+<text xml:space="preserve" x="587" y="339" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Alkali</text>
+<rect x="50" y="358" width="800" height="39.7" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="384" font-size="15.5" font-weight="700" fill="#2e6b62" text-anchor="start">Litmus</text>
+<text xml:space="preserve" x="312" y="384" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">red</text>
+<text xml:space="preserve" x="587" y="384" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">blue</text>
+<rect x="50" y="402.7" width="800" height="39.7" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="428.7" font-size="15.5" font-weight="700" fill="#2e6b62" text-anchor="start">Thymolphthalein</text>
+<text xml:space="preserve" x="312" y="428.7" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">colourless</text>
+<text xml:space="preserve" x="587" y="428.7" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">blue</text>
+<rect x="50" y="447.4" width="800" height="39.7" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="473.4" font-size="15.5" font-weight="700" fill="#2e6b62" text-anchor="start">Methyl orange</text>
+<text xml:space="preserve" x="312" y="473.4" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">red</text>
+<text xml:space="preserve" x="587" y="473.4" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">yellow</text>
+<rect x="50" y="492.09999999999997" width="800" height="61.4" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="518.0999999999999" font-size="15.5" font-weight="700" fill="#2e6b62" text-anchor="start">Universal indicator</text>
+<text xml:space="preserve" x="312" y="518.0999999999999" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">red / orange / yellow (pH</text>
+<text xml:space="preserve" x="312" y="539.8" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">below 7)</text>
+<text xml:space="preserve" x="587" y="518.0999999999999" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">blue / purple (pH above 7)</text>
+<rect x="50" y="580.5" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="612.5" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Aqueous acids contain H<tspan xml:space="preserve" dy="-6.6" font-size="12.87">+</tspan><tspan xml:space="preserve" dy="6.6"> ions; aqueous alkalis contain OH</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−</tspan><tspan xml:space="preserve" dy="6.6"> ions. The bar shows the three</tspan></text>
+<text xml:space="preserve" x="70" y="638.5" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">universal indicator colour groups, not exact colours at each pH. Thymolphthalein is</text>
+<text xml:space="preserve" x="70" y="664.5" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">colourless in acid, not pink.</text>
+</svg>

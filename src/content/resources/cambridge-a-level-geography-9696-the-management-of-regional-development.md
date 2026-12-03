@@ -67,6 +67,11 @@ Italy has one of Europe's sharpest internal divides. The North-west (the industr
 - **1984:** the Cassa was wound up after criticism of waste and political interference; its successor agency closed in the early 1990s.
 - **Since then:** the South has been the main Italian recipient of European Union regional (cohesion) funds, used for infrastructure, business support and training.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-the-management-of-regional-development--01-mezzogiorno-timeline.webp" width="900" height="565" alt="Timeline for Italy and the Mezzogiorno. 1950: the Cassa per il Mezzogiorno is set up for land reform, reclamation, irrigation, roads and water. Late 1950s onwards: growth poles, with state-controlled firms required to invest in the South. 1984: the Cassa is wound up after criticism of waste and political interference. 2012: a court orders parts of the Taranto steelworks seized over pollution." loading="lazy">
+  <figcaption>Italy and the Mezzogiorno: key dates in policy, from the Cassa in 1950 to the Taranto court order in 2012. Ticks are in date order, not to scale.</figcaption>
+</figure>
+
 ### Difficulties
 
 - **Economic.** The big plants were capital-intensive and created relatively few jobs. They bought many inputs from the North and sold outputs to national markets, so local linkages were weak. Critics called them "cathedrals in the desert".

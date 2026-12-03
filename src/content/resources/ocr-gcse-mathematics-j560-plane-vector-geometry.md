@@ -124,6 +124,11 @@ OP = a + ¼(b − a) = ¾a + ¼b
 
 The fractions come from the ratio: AP : PB = m : n means **AP** = m/(m + n) of **AB**. A common slip is to use 1/3 for a 1 : 3 ratio; the whole line has 1 + 3 = 4 parts.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-plane-vector-geometry--01-vector-routes.webp" width="900" height="590" alt="A triangle OAB with OA equal to a and OB equal to b. The vector AB is b minus a, found by the route A to O to B: AB equals AO plus OB, which is minus a plus b. M, the midpoint of AB, is half of a plus b. Going against an arrow changes the sign." loading="lazy">
+  <figcaption>With OA = a and OB = b, the route A → O → B gives AB = −a + b = b − a. The midpoint of AB is ½(a + b).</figcaption>
+</figure>
+
 ## Vector proofs (Higher tier only)
 
 The three results you are usually asked to show:

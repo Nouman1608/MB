@@ -61,6 +61,11 @@ These notes condense section **3.10.4 Non-ionising imaging** of the AQA AS and A
 - Next pulse only after the deepest echo returns.
 - Advantages: non-ionising, cheap, portable, real-time. Disadvantages: lower resolution, no imaging through bone or gas, operator-dependent.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-non-ionising-imaging--01-ultrasound-echoes.webp" width="900" height="670" alt="Cross-section of an ultrasound scan. A transducer on a layer of gel sends a pulse down through two layers of soft tissue towards bone or gas. Each boundary sends an echo back up to the transducer. The soft tissue boundary gives a weak echo of about 1% and the boundary with bone or gas gives a strong echo, so nothing beyond it is imaged. Depth is ct/2 where t is the round-trip time." loading="lazy">
+  <figcaption>An ultrasound pulse goes down and a weak echo returns from each soft-tissue boundary; depth = ct/2, with t the round-trip time.</figcaption>
+</figure>
+
 ## Endoscope in one list
 
 - Total internal reflection at the core–cladding interface keeps light in the core.

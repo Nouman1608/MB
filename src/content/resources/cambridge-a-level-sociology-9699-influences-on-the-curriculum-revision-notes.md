@@ -62,6 +62,11 @@ School knowledge is selected, divided and ranked by people with power. The selec
 | Economic demands | Science, computing and vocational skills pushed | Who defines "economic need" is itself political |
 | Gender | Stereotyped subjects; women's contributions omitted | Compulsory core subjects reduce choice-based gaps |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-influences-on-the-curriculum--01-five-factors.webp" width="900" height="565" alt="Five factors shaping the curriculum. A table with columns Factor, Key point, Evaluation. Power; States and elites set content and exams; Teachers and pupils can reinterpret content in class. Status; Academic subjects outrank vocational ones; Some vocational routes now lead to high pay. Culture; Dominant language, religion, history built in; Many curricula now include diverse content. Economic demands; Science, computing and vocational skills pushed; Who defines “economic need” is itself political. Gender; Stereotyped subjects; women’s contributions omitted; Compulsory core subjects reduce choice-based gaps. The syllabus names five factors: cover more than one in an answer." loading="lazy">
+  <figcaption>Five factors that influence curriculum content, with an evaluation point for each.</figcaption>
+</figure>
+
 ## Cultural reproduction
 
 - **Ethnocentric curriculum:** one ethnic group's history and language as the norm. Coard (1971) on West Indian pupils in Britain; Ngũgĩ wa Thiong'o, *Decolonising the Mind* (1986), on colonial languages of instruction.

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="560" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Exterior angle of a triangle</text>
+
+<polygon points="200,500 520,500 422.11,215.71" fill="#ffffff" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
+<line x1="422.11128267056927" y1="215.7105223301333" x2="376.5317410465674" y2="83.33792174622897" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<path d="M200,500 L262,500 A62,62 0 0 0 238.17,451.14 Z" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<path d="M520,500 L499.81,441.38 A62,62 0 0 0 458,500 Z" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<path d="M422.11,215.71 L399.32,149.52 A70,70 0 0 0 379.01,270.87 Z" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2"/>
+<text x="280" y="486" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">52°</text>
+<text x="400" y="486" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">71°</text>
+<text x="313.61986650147384" y="203.5552856854587" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">123°</text>
+<text x="600" y="220" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Exterior angle</text>
+<text x="600" y="252" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">= sum of the two interior</text>
+<text x="600" y="276" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">   opposite angles</text>
+<text x="600" y="322" font-size="24" font-weight="700" fill="#8a6d0d" text-anchor="start">52° + 71° = 123°</text>
+<text x="600" y="362" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Interior + exterior angle on a</text>
+<text x="600" y="384" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">straight line = 180°</text>
+</svg>

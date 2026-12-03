@@ -44,6 +44,11 @@ The public subject brief names Topic 8 but not its detailed understandings, so c
 
 Air pollution is not only an outdoor problem. Where households cook or heat with wood, dung, charcoal, coal or kerosene on open fires or simple stoves in poorly ventilated rooms, indoor concentrations of particulates and CO can be very high. Women and young children, who spend most time near the fire, are most exposed. Cleaner fuels, improved stoves, chimneys and ventilation are the responses.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-8-3--01-primary-secondary.webp" width="900" height="680" alt="Primary pollutants (PM, NOx, SO2, CO, VOCs) are emitted directly and, through reactions in the air, give secondary pollutants (tropospheric ozone, PANs, acids) formed in the air. A time-of-day line shows NO2 peaking at the morning and evening rush hours, ozone peaking in the early afternoon, and ozone falling in the evening when fresh NO removes it: NO plus O3 gives NO2 plus O2." loading="lazy">
+  <figcaption>Primary pollutants are emitted; secondary ones form in the air, and NO2 and ozone peak at different times of day.</figcaption>
+</figure>
+
 ## Reading a day of monitoring data
 
 Table 1 shows fictional hourly readings at a roadside monitor on a sunny, still day.

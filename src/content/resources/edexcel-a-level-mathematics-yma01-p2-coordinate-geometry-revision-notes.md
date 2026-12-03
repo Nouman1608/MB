@@ -62,6 +62,11 @@ These notes condense section 3 of Unit P2 (Pearson Edexcel International Advance
 
 **Circle touching an axis.** Touches the x-axis: r = |b|. Touches the y-axis: r = |a|.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p2-coordinate-geometry--01-centre-and-radius.webp" width="900" height="590" alt="The circle x² + y² + 6x − 8y = 0 rewritten by completing the square as (x + 3)² + (y − 4)² = 25, drawn on axes with centre (−3, 4) and radius 5 marked." loading="lazy">
+  <figcaption>Completing the square: x² + y² + 6x − 8y = 0 becomes (x + 3)² + (y − 4)² = 25, a circle with centre (−3, 4) and radius 5.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

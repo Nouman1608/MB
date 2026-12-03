@@ -81,6 +81,11 @@ Myelin (Schwann cells) insulates → ion flow only at nodes of Ranvier → local
 5. Na⁺ channels open; postsynaptic membrane depolarised.
 6. Acetylcholinesterase hydrolyses ACh; choline recycled into the knob.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-control-and-coordination-in-mammals-cambridge--01-cholinergic-synapse-steps.webp" width="900" height="428" alt="Six boxes in order show a cholinergic synapse: an action potential arrives at the presynaptic knob; voltage-gated calcium channels open and calcium diffuses in; vesicles fuse with the membrane and acetylcholine is released by exocytosis; ACh diffuses across the cleft and binds to receptors on the postsynaptic membrane; sodium channels open and the postsynaptic membrane is depolarised; acetylcholinesterase hydrolyses ACh and choline is recycled into the knob." loading="lazy">
+  <figcaption>Transmission at a cholinergic synapse, step by step.</figcaption>
+</figure>
+
 ### Muscle contraction
 
 - Neuromuscular junction → sarcolemma depolarised → T-tubules → sarcoplasmic reticulum releases Ca²⁺.

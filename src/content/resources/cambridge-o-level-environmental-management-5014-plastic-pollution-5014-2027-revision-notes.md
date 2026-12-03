@@ -54,6 +54,11 @@ Condensed notes for sub-topic 3.6 Plastic pollution in the Cambridge O Level Env
 
 A single plastic gets one label from each row. "Bioplastic" never tells you on its own whether it is biodegradable.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-plastic-pollution-5014-2027--01-two-questions-four-labels.webp" width="900" height="563" alt="Two questions give four labels. What is it made from: fossil fuels gives conventional plastic, biological raw materials give a bioplastic. What happens at the end: decomposed by microorganisms gives biodegradable, breaks down slowly into fragments gives non-biodegradable. A single plastic gets one label from each question." loading="lazy">
+  <figcaption>Two questions, four labels: a plastic gets one label from each question.</figcaption>
+</figure>
+
 ## Factors affecting decomposition rate
 
 - **Biotic**: number and type of bacteria and fungi present.

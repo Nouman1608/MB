@@ -89,6 +89,11 @@ oppositely charged ions**. Use this exact wording. The bond is not the transfer 
 electron itself: the transfer *makes* the ions, and the attraction between them *is* the
 bond.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-ions-and-ionic-bonds--01-sodium-chloride-dot-and-cross.webp" width="900" height="540" alt="A dot-and-cross diagram. A sodium atom, configuration 2,8,1, gives its outer electron to a chlorine atom, configuration 2,8,7. The result is a sodium ion, Na+, configuration 2,8, with no outer electrons shown, and a chloride ion, Cl-, configuration 2,8,8, with eight electrons: seven crosses from chlorine and one dot from sodium. Each ion is in square brackets with the charge at the top right. Electrons lost equal electrons gained, so the ratio is 1 to 1." loading="lazy">
+  <figcaption>Sodium transfers one electron to chlorine, giving Na⁺ (2,8) and Cl⁻ (2,8,8) in square brackets.</figcaption>
+</figure>
+
 ## Dot-and-cross diagrams: a reliable method
 
 Dot-and-cross diagrams show outer-shell electrons only, with one atom's electrons as dots

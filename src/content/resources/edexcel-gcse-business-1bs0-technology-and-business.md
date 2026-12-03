@@ -72,6 +72,11 @@ Payment systems are the methods used to pay and be paid electronically: card rea
 - **Costs:** card readers may be bought or rented, and a fee is usually charged on each transaction. Against this, less cash means less time counting it, fewer trips to the bank and lower risk of theft.
 - **Marketing mix:** mainly place, because paying is part of how the customer obtains the product.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-technology-and-business--01-effects-grid.webp" width="900" height="448" alt="Grid of four technologies against sales, costs and marketing mix. E-commerce: wider market and 24-hour sales; website, postage, packaging, returns and marketplace fees; place and price. Social media: awareness and shared posts; staff time and paid adverts; promotion and product feedback. Digital communication: quick replies turn enquiries into orders; less printing, postage and travel; promotion and place. Payment systems: customers without cash can buy and queues shorten; reader rental, transaction fees, less cash handling; place." loading="lazy">
+  <figcaption>E-commerce, social media, digital communication and payment systems: effects on sales, costs and the marketing mix.</figcaption>
+</figure>
+
 ## Short run and long run
 
 A common weakness is saying technology "saves money" without qualification. It usually costs money first and saves money later, if at all.

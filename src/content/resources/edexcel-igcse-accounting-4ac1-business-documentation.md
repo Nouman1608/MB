@@ -68,6 +68,11 @@ A business document is the written evidence of a transaction. Its purposes are:
 
 **Cash discount** is an offer printed in the payment terms, such as "2% if paid within 14 days". It is not deducted on the invoice, because nobody knows yet whether the customer will pay early. It is taken only when payment is made, and it is shown on the remittance advice and the statement.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-business-documentation--01-document-flow.webp" width="900" height="556" alt="Flow of documents on one credit sale: 1 purchase order from buyer to seller; 2 sales invoice or purchase invoice from seller to buyer; 3 credit note if needed from seller to buyer; 4 statement of account from seller to buyer; 5 remittance advice from buyer to seller with payment. Invoice calculation: 50 units at 6.40 is 320.00; less 15 percent trade discount of 48.00 gives 272.00 due; a 2.5 percent cash discount if paid early is 6.80, so 265.20 is paid." loading="lazy">
+  <figcaption>Five documents on a credit sale, and the order of discounts on an invoice.</figcaption>
+</figure>
+
 ## Worked example 1: preparing a sales invoice
 
 Thornbury Textiles supplies Quayside Upholstery on 4 March 2027, against order Q-560. Trade discount is 20%. Terms: 2% cash discount if paid within 14 days, otherwise 30 days.

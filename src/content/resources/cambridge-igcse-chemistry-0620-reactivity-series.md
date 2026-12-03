@@ -54,6 +54,11 @@ least reactive   gold        Au
 
 **Hydrogen** divides the metals that react with dilute acids (above it) from those that do not (below it). **Carbon** divides the metals that can be extracted by heating their oxides with carbon (below it) from those that need electrolysis (above it); that use belongs to 9.6.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-reactivity-series--01-reactivity-series-ladder.webp" width="900" height="796" alt="The reactivity series from most to least reactive: K, Na, Ca, Mg, Al, C, Zn, Fe, H, Cu, Ag, Au; carbon and hydrogen are non-metals shown for reference. With cold water: potassium floats, melts, moves very fast with a lilac flame; sodium floats, melts into a ball and fizzes; calcium sinks with steady fizzing and a cloudy solution; magnesium reacts with steam, with a bright white glow and a white solid; aluminium appears unreactive because of its oxide layer (Extended). With dilute hydrochloric acid: magnesium vigorous fizzing, zinc steady fizzing, iron slow fizzing, copper, silver and gold no reaction. Metals above hydrogen react with dilute acids." loading="lazy">
+  <figcaption>The reactivity series with the named reactions with cold water, steam and dilute hydrochloric acid.</figcaption>
+</figure>
+
 ## Reactions with cold water
 
 All three named metals give a metal hydroxide and hydrogen, and the solution becomes alkaline. The differences in what you see are the evidence for their order.

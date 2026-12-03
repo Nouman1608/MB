@@ -59,6 +59,11 @@ The Found flag stops the loop early. In the worst case (target last, or absent) 
 
 A binary search needs the data to be **sorted** and held in a structure where any position can be reached directly, such as an array. Each comparison halves the part still to be searched, so the maximum number of comparisons is the number of times n can be halved before one item is left, plus one: for 1,000 items at most 10, for 1,000,000 items at most 20. Multiplying the data by 1,000 adds only 10 comparisons. That is O(log n) behaviour; a linear search on a million items may need a million comparisons.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-algorithms-19-1--01-binary-search-comparisons.webp" width="900" height="520" alt="Horizontal bars showing the maximum comparisons for a binary search: 11 items need 4, 500 items need 9, 1,000 items need 10 and 1,000,000 items need 20." loading="lazy">
+  <figcaption>Maximum comparisons for a binary search: 11 items 4, 500 items 9, 1,000 items 10, 1,000,000 items 20.</figcaption>
+</figure>
+
 ## Bubble sort with a flag
 
 A bubble sort compares each pair of neighbours and swaps them if they are in the wrong order. After each pass, the largest remaining item has "bubbled" to the end, so the next pass can stop one place earlier. A flag records whether any swap happened; a pass with no swaps means the list is sorted.

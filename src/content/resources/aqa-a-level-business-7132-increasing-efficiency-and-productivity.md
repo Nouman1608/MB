@@ -120,6 +120,11 @@ The costs are equal where 10,000 + 10x = 42,000 + 2x, so 8x = 32,000 and x = **4
 
 Factors in choosing the mix: volume and stability of demand, product type, finance available, skills of the workforce, wage levels, quality required, and the image (a handmade product may be a selling point).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-increasing-efficiency-and-productivity--01-process-cost-crossover.webp" width="900" height="668" alt="Line chart of total cost against output for two processes. Process A has fixed costs of £10,000 and variable cost £10 per unit; process B has fixed costs of £42,000 and variable cost £2 per unit. The lines cross at 4,000 units. Below that A is cheaper; above it B is cheaper." loading="lazy">
+  <figcaption>Labour-intensive process A against capital-intensive process B: the lines cross at 4,000 units.</figcaption>
+</figure>
+
 ## Using technology to improve efficiency
 
 - **Automation and robotics** carry out repetitive tasks quickly, accurately and without breaks, raising productivity and consistency.

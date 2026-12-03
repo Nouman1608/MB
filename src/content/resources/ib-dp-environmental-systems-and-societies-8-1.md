@@ -64,6 +64,11 @@ Future population = present population × (1 + r)ⁿ
 
 At 1.5% a year, 40.6 million becomes 40.6 × 1.015³⁰ ≈ 63.5 million after 30 years. The rule of 70 gives a doubling time of 70 ÷ 1.5 ≈ 47 years. Both assume the rate stays constant, which real rates rarely do; state this whenever you project.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-8-1--01-population-system.webp" width="900" height="540" alt="A population box, the storage of people, has two inputs, births and immigration, and two outputs, deaths and emigration. Natural change equals births minus deaths, net migration equals immigration minus emigration, and population change equals natural change plus net migration." loading="lazy">
+  <figcaption>A population is an open system: births and immigration add people, deaths and emigration remove them.</figcaption>
+</figure>
+
 ## Measures beyond the crude rates
 
 - **Infant mortality rate (IMR):** deaths of children under one year old per 1,000 live births in a year. It is a sensitive indicator of healthcare, sanitation, nutrition and the education of mothers. Note the denominator: live births, not total population.

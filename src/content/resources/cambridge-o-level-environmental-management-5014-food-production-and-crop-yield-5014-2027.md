@@ -145,6 +145,11 @@ Each needs a **cause**, a **process** and an **effect**.
 9. **Soil erosion: loss of topsoil and nutrients.** Bare or exhausted soil is removed by wind and water,
    taking its most fertile layer.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-food-production-and-crop-yield-5014-2027--01-eutrophication-and-salinisation.webp" width="900" height="532" alt="Two step-by-step chains. Eutrophication: fertiliser leaches into water, nutrients increase, algae grow rapidly, algae block light and die, bacteria decompose them using up oxygen, fish and other animals die. Salinisation: irrigation in a hot climate, water evaporates from the surface, salts are left behind, salts build up, crops cannot take up water, yields fall." loading="lazy">
+  <figcaption>Two impact chains from unsustainable agriculture: eutrophication from fertiliser and salinisation from irrigation.</figcaption>
+</figure>
+
 ## Worked example: comparing irrigation methods
 
 *Invented data* for one hectare of the same crop:

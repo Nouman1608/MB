@@ -88,6 +88,11 @@ Memory aid: **L**and, **L**abour, **C**apital, **E**nterprise.
 
 **Interdependence:** the secondary sector needs raw materials from the primary sector, the tertiary sector sells and moves what the other two produce, and all three use banks, insurers and transport. If one stage fails, the others suffer.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-the-purpose-and-nature-of-businesses--01-three-sectors.webp" width="900" height="615" alt="Three boxes joined by arrows. Primary sector: extracts or grows natural resources, such as farming, mining, fishing and forestry. Secondary sector: makes, processes or builds, such as manufacturing, baking and construction. Tertiary sector: provides services, such as retail, banking, transport and education. Raw materials pass from primary to secondary, and goods pass to the tertiary sector to sell and move. All three use banks, insurers and transport." loading="lazy">
+  <figcaption>The secondary sector needs raw materials from the primary sector, and the tertiary sector sells what the other two produce.</figcaption>
+</figure>
+
 ## Entrepreneurs
 
 **Characteristics:** hard-working, innovative, organised, willing to take a risk.

@@ -66,6 +66,11 @@ C  → 4 bonds, no lone pairs
 
 Rule: bonds = electrons needed to reach eight (two for hydrogen).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-simple-molecules-and-covalent-bonds--01-ammonia-and-water-dot-and-cross.webp" width="900" height="600" alt="Dot-and-cross diagrams of ammonia and water showing outer electrons only. Ammonia: nitrogen shares three pairs with three hydrogens and has one lone pair; 8 outer electrons are drawn. Water: oxygen shares two pairs with two hydrogens and has two lone pairs; 8 outer electrons are drawn. Crosses are electrons from nitrogen or oxygen and dots are electrons from hydrogen." loading="lazy">
+  <figcaption>Ammonia (N: 3 bonds, 1 lone pair) and water (O: 2 bonds, 2 lone pairs) as dot-and-cross diagrams.</figcaption>
+</figure>
+
 ## The eleven named molecules
 
 **Core:** H₂, Cl₂, H₂O, CH₄, NH₃, HCl — all single bonds.

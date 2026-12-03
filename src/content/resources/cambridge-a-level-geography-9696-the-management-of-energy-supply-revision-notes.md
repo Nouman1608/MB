@@ -42,6 +42,11 @@ Two separate case studies, each showing issues of **changes in demand and supply
 | Location | Old and new pattern of generation | Site factors |
 | Evaluation | Success of the strategy | Success of the scheme |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-the-management-of-energy-supply--01-planning-grid.webp" width="900" height="602" alt="Planning grid with four rows and two columns. Changes in demand: national trend and causes for the country strategy, and the demand the scheme meets for the named scheme. Changes in supply: change in the mix of sources, and contribution to supply. Power production and its location: old and new pattern of generation, and site factors. Evaluation: success of the strategy, and success of the scheme." loading="lazy">
+  <figcaption>Planning grid: the same four headings for the country strategy and for the named scheme.</figcaption>
+</figure>
+
 ## Case-study pairs on this site
 
 - **Germany and the Three Gorges Dam** (in the [Topic 12 study guide](/resources/a-level-geography-9696-environmental-management/)).

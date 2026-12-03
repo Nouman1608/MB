@@ -74,6 +74,11 @@ multiply:       2 × 8   = 16
 
 The answer is **16**. Inside the square bracket the full order applies again: power, then division, then subtraction.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-combining-arithmetic-operations--01-order-of-operations.webp" width="900" height="610" alt="A list in priority order: 1 brackets, innermost first, including fraction bars and root signs; 2 powers, roots and reciprocals; 3 multiplication and division, equal priority, left to right; 4 addition and subtraction, equal priority, left to right. Inside any bracket the whole order starts again." loading="lazy">
+  <figcaption>Brackets first, then powers and roots, then × and ÷, then + and −. Equal-priority operations go left to right.</figcaption>
+</figure>
+
 ## Signs and powers: −3² is not (−3)²
 
 By convention a power is applied before a minus sign that stands in front of a number.

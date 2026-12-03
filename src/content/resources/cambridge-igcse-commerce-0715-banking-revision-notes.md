@@ -39,6 +39,11 @@ Condensed notes for section 5.2 of Cambridge IGCSE Commerce (0715). For fuller e
 | Payments | Cash; cheque; credit card; debit card; store card; credit transfer; standing order; direct debit; electronic transfer; documentary credit (letter of credit) |
 | Sources of finance | Loan; overdraft; mortgage; hire purchase |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-commerce-0715-banking--01-banking-service-groups.webp" width="900" height="664" alt="Four cards showing the groups of banking service. Accounts: current and deposit or savings. Customer services: ATM, night safe, foreign currency, financial advice and telephone banking. Payments: cash, cheque, credit card, debit card, store card, credit transfer, standing order, direct debit, electronic transfer and documentary credit. Sources of finance: loan, overdraft, mortgage and hire purchase." loading="lazy">
+  <figcaption>The syllabus lists banking services in four groups.</figcaption>
+</figure>
+
 ## Accounts
 
 | | Current | Deposit/savings |

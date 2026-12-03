@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 652" width="900" height="652" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="652" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A carbon budget for a stable forest</text>
+
+<text x="140" y="118" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">Units of carbon per year (invented data)</text>
+<text x="20" y="168" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Removed</text>
+<rect x="140" y="140" width="640" height="46" rx="3" fill="#6f9a52" stroke="#1e2a44" stroke-width="2.5"/><text x="460" y="169" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">640 by photosynthesis</text>
+<text x="20" y="238" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Returned</text>
+<text x="20" y="258" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">(stable)</text>
+<rect x="140" y="220" width="250" height="46" rx="3" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/><text x="265" y="249" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">250</text>
+<rect x="390" y="220" width="40" height="46" rx="3" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="430" y="220" width="330" height="46" rx="3" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/><text x="595" y="249" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">330</text>
+<rect x="760" y="220" width="20" height="46" rx="3" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="790" y="248" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">= 640</text>
+<text x="20" y="328" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Returned</text>
+<text x="20" y="348" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">(combustion 50)</text>
+<rect x="140" y="310" width="250" height="46" rx="3" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/><text x="265" y="339" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">250</text>
+<rect x="390" y="310" width="40" height="46" rx="3" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="430" y="310" width="330" height="46" rx="3" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/><text x="595" y="339" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">330</text>
+<rect x="760" y="310" width="20" height="46" rx="3" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="780" y="310" width="30" height="46" rx="0" fill="#ffffff" stroke="#b5602e" stroke-width="3"/>
+<line x1="780" y1="140" x2="780" y2="360" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="818" y="338" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">= 670</text>
+<text x="780" y="386" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">extra 30 units not balanced by removal: +30 to the atmosphere each year</text>
+<rect x="40" y="408" width="18" height="18" rx="3" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<text x="68" y="423" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">plant respiration</text>
+<rect x="460" y="408" width="18" height="18" rx="3" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<text x="488" y="423" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">animal respiration (40)</text>
+<rect x="40" y="436" width="18" height="18" rx="3" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2"/>
+<text x="68" y="451" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">respiration of microorganisms in decay</text>
+<rect x="460" y="436" width="18" height="18" rx="3" fill="#b5602e" stroke="#1e2a44" stroke-width="2"/>
+<text x="488" y="451" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">combustion: 20, then 50 (white block = extra 30)</text>
+<rect x="40" y="490" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Stable forest: 640 removed, 250 + 40 + 330 + 20 = 640 returned, net change 0.</text><text x="60" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">With 30 more units from fossil fuel burning, 670 returned minus 640 removed = +30.</text><text x="60" y="586" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Removal equals return in a stable community; extra combustion makes CO₂ build up.</text>
+</svg>

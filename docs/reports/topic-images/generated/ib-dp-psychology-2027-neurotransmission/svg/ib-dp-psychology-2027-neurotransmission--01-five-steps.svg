@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 692" width="900" height="692" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="692" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The five steps of neurotransmission</text>
+
+<rect x="30" y="105" width="440" height="125" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="45" y="132" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Presynaptic neuron</text>
+<line x1="45" y1="160" x2="200" y2="160" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="45" y="188" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="start">action potential</text>
+<circle cx="228" cy="160" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="228" y="164.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<circle cx="290" cy="190" r="22" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="283" cy="194" r="3.5" fill="#b5602e"/>
+<circle cx="290" cy="186" r="3.5" fill="#b5602e"/>
+<circle cx="297" cy="194" r="3.5" fill="#b5602e"/>
+<circle cx="350" cy="190" r="22" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="343" cy="194" r="3.5" fill="#b5602e"/>
+<circle cx="350" cy="186" r="3.5" fill="#b5602e"/>
+<circle cx="357" cy="194" r="3.5" fill="#b5602e"/>
+<circle cx="410" cy="190" r="22" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<circle cx="403" cy="194" r="3.5" fill="#b5602e"/>
+<circle cx="410" cy="186" r="3.5" fill="#b5602e"/>
+<circle cx="417" cy="194" r="3.5" fill="#b5602e"/>
+<text x="350" y="132" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="middle">vesicles</text>
+<circle cx="420" cy="130" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="420" y="134.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<rect x="30" y="232" width="440" height="50" rx="0" fill="#f4f6f6" stroke="#c9d6d4" stroke-width="1.5"/>
+<text x="45" y="262" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Synaptic cleft</text>
+<circle cx="295" cy="252" r="5.5" fill="#b5602e"/>
+<line x1="295" y1="259" x2="295" y2="281" stroke="#b5602e" stroke-width="2" marker-end="url(#ahR)"/>
+<circle cx="325" cy="252" r="5.5" fill="#b5602e"/>
+<line x1="325" y1="259" x2="325" y2="281" stroke="#b5602e" stroke-width="2" marker-end="url(#ahR)"/>
+<circle cx="355" cy="252" r="5.5" fill="#b5602e"/>
+<line x1="355" y1="259" x2="355" y2="281" stroke="#b5602e" stroke-width="2" marker-end="url(#ahR)"/>
+<line x1="190" y1="282" x2="190" y2="236" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<text x="204" y="262" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="start">reuptake</text>
+<text x="455" y="252" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="end">enzymes</text>
+<text x="455" y="272" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="end">break down</text>
+<circle cx="486" cy="256" r="13" fill="#dfe9f6" stroke="#1e2a44" stroke-width="3"/><text x="486" y="260.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<rect x="30" y="282" width="440" height="110" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<rect x="281" y="282" width="28" height="14" rx="3" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<rect x="311" y="282" width="28" height="14" rx="3" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<rect x="341" y="282" width="28" height="14" rx="3" fill="#ffffff" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="45" y="322" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Postsynaptic neuron</text>
+<text x="300" y="350" font-size="14" font-weight="700" fill="#8a6d0d" text-anchor="start">receptors</text>
+<circle cx="410" cy="342" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="410" y="346.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="45" y="352" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">fires more or less often</text>
+<circle cx="260" cy="378" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="260" y="382.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="45" y="382" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="start">excitatory or inhibitory</text>
+<circle cx="545" cy="122" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="545" y="126.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="570" y="128" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Action potential</text>
+<text x="570" y="148" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">An electrical impulse travels along</text><text x="570" y="166" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">the axon to the axon terminal.</text>
+<circle cx="545" cy="204" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="545" y="208.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="570" y="210" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Release</text>
+<text x="570" y="230" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">Vesicles fuse with the membrane and</text><text x="570" y="248" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">release neurotransmitter into the</text><text x="570" y="266" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">cleft.</text>
+<circle cx="545" cy="286" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="545" y="290.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="570" y="292" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Binding</text>
+<text x="570" y="312" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">Molecules bind to receptors on the</text><text x="570" y="330" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">postsynaptic neuron, like keys in</text><text x="570" y="348" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">locks.</text>
+<circle cx="545" cy="368" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="545" y="372.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="570" y="374" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Effect</text>
+<text x="570" y="394" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">Excitatory (more likely to fire) or</text><text x="570" y="412" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">inhibitory (less likely to fire).</text>
+<circle cx="545" cy="450" r="13" fill="#d4b02e" stroke="#1e2a44" stroke-width="3"/><text x="545" y="454.68" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<text x="570" y="456" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Ending the signal</text>
+<text x="570" y="476" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">Reuptake through transporter proteins,</text><text x="570" y="494" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">or breakdown by enzymes.</text>
+<rect x="20" y="540" width="860" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="40" y="576" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Neurotransmission is the chemical stage of neuron-to-neuron communication</text><text x="40" y="606" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A neurotransmitter crosses the synaptic cleft: it does not travel along the neuron.</text><text x="40" y="636" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Whether the postsynaptic neuron fires depends on the sum of excitatory and inhibitory inputs.</text>
+</svg>

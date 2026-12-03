@@ -154,6 +154,11 @@ A **pivot chart** is a chart linked to a pivot table. It shows the summarised da
 | Pivot table | Flexible summary of large data with different layouts |
 | Group | Hiding and showing detail to keep a report short |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-using-a-spreadsheet--01-pivot-table-check.webp" width="900" height="536" alt="Eight scores listed by class: 9A 72, 88 and 55; 9B 55, 91 and 78; 9C 49 and 66. A pivot table summarises them: 9A sum 215, average 71.67; 9B sum 224, average 74.67; 9C sum 115, average 57.5; grand total 554, grand average 69.25 (554 divided by 8). The grand average is not the mean of the three class averages because the classes have different sizes." loading="lazy">
+  <figcaption>A pivot table summarises scores by class. The grand average (554 ÷ 8 = 69.25) is not the mean of the class averages, because the classes differ in size.</figcaption>
+</figure>
+
 ## Importing and exporting data
 
 ### Importing

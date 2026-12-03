@@ -52,6 +52,11 @@ Two points examiners reward. First, **nitrogen** is the element that distinguish
 
 Large molecules are useful for **storage** because they are insoluble or less soluble, so they do not affect the water balance of cells by osmosis. Digestion breaks them back into their small units so they can be absorbed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-biological-molecules--01-building-blocks.webp" width="900" height="652" alt="Three rows showing carbohydrate, protein and lipid with their elements, building blocks and examples." loading="lazy">
+  <figcaption>Elements, building blocks and examples of the three large molecules.</figcaption>
+</figure>
+
 ## 2. Food tests done well (2.9)
 
 | Test for | Method | Positive result | Negative result |
@@ -75,11 +80,21 @@ Order of glucose concentration, highest first: **B, A, C**. To make the comparis
 
 **Safety.** Ethanol is flammable, so the fat test is done away from flames, and Benedict's tubes are heated in a water bath, not a Bunsen flame. Wear eye protection with biuret solution, which contains an alkali.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-biological-molecules--02-food-tests.webp" width="900" height="707" alt="Table of four food tests with positive and negative colours, plus a Benedict’s colour scale from blue to brick-red." loading="lazy">
+  <figcaption>The four food tests, and the Benedict’s colour scale for glucose.</figcaption>
+</figure>
+
 ## 3. Enzymes as biological catalysts (2.10)
 
 A **catalyst** speeds up a chemical reaction without being used up. **Enzymes** are proteins that catalyse **metabolic reactions**, the reactions in living organisms. They work both in reactions that break molecules down, such as digestion and respiration, and in reactions that build them up, such as joining glucose into starch or amino acids into proteins.
 
 Each enzyme has an **active site** with a specific shape. Only a substrate with a **complementary** shape fits, forming an enzyme–substrate complex; the reaction happens and the products leave, so the enzyme can be used again. This is why each enzyme catalyses only one reaction or type of reaction.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-biological-molecules--03-active-site.webp" width="900" height="562" alt="Four panels: substrate meets enzyme, complex forms, products leave, and a denatured enzyme whose active site no longer fits." loading="lazy">
+  <figcaption>The active site: a complementary substrate fits, and a changed shape does not.</figcaption>
+</figure>
 
 ## 4. Temperature (2.11–2.12)
 
@@ -103,6 +118,11 @@ Each enzyme has an **active site** with a specific shape. Only a substrate with 
 The answer quotes data with units, uses "active site", and separates the rising and falling parts of the curve. Because readings are only every 10 °C, the true optimum could lie anywhere between 30 °C and 50 °C; testing every 2 °C in that range would locate it more precisely.
 
 **Variables in the temperature practical.** Independent: temperature. Dependent: time to clear. Controlled: volume and concentration of milk and of trypsin, pH (using a buffer), and the same judgement of "clear", for example when a cross drawn under the tube becomes visible. Pre-warming both solutions matters, because otherwise the reaction starts below the set temperature.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-biological-molecules--04-trypsin-temperature.webp" width="900" height="632" alt="Line graph of trypsin reaction rate against temperature rising from 3.3 at 20 °C to 10.5 at 40 °C then falling to 1.7 at 60 °C." loading="lazy">
+  <figcaption>Trypsin rate against temperature, using the worked example data.</figcaption>
+</figure>
 
 ## 5. pH (2.13 and 2.14B)
 

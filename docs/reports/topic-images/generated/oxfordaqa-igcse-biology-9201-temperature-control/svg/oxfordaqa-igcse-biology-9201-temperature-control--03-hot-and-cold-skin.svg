@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 656" width="900" height="656" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="656" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Skin blood vessels when hot and when cold</text>
+
+<rect x="40" y="112" width="390" height="340" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3.5"/>
+<text x="235" y="144" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">Core temperature too high</text>
+<rect x="80" y="190" width="310" height="70" rx="6" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="235" y="232" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">skin</text>
+<rect x="218" y="270" width="34" height="70" rx="6" fill="#e6a79a" stroke="#b5602e" stroke-width="3"/>
+<text x="235" y="360" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">vessels dilate</text>
+<text x="235" y="380" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">more blood through skin capillaries</text>
+<line x1="135" y1="186" x2="135" y2="158" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<line x1="235" y1="186" x2="235" y2="158" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<line x1="335" y1="186" x2="335" y2="158" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="235" y="410" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">More energy transferred to the environment;</text>
+<text x="235" y="430" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">more sweat: evaporation cools the body</text>
+<rect x="470" y="112" width="390" height="340" rx="14" fill="#dbe6f3" stroke="#2b5a9a" stroke-width="3.5"/>
+<text x="665" y="144" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">Core temperature too low</text>
+<rect x="510" y="190" width="310" height="70" rx="6" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="665" y="232" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">skin</text>
+<rect x="660" y="270" width="10" height="70" rx="6" fill="#e6a79a" stroke="#b5602e" stroke-width="3"/>
+<text x="665" y="360" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">vessels constrict</text>
+<text x="665" y="380" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">less blood through skin capillaries</text>
+<line x1="665" y1="186" x2="665" y2="174" stroke="#b5602e" stroke-width="2.5" marker-end="url(#ahR)"/>
+<text x="665" y="410" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Less energy transferred to the surroundings;</text>
+<text x="665" y="430" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">muscles may shiver: respiration transfers energy</text>
+<text x="450" y="474" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle" font-style="italic">Schematic drawings: vessels do not move, they widen or narrow</text>
+<rect x="40" y="494" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="530" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Too hot: vessels dilate, more energy goes from the skin to the environment.</text><text x="60" y="560" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Too cold: vessels constrict, less energy is transferred; shivering warms the body.</text><text x="60" y="590" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Write “blood vessels dilate, so more blood flows through the skin capillaries”.</text>
+</svg>

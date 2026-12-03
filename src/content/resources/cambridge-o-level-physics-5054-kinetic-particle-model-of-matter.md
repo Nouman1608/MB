@@ -182,6 +182,11 @@ Because pV is the same for every reading, p is **inversely proportional** to V.
 When doubling the pressure halves the volume, the relationship is inverse proportion; a straight
 line sloping downwards is a wrong sketch.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-kinetic-particle-model-of-matter--01-pressure-volume-graphs.webp" width="900" height="626" alt="Two graphs for a fixed mass of gas at constant temperature. Pressure against volume is a smooth downward curve that never touches the axes, with two marked states p1, V1 and p2, V2. Pressure against one over volume is a straight line through the origin. The product pV stays constant, so p1V1 equals p2V2." loading="lazy">
+  <figcaption>At constant temperature p against V is a curve and p against 1/V is a straight line through the origin.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Saying gas particles "expand" when heated. The particles do not get bigger; the spaces between

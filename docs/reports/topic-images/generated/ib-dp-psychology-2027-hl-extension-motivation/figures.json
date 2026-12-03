@@ -1,0 +1,38 @@
+[
+ {
+  "file": "ib-dp-psychology-2027-hl-extension-motivation--01-types-of-motive.webp",
+  "width": 900,
+  "height": 627,
+  "after": "## What the guide says",
+  "alt": "Four boxes compare primary motives (biological, measured by physiological tests such as glucose tests), secondary motives (learned or social, often measured by self-report and open to demand characteristics), intrinsic motivation (from within) and extrinsic motivation (from rewards or punishments).",
+  "caption": "Primary and secondary motives, intrinsic and extrinsic motivation, and how they are measured.",
+  "bytes": 132004
+ },
+ {
+  "file": "ib-dp-psychology-2027-hl-extension-motivation--02-self-determination-theory.webp",
+  "width": 900,
+  "height": 678,
+  "after": "## Self-determination theory in detail",
+  "alt": "Self-determination theory proposes three needs: autonomy, competence and relatedness. When supported, motivation becomes more internal and well-being improves; when blocked or when rewards feel like pressure, motivation shifts towards the external. Motivation is shown as a continuum from external control to intrinsic motivation.",
+  "caption": "Three basic needs and the continuum from external control to intrinsic motivation.",
+  "bytes": 115862
+ },
+ {
+  "file": "ib-dp-psychology-2027-hl-extension-motivation--03-overjustification-study.webp",
+  "width": 900,
+  "height": 677,
+  "after": "## Example studies and theories",
+  "alt": "Lepper, Greene and Nisbett (1973): preschool children who liked drawing were in three conditions, expected award, unexpected award and no award. In free play later, children who had expected the reward spent noticeably less time drawing than the others, an example of the overjustification effect.",
+  "caption": "Children who expected a reward later drew less: the overjustification effect.",
+  "bytes": 114452
+ },
+ {
+  "file": "ib-dp-psychology-2027-hl-extension-motivation--04-checking-a-rewards-claim.webp",
+  "width": 900,
+  "height": 707,
+  "after": "## Worked mini-analysis (constructed for practice)",
+  "alt": "A constructed example. After a points scheme ended, free reading was 41 minutes per week in Class A and 55 in Class B. The claim that rewards reduce motivation is checked against limitations: no random assignment, the teacher is also the researcher, one measure and no baseline.",
+  "caption": "A constructed rewards example: consistent with overjustification, but not a general claim.",
+  "bytes": 107250
+ }
+]

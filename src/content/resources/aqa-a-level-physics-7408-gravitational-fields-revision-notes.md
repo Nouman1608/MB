@@ -66,6 +66,11 @@ Condensed notes for sub-section 3.7.2 Gravitational fields of the AQA AS and A-l
 
 - mgh is valid only when h ≪ R; otherwise use mΔV.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-gravitational-fields--01-g-and-v-graphs.webp" width="900" height="585" alt="Left: graph of field strength g against distance r from the centre for r at least R. g falls as 1/r² from its surface value and is a quarter of it at 2R; the area under the curve is the potential difference ΔV. Right: graph of potential V against r. V is negative everywhere and rises towards zero as −1/r; the gradient at any point equals minus g." loading="lazy">
+  <figcaption>Outside a planet, g falls as 1/r² and V = −GM/r is negative, rising towards zero; the area under the g–r graph gives ΔV and the gradient of the V–r graph gives −g.</figcaption>
+</figure>
+
 ## 3.7.2.4 Orbits
 
 - Gravity supplies centripetal force: GMm/r² = mv²/r.

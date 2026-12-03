@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 642" width="900" height="642" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="642" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Combining uncertainties: g from a pendulum</text>
+
+<rect x="60" y="100" width="250" height="118" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="185" y="138" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">a + b  or  a − b</text>
+<text x="185" y="174" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">add the absolute</text>
+<text x="185" y="196" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">uncertainties</text>
+<rect x="325" y="100" width="250" height="118" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="450" y="138" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">ab  or  a ÷ b</text>
+<text x="450" y="174" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">add the percentage</text>
+<text x="450" y="196" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">uncertainties</text>
+<rect x="590" y="100" width="250" height="118" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="715" y="138" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">aⁿ</text>
+<text x="715" y="174" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">multiply the percentage</text>
+<text x="715" y="196" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">uncertainty by |n|</text>
+<text x="450" y="254" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">g = 4π²l ÷ T²: the percentage uncertainties add up</text>
+<text x="170.3" y="290" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="middle">length l</text>
+<rect x="130" y="300" width="80.6" height="62" rx="0" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="170.3" y="338" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">0.31 %</text>
+<text x="291.2" y="290" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">period T</text>
+<rect x="210.6" y="300" width="161.2" height="62" rx="0" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="291.2" y="338" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">0.62 %</text>
+<text x="452.4" y="290" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">T again (squared)</text>
+<rect x="371.79999999999995" y="300" width="161.2" height="62" rx="0" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="452.4" y="338" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">0.62 %</text>
+<text x="135" y="392" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">T appears squared, so its percentage uncertainty counts twice (2 × 0.62 %)</text>
+<text x="557" y="338" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">= 1.5 % in g</text>
+<rect x="60" y="450" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="486" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">T = 32.4 ÷ 20 = 1.62 s, with ΔT = 0.2 ÷ 20 = 0.01 s (0.62 %); l = 0.652 ± 0.002 m (0.31 %).</text><text x="80" y="516" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">g = 9.81 m s⁻²;  Δg = 0.015 × 9.81 = 0.15 m s⁻², so g = 9.81 ± 0.15 m s⁻².</text><text x="80" y="546" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Timing twenty oscillations divides the timing uncertainty by twenty.</text><text x="80" y="576" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">One swing with the same ± 0.2 s would give about 12 % in T and about 25 % in g.</text>
+</svg>

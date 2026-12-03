@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 625" width="900" height="625" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="625" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Strand iii: citations match the reference list</text>
+
+<text x="450" y="100" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle" font-style="italic">Illustration with invented sources</text>
+<text x="40" y="138" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">In the text</text>
+<rect x="40" y="150" width="820" height="86" rx="12" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2.2"/><text x="58" y="184.56" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Air quality improved on streets that closed to traffic (Mensah, 2021), and</text><text x="58" y="209.4" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">shop income rose in the following year (Millbrook Council, 2022).</text>
+<text x="40" y="278" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Reference list</text>
+<rect x="40" y="292" width="400" height="121" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.2"/><text x="56" y="322.72" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Mensah, K. (2021) Streets without cars: a</text><text x="56" y="344.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">study of five towns. Accra: Harbour</text><text x="56" y="366.88" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Press.</text>
+<rect x="460" y="292" width="400" height="121" rx="12" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2.2"/><text x="476" y="322.72" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Millbrook Council (2022) High street</text><text x="476" y="344.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">annual report. Available at:</text><text x="476" y="366.88" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">millbrookcouncil.example/reports</text><text x="476" y="388.96000000000004" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">(Accessed: 12 May 2025).</text>
+<line x1="240" y1="239" x2="240" y2="289" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<line x1="660" y1="239" x2="660" y2="289" stroke="#2e6b62" stroke-width="3" marker-end="url(#ahT)"/>
+<text x="252" y="268" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">(Mensah, 2021)</text>
+<text x="648" y="268" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="end">(Millbrook Council, 2022)</text>
+<rect x="60" y="437" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="473" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Every in-text citation matches an entry in the list, and every entry is complete.</text><text x="80" y="503" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Use one recognised convention throughout. Cite images and data tables too.</text><text x="80" y="533" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Quote only short passages, in quotation marks, and cite them; paraphrase the rest and cite.</text><text x="80" y="563" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">These sources are made up for the example. Use real sources in your own work.</text>
+</svg>

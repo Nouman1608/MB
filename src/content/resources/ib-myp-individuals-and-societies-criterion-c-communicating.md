@@ -40,6 +40,11 @@ At the end of Year 5 the three strands are:
 
 Criterion C has a maximum of 8, in bands 1-2, 3-4, 5-6 and 7-8. The command term "document" means to credit sources of information used by referencing (or citing), following a recognised referencing system. References should be included in the text and also at the end of the piece of work in a reference list or bibliography.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-c-communicating--01-three-strands.webp" width="900" height="665" alt="Three columns for the Criterion C strands: i style for audience and purpose, ii structure for the specified format, and iii documenting sources with a recognised convention. Under each is the top-band wording: completely appropriate style, completely appropriate to the format, and consistently documents using a recognised convention." loading="lazy">
+  <figcaption>Criterion C rewards style, structure and documentation that fit the task completely and consistently.</figcaption>
+</figure>
+
 ## How the Year 5 bands change
 
 | Band | i Style | ii Structure | iii Documenting sources |
@@ -91,6 +96,11 @@ Why it works: very little text, headings that can be scanned, visuals doing part
 
 All three carry the same information. What differs is the choice of words, tone and layout, which is exactly what strand i rewards.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-c-communicating--02-formal-and-informal-style.webp" width="900" height="661" alt="A table comparing formal and informal style in vocabulary, sentences, person, tone and devices. Formal writing uses precise subject terms, longer sentences, the third person and a measured tone. Informal writing uses everyday words, shorter sentences, first and second person and a friendly tone." loading="lazy">
+  <figcaption>Choose formal or informal style to suit the audience and purpose.</figcaption>
+</figure>
+
 ## Strand ii: structure for the specified format
 
 If the task names a format, **follow its conventions**. The guide lists response types that can appear in the examination, including creative writing, a blog, an article, a letter, a presentation, a poster or infographic and a speech.
@@ -108,6 +118,11 @@ If the task names a format, **follow its conventions**. The guide lists response
 Inside any piece, structure the **ideas** too. Use paragraphs with a topic sentence, evidence and a link back to the question. Use linking words such as "however", "as a result" and "in contrast". Plan before you write: a quick list of the points in order stops you from repeating yourself.
 
 **Follow the task instructions.** If the task says "write a speech of about two minutes to Year 8", then the length, format and audience are all part of the marking. Re-read the instructions at the end to check each requirement.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-c-communicating--03-letter-and-speech-structure.webp" width="900" height="710" alt="Two vertical flows of steps. A letter runs from sender and date, greeting, opening paragraph, body paragraphs, closing request to sign-off. A speech runs from greeting, attention-grabbing opening, clear points with signposts, rhetorical devices to a strong ending and call to action." loading="lazy">
+  <figcaption>Each format has its own conventions: a letter and a speech compared.</figcaption>
+</figure>
 
 ## Strand iii: documenting sources
 
@@ -136,6 +151,11 @@ Reference list:
 These sources are made up for the example. Use real sources in your own work.
 
 **For the top band** the documentation must be consistent: every in-text citation matches an entry in the list, every entry is complete, and the same style is used for each.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-myp-individuals-and-societies-criterion-c-communicating--04-citations-and-reference-list.webp" width="900" height="625" alt="A sentence with two in-text citations, Mensah 2021 and Millbrook Council 2022, each with an arrow to its matching entry in the reference list below. The sources are invented for the example." loading="lazy">
+  <figcaption>Every in-text citation matches a complete entry in the reference list.</figcaption>
+</figure>
 
 ## How Criterion C is examined
 

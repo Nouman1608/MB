@@ -63,6 +63,16 @@ Mini example: the price of a product rises from 40 to 46. Rise = 6 ÷ 40 × 100 
 
 One firm is in both: it rents premises and hires workers (factor markets) and sells its output (product market). Income earned in factor markets is spent in product markets.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-economics-9214-resource-allocation--01-price-allocates.webp" width="900" height="602" alt="The price of an electric bicycle rises from 800 to 920, a 15 percent rise. Price acts as a signal that buyers want more, an incentive for producers to move resources into making it, and a way of rationing limited supply to those most willing and able to pay." loading="lazy">
+  <figcaption>Price signals, gives an incentive, and rations.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-economics-9214-resource-allocation--02-product-and-factor-markets.webp" width="900" height="602" alt="Households and firms linked by two markets. In the product market firms supply goods and services and households pay the price of the product. In the factor market households supply land, labour, capital and enterprise and firms pay rent, wages, interest and profit." loading="lazy">
+  <figcaption>Income earned in factor markets is spent in product markets.</figcaption>
+</figure>
+
 ## 3.1.2.2 Sectors
 
 - Chain of production: grower (primary) → processor (secondary) → transport and retail (tertiary).
@@ -77,6 +87,11 @@ Formulas:
 - Change in share = new share − old share (in **percentage points**)
 - Percentage change in output = (new − old) ÷ old × 100
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-economics-9214-resource-allocation--03-sector-shares.webp" width="900" height="562" alt="Two stacked bars of output by sector. In year 1, output of 200 billion is 30 percent primary, 35 percent secondary and 35 percent tertiary. In year 25, output of 500 billion is 10 percent primary, 30 percent secondary and 60 percent tertiary." loading="lazy">
+  <figcaption>The tertiary share grows: check whether a question asks about size or share.</figcaption>
+</figure>
+
 ## 3.1.2.3 Specialisation and exchange
 
 **Types**: individuals, firms, regions, countries.
@@ -90,6 +105,11 @@ Formulas:
 | Country (narrow range) | High output of what it is best at, export earnings, large-scale production | Exposure to falls in world demand or price, weather, disease, resources running out |
 
 **Why specialisation leads to exchange**: a specialist produces far more of one thing than it needs and none of others, so it must trade. Mini example: if one village specialises in fish and another in baskets, total output of both rises, but each must exchange to get the other good.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-economics-9214-resource-allocation--04-specialisation-output.webp" width="900" height="682" alt="Bar chart of total output of two villages. Without specialisation they make 50 fish and 40 baskets; with specialisation, Coast fishing and Hill weaving, they make 80 fish and 60 baskets. Because each village then lacks the other good, they must exchange." loading="lazy">
+  <figcaption>Specialisation raises output of both goods and leads to exchange.</figcaption>
+</figure>
 
 ## Analysis chains to reuse
 

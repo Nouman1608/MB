@@ -106,6 +106,11 @@ The region sits across several plate margins. The Himalayas and the high plateau
 
 Notice a pattern: many great Asian rivers rise on the Tibetan Plateau and flow outwards in different directions. This is why Tibet is sometimes called the "water tower" of Asia. Rivers in the Middle East, by contrast, rise in the mountains of Turkey and Iran, and flow through dry regions where water is scarce.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-physical-landscapes-middle-far-east--01-river-lengths.webp" width="900" height="690" alt="Horizontal bar chart of approximate river lengths: Yangtze 6 300 km, Yellow River 5 460 km, Mekong 4 350 km, Euphrates 2 800 km and Tigris 1 850 km, with where each rises." loading="lazy">
+  <figcaption>Approximate lengths of five rivers from the lesson, and where they rise.</figcaption>
+</figure>
+
 ## How to describe a landscape from a map
 
 Use a simple method.

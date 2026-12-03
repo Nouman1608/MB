@@ -59,6 +59,11 @@ These notes condense section **7.2 Ethical considerations** of the Cambridge O L
 
 One case can breach several principles. Give a separate reason for each one you name.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-ethical-considerations--01-five-principles.webp" width="900" height="607" alt="The five fundamental principles of ethics for accountants. Integrity: being honest and straightforward; spot it when a figure or record is knowingly false. Objectivity: not letting bias, conflicts of interest or pressure override judgement; spot it when a decision is swayed by a relationship, bias or pressure. Professional competence and due care: having the knowledge and skill needed and working carefully; spot it when work is done without the right knowledge or proper care. Confidentiality: not disclosing or using work information unless there is a legal or professional duty; spot it when private information is passed on or misused. Professional behaviour: obeying laws and regulations and avoiding conduct that discredits the profession; spot it when the law is broken or the profession is brought into disrepute. One situation can breach several principles, so give a separate reason for each." loading="lazy">
+  <figcaption>The five principles, what each requires and the clue that points to each in a case.</figcaption>
+</figure>
+
 ## Significance to stakeholders and society
 
 | Stakeholder | Why ethical accounting matters to them |

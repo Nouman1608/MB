@@ -33,6 +33,11 @@ These notes condense the **health problems** strand of the health and well-being
 | Social learning | Role of social learning in one or more health problems | Modelling, vicarious reinforcement, peers, media | Birch et al. (1980); Harris, Bargh and Brownell (2009) |
 | Stress | Role of stress in one or more health problems | Cortisol route and coping-behaviour route | Epel et al. (2000); Kiecolt-Glaser et al. (1984) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-health-problems--01-three-lenses.webp" width="900" height="680" alt="Three boxes name the three lenses: prevalence (where and when), social learning (how acquired) and stress (what makes it worse). A table defines obesity, drug misuse and social media addiction with a measurement point for each. A note says the definition changes the prevalence figures." loading="lazy">
+  <figcaption>Prevalence, social learning and stress give three lenses on each health problem.</figcaption>
+</figure>
+
 ## Key definitions
 
 - **Prevalence:** the proportion of a population with a health problem at a time.
@@ -55,6 +60,11 @@ These notes condense the **health problems** strand of the health and well-being
 - **Switch the example:** for drug misuse use price, law, availability and norms; for social media addiction use smartphone spread and platform design.
 - **Concepts:** change, measurement, causality, bias (sampling).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-health-problems--02-prevalence-factors.webp" width="900" height="644" alt="Two columns list factors that may explain changes in obesity prevalence over time (food environment, activity, marketing, economic and urban change) and differences between populations (income and education, culture, policy, measurement and sampling). A note covers correlational evidence, natural experiments and the ecological fallacy." loading="lazy">
+  <figcaption>Present prevalence explanations as plausible and tested, not proven.</figcaption>
+</figure>
+
 ## Social learning
 
 - **Four conditions:** attention, retention, reproduction, motivation.
@@ -64,6 +74,11 @@ These notes condense the **health problems** strand of the health and well-being
 - **Prevention:** positive role models, peer-led programmes, family meals, showing non-use as normal.
 - **Evaluate:** explains clustering in groups; underplays biology; selection effect (people pick similar friends); short-term experiments.
 - **Concepts:** causality, change, responsibility.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-health-problems--03-social-learning.webp" width="900" height="752" alt="Bandura social learning theory has four conditions: attention, retention, reproduction and motivation. A table applies it to obesity and eating, drug misuse and social media addiction, with Birch and colleagues (1980) and Harris, Bargh and Brownell (2009). A note gives evaluation and uses for prevention." loading="lazy">
+  <figcaption>Social learning explains how health behaviours spread through families, peers and media.</figcaption>
+</figure>
 
 ## Stress
 
@@ -75,6 +90,11 @@ These notes condense the **health problems** strand of the health and well-being
 - **Individual differences:** social support buffers the effect; not everyone under stress develops the problem.
 - **Reverse causation:** a health problem can itself cause stress through stigma.
 - **Concepts:** causality, measurement, change (stress management).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-2027-health-problems--04-stress-routes.webp" width="900" height="800" alt="A diagram with stress at the top splitting into two routes. The direct physiological route: chronic cortisol affecting appetite, fat storage and the immune system, with Epel and colleagues (2000) and Kiecolt-Glaser and colleagues (1984). The indirect behavioural route: coping behaviours such as eating more energy-dense food, sleeping less, smoking or drinking more, leading to obesity, drug misuse and compulsive use." loading="lazy">
+  <figcaption>Stress affects health problems directly through physiology and indirectly through coping behaviour.</figcaption>
+</figure>
 
 ## Evidence about change
 

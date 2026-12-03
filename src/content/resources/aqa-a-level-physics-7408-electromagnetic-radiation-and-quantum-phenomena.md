@@ -71,6 +71,11 @@ A 2.0 mW beam of 400 nm light falls on the same metal. Number of photons per sec
 
 Rearranging gives Ek(max) = hf − ϕ, a straight line. The **gradient is h** for every metal, the **intercept on the f-axis is f₀**, and extending the line back to f = 0 gives an intercept of **−ϕ** on the energy axis. Lines for different metals are parallel. If the vertical axis shows stopping potential, the gradient is h/e.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-electromagnetic-radiation-and-quantum-phenomena--01-photoelectric-graph.webp" width="900" height="645" alt="Graph of maximum kinetic energy of photoelectrons against light frequency. A straight line starts at the threshold frequency f₀ on the frequency axis and rises with gradient h. Extrapolated back as a dashed line it meets the energy axis at minus the work function ϕ. No electrons are emitted below f₀." loading="lazy">
+  <figcaption>The photoelectric graph of Ek(max) against f is a straight line with gradient h, frequency intercept f₀ and an extrapolated energy intercept of −ϕ.</figcaption>
+</figure>
+
 ## Collisions of electrons with atoms
 
 The **electronvolt** is the energy transferred when an electron moves through a pd of 1 V: 1 eV = 1.60 × 10⁻¹⁹ J. An electron accelerated through 12 V gains 12 eV.

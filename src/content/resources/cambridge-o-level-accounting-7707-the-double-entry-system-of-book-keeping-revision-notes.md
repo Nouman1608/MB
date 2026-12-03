@@ -62,6 +62,11 @@ Every transaction: **one debit, one credit, same amount**. In each account the d
 
 **Quick figures.** Debits 4,500 + 1,200 = 5,700; credits 2,900. Balance c/d 2,800 on the credit side; balance b/d **2,800 Dr**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-the-double-entry-system-of-book-keeping--01-rule-and-balancing.webp" width="900" height="534" alt="Double entry rule: every transaction has one debit and one credit of the same amount. Assets, expenses and drawings increase on the debit side and decrease on the credit side. Liabilities, capital and income increase on the credit side and decrease on the debit side. Balancing an account in four steps: total each side; write the difference on the smaller side as balance c/d; total both sides on the same line; bring the balance down as balance b/d on the opposite side. A balance b/d on the debit side is a debit balance and on the credit side a credit balance." loading="lazy">
+  <figcaption>Which side increases each type of account, and the four steps for balancing an account.</figcaption>
+</figure>
+
 ## Reading balances
 
 | Balance | Meaning |

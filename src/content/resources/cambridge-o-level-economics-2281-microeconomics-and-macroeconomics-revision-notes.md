@@ -49,6 +49,11 @@ These are condensed notes for section 2.1, *Microeconomics and macroeconomics* (
 
 Topics 5 and 6 use both.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-microeconomics-and-macroeconomics--01-micro-and-macro.webp" width="900" height="676" alt="Table comparing microeconomics and macroeconomics. Focus: one household, worker, firm or market versus the whole economy. Prices: the price of one good versus the general price level. Jobs: wages and jobs in one occupation or firm versus total employment and unemployment. Output: one firm or industry versus total output and economic growth. Decision makers: households, workers, firms, trade unions and banks versus government with the central bank. Syllabus home: Topics 2 and 3 versus Topic 4." loading="lazy">
+  <figcaption>Micro looks at one decision maker or market; macro looks at the whole economy.</figcaption>
+</figure>
+
 ## Decision makers and examples
 
 **Micro**

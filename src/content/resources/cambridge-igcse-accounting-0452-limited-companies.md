@@ -92,6 +92,11 @@ and their loan is repaid on an agreed date. Debenture interest is a finance cost
 in the statement of profit or loss; dividends are not, they are shown in the
 statement of changes in equity.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-limited-companies--01-shares-debentures-capital.webp" width="900" height="601" alt="Table comparing ordinary shares and debentures. The holder of an ordinary share is an owner; a debenture holder is a lender. The return on shares is a dividend that varies and may be nil; on debentures it is interest, fixed and compulsory. Shares are shown in the statement of changes in equity; debentures in the statement of profit or loss as a finance cost. In the statement of financial position shares are equity; debentures are a non-current liability, current if repayable within a year. Shares are not repaid while the company trades; debentures are repaid on the agreed date. Shares usually carry a vote; debentures do not. Two worked reminders: 500,000 shares of 0.40 with 0.25 called and calls unpaid on 8,000 shares give issued 200,000, called-up 125,000 and paid-up 123,000. Retained earnings: opening 22,000 plus profit 35,400 less dividends 14,000 less transfer to general reserve 6,000 gives 37,400." loading="lazy">
+  <figcaption>Shares make a holder an owner; debentures make a holder a lender. Issued, called-up and paid-up capital differ.</figcaption>
+</figure>
+
 ## Issued, called-up and paid-up
 
 Gatwood Ltd has issued 400,000 ordinary shares of $0.25 each. It has asked

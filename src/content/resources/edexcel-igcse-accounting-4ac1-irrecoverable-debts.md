@@ -128,6 +128,11 @@ Notice that the balance carried down is always the required provision, and the i
 
 In 2027 the net effect on profit is a reduction of 900 − 400 = 500. A decrease in the provision is not "money coming in"; it is an adjustment because the business now expects fewer bad debts than it had allowed for.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-irrecoverable-debts--01-three-year-pattern.webp" width="900" height="566" alt="Three cards showing the provision at 5 percent of receivables after write-offs. Year 1, first provision: receivables 16,000, provision 800, an increase of 800 that reduces profit by 800. Year 2: receivables 19,000, provision 950, an increase of 150 that reduces profit by 150. Year 3: receivables 17,400, provision 870, a decrease of 80 that increases profit by 80. Write-offs in each year reduce profit separately, in full." loading="lazy">
+  <figcaption>Only the change in the provision reaches the income statement each year.</figcaption>
+</figure>
+
 ## Exam technique
 
 - **Explain why**: give the concept and its consequence, such as "prudence, so that trade receivables are not overstated in the statement of financial position".

@@ -83,6 +83,11 @@ The mark scheme usually gives one mark for the feature and one for how it helps.
 
 **Reasoning to show.** Xylem and phloem contain many similar cells doing one job, so they are tissues. A leaf contains several tissues (epidermis, mesophyll, xylem, phloem), so it is an organ. A common error is calling the leaf a tissue or the heart an organ system.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-specialised-cells-tissues-and-organs--01-levels.webp" width="900" height="235" alt="Five boxes joined by arrows from left to right. Cell: for example guard cell and sperm cell. Tissue: for example xylem, phloem, muscle tissue and blood. Organ: for example leaf, root, stem, heart, lung and stomach. Organ system: for example digestive system and circulatory system. Organism: a complete living thing." loading="lazy">
+  <figcaption>Cells make tissues, tissues make organs, organs make organ systems, and organ systems make an organism.</figcaption>
+</figure>
+
 ## Magnification: beyond the basic formula
 
 ```

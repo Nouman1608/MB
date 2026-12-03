@@ -76,6 +76,11 @@ O₂, N₂, Cl₂, H₂ and O₃ are elements: every atom in them is the same ty
 
 A box with identical diatomic molecules of one element plus some compound molecules is a **mixture**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-elements-compounds-and-mixtures--01-particle-diagrams.webp" width="900" height="640" alt="Four particle boxes. An element has atoms of one type only, either single atoms or identical molecules of the same atom. A compound has identical molecules, each containing different atoms joined. A mixture has two or more kinds of particle. Below, a compound has fixed composition, new properties and needs a chemical reaction to separate; a mixture has variable composition, components keep their own properties and can be separated by physical methods." loading="lazy">
+  <figcaption>Particle diagrams of an element, a compound and a mixture, with the key differences between a compound and a mixture.</figcaption>
+</figure>
+
 ## Everyday classifications
 
 | Substance | Type |

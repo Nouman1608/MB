@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 556" width="900" height="556" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="556" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">One heartbeat in order</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Cardiac muscle is myogenic: the heart starts its own beat</text>
+<rect x="40" y="140" width="118" height="110" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="99" y="201" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">SAN</text>
+<text x="99" y="278" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">starts the</text>
+<text x="99" y="300" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">wave (pacemaker)</text>
+<line x1="160" y1="195" x2="178" y2="195" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="180" y="140" width="118" height="110" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="239" y="201" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Atria</text>
+<text x="239" y="278" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">contract</text>
+<text x="239" y="300" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">together</text>
+<line x1="300" y1="195" x2="318" y2="195" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="320" y="140" width="118" height="110" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="379" y="201" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">AVN</text>
+<text x="379" y="278" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">delays the</text>
+<text x="379" y="300" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">wave</text>
+<line x1="440" y1="195" x2="458" y2="195" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="460" y="140" width="118" height="110" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="519" y="190" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Bundle</text>
+<text x="519" y="213" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">of His</text>
+<text x="519" y="278" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">down the</text>
+<text x="519" y="300" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">septum</text>
+<line x1="580" y1="195" x2="598" y2="195" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="600" y="140" width="118" height="110" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="659" y="190" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Purkinje</text>
+<text x="659" y="213" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">tissue</text>
+<text x="659" y="278" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">through ventricle</text>
+<text x="659" y="300" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">walls</text>
+<line x1="720" y1="195" x2="738" y2="195" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="740" y="140" width="118" height="110" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="799" y="201" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Ventricles</text>
+<text x="799" y="278" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">contract</text>
+<text x="450" y="340" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">A layer of non-conducting tissue between atria and ventricles blocks the wave,</text>
+<text x="450" y="364" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">so the AVN is the only route to the ventricles.</text>
+<rect x="40" y="394" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="430" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Why the delay at the AVN matters</text><text x="60" y="460" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The atria finish contracting and the ventricles fill with blood before they contract.</text><text x="60" y="490" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Heart rate from an ECG: beats per minute = 60 / R-R interval (0.8 s gives 75 beats per minute).</text>
+</svg>

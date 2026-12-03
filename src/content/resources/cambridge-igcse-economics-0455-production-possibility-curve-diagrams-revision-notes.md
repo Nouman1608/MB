@@ -66,6 +66,11 @@ Lost steel = 70 - 56 = 14 units
 14 / 70 x 100 = 20% of possible steel output
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-production-possibility-curve-diagrams--01-points-on-under-beyond.webp" width="900" height="643" alt="Production possibility curve bowed outward from the origin with good X on the horizontal axis and good Y on the vertical axis. Point A is on the curve: resources fully and efficiently used. Point B is under the curve: unemployed or inefficiently used resources. Point C is beyond the curve: unattainable now." loading="lazy">
+  <figcaption>Points on, under and beyond a production possibility curve.</figcaption>
+</figure>
+
 ## 1.4.3 Movements along the curve
 
 - A movement along the curve reallocates fully used resources between the two goods.

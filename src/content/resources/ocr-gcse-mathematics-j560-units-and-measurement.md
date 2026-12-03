@@ -57,6 +57,11 @@ time = 108 ÷ 12 = 9 minutes
 
 Converting to litres first keeps the units matched: litres ÷ litres per minute gives minutes.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-units-and-measurement--01-length-area-volume.webp" width="900" height="640" alt="A grid of conversion factors. Length: 1 m = 100 cm, factor 100; 1 cm = 10 mm, factor 10. Area: 1 m² = 10 000 cm², factor 100 squared; 1 cm² = 100 mm², factor 10 squared. Volume: 1 m³ = 1 000 000 cm³, factor 100 cubed; 1 cm³ = 1000 mm³, factor 10 cubed. The area factor is the length factor squared and the volume factor is the length factor cubed. Going to a smaller unit multiply; to a larger unit divide." loading="lazy">
+  <figcaption>The area factor is the length factor squared and the volume factor is the length factor cubed: 1 m² = 10 000 cm², 1 m³ = 1 000 000 cm³.</figcaption>
+</figure>
+
 ## Time and money
 
 Time is not decimal. Change minutes to hours by dividing by 60, and hours to minutes by multiplying by 60.

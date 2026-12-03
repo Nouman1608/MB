@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 618" width="900" height="618" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="618" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Contracting out: the saving and its limits</text>
+
+<text x="110" y="112" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Annual cost of street lighting in Kelmoor (million kels)</text>
+<text x="60" y="190" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">In-house</text>
+<rect x="210" y="150" width="546" height="70" rx="0" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="483" y="193" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">4.2</text>
+<text x="60" y="310" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Contracted out</text>
+<rect x="210" y="270" width="468" height="70" rx="0" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="444" y="313" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">3.6 bid</text>
+<rect x="678" y="270" width="39" height="70" rx="0" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="697.5" y="392" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">0.3 monitoring</text>
+<text x="727" y="250" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Saving 0.3</text>
+<line x1="697.5" y1="376" x2="697.5" y2="346" stroke="#b5602e" stroke-width="2.5" marker-end="url(#ahR)"/>
+<line x1="717" y1="150" x2="717" y2="345" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="717" y="142" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Total 3.9</text>
+<line x1="210" y1="135" x2="210" y2="350" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<rect x="50" y="430" width="800" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="466" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Cost of contracting out = 3.6 + 0.3 = 3.9 million kels.</text><text x="70" y="496" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Saving = 4.2 - 3.9 = 0.3 million kels, about 7.1% of the current cost.</text><text x="70" y="526" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The saving only matters if quality holds: lamp repair times are easy to specify,</text><text x="70" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">but the quality of a public health campaign is much harder to write into a contract.</text>
+</svg>

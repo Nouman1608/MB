@@ -37,6 +37,11 @@ These notes condense section 3.1.4, Stakeholders, of the AQA GCSE Business (8132
 - Conflicts arise because one decision helps some groups and harms others.
 - Responses: prioritise, compromise, consult, reduce the harm.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-stakeholders--01-objectives-and-influence.webp" width="900" height="591" alt="A table of five stakeholder groups with their main objectives and how they influence the business. Owners and employees are internal stakeholders; customers, suppliers and the local community are external." loading="lazy">
+  <figcaption>The five main stakeholder groups, whether each is internal or external, their objectives and how they influence a business.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Definition |

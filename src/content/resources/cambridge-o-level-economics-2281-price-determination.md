@@ -55,6 +55,11 @@ Equilibrium price is $16, where both quantities are 170. Equilibrium sales are 1
 
 Price goes on the vertical axis and quantity per week on the horizontal axis. The demand curve D slopes downwards and the supply curve S slopes upwards. Equilibrium is where they cross. Draw a dashed line from the crossing point across to the price axis (label it Pe, here $16) and down to the quantity axis (label it Qe, here 170). If the curves are drawn from a schedule, read the values from the scale rather than guessing.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-price-determination--01-equilibrium-and-gaps.webp" width="900" height="636" alt="Demand and supply diagram. D slopes down and S slopes up and cross at the equilibrium, with the equilibrium price Pe on the vertical axis and equilibrium quantity Qe on the horizontal axis. At a price above Pe the quantity supplied exceeds the quantity demanded, a surplus. At a price below Pe the quantity demanded exceeds the quantity supplied, a shortage." loading="lazy">
+  <figcaption>Above Pe there is a surplus; below Pe there is a shortage; they cross at equilibrium.</figcaption>
+</figure>
+
 ### Worked example 2: two equations
 
 Sometimes the data come as equations. For bottled water in invented Country M: Qd = 300 − 20P and Qs = 30P − 50.

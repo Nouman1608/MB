@@ -57,6 +57,11 @@ The [Topic 13 study guide](/resources/a-level-geography-9696-global-interdepende
 
 The example shows why a country can earn more from invisibles than its visible trade suggests, and why falling terms of trade can hurt even when export volumes are rising.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-trade-flows-and-trading-patterns--01-trade-measures.webp" width="900" height="620" alt="Three measures of trade. Balance of trade is exports minus imports: positive is a surplus and negative is a deficit. The terms of trade index is the export price index divided by the import price index times 100: below 100 exports buy fewer imports, above 100 they buy more. Export concentration is the share of export earnings from the largest product; a high share means high risk when its price falls." loading="lazy">
+  <figcaption>Balance of trade, terms of trade and export concentration.</figcaption>
+</figure>
+
 ## Global patterns and inequalities
 
 - **Concentration:** most world trade flows within and between Europe, North America and East Asia. Much of it is in manufactured goods and services between high- and upper-middle-income economies.

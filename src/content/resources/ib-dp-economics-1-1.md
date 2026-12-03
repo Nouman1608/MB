@@ -96,6 +96,11 @@ Reading the model:
 - **Point (60, 100)** lies inside the curve, because point D shows 125 is possible with 60 panels. Marnova is wasting 125 - 100 = 25 thousand tonnes of rice, through unemployment or inefficient use of resources.
 - **Point (40, 180)** lies outside the curve, because point C shows only 165 is possible. It is unattainable with current resources and technology.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-1-1--01-ppc-from-data.webp" width="900" height="688" alt="Production possibilities curve for Marnova with solar panels in thousands on the horizontal axis and rice in thousand tonnes on the vertical axis. Points A (0, 200), B (20, 190), C (40, 165), D (60, 125), E (80, 70) and F (100, 0) lie on a curve bowed outwards. The point (60, 100) is inside the curve and (40, 180) is outside it." loading="lazy">
+  <figcaption>Marnova: a PPC bowed outwards, with an attainable point inside the curve and an unattainable point outside it.</figcaption>
+</figure>
+
 ### Drawing it well
 
 1. Label both axes with the good and its units.
@@ -111,6 +116,11 @@ Reading the model:
 | More or better resources, or better technology in both industries | Outward shift of the whole curve | Wider school enrolment raises skills everywhere |
 | Better technology in one industry only | Pivot outwards along that axis | Cheaper photovoltaic cells raise only maximum panel output |
 | Loss of resources | Inward shift | A cyclone destroys farmland and factories |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-1-1--02-ppc-shifts.webp" width="900" height="798" alt="Four small PPC diagrams. An outward shift of the whole curve from more or better resources or technology. A pivot outwards along one axis from better technology in one industry. An inward shift from a loss of resources. A movement from a point inside the curve towards the curve as unemployed workers find jobs." loading="lazy">
+  <figcaption>Shifts and pivots change what an economy can produce; actual growth is a movement towards the curve.</figcaption>
+</figure>
 
 ### Choosing between capital goods and consumer goods
 
@@ -137,6 +147,11 @@ Injections exceed leakages by 15, so the flow of income tends to grow.
 ```
 
 If the government then cuts spending to 85, injections fall to 60 + 85 + 95 = 240, which is 10 below leakages, so the flow of income tends to shrink. Note that S does not have to equal I, nor T equal G: only the totals of leakages and injections matter for whether income is stable.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-1-1--03-circular-flow-leakages-injections.webp" width="900" height="628" alt="Circular flow diagram. Households and firms exchange spending on output and factor incomes. Leakages of saving, taxes and imports leave the flow. Injections of investment, government spending and exports enter it. In the Marnova example leakages are 250 and injections 265, so income tends to grow." loading="lazy">
+  <figcaption>Leakages leave the circular flow and injections enter it; the totals decide whether income grows or shrinks.</figcaption>
+</figure>
 
 ## Common mistakes
 

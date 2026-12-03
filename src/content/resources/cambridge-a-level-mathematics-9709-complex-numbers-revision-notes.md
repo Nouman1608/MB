@@ -85,6 +85,11 @@ After adding arguments, adjust by ±2π to bring the answer into the range requi
 
 Greatest or least |z| on a circle: |OC| ± k, along the line through O and the centre C. Greatest or least arg z on a circle: from the tangents through O.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-complex-numbers--01-circle-locus-greatest-least.webp" width="900" height="600" alt="Argand diagram with a circle of radius 2 centred at 3 + 4i. A dashed line from the origin O through the centre C has length 5. The point of the circle nearest O is at distance 5 minus 2, which is 3, and the furthest point is at distance 5 plus 2, which is 7." loading="lazy">
+  <figcaption>On the circle |z − 3 − 4i| = 2, the least |z| is |OC| − 2 = 3 and the greatest is |OC| + 2 = 7.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -75,6 +75,11 @@ Free-fall acceleration near the Earth's surface: **g ≈ 9.8 m/s²**, approximat
 - Straight slope up / down → constant acceleration / deceleration
 - Curve → changing acceleration
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-motion--01-graph-shapes.webp" width="900" height="560" alt="Two graphs. On the distance-time graph a straight slope is constant speed, a horizontal line is at rest and a steepening curve is accelerating; the gradient is the speed. On the speed-time graph a straight slope up is constant acceleration, a horizontal line is constant speed and a straight slope down is constant deceleration; the gradient is the acceleration and the shaded area under the line is the distance." loading="lazy">
+  <figcaption>Distance–time: gradient is speed. Speed–time: gradient is acceleration, area is distance.</figcaption>
+</figure>
+
 ## Areas: break the shape up
 
 - Rectangle (constant speed): speed × time.

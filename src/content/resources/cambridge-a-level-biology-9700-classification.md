@@ -97,6 +97,11 @@ The binomial name is **genus + species**. Write it in italics (underline each wo
 
 Rules worth knowing for data questions: two organisms in the same genus must also share family, order, class, phylum and kingdom; two in the same order need not share a family.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-classification--01-taxonomic-hierarchy.webp" width="900" height="728" alt="A stack of seven bars narrowing downwards: kingdom, phylum, class, order, family, genus and species. An arrow beside the stack shows that a lower rank means fewer, more closely related organisms. Two organisms in the same genus are also in the same family, order, class, phylum and kingdom; the lion Panthera leo and tiger Panthera tigris share the genus Panthera." loading="lazy">
+  <figcaption>The taxonomic hierarchy narrows from kingdom to species.</figcaption>
+</figure>
+
 ## The four eukaryotic kingdoms (18.1.5)
 
 The syllabus asks for an **outline** of characteristic features: a short list for each kingdom.

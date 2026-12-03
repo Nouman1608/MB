@@ -45,6 +45,11 @@ These notes cover **section 3.2.3.2 Monetary policy** of the AQA GCSE Economics 
 | Confidence and house prices | Dearer mortgages cool the housing market; people feel less wealthy | Spending falls |
 | Exchange rate | Higher returns attract money from abroad, so the pound strengthens | Imports cheaper; exports dearer; import prices fall |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-monetary-policy--01-five-channels.webp" width="900" height="738" alt="Diagram: a rise in Bank Rate works through five channels (borrowing, saving, business investment, confidence and house prices, and the exchange rate). All reduce total demand, so demand-pull inflation slows." loading="lazy">
+  <figcaption>A higher Bank Rate works through five channels; each one reduces total demand and so slows demand-pull inflation.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

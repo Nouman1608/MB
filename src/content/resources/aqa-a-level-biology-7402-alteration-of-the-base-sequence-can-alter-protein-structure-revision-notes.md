@@ -86,6 +86,11 @@ Base sequence changes → mRNA codon changes → different amino acid (or stop) 
 
 Use every arrow in a long answer. Each link is usually a marking point.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-alteration-of-the-base-sequence-can-alter-protein-structure--01-mutation-chain.webp" width="900" height="838" alt="Flow chart of eight boxes joined by downward arrows: the base sequence in DNA changes; the mRNA codon changes; a different amino acid or a stop codon; the primary structure changes; a different R group forms different hydrogen bonds, ionic bonds or disulfide bridges; the tertiary structure changes; the active site or binding site changes shape; the substrate is no longer complementary, so there are fewer or no enzyme-substrate complexes." loading="lazy">
+  <figcaption>The chain to write: each arrow is usually a marking point.</figcaption>
+</figure>
+
 ## Why some mutations have little or no effect
 
 - Degenerate code: the new triplet codes for the same amino acid. Third-base changes are most often silent.

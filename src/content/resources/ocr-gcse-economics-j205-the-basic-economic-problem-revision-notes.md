@@ -61,6 +61,11 @@ These notes condense section 1.2, The basic economic problem, of the OCR GCSE (9
 - Markets allocate by price: quick to respond to what people want, but people on low incomes may go without.
 - Government allocates by need: can be fairer, but without price rationing there may be queues or waiting lists.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-the-basic-economic-problem--01-scarcity-to-opportunity-cost.webp" width="900" height="652" alt="Flow diagram: scarce resources and unlimited wants create the economic problem, which forces choices about what to produce, how to produce and for whom, and every choice has an opportunity cost, the next best alternative given up." loading="lazy">
+  <figcaption>Scarce resources and unlimited wants force choices, and each choice has an opportunity cost.</figcaption>
+</figure>
+
 ## Opportunity cost: method
 
 ```

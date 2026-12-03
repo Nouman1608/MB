@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="640" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The blast furnace</text>
+
+<path d="M130,170 L240,170 L282,320 L248,470 L122,470 L88,320 Z" fill="#e7e1d3" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
+<path d="M110.7,420 L259.3,420 L248,470 L122,470 Z" fill="#e8923a" stroke="none"/>
+<path d="M106.1,400 L263.9,400 L259.3,420 L110.7,420 Z" fill="#a9b0b8" stroke="none"/>
+<path d="M130,170 L240,170 L282,320 L248,470 L122,470 L88,320 Z" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
+<text x="185" y="316" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">iron(III) oxide,</text>
+<text x="185" y="336" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">coke, limestone</text>
+<text x="185" y="359" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">react as they sink</text>
+<text x="185" y="415" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">molten slag</text>
+<text x="185" y="456" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">molten iron</text>
+<line x1="160" y1="114" x2="160" y2="164" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="150" y="104" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">hematite, coke, limestone</text>
+<line x1="215" y1="164" x2="215" y2="120" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="226" y="146" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">waste gases</text>
+<line x1="34" y1="360" x2="96" y2="360" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="34" y="344" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">hot air</text>
+<line x1="268" y1="448" x2="330" y2="448" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="268" y1="412" x2="330" y2="412" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="336" y="418" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">slag</text>
+<text x="336" y="454" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">iron</text>
+<text x="640" y="130" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Stages (equations are Extended)</text>
+<rect x="430" y="150" width="430" height="70" rx="10" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="458" cy="185" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="458" y="191" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text x="484" y="180" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">coke burns → heat + carbon dioxide</text>
+<text x="484" y="206" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">C + O<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> → CO</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<rect x="430" y="230" width="430" height="70" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="458" cy="265" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="458" y="271" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text x="484" y="260" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">CO<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> reduced by coke → carbon monoxide</tspan></text>
+<text x="484" y="286" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">C + CO<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> → 2CO</tspan></text>
+<rect x="430" y="310" width="430" height="70" rx="10" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="458" cy="345" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="458" y="351" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text x="484" y="340" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">CO reduces iron(III) oxide → iron</text>
+<text x="484" y="366" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Fe<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="-0.203em"> + 3CO → 2Fe + 3CO</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<rect x="430" y="390" width="430" height="70" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="458" cy="425" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="458" y="431" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="484" y="420" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">limestone decomposes → calcium oxide</text>
+<text x="484" y="446" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">CaCO<tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="-0.203em"> → CaO + CO</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<rect x="430" y="470" width="430" height="70" rx="10" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<circle cx="458" cy="505" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="458" y="511" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<text x="484" y="500" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">CaO + sand → slag</text>
+<text x="484" y="526" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">CaO + SiO<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> → CaSiO</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan></text>
+<text x="430" y="580" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Reducing agent: carbon monoxide. Slag: calcium</text>
+<text x="430" y="601.6" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">silicate, floating on the molten iron.</text>
+</svg>

@@ -51,6 +51,11 @@ In the UK, the **Bank of England** sets the key interest rate, **Bank Rate**. It
 
 Steps 2 and 3 are where policy can be weakened. Lenders do not always pass on the full change, and many borrowers are on fixed rates for several years.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-monetary-policy--01-bank-rate-route.webp" width="900" height="661" alt="Five-step chain: Bank Rate changes, lenders change their loan, mortgage and savings rates, households and firms change borrowing, saving, spending and investment, total demand changes, and output, jobs and prices respond." loading="lazy">
+  <figcaption>Monetary policy works step by step from Bank Rate to total demand and then to output, jobs and prices.</figcaption>
+</figure>
+
 ## Effects on the objectives
 
 | | Rate rise (contractionary) | Rate cut (expansionary) |

@@ -47,6 +47,11 @@ Two questions classify any externality:
 
 Getting the second question right is where most diagram marks are won or lost. Smoke from a factory chimney arises from production. Noise from a party arises from consumption.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-externalities--01-four-externality-cases.webp" width="900" height="804" alt="Four small diagrams. Negative production externality: MSC above MPC, market output above the optimum, overproduction. Negative consumption externality: MSB below MPB, overconsumption. Positive production externality: MSC below MPC, market output below the optimum, underproduction. Positive consumption externality: MSB above MPB, underconsumption. Each shows a shaded welfare loss triangle between the social curves." loading="lazy">
+  <figcaption>Production externalities move the cost curve and consumption externalities move the benefit curve; the shaded triangle is the welfare loss.</figcaption>
+</figure>
+
 ## 2. Negative production externality
 
 **Worked example 1 (invented quarry).** Q is in thousand tonnes of stone a month and prices in £.

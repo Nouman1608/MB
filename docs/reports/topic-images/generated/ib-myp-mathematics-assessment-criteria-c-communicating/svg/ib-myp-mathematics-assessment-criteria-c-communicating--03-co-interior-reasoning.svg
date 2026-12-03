@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 612" width="900" height="612" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="612" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Complete, coherent and concise reasoning</text>
+
+<line x1="70" y1="200" x2="500" y2="200" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="70" y1="330" x2="500" y2="330" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="272.0215405107001" y1="140" x2="388.59845504944974" y2="390" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<path d="M94,191 L106,200 L94,209" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M94,321 L106,330 L94,339" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="70" y="186" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">parallel lines</text>
+<path d="M346,200 A46,46 0 0 1 319.4404400400722,241.69015820368588" fill="none" stroke="#b5602e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="362" y="238" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">(2y − 5)° = 65°</text>
+<path d="M406.61999556014985,330 A46,46 0 0 0 341.17955552007766,288.3098417963141" fill="none" stroke="#8a6d0d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="416.61999556014985" y="286" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">(3y + 10)°</text>
+<text x="416.61999556014985" y="308" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">= 115°</text>
+<circle cx="300" cy="200" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="360.61999556014985" cy="330" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="540" y="130" width="320" height="292" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="558" y="166" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Co-interior angles between</text>
+<text x="558" y="204" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">parallel lines add up to 180°.</text>
+<text x="558" y="242" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">(3y + 10) + (2y − 5) = 180</text>
+<text x="558" y="280" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">5y + 5 = 180</text>
+<text x="558" y="318" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">y = 35</text>
+<text x="558" y="356" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Check: 3(35) + 10 = 115°</text>
+<text x="558" y="394" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">and 2(35) − 5 = 65°; 115° + 65° = 180°</text>
+<rect x="60" y="450" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="486" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Weak version: “3y + 10 + 2y − 5 = 180, y = 35.” The value is right but there is no reason.</text><text x="80" y="516" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">One line naming the fact turns it into reasoning.</text><text x="80" y="546" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Words such as so, because, therefore and which means show how each step follows.</text>
+</svg>

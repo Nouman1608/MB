@@ -50,6 +50,11 @@ Every answer in this sub-topic uses the same three ideas: how the particles are 
 
 Particle energy rises from solid to liquid to gas; forces of attraction between particles are strongest in the solid and weakest in the gas.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-states-of-matter--01-particle-model.webp" width="900" height="756" alt="Particle diagrams for solid, liquid and gas with the changes between them. Solid: particles touching in a regular arrangement in fixed positions, vibrating about those positions, strongest forces, fixed shape and volume. Liquid: particles touching but irregular, sliding past one another, weaker forces, takes the container shape with fixed volume. Gas: particles far apart and random, moving fast in all directions, very weak forces, fills the container. Arrows show melting by heating and freezing by cooling between solid and liquid, and boiling by heating and condensing by cooling between liquid and gas. Solid to gas directly is sublimation." loading="lazy">
+  <figcaption>Particle arrangement in the three states and the changes of state between them.</figcaption>
+</figure>
+
 ## Interconversions and the energy changes behind them (1.2)
 
 The names are melting (solid to liquid), freezing (liquid to solid), evaporating or boiling (liquid to gas), condensing (gas to liquid) and sublimation (solid straight to gas). Melting, boiling, evaporating and sublimation are achieved by **heating**: energy is taken in so the particles can overcome forces of attraction. Freezing and condensing are achieved by **cooling**: energy is given out as forces of attraction pull the particles closer.

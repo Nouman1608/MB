@@ -111,6 +111,11 @@ The full set of centred values is 54.5, 55.5, 56.625, 57.625, 58.5, 59.625, 60.7
 
 **Describe the trend.** From 54.5 at Year 1 Q3 to 61.875 at Year 3 Q2 is a rise of 7.375 over 7 quarters, about $1050 per quarter. "Sales show a steady upward trend of roughly $1000 per quarter."
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-understanding-of-trend--01-centred-moving-averages.webp" width="900" height="738" alt="A line graph of quarterly sales over three years, rising and falling each year with a peak in the third quarter: 42, 58, 66, 50 in Year 1, 46, 62, 71, 53 in Year 2 and 50, 67, 75, 58 in Year 3. Eight centred four-point moving averages, from 54.5 at Year 1 Q3 to 61.875 at Year 3 Q2, form a smooth rising line, the trend." loading="lazy">
+  <figcaption>Centred 4-point moving averages (54.5 to 61.875) remove the seasonal pattern and show a steady upward trend of about $1050 per quarter.</figcaption>
+</figure>
+
 ## Drawing a trend line
 
 1. Plot the moving averages (centred if necessary) on the same axes as the time series, using a different symbol.

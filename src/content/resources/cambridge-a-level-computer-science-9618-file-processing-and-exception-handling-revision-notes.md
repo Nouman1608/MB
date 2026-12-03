@@ -68,6 +68,11 @@ CLOSEFILE "F.txt"
 
 **Random file update**: calculate address → SEEK → GETRECORD → check key → change fields → SEEK again → PUTRECORD → CLOSEFILE.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-file-processing-and-exception-handling--01-random-file-update.webp" width="900" height="520" alt="Eight steps to update a record in a random file: calculate the address by hashing the key, SEEK to that address, GETRECORD to read the record, check the key is the right record, change the fields, SEEK again to the same address, PUTRECORD to write the record back, then CLOSEFILE. Random mode needs fixed-length records." loading="lazy">
+  <figcaption>Updating a random file: calculate address, SEEK, GETRECORD, check key, change fields, SEEK again, PUTRECORD, CLOSEFILE.</figcaption>
+</figure>
+
 ## Operations by file type
 
 | Operation | Serial | Sequential | Random |

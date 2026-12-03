@@ -76,6 +76,11 @@ The number of fissions triples each generation, so the rate of energy release gr
 
 **Drawing a chain reaction diagram.** Draw one neutron arrow reaching a large nucleus labelled uranium-235. From it draw two smaller circles (fission products) and two or three neutron arrows. Each neutron arrow then reaches another uranium-235 nucleus, which splits in the same way. Label at least: neutron, uranium-235 nucleus, fission products (smaller nuclei), released neutrons and energy. Draw at least two generations so the branching is clear.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-nuclear-fission--01-chain-reaction.webp" width="900" height="600" alt="Left: an uncontrolled chain reaction in which each fission causes two more, giving 1, 2, 4 and 8 fissions in four generations and growing rapidly. Right: a controlled reaction in which one fission causes one more fission in each generation, because control rods absorb the other neutrons, so the energy output is steady." loading="lazy">
+  <figcaption>Control rods absorb neutrons so each fission causes, on average, only one more.</figcaption>
+</figure>
+
 ## Controlling the reaction (statement d)
 
 In a nuclear reactor the chain reaction must stay **steady**. **Control rods**, made of a material that absorbs neutrons, are placed between the fuel rods. They absorb enough of the fission neutrons that, on average, **only one neutron from each fission goes on to cause another fission**. The rate of fission, and so the rate of energy transfer, then stays constant.

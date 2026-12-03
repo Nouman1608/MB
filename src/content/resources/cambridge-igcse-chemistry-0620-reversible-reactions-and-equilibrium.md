@@ -61,6 +61,11 @@ Two details earn marks. First, the *direction* of the reaction is controlled by 
 
 These colour changes are also the chemical tests for the presence of water in Topic 10. A common slip is to swap the cobalt colours: anhydrous cobalt(II) chloride (often on test paper) is **blue** and turns **pink** with water.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-reversible-reactions-and-equilibrium--01-hydrated-and-anhydrous.webp" width="900" height="640" alt="Two reversible reactions. Hydrated copper(II) sulfate, CuSO4.5H2O, is blue; heating drives off water to give white anhydrous CuSO4 plus 5H2O, and adding water reverses it with the mixture warming up. Hydrated cobalt(II) chloride, CoCl2.6H2O, is pink; heating gives blue anhydrous CoCl2 plus 6H2O. Test for water: white anhydrous copper(II) sulfate turns blue; blue anhydrous cobalt(II) chloride turns pink." loading="lazy">
+  <figcaption>Heating drives water off a hydrated salt; adding water reverses the change, which makes a test for water.</figcaption>
+</figure>
+
 ## Equilibrium: what is actually happening (Supplement)
 
 A reversible reaction in a **closed system** (nothing can enter or leave) eventually reaches equilibrium. The syllabus wants both conditions stated:

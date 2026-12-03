@@ -92,6 +92,11 @@ A shift moves all the bits sideways. Empty places are filled with **0**. Bits sh
   because the leading 1 has been lost.
 - A right shift loses the right-hand bits, so 21 shifted right by 2 gives 5, not 5.25. The remainder is discarded.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-binary-arithmetic--01-logical-shifts.webp" width="900" height="568" alt="The 8-bit pattern 0000 0101 (5) shifted left by 3 places becomes 0010 1000 (40), which is 5 times 8; three zeros enter on the right. Shifting 0010 1000 right by 3 places gives 0000 0101 again, which is 40 divided by 8. Empty places are filled with 0 and bits shifted off the end are lost." loading="lazy">
+  <figcaption>A left shift by n multiplies by 2 to the power n; a right shift by n divides by 2 to the power n and keeps the whole-number part.</figcaption>
+</figure>
+
 ## Uses of shifts
 
 - Multiply a whole number by 2, 4, 8, 16 ... (left shift by 1, 2, 3, 4 ...).

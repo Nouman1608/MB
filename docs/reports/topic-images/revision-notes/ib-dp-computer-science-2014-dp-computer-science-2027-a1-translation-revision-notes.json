@@ -1,0 +1,21 @@
+{
+  "page": "ib-dp-computer-science-2014-dp-computer-science-2027-a1-translation-revision-notes",
+  "placements": [
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-translation--01-translation-levels.webp",
+      "after": "## Assemblers"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-translation--02-compiler-v-interpreter.webp",
+      "after": "## Compiler versus interpreter"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-translation--04-loop-translations.webp",
+      "after": "## Compiler versus interpreter"
+    },
+    {
+      "src": "https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a1-translation--03-bytecode-jit.webp",
+      "after": "## Bytecode and JIT in one chain"
+    }
+  ]
+}

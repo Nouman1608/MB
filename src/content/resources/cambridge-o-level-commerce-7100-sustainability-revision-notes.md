@@ -84,6 +84,11 @@ To make commercial processes eco-friendly and environmentally responsible for fu
 
 **Water.** 2,000 litres cut to 1,400 litres is a 30% reduction.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-commerce-7100-sustainability--01-sustainability-savings.webp" width="900" height="575" alt="Three before-and-after bar pairs. Sustainable logistics cuts fuel from 1,600 litres to 1,120 litres a week, saving 480 litres or 30%. Water stewardship cuts the water for one T-shirt from 2,000 litres to 1,400 litres, a 30% reduction. Fewer returns cut 800 returns (8%) to 500 (5%) of 10,000 orders, 300 fewer returns saving 300 times $9, which is $2,700." loading="lazy">
+  <figcaption>Each action saves resources or money; the saving is the before value minus the after value.</figcaption>
+</figure>
+
 ## Model answers to learn
 
 **Why reduce packaging?** Less packaging means less waste and lower material and transport costs. The packaging must still protect the product.

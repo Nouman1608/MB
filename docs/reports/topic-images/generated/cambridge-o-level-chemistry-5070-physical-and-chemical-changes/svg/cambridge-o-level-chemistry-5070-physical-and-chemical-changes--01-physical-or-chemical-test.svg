@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 710" width="900" height="710" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="710" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Physical or chemical change?</text>
+
+<rect x="200" y="112" width="500" height="76" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="143.2" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">The test</text>
+<text xml:space="preserve" x="450" y="166.14999999999998" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">Has a new substance with a different formula been formed?</text>
+<line x1="330" y1="190" x2="220" y2="250" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="570" y1="190" x2="680" y2="250" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="196" y="232" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">No</text>
+<text xml:space="preserve" x="690" y="232" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">Yes</text>
+<rect x="50" y="254" width="380" height="290" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<rect x="470" y="254" width="380" height="290" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="70" y="288" font-size="21" font-weight="700" fill="#2b5a9a" text-anchor="start">Physical change</text>
+<text xml:space="preserve" x="490" y="288" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">Chemical change</text>
+<text xml:space="preserve" x="70" y="318" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">No new substance; same particles, only</text>
+<text xml:space="preserve" x="70" y="340.475" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">arrangement, spacing or movement</text>
+<text xml:space="preserve" x="70" y="362.95000000000005" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">changes.</text>
+<text xml:space="preserve" x="70" y="385.42500000000007" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="start">Examples</text>
+<text xml:space="preserve" x="70" y="407.9000000000001" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Iodine subliming on warming</text>
+<text xml:space="preserve" x="70" y="430.3750000000001" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Molten wax setting</text>
+<text xml:space="preserve" x="70" y="452.85000000000014" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Sodium chloride melting: still Na<tspan xml:space="preserve" dy="-6.2" font-size="12.09">+</tspan><tspan xml:space="preserve" dy="6.2"> and</tspan></text>
+<text xml:space="preserve" x="70" y="475.32500000000016" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Cl<tspan xml:space="preserve" dy="-6.2" font-size="12.09">−</tspan><tspan xml:space="preserve" dy="6.2"> ions</tspan></text>
+<text xml:space="preserve" x="70" y="497.8000000000002" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Mixing iron filings and sulfur: iron</text>
+<text xml:space="preserve" x="70" y="520.2750000000002" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">still magnetic</text>
+<text xml:space="preserve" x="490" y="318" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">New substance(s) formed; atoms</text>
+<text xml:space="preserve" x="490" y="340.475" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">rearranged; bonds within particles</text>
+<text xml:space="preserve" x="490" y="362.95000000000005" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">broken and made.</text>
+<text xml:space="preserve" x="490" y="385.42500000000007" font-size="15.5" font-weight="700" fill="#1e2a44" text-anchor="start">Examples</text>
+<text xml:space="preserve" x="490" y="407.9000000000001" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Burning methane: CO<tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan><tspan xml:space="preserve" dy="-3.1"> and H</tspan><tspan xml:space="preserve" dy="3.1" font-size="12.09">2</tspan><tspan xml:space="preserve" dy="-3.1">O formed</tspan></text>
+<text xml:space="preserve" x="490" y="430.3750000000001" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Magnesium in hydrochloric acid:</text>
+<text xml:space="preserve" x="490" y="452.85000000000014" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">hydrogen and magnesium chloride</text>
+<text xml:space="preserve" x="490" y="475.32500000000016" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Iron rusting: hydrated iron(III) oxide</text>
+<text xml:space="preserve" x="490" y="497.8000000000002" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Heating iron with sulfur: iron(II)</text>
+<text xml:space="preserve" x="490" y="520.2750000000002" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">sulfide, not magnetic</text>
+<rect x="50" y="566" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="598" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Both types conserve mass and both can involve energy changes. Reversible does not mean</text>
+<text xml:space="preserve" x="70" y="624" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">physical (hydrated copper(II) sulfate), and breaking bonds does not always mean chemical</text>
+<text xml:space="preserve" x="70" y="650" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">(melting an ionic compound).</text>
+</svg>

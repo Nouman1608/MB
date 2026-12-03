@@ -64,6 +64,11 @@ Tip: ask **who** is hurt or **what** is lost. Employee = employer's liability. C
 - The fund pays the claims, so the cost is shared.
 - Insurers use records of past claims to predict how many claims will occur in a large group.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-commerce-0715-insurance--01-pooling-of-risk.webp" width="900" height="588" alt="Diagram of pooling. Many people or firms pay premiums into one fund. Only a few members suffer a loss in any year, and the fund pays their claims so the cost is shared. A premium must cover claims, running costs and profit. Premium equals value insured times rate." loading="lazy">
+  <figcaption>Many pay into one fund; the fund pays the few who claim.</figcaption>
+</figure>
+
 ## Premiums
 
 | Point | Detail |

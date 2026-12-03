@@ -53,6 +53,11 @@ aim → equation and data → variables → apparatus (with sizes)
 
 A plan is complete when someone else could follow it and get the answer without asking a question.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-1--01-plan-parts.webp" width="900" height="642" alt="Eight numbered boxes in two rows: aim, chemistry, variables, apparatus, quantities, method, safety and processing, with a short description of what each part of a complete experimental plan must contain." loading="lazy">
+  <figcaption>A complete plan has eight parts, from the aim to the processing of the results.</figcaption>
+</figure>
+
 ## Apparatus choices
 
 | Need | Choose |
@@ -80,12 +85,27 @@ A plan is complete when someone else could follow it and get the answer without 
 n = m ÷ M          n = c × V(dm³)          V(gas, cm³) = n × 24 000 (at RTP)
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-1--02-vinegar-titre-size.webp" width="900" height="612" alt="Two bars drawn to scale against a dashed line at 50 cm cubed marking the end of the burette. Undiluted vinegar would need a titre of 212.5 cm cubed, far beyond the burette; after diluting 25.0 cm cubed to 250.0 cm cubed the titre is 21.25 cm cubed, which fits." loading="lazy">
+  <figcaption>Diluting the vinegar tenfold brings the titre from 212.5 cm³ to 21.25 cm³.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-1--03-gas-syringe-limit.webp" width="900" height="592" alt="Two bars drawn to scale against a dashed line at 100 cm cubed marking a full gas syringe. 25.0 cm cubed of 1.0 mol per dm cubed hydrochloric acid with excess magnesium gives about 300 cm cubed of hydrogen, three times too much; 5.00 cm cubed of acid gives about 60 cm cubed, which fits." loading="lazy">
+  <figcaption>Calculate the expected gas volume before choosing the syringe.</figcaption>
+</figure>
+
 ## Variables
 
 - Name each controlled variable precisely and say **how** it is controlled (water bath, same solution, same volume by burette).
 - "Where appropriate" matters: a single titration has no independent variable, but temperature and indicator are still kept the same.
 - Measure the temperature of the reaction mixture, not the water bath.
 - Use at least five values of the independent variable over a wide range, with repeats.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-1--04-thiosulfate-variables.webp" width="900" height="602" alt="A conical flask standing on a cross, viewed from above, with a sulfur precipitate forming. Three panels show the independent variable (temperature), the dependent variable (time for the cross to disappear) and the controlled variables (concentration and volume of both solutions, the flask, the cross and the observer)." loading="lazy">
+  <figcaption>Temperature is changed, the time for the cross to vanish is measured, and the rest is controlled.</figcaption>
+</figure>
 
 ## The four checks for 1.1.1(c)
 

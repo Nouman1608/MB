@@ -47,6 +47,11 @@ Chemical reactions involve the outer electrons, those in the highest occupied en
 
 For Groups 1 to 7, the group number equals the number of outer electrons. A useful reading aid: the number of occupied shells equals the period number. Chlorine (2,8,7) has three occupied shells and seven outer electrons, so it is in Period 3, Group 7.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-the-periodic-table--01-group-and-period.webp" width="900" height="752" alt="Shell diagrams of magnesium and calcium. Magnesium, electronic structure 2,8,2, has 3 occupied shells so it is in Period 3. Calcium, electronic structure 2,8,8,2, has 4 occupied shells so it is in Period 4. Both have 2 outer electrons, shown highlighted, so both are in Group 2 and have similar chemical properties. The number of outer electrons gives the group number and the number of occupied shells gives the period number." loading="lazy">
+  <figcaption>Magnesium and calcium: same outer electrons, same group; different shells, different periods.</figcaption>
+</figure>
+
 ## Worked example 1: from structure to position, and back
 
 *(a) Element Q has the electronic structure 2,8,3. State its group and period and identify it. (b) Give the electronic structure of the element in Group 6, Period 2.*

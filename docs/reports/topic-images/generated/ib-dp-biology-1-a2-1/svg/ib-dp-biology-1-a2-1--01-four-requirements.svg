@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 770" width="900" height="770" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="770" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Four problems any explanation must solve</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">A checklist for evaluating origin-of-cells hypotheses</text>
+<rect x="30" y="120" width="405" height="250" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="64" cy="156" r="17" fill="#1e2a44"/><text x="64" y="162.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="92" y="164" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">Catalysis</text>
+<text x="54" y="206" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Why it is needed</text>
+<text x="54" y="232" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Reactions must run fast enough</text>
+<text x="54" y="256" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">to build and maintain a cell</text>
+<line x1="54" y1="270" x2="411" y2="270" stroke="#c9d6d4" stroke-width="2"/>
+<text x="54" y="298" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Hypothesis that addresses it</text>
+<text x="54" y="324" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Ribozymes (catalytic RNA),</text>
+<text x="54" y="348" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">mineral surfaces</text>
+<rect x="465" y="120" width="405" height="250" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="499" cy="156" r="17" fill="#1e2a44"/><text x="499" y="162.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="527" y="164" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">Self-replication</text>
+<text x="489" y="206" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Why it is needed</text>
+<text x="489" y="232" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Information must be copied so</text>
+<text x="489" y="256" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">features can be inherited</text>
+<line x1="489" y1="270" x2="846" y2="270" stroke="#c9d6d4" stroke-width="2"/>
+<text x="489" y="298" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Hypothesis that addresses it</text>
+<text x="489" y="324" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">RNA copying by</text>
+<text x="489" y="348" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">base pairing</text>
+<rect x="30" y="392" width="405" height="250" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="64" cy="428" r="17" fill="#1e2a44"/><text x="64" y="434.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="92" y="436" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">Self-assembly</text>
+<text x="54" y="478" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Why it is needed</text>
+<text x="54" y="504" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Large structures must form from</text>
+<text x="54" y="528" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">small units without a cell</text>
+<line x1="54" y1="542" x2="411" y2="542" stroke="#c9d6d4" stroke-width="2"/>
+<text x="54" y="570" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Hypothesis that addresses it</text>
+<text x="54" y="596" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Fatty acids forming vesicles;</text>
+<text x="54" y="620" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">polymers forming on surfaces</text>
+<rect x="465" y="392" width="405" height="250" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="499" cy="428" r="17" fill="#1e2a44"/><text x="499" y="434.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="527" y="436" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">Compartmentalisation</text>
+<text x="489" y="478" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Why it is needed</text>
+<text x="489" y="504" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Internal chemistry must be kept</text>
+<text x="489" y="528" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">separate and concentrated</text>
+<line x1="489" y1="542" x2="846" y2="542" stroke="#c9d6d4" stroke-width="2"/>
+<text x="489" y="570" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Hypothesis that addresses it</text>
+<text x="489" y="596" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Vesicles enclosing RNA</text>
+<text x="489" y="620" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">and other molecules</text>
+<rect x="30" y="666" width="840" height="76" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="450" y="698" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">The deeper difficulty: in modern cells these depend on each other.</text>
+<text x="450" y="726" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">DNA needs proteins (enzymes) to be copied; proteins need DNA (via RNA) to be made.</text>
+</svg>

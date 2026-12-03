@@ -46,6 +46,11 @@ Condensed notes for outcomes 1.2.1 (the trial balance) and 1.2.2 (the limitation
 
 An account whose two sides are equal has no balance and is left out of the trial balance.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-trial-balance--01-bank-account-to-column.webp" width="900" height="585" alt="The bank account of Corrin Print for March 2026. Debits: balance b/d 2,640, trade receivables 6,310, revenue 1,420 and balance c/d 670; credits: trade payables 4,980, wages 3,750, drawings 900 and rent 1,410; each side totals 11,040. The balance b/d of 670 sits on the credit side, an overdraft, so it goes in the credit column of the trial balance." loading="lazy">
+  <figcaption>The side of the balance b/d decides the trial balance column.</figcaption>
+</figure>
+
 ## Column rules
 
 **DEAD:** **D**ebit = **E**xpenses, **A**ssets, **D**rawings.
@@ -63,6 +68,11 @@ An account whose two sides are equal has no balance and is left out of the trial
 
 **Not in the trial balance:** closing inventory (given as a note), and anything that is an adjustment still to be made (accruals, prepayments, the year's depreciation charge).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-trial-balance--02-column-rules.webp" width="900" height="753" alt="Two columns. Debit: assets, expenses, drawings, sales returns, carriage inwards and outwards, opening inventory. Credit: liabilities, income, capital, purchases returns, allowance for irrecoverable debts, provision for depreciation, rent and commission received, bank overdraft. Closing inventory is not in the trial balance." loading="lazy">
+  <figcaption>Debit and credit columns, with the items that cause most errors.</figcaption>
+</figure>
+
 ## Missing figures
 
 - Missing capital = debit total − all other credits.
@@ -70,6 +80,11 @@ An account whose two sides are equal has no balance and is left out of the trial
 - Always show the subtraction as working.
 
 **Effect of one misplaced balance:** moving a balance of x from the correct column to the wrong column changes the difference between the totals by **2x**. A gap of 1,500 can therefore be a 750 balance on the wrong side.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-trial-balance--03-redraft-trial-balance.webp" width="900" height="707" alt="Six misplaced items in the Harlow Cycle Repairs draft trial balance: closing inventory 5,100 removed, sales returns 1,300 moved to debit, and purchases returns 900, allowance for irrecoverable debts 400, bank overdraft 1,750 and discount received 280 moved to credit. The draft totals of 185,760 and 176,600 become 178,630 on both sides." loading="lazy">
+  <figcaption>Six corrections turn a trial balance that does not agree into one that does.</figcaption>
+</figure>
 
 ## Purposes and limitations (1.2.2)
 
@@ -80,6 +95,11 @@ An account whose two sides are equal has no balance and is left out of the trial
 | Collects balances in one list for preparing financial statements | Is not a financial statement: shows no profit, net assets or liquidity |
 | Helps find errors before the financial statements are prepared | Is drawn up before year-end adjustments, so balances are not final |
 | | Shows one date only, not activity during the period |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-accounting-yac11-trial-balance--04-what-it-proves.webp" width="900" height="703" alt="What a trial balance does: checks the arithmetic of double entry, lists balances ready for the statements and shows that an error exists. What it cannot do: five limitations, including that some errors leave it agreeing, it does not locate errors, it is not a financial statement, it is drawn up before year-end adjustments and it covers one date only." loading="lazy">
+  <figcaption>An agreeing trial balance checks the arithmetic, nothing more.</figcaption>
+</figure>
 
 ## Key terms
 

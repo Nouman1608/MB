@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The limits of a model: a medicine dose</text>
+
+<line x1="110" y1="370" x2="670" y2="370" stroke="#d5dedc" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="110" y1="310" x2="670" y2="310" stroke="#d5dedc" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="110" y1="250" x2="670" y2="250" stroke="#d5dedc" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="110" y1="190" x2="670" y2="190" stroke="#d5dedc" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="110" y1="430" x2="730" y2="430" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="430" x2="110" y2="140" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="726" y="470" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end"></text><text x="96" y="128" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">amount A (mg)</text>
+<text x="700" y="500" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">time n (hours)</text>
+<text x="110" y="454" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">0</text>
+<text x="180" y="454" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">1</text>
+<text x="250" y="454" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">2</text>
+<text x="320" y="454" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">3</text>
+<text x="390" y="454" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">4</text>
+<text x="460" y="454" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">5</text>
+<text x="530" y="454" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">6</text>
+<text x="600" y="454" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">7</text>
+<text x="670" y="454" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">8</text>
+<text x="100" y="375" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">50</text>
+<text x="100" y="315" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">100</text>
+<text x="100" y="255" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">150</text>
+<text x="100" y="195" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">200</text>
+<line x1="110" y1="370" x2="670" y2="370" stroke="#b5602e" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="678" y="375" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">50 mg</text>
+<path d="M110,190 L127.5,203.02201383923781 L145,215.33747416002018 L162.5,226.98471741941165 L180,238 L197.5,248.41761107139024 L215,258.2699793280161 L232.5,267.58777393552936 L250,276.4 L267.5,284.73408885711217 L285,292.61598346241294 L302.5,300.07021914842346 L320,307.12 L337.5,313.7872710856898 L355,320.09278676993034 L372.5,326.0561753187388 L390,331.69599999999997 L407.5,337.0298168685518 L425,342.0742294159443 L442.5,346.844940254991 L460,351.35679999999996 L477.5,355.6238534948414 L495,359.6593835327554 L512.5,363.4759522039928 L530,367.08544 L547.5,370.49908279587316 L565,373.7275068262043 L582.5,376.7807617631942 L600,379.66835199999997 L617.5,382.3992662366985 L635,384.9820054609635 L652.5,387.4246094105554 L670,389.7346816 " fill="none" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="110" cy="190" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="530" cy="367.12" r="8" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="600" cy="379.72" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="126" y="186" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">start: 200 mg</text>
+<line x1="530" y1="355.12" x2="554" y2="321.12" stroke="#4a5568" stroke-width="1.8" stroke-linecap="round"/>
+<text x="558" y="317.12" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">n = 6: 52.4 mg (above 50)</text>
+<text x="610" y="419.72" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="end">n = 7: 41.9 mg (below 50)</text>
+<text x="264" y="260" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">A = 200 × 0.8ⁿ</text>
+<rect x="60" y="520" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The amount first falls below 50 mg after 7 hours.</text><text x="80" y="586" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The real decrease is continuous, so 50 mg is crossed between 6 and 7 hours.</text><text x="80" y="616" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">It also assumes the same rate for every patient: a reasonable estimate, not a dosing decision.</text>
+</svg>

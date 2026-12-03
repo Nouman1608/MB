@@ -62,6 +62,11 @@ Show how data moves: sources, processes, stores, destinations.
 | **1** | Main processes; data stores; flows |
 | **2** | One level 1 process split into sub-processes |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-design--01-dfd-flow-rules.webp" width="900" height="640" alt="Two panels. Allowed flows each have a process at one end: entity to process, process to data store, data store to process, and process to entity. Not allowed, shown crossed out: entity to entity, entity to data store, and data store to data store. A note says every flow must be labelled, level 0 has no data stores, and levels must balance." loading="lazy">
+  <figcaption>In a data flow diagram, data must pass through a process: no flow from entity to entity, entity to store, or store to store.</figcaption>
+</figure>
+
 ## System flowcharts
 
 Show the hardware, files and documents that data passes through.

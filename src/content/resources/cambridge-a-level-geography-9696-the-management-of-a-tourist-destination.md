@@ -83,6 +83,11 @@ Maya Bay is a small bay enclosed by limestone cliffs on Ko Phi Phi Leh, an uninh
 - The bay **reopened in January 2022** under new rules: boats may no longer enter the bay, and visitors land at a pier on the other side of the island and walk in along a boardwalk; swimming in the bay is banned; visits are limited to timed slots with a cap on how many people can be on the beach at once.
 - The bay has since been closed each year in the low season, usually August to September, for recovery.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-the-management-of-a-tourist-destination--01-maya-bay-timeline.webp" width="900" height="585" alt="Timeline for Maya Bay, Thailand. Before 2000 the bay was visited mainly by divers and backpackers. In 2000 the film The Beach brought fame and mass day trips by speedboat. In June 2018 the bay was closed and coral replanted. In January 2022 it reopened with boats kept out, a pier and boardwalk on the far side, no swimming, and timed visits with a cap on numbers." loading="lazy">
+  <figcaption>Maya Bay, Thailand: from divers and backpackers to closure in June 2018 and reopening in January 2022 under new rules.</figcaption>
+</figure>
+
 ### Evaluating the impacts
 
 | Dimension | Before 2018 | After reopening | Judgement |

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 515" width="900" height="515" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="515" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Local, national and international government</text>
+
+<rect x="50" y="125" width="250" height="235" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/><text x="66" y="156" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Local level</text><text x="66" y="181" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Typical roles</text><text x="66" y="202" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Waste collection</text><text x="66" y="223" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Local roads</text><text x="66" y="244" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Parks</text><text x="66" y="265" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Planning permission</text><text x="66" y="286" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Licensing</text>
+<rect x="325" y="125" width="250" height="235" rx="14" fill="#e2efd6" stroke="#4f7a2f" stroke-width="3"/><text x="341" y="156" font-size="19" font-weight="700" fill="#4f7a2f" text-anchor="start">National level</text><text x="341" y="181" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Typical roles</text><text x="341" y="202" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Defence</text><text x="341" y="223" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Courts</text><text x="341" y="244" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• National economic</text><text x="341" y="265" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">   policy</text><text x="341" y="286" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Welfare benefits</text><text x="341" y="307" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Funding for health and</text><text x="341" y="328" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">   education</text>
+<rect x="600" y="125" width="250" height="235" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="616" y="156" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">International level</text><text x="616" y="181" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Typical roles</text><text x="616" y="202" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Trade agreements</text><text x="616" y="223" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Aid</text><text x="616" y="244" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Pollution and fishing</text><text x="616" y="265" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">   agreements</text><text x="616" y="286" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Disease control</text>
+<text x="450" y="392" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Choosing the level: three questions</text>
+<rect x="50" y="410" width="250" height="76" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text x="66" y="455" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="start">1</text>
+<text x="96" y="440" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">How far does the</text>
+<text x="96" y="462" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">problem spread?</text>
+<rect x="325" y="410" width="250" height="76" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text x="341" y="455" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="start">2</text>
+<text x="371" y="440" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Who has the powers and</text>
+<text x="371" y="462" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">funds?</text>
+<rect x="600" y="410" width="250" height="76" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text x="616" y="455" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="start">3</text>
+<text x="646" y="440" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Who knows most about</text>
+<text x="646" y="462" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">the problem?</text>
+</svg>

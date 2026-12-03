@@ -143,6 +143,11 @@ Use tables to check. These all start from Lisle Lamps.
 
 So: higher price, lower break-even; higher costs, higher break-even. A lower break-even point means the business needs to sell fewer units to cover its costs, so it is less risky.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-financial-terms-and-calculations--01-break-even-chart.webp" width="900" height="667" alt="A break-even chart with output on the horizontal axis and costs and revenue on the vertical axis. Fixed costs are a flat line. Total costs start at the level of fixed costs and rise with output. Revenue starts at zero and rises more steeply. Where revenue meets total costs is break-even output; to the left is a loss and to the right is a profit. The margin of safety is the distance along the output axis from break-even output to actual output." loading="lazy">
+  <figcaption>The features of a break-even chart: fixed costs, total costs, revenue, break-even output, loss, profit and the margin of safety.</figcaption>
+</figure>
+
 ## The value of break-even analysis
 
 **Uses**

@@ -62,6 +62,11 @@ Condensed recall for **3.1.7 Centre of mass** (P content, full Physics award) in
 
 Third line = check. Lines forming a small triangle → centre of mass is inside it; a smaller triangle means a more precise result.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-centre-of-mass-oxfordaqa--01-lamina-method.webp" width="900" height="620" alt="Left: an irregular lamina hangs freely from a pin through one hole, with a plumb line from the same pin passing through the centre of mass. Right: the lines drawn for three holes, A, B and C, cross at one point, the centre of mass." loading="lazy">
+  <figcaption>Hang the lamina from each hole in turn and draw the plumb line; the lines cross at the centre of mass.</figcaption>
+</figure>
+
 ## Improving the method
 
 - Smooth pin and small holes so the lamina hangs freely.

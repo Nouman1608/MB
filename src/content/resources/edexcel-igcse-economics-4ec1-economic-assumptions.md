@@ -48,6 +48,11 @@ These assumptions make predictions possible. If consumers maximise benefit, they
 
 An assumption is not a claim that everyone always behaves this way. It is a simplification that is usually close enough to be useful. Section 1.1.2 asks you to know when it is not.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-economic-assumptions--01-assumption-to-curve.webp" width="900" height="648" alt="Two rows. Consumers aim to maximise their benefit, so with a lower price each unit of money buys more benefit and they buy more, which is why the demand curve slopes downwards. Businesses aim to maximise profit, so with a higher price each unit earns more and they offer more for sale, which is why the supply curve slopes upwards." loading="lazy">
+  <figcaption>The two assumptions explain why demand slopes down and supply slopes up.</figcaption>
+</figure>
+
 ## Why consumers may not maximise their benefit (point b)
 
 ### 1. Consumers are not always good at calculating their benefits
@@ -64,6 +69,11 @@ Plan Y: 12 a month + 80 upfront charge  → 80 + 12 × 12 = 224
 A consumer who sees only the lower monthly price chooses Plan Y and pays 8 more over the year for the same service. They have not maximised their benefit, because they did not calculate the total cost correctly.
 
 Other examples: buying a "3 for 2" offer on food that goes off before it is eaten, or paying for a gym membership that is rarely used.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-economic-assumptions--02-phone-plans.webp" width="900" height="608" alt="Bar comparison of two 12 month phone plans. Plan X at 18 a month with no upfront charge costs 216. Plan Y at 12 a month plus an 80 upfront charge costs 144 plus 80, which is 224, so 8 more over the year." loading="lazy">
+  <figcaption>The lower monthly price is not the lower total cost.</figcaption>
+</figure>
 
 ### 2. Consumers have habits that are hard to give up
 
@@ -100,6 +110,11 @@ In many companies, the owners (shareholders) are not the people running the busi
 - **Sales maximising** without a loss is **500** units: profit is only 150, so 600 of profit is given up compared with the profit-maximising choice.
 
 Each aim means a lower price and higher output than profit maximisation, which benefits consumers but not the owners.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-economic-assumptions--03-profit-by-output.webp" width="900" height="828" alt="Bar chart of profit at outputs of 100 to 600 units: 150, 600, 750, 600, 150 and minus 600. Profit is highest at 300 units, total revenue is highest at 400 units where profit is 600, and sales without a loss are highest at 500 units where profit is 150." loading="lazy">
+  <figcaption>Profit, revenue and sales maximising give three different outputs.</figcaption>
+</figure>
 
 ### 2. Producers may prioritise caring for customers
 

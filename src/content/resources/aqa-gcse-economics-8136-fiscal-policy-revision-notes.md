@@ -36,6 +36,11 @@ These notes cover **section 3.2.3.1 Fiscal policy** of the AQA GCSE Economics (8
 - **Deficit** = one year's gap (spending > revenue). **Debt** = total owed from all past borrowing.
 - Any deficit, however small, adds to the debt.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-fiscal-policy--01-spending-chain.webp" width="900" height="674" alt="Chain diagram: government spends more on new rail lines, construction firms win contracts and hire workers, workers spend their wages in shops and restaurants, those firms sell more and may hire more staff, so total income and expenditure rise by more than the first round of spending." loading="lazy">
+  <figcaption>Expansionary fiscal policy: each round of spending becomes income for someone else, so total income and expenditure rise by more than the first round.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

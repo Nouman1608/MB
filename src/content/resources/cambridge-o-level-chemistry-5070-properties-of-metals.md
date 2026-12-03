@@ -89,6 +89,11 @@ Fe + 2HCl → FeCl₂ + H₂
 
 **Observations:** effervescence (fizzing); the metal gets smaller and may disappear; the mixture gets warm. Test the gas with a lighted splint: hydrogen burns with a squeaky "pop". The salt is named from the acid: hydrochloric gives chlorides, sulfuric gives sulfates. Copper, silver and gold do not react with dilute acids.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-properties-of-metals--01-metal-reactions-grid.webp" width="900" height="865" alt="A table of metals against reagents. Potassium and sodium: vigorous with cold water, steam too dangerous, violent with dilute HCl (not done), burn in oxygen. Calcium: steady fizzing with cold water, vigorous with dilute HCl, burns. Magnesium: very slow with cold water, fast with white glow in steam, fast fizzing with dilute HCl, bright white flame in oxygen. Zinc: no reaction with cold water, reacts with steam when heated, steady fizzing with HCl, forms oxide. Iron: no reaction with cold water (rusts slowly), reacts with steam when heated, slow fizzing with HCl, sparks as iron wool. Copper: no reaction with water, steam or HCl, black coating of CuO in oxygen. Silver and gold: no reaction. Below, general products: dilute acid gives salt and hydrogen, cold water a hydroxide and hydrogen, steam an oxide and hydrogen, oxygen an oxide." loading="lazy">
+  <figcaption>Which metals react with cold water, steam, dilute hydrochloric acid and oxygen, and the general products.</figcaption>
+</figure>
+
 ### 2. With cold water and with steam
 
 ```

@@ -74,6 +74,11 @@ These notes condense quantitative skill **QS6** from section 3.5 of the OxfordAQ
 - (A2) Sales of 30 at 15.00 (TR 450) rise to 32 at 14.50 (TR 464): MR = 14 / 2 = 7 per unit, well below the price of 14.50.
 - (A2) FC 100 and MCs of 30, 25 and 28 for the first three units: TC at 3 units = 100 + 30 + 25 + 28 = 183.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-economics-9640-qs6-quantitative-skills--01-ac-afc-avc.webp" width="900" height="672" alt="Stacked bars for a print shop with fixed costs of 600 a week. At 100 orders AVC 9.00 plus AFC 6.00 gives AC 15.00; at 150 orders 9.20 plus 4.00 gives 13.20; at 200 orders 10.00 plus 3.00 gives 13.00, the lowest; at 250 orders 11.20 plus 2.40 gives 13.60." loading="lazy">
+  <figcaption>Each bar splits average cost into AVC and AFC; AFC shrinks as output rises.</figcaption>
+</figure>
+
 ## Reading a cost and revenue table quickly
 
 1. Write the formula for each blank column at the top before you fill any cell.

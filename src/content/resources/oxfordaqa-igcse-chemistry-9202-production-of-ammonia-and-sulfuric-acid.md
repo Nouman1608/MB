@@ -60,6 +60,11 @@ Recycling is what makes a low conversion per pass acceptable: the same gases go 
 - **About 450 °C:** the forward reaction is exothermic, so lower temperatures give more ammonia, but too slowly; 450 °C is a compromise.
 - **About 200 atmospheres:** 4 molecules of gas become 2, so high pressure raises the yield and the rate; higher still would cost too much and be less safe.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-production-of-ammonia-and-sulfuric-acid--01-haber-loop.webp" width="900" height="646" alt="Flow diagram of the Haber process. Raw materials: nitrogen from the air and hydrogen from natural gas or other sources. They are purified, then compressed to about 200 atmospheres, then pass to the reactor with an iron catalyst at about 450 °C, where N₂(g) + 3H₂(g) ⇌ 2NH₃(g). The mixture is cooled so that ammonia liquefies, and the liquid ammonia is removed. Unreacted nitrogen and hydrogen are recycled back to the reactor." loading="lazy">
+  <figcaption>Purify, compress, react over iron, cool and remove liquid ammonia, recycle the rest.</figcaption>
+</figure>
+
 ## Fertilisers and food (3.8.3 b)
 
 The explanation examiners want is a chain of linked points:

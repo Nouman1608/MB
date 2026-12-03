@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 632" width="900" height="632" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="632" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Reading a recovery curve</text>
+
+<line x1="120" y1="380" x2="840" y2="380" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="120" y1="380" x2="120" y2="90" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="836" y="420" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end"></text><text x="106" y="78" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Pulse / beats per minute</text>
+<text x="836" y="432" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Minutes after exercise</text>
+<line x1="114" y1="380" x2="120" y2="380" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><text x="108" y="385" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">60</text>
+<line x1="114" y1="320" x2="120" y2="320" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><text x="108" y="325" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">80</text>
+<line x1="114" y1="260" x2="120" y2="260" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><text x="108" y="265" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">100</text>
+<line x1="114" y1="200" x2="120" y2="200" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><text x="108" y="205" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">120</text>
+<line x1="114" y1="140" x2="120" y2="140" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><text x="108" y="145" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">140</text>
+<line x1="150" y1="380" x2="150" y2="386" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><text x="150" y="406" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">0</text>
+<line x1="250" y1="380" x2="250" y2="386" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><text x="250" y="406" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">1</text>
+<line x1="350" y1="380" x2="350" y2="386" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><text x="350" y="406" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">2</text>
+<line x1="450" y1="380" x2="450" y2="386" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><text x="450" y="406" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">3</text>
+<line x1="550" y1="380" x2="550" y2="386" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><text x="550" y="406" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">4</text>
+<line x1="650" y1="380" x2="650" y2="386" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><text x="650" y="406" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">5</text>
+<line x1="750" y1="380" x2="750" y2="386" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/><text x="750" y="406" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">6</text>
+<line x1="120" y1="350" x2="820" y2="350" stroke="#b5602e" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="818" y="372" font-size="14" font-weight="700" fill="#b5602e" text-anchor="end">resting pulse 70</text>
+<path d="M150,152 L250,206 L350,257 L450,296 L550,326 L650,344 L750,350" fill="none" stroke="#2e6b62" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="150" cy="152" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="164" y="140" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">136</text>
+<circle cx="250" cy="206" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="264" y="194" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">118</text>
+<circle cx="350" cy="257" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="364" y="245" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">101</text>
+<circle cx="450" cy="296" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="464" y="284" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">88</text>
+<circle cx="550" cy="326" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="564" y="314" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">78</text>
+<circle cx="650" cy="344" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="664" y="332" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">72</text>
+<circle cx="750" cy="350" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="764" y="338" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">70</text>
+<text x="742" y="310" font-size="14" font-weight="700" fill="#2e6b62" text-anchor="end">recovery time 6 min</text>
+<rect x="40" y="470" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="506" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Resting pulse 70. Increase caused by exercise = 136 − 70 = 66 beats per minute (94 %).</text><text x="60" y="536" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Recovery time = 6 minutes: the first reading back at the resting value.</text><text x="60" y="566" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Pulse falls fastest just after exercise and more slowly as it nears the resting rate.</text>
+</svg>

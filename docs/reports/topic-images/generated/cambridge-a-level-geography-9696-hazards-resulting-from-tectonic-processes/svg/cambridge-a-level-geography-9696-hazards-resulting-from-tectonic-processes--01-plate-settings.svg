@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 577" width="900" height="577" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="577" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">What each plate setting produces</text>
+
+<rect x="30" y="105" width="840" height="40" rx="8" fill="#1e2a44" stroke="#1e2a44" stroke-width="2"/>
+<text x="44" y="132" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Plate setting</text>
+<text x="239" y="132" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Earthquakes</text>
+<text x="459" y="132" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Volcanoes</text>
+<text x="659" y="132" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Examples</text>
+<rect x="30" y="157" width="840" height="66" rx="8" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="44" y="196" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Subduction</text>
+<text x="239" y="196" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Deepest and largest</text>
+<text x="459" y="196" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Explosive</text>
+<text x="659" y="196" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Andes, Japan</text>
+<rect x="30" y="231" width="840" height="66" rx="8" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="44" y="270" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">Divergent</text>
+<text x="239" y="270" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Shallow, moderate</text>
+<text x="459" y="270" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Effusive basalt</text>
+<text x="659" y="270" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Iceland</text>
+<rect x="30" y="305" width="840" height="66" rx="8" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="44" y="344" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">Conservative</text>
+<text x="239" y="344" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Shallow, can be large</text>
+<text x="459" y="344" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">None</text>
+<text x="659" y="333" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">San Andreas, North</text><text x="659" y="355" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Anatolian</text>
+<rect x="30" y="379" width="840" height="66" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="44" y="418" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Collision</text>
+<text x="239" y="407" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Shallow, in a wide</text><text x="239" y="429" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">belt</text>
+<text x="459" y="418" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Few</text>
+<text x="659" y="418" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Himalaya</text>
+<rect x="30" y="453" width="840" height="66" rx="8" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="44" y="492" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Hotspot</text>
+<text x="239" y="492" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Mostly small</text>
+<text x="459" y="481" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Effusive shield</text><text x="459" y="503" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">volcanoes</text>
+<text x="659" y="492" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Hawaii</text>
+<text x="450" y="551" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Subduction zones give the deepest and largest earthquakes and the explosive volcanoes.</text>
+</svg>

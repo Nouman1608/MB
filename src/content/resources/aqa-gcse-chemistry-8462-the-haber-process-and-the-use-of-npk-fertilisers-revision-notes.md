@@ -51,6 +51,11 @@ yourself use the
 
 Volume ratio: N₂ : H₂ : NH₃ = **1 : 3 : 2**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-the-haber-process-and-the-use-of-npk-fertilisers--01-haber-process-flow.webp" width="900" height="650" alt="Flow diagram of the Haber process. Nitrogen from the air and hydrogen from natural gas, in a 1 to 3 ratio by volume, enter a reactor with an iron catalyst at about 450 degrees Celsius and about 200 atmospheres. The gas mixture passes to a condenser where cooling makes ammonia liquefy; liquid ammonia is run off at the bottom. Unreacted nitrogen and hydrogen are recycled back to the reactor. The equation is N2 + 3H2 ⇌ 2NH3, reversible and exothermic in the forward direction." loading="lazy">
+  <figcaption>Haber process: N₂ and H₂ react over an iron catalyst; ammonia is condensed out and unreacted gases are recycled.</figcaption>
+</figure>
+
 ## Higher tier only: conditions and the trade-off
 
 | Condition | Effect on yield | Effect on rate | Why a compromise |

@@ -59,6 +59,11 @@ An **effector** is a muscle (which contracts) or a gland (which secretes). A **r
 
 Example: hot object; heat receptors in skin; sensory neurone to the spinal cord; relay neurone; motor neurone; arm muscle contracts; hand moves away.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-mammalian-nervous-system--01-reflex-arc.webp" width="900" height="297" alt="Seven boxes in two rows joined by arrows in order. Stimulus, then receptor which detects the stimulus, then sensory neurone which carries the impulse to the CNS, then relay neurone which passes the impulse across the CNS. Second row: motor neurone which carries the impulse away from the CNS, then effector which is a muscle or a gland, then response, for example a muscle contracts." loading="lazy">
+  <figcaption>The impulse follows the same sequence in every reflex arc.</figcaption>
+</figure>
+
 ## Synapse
 
 | Part | Role |

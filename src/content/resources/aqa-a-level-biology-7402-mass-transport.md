@@ -58,6 +58,11 @@ Oxygen unloaded in exercise   = 97 − 40 = 57% of capacity
 57 ÷ 22 = 2.6 times as much oxygen released per volume of blood
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-mass-transport--01-dissociation-curve.webp" width="900" height="618" alt="A graph of percentage saturation of haemoglobin with oxygen against partial pressure of oxygen. A solid S-shaped curve is shown, with a dashed curve to its right for more carbon dioxide and lower pH, labelled as the curve shifting right. At high partial pressure, in the lungs, haemoglobin loads oxygen; at low partial pressure, in respiring tissues, it unloads oxygen. Notes explain cooperative binding giving the S-shape and that a shift right means lower affinity and more unloading." loading="lazy">
+  <figcaption>The S-shaped dissociation curve shifts right when CO2 rises and pH falls, so more oxygen is unloaded.</figcaption>
+</figure>
+
 ## The circulation and the heart
 
 Mammals have a **double circulation**: blood passes through the heart twice per circuit, once to the lungs and once to the body.

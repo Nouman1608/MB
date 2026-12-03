@@ -54,6 +54,11 @@ These notes condense section 5.3, Irrecoverable debts, from Topic 5 of the Pears
 
 Reminder: trade receivables 30,400; write-off 400; provision 3%; opening provision 1,050. Receivables 30,000; provision 900; decrease 150; net receivables 29,100.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-irrecoverable-debts-4ac1-eop--01-order-of-work.webp" width="900" height="540" alt="Order of work for irrecoverable debts and the provision. Trade receivables per the trial balance 30,400; write off the irrecoverable debt of 400 to give 30,000; required provision 3 percent of 30,000 is 900; opening provision 1,050; decrease in provision 150. In the income statement, irrecoverable debts of 400 are an expense and the 150 decrease in the provision is income. In the statement of financial position, trade receivables 30,000 less provision 900 gives net trade receivables of 29,100." loading="lazy">
+  <figcaption>Write off first, then apply the rate; only the change in the provision reaches the income statement.</figcaption>
+</figure>
+
 ## Why the provision is necessary (5.3 a)
 
 - Prudence: receivables are not shown at more than the business expects to collect, and profit is not overstated.

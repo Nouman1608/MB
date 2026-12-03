@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 512" width="900" height="512" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="512" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Worked example: mean imputation</text>
+
+<text x="450" y="100" font-size="18" font-weight="700" fill="#4a5568" text-anchor="middle">Ages recorded for five students: 16, 17, missing, 19, 18</text>
+<text x="230" y="128" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Recorded</text>
+<line x1="40" y1="270" x2="420" y2="270" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="56" y="198" width="54" height="72" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="83" y="190" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">16</text>
+<rect x="128" y="186" width="54" height="84" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="155" y="178" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">17</text>
+<rect x="200" y="180" width="54" height="90" rx="4" fill="none" stroke="#b5602e" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="227" y="237" font-size="34" font-weight="700" fill="#b5602e" text-anchor="middle">?</text>
+<rect x="272" y="162" width="54" height="108" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="299" y="154" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">19</text>
+<rect x="344" y="174" width="54" height="96" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="371" y="166" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">18</text>
+<text x="670" y="128" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Completed with the mean</text>
+<line x1="480" y1="270" x2="860" y2="270" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="496" y="198" width="54" height="72" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="523" y="190" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">16</text>
+<rect x="568" y="186" width="54" height="84" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="595" y="178" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">17</text>
+<rect x="640" y="180" width="54" height="90" rx="4" fill="#d4b02e" stroke="#8a6d0d" stroke-width="3"/>
+<text x="667" y="172" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">17.5</text>
+<rect x="712" y="162" width="54" height="108" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="739" y="154" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">19</text>
+<rect x="784" y="174" width="54" height="96" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="811" y="166" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">18</text>
+<line x1="430" y1="200" x2="470" y2="200" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="450" y="296" font-size="13" font-weight="400" fill="#4a5568" text-anchor="middle" font-style="italic">Bars start from 10 years so the differences are visible</text>
+<rect x="60" y="320" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="356" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Known values: 16 + 17 + 19 + 18 = 70.</text><text x="80" y="386" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Mean of known values = 70 ÷ 4 = 17.5.</text><text x="80" y="416" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Use the median when there are extreme values: one very large value pulls the mean up.</text><text x="80" y="446" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Imputing the mean fills the gap but reduces natural variation.</text>
+</svg>

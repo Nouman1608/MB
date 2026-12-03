@@ -71,6 +71,11 @@ Output 48,000 plates a month; capacity 60,000; 60 employees working 160 hours ea
 
 Why unit cost falls: the same fixed costs are spread over more units.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-analysing-operational-performance--01-unit-cost-falls.webp" width="900" height="688" alt="Stacked bar chart of cost per plate at three output levels. At 48,000 plates (80 percent utilisation) unit cost is £4.875, made of £3 variable cost and £1.875 of fixed costs. At 54,000 plates (90 percent) it is £4.67. At 60,000 plates (100 percent) it is £4.50. Fixed costs of £90,000 are spread over more units." loading="lazy">
+  <figcaption>Marsden Ceramics: unit cost falls as the same fixed costs are spread over more plates.</figcaption>
+</figure>
+
 ## Second worked example: reading two years of data
 
 | | Year 1 | Year 2 |

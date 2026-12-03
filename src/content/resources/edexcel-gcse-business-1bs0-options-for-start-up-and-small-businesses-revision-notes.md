@@ -65,6 +65,11 @@ These notes condense content item 1.4.1, The options for start-up and small busi
 | Main disadvantage | Unlimited liability; limited capital | Unlimited liability; disagreements; shared profit | Paperwork; profit and control shared; shares not sold to the public |
 | Best suited to | Low-risk, small-scale start-ups | Owners who need a partner's skills or money | Start-ups with large borrowing or several investors |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-options-for-start-up-and-small-businesses--01-ownership-compared.webp" width="900" height="400" alt="Table comparing sole trader, partnership and private limited company. Sole trader: full control and all the profit; unlimited liability and limited capital; suits low-risk small-scale start-ups. Partnership: more capital and skills; unlimited liability and disagreements; suits owners who need a partner's skills or money. Private limited company: limited liability; paperwork and shared profit and control; suits start-ups with large borrowing or several investors." loading="lazy">
+  <figcaption>Main advantage, main disadvantage and best use of each start-up form of ownership.</figcaption>
+</figure>
+
 ## Franchising in one table
 
 | Side | Advantages | Disadvantages |

@@ -92,6 +92,11 @@ The last two rows matter. Enterprise is defined by **risk-taking** as well as or
 
 Factors also differ in **quality**, not just quantity. Fertile land produces more crops than poor land; trained, healthy workers produce more than untrained ones; newer machines are often more productive. An answer that says "the firm needs more labour" scores less than one that says "the firm needs workers with the skills to operate the new machines".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-economics-j205-main-economic-groups-and-factors-of-production--01-four-factors.webp" width="900" height="506" alt="Table of the four factors of production: land (rent), labour (wages), capital (interest) and enterprise (profit), with a definition of each and a note that money is not a factor." loading="lazy">
+  <figcaption>Each factor of production earns its own reward.</figcaption>
+</figure>
+
 ## How factors might be combined
 
 Every good or service needs some of each factor. The choice is the **mix**. A firm uses more of a factor when it is cheap or productive relative to the others, and less when it becomes expensive. The entrepreneur makes this choice and carries the risk if it goes wrong.

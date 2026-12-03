@@ -1,0 +1,38 @@
+[
+ {
+  "file": "oxfordaqa-igcse-biology-9201-respiration--01-aerobic-vs-anaerobic.webp",
+  "width": 900,
+  "height": 662,
+  "after": "## Anaerobic respiration in plants and microorganisms",
+  "alt": "Table comparing aerobic respiration, anaerobic respiration in muscle, and anaerobic respiration in plants and some microorganisms: equation, oxygen needed, breakdown of glucose and energy transferred.",
+  "caption": "Aerobic and anaerobic respiration compared.",
+  "bytes": 104508
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-respiration--02-seeds-warm-up.webp",
+  "width": 900,
+  "height": 632,
+  "after": "## Respiration transfers energy",
+  "alt": "Line graph of temperature over 3 days: flask A with germinating seeds rises from 20.0 to 24.5 degrees Celsius while flask B with boiled seeds stays near 20.",
+  "caption": "Germinating seeds warm a flask; boiled seeds do not (the lesson’s invented data).",
+  "bytes": 79100
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-respiration--03-body-during-exercise.webp",
+  "width": 900,
+  "height": 610,
+  "after": "## The body during exercise",
+  "alt": "Exercise increases demand for energy; heart rate, breathing and conversion of muscle glycogen to glucose all increase, raising the supply of glucose and oxygen and the removal of carbon dioxide.",
+  "caption": "How the body responds to exercise.",
+  "bytes": 106180
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-respiration--04-recovery-curve.webp",
+  "width": 900,
+  "height": 632,
+  "after": "## Required practical: effects of exercise",
+  "alt": "Line graph of pulse falling from 136 to 70 beats per minute over 6 minutes after exercise, reaching the resting pulse of 70.",
+  "caption": "A recovery curve: pulse returns to its resting value after 6 minutes (the lesson’s invented data).",
+  "bytes": 77240
+ }
+]

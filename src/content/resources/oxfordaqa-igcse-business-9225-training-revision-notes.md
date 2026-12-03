@@ -92,6 +92,11 @@ Many businesses use a mix: induction, then on-the-job, with off-the-job courses 
 - Extra output = percentage gain x output per day x days x staff. 10% x $120 x 230 x 8 = $22,080.
 - Payback (months) = cost / yearly benefit x 12. $7,680 / $22,080 x 12 = 4.2 months.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-training--01-training-costs-and-payback.webp" width="900" height="658" alt="Training eight staff. Off-the-job training costs fees of $4,800 plus lost output of $2,880, a total of $7,680. On-the-job training costs 8 times $850, a total of $6,800. If training raises output by 10%, the extra output is 10% times $120 times 230 days times 8 staff, which is $22,080 a year, so the off-the-job course pays back in $7,680 divided by $22,080 times 12, about 4.2 months." loading="lazy">
+  <figcaption>Count fees and lost output for both methods, then compare the cost with the extra output gained.</figcaption>
+</figure>
+
 ## Evaluating training
 
 1. List the benefits, with numbers if you have them.

@@ -59,6 +59,11 @@ A sustainable system invests most in mitigation and preparedness, because they r
 
 **Four tests for any solution:** Is it **effective** (does it reduce deaths and losses)? Is it **affordable** over time? Is it **fair** to different groups? Is it **resilient** to larger events and to change?
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-sustainable-management-in-hazardous-environments--01-hazard-frameworks.webp" width="900" height="480" alt="The disaster management cycle as four stages in a loop: mitigation, preparedness, response and recovery. Beside it, three approaches: modify the event, modify vulnerability and modify the loss. Four tests for any solution: effective, affordable, fair and resilient." loading="lazy">
+  <figcaption>The disaster management cycle, the three approaches and the four tests for judging a solution.</figcaption>
+</figure>
+
 ## Case study 1: Montserrat, a volcanic island
 
 Montserrat is a small British Overseas Territory in the Caribbean. The **Soufrière Hills volcano**, dormant for centuries, began erupting in July 1995.

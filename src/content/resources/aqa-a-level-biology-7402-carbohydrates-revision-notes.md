@@ -39,6 +39,11 @@ Condensed notes for **3.1.2 Carbohydrates**, AQA AS and A-level Biology (7401/74
 
 Monosaccharides are C₆H₁₂O₆; disaccharides are C₁₂H₂₂O₁₁ (two monosaccharides minus one water).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-carbohydrates--01-sugars-to-recall.webp" width="900" height="624" alt="Glucose, galactose and fructose are shown as monosaccharides, all reducing sugars. Three disaccharide panels follow: maltose is glucose plus glucose and is reducing; lactose is glucose plus galactose and is reducing; sucrose is glucose plus fructose and is non-reducing, giving no Benedict's result until hydrolysed." loading="lazy">
+  <figcaption>All monosaccharides, maltose and lactose are reducing sugars; sucrose is non-reducing.</figcaption>
+</figure>
+
 ## Glucose isomers
 
 - Ring of five carbons and one oxygen; carbon 6 is the CH₂OH group outside the ring, on carbon 5.

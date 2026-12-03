@@ -1,0 +1,38 @@
+[
+ {
+  "file": "edexcel-igcse-economics-4ec1-productivity-and-division-of-labour--01-per-worker-or-hour.webp",
+  "width": 900,
+  "height": 678,
+  "after": "### Per worker or per hour?",
+  "alt": "Two pairs of bars for a garment workshop. Output per worker falls from 300 shirts to 280. Output per hour rises from 7.5 shirts to 7.6, because the new part-time workers work fewer hours.",
+  "caption": "Output per worker fell, but output per hour rose.",
+  "bytes": 78556
+ },
+ {
+  "file": "edexcel-igcse-economics-4ec1-productivity-and-division-of-labour--02-land-methods.webp",
+  "width": 900,
+  "height": 638,
+  "after": "### Land",
+  "alt": "Four ways to raise land productivity: fertiliser adds nutrients so each hectare yields more; drainage removes excess water from waterlogged land; irrigation supplies water in dry periods; reclamation turns unusable land into productive land. A 60 hectare farm yielding 2.5 tonnes per hectare rises to 3.0 tonnes with fertiliser, from 150 to 180 tonnes.",
+  "caption": "Fertiliser, drainage, irrigation and reclamation each raise output per hectare.",
+  "bytes": 117238
+ },
+ {
+  "file": "edexcel-igcse-economics-4ec1-productivity-and-division-of-labour--03-labour-cost-per-unit.webp",
+  "width": 900,
+  "height": 518,
+  "after": "### Why productivity matters to a business",
+  "alt": "A worker paid 18 an hour makes 24 units an hour, a labour cost per unit of 0.75. After training she makes 30 units an hour, a labour cost per unit of 0.60, a fall of 20 percent.",
+  "caption": "Higher productivity at the same wage cuts the labour cost per unit.",
+  "bytes": 83682
+ },
+ {
+  "file": "edexcel-igcse-economics-4ec1-productivity-and-division-of-labour--04-sandwich-kitchen.webp",
+  "width": 900,
+  "height": 550,
+  "after": "### Worked example: a sandwich kitchen",
+  "alt": "Two bars for a sandwich kitchen with four workers and 32 hours a day. When each worker makes whole sandwiches the output is 480 a day, 120 per worker. When the tasks are divided the output is 768 a day, 192 per worker, an increase of 60 percent.",
+  "caption": "Splitting the work into tasks raised output by 60%.",
+  "bytes": 77892
+ }
+]

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 562" width="900" height="562" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="562" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Shares of output by sector: Year 1 and Year 25</text>
+
+<text x="60" y="180" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Year 1</text>
+<text x="60" y="204" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">output 200 billion</text>
+<rect x="200" y="150" width="180" height="80" rx="4" fill="#cfe0b0" stroke="#6f9a52" stroke-width="3"/>
+<text x="290" y="198" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">30%</text>
+<rect x="380" y="150" width="210" height="80" rx="4" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="485" y="198" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">35%</text>
+<rect x="590" y="150" width="210" height="80" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="695" y="198" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">35%</text>
+<text x="60" y="300" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Year 25</text>
+<text x="60" y="324" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">output 500 billion</text>
+<rect x="200" y="270" width="60" height="80" rx="4" fill="#cfe0b0" stroke="#6f9a52" stroke-width="3"/>
+<text x="230" y="318" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">10%</text>
+<rect x="260" y="270" width="180" height="80" rx="4" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="350" y="318" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">30%</text>
+<rect x="440" y="270" width="360" height="80" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="620" y="318" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">60%</text>
+<rect x="200" y="110" width="22" height="18" rx="3" fill="#cfe0b0" stroke="#6f9a52" stroke-width="2.5"/>
+<text x="230" y="126" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Primary</text>
+<rect x="390" y="110" width="22" height="18" rx="3" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="420" y="126" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Secondary</text>
+<rect x="580" y="110" width="22" height="18" rx="3" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="610" y="126" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Tertiary</text>
+<rect x="50" y="400" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="436" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Country R: secondary output rose from 70 to 150 (+114%), yet its share fell 35% to 30%.</text><text x="70" y="466" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Primary output fell from 60 to 50 (−16.7%) and its share fell from 30% to 10%.</text><text x="70" y="496" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The tertiary sector grew faster still: always check whether a question asks about size or share.</text>
+</svg>

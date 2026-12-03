@@ -98,6 +98,11 @@ Operation: browser sends a **request**, server sends a **response** with the HTM
 5. Web server sends the **HTML** back.
 6. Browser **renders** the HTML and shows the page.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-internet-and-world-wide-web--01-page-retrieval.webp" width="900" height="610" alt="A sequence diagram with a web browser, a DNS and a web server. 1: the user enters the URL https://www.example.org/science/atoms.html. 2: the browser sends the domain name www.example.org to the DNS. 3: the DNS returns the IP address 203.0.113.25, asking another DNS if it does not know it. 4: the browser sends a request for /science/atoms.html to 203.0.113.25. 5: the web server sends the HTML back. 6: the browser renders the HTML and shows the page." loading="lazy">
+  <figcaption>Retrieving a page: the DNS turns the domain name into an IP address, the web server returns HTML, and the browser renders it.</figcaption>
+</figure>
+
 ## Cookies
 
 | | Session cookie | Persistent cookie |

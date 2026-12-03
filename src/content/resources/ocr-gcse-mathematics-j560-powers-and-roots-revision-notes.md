@@ -66,6 +66,11 @@ squares to 15² = 225; cubes 1, 8, 27, 64, 125, 1 000
 
 The three laws only work when the **bases are the same**. Change the base first if you can: 27² ÷ 9 = (3³)² ÷ 3² = 3⁶ ÷ 3² = 3⁴.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-powers-and-roots--01-index-laws.webp" width="900" height="615" alt="Eight index rules: a to the m times a to the n equals a to the m plus n; a to the m divided by a to the n equals a to the m minus n; a to the m to the n equals a to the mn; a to the 0 equals 1; a to the minus n equals 1 over a to the n; a over b to the minus n equals b over a to the n; a to the one over n is the nth root of a, and a to the m over n is the nth root of a to the power m, both Higher tier. The laws only work when the bases are the same." loading="lazy">
+  <figcaption>Index laws: the first three need the same base. Fractional indices (shaded) are Higher tier only.</figcaption>
+</figure>
+
 ## Roots
 
 - x² = 121 has two solutions: x = ±11. The symbol √121 means +11 only.

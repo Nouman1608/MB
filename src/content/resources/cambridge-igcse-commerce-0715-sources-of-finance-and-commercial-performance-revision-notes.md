@@ -45,6 +45,11 @@ Condensed notes for section 5.4 of Cambridge IGCSE Commerce (0715). For fuller e
 | Owner's savings | Own money in the business | Limited; owner's risk |
 | Retained profit | Profit kept back | Needs profit first |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-commerce-0715-sources-of-finance-and-commercial-performance--01-sources-of-finance.webp" width="900" height="551" alt="Two cards. Short-term sources, under about a year: trade credit, debt factoring, hire purchase, leasing, sale and leaseback, overdraft, selling assets, owner’s savings and retained profit. Long-term sources, over about a year: ordinary shares, preference shares, loans, debentures, venture capital and crowdfunding." loading="lazy">
+  <figcaption>Sources of finance are chosen first by how long the money is needed.</figcaption>
+</figure>
+
 ## Long-term sources (over about a year)
 
 | Source | Key point | Main drawback |

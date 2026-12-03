@@ -89,6 +89,11 @@ Herzberg (1950s) found that some factors cause **dissatisfaction** if they are b
 
 *Application:* a business must first get the hygiene factors right (fair pay, safe conditions), then add motivators through job enrichment, responsibility and recognition. A pay rise may stop complaints but will not by itself motivate for long. *Strengths:* explains why raising pay often fails to motivate; supports job enrichment. *Weaknesses:* based on a survey of professional workers, so may not fit all jobs; pay is a motivator for some people; relies on self-reported answers.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-motivation-and-engagement--01-maslow-herzberg.webp" width="900" height="618" alt="Two separate theories. Maslow’s five levels of need from base to top: physiological, safety, social, esteem, self-actualisation. Herzberg’s hygiene factors (pay, conditions, policy, supervision, security) prevent dissatisfaction; motivators (achievement, recognition, the work itself, responsibility, advancement) create motivation." loading="lazy">
+  <figcaption>Maslow’s five levels of need and Herzberg’s hygiene factors and motivators.</figcaption>
+</figure>
+
 ## Methods of improving motivation and engagement
 
 ### Financial methods

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="560" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Series and parallel circuits: the rules</text>
+
+<rect x="30" y="100" width="410" height="420" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="460" y="100" width="410" height="420" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="235" y="140" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">Series</text>
+<text x="665" y="140" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">Parallel</text>
+<polyline points="70,190 400,190 400,330 70,330 70,190" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="152" y="178" width="56" height="24" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<rect x="272" y="178" width="56" height="24" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<rect x="46" y="246" width="48" height="28" fill="#ffffff"/><line x1="50" y1="252" x2="90" y2="252" stroke="#1e2a44" stroke-width="3"/><line x1="59" y1="268" x2="81" y2="268" stroke="#1e2a44" stroke-width="7"/><line x1="70" y1="230" x2="70" y2="252" stroke="#1e2a44" stroke-width="3"/><line x1="70" y1="268" x2="70" y2="290" stroke="#1e2a44" stroke-width="3"/>
+<text x="180" y="166" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">R₁</text>
+<text x="300" y="166" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">R₂</text>
+<line x1="326" y1="168" x2="376" y2="168" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="351" y="156" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle" font-style="italic">I</text>
+<polyline points="500,190 830,190 830,330 500,330 500,190" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="640,190 640,330" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="628" y="232" width="24" height="56" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<rect x="728" y="232" width="24" height="56" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<polyline points="740,190 740,330" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="628" y="232" width="24" height="56" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<rect x="728" y="232" width="24" height="56" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<rect x="476" y="246" width="48" height="28" fill="#ffffff"/><line x1="480" y1="252" x2="520" y2="252" stroke="#1e2a44" stroke-width="3"/><line x1="489" y1="268" x2="511" y2="268" stroke="#1e2a44" stroke-width="7"/><line x1="500" y1="230" x2="500" y2="252" stroke="#1e2a44" stroke-width="3"/><line x1="500" y1="268" x2="500" y2="290" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="640" cy="190" r="5" fill="#1e2a44" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="740" cy="190" r="5" fill="#1e2a44" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="640" cy="330" r="5" fill="#1e2a44" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="740" cy="330" r="5" fill="#1e2a44" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="612" y="264" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="end">R₁</text>
+<text x="768" y="264" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">R₂</text>
+<line x1="540" y1="168" x2="590" y2="168" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="565" y="156" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle" font-style="italic">I</text>
+<line x1="662" y1="210" x2="662" y2="238" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<line x1="762" y1="210" x2="762" y2="238" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<text x="678" y="226" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start" font-style="italic">I₁</text>
+<text x="778" y="226" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start" font-style="italic">I₂</text>
+<text x="50" y="410" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Current</text>
+<text x="184" y="410" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">same everywhere</text>
+<text x="50" y="438" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">P.d.</text>
+<text x="184" y="438" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">shares add to the supply p.d.</text>
+<text x="50" y="466" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Resistance</text>
+<text x="184" y="466" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">R = R₁ + R₂ + …</text>
+<text x="50" y="494" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Add a resistor</text>
+<text x="184" y="494" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">total R rises, current falls</text>
+<text x="480" y="410" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Current</text>
+<text x="614" y="410" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">branch currents add to the total</text>
+<text x="480" y="438" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">P.d.</text>
+<text x="614" y="438" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">same across every branch</text>
+<text x="480" y="466" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Resistance</text>
+<text x="614" y="466" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">1/R = 1/R₁ + 1/R₂</text>
+<text x="480" y="494" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Add a branch</text>
+<text x="614" y="494" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">total R falls, supply current rises</text>
+</svg>

@@ -74,6 +74,11 @@ Condensed recall for **7.4 Sustainable management of tropical environments**, th
 - Interests conflict: governments, companies, farmers, indigenous peoples, conservationists.
 - Wildlife damages crops and livestock.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-sustainable-management-of-tropical-environments--01-management-difficulties.webp" width="900" height="596" alt="Two columns. Physical problems: rainforest nutrients are in the biomass so cleared soils lose fertility within a few years; bare soils under heavy rain suffer leaching, erosion and laterite crusts; secondary forest takes decades to regain structure; savanna rainfall varies so safe stocking levels change from year to year; savanna balance depends on fire and grazing. Human problems: poverty, insecure land rights, global demand, remote areas hard to police, conflicting interests, and wildlife damaging crops and livestock." loading="lazy">
+  <figcaption>Physical and human reasons why tropical ecosystems are hard to manage sustainably; physical points are marked rainforest or savanna.</figcaption>
+</figure>
+
 ## Case study summaries
 
 **Costa Rica (rainforest)**

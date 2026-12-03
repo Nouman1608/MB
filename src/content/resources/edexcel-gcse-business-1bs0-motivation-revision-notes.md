@@ -68,6 +68,11 @@ These notes condense content item 2.5.4, Motivation, from Theme 2 Topic 2.5 Maki
 
 **Rotation vs enrichment:** rotation = different tasks, same level; enrichment = more demanding job.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-motivation--01-motivation-methods.webp" width="900" height="671" alt="Table of eight motivation methods, whether financial or non-financial, who each suits and its drawback. Financial: remuneration, bonus, commission, promotion and fringe benefits. Non-financial: job rotation, job enrichment and autonomy. Rotation means different tasks at the same level; enrichment means a more demanding job." loading="lazy">
+  <figcaption>Five financial and three non-financial motivation methods, with when each suits and its drawback.</figcaption>
+</figure>
+
 ## Calculations (standard methods)
 
 - Pay with commission = basic pay + (commission rate × sales).

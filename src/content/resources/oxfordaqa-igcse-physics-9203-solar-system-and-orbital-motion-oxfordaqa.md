@@ -84,6 +84,11 @@ The reasoning chain the specification expects:
 
 Steps 3 and 4 trip many candidates: "constant speed" and "accelerating" are both true at once.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-solar-system-and-orbital-motion-oxfordaqa--01-orbit-forces.webp" width="900" height="620" alt="A satellite in a circular orbit around the Earth. The velocity arrow points along the tangent and the gravity arrow points towards the centre, at right angles to the motion. The inner orbit is drawn with a longer velocity arrow, for higher speed, and a longer gravity arrow, for stronger gravity, than the outer orbit." loading="lazy">
+  <figcaption>Gravity acts towards the centre and changes the direction of the velocity, so the satellite accelerates towards the centre.</figcaption>
+</figure>
+
 ## Separation, force and speed (3.8.2 f)
 
 The gravitational force between two masses decreases as their separation increases. A body further out feels a weaker inward force, so it can only stay on its circle if it moves more slowly. The planets show the pattern clearly.

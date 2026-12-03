@@ -32,6 +32,11 @@ These notes condense **3.2.3.1 Sources of finance** from the OxfordAQA Internati
 - **External (7):** trade credit, share capital, overdraft, loans, business angels, private equity, crowd funding.
 - **Appropriateness** in different situations, for example a start-up.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-sources-of-finance-9725--01-sources-map.webp" width="900" height="570" alt="Two panels. Internal sources, four of them: retained profits, sale of assets, sale and leaseback, and working capital. External sources, seven of them: trade credit, share capital, overdraft, loans, business angels, private equity and crowd funding. A banner says to match the term of the finance to the life of the need." loading="lazy">
+  <figcaption>The four internal and seven external sources of finance named in the specification.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

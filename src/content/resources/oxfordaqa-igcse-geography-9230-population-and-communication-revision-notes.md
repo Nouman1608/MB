@@ -57,6 +57,11 @@ These notes cover section 3.2.3.2, Population and communication, of the OxfordAQ
 - Growth is slowing; peak projected around 10 billion later this century.
 - Fastest growth in LICs, especially sub-Saharan Africa and parts of South Asia.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-population-and-communication--01-world-population.webp" width="900" height="657" alt="Graph of world population milestones: 1 billion about 1800, 2 billion in the late 1920s, 3 billion about 1960, 7 billion in 2011 and 8 billion in 2022, with a dashed line for the projected peak of around 10 billion later this century." loading="lazy">
+  <figcaption>World population milestones from the lesson, with the projected peak.</figcaption>
+</figure>
+
 ## Causes of rapid growth
 
 | Cause | How it increases growth |

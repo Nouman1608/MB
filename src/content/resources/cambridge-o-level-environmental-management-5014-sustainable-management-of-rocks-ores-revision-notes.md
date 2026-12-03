@@ -63,6 +63,11 @@ Check your definition has **present needs** and **future generations** in it.
 | Enforcement | Inspections, monitoring and penalties | Makes laws effective | Needs money, staff and political will; weak where corruption exists |
 | Use of alternative materials | Replace a scarce material with another | Reduces demand for the scarce one | Alternative may cost more, perform worse or be finite too |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-sustainable-management-of-rocks-ores--01-seven-strategies.webp" width="900" height="560" alt="The seven sustainable management strategies: reduce and reuse; recycling, which needs accessibility, ease and education; increased efficiency of extraction; avoiding resource depletion; legislation, which needs enforcement; enforcement; use of alternative materials." loading="lazy">
+  <figcaption>Seven strategies for sustainable management of resources, and which ones depend on each other.</figcaption>
+</figure>
+
 ## Recycling: the three conditions
 
 | Condition | Example measure | Why it raises recycling |

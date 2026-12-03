@@ -54,6 +54,11 @@ A **pure public good** is both non-rivalrous and non-excludable. A **private goo
 - **A city road at 3 a.m.** Practically non-rival and non-excludable. **The same road at rush hour** becomes rivalrous, because each extra car slows everyone else. Many goods are public goods only under some conditions; say so in your answer.
 - **A park with a gate and an entry fee.** Excludable, so the market could provide it. The fee changes the classification.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-2-9--01-public-goods-grid.webp" width="900" height="683" alt="Two by two grid. Rivalrous and excludable: private goods such as a bicycle or a meal. Rivalrous and non-excludable: common pool resources such as an open fishery or groundwater. Non-rivalrous and excludable: goods with a charge but no crowding, such as a streaming subscription. Non-rivalrous and non-excludable: public goods such as national defence, a flood barrier or a lighthouse beam." loading="lazy">
+  <figcaption>Using both tests, rivalry and excludability, to classify goods.</figcaption>
+</figure>
+
 ## The free rider problem in numbers
 
 A **free rider** is someone who benefits from a good without paying for it. Because a public good is non-excludable, every user has an incentive to wait for someone else to pay. Firms therefore cannot collect enough revenue to cover costs, and the good is under-provided or not provided at all. This is sometimes called a **missing market**.
@@ -74,6 +79,11 @@ A **free rider** is someone who benefits from a good without paying for it. Beca
 5. If Brennan and Corrie each pay only 100 and hope Ashby pays the rest, the firm collects too little, and the siren is not built. A worthwhile good goes unprovided: **market failure**.
 
 The same logic explains why markets fail to supply national defence, flood barriers or public health campaigns at the level society would choose.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-2-9--02-flood-siren-valuations.webp" width="900" height="708" alt="Bar chart. Three farms value a flood siren at 450, 350 and 300 kels a year, each below the cost of 900 kels. A stacked bar shows the sum of 1,100 kels, which exceeds the cost, so the siren is worth providing, but no single farm will buy it." loading="lazy">
+  <figcaption>The siren is worth 1,100 kels to society and costs 900, yet no single farm will pay for it.</figcaption>
+</figure>
 
 ## Government responses
 
@@ -108,6 +118,11 @@ Saving as a share of current cost = 0.3 / 4.2 x 100 = about 7.1%
 | | If the contractor fails, the government must step in to keep the service running |
 
 The saving of about 7.1% only matters if quality holds. A strong evaluation asks how measurable quality is. Lamp repair times are easy to specify and check; the quality of a public health campaign is much harder to write into a contract.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-2-9--03-contracting-out-costs.webp" width="900" height="618" alt="Bar chart of street lighting costs in Kelmoor. In-house cost is 4.2 million kels. Contracting out costs a 3.6 million bid plus 0.3 million monitoring, a total of 3.9 million, a saving of 0.3 million or about 7.1%." loading="lazy">
+  <figcaption>Contracting out saves 0.3 million kels only once monitoring costs are counted.</figcaption>
+</figure>
 
 ## Building an evaluation
 

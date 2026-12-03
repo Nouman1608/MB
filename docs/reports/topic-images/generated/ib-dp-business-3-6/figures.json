@@ -1,0 +1,20 @@
+[
+ {
+  "file": "ib-dp-business-3-6--01-efficiency-ratio-formulae.webp",
+  "width": 900,
+  "height": 605,
+  "after": "## The formulae",
+  "alt": "The efficiency and gearing formulae. Stock turnover in times is cost of sales divided by average stock. Stock turnover in days is average stock divided by cost of sales times 365. Debtor days is debtors divided by total sales revenue times 365. Creditor days is creditors divided by cost of sales times 365. Gearing ratio is non-current liabilities divided by capital employed times 100.",
+  "caption": "The five efficiency and gearing formulae: which figure goes on the bottom.",
+  "bytes": 104820
+ },
+ {
+  "file": "ib-dp-business-3-6--02-cash-gap-day-counts.webp",
+  "width": 900,
+  "height": 498,
+  "after": "### Combining the day-counts",
+  "alt": "Schematic timeline. A long bar shows stock days followed by debtor days. A shorter bar below shows creditor days. The gap between the end of creditor days and the end of debtor days is the number of days the business funds its own trading, equal to stock days plus debtor days minus creditor days. Bar lengths are illustrative, not data.",
+  "caption": "Stock days plus debtor days minus creditor days gives the rough days the business funds its own trading.",
+  "bytes": 64996
+ }
+]

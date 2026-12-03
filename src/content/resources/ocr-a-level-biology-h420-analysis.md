@@ -108,6 +108,11 @@ t = (13.16 − 12.14) ÷ √(0.32² ÷ 5 + 0.29² ÷ 5) = 1.02 ÷ 0.193 = **5.3*
 
 There are (5 + 5) − 2 = 8 degrees of freedom. The critical value at p = 0.05 for 8 degrees of freedom is 2.31. As 5.3 is greater than 2.31, the difference is significant. The two means differ, and chance alone is unlikely to explain it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-biology-h420-analysis--01-choosing-a-test.webp" width="900" height="702" alt="Three cards for the chi-squared test, the Student’s t-test and Spearman’s rank correlation. Each lists what it is used for, an example, how to find the degrees of freedom and a worked result: chi-squared 0.27 against a critical value of 3.84 is not significant, t of 5.3 against 2.31 is significant, and Spearman’s rank of −0.94 against 0.886 is a significant negative correlation. A panel states that a calculated value at or above the critical value at p = 0.05 means the null hypothesis is rejected." loading="lazy">
+  <figcaption>Match the test to the data, then compare the calculated value with the critical value at p = 0.05.</figcaption>
+</figure>
+
 ## Graphs (d)
 
 **Choosing the graph.**

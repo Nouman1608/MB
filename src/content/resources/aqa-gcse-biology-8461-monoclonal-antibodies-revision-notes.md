@@ -60,6 +60,11 @@ chemical or specific cells** in the body.
 
 Memory aid: *Lymphocyte gives the antibody; tumour gives the dividing; hybridoma gives both.*
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-monoclonal-antibodies--01-production-steps.webp" width="900" height="642" alt="A downward flow chart of five steps. One, stimulate mouse lymphocytes to make a particular antibody. Two, combine the lymphocytes with a particular kind of tumour cell. Three, this makes a hybridoma cell, which can both divide and make the antibody. Four, clone a single hybridoma cell to give many identical cells all making the same antibody. Five, collect and purify a large amount of the antibody." loading="lazy">
+  <figcaption>Monoclonal antibody production: a hybridoma cell is cloned, then the antibody is collected and purified.</figcaption>
+</figure>
+
 ## The uses
 
 | Use | Target | Attached to the antibody |

@@ -73,6 +73,11 @@ Examples:
 - Commission: $1,200 basic + 4% of $60,000 = $1,200 + $2,400 = $3,600.
 - Profit share: 10% of $150,000 = $15,000; shared among 60 staff = $250 each.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-motivating-employees--01-four-financial-methods.webp" width="900" height="702" alt="Four ways of paying staff with a worked example each. Wage: 38 hours at $12.50 is $475. Salary: $2,800 a month times 12 is $33,600. Commission: $1,200 basic plus 4% of $60,000 sales ($2,400) is $3,600. Profit sharing: 10% of $150,000 profit is $15,000, shared among 60 staff, $250 each." loading="lazy">
+  <figcaption>Each pay method works differently: calculate the pay, then judge its effect on effort.</figcaption>
+</figure>
+
 ## Non-financial methods
 
 | Method | How it motivates |

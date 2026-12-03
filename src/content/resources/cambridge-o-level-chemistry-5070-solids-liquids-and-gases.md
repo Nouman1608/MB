@@ -120,6 +120,11 @@ The boiling plateau is usually **longer** than the melting plateau. Much more en
 
 Notice that the freezing point and melting point of a pure substance are the same temperature. For (b), "the particles are changing state" scores nothing; you must say that energy is released as forces form, or for a heating curve, that energy is used to overcome forces.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-solids-liquids-and-gases--01-particles-and-heating-curve.webp" width="900" height="766" alt="Three particle diagrams and a heating curve. Solid: particles in a regular lattice, very close and touching, vibrating on the spot. Liquid: particles close and touching but in an irregular arrangement, sliding past each other. Gas: particles far apart, random and fast. The heating curve of temperature against time has a sloping solid section, a flat melting plateau where solid and liquid are present, a sloping liquid section, a longer flat boiling plateau where liquid and gas are present, and a sloping gas section." loading="lazy">
+  <figcaption>Particle arrangements in the three states, and a heating curve with melting and boiling plateaus.</figcaption>
+</figure>
+
 ## Temperature, pressure and gas volume
 
 The syllabus wants the effects **described** and **explained** using particles.

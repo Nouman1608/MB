@@ -48,6 +48,11 @@ These notes condense section 2.1.3 a of the Pearson Edexcel International GCSE E
 | Regulation, fines, pollution permits | Environment | Growth; possibly jobs and prices |
 | Supply-side policy | Can help growth, unemployment, inflation and the current account together | Slow to work; costly; some (deregulation) may weaken environmental protection |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-relationships-between-objectives-and-policies--01-policy-direction-table.webp" width="900" height="628" alt="Table of policy direction against five objectives. Expansionary policy, raising spending: growth rises, unemployment falls, inflation rises, the current account worsens and environmental pressure increases. Contractionary policy, cutting spending: growth slows, unemployment rises, inflation falls, the current account improves and environmental pressure eases." loading="lazy">
+  <figcaption>Policies that change total spending move several objectives at once.</figcaption>
+</figure>
+
 ## Chains to learn
 
 **Interest rate rise:** borrowing dearer and saving more rewarding → consumer spending and investment fall → demand-pull pressure eases → inflation falls → firms cut output and hiring → unemployment rises → fewer imports bought → current account improves.
@@ -62,6 +67,16 @@ These notes condense section 2.1.3 a of the Pearson Edexcel International GCSE E
 
 - **Interest rate rise from 2% to 4%:** inflation 6.0% → 3.5% (down 2.5 percentage points); growth 4.0% → 1.5% (down 2.5 points); unemployment 4.0% → 5.5% (up 1.5 points); current account -3.0% → -2.0% of GDP.
 - **Energy tax:** energy has a 10% weight in the CPI and its price rises 8%, so it adds 0.10 x 8 = 0.8 percentage points to inflation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-relationships-between-objectives-and-policies--02-interest-rate-rise.webp" width="900" height="684" alt="Before and after bars for Country M after the interest rate rises from 2 percent to 4 percent. Inflation falls from 6.0 to 3.5 percent, real GDP growth from 4.0 to 1.5 percent, unemployment rises from 4.0 to 5.5 percent and the current account moves from minus 3.0 to minus 2.0 percent of GDP." loading="lazy">
+  <figcaption>Lower inflation and a smaller deficit came at the cost of growth and jobs.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-relationships-between-objectives-and-policies--03-energy-tax-inflation.webp" width="900" height="598" alt="An environmental tax in Country K raises energy prices by 8 percent. Energy has a 10 percent weight in the consumer price index, so the contribution to inflation is 0.10 times 8, which is 0.8 percentage points. Inflation rises from 2.0 percent to about 2.8 percent against a 2 percent target." loading="lazy">
+  <figcaption>An environmental tax improves the environment but adds to inflation.</figcaption>
+</figure>
 
 ## Key terms
 
@@ -87,6 +102,11 @@ These notes condense section 2.1.3 a of the Pearson Edexcel International GCSE E
 5. **Size of the change.** A small rise in interest rates may barely move spending.
 6. **Exchange rate.** Higher interest rates may raise the exchange rate, making exports dearer and offsetting the current account gain.
 7. **Combination.** A policy mix can control inflation now and build capacity for later.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-relationships-between-objectives-and-policies--04-choosing-a-policy.webp" width="900" height="778" alt="Five questions for choosing a policy: what is the main problem, what kind of inflation is it, how much spare capacity is there, how fast must it work, and can policies be combined into a policy mix." loading="lazy">
+  <figcaption>Five questions decide which policy a government should choose.</figcaption>
+</figure>
 
 ## Exam traps
 

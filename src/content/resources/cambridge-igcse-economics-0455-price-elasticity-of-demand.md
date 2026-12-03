@@ -92,6 +92,11 @@ Draw on the same scales so that slopes can be compared.
 
 Slope and elasticity are not the same thing. On a straight-line demand curve, the slope is constant but PED is higher at high prices and lower at low prices, because the same change in price is a smaller percentage of a high price.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-price-elasticity-of-demand--01-ped-types.webp" width="900" height="760" alt="Five small demand diagrams with price on the vertical axis and quantity on the horizontal axis, plus a formula box. PED of 0 is a vertical line, perfectly inelastic. PED between 0 and 1 is a steep curve, inelastic. PED of 1 is a curve bending towards the origin, unitary. PED above 1 is a shallow curve, elastic. Infinite PED is a horizontal line, perfectly elastic. The formula is PED = % change in quantity demanded divided by % change in price." loading="lazy">
+  <figcaption>The five types of price elasticity of demand and how each looks on a diagram.</figcaption>
+</figure>
+
 ## 2.7.3 Determinants of PED
 
 | Determinant | Makes demand more elastic when | Makes demand more inelastic when |

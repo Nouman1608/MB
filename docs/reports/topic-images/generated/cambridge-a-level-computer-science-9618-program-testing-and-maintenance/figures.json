@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-a-level-computer-science-9618-program-testing-and-maintenance--01-test-data-1-to-20.webp",
+  "width": 900,
+  "height": 624,
+  "after": "## Choosing test data",
+  "alt": "A number line for an input that accepts a whole number from 1 to 20. Normal data 7 and 15 and extreme data 1 and 20 are accepted. The boundary pairs are 0 and 1, and 20 and 21; 0 and 21 are rejected while 1 and 20 are accepted. Abnormal data minus 4, 35 and the word six is rejected.",
+  "caption": "Normal, extreme, boundary and abnormal test data for a whole number from 1 to 20.",
+  "bytes": 72016
+ }
+]

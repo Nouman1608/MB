@@ -72,7 +72,7 @@ const programs = await getPrograms();
       {teachers.length > 0 && (
         <section aria-labelledby="tutoring-teachers" class="mt-[clamp(48px,6vw,80px)] border-t border-rule pt-10">
           <h2 id="tutoring-teachers" class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Meet the teachers</h2>
-          <p class="m-0 mb-8 max-w-[62ch] text-body text-ink-mute">Every class is taught by a named subject specialist, not a generalist tutor.</p>
+          <p class="m-0 mb-8 max-w-measure text-body text-ink-mute">Every class is taught by a named subject specialist, not a generalist tutor.</p>
           <ul class="m-0 grid list-none gap-5 p-0 sm:grid-cols-2 lg:grid-cols-3">
             {teachers.map((t) => (
               <li class="m-0">
@@ -117,10 +117,10 @@ const programs = await getPrograms();
       */}
       <section aria-labelledby="tutoring-trial" class="mt-[clamp(48px,6vw,80px)] border-t border-rule pt-10">
         <h2 id="tutoring-trial" class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Try a class first</h2>
-        <p class="m-0 mb-6 max-w-[62ch] text-body leading-relaxed text-ink-mute">
+        <p class="m-0 mb-6 max-w-measure text-body leading-relaxed text-ink-mute">
           {PRICING_TERMS.freeTrial} {PRICING_TERMS.trialFormat.summary} {PRICING_TERMS.enquiryResponse.summary}
         </p>
-        <p class="m-0 mb-6 max-w-[62ch] text-small leading-relaxed text-ink-mute">
+        <p class="m-0 mb-6 max-w-measure text-small leading-relaxed text-ink-mute">
           Studying outside Pakistan? Every class is taught live online from Lahore; see
           {' '}<a href="/international-tutoring/" class="underline decoration-teal-500 underline-offset-2 hover:text-teal-700">international online tutoring</a>
           {' '}for class times in your time zone and the fees for your country.
@@ -138,7 +138,7 @@ const programs = await getPrograms();
 
       <section aria-labelledby="tutoring-enquiry" class="mt-[clamp(48px,6vw,80px)] border-t border-rule pt-10">
         <h2 id="tutoring-enquiry" class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Find Learning Support</h2>
-        <p class="m-0 mb-8 max-w-[62ch] text-body text-ink-mute">
+        <p class="m-0 mb-8 max-w-measure text-body text-ink-mute">
           Tell us the subject and level the learner needs help with, and we will match it against what we teach.
         </p>
         <EnquiryForm kind="tutoring" />

@@ -108,6 +108,11 @@ Low income -> children as labour and old-age support -> high birth rate -> rapid
 
 Breaking any link helps the others. Investment raises productivity, which raises income and saving; better education raises productivity and tends to lower birth rates. In an answer, show that you understand factors reinforce each other rather than acting alone.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-differences-in-economic-development-between-countries--01-cycle-and-chain.webp" width="900" height="550" alt="Cycle of four boxes: low income leads to low saving, then low investment, then low productivity, which leads back to low income. Below is a second chain: low income, little tax revenue, few schools and clinics, poor skills and health, low productivity." loading="lazy">
+  <figcaption>Low income can trap a country in a cycle of low saving, investment and productivity.</figcaption>
+</figure>
+
 ## Annotated model answer
 
 **Question (original):** Discuss whether improving education is the most important way for a low-income country to increase its economic development. **[8]**

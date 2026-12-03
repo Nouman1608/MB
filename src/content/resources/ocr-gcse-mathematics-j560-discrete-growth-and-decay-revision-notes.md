@@ -73,6 +73,11 @@ different changes    →  multiply the different multipliers
 - 10% decrease twice on £3,200: 3200 × 0.9² = 3200 × 0.81 = £2,592 (non-calculator friendly).
 - 15% depreciation for 3 years: × 0.85³ = 0.614125, so a £20,000 car is worth £12,282.50.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-gcse-mathematics-j560-discrete-growth-and-decay--01-multipliers.webp" width="900" height="530" alt="A chain from A0 to A1 to A2 to An, each step multiplying by m, giving An equals A0 times m to the power n. Below: increase by r percent is multiply by 1 plus r over 100; decrease by r percent is multiply by 1 minus r over 100; the same change n times is multiply by the multiplier to the power n. Never add percentages applied one after another; to work backwards divide the final value by the multiplier to the power n." loading="lazy">
+  <figcaption>One multiplier per interval: repeat it n times with a power, and divide by the same power to work backwards.</figcaption>
+</figure>
+
 ## Successive changes
 
 Never add or subtract percentages applied one after another.

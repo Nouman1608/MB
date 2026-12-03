@@ -80,6 +80,11 @@ With oxygen, cells accumulate potassium to 95 ÷ 5 = **19 times** the external c
 
 Bulk transport in vesicles, for material too large to pass through proteins. **Endocytosis** brings material in as the membrane folds round it and pinches off; **exocytosis** releases material as vesicles fuse with the cell surface membrane, for example secretion of digestive enzymes or hormones. Both need ATP, and both depend on the membrane's fluidity, which lets vesicles bud and fuse.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-movement-into-and-out-of-cells--01-six-transport-processes.webp" width="900" height="609" alt="A table of six processes with gradient, protein and ATP. Simple diffusion: down the gradient, no protein, no ATP. Facilitated diffusion: down the gradient, channel or carrier protein, no ATP. Osmosis: water from higher to lower water potential, protein not required, no ATP. Active transport: against the gradient, carrier protein, uses ATP. Endocytosis: bulk in, in vesicles, no protein, uses ATP. Exocytosis: bulk out as vesicles fuse, no protein, uses ATP." loading="lazy">
+  <figcaption>Only active transport, endocytosis and exocytosis need ATP.</figcaption>
+</figure>
+
 ## 4.2.3 SA:V calculations with cylinders and cuboids
 
 The syllabus requires calculations for cuboids and cylinders.

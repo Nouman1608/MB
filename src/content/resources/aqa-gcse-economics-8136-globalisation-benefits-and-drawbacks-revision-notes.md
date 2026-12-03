@@ -64,6 +64,11 @@ These notes condense **section 3.2.4.4 Globalisation: benefits and drawbacks** o
 
 Also: lower trade barriers, emerging economies with low labour costs, freer movement of capital.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-economics-8136-globalisation-benefits-and-drawbacks--01-causes-features.webp" width="900" height="752" alt="Diagram: new technology, multinational companies and other factors lead to the features of globalisation, which leave economies interdependent." loading="lazy">
+  <figcaption>Technology, multinational companies and lower barriers drive globalisation, which makes economies interdependent.</figcaption>
+</figure>
+
 ## The who-gains grid
 
 ### UK (developed country)

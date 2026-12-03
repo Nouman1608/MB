@@ -60,6 +60,11 @@ mean = 9;  variance = 94 − 81 = 13;  σ = 3.61
 
 The combined σ (3.61) is larger than both group values (2 and 3) because the group means (6 and 11) are far apart.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-measures-for-combined-sets-of-data--01-combined-groups.webp" width="900" height="738" alt="Number line from 8 to 28 showing a mean marker and a band of one standard deviation either side for each group. Class A: n 20, mean 15, sd 2. Class B: n 30, mean 18, sd 3. Class C: n 50, mean 20, sd 4. The combined set of 100 has mean 18.4 and standard deviation 3.89, from totals n 100, sum of x 1840 and sum of x squared 35370." loading="lazy">
+  <figcaption>Combining three classes: the combined mean is 18.4 and the combined sd is 3.89, found from added totals.</figcaption>
+</figure>
+
 ## Working backwards
 
 | Unknown | Approach |

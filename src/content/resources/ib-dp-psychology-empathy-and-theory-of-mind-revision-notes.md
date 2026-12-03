@@ -49,6 +49,11 @@ These notes cover **theory of mind** and the **development of empathy** for the 
 | Reactive crying | newborns crying in response to another newborn's cry |
 | Emotional contagion | automatically "catching" another's emotion without understanding it |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-empathy-and-theory-of-mind--01-two-abilities.webp" width="900" height="626" alt="Theory of mind is the understanding that others have mental states that can differ from your own. Cognitive empathy, understanding what another person feels and why, depends partly on it. Affective empathy is feeling an emotional response that matches another’s emotion." loading="lazy">
+  <figcaption>Affective and cognitive empathy are related but not the same.</figcaption>
+</figure>
+
 ## Theory of mind studies
 
 | Study | Method | Finding | Evaluation point |
@@ -61,6 +66,16 @@ These notes cover **theory of mind** and the **development of empathy** for the 
 | Callaghan et al. (2005) | same task in Canada, India, Peru, Samoa, Thailand | passing began at a similar age, about five, in all five | supports universality |
 | Onishi and Baillargeon (2005) | non-verbal looking-time task with fifteen-month-olds | longer looking when the actor acted against her false belief | may reflect simpler rules; debated |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-empathy-and-theory-of-mind--02-false-belief-tasks.webp" width="900" height="566" alt="Three false-belief tasks: Wimmer and Perner (1983) unexpected location with Maxi and the chocolate; Perner, Leekam and Wimmer (1987) unexpected contents with a sweet tube holding a pencil; Baron-Cohen, Leslie and Frith (1985) Sally-Anne with dolls." loading="lazy">
+  <figcaption>Each task asks whether a child predicts from the truth or from the other person’s belief.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-empathy-and-theory-of-mind--03-development-timeline.webp" width="900" height="628" alt="Timeline from one to six years. Fifteen-month-old infants look longer when an actor acts against her false belief (Onishi and Baillargeon, 2005). A meta-analysis found a shift between about three and five years (Wellman, Cross and Watson, 2001). Children in five cultures began to pass at about five (Callaghan et al., 2005)." loading="lazy">
+  <figcaption>Explicit false-belief understanding emerges around four to five.</figcaption>
+</figure>
+
 ## Empathy: Hoffman's stages
 
 | Stage | Approximate timing | Sign |
@@ -69,6 +84,11 @@ These notes cover **theory of mind** and the **development of empathy** for the 
 | Egocentric empathy | second year | helps in ways that would comfort themselves |
 | Empathy for another's feelings | from about two to three | responds to others' different feelings |
 | Empathy for another's life condition | late childhood | responds to someone's general situation |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-psychology-empathy-and-theory-of-mind--04-hoffman-stages.webp" width="900" height="574" alt="Hoffman’s four stages of empathy: global empathy in the first year, egocentric empathy in the second year, empathy for another’s feelings from about two to three years, and empathy for another’s life condition in late childhood, with three studies as evidence for the early stages." loading="lazy">
+  <figcaption>Hoffman’s sequence of empathy stages.</figcaption>
+</figure>
 
 ## Empathy studies
 

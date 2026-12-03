@@ -70,6 +70,11 @@ A = 80 × 10⁻⁴ = 0.0080 m²; p = 2400 / 0.0080 = **300 000 Pa** (300 kPa).
 - Same force, smaller area → larger pressure (knife edges, drawing pin points, stiletto heels).
 - Same force, larger area → smaller pressure (snowshoes, tractor tyres, wide straps on a rucksack).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-pressure-and-pressure-differences-in-fluids--01-force-and-area.webp" width="900" height="610" alt="The same force F pressing a block with a small area and a block with a large area onto a surface. The small area gives a larger pressure, as with a knife edge or drawing pin; the large area gives a smaller pressure, as with snowshoes or a tractor tyre. Pressure p equals force F divided by area A, in pascals, and acts normal to the surface." loading="lazy">
+  <figcaption>p = F ÷ A: the same force on a smaller area gives a larger pressure.</figcaption>
+</figure>
+
 ## Pressure in a liquid (Higher tier only)
 
 - Deeper → taller column of liquid above → greater weight of liquid per square metre → greater pressure.

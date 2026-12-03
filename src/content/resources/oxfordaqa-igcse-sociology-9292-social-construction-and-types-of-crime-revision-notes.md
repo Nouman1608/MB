@@ -36,6 +36,11 @@ measuring crime is condensed in the [research methods (Paper 2) revision notes](
 - Some crime is not widely seen as deviant (minor speeding).
 - Both are **socially constructed**: defined by rules and reactions, not fixed in the act.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-social-construction-and-types-of-crime--01-crime-and-deviance.webp" width="900" height="712" alt="Two overlapping circles. Deviance breaks the norms of a group or society and may attract informal sanctions such as disapproval. Crime breaks the criminal law and can be punished by the state. Queue-jumping is deviant but not criminal; driving slightly over a speed limit is so common that many people do not see it as deviant." loading="lazy">
+  <figcaption>Crime and deviance overlap but are not the same.</figcaption>
+</figure>
+
 ## Evidence of social construction
 
 | Kind of evidence | Example |
@@ -49,6 +54,11 @@ measuring crime is condensed in the [research methods (Paper 2) revision notes](
 
 Always explain the **changing value** behind a change in law.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-social-construction-and-types-of-crime--02-social-construction-evidence.webp" width="900" height="769" alt="Timeline of changes in England and Wales: sexual acts between men in private partly decriminalised and the breathalyser introduced in 1967, rape within marriage confirmed as a crime in 1991, and smoking in enclosed public places banned in England in 2007. Below, differences between societies: alcohol prohibited in some countries such as Saudi Arabia, and cannabis legalised nationally in Uruguay in 2013 and Canada in 2018." loading="lazy">
+  <figcaption>Crime is socially constructed: it changes over time and differs between societies.</figcaption>
+</figure>
+
 ## Labelling and moral panics
 
 - **Becker:** deviance is the result of a label successfully applied; enforcement is selective.
@@ -57,6 +67,11 @@ Always explain the **changing value** behind a change in law.
 - Media **exaggeration**, **distortion**, **prediction** and **symbolisation**.
 - **Folk devils**: groups blamed as a threat. **Moral panic**: an exaggerated public reaction.
 - **Deviancy amplification**: the reaction makes deviance seem larger and can increase it.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-social-construction-and-types-of-crime--03-moral-panic.webp" width="900" height="735" alt="Cohen studied clashes between mods and rockers at English seaside resorts in 1964. The media exaggerated and distorted events, predicted further trouble and made the groups' clothes and scooters symbols of a threat. The public, police and courts responded with alarm, a moral panic, and the reaction made the deviance seem larger and more organised, called deviancy amplification." loading="lazy">
+  <figcaption>Cohen: exaggeration, prediction and symbolisation lead to a moral panic and deviancy amplification.</figcaption>
+</figure>
 
 ## The eight types of crime
 
@@ -70,6 +85,11 @@ Always explain the **changing value** behind a change in law.
 | State | By governments or their agencies | Genocide, torture, war crimes |
 | Green / environmental | Harm to the environment | Illegal logging, wildlife trafficking, illegal dumping |
 | "Victimless" | No obvious direct victim (label disputed) | Illegal drug use, illegal gambling |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-social-construction-and-types-of-crime--04-eight-types-of-crime.webp" width="900" height="576" alt="Eight types of crime with definitions and examples: violent, property, cybercrime, white-collar, corporate, state, green or environmental, and so-called victimless crime." loading="lazy">
+  <figcaption>The eight types of crime in the specification, with examples.</figcaption>
+</figure>
 
 ## Analysis points
 

@@ -1,0 +1,38 @@
+[
+ {
+  "file": "ib-dp-computer-science-2014-dp-computer-science-2027-a1-cpu-and-gpu--01-design-aims.webp",
+  "width": 900,
+  "height": 667,
+  "after": "## Two different design aims",
+  "alt": "Side-by-side comparison. A CPU is drawn as a few large, complex cores each with its own control logic, aiming for low latency by finishing one stream of instructions quickly. A GPU is drawn as a large grid of small simple cores driven by one control unit, aiming for high throughput by processing many similar operations at once.",
+  "caption": "A CPU has few complex cores (low latency); a GPU has many simple cores (high throughput).",
+  "bytes": 120344
+ },
+ {
+  "file": "ib-dp-computer-science-2014-dp-computer-science-2027-a1-cpu-and-gpu--02-branch-divergence.webp",
+  "width": 900,
+  "height": 710,
+  "after": "### Cores and control",
+  "alt": "Two rows of GPU cores. In the first, all eight cores perform the same instruction on different data at the same time. In the second, half the group follows the IF branch while the other half waits, then the other half follows the ELSE branch while the first half waits, so the group runs at half speed.",
+  "caption": "When a group of GPU cores must take different branches, the halves take turns.",
+  "bytes": 107494
+ },
+ {
+  "file": "ib-dp-computer-science-2014-dp-computer-science-2027-a1-cpu-and-gpu--03-image-filter-steps.webp",
+  "width": 900,
+  "height": 567,
+  "after": "## Worked example: why the image filter goes to the GPU",
+  "alt": "Bar chart of simplified steps to process 2,073,600 pixels: an 8-core CPU needs 259,200 steps shown as a long bar, while a 2048-core GPU needs 1013 steps shown as a very short bar, roughly 256 times fewer.",
+  "caption": "In the simplified model the GPU needs roughly 256 times fewer steps.",
+  "bytes": 101112
+ },
+ {
+  "file": "ib-dp-computer-science-2014-dp-computer-science-2027-a1-cpu-and-gpu--04-offloading.webp",
+  "width": 900,
+  "height": 682,
+  "after": "## How the CPU and GPU work together",
+  "alt": "Four-step sequence: the CPU prepares data in main memory; the CPU copies data to GPU memory and sends a kernel; the GPU runs the kernel across its cores in parallel; results are copied back and the CPU continues with the sequential parts.",
+  "caption": "Offloading: the CPU hands data parallel work to the GPU and takes the results back.",
+  "bytes": 98656
+ }
+]

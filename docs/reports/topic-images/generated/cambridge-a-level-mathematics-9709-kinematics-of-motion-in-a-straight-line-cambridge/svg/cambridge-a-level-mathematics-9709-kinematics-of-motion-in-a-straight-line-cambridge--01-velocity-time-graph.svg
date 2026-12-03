@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 644" width="900" height="644" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="644" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">What a velocity–time graph shows</text>
+
+<polygon points="110,265 240,145 435,145 565,265" fill="#b5d3cf" fill-opacity="0.8" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<polygon points="565,265 695,355 695,265" fill="#b5602e" fill-opacity="0.45" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="110" y1="265" x2="760" y2="265" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="110" y1="400" x2="110" y2="100" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="760" y="299" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="end">t</text>
+<text x="122" y="108" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">v</text>
+<polyline points="110,265 240,145 435,145 565,265 695,355" fill="none" stroke="#2b5a9a" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="149" y1="228.99999999999997" x2="201" y2="228.99999999999997" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="201" y1="228.99999999999997" x2="201" y2="181" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text x="210.75" y="221.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">gradient</text>
+<text x="210.75" y="243.5" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">= acceleration</text>
+<text x="337.5" y="131" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">horizontal: constant velocity</text>
+<text x="383" y="188.5" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">area above the t-axis</text>
+<text x="383" y="210.5" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">= positive displacement</text>
+<text x="597.5" y="322" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">area below the axis:</text>
+<text x="597.5" y="342" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">negative displacement,</text>
+<text x="597.5" y="362" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">but positive distance</text>
+<rect x="60" y="468" width="780" height="40" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="80" y="495" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Graph</text>
+<text x="260" y="495" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Gradient</text>
+<text x="520" y="495" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Area</text>
+<rect x="60" y="508" width="780" height="40" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="80" y="535" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">s–t graph</text>
+<text x="260" y="535" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">velocity</text>
+<text x="520" y="535" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">—</text>
+<rect x="60" y="548" width="780" height="40" rx="0" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="80" y="575" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">v–t graph</text>
+<text x="260" y="575" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">acceleration</text>
+<text x="520" y="575" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">displacement</text>
+<text x="450" y="616" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Horizontal s–t line: at rest.  A curved s–t graph: the velocity is changing.</text>
+</svg>

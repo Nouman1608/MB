@@ -36,6 +36,11 @@ force X i + Y j at (x, y), about the origin:                  moment = xY − yX
 
 A vertical weight on a rod inclined at θ to the horizontal has moment arm (distance along rod) × cos θ about a point on the rod. A horizontal force on the same rod has arm (distance along rod) × sin θ.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-m2-statics-of-rigid-bodies--01-moment-arms-inclined-rod.webp" width="900" height="650" alt="A rod inclined at angle θ to the horizontal with pivot P and a point A a distance d along the rod. A vertical weight at A has moment arm d cos θ about P, and a horizontal force at A has moment arm d sin θ." loading="lazy">
+  <figcaption>On a rod inclined at θ, a vertical force at distance d along the rod has moment arm d cos θ about P and a horizontal force has moment arm d sin θ.</figcaption>
+</figure>
+
 ## Equilibrium conditions
 
 - Resultant force zero: resolve in two perpendicular directions (usually horizontal and vertical).

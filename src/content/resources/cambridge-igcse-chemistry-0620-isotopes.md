@@ -80,6 +80,11 @@ The bromine example uses an element beyond proton number 20. You can still count
 
 The quick test: same **bottom** number and different **top** number means isotopes. Charges are irrelevant to the test, so an ion such as ³⁷₁₇Cl⁻ is an ion of an isotope, chlorine-37.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-isotopes--01-hydrogen-isotopes.webp" width="900" height="606" alt="The three isotopes of hydrogen. Hydrogen-1, symbol 1 over 1 H, has 1 proton and 0 neutrons. Hydrogen-2, symbol 2 over 1 H, has 1 proton and 1 neutron. Hydrogen-3, symbol 3 over 1 H, has 1 proton and 2 neutrons. Each atom has 1 electron. Isotopes have the same number of protons and different numbers of neutrons; carbon-14 and nitrogen-14 are not isotopes because their proton numbers differ." loading="lazy">
+  <figcaption>The three isotopes of hydrogen differ only in their number of neutrons.</figcaption>
+</figure>
+
 ## Same chemical properties (Extended only)
 
 Isotopes of an element have the **same number of electrons** (in their atoms), so they have the **same electronic configuration**. Chemical reactions involve the electrons, especially those in the outer shell, so isotopes react in the same way.

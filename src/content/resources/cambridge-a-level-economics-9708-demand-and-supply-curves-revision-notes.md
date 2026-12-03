@@ -68,6 +68,11 @@ Ask: **did the good's own price change first?**
 
 A rightward shift means **more is demanded (or supplied) at every price**, or, read vertically, buyers will pay more (or sellers need less) for each quantity.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-demand-and-supply-curves--01-shift-or-movement.webp" width="900" height="610" alt="Two demand diagrams. On the left, a fall in the good's own price moves the quantity demanded along the same demand curve from Q1 to Q2: an extension. On the right, a rightward shift of the demand curve from D0 to D1 is an increase in demand and a leftward shift to D2 is a decrease. The test is whether the good's own price changed first." loading="lazy">
+  <figcaption>Own price changes move you along the curve; any other determinant shifts it.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

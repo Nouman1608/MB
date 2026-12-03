@@ -68,6 +68,11 @@ Prudence means profit and assets are not overstated: likely losses are recorded 
 
 Without prudence, the statements would show 24,000 of receivables that the café knows it will not fully collect. The bookkeeping for irrecoverable debts and provisions in Topic 2 exists because of this concept.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-accounting-concepts--01-concepts-in-numbers.webp" width="900" height="540" alt="Three cards with worked numbers. Prudence: trade receivables 30,000, less an irrecoverable debt of 2,000 gives 28,000; a provision of 4 percent of 28,000 is 1,120; receivables shown are 26,880 and profit is lower by 3,120. Materiality with a policy of capitalising items of 400 or more: a 95 stapler is an expense and a 1,600 printer is a non-current asset. Accruals: December rent received in January of 700 is an other receivable; December wages unpaid of 1,300 are an other payable." loading="lazy">
+  <figcaption>Prudence, materiality and accruals applied to figures.</figcaption>
+</figure>
+
 ## Accruals: matching to the period
 
 Under the accruals concept, income and expenses belong to the period in which they are earned or incurred.

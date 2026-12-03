@@ -55,6 +55,16 @@ of global sociological significance".
 **Percentage points vs per cent:** a rise from 70% to 91% is **21 percentage points** but a **30%**
 increase (21 ÷ 70 × 100).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-interpreting-data--01-percentage-points-and-change.webp" width="900" height="628" alt="Bar chart of invented data on households with internet access. Country X rose from 20 percent in 2010 to 60 percent in 2020, a rise of 40 percentage points or a 200 percent increase. Country Y rose from 70 percent to 91 percent, a rise of 21 percentage points or a 30 percent increase." loading="lazy">
+  <figcaption>The same rise as percentage points and as percentage change (invented data).</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-interpreting-data--02-raw-numbers-and-rates.webp" width="900" height="571" alt="Two bar charts of invented data. Raw recorded thefts: Town A 1,200 and Town B 900. Rate per 1,000 people: Town A 30 and Town B 45, because Town A has 40,000 people and Town B 20,000. Town B has the higher rate." loading="lazy">
+  <figcaption>Compare rates, not raw numbers, when populations differ (invented data).</figcaption>
+</figure>
+
 ## Describing data
 
 - **Trend:** the overall direction ("rose steadily", "fell, then levelled off").
@@ -91,6 +101,11 @@ Always tie the limitation to the data in front of you.
 | Meaning | Explain what it shows about people's experiences or understandings |
 | Research process | Consider the observer's or interviewer's effect (Hawthorne effect, interviewer bias) |
 | Limits | One setting, one group; the researcher's interpretation; missing voices |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-interpreting-data--04-qualitative-extract.webp" width="900" height="765" alt="Steps for interpreting a qualitative extract, using invented youth club field notes. Identify themes, quote evidence, interpret meaning, consider the research process including the Hawthorne effect, and state limits such as one evening, one club and missing voices." loading="lazy">
+  <figcaption>Themes, evidence, meaning, research process and limits (invented extract).</figcaption>
+</figure>
 
 ## Key terms
 

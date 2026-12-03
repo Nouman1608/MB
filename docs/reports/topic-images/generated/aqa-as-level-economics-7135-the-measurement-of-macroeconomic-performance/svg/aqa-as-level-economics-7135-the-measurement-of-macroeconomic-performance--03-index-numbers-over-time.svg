@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 622" width="900" height="622" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="622" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Index numbers: reading changes between years</text>
+
+<line x1="60" y1="410" x2="840" y2="410" stroke="#1e2a44" stroke-width="3"/>
+<rect x="90" y="362" width="100" height="48" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="140" y="352" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">100</text>
+<text x="140" y="438" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">2020 (base)</text>
+<rect x="240" y="342.8" width="100" height="67.2" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="290" y="332.8" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">108</text>
+<text x="290" y="438" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">2022</text>
+<rect x="390" y="326" width="100" height="84" rx="0" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="440" y="316" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">115</text>
+<text x="440" y="438" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">2023</text>
+<rect x="540" y="311.6" width="100" height="98.39999999999999" rx="0" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="590" y="301.6" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">121</text>
+<text x="590" y="438" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">2024</text>
+<text x="60" y="122" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Price index, base year 2020 = 100 (vertical axis starts at 80)</text>
+<rect x="700" y="130" width="170" height="112" rx="12" fill="#f2e7b8" stroke="#d4b02e" stroke-width="2.5"/><text x="785" y="171" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">2023 to 2024</text><text x="785" y="191" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">+6 points = 6 ÷ 115</text><text x="785" y="211" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">= 5.2%, not 6%</text>
+<rect x="700" y="262" width="170" height="112" rx="12" fill="#dce9e7" stroke="#b5d3cf" stroke-width="2.5"/><text x="785" y="303" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Rebased: 2022 = 100</text><text x="785" y="323" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">2024 = 121 ÷ 108 × 100</text><text x="785" y="343" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">= 112.0</text>
+<rect x="50" y="460" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="496" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Index = (value in given year ÷ value in base year) × 100.</text><text x="70" y="526" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Only a change measured from the base year equals the change in index points.</text><text x="70" y="556" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Rebasing changes the reference point, not the percentage changes between years.</text>
+</svg>

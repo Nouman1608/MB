@@ -92,7 +92,7 @@ const unitLevel = resources.filter((r) => r.data.unit === u.number && r.data.top
       <ApDraftBanner />
       <FlashcardStudy code={apDeckStorageId(c.slug)} scope="unit" groupNoun="topic" groups={groups} cards={cards} />
       {inherited > 0 && deck.inheritsFrom && (
-        <p class="m-0 mt-6 max-w-[75ch] text-small text-ink-mute">{inherited === unitCards.length ? 'Every card in this unit is' : `${inherited} of these cards are`} shared with the {apVisibleName(apCourse(deck.inheritsFrom))} flashcards, because the two courses share these topics.</p>
+        <p class="m-0 mt-6 max-w-measure text-small text-ink-mute">{inherited === unitCards.length ? 'Every card in this unit is' : `${inherited} of these cards are`} shared with the {apVisibleName(apCourse(deck.inheritsFrom))} flashcards, because the two courses share these topics.</p>
       )}
     </Container>
   </Section>

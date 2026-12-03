@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 712" width="900" height="712" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="712" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Emulsification gives lipase more surface</text>
+
+<circle cx="170" cy="250" r="95" fill="#efdfa8" stroke="#8a6d0d" stroke-width="4"/>
+<text x="170" y="245" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Large lipid</text>
+<text x="170" y="270" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">droplet</text>
+<text x="170" y="396" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">diameter 1.0 mm</text>
+<line x1="290" y1="250" x2="470" y2="250" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text x="380" y="225" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">bile salts</text>
+<text x="380" y="285" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">emulsify</text>
+<circle cx="520" cy="170" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="564" cy="170" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="608" cy="170" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="652" cy="170" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="696" cy="170" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="740" cy="170" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="784" cy="170" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="828" cy="170" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="520" cy="214" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="564" cy="214" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="608" cy="214" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="652" cy="214" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="696" cy="214" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="740" cy="214" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="784" cy="214" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="828" cy="214" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="520" cy="258" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="564" cy="258" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="608" cy="258" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="652" cy="258" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="696" cy="258" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="740" cy="258" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="784" cy="258" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="828" cy="258" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="520" cy="302" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="564" cy="302" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="608" cy="302" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="652" cy="302" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="696" cy="302" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="740" cy="302" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="784" cy="302" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="828" cy="302" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="520" cy="346" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="564" cy="346" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="608" cy="346" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="652" cy="346" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="696" cy="346" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="740" cy="346" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="784" cy="346" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="828" cy="346" r="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="690" y="396" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">many small droplets, diameter 0.01 mm</text>
+<rect x="40" y="410" width="262" height="110" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="171" y="446" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">Number of droplets</text>
+<text x="171" y="475" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">(1.0 / 0.01)³ = 100³ = 10⁶</text>
+<text x="171" y="495" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">small droplets</text>
+<rect x="319" y="410" width="262" height="110" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="450" y="436" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">Area of one droplet</text>
+<text x="450" y="464" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Scales with diameter</text>
+<text x="450" y="485" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">squared: 1/100² = 1/10⁴ of</text>
+<text x="450" y="506" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">the original</text>
+<rect x="598" y="410" width="262" height="110" rx="12" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="729" y="446" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">Total surface area</text>
+<text x="729" y="475" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">10⁶ x 1/10⁴ = 100 times the</text>
+<text x="729" y="495" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">original</text>
+<rect x="40" y="550" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="586" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Why it matters</text><text x="60" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Lipid mass is unchanged, but the area for lipase is 100 times larger.</text><text x="60" y="646" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Lipase is water-soluble and acts only at the droplet surface. Bile salts are not enzymes.</text>
+</svg>

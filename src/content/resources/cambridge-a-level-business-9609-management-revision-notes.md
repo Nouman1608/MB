@@ -51,6 +51,11 @@ Section 2.3.1: the four traditional functions; the role of managers (Fayol, Mint
 
 Plan → organise → direct → control → (results feed the next plan). Always give an example from the case for each function you use.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-management--01-four-functions.webp" width="900" height="429" alt="A cycle of the four management functions: plan, organise, direct and control, with a one-line meaning for each. Results from control feed the next plan." loading="lazy">
+  <figcaption>The four functions form a cycle: control produces the results that feed the next plan.</figcaption>
+</figure>
+
 ## Fayol against Mintzberg
 
 - **Fayol**: what management *should* involve; orderly elements: forecast and plan, organise, command, coordinate, control. Useful checklist; underplays daily reality.

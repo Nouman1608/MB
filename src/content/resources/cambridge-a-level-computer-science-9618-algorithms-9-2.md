@@ -141,6 +141,11 @@ Convert one construct at a time, top to bottom:
 
 Going the other way, from a flowchart to pseudocode, look at each decision diamond and ask: does a line from it lead **back up** the chart? If so it is a loop; if its condition is tested before the body it becomes WHILE, and if after the body, REPEAT ... UNTIL. If both exits lead **down** and rejoin, it is an IF.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-algorithms-9-2--01-flowchart-symbols.webp" width="900" height="650" alt="Five flowchart symbols and their meanings: a rounded terminator means START or STOP; a parallelogram means INPUT or OUTPUT; a rectangle is a process such as an assignment or calculation; a diamond is a decision with two labelled exits; an arrow shows the flow of control." loading="lazy">
+  <figcaption>Flowchart symbols: terminator, parallelogram, rectangle, diamond and arrow.</figcaption>
+</figure>
+
 ## Stepwise refinement
 
 **Stepwise refinement** means starting with the problem stated as a few broad steps and repeatedly breaking each step into more detailed steps, until every step is detailed enough to be written directly as program code.

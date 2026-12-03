@@ -68,6 +68,11 @@ These notes condense section 3.4.1 Force, energy and momentum (3.4.1.1 to 3.4.1.
 
 Instantaneous velocity is the gradient of the tangent to the s–t curve at that time.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-force-energy-and-momentum--01-motion-graphs.webp" width="900" height="620" alt="Left: velocity against time for uniform acceleration, a straight line from u to v. Its gradient is the acceleration and the area beneath it is the displacement. Right: displacement against time, a curve whose tangent at any time has a gradient equal to the instantaneous velocity." loading="lazy">
+  <figcaption>On a v–t graph the gradient is acceleration and the area is displacement; on an s–t graph the tangent gradient is the instantaneous velocity.</figcaption>
+</figure>
+
 ## suvat method
 
 1. Choose a positive direction.

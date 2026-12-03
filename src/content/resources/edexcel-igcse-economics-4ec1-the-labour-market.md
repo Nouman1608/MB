@@ -48,6 +48,11 @@ Labour is not wanted for itself but for what it produces. A **derived demand** c
 
 *Chain:* a housing boom raises demand for new homes → building firms need to produce more → they hire more bricklayers and electricians → demand for construction labour shifts right. If the boom ends, the chain runs the other way.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-labour-market--01-derived-demand.webp" width="900" height="488" alt="A four step chain of derived demand. A housing boom raises demand for new homes, building firms need to produce more, they hire more bricklayers and electricians, so demand for construction labour shifts right." loading="lazy">
+  <figcaption>Demand for labour is derived from demand for the final product.</figcaption>
+</figure>
+
 ### Substitutes, including machines
 
 If machines or other inputs can do the same job more cheaply, firms substitute them for workers, and demand for that labour shifts left. *Example:* self-service checkouts reduce the demand for supermarket cashiers. If machines become dearer, or cannot do the work, demand for labour holds up.
@@ -72,6 +77,11 @@ The supply of labour is the number of people willing and able to work at each wa
 | Ability to move location or type of work | Cheaper housing near jobs; retraining schemes | Increases where workers are needed |
 
 The last factor is about **mobility**. Geographical mobility is the ability to move to where jobs are; occupational mobility is the ability to move into a different type of work. Poor mobility means vacancies stay unfilled in one place or job while unemployment persists in another.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-labour-market--02-supply-factors.webp" width="900" height="760" alt="Eight factors affecting the supply of labour with an example and effect for each. Population growth increases supply. Emigration decreases supply at home. A larger share of people over retirement age decreases it. Raising the retirement age increases it. Raising the school-leaving age decreases it in the short run. Better childcare raises female participation and increases supply. More people qualifying as accountants increases supply for accountancy jobs. Cheaper housing and retraining increase supply where workers are needed." loading="lazy">
+  <figcaption>Each factor shifts the supply of labour in a clear direction.</figcaption>
+</figure>
 
 ## Quantity and quality of labour for business (points c and d)
 
@@ -127,6 +137,11 @@ At 11 there is now a shortage, so the wage rises; at 12 there is a surplus, so t
 
 **Movement versus shift:** a change in the wage moves along the curves; a change in any factor from points a or b shifts a curve. Label new curves D1 and S1, and mark W1 and Q1.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-labour-market--03-city-h-diagram.webp" width="900" height="758" alt="Labour market diagram for delivery drivers in City H with wage per hour on the vertical axis and quantity of labour on the horizontal axis. Demand D and supply S meet at a wage of 11 and employment of 2 200. Demand shifts right to D1 because of online shopping, creating a shortage of 400 at a wage of 11, so the wage and employment rise." loading="lazy">
+  <figcaption>A rise in demand pushes both the wage and employment up.</figcaption>
+</figure>
+
 ## Trade unions (point f)
 
 A **trade union** is an organisation of workers that bargains with employers on their members' behalf. Collective bargaining gives workers more power than negotiating alone.
@@ -138,6 +153,11 @@ How unions seek **higher wages**: negotiating pay rises, backed by the threat of
 ### Using the City H schedule
 
 If a union negotiates a wage of 13 for all drivers, firms demand only 1 800 drivers, compared with 2 200 at the equilibrium. Those who stay employed gain 2 an hour, but 400 fewer drivers are employed, while 3 000 would like to work at that wage.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-the-labour-market--04-union-wage.webp" width="900" height="728" alt="Labour market diagram for delivery drivers in City H. Equilibrium is at a wage of 11 and employment of 2 200. A union wage of 13 means firms demand only 1 800 drivers while 3 000 would like to work." loading="lazy">
+  <figcaption>A union wage above equilibrium raises pay but cuts employment.</figcaption>
+</figure>
 
 ### Evaluating union activity
 

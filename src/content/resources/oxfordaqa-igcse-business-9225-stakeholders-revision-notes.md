@@ -57,6 +57,11 @@ Condensed recall for section 3.1.4 of OxfordAQA International GCSE Business (922
 | Government | Tax; legal compliance; jobs | Laws; taxes; licences; grants |
 | Suppliers | Regular orders; prompt payment; fair prices | Raising prices; refusing supply; late delivery |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-stakeholders--01-six-stakeholders.webp" width="900" height="892" alt="Six stakeholders with what they want and how they can influence the business. Owners want high profit and dividends and influence by voting and choosing managers. Employees want high pay, job security and good conditions and can work harder or less, leave or strike. Customers want quality, fair prices and good service and can buy elsewhere. The local community wants low pollution, noise and traffic and jobs and can protest or influence planning permission. Government wants tax, legal compliance and jobs and sets laws, taxes and licences. Suppliers want regular orders, prompt payment and fair prices and can raise prices or refuse supply." loading="lazy">
+  <figcaption>Each stakeholder wants something different and has different ways to influence the business.</figcaption>
+</figure>
+
 ## Impact of business activity
 
 For any decision, run through the stakeholders and say whether each gains or loses.
@@ -83,6 +88,11 @@ For any decision, run through the stakeholders and say whether each gains or los
 | Government and owners | Higher taxes or tighter laws raise the business's costs |
 
 Worked example: a 4% pay rise on a $1,200,000 wage bill costs 4% x $1,200,000 = $48,000. If profit was $200,000, then $152,000 is left for dividends, a 24% fall.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-stakeholders--02-pay-rise-against-dividends.webp" width="900" height="635" alt="A company has a profit of $200,000. A 4% pay rise on a $1,200,000 wage bill costs $48,000, leaving $152,000 for dividends, a 24% fall." loading="lazy">
+  <figcaption>A pay rise for employees is paid for out of the profit that would have gone to the owners.</figcaption>
+</figure>
 
 ## Resolving conflicts
 

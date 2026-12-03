@@ -90,6 +90,11 @@ Float: P 0, Q 0, R 4 - 2 = 2, S 0. Critical path P, Q, S (2 + 5 + 4 = 11).
 
 R can slip 2 days without delaying the project. A 3-day slip delays the end by 1 day.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-project-management-tools-techniques--01-pert-mini-example.webp" width="900" height="600" alt="A network of four tasks. P (2 days) is followed by Q (5 days) and R (3 days) in parallel, and both lead to S (4 days). Forward pass: P earliest start 0 finish 2; Q 2 to 7; R 2 to 5; S 7 to 11. Backward pass: S latest start 7; Q latest start 2; R latest start 4; P latest start 0. Float is 0 for P, Q and S, which form the critical path of 11 days, and 2 for R." loading="lazy">
+  <figcaption>P, Q, S is the critical path (2 + 5 + 4 = 11 days, float 0). R has float 2, so it can slip 2 days without delaying the project.</figcaption>
+</figure>
+
 ## Using critical path analysis
 
 - **Authorising work:** release critical tasks first and watch their start dates; non-critical work can wait up to its float.

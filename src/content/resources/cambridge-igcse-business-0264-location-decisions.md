@@ -49,6 +49,11 @@ Every business considers several factors, but usually one or two dominate. Askin
 | Software support centre | Skilled labour and communications | The service travels by phone and internet, so customers can be far away |
 | Petrol station | Customers and access | Must be on a busy road, easy to drive into |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-location-decisions--01-deciding-factor.webp" width="900" height="804" alt="Table of six businesses with their deciding location factor and why. Cement works: raw materials, because limestone is heavy and moving it is expensive. Bakery making fresh bread for shops: market, because bread goes stale quickly. Steel plant: raw materials, power and transport links. Clothing shop: customers and footfall. Software support centre: skilled labour and communications. Petrol station: customers and access." loading="lazy">
+  <figcaption>Usually one or two factors dominate the location decision for a given business.</figcaption>
+</figure>
+
 ## Manufacturing businesses
 
 The main factors for a manufacturer are the cost and availability of land, labour (skills and wage rates), nearness to raw materials, nearness to the market, transport links, power and water supplies, government grants or restrictions, and room to expand.

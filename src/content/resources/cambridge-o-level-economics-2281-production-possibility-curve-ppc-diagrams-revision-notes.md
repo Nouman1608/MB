@@ -59,6 +59,11 @@ These are condensed notes for section 1.4, *Production possibility curve (PPC) d
 | Inside the curve | Unemployed or inefficiently used resources | Recession, unemployment, poor organisation |
 | Outside the curve | Unattainable now | Needs more or better resources or technology |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-production-possibility-curve-ppc-diagrams--01-points-and-shift.webp" width="900" height="686" alt="Production possibility curve PPC1 bowed outwards, with Good X on the horizontal axis and Good Y on the vertical axis. Point A lies on the curve, showing full and efficient use of resources. Point B lies inside the curve, showing unemployed or inefficiently used resources. Point C lies outside the curve, which is not attainable with current resources and technology. A dashed curve PPC2 further out shows an outward shift in productive capacity." loading="lazy">
+  <figcaption>On the curve is efficient, inside is wasteful, outside is unattainable until the curve shifts out.</figcaption>
+</figure>
+
 ## Movements along the curve
 
 Opportunity cost of extra X = amount of Y given up. Per unit: Y given up ÷ X gained.

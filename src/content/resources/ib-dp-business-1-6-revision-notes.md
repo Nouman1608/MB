@@ -70,6 +70,11 @@ Repatriated = after-tax profit × share sent home
 
 *Reminder.* Profit 10m, tax 20%: after-tax profit 8m. If 75% is sent home, 6m leaves and 2m is reinvested.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-1-6--01-following-the-money.webp" width="900" height="632" alt="Flow diagram of an MNC's profit in a host country. Profit minus tax gives after-tax profit, equal to profit times one minus the tax rate. Tax, wages, local purchases and reinvested profit stay in the host country. Repatriated profit, equal to after-tax profit times the share sent home, and payments for imported inputs leave it." loading="lazy">
+  <figcaption>What stays in the host country (wages, local purchases, tax, reinvested profit) and what leaves (repatriated profit, imports).</figcaption>
+</figure>
+
 ## Net jobs
 
 Net jobs = jobs created by the MNC (and its local suppliers) − jobs lost in local firms that are crowded out. Then consider job **quality**: skill, pay, security.

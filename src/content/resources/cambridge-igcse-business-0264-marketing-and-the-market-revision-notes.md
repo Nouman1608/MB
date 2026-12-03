@@ -39,6 +39,11 @@ All examples are invented. Money is in dollars.
 
 Order of logic: identify, then satisfy, then keep (loyalty and relationships), while looking ahead (anticipate).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-marketing-and-the-market--01-five-roles.webp" width="900" height="672" alt="Five numbered roles of marketing. 1 Identifying customer needs: finding out what customers want. 2 Satisfying customer needs: providing products that meet those wants. 3 Maintaining customer loyalty: making customers come back. 4 Building customer relationships: creating trust over time. 5 Anticipating changes in customer needs: spotting future wants before rivals. A sixth card notes that a business cannot satisfy a need it has not found." loading="lazy">
+  <figcaption>Identify needs first, then satisfy them, keep customers, and look ahead.</figcaption>
+</figure>
+
 ## 3.1.2 Market changes
 
 **Why spending patterns change:** changes in income, tastes and fashion, the age structure of the population, technology, and relative prices.

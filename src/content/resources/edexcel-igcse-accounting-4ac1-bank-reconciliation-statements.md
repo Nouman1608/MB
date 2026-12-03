@@ -68,6 +68,11 @@ A key fact: the bank statement shows the account from the bank's point of view. 
 5. **Unticked items in the cash book** (unpresented cheques, uncredited lodgements) and **bank errors**: these go on the reconciliation statement.
 6. **Prepare the statement** from the updated cash book balance to the bank statement balance.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-bank-reconciliation-statements--01-reconciliation-layout.webp" width="900" height="496" alt="Two bank reconciliation checks. Balance in funds: updated cash book 3,140, add unpresented cheques 860, less uncredited lodgement 1,200, gives a bank statement balance of 2,800. Overdraft: updated cash book overdraft of 900, add unpresented cheques 400, less uncredited lodgement 650, gives a bank statement overdraft of 1,150. Unpresented cheques, uncredited lodgements and bank errors go on the statement; bank charges, direct debits, credit transfers and dishonoured cheques update the cash book first." loading="lazy">
+  <figcaption>Start from the updated cash book, adjust for timing items, and arrive at the bank statement balance.</figcaption>
+</figure>
+
 ## Worked example 1: finding the differences
 
 Linwood Gallery, May 2027.

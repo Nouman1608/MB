@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-computer-science-0478-computer-architecture--01-fetch-stage.webp",
+  "width": 900,
+  "height": 540,
+  "after": "## The fetch–decode–execute cycle",
+  "alt": "Diagram of the fetch stage. 1: the address in the PC is copied to the MAR. 2: the address is sent along the address bus to RAM, with a read signal on the control bus. 3: the instruction returns along the data bus into the MDR. 4: it is copied from the MDR into the CIR. 5: the PC is incremented by 1.",
+  "caption": "The fetch stage: PC to MAR, address bus to RAM, data bus back to the MDR, MDR to CIR, then the PC is incremented.",
+  "bytes": 75488
+ }
+]

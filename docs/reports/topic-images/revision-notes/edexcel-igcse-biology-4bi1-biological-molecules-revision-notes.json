@@ -1,0 +1,21 @@
+{
+ "page": "edexcel-igcse-biology-4bi1-biological-molecules-revision-notes",
+ "placements": [
+  {
+   "src": "https://img.marlbridge.com/edexcel-igcse-biology-4bi1-biological-molecules--01-building-blocks.webp",
+   "after": "## Elements and units (2.7–2.8)"
+  },
+  {
+   "src": "https://img.marlbridge.com/edexcel-igcse-biology-4bi1-biological-molecules--02-food-tests.webp",
+   "after": "## Food tests (2.9)"
+  },
+  {
+   "src": "https://img.marlbridge.com/edexcel-igcse-biology-4bi1-biological-molecules--03-active-site.webp",
+   "after": "## Enzymes (2.10)"
+  },
+  {
+   "src": "https://img.marlbridge.com/edexcel-igcse-biology-4bi1-biological-molecules--04-trypsin-temperature.webp",
+   "after": "## Temperature (2.11–2.12)"
+  }
+ ]
+}

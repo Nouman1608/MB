@@ -49,6 +49,11 @@ A **positive** statement is about what is, was or will be, and can in principle 
 
 The last two rows show how one issue can generate both types. Economists use positive analysis to inform normative choices, but data alone cannot settle what is fair.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-1-2--01-positive-or-normative.webp" width="900" height="743" alt="Two columns. Positive statements, which can be tested: unemployment in Velsa was 6.1% last year; if bus fares fall more people will travel by bus; the sugary drinks tax takes a larger share of income from poor households than rich ones. Normative statements, which contain a value judgement: inequality in Velsa is too high; the sugary drinks tax is unfair to poor households; Velsa’s government should keep inflation below 2%." loading="lazy">
+  <figcaption>Positive statements can be tested against evidence; normative statements contain a value judgement.</figcaption>
+</figure>
+
 ## Models, assumptions and ceteris paribus
 
 A **model** is a simplified representation of reality that isolates the relationships that matter for a question. The demand and supply diagram, the PPC and the circular flow are all models. Simplification is a strength, not a flaw, as long as the assumptions suit the question.
@@ -62,6 +67,11 @@ Common simplifying assumptions include:
 - **Two goods only:** as in the PPC.
 
 The test of a model is whether it predicts or explains well enough for the purpose, not whether it is perfectly realistic.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-1-2--02-method-chain.webp" width="900" height="768" alt="Flow diagram. Assumptions and logic lead to a hypothesis and then a model. The model is tested against empirical evidence with ceteris paribus. The result is either supported for now, or refuted and so rejected or revised." loading="lazy">
+  <figcaption>From assumptions to a tested hypothesis: supported for now, or refuted and revised.</figcaption>
+</figure>
 
 ## Testing a hypothesis: a worked example
 
@@ -81,6 +91,11 @@ A **hypothesis** is a testable statement of a relationship. Economists form one 
 - Year 2 to 3: income rose again by 5%, but spending fell by (1,320 - 1,150) / 1,320 ≈ 12.9%. On its face this contradicts the hypothesis.
 
 Before refuting it, check whether ceteris paribus held. Suppose a health scare closed many restaurants in year 3. Then "other things" did not stay equal, and the fall says nothing clear about the effect of income. A careful economist would look for more data, for example from regions without the closures. This is why the guide stresses that economics is a social science: real data rarely hold other things constant.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-1-2--03-restaurant-hypothesis-test.webp" width="900" height="778" alt="Bar chart of restaurant spending per household in Velsa: 1,200 velsi in year 1, 1,320 in year 2 and 1,150 in year 3, with incomes of 40,000, 42,000 and 44,100 velsi. From year 1 to 2 income rises 5% and spending 10%, supporting the hypothesis. From year 2 to 3 income rises 5% but spending falls about 12.9%, which may reflect other things changing." loading="lazy">
+  <figcaption>Year 3 seems to contradict the hypothesis, but ceteris paribus may not have held.</figcaption>
+</figure>
 
 ## Economic thought, era by era
 
@@ -105,6 +120,11 @@ Adam Smith's *The Wealth of Nations* (1776) argued that individuals pursuing the
 
 - **Behavioural economics:** work by Daniel Kahneman and Amos Tversky, and later Richard Thaler, showed systematic departures from rational choice, such as biases and rules of thumb. *Course link:* nudges and choice architecture in HL 2.4.
 - **Economy, society and environment:** growing awareness that economic activity depends on the natural environment has led to interest in the **circular economy**, where materials are reused rather than discarded, and to frameworks such as Kate Raworth's "doughnut", which sets a social foundation against an ecological ceiling. *Course link:* [sustainable development](/resources/ib-dp-economics-sustainable-development/).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-1-2--04-economic-thought-eras.webp" width="900" height="758" alt="Four stacked boxes for four eras. 18th century: Adam Smith and laissez faire. 19th century: Say’s law, marginal analysis and Marx’s critique. 20th century: Keynes, then Friedman and Lucas. 21st century: behavioural economics, the circular economy and the doughnut." loading="lazy">
+  <figcaption>Economic ideas by era, each with a link to the course.</figcaption>
+</figure>
 
 ## Annotated model answer
 

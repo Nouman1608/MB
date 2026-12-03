@@ -56,6 +56,11 @@ then practise with the
 
 **1 nm = 1 × 10⁻⁹ m.** To convert nm to m, multiply by 10⁻⁹.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-sizes-of-particles-and-their-properties--01-particle-size-scale.webp" width="900" height="632" alt="Particle diameters on a logarithmic scale in nanometres. An atom is about 0.1 nm. Nanoparticles are 1 to 100 nm. Fine particles, PM2.5, are 100 to 2500 nm. Coarse particles, PM10, are 2500 to 10 000 nm. 1 nm is 1 × 10 to the power minus 9 metres." loading="lazy">
+  <figcaption>Particle sizes: atoms, nanoparticles (1 to 100 nm), fine particles (PM2.5) and coarse particles (PM10).</figcaption>
+</figure>
+
 ## Surface area to volume ratio of a cube
 
 | Quantity | Formula |

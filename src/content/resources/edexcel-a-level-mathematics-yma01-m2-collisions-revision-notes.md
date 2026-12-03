@@ -55,6 +55,11 @@ Momentum is conserved in every collision between two free particles. It is not c
 4. Write the restitution equation as v₂ − v₁ = e(u₁ − u₂).
 5. Solve simultaneously, then interpret signs as directions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-m2-collisions--01-direct-impact-method.webp" width="900" height="690" alt="A before and after sketch of two particles of masses m1 and m2 on a line with initial velocities u1 and u2 and final velocities v1 and v2, with the momentum equation m1u1 + m2u2 = m1v1 + m2v2 and the restitution equation v2 − v1 = e(u1 − u2), with 0 ≤ e ≤ 1." loading="lazy">
+  <figcaption>The direct impact method: sketch before and after with a positive direction, then solve the momentum and restitution equations together.</figcaption>
+</figure>
+
 ## Impulse in vector form
 
 - Each component separately: Iₓ = m(vₓ − uₓ), I_y = m(v_y − u_y).

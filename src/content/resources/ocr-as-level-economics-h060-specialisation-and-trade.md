@@ -107,6 +107,11 @@ If each splits the day evenly, Ana makes 5 loaves and 2 baskets and Ben makes 2 
 
 By lowering the cost and time of exchange, money allows far more specialisation, because each person can sell output for money and buy whatever they need with it. Its store-of-value function is weakened by high inflation, which erodes purchasing power.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-specialisation-and-trade--01-specialisation-to-money.webp" width="900" height="518" alt="Chain of four boxes: specialisation, higher productivity, a surplus of one good, and exchange (barter needs a double coincidence of wants; money removes this problem). Below, four cards give the functions of money: medium of exchange, measure of value, store of value and standard of deferred payment." loading="lazy">
+  <figcaption>Specialisation raises productivity but means people must exchange; money overcomes the double coincidence of wants.</figcaption>
+</figure>
+
 ## Annotated model answer
 
 *Question: Explain how money makes specialisation easier than it would be under barter. [4]*

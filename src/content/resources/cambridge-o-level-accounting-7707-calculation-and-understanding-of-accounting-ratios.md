@@ -45,6 +45,11 @@ The shared [calculating and interpreting accounting ratios guide](/resources/igc
 
 Capital employed = issued shares + reserves + non-current liabilities. For a sole trader, the owner's capital takes the place of shares and reserves.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-calculation-and-understanding-of-accounting-ratios--01-ten-formulas.webp" width="900" height="753" alt="The ten accounting ratio formulas. Profitability: gross profit margin is gross profit divided by revenue times 100; mark-up is gross profit divided by cost of sales times 100; profit margin is profit for the year divided by revenue times 100; ROCE is profit for the year before interest divided by capital employed times 100. Liquidity: current ratio is current assets divided by current liabilities; acid test ratio is current assets minus inventory divided by current liabilities. Efficiency: rate of inventory turnover is cost of sales divided by average inventory, in times; inventory turnover is average inventory divided by cost of sales times 365, in days; trade receivables turnover is trade receivables divided by credit sales times 365, in days; trade payables turnover is trade payables divided by credit purchases times 365, in days. Capital employed is issued shares plus reserves plus non-current liabilities; average inventory is opening plus closing inventory divided by 2." loading="lazy">
+  <figcaption>The ten ratio formulas grouped as profitability, liquidity and efficiency, with the units each answer is given in.</figcaption>
+</figure>
+
 ## Choosing the right figure
 
 Most lost marks come from using a figure close to the correct one.

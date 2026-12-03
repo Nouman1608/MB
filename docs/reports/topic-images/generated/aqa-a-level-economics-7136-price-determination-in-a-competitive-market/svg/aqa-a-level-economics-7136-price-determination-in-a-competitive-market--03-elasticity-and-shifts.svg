@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 587" width="900" height="587" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="587" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Elasticity decides how a shift shows up</text>
+
+<rect x="40" y="105" width="400" height="275" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="240" y="128" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">Demand rises, supply inelastic</text>
+<line x1="95" y1="350" x2="405" y2="350" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="95" y1="350" x2="95" y2="160" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="405" y="368" font-size="12.5" font-weight="700" fill="#4a5568" text-anchor="end">Quantity</text>
+<text x="91" y="153" font-size="12.5" font-weight="700" fill="#4a5568" text-anchor="start">Price</text>
+<path d="M115,211 L345,337.5" fill="none" stroke="#4a5568" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="349" y="342.5" font-size="13" font-weight="700" fill="#4a5568" text-anchor="start">D0</text>
+<path d="M120,173.75 L365,308.5" fill="none" stroke="#2b5a9a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="369" y="313.5" font-size="13" font-weight="700" fill="#2b5a9a" text-anchor="start">D1</text>
+<path d="M170,335 L223,165.39999999999998" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="227" y="170.39999999999998" font-size="13" font-weight="700" fill="#b5602e" text-anchor="start">S</text>
+<line x1="95" y1="255" x2="195" y2="255" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="195" y1="255" x2="195" y2="350" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<circle cx="195" cy="255" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="95" y1="220.86666666666667" x2="205.66666666666669" y2="220.86666666666667" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="205.66666666666669" y1="220.86666666666667" x2="205.66666666666669" y2="350" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<circle cx="205.66666666666669" cy="220.86666666666667" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="460" y="105" width="400" height="275" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="660" y="128" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Demand rises, supply elastic</text>
+<line x1="515" y1="350" x2="825" y2="350" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="515" y1="350" x2="515" y2="160" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="825" y="368" font-size="12.5" font-weight="700" fill="#4a5568" text-anchor="end">Quantity</text>
+<text x="511" y="153" font-size="12.5" font-weight="700" fill="#4a5568" text-anchor="start">Price</text>
+<path d="M535,211 L765,337.5" fill="none" stroke="#4a5568" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="769" y="342.5" font-size="13" font-weight="700" fill="#4a5568" text-anchor="start">D0</text>
+<path d="M540,173.75 L785,308.5" fill="none" stroke="#2b5a9a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="789" y="313.5" font-size="13" font-weight="700" fill="#2b5a9a" text-anchor="start">D1</text>
+<path d="M530,312.75 L795,273" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="799" y="278" font-size="13" font-weight="700" fill="#b5602e" text-anchor="start">S</text>
+<line x1="515" y1="290.3571428571429" x2="679.2857142857142" y2="290.3571428571429" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="679.2857142857142" y1="290.3571428571429" x2="679.2857142857142" y2="350" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<circle cx="679.2857142857142" cy="290.3571428571429" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="515" y1="281.7857142857143" x2="736.4285714285714" y2="281.7857142857143" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<line x1="736.4285714285714" y1="281.7857142857143" x2="736.4285714285714" y2="350" stroke="#1e2a44" stroke-width="1.5" stroke-dasharray="6 6"/>
+<circle cx="736.4285714285714" cy="281.7857142857143" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="240" y="400" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Mainly a rise in price</text>
+<text x="660" y="400" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Mainly a rise in quantity</text>
+<rect x="50" y="425" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="461" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Inelastic supply (PES below 1): short-run supply of concert tickets, fresh fish or housing.</text><text x="70" y="491" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Elastic supply: manufactured goods with spare capacity and stocks.</text><text x="70" y="521" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A supply shift with inelastic demand mainly changes price; with elastic demand, quantity.</text>
+</svg>

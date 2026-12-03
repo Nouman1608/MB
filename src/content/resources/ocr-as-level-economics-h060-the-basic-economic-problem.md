@@ -53,6 +53,11 @@ Because of scarcity, every economy must answer three questions:
 
 Different economic systems answer these in different ways, which is the subject of the market economy part of topic 1.2 The allocation of resources.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-the-basic-economic-problem--01-scarcity-and-factors.webp" width="900" height="552" alt="Diagram showing scarcity (wants exceed the resources available) forcing three questions: what to produce, how to produce and for whom. Below, four cards give the factors of production and their rewards: land earns rent, labour earns wages, capital earns interest and enterprise earns profit." loading="lazy">
+  <figcaption>Scarcity forces choices about what, how and for whom; the factors of production earn rent, wages, interest and profit.</figcaption>
+</figure>
+
 ## Needs and wants
 
 A **need** is something required for survival or to avoid serious harm: basic food, clean water, shelter, essential health care. A **want** is anything desired beyond that. The boundary is not fixed. Access to a mobile phone was a want for most people a generation ago; for a delivery driver who receives every job through an app, it is now close to a need for earning a living. Economics does not depend on drawing the line precisely. What matters is that wants as a whole have no upper limit.

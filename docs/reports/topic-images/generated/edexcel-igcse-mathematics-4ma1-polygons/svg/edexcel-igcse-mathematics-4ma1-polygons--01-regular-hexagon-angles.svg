@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" width="900" height="590" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="590" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Interior and exterior angles of a regular polygon</text>
+
+<polygon points="399.9,275 270,200 140.1,275 140.1,425 270,500 399.9,425" fill="#ffffff" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
+<line x1="270" y1="200" x2="174.73720558371173" y2="145" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<path d="M270,200 L230.16,223 A46,46 0 0 0 309.84,223 Z" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<path d="M270,200 L214.57,168 A64,64 0 0 0 214.57,232 Z" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2"/>
+<text x="270" y="306" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">120°</text>
+<text x="158" y="206" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="end">60°</text>
+<rect x="520" y="190" width="340" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="540" y="226" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Regular hexagon, n = 6</text><text x="540" y="256" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">Exterior angle = 360° ÷ 6 = 60°</text><text x="540" y="286" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Interior angle = 180° − 60° = 120°</text><text x="540" y="316" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Angle sum = (6 − 2) × 180° = 720°</text>
+<text x="520" y="374" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Exterior angles of any polygon</text>
+<text x="520" y="396" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">add up to 360°.</text>
+</svg>

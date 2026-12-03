@@ -36,6 +36,11 @@ All figures are invented.
   redistribution.
 - **Expansionary:** higher spending or lower taxes → AD rises. **Contractionary:** the reverse.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-fiscal-policy-and-supply-side-policies--01-spending-or-tax-cut.webp" width="900" height="667" alt="Bar chart for Country N, where the MPC is 0.75 and the multiplier is 4. Option A, raising spending by 10 billion, is a first-round injection of 10 and a final rise in national income of up to 40 billion. Option B, cutting income tax by 10 billion, has first-round spending of 7.5 and a final rise of up to 30 billion." loading="lazy">
+  <figcaption>Pound for pound, extra spending raises AD more than an equal tax cut.</figcaption>
+</figure>
+
 ## Public expenditure
 
 | Type | Examples |
@@ -66,6 +71,11 @@ efficiency (least distortion) and flexibility.
 **UK taxes to know the role of:** income tax, National Insurance contributions, VAT, corporation tax, excise duties,
 council tax. Judge their merits against the principles above.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-fiscal-policy-and-supply-side-policies--02-income-tax-bands.webp" width="900" height="677" alt="Step chart of Country N marginal income tax rates against income: 0 per cent up to 10,000, 20 per cent from 10,000 to 40,000 and 40 per cent above 40,000. An income of 30,000 pays tax of 4,000, an average rate of 13.3 per cent and a marginal rate of 20 per cent. An income of 60,000 pays tax of 14,000, an average rate of 23.3 per cent and a marginal rate of 40 per cent." loading="lazy">
+  <figcaption>The average rate rises with income, so this tax is progressive.</figcaption>
+</figure>
+
 ## Budget balance and debt
 
 - Deficit (flow) adds to the **national debt** (stock); a surplus reduces it.
@@ -95,6 +105,11 @@ council tax. Judge their merits against the principles above.
 - Less **inflationary pressure**, because capacity grows with demand.
 - Better **current account**, through lower costs and higher quality exports.
 - Micro and macro effects; can correct market failures such as **short-termism**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-fiscal-policy-and-supply-side-policies--03-demand-and-supply-effects.webp" width="900" height="727" alt="Table drawn as flow boxes with four policies: more spending on rail infrastructure, a cut in corporation tax, training subsidies and a cut in benefits. For each, one box gives the short-run demand-side effect and another the long-run supply-side effect, as set out in the lesson." loading="lazy">
+  <figcaption>Fiscal policy works on both sides of the economy, at different speeds.</figcaption>
+</figure>
 
 ## Worked reminders (invented)
 

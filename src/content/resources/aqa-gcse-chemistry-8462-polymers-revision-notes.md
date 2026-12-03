@@ -60,6 +60,11 @@ then practise with the [polymers practice questions](/resources/aqa-gcse-chemist
 | Poly(propene) | CH₃ | C₃H₆ |
 | Poly(chloroethene) | Cl | C₂H₃Cl |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-polymers--01-polymer-repeat-unit.webp" width="900" height="686" alt="Left: the repeat unit of poly(ethene), two carbon atoms joined by a single bond, each with two hydrogen atoms, inside square brackets with bond lines passing through the brackets and the letter n after the second bracket; the repeat unit is C2H4. Right: how to read a polymer diagram. Square brackets round the repeat unit, n after the second bracket for a very large number of repeat units, strong covalent bonds along each molecule, and relatively strong intermolecular forces between the very large molecules so a polymer is a solid at room temperature." loading="lazy">
+  <figcaption>Poly(ethene): the repeat unit C₂H₄ in brackets with n, and why polymers are solids.</figcaption>
+</figure>
+
 ## Why polymers are solids
 
 | Step | Idea |

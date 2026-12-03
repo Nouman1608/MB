@@ -65,6 +65,11 @@ These two tools form a cycle:
 
 A target that is unrealistic, or reviews that only criticise, can lower motivation rather than raise it. The specification asks for the use of these tools, so be ready to explain both the benefit and the risk.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-gcse-business-1bs0-effective-training-and-development--01-training-methods.webp" width="900" height="486" alt="Table of six training and development methods with a strength and a weakness. Formal: consistent and gives a recognised qualification, but costs fees and takes staff away from work. Informal: cheap and learned on the job, but depends on the trainer. Self-learning: low cost and own pace, but needs self-discipline. Ongoing for all: everyone stays up to date, but costs time. Targets: clear expectations, but unrealistic ones cause stress. Performance reviews: feedback, but take managers' time." loading="lazy">
+  <figcaption>Six training and development methods, each with its main strength and weakness.</figcaption>
+</figure>
+
 ## Why businesses train and develop employees
 
 ### The link between training, motivation and retention

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" width="900" height="690" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="690" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">How one species becomes two</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Speciation is a split of an existing species</text>
+<rect x="30" y="120" width="520" height="104" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="62" cy="156" r="17" fill="#1e2a44"/><text x="62" y="162.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="92" y="163" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Reproductive isolation</text>
+<text x="92" y="192" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Gene flow between two parts of a population</text>
+<text x="92" y="216" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">stops, often by a geographical barrier</text>
+<line x1="290" y1="224" x2="290" y2="250" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="30" y="250" width="520" height="104" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="62" cy="286" r="17" fill="#1e2a44"/><text x="62" y="292.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="92" y="293" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Variation</text>
+<text x="92" y="322" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Each part has its own mutations</text>
+<text x="92" y="346" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">and allele frequencies</text>
+<line x1="290" y1="354" x2="290" y2="380" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="30" y="380" width="520" height="104" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="62" cy="416" r="17" fill="#1e2a44"/><text x="62" y="422.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="92" y="423" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Differential selection</text>
+<text x="92" y="452" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Environments differ, so different alleles</text>
+<text x="92" y="476" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">are favoured on each side</text>
+<line x1="290" y1="484" x2="290" y2="510" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="30" y="510" width="520" height="132" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<circle cx="62" cy="546" r="17" fill="#1e2a44"/><text x="62" y="552.5" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="92" y="553" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Divergence</text>
+<text x="92" y="582" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Gene pools become so different that the populations</text>
+<text x="92" y="606" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">could not interbreed to produce fertile offspring,</text>
+<text x="92" y="630" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">even if the barrier disappeared</text>
+<rect x="580" y="120" width="290" height="526" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="725" y="156" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Example from the guide</text>
+<ellipse cx="725" cy="214" rx="100" ry="30" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="725" y="220" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">ancestral population</text>
+<line x1="725" y1="246" x2="725" y2="288" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<path d="M711 300 Q739 340 711 380 T711 460 T711 540" fill="none" stroke="#2b5a9a" stroke-width="22" stroke-linecap="round" opacity="0.55"/>
+<ellipse cx="642" cy="420" rx="56" ry="46" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="642" y="416" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">species</text>
+<text x="642" y="436" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">one</text>
+<ellipse cx="808" cy="420" rx="56" ry="46" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="808" y="416" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">species</text>
+<text x="808" y="436" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">two</text>
+<text x="725" y="586" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">Congo River</text>
+<text x="725" y="614" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">bonobos and common chimpanzees</text>
+</svg>

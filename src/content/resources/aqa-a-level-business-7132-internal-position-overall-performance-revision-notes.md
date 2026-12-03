@@ -109,6 +109,11 @@ Ask: was the short-term result achieved in a way that protects the future?
 - **Value:** wider view of success; protects reputation; meets stakeholder pressure.
 - **Limits:** people and planet hard to measure and compare; the three can conflict; selective reporting; survival still needs profit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-internal-position-overall-performance--01-triple-bottom-line.webp" width="900" height="498" alt="Elkington’s Triple Bottom Line: profit (economic return), people (employees, customers, communities, fair treatment) and planet (energy, emissions, waste, resources), with its value and limits." loading="lazy">
+  <figcaption>The Triple Bottom Line: profit, people and planet.</figcaption>
+</figure>
+
 ## Model analysis paragraph
 
 "Labour turnover rose from 12% to 20% while on-time delivery fell from 96% to 91%. The two are probably linked: new staff are less experienced, so deliveries are late. Late deliveries harm customer satisfaction and may explain the fall in market share. The profit figures may not yet show this, so non-financial data give an early warning. The firm should find out why staff are leaving before it affects profit."

@@ -70,6 +70,11 @@ Black spot: spread by **water or wind**; treat with **fungicides** and/or **remo
 Chain for nitrate: no nitrate → no amino acids → no proteins → no new cells → stunted.
 Chain for magnesium: no magnesium → less chlorophyll → less light absorbed → less photosynthesis.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-plant-disease--01-ion-deficiencies.webp" width="900" height="544" alt="Two columns of boxes joined by down arrows. Nitrate deficiency: nitrate is needed for protein synthesis and so growth, with no nitrate there are no amino acids, so no proteins and no new cells, and the sign is stunted growth. Magnesium deficiency: magnesium is needed to make chlorophyll, with no magnesium there is less chlorophyll, so less light is absorbed and less photosynthesis happens, and the sign is chlorosis, which is yellow leaves." loading="lazy">
+  <figcaption>Nitrate deficiency stunts growth; magnesium deficiency causes yellow leaves.</figcaption>
+</figure>
+
 ## Detection (Higher tier only)
 
 Seven signs: **stunted growth**, **spots on leaves**, **areas of decay (rot)**, **growths**, **malformed stems or

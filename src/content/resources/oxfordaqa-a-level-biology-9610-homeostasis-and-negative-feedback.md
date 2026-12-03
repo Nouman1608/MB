@@ -91,6 +91,11 @@ The advantage is that the system can reverse a change in either direction. A sys
 4. The fall was slower than the rise because the response (sweating and vasodilation) was only gradually effective, and the body was still generating heat.
 5. The curve flattens as it approaches 37.0 because the size of the correction depends on the size of the deviation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-homeostasis-and-negative-feedback--01-temperature-feedback.webp" width="900" height="652" alt="Line graph of core temperature against time after exercise began: 37.0 degrees Celsius at 0 minutes, 37.6 at 10, 38.2 at 20, 37.8 at 30, 37.4 at 40, 37.1 at 50 and 37.0 at 60 minutes, with a set point line at 37.0. The rise of 1.2 degrees in 20 minutes is 0.06 degrees per minute, and the fall of 1.2 degrees over 40 minutes is 0.03 degrees per minute. The temperature returns to the set point, so this is negative feedback." loading="lazy">
+  <figcaption>After exercise the temperature rises, then returns to the 37.0 °C set point: negative feedback.</figcaption>
+</figure>
+
 ## Positive feedback
 
 **Positive feedback** results in greater departures from the original level. A change causes a response that increases the change, so the system moves away from the set point at an increasing rate.

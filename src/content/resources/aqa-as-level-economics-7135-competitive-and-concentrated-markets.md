@@ -50,6 +50,11 @@ Detailed knowledge of different objectives is not required, and the formal model
 
 The three distinguishing factors the specification names are the number of firms, the degree of product differentiation and the ease of entry. Use them explicitly when asked to classify a market from data: "the four largest firms hold most of the market, products are branded, and new entrants need large sums to build networks, so this market is concentrated."
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-competitive-and-concentrated-markets--01-market-structures.webp" width="900" height="722" alt="Four cards comparing market structures. Perfect competition: very many firms, identical product, free entry, no price-setting power. Many firms with differentiated products: many firms, differentiated product, fairly easy entry, some price-setting power. A few large firms: few dominate, identical or differentiated product, barriers to entry, considerable power. Pure monopoly: one firm, unique product, very high barriers, greatest power." loading="lazy">
+  <figcaption>Market structures differ by number of firms, product differentiation and ease of entry.</figcaption>
+</figure>
+
 ## 3.1.4.2 Objectives shape behaviour
 
 Profit is an important objective of most firms, but not the only one.
@@ -100,6 +105,11 @@ Five-firm concentration ratio (CR5) = 72 + 9 + 7 = 88%
 
 Interpretation: the three largest firms supply nearly three-quarters of the market, so it is highly concentrated. A concentration ratio does not show how the shares are split among the top firms, nor whether new firms could easily enter, so it is evidence of potential market power, not proof of it. If the data give sales instead of shares, divide each top firm's sales by total market sales first.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-competitive-and-concentrated-markets--02-concentration-ratios.webp" width="900" height="542" alt="A single bar showing mobile phone network market shares: firm A 31 percent, B 24, C 17, D 9, E 7 and all others 12. A bracket over the first three firms shows the three-firm concentration ratio of 72 percent, and a longer bracket over the first five shows the five-firm ratio of 88 percent." loading="lazy">
+  <figcaption>CR3 is 72% and CR5 is 88%: the market is highly concentrated.</figcaption>
+</figure>
+
 ### Using a demand curve, not the theory-of-firm diagram
 
 The specification expects you to show with a **demand curve** that if a monopolist raises price above the competitive level, output falls.
@@ -115,9 +125,19 @@ Price
 
 Moving up the market demand curve from a price of 4 to 6, the quantity bought falls from 1,100 to 700. Consumers who valued the good at between 4 and 6 no longer buy it, even though it could be produced for 4. Fewer resources go into the good than consumers would want at the competitive price, which is a **misallocation of resources**. Higher profits for the monopolist come at consumers' expense, and without rivals the firm may face little pressure to keep costs down, so it may also be inefficient.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-competitive-and-concentrated-markets--03-monopoly-demand-curve.webp" width="900" height="682" alt="A downward-sloping demand curve with price on the vertical axis and quantity on the horizontal axis. At the competitive price of 4 the quantity bought is 1,100. At the higher monopoly price of 6 the quantity falls to 700. The shaded triangle shows buyers who valued the good at between 4 and 6 and no longer buy." loading="lazy">
+  <figcaption>Raising price from 4 to 6 moves the market up its demand curve and cuts quantity from 1,100 to 700.</figcaption>
+</figure>
+
 ### Using a long-run average cost curve to show benefits
 
 The specification also expects you to use an **LRAC curve** to show benefits from economies of scale. Suppose one large firm produces 100,000 units at an average cost of 3, while each of 20 small competitive firms produces 5,000 units at an average cost of 5. Even with a profit margin of 1 per unit, the monopolist could sell at 4, below the small firms' cost. The large firm sits further down its LRAC curve. Add the second potential benefit: high profits can fund research, so monopoly may bring more invention and innovation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-competitive-and-concentrated-markets--04-lrac-economies-of-scale.webp" width="900" height="652" alt="A downward-sloping long-run average cost curve. Each of 20 small firms producing 5,000 units has an average cost of 5, higher on the curve. One large firm producing 100,000 units has an average cost of 3, lower on the curve. A dashed line at 4 shows a price the large firm could charge with a margin of 1 that is still below the small firms cost." loading="lazy">
+  <figcaption>One large firm lower down the LRAC curve can price below the small firms’ average cost.</figcaption>
+</figure>
 
 ## 3.1.4.5 The competitive market process
 

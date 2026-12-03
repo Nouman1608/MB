@@ -38,6 +38,11 @@ These notes condense content statement **B8** of AQA A-level Mathematics (7357),
 | f⁻¹ | The inverse: f⁻¹f(x) = ff⁻¹(x) = x |
 | Self-inverse | f⁻¹ = f, so ff(x) = x; graph symmetric in y = x |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b8-composite-and-inverse-functions--01-one-one-many-one.webp" width="900" height="637" alt="Two graphs: y = x squared, where a horizontal line meets the curve twice, and y = 2x + 1, where it meets once." loading="lazy">
+  <figcaption>Only a one-one function has an inverse: a horizontal line meets a many-one graph such as y = x² more than once.</figcaption>
+</figure>
+
 ## Composite functions
 
 - **Forming gf(x):** replace every x in g by the whole expression f(x).
@@ -72,6 +77,16 @@ These notes condense content statement **B8** of AQA A-level Mathematics (7357),
 
 **Self-inverse check:** find f⁻¹; if it equals f, the function is self-inverse. Common forms: k/x, c − x, (ax + b)/(cx − a).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b8-composite-and-inverse-functions--02-inverse-of-composite.webp" width="900" height="624" alt="Flow diagram showing gf as f then g, and the inverse undoing g first then f, for f(x) = 2x + 1 and g(x) = x cubed." loading="lazy">
+  <figcaption>To undo gf, undo g first and then f: (gf)⁻¹(x) = f⁻¹(g⁻¹(x)) = (∛x − 1)/2 in worked example 5.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b8-composite-and-inverse-functions--04-self-inverse.webp" width="900" height="682" alt="Graph of f(x) = (2x + 3)/(x − 2) with asymptotes x = 2 and y = 2 and the line y = x, showing the curve is symmetric in y = x." loading="lazy">
+  <figcaption>f(x) = (2x + 3)/(x − 2) is self-inverse, so its graph is symmetric in y = x and its asymptotes swap under reflection.</figcaption>
+</figure>
+
 ## Inverse graphs
 
 - Reflect y = f(x) in y = x.
@@ -79,6 +94,11 @@ These notes condense content statement **B8** of AQA A-level Mathematics (7357),
 - Asymptote x = p becomes y = p; asymptote y = q becomes x = q.
 - An increasing f meets f⁻¹ only on y = x: solve f(x) = x and keep roots in the domain.
 - If f(x) = x has no real roots (for an increasing f), the graphs never meet.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-mathematics-7357-b8-composite-and-inverse-functions--03-f-meets-inverse.webp" width="900" height="692" alt="Graph of f(x) = x squared − 6x + 11 for x at least 3, its inverse, and the line y = x, with the graphs meeting once on y = x." loading="lazy">
+  <figcaption>f and f⁻¹ are reflections in y = x; because f is increasing they meet only on that line, at ((7 + √5)/2, (7 + √5)/2).</figcaption>
+</figure>
 
 ## Exam traps
 

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="540" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Irrecoverable debts and the provision</text>
+
+<rect x="40" y="100" width="440" height="410" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/><text x="260" y="138" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Order of work</text>
+<rect x="60" y="152" width="400" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="74" y="181" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Trade receivables per trial balance</text>
+<text x="446" y="181" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">30,400</text>
+<rect x="60" y="206" width="400" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="74" y="235" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Write off the irrecoverable debt</text>
+<text x="446" y="235" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">(400)</text>
+<rect x="60" y="260" width="400" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="74" y="289" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Receivables after write-off</text>
+<text x="446" y="289" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">30,000</text>
+<rect x="60" y="314" width="400" height="44" rx="8" fill="#f2e7b8" stroke="#c9d6d4" stroke-width="2"/>
+<text x="74" y="343" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Required provision: 3% × 30,000</text>
+<text x="446" y="343" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">900</text>
+<rect x="60" y="368" width="400" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="74" y="397" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Opening provision</text>
+<text x="446" y="397" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">1,050</text>
+<rect x="60" y="422" width="400" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="74" y="451" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Decrease in provision</text>
+<text x="446" y="451" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">150</text>
+<text x="60" y="492" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Rate applied after the write-off, never before.</text>
+<rect x="500" y="100" width="360" height="410" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/><text x="680" y="138" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">Where it appears</text>
+<text x="520" y="164" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Income statement</text>
+<text x="520" y="192" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Irrecoverable debts: expense 400</text>
+<text x="520" y="218" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Decrease in provision: income 150</text>
+<text x="520" y="274" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Statement of financial position</text>
+<rect x="520" y="292" width="320" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="534" y="321" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Trade receivables</text>
+<text x="826" y="321" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">30,000</text>
+<rect x="520" y="346" width="320" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="534" y="375" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Less provision</text>
+<text x="826" y="375" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">(900)</text>
+<rect x="520" y="400" width="320" height="44" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="534" y="429" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Net trade receivables</text>
+<text x="826" y="429" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">29,100</text>
+</svg>

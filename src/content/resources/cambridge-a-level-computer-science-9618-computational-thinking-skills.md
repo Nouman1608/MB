@@ -94,6 +94,11 @@ The number of free docks does not need storing, because it can be calculated as 
 
 Notice what the table does: for every excluded detail it gives a **reason tied to the purpose**. In an exam, "colour is not needed" earns less than "colour does not affect whether a bike is available".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-computational-thinking-skills--01-abstraction-bus-app.webp" width="900" height="570" alt="For a school bus app that shows arrival times, the abstract model keeps stop names, stop order and timetable times. It leaves out the driver's name, the bus colour and the exact road layout." loading="lazy">
+  <figcaption>An abstract model of a school bus app keeps stop names, order and times, and leaves out the driver, bus colour and road layout.</figcaption>
+</figure>
+
 ## Decomposition
 
 **Decomposition** is breaking a problem down into smaller **sub-problems**, each of which is easier to understand and solve. Each sub-problem can be broken down again until every part is small enough to be solved directly. In a program, each part becomes a **module**: a **procedure** or a **function**.

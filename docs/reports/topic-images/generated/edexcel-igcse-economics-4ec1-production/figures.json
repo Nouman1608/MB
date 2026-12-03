@@ -1,0 +1,29 @@
+[
+ {
+  "file": "edexcel-igcse-economics-4ec1-production--01-fishing-factors.webp",
+  "width": 900,
+  "height": 790,
+  "after": "### Worked classification: a fishing business",
+  "alt": "Four factors of production classified for a fishing business. Land: the fish stocks in the sea, a natural resource. Labour: the crew of six, human effort. Capital: two boats, nets and a freezer unit, man-made goods used in production. Enterprise: the owner who borrowed money and decides where to fish, who organises the factors and takes the risk. A 40 000 bank loan is not itself a factor; money is used to buy capital.",
+  "caption": "Money is not capital; the risk-taker supplies enterprise.",
+  "bytes": 119832
+ },
+ {
+  "file": "edexcel-igcse-economics-4ec1-production--02-chocolate-sectors.webp",
+  "width": 900,
+  "height": 620,
+  "after": "### Following one product through the sectors",
+  "alt": "A bar of chocolate passes through three sectors: primary, where farmers grow cocoa beans; secondary, where a factory roasts the beans and moulds the bars; tertiary, where a lorry firm, supermarket and bank provide transport, sale and payment. Crude oil follows the same rule: extraction is primary, refining into petrol is secondary and selling it at a filling station is tertiary.",
+  "caption": "Classify by the activity carried out, not by the product.",
+  "bytes": 106630
+ },
+ {
+  "file": "edexcel-igcse-economics-4ec1-production--03-employment-shares.webp",
+  "width": 900,
+  "height": 738,
+  "after": "### Worked example: comparing two economies",
+  "alt": "Stacked bars of employment shares. Country D, developing: year 1 is 55 percent primary, 20 percent secondary and 25 percent tertiary; year 20 is 40, 28 and 32. Country E, developed: year 1 is 4, 26 and 70; year 20 is 2, 18 and 80.",
+  "caption": "Developing economies industrialise; developed economies shift towards services.",
+  "bytes": 84418
+ }
+]

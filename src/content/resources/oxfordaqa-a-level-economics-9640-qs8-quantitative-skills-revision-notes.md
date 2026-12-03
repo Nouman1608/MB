@@ -70,6 +70,11 @@ revenue factor      = (1 + %change in price) x (1 + %change in quantity)
 - PES 0.2 short run and 1.6 long run, price +25%: supply +5% then +40%.
 - Price +10%, sales +5%, but incomes +6% with YED +1.5: income alone would give about +9%, so the price effect is roughly -4% and PED roughly -0.4 (an approximation).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-economics-9640-qs8-quantitative-skills--01-ped-forecast.webp" width="900" height="552" alt="Worked example for a bus operator with 20,000 passengers a week at a fare of 2.40 and PED of minus 1.4. A 15 per cent fare cut gives a new fare of 2.04 and a 21 per cent rise in passengers to 24,200. Revenue rises from 48,000 to 49,368, an increase of 2.85 per cent, because 0.85 times 1.21 is 1.0285." loading="lazy">
+  <figcaption>A 15% fare cut with PED −1.4 raises passengers by 21% and revenue by 2.85%.</figcaption>
+</figure>
+
 ## Interpretation checklist
 
 1. Sign: what does it show (direction, normal or inferior, substitutes or complements)?

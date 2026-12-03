@@ -72,6 +72,11 @@ Goffman's ideas link to **Becker's** labelling theory. Becker argued that a devi
 parent, worker or neighbour second. This can lead to a self-fulfilling prophecy, because a person
 excluded from work and respect may find it harder to stay within the law.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-stigmatised-identities-and-othering--02-master-status.webp" width="900" height="456" alt="A chain of four steps. A deviant label is applied; it becomes a master status overriding all other statuses, so a person is an ex-prisoner first and a parent, worker or neighbour second; the person is excluded from work and respect; and it may become harder to stay within the law, a self-fulfilling prophecy." loading="lazy">
+  <figcaption>Becker: a deviant label can become a master status and a self-fulfilling prophecy.</figcaption>
+</figure>
+
 ### Total institutions
 
 In *Asylums* (1961), Goffman studied **total institutions**: places such as prisons, psychiatric
@@ -79,6 +84,11 @@ hospitals and military training camps, where people live cut off from wider soci
 authority. On entry, inmates experience a "mortification of the self": personal possessions, clothes
 and sometimes names are removed. This shows formal social control reshaping identity, and links to
 re-socialisation in 3.2.2.2.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-stigmatised-identities-and-othering--01-goffman-stigma.webp" width="900" height="678" alt="Goffman defined stigma as a deeply discrediting attribute that produces a spoiled identity. Three types: physical, character (such as a criminal record, addiction, mental illness or unemployment) and tribal (race, nation or religion). Discredited people have a visible or known stigma and may try covering; discreditable people have a hidden stigma and may try passing, such as hiding a prison record from an employer." loading="lazy">
+  <figcaption>Goffman: three types of stigma, and discredited versus discreditable.</figcaption>
+</figure>
 
 ## Othering
 
@@ -103,6 +113,11 @@ of them as inferior. Othering therefore damages not only how a group is treated 
 see themselves. In *The Wretched of the Earth* (1961), Fanon analysed colonialism as a system that
 dehumanised colonised peoples. His work links 3.2.2.3 to the "legacies of colonialism and
 enslavement" in 3.2.1.5.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-stigmatised-identities-and-othering--03-othering-and-fanon.webp" width="900" height="616" alt="Othering defines a group as fundamentally different from and usually inferior to us, simplifying diverse people into a stereotype and justifying unequal treatment; examples include media portrayals of migrants, colonial rule as a civilising mission, minorities blamed for social problems and caste-based exclusion. Fanon argued colonial racism taught colonised people to see themselves through the coloniser's eyes and absorb a view of inferiority." loading="lazy">
+  <figcaption>Othering, and Fanon on how colonial racism affects self-image.</figcaption>
+</figure>
 
 ### A related idea: Said
 
@@ -137,6 +152,11 @@ perspectives on social control, and each can be applied here.
 People also **resist**: social movements reclaim stigmatised identities (for example campaigns for
 disability rights or against caste discrimination), and individuals challenge labels in everyday
 interaction, as interactionists would predict.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-stigmatised-identities-and-othering--04-consequences-and-resistance.webp" width="900" height="580" alt="Four consequences of stigma: discrimination, exclusion, internalisation and the self-fulfilling prophecy. People also resist: social movements reclaim stigmatised identities, for example campaigns for disability rights or against caste discrimination, and individuals challenge labels in everyday interaction." loading="lazy">
+  <figcaption>Four consequences of stigma, and how people resist.</figcaption>
+</figure>
 
 ## Worked example 1: a short-answer question
 

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 512" width="900" height="512" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="512" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Inflation: a 6% cost rise cuts profit by 24%</text>
+
+<text x="60" y="150" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Timber bill</text>
+<text x="60" y="174" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">per year ($)</text>
+<rect x="200" y="130" width="553.8461538461539" height="60" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="476.92307692307696" y="168" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">240,000</text>
+<rect x="753.8461538461539" y="130" width="33.23076923076923" height="60" rx="4" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="770.4615384615386" y="118" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">+14,400 (6% rise)</text>
+<text x="60" y="270" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Profit</text>
+<text x="60" y="294" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">per year ($)</text>
+<rect x="200" y="250" width="105.23076923076924" height="60" rx="4" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="252.6153846153846" y="288" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">45,600</text>
+<rect x="305.2307692307692" y="250" width="33.23076923076923" height="60" rx="4" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="321.84615384615387" y="238" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">lost 14,400</text>
+<text x="362.46153846153845" y="288" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">was 60,000</text>
+<text x="640" y="288" font-size="34" font-weight="700" fill="#b5602e" text-anchor="start">24% fall</text>
+<rect x="50" y="350" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="386" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Extra cost = 6% × 240,000 = $14,400.   Profit = 60,000 − 14,400 = $45,600.</text><text x="70" y="416" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Fall in profit = 14,400 ÷ 60,000 × 100 = 24%.</text><text x="70" y="446" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A small cost rise hits hard because profit is a small fraction of the cost base.</text>
+</svg>

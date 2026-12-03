@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="610" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Households and the rate of interest</text>
+
+<rect x="50" y="115" width="800" height="64" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="156" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="middle">Disposable income = spending + saving</text>
+<text x="450" y="218" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">A higher rate of interest affects three groups of households</text>
+<rect x="50" y="240" width="250" height="56" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/><text x="175" y="270" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">New borrowers</text>
+<line x1="175" y1="298" x2="175" y2="326" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="50" y="328" width="250" height="86" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="3"/><text x="66" y="355" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">Effect</text><text x="66" y="376" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Loans cost more</text>
+<line x1="175" y1="416" x2="175" y2="442" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="50" y="444" width="250" height="140" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="3"/><text x="66" y="471" font-size="15" font-weight="700" fill="#2b5a9a" text-anchor="start">Likely result</text><text x="66" y="492" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Fewer loans taken; fewer</text><text x="66" y="513" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">purchases on credit</text>
+<rect x="325" y="240" width="250" height="56" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="450" y="270" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Variable-rate borrowers</text>
+<line x1="450" y1="298" x2="450" y2="326" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="325" y="328" width="250" height="86" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="3"/><text x="341" y="355" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Effect</text><text x="341" y="376" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Repayments on current</text><text x="341" y="397" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">debts rise</text>
+<line x1="450" y1="416" x2="450" y2="442" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="325" y="444" width="250" height="140" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="3"/><text x="341" y="471" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Likely result</text><text x="341" y="492" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Less income left to spend</text>
+<rect x="600" y="240" width="250" height="56" rx="14" fill="#e2efd6" stroke="#4f7a2f" stroke-width="3"/><text x="725" y="270" font-size="18" font-weight="700" fill="#4f7a2f" text-anchor="middle">Savers</text>
+<line x1="725" y1="298" x2="725" y2="326" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="600" y="328" width="250" height="86" rx="14" fill="#ffffff" stroke="#4f7a2f" stroke-width="3"/><text x="616" y="355" font-size="15" font-weight="700" fill="#4f7a2f" text-anchor="start">Effect</text><text x="616" y="376" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Saving earns more</text>
+<line x1="725" y1="416" x2="725" y2="442" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="600" y="444" width="250" height="140" rx="14" fill="#ffffff" stroke="#4f7a2f" stroke-width="3"/><text x="616" y="471" font-size="15" font-weight="700" fill="#4f7a2f" text-anchor="start">Likely result</text><text x="616" y="492" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">More saving; but savers</text><text x="616" y="513" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">living on interest have</text><text x="616" y="534" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">more income to spend</text>
+</svg>

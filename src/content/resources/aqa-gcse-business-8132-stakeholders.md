@@ -95,6 +95,11 @@ The specification asks about the influence stakeholders have on businesses and t
 
 **Strength of influence** depends on how much power a group has and how much it cares. A customer in a market with many rivals has power because switching is easy. A group of residents has little influence alone but more when it organises a campaign or a planning objection. A supplier of a rare ingredient has more power than one of many sellers of a common one.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-stakeholders--01-objectives-and-influence.webp" width="900" height="591" alt="A table of five stakeholder groups with their main objectives and how they influence the business. Owners and employees are internal stakeholders; customers, suppliers and the local community are external." loading="lazy">
+  <figcaption>The five main stakeholder groups, whether each is internal or external, their objectives and how they influence a business.</figcaption>
+</figure>
+
 ## How stakeholders shape objectives
 
 Stakeholders do not only react to decisions; they change what businesses aim for. Pressure from customers and local communities to cut waste and emissions is one reason many businesses adopt social and ethical objectives. Shareholders in a plc push directors towards shareholder value. Employees who are hard to recruit can push a business to improve pay and conditions to keep them. Link this to [setting business aims and objectives](/resources/aqa-gcse-business-8132-setting-business-aims-and-objectives/).

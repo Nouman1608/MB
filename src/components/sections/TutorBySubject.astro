@@ -21,7 +21,7 @@ const { heading, intro, courses, surface = 'white' } = Astro.props;
   <Section surface={surface} border>
     <Container>
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">{heading}</h2>
-      <p class="m-0 mb-6 max-w-[70ch] text-small leading-[1.65] text-ink-mute">{intro}</p>
+      <p class="m-0 mb-6 max-w-measure text-small leading-[1.65] text-ink-mute">{intro}</p>
       <ul class="m-0 grid gap-3 p-0 sm:grid-cols-2" style="list-style: none;">
         {courses.map((t) => (
           <li class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 rounded-sm border border-rule bg-white px-4 py-3">

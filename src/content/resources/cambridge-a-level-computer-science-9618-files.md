@@ -59,6 +59,11 @@ In an exam, one clear reason with an example from the scenario is worth more tha
 
 The file identifier can be a string literal, as here, or a STRING variable holding the file name. A file opened for READ can only be read; to change one line of a text file, a program reads the whole file and writes a new one.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-files--01-file-mode-trace.webp" width="900" height="670" alt="Four steps. Step 1: open for WRITE, write A and B, close; the file holds A, B. Step 2: open for APPEND, write C, close; the file holds A, B, C. Step 3: open for READ and read twice; the file still holds A, B, C because reading changes nothing. Step 4: open for WRITE, write D, close; the file holds D only, because WRITE throws away A, B and C." loading="lazy">
+  <figcaption>WRITE replaces, APPEND adds and READ changes nothing: the file ends holding D only.</figcaption>
+</figure>
+
 ## Worked example 1: saving an array to a file
 
 A program holds up to 100 names in `Names[1:100]`, with `NameCount` in use. Before it ends, it saves them:

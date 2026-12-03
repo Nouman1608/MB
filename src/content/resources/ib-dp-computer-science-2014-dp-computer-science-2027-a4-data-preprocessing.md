@@ -45,6 +45,11 @@ Preprocessing usually covers four jobs: **cleaning** the data, **transforming** 
 algorithm can use, **selecting** the features that matter, and **splitting** it for training and
 testing.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a4-data-preprocessing--01-four-jobs.webp" width="900" height="624" alt="Four boxes in sequence: clean (missing values, duplicates, inconsistent formats, invalid values, outliers), transform (scale numeric features, encode categorical features), select (keep relevant features, drop redundant and leaking ones) and split (training, validation and test sets), leading to training the model." loading="lazy">
+  <figcaption>Preprocessing cleans, transforms, selects and splits the data before training.</figcaption>
+</figure>
+
 ## Cleaning the data
 
 ### Missing values
@@ -67,6 +72,11 @@ Completed data: 16, 17, 17.5, 19, 18
 
 Use the **median** instead when the data contains extreme values, because one very large value pulls
 the mean upwards.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a4-data-preprocessing--02-mean-imputation.webp" width="900" height="512" alt="Two bar charts of five student ages. Recorded: 16, 17, a missing value, 19 and 18. Completed with the mean of the known values (70 divided by 4 = 17.5): 16, 17, 17.5, 19 and 18." loading="lazy">
+  <figcaption>Mean imputation fills the missing age with 17.5, the mean of the four known ages.</figcaption>
+</figure>
 
 ### Duplicates and inconsistencies
 
@@ -116,6 +126,11 @@ feature has a mean of 0 and a standard deviation of 1.
 Note that "normalisation" in machine learning often means this kind of scaling. It is unrelated to
 **database normalisation** in A.3, which removes redundancy between tables. Say which one you mean.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a4-data-preprocessing--03-min-max-scaling.webp" width="900" height="602" alt="Number lines showing floor areas 50, 80, 120 and 200 square metres mapped by min-max scaling to 0, 0.2, 0.467 and 1, using the minimum 50 and range 150." loading="lazy">
+  <figcaption>Min-max scaling maps floor areas of 50 to 200 square metres onto 0 to 1.</figcaption>
+</figure>
+
 ### Encoding categorical data
 
 Most algorithms need numbers. A categorical feature such as colour (red, green, blue) can be:
@@ -125,6 +140,11 @@ Most algorithms need numbers. A categorical feature such as colour (red, green, 
   small, medium, large.
 - **One-hot encoded:** one binary column per category. Red becomes (1, 0, 0), green (0, 1, 0), blue
   (0, 0, 1). No false order, but many categories create many columns.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-computer-science-2014-dp-computer-science-2027-a4-data-preprocessing--04-encoding-categories.webp" width="900" height="562" alt="Label encoding maps red, green and blue to 0, 1 and 2, which implies an order. One-hot encoding gives red as 1, 0, 0, green as 0, 1, 0 and blue as 0, 0, 1, with no false order but more columns." loading="lazy">
+  <figcaption>Label encoding implies an order; one-hot encoding does not.</figcaption>
+</figure>
 
 ## Selecting features
 

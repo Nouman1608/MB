@@ -67,6 +67,11 @@ Condensed recall for **7.2 Landforms of tropical environments** in Topic 7, Trop
 5. Corestones emerge as **tors**; large massive compartments emerge as **bornhardts**; together they form **inselbergs** above a plain.
 6. Pressure release forms sheeting joints, and exfoliation keeps domes rounded.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-landforms-of-tropical-environments--01-granite-sequence.webp" width="900" height="552" alt="Three schematic cross-sections of granite. First, deep weathering: saprolite with corestones above an irregular weathering front on fresh granite. Second, stripping: erosion removes the saprolite after uplift, a fall in base level or climate change. Third, landforms: corestones emerge as tors and large massive compartments as bornhardts, forming inselbergs above a plain." loading="lazy">
+  <figcaption>Deep weathering then stripping: corestones emerge as tors, massive compartments as bornhardts, and together they form inselbergs.</figcaption>
+</figure>
+
 ## Theories at a glance
 
 | Landform | Main theory | Rival or extra theory | Evaluation point |

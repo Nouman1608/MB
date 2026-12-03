@@ -71,6 +71,11 @@ activity.
 
 **Iron cage:** capitalism no longer needs its religious roots, linking to secularisation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-religion-source-of-social-change--01-weber-six-steps.webp" width="900" height="476" alt="Weber in six steps. 1. Predestination: God has already decided who will be saved 2. Salvation anxiety: Psychological strain of not knowing whether one is saved 3. The calling: Success as a possible sign of election 4. Asceticism: Profits reinvested, not spent 5. Spirit of capitalism: Franklin’s “time is money” 6. Elective affinity: With economic conditions, not sole cause Weber did not say Calvinism was the only cause." loading="lazy">
+  <figcaption>Weber’s argument about the Calvinist ethic and the spirit of capitalism, in six steps.</figcaption>
+</figure>
+
 ## Alternative views
 
 | View | Argument |

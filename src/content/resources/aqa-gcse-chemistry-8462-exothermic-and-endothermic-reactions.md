@@ -126,6 +126,11 @@ change.
 Explain activation energy in one sentence for the exam: "the minimum energy particles must have when they
 collide for a reaction to occur".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-exothermic-and-endothermic-reactions--01-reaction-profiles.webp" width="900" height="776" alt="Two reaction profiles, each with energy on the vertical axis and progress of reaction on the horizontal axis. Exothermic: a curve rises from the reactants over a peak and falls to products at a lower energy, so the overall energy change arrow points downwards; the surroundings get hotter. Endothermic: a curve rises from the reactants over a peak to products at a higher energy, so the overall energy change arrow points upwards; the surroundings get colder. In both, the activation energy arrow goes from the reactant level up to the peak." loading="lazy">
+  <figcaption>Reaction profiles: exothermic products end lower, endothermic products end higher; activation energy goes up to the peak.</figcaption>
+</figure>
+
 ## 4.5.1.3 Energy change from bond energies (Higher tier only)
 
 During a reaction:

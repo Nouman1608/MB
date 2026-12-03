@@ -67,6 +67,11 @@ guide](/resources/oxfordaqa-igcse-computer-science-9210-systems-architecture/).
 | Address bus | The memory address to read or write |
 | Control bus | Control signals such as read and write |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-systems-architecture--01-von-neumann-architecture.webp" width="900" height="676" alt="Block diagram. The CPU contains the ALU (arithmetic and logic operations), the control unit (decodes instructions and coordinates the other parts) and the clock (regular pulses that synchronise), with cache, a small very fast memory, in or next to it. Main memory holds programs and data in use, with instructions and data held together in binary in the same memory. The address bus carries the memory address from the CPU to memory; the data bus carries data and instructions both ways; the control bus carries signals such as read and write. Input and output devices are also connected to the CPU." loading="lazy">
+  <figcaption>Instructions and data share one main memory; the CPU reaches it over the address, data and control buses.</figcaption>
+</figure>
+
 ## CPU performance
 
 | Factor | Effect of an increase | Condition or limit |
@@ -84,6 +89,11 @@ guide](/resources/oxfordaqa-igcse-computer-science-9210-systems-architecture/).
 2. **Decode** it, so that the control unit works out what it means.
 3. **Execute** it, which may use the ALU and may read or write main memory.
 4. Repeat.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-systems-architecture--02-fetch-decode-execute.webp" width="900" height="602" alt="Three stages in a loop. Fetch: the next instruction is fetched from main memory to the CPU, with the address on the address bus and the instruction returning on the data bus. Decode: the control unit works out what the instruction means. Execute: the instruction is carried out, which may use the ALU and may read or write main memory. An arrow returns to Fetch for the next instruction." loading="lazy">
+  <figcaption>Fetch, decode, execute, then repeat for the next instruction.</figcaption>
+</figure>
 
 ## Main memory against secondary storage
 

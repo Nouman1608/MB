@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="650" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Acidic, basic and amphoteric oxides</text>
+
+<rect x="40" y="100" width="260" height="300" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="3"/>
+<rect x="40" y="100" width="260" height="54" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="170" y="134" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">Acidic oxide</text>
+<text x="56" y="186" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Element</text>
+<text x="56" y="210" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">non-metal</text>
+<text x="56" y="246" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Examples</text>
+<text x="56" y="270" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">SO<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">, CO</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan></text>
+<text x="56" y="306" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Reacts with</text>
+<text x="56" y="330" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">bases / alkalis</text>
+<rect x="52" y="350" width="236" height="40" rx="8" fill="#f3d9c8" stroke="none" stroke-width="0"/>
+<text x="170" y="376" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">CO<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> + 2NaOH → Na</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">CO</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="-0.203em"> + H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O</tspan></text>
+<rect x="320" y="100" width="260" height="300" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="3"/>
+<rect x="320" y="100" width="260" height="54" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="450" y="134" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">Basic oxide</text>
+<text x="336" y="186" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Element</text>
+<text x="336" y="210" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">metal</text>
+<text x="336" y="246" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Examples</text>
+<text x="336" y="270" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">CuO, CaO</text>
+<text x="336" y="306" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Reacts with</text>
+<text x="336" y="330" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">acids</text>
+<rect x="332" y="350" width="236" height="40" rx="8" fill="#dfe9f6" stroke="none" stroke-width="0"/>
+<text x="450" y="376" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">CuO + H<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">SO</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">4</tspan><tspan xml:space="preserve" dy="-0.203em"> → CuSO</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">4</tspan><tspan xml:space="preserve" dy="-0.203em"> + H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O</tspan></text>
+<rect x="600" y="100" width="260" height="300" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="3"/>
+<rect x="600" y="100" width="260" height="54" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="730" y="134" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Amphoteric oxide (Extended)</text>
+<text x="616" y="186" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Element</text>
+<text x="616" y="210" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">metal (exceptions)</text>
+<text x="616" y="246" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Examples</text>
+<text x="616" y="270" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Al<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="-0.203em">, ZnO</tspan></text>
+<text x="616" y="306" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Reacts with</text>
+<text x="616" y="330" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">acids and bases</text>
+<rect x="612" y="350" width="236" height="40" rx="8" fill="#f2e7b8" stroke="none" stroke-width="0"/>
+<text x="730" y="376" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">ZnO + 2HCl → ZnCl<tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em"> + H</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">O</tspan></text>
+<text x="450" y="436" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Testing an unknown oxide</text>
+<text x="60" y="478" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">With dilute acid</text>
+<text x="300" y="478" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">With aqueous NaOH</text>
+<text x="560" y="478" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">Type of oxide</text>
+<rect x="40" y="490" width="820" height="42" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="518" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Reacts</text>
+<text x="300" y="518" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">No reaction</text>
+<text x="560" y="518" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">basic</text>
+<rect x="40" y="538" width="820" height="42" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">No reaction</text>
+<text x="300" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Reacts</text>
+<text x="560" y="566" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">acidic</text>
+<rect x="40" y="586" width="820" height="42" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text x="60" y="614" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Reacts</text>
+<text x="300" y="614" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Reacts</text>
+<text x="560" y="614" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">amphoteric (Extended)</text>
+</svg>

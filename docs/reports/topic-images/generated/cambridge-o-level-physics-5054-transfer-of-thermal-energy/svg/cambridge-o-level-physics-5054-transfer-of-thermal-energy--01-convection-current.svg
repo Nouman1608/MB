@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 658" width="900" height="658" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="658" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">How a convection current forms</text>
+
+<rect x="170" y="150" width="560" height="260" fill="#cfe5f2" stroke="none"/>
+<path d="M170 120 L170 410 L730 410 L730 120" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
+<rect x="410" y="190" width="80" height="220" fill="#f0c9a8" fill-opacity="0.75" stroke="none"/>
+<rect x="390" y="424" width="120" height="22" rx="4" fill="#c3ccd1" stroke="#1e2a44" stroke-width="3"/>
+<path d="M425 424 Q432 402 440 416 Q446 396 455 414 Q462 400 470 424 Z" fill="#b5602e" stroke="none"/>
+<text x="450" y="470" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">heat applied here</text>
+<path d="M450 392 L450 240 Q450 190 400 190 L300 190 Q240 190 240 250 L240 330 Q240 380 300 380 L410 380" fill="none" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)" stroke-dasharray="0"/>
+<path d="M450 392 L450 240 Q450 190 500 190 L600 190 Q660 190 660 250 L660 330 Q660 380 600 380 L490 380" fill="none" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="450" y="224" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start"></text>
+<text x="462" y="300" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">warm fluid</text>
+<text x="462" y="320" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">rises</text>
+<text x="258" y="278" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">cooler,</text>
+<text x="258" y="298" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">denser</text>
+<text x="258" y="318" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">fluid sinks</text>
+<text x="642" y="278" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="end">cooler,</text>
+<text x="642" y="298" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="end">denser</text>
+<text x="642" y="318" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="end">fluid sinks</text>
+<line x1="450" y1="392" x2="450" y2="270" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="450" y="138" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">liquid or gas</text>
+<rect x="60" y="500" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Convection current</text><text x="80" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Heated fluid expands, its density falls, and it rises; cooler, denser fluid sinks to take its place.</text><text x="80" y="596" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">No convection in solids: the particles cannot move from place to place.</text>
+</svg>

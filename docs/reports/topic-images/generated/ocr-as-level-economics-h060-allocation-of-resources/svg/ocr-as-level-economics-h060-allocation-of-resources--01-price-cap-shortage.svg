@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 649" width="900" height="649" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="649" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A price cap below the market price</text>
+
+<line x1="110" y1="480" x2="490" y2="480" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="110" y1="480" x2="110" y2="140" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="486" y="520" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">Tickets</text><text x="96" y="128" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price (pounds)</text>
+<line x1="110" y1="157.89473684210526" x2="470" y2="480" stroke="#2b5a9a" stroke-width="4" stroke-linecap="round"/>
+<line x1="270" y1="480" x2="270" y2="150.73684210526318" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<text x="148" y="161.78947368421052" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Demand</text>
+<text x="278" y="158.73684210526318" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Supply: 4,000 seats</text>
+<line x1="110" y1="372.63157894736844" x2="350" y2="372.63157894736844" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<text x="122" y="362.63157894736844" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">Cap at 30</text>
+<line x1="110" y1="301.0526315789474" x2="270" y2="301.0526315789474" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="350" y1="372.63157894736844" x2="350" y2="480" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="270" cy="301.0526315789474" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="270" cy="372.63157894736844" r="7" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="350" cy="372.63157894736844" r="7" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="100" y="307.0526315789474" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">50</text>
+<text x="100" y="378.63157894736844" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">30</text>
+<text x="270" y="502" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">4,000</text>
+<text x="350" y="502" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">6,000</text>
+<line x1="276" y1="429.89473684210526" x2="344" y2="429.89473684210526" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="310" y="417.89473684210526" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">Shortage</text>
+<text x="310" y="453.89473684210526" font-size="15" font-weight="700" fill="#b5602e" text-anchor="middle">2,000</text>
+<text x="254" y="327.0526315789474" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="end">E</text>
+<rect x="530" y="108" width="350" height="237" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="546" y="141.1" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Three functions of price</text><text x="546" y="169.85" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Signalling: price changes carry</text><text x="546" y="189.65" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">information about scarcity to buyers and</text><text x="546" y="209.45000000000002" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">sellers.</text><text x="546" y="237.25000000000003" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Rationing: a higher price limits</text><text x="546" y="257.05000000000007" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">quantity demanded to the quantity</text><text x="546" y="276.85" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">available.</text><text x="546" y="304.65000000000003" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Incentive: a higher price rewards</text><text x="546" y="324.45000000000005" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">producers for supplying more.</text><rect x="530" y="361" width="350" height="260" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="546" y="394.1" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Price held below</text><text x="546" y="417.85" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">equilibrium</text><text x="546" y="446.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Demand is Qd = 9,000 - 100P. At the</text><text x="546" y="466.40000000000003" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">market price of 50, demand matches the</text><text x="546" y="486.20000000000005" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">4,000 seats.</text><text x="546" y="514" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Capped at 30: Qd = 6,000, so there is a</text><text x="546" y="533.8000000000001" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">shortage of 2,000.</text><text x="546" y="561.6" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">If price does not ration, something else</text><text x="546" y="581.4" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">does: queues, ballots, favouritism,</text><text x="546" y="601.1999999999999" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">resale.</text>
+</svg>

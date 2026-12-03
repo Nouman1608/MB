@@ -71,6 +71,11 @@ IQR = 3 − 1 = 2 books
 
 The cumulative frequency column tells you which value sits at each position: the 10th to 17th pupils all read 2 books, and so on.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-quartiles-and-percentiles--01-quartile-positions.webp" width="900" height="628" alt="A row of 27 numbered squares for 27 pupils ordered by books read: positions 1 to 3 read 0 books, 4 to 9 read 1 book, 10 to 17 read 2 books, 18 to 22 read 3 books, 23 to 25 read 4 books and 26 to 27 read 5 books. Markers show Q1 at the 7th value, which is 1 book, the median at the 14th value, which is 2 books, and Q3 at the 21st value, which is 3 books. The interquartile range is 2 books." loading="lazy">
+  <figcaption>With n = 27, Q1, the median and Q3 are the 7th, 14th and 21st values: 1, 2 and 3 books, so the IQR is 2.</figcaption>
+</figure>
+
 ## A full set of percentiles from one table
 
 **Worked example 2.** Scores, s, of 250 candidates in an aptitude test.

@@ -54,6 +54,11 @@ Carbon's position is the dividing line: carbon can remove oxygen only from the o
 | Limestone | Calcium carbonate, CaCO₃ | Removes the sandy impurity (silicon dioxide) as slag |
 | Hot air | Oxygen, O₂ | Burns the coke |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-extraction-of-metals--01-blast-furnace.webp" width="900" height="680" alt="A blast furnace. Hematite, coke and limestone are fed in at the top and hot air blows in near the bottom. At the base, slag floats on molten iron. Jobs: hematite provides iron(III) oxide; coke burns for heat and forms carbon monoxide; limestone decomposes to calcium oxide, which removes silicon dioxide; hot air supplies oxygen to burn the coke. The five equations are (a) C + O₂ → CO₂, (b) CO₂ + C → 2CO, (c) Fe₂O₃ + 3CO → 2Fe + 3CO₂, (d) CaCO₃ → CaO + CO₂ and (e) CaO + SiO₂ → CaSiO₃." loading="lazy">
+  <figcaption>Blast furnace: raw materials and their jobs, and the five equations (a) to (e).</figcaption>
+</figure>
+
 ### The five steps, with equations
 
 ```

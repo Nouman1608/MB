@@ -84,6 +84,11 @@ Feedback: steep beaches encourage plunging waves and strong backwash, which flat
 - Orthogonals diverge in bays: energy spread, deposition.
 - Long-term result: indented coasts tend to become straighter.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-coastal-processes--01-wave-refraction.webp" width="900" height="660" alt="Plan view of an indented coastline. Orthogonals, lines at right angles to the wave crests, converge on each headland, concentrating energy and causing erosion, and diverge in the bay between, spreading energy and causing deposition. Over time refraction tends to straighten an indented coastline." loading="lazy">
+  <figcaption>Wave refraction: orthogonals converge on headlands (erosion) and diverge in bays (deposition). Schematic.</figcaption>
+</figure>
+
 ## Marine erosion
 
 | Process | How it works | Most effective on |

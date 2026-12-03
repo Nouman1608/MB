@@ -76,6 +76,11 @@ Condensed recall for section 3.5.2 of OxfordAQA International GCSE Business (922
 
 Segmentation affects all four Ps: **product** design, **price**, **promotion** and **place**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-market-segmentation--01-segments-and-methods.webp" width="900" height="690" alt="Six customer segments and the marketing methods that suit them. Young adults: social media, influencers, mobile offers and student discounts. Families: family offers, shared packs, TV and online adverts. Older customers: local newspapers, direct mail and in-store advice. High income: premium packaging, exclusive events and quality service. Low income: low prices, discounts and loyalty points. Local area: local radio, posters and regional offers." loading="lazy">
+  <figcaption>Choose the marketing method that suits the segment, and say why it suits them.</figcaption>
+</figure>
+
 ## Calculations
 
 - Number of buyers = people in the segment x percentage who buy.

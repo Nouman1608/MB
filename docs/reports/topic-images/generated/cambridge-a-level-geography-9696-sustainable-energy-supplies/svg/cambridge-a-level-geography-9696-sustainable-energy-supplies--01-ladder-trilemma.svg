@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" width="900" height="570" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="570" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Two models of energy use</text>
+
+<text x="230" y="118" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Energy ladder</text>
+<rect x="40" y="360" width="100" height="90" rx="0" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<rect x="140" y="305" width="100" height="145" rx="0" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<rect x="240" y="250" width="100" height="200" rx="0" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<rect x="340" y="195" width="100" height="255" rx="0" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="90" y="388" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Dung and</text>
+<text x="90" y="408" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">crop waste</text>
+<text x="190" y="333" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Fuelwood,</text>
+<text x="190" y="353" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">charcoal</text>
+<text x="290" y="278" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Kerosene,</text>
+<text x="290" y="298" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">LPG</text>
+<text x="390" y="223" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Electricity</text>
+<line x1="60" y1="478" x2="400" y2="478" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text x="230" y="508" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Household income rises</text>
+<text x="230" y="540" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Fuel stacking: many households use several rungs at once.</text>
+<text x="670" y="118" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Energy trilemma</text>
+<polygon points="670,190 550,400 790,400" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="670" cy="190" r="16" fill="#2b5a9a" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="550" cy="400" r="16" fill="#8a6d0d" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="790" cy="400" r="16" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="670" y="164" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Security</text>
+<text x="670" y="144" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">(reliable supply)</text>
+<text x="550" y="440" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Equity</text>
+<text x="550" y="460" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">(affordable access)</text>
+<text x="790" y="440" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Environmental</text>
+<text x="790" y="460" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">sustainability</text>
+<text x="670" y="318" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Gains in one</text>
+<text x="670" y="340" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">often cost another</text>
+</svg>

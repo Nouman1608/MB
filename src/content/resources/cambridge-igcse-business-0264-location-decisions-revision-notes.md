@@ -49,6 +49,11 @@ All examples are invented. Money is in dollars.
 
 **Rule of thumb:** locate near whichever is more expensive to move, the inputs or the output.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-location-decisions--01-deciding-factor.webp" width="900" height="804" alt="Table of six businesses with their deciding location factor and why. Cement works: raw materials, because limestone is heavy and moving it is expensive. Bakery making fresh bread for shops: market, because bread goes stale quickly. Steel plant: raw materials, power and transport links. Clothing shop: customers and footfall. Software support centre: skilled labour and communications. Petrol station: customers and access." loading="lazy">
+  <figcaption>Usually one or two factors dominate the location decision for a given business.</figcaption>
+</figure>
+
 ## Service factors
 
 | Factor | Most important when... |

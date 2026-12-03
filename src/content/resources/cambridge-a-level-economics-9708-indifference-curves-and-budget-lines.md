@@ -100,6 +100,11 @@ A consumer has income 200, and the price of Y is 2. The price of X rises from 4 
 
 Both effects reduce the quantity of X, which is what makes X a normal good. The compensated point shows the consumer would need about 23.6 more income (about 223.6 rather than 200) to stay as satisfied after the price rise, which measures the fall in real income.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-indifference-curves-and-budget-lines--01-price-rise-effects.webp" width="900" height="630" alt="Indifference curve diagram. Budget line BL1 touches IC1 at A (25 of X). After the price of X rises the budget line pivots in to BL2, touching lower curve IC2 at C (20 of X). A dashed line BLc, parallel to BL2 and tangent to IC1, touches at B (22.36 of X). A to B is the substitution effect of minus 2.64, B to C the income effect of minus 2.36, and A to C the price effect of minus 5." loading="lazy">
+  <figcaption>BLc is parallel to BL2 and tangent to IC1: A to B is the substitution effect, B to C the income effect.</figcaption>
+</figure>
+
 ### Normal, inferior and Giffen goods after a price rise
 
 | Good | Substitution effect | Income effect (real income falls) | Price effect |

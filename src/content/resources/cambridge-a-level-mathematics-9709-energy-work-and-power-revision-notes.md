@@ -60,6 +60,11 @@ KE₁ + PE₁ + work done by driving forces = KE₂ + PE₂ + work done against 
 | Weight, horizontal motion | none |
 | Weight, motion through vertical height h | mgh, appearing as a change in PE |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-energy-work-and-power--01-work-done-by-a-force.webp" width="900" height="870" alt="A block on horizontal ground with a force F acting at angle theta above the direction of the displacement d. F is split into F cos theta along the motion and F sin theta perpendicular to it. Work done is F d cos theta. A table lists which forces do work: driving force F d, force at an angle F d cos theta, friction F d done against it, normal reaction none, weight on horizontal motion none, weight through height h m g h as a change in potential energy." loading="lazy">
+  <figcaption>Work done by a constant force is W = Fd cos θ: only the component along the motion counts.</figcaption>
+</figure>
+
 ## Vehicles at constant power
 
 1. Driving force D = P ÷ v at the stated speed.

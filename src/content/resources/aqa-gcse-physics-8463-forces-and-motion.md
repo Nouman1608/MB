@@ -128,6 +128,11 @@ equals the weight, the resultant force is zero and the object moves at its **ter
 | Parachute opens | Sudden fall in velocity (steep negative gradient) | Air resistance much bigger than weight; resultant force upwards |
 | Second terminal velocity | Horizontal at a lower velocity | Air resistance = weight again, at a lower speed because the area is larger |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-forces-and-motion--01-terminal-velocity.webp" width="900" height="470" alt="A velocity–time graph for a falling object. The curve rises with falling gradient and levels off at a first terminal velocity where drag equals weight. When a parachute opens, drag is greater than weight and the object decelerates to a second, lower terminal velocity where drag again equals weight." loading="lazy">
+  <figcaption>Terminal velocity: the resultant force is zero when drag equals weight; a parachute gives a new, lower terminal velocity.</figcaption>
+</figure>
+
 ## Newton's laws
 
 **First law.** If the resultant force on an object is zero, a stationary object stays stationary and a moving
@@ -214,6 +219,11 @@ in 50 m.
 0 − 25² = 2 × a × 50   →   a = −625 / 100 = −6.25 m/s²
 F = m a = 1500 × 6.25 ≈ 9400 N
 ```
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-forces-and-motion--02-stopping-distance.webp" width="900" height="520" alt="Stopping distance is thinking distance plus braking distance. Thinking distance increases with speed and with tiredness, drugs, alcohol and distractions. Braking distance increases with speed squared, on wet or icy roads and with worn brakes or tyres, so doubling the speed makes the braking distance four times as long." loading="lazy">
+  <figcaption>Stopping distance = thinking distance + braking distance; doubling speed gives four times the braking distance.</figcaption>
+</figure>
 
 ## Common mistakes
 

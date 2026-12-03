@@ -94,6 +94,11 @@ news on industrial disputes tended to give more weight to management's account.
 The syllabus asks you to see these as *different ways of understanding the production of content*:
 one locates power in individuals, the other in culture and routine.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-theories-of-media-influences-content--01-theories-compared.webp" width="900" height="658" alt="Five theories of media content. A table with columns Theory, Who shapes content?, Evidence, Criticism. Pluralism; Audiences, professional journalists; Market competition; public-service broadcasting (Reith: “inform, educate and entertain”); Ownership concentrated; choice limited to what is offered. Manipulative Marxism; Owners; Harold Evans leaves The Times (1982) after disputes with Murdoch; Little evidence of direct orders in most newsrooms. Political economy; Market pressures; Dependence on advertising, cost-cutting (Golding and Murdock); Underplays journalists’ agency. Hegemonic Marxism; Journalists’ shared assumptions; Glasgow University Media Group, Bad News (1976) and later studies; Hard to prove what is taken for granted. Postmodernism; No single source; fragmented audiences; Baudrillard, The Gulf War Did Not Take Place (1991); Ignores economic power. Three Marxist approaches, not one: manipulation, political economy, hegemony." loading="lazy">
+  <figcaption>Five theories of who shapes media content, with evidence and criticism.</figcaption>
+</figure>
+
 ## What influences the selection and presentation of news?
 
 - **News values.** Galtung and Ruge's list (1965) was updated by Tony Harcup and Deirdre O'Neill

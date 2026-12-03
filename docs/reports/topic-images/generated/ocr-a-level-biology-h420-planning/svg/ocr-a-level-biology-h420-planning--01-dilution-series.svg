@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 642" width="900" height="642" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="642" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A dilution series from 100 % stock</text>
+
+<text x="230" y="124" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Volume in each tube / cm³ (total 10 cm³)</text>
+<text x="60" y="180" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">20 %</text>
+<rect x="230" y="146" width="84" height="48" rx="0" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<rect x="314" y="146" width="336" height="48" rx="0" fill="#ffffff" stroke="#2b5a9a" stroke-width="3"/>
+<text x="272" y="178" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">2</text>
+<text x="482" y="178" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">8</text>
+<text x="60" y="242" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">40 %</text>
+<rect x="230" y="208" width="168" height="48" rx="0" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<rect x="398" y="208" width="252" height="48" rx="0" fill="#ffffff" stroke="#2b5a9a" stroke-width="3"/>
+<text x="314" y="240" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">4</text>
+<text x="524" y="240" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">6</text>
+<text x="60" y="304" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">60 %</text>
+<rect x="230" y="270" width="252" height="48" rx="0" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<rect x="482" y="270" width="168" height="48" rx="0" fill="#ffffff" stroke="#2b5a9a" stroke-width="3"/>
+<text x="356" y="302" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">6</text>
+<text x="566" y="302" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">4</text>
+<text x="60" y="366" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">80 %</text>
+<rect x="230" y="332" width="336" height="48" rx="0" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<rect x="566" y="332" width="84" height="48" rx="0" fill="#ffffff" stroke="#2b5a9a" stroke-width="3"/>
+<text x="398" y="364" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">8</text>
+<text x="608" y="364" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">2</text>
+<text x="60" y="428" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">100 %</text>
+<rect x="230" y="394" width="420" height="48" rx="0" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text x="440" y="426" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">10</text>
+<rect x="680" y="150" width="22" height="22" rx="3" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="712" y="168" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">stock (100 %)</text>
+<rect x="680" y="186" width="22" height="22" rx="3" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="712" y="204" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">distilled water</text>
+<rect x="40" y="480" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="516" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Stock volume ÷ 10 gives the concentration: 2 cm³ of stock in 10 cm³ is 20 %.</text><text x="60" y="546" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The total volume must be the same in every tube, so the volume of liquid is controlled too.</text><text x="60" y="576" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A twofold serial dilution halves the concentration at each step.</text>
+</svg>

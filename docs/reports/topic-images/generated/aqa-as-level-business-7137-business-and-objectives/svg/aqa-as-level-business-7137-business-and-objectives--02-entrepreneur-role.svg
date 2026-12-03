@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 532" width="900" height="532" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="532" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The entrepreneur’s role as the business grows</text>
+
+<rect x="40" y="130" width="190" height="200" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="135" y="168" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Start-up</text>
+<text x="135" y="212" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Does almost</text>
+<text x="135" y="236" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">everything</text>
+<text x="135" y="270" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">making, selling,</text>
+<text x="135" y="290" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">buying, accounts</text>
+<line x1="232" y1="230" x2="253" y2="230" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="255" y="130" width="190" height="200" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="350" y="168" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Doing to managing</text>
+<text x="350" y="212" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Recruits and</text>
+<text x="350" y="236" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">delegates</text>
+<text x="350" y="270" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">staff take on tasks</text>
+<line x1="447" y1="230" x2="468" y2="230" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="470" y="130" width="190" height="200" rx="16" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3.5"/>
+<text x="565" y="168" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">Managing to leading</text>
+<text x="565" y="212" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Sets direction</text>
+<text x="565" y="270" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">builds culture, makes</text>
+<text x="565" y="290" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">strategic decisions</text>
+<line x1="662" y1="230" x2="683" y2="230" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="685" y="130" width="190" height="200" rx="16" fill="#f3d9c8" stroke="#b5602e" stroke-width="3.5"/>
+<text x="780" y="168" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Possibly</text>
+<text x="780" y="212" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Steps back</text>
+<text x="780" y="270" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">appoints professional</text>
+<text x="780" y="290" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">managers or sells the</text>
+<text x="780" y="310" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">business</text>
+<rect x="50" y="370" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="406" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">As the business grows, the role moves from doing to managing to leading.</text><text x="70" y="436" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The challenge is letting go.</text><text x="70" y="466" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">An owner who approves every decision becomes a bottleneck that slows growth.</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 641" width="900" height="641" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="641" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The four types of warehouse</text>
+
+<rect x="50" y="110" width="390" height="189" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="70" y="146" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Bonded warehouse</text>
+<text x="70" y="178" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Under customs control; import duty</text>
+<text x="70" y="201.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">is delayed until goods are</text>
+<text x="70" y="225.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">released</text>
+<text x="70" y="249.39999999999998" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Goods: wine, spirits, tobacco,</text>
+<text x="70" y="273.2" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">electronics</text>
+<rect x="460" y="110" width="390" height="189" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="480" y="146" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="start">Cold storage</text>
+<text x="480" y="178" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Kept at low temperature</text>
+<text x="480" y="201.8" font-size="17" font-weight="400" fill="#8a6d0d" text-anchor="start">Goods: meat, fish, dairy, fruit,</text>
+<text x="480" y="225.6" font-size="17" font-weight="400" fill="#8a6d0d" text-anchor="start">medicines</text>
+<rect x="50" y="319" width="390" height="165.2" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="70" y="355" font-size="21" font-weight="700" fill="#2b5a9a" text-anchor="start">Cash and carry</text>
+<text x="70" y="387" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Self service; trade customers pay</text>
+<text x="70" y="410.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">at once and collect</text>
+<text x="70" y="434.6" font-size="17" font-weight="400" fill="#2b5a9a" text-anchor="start">Goods: groceries, drinks, catering</text>
+<text x="70" y="458.4" font-size="17" font-weight="400" fill="#2b5a9a" text-anchor="start">goods</text>
+<rect x="460" y="319" width="390" height="165.2" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="480" y="355" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">Regional distribution centre</text>
+<text x="480" y="387" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Receives bulk loads and sends</text>
+<text x="480" y="410.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">mixed loads to shops in a region</text>
+<text x="480" y="434.6" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Goods: supermarket stock</text>
+<rect x="50" y="508.2" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="544.2" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">A bonded warehouse delays import duty; it does not remove it.</text><text x="70" y="574.2" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A regional distribution centre serves a region, so each shop gets fewer deliveries.</text>
+</svg>

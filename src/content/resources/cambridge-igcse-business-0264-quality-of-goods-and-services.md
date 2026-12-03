@@ -113,6 +113,11 @@ Two warnings for answers:
 - Many businesses use **both**. Even with assurance, some final checks are sensible. If the question asks you to choose one, choose, then mention that the other may still have a role.
 - The syllabus says "recommend and justify". The justification must come from the situation described, not from a general list.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-business-0264-quality-of-goods-and-services--01-control-vs-assurance.webp" width="900" height="719" alt="Table comparing quality control and quality assurance. Control checks products to find and remove faults, after production or at checkpoints, by inspectors or supervisors, by inspecting finished items or a sample. Assurance organises every stage to prevent faults, throughout the process, by every employee, through training, procedures, checklists and supplier checks. Choose control for a small workshop with simple products or a tight budget. Choose assurance for food or medicine, services, costly rejects or a brand built on reliability." loading="lazy">
+  <figcaption>Control detects faults at the end; assurance prevents them at every stage.</figcaption>
+</figure>
+
 ## Using quality data to judge suppliers
 
 Quality starts with inputs. Rossiter Bikes tests samples of brake cables from two suppliers.

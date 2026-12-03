@@ -78,6 +78,11 @@ The smaller particle has a side 10 times shorter and a surface area to volume ra
 
 The 1 cm cube has 6 faces of 1 cm² each: 6 cm². Cutting it into 1 mm cubes gives 10 × 10 × 10 = 1000 cubes, each with surface area 6 × (0.1 cm)² = 0.06 cm². Total = 1000 × 0.06 = **60 cm²**, ten times the original, for the same mass. Each further division of the side by 10 multiplies the total surface by another 10, which is why the same mass of a substance as nanoparticles has an enormous surface area.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-nanoparticles--01-sa-to-v-cubes.webp" width="900" height="616" alt="Three cubes of side 1 nm, 10 nm and 100 nm, not drawn to scale. The 1 nm cube has surface area 6 nm², volume 1 nm³ and surface area to volume ratio 6 per nm. The 10 nm cube has surface area 600 nm², volume 1000 nm³ and ratio 0.6 per nm. The 100 nm cube has surface area 60 000 nm², volume 1 000 000 nm³ and ratio 0.06 per nm. For a cube of side L, SA = 6L², V = L³ and SA : V = 6 ÷ L, so dividing the side by 10 multiplies the ratio by 10." loading="lazy">
+  <figcaption>Dividing the side by 10 multiplies the surface area to volume ratio by 10.</figcaption>
+</figure>
+
 ## Why properties change
 
 Because so much of a nanoparticle is surface, it can behave differently from the same material in bulk:

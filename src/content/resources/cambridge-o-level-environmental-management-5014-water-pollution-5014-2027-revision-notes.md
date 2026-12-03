@@ -63,6 +63,11 @@ Fertiliser leaching or sewage → nutrient enrichment → algal bloom → light 
 **Organic shortcut**
 Sewage organic matter is decomposed directly by bacteria → oxygen falls close to the outfall even without a bloom.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-water-pollution-5014-2027--01-eutrophication-chain.webp" width="900" height="646" alt="Eutrophication chain: fertiliser leaching or sewage, nutrient enrichment, algal bloom, light blocked, plants die, algae die, bacteria decompose dead matter using oxygen, fish die. Beside it, bioaccumulation is a rising concentration in one organism over time and biomagnification is a multiplying concentration up a food chain." loading="lazy">
+  <figcaption>The eutrophication chain, with the difference between bioaccumulation and biomagnification.</figcaption>
+</figure>
+
 ## Strategies with one benefit and one limitation
 
 | Strategy | How it works | Benefit | Limitation |

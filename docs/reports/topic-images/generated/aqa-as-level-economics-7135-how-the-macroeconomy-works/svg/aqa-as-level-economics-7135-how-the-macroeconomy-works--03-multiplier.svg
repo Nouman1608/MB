@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 617" width="900" height="617" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="617" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The multiplier at AS: Country S</text>
+
+<line x1="50" y1="385" x2="480" y2="385" stroke="#1e2a44" stroke-width="3"/>
+<rect x="90" y="281" width="120" height="104" rx="0" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="330" y="125" width="120" height="260" rx="0" fill="#2e6b62" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="150" y="269" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">40 bn</text>
+<text x="390" y="113" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">100 bn</text>
+<text x="150" y="411" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Extra government</text>
+<text x="150" y="430" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">spending on rail</text>
+<text x="390" y="411" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Rise in national</text>
+<text x="390" y="430" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">income</text>
+<line x1="222" y1="325" x2="318" y2="325" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="270" y="309" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">× 2.5</text>
+<rect x="510" y="140" width="340" height="100" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="530" y="168" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Working backwards (multiplier 2.5)</text>
+<text x="530" y="198" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Income to rise by 150 bn:</text>
+<text x="530" y="220" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">150 ÷ 2.5 = 60 bn injection</text>
+<rect x="510" y="260" width="340" height="100" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text x="530" y="288" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Same multiplier, exports fall 12 bn:</text>
+<text x="530" y="318" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Change in income:</text>
+<text x="530" y="340" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">12 × 2.5 = 30 bn fall</text>
+<rect x="50" y="455" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="491" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Multiplier = change in national income ÷ initial change in injections = 100 ÷ 40 = 2.5.</text><text x="70" y="521" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Each round of spending is smaller because some income is withdrawn (saving, taxes, imports).</text><text x="70" y="551" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">AS: take the injection and the income change from the data; no MPC-based formula.</text>
+</svg>

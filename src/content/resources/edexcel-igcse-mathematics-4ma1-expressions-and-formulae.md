@@ -123,6 +123,11 @@ Treat the formula like an equation and undo the operations on the new subject in
 
 In (b), moving the 3b term to the other side keeps it positive, which avoids dividing by −3. In (c), the square root is taken of the whole of A/π; for a length, take the positive root.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-expressions-and-formulae--01-undo-in-reverse-order.webp" width="900" height="560" alt="A forward flow t, multiply by a, add u, giving v = u + at, and a backward flow v, subtract u, divide by a, giving t = (v − u)/a, with the check u = 2, a = 3, t = 4 giving v = 14." loading="lazy">
+  <figcaption>To change the subject, undo the operations in reverse order: v = u + at becomes t = (v − u)/a, checked with u = 2, a = 3, t = 4, v = 14.</figcaption>
+</figure>
+
 ## Changing the subject: Higher cases (Higher tier only)
 
 ### The subject appears twice

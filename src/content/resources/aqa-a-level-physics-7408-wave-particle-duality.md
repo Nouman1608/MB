@@ -115,6 +115,11 @@ This matches the spacing of atoms in a crystal, so crystals can diffract electro
 
 **Low-energy electron diffraction.** A beam of electrons directed at a thin crystal (or a thin layer of graphite) produces a diffraction pattern of rings or spots on a fluorescent screen, which only waves can produce. **Effect of changing speed**: increasing the accelerating p.d. increases the speed and momentum, so λ decreases, there is less diffraction and the rings become **smaller**. At four times the p.d. (600 V), λ halves to 5.0 × 10⁻¹¹ m.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-wave-particle-duality--01-electron-diffraction.webp" width="900" height="650" alt="An electron gun fires a beam through a thin sheet of graphite onto a fluorescent screen, where the diffracted electrons make concentric rings. This shows that electrons behave as waves. At a lower accelerating p.d. the rings are larger. At a higher p.d. the electrons have more momentum, a shorter wavelength and less diffraction, so the rings are smaller." loading="lazy">
+  <figcaption>Electrons passing through thin graphite make diffraction rings, showing wave behaviour; a higher accelerating p.d. gives a shorter wavelength and smaller rings.</figcaption>
+</figure>
+
 ## 3.12.2.6 Electron microscopes
 
 To resolve detail of the order of the size of an atom (about 10⁻¹⁰ m), the wavelength must be of a similar size or smaller. Visible light (about 500 nm) is thousands of times too long.

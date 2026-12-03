@@ -71,6 +71,11 @@ Two habits make this reliable:
 
 The model assumes that no external horizontal force acts during the impact. On a smooth surface this is exact. On a rough surface friction acts, but the impact is treated as instantaneous, so friction has no time to change the momentum during the collision itself. It does change the velocities before and after, which is where Newton's laws come back in.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-momentum--01-direct-impact.webp" width="900" height="676" alt="Three rows showing two bodies A and B on a line with a chosen positive direction. Before: A of mass m1 and velocity u1 behind B of mass m2 and velocity u2. After coalescing: one body of mass m1 plus m2 with velocity V, so m1 u1 plus m2 u2 equals m1 plus m2 times V. After bouncing apart: velocities v1 and v2, so m1 u1 plus m2 u2 equals m1 v1 plus m2 v2. A cannot end up faster than B in the positive direction." loading="lazy">
+  <figcaption>Momentum before equals momentum after, with every velocity signed against a chosen positive direction.</figcaption>
+</figure>
+
 ## Worked example 1: finding a velocity after impact
 
 Particle P, of mass 0.4 kg, moves at 5 m s⁻¹ on a smooth horizontal surface towards particle Q, of mass 0.6 kg, which moves at 2 m s⁻¹ towards P. After the collision P's direction of motion is reversed and its speed is 1 m s⁻¹. Find the velocity of Q after the collision, and the loss of kinetic energy.

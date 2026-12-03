@@ -150,6 +150,11 @@ A student tested three white solid oxides, J, K and L.
 - **K** reacts with acid only and dissolves to give a strongly alkaline solution: **basic**, and its element is a metal. It could be calcium oxide.
 - **L** shows no reaction in this test. The data do not show it to be acidic, basic or amphoteric, so the correct response is that it cannot be classified from these results. Do not force it into one of the categories without evidence.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-oxides--01-oxide-types.webp" width="900" height="650" alt="Three oxide types. Acidic oxides are non-metal oxides such as SO2 and CO2 that react with bases or alkalis, for example CO2 plus 2NaOH gives Na2CO3 plus H2O. Basic oxides are metal oxides such as CuO and CaO that react with acids, for example CuO plus H2SO4 gives CuSO4 plus H2O. Amphoteric oxides (Extended) such as Al2O3 and ZnO react with acids and with bases, for example ZnO plus 2HCl gives ZnCl2 plus H2O. A test: reacts with acid only means basic; with aqueous NaOH only means acidic; with both means amphoteric." loading="lazy">
+  <figcaption>Acidic, basic and amphoteric oxides, and how reactions with acid and aqueous NaOH identify an unknown oxide.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - **Saying acidic oxides react with acids.** They react with bases and alkalis.

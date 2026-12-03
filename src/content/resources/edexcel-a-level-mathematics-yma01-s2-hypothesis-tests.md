@@ -60,6 +60,11 @@ critical region: X ≤ 2      actual significance level: 0.0355
 
 Look for the largest c with P(X ≤ c) ≤ 0.05. If 2 or fewer of the 20 flowers are white, there is evidence at the 5% level that the proportion is below 30%.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-s2-hypothesis-tests--01-critical-region-binomial.webp" width="900" height="690" alt="A bar chart of the binomial distribution B(10, 0.25) for x from 0 to 10, with the bars for x = 6 to 10 shaded as the critical region for a 5% one-tailed test of H1: p > 0.25. P(X ≥ 6) = 0.0197 and P(X ≥ 5) = 0.0781, so the critical region is X ≥ 6 with actual significance level 0.0197." loading="lazy">
+  <figcaption>For X ~ B(10, 0.25), H₁: p > 0.25 at the 5% level, the critical region is X ≥ 6 (P(X ≥ 6) = 0.0197; P(X ≥ 5) = 0.0781 is too large).</figcaption>
+</figure>
+
 ## Worked example 2: a two-tailed critical region
 
 A school says 40% of its students walk to school. A governor thinks the figure has changed and asks 25 students. Find the critical region at the 5% level.

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 774" width="900" height="774" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="774" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Choosing a method for a salt</text>
+
+<rect x="50" y="100" width="800" height="508" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="70" y="124" width="260" height="64" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="200" y="160.95" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">Is the salt insoluble?</text>
+<line x1="332" y1="156" x2="438" y2="156" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="372" y="144" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">yes</text>
+<rect x="440" y="120" width="390" height="134" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="456" y="148" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">PRECIPITATION</text>
+<text xml:space="preserve" x="456" y="172" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Mix two soluble solutions; filter, wash with</text>
+<text xml:space="preserve" x="456" y="191.575" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">distilled water, dry.</text>
+<text xml:space="preserve" x="456" y="211.14999999999998" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">e.g. lead(II) nitrate(aq) + sodium</text>
+<text xml:space="preserve" x="456" y="230.72499999999997" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">sulfate(aq) for lead(II) sulfate</text>
+<line x1="200" y1="190" x2="200" y2="262" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="214" y="232" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">no</text>
+<rect x="70" y="264" width="260" height="64" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="200" y="300.95000000000005" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">Is it a Na, K or NH<tspan xml:space="preserve" dy="3.6" font-size="14.04">4</tspan><tspan xml:space="preserve" dy="-3.6"> salt?</tspan></text>
+<line x1="332" y1="296" x2="438" y2="296" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="372" y="284" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">yes</text>
+<rect x="440" y="268" width="390" height="134" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="456" y="296" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">TITRATION</text>
+<text xml:space="preserve" x="456" y="320" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Acid + alkali with indicator; repeat without</text>
+<text xml:space="preserve" x="456" y="339.575" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">indicator, then crystallise.</text>
+<text xml:space="preserve" x="456" y="359.15" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">e.g. aqueous ammonia + dilute sulfuric acid</text>
+<text xml:space="preserve" x="456" y="378.72499999999997" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">for ammonium sulfate</text>
+<line x1="200" y1="330" x2="200" y2="418" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="214" y="380" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">no: a soluble salt</text>
+<rect x="70" y="420" width="760" height="168" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="90" y="450" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">ACID + EXCESS SOLID</text>
+<text xml:space="preserve" x="90" y="476" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">The solid is a metal (not Na or K, and not Cu), an insoluble base (oxide or hydroxide) or</text>
+<text xml:space="preserve" x="90" y="496.3" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">an insoluble carbonate.</text>
+<text xml:space="preserve" x="90" y="516.6" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Warm; add the solid until in excess; filter; evaporate to the point of crystallisation;</text>
+<text xml:space="preserve" x="90" y="536.9" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">cool; filter, wash with a little cold water, dry between filter papers.</text>
+<text xml:space="preserve" x="90" y="557.1999999999999" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">e.g. iron + dilute sulfuric acid for iron(II) sulfate; copper(II) oxide or carbonate +</text>
+<text xml:space="preserve" x="90" y="577.4999999999999" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">dilute nitric acid for copper(II) nitrate</text>
+<rect x="50" y="630" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="662" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Check the product too: if it is insoluble (for example CaSO<tspan xml:space="preserve" dy="3.3" font-size="12.87">4</tspan><tspan xml:space="preserve" dy="-3.3"> from CaCO</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3"> + H</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">SO</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">4</tspan><tspan xml:space="preserve" dy="-3.3">), it coats</tspan></text>
+<text xml:space="preserve" x="70" y="688" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">the solid and stops the reaction. Do not evaporate to dryness: that removes water of</text>
+<text xml:space="preserve" x="70" y="714" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">crystallisation.</text>
+</svg>

@@ -60,6 +60,11 @@ Quick recall for section 1.2, Types of organisations, of the Pearson Edexcel Int
 | Finance | Savings, loans | Partners' capital, loans | Private share sales, loans | Public share sales, loans | Government, revenue, borrowing |
 | Profit | Owner | Partners | Dividends, retained | Dividends, retained | Kept or to government |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-types-of-organisations--01-owners-and-liability.webp" width="900" height="630" alt="Table of five forms of business. Sole trader: one owner, unlimited liability. Partnership: two or more owners, unlimited liability. Private limited company: chosen shareholders, limited liability. Public limited company: public shareholders, limited liability. Public corporation: owned by the state, liability not borne by individuals. Unlimited liability means owners can be made to pay business debts from personal assets; limited liability means shareholders can lose only the money they invested." loading="lazy">
+  <figcaption>Owners and liability for sole traders, partnerships, companies and public corporations.</figcaption>
+</figure>
+
 ## Control and shares
 
 - More than half the voting shares usually gives control.

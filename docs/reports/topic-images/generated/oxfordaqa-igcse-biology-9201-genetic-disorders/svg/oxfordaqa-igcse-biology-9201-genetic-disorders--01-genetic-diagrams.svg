@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 624" width="900" height="624" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="624" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Genetic diagrams for three disorders</text>
+
+<rect x="40" y="108" width="260" height="296" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="170" y="138" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Polydactyly</text>
+<text x="170" y="160" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Dd (affected) × dd</text>
+<text x="150" y="196" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">d</text>
+<text x="230" y="196" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">d</text>
+<text x="190" y="180" font-size="12" font-weight="400" fill="#4a5568" text-anchor="middle">Parent 2 gametes</text>
+<text x="96" y="242" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">D</text>
+<text x="96" y="302" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">d</text>
+<text x="50" y="186" font-size="12" font-weight="400" fill="#4a5568" text-anchor="start">Parent 1</text>
+<text x="50" y="200" font-size="12" font-weight="400" fill="#4a5568" text-anchor="start">gametes</text>
+<rect x="110" y="206" width="80" height="60" rx="6" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="150" y="244" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Dd</text>
+<rect x="190" y="206" width="80" height="60" rx="6" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="230" y="244" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Dd</text>
+<rect x="110" y="266" width="80" height="60" rx="6" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="150" y="304" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">dd</text>
+<rect x="190" y="266" width="80" height="60" rx="6" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="230" y="304" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">dd</text>
+<text x="170" y="372" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Affected child: 2/4 = 1/2</text>
+<rect x="320" y="108" width="260" height="296" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="138" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Cystic fibrosis</text>
+<text x="450" y="160" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Cc carrier × Cc carrier</text>
+<text x="430" y="196" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<text x="510" y="196" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">c</text>
+<text x="470" y="180" font-size="12" font-weight="400" fill="#4a5568" text-anchor="middle">Parent 2 gametes</text>
+<text x="376" y="242" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">C</text>
+<text x="376" y="302" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">c</text>
+<text x="330" y="186" font-size="12" font-weight="400" fill="#4a5568" text-anchor="start">Parent 1</text>
+<text x="330" y="200" font-size="12" font-weight="400" fill="#4a5568" text-anchor="start">gametes</text>
+<rect x="390" y="206" width="80" height="60" rx="6" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="430" y="244" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">CC</text>
+<rect x="470" y="206" width="80" height="60" rx="6" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="510" y="244" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Cc</text>
+<rect x="390" y="266" width="80" height="60" rx="6" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="430" y="304" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Cc</text>
+<rect x="470" y="266" width="80" height="60" rx="6" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="510" y="304" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">cc</text>
+<text x="450" y="372" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Affected child (cc): 1/4</text>
+<rect x="600" y="108" width="260" height="296" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="730" y="138" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Sickle cell anaemia</text>
+<text x="730" y="160" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Hh carrier × hh affected</text>
+<text x="710" y="196" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">h</text>
+<text x="790" y="196" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">h</text>
+<text x="750" y="180" font-size="12" font-weight="400" fill="#4a5568" text-anchor="middle">Parent 2 gametes</text>
+<text x="656" y="242" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">H</text>
+<text x="656" y="302" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">h</text>
+<text x="610" y="186" font-size="12" font-weight="400" fill="#4a5568" text-anchor="start">Parent 1</text>
+<text x="610" y="200" font-size="12" font-weight="400" fill="#4a5568" text-anchor="start">gametes</text>
+<rect x="670" y="206" width="80" height="60" rx="6" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="710" y="244" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Hh</text>
+<rect x="750" y="206" width="80" height="60" rx="6" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="790" y="244" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Hh</text>
+<rect x="670" y="266" width="80" height="60" rx="6" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="710" y="304" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">hh</text>
+<rect x="750" y="266" width="80" height="60" rx="6" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="790" y="304" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">hh</text>
+<text x="730" y="372" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">Affected 1/2, carrier 1/2</text>
+<rect x="60" y="424" width="20" height="20" rx="4" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="90" y="440" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Affected</text>
+<rect x="330" y="424" width="20" height="20" rx="4" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="360" y="440" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Carrier (not affected)</text>
+<rect x="600" y="424" width="20" height="20" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="630" y="440" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Unaffected</text>
+<rect x="40" y="462" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="498" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Each probability is for each child separately, not a guarantee for a family.</text><text x="60" y="528" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Dominant allele: capital letter. Recessive allele: the same letter in lower case.</text><text x="60" y="558" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A carrier has one copy of a recessive allele: not affected, but can pass it on.</text>
+</svg>

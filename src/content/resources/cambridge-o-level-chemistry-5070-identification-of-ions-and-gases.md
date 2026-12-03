@@ -67,6 +67,11 @@ Add the reagent a few drops at a time, note any precipitate and its colour, then
 - **Chromium(III) or iron(II)?** Both give green precipitates. The chromium(III) precipitate dissolves in excess sodium hydroxide; the iron(II) precipitate does not, and it turns brown at the surface on standing.
 - **Copper(II)** is the only cation in the list that gives a dark blue solution with excess ammonia.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-identification-of-ions-and-gases--01-cation-precipitates.webp" width="900" height="728" alt="Table of cation tests with aqueous sodium hydroxide and aqueous ammonia, with a colour dot for each precipitate. Al³⁺: white ppt. that dissolves in excess NaOH and stays in excess NH₃. NH₄⁺: NH₃ on warming with NaOH. Ca²⁺: white ppt. that stays in excess NaOH, none or very slight white ppt. with NH₃. Cr³⁺: green ppt. that dissolves in excess NaOH and stays in excess NH₃. Cu²⁺: light blue ppt. that stays in excess NaOH and dissolves in excess NH₃ to a dark blue solution. Fe²⁺: green ppt. that stays and browns at the surface, same with NH₃. Fe³⁺: red-brown ppt. that stays, same with NH₃. Zn²⁺: white ppt. that dissolves in excess of both." loading="lazy">
+  <figcaption>Cation tests with NaOH(aq) and NH₃(aq): colour of precipitate and what happens in excess.</figcaption>
+</figure>
+
 ## Gas tests
 
 | Gas | Test | Result |

@@ -50,12 +50,22 @@ Worked evaluations are in the [1.1.4 study guide](/resources/ocr-a-level-chemist
 3. **Compare** them: error within uncertainty means the result agrees within its margin of error; error larger than uncertainty points to a systematic error.
 4. Name the **limitation** that explains the direction of the error, and an **improvement** that fixes it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-4--01-precision-accuracy.webp" width="900" height="742" alt="Three rows of dots on a number line with a dashed line marking the true value. In the first row the dots are tightly clustered but all to one side of the true value: precise but inaccurate. In the second they are widely spread around the true value: accurate on average but imprecise. In the third they are tightly clustered on the true value: precise and accurate." loading="lazy">
+  <figcaption>Precision is closeness of repeats; accuracy is closeness to the true value.</figcaption>
+</figure>
+
 ## 1.1.4(b): anomalies
 
 - Spot it: a repeat far from the others, or a point well off a graph's trend.
 - Leave it out of the mean and the best-fit line; say that you have.
 - Repeat the measurement if possible.
 - A cause you suggest must fit the direction: a time that is too long needs a reason the reaction was slower or the timing longer.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-4--02-anomaly.webp" width="900" height="527" alt="Dot plot of four times for a cross to disappear at 40 degrees Celsius: 31, 32 and 33 seconds agree closely, while 46 seconds is circled as anomalous. The anomaly is left out of the mean, which is 32 seconds." loading="lazy">
+  <figcaption>Leave the anomaly out of the mean and say why.</figcaption>
+</figure>
 
 ## 1.1.4(d): uncertainties
 
@@ -76,6 +86,11 @@ result from × or ÷ of measurements: add the percentage uncertainties
 - Measure a larger quantity: a bigger titre, mass or temperature change.
 - Use apparatus with a smaller uncertainty: a burette or pipette instead of a measuring cylinder, a three-decimal-place balance.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-4--03-titration-uncertainty.webp" width="900" height="632" alt="A stacked bar of percentage uncertainties in a titration: pipette 0.24 per cent, volumetric flask 0.12 per cent and titre 0.44 per cent, giving a total of about 0.80 per cent. The titre, found from two burette readings, is the largest contribution." loading="lazy">
+  <figcaption>Add percentage uncertainties; the titre contributes most.</figcaption>
+</figure>
+
 ## 1.1.4(c) and (e): limitations with improvements
 
 | Limitation | Direction of effect | Improvement |
@@ -90,6 +105,11 @@ result from × or ÷ of measurements: add the percentage uncertainties
 | Small reading (titre, ΔT, mass) | Large percentage uncertainty | Use larger quantities |
 
 **Rules for improvements.** Each must fix a named limitation, be specific about the apparatus or step, and not simply say "repeat" (repeats reduce random error but cannot remove a systematic one).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-4--04-water-of-crystallisation-evaluation.webp" width="900" height="612" alt="Mass ladder for heating hydrated copper(II) sulfate in a crucible: 15.214 g empty, 16.900 g after heating and 17.711 g with the hydrated salt, giving 1.686 g of residue and 0.811 g of water lost. This gives 0.01056 mol of CuSO4 and 0.04506 mol of water, so x = 4.27 against an accepted 5, an error of minus 14.6 per cent against an uncertainty of about 0.37 per cent." loading="lazy">
+  <figcaption>The error is far bigger than the uncertainty, so the fault is in the procedure: heat to constant mass.</figcaption>
+</figure>
 
 ## Exam traps
 

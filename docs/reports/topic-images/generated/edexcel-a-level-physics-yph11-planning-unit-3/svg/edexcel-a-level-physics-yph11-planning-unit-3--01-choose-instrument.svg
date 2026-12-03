@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 692" width="900" height="692" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="692" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Choosing an instrument by its resolution</text>
+
+<text x="60" y="140" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Diameter of a glass marble, about 16 mm</text>
+<text x="60" y="197" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">30 cm ruler</text>
+<text x="60" y="221" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">resolution 1 mm</text>
+<rect x="300" y="175" width="373.7042540751409" height="54" rx="6" fill="#efdfa8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="687.7042540751409" y="210" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">3.1%</text>
+<text x="60" y="287" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Vernier calipers</text>
+<text x="60" y="311" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">resolution 0.1 mm</text>
+<rect x="300" y="265" width="223.7042540751409" height="54" rx="6" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="537.7042540751409" y="300" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">0.31%</text>
+<text x="60" y="377" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Micrometer</text>
+<text x="60" y="401" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">resolution 0.01 mm</text>
+<rect x="300" y="355" width="73.7042540751409" height="54" rx="6" fill="#efdfa8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="387.7042540751409" y="390" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">0.031%</text>
+<text x="300" y="455" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start" font-style="italic">Bar length is drawn on a log scale. Uncertainty = half the resolution.</text>
+<text x="640" y="300" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">← chosen</text>
+<rect x="60" y="490" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Most appropriate = smallest percentage uncertainty that also fits the object.</text><text x="80" y="556" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Vernier calipers: under 1%, and they grip a sphere across its widest point.</text><text x="80" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">A micrometer (range 0–25 mm) would suit a 0.30 mm wire, where calipers give about 17%.</text><text x="80" y="616" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Always check the range as well as the resolution.</text>
+</svg>

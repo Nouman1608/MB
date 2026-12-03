@@ -62,6 +62,11 @@ The **stomach** shows each level clearly.
 
 The **leaf** is the plant equivalent: epidermal tissue, palisade mesophyll, spongy mesophyll, xylem and phloem make up one organ, and roots, stem and leaves form an organ system for transporting substances.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-principles-of-organisation--01-levels-of-organisation.webp" width="900" height="266" alt="Five boxes joined by arrows from left to right: cell, tissue, organ, organ system and organism. A cell is the basic building block of living organisms, for example a muscle cell or a palisade cell. A tissue is a group of cells with a similar structure and function, for example muscular tissue or xylem. An organ is tissues performing a specific function, for example the stomach or a leaf. An organ system is organs working together, for example the digestive system. An organism is organ systems working together, for example a human or a sunflower." loading="lazy">
+  <figcaption>Cells form tissues, tissues form organs, organs form organ systems, and organ systems form an organism.</figcaption>
+</figure>
+
 ## Classifying difficult examples
 
 Exam questions often give a list and ask you to sort it. Use two tests: *is it one type of cell or many?* and *does it contain more than one tissue?*

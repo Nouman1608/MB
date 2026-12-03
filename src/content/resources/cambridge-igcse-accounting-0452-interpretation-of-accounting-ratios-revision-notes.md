@@ -81,6 +81,11 @@ Amounts are in dollars ($).
 | Closing inventory overstated | Up | Up (misleading) |
 | Closing inventory understated | Down | Down (misleading) |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-interpretation-of-accounting-ratios--01-gross-profit-and-comments.webp" width="900" height="480" alt="Table of what moves gross profit. More units sold at the same price and cost: gross profit up, margin no change. Higher selling price: both up. Higher purchase price: both down. Closing inventory overstated: both up, which is misleading. Closing inventory understated: both down, which is misleading. Below, how to write a comment: figures, then cause, then consequence. For example, trade receivables turnover rose from 30 to 41 days because longer credit was given to trade customers; cash is collected more slowly, which weakens liquidity. Profit for the year equals gross profit plus other income minus expenses." loading="lazy">
+  <figcaption>Trace a change in gross profit to its cause, then write figures, cause and consequence.</figcaption>
+</figure>
+
 ## What moves profit for the year
 
 Profit for the year = gross profit + other income − expenses. A rise in profit

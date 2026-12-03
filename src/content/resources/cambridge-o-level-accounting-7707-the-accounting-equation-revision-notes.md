@@ -35,6 +35,11 @@ Condensed recall for **1.2 The accounting equation**, Cambridge O Level Accounti
 
 It always balances: every asset is financed either by outsiders (liabilities) or by the owner (equity).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-accounting-7707-the-accounting-equation--01-equation-and-effects.webp" width="900" height="848" alt="The accounting equation: assets equal liabilities plus owner’s equity. Assets are resources owned that bring benefit; liabilities are amounts owed to someone other than the owner; owner’s equity is assets minus liabilities. Effects of transactions: the owner paying money into the bank raises assets and equity; buying equipment on credit raises assets and liabilities; buying inventory by bank transfer raises one asset and lowers another; a bank loan raises assets and liabilities; paying a supplier lowers assets and liabilities; paying an expense lowers assets and equity; the owner taking cash for private use lowers assets and equity. Closing equity equals opening equity plus capital introduced plus profit minus drawings." loading="lazy">
+  <figcaption>The equation, its three parts, how common transactions change them and the link to equity over a period.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning | Examples |

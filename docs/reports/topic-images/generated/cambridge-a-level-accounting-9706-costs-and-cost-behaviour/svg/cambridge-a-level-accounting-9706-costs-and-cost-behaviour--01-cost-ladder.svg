@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 710" width="900" height="710" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="710" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Building a cost: prime, production and total cost</text>
+
+<rect x="60" y="110" width="560" height="34" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="80" y="133" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Direct materials 6.40 + 3.10</text>
+<text x="600" y="133" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="end">9.50</text>
+<rect x="60" y="150" width="560" height="34" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="80" y="173" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Direct labour 0.75 h × 16.00</text>
+<text x="600" y="173" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="end">12.00</text>
+<rect x="60" y="190" width="560" height="34" rx="8" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="80" y="213" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Direct expense (royalty)</text>
+<text x="600" y="213" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="end">1.50</text>
+<rect x="60" y="230" width="560" height="40" rx="8" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="80" y="256" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">PRIME COST</text>
+<text x="600" y="256" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="end">23.00</text>
+<rect x="60" y="276" width="560" height="34" rx="8" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="80" y="299" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Production overhead 0.75 × 8.00</text>
+<text x="600" y="299" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="end">6.00</text>
+<rect x="60" y="316" width="560" height="40" rx="8" fill="#d4b02e" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="80" y="342" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">PRODUCTION COST</text>
+<text x="600" y="342" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="end">29.00</text>
+<rect x="60" y="362" width="560" height="34" rx="8" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="80" y="385" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Non-production overheads</text>
+<text x="600" y="385" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="end">4.50</text>
+<rect x="60" y="402" width="560" height="40" rx="8" fill="#d4b02e" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="80" y="428" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">TOTAL COST</text>
+<text x="600" y="428" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="end">33.50</text>
+<rect x="60" y="448" width="560" height="34" rx="8" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text x="80" y="471" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Mark-up 20%</text>
+<text x="600" y="471" font-size="17" font-weight="700" fill="#b5602e" text-anchor="end">6.70</text>
+<rect x="60" y="488" width="560" height="40" rx="8" fill="#e8b896" stroke="#b5602e" stroke-width="3.5"/>
+<text x="80" y="514" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">SELLING PRICE</text>
+<text x="600" y="514" font-size="20" font-weight="700" fill="#b5602e" text-anchor="end">40.20</text>
+<text x="740" y="150" font-size="16" font-weight="700" fill="#4a5568" text-anchor="middle">Per lamp, $</text>
+<line x1="740" y1="330" x2="740" y2="175" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="740" y="360" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Each layer adds</text>
+<text x="740" y="380" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">the next cost</text>
+<rect x="50" y="548" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="584" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Fenwick Lamps builds the price up: cost elements, then layers of overhead, then mark-up.</text><text x="70" y="614" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Closing inventory of lamps is valued at production cost (29.00), not total cost.</text><text x="70" y="644" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Selling and administration costs do not belong to unsold goods.</text>
+</svg>

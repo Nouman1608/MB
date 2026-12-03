@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 630" width="900" height="630" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="630" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">What a wrong entry gives</text>
+
+<text x="50" y="138" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">You intend</text>
+<text x="330" y="138" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">Wrong entry</text>
+<text x="660" y="138" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Wrong result</text>
+<text x="810" y="138" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Correct result</text>
+<rect x="30" y="158" width="840" height="70" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="50" y="200" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">(4.6² − 1.8) / (2.3 + √7.29)</text>
+<text x="330" y="200" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">no brackets</text>
+<rect x="600" y="170" width="130" height="46" rx="10" fill="#f6e2d6" stroke="#b5602e" stroke-width="2"/><text x="665" y="200" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">23.077…</text>
+<rect x="740" y="170" width="120" height="46" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/><text x="800" y="200" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">3.872</text>
+<rect x="30" y="242" width="840" height="70" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="50" y="284" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">32^(2/5)</text>
+<text x="330" y="284" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">32 ^ 2 ÷ 5</text>
+<rect x="600" y="254" width="130" height="46" rx="10" fill="#f6e2d6" stroke="#b5602e" stroke-width="2"/><text x="665" y="284" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">204.8</text>
+<rect x="740" y="254" width="120" height="46" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/><text x="800" y="284" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">4</text>
+<rect x="30" y="326" width="840" height="70" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="50" y="368" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">(−1.4)⁴</text>
+<text x="330" y="368" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">−1.4⁴</text>
+<rect x="600" y="338" width="130" height="46" rx="10" fill="#f6e2d6" stroke="#b5602e" stroke-width="2"/><text x="665" y="368" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">−3.8416</text>
+<rect x="740" y="338" width="120" height="46" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/><text x="800" y="368" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">3.8416</text>
+<rect x="30" y="410" width="840" height="70" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="50" y="444" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">(8.1 × 10⁶) ÷ (2.7 × 10⁻²)</text>
+<text x="50" y="468" font-size="14" font-weight="700" fill="#8a6d0d" text-anchor="start">(Higher tier: standard form)</text>
+<text x="330" y="452" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">8.1 × 10 ^ 6 ÷ 2.7 × 10 ^ −2</text>
+<rect x="600" y="422" width="130" height="46" rx="10" fill="#f6e2d6" stroke="#b5602e" stroke-width="2"/><text x="665" y="452" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">30 000</text>
+<rect x="740" y="422" width="120" height="46" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/><text x="800" y="452" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">3 × 10⁸</text>
+<rect x="30" y="494" width="840" height="70" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="50" y="536" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">sin 30°</text>
+<text x="330" y="536" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">radian mode</text>
+<rect x="600" y="506" width="130" height="46" rx="10" fill="#f6e2d6" stroke="#b5602e" stroke-width="2"/><text x="665" y="536" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">−0.988…</text>
+<rect x="740" y="506" width="120" height="46" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/><text x="800" y="536" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">0.5</text>
+<text x="450" y="598" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Learn the correct column as sanity values: a wrong-column answer shows which habit failed.</text>
+</svg>

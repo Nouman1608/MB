@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="640" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Layers of a tropical rainforest</text>
+
+<rect x="110" y="140" width="420" height="100" rx="0" fill="#e3eefa" stroke="none" stroke-width="0"/>
+<rect x="110" y="240" width="420" height="75" rx="0" fill="#cfe6bd" stroke="none" stroke-width="0"/>
+<rect x="110" y="315" width="420" height="95" rx="0" fill="#a9cf92" stroke="none" stroke-width="0"/>
+<rect x="110" y="410" width="420" height="30" rx="0" fill="#6b5a3b" stroke="none" stroke-width="0"/>
+<rect x="185" y="180" width="10" height="260" fill="#6b5a3b"/>
+<ellipse cx="190" cy="180" rx="50" ry="24" fill="#4f8f3d" stroke="#2f5a2a" stroke-width="2.5"/>
+<rect x="395" y="150" width="10" height="290" fill="#6b5a3b"/>
+<ellipse cx="400" cy="150" rx="50" ry="24" fill="#4f8f3d" stroke="#2f5a2a" stroke-width="2.5"/>
+<rect x="135" y="260" width="10" height="180" fill="#6b5a3b"/>
+<rect x="185" y="260" width="10" height="180" fill="#6b5a3b"/>
+<rect x="235" y="260" width="10" height="180" fill="#6b5a3b"/>
+<rect x="285" y="260" width="10" height="180" fill="#6b5a3b"/>
+<rect x="335" y="260" width="10" height="180" fill="#6b5a3b"/>
+<rect x="385" y="260" width="10" height="180" fill="#6b5a3b"/>
+<rect x="435" y="260" width="10" height="180" fill="#6b5a3b"/>
+<rect x="485" y="260" width="10" height="180" fill="#6b5a3b"/>
+<ellipse cx="140" cy="275" rx="38" ry="19" fill="#5da048" stroke="#2f5a2a" stroke-width="2.5"/>
+<ellipse cx="190" cy="275" rx="38" ry="19" fill="#5da048" stroke="#2f5a2a" stroke-width="2.5"/>
+<ellipse cx="240" cy="275" rx="38" ry="19" fill="#5da048" stroke="#2f5a2a" stroke-width="2.5"/>
+<ellipse cx="290" cy="275" rx="38" ry="19" fill="#5da048" stroke="#2f5a2a" stroke-width="2.5"/>
+<ellipse cx="340" cy="275" rx="38" ry="19" fill="#5da048" stroke="#2f5a2a" stroke-width="2.5"/>
+<ellipse cx="390" cy="275" rx="38" ry="19" fill="#5da048" stroke="#2f5a2a" stroke-width="2.5"/>
+<ellipse cx="440" cy="275" rx="38" ry="19" fill="#5da048" stroke="#2f5a2a" stroke-width="2.5"/>
+<ellipse cx="490" cy="275" rx="38" ry="19" fill="#5da048" stroke="#2f5a2a" stroke-width="2.5"/>
+<ellipse cx="165" cy="395" rx="26" ry="14" fill="#79b25f" stroke="#2f5a2a" stroke-width="2.5"/>
+<ellipse cx="270" cy="385" rx="26" ry="14" fill="#79b25f" stroke="#2f5a2a" stroke-width="2.5"/>
+<ellipse cx="345" cy="395" rx="26" ry="14" fill="#79b25f" stroke="#2f5a2a" stroke-width="2.5"/>
+<ellipse cx="455" cy="390" rx="26" ry="14" fill="#79b25f" stroke="#2f5a2a" stroke-width="2.5"/>
+<line x1="110" y1="440" x2="530" y2="440" stroke="#3b2f1c" stroke-width="4" stroke-linecap="round"/>
+<line x1="102" y1="440" x2="102" y2="140" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="96" y1="440" x2="108" y2="440" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="90" y="445" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="end">0</text>
+<line x1="96" y1="315" x2="108" y2="315" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="90" y="320" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="end">25 m</text>
+<line x1="96" y1="240" x2="108" y2="240" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="90" y="245" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="end">40 m</text>
+<line x1="96" y1="140" x2="108" y2="140" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="90" y="145" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="end">60 m</text>
+<line x1="536" y1="190" x2="554" y2="190" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="562" y="188" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Emergent layer</text>
+<text x="562" y="206" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="start">Tallest trees, 40 to 60 m,</text><text x="562" y="222" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="start">crowns above the roof</text>
+<line x1="536" y1="277.5" x2="554" y2="277.5" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="562" y="275.5" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Canopy</text>
+<text x="562" y="293.5" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="start">About 25 to 40 m; dense,</text><text x="562" y="309.5" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="start">captures most sunlight,</text><text x="562" y="325.5" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="start">home to most animals</text>
+<line x1="536" y1="355" x2="554" y2="355" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="562" y="353" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Understorey</text>
+<text x="562" y="371" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="start">Shade-loving trees and</text><text x="562" y="387" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="start">young plants</text>
+<line x1="536" y1="432" x2="554" y2="432" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="562" y="430" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Forest floor</text>
+<text x="562" y="448" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="start">Dark and bare: very little</text><text x="562" y="464" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="start">light arrives</text>
+<rect x="50" y="478" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="514" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Climate: hot and wet all year, about 26 to 28°C every month, over 2 000 mm of rain a year.</text><text x="70" y="544" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Nutrients are stored in the plants, not the soil:</text><text x="70" y="574" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">fast decay, quick uptake by shallow roots, leaching by heavy rain.</text>
+</svg>

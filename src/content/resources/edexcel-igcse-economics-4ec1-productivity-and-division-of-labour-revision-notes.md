@@ -50,6 +50,11 @@ labour cost per unit  = wage per hour ÷ output per hour
 percentage change     = (new − old) ÷ old × 100
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-productivity-and-division-of-labour--03-labour-cost-per-unit.webp" width="900" height="518" alt="A worker paid 18 an hour makes 24 units an hour, a labour cost per unit of 0.75. After training she makes 30 units an hour, a labour cost per unit of 0.60, a fall of 20 percent." loading="lazy">
+  <figcaption>Higher productivity at the same wage cuts the labour cost per unit.</figcaption>
+</figure>
+
 ## Factors affecting productivity
 
 | Factor | Specification methods | Mechanism |
@@ -63,6 +68,11 @@ percentage change     = (new − old) ÷ old × 100
 | | Migration | Skilled immigration fills shortages; lower-skilled immigration may cut the average at first; emigration of skilled workers lowers it at home |
 | Capital | Increased quantity | More machines or tools per worker |
 | | Technological advances | Faster, more accurate equipment |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-productivity-and-division-of-labour--02-land-methods.webp" width="900" height="638" alt="Four ways to raise land productivity: fertiliser adds nutrients so each hectare yields more; drainage removes excess water from waterlogged land; irrigation supplies water in dry periods; reclamation turns unusable land into productive land. A 60 hectare farm yielding 2.5 tonnes per hectare rises to 3.0 tonnes with fertiliser, from 150 to 180 tonnes." loading="lazy">
+  <figcaption>Fertiliser, drainage, irrigation and reclamation each raise output per hectare.</figcaption>
+</figure>
 
 ## Evaluation points for each
 
@@ -93,6 +103,11 @@ percentage change     = (new − old) ÷ old × 100
 **Works best when:** the product is standardised, the market is large, and boredom is managed, for example through job rotation.
 
 *Drill (invented):* 5 workers × 40 hours = 200 hours. Whole-product method takes 2.5 hours per unit → 80 units. Division of labour cuts it to 1.6 hours → 125 units, a rise of (125 − 80) ÷ 80 × 100 = **56.25%**.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-productivity-and-division-of-labour--04-sandwich-kitchen.webp" width="900" height="550" alt="Two bars for a sandwich kitchen with four workers and 32 hours a day. When each worker makes whole sandwiches the output is 480 a day, 120 per worker. When the tasks are divided the output is 768 a day, 192 per worker, an increase of 60 percent." loading="lazy">
+  <figcaption>Splitting the work into tasks raised output by 60%.</figcaption>
+</figure>
 
 ## Exam traps
 

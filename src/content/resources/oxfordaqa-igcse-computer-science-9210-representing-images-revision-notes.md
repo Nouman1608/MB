@@ -115,6 +115,11 @@ Example: 4 × 4, 1-bit, 0 = white, 1 = black, data `0110 1001 1001 0110`:
 . # # .
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-computer-science-9210-representing-images--01-bitmap-from-bits.webp" width="900" height="592" alt="A 4 by 4 image with colour depth 1 bit, where 0 is white and 1 is black. The data 0110 1001 1001 0110 is split into four rows of four bits: 0110, 1001, 1001 and 0110. Colouring each pixel gives black pixels that form a ring around a white centre. The file size in bits is width times height times colour depth, which is 4 times 4 times 1, so 16 bits." loading="lazy">
+  <figcaption>Split the bits into rows of the image width, then colour each pixel using the key.</figcaption>
+</figure>
+
 ## Image to binary
 
 1. Look up each colour's code in the key.

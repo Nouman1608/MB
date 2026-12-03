@@ -38,6 +38,11 @@ Examiners choose items that sit near the boundary. Work through these tests in o
 
 The word "new" in a question is not a test. A new set of tyres on an old van is still a replacement of a worn part.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-accounting-9215-capital-and-revenue--01-four-tests.webp" width="900" height="687" alt="Four numbered tests for classifying a payment. 1 Does it buy or create a non-current asset: capital. 2 Is it a cost of getting that asset ready for use: capital. 3 Does it improve the asset or only restore it: an improvement is capital, a repair is revenue. 4 Is the benefit used up within the period: revenue. Judge by what the spending produced, not by the account name." loading="lazy">
+  <figcaption>Work through the four tests in order to classify a payment.</figcaption>
+</figure>
+
 ## Worked example 1: borderline items
 
 Okonjo Print Studio paid the following during the year.

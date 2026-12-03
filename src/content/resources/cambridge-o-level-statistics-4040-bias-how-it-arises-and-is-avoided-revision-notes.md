@@ -31,6 +31,11 @@ These notes condense section 1.3 of the Cambridge O Level Statistics (4040) syll
 2. Sampling variation is a **chance** error: random samples differ, scattering both sides of the truth.
 3. A bigger sample shrinks sampling variation but leaves bias exactly where it was.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-bias-how-it-arises-and-is-avoided--01-bias-versus-variation.webp" width="900" height="792" alt="Three number lines with a dashed vertical line marking the true value. Small random samples give results scattered widely on both sides of the true value. Larger random samples give results scattered less, still centred on the true value. A biased method with a large sample gives a tight cluster of results that sits well to the right of the true value." loading="lazy">
+  <figcaption>Chance variation shrinks as the sample grows; bias does not, because the method pushes every result the same way.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

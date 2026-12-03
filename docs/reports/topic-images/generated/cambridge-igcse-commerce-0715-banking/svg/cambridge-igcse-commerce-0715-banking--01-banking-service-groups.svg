@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 664" width="900" height="664" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="664" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Four groups of banking service</text>
+
+<rect x="50" y="110" width="390" height="189" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="70" y="146" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Accounts</text>
+<text x="70" y="178" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Current account</text>
+<text x="70" y="201.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Deposit (savings) account</text>
+<rect x="460" y="110" width="390" height="189" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="480" y="146" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="start">Customer services</text>
+<text x="480" y="178" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">ATM</text>
+<text x="480" y="201.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Night safe</text>
+<text x="480" y="225.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Foreign currency</text>
+<text x="480" y="249.39999999999998" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Financial advice</text>
+<text x="480" y="273.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Telephone banking</text>
+<rect x="50" y="319" width="390" height="189" rx="14" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="3"/>
+<text x="70" y="355" font-size="21" font-weight="700" fill="#2b5a9a" text-anchor="start">Payments</text>
+<text x="70" y="387" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Cash; cheque; credit card; debit</text>
+<text x="70" y="410.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">card; store card; credit transfer;</text>
+<text x="70" y="434.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">standing order; direct debit;</text>
+<text x="70" y="458.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">electronic transfer; documentary</text>
+<text x="70" y="482.2" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">credit (letter of credit)</text>
+<rect x="460" y="319" width="390" height="189" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="480" y="355" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">Sources of finance</text>
+<text x="480" y="387" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Loan</text>
+<text x="480" y="410.8" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Overdraft</text>
+<text x="480" y="434.6" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Mortgage</text>
+<text x="480" y="458.4" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Hire purchase</text>
+<rect x="50" y="532" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="568" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The syllabus groups banking services into four types.</text><text x="70" y="598" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Name the group first, then the service inside it.</text>
+</svg>

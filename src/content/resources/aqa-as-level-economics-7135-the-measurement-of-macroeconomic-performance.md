@@ -63,6 +63,11 @@ The phrase "at least in the short run" matters for evaluation: if supply-side im
 
 **Percentage change versus percentage point change.** If inflation falls from 4% to 3%, it has fallen by **1 percentage point**, which is a fall of 25% in the inflation rate. Prices are still rising, only more slowly. Writing "prices fell" here is one of the most common errors in Paper 2 data answers.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-the-measurement-of-macroeconomic-performance--01-percentage-points.webp" width="900" height="612" alt="Two bars showing an inflation rate falling from 4 percent to 3 percent. This is a fall of 1 percentage point, which is a fall of 25 percent in the inflation rate. Prices are still rising, only more slowly." loading="lazy">
+  <figcaption>Inflation falling from 4% to 3% is a 1 percentage point fall, but prices still rise.</figcaption>
+</figure>
+
 ## 3.2.1.3 Index numbers
 
 An index number expresses a value relative to a **base year** set at 100:
@@ -90,6 +95,11 @@ Unweighted average = (108 + 104 + 95 + 102) / 4 = 102.25
 
 The weighted figure is higher because housing, which has the largest weight, rose by 4%, while transport, which fell, has the smallest weight. Weights matter because a 10% rise in the price of something households rarely buy should matter less than a 10% rise in rent.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-the-measurement-of-macroeconomic-performance--02-weighted-index.webp" width="900" height="612" alt="Bar chart for a simplified basket in Country R. Weights: food 25, housing 35, transport 15, recreation 25. Price indices with last year equal to 100: food 108, housing 104, transport 95, recreation 102. The weighted index is 103.15, higher than the unweighted average of 102.25." loading="lazy">
+  <figcaption>Weights make housing count most, so the weighted index (103.15) exceeds the unweighted one (102.25).</figcaption>
+</figure>
+
 ### Worked example 2: changes between two non-base years
 
 A price index (base year 2020 = 100) reads 115 in 2023 and 121 in 2024.
@@ -105,6 +115,11 @@ Only a change measured from the base year equals the change in index points.
 
 The same series reads 108 in 2022. To rebase so that 2022 = 100, divide every value by 108 and multiply by 100: 2024 becomes 121 / 108 x 100 = 112.0. Rebasing changes the reference point, not the percentage changes between years.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-the-measurement-of-macroeconomic-performance--03-index-numbers-over-time.webp" width="900" height="622" alt="Bar chart of a price index with base year 2020 equal to 100: 108 in 2022, 115 in 2023 and 121 in 2024. The change from 115 to 121 is 6 index points but 5.2 percent, not 6 percent. Rebased so that 2022 equals 100, 2024 becomes 112.0." loading="lazy">
+  <figcaption>From 115 to 121 is a rise of 5.2%, not 6%; rebasing changes the reference point only.</figcaption>
+</figure>
+
 ### Worked example 4: from nominal to real
 
 Country R's nominal GDP rises from 2,000 bn to 2,180 bn while the GDP price index rises from 100 to 105.
@@ -116,6 +131,11 @@ Nominal growth was 9.0%; the rest was inflation
 ```
 
 If the population rose from 50.0 million to 50.5 million, real GDP per capita went from 40,000 to 41,113, a rise of only 2.8%. A data question that gives population figures expects this adjustment.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-as-level-economics-7135-the-measurement-of-macroeconomic-performance--04-nominal-to-real.webp" width="900" height="602" alt="Three chains for Country R. Nominal GDP rises from 2,000 billion to 2,180 billion, nominal growth of 9.0 percent. With the GDP price index rising from 100 to 105, real GDP is 2,076.2 billion, real growth of 3.8 percent. With population rising from 50.0 to 50.5 million, real GDP per capita rises from 40,000 to 41,113, a rise of 2.8 percent." loading="lazy">
+  <figcaption>Nominal growth of 9.0% becomes real growth of 3.8% and real per capita growth of 2.8%.</figcaption>
+</figure>
 
 ### Features of CPI and RPI to be aware of
 

@@ -82,6 +82,11 @@ Her raw mark was higher on Test A, but her scaled mark is higher on Test B (61.7
 
 An answer to "on which test did she do better?" needs the comparison figures and a sentence linking them to the class: "61.7 > 60, so relative to the other candidates she performed better on Test B."
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-linear-transformation-to-given-mean-and-sd--01-two-tests-scaled.webp" width="900" height="818" alt="Four number lines. Test A raw marks have mean 56 and standard deviation 8, and Amina’s mark of 64 is 1 standard deviation above the mean. Test A scaled to mean 50 and standard deviation 10 gives her 60. Test B raw marks have mean 48 and standard deviation 12, and her mark of 62 is 1.17 standard deviations above the mean. Test B scaled gives her 61.7. Her scaled mark is higher on Test B." loading="lazy">
+  <figcaption>After scaling to mean 50 and sd 10, Amina’s 64 on Test A becomes 60 and her 62 on Test B becomes 61.7: she did relatively better on Test B.</figcaption>
+</figure>
+
 ## Worked example 2: starting from summary totals
 
 A set of 20 marks has Σx = 860 and Σx² = 38 260. The marks are to be transformed to have mean 70 and standard deviation 12.

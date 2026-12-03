@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 707" width="900" height="707" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="707" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">What affects hazard risk</text>
+
+<rect x="40" y="105" width="260" height="290" rx="16" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3.5"/>
+<text x="170" y="142" font-size="23" font-weight="700" fill="#8a6d0d" text-anchor="middle">The hazard</text>
+<text x="170" y="166" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">more severe</text>
+<text x="70" y="202" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Magnitude</text>
+<text x="70" y="227" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Frequency</text>
+<text x="70" y="252" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Duration</text>
+<text x="70" y="277" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Speed of onset</text>
+<text x="70" y="302" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Predictability</text>
+<text x="70" y="327" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Spatial extent</text>
+<line x1="170" y1="400" x2="360" y2="450" stroke="#8a6d0d" stroke-width="4" marker-end="url(#ahO)"/>
+<text x="156" y="428" font-size="26" font-weight="700" fill="#8a6d0d" text-anchor="middle">+</text>
+<rect x="320" y="105" width="260" height="290" rx="16" fill="#f3d9c8" stroke="#b5602e" stroke-width="3.5"/>
+<text x="450" y="142" font-size="23" font-weight="700" fill="#b5602e" text-anchor="middle">Vulnerability</text>
+<text x="450" y="166" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">people more exposed</text>
+<text x="350" y="202" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Population density</text>
+<text x="350" y="227" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Urbanisation</text>
+<text x="350" y="252" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Location</text>
+<text x="350" y="277" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Poverty</text>
+<text x="350" y="302" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Age and health</text>
+<text x="350" y="327" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Building quality</text>
+<text x="350" y="352" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Environmental change</text>
+<line x1="450" y1="400" x2="450" y2="450" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="466" y="428" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<rect x="600" y="105" width="260" height="290" rx="16" fill="#dce9e7" stroke="#2e6b62" stroke-width="3.5"/>
+<text x="730" y="142" font-size="23" font-weight="700" fill="#2e6b62" text-anchor="middle">Capacity to cope</text>
+<text x="730" y="166" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">lower capacity</text>
+<text x="630" y="202" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Wealth</text>
+<text x="630" y="227" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Governance</text>
+<text x="630" y="252" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Preparedness</text>
+<text x="630" y="277" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Warning systems</text>
+<text x="630" y="302" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Infrastructure</text>
+<text x="630" y="327" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">• Aid and links</text>
+<line x1="730" y1="400" x2="540" y2="450" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<text x="744" y="428" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="middle">−</text>
+<rect x="250" y="452" width="400" height="64" rx="16" fill="#ffffff" stroke="#1e2a44" stroke-width="4"/>
+<text x="450" y="494" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">Higher hazard risk</text>
+<rect x="40" y="545" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="581" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Risk is higher when the hazard is more severe,</text><text x="60" y="611" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">people are more vulnerable and capacity to cope is lower.</text><text x="60" y="641" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">A hazard becomes a disaster when it meets a vulnerable population and causes serious harm.</text>
+</svg>

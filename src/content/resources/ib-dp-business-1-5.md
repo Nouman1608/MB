@@ -62,6 +62,11 @@ Diseconomies of scale usually come from managing size, not from machines. Three 
 
 External diseconomies come from the area or industry, such as rising rents and wages when too many firms crowd into one district. Always link the diseconomy to evidence in the case, such as "a new regional office" or "falling staff satisfaction".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-1-5--01-unit-cost-and-scale.webp" width="900" height="703" alt="Schematic graph of unit cost against output. The curve falls as output rises, labelled economies of scale, then rises beyond some point, labelled diseconomies of scale. Side panels list why unit cost falls (purchasing and technical economies) and why it rises (communication, coordination, motivation and external diseconomies)." loading="lazy">
+  <figcaption>Unit cost falls with economies of scale and rises beyond some point because of diseconomies.</figcaption>
+</figure>
+
 ## Is the business the right size?
 
 There is no single best size. The right size depends on factors you can find in the case.
@@ -106,6 +111,11 @@ Internal (organic) growth uses the firm's own resources; external growth involve
 Analysis: the alliance recovers its cost fastest but is small and depends on one partner, who could end it easily. The acquisition gives full control and an established brand, but it is the slowest to pay back and carries the risk of a culture clash and of paying too much. The joint venture shares cost and risk and brings local knowledge, at the cost of shared control and possible disputes.
 
 Judgement: if Harlow is unsure about demand in Country Z, the alliance is a low-risk test, and success could lead to a joint venture later. If it is confident and wants control, the acquisition becomes more attractive. The answer depends on Harlow's appetite for risk and how much control it needs, and saying so is part of the evaluation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-1-5--02-growth-methods.webp" width="900" height="750" alt="Diagram contrasting internal (organic) growth using the firm's own resources with external (inorganic) growth involving another business. The external methods are merger, acquisition or takeover, joint venture, strategic alliance and franchising, each with a one-line definition." loading="lazy">
+  <figcaption>Internal growth uses the firm's own resources; external growth involves another business, in five forms.</figcaption>
+</figure>
 
 ## Franchising from the franchisee's side
 

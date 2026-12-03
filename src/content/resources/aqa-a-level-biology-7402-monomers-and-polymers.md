@@ -60,6 +60,11 @@ In a condensation reaction, an **–OH group** on one molecule and an **–H ato
 
 In hydrolysis, a water molecule is split. Its –OH and –H go back on to the two separated molecules, restoring the original groups. This is why mass increases on hydrolysis and decreases on condensation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-biology-7402-monomers-and-polymers--01-monomers-polymers.webp" width="900" height="666" alt="A table of three monomer families. A monosaccharide joined to another is a disaccharide and many make a polysaccharide, joined by glycosidic bonds. Amino acids make a dipeptide and then a polypeptide, joined by peptide bonds. Nucleotides make a dinucleotide and then a polynucleotide, joined by phosphodiester bonds. Below, condensation forms a bond and eliminates a molecule of water, lowering total mass, whereas hydrolysis breaks a bond and uses a molecule of water, raising total mass." loading="lazy">
+  <figcaption>Condensation joins monomers and releases water; hydrolysis splits the bond and uses water.</figcaption>
+</figure>
+
 ## Not every large molecule is a polymer
 
 **Triglycerides** are made by condensation, forming three ester bonds between glycerol and three fatty acids. But they are not polymers: there is no chain of many repeating monomers, only one glycerol and three fatty acids. Calling lipids polymers is one of the most common errors in this topic. The [3.1.3 lipids guide](/resources/aqa-a-level-biology-7402-lipids/) covers them in detail.

@@ -119,6 +119,11 @@ A random file has 100 addresses, numbered 0 to 99. The hashing algorithm is key 
 
 **Reading key 2205** (not in the file): hash to 5 (3405, no match), then 6 (1205, no match), then 7, which is empty, so the search stops and reports that the record does not exist.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-file-organisation-and-access--01-linear-probing.webp" width="900" height="630" alt="A file of 10 addresses, 0 to 9, using hash = key MOD 10, with keys written in the order 47, 87, 59, 69. 47 hashes to 7 and is stored at 7. 87 hashes to 7, which is full, so it is stored at 8. 59 hashes to 9 and is stored at 9. 69 hashes to 9, which is full, so it wraps round to address 0. The final file holds 69 at 0, 47 at 7, 87 at 8 and 59 at 9." loading="lazy">
+  <figcaption>Linear probing: 47, 87, 59 and 69 end up at addresses 7, 8, 9 and 0 (wrapping round from 9 to 0).</figcaption>
+</figure>
+
 ## Worked example 2: choosing for a scenario
 
 **Question.** An electricity company bills all 80 000 customers at the end of each quarter, in customer number order. Customer service staff also need to bring up any one customer's record during a phone call. Recommend a file organisation and access method.

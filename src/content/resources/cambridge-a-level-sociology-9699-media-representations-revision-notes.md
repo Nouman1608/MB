@@ -91,6 +91,11 @@ Popular culture is both a product of the culture industry and a resource audienc
 **Critique:** McRobbie and Thornton (1995) — folk devils can answer back in a multi-mediated world;
 some subcultures welcome hostile coverage.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-media-representations--01-moral-panic-criteria.webp" width="900" height="505" alt="Five criteria of a moral panic. A table with columns Criterion, Meaning. 1. Concern; Heightened worry. 2. Hostility; Group seen as enemy. 3. Consensus; Wide agreement the threat is real. 4. Disproportionality; Reaction exceeds harm. 5. Volatility; Sudden rise and fall. Goode and Ben-Yehuda (1994). Apply the five criteria before calling something a moral panic." loading="lazy">
+  <figcaption>The five criteria of a moral panic, from Goode and Ben-Yehuda (1994).</figcaption>
+</figure>
+
 ## Media and popular culture
 
 - **Mass culture:** Adorno and Horkheimer — culture industry keeps audiences passive.

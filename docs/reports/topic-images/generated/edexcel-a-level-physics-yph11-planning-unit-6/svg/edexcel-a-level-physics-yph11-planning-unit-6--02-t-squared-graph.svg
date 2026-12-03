@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 792" width="900" height="792" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="792" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Using the graph to find an unknown mass</text>
+
+<line x1="130" y1="520" x2="770" y2="520" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="130" y1="520" x2="130" y2="120" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="766" y="560" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">m / kg</text><text x="116" y="108" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">T² / s²</text>
+<text x="210" y="546" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">0.1</text>
+<text x="290" y="546" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">0.2</text>
+<text x="370" y="546" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">0.3</text>
+<text x="450" y="546" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">0.4</text>
+<text x="530" y="546" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">0.5</text>
+<text x="610" y="546" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">0.6</text>
+<text x="118" y="449" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">0.2</text>
+<text x="118" y="373" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">0.4</text>
+<text x="118" y="297" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">0.6</text>
+<text x="118" y="221" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">0.8</text>
+<line x1="130" y1="520" x2="642" y2="135.74399999999997" stroke="#2b5a9a" stroke-width="4.5" stroke-linecap="round"/>
+<circle cx="210" cy="459.96" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="290" cy="399.91999999999996" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="370" cy="339.88" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="450" cy="279.8399999999999" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="530" cy="219.8" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="610" cy="159.76" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="130" y1="317.46" x2="399.6" y2="317.46" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="399.6" y1="317.46" x2="399.6" y2="520" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="6 6"/>
+<circle cx="399.6" cy="317.46" r="8" fill="#b5602e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="413.6" y="357.46" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">unknown mass</text>
+<text x="413.6" y="379.46" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">0.337 kg</text>
+<text x="650" y="139.74399999999997" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="start">best fit</text>
+<rect x="60" y="600" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="636" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Plot T² against m for the known masses, then read the unknown from its own T².</text><text x="80" y="666" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Gradient = 4π² ÷ k = 1.58 s² kg⁻¹, so k = 25.0 N m⁻¹.</text><text x="80" y="696" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Unknown: 20 oscillations in 14.6 s gives T² = 0.533 s², so m = 0.533 ÷ 1.58 = 0.337 kg.</text><text x="80" y="726" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The spring has mass, so the line may miss the origin; reading from the graph allows for this.</text>
+</svg>

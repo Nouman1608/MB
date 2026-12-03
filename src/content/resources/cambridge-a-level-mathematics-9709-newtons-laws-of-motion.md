@@ -99,6 +99,11 @@ A falls 1.5 m from rest: v² = 2 × 2 × 1.5 = 6, so v = √6 ≈ 2.45 m s⁻¹.
 
 Two features make the pulley model work. The string is **light**, so the tension is the same on both sides of a smooth pulley. It is **inextensible**, so both particles have the same speed and the same magnitude of acceleration while the string is taut.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-newtons-laws-of-motion--01-connected-particles-pulley.webp" width="900" height="640" alt="Two particles A and B hanging on either side of a smooth pulley, joined by a light string with the same tension T at both ends. A is heavier and accelerates down; B accelerates up, both with acceleration a. The equations are m A g minus T equals m A a for A, and T minus m B g equals m B a for B." loading="lazy">
+  <figcaption>Resolve for each particle in the direction of its acceleration: m_A g − T = m_A a and T − m_B g = m_B a.</figcaption>
+</figure>
+
 ## Inclined planes and the up-down difference
 
 On a rough plane inclined at α, the normal reaction is mg cos α and the component of weight down the plane is mg sin α. Friction acts against the direction of motion, so:

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 782" width="900" height="782" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="782" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">River long profile and valley cross profiles</text>
+
+<path d="M70,135 Q200,325 830,330" fill="none" stroke="#2b5a9a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="60" y1="345" x2="840" y2="345" stroke="#9c8f6e" stroke-width="4" stroke-linecap="round"/>
+<text x="78" y="126" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Source</text>
+<text x="836" y="366" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">Mouth</text>
+<line x1="320" y1="130" x2="320" y2="345" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="575" y1="130" x2="575" y2="345" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="195" y="372" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">Upper course</text>
+<text x="195" y="392" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Steep gradient</text>
+<text x="448" y="372" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">Middle course</text>
+<text x="448" y="392" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Gentler gradient</text>
+<text x="703" y="372" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Lower course</text>
+<text x="703" y="392" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">Very gentle gradient</text>
+<polygon points="95,415 183,510 207,510 295,415 295,525 95,525" fill="#efdfa8" stroke="#9c8f6e" stroke-width="3"/>
+<rect x="183" y="502" width="24" height="9" rx="2" fill="#2b5a9a" stroke="#2b5a9a" stroke-width="1"/>
+<polygon points="333,440 408,508 488,508 563,440 563,525 333,525" fill="#efdfa8" stroke="#9c8f6e" stroke-width="3"/>
+<rect x="418" y="502" width="60" height="9" rx="2" fill="#2b5a9a" stroke="#2b5a9a" stroke-width="1"/>
+<polygon points="588,485 608,508 798,508 818,485 818,525 588,525" fill="#efdfa8" stroke="#9c8f6e" stroke-width="3"/>
+<rect x="681" y="502" width="44" height="9" rx="2" fill="#2b5a9a" stroke="#2b5a9a" stroke-width="1"/>
+<text x="195" y="552" font-size="13.5" font-weight="400" fill="#1e2a44" text-anchor="middle">Narrow V-shaped valley with steep</text><text x="195" y="569" font-size="13.5" font-weight="400" fill="#1e2a44" text-anchor="middle">sides; narrow, shallow, rocky</text><text x="195" y="586" font-size="13.5" font-weight="400" fill="#1e2a44" text-anchor="middle">channel.</text>
+<text x="195" y="608" font-size="13.5" font-weight="700" fill="#b5602e" text-anchor="middle">Main process: Vertical erosion</text>
+<text x="448" y="552" font-size="13.5" font-weight="400" fill="#1e2a44" text-anchor="middle">Wider valley, gentler slopes;</text><text x="448" y="569" font-size="13.5" font-weight="400" fill="#1e2a44" text-anchor="middle">wider and deeper channel.</text>
+<text x="448" y="608" font-size="13.5" font-weight="700" fill="#8a6d0d" text-anchor="middle">Main process: Lateral erosion and</text><text x="448" y="625" font-size="13.5" font-weight="700" fill="#8a6d0d" text-anchor="middle">transport; some deposition</text>
+<text x="703" y="552" font-size="13.5" font-weight="400" fill="#1e2a44" text-anchor="middle">Very wide, flat floodplain;</text><text x="703" y="569" font-size="13.5" font-weight="400" fill="#1e2a44" text-anchor="middle">widest, deepest, smooth channel.</text>
+<text x="703" y="608" font-size="13.5" font-weight="700" fill="#2e6b62" text-anchor="middle">Main process: Deposition</text>
+<rect x="50" y="650" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="686" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Discharge increases downstream as tributaries add water.</text><text x="70" y="716" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Sediment gets smaller and rounder because of attrition.</text>
+</svg>

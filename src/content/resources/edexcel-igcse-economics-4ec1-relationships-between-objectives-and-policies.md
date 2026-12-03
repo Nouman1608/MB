@@ -45,6 +45,11 @@ More output also tends to mean more resource use and pollution, which links grow
 
 Read the table as tendencies, not certainties. How big each effect is depends on the state of the economy, which is where your evaluation comes from.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-relationships-between-objectives-and-policies--01-policy-direction-table.webp" width="900" height="628" alt="Table of policy direction against five objectives. Expansionary policy, raising spending: growth rises, unemployment falls, inflation rises, the current account worsens and environmental pressure increases. Contractionary policy, cutting spending: growth slows, unemployment rises, inflation falls, the current account improves and environmental pressure eases." loading="lazy">
+  <figcaption>Policies that change total spending move several objectives at once.</figcaption>
+</figure>
+
 ## Fiscal policy and the trade-offs
 
 **Expansionary fiscal policy** means higher government spending, lower taxes, or both. A tax cut raises households' disposable income; more spending raises demand for goods and services.
@@ -67,6 +72,11 @@ Contribution to inflation = weight x price change
 ```
 
 If inflation was 2.0% before, it becomes about 2.8% for that year. Emissions fall, but the inflation objective is pushed further from a 2% target. This is the growth-environment trade-off showing up as an inflation cost too.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-relationships-between-objectives-and-policies--03-energy-tax-inflation.webp" width="900" height="598" alt="An environmental tax in Country K raises energy prices by 8 percent. Energy has a 10 percent weight in the consumer price index, so the contribution to inflation is 0.10 times 8, which is 0.8 percentage points. Inflation rises from 2.0 percent to about 2.8 percent against a 2 percent target." loading="lazy">
+  <figcaption>An environmental tax improves the environment but adds to inflation.</figcaption>
+</figure>
 
 ## Monetary policy and the trade-offs
 
@@ -97,6 +107,11 @@ Monetary policy has little direct effect on the environment, except through outp
 
 **Asset purchasing** by a central bank (buying bonds to push more money into the economy) works like an interest rate cut, so it carries the same trade-offs as expansionary policy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-relationships-between-objectives-and-policies--02-interest-rate-rise.webp" width="900" height="684" alt="Before and after bars for Country M after the interest rate rises from 2 percent to 4 percent. Inflation falls from 6.0 to 3.5 percent, real GDP growth from 4.0 to 1.5 percent, unemployment rises from 4.0 to 5.5 percent and the current account moves from minus 3.0 to minus 2.0 percent of GDP." loading="lazy">
+  <figcaption>Lower inflation and a smaller deficit came at the cost of growth and jobs.</figcaption>
+</figure>
+
 ## Supply-side policy: easing the trade-offs
 
 Supply-side policy raises the economy's **productive potential** rather than spending. If capacity grows alongside demand, output and jobs can rise without the same pressure on prices. Training, infrastructure and deregulation can also make exports more competitive, helping the current account. This is why supply-side policy is often described as the way to reduce several trade-offs together.
@@ -120,6 +135,11 @@ When a question asks which policy a government should use, judge it against thes
 3. **How much spare capacity is there?** In a recession, expansion raises output with little inflation. Near full employment, the same expansion is mostly inflation.
 4. **How fast must it work?** Interest rate changes act within months to a couple of years; supply-side policies take years.
 5. **Can policies be combined?** A **policy mix**, such as higher interest rates now plus training spending for the longer term, can control inflation while protecting future jobs.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-economics-4ec1-relationships-between-objectives-and-policies--04-choosing-a-policy.webp" width="900" height="778" alt="Five questions for choosing a policy: what is the main problem, what kind of inflation is it, how much spare capacity is there, how fast must it work, and can policies be combined into a policy mix." loading="lazy">
+  <figcaption>Five questions decide which policy a government should choose.</figcaption>
+</figure>
 
 ## Common mistakes
 

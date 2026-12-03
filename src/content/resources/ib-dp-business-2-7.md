@@ -85,6 +85,11 @@ Approaches range from cooperative to highly damaging. Both sides usually start l
 
 Each step raises the cost to both sides and makes trust harder to rebuild afterwards. This is why the guide pairs the approaches with resolution methods.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-2-7--01-escalation-ladder.webp" width="900" height="805" alt="Escalation ladder with four steps. Step 1: collective bargaining for both sides. Step 2: employees work-to-rule, employer changes of contract. Step 3: employees strike action, employer threats of redundancies. Step 4: employer lockouts or closure. Below, conciliation and arbitration settle a current dispute, while participation and industrial democracy, no-strike agreements and single-union agreements prevent future disputes." loading="lazy">
+  <figcaption>Employee and employer approaches rise in pressure, and cost, step by step; resolution methods settle or prevent disputes.</figcaption>
+</figure>
+
 ## Worked example: counting the cost of a strike
 
 Corriebank Buses is an invented bus company with 240 drivers on an average of 36,000 a year (money in dollars). Drivers work 250 days a year. The union claims a 6% rise and the company offers 2.5%.

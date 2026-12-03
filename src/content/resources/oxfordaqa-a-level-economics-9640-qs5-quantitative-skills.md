@@ -70,6 +70,11 @@ Rebase B to 2020 = 100:
 
 From 2020 to 2024, Country B grew by 15% and Country C by 12%. Comparing 138 with 112 directly would wrongly suggest a 26-point gap, because B's index includes five extra years of growth from 2015.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-economics-9640-qs5-quantitative-skills--01-rebase-index.webp" width="900" height="520" alt="Two sets of bars. On the left, Country B real GDP index 138 in 2024 with 2015 as base and Country C index 112 in 2024 with 2020 as base, which wrongly suggests a 26-point gap because the base years differ. On the right, Country B rebased to 2020 equals 100 is 138 divided by 120 times 100, which is 115, against 112 for Country C, so B grew 15 per cent and C grew 12 per cent from 2020 to 2024." loading="lazy">
+  <figcaption>Rebase one series so both share a base year: 115 against 112 means 15% against 12% growth.</figcaption>
+</figure>
+
 ## 3. Linking an old series to a new one
 
 Statistical agencies periodically move to a new base year, so a long run of data can come in two pieces. To join them, you need one year that appears in both.

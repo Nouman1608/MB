@@ -84,6 +84,11 @@ Three ways causes work: **remove cover**, **weaken soil**, **speed up water or w
 | Maintaining vegetation cover | Stubble, cover crops, controlled grazing | Roots bind the soil; vegetation reduces surface run-off and absorbs water |
 | Addition of organic matter | Manure, compost, crop residue | Improves soil structure |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-soil-erosion-5014-2027--01-six-strategies-mechanisms.webp" width="900" height="521" alt="Six strategies to reduce soil erosion with what each is and its mechanism: terracing, contour ploughing, bunds, wind breaks, maintaining vegetation cover and addition of organic matter." loading="lazy">
+  <figcaption>Six strategies to reduce soil erosion and the mechanism for each.</figcaption>
+</figure>
+
 ## Choosing a strategy
 
 | Situation | Best-matched strategies |

@@ -38,6 +38,11 @@ These notes condense section 5.1 (Introduction to operations management) of the 
 | Goods | Tangible products that can be stored |
 | Services | Intangible activities produced and consumed at the same time |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-5-1--01-transformation-process.webp" width="900" height="626" alt="Diagram of the transformation process: inputs flow into a transformation process and out as goods or services delivered to customers. Transformed inputs are changed by the process, such as raw materials or customers being served. Transforming inputs do the changing and are reused, such as staff, machines and buildings." loading="lazy">
+  <figcaption>Inputs are either transformed by the process or do the transforming and are reused.</figcaption>
+</figure>
+
 ## The role in one list
 
 * Decide what and how much to produce, and with what capacity.
@@ -80,6 +85,11 @@ Implication: service operations must match staff to demand as it happens; goods 
 | Cost | Low price or good value |
 
 Trade-offs: more flexibility usually raises cost; faster delivery may need more staff; tighter quality checks may slow output. The role is to prioritise the aims that matter to the target customers.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-business-5-1--02-performance-aims.webp" width="900" height="618" alt="The five performance aims of operations: quality, speed, dependability, flexibility and cost. Trade-offs: more flexibility usually raises cost, and faster delivery may need more staff, which raises cost. Operations decides which aims matter most to its target customers." loading="lazy">
+  <figcaption>Quality, speed, dependability, flexibility and cost, with the trade-offs between them.</figcaption>
+</figure>
 
 ## Links to other functions
 

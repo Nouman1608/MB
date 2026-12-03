@@ -52,6 +52,11 @@ Home-currency value      = foreign amount / exchange rate (foreign units per $1)
 - **Extending the product life cycle:** a product in decline at home may be growing in a new market.
 - Cost saving must allow for productivity, transport, tariffs, quality and exchange rates, not just wages.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-global-markets-and-business-expansion--01-offshoring-unit-cost.webp" width="900" height="612" alt="Two stacked bars of cost per unit for a furniture maker. At home: labour 36 dollars, materials 40 dollars, transport 4 dollars, total 80 dollars. Overseas: labour 20 dollars, materials 40 dollars, transport 14 dollars, total 74 dollars. The saving is 6 dollars per unit, 600,000 dollars a year for 100,000 units." loading="lazy">
+  <figcaption>Off-shoring saves $6 a unit, only 7.5% of the home cost, because productivity and transport costs absorb most of the wage gap.</figcaption>
+</figure>
+
 ## Assessing a country as a market
 
 | Factor | Question |

@@ -1,0 +1,29 @@
+[
+ {
+  "file": "aqa-a-level-psychology-7182-attachment--01-strange-situation-types.webp",
+  "width": 900,
+  "height": 642,
+  "after": "## Ainsworth's Strange Situation",
+  "alt": "Bar chart of the share of Ainsworth's sample in each attachment type: secure about two-thirds, insecure-avoidant about a fifth and insecure-resistant about an eighth, with the typical behaviour of each type.",
+  "caption": "Ainsworth's three attachment types and how common each was.",
+  "bytes": 98340
+ },
+ {
+  "file": "aqa-a-level-psychology-7182-attachment--02-learning-theory-v-bowlby.webp",
+  "width": 900,
+  "height": 632,
+  "after": "## Explanations of attachment",
+  "alt": "Two columns comparing learning theory, where attachment comes from feeding through classical and operant conditioning, with Bowlby's monotropic theory, where attachment is innate, with monotropy, social releasers, a critical period and the internal working model.",
+  "caption": "Learning theory and Bowlby's monotropic theory side by side.",
+  "bytes": 138234
+ },
+ {
+  "file": "aqa-a-level-psychology-7182-attachment--03-44-thieves.webp",
+  "width": 900,
+  "height": 592,
+  "after": "## Maternal deprivation and institutionalisation",
+  "alt": "Stacked bars for Bowlby's 44 thieves study. Of 14 affectionless psychopaths, 12 had prolonged early separation and 2 did not. Of the other 30 thieves, 5 had prolonged separation and 25 did not.",
+  "caption": "Prolonged early separation in Bowlby's 44 thieves study.",
+  "bytes": 85980
+ }
+]

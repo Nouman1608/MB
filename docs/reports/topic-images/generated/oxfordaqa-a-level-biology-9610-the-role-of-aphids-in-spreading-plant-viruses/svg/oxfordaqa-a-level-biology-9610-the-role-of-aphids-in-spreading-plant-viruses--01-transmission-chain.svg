@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 502" width="900" height="502" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="502" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">How an aphid passes a virus to a healthy plant</text>
+
+<rect x="40" y="110" width="150" height="190" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="115" y="167" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">1 Infected plant</text>
+<text x="115" y="195" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Aphid feeds;</text>
+<text x="115" y="214" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">virus particles</text>
+<text x="115" y="234" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">enter its</text>
+<text x="115" y="253" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">stylets and gut</text>
+<line x1="191" y1="205" x2="206.5" y2="205" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="207.5" y="110" width="150" height="190" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="282.5" y="177" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">2 Aphid moves</text>
+<text x="282.5" y="204" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">It walks, or</text>
+<text x="282.5" y="224" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">flies if it is a</text>
+<text x="282.5" y="243" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">winged female</text>
+<line x1="358.5" y1="205" x2="374" y2="205" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="375" y="110" width="150" height="190" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="450" y="167" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">3 Healthy plant</text>
+<text x="450" y="195" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Stylets enter</text>
+<text x="450" y="214" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">the phloem and</text>
+<text x="450" y="234" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">virus is</text>
+<text x="450" y="253" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">introduced</text>
+<line x1="526" y1="205" x2="541.5" y2="205" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="542.5" y="110" width="150" height="190" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="617.5" y="167" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">4 Spread inside</text>
+<text x="617.5" y="195" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Virus is carried</text>
+<text x="617.5" y="214" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">in the phloem</text>
+<text x="617.5" y="234" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">sap around the</text>
+<text x="617.5" y="253" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">plant</text>
+<line x1="693.5" y1="205" x2="709" y2="205" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="710" y="110" width="150" height="190" rx="12" fill="#f6e3d6" stroke="#b5602e" stroke-width="3"/>
+<text x="785" y="167" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">5 Symptoms</text>
+<text x="785" y="195" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Host cells</text>
+<text x="785" y="214" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">replicate the</text>
+<text x="785" y="234" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">virus and</text>
+<text x="785" y="253" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">symptoms appear</text>
+<rect x="40" y="340" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="376" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Winged females spread viruses over distance</text><text x="60" y="406" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">They migrate to new host plants and start colonies, reaching other parts of a field or other fields.</text><text x="60" y="436" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Phloem sap is under high pressure, so it is forced up the stylets into the aphid gut.</text>
+</svg>

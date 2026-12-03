@@ -55,6 +55,11 @@ Every name in 11.2 is built from two parts.
 
 So **propanoic acid** is a carboxylic acid with three carbon atoms, and **butene** is an alkene with four. For a carboxylic acid, the carbon of the –COOH group **is counted** in the stem: ethanoic acid, CH₃COOH, has two carbons.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-naming-organic-compounds--01-stems-endings-and-core-names.webp" width="900" height="622" alt="Stems give the number of carbons: meth is 1, eth is 2, prop is 3, but is 4. Endings give the series: -ane alkane, -ene alkene, -ol alcohol, -oic acid carboxylic acid. The Core names are methane CH4 alkane, ethane C2H6 alkane, ethene C2H4 alkene, ethanol C2H5OH alcohol and ethanoic acid CH3COOH carboxylic acid." loading="lazy">
+  <figcaption>Stem plus ending gives the name; the five Core compounds with their formulae.</figcaption>
+</figure>
+
 ## Core compounds to name and draw
 
 You must be able to draw the displayed formula of each of these.

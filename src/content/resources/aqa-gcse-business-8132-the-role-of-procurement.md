@@ -96,6 +96,11 @@ JIC suits a business when:
 - suppliers are far away or unreliable;
 - large discounts are available for bulk orders.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-the-role-of-procurement--01-jit-jic.webp" width="900" height="570" alt="A table comparing just in time with just in case stock management. JIT holds very little stock, lowering holding costs but needing frequent deliveries and risking production stopping if a delivery is late. JIC holds buffer stock, meeting unexpected demand but with holding costs and the risk of damaged, out-of-date or unsold stock." loading="lazy">
+  <figcaption>Just in time and just in case stock management compared on stock held, benefit, cost, risk and when each suits.</figcaption>
+</figure>
+
 ## Worked example 1: JIT or JIC?
 
 Figures invented. Wrenfield Garden Centre sells bags of compost. It needs 2,400 bags over the spring season.

@@ -87,6 +87,11 @@ Weighted score = sum of (weight × score). Example: weights 0.5 and 0.5, scores 
 
 Choice depends on resources, risk appetite, control needed, speed, local rules and experience. Many firms move from exporting to direct investment as a market grows.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-globalisation-and-internationalisation--01-entry-methods.webp" width="900" height="567" alt="Table of four ways of entering international markets with value and limits. Export: low cost and risk but less control. Licensing: low investment but less control of quality. Alliance: shares risk and cost but profit sharing. Direct investment: full control but high cost and political risk." loading="lazy">
+  <figcaption>Entry methods: export, licensing, alliance and direct investment.</figcaption>
+</figure>
+
 ## Off-shoring and re-shoring
 
 | Off-shore because | Re-shore because |

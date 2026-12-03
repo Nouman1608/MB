@@ -121,6 +121,11 @@ Revenue falls by 6.5%
 
 Adding the percentages (+10 − 15 = −5%) gives the wrong answer. This calculation is the link between QS2 and price elasticity of demand (QS8): here the quantity change is larger in size than the price change, demand is price elastic over this range, and revenue falls.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-economics-9640-qs2-quantitative-skills--01-price-quantity-multiplier.webp" width="900" height="437" alt="Three boxes: price up 10 per cent is a multiplier of 1.10; quantity down 15 per cent is a multiplier of 0.85; multiplying them gives a revenue multiplier of 0.935, so revenue falls by 6.5 per cent. A note says adding the percentages to get minus 5 per cent is wrong." loading="lazy">
+  <figcaption>Multiply the multipliers: 1.10 × 0.85 = 0.935, a 6.5% fall in revenue.</figcaption>
+</figure>
+
 ## 6. Contribution of a part to a total change
 
 Data-response questions often ask which component "drove" a change. Express each part's change as a percentage of the original total, in percentage points.

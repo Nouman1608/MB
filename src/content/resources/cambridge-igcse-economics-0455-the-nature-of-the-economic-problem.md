@@ -54,6 +54,11 @@ The result of finite resources and unlimited wants is **scarcity**. Scarcity is 
 
 A **shortage** is a market situation in which, at the current price, people want to buy more than is available. It is usually temporary: a price rise or extra supply can remove it. **Scarcity** cannot be removed. Even if every shop were full, the resources used to fill them could have been used for something else, and people would still want more.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-economics-0455-the-nature-of-the-economic-problem--01-scarcity-and-choice.webp" width="900" height="762" alt="Flow diagram. Finite resources and unlimited wants both lead to scarcity, which leads to choice, because not every want can be met and something is given up. A note contrasts scarcity, which is permanent, with a shortage, which is a temporary market situation." loading="lazy">
+  <figcaption>Finite resources and unlimited wants create scarcity, which forces choices.</figcaption>
+</figure>
+
 ## The economic problem for each decision maker
 
 The syllabus asks for examples in four contexts. In each one, identify three things: the **limited resource**, the **competing wants**, and the **choice** that must be made.

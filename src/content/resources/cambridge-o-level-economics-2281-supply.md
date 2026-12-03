@@ -74,6 +74,11 @@ A change in the product's **own price** moves the seller along the existing curv
 
 If the question then says the price falls back to $2.00, the bakery contracts supply by 60 loaves, a fall of 60 ÷ 280 × 100 = 21.4%. The same move in loaves gives a different percentage because the starting point has changed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-supply--01-movement-or-shift.webp" width="900" height="658" alt="Supply diagram with price on the vertical axis and quantity supplied on the horizontal axis. Curve S1 slopes up. A movement from point A to point B along S1 is an extension caused by a rise in the product’s own price. A parallel curve S2 to the right of S1 shows an increase in supply caused by a change in a condition of supply." loading="lazy">
+  <figcaption>An own-price change moves along the curve; any other change shifts it.</figcaption>
+</figure>
+
 ## 2.4.3 Individual and market supply
 
 **Market supply** is the sum of the quantities that all sellers offer at each price. This is aggregation: you add **horizontally**, quantity to quantity, at the same price. You never add the prices.

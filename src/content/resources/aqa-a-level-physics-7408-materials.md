@@ -97,6 +97,11 @@ F = stress × A = 7.5 × 10⁷ × 1.26 × 10⁻⁷ = 9.4 N
 
 When a ductile metal is loaded past its elastic limit and then unloaded, the unloading line is parallel to the original straight section and meets the extension axis at the permanent extension.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-materials--01-force-extension-graphs.webp" width="900" height="640" alt="Two force–extension graphs. Left, a ductile metal such as copper: a straight section with gradient k, then a large plastic region before fracture. An unloading line from the plastic region runs parallel to the straight section and meets the extension axis at a permanent extension. Right, a brittle material such as glass: a straight line to fracture with no plastic region, with the area under the line shaded as the energy stored." loading="lazy">
+  <figcaption>A ductile metal has a large plastic region before it fractures; glass is a straight line to fracture. Unloading past the elastic limit leaves a permanent extension.</figcaption>
+</figure>
+
 ## The Young modulus
 
 **Young modulus E = tensile stress / tensile strain = FL/(AΔL)**, unit Pa. It measures the stiffness of a *material*, and is the gradient of the straight part of a stress–strain graph.

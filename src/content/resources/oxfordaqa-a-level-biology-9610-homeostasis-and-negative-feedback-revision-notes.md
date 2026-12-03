@@ -91,6 +91,11 @@ These notes condense section 3.4.6 (Homeostasis and negative feedback) of the Ox
 
 **Positive feedback data:** 39.0, 40.0, 41.5, 43.5 at 30-minute intervals. The rises are 1.0, 1.5 and 2.0 degrees, so the rate is increasing. This is positive feedback.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-biology-9610-homeostasis-and-negative-feedback--01-temperature-feedback.webp" width="900" height="652" alt="Line graph of core temperature against time after exercise began: 37.0 degrees Celsius at 0 minutes, 37.6 at 10, 38.2 at 20, 37.8 at 30, 37.4 at 40, 37.1 at 50 and 37.0 at 60 minutes, with a set point line at 37.0. The rise of 1.2 degrees in 20 minutes is 0.06 degrees per minute, and the fall of 1.2 degrees over 40 minutes is 0.03 degrees per minute. The temperature returns to the set point, so this is negative feedback." loading="lazy">
+  <figcaption>After exercise the temperature rises, then returns to the 37.0 °C set point: negative feedback.</figcaption>
+</figure>
+
 ## A model five-mark answer
 
 **Question:** Describe how negative feedback keeps the core temperature of a mammal stable. [5 marks]

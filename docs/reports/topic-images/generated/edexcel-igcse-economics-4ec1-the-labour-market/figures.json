@@ -1,0 +1,38 @@
+[
+ {
+  "file": "edexcel-igcse-economics-4ec1-the-labour-market--01-derived-demand.webp",
+  "width": 900,
+  "height": 488,
+  "after": "### Derived demand",
+  "alt": "A four step chain of derived demand. A housing boom raises demand for new homes, building firms need to produce more, they hire more bricklayers and electricians, so demand for construction labour shifts right.",
+  "caption": "Demand for labour is derived from demand for the final product.",
+  "bytes": 84552
+ },
+ {
+  "file": "edexcel-igcse-economics-4ec1-the-labour-market--02-supply-factors.webp",
+  "width": 900,
+  "height": 760,
+  "after": "## Supply of labour (point b)",
+  "alt": "Eight factors affecting the supply of labour with an example and effect for each. Population growth increases supply. Emigration decreases supply at home. A larger share of people over retirement age decreases it. Raising the retirement age increases it. Raising the school-leaving age decreases it in the short run. Better childcare raises female participation and increases supply. More people qualifying as accountants increases supply for accountancy jobs. Cheaper housing and retraining increase supply where workers are needed.",
+  "caption": "Each factor shifts the supply of labour in a clear direction.",
+  "bytes": 142306
+ },
+ {
+  "file": "edexcel-igcse-economics-4ec1-the-labour-market--03-city-h-diagram.webp",
+  "width": 900,
+  "height": 758,
+  "after": "## Labour market diagrams (point e)",
+  "alt": "Labour market diagram for delivery drivers in City H with wage per hour on the vertical axis and quantity of labour on the horizontal axis. Demand D and supply S meet at a wage of 11 and employment of 2 200. Demand shifts right to D1 because of online shopping, creating a shortage of 400 at a wage of 11, so the wage and employment rise.",
+  "caption": "A rise in demand pushes both the wage and employment up.",
+  "bytes": 111660
+ },
+ {
+  "file": "edexcel-igcse-economics-4ec1-the-labour-market--04-union-wage.webp",
+  "width": 900,
+  "height": 728,
+  "after": "### Using the City H schedule",
+  "alt": "Labour market diagram for delivery drivers in City H. Equilibrium is at a wage of 11 and employment of 2 200. A union wage of 13 means firms demand only 1 800 drivers while 3 000 would like to work.",
+  "caption": "A union wage above equilibrium raises pay but cuts employment.",
+  "bytes": 85408
+ }
+]

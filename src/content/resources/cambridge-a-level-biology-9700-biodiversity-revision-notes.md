@@ -111,6 +111,11 @@ These notes cover section 18.2 Biodiversity (learning outcomes 1 to 6) of Topic 
 | Near 1 | High diversity: many species, evenly represented |
 | Near 0 | Low diversity: few species, or one or two dominate |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-biology-9700-biodiversity--01-simpsons-index-steps.webp" width="900" height="479" alt="Five boxes in order give the method for Simpson's index of diversity D = 1 minus the sum of (n divided by N) squared: find N, the total number of individuals; divide each n by N; square each value; add the squares; subtract from 1. A D near 1 means high diversity with many species evenly represented; a D near 0 means low diversity with few species, or one or two dominating." loading="lazy">
+  <figcaption>Simpson's index: a five-step method, with D near 1 meaning high diversity.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Niche ≠ habitat.

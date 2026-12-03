@@ -102,6 +102,11 @@ P(D < 0) = P(Z < −13/√85) = P(Z < −1.410) = 1 − 0.9207 = 0.0793
 
 Every comparison works the same way: move everything to one side so that the question becomes "combination > 0" or "combination < 0".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-mathematics-9709-linear-combinations-of-random-variables-cambridge--01-difference-of-normals.webp" width="900" height="690" alt="A normal curve for A minus B with mean 3 and variance 9. The area to the right of 0 is shaded and equals 0.841. The value 0 lies one standard deviation below the mean, so z equals minus 1. Working shows A with distribution N(30, 4) and B with N(27, 5): means subtract and variances add, giving N(3, 9), and P(A greater than B) equals Phi(1) equals 0.841." loading="lazy">
+  <figcaption>For A ~ N(30, 4) and B ~ N(27, 5), A − B ~ N(3, 9), so P(A > B) = Φ(1) = 0.841.</figcaption>
+</figure>
+
 ## Sums of Poisson variables
 
 If X ~ Po(λ) and Y ~ Po(μ) are independent, then X + Y ~ Po(λ + μ). This lets you combine counts from different sources or different intervals.

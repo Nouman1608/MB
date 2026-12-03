@@ -84,6 +84,11 @@ prediction ≈ 155 − 9.5 = 145.5
 
 With 3 terms a year, use 3-point moving averages; no centring. Each term's component is the mean of actual − moving average for that term.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-statistics-4040-understanding-of-seasonal-variation--01-seasonal-components.webp" width="900" height="728" alt="A bar chart of mean seasonal variation by quarter for garden furniture sales, with the two individual values for each quarter shown as crosses. Q1: 5.875 and 5.375, mean 5.625. Q2: minus 21.625 and minus 21.875, mean minus 21.75. Q3: minus 9.75 and minus 10.125, mean minus 9.9375. Q4: 25.0 and 26.625, mean 25.8125. The four means add to minus 0.25, close to zero." loading="lazy">
+  <figcaption>Mean seasonal variation by quarter (in $ thousand): +5.625, −21.75, −9.9375 and +25.8125, summing to −0.25.</figcaption>
+</figure>
+
 ## Reading seasonal components
 
 | Component | Sentence |

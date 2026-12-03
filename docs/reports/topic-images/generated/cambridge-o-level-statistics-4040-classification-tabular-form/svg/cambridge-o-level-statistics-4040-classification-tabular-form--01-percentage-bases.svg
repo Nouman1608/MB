@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 748" width="900" height="748" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="748" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The same cell, three different percentages</text>
+
+<rect x="225" y="130" width="156" height="62" rx="0" fill="#e7efee" stroke="#1e2a44" stroke-width="2"/>
+<text x="303" y="169" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Television</text>
+<rect x="381" y="130" width="156" height="62" rx="0" fill="#e7efee" stroke="#1e2a44" stroke-width="2"/>
+<text x="459" y="169" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Online</text>
+<rect x="537" y="130" width="156" height="62" rx="0" fill="#e7efee" stroke="#1e2a44" stroke-width="2"/>
+<text x="615" y="169" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Newspaper</text>
+<rect x="693" y="130" width="156" height="62" rx="0" fill="#e7efee" stroke="#1e2a44" stroke-width="2"/>
+<text x="771" y="169" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Total</text>
+<rect x="55" y="130" width="170" height="62" rx="0" fill="#e7efee" stroke="#1e2a44" stroke-width="2"/>
+<rect x="55" y="192" width="170" height="62" rx="0" fill="#e7efee" stroke="#1e2a44" stroke-width="2"/>
+<text x="69" y="231" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Under 40</text>
+<rect x="225" y="192" width="156" height="62" rx="0" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<text x="303" y="232" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">32</text>
+<rect x="381" y="192" width="156" height="62" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="459" y="232" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="middle">72</text>
+<rect x="537" y="192" width="156" height="62" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="615" y="232" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="middle">16</text>
+<rect x="693" y="192" width="156" height="62" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2"/>
+<text x="771" y="232" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">120</text>
+<rect x="55" y="254" width="170" height="62" rx="0" fill="#e7efee" stroke="#1e2a44" stroke-width="2"/>
+<text x="69" y="293" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">40 and over</text>
+<rect x="225" y="254" width="156" height="62" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="303" y="294" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="middle">45</text>
+<rect x="381" y="254" width="156" height="62" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="459" y="294" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="middle">20</text>
+<rect x="537" y="254" width="156" height="62" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="615" y="294" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="middle">15</text>
+<rect x="693" y="254" width="156" height="62" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="771" y="294" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">80</text>
+<rect x="55" y="316" width="170" height="62" rx="0" fill="#e7efee" stroke="#1e2a44" stroke-width="2"/>
+<text x="69" y="355" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Total</text>
+<rect x="225" y="316" width="156" height="62" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<text x="303" y="356" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">77</text>
+<rect x="381" y="316" width="156" height="62" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="459" y="356" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">92</text>
+<rect x="537" y="316" width="156" height="62" rx="0" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text x="615" y="356" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">31</text>
+<rect x="693" y="316" width="156" height="62" rx="0" fill="#f0c4ae" stroke="#1e2a44" stroke-width="2"/>
+<text x="771" y="356" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">200</text>
+<rect x="50" y="430" width="250" height="190" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="66" y="446" width="26" height="26" rx="0" fill="#f2e7b8" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="102" y="467" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Row total 120 as base</text>
+<text x="66" y="508" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Under-40s who prefer TV</text>
+<text x="66" y="542" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">32/120 × 100</text>
+<text x="66" y="590" font-size="34" font-weight="700" fill="#2e6b62" text-anchor="start">26.7%</text>
+<rect x="320" y="430" width="250" height="190" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="336" y="446" width="26" height="26" rx="0" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="372" y="467" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Column total 77 as base</text>
+<text x="336" y="508" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">TV viewers who are under 40</text>
+<text x="336" y="542" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">32/77 × 100</text>
+<text x="336" y="590" font-size="34" font-weight="700" fill="#2e6b62" text-anchor="start">41.6%</text>
+<rect x="590" y="430" width="250" height="190" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="606" y="446" width="26" height="26" rx="0" fill="#f0c4ae" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="642" y="467" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Grand total 200 as base</text>
+<text x="606" y="508" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">All adults: under-40 TV viewers</text>
+<text x="606" y="542" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">32/200 × 100</text>
+<text x="606" y="590" font-size="34" font-weight="700" fill="#2e6b62" text-anchor="start">16%</text>
+<text x="450" y="108" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Cell of interest: under 40 and television = 32 (highlighted)</text>
+<rect x="50" y="650" width="800" height="62" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="686" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The group after the word “of” is the base for the percentage.</text>
+</svg>

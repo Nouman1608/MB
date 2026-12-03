@@ -83,6 +83,11 @@ eye level in N.
 | W and m | g | 128 N ÷ 80 kg = **1.6 N/kg** (Moon) |
 | Weight–mass graph | g | gradient of the line through the origin |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-physics-5054-mass-and-weight--01-mass-weight-earth-moon.webp" width="900" height="698" alt="The same mass m hung from a force meter on the Earth and on the Moon. On the Earth g is 9.8 newtons per kilogram and the weight arrow is long. On the Moon g is 1.6 newtons per kilogram and the weight arrow is much shorter. Mass is the same everywhere, weight W equals m times g." loading="lazy">
+  <figcaption>Mass stays the same; weight changes with g (9.8 N/kg on the Earth, 1.6 N/kg on the Moon).</figcaption>
+</figure>
+
 ## Inertia in everyday examples
 
 - Passengers lurch forwards when a bus brakes.

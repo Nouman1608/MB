@@ -144,6 +144,11 @@ On expected value alone, launch is better by $20,000, but it is much riskier, si
 
 The **critical path** is the activities with zero float: A, B, D, F, which takes 14 weeks. A delay to any of these delays the whole project. C and E each have 4 weeks of float, so resources can be moved from them to speed up the critical path. **Limitations:** durations are estimates; complex projects are hard to map; the network must be updated as events change; it does not itself show cost.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-decision-making-techniques--01-critical-path-network.webp" width="900" height="662" alt="Network diagram of six activities. A, 3 weeks, earliest start 0, latest finish 3, float 0, leads to B and C. B, 4 weeks, start 3, finish 7, float 0, leads to D. C, 2 weeks, start 3, finish 9, float 4, leads to E. D, 5 weeks, start 7, finish 12, float 0, and E, 3 weeks, start 5, finish 12, float 4, both lead to F. F, 2 weeks, start 12, finish 14, float 0. The critical path A, B, D, F takes 14 weeks." loading="lazy">
+  <figcaption>The critical path A, B, D, F has zero float and takes 14 weeks; C and E each have 4 weeks of float.</figcaption>
+</figure>
+
 ## Contribution
 
 **Contribution per unit** = selling price - variable cost per unit. **Total contribution** = contribution per unit x units sold. Contribution pays towards fixed costs, and what remains is profit.

@@ -86,6 +86,11 @@ These notes cover section 3.2.3.1, Water and energy, of the OxfordAQA Internatio
 - **Advantages:** cheap; built by the community; water closer to home; sand filters the water; helps small-scale farming.
 - **Disadvantages:** needs suitable river beds; slow to fill; limited yields.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-water-and-energy--01-sand-dam.webp" width="900" height="690" alt="Cross-section of a sand dam: a small concrete wall across a seasonal river bed, sand collecting behind it with water stored inside the sand, and a well reaching the water in the dry season. Below: advantages and disadvantages." loading="lazy">
+  <figcaption>How a sand dam works in Kitui, Kenya, with its advantages and disadvantages from the lesson (schematic).</figcaption>
+</figure>
+
 ## Energy: the essentials
 
 | Topic | Key points |

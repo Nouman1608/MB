@@ -187,6 +187,11 @@ Purchases            48,000 + 6,600 − 5,400    = 49,200
 Each step uses one formula rearranged. Writing the formula before the numbers
 earns method marks if an earlier figure is wrong.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-incomplete-records--01-ratio-chain.webp" width="900" height="532" alt="A chain of calculations. Given: revenue 56,000, mark-up 40 percent, rate of inventory turnover 5 times, opening inventory 7,600. Cost of sales is revenue times 100 divided by 140, which is 40,000. Average inventory is cost of sales divided by 5, which is 8,000. Closing inventory is 2 times average inventory minus opening inventory, which is 16,000 minus 7,600, giving 8,400. Purchases are cost of sales plus closing inventory minus opening inventory, which is 40,000 plus 8,400 minus 7,600, giving 40,800." loading="lazy">
+  <figcaption>Work from revenue and mark-up to cost of sales, then average, closing inventory and purchases.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Treating the change in capital as the profit, without adjusting for drawings and

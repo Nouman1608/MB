@@ -55,6 +55,11 @@ Quick recall for section 2.6 **Price changes** of the Cambridge O Level Economic
 | Supply right | Surplus | Down | Up |
 | Supply left | Shortage | Up | Down |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-economics-2281-price-changes--01-four-single-shifts.webp" width="900" height="820" alt="Four small demand and supply diagrams. An increase in demand creates a shortage at the old price, so price and sales both rise. A decrease in demand creates a surplus, so price and sales both fall. An increase in supply creates a surplus, so price falls and sales rise. A decrease in supply creates a shortage, so price rises and sales fall." loading="lazy">
+  <figcaption>Each single shift gives a clear effect on price and on sales.</figcaption>
+</figure>
+
 ## Two shifts at once
 
 | Demand | Supply | Certain | Uncertain |

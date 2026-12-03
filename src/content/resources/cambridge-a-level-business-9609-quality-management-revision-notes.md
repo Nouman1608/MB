@@ -47,6 +47,11 @@ Key argument: prevention spending usually saves more in failure costs; external 
 
 Other reasons quality matters: supports a higher price; repeat purchase and recommendations; fewer complaints to handle; easier to motivate staff who are not fixing errors; needed to win contracts with business buyers.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-business-9609-quality-management--01-cost-of-quality.webp" width="900" height="500" alt="Four groups of quality cost. Prevention (training, design, supplier standards) and appraisal (inspection, testing) are the costs of stopping and finding faults. Internal failure (scrap, rework, downtime) and external failure (refunds, guarantee repairs, lost customers) are the costs of faults. External failure is the most damaging." loading="lazy">
+  <figcaption>Spending on prevention usually saves more than it costs in failure.</figcaption>
+</figure>
+
 ## Methods and their impact
 
 | | Quality control | Quality assurance | TQM |

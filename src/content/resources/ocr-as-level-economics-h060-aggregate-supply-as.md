@@ -60,6 +60,11 @@ The Keynesian LRAS has three sections.
 
 The two views differ mainly about the economy below full capacity. Keynesians argue that wages are sticky downwards, so unemployment can persist for a long time. Neo-classical economists argue that markets clear, so the economy returns to full capacity on its own.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-aggregate-supply-as--01-sras-and-lras.webp" width="900" height="546" alt="Two aggregate supply diagrams. Left: an upward-sloping SRAS curve crossing a vertical neo-classical LRAS at potential output. Right: a Keynesian LRAS that is flat at low output (spare capacity), then rising (bottlenecks), then vertical (full capacity)." loading="lazy">
+  <figcaption>SRAS slopes upward; LRAS is vertical in the neo-classical view and flat, rising, then vertical in the Keynesian view.</figcaption>
+</figure>
+
 ## 4. Shifts in SRAS
 
 SRAS shifts when the **costs of production** change for a reason other than the price level.

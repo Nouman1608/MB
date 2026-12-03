@@ -77,6 +77,11 @@ Condensed notes for sub-section 3.10.1 Physics of the eye of the AQA AS and A-le
 
 **Correcting myopia moves the near point further away**: find it with v = −(old near point) and the lens power.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-physics-of-the-eye--01-myopia-correction.webp" width="900" height="670" alt="Two ray diagrams of an eye modelled as one converging lens in front of a retina. Top: in myopia, parallel rays from a distant object are focused to a point in front of the retina and then spread out, so the image on the retina is blurred. Bottom: a diverging lens placed in front of the eye spreads the rays slightly, so the eye lens focuses them exactly on the retina." loading="lazy">
+  <figcaption>In myopia the image forms in front of the retina; a diverging lens of negative power moves it back onto the retina.</figcaption>
+</figure>
+
 ## Ray diagram checklist
 
 - Draw the eye as one converging lens with the retina a fixed distance behind it.

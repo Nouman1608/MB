@@ -72,6 +72,11 @@ A **linear economy** follows take, make, use, dispose: raw materials become prod
 
 In systems terms, a circular economy turns waste outputs into inputs, so the system needs fewer inputs of natural capital and releases less pollution. It links 7.3 directly to the sustainable use of resources in 7.1.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-7-3--01-linear-circular.webp" width="900" height="650" alt="A linear economy runs take, make, use, dispose: raw materials become products that become waste. A circular economy designs waste out: products are made with durable design and used for as long as possible, then repaired, reused, remanufactured or recycled so that waste outputs become inputs again." loading="lazy">
+  <figcaption>A linear economy ends in disposal; a circular economy keeps materials in use and designs waste out.</figcaption>
+</figure>
+
 ## How disposal and recovery are engineered
 
 ### Sanitary landfill versus open dumps

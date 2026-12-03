@@ -57,11 +57,26 @@ All figures are invented.
 - Underlying features of the CPI and RPI: a **basket of goods and services**, weights based on the spending of the
   **"average family"**, and a base year.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-the-measurement-of-macroeconomic-performance--01-weighted-index.webp" width="900" height="642" alt="Bar chart for the Country G price basket. Food: weight 30 times index 108 is 3,240. Housing: 40 times 104 is 4,160. Transport: 20 times 95 is 1,900. Leisure: 10 times 110 is 1,100. The total is 10,400, and dividing by 100 gives a weighted index of 104.0, so prices are 4 per cent higher than in the base year." loading="lazy">
+  <figcaption>Each group contributes its weight times its price index.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-the-measurement-of-macroeconomic-performance--02-rebasing.webp" width="900" height="647" alt="Two rows of boxes for 2020 to 2023. The price index with 2020 equal to 100 reads 100, 104, 112 and 117. Dividing each by 112 and multiplying by 100 rebases it to 2022 equal to 100: 89.3, 92.9, 100 and 104.5. The change from 2022 to 2023 is 4.5 per cent, not 5." loading="lazy">
+  <figcaption>Rebasing divides each value by the new base year value and multiplies by 100.</figcaption>
+</figure>
+
 ## Real and nominal
 
 - **Real value = nominal value ÷ (price index ÷ 100).**
 - Approximation: real growth ≈ nominal growth − inflation (exact only for small changes).
 - **Per capita** = total ÷ population. Per capita growth ≈ growth of total − population growth.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-the-measurement-of-macroeconomic-performance--03-nominal-to-real.webp" width="900" height="682" alt="Bar chart of Country G GDP in billion. Year 1 is 2,400. Year 2 nominal GDP is 2,650. Dividing by the price index of 1.06 gives Year 2 real GDP of 2,500 at Year 1 prices. Nominal growth is 10.4 per cent and real growth is 4.2 per cent." loading="lazy">
+  <figcaption>Removing the effect of price changes turns 10.4% nominal growth into 4.2% real growth.</figcaption>
+</figure>
 
 ## Unemployment and productivity
 
@@ -88,6 +103,11 @@ Balance = sum of the four. A negative balance is a **current account deficit**.
   ignored; data errors and revisions.
 - **PPP exchange rates:** adjust for differences in the cost of living, so incomes are compared by what they
   can buy. Market exchange rates can be distorted by capital flows and speculation.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-economics-7136-the-measurement-of-macroeconomic-performance--04-market-rate-and-ppp.webp" width="900" height="682" alt="Country L has GDP per capita of 600,000 local units. At the market exchange rate of 40 local units per US dollar that is worth 15,000 dollars. At the PPP rate of 20 local units per dollar, because the basket costing 1 dollar in the USA costs 20 local units in Country L, income per head is 30,000 dollars." loading="lazy">
+  <figcaption>Income per head at the market exchange rate and at PPP.</figcaption>
+</figure>
 
 ## Worked reminders (invented)
 

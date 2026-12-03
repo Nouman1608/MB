@@ -85,6 +85,11 @@ Memory hook for the documents: the **job** description describes the **job**; th
 
 Benefits for workers: full-time gives a regular, predictable income; part-time lets people combine work with study or caring.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-business-8132-recruitment-and-selection-of-employees--01-vacancy-to-appointment.webp" width="900" height="602" alt="Eight stages in order: identify the vacancy, job analysis, job description, person specification, advertise, shortlist, select, and offer the job and issue a contract. The job description and person specification are highlighted." loading="lazy">
+  <figcaption>The eight stages of recruitment and selection in order, with the job description and person specification highlighted.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Definition |

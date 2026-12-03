@@ -1,0 +1,38 @@
+[
+ {
+  "file": "oxfordaqa-igcse-biology-9201-photosynthesis--01-equation.webp",
+  "width": 900,
+  "height": 596,
+  "after": "## The equations as a record of atoms",
+  "alt": "Carbon dioxide from the air and water from the soil, with light as the energy source, make glucose and oxygen; the symbol equation 6CO2 + 6H2O gives C6H12O6 + 6O2.",
+  "caption": "Photosynthesis: sources of the raw materials, light over the arrow, and the products.",
+  "bytes": 85994
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-photosynthesis--02-greenhouse-day.webp",
+  "width": 900,
+  "height": 684,
+  "after": "## Interacting limiting factors",
+  "alt": "Three small graphs of light, carbon dioxide and temperature at 06:00, 09:00, 12:00, 15:00 and 18:00 in a closed greenhouse, with light limiting at 06:00 and 18:00 and carbon dioxide at 12:00.",
+  "caption": "A day in a closed greenhouse: the limiting factor changes (the lesson’s invented data).",
+  "bytes": 99272
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-photosynthesis--03-uses-of-glucose.webp",
+  "width": 900,
+  "height": 618,
+  "after": "## What happens to the glucose",
+  "alt": "Glucose leading to five uses: respiration, insoluble starch for storage, fat or oil, cellulose and proteins.",
+  "caption": "The uses of glucose in a plant.",
+  "bytes": 101590
+ },
+ {
+  "file": "oxfordaqa-igcse-biology-9201-photosynthesis--04-gas-syringe-rate.webp",
+  "width": 900,
+  "height": 622,
+  "after": "## Planning the required practical",
+  "alt": "Line graph of oxygen volume against time rising steadily from 0.0 to 2.4 cm³ in 8 minutes, giving a rate of 0.30 cm³ per minute.",
+  "caption": "Oxygen collected in a gas syringe: a constant rate of 0.30 cm³ per minute.",
+  "bytes": 74786
+ }
+]

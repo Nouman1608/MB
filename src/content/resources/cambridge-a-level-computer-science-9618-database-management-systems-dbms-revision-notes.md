@@ -30,6 +30,11 @@ Quick-recall notes for **8.2 Database Management Systems (DBMS)** (AS content, P
 
 All access to the data goes **through the DBMS**, so it can apply one definition, one set of rules and one set of permissions to every user and program. That is how it fixes the file-based problems.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-database-management-systems-dbms--01-all-access-through-the-dbms.webp" width="900" height="610" alt="Users and programs send requests to the DBMS, which sits between them and the data. The DBMS applies one definition (the data dictionary), one set of rules (data integrity) and one set of permissions (access rights) to every user and program, and reads from and writes to the database. A note lists what a data dictionary holds: table and field names, data types and sizes, keys, relationships, validation rules, indexes and access rights." loading="lazy">
+  <figcaption>Every user and program reaches the data through the DBMS, which applies one definition, one set of rules and one set of permissions.</figcaption>
+</figure>
+
 ## Features and the problems they address
 
 | DBMS feature | What it is | File-based problem it addresses |

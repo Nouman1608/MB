@@ -145,6 +145,11 @@ Area scale factor = 128 ÷ 50 = 2.56. Length scale factor = √2.56 = 1.6. Volum
 
 **Scaling only some dimensions.** Doubling every length of a cylinder (radius and height) makes a similar cylinder with 8 times the volume. Doubling only the radius is not an enlargement, so the volume rule does not apply. In that case V = πr²h gives 4 times the volume.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-mathematics-4ma1-similarity--01-length-area-volume-ratios.webp" width="900" height="580" alt="For similar figures with lengths in the ratio 2 : 3: two line segments of 2 and 3 units, two squares of 4 and 9 unit squares giving areas 4 : 9, and two cubes of 8 and 27 unit cubes giving volumes 8 : 27." loading="lazy">
+  <figcaption>Higher tier only: lengths 2 : 3 give areas 4 : 9 (k²) and volumes 8 : 27 (k³).</figcaption>
+</figure>
+
 ## Exam technique
 
 - **Label the corresponding sides** before you write a ratio. Writing the triangles' vertices in matching order, such as ABC and PQR, helps.

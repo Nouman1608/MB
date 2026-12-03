@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 557" width="900" height="557" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="557" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Prefixes from pico to tera</text>
+
+<rect x="50" y="130" width="74" height="130" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="87" y="182" font-size="34" font-weight="700" fill="#b5602e" text-anchor="middle">p</text>
+<text x="87" y="212" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">pico</text>
+<text x="87" y="244" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">10⁻¹²</text>
+<rect x="130" y="130" width="74" height="130" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="167" y="182" font-size="34" font-weight="700" fill="#b5602e" text-anchor="middle">n</text>
+<text x="167" y="212" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">nano</text>
+<text x="167" y="244" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">10⁻⁹</text>
+<rect x="210" y="130" width="74" height="130" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="247" y="182" font-size="34" font-weight="700" fill="#b5602e" text-anchor="middle">μ</text>
+<text x="247" y="212" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">micro</text>
+<text x="247" y="244" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">10⁻⁶</text>
+<rect x="290" y="130" width="74" height="130" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="327" y="182" font-size="34" font-weight="700" fill="#b5602e" text-anchor="middle">m</text>
+<text x="327" y="212" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">milli</text>
+<text x="327" y="244" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">10⁻³</text>
+<rect x="370" y="130" width="74" height="130" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="407" y="182" font-size="34" font-weight="700" fill="#b5602e" text-anchor="middle">c</text>
+<text x="407" y="212" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">centi</text>
+<text x="407" y="244" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">10⁻²</text>
+<rect x="450" y="130" width="74" height="130" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="2.5"/>
+<text x="487" y="182" font-size="34" font-weight="700" fill="#b5602e" text-anchor="middle">d</text>
+<text x="487" y="212" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">deci</text>
+<text x="487" y="244" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">10⁻¹</text>
+<rect x="530" y="130" width="74" height="130" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="567" y="182" font-size="34" font-weight="700" fill="#2b5a9a" text-anchor="middle">k</text>
+<text x="567" y="212" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">kilo</text>
+<text x="567" y="244" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">10³</text>
+<rect x="610" y="130" width="74" height="130" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="647" y="182" font-size="34" font-weight="700" fill="#2b5a9a" text-anchor="middle">M</text>
+<text x="647" y="212" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">mega</text>
+<text x="647" y="244" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">10⁶</text>
+<rect x="690" y="130" width="74" height="130" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="727" y="182" font-size="34" font-weight="700" fill="#2b5a9a" text-anchor="middle">G</text>
+<text x="727" y="212" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">giga</text>
+<text x="727" y="244" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">10⁹</text>
+<rect x="770" y="130" width="74" height="130" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="2.5"/>
+<text x="807" y="182" font-size="34" font-weight="700" fill="#2b5a9a" text-anchor="middle">T</text>
+<text x="807" y="212" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">tera</text>
+<text x="807" y="244" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">10¹²</text>
+<text x="50" y="112" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">smaller</text>
+<text x="850" y="112" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="end">larger</text>
+<line x1="150" y1="106" x2="750" y2="106" stroke="#4a5568" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="450" y="300" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">A power on the unit applies to the prefix too:  mm² = (10⁻³ m)²</text>
+<text x="450" y="334" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">Case matters: m is milli, M is mega; mm is a millimetre, Mm a megametre.</text>
+<rect x="60" y="365" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="401" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">0.20 mm² = 0.20 × (10⁻³ m)² = 2.0 × 10⁻⁷ m²</text><text x="80" y="431" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">3.5 dm³ = 3.5 × (10⁻¹ m)³ = 3.5 × 10⁻³ m³</text><text x="80" y="461" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">13.6 g cm⁻³ = 13.6 × 10⁻³ kg ÷ 10⁻⁶ m³ = 1.36 × 10⁴ kg m⁻³</text><text x="80" y="491" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">1.5 kW h = 1.5 × 10³ W × 3600 s = 5.4 × 10⁶ J</text>
+</svg>

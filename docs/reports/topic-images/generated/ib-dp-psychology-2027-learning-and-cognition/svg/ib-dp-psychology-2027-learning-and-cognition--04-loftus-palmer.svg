@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 522" width="900" height="522" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="522" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Wording changes what people remember</text>
+
+<text x="450" y="100" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Loftus and Palmer (1974): 45 students, seven films of traffic accidents</text>
+<rect x="30" y="125" width="410" height="215" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="235" y="156" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Mean speed estimate (about, mph)</text>
+<text x="46" y="212" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">"smashed"</text>
+<rect x="135" y="180" width="246" height="46" rx="4" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="389" y="211" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">41</text>
+<text x="46" y="287" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">"hit"</text>
+<rect x="135" y="255" width="204" height="46" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="347" y="286" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">34</text>
+<rect x="460" y="125" width="410" height="215" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="665" y="156" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Said they saw broken glass (a week later)</text>
+<text x="476" y="212" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">"smashed"</text>
+<rect x="565" y="180" width="192" height="46" rx="4" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="765" y="211" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">32%</text>
+<text x="476" y="287" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">"hit"</text>
+<rect x="565" y="255" width="84" height="46" rx="4" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="657" y="286" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">14%</text>
+<rect x="30" y="370" width="840" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="50" y="406" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The verb in the question is an environmental influence on memory.</text><text x="50" y="436" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Cognitive explanation: reconstructive memory (schema and reconstruction).</text><text x="50" y="466" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Limitation: the film was not as emotional as a real crash.</text>
+</svg>

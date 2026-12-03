@@ -74,6 +74,11 @@ Condensed notes for subtopic **7.3 Preparation of salts**, Cambridge IGCSE Chemi
 
 End-point signs: metal, **fizzing stops**; carbonate, **effervescence stops**; base, **solid stops dissolving**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-preparation-of-salts--01-excess-solid-method.webp" width="900" height="700" alt="The excess-solid method as seven steps with purposes: warm the acid to speed up the reaction; add solid until some remains to make sure all the acid reacts; filter to remove the excess solid; heat the filtrate until saturated to concentrate the solution; leave to cool so crystals form as solubility falls; filter and wash with a little cold distilled water to remove remaining solution; dry between filter papers or in a low oven to remove surface water without losing water of crystallisation. The acid has all reacted when fizzing stops for a metal, effervescence stops for a carbonate, or the solid stops dissolving for a base." loading="lazy">
+  <figcaption>The excess-solid method for a soluble salt, with the purpose of each step.</figcaption>
+</figure>
+
 ## Titration method
 
 1. Pipette a fixed volume of alkali into a conical flask; add indicator.

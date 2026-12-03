@@ -87,6 +87,11 @@ Examples: +3.625 = 11.101 = 0.11101 × 2² → mantissa 01110100, exponent 0010.
 4. It starts 10, so it is normalised: mantissa 10101100, exponent 0011.
 5. Check: (−1 + 1/4 + 1/16 + 1/32) × 8 = −0.65625 × 8 = −5.25.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-floating-point-numbers-representation--01-floating-point-minus-5-25.webp" width="900" height="600" alt="Converting minus 5.25 to floating point with an 8-bit mantissa and 4-bit exponent. 5.25 is 101.01, which is 0.10101 times 2 to the power 3, so the exponent is plus 3, 0011. The positive mantissa 0.1010100 becomes 1.0101100 in two's complement, which starts 10 so it is normalised: mantissa 10101100. Check: minus 1 plus 1/4 plus 1/16 plus 1/32 is minus 0.65625, and minus 0.65625 times 8 is minus 5.25." loading="lazy">
+  <figcaption>−5.25 is stored as mantissa 10101100 and exponent 0011.</figcaption>
+</figure>
+
 ## Range and precision in numbers
 
 | Mantissa / exponent (12 bits) | Largest positive | Smallest positive normalised |

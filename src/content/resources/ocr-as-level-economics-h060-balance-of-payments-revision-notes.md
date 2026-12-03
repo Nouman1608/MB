@@ -55,6 +55,11 @@ These notes condense topic 2.5 **Balance of payments** from Economic policy obje
 | Imbalance | A large or persistent current account deficit or surplus |
 | Sustainable position | A balance that can be maintained without a forced adjustment |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-balance-of-payments--01-accounts-structure.webp" width="900" height="796" alt="Structure diagram of the balance of payments. The current account has four components: trade in goods, trade in services (together the balance of trade), primary income and secondary income. The financial account and capital account sit beside it. Each balance is credits minus debits." loading="lazy">
+  <figcaption>The current account has four components; each balance is credits minus debits, and the financial and capital accounts are separate.</figcaption>
+</figure>
+
 ## Building the current account
 
 1. Goods balance = goods exports − goods imports.

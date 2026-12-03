@@ -95,6 +95,11 @@ For the whole of Topic 3, use the [Infection and response revision notes](/resou
 
 Population effect: a large proportion immune → pathogen spreads very little → unvaccinated people protected too.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-communicable-diseases--01-vaccination-chain.webp" width="900" height="618" alt="A downward flow chart of five steps. One, a dead or inactive pathogen is injected. Two, white blood cells are stimulated to make the correct antibodies. Three, the same pathogen enters the body later. Four, white blood cells respond quickly with the correct antibodies. Five, the pathogen is destroyed before illness develops." loading="lazy">
+  <figcaption>Vaccination: the first exposure uses a dead or inactive pathogen, so a later infection is met with a fast response.</figcaption>
+</figure>
+
 ## Medicines
 
 | Medicine | Kills the pathogen? | Notes |

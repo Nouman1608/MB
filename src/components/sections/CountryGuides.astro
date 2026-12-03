@@ -26,7 +26,7 @@ const guides = await Promise.all((COUNTRY_GUIDES[country] ?? []).map(async (slug
   <Section surface={surface} border>
     <Container>
       <h2 class="m-0 mb-3 text-[length:var(--text-h2)] font-semibold leading-[1.16] tracking-[-0.015em] text-navy-800">Guides for {audience}</h2>
-      <p class="m-0 mb-6 max-w-[70ch] text-small leading-[1.65] text-ink-mute">Short guides to help you choose courses, formats and exam dates before booking.</p>
+      <p class="m-0 mb-6 max-w-measure text-small leading-[1.65] text-ink-mute">Short guides to help you choose courses, formats and exam dates before booking.</p>
       <ul class="m-0 grid gap-4 p-0 md:grid-cols-3" style="list-style: none;">
         {guides.map((g) => (
           <li class="m-0 rounded-sm border border-rule bg-white p-4">

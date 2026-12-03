@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="600" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The parts of a control system</text>
+
+<text x="40" y="118" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">The control chain</text>
+<rect x="40" y="130" width="150" height="100" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="115" y="163" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Stimulus</text>
+<text x="115" y="207" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="middle">a change</text>
+<line x1="192" y1="180" x2="206" y2="180" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="208" y="130" width="150" height="100" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="283" y="163" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Receptor</text>
+<text x="283" y="207" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="middle">detects the stimulus</text>
+<line x1="360" y1="180" x2="374" y2="180" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="376" y="130" width="150" height="100" rx="14" fill="#dbe6f3" stroke="#2b5a9a" stroke-width="3"/>
+<text x="451" y="153" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">Coordination</text><text x="451" y="173" font-size="16" font-weight="700" fill="#2b5a9a" text-anchor="middle">centre</text>
+<text x="451" y="198.5" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="middle">brain, spinal cord,</text><text x="451" y="215.5" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="middle">pancreas</text>
+<line x1="528" y1="180" x2="542" y2="180" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="544" y="130" width="150" height="100" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="619" y="163" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">Effector</text>
+<text x="619" y="207" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="middle">muscles and glands</text>
+<line x1="696" y1="180" x2="710" y2="180" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="712" y="130" width="150" height="100" rx="14" fill="#efdfa8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="787" y="163" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Response</text>
+<text x="787" y="198.5" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="middle">brought about by the</text><text x="787" y="215.5" font-size="13" font-weight="400" fill="#1e2a44" text-anchor="middle">effector</text>
+<text x="40" y="290" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">Worked example: a runner on a hot day</text>
+<rect x="40" y="302" width="150" height="112" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="3"/>
+<text x="115" y="344" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">rise in the</text><text x="115" y="363" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">temperature of the</text><text x="115" y="382" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">blood</text>
+<line x1="192" y1="358" x2="206" y2="358" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="208" y="302" width="150" height="112" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text x="283" y="334.5" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">cells in the brain</text><text x="283" y="353.5" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">sensitive to blood</text><text x="283" y="372.5" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">temperature (and</text><text x="283" y="391.5" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">skin receptors)</text>
+<line x1="360" y1="358" x2="374" y2="358" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="376" y="302" width="150" height="112" rx="14" fill="#ffffff" stroke="#2b5a9a" stroke-width="3"/>
+<text x="451" y="363" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">the brain</text>
+<line x1="528" y1="358" x2="542" y2="358" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="544" y="302" width="150" height="112" rx="14" fill="#ffffff" stroke="#b5602e" stroke-width="3"/>
+<text x="619" y="363" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">sweat glands</text>
+<line x1="696" y1="358" x2="710" y2="358" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="712" y="302" width="150" height="112" rx="14" fill="#ffffff" stroke="#8a6d0d" stroke-width="3"/>
+<text x="787" y="363" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">sweat is released</text>
+<rect x="40" y="438" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="474" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">stimulus → receptor → coordination centre → effector → response</text><text x="60" y="504" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Receptors detect stimuli; effectors bring about responses. Do not swap them.</text><text x="60" y="534" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The chain works for any situation, including ones you have not met before.</text>
+</svg>

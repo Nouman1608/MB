@@ -48,6 +48,11 @@ Cement equation in words: calcium carbonate → calcium oxide + carbon dioxide.
 
 More greenhouse gases → more radiation absorbed → enhanced greenhouse effect → global warming → climate change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-climate-change-5014-2027--01-warming-chain.webp" width="900" height="1054" alt="Flow diagram: carbon dioxide and methane sources lead to more greenhouse gases, more radiation absorbed, the enhanced greenhouse effect, global warming and climate change, which has impacts on heat and ice, ocean chemistry, wildlife and people." loading="lazy">
+  <figcaption>Causes of carbon dioxide and methane, the warming chain, and the four groups of impacts.</figcaption>
+</figure>
+
 ## Twelve impacts in four groups
 
 | Group | Impacts |

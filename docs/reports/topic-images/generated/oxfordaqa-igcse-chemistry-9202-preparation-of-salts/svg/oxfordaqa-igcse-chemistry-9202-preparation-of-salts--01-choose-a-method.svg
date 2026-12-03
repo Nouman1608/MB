@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 832" width="900" height="832" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="832" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Choosing a method to make a salt</text>
+
+<rect x="50" y="100" width="440" height="110" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="136" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">1. Is the salt soluble?</text>
+<rect x="570" y="100" width="280" height="110" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="586" y="134" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start">No: precipitation</text>
+<text x="586" y="158" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Mix two solutions, filter,</text>
+<text x="586" y="178.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">keep the residue, wash with</text>
+<text x="586" y="198.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">distilled water.</text>
+<rect x="50" y="260" width="440" height="110" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="296" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">2. Can the metal go straight into the acid?</text>
+<text x="68" y="322" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Yes for Mg, Zn, Fe. No for Na, K, Li (too</text>
+<text x="68" y="342.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">reactive) or Cu, Ag (too unreactive).</text>
+<rect x="570" y="260" width="280" height="110" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="586" y="294" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start">Yes: metal in excess</text>
+<text x="586" y="318" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Add the metal to the acid</text>
+<text x="586" y="338.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">in excess, then filter.</text>
+<rect x="50" y="420" width="440" height="110" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="68" y="456" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">3. Is the metal’s oxide or hydroxide insoluble?</text>
+<rect x="570" y="420" width="280" height="110" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="586" y="454" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start">Yes: add it in excess</text>
+<text x="586" y="478" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Add the oxide or hydroxide</text>
+<text x="586" y="498.25" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">to the acid in excess, then</text>
+<text x="586" y="518.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">filter.</text>
+<rect x="50" y="580" width="440" height="96" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="68" y="614" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start">No: indicator method</text>
+<text x="68" y="640" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Soluble hydroxide, or ammonia for ammonium</text>
+<text x="68" y="661" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">salts</text>
+<line x1="496" y1="155" x2="564" y2="155" stroke="#8a6d0d" stroke-width="3.5" marker-end="url(#ahO)"/>
+<text x="512" y="143" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">No</text>
+<line x1="496" y1="315" x2="564" y2="315" stroke="#8a6d0d" stroke-width="3.5" marker-end="url(#ahO)"/>
+<text x="508" y="303" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Yes</text>
+<line x1="496" y1="475" x2="564" y2="475" stroke="#8a6d0d" stroke-width="3.5" marker-end="url(#ahO)"/>
+<text x="508" y="463" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Yes</text>
+<line x1="270" y1="214" x2="270" y2="256" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="284" y="242" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Yes</text>
+<line x1="270" y1="374" x2="270" y2="416" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="284" y="402" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">No</text>
+<line x1="270" y1="534" x2="270" y2="576" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="284" y="562" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">No</text>
+<rect x="50" y="700" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="736" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">For a soluble salt, filter off the excess solid, keep the filtrate, evaporate</text><text x="70" y="766" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">some water to make a saturated solution, then cool so crystals form.</text>
+</svg>

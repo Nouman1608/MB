@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Adding vectors: the triangle law</text>
+
+<line x1="150" y1="430" x2="364" y2="377" stroke="#2e6b62" stroke-width="4.5" marker-end="url(#ahT)"/>
+<line x1="370" y1="375" x2="317" y2="108" stroke="#8a6d0d" stroke-width="4.5" marker-end="url(#ahO)"/>
+<line x1="150" y1="430" x2="313" y2="108" stroke="#b5602e" stroke-width="4.5" marker-end="url(#ahR)" stroke-dasharray="10 7"/>
+<circle cx="150" cy="430" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="370" cy="375" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="315" cy="100" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="136" y="460" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">A</text>
+<text x="386" y="383" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">B</text>
+<text x="309" y="84" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<text x="260" y="436.5" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">AB = (4, 1)</text>
+<text x="390" y="243.5" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start">BC = (−1, 5)</text>
+<text x="212.5" y="255" font-size="18" font-weight="700" fill="#b5602e" text-anchor="end">AC = (3, 6)</text>
+<rect x="560" y="150" width="290" height="190" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="576" y="186" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The triangle law</text>
+<text x="576" y="218" font-size="22" font-weight="700" fill="#b5602e" text-anchor="start">AB + BC = AC</text>
+<text x="576" y="254" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">(4 + (−1), 1 + 5) = (3, 6)</text>
+<text x="576" y="288" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">CA = −AC = (−3, −6)</text>
+<text x="576" y="318" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">the opposite journey</text>
+<rect x="60" y="500" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Add column vectors entry by entry; follow the first, then the second.</text><text x="80" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The single vector from the start of the first to the end of the second is the resultant.</text><text x="80" y="596" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The journey from A to C directly equals the journey via B.</text>
+</svg>

@@ -103,6 +103,11 @@ The double bond in each monomer opens, and the two spare bonds on each unit join
 Ethene has a relative formula mass of 28 (C₂H₄: 24 + 4). A poly(ethene) molecule made from 1000 monomers has a
 relative formula mass of about 1000 × 28 = **28 000**, since no atoms are lost.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-synthetic-and-naturally-occurring-polymers--01-addition-polymerisation.webp" width="900" height="666" alt="Diagram of addition polymerisation. Left: the monomer ethene, two carbon atoms joined by a double bond, each with two hydrogen atoms. An arrow labelled n molecules leads to the polymer poly(ethene): the repeating unit, two carbon atoms joined by a single bond, each with two hydrogen atoms, in square brackets with bonds passing through the brackets and n after the second bracket. The double bond opens and each monomer links to the next. No other molecule is formed, so the repeating unit has the same atoms as the monomer. The equation is n CH2=CH2 gives (–CH2–CH2–)n." loading="lazy">
+  <figcaption>Addition polymerisation: the C=C opens, the repeating unit has the same atoms as the monomer.</figcaption>
+</figure>
+
 ## 4.7.3.2 Condensation polymerisation (Higher tier only)
 
 In **condensation polymerisation**, the monomers have **two functional groups** each. When they react they

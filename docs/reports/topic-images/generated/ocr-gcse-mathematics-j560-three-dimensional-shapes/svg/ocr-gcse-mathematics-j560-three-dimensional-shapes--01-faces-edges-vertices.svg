@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 635" width="900" height="635" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="635" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Counting faces, edges and vertices</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Dashed edges are hidden</text>
+<rect x="25" y="125" width="415" height="300" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/><text x="232" y="160" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Triangular prism</text>
+<polygon points="95,380 235,380 165,285" fill="#f2e7b8" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" />
+<polygon points="235,380 320,330 250,235 165,285" fill="#e9dca4" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" />
+<line x1="95" y1="380" x2="180" y2="330" stroke="#4a5568" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 7"/>
+<line x1="180" y1="330" x2="320" y2="330" stroke="#4a5568" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 7"/>
+<line x1="180" y1="330" x2="250" y2="235" stroke="#4a5568" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 7"/>
+<circle cx="95" cy="380" r="5" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="235" cy="380" r="5" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="165" cy="285" r="5" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="320" cy="330" r="5" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="250" cy="235" r="5" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="180" cy="330" r="5" fill="#fff" stroke="#4a5568" stroke-width="2"/>
+<rect x="460" y="125" width="415" height="300" rx="14" fill="#fff" stroke="#c9d6d4" stroke-width="2.5"/><text x="667" y="160" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Square-based pyramid</text>
+<polygon points="530,390 670,390 630,245" fill="#f2e7b8" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" />
+<polygon points="670,390 730,350 630,245" fill="#e9dca4" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" />
+<line x1="530" y1="390" x2="590" y2="350" stroke="#4a5568" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 7"/>
+<line x1="590" y1="350" x2="730" y2="350" stroke="#4a5568" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 7"/>
+<line x1="590" y1="350" x2="630" y2="245" stroke="#4a5568" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 7"/>
+<circle cx="530" cy="390" r="5" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="670" cy="390" r="5" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="730" cy="350" r="5" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="630" cy="245" r="5" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="590" cy="350" r="5" fill="#fff" stroke="#4a5568" stroke-width="2"/>
+<text x="207" y="415" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">5 faces, 9 edges, 6 vertices</text>
+<text x="667" y="415" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">5 faces, 8 edges, 5 vertices</text>
+<rect x="25" y="445" width="415" height="90" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="232.5" y="484.11" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Prism, n-sided cross-section</text><text x="232.5" y="508.81" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">n + 2 faces,  3n edges,  2n vertices</text>
+<rect x="460" y="445" width="415" height="90" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="667.5" y="484.11" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">Pyramid, n-sided base</text><text x="667.5" y="508.81" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">n + 1 faces,  2n edges,  n + 1 vertices</text>
+<rect x="25" y="550" width="850" height="56" rx="14" fill="#eef3f2" stroke="#2e6b62" stroke-width="2.5"/><text x="450" y="584.8" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Check for solids with flat faces only: faces + vertices − edges = 2</text>
+</svg>

@@ -103,6 +103,11 @@ Working: test 2 is 10 × £8 = £80, less 5% (£4) = £76.00. Test 3 is 30 × £
 
 Tests 2, 4 and 5 are inside the valid range, so they are normal data even though they sit at the edge of a discount band. Notice that the plan tests both the validation range (1 to 500) and the calculation boundaries (9 and 10, 49 and 50). Each expected result is precise: "Accepted; total £76.00", not just "works".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-ict-9626-development-testing--01-test-data-types.webp" width="900" height="643" alt="A number line from 0 to 9 for a field that accepts a whole number from 1 to 8. The values 1, 4 and 8 are accepted: 4 is normal and 1 and 8 are extreme, at the edges of the range. The values 0 and 9 are abnormal and rejected. A table also lists 3.5 and the text &quot;four&quot; as abnormal data that is rejected." loading="lazy">
+  <figcaption>Test data for a field that accepts whole numbers 1 to 8: normal data is typical, extreme data sits at the limits (both accepted), abnormal data is rejected.</figcaption>
+</figure>
+
 ## Alpha and beta testing
 
 | | **Alpha testing** | **Beta testing** |

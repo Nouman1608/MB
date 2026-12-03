@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 702" width="900" height="702" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="702" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The three types of plate margin</text>
+
+<rect x="30" y="100" width="270" height="215" rx="14" fill="#eef3f6" stroke="#2e6b62" stroke-width="3"/>
+<polygon points="44,215 142,215 142,300 44,300" fill="#cbbf9f" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="188,215 286,215 286,300 188,300" fill="#cbbf9f" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="142,215 188,215 188,300 142,300" fill="#d9622b" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="125,215 165,180 205,215" fill="#9c8f6e" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<line x1="120" y1="262" x2="68" y2="262" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="210" y1="262" x2="262" y2="262" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text x="165" y="165" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">Gentle shield volcano</text>
+<text x="165" y="283" font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">magma rises</text>
+<text x="165" y="345" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Constructive</text>
+<text x="165" y="369" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Plates move apart</text>
+<text x="42" y="400" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">• Earthquakes: frequent but small,</text><text x="42" y="419" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">shallow</text>
+<text x="42" y="444" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">• Volcanoes: frequent, gentle,</text><text x="42" y="463" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">runny lava</text>
+<text x="42" y="488" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">• Examples: Mid-Atlantic Ridge,</text><text x="42" y="507" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">Iceland</text>
+<rect x="315" y="100" width="270" height="215" rx="14" fill="#eef3f6" stroke="#b5602e" stroke-width="3"/>
+<polygon points="445,195 571,195 571,300 515,300 445,240" fill="#cbbf9f" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="329,240 445,240 515,300 329,300" fill="#9c8f6e" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="505,195 530,148 555,195" fill="#9c8f6e" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<path d="M415,235 L445,245 L463,232" fill="none" stroke="#2b5a9a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="355" y1="270" x2="415" y2="270" stroke="#ffffff" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="559" y1="255" x2="529" y2="255" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text x="443" y="130" font-size="13" font-weight="700" fill="#1e2a44" text-anchor="middle">Composite volcano</text>
+<text x="355" y="226" font-size="12" font-weight="700" fill="#2b5a9a" text-anchor="start">Ocean trench</text>
+<text x="355" y="290" font-size="12" font-weight="700" fill="#ffffff" text-anchor="start">Oceanic plate sinks</text>
+<text x="450" y="345" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">Destructive</text>
+<text x="450" y="369" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Plates move together (subduction)</text>
+<text x="327" y="400" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">• Earthquakes: powerful, shallow</text><text x="327" y="419" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">to deep</text>
+<text x="327" y="444" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">• Volcanoes: explosive composite</text><text x="327" y="463" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">volcanoes</text>
+<text x="327" y="488" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">• Examples: Nazca and South</text><text x="327" y="507" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">American plates, Japan</text>
+<rect x="600" y="100" width="270" height="215" rx="14" fill="#eef3f6" stroke="#8a6d0d" stroke-width="3"/>
+<polygon points="614,140 728,140 728,300 614,300" fill="#cbbf9f" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="742,140 856,140 856,300 742,300" fill="#cbbf9f" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<line x1="671" y1="270" x2="671" y2="170" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="799" y1="170" x2="799" y2="270" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text x="735" y="124" font-size="12.5" font-weight="700" fill="#1e2a44" text-anchor="middle">Seen from above: fault line between plates</text>
+<text x="735" y="345" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">Conservative</text>
+<text x="735" y="369" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Plates slide past each other</text>
+<text x="612" y="400" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">• Earthquakes: can be very strong,</text><text x="612" y="419" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">shallow</text>
+<text x="612" y="444" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">• Volcanoes: none</text>
+<text x="612" y="469" font-size="14.5" font-weight="400" fill="#1e2a44" text-anchor="start">• Example: San Andreas Fault</text>
+<rect x="30" y="540" width="840" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="50" y="576" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Why earthquakes happen: plates stick, pressure builds, then they jerk free</text><text x="50" y="606" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">and send out shock waves from the focus.</text><text x="50" y="636" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Only constructive and destructive margins have volcanoes; conservative margins have none.</text>
+</svg>

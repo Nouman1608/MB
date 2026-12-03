@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="650" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Displayed formulae of a carboxylic acid and an ester</text>
+
+<rect x="40" y="100" width="820" height="250" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="136" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Ethanoic acid, CH<tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="-0.203em">COOH</tspan></text>
+<rect x="186" y="171" width="192" height="120" rx="14" fill="#fbe9dc" stroke="none" stroke-width="0"/>
+<line x1="150.0" y1="238.0" x2="150.0" y2="212.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="150.0" y1="272.0" x2="150.0" y2="298.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="133.0" y1="255.0" x2="101.0" y2="255.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="167.0" y1="255.0" x2="199.0" y2="255.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="211.5" y1="238.0" x2="211.5" y2="212.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="220.5" y1="238.0" x2="220.5" y2="212.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="233.0" y1="255.0" x2="265.0" y2="255.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="299.0" y1="255.0" x2="331.0" y2="255.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="150" cy="195" r="13.64" fill="rgba(255,255,255,0)"/>
+<text x="150" y="202.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="150" cy="315" r="13.64" fill="rgba(255,255,255,0)"/>
+<text x="150" y="322.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="84" cy="255" r="13.64" fill="rgba(255,255,255,0)"/>
+<text x="84" y="262.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="348" cy="255" r="13.64" fill="rgba(255,255,255,0)"/>
+<text x="348" y="262.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="150" cy="255" r="16.12" fill="rgba(255,255,255,0)"/>
+<text x="150" y="264.36" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="216" cy="255" r="16.12" fill="rgba(255,255,255,0)"/>
+<text x="216" y="264.36" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="216" cy="195" r="16.12" fill="#fbe9dc"/>
+<text x="216" y="204.36" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="282" cy="255" r="16.12" fill="#fbe9dc"/>
+<text x="282" y="264.36" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<text x="282" y="321" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">–COOH</text>
+<text x="440" y="205" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Functional group –COOH (carboxyl): a</text>
+<text x="440" y="229.3" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">C=O and an O–H on the same carbon.</text>
+<text x="440" y="270" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Its salts are ethanoates, containing</text>
+<text x="440" y="294.3" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">the ion CH<tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="-0.203em">COO</tspan><tspan xml:space="preserve" dy="-0.379em" font-size="78%">−</tspan><tspan xml:space="preserve" dy="0.296em">.</tspan></text>
+<rect x="40" y="370" width="820" height="250" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="406" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Ethyl ethanoate, CH<tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan><tspan xml:space="preserve" dy="-0.203em">COOCH</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">2</tspan><tspan xml:space="preserve" dy="-0.203em">CH</tspan><tspan xml:space="preserve" dy="0.26em" font-size="78%">3</tspan></text>
+<text x="840" y="406" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="end">Extended</text>
+<rect x="186" y="441" width="126" height="120" rx="14" fill="#fbe9dc" stroke="none" stroke-width="0"/>
+<line x1="150.0" y1="508.0" x2="150.0" y2="482.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="150.0" y1="542.0" x2="150.0" y2="568.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="133.0" y1="525.0" x2="101.0" y2="525.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="167.0" y1="525.0" x2="199.0" y2="525.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="211.5" y1="508.0" x2="211.5" y2="482.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="220.5" y1="508.0" x2="220.5" y2="482.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="233.0" y1="525.0" x2="265.0" y2="525.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="299.0" y1="525.0" x2="331.0" y2="525.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="348.0" y1="508.0" x2="348.0" y2="482.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="348.0" y1="542.0" x2="348.0" y2="568.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="365.0" y1="525.0" x2="397.0" y2="525.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="414.0" y1="508.0" x2="414.0" y2="482.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="414.0" y1="542.0" x2="414.0" y2="568.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="431.0" y1="525.0" x2="463.0" y2="525.0" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="150" cy="465" r="13.64" fill="none"/>
+<text x="150" y="472.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="150" cy="585" r="13.64" fill="none"/>
+<text x="150" y="592.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="84" cy="525" r="13.64" fill="none"/>
+<text x="84" y="532.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="348" cy="465" r="13.64" fill="none"/>
+<text x="348" y="472.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="348" cy="585" r="13.64" fill="none"/>
+<text x="348" y="592.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="414" cy="465" r="13.64" fill="none"/>
+<text x="414" y="472.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="414" cy="585" r="13.64" fill="none"/>
+<text x="414" y="592.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="480" cy="525" r="13.64" fill="none"/>
+<text x="480" y="532.92" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="150" cy="525" r="16.12" fill="rgba(255,255,255,0)"/>
+<text x="150" y="534.36" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="216" cy="525" r="16.12" fill="rgba(255,255,255,0)"/>
+<text x="216" y="534.36" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="348" cy="525" r="16.12" fill="rgba(255,255,255,0)"/>
+<text x="348" y="534.36" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="414" cy="525" r="16.12" fill="rgba(255,255,255,0)"/>
+<text x="414" y="534.36" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="216" cy="465" r="16.12" fill="#fbe9dc"/>
+<text x="216" y="474.36" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<circle cx="282" cy="525" r="16.12" fill="#fbe9dc"/>
+<text x="282" y="534.36" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">O</text>
+<text x="249" y="591" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">–COO–</text>
+<text x="520" y="470" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">carboxylic acid + alcohol →</text>
+<text x="520" y="494.3" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">ester + water (acid catalyst)</text>
+<text x="520" y="530" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Name = alcohol part (-yl) + acid</text>
+<text x="520" y="552.95" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">part (-oate): ethanol + ethanoic</text>
+<text x="520" y="575.9" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">acid gives ethyl ethanoate.</text>
+</svg>

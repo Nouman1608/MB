@@ -125,6 +125,11 @@ Three steps catch candidates out: subtracting the original length, converting ce
 
 In the required practical, the limit shows up as the point where force divided by extension stops being constant. Calculate F ÷ e for each row. While the ratio stays the same (within experimental scatter), the spring obeys Hooke's law. Once the extension grows faster than the force, the ratio falls and the graph of force against extension curves away from the straight line.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-forces-and-their-interactions-oxfordaqa--01-force-extension.webp" width="900" height="600" alt="Graph of force against extension for a spring. A straight line through the origin shows F = k × e, with gradient k, up to the limit of proportionality; beyond that point the line curves and force divided by extension is no longer constant." loading="lazy">
+  <figcaption>The graph is straight while Hooke’s law holds; the gradient is the spring constant k.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Putting forces that act on other objects onto a free-body diagram.

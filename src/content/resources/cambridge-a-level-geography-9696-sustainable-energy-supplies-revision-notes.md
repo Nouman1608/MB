@@ -67,6 +67,11 @@ These notes condense section 12.1, Sustainable energy supplies, of the Cambridge
 - **Energy ladder:** dung and crop waste → fuelwood, charcoal → kerosene, LPG → electricity as household income rises. **Fuel stacking**: several fuels used together.
 - **Energy trilemma:** security, equity (affordability), environmental sustainability. Gains in one often cost another.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-sustainable-energy-supplies--01-ladder-trilemma.webp" width="900" height="570" alt="Left, the energy ladder as four rising steps: dung and crop waste, fuelwood and charcoal, kerosene and LPG, then electricity, as household income rises. Many households use several fuels at once, known as fuel stacking. Right, the energy trilemma as a triangle with security, equity and environmental sustainability at its corners: gains in one often cost another." loading="lazy">
+  <figcaption>The energy ladder and the energy trilemma.</figcaption>
+</figure>
+
 ## Trends at a glance
 
 - **HICs:** coal falling; gas and renewables rising; nuclear mixed; demand per person steady or falling.

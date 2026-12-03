@@ -69,6 +69,11 @@ The structure of an economy is the share of output, or of employment, in each se
 
 Moving workers from low-productivity farming to factories and offices raises average output per worker, so structural change is itself a source of growth.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-development--01-structural-change.webp" width="900" height="574" alt="Three cards left to right under an arrow labelled rising income per head. Low income: the primary sector dominates because most labour is needed to grow food. Industrialising: the secondary sector grows as farm productivity releases labour and investment goes into factories. High income: the tertiary sector dominates as demand for services rises with income and manufacturing moves abroad. A box defines the primary, secondary and tertiary sectors." loading="lazy">
+  <figcaption>As income per head rises, the main sector shifts from primary to secondary to tertiary.</figcaption>
+</figure>
+
 ## 2. Sustainable development as a policy objective
 
 **Economic development** is a sustained improvement in living standards and wellbeing. It includes health, education, poverty reduction and freedom, not just income.

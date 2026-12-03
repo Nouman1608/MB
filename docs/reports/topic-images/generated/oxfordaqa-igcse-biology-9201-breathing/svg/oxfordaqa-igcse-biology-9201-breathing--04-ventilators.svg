@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 662" width="900" height="662" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="662" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Mechanical ventilators compared</text>
+
+<text x="240" y="108" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Negative pressure</text>
+<text x="660" y="108" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">Positive pressure</text>
+<text x="40" y="142" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">What it does</text>
+<rect x="40" y="150" width="400" height="56" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="240" y="183" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Draws air into the lungs</text>
+<rect x="460" y="150" width="400" height="56" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="660" y="183" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Forces air into the lungs</text>
+<text x="40" y="234" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Where the pressure changes</text>
+<rect x="40" y="242" width="400" height="56" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="240" y="265.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Around the outside of the chest, sealed in a</text><text x="240" y="284.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">chamber</text>
+<rect x="460" y="242" width="400" height="56" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="660" y="275" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">In the air delivered to the airway</text>
+<text x="40" y="326" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Pressure change</text>
+<rect x="40" y="334" width="400" height="56" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="240" y="357.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Chamber pressure lowered: chest expands, lung</text><text x="240" y="376.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">pressure falls below atmospheric</text>
+<rect x="460" y="334" width="400" height="56" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="660" y="367" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Air supplied above atmospheric pressure</text>
+<text x="40" y="418" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Like normal breathing?</text>
+<rect x="40" y="426" width="400" height="56" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="240" y="449.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Yes: most like inhalation, lowered pressure</text><text x="240" y="468.5" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">draws air in</text>
+<rect x="460" y="426" width="400" height="56" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/><text x="660" y="459" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">No: air is pushed, not drawn</text>
+<rect x="40" y="500" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="536" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Used when spontaneous breathing stops through disease or injury.</text><text x="60" y="566" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">In both types air still moves from higher to lower pressure.</text><text x="60" y="596" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Negative draws air in; positive forces it in. Do not mix them up.</text>
+</svg>

@@ -61,6 +61,11 @@ The LRAC curve drawn through such points is usually U-shaped or L-shaped: fallin
 
 Do not confuse this with the short-run U-shape. Short-run average cost rises because a fixed factor becomes crowded (diminishing returns); long-run average cost rises because the whole organisation becomes too large to run well.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-economies-and-diseconomies-of-scale--01-lrac-and-mes.webp" width="900" height="648" alt="U-shaped long-run average cost curve LRAC. Economies of scale lie on the falling part and diseconomies on the rising part, with the minimum efficient scale (MES) at the lowest point. A second curve LRAC1 lies below it to show that external economies shift the whole curve down. Cards list internal economies, internal diseconomies and external effects." loading="lazy">
+  <figcaption>Internal economies are a movement along LRAC to the minimum efficient scale; external economies shift the whole LRAC curve down.</figcaption>
+</figure>
+
 ## 2. Internal economies of scale
 
 Internal economies arise from the growth of the firm itself.

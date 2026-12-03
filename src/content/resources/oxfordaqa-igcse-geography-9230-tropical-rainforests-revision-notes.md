@@ -63,6 +63,11 @@ These notes cover section 3.1.2.2, Tropical rainforests, of the OxfordAQA Intern
 | Soil | Deep but infertile; nutrients are in the plants, leached by rain |
 | Nutrient cycle | Fast: rapid decay, rapid uptake by shallow roots |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-tropical-rainforests--01-rainforest-layers.webp" width="900" height="640" alt="Cross-section of a tropical rainforest with height scale in metres showing the emergent layer at 40 to 60 m, the canopy at about 25 to 40 m, the understorey and the dark forest floor." loading="lazy">
+  <figcaption>The layers of a tropical rainforest, with the lesson’s heights (schematic).</figcaption>
+</figure>
+
 ## Interdependence
 
 - Heat + rain = year-round growth.

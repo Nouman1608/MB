@@ -68,6 +68,11 @@ assets = liabilities + opening capital + income − expenses − drawings
 
 Because each double entry has equal debits and credits, the equation always stays in balance.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-the-accounting-system--02-debit-credit-equation.webp" width="900" height="640" alt="Two panels: assets, expenses and drawings are increased by a debit; liabilities, capital and income are increased by a credit. Below, the accounting equation: assets equal liabilities plus capital, and in a period assets equal liabilities plus opening capital plus income less expenses less drawings." loading="lazy">
+  <figcaption>Which side increases which account, and the equation that always balances.</figcaption>
+</figure>
+
 ## From source document to trial balance
 
 ```
@@ -86,6 +91,11 @@ source documents → books of prime entry → ledger accounts → trial balance 
 | General journal | Anything else: opening entries, credit purchases of non-current assets, corrections, year-end adjustments | Internal memos and agreements |
 
 The cash book is both a book of prime entry and a ledger account, so entries in it count as one side of the double entry.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-the-accounting-system--01-source-to-trial-balance.webp" width="900" height="612" alt="Flow from source documents to books of prime entry, ledger accounts, trial balance and financial statements. Amira’s transactions are sorted into the cash book (items 1, 2, 5, 7 and 8), the sales journal (item 4, 1,800), the purchases journal (item 3, 2,400) and the purchases returns journal (item 6, 200)." loading="lazy">
+  <figcaption>Transactions pass through books of prime entry before reaching the ledger.</figcaption>
+</figure>
 
 ## Worked example: Amira's first month
 
@@ -143,6 +153,11 @@ Sales: Cr 1 800 (Kim) + 900 (bank) = 2 700     Purchases returns: Cr 200
 | **Total** | **12 900** | **12 900** |
 
 **Equation check.** Assets (6 700 + 3 000 + 800) = $10 500. Capital plus income less expenses = 10 000 + 2 700 + 200 − 2 400 = $10 500, with no liabilities left because Lee has been paid.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-accounting-9706-the-accounting-system--03-bank-and-trial-balance.webp" width="900" height="647" alt="Amira’s bank account balanced at 6,700 and her trial balance at 31 March, with debits of 6,700, 3,000, 2,400 and 800 and credits of 10,000, 2,700 and 200, each side totalling 12,900." loading="lazy">
+  <figcaption>The trial balance totals agree at 12,900.</figcaption>
+</figure>
 
 ## The purpose of a trial balance
 

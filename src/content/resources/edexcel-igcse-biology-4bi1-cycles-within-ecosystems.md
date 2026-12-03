@@ -91,6 +91,11 @@ net uptake = 900 − 380 = 520 units
 
 The remaining 520 units form new plant tissue (growth). Some of that is passed to animals and decomposers when leaves fall or are eaten. If the woodland is growing, this store increases. If the net uptake is zero, the woodland is in balance. The calculation shows why growing forests are a **store** of carbon.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-cycles-within-ecosystems--02-carbon-budget.webp" width="900" height="612" alt="Bar of 900 carbon units split into 380 released by respiration and 520 net uptake, which is 57.8 percent." loading="lazy">
+  <figcaption>The woodland carbon budget: 900 taken in, 380 respired, 520 kept.</figcaption>
+</figure>
+
 ### Worked example 3: what happens if decomposers are removed?
 
 *Explain what would happen to the carbon cycle if all decomposers died.*
@@ -99,6 +104,11 @@ The remaining 520 units form new plant tissue (growth). Some of that is passed t
 2. Carbon would stay locked in dead material and not return to the air as carbon dioxide.
 3. The carbon dioxide in the air would be used up by photosynthesis and not replaced at the same rate, and nutrients would no longer be returned to the soil.
 4. Eventually plants could not grow, so the ecosystem would collapse.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-cycles-within-ecosystems--01-carbon-cycle.webp" width="900" height="692" alt="Carbon cycle: carbon dioxide in the air taken in by photosynthesis, passed to animals by feeding, and returned by respiration, decomposition and combustion." loading="lazy">
+  <figcaption>The carbon cycle: one process removes carbon dioxide and three add it.</figcaption>
+</figure>
 
 ## 4.11B The nitrogen cycle (Paper 2 only)
 
@@ -124,6 +134,11 @@ The specification says specific names of bacteria are **not required**. Use the 
 5. **Decomposers** break down dead plants and animals and waste such as urea, and release ammonium compounds back to the soil.
 6. **Denitrifying bacteria** convert nitrates into nitrogen gas, which returns to the air.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-cycles-within-ecosystems--03-nitrogen-cycle.webp" width="900" height="707" alt="Nitrogen cycle: fixing bacteria turn nitrogen gas into ammonium compounds, nitrifying bacteria make nitrates, plants and animals use them, decomposers return ammonium and denitrifying bacteria return nitrogen gas." loading="lazy">
+  <figcaption>The nitrogen cycle, showing where each group of bacteria and the decomposers act.</figcaption>
+</figure>
+
 ### Worked example 4: explaining crop rotation
 
 *Farmers often grow peas in one year and wheat in the next. Explain how the pea crop helps the wheat.*
@@ -141,6 +156,11 @@ The specification says specific names of bacteria are **not required**. Use the 
 2. Conditions there favour **denitrifying bacteria**.
 3. Denitrifying bacteria convert nitrates into nitrogen gas, which escapes into the air.
 4. So the nitrate that plants need falls, and crop growth is poorer.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-biology-4bi1-cycles-within-ecosystems--04-nitrogen-examples.webp" width="900" height="662" alt="Two chains: peas then wheat showing nitrogen fixing and nitrification, and a flooded field showing denitrification." loading="lazy">
+  <figcaption>Applying the nitrogen cycle: crop rotation and waterlogged soil.</figcaption>
+</figure>
 
 ## Comparing the two cycles
 

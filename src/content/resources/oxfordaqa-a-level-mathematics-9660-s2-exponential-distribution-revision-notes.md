@@ -34,6 +34,11 @@ If events occur singly, independently and at random at a constant average rate �
 
 The specification states the second fact directly: lengths of intervals between Poisson events have an exponential distribution. "No event in an interval of length x" and "the gap is longer than x" are the same event, which is why P(X > x) = e^(−λx) matches the Poisson probability of zero events.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-s2-exponential-distribution--01-poisson-link.webp" width="900" height="562" alt="A timeline of events from a Poisson process. The number of events in an interval of length t is Poisson with mean lambda t, and the gap between consecutive events is exponential with parameter lambda." loading="lazy">
+  <figcaption>Counts in an interval are Poisson(λt); the gap between consecutive events is Exp(λ).</figcaption>
+</figure>
+
 ## Formulae
 
 ```
@@ -56,6 +61,11 @@ F(x) = ∫₀ˣ λe^(−λu) du = [−e^(−λu)]₀ˣ = 1 − e^(−λx)
 ```
 
 Learn this line: a question may say "by integration", which needs the working, not the quoted result.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-s2-exponential-distribution--02-pdf-area.webp" width="900" height="632" alt="Graph of the exponential pdf f of x equals 0.25 e to the minus 0.25x with the area between x equals 2 and x equals 6 shaded. That area is the probability P of 2 less than X less than 6, which is 0.383." loading="lazy">
+  <figcaption>Worked example 1: for X ~ Exp(0.25), the shaded area P(2 &lt; X &lt; 6) = 0.383.</figcaption>
+</figure>
 
 ## Finding the parameter
 
@@ -86,6 +96,16 @@ Learn this line: a question may say "by integration", which needs the working, n
 - P(X > mean) = e⁻¹ ≈ 0.368.
 - P(X < 2 × mean) = 1 − e⁻² ≈ 0.865.
 - P(X > s + t given X > s) = P(X > t): time already waited does not change the chance of a further wait.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-s2-exponential-distribution--03-median-quartiles.webp" width="900" height="632" alt="Graph of the exponential pdf with rate 0.4 split into four bands of 25 percent each by the lower quartile 0.719, the median 1.73 and the upper quartile 3.47 kilometres. The mean 2.5 kilometres lies to the right of the median." loading="lazy">
+  <figcaption>Worked example 2: Exp(0.4) has q₁ = 0.719, median 1.73, mean 2.5 and q₃ = 3.47 km.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-s2-exponential-distribution--04-no-memory.webp" width="900" height="632" alt="Survivor function P of X greater than x equals e to the minus 0.1x. The conditional probability P of X greater than 8 given X greater than 3 is e to the minus 0.8 divided by e to the minus 0.3, which is e to the minus 0.5, 0.607, equal to P of X greater than 5." loading="lazy">
+  <figcaption>Worked example 4: P(X > 8 | X > 3) = e^(−0.5) = P(X > 5); time already waited does not matter.</figcaption>
+</figure>
 
 ## Quick worked checks
 

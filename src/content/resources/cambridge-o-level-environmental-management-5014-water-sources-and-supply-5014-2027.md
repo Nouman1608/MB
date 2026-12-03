@@ -80,6 +80,11 @@ Potable water is water that is safe to drink. Untreated river water may carry li
 
 In a sequence question, each stage is usually worth a mark only if you say what it removes or does, so "filtration" alone is weaker than "filtration through sand removes fine particles".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-water-sources-and-supply-5014-2027--01-treatment-stages.webp" width="900" height="358" alt="Four stages of water treatment in order: screening removes large floating objects, sedimentation lets suspended particles settle out in still tanks, filtration traps fine particles in sand and gravel, chlorination kills bacteria and other microorganisms. The result is potable water, which is safe to drink." loading="lazy">
+  <figcaption>Water treatment: screening, sedimentation, filtration and chlorination give potable (safe to drink) water.</figcaption>
+</figure>
+
 ## Comparing access to potable water
 
 Statement 3.1.6 uses the command word **compare**, so answers need both sides and a linking word such as "whereas".

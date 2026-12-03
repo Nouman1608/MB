@@ -78,6 +78,11 @@ The two graphs are reflections of each other in y = x, because each function is 
 
 **Mini example.** A graph of ln y against x is a straight line through (1, 2.0) and (4, 2.9). Gradient = 0.9/3 = 0.3 = ln b, so b = e^0.3 ≈ 1.35. Then 2.0 = ln k + 0.3 × 1, so ln k = 1.7 and k = e^1.7 ≈ 5.47. The model is y ≈ 5.47 × 1.35ˣ.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-mathematics-yma01-p3-exponentials-and-logarithms--01-ln-y-against-x.webp" width="900" height="750" alt="A graph of ln y against x: a straight line through (1, 2.0) and (4, 2.9) with gradient 0.9 ÷ 3 = 0.3 = ln b and vertical intercept 1.7 = ln k. So b = e^0.3 ≈ 1.35, k = e^1.7 ≈ 5.47 and the model is y ≈ 5.47 × 1.35^x." loading="lazy">
+  <figcaption>A straight line of ln y against x through (1, 2.0) and (4, 2.9) gives gradient 0.3 = ln b and intercept 1.7 = ln k, so y ≈ 5.47 × 1.35^x.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

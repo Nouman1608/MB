@@ -55,6 +55,11 @@ Worked examples are in the [1.1.2 study guide](/resources/ocr-a-level-chemistry-
 
 Trailing zeros matter. 22.60 cm³ says the reading was made to 0.05 cm³; 22.6 cm³ does not.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-2--01-burette-reading.webp" width="900" height="637" alt="A magnified burette scale with marks at 23.3, 23.4, 23.5 and 23.6 cubic centimetres, reading downwards. The bottom of the meniscus sits halfway between 23.4 and 23.5, so the reading is 23.45 cm cubed. A titre is the final reading minus the initial: 23.45 minus 0.85 is 22.60 cm cubed." loading="lazy">
+  <figcaption>Read the bottom of the meniscus to two decimal places ending in 0 or 5.</figcaption>
+</figure>
+
 ## Units: the M0.0 checklist
 
 **Conversions.**
@@ -98,6 +103,11 @@ mol dm⁻³ → g dm⁻³   × M        mg → g      ÷ 1000
 5. Raw and processed data in separate, labelled columns.
 6. Titration tables: final reading, initial reading and titre for the rough and each accurate run.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-2--02-unit-conversions.webp" width="900" height="607" alt="Three conversions feed the ideal gas equation: 101 kPa becomes 101 000 Pa, 62.5 cm cubed becomes 62.5 times 10 to the minus 6 m cubed, and 100 degrees Celsius becomes 373 K. Then n = pV over RT = 2.04 times 10 to the minus 3 mol and the relative molecular mass is 73.7." loading="lazy">
+  <figcaption>Convert to Pa, m³ and K before using R = 8.314 J mol⁻¹ K⁻¹.</figcaption>
+</figure>
+
 ## Presenting observations
 
 - Record what you see, not what it means.
@@ -106,6 +116,16 @@ mol dm⁻³ → g dm⁻³   × M        mg → g      ÷ 1000
 - Gas: "effervescence" or "bubbles", plus the result of any test on the gas.
 - Temperature: give the readings, not "it got hot".
 - With "a few drops" then "excess", record both observations.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-2--03-titration-table.webp" width="900" height="607" alt="A titration results table with columns for the rough titre and runs 1 to 3 showing final burette reading, initial burette reading and titre, all to two decimal places. The rough titre is greyed out and left out of the mean; the concordant titres 22.60, 22.65 and 22.60 give a mean of 22.62 cm cubed." loading="lazy">
+  <figcaption>Units go in the headings, readings keep two decimal places, and the rough titre is left out of the mean.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-chemistry-h432-ocr-a-level-chemistry-1-1-2--04-vague-vs-precise.webp" width="900" height="652" alt="Five pairs of observations, each turning a vague phrase into a precise one: cloudy becomes a white precipitate formed, reacted becomes effervescence with the gas turning limewater milky, went green becomes orange to green, got hot becomes a temperature rise from 20.5 to 27.0 degrees Celsius, and dissolved becomes a colourless solution." loading="lazy">
+  <figcaption>Record what you see, with colours and values, not what you conclude.</figcaption>
+</figure>
 
 ## Exam traps
 

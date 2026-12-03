@@ -94,6 +94,11 @@ Memory aid: group them as *files, interrupts, interface* / *peripherals, memory,
 4. The **ISR** for that interrupt runs.
 5. The state is **restored** and the original program **continues**. If no interrupt is waiting, the program carries on as normal.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-computer-science-0478-types-of-software-and-interrupts--01-interrupt-handling.webp" width="900" height="632" alt="Five numbered steps. 1: an interrupt is generated, by hardware such as a key press or by software such as division by zero. 2: the processor checks for it at the end of each fetch-decode-execute cycle and compares its priority with the current task. 3: the processor saves the current state, the contents of the registers. 4: the interrupt service routine for that interrupt runs. 5: the state is restored and the original program carries on from where it stopped." loading="lazy">
+  <figcaption>Interrupt handling: generate, check priority, save the state, run the ISR, restore the state.</figcaption>
+</figure>
+
 ## Why interrupts are useful
 
 - The processor does not waste time repeatedly checking every device.

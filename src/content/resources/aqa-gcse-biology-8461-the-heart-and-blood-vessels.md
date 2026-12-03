@@ -50,6 +50,11 @@ The heart is an organ made mostly of muscle tissue, with two **atria** above two
 
 Because the ventricles do the main pumping, their walls are thicker than the walls of the atria. The **left ventricle** wall is thickest of all, because it must pump blood at high pressure around the whole body, while the right ventricle pumps only to the nearby lungs.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-biology-8461-the-heart-and-blood-vessels--01-route-of-blood.webp" width="900" height="423" alt="A loop of ten boxes showing the route of blood. On the top row, left to right: vena cava, right atrium, right ventricle, pulmonary artery and lungs, which hold deoxygenated blood on the right side of the heart. An arrow leads down from the lungs to the pulmonary vein. On the bottom row, right to left: pulmonary vein, left atrium, left ventricle, aorta and body, which hold oxygenated blood on the left side of the heart. An arrow leads up from the body to the vena cava." loading="lazy">
+  <figcaption>Blood passes through the heart twice on each circuit: right side deoxygenated, left side oxygenated.</figcaption>
+</figure>
+
 ## Why a double circulatory system?
 
 The specification states that "the right ventricle pumps blood to the lungs where gas exchange takes place" and "the left ventricle pumps blood around the rest of the body". Blood therefore passes through the heart twice per complete circuit. This arrangement has two advantages you can use in explanations:

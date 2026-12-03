@@ -126,6 +126,11 @@ small quantities, and the gas is never smelt directly.
 | Carbon dioxide, CO₂ | Bubble through limewater | Limewater turns milky | Forms insoluble calcium carbonate |
 | Chlorine, Cl₂ | Damp litmus paper | Bleached, turns white | Chlorine reacts with water on paper |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-identification-of-common-gases--01-four-gas-tests.webp" width="900" height="635" alt="Four cards. Hydrogen: hold a burning splint at the open end of a test tube of the gas; positive result is a pop, a squeaky pop. Oxygen: insert a glowing splint; the splint relights. Carbon dioxide: bubble or shake with limewater, aqueous calcium hydroxide; the limewater turns milky. Chlorine: put damp litmus paper into the gas; the paper is bleached and turns white." loading="lazy">
+  <figcaption>Gas tests: squeaky pop for hydrogen, relit splint for oxygen, milky limewater for carbon dioxide, bleached litmus for chlorine.</figcaption>
+</figure>
+
 ## Worked examples
 
 ### Worked example 1: unknown gas from a reaction

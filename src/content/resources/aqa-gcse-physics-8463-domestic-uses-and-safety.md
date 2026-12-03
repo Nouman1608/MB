@@ -66,6 +66,11 @@ frequency = 1 ÷ 0.025 = 40 Hz
 Not UK mains, which is 50 Hz.
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-domestic-uses-and-safety--02-ac-and-dc.webp" width="900" height="500" alt="Two potential difference against time graphs. Direct pd is a flat horizontal line on one side of zero. Alternating pd is a repeating wave that crosses zero, positive then negative, with one cycle marked. UK mains is ac at 50 Hz, one cycle every 0.02 seconds, at about 230 volts." loading="lazy">
+  <figcaption>dc stays on one side of zero; ac repeats, crossing zero. UK mains: 50 Hz, about 230 V.</figcaption>
+</figure>
+
 ## Three-core cable
 
 | Wire | Insulation colour | Job | Potential |
@@ -80,6 +85,11 @@ glance, which reduces the chance of connecting them wrongly.
 **Neutral versus earth.** Both are at or near 0 V, which confuses many students. The difference is current. The
 neutral wire is part of the normal circuit, so current flows in it whenever the appliance is on. The earth wire
 carries no current in normal use; it only carries current when something has gone wrong.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-domestic-uses-and-safety--01-three-core-cable.webp" width="900" height="490" alt="The three wires in a three-core cable. Live is brown, carries the alternating pd from the supply and is at about 230 V. Neutral is blue, completes the circuit and is at or near earth potential, 0 V. Earth is green and yellow striped, is a safety wire that carries current only if there is a fault, and is at 0 V." loading="lazy">
+  <figcaption>Three-core cable: live (brown, about 230 V), neutral (blue, about 0 V), earth (green and yellow, 0 V).</figcaption>
+</figure>
 
 ## Why the live wire is dangerous even with the switch open
 

@@ -36,6 +36,11 @@ The broader [efficiency, market failure and externalities study guide](/resource
 
 **Why MC = AC at the minimum of AC.** When the cost of the next unit is below the average, it pulls the average down; when it is above, it pulls the average up. So AC stops falling and starts rising exactly where MC crosses it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-efficiency-and-market-failure--01-efficiency-conditions.webp" width="900" height="610" alt="Cost diagram with a U-shaped average cost curve and a marginal cost curve that cuts it at its lowest point. At that output, marginal cost equals average cost (productive efficiency). A price equal to marginal cost is allocative efficiency; in the long run in perfect competition price, marginal cost and minimum average cost are all equal." loading="lazy">
+  <figcaption>MC cuts AC at its minimum (productive efficiency); P = MC is allocative efficiency.</figcaption>
+</figure>
+
 ## Worked example 1: reading both conditions from a table
 
 A firm in a perfectly competitive market has these costs (fixed cost 40):

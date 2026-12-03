@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 602" width="900" height="602" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="602" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">An equation from a sketch</text>
+
+<line x1="63" y1="330" x2="621" y2="330" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="360" y1="366.4" x2="360" y2="70" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="621" y="362" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="end">x</text>
+<text x="374" y="78" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">y</text>
+<clipPath id="cl3"><rect x="30" y="100" width="840" height="310"/></clipPath><g clip-path="url(#cl3)"><path d="M99.0,1041.8L103.5,985.2L108.0,930.7L112.5,878.4L117.0,828.3L121.5,780.3L126.0,734.4L130.5,690.4L135.0,648.5L139.5,608.5L144.0,570.4L148.5,534.2L153.0,499.9L157.5,467.3L162.0,436.5L166.5,407.4L171.0,380.0L175.5,354.2L180.0,330.0L184.5,307.4L189.0,286.3L193.5,266.6L198.0,248.5L202.5,231.7L207.0,216.3L211.5,202.2L216.0,189.4L220.5,177.8L225.0,167.5L229.5,158.3L234.0,150.3L238.5,143.3L243.0,137.4L247.5,132.6L252.0,128.7L256.5,125.7L261.0,123.6L265.5,122.4L270.0,122.0L274.5,122.4L279.0,123.5L283.5,125.3L288.0,127.8L292.5,130.9L297.0,134.6L301.5,138.9L306.0,143.6L310.5,148.9L315.0,154.5L319.5,160.5L324.0,166.9L328.5,173.6L333.0,180.6L337.5,187.8L342.0,195.2L346.5,202.8L351.0,210.5L355.5,218.2L360.0,226.0L364.5,233.8L369.0,241.5L373.5,249.2L378.0,256.8L382.5,264.2L387.0,271.4L391.5,278.4L396.0,285.1L400.5,291.5L405.0,297.5L409.5,303.1L414.0,308.4L418.5,313.1L423.0,317.4L427.5,321.1L432.0,324.2L436.5,326.7L441.0,328.5L445.5,329.6L450.0,330.0L454.5,329.6L459.0,328.4L463.5,326.3L468.0,323.3L472.5,319.4L477.0,314.6L481.5,308.7L486.0,301.7L490.5,293.7L495.0,284.5L499.5,274.2L504.0,262.6L508.5,249.8L513.0,235.7L517.5,220.3L522.0,203.5L526.5,185.4L531.0,165.7L535.5,144.6L540.0,122.0L544.5,97.8L549.0,72.0L553.5,44.6L558.0,15.5L562.5,-15.3L567.0,-47.9" fill="none" stroke="#b5602e" stroke-width="4" stroke-linejoin="round"/></g>
+<circle cx="180" cy="330" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="450" cy="330" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="360" cy="226" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="164" y="364" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">(−2, 0) crosses</text>
+<text x="420" y="364" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">(1, 0) touches</text>
+<text x="346" y="216" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">(0, 4)</text>
+<text x="50" y="150" font-size="19" font-weight="700" fill="#b5602e" text-anchor="start">y = 2(x + 2)(x − 1)²</text>
+<text x="50" y="176" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">= 2x³ − 6x + 4</text>
+<rect x="60" y="440" width="780" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="476" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Crosses at −2 so (x + 2); touches at 1 so (x − 1)². Then y = a(x + 2)(x − 1)².</text><text x="80" y="506" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">At (0, 4): 4 = a(2)(1), so a = 2.</text><text x="80" y="536" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Forgetting the constant a, and assuming it is 1, is the commonest error.</text>
+</svg>

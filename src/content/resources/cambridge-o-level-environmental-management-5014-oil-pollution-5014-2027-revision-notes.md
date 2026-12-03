@@ -77,6 +77,11 @@ Link outwards: damaged seaweed and coral → loss of habitat and food → declin
 - Skimmers: lift oil off the surface into tanks.
 - Controlled burning: burn thick, fresh oil at sea.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-oil-pollution-5014-2027--01-prevention-and-minimising.webp" width="900" height="416" alt="Two columns. Prevention stops oil escaping: MARPOL, double-hulled tankers, risk assessments, regular maintenance. Minimising impacts reduces damage after a spill: improved navigation systems, booms and sorbents, detergent sprays, skimmers, controlled burning." loading="lazy">
+  <figcaption>Prevention stops oil escaping; minimising impacts reduces the damage after a spill.</figcaption>
+</figure>
+
 ## Benefit / limitation pairs
 
 - Booms: protect coasts / fail in rough water.

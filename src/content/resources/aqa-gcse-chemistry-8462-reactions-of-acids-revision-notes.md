@@ -62,6 +62,11 @@ the [reactions of acids practice questions](/resources/aqa-gcse-chemistry-8462-r
 
 Test for hydrogen: lit splint, squeaky pop. Test for carbon dioxide: limewater turns milky.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-chemistry-8462-reactions-of-acids--01-acid-reactions-salts.webp" width="900" height="722" alt="Three acid reactions. Acid plus metal gives salt plus hydrogen. Acid plus alkali or base gives salt plus water. Acid plus metal carbonate gives salt plus water plus carbon dioxide. The salt name is the positive ion of the alkali, base or carbonate plus the acid used: hydrochloric acid, HCl, gives a chloride such as magnesium chloride, MgCl2; sulfuric acid, H2SO4, gives a sulfate such as zinc sulfate, ZnSO4; nitric acid, HNO3, gives a nitrate such as calcium nitrate, Ca(NO3)2." loading="lazy">
+  <figcaption>Acids make salts: with metals, bases and carbonates; the acid decides the salt family.</figcaption>
+</figure>
+
 ## Higher tier only: redox in acid with metal
 
 Mg + 2H⁺ → Mg²⁺ + H₂

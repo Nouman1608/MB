@@ -114,6 +114,11 @@ Plot each cumulative frequency against the **upper limit** of its class: (10, 4)
 
 (When you read values off a drawn graph, accept small differences from these calculated values.)
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-statistical-skills--01-cumulative-frequency.webp" width="900" height="707" alt="Cumulative frequency graph of 50 pebbles with points at 10, 20, 30, 40 and 50 mm, and dashed readings: lower quartile 18.5 mm, median 26.1 mm, upper quartile 34.6 mm, giving an inter-quartile range of 16.1 mm." loading="lazy">
+  <figcaption>The lesson’s worked cumulative frequency example, with median and quartiles read off.</figcaption>
+</figure>
+
 ## Percentiles
 
 A percentile tells you where a value sits in a data set. The 90th percentile is the value below which 90% of the data fall. For 50 pebbles, 90% is 45 pebbles. Between (40, 44) and (50, 50), the estimated 90th percentile is 40 + (45 - 44) ÷ 6 × 10 = about **41.7 mm**. Quartiles are the 25th, 50th and 75th percentiles.

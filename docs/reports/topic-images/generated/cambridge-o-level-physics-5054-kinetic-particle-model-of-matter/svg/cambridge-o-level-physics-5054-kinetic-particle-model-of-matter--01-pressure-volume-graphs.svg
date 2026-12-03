@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 626" width="900" height="626" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="626" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Gas at constant temperature: pressure and volume</text>
+
+<text x="240" y="130" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">p against V</text>
+<line x1="80" y1="410" x2="420" y2="410" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="80" y1="410" x2="80" y2="120" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="414" y="446" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">V</text>
+<text x="94" y="130" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">p</text>
+<polyline points="124.0,160.0 129.5,187.8 135.0,210.0 140.5,228.2 146.0,243.3 151.5,256.2 157.0,267.1 162.5,276.7 168.0,285.0 173.5,292.4 179.0,298.9 184.5,304.7 190.0,310.0 195.5,314.8 201.0,319.1 206.5,323.0 212.0,326.7 217.5,330.0 223.0,333.1 228.5,335.9 234.0,338.6 239.5,341.0 245.0,343.3 250.5,345.5 256.0,347.5 261.5,349.4 267.0,351.2 272.5,352.9 278.0,354.4 283.5,355.9 289.0,357.4 294.5,358.7 300.0,360.0 305.5,361.2 311.0,362.4 316.5,363.5 322.0,364.5 327.5,365.6 333.0,366.5 338.5,367.4 344.0,368.3 349.5,369.2 355.0,370.0 360.5,370.8 366.0,371.5 371.5,372.3 377.0,373.0 382.5,373.6 388.0,374.3 393.5,374.9 399.0,375.5" fill="none" stroke="#2b5a9a" stroke-width="5" stroke-linejoin="round"/>
+<line x1="300" y1="360" x2="300" y2="410" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="80" y1="360" x2="300" y2="360" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="300" cy="360" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="300" y="436" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">V₁</text>
+<text x="70" y="366" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">p₁</text>
+<line x1="168" y1="285" x2="168" y2="410" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="80" y1="285" x2="168" y2="285" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="168" cy="285" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="168" y="436" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">V₂</text>
+<text x="70" y="291" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">p₂</text>
+<text x="240" y="462" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">curve, never touching the axes</text>
+<text x="690" y="130" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">p against 1/V</text>
+<line x1="520" y1="410" x2="860" y2="410" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="520" y1="410" x2="520" y2="120" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text x="854" y="446" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">1/V</text>
+<text x="534" y="130" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">p</text>
+<line x1="520" y1="410" x2="820" y2="155" stroke="#2e6b62" stroke-width="5" stroke-linecap="round"/>
+<line x1="575" y1="360" x2="575" y2="410" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="520" y1="360" x2="575" y2="360" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="575" cy="360" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="657.5" y1="285" x2="657.5" y2="410" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="520" y1="285" x2="657.5" y2="285" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="657.5" cy="285" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="575" y="436" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">1/V₁</text>
+<text x="657.5" y="436" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">1/V₂</text>
+<text x="690" y="462" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">straight line through the origin</text>
+<rect x="60" y="498" width="780" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="534" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Fixed mass of gas at constant temperature: halve V and p doubles, so pV stays constant.</text><text x="80" y="564" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">p₁V₁ = p₂V₂; check data by multiplying: equal pV values confirm it.</text>
+</svg>

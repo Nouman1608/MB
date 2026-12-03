@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 486" width="900" height="486" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="486" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Market structures compared</text>
+
+<rect x="20" y="100" width="170" height="44.5" rx="12" fill="#f4f6f6" stroke="#f4f6f6" stroke-width="3"/>
+<rect x="198" y="100" width="220" height="44.5" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="308" y="128" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Competitive</text>
+<rect x="426" y="100" width="220" height="44.5" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="536" y="128" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Oligopoly</text>
+<rect x="654" y="100" width="220" height="44.5" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="764" y="128" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Monopoly</text>
+<rect x="20" y="152.5" width="170" height="55.760000000000005" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="32" y="184.9" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Firms</text>
+<rect x="198" y="152.5" width="220" height="55.760000000000005" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="210" y="184.9" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Many</text>
+<rect x="426" y="152.5" width="220" height="55.760000000000005" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="438" y="184.9" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">A few dominate</text>
+<rect x="654" y="152.5" width="220" height="55.760000000000005" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="666" y="184.9" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">One</text>
+<rect x="20" y="216.26" width="170" height="79.52000000000001" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="32" y="248.66" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Price control</text>
+<rect x="198" y="216.26" width="220" height="79.52000000000001" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="210" y="248.66" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Little</text>
+<rect x="426" y="216.26" width="220" height="79.52000000000001" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="438" y="248.66" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Some, watching</text>
+<text x="438" y="272.42" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">rivals</text>
+<rect x="654" y="216.26" width="220" height="79.52000000000001" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="666" y="248.66" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Most</text>
+<rect x="20" y="303.78" width="170" height="79.52000000000001" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="32" y="336.17999999999995" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Barriers to</text>
+<text x="32" y="359.93999999999994" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">entry</text>
+<rect x="198" y="303.78" width="220" height="79.52000000000001" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="210" y="336.17999999999995" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Low</text>
+<rect x="426" y="303.78" width="220" height="79.52000000000001" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="438" y="336.17999999999995" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">High</text>
+<rect x="654" y="303.78" width="220" height="79.52000000000001" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="666" y="336.17999999999995" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Very high</text>
+<rect x="20" y="391.29999999999995" width="170" height="55.760000000000005" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="32" y="423.69999999999993" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Competition</text>
+<rect x="198" y="391.29999999999995" width="220" height="55.760000000000005" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="210" y="423.69999999999993" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Mainly price</text>
+<rect x="426" y="391.29999999999995" width="220" height="55.760000000000005" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="438" y="423.69999999999993" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Mainly non-price</text>
+<rect x="654" y="391.29999999999995" width="220" height="55.760000000000005" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="666" y="423.69999999999993" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">Little</text>
+</svg>

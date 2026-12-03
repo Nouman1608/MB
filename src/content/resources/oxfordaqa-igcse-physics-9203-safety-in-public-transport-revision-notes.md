@@ -83,6 +83,11 @@ Condensed recall for **3.1.5 Safety in public transport** in OxfordAQA Internati
 | Kinetic energy | ×4 | ×9 |
 | Braking distance (same braking force) | ×4 | ×9 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-safety-in-public-transport--01-stopping-distance.webp" width="900" height="620" alt="Two bars compared. At speed v the thinking distance and the braking distance are each one unit long. At twice the speed the thinking distance is twice as long and the braking distance four times as long. The total of the two is the stopping distance." loading="lazy">
+  <figcaption>Doubling the speed doubles the thinking distance but makes the braking distance four times longer.</figcaption>
+</figure>
+
 ## Equations used together
 
 ```

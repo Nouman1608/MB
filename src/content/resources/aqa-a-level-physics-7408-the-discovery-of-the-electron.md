@@ -97,6 +97,11 @@ ratio = 1.76 × 10¹¹/9.58 × 10⁷ = 1840
 
 If the electron's charge is the same size as the hydrogen ion's, its mass must be about 1/1840 of the mass of the lightest atom. The electron is a **sub-atomic particle**, so atoms are not indivisible: a turning point in understanding the structure of matter.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-physics-7408-the-discovery-of-the-electron--01-specific-charge-method.webp" width="900" height="640" alt="Left: electrons travel to the right between a positive top plate and a negative bottom plate in a magnetic field into the page. The electric force eE acts up and the magnetic force Bev acts down, and when they balance the beam goes straight, so v = E/B. Right: with the electric field removed, the magnetic force alone bends the beam into a circle of radius r, giving e/m = v/(Br)." loading="lazy">
+  <figcaption>Balancing eE with Bev gives the electron speed v = E/B; with E removed, the magnetic field bends the beam into a circle of radius r and e/m = v/(Br).</figcaption>
+</figure>
+
 ## 3.12.1.4 Millikan's oil drop experiment
 
 Fine oil drops are sprayed between two horizontal metal plates, a distance d apart. Some drops pick up charge as they are formed (or from ionising radiation). The drops are watched through a microscope and timed between scale marks.

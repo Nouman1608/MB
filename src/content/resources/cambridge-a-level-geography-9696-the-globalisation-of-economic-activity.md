@@ -119,6 +119,11 @@ The syllabus examples fit this matrix: **outsourcing of manufacturing** (a brand
 
 **Recent trends.** Some firms now **reshore** (bring work back home) or **nearshore** (move it closer to the home market, such as US firms using Mexico), because of rising wages in former low-cost locations, trade tensions, supply-chain shocks and automation. This suggests relocation is not a one-way process.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-geography-9696-the-globalisation-of-economic-activity--01-relocation-matrix.webp" width="900" height="520" alt="Two by two grid. Same country and same firm: in-house. Same country and another firm: domestic outsourcing. Another country and same firm: captive offshoring. Another country and another firm: offshore outsourcing." loading="lazy">
+  <figcaption>Relocation matrix: in-house, domestic outsourcing, captive offshoring and offshore outsourcing.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Treating all TNC expansion as FDI; contracting is not FDI.

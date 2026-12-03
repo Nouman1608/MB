@@ -116,6 +116,11 @@ Universal indicator paper gives these colours: solution P, purple; Q, green; R, 
 - Arrange in order of increasing pH: **S, R, Q, P**.
 - Solution that could be aqueous sodium hydroxide: **P**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-chemistry-0620-the-characteristic-properties-of-acids-and-bases--01-ph-scale-and-indicators.webp" width="900" height="690" alt="The pH scale from 0 to 14 coloured as universal indicator: red 0 to 2 strongly acidic; orange or yellow 3 to 6 weakly acidic; green 7 neutral; blue 8 to 10 weakly alkaline; purple 11 to 14 strongly alkaline. Other indicators: litmus red in acid and blue in alkali; thymolphthalein colourless in acid and blue in alkali; methyl orange red in acid and yellow in alkali. Neutralisation: H+ plus OH- gives H2O." loading="lazy">
+  <figcaption>Universal indicator colours against pH, and the colours of litmus, thymolphthalein and methyl orange.</figcaption>
+</figure>
+
 ## Neutralisation
 
 Whatever the acid and alkali, the reaction that happens is the same:

@@ -36,6 +36,11 @@ Condensed recall for Cambridge O Level Chemistry 5070 subtopic **9.2 Uses of met
 
 Two of the four need **two** properties. Learn them as pairs.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-uses-of-metals--01-densities-and-pairings.webp" width="900" height="859" alt="Bar chart of densities in g cm⁻³: aluminium 2.70, iron 7.87 (about 2.9 times aluminium) and copper 8.96 (about 3.3 times aluminium). Below, the four required pairings: aluminium for aircraft because of low density; aluminium for overhead electrical cables because of low density and good electrical conductivity; aluminium for food containers because of resistance to corrosion; copper for electrical wiring because of good electrical conductivity and ductility." loading="lazy">
+  <figcaption>Densities of aluminium, iron and copper, and the four metal–use–property pairings.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

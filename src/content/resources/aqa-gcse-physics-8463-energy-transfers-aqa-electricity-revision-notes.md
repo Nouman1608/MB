@@ -87,6 +87,11 @@ Prefixes: 1 kW = 1000 W; 1 MW = 1 000 000 W; 1 kJ = 1000 J; 1 kV = 1000 V.
 
 Ratio rule: multiply the transmission pd by n and the current falls to 1/n, so the heating loss falls to 1/n².
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-gcse-physics-8463-energy-transfers-aqa-electricity--01-national-grid.webp" width="900" height="530" alt="A chain from power station to step-up transformer, transmission cables at high pd and low current, a step-down transformer, and homes at a safe lower pd. Four links explain the efficiency: step-up transformers raise the pd, a higher pd means a lower current for the same power P equals V I, lower current means much less heating of the cables (I squared R), so less energy is wasted." loading="lazy">
+  <figcaption>National Grid: high pd means low current, so less heating (I²R) in the cables.</figcaption>
+</figure>
+
 ## Appliance transfers
 
 | Appliance | Main useful transfer |

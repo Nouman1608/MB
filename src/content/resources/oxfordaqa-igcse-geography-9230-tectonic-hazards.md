@@ -83,6 +83,11 @@ Plates slide **past each other**, either in different directions or in the same 
 | Destructive | Together (subduction) | Powerful, shallow to deep | Explosive composite volcanoes |
 | Conservative | Slide past | Can be very strong, shallow | None |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-geography-9230-tectonic-hazards--01-three-plate-margins.webp" width="900" height="702" alt="Three schematic panels: constructive margin with plates moving apart and a shield volcano, destructive margin with an oceanic plate sinking beneath a continental plate and a composite volcano, and conservative margin with plates sliding past each other and no volcanoes. Below each: earthquakes, volcanoes and examples." loading="lazy">
+  <figcaption>The three margins, their earthquakes and volcanoes, and the lesson’s examples (schematic).</figcaption>
+</figure>
+
 ## Primary and secondary effects
 
 **Earthquakes.** Primary effects: ground shaking, building and bridge collapse, cracks in roads, deaths and injuries from falling debris. Secondary effects: fires from broken gas pipes, landslides, liquefaction (shaking turns waterlogged soil into a liquid so that buildings sink), tsunamis if the focus is under the sea, disease where water supplies are contaminated, loss of jobs, homelessness and disruption to power and transport.

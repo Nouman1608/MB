@@ -45,6 +45,11 @@ The key distinction is **timing**:
 | What is hidden | A characteristic (quality, risk type) | An action (effort, care) |
 | Typical example | Buyers of insurance know their health better than the insurer | An insured person takes less care |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-2-10--01-before-or-after-the-deal.webp" width="900" height="648" alt="Timeline around a transaction. Before the transaction, adverse selection involves a hidden characteristic such as quality or risk type, for example insurance buyers who know their health better than the insurer. After the transaction, moral hazard involves a hidden action such as effort or care, for example an insured person who takes less care." loading="lazy">
+  <figcaption>Adverse selection happens before the deal and concerns hidden characteristics; moral hazard happens after it and concerns hidden actions.</figcaption>
+</figure>
+
 ## Adverse selection: how a market can unravel
 
 **Worked example: health insurance in Talvane.** One hundred people consider buying a year's health cover from a single insurer. They know their own health; the insurer cannot tell them apart.
@@ -64,6 +69,11 @@ Each person would pay a little more than their expected cost, because cover remo
 
 The hidden information drove the better risks out. The same mechanism appears in second-hand markets, where good-quality goods are withdrawn, and in credit markets, where lenders charging high interest rates attract riskier borrowers.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-2-10--02-adverse-selection-unravelling.webp" width="900" height="688" alt="Bar chart for Talvane health insurance. Low-risk people have an expected cost of 500 tals and would pay at most 700. High-risk people have an expected cost of 2,000 tals and would pay at most 2,300. A single premium of 1,100 is above what low-risk people will pay, so they leave and the premium rises to 2,000." loading="lazy">
+  <figcaption>One premium for everyone drives out the low-risk group, and the premium then rises to 2,000 tals.</figcaption>
+</figure>
+
 ## Moral hazard: changed behaviour after the deal
 
 Moral hazard arises when one party changes its behaviour after an agreement because it no longer bears the full cost of its actions, and the other party cannot observe or control that behaviour.
@@ -74,6 +84,11 @@ Moral hazard arises when one party changes its behaviour after an agreement beca
 - **With a 400-tal excess** (the rider pays the first 400 of any repair): careless expected cost = 0.08 × 400 = 32; careful expected cost = 10 + 0.02 × 400 = 18. Care is now cheaper for the rider, so the rider parks carefully.
 
 The excess makes the rider bear part of the cost of carelessness, which reduces moral hazard. Other examples: workers on fixed pay whose effort cannot be observed, and large banks that take bigger risks if they expect the government to rescue them in a crisis.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-2-10--03-moral-hazard-excess.webp" width="900" height="653" alt="Two bar charts for rental e-scooters in Talvane. With full cover and no excess, the firm’s expected repair cost is 30 tals if the rider parks carefully and 120 tals if carelessly. With a 400-tal excess, the rider’s expected cost is 32 tals if careless and 18 tals if careful, so the rider parks carefully." loading="lazy">
+  <figcaption>An excess makes the rider bear part of the cost of carelessness, which reduces moral hazard.</figcaption>
+</figure>
 
 ## Responses
 
@@ -115,6 +130,11 @@ A signal works only if it is too expensive for low-quality types to copy.
 | Provision of information | Cheap, and leaves choice with consumers | Information may be ignored, misread or out of date |
 
 A strong judgement matches the response to the problem. Adverse selection about **types** suits screening, signalling, disclosure and compulsory pooling. Moral hazard about **actions** suits contracts that share costs, such as an excess, plus monitoring.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-economics-2-10--04-responses-map.webp" width="900" height="628" alt="Four boxes under two headings. Private responses: signalling and screening. Government responses: legislation and regulation, covering licensing, mandatory disclosure and compulsory insurance, and provision of information, such as hygiene ratings and energy-efficiency labels." loading="lazy">
+  <figcaption>Private and government responses to asymmetric information, matched to the problem they solve.</figcaption>
+</figure>
 
 ## Common mistakes
 

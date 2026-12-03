@@ -51,6 +51,11 @@ Two classic traps sit in this table. **Tourism is a service**, and its sign foll
 
 **Balance and imbalance.** The balance on any line is credits minus debits. A positive result is a surplus and a negative result is a deficit. An **imbalance** in the current account means a deficit or a surplus; balance means credits equal debits.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-economics-9708-current-account-of-the-balance-of-payments--01-four-components.webp" width="900" height="650" alt="Four columns for trade in goods, trade in services, primary income and secondary income, each with a credit example (money in) and a debit example (money out). Below, goods balance plus services balance gives the goods and services balance, and goods and services plus primary income plus secondary income gives the current account balance." loading="lazy">
+  <figcaption>Money in is a credit, money out is a debit; the four balances add up to the current account balance.</figcaption>
+</figure>
+
 ## 6.3.2 Calculations, including working backwards
 
 The four required results build on each other:

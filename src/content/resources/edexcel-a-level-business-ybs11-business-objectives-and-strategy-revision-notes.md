@@ -62,6 +62,11 @@ Relative market share   = own share / largest rival's share
 - Diversification: spreads risk across markets but the business has the least experience.
 - Choose by resources, appetite for risk and the state of the current market.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-a-level-business-ybs11-business-objectives-and-strategy--01-ansoff-matrix.webp" width="900" height="652" alt="Ansoff's Matrix as a two by two grid. Existing products and existing markets: market penetration, lowest risk, for example a discount fare on existing routes. New products in existing markets: product development, medium risk, for example a night bus or an app. Existing products in new markets: market development, medium risk, for example extending into neighbouring towns. New products in new markets: diversification, highest risk, for example a coach-tour holiday business." loading="lazy">
+  <figcaption>Ansoff's Matrix: risk is lowest with existing products and markets, and highest with new products and new markets.</figcaption>
+</figure>
+
 ## Porter's Strategic Matrix
 
 | | Low cost | Differentiation |

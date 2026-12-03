@@ -54,6 +54,11 @@ and follow on from the [Socialisation revision notes](/resources/igcse-oxfordaqa
 | **Informal** | Praise; popularity; a smile | Gossip; teasing; being ignored |
 | **Formal** | Certificate; promotion; medal | Fine; detention; dismissal; prison |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-formal-and-informal-social-control--01-sanctions-grid.webp" width="900" height="532" alt="A two by two grid of sanctions. Informal positive sanctions are praise, a smile, popularity and being included; informal negative are a frown, teasing, gossip and being ignored. Formal positive are a certificate, promotion, medal or merit; formal negative are a fine, detention, dismissal or prison sentence." loading="lazy">
+  <figcaption>Place each example in the correct box: a detention is a formal negative sanction.</figcaption>
+</figure>
+
 ## Agencies and how they control
 
 | Agency | Type | Mechanism |
@@ -68,6 +73,11 @@ and follow on from the [Socialisation revision notes](/resources/igcse-oxfordaqa
 | Police and enforcement agencies | Formal | Investigation, arrest, regulation |
 | Criminal justice systems | Formal | Courts decide guilt and sentence; prisons and probation |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-formal-and-informal-social-control--02-agencies-of-control.webp" width="900" height="880" alt="Two columns. Informal control by families, schools, peers, media, religion and the workplace, each with a short note on how it controls behaviour. Formal control by government and laws, police and other enforcement agencies, and criminal justice systems." loading="lazy">
+  <figcaption>Six informal agencies and three formal agencies, and how each controls behaviour.</figcaption>
+</figure>
+
 ## Perspectives in one line each
 
 - **Functionalist (consensus):** Durkheim: punishment reinforces the collective conscience and marks
@@ -78,6 +88,16 @@ and follow on from the [Socialisation revision notes](/resources/igcse-oxfordaqa
   public and at work, which helps explain their lower recorded crime.
 - **Interactionist:** Becker, *Outsiders* (1963): deviance results from labelling; rules are created
   by moral entrepreneurs and enforced selectively.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-formal-and-informal-social-control--03-consensus-and-conflict.webp" width="900" height="564" alt="The question whose interests does social control serve leads to two views. The consensus view holds that society rests on shared values and control benefits everyone. Conflict views hold that society is divided by unequal power and control serves powerful groups, such as a ruling class in Marxism or men in feminism." loading="lazy">
+  <figcaption>Consensus and conflict views of social control.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-sociology-9292-formal-and-informal-social-control--04-four-perspectives.webp" width="900" height="654" alt="Four perspectives on social control. Functionalist: Durkheim and the collective conscience. Marxist: Althusser on repressive and ideological state apparatuses. Feminist: Heidensohn, Women and Crime 1985, on the control of women at home, in public and at work. Interactionist: Becker, Outsiders 1963, on labelling and moral entrepreneurs." loading="lazy">
+  <figcaption>Four perspectives, each with a named sociologist and an argument.</figcaption>
+</figure>
 
 ## Evaluation points
 

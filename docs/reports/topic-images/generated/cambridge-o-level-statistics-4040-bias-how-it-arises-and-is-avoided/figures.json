@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-o-level-statistics-4040-bias-how-it-arises-and-is-avoided--01-bias-versus-variation.webp",
+  "width": 900,
+  "height": 792,
+  "after": "## What bias is",
+  "alt": "Three number lines with a dashed vertical line marking the true value. Small random samples give results scattered widely on both sides of the true value. Larger random samples give results scattered less, still centred on the true value. A biased method with a large sample gives a tight cluster of results that sits well to the right of the true value.",
+  "caption": "Chance variation shrinks as the sample grows; bias does not, because the method pushes every result the same way.",
+  "bytes": 99616
+ }
+]

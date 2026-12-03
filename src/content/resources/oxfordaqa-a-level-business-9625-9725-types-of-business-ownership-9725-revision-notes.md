@@ -68,6 +68,11 @@ Condensed notes on section **3.1.1.2 Types of business ownership** of OxfordAQA 
 
 **Recommending a form in a case:** ask how risky the activity is (liability), how much money is needed (finance), how much say the founder wants to keep (control), whether the aim is profit or social (objectives), and who should receive any surplus (distribution of profits). Then choose and justify.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-business-9625-9725-types-of-business-ownership-9725--01-five-forms.webp" width="900" height="550" alt="Four boxes in a row joined by arrows: sole trader, partnership, Ltd and plc, each with a key advantage and disadvantage. Sole trader: full control and all profit, but unlimited liability and limited finance. Partnership: more capital and skills, but usually unlimited liability and disagreements. Ltd: limited liability, but published accounts and no public share sales. plc: large sums from public share issues, but loss of control and takeover risk. Labels mark why firms move up: skills and capital, to limit liability, and for major expansion finance. A strip covers social enterprise." loading="lazy">
+  <figcaption>The five forms of business with a key advantage and disadvantage each, and the usual reason for changing form.</figcaption>
+</figure>
+
 ## Family and small businesses
 
 **Family business:** commitment, trust, long-term view, quick decisions / family conflict, jobs for relatives, succession problems, reluctance to take outside finance.

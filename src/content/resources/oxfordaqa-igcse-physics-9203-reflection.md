@@ -62,6 +62,11 @@ Statement c uses three precise words. Learn what each one means, because "descri
 
 Two further properties come straight out of a correct ray diagram: the image is the **same size** as the object, and it is the **same distance behind** the mirror as the object is in front, on a line through the object perpendicular to the mirror.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-physics-9203-reflection--01-reflection.webp" width="900" height="600" alt="Left: a ray reflects from a plane mirror, with the angle of incidence i equal to the angle of reflection r, both measured from the normal. Right: the image I of an object O lies the same distance d behind the mirror as O is in front; dashed lines behind the mirror locate where the reflected ray appears to come from." loading="lazy">
+  <figcaption>Measure angles from the normal; the image is as far behind the mirror as the object is in front.</figcaption>
+</figure>
+
 ## Constructing a reflection ray diagram
 
 When you are asked to construct a diagram to find where an image is, or to show the path of a ray between two mirrors, work in this order:

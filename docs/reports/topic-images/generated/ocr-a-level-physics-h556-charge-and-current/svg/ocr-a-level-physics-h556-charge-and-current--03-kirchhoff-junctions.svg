@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 632" width="900" height="632" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="632" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Kirchhoff’s first law at junctions P and Q</text>
+
+<line x1="100" y1="250" x2="790" y2="250" stroke="#1e2a44" stroke-width="5" stroke-linecap="round"/>
+<line x1="300" y1="250" x2="300" y2="130" stroke="#1e2a44" stroke-width="5" stroke-linecap="round"/>
+<line x1="600" y1="250" x2="600" y2="370" stroke="#1e2a44" stroke-width="5" stroke-linecap="round"/>
+<line x1="140" y1="228" x2="220" y2="228" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<text x="180" y="212" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">5.0 A in</text>
+<line x1="278" y1="220" x2="278" y2="150" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="264" y="190" font-size="18" font-weight="700" fill="#b5602e" text-anchor="end">2.2 A out</text>
+<line x1="350" y1="228" x2="470" y2="228" stroke="#2b5a9a" stroke-width="4" marker-end="url(#ah)"/>
+<text x="410" y="212" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">2.8 A, P to Q</text>
+<line x1="626" y1="290" x2="626" y2="360" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="642" y="330" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">0.9 A out</text>
+<line x1="660" y1="228" x2="760" y2="228" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text x="710" y="212" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">1.9 A out</text>
+<circle cx="300" cy="250" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="600" cy="250" r="15" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="300" y="296" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">P</text>
+<text x="566" y="296" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">Q</text>
+<text x="626" y="412" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle" font-style="italic">assumed I₁ in: answer −0.9 A</text>
+<rect x="60" y="440" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="476" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Sum of currents entering a point = sum of currents leaving it (charge is conserved).</text><text x="80" y="506" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">At P: 5.0 = 2.2 + I(PQ), so I(PQ) = 2.8 A from P to Q.</text><text x="80" y="536" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">At Q: 2.8 + I₁ = 1.9, so I₁ = −0.9 A.</text><text x="80" y="566" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">The minus sign means the branch at Q carries 0.9 A out of Q, not in.</text>
+</svg>

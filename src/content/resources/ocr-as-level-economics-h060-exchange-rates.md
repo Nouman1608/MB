@@ -98,6 +98,11 @@ The equilibrium rate is **$1.30**, with £900 million traded. Now a rise in UK i
 
 On the diagram, shift D to the right and mark the new, higher rate and quantity. A rise in supply of pounds, for example from more UK imports, shifts S to the right and lowers the rate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-as-level-economics-h060-exchange-rates--01-floating-exchange-rate.webp" width="900" height="617" alt="Demand and supply diagram for a currency, with the vertical axis showing the price of the currency in another currency. Demand shifts right from D to D1, so the exchange rate rises from R1 to R2, an appreciation. Cards explain what shifts demand and supply and the effect on the rate." loading="lazy">
+  <figcaption>In a floating system demand for and supply of the currency set the rate; a rightward shift of demand raises it (appreciation).</figcaption>
+</figure>
+
 ## 4. Determination in a fixed system
 
 In a fixed (pegged) system the government or central bank sets the exchange rate against another currency, or a basket of currencies, and acts to hold it there. Demand and supply still operate; the authorities offset any gap between them at the fixed rate.

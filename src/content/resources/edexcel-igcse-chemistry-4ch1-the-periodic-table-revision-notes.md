@@ -66,6 +66,11 @@ Group 0  = full outer shell
 
 Fast method from atomic number: fill 2, then 8, then 8; whatever is left goes in the next shell.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-chemistry-4ch1-the-periodic-table--01-configuration-period-group.webp" width="900" height="708" alt="Two atom diagrams. Aluminium, atomic number 13, has configuration 2,8,3 in three shells, so it is in Period 3, and its 3 outer electrons put it in Group 3. Potassium, atomic number 19, has configuration 2,8,8,1 in four shells, so it is in Period 4, and its 1 outer electron puts it in Group 1. Rule: period equals the number of shells, group equals the outer electrons for Groups 1 to 7, and Group 0 has a full outer shell." loading="lazy">
+  <figcaption>Read the period from the number of shells and the group from the outer electrons.</figcaption>
+</figure>
+
 ## Metal or non-metal? (1.20, 1.21)
 
 | Check | Metal | Non-metal |

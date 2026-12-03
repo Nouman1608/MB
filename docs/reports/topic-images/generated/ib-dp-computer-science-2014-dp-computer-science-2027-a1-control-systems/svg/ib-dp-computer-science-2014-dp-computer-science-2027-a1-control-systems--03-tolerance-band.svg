@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 552" width="900" height="552" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="552" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The thermostat algorithm and its tolerance band</text>
+
+<rect x="90" y="200" width="180" height="70" rx="0" fill="#f6e4dc" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="270" y="200" width="360" height="70" rx="0" fill="#f2f2ea" stroke="#1e2a44" stroke-width="2.5"/>
+<rect x="630" y="200" width="180" height="70" rx="0" fill="#dce9e7" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="180" y="242" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">too cold</text>
+<text x="450" y="230" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Inside the band:</text>
+<text x="450" y="252" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">no change made</text>
+<text x="720" y="242" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">too warm</text>
+<line x1="270" y1="270" x2="270" y2="284" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="270" y="308" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">20.5 °C</text>
+<line x1="450" y1="270" x2="450" y2="284" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="450" y="308" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">21 °C set point</text>
+<line x1="630" y1="270" x2="630" y2="284" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="630" y="308" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">21.5 °C</text>
+<line x1="450" y1="180" x2="450" y2="200" stroke="#8a6d0d" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="180" y1="176" x2="180" y2="198" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="160" y="160" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">SWITCH_ON(heater)</text>
+<line x1="720" y1="176" x2="720" y2="198" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="740" y="160" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="end">SWITCH_OFF(heater)</text>
+<text x="450" y="130" font-size="17" font-weight="700" fill="#4a5568" text-anchor="middle">setPoint = 21, tolerance = 0.5, WAIT(5) seconds between readings</text>
+<rect x="60" y="360" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="396" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">The tolerance band runs from 20.5 °C to 21.5 °C.</text><text x="80" y="426" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Without it, the heater would switch on and off every few seconds as the temperature crossed 21 °C.</text><text x="80" y="456" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The loop is infinite: a control system never "finishes", it runs for as long as it is powered.</text><text x="80" y="486" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Reading every 5 seconds suits slowly changing room temperature.</text>
+</svg>

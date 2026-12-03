@@ -74,6 +74,11 @@ State units: %, units per employee, £ per unit.
 - Labour cost per unit: **£10.00** in both years.
 - Reading: turnover and productivity improved, but pay per employee rose 4.2% too (£24,000 to £25,000), so labour cost per unit did not fall. Employee costs fell as a share of turnover because revenue grew faster than costs (19% against 8.3%).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-analysing-human-resource-performance--01-hr-measures.webp" width="900" height="567" alt="Table of four HR measures for Year 1 and Year 2. Labour turnover fell from 23 percent to 14.9 percent. Labour productivity rose from 2,400 to 2,500 units per employee. Employee costs as a percentage of turnover fell from 20 percent to 18.2 percent. Labour cost per unit stayed at £10.00." loading="lazy">
+  <figcaption>HR measures for Year 1 and Year 2: formula and substitution.</figcaption>
+</figure>
+
 ## Interpreting each measure
 
 | Measure | High or rising may mean | Low or falling may mean |

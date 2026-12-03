@@ -1,0 +1,38 @@
+[
+ {
+  "file": "ib-dp-economics-4-10--01-match-strategy-to-barrier.webp",
+  "width": 900,
+  "height": 758,
+  "after": "## Step one: match the strategy to the barrier",
+  "alt": "Eight rows linking a barrier to the strategies that target it: primary dependence to diversification and export promotion; low human capital to merit goods and development aid; lack of infrastructure to public investment, World Bank lending and FDI; indebtedness to debt relief and IMF support; weak banking and property rights to microfinance and land titling; lack of market access to integration and trade agreements; corruption to institutional change; gender inequality to women’s empowerment.",
+  "caption": "Choose the strategy by asking which barrier it removes.",
+  "bytes": 155836
+ },
+ {
+  "file": "ib-dp-economics-4-10--02-fdi-net-gain.webp",
+  "width": 900,
+  "height": 628,
+  "after": "## Inward FDI: measuring the net gain",
+  "alt": "Waterfall chart of a foreign electronics plant in Sundrel, in million sunds a year. Wages 9, local inputs 12 and retained profit 8 add to 29. The tax holiday costs 5. The net gain is about 24.",
+  "caption": "Net gain from FDI: money retained in Sundrel, less the tax holiday, is about 24 million sunds a year.",
+  "bytes": 64904
+ },
+ {
+  "file": "ib-dp-economics-4-10--03-microfinance-loan.webp",
+  "width": 900,
+  "height": 628,
+  "after": "## Institutional change: microfinance in numbers",
+  "alt": "Waterfall chart of a market trader’s loan in Sundrel. Extra income over the year is 720 sunds. Interest of 90 and repaying the 500 loan leave 130 sunds.",
+  "caption": "The 500-sund microloan pays for itself within a year and leaves 130 sunds.",
+  "bytes": 65676
+ },
+ {
+  "file": "ib-dp-economics-4-10--04-sdg-progress-rates.webp",
+  "width": 900,
+  "height": 678,
+  "after": "## Judging progress towards the Sustainable Development Goals",
+  "alt": "Two dumbbell charts comparing Sundrel and Varkos. Primary school completion: Sundrel 78% to 92%, 1.4 points a year; Varkos 81% to 85%, 0.4 points a year. Safely managed drinking water: Sundrel 40% to 64%, 2.4 points a year; Varkos 62% to 70%, 0.8 points a year.",
+  "caption": "Sundrel is improving faster than Varkos on both indicators, from lower starting points.",
+  "bytes": 99856
+ }
+]

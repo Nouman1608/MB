@@ -59,6 +59,11 @@ These notes condense section 3.1.1, Solids, liquids and gases, of the OxfordAQA 
 - Melting point = freezing point. Boiling point = condensing point.
 - **Evaporation** happens at the surface below the boiling point; **boiling** happens throughout the liquid at the boiling point.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-chemistry-9202-solids-liquids-and-gases--01-changes-of-state.webp" width="900" height="652" alt="Three boxes show the states of matter. Solid: regular arrangement, particles touching and vibrating in place. Liquid: random arrangement, particles touching and sliding past each other. Gas: random arrangement, particles far apart and moving fast in all directions. Arrows between them name the changes: solid to liquid is melting and liquid to solid is freezing; liquid to gas is boiling or evaporating and gas to liquid is condensing; solid directly to gas is sublimation. Melting, boiling, evaporating and sublimation take in energy; freezing and condensing give out energy." loading="lazy">
+  <figcaption>Melting, boiling, evaporating and sublimation take in energy; freezing and condensing give it out.</figcaption>
+</figure>
+
 ## Explaining a change: energy, forces, particles
 
 Use all three in an "explain" answer.

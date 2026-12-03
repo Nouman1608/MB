@@ -132,6 +132,11 @@ The dollar thresholds between the groups are revised each year, so you do not ne
 
 A **compare** answer needs both countries in every sentence, using comparative words such as "wider", "higher" or "whereas". Two separate descriptions earn fewer marks.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-environmental-management-5014-human-population-density-distribution--01-lic-hic-pyramids.webp" width="900" height="740" alt="Two schematic population pyramids. LIC: wide base, concave steeply narrowing sides, narrow top, high birth rate, lower life expectancy, mainly young dependants, needs schools, child health and future jobs. HIC: narrow base, straighter sides, wide top, low birth rate, higher life expectancy, increasingly elderly dependants, needs pensions, elderly healthcare and care." loading="lazy">
+  <figcaption>Schematic population pyramid shapes for a low-income and a high-income country.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Giving density with no unit or in people per m². Use people per km².

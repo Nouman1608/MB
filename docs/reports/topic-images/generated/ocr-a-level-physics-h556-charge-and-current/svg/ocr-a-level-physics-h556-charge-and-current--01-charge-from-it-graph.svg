@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 682" width="900" height="682" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="682" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Charge from a current-time graph</text>
+
+<polygon points="130,400 330,400 330,200" fill="#b5d3cf"/>
+<rect x="330" y="200" width="400" height="200" fill="#efdfa8"/>
+<line x1="130" y1="400" x2="790" y2="400" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><line x1="130" y1="400" x2="130" y2="110" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/><text x="786" y="440" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end"></text><text x="116" y="98" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">current I / A</text><text x="786" y="462" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">time t / s</text>
+<path d="M130 400 L330 200 L730 200" fill="none" stroke="#2b5a9a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="330" y1="200" x2="330" y2="400" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="130" y1="200" x2="330" y2="200" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="730" y1="200" x2="730" y2="400" stroke="#4a5568" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="118" y="206" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="end">0.40</text>
+<text x="118" y="406" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="end">0</text>
+<text x="330" y="426" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">5.0</text>
+<text x="730" y="426" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">15.0</text>
+<text x="274" y="372" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">1.0 C</text>
+<text x="330" y="330" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start"></text>
+<text x="530" y="304" font-size="24" font-weight="700" fill="#8a6d0d" text-anchor="middle">4.0 C</text>
+<text x="530" y="332" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">rectangle: 10.0 × 0.40</text>
+<text x="226" y="186" font-size="16" font-weight="400" fill="#2e6b62" text-anchor="middle">triangle: ½ × 5.0 × 0.40</text>
+<rect x="60" y="490" width="780" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="526" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Charge is the area under a current-time graph: each strip has area I × Δt.</text><text x="80" y="556" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Total Q = 1.0 C + 4.0 C = 5.0 C.</text><text x="80" y="586" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Electrons passing = Q ÷ e = 5.0 ÷ (1.6 × 10⁻¹⁹) = 3.1 × 10¹⁹.</text><text x="80" y="616" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Common error: reading charge from the height of the graph instead of its area.</text>
+</svg>

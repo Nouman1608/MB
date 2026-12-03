@@ -67,6 +67,11 @@ Condensed notes on section **3.1.2 Understanding different business forms** of A
 | plc → Ltd | Escape market pressure; regain control | Buying out shareholders, often with debt |
 | Public → private sector | Private finance, efficiency | Profit may conflict with service to all |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-different-business-forms--01-changing-form.webp" width="900" height="588" alt="Table of four changes of business form with reasons and drawbacks. Sole trader to Ltd limits risk and brings in investors. Ltd to plc raises large capital but brings flotation cost and takeover risk. plc to Ltd escapes market pressure but needs shareholders bought out. Public to private sector brings private finance but profit may conflict with service." loading="lazy">
+  <figcaption>Changing form: the reasons and the drawbacks.</figcaption>
+</figure>
+
 ## Shareholders
 
 - **Role**: provide long-term capital; bear risk; vote on directors and major decisions.

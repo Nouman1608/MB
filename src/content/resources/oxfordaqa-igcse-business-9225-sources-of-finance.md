@@ -159,6 +159,11 @@ The business must find $1,058.33 each month, so the loan is only suitable if cas
 
 Suited to: businesses with steady income that need money for long-term purposes, such as equipment or buildings. Mortgages suit property purchases.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-sources-of-finance--01-loan-cost.webp" width="900" height="542" alt="A $30,000 loan at 9% simple interest over 3 years. Total interest is $30,000 times 9% times 3, which is $8,100. Total to repay is $30,000 plus $8,100, which is $38,100. Monthly repayment over 36 months is $38,100 divided by 36, which is $1,058.33." loading="lazy">
+  <figcaption>Add the interest to the loan to find the total repaid, then divide by the number of months.</figcaption>
+</figure>
+
 ### Overdraft
 
 An **overdraft** lets a business spend more than it has in its bank account, up to a limit.

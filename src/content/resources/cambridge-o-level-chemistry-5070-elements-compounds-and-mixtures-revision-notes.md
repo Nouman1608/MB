@@ -71,6 +71,11 @@ The point for section 2.1 is only that these are **physical** methods; the detai
 | element molecules and compound molecules | mixture of an element and a compound |
 | two kinds of compound molecule | mixture of compounds |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-chemistry-5070-elements-compounds-and-mixtures--01-particle-diagram-boxes.webp" width="900" height="774" alt="Five particle-diagram boxes. Single identical atoms: an element. Identical two-atom molecules with both atoms the same: an element. Identical molecules made of two different atoms: a compound. Two kinds of element molecule: a mixture of elements. Element molecules together with compound molecules: a mixture of an element and a compound. A key shows two circle colours for two kinds of atom. Rule 1: count the kinds of particle; one kind is a pure substance, more than one is a mixture. Rule 2: look inside each particle; identical atoms mean an element, different atoms bonded mean a compound." loading="lazy">
+  <figcaption>Count the kinds of particle, then look inside each particle to classify a diagram.</figcaption>
+</figure>
+
 ## Examples to quote
 
 - **Elements**: iron, neon, diamond, graphite, oxygen (O₂), ozone (O₃), chlorine (Cl₂).

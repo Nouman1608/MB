@@ -117,6 +117,11 @@ Net benefit = $39,000 - $30,000 = $9,000 a year
 
 The help line pays for itself on these figures. If it only retained 50 customers, the benefit would be $15,000 + $12,000 = $27,000 and the help line would cost $3,000 more than it earns. The decision depends on forecasts.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-igcse-business-9225-good-customer-services--01-help-line-worth-it.webp" width="900" height="572" alt="Bars comparing a help line cost of $30,000 a year with benefits of $39,000: $15,000 from 300 fewer returns at $50 each and $24,000 from 100 customers kept at $240 each. Net benefit is $9,000 a year." loading="lazy">
+  <figcaption>Compare the cost of providing a service with the returns saved and the customers kept.</figcaption>
+</figure>
+
 ## How ICT has developed customer service
 
 ### Websites

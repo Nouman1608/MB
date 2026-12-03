@@ -51,6 +51,11 @@ These notes condense subtopic **11.3 Blood vessels** of Cambridge O Level Biolog
 - Pulmonary vein: lungs to the left atrium (oxygenated).
 - Hepatic portal vein: gut to liver.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-biology-5090-blood-vessels--01-named-vessels.webp" width="900" height="479" alt="Five rows, each naming a vessel and showing the direction of blood flow with an arrow. Aorta: from the left ventricle to the body. Vena cava: from the body to the right atrium. Pulmonary artery: from the heart to the lungs. Pulmonary vein: from the lungs to the heart. Hepatic portal vein: from the gut to the liver." loading="lazy">
+  <figcaption>Each vessel is named by the direction of flow, not by its oxygen content.</figcaption>
+</figure>
+
 ## Structure and function
 
 | Feature | Artery | Vein | Capillary |

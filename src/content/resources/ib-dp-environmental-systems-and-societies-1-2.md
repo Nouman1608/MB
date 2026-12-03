@@ -142,6 +142,11 @@ Real systems contain both kinds at once. Climate, for example, includes the iceâ
 feedback and the negative feedback by which a warmer Earth radiates more energy to space. The overall
 outcome depends on which loops dominate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ib-dp-environmental-systems-and-societies-1-2--01-feedback-chains.webp" width="900" height="620" alt="Two panels. Negative feedback: more prey leads to more predators, which leads to fewer prey, and an arrow returns to more prey; the response reduces the original change. Positive feedback: clearing reduces forest cover, which means less transpiration and less rain, then a drier forest with more fires, then further loss of forest, with an arrow returning to the start; the response amplifies the original change." loading="lazy">
+  <figcaption>Negative feedback reduces a change and stabilises a system; positive feedback amplifies it.</figcaption>
+</figure>
+
 ## Tipping points and alternative stable states
 
 A **tipping point** is the threshold at which a system shifts to a different stable state. Three

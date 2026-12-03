@@ -1,0 +1,38 @@
+[
+ {
+  "file": "edexcel-a-level-business-ybs11-external-influences--01-inflation-profit.webp",
+  "width": 900,
+  "height": 512,
+  "after": "## Inflation",
+  "alt": "Bar diagram. Brannock Joinery spends 240,000 dollars a year on timber and timber prices rise 6 percent, adding 14,400 dollars. Profit of 60,000 falls to 45,600, a fall of 24 percent.",
+  "caption": "A 6% rise in timber costs removes 24% of profit.",
+  "bytes": 64318
+ },
+ {
+  "file": "edexcel-a-level-business-ybs11-external-influences--02-exchange-rates.webp",
+  "width": 900,
+  "height": 652,
+  "after": "## Exchange rates",
+  "alt": "Two bar charts for a dollar depreciating from 0.90 to 0.80 euros per dollar. An exporter selling a cabinet for 120 euros receives 133.33 dollars then 150 dollars. An importer paying 60,000 euros for fittings pays 66,667 dollars then 75,000 dollars.",
+  "caption": "Depreciation lifts export receipts and raises import costs.",
+  "bytes": 87842
+ },
+ {
+  "file": "edexcel-a-level-business-ybs11-external-influences--03-interest-and-tax.webp",
+  "width": 900,
+  "height": 592,
+  "after": "## Taxation and government spending",
+  "alt": "Left: interest on a 200,000 dollar loan is 8,000 dollars at 4 percent and 12,000 dollars at 6 percent. Right: tax on 80,000 dollars of profit takes 20,000 at 25 percent, leaving 60,000, and 22,400 at 28 percent, leaving 57,600.",
+  "caption": "Higher interest rates and tax rates both cut what the firm keeps.",
+  "bytes": 95284
+ },
+ {
+  "file": "edexcel-a-level-business-ybs11-external-influences--04-market-shares.webp",
+  "width": 900,
+  "height": 482,
+  "after": "## The competitive environment",
+  "alt": "A bar split into five market shares of a 10 million dollar market: 30, 24, 18, 14 and 14 percent, worth 3.0, 2.4, 1.8, 1.4 and 1.4 million dollars. The leader is more than twice the size of either smallest rival.",
+  "caption": "The leader is over twice the size of the smallest rivals.",
+  "bytes": 67140
+ }
+]

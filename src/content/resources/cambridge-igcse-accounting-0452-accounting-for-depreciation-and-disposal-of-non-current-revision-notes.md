@@ -90,6 +90,11 @@ Condensed notes for sub-topic **4.2 Accounting for depreciation and disposal of 
 
 **Example:** cost 20,000; accumulated depreciation 13,500; proceeds 5,800. Net book value 6,500; loss on disposal 700.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-accounting-0452-accounting-for-depreciation-and-disposal-of-non-current--01-formulas-and-disposal.webp" width="900" height="568" alt="Depreciation formulas: straight-line is cost minus residual value divided by useful life, or a percentage of cost, the same each full year; reducing balance is a percentage of the net book value at the start of the year, falling each year; revaluation is opening valuation plus purchases minus closing valuation, varying. Disposal in three steps: accumulated depreciation to the date of sale, net book value is cost minus accumulated depreciation, then compare with proceeds. Proceeds above net book value give a profit on disposal (other income): debit Disposal, credit Statement of profit or loss. Proceeds below give a loss (an expense): debit Statement of profit or loss, credit Disposal." loading="lazy">
+  <figcaption>Pick the formula, then compare the proceeds of a sale with the net book value.</figcaption>
+</figure>
+
 ## In the financial statements
 
 - **Statement of profit or loss:** depreciation for the year (expense); profit on disposal (income) or loss on disposal (expense).

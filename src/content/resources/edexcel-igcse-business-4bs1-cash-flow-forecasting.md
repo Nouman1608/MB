@@ -49,6 +49,11 @@ The point examiners reward is that **a business fails from running out of cash, 
 
 Two facts make most questions straightforward: the opening balance of each month **is** the previous closing balance, and a negative number in brackets, such as (3,500), means the business is overdrawn.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-business-4bs1-cash-flow-forecasting--01-forecast-structure.webp" width="900" height="660" alt="Two month columns of a cash-flow forecast. Each shows total inflows, total outflows, net cash flow equals inflows minus outflows, opening balance, and closing balance equals opening balance plus net cash flow. An arrow shows Month 1 closing balance becoming Month 2 opening balance. A negative figure in brackets means the business is overdrawn." loading="lazy">
+  <figcaption>Net cash flow = inflows - outflows; closing balance = opening balance + net cash flow; each closing balance becomes the next opening balance.</figcaption>
+</figure>
+
 ## Worked example 1: sales on credit
 
 Juniper Events hires out marquees. Customers pay **half in the month of the event and half the following month**. March sales were 6,000. Forecast sales are April 8,000, May 12,000, June 16,000 and July 10,000. Supplies cost 40% of each month's sales and are paid in the same month. Wages are 3,000 and rent 1,500 every month. New equipment costing 6,000 is bought in May. The opening balance in April is 2,500.

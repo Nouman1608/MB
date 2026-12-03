@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 677" width="900" height="677" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="677" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">International Accounting Standards and the concepts</text>
+
+<text x="160" y="104" font-size="15" font-weight="700" fill="#4a5568" text-anchor="middle">Standard</text>
+<text x="450" y="104" font-size="15" font-weight="700" fill="#4a5568" text-anchor="middle">What it covers</text>
+<text x="745" y="104" font-size="15" font-weight="700" fill="#4a5568" text-anchor="middle">Concepts it puts into practice</text>
+<rect x="40" y="116" width="240" height="86" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="56" y="144" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">IAS 1</text>
+<text x="56" y="166" font-size="12.5" font-weight="400" fill="#1e2a44" text-anchor="start">Presentation of Financial</text><text x="56" y="183" font-size="12.5" font-weight="400" fill="#1e2a44" text-anchor="start">Statements</text>
+<line x1="284" y1="159" x2="312" y2="159" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="316" y="116" width="270" height="86" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="330" y="148" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Required statements and their</text><text x="330" y="168" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">content</text>
+<line x1="590" y1="159" x2="618" y2="159" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="622" y="116" width="238" height="86" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="636" y="148" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Going concern, accruals</text><text x="636" y="168" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">basis, materiality,</text><text x="636" y="188" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">consistency of presentation</text>
+<rect x="40" y="216" width="240" height="86" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="56" y="244" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">IAS 2</text>
+<text x="56" y="266" font-size="12.5" font-weight="400" fill="#1e2a44" text-anchor="start">Inventories</text>
+<line x1="284" y1="259" x2="312" y2="259" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="316" y="216" width="270" height="86" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="330" y="248" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Measuring inventory at the lower</text><text x="330" y="268" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">of cost and net realisable value</text>
+<line x1="590" y1="259" x2="618" y2="259" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="622" y="216" width="238" height="86" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="636" y="248" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Prudence, historic cost</text>
+<rect x="40" y="316" width="240" height="86" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="56" y="344" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">IAS 8</text>
+<text x="56" y="366" font-size="12.5" font-weight="400" fill="#1e2a44" text-anchor="start">Accounting Policies, Changes in</text><text x="56" y="383" font-size="12.5" font-weight="400" fill="#1e2a44" text-anchor="start">Accounting Estimates and Errors</text>
+<line x1="284" y1="359" x2="312" y2="359" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="316" y="316" width="270" height="86" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="330" y="348" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Selecting and changing policies,</text><text x="330" y="368" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">correcting errors</text>
+<line x1="590" y1="359" x2="618" y2="359" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="622" y="316" width="238" height="86" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="636" y="348" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Consistency</text>
+<rect x="40" y="416" width="240" height="86" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="56" y="444" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">IAS 16</text>
+<text x="56" y="466" font-size="12.5" font-weight="400" fill="#1e2a44" text-anchor="start">Property, Plant and Equipment</text>
+<line x1="284" y1="459" x2="312" y2="459" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="316" y="416" width="270" height="86" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="330" y="448" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Cost of non-current assets and</text><text x="330" y="468" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">their depreciation</text>
+<line x1="590" y1="459" x2="618" y2="459" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="622" y="416" width="238" height="86" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text x="636" y="448" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">Historic cost, accruals</text>
+<rect x="40" y="520" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="556" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">IAS set out how transactions are recognised, measured and presented.</text><text x="60" y="586" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Examiners use IAS terms such as “trade receivables”, not “debtors”.</text><text x="60" y="616" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Quote a standard only for a rule you are sure it contains.</text>
+</svg>

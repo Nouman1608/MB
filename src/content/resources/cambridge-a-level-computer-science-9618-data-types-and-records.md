@@ -117,6 +117,11 @@ IF Parcel.Service = 'E' AND Parcel.Delivered = FALSE THEN
 ENDIF
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-computer-science-9618-data-types-and-records--01-array-of-records.webp" width="900" height="690" alt="An array Library of 2000 TBook records, with element 12 expanded to show its fields: ISBN STRING, Title STRING holding &quot;Tide Tables&quot;, Pages INTEGER, Price REAL and OnLoan BOOLEAN holding TRUE. The statements Library[12].Title assigned &quot;Tide Tables&quot; and Library[12].OnLoan assigned TRUE use dot notation: the index picks the record and the field name picks the item." loading="lazy">
+  <figcaption>Library[12].Title and Library[12].OnLoan: an index chooses the record, dot notation chooses the field.</figcaption>
+</figure>
+
 ## Worked example 2: an array of records
 
 A depot holds up to 500 parcels in `Parcels : ARRAY[1:500] OF TParcel`, with `ParcelCount` holding how many are in use. Two tasks show reading from and saving to records inside an array.

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 688" width="900" height="688" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="688" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Venn diagram with an unknown: three newspapers</text>
+
+<rect x="60" y="105" width="780" height="460" rx="6" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<text x="76" y="134" font-size="17" font-weight="700" fill="#4a5568" text-anchor="start">All 80 people</text>
+<circle cx="340" cy="290" r="118" fill="#b5d3cf" fill-opacity="0.55" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="500" cy="290" r="118" fill="#efdfa8" fill-opacity="0.55" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="420" cy="420" r="118" fill="#f0c4ae" fill-opacity="0.55" stroke="#1e2a44" stroke-width="3"/>
+<text x="220" y="184" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="start">A</text>
+<text x="600" y="184" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="start">B</text>
+<text x="520" y="532" font-size="26" font-weight="700" fill="#1e2a44" text-anchor="start">C</text>
+<text x="272" y="258" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">20</text>
+<text x="568" y="258" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">12</text>
+<text x="420" y="508" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">15</text>
+<text x="420" y="240" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">6</text>
+<text x="350" y="373" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text x="490" y="373" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">5</text>
+<text x="420" y="326" font-size="24" font-weight="700" fill="#b5602e" text-anchor="middle">6</text>
+<text x="750" y="520" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">none: 12</text>
+<text x="650" y="200" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">A: 20 + 6 + 4 + 6 = 36</text>
+<text x="650" y="224" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">B: 12 + 6 + 5 + 6 = 29</text>
+<text x="650" y="248" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">two papers: 6 + 5 + 4 = 15</text>
+<rect x="60" y="590" width="780" height="62" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="80" y="626" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">All three: x = 6, so B only = 2x = 12. 20 + 12 + 15 + 6 + 5 + 4 + 6 + 12 = 80.</text>
+</svg>

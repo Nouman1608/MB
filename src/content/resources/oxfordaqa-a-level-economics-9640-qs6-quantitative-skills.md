@@ -79,6 +79,11 @@ Check each row with AC = AFC + AVC: at 150 orders, 4.00 + 9.20 = 13.20.
 
 **A2 extension.** Marginal cost per order over each step is (1,980 - 1,500) / 50 = 9.60, then 620 / 50 = 12.40, then 800 / 50 = 16.00. While MC is below AC (12.40 against 13.20), AC falls. Once MC is above AC (16.00 against 13.00), AC rises. Lowest AC in the table is at 200 orders.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-economics-9640-qs6-quantitative-skills--01-ac-afc-avc.webp" width="900" height="672" alt="Stacked bars for a print shop with fixed costs of 600 a week. At 100 orders AVC 9.00 plus AFC 6.00 gives AC 15.00; at 150 orders 9.20 plus 4.00 gives 13.20; at 200 orders 10.00 plus 3.00 gives 13.00, the lowest; at 250 orders 11.20 plus 2.40 gives 13.60." loading="lazy">
+  <figcaption>Each bar splits average cost into AVC and AFC; AFC shrinks as output rises.</figcaption>
+</figure>
+
 ## Worked example 2 (A2): building totals from marginal values
 
 A cake stall has fixed costs of 50 a day. The marginal cost of each extra tray of cakes and the price needed to sell each quantity are given.

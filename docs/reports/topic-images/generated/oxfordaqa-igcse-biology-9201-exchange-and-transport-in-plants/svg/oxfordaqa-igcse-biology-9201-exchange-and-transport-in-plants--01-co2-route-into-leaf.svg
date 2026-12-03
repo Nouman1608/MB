@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 718" width="900" height="718" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="718" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The route of a carbon dioxide molecule into a leaf</text>
+
+<rect x="100" y="130" width="500" height="24" rx="3" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<rect x="100" y="154" width="500" height="150" rx="0" fill="#eef5e6" stroke="#2e6b62" stroke-width="2.5"/>
+<rect x="100" y="304" width="200" height="24" rx="3" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<rect x="400" y="304" width="200" height="24" rx="3" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<ellipse cx="314" cy="316" rx="14" ry="16" fill="#6f9a52" stroke="#2e6b62" stroke-width="3"/>
+<ellipse cx="386" cy="316" rx="14" ry="16" fill="#6f9a52" stroke="#2e6b62" stroke-width="3"/>
+<ellipse cx="160" cy="200" rx="38" ry="28" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<ellipse cx="146" cy="194" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="170" cy="202" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="156" cy="210" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="240" cy="214" rx="38" ry="28" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<ellipse cx="226" cy="208" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="250" cy="216" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="236" cy="224" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="160" cy="266" rx="38" ry="28" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<ellipse cx="146" cy="260" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="170" cy="268" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="156" cy="276" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="250" cy="268" rx="38" ry="28" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<ellipse cx="236" cy="262" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="260" cy="270" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="246" cy="278" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="470" cy="200" rx="38" ry="28" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<ellipse cx="456" cy="194" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="480" cy="202" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="466" cy="210" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="540" cy="214" rx="38" ry="28" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<ellipse cx="526" cy="208" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="550" cy="216" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="536" cy="224" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="470" cy="266" rx="38" ry="28" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<ellipse cx="456" cy="260" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="480" cy="268" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="466" cy="276" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="550" cy="266" rx="38" ry="28" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<ellipse cx="536" cy="260" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="560" cy="268" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="546" cy="276" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="350" cy="220" rx="38" ry="28" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/>
+<ellipse cx="336" cy="214" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="360" cy="222" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<ellipse cx="346" cy="230" rx="6" ry="4" fill="#6f9a52" stroke="#2e6b62" stroke-width="1.5"/>
+<line x1="340" y1="400" x2="340" y2="252" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<line x1="362" y1="262" x2="362" y2="400" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text x="330" y="424" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="end">CO₂ in</text>
+<text x="372" y="424" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">O₂ out</text>
+<text x="640" y="147" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">epidermis</text>
+<line x1="636" y1="142" x2="608" y2="142" stroke="#4a5568" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="640" y="211" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">mesophyll cell with</text>
+<line x1="636" y1="206" x2="596" y2="200" stroke="#4a5568" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="640" y="323" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">guard cell</text>
+<line x1="636" y1="318" x2="408" y2="318" stroke="#4a5568" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="640" y="228" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="start">chloroplasts</text>
+<text x="100" y="114" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start" font-style="italic">Schematic cross-section</text>
+<text x="410" y="114" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">air space</text>
+<line x1="410" y1="120" x2="410" y2="236" stroke="#4a5568" stroke-width="1.8" marker-end="url(#ah)"/>
+<text x="296" y="352" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="end">stoma (pore)</text>
+<line x1="300" y1="346" x2="336" y2="326" stroke="#4a5568" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="40" y="456" width="148" height="76" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/><text x="114" y="490" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Air outside the</text><text x="114" y="508" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">leaf</text>
+<line x1="190" y1="494" x2="206" y2="494" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="208" y="456" width="148" height="76" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/><text x="282" y="499" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Stoma (pore)</text>
+<line x1="358" y1="494" x2="374" y2="494" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="376" y="456" width="148" height="76" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/><text x="450" y="490" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Air spaces inside</text><text x="450" y="508" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">the leaf</text>
+<line x1="526" y1="494" x2="542" y2="494" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="544" y="456" width="148" height="76" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/><text x="618" y="481" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Cell wall and</text><text x="618" y="499" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">membrane of a</text><text x="618" y="517" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">mesophyll cell</text>
+<line x1="694" y1="494" x2="710" y2="494" stroke="#1e2a44" stroke-width="2.5" marker-end="url(#ah)"/>
+<rect x="712" y="456" width="148" height="76" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="786" y="490" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Chloroplast,</text><text x="786" y="508" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">where it is used</text>
+<rect x="40" y="556" width="820" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="592" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Carbon dioxide enters by diffusion, from higher to lower concentration.</text><text x="60" y="622" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Photosynthesis uses it inside the cells, so the concentration inside stays lower than outside.</text><text x="60" y="652" font-size="17" font-weight="400" fill="#2e6b62" text-anchor="start">Oxygen made in photosynthesis diffuses the other way, out through the stomata.</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="620" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Turning points of a cubic (Higher)</text>
+
+<rect x="20" y="105" width="860" height="480" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="126" y="352" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">−2</text>
+<text x="188" y="352" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">−1</text>
+<text x="312" y="352" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">1</text>
+<text x="374" y="352" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">2</text>
+<text x="436" y="352" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">3</text>
+<text x="498" y="352" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">4</text>
+<text x="560" y="352" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">5</text>
+<line x1="45.400000000000006" y1="330" x2="584.8" y2="330" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="250" y1="222" x2="250" y2="546" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<text x="580.8" y="350" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">x</text>
+<text x="262" y="228" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">y</text>
+<polyline points="64,488.4 67.1,475.66 70.2,463.34 73.3,451.44 76.4,439.96 79.5,428.89 82.6,418.22 85.7,407.96 88.8,398.08 91.9,388.6 95,379.5 98.1,370.78 101.2,362.43 104.3,354.45 107.4,346.83 110.5,339.56 113.6,332.65 116.7,326.08 119.8,319.86 122.9,313.96 126,308.4 129.1,303.16 132.2,298.24 135.3,293.63 138.4,289.33 141.5,285.34 144.6,281.64 147.7,278.23 150.8,275.11 153.9,272.27 157,269.7 160.1,267.4 163.2,265.37 166.3,263.6 169.4,262.08 172.5,260.81 175.6,259.79 178.7,259 181.8,258.44 184.9,258.11 188,258 191.1,258.11 194.2,258.42 197.3,258.95 200.4,259.67 203.5,260.59 206.6,261.69 209.7,262.98 212.8,264.45 215.9,266.09 219,267.9 222.1,269.87 225.2,272 228.3,274.27 231.4,276.7 234.5,279.26 237.6,281.96 240.7,284.79 243.8,287.74 246.9,290.81 250,294 253.1,297.29 256.2,300.69 259.3,304.18 262.4,307.77 265.5,311.44 268.6,315.19 271.7,319.02 274.8,322.92 277.9,326.88 281,330.9 284.1,334.98 287.2,339.1 290.3,343.27 293.4,347.47 296.5,351.71 299.6,355.98 302.7,360.26 305.8,364.57 308.9,368.88 312,373.2 315.1,377.52 318.2,381.83 321.3,386.14 324.4,390.42 327.5,394.69 330.6,398.93 333.7,403.13 336.8,407.3 339.9,411.42 343,415.5 346.1,419.52 349.2,423.48 352.3,427.38 355.4,431.21 358.5,434.96 361.6,438.63 364.7,442.22 367.8,445.71 370.9,449.11 374,452.4 377.1,455.59 380.2,458.66 383.3,461.61 386.4,464.44 389.5,467.14 392.6,469.7 395.7,472.13 398.8,474.4 401.9,476.53 405,478.5 408.1,480.31 411.2,481.95 414.3,483.42 417.4,484.71 420.5,485.81 423.6,486.73 426.7,487.45 429.8,487.98 432.9,488.29 436,488.4 439.1,488.29 442.2,487.96 445.3,487.4 448.4,486.61 451.5,485.59 454.6,484.32 457.7,482.8 460.8,481.03 463.9,479 467,476.7 470.1,474.13 473.2,471.29 476.3,468.17 479.4,464.76 482.5,461.06 485.6,457.07 488.7,452.77 491.8,448.16 494.9,443.24 498,438 501.1,432.44 504.2,426.54 507.3,420.32 510.4,413.75 513.5,406.84 516.6,399.57 519.7,391.95 522.8,383.97 525.9,375.62 529,366.9 532.1,357.8 535.2,348.32 538.3,338.44 541.4,328.18 544.5,317.51 547.6,306.44 550.7,294.96 553.8,283.06 556.9,270.74 560,258" fill="none" stroke="#2e6b62" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="118" y1="258" x2="258" y2="258" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="6 6"/>
+<circle cx="188" cy="258" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<line x1="366" y1="488.4" x2="506" y2="488.4" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="6 6"/>
+<circle cx="436" cy="488.4" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="178" y="212" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">(−1, 10)</text>
+<text x="178" y="234" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">maximum</text>
+<text x="436" y="522.4" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">(3, −22)</text>
+<text x="436" y="544.4" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">minimum</text>
+<text x="640" y="160" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">y = x³ − 3x² − 9x + 5</text>
+<text x="640" y="200" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">dy/dx = 3(x − 3)(x + 1)</text>
+<text x="640" y="232" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">= 0 at x = −1 and x = 3</text>
+<text x="640" y="276" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">Positive cubic with two</text>
+<text x="640" y="298" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">turning points: the left is</text>
+<text x="640" y="320" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">the maximum, the right is</text>
+<text x="640" y="342" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">the minimum.</text>
+</svg>

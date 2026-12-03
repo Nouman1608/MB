@@ -57,6 +57,11 @@ Cash is often paid or received in a different period from the one it relates to.
 
 "Other" separates these from trade receivables and trade payables, which arise from buying and selling goods on credit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/edexcel-igcse-accounting-4ac1-other-receivables-and-other-payables--01-four-cases.webp" width="900" height="612" alt="Four cases with mini-examples. Expense owed: electricity paid 2,960 with 310 owed gives an expense of 3,270 and an other payable of 310; profit down, balance brought down on the credit side as a liability. Expense prepaid: insurance of 1,800 paid on 1 April for 12 months with a 31 December year end gives an expense of 9 times 150, which is 1,350, and an other receivable of 450; profit up, balance brought down on the debit side as an asset. Income owed to us: interest receivable of 360 with 270 received gives income of 360 and an other receivable of 90. Income received in advance: rent of 500 a month with 6,500 received gives income of 6,000 and an other payable of 500." loading="lazy">
+  <figcaption>Owed by the business means a liability and lower profit; owed to the business means an asset and higher profit.</figcaption>
+</figure>
+
 ## A reliable method for any account
 
 1. Work out the **correct charge or income for the period** from the time covered: months × monthly amount.

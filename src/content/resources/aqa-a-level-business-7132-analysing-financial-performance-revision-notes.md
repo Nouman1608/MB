@@ -94,6 +94,11 @@ Example: budget profit £100,000; actual £61,000. Revenue £30,000 adverse; mat
 
 **Value:** simple; shows risk; helps pricing and targets. **Limits:** assumes all output sells; constant prices and costs; single product; ignores demand.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-business-7132-analysing-financial-performance--01-break-even-chart.webp" width="900" height="778" alt="Break-even chart with output in units on the horizontal axis and pounds on the vertical axis. The fixed cost line is horizontal at £90,000, the total cost line starts there and rises, and the revenue line starts at zero. They cross at 5,000 units, where revenue is £200,000. At 6,500 units the margin of safety is 1,500 units." loading="lazy">
+  <figcaption>Break-even chart: price £40, variable cost £22, fixed costs £90,000.</figcaption>
+</figure>
+
 ## Profit margins
 
 - Gross profit margin = gross profit ÷ revenue × 100

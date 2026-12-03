@@ -143,6 +143,11 @@ suffering that produced it.
 - Cannot easily explain religion as a force for change, such as liberation theology (11.3).
 - Religion persists in societies that tried to abolish class or repress religion.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-a-level-sociology-9699-religion-and-social-order--01-marx-functions.webp" width="900" height="463" alt="How Marxists see religion. A table with columns Function, Example. Ideology; Divine right of kings. Compensation; Reward in the afterlife. Legitimation; Established churches allied with rulers. Product of alienation; Hopes projected onto a god. Marx (1844): religion responds to real suffering but dulls awareness of its causes." loading="lazy">
+  <figcaption>The functions Marxists attribute to religion, with an example of each.</figcaption>
+</figure>
+
 ## Weighing the two perspectives
 
 | | Functionalism | Marxism |

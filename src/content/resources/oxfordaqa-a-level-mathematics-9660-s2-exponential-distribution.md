@@ -53,6 +53,11 @@ If these hold, the waiting time X from one event to the next satisfies X ~ Exp(�
 
 A question that asks you to "comment on the suitability" wants one of these conditions applied to the context, not a list of all three.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-s2-exponential-distribution--01-poisson-link.webp" width="900" height="562" alt="A timeline of events from a Poisson process. The number of events in an interval of length t is Poisson with mean lambda t, and the gap between consecutive events is exponential with parameter lambda." loading="lazy">
+  <figcaption>Counts in an interval are Poisson(λt); the gap between consecutive events is Exp(λ).</figcaption>
+</figure>
+
 ## 2. From pdf to cdf by integration
 
 For X ~ Exp(λ), the pdf is f(x) = λe^(−λx) for x ≥ 0 and 0 for x < 0. The specification allows probabilities to be found from the cdf or by integrating the pdf, so you should be able to derive the cdf.
@@ -79,6 +84,11 @@ P(2 < X < 6) = F(6) − F(2)
 
 Because X is continuous, P(X = 2) = 0, so P(2 ≤ X ≤ 6) has the same value. The survivor form P(X > x) = e^(−λx) is the fastest route for "more than" questions.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-s2-exponential-distribution--02-pdf-area.webp" width="900" height="632" alt="Graph of the exponential pdf f of x equals 0.25 e to the minus 0.25x with the area between x equals 2 and x equals 6 shaded. That area is the probability P of 2 less than X less than 6, which is 0.383." loading="lazy">
+  <figcaption>Worked example 1: for X ~ Exp(0.25), the shaded area P(2 &lt; X &lt; 6) = 0.383.</figcaption>
+</figure>
+
 ## 3. Medians, quartiles and other values
 
 To find the value with a given probability below it, solve F(x) = p.
@@ -103,6 +113,11 @@ IQR       = 3.47 − 0.719 = 2.75 km (3 s.f.)
 ```
 
 The median is less than the mean. The distribution has a long right tail: a few long gaps pull the mean up. This is true for every exponential distribution, since (ln 2)/λ ≈ 0.693/λ < 1/λ.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-s2-exponential-distribution--03-median-quartiles.webp" width="900" height="632" alt="Graph of the exponential pdf with rate 0.4 split into four bands of 25 percent each by the lower quartile 0.719, the median 1.73 and the upper quartile 3.47 kilometres. The mean 2.5 kilometres lies to the right of the median." loading="lazy">
+  <figcaption>Worked example 2: Exp(0.4) has q₁ = 0.719, median 1.73, mean 2.5 and q₃ = 3.47 km.</figcaption>
+</figure>
 
 ### Two facts that hold for every rate
 
@@ -150,6 +165,11 @@ P(X > 8 | X > 3) = P(X > 8) / P(X > 3)
 ```
 
 The answer equals P(X > 5): having already waited 3 minutes does not change the chance of waiting 5 more. This follows from the independence of events in the Poisson process.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-mathematics-9660-s2-exponential-distribution--04-no-memory.webp" width="900" height="632" alt="Survivor function P of X greater than x equals e to the minus 0.1x. The conditional probability P of X greater than 8 given X greater than 3 is e to the minus 0.8 divided by e to the minus 0.3, which is e to the minus 0.5, 0.607, equal to P of X greater than 5." loading="lazy">
+  <figcaption>Worked example 4: P(X > 8 | X > 3) = e^(−0.5) = P(X > 5); time already waited does not matter.</figcaption>
+</figure>
 
 ### Worked example 5: combining with the binomial distribution
 
