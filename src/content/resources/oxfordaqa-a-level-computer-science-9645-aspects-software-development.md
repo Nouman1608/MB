@@ -106,6 +106,11 @@ A password must be 8 to 12 characters long. A test with an 8-character password 
 
 Testing can show that errors exist; it cannot prove there are none, because it is impossible to try every possible input. That is why test data is *selected* to cover the three types. A **test plan** lists each test, its data, the expected result and the actual result. Writing the expected result **before** running the test is important, because otherwise it is tempting to accept whatever the program does.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-aspects-software-development--01-age-test-data.webp" width="900" height="630" alt="Age must be 16 to 60 inclusive. Normal data: 30 is accepted. Boundary data: 15 is rejected, 16 accepted, 60 accepted, 61 rejected. Erroneous data: minus 5 is rejected and the text abc is rejected with no crash." loading="lazy">
+  <figcaption>Test data for an age that must be 16 to 60 inclusive: normal, boundary (both sides of each limit) and erroneous values.</figcaption>
+</figure>
+
 ## Evaluation
 
 Evaluation judges the finished system against criteria. The specification gives three.

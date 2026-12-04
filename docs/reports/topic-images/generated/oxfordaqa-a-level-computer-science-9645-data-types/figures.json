@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-data-types--01-python-conversions.webp",
+  "width": 900,
+  "height": 680,
+  "after": "## Worked example 2: string plus integer",
+  "alt": "Table of ten Python expressions, their results and result types: 7 / 2 is 3.5 float; 7 // 2 is 3 integer; 7 % 2 is 1 integer; int(3.99) is 3; \"4\" + \"2\" is \"42\" string; int(\"4\") + int(\"2\") is 6; \"Score: \" + str(42) is \"Score: 42\"; 0.1 + 0.2 is 0.30000000000000004 float; \"9\" < \"12\" is False; int(\"9\") < int(\"12\") is True.",
+  "caption": "Recomputed Python results and the type of each: division gives a float, DIV and MOD give integers, and comparing strings differs from comparing integers.",
+  "bytes": 69870
+ }
+]

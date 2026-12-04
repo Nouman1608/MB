@@ -89,6 +89,11 @@ STR R3, 121
 
 After the last row, location 121 holds 60. Address 120 and address 121 were each placed on the address bus once. The `LDR` used the data bus to bring 58 in. The `STR` used it to send 60 out.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-fetch-execute-cycle-interrupts--01-load-store-trace.webp" width="900" height="510" alt="Register trace. After fetch 300: PC 301, MAR 300, MBR LDR R3, 120. After execute LDR: PC 301, MAR 120, MBR 58, R3 58. After fetch 301: PC 302, MAR 301, MBR STR R3, 121, R3 58. After execute STR: PC 302, MAR 121, MBR 58, R3 58. Location 121 now holds 58." loading="lazy">
+  <figcaption>LDR R3, 120 loads 58 into R3; STR R3, 121 then stores it, so location 121 holds 58. The PC is already one ahead after each fetch.</figcaption>
+</figure>
+
 ### Worked example: indirect addressing
 
 `LDR R5, [R4]` with R4 = 130 and location 130 holding 77. The fetch stage is as above. In the execute stage, the contents of R4 (130) are copied to the MAR, a read is requested, and 77 returns in the MBR and is copied to R5. The address came from a register, which is the whole point of indirect addressing.
@@ -132,6 +137,11 @@ A program occupies addresses 500 to 504. An interrupt arrives while the instruct
 | 8 | 504 | 505 | |
 
 The order of instructions actually executed is 500, 501, 502, 900, 901, 902, 503, 504: eight instructions in total. The ISR was inserted between 502 and 503, and the program lost nothing.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-fetch-execute-cycle-interrupts--02-interrupt-order.webp" width="900" height="500" alt="Eight boxes in order: 500, 501, 502, then the ISR at 900, 901, 902, then 503 and 504. The saved PC value was 503." loading="lazy">
+  <figcaption>The interrupt is noticed after 502; the ISR at 900 to 902 runs, then the program resumes at the saved PC value, 503.</figcaption>
+</figure>
 
 ## Exam technique
 

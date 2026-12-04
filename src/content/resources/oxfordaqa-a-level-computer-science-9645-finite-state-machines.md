@@ -82,6 +82,11 @@ Input symbols are a and b. The machine must remember how much of "ab" it has jus
 
 Look at `aabb`: it reaches the accepting state after the third symbol, but the fourth symbol sends it away again, so it is **rejected**. Only the state after the **last** symbol counts.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-finite-state-machines--01-ends-in-ab.webp" width="900" height="786" alt="Three states. S0 is the start state: b loops back to S0 and a goes to S1. S1: a loops to S1 and b goes to S2. S2 is the accepting state: a goes to S1 and b goes to S0. Traces: bbab path S0, S0, S0, S1, S2 accepted; aabb path S0, S1, S1, S2, S0 rejected; ba path S0, S0, S1 rejected." loading="lazy">
+  <figcaption>An FSM accepting strings that end in ab. bbab finishes in S2 and is accepted; aabb passes through S2 but finishes in S0, so it is rejected.</figcaption>
+</figure>
+
 ### Worked example 3: counting modulo 3
 
 This machine accepts strings of a and b in which the number of a symbols is a multiple of 3. The three states count the a symbols so far, modulo 3. The letter b never changes the count.

@@ -114,6 +114,11 @@ Minimum file size for a 15,000 Hz sound, 16-bit, 60 s: rate 30,000 Hz, so 30,000
 4. DAC converts the numbers back to an analogue signal.
 5. Amplifier and speaker produce sound.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-representing-sound--01-recording-playback-chain.webp" width="900" height="530" alt="Five steps left to right: microphone makes an analogue signal, the ADC samples it, the binary numbers are stored, the DAC converts them back to an analogue signal, and an amplifier and speaker produce sound. Below, the formula bits equals rate times resolution times seconds, with 44,100 times 16 times 10 equal to 7,056,000 bits or 882,000 bytes." loading="lazy">
+  <figcaption>The ADC is used in recording and the DAC in playback; file size in bits = rate × resolution × seconds, divided by 8 for bytes.</figcaption>
+</figure>
+
 ## Quality and file size trade-offs
 
 | Change | Effect on quality | Effect on file size |

@@ -75,6 +75,11 @@ Every component has to exchange information with others. A **bus** is a set of p
 
 A write works the same way, except the processor puts the value on the data bus and sends a **memory write** signal. If you are asked to "describe how data is read from memory", name the three buses and say what each one carries. That is where the marks are.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-internal-hardware-components-computer--01-components-and-buses.webp" width="900" height="530" alt="The processor, main memory and I/O controllers each connect to a shared set of buses: the address bus is one-way and carries the address from the processor, the data bus is two-way and carries the data being read or written, and the control bus carries signals such as read, write, clock and interrupt request." loading="lazy">
+  <figcaption>The processor, main memory and I/O controllers share three buses: address (one-way), data (two-way) and control (signals).</figcaption>
+</figure>
+
 ## Addressable memory
 
 Memory is **addressable**: each location has a unique address, and the address is a binary number carried on the address bus. If the address bus has *w* lines, it can carry 2^*w* different patterns, so the processor can address at most **2^*w* locations**.

@@ -173,6 +173,11 @@ These rules can never produce a finished string. Every use of the `<number>` rul
 
 Now `7` is valid (first alternative) and `204` is valid: `<digit>` 2 followed by `<number>`, which is `<digit>` 0 followed by `<number>`, which is `<digit>` 4. Also check what the rule still allows: this version accepts `007`, which may or may not be wanted. If leading zeros were not allowed, the first digit would need its own rule using only the digits 1 to 9. Testing a grammar with both valid and invalid strings is the way to find these problems.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-backus-naur-form-syntax-diagrams--01-palindrome-derivation.webp" width="900" height="660" alt="The rule pal is defined as 0, 1, 00, 11, 0 pal 0 or 1 pal 1. Derivation: pal becomes 1 pal 1, then 11 pal 11, then using the base case 0 gives 11011. The outer 1s surround 101, whose outer 1s surround 0." loading="lazy">
+  <figcaption>Deriving the palindrome 11011 from the recursive rule: two uses of 1&lt;pal>1, then the base case 0.</figcaption>
+</figure>
+
 ## Exam technique
 
 - **Checking a string:** work from the top non-terminal and show each substitution, or break the string into the parts the rule names.

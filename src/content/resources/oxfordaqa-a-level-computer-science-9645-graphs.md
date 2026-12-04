@@ -91,6 +91,11 @@ Checks: the matrix is symmetric; each edge appears twice (once in each half); th
 
 This matrix is **not** symmetric because the edges are directed. Row P shows the edges leaving P. Column S shows the edges arriving at S. The path P→R→Q→S has a cost of 2 + 1 + 5 = **8**, which is less than the direct-looking route P→Q→S at 4 + 5 = **9**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-graphs--01-graph-matrix-list.webp" width="900" height="600" alt="Undirected graph with edges A-B, A-C, B-D, C-D and D-E, its 5 by 5 adjacency matrix, and adjacency list: A: B, C; B: A, D; C: A, D; D: B, C, E; E: D. Degrees A 2, B 2, C 2, D 3, E 1." loading="lazy">
+  <figcaption>The same undirected graph as an adjacency matrix and as an adjacency list. Row totals give the degrees: A 2, B 2, C 2, D 3, E 1.</figcaption>
+</figure>
+
 ## Representing a graph: the adjacency list
 
 An **adjacency list** stores, for each vertex, a list of the vertices it is adjacent to. For a weighted graph each entry also holds the weight.

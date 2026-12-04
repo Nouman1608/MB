@@ -55,6 +55,11 @@ The benefit is not automatic. A program only gains if it has been **written so t
 
 Doubling the cores from 4 to 8 saves only 1 s, because the sequential 2 s never shrinks. This is why more cores gives diminishing returns.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-factors-affecting-processor-performance--01-cores-time.webp" width="900" height="570" alt="Bar chart. 2 cores take 6 s: 2 s sequential plus 4 s shared. 4 cores take 4 s: 2 s plus 2 s. 8 cores take 3 s: 2 s plus 1 s." loading="lazy">
+  <figcaption>A 10 s task with 2 s sequential and 8 s shareable takes 6 s on 2 cores, 4 s on 4 cores and 3 s on 8 cores.</figcaption>
+</figure>
+
 ## Cache memory
 
 **Cache** is a small amount of very fast memory, placed close to (or inside) the processor. It holds **copies of the instructions and data that were used recently or that are likely to be needed next**. Main memory is much slower than the processor, so without cache the processor would often sit idle waiting.

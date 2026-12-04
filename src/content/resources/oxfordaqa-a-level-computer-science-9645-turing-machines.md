@@ -66,6 +66,11 @@ means: in state S0 reading 1, write 1, move right and stay in S0.
 
 The same rule is an arc from S0 to S0 labelled `1 / 1, R`, read as "read 1 / write 1, move R". Each rule is exactly one arc and each arc is exactly one rule. This is the **equivalence** between the two forms: you can convert either into the other without losing anything. If a state and symbol have no rule, the machine has nowhere to go; the questions in this specification use machines in which that only happens in halting states.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-turing-machines--01-unary-increment.webp" width="900" height="735" alt="State diagram with start state S0 and halting state SH. A loop on S0 is labelled 1 slash 1, R. An arc from S0 to SH is labelled blank slash 1, R. Below, the tape 1 1 1 blank is traced: the head passes over each 1 in steps 1 to 3 staying in S0, and in step 4 writes a 1 on the blank and the machine halts in SH with tape 1 1 1 1." loading="lazy">
+  <figcaption>Unary increment: the machine passes over every 1, then writes a 1 on the first blank, so 111 becomes 1111 in 4 steps.</figcaption>
+</figure>
+
 ## Worked example 1: unary increment
 
 Numbers are written as a row of 1s (so 3 is `111`). The head starts on the leftmost 1 in state S0. This machine adds one to the number.

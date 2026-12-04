@@ -103,6 +103,11 @@ Haskell writes composition with a full stop: `(g . f) 10` is 18. The two results
 
 Type check by writing the types in a row. For isBig ∘ double ∘ len with len: String → ℕ, double: ℕ → ℕ and isBig: ℕ → Boolean, the chain `String → ℕ → ℕ → Boolean` fits, so the type is String → Boolean.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-functional-programming-paradigm--01-composition-order.webp" width="900" height="590" alt="With f(x) = x minus 4 and g(y) = 3y and input 10: g after f gives f(10) = 6 then g(6) = 18; f after g gives g(10) = 30 then f(30) = 26. The results differ, so order matters." loading="lazy">
+  <figcaption>(g ∘ f)(10) = 18 but (f ∘ g)(10) = 26: the function written on the right runs first, so order matters.</figcaption>
+</figure>
+
 ## Higher-order functions
 
 | Function | Higher-order? | Reason |

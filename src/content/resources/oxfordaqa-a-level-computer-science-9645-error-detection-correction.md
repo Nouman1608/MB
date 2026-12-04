@@ -127,6 +127,11 @@ Data bytes 72, 101, 108, 108, 111 (the ASCII codes for Hello). The sum is 72 + 1
 | 200, 100, 90 | 390 | 134 |
 | 34, 17, 250, 9 | 310 | 54 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-error-detection-correction--02-checksum-swap.webp" width="900" height="500" alt="Data 34, 17, 250, 9 sums to 310; 310 mod 256 is 54. The swapped data 17, 34, 250, 9 also gives 54, so the swap is not detected." loading="lazy">
+  <figcaption>Swapping two bytes leaves the sum, and so the checksum 54, unchanged: checksums miss some errors.</figcaption>
+</figure>
+
 ### Worked example 5: checking received data
 
 Data 34, 17, 250, 9 is sent with checksum 54. The receiver gets 34, 17, 251, 9. Its sum is 311, and 311 mod 256 = 55. The checksum 55 differs from 54, so an **error is detected**.
@@ -151,6 +156,11 @@ Data 34, 17, 250, 9 is sent with checksum 54. The receiver gets 34, 17, 251, 9. 
 | Efficiency | Very low overhead | Very high overhead | Low overhead for large blocks |
 
 No method is perfect. The right choice depends on the importance of the data, the cost of re-sending and the overhead that can be accepted.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-error-detection-correction--01-three-methods-compared.webp" width="900" height="522" alt="Comparison table. Detects: parity yes (single, odd number), majority voting yes, checksum yes. Corrects: parity no, majority voting yes within limits, checksum no. Overhead: low per group, very high 200 percent, very low per block. Weakness: even number of errors missed; two errors in a group give wrong data; some patterns such as swaps missed. Best for: small groups, cases where re-sending is hard, large blocks and files." loading="lazy">
+  <figcaption>Parity and checksums only detect; majority voting also corrects, at 200% overhead.</figcaption>
+</figure>
 
 ## Exam technique
 

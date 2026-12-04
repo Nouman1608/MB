@@ -87,6 +87,11 @@ Processes A (4 ms), B (6 ms) and C (2 ms), time slice 3 ms. Recomputed.
 
 C finishes at 8 ms, A at 9 ms and B at 12 ms.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-software--01-round-robin-trace.webp" width="900" height="430" alt="Timeline from 0 to 12 ms. Slot 1: process A from 0 to 3. Slot 2: B from 3 to 6. Slot 3: C from 6 to 8. Slot 4: A from 8 to 9. Slot 5: B from 9 to 12. C finishes at 8 ms, A at 9 ms and B at 12 ms." loading="lazy">
+  <figcaption>Round robin with a 3 ms time slice: C finishes at 8 ms, A at 9 ms and B at 12 ms.</figcaption>
+</figure>
+
 ### Memory allocation reminder
 
 A computer with 8 GiB (8,192 MiB) allocates 1,024 MiB, 2,048 MiB and 1,536 MiB to three processes: 4,608 MiB are used, so 8,192 − 4,608 = **3,584 MiB** are free. When a process ends its memory is freed for reuse.

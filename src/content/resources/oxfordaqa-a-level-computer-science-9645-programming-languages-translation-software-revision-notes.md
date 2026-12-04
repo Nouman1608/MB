@@ -97,6 +97,11 @@ If location 200 holds 14 and location 201 holds 9: R0 = 14, R1 = 9, R2 = 14 − 
 
 Recomputed error example: a program of five statements has a syntax error in statement 4. A compiler reports it before running and executes 0 statements. An interpreter executes statements 1 to 3 and stops at statement 4, so it executes 3.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-programming-languages-translation-software--01-compiler-vs-interpreter-error.webp" width="900" height="490" alt="A program of five statements with a syntax error in statement 4. The compiler reports the error before running, so it executes 0 statements. The interpreter executes statements 1 to 3 and stops at statement 4, so it executes 3." loading="lazy">
+  <figcaption>A syntax error in statement 4 of 5: a compiler reports it before running (0 statements executed); an interpreter runs statements 1 to 3 first.</figcaption>
+</figure>
+
 ## Bytecode
 
 Some compilers output an **intermediate language** (bytecode).

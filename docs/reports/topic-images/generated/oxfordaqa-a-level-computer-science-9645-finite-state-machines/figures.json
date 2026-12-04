@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-finite-state-machines--01-ends-in-ab.webp",
+  "width": 900,
+  "height": 786,
+  "after": "### Worked example 2: strings ending in ab",
+  "alt": "Three states. S0 is the start state: b loops back to S0 and a goes to S1. S1: a loops to S1 and b goes to S2. S2 is the accepting state: a goes to S1 and b goes to S0. Traces: bbab path S0, S0, S0, S1, S2 accepted; aabb path S0, S1, S1, S2, S0 rejected; ba path S0, S0, S1 rejected.",
+  "caption": "An FSM accepting strings that end in ab. bbab finishes in S2 and is accepted; aabb passes through S2 but finishes in S0, so it is rejected.",
+  "bytes": 86968
+ }
+]

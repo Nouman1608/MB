@@ -90,6 +90,11 @@ Instruction at address 50 is `LDR R1, 90`. Location 90 holds 26.
 
 The PC already points at address 51 during the execute stage. The MAR and MBR are reused for the data.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-processor-its-components--01-registers-during-ldr.webp" width="900" height="530" alt="Table of register contents. Fetch: PC 51, MAR 50, MBR and CIR hold LDR R1, 90, R1 empty. Execute: PC 51, MAR 90, MBR 26, CIR LDR R1, 90, R1 26. The fetch order is PC to MAR, memory to MBR, MBR to CIR." loading="lazy">
+  <figcaption>Registers while fetching and executing LDR R1, 90 (location 90 holds 26).</figcaption>
+</figure>
+
 ## Worked reminder: compare and branch
 
 `CMP R0, #10` followed by `BLT small`, with R0 = 7. The ALU compares 7 with 10 and the outcome ("less than") goes into the **status register**. `BLT` reads the status register; the condition is met, so the address of `small` is copied into the **PC**. If R0 were 12, the PC would simply continue to the next instruction.

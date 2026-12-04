@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-encapsulation--01-access-summary.webp",
+  "width": 900,
+  "height": 498,
+  "after": "## Access modifiers",
+  "alt": "Table. Public: same class yes, subclass yes, other classes yes, Python name, class diagram plus. Protected: yes, yes, no, _name, hash. Private: yes, no, no, __name, minus.",
+  "caption": "Public is open to all code, protected to the class and its subclasses, and private to the class only, with the Python and class-diagram notations for each.",
+  "bytes": 60284
+ }
+]

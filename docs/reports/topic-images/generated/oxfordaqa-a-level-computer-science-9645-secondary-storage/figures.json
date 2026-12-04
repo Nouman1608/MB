@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-secondary-storage--01-hard-disk-v-ssd.webp",
+  "width": 900,
+  "height": 730,
+  "after": "## Comparing hard disks and SSDs",
+  "alt": "Comparison table. Access speed: hard disk slower, SSD faster. Cost per GB: hard disk lower, SSD higher. Moving parts: hard disk yes, SSD no. Robust when moved: hard disk less, SSD more. Noise and power: hard disk noisier and more power, SSD silent and less power. Best for: hard disk bulk storage, archives, backups and large media libraries; SSD laptops, phones, system drives and servers needing fast random access.",
+  "caption": "A hard disk gives lower cost per GB and bulk capacity; an SSD is faster, has no moving parts and uses less power.",
+  "bytes": 67160
+ }
+]

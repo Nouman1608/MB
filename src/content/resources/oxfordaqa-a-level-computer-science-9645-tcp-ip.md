@@ -68,6 +68,11 @@ A **socket** is the combination of an **IP address** and a **port number**, such
 
 A **MAC (Media Access Control) address** is a hardware address that identifies a network interface, normally fixed by the manufacturer. It is used for delivery within one local network: a frame carries the MAC addresses of the sender and the next device. As a packet crosses the Internet, the **IP addresses** stay the same from sender to receiver, but the **MAC addresses change at each hop**, because each link uses new sender and receiver interfaces.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-tcp-ip--01-four-layers.webp" width="900" height="590" alt="Table of the four layers from top to bottom. Application: protocol used by the program, formats data; HTTP, SMTP, FTP. Transport: splits data into segments, ports, TCP numbers, acknowledges and resends; port numbers. Internet: sends packets between networks; source and destination IP addresses. Link: sends frames on the local network; MAC addresses." loading="lazy">
+  <figcaption>The four TCP/IP layers, application at the top and link at the bottom, with what each layer adds or uses.</figcaption>
+</figure>
+
 ## 3.14.4.2 Standard application layer protocols
 
 | Protocol | Purpose |

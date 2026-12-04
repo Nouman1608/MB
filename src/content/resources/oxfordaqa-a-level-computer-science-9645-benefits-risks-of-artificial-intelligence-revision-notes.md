@@ -88,6 +88,11 @@ Useful structure: "A benefit is ... because ... . However, a risk is ... because
 | Creates content | Saves time | False information; plagiarism |
 | Never tires | Constant monitoring | Loss of privacy |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-benefits-risks-of-artificial-intelligence--01-benefits-linked-risks.webp" width="900" height="640" alt="Four AI features, each with a benefit and a linked risk. Learns from large data sets: accurate and consistent decisions, but biased or wrong data is repeated consistently. Fast and cheap: large tasks affordable and wide access, but fewer jobs needed. Creates content: saves time, but false information and plagiarism. Never tires: constant monitoring, but loss of privacy." loading="lazy">
+  <figcaption>Each benefit of AI comes from a feature that also creates a linked risk.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **Reason needed.** A bare list earns few marks.

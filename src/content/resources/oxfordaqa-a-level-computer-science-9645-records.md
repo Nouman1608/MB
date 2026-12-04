@@ -66,6 +66,11 @@ Two design rules earn marks:
   made of digits, because you never do arithmetic on it and leading zeros matter.
 - **One field, one fact.** Storing "title and author" in one string makes searching by author awkward.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-records--01-array-of-records.webp" width="900" height="530" alt="An array called pupils of Pupil records drawn as a table. Each row is one record, indexed 0, 1, 2 and so on. Each column is one field: name (String), form (String) and mark (Integer). Cells are accessed by field name, for example pupils[0].mark." loading="lazy">
+  <figcaption>An array of records: one record per row, one field per column, each field read by name such as pupils[1].mark.</figcaption>
+</figure>
+
 ## Records in Python
 
 ### A class used without methods

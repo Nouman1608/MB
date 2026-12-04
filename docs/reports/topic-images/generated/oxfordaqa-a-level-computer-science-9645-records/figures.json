@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-records--01-array-of-records.webp",
+  "width": 900,
+  "height": 530,
+  "after": "## Designing a record",
+  "alt": "An array called pupils of Pupil records drawn as a table. Each row is one record, indexed 0, 1, 2 and so on. Each column is one field: name (String), form (String) and mark (Integer). Cells are accessed by field name, for example pupils[0].mark.",
+  "caption": "An array of records: one record per row, one field per column, each field read by name such as pupils[1].mark.",
+  "bytes": 74724
+ }
+]

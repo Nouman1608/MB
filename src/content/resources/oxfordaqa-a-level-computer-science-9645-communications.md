@@ -75,6 +75,11 @@ In asynchronous transmission the receiver's clock is not guaranteed to match the
 
 Framing costs an extra 0.3125 seconds. A synchronous block carrying 1,000 data bytes with a 16-byte header is much more efficient: 1,000 / 1,016 is about 98.4%.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-communications--01-asynchronous-frame.webp" width="900" height="566" alt="One byte sent asynchronously is a start bit, 8 data bits and a stop bit, 10 bits in all, so the efficiency is 8 out of 10, or 80 per cent. The start bit brings the receiver clock into phase with the sender clock; the stop bit allows the next start bit to be recognised. Sending 1,500 bytes at 9,600 bits per second takes 1.5625 seconds with framing and 1.25 seconds without." loading="lazy">
+  <figcaption>An asynchronous frame: 1 start bit, 8 data bits and 1 stop bit give 10 bits per byte, an efficiency of 80%.</figcaption>
+</figure>
+
 ## 3.14.1.2 Communication basics
 
 ### Definitions

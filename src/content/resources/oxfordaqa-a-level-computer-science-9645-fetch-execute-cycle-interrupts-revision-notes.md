@@ -80,6 +80,11 @@ These notes condense sub-topic **3.7.3 The Fetch-Execute cycle and interrupts** 
 
 Memory location 121 now holds 58.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-fetch-execute-cycle-interrupts--01-load-store-trace.webp" width="900" height="510" alt="Register trace. After fetch 300: PC 301, MAR 300, MBR LDR R3, 120. After execute LDR: PC 301, MAR 120, MBR 58, R3 58. After fetch 301: PC 302, MAR 301, MBR STR R3, 121, R3 58. After execute STR: PC 302, MAR 121, MBR 58, R3 58. Location 121 now holds 58." loading="lazy">
+  <figcaption>LDR R3, 120 loads 58 into R3; STR R3, 121 then stores it, so location 121 holds 58. The PC is already one ahead after each fetch.</figcaption>
+</figure>
+
 ## Interrupt handling in order
 
 1. A device or event sends an **interrupt request** on the control bus.
@@ -109,6 +114,11 @@ Program at 500 to 504; interrupt noticed after 502; ISR at 900 to 902.
 Order executed: 500, 501, 502, 900, 901, 902, 503, 504.
 
 The saved PC value was 503, because the PC already pointed at the next instruction when the interrupt was noticed.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-fetch-execute-cycle-interrupts--02-interrupt-order.webp" width="900" height="500" alt="Eight boxes in order: 500, 501, 502, then the ISR at 900, 901, 902, then 503 and 504. The saved PC value was 503." loading="lazy">
+  <figcaption>The interrupt is noticed after 502; the ISR at 900 to 902 runs, then the program resumes at the saved PC value, 503.</figcaption>
+</figure>
 
 ## Registers during an indirect load
 

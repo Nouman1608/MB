@@ -65,6 +65,11 @@ Customer ─────< Hire >───── Bike
 
 One customer can make many hires, and one bike can appear in many hires. So Customer to Bike is **many-to-many**, and a relational database cannot store that directly. The **link entity** Hire sits between them and turns it into two **one-to-many** relationships. The "many" end of a line is shown with a fork. The four degrees are one-to-many, many-to-one, one-to-one and many-to-many, and you must choose the right one for each pair of entities by asking "can one A relate to many Bs, and can one B relate to many As?".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-relational-databases--01-bike-hire-er-model.webp" width="900" height="466" alt="Three entities. Customer (CustomerID primary key, Name, Phone) has a one-to-many relationship with Hire (HireID primary key, CustomerID foreign key, BikeID foreign key, StartDate, Days). Bike (BikeID primary key, BikeType, DailyRate) also has a one-to-many relationship with Hire. Hire is the link entity that resolves the many-to-many relationship between Customer and Bike." loading="lazy">
+  <figcaption>Bike hire ER model: Hire is the link entity turning the many-to-many Customer-Bike relationship into two one-to-many relationships; foreign keys sit on the many side.</figcaption>
+</figure>
+
 ## 3.15.1.3 Normalisation
 
 **Normalisation** organises data into tables so that each fact is stored **once**. Databases are normalised to avoid **redundancy** (repeated data) and the three anomalies it causes:

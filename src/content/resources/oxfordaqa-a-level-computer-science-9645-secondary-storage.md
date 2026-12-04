@@ -115,6 +115,11 @@ A good answer ties the device to the **needs of the application**.
 
 Many systems use both: an SSD for the operating system and active programs, and a hard disk for bulk storage.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-secondary-storage--01-hard-disk-v-ssd.webp" width="900" height="730" alt="Comparison table. Access speed: hard disk slower, SSD faster. Cost per GB: hard disk lower, SSD higher. Moving parts: hard disk yes, SSD no. Robust when moved: hard disk less, SSD more. Noise and power: hard disk noisier and more power, SSD silent and less power. Best for: hard disk bulk storage, archives, backups and large media libraries; SSD laptops, phones, system drives and servers needing fast random access." loading="lazy">
+  <figcaption>A hard disk gives lower cost per GB and bulk capacity; an SSD is faster, has no moving parts and uses less power.</figcaption>
+</figure>
+
 ## Cloud storage
 
 The specification defines **cloud storage** as storage of data on **servers at a remote location that is accessed via the Internet**. The user does not own or manage the servers. A provider does, and the data is stored on the provider's servers.
