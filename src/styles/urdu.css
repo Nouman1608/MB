@@ -1,0 +1,62 @@
+/*
+ * D-558 -- Urdu in Nastaliq.
+ *
+ * The site's faces (Public Sans, Bricolage Grotesque) ship Latin subsets
+ * only, so /ur/ pages fell back to whatever the device had: usually a Naskh
+ * face, not the Nastaliq that Urdu readers expect. Noto Nastaliq Urdu,
+ * Arabic-script subset only, one variable file for weights 400-700 (239 KB).
+ * SIL Open Font License 1.1; licence text in
+ * public/fonts/noto-nastaliq-urdu-OFL.txt. File from Google Fonts
+ * (notonastaliqurdu v23). Latin words on these pages ("IGCSE",
+ * "Marlbridge") fall through to Public Sans / Bricolage by unicode-range.
+ *
+ * The rules below are deliberately NOT in a cascade layer: unlayered CSS
+ * outranks Tailwind's layered utilities, so the Urdu line heights win over
+ * leading-* classes written for Latin text without touching each component.
+ * Everything is scoped to html[lang="ur"]; Arabic and Bengali are unchanged.
+ */
+@font-face {
+  font-family: 'Noto Nastaliq Urdu';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/noto-nastaliq-urdu-arabic-var.woff2') format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+
+html[lang='ur'] {
+  --font-sans: 'Noto Nastaliq Urdu', 'Public Sans', 'Public Sans Fallback', system-ui, sans-serif;
+  --font-display: 'Noto Nastaliq Urdu', 'Bricolage Grotesque', 'Bricolage Fallback', system-ui, sans-serif;
+}
+/* Text marked as another language on an Urdu page (the language switcher's
+   "العربية", "বাংলা", "English") keeps the site's faces: Arabic is not
+   written in Nastaliq. */
+html[lang='ur'] [lang]:not([lang='ur']) {
+  --font-sans: 'Public Sans', 'Public Sans Fallback', system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque', 'Bricolage Fallback', 'Public Sans', system-ui, sans-serif;
+  font-family: var(--font-sans);
+}
+
+/* Nastaliq sets each word on a diagonal, so a word's first letters sit far
+   above the baseline: measured in this face, ink reaches about 2em above the
+   baseline against a 0.9em font ascent. Latin line heights (1.35-1.7, set by
+   leading-*, text-* and mb-label utilities alike) let one line's letters run
+   into the line above. Every element outside a heading gets 2.2, so the
+   override does not depend on which utility set the Latin value. */
+html[lang='ur'] body,
+html[lang='ur'] body :not(:is(h1, h2, h3, h4), :is(h1, h2, h3, h4) *) {
+  line-height: 2.2;
+}
+/* Headings: 2.0 between their own lines, plus 0.4em above, because the first
+   line still climbs about 0.7em over its line box and would touch a label or
+   paragraph set close above it. */
+html[lang='ur'] :is(h1, h2, h3, h4) {
+  line-height: 2;
+  padding-block-start: 0.4em;
+}
+
+/* Letter-spacing pulls apart the joins between letters in a cursive script,
+   so the Latin tracking on headings (and tracking-* utilities) is undone. */
+html[lang='ur'] :is(h1, h2, h3, h4, [class*='tracking-']) {
+  letter-spacing: 0;
+}
