@@ -17139,6 +17139,7 @@ Owner chose to skip hidden drafts in `scripts/check-duplicate-resource-scope.mjs
 - **Finder chips at 320px.** `py-2` on the qualification and board chips, so a name that wraps keeps 8px above and below (was 4px).
 - **Built on D-556** (branch `fix/colour-tokens`).
 - **Checked.** The finder's real script, bundled with esbuild, run against the compact markup with sample data: a qualification's block is built only when chosen; board filtering, the single-board IB auto-pick and the status messages behave as before; choosing a course stores it; on reload "Your course" is offered from the JSON without building any list; "Change course" clears it; a remembered course no longer published is forgotten. The compiled CSS has `max-w-measure` and the new reduced-motion rule. **Not done:** the local dev server crashes rendering the homepage (V8 "Zone Allocation failed"), so no page was seen whole and the homepage HTML size was not measured; no full build or `astro check`.
+- **Follow-up (4 Dec 2026).** The practice page's reduced-motion helper sits in an `is:inline` script, which ships with its comments, so its "D-557" comment showed in the source of 24 practice pages and failed the content-integrity gate (check 7b). The comment no longer names the decision.
 
 ## D-558 - Urdu pages in Nastaliq; menu button on translated pages (30 Nov 2026)
 
