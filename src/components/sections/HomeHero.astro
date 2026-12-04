@@ -65,7 +65,9 @@ const proof = [
   PRICING_TERMS.enquiryResponse.short,
 ];
 ---
-<section aria-labelledby="hero-heading" class="relative overflow-hidden bg-navy-800 text-ivory">
+{/* D-559: data-whatsapp-fab-hide keeps the floating WhatsApp button out of the
+    way while this hero sits behind it (it covered the last proof line on phones). */}
+<section aria-labelledby="hero-heading" data-whatsapp-fab-hide class="relative overflow-hidden bg-navy-800 text-ivory">
   {/* D-397: the figure fades out behind the text column so lines never cross the lead paragraph. */}
   <PathwayFigure class="max-md:opacity-40 [mask-image:linear-gradient(to_right,transparent_42%,black_78%)] [-webkit-mask-image:linear-gradient(to_right,transparent_42%,black_78%)]" />
   {/* D-439: tighter on phones so the trial button clears the cookie banner on a 390px-wide phone. */}
