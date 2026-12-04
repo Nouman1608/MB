@@ -91,6 +91,11 @@ Table of 8 slots, hash = key MOD 8. Insert 16, 24, 7, 15, 31.
 |---|---|---|---|---|---|---|---|---|
 | Key | 16 | 24 | 15 | 31 | | | | 7 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-hash-tables--01-wrap-around.webp" width="900" height="656" alt="Insert 16, 24, 7, 15, 31 into a table of 8 slots with hash key MOD 8. 16 goes to slot 0. 24 hashes to 0, tries 0 and 1, stored in 1. 7 goes to 7. 15 tries 7, 0, 1, 2, stored in 2. 31 tries 7, 0, 1, 2, 3, stored in 3. Final table: slot 0 16, slot 1 24, slot 2 15, slot 3 31, slots 4 to 6 empty, slot 7 holds 7." loading="lazy">
+  <figcaption>Collisions use the next available slot, wrapping from slot 7 round to slot 0. The final table is 16, 24, 15, 31, empty, empty, empty, 7.</figcaption>
+</figure>
+
 ## Searching
 
 1. Compute the key's hash.

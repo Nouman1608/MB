@@ -82,6 +82,11 @@ Insert 55, 30, 80, 20, 45, 70, 95 and 40 into an empty binary search tree.
 
 The tree has 8 nodes and each output has 8 items. The in-order list is ascending because this is a binary search tree.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-tree-algorithms--01-bst-three-traversals.webp" width="900" height="700" alt="Binary search tree with root 55; 30 and 80 below it; 20 and 45 under 30; 70 and 95 under 80; 40 under 45. Pre-order output: 55, 30, 20, 45, 40, 80, 70, 95. In-order: 20, 30, 40, 45, 55, 70, 80, 95. Post-order: 20, 40, 45, 30, 70, 95, 80, 55." loading="lazy">
+  <figcaption>The binary search tree built by inserting 55, 30, 80, 20, 45, 70, 95 and 40, with its pre-order, in-order and post-order outputs.</figcaption>
+</figure>
+
 ## Implementation pattern
 
 ```python

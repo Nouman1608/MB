@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-big-data--01-graph-schema-example.webp",
+  "width": 900,
+  "height": 480,
+  "after": "## Graph schemas",
+  "alt": "A graph schema. The oval User Ravi has a dashed line to the rectangle Country: India. A solid edge labelled listened to goes from the User oval to the oval Track Blue Hour. A solid edge labelled performed by goes from the track to the oval Artist Nadia Vale.",
+  "caption": "Graph schema: ovals are nodes, the dashed rectangle is a property, and labelled solid lines are edges.",
+  "bytes": 58250
+ }
+]

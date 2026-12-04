@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-hardware-and-software--01-system-layers.webp",
+  "width": 900,
+  "height": 700,
+  "after": "## Layers of a computer system",
+  "alt": "Four layers from top to bottom: users, who run programs; application software such as a word processor, browser and games; system software such as the operating system, utilities, libraries and translators; and hardware, the processor, memory, storage, input and output devices. Each layer uses the services of the layer below.",
+  "caption": "Users run application software, which relies on system software, which controls the hardware at the bottom.",
+  "bytes": 88364
+ }
+]

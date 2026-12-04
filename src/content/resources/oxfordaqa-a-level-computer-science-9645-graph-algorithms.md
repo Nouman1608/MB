@@ -207,6 +207,11 @@ The shortest distances from A are B 3, C 2, D 8, E 10 and F 13. To read the **ro
 
 Dijkstra's algorithm needs the next vertex to be the unfinished one with the smallest distance. Holding the unfinished vertices in a **priority queue**, with distance as the priority, delivers it directly.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-graph-algorithms--01-dijkstra-route.webp" width="900" height="625" alt="Weighted graph with edges S-A 3, S-B 6, A-B 2, A-C 4, B-C 1, B-D 7 and C-D 3. Final distances from S: S 0, A 3, B 5, C 6, D 9. The shortest route to D is S, A, B, C, D with cost 3 + 2 + 1 + 3 = 9." loading="lazy">
+  <figcaption>Dijkstra's algorithm from S gives final distances A 3, B 5, C 6 and D 9; the route to D is S, A, B, C, D, costing 9.</figcaption>
+</figure>
+
 ## Exam technique
 
 - **Show every step of a trace.** For BFS, show the queue. For DFS, show the stack or the backtracking. For Dijkstra, show the whole table.

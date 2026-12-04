@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-representing-characters--01-hi5-ascii-utf8.webp",
+  "width": 900,
+  "height": 456,
+  "after": "## ASCII",
+  "alt": "H is code 72, 7-bit pattern 1001000, UTF-8 byte 01001000. i is code 105, pattern 1101001, byte 01101001. 5 is code 53, pattern 0110101, byte 00110101.",
+  "caption": "Hi5 in 7-bit ASCII: H = 72 = 1001000, i = 105 = 1101001, 5 = 53 = 0110101. In UTF-8 each is a full byte.",
+  "bytes": 58040
+ }
+]

@@ -77,6 +77,11 @@ Sub-topic 3.7 describes the internal components in more detail.
 
 A computer system can be pictured as layers. At the bottom is the hardware. Above it is system software, mainly the operating system, which controls the hardware and hides its details. Above that is application software, which the user runs to get a job done. The user sits at the top. Each layer uses only the services of the layer directly below it, so a word processor asks the operating system to save a file, and the operating system uses the device driver and the drive to do it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-hardware-and-software--01-system-layers.webp" width="900" height="700" alt="Four layers from top to bottom: users, who run programs; application software such as a word processor, browser and games; system software such as the operating system, utilities, libraries and translators; and hardware, the processor, memory, storage, input and output devices. Each layer uses the services of the layer below." loading="lazy">
+  <figcaption>Users run application software, which relies on system software, which controls the hardware at the bottom.</figcaption>
+</figure>
+
 ## General-purpose and embedded systems
 
 A **general-purpose computer**, such as a laptop, can do many jobs because its software can be changed. An **embedded system**, such as the controller in a washing machine or a car engine, has hardware built into a device and runs one fixed program for a single purpose. That program is usually stored in a chip as firmware. In both kinds of system the hardware executes software, and the difference is how easily the software can be replaced.

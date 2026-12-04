@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-dictionaries--01-best-score-trace.webp",
+  "width": 900,
+  "height": 542,
+  "after": "## Worked example: keeping the best score for each player",
+  "alt": "Trace of five pairs. Ana 40 is added; Ben 55 is added; Ana 62 replaces 40; Cy 30 is added; Ben 48 changes nothing. Final dictionary Ana 62, Ben 55, Cy 30.",
+  "caption": "Each (name, score) pair either adds a new player, replaces a lower stored score or changes nothing, giving Ana 62, Ben 55, Cy 30.",
+  "bytes": 84156
+ }
+]

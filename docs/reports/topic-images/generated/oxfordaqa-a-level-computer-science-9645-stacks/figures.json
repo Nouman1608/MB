@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-stacks--01-top-trace.webp",
+  "width": 900,
+  "height": 545,
+  "after": "## Two pointer conventions for an array stack",
+  "alt": "Seven snapshots of a three-slot array stack. Push K: top 0, stack K. Push M: top 1, K M. Pop returns M: top 0, K. Push N: top 1, K N. Push P: top 2, K N P, full. Push R: overflow, top stays 2. Peek returns P, top stays 2.",
+  "caption": "A size-3 stack traced with the top pointer: pop returns M, the push of R overflows, and peek returns P without changing top.",
+  "bytes": 57338
+ }
+]

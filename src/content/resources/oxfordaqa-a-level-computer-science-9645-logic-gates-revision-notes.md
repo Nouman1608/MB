@@ -106,6 +106,11 @@ Memory aids:
 
 *Adding 10 and 11 (2 + 3).* Right column, half-adder: 0 + 1 gives S = 1, C = 0. Left column, full-adder: 1 + 1 + 0 gives S = 0, Cout = 1. Result: Cout S S = 1 0 1 = 5.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-logic-gates--01-half-adder.webp" width="900" height="450" alt="A half-adder circuit: inputs A and B feed an XOR gate giving the sum S and an AND gate giving the carry C. Truth table rows A B S C: 0 0 0 0; 0 1 1 0; 1 0 1 0; 1 1 0 1." loading="lazy">
+  <figcaption>Half-adder: S = A XOR B and C = A AND B.</figcaption>
+</figure>
+
 ## D-type flip-flop trace
 
 Q changes only at the rising clock edge, when it takes the value of D at that moment.

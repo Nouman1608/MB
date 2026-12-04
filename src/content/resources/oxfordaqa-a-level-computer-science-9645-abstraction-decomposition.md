@@ -131,6 +131,11 @@ Here are the recomputed results.
 
 For 145 minutes, the time over the first hour is 85 minutes, which is two part hours: 2.00 + 2 × 1.50 = 5.00 pounds. Notice that the decomposition lets us test `fee_for` without involving the time functions at all.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-abstraction-decomposition--01-car-park-decomposition.webp" width="900" height="536" alt="A tree. The car park system splits into four tasks: get entry and exit times, work out the stay, work out the fee, display the ticket. Working out the fee splits again into 3.1 up to 60 minutes is 2.00 pounds, 3.2 add 1.50 pounds per further hour or part hour, and 3.3 cap at 12.00 pounds." loading="lazy">
+  <figcaption>Decomposing a car park system into four tasks; the fee task is split again into three sub-problems.</figcaption>
+</figure>
+
 ## How decomposition and subroutines connect
 
 The specification says decomposition can be achieved through the use of subroutines. A well-decomposed program has these features.

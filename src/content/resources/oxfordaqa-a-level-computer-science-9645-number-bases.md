@@ -113,6 +113,11 @@ The binary number is **1011101**.
 
 When a question specifies a number of bits, add leading zeros: 93 in 8 bits is **01011101**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-number-bases--01-77-binary-and-hex.webp" width="900" height="548" alt="Dividing 77 by 2 repeatedly gives remainders 1, 0, 1, 1, 0, 0, 1 from the top down. Read upwards they give 1001101, padded to 8 bits as 01001101. Grouped in fours this is 0100 and 1101, which are hex 4 and D, so 77 is 4D. Check: 64 + 8 + 4 + 1 = 77." loading="lazy">
+  <figcaption>Converting 77 to binary by repeated division by 2, then to hex by grouping into fours: 01001101 = 4D.</figcaption>
+</figure>
+
 ## Binary and hexadecimal
 
 Because 16 is 2 to the power 4, the two bases line up. Each hex digit corresponds to a **group of four bits (a nibble)**.

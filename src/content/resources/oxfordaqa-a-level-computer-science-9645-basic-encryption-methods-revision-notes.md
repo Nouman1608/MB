@@ -76,6 +76,11 @@ Decrypting EJGWF with key 5 gives ZEBRA, because the shift is reversed (E back 5
 2. **Letter frequencies** in the ciphertext match those of the plaintext (frequency analysis).
 3. Once the shift of **one letter** is found, it is known for **all** letters.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-basic-encryption-methods--01-caesar-zebra.webp" width="900" height="560" alt="Z E B R A with key 5 becomes E J G W F. Positions 25, 4, 1, 17, 0 each plus 5 (wrapping past 25) give 4, 9, 6, 22, 5. Decrypting EJGWF with key 5 gives ZEBRA." loading="lazy">
+  <figcaption>Caesar cipher with key 5: ZEBRA encrypts to EJGWF; Z wraps round to E.</figcaption>
+</figure>
+
 ## Vernam cipher
 
 **Bitwise form:** ciphertext = plaintext XOR key. Decrypt with the same operation.

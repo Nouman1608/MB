@@ -74,6 +74,11 @@ Hidden node H1: weights 0.5 and 0.25, bias 0. Hidden node H2: weights −1 and 1
 | (1, 2) | 0.5 + 0.5 = 1.0 | −1 + 2 + 0.5 = 1.5 | 2 + 1.5 − 1 = 2.5 |
 | (3, 0) | 1.5 | −2.5, so 0 | 3 + 0 − 1 = 2.0 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-creating-artificially-intelligent-systems--01-forward-pass.webp" width="900" height="636" alt="A network with two input nodes, two hidden nodes and one output node. Inputs are 1 and 2. Hidden node H1 has weights 0.5 and 0.25 and gives 1.0. Hidden node H2 has weights minus 1 and 1, bias 0.5, and gives 1.5. The output has weights 2 and 1 and bias minus 1, giving 2.5." loading="lazy">
+  <figcaption>Forward pass for inputs (1, 2): H1 = 1.0, H2 = 1.5 and the output is 2 x 1.0 + 1 x 1.5 - 1 = 2.5.</figcaption>
+</figure>
+
 ## Training by backpropagation
 
 1. Forward pass: run an example through the network.

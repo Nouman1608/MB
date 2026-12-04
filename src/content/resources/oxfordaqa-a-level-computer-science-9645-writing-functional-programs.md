@@ -205,6 +205,11 @@ foldl (+) 0 (map (^ 2) (filter odd [3, 8, 5, 2, 7]))
 
 which is 9 + 25 + 49 = **83**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-writing-functional-programs--01-foldl-v-foldr.webp" width="900" height="610" alt="Two panels. foldl (-) 0 [1, 2, 3, 4] works from the left: (((0 - 1) - 2) - 3) - 4, giving 0 - 1 = -1, -1 - 2 = -3, -3 - 3 = -6, -6 - 4 = -10, so the result is -10. foldr (-) 0 [1, 2, 3, 4] works from the right: 1 - (2 - (3 - (4 - 0))), giving 4 - 0 = 4, 3 - 4 = -1, 2 - (-1) = 3, 1 - 3 = -2, so the result is -2." loading="lazy">
+  <figcaption>With subtraction the folds differ: foldl (-) 0 [1, 2, 3, 4] is -10 but foldr (-) 0 [1, 2, 3, 4] is -2.</figcaption>
+</figure>
+
 ## Other languages
 
 The same techniques exist outside Haskell. Python has `map`, `filter` and `functools.reduce`, and lambda expressions; C# has LINQ methods such as `Select`, `Where` and `Aggregate`. In a Unit 4 question, though, expect Haskell.

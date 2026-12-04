@@ -98,6 +98,11 @@ Domain names are **hierarchical**. Read from right to left, each label narrows t
 
 The hierarchy lets responsibility be shared: each organisation looks after the names under its own domain.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-internet--01-url-and-domain-name.webp" width="900" height="520" alt="The URL https://www.library.example.org/books/fiction.html?page=2 split into protocol https, FQDN www.library.example.org, path /books/fiction.html and query page=2. Read right to left, the domain name hierarchy is top-level domain org, second-level domain example, subdomain library and host name www. The domain name is example.org." loading="lazy">
+  <figcaption>A URL split into protocol, FQDN, path and query, with the FQDN read right to left as org, example, library, www.</figcaption>
+</figure>
+
 ## The Domain Name System (DNS)
 
 The **domain name service** lets users type a name instead of an address. It relies on the **Domain Name System (DNS)**, a distributed worldwide database held on many **domain name servers**. No single server knows every name.

@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-logic-gates--01-half-adder.webp",
+  "width": 900,
+  "height": 450,
+  "after": "## The half-adder",
+  "alt": "A half-adder circuit: inputs A and B feed an XOR gate giving the sum S and an AND gate giving the carry C. Truth table rows A B S C: 0 0 0 0; 0 1 1 0; 1 0 1 0; 1 1 0 1.",
+  "caption": "Half-adder: S = A XOR B and C = A AND B.",
+  "bytes": 32974
+ }
+]

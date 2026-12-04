@@ -65,6 +65,11 @@ These notes condense sub-topic **3.13.5 Classification of algorithms** of Oxford
 | 100 | 6.6 | 10,000 | about 1.3 × 10³⁰ |
 | 1,000 | 10.0 | 1,000,000 | astronomically large |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-classification-of-algorithms--01-growth-of-complexity-classes.webp" width="900" height="530" alt="A table of steps against problem size n. For n = 10: log2 n is 3.3, n squared is 100 and 2 to the n is 1,024. For n = 100: 6.6, 10,000 and about 1.3 times 10 to the 30. For n = 1,000: 10.0, 1,000,000 and astronomically large." loading="lazy">
+  <figcaption>Steps needed as n grows: logarithmic, polynomial (n squared) and exponential (2 to the n) growth compared.</figcaption>
+</figure>
+
 ## Deriving complexity
 
 1. Count how many times the busiest statement runs, in terms of n.

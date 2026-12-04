@@ -111,6 +111,11 @@ def bubble_improved(items):
 
 Using both improvements on `[29, 13, 41, 7, 22, 35]` gives passes with 5, 4, 3 and 2 comparisons. The fourth pass makes no swaps, so the algorithm stops after 14 comparisons instead of 25. The number of swaps (7) is the same in all versions, because swaps depend only on the order of the data.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-sorting-algorithms--01-bubble-sort-trace.webp" width="900" height="650" alt="Start list 6, 3, 9, 2, 7. Pass 1, 4 comparisons, swaps 6/3, 9/2, 9/7, giving 3, 6, 2, 7, 9. Pass 2, 3 comparisons, swap 6/2, giving 3, 2, 6, 7, 9. Pass 3, 2 comparisons, swap 3/2, giving 2, 3, 6, 7, 9. Pass 4, 1 comparison, no swaps, so the sort stops. Total 10 comparisons and 5 swaps." loading="lazy">
+  <figcaption>Improved bubble sort on 6, 3, 9, 2, 7 takes four passes, 10 comparisons and 5 swaps; the pass with no swaps stops the sort.</figcaption>
+</figure>
+
 ## How the starting order affects bubble sort
 
 The specification says the time efficiency of bubble sort depends on **how sorted the list is at the start**. An efficient version stops early when the list is already, or nearly, in order. Here are the results for lists of six items, recomputed.

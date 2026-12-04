@@ -141,6 +141,11 @@ Design an expression for strings of 0 and 1 that **end in 01**. The expression i
 
 `1101` ends in S2: accepted. `10` ends in S1: rejected.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-regular-expressions-regular-languages--01-even-ones-fsm.webp" width="900" height="556" alt="Two-state finite state machine for an even number of 1s. S0 is the start and accepting state, S1 is the other state. Input 0 loops on each state; input 1 moves between S0 and S1. The regular expression is 0*(10*10*)*, which matches the empty string, 0, 11, 1010 and 10001 and rejects 111." loading="lazy">
+  <figcaption>An FSM accepting an even number of 1s, and its regular expression 0*(10*10*)*.</figcaption>
+</figure>
+
 ## Limits of regular languages
 
 A regular language needs only a finite memory, because an FSM has a finite number of states. A language such as "a number of a symbols followed by the same number of b symbols" needs unlimited counting, so no FSM and therefore no regular expression can describe it. The next sub-topic, [Backus-Naur Form and syntax diagrams](/resources/oxfordaqa-a-level-computer-science-9645-backus-naur-form-syntax-diagrams/), covers a notation that can.

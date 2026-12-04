@@ -71,6 +71,11 @@ Python does not have access keywords. It uses naming conventions, and the specif
 
 Two underscores make Python **mangle** the name, so that code outside the class cannot reach it by its plain name. A single underscore is only a signal to other programmers that the attribute is for the class and its subclasses.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-encapsulation--01-access-summary.webp" width="900" height="498" alt="Table. Public: same class yes, subclass yes, other classes yes, Python name, class diagram plus. Protected: yes, yes, no, _name, hash. Private: yes, no, no, __name, minus." loading="lazy">
+  <figcaption>Public is open to all code, protected to the class and its subclasses, and private to the class only, with the Python and class-diagram notations for each.</figcaption>
+</figure>
+
 ## Getters and setters
 
 If attributes are private, outside code needs another way to read or change them. A **getter** is a public method that returns the value. A **setter** is a public method that changes it, and it can **check the new value first**. This is the controlled access that the specification asks for.

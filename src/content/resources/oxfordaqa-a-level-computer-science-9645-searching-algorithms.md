@@ -168,6 +168,11 @@ For `[3, 8, 12, 20, 25, 31, 44, 50]` (8 items), the first `mid` is (0 + 7) DIV 2
 
 Questions often tell you to use `(low + high) DIV 2`. Use the rule given, because a different rounding rule changes the trace.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-searching-algorithms--01-binary-search-trace.webp" width="900" height="605" alt="A sorted list 5, 12, 18, 23, 31, 39, 46, 52, 58, 67, 73, 88 shown three times. Pass 1: low 0, high 11, mid 5, item 39 is less than 46 so low becomes 6. Pass 2: low 6, high 11, mid 8, item 58 is greater than 46 so high becomes 7. Pass 3: low 6, high 7, mid 6, item 46 is found at index 6." loading="lazy">
+  <figcaption>Binary search for 46 takes three passes; each pass compares the middle item and discards half of the remaining range, and 46 is found at index 6.</figcaption>
+</figure>
+
 ## Comparing the two algorithms
 
 | | Linear search | Binary search |

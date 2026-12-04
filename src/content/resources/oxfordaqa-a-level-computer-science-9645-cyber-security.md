@@ -80,6 +80,11 @@ Asymmetric encryption uses a **pair of keys**. The **public key** can be shared 
 
 Only the holder of d can decrypt, and d cannot easily be found from n and e when n is the product of two very large primes. Asymmetric encryption solves the key distribution problem because the encryption key is public, but it is **much slower** than symmetric encryption. The number of keys for n people is only 2n (20 for 10 people, 200 for 100).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-cyber-security--01-toy-rsa.webp" width="900" height="640" alt="Toy RSA with n 143, e 7, d 103. Encrypting 9 with the public key gives 48, and decrypting 48 with the private key gives 9. Signing the hash 42 with the private key gives 3, and verifying 3 with the public key gives 42." loading="lazy">
+  <figcaption>Toy RSA (n = 143): 9 encrypts to 48 and decrypts back to 9; the hash 42 signs to 3 and verifies back to 42. Far too small to be secure.</figcaption>
+</figure>
+
 ### Key exchange
 
 Because symmetric encryption is fast but needs a shared key, systems such as HTTPS use both. First the two sides use an asymmetric method to **exchange a symmetric key** securely; then they use that key for the bulk of the data.

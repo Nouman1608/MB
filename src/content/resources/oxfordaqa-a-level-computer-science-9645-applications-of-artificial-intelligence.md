@@ -92,6 +92,11 @@ AI systems can be trained on large numbers of medical images or records to help 
 
 Accuracy alone can mislead. A useless system that said "healthy" to everyone would score 950 / 1,000 = 95%, yet find no ill patients. The 5 missed cases and 20 false alarms both matter: a miss delays treatment, and a false alarm causes worry and unnecessary tests.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-applications-of-artificial-intelligence--01-diagnosis-results.webp" width="900" height="600" alt="A two by two table for 1,000 patients. Ill patients: 45 true positives and 5 false negatives. Healthy patients: 20 false positives and 930 true negatives. Overall accuracy is 97.5 per cent, ill patients found 90 per cent, and flagged patients who are ill about 69 per cent." loading="lazy">
+  <figcaption>Results for 1,000 patients (50 ill, 950 healthy): 45 true positives, 5 false negatives, 20 false positives, 930 true negatives.</figcaption>
+</figure>
+
 ## Search systems in more detail
 
 A search system has to decide which of millions of pages best matches a short query. A very simple scoring rule might give 2 points for each query word found in a page's title and 1 point for each time a query word appears in the body. For the query "solar panel cost", suppose three pages score as follows.

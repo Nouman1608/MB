@@ -117,6 +117,11 @@ def factorial(n):
 
 *Fibonacci.* `fib(n)` has two base cases (0 and 1) and a recursive case with two calls. `fib(5)` is 5 and takes 15 calls, because values are recalculated.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-additional-programming--01-sum-digits-4821.webp" width="900" height="640" alt="Four calls stacked. sum_digits(4821) waits for 1 plus sum_digits(482), which waits for 2 plus sum_digits(48), which waits for 8 plus sum_digits(4). sum_digits(4) is the base case and returns 4. Returns going back up: 8 plus 4 is 12, 2 plus 12 is 14, 1 plus 14 is 15." loading="lazy">
+  <figcaption>sum_digits(4821): the calls go down to the base case, which returns 4; the returns then give 12, 14 and finally 15.</figcaption>
+</figure>
+
 ## Writing a recursive subroutine
 
 1. Find the **base case** and its answer.

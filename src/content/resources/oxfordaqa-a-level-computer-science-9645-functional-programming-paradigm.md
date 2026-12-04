@@ -128,6 +128,11 @@ Let f(x) = x − 4 and g(y) = 3y, both on ℝ.
 
 For x = 10: (g ∘ f)(10) = g(6) = **18**, and (f ∘ g)(10) = f(30) = **26**. The order matters, so g ∘ f and f ∘ g are different functions. In Haskell the composition operator is a full stop, so with `f x = x - 4` and `g y = 3 * y`, the call `(g . f) 10` evaluates to 18.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-functional-programming-paradigm--01-composition-order.webp" width="900" height="590" alt="With f(x) = x minus 4 and g(y) = 3y and input 10: g after f gives f(10) = 6 then g(6) = 18; f after g gives g(10) = 30 then f(30) = 26. The results differ, so order matters." loading="lazy">
+  <figcaption>(g ∘ f)(10) = 18 but (f ∘ g)(10) = 26: the function written on the right runs first, so order matters.</figcaption>
+</figure>
+
 ### Worked example 2: types
 
 Let `len: String → ℕ`, `double: ℕ → ℕ` and `isBig: ℕ → Boolean`, where isBig n is True when n > 6. Then **isBig ∘ double ∘ len** has type `String → Boolean`. Applied to "kiwi": len gives 4, double gives 8, isBig gives True. The reverse, `len ∘ isBig`, makes no sense: isBig gives a Boolean and len needs a string.

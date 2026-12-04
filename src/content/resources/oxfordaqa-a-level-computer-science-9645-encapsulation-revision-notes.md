@@ -61,6 +61,11 @@ These notes condense sub-topic **3.9.2 Encapsulation** of OxfordAQA Internationa
 
 In C# and VB.Net the modifiers are written as keywords: `public`, `protected`, `private` (VB.Net: `Public`, `Protected`, `Private`).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-encapsulation--01-access-summary.webp" width="900" height="498" alt="Table. Public: same class yes, subclass yes, other classes yes, Python name, class diagram plus. Protected: yes, yes, no, _name, hash. Private: yes, no, no, __name, minus." loading="lazy">
+  <figcaption>Public is open to all code, protected to the class and its subclasses, and private to the class only, with the Python and class-diagram notations for each.</figcaption>
+</figure>
+
 ## Why encapsulate?
 
 - **Protects data:** it cannot be set to an invalid value, because a setter checks it.

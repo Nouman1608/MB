@@ -1,0 +1,13 @@
+<!-- Figures for oxfordaqa-a-level-computer-science-9645-fetch-execute-cycle-interrupts. Upload the .webp files to https://img.marlbridge.com/ and paste each block after the heading shown. -->
+
+<!-- place after: ### Worked example: three instructions -->
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-fetch-execute-cycle-interrupts--01-load-store-trace.webp" width="900" height="510" alt="Register trace. After fetch 300: PC 301, MAR 300, MBR LDR R3, 120. After execute LDR: PC 301, MAR 120, MBR 58, R3 58. After fetch 301: PC 302, MAR 301, MBR STR R3, 121, R3 58. After execute STR: PC 302, MAR 121, MBR 58, R3 58. Location 121 now holds 58." loading="lazy">
+  <figcaption>LDR R3, 120 loads 58 into R3; STR R3, 121 then stores it, so location 121 holds 58. The PC is already one ahead after each fetch.</figcaption>
+</figure>
+
+<!-- place after: ### Worked example: tracing the PC through an interrupt -->
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-fetch-execute-cycle-interrupts--02-interrupt-order.webp" width="900" height="500" alt="Eight boxes in order: 500, 501, 502, then the ISR at 900, 901, 902, then 503 and 504. The saved PC value was 503." loading="lazy">
+  <figcaption>The interrupt is noticed after 502; the ISR at 900 to 902 runs, then the program resumes at the saved PC value, 503.</figcaption>
+</figure>

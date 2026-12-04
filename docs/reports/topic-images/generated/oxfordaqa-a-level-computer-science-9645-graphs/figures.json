@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-graphs--01-graph-matrix-list.webp",
+  "width": 900,
+  "height": 600,
+  "after": "## Representing a graph: the adjacency matrix",
+  "alt": "Undirected graph with edges A-B, A-C, B-D, C-D and D-E, its 5 by 5 adjacency matrix, and adjacency list: A: B, C; B: A, D; C: A, D; D: B, C, E; E: D. Degrees A 2, B 2, C 2, D 3, E 1.",
+  "caption": "The same undirected graph as an adjacency matrix and as an adjacency list. Row totals give the degrees: A 2, B 2, C 2, D 3, E 1.",
+  "bytes": 68398
+ }
+]

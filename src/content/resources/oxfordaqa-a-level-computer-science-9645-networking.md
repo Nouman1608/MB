@@ -126,6 +126,11 @@ In a wireless network a device cannot reliably detect a collision while it is tr
 
 RTS/CTS solves the **hidden terminal problem**: two devices on opposite sides of the access point cannot hear each other, so each thinks the channel is idle. Without RTS/CTS both transmit and collide at the access point. The cost is the extra RTS and CTS frames, so it is worthwhile mainly when large frames make a collision expensive.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-networking--01-csma-ca-rts-cts.webp" width="900" height="550" alt="Sequence of four steps between the sender, the access point, the receiver and other devices in range. 1: the sender sends RTS to the access point. 2: the access point replies CTS, which all devices in range hear and so stay silent. 3: the sender transmits the frame. 4: the receiver sends an ACK." loading="lazy">
+  <figcaption>CSMA/CA with RTS/CTS: RTS, CTS (heard by all devices in range), frame, then ACK.</figcaption>
+</figure>
+
 ## 3.14.2.5 Comparing wired and wireless networking
 
 | Feature | Wired | Wireless |

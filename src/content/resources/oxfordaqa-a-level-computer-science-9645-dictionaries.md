@@ -199,6 +199,11 @@ The condition `name not in best or s > best[name]` is safe because Python stops 
 
 Without a dictionary you could keep two lists, one of names and one of best scores, and search the names list for every pair that you read. That needs a loop inside the loop, more code, and more places for mistakes. The dictionary replaces the search with a single look-up by key. This is the practical advantage that an exam answer should mention when it says that a dictionary is "easier" or "faster": the pairs are found directly by their key, with no search by the programmer.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-dictionaries--01-best-score-trace.webp" width="900" height="542" alt="Trace of five pairs. Ana 40 is added; Ben 55 is added; Ana 62 replaces 40; Cy 30 is added; Ben 48 changes nothing. Final dictionary Ana 62, Ben 55, Cy 30." loading="lazy">
+  <figcaption>Each (name, score) pair either adds a new player, replaces a lower stored score or changes nothing, giving Ana 62, Ben 55, Cy 30.</figcaption>
+</figure>
+
 ## When is a dictionary the right structure?
 
 | Use a dictionary when... | Use an array or list when... |

@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-sorting-algorithms--01-bubble-sort-trace.webp",
+  "width": 900,
+  "height": 650,
+  "after": "## Bubble sort",
+  "alt": "Start list 6, 3, 9, 2, 7. Pass 1, 4 comparisons, swaps 6/3, 9/2, 9/7, giving 3, 6, 2, 7, 9. Pass 2, 3 comparisons, swap 6/2, giving 3, 2, 6, 7, 9. Pass 3, 2 comparisons, swap 3/2, giving 2, 3, 6, 7, 9. Pass 4, 1 comparison, no swaps, so the sort stops. Total 10 comparisons and 5 swaps.",
+  "caption": "Improved bubble sort on 6, 3, 9, 2, 7 takes four passes, 10 comparisons and 5 swaps; the pass with no swaps stops the sort.",
+  "bytes": 70914
+ }
+]

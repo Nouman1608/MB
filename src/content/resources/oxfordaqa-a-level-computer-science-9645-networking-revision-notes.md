@@ -122,6 +122,11 @@ Choose copper for a short, low-cost room connection; fibre for long runs between
 
 RTS/CTS stops the **hidden terminal problem**, where two devices cannot hear each other but both reach the access point.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-networking--01-csma-ca-rts-cts.webp" width="900" height="550" alt="Sequence of four steps between the sender, the access point, the receiver and other devices in range. 1: the sender sends RTS to the access point. 2: the access point replies CTS, which all devices in range hear and so stay silent. 3: the sender transmits the frame. 4: the receiver sends an ACK." loading="lazy">
+  <figcaption>CSMA/CA with RTS/CTS: RTS, CTS (heard by all devices in range), frame, then ACK.</figcaption>
+</figure>
+
 ## Wired versus wireless
 
 | Feature | Wired | Wireless |
