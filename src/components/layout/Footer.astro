@@ -12,7 +12,10 @@ const columns = [
 const footerSocial = site.social.filter((s) => s.footer !== false);
 ---
 <footer class="bg-navy-900 text-on-navy">
-  <div class="mx-auto max-w-[var(--container-site)] px-[var(--spacing-gutter)] pb-8 pt-[clamp(56px,7vw,88px)]">
+  {/* D-559: pb-24 below 1320px so the floating WhatsApp button (76px tall with
+      its offset) can rest under the last row instead of on "Cookie Settings". From
+      1320px the container's right edge clears the button and pb-8 returns. */}
+  <div class="mx-auto max-w-[var(--container-site)] px-[var(--spacing-gutter)] pb-24 pt-[clamp(56px,7vw,88px)] min-[1320px]:pb-8">
     {/* D-479 -- two link columns on phones (was one): the footer is on every
          page and was about 2,040 px tall at 390 px wide; side by side it is
          about 1,420 px. Nothing is hidden; the logo block spans both columns. */}
