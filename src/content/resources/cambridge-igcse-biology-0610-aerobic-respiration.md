@@ -128,6 +128,11 @@ A student writes: C₆H₁₂O₆ + O₂ → CO₂ + H₂O. What is wrong?
 - Left: 6 C, 12 H, 8 O. Right: 1 C, 2 H, 3 O.
 - Correct form: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, where both sides have 6 C, 12 H and 18 O.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-aerobic-respiration--01-equations.webp" width="900" height="511" alt="The word equation: glucose plus oxygen gives carbon dioxide plus water. The balanced equation (Extended only): C6H12O6 plus 6 O2 gives 6 CO2 plus 6 H2O. Atom check: carbon 6 equals 6, hydrogen 12 equals 12, oxygen 6 plus 12 equals 18 equals 12 plus 6. The ratio is 1 glucose to 6 oxygen to 6 carbon dioxide to 6 water." loading="lazy">
+  <figcaption>Aerobic respiration: the word equation and the balanced equation with its 1 : 6 : 6 : 6 ratio.</figcaption>
+</figure>
+
 ## Comparing with photosynthesis
 
 Photosynthesis (topic 6) uses carbon dioxide and water and produces glucose and oxygen. Its balanced equation has the same substances with the arrow running the other way:

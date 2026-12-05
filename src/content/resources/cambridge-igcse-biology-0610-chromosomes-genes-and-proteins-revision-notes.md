@@ -50,6 +50,11 @@ For explanations and worked answers, read the [chromosomes, genes and proteins s
 
 The **sperm** decides the sex. Each child is an independent event.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-chromosomes-genes-and-proteins--01-sex-inheritance.webp" width="900" height="469" alt="A genetic diagram for the inheritance of sex. The female parent is XX and all eggs carry X. The male parent is XY and half of the sperm carry X and half carry Y. The grid of offspring shows XX, XX, XY and XY, giving 1 female to 1 male. The chance of a boy is 1 in 2 for every child, and the sperm decides the sex." loading="lazy">
+  <figcaption>Females are XX and males are XY, so each child has a 1 in 2 chance of being a boy.</figcaption>
+</figure>
+
 ## The chain from DNA to function -- Extended only
 
 **base sequence in gene → amino acid sequence → protein shape → protein function**

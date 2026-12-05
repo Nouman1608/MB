@@ -124,6 +124,11 @@ The syllabus limits the explanation to six steps. Each one causes the next, so l
 
 **Why it scores:** all six steps appear in order. The two most often missed are step 3 (the producers must die) and step 4 (it is the **decomposers'** aerobic respiration that uses the oxygen, not the algae).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-pollution--01-eutrophication.webp" width="900" height="628" alt="Six boxes joined by downward arrows. One: increased availability of nitrate and other ions. Two: increased growth of producers, such as algae. Three: increased decomposition after the death of producers. Four: increased aerobic respiration by decomposers. Five: reduction in dissolved oxygen. Six: death of organisms that require dissolved oxygen, such as fish." loading="lazy">
+  <figcaption>Eutrophication: extra nitrate and other ions lead, step by step, to the death of fish and other organisms that need dissolved oxygen.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Saying sewage kills fish because it is "poisonous". The main effect is oxygen loss from decomposers' respiration.

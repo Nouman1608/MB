@@ -94,6 +94,11 @@ A red blood cell is in a capillary in the big toe. Trace its route until it retu
 
 This kind of tracing appears often in structured questions. Keep the order exact and name the vessels where the question asks for them; the vessels themselves are learned in [blood vessels](/resources/cambridge-igcse-biology-0610-blood-vessels/).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-circulatory-systems--01-single-and-double.webp" width="900" height="603" alt="Two circuits. In a fish, blood flows from the heart to the gills, then to the body, then back to the heart; the heart pumps deoxygenated blood only and the blood passes through the heart once per complete circuit. In a mammal, blood flows from the right side of the heart, which holds deoxygenated blood, to the lungs and back to the left side of the heart, which holds oxygenated blood; it then flows from the left side to the body and back to the right side. The blood passes through the heart twice per complete circuit." loading="lazy">
+  <figcaption>A fish has a single circulation; a mammal has a double circulation with a separate loop through the lungs.</figcaption>
+</figure>
+
 ## 9.1.4 Advantages of a double circulation (Extended only)
 
 Each advantage follows from the fact that blood **returns to the heart after the lungs**.

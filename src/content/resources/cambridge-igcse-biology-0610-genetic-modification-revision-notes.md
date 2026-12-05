@@ -78,6 +78,11 @@ Spotting the type: *survives spraying* → herbicide resistance; *fewer insects 
 
 **Why the same enzyme?** It leaves sticky ends on the plasmid with bases complementary to those on the gene, so they pair up.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-genetic-modification--01-six-steps.webp" width="900" height="513" alt="A table of six steps. Step a: the human gene is cut out, using restriction enzymes that leave sticky ends. Step b: the plasmid is cut open with the same restriction enzymes, giving complementary sticky ends. Step c: the gene is joined into the plasmid using DNA ligase, making a recombinant plasmid. Step d: the recombinant plasmid is inserted into bacteria. Step e: the bacteria grow and multiply. Step f: the bacteria express the human gene and make the human protein." loading="lazy">
+  <figcaption>Six steps: cut out the gene, cut the plasmid, join with ligase, insert, multiply, express.</figcaption>
+</figure>
+
 ## GM crops (Extended only)
 
 | Advantages | Disadvantages |

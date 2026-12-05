@@ -71,6 +71,11 @@ All: jointed legs, segmented body, exoskeleton.
 | Crustaceans | More than 8 | Fused head and thorax | 2 pairs |
 | Myriapods | 1 or 2 pairs per segment | Many segments | 1 pair |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-features-of-organisms--01-arthropods.webp" width="900" height="404" alt="A table for arthropods, all of which have jointed legs, a segmented body and an exoskeleton. Insects have 3 pairs of legs (6), 3 body parts and 1 pair of antennae. Arachnids have 4 pairs of legs (8), 2 body parts and no antennae. Crustaceans have more than 4 pairs of legs (more than 8), a fused head and thorax and 2 pairs of antennae. Myriapods have 1 or 2 pairs of legs per segment, many segments and 1 pair of antennae." loading="lazy">
+  <figcaption>Arthropod groups are separated by counting legs, body parts and antennae.</figcaption>
+</figure>
+
 ## Near-misses to learn
 
 | Organism | Looks like | Actually | Deciding feature |

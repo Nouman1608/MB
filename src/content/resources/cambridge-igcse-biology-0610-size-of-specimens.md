@@ -55,6 +55,11 @@ A memory aid: in the triangle **I** on top, **A** and **M** underneath. Cover th
 
 **The one rule that matters most:** image size and actual size must be in the **same unit** before you divide.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-size-of-specimens--01-formula.webp" width="900" height="522" alt="A formula triangle with I (image size) at the top and A (actual size) and M (magnification) below. To find magnification, use image divided by actual size. To find actual size, use image divided by magnification. To find image size, use magnification multiplied by actual size." loading="lazy">
+  <figcaption>Magnification = image size ÷ actual size; rearrange it to find actual size or image size.</figcaption>
+</figure>
+
 ## Measuring an image
 
 1. Choose the measurement the question asks for: length, width or diameter. Measure along the line shown if there is one.

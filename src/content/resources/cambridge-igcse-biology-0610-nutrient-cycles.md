@@ -56,6 +56,11 @@ Organisms need carbon to build carbohydrates, fats and proteins, and nitrogen to
 
 Only **photosynthesis** removes carbon dioxide from the air. Respiration, decomposition and combustion all return it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-nutrient-cycles--01-carbon-cycle.webp" width="900" height="513" alt="A table of six carbon cycle processes. Photosynthesis moves carbon from carbon dioxide to carbohydrates in producers. Feeding moves carbon compounds in food to carbon compounds in consumers. Respiration moves carbon from glucose in all organisms to carbon dioxide. Decomposition moves carbon from dead organisms and waste to carbon dioxide, as decomposers respire. Formation of fossil fuels moves carbon from incompletely decomposed remains into coal, oil and gas over millions of years. Combustion moves carbon from fossil fuels and wood to carbon dioxide." loading="lazy">
+  <figcaption>Photosynthesis removes carbon dioxide from the air; respiration, decomposition and combustion return it.</figcaption>
+</figure>
+
 ### Worked example 1: tracing a carbon atom
 
 Trace a carbon atom from the air into a sheep and back again.

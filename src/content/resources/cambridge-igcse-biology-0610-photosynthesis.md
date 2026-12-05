@@ -59,6 +59,11 @@ The numbers in front of each formula give the ratio of molecules: six carbon dio
 - Glucose: 42 ÷ 6 = **7 molecules**.
 - Oxygen: one oxygen for each carbon dioxide, so **42 molecules**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-photosynthesis--01-equations.webp" width="900" height="493" alt="The word equation: carbon dioxide plus water gives glucose plus oxygen, in the presence of light and chlorophyll. The balanced equation, for Extended only: 6 CO2 plus 6 H2O gives C6H12O6 plus 6 O2. Six carbon dioxide molecules are used per glucose made, and the carbon dioxide used and oxygen released are equal in number." loading="lazy">
+  <figcaption>Photosynthesis: carbon dioxide and water make glucose and oxygen, in the presence of light and chlorophyll.</figcaption>
+</figure>
+
 ## What the plant does with the carbohydrate
 
 The five uses in 6.1.5 are a chain, not a list of separate facts. Glucose made in a leaf can be used straight away in **respiration** to provide energy. Much of it is converted to **sucrose** for transport in the phloem to other parts of the plant. At its destination the sugar is turned into **starch** as an energy store (for example in a seed or storage organ), into **cellulose** to build the walls of new cells, or into **nectar** in flowers, which attracts insects for pollination.

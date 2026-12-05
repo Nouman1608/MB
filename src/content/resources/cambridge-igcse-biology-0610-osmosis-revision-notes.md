@@ -87,6 +87,11 @@ Pure water = highest water potential. More solute = lower water potential.
 | Same | Equal | No net movement | No change |
 | Concentrated | Lower | Out | **Flaccid**, then **plasmolysed** |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-osmosis--01-plant-cells.webp" width="900" height="435" alt="A table of plant cells in three outside solutions. In pure water or a very dilute solution, the water potential is higher than the cell sap, water moves in, and the cell becomes turgid with high turgor pressure. In a solution with the same water potential, there is no net movement of water and no change. In a concentrated solution, the water potential is lower, water moves out, and the cell becomes flaccid and then plasmolysed." loading="lazy">
+  <figcaption>Water enters a plant cell from a higher water potential and leaves into a lower one.</figcaption>
+</figure>
+
 ## Extended: importance for organisms
 
 - Root hair cells absorb water by osmosis from soil of higher water potential.

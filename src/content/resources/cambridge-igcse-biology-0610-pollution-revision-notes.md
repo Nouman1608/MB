@@ -73,6 +73,11 @@ For full explanations and worked examples, read the [pollution study guide](/res
 
 **Memory hook:** "Ions, Insane growth, Die, Decompose and breathe, Drop in oxygen, Death."
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-pollution--01-eutrophication.webp" width="900" height="628" alt="Six boxes joined by downward arrows. One: increased availability of nitrate and other ions. Two: increased growth of producers, such as algae. Three: increased decomposition after the death of producers. Four: increased aerobic respiration by decomposers. Five: reduction in dissolved oxygen. Six: death of organisms that require dissolved oxygen, such as fish." loading="lazy">
+  <figcaption>Eutrophication: extra nitrate and other ions lead, step by step, to the death of fish and other organisms that need dissolved oxygen.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

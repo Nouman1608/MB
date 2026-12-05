@@ -71,6 +71,11 @@ Follow the egg cell from where it is released.
 
 Exam diagrams are usually a front view. The **oviducts** are the two narrow tubes leading from each side of the uterus towards the ovaries.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-sexual-reproduction-in-humans--01-routes.webp" width="900" height="272" alt="Two routes. For sperm: the testes produce sperm; the sperm ducts carry sperm to the urethra; the prostate gland adds fluid, and sperm plus fluid is semen; the urethra carries the semen; it leaves the body through the penis. For an egg: the ovary produces and releases the egg cell; the oviduct is where fertilisation happens; in the uterus the embryo implants in the lining." loading="lazy">
+  <figcaption>Sperm travel from the testes out through the penis; an egg travels from the ovary to the oviduct, where fertilisation happens, and then to the uterus.</figcaption>
+</figure>
+
 ## Fertilisation
 
 Fertilisation is the **fusion of the nuclei** from a male gamete (**sperm**) and a female gamete (**egg cell**). It normally takes place in an **oviduct**. Semen is placed in the vagina, and sperm swim through the cervix and uterus into the oviducts, where one may meet an egg.

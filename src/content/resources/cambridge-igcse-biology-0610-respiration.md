@@ -68,6 +68,11 @@ Questions often describe an organism and ask which uses apply. Work through the 
 
 "Movement", "keeping warm", "making proteins" and "thinking" are weaker than the syllabus phrases. "Breathing" is not a use of energy on the list; breathing movements are muscle contraction.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-respiration--01-uses-of-energy.webp" width="900" height="542" alt="A table of the seven uses of energy. Muscle contraction: animals yes, plants no, yeast no. Protein synthesis: yes in all three. Cell division: yes in all three. Active transport: yes in animals, yes in plants as root hair cells taking up ions, and yes in yeast. Growth: yes in all three. Passage of nerve impulses: animals yes, plants no, yeast no. Maintenance of a constant body temperature: mammals and birds, but not plants or yeast." loading="lazy">
+  <figcaption>Muscle contraction, nerve impulses and a constant body temperature apply to animals only; the other uses apply to plants and yeast too.</figcaption>
+</figure>
+
 ## 12.1.2 Temperature and respiration in yeast
 
 Yeast is a single-celled fungus. Given glucose and water, its cells respire and release **carbon dioxide**. The faster the carbon dioxide is released, the faster the yeast is respiring, so the volume of gas per minute is a measure of the **rate of respiration**.

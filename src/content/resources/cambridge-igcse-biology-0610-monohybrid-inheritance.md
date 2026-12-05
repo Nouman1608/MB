@@ -68,6 +68,11 @@ The syllabus limits Core crosses to **1 : 1** and **3 : 1** phenotype ratios. Tw
 
 Outcome 12 asks you to use a Punnett square when a cross gives more than one genotype. In Rr × Rr, the square shows three genotypes but only two phenotypes, which is why the genotype ratio (1 : 2 : 1) and the phenotype ratio (3 : 1) are different. Always check which one the question asks for.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-monohybrid-inheritance--01-ratios.webp" width="900" height="369" alt="A table of ratios. Rr crossed with Rr gives a genotype ratio of 1 RR to 2 Rr to 1 rr and a phenotype ratio of 3 to 1. Rr crossed with rr gives 1 Rr to 1 rr and a phenotype ratio of 1 to 1. RR crossed with any genotype gives offspring that all have R, so all show the dominant feature. rr crossed with rr gives all rr, so all are recessive." loading="lazy">
+  <figcaption>Rr × Rr gives 3 : 1 and Rr × rr gives 1 : 1; offspring of RR all show the dominant feature.</figcaption>
+</figure>
+
 ## Working backwards: from offspring to parents (Core)
 
 Many questions give you the offspring and ask for the parents' genotypes.

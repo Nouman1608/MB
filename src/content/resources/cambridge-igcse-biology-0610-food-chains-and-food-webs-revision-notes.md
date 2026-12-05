@@ -50,6 +50,11 @@ For full explanations and worked examples, read the [food chains and food webs s
 
 Arrows point **towards the eater**: the direction of energy transfer. A chain never starts with the Sun.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-food-chains-and-food-webs--01-trophic-levels.webp" width="900" height="206" alt="A food chain on a rocky shore with five boxes joined by arrows that point towards the eater. Seaweed is trophic level 1, a producer. The periwinkle is level 2, a primary consumer. The crab is level 3, a secondary consumer. The gull is level 4, a tertiary consumer. The bird of prey is level 5, a quaternary consumer." loading="lazy">
+  <figcaption>In a food chain the arrows point towards the eater, the direction of energy transfer.</figcaption>
+</figure>
+
 ## Core recall: interpreting webs
 
 For a change in one population, check:

@@ -47,6 +47,11 @@ For full explanations and worked examples, read the [conservation study guide](/
 
 Finish each with "so deaths exceed births and numbers fall".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-conservation--01-causes.webp" width="900" height="497" alt="A table of six causes of endangerment and extinction and their effects. Climate change: habitat or food changes faster than the species can move or adapt. Habitat destruction: food, shelter and breeding sites removed. Hunting: adults killed faster than replaced. Overharvesting: resource species removed faster than it reproduces. Pollution: organisms killed or breeding reduced. Introduced species: new predators, competitors or diseases." loading="lazy">
+  <figcaption>Six causes of endangerment and extinction, and how each affects a population.</figcaption>
+</figure>
+
 ## Core recall: four conservation methods
 
 - **Monitoring and protecting species and habitats:** population counts; reserves; laws against hunting and trade.

@@ -80,6 +80,11 @@ A restriction enzyme cuts at one particular base sequence and leaves a particula
 
 *Commentary:* each tick is a named idea from steps (a) to (f). Notice what the answer avoids: it never says ligase "cuts", never calls the plasmid a chromosome, and never puts the gene into a nucleus. An answer that said only "the gene is taken from a human and put into bacteria, which then make the protein" would earn one or two marks at most, because the named terms are missing.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-genetic-modification--01-six-steps.webp" width="900" height="513" alt="A table of six steps. Step a: the human gene is cut out, using restriction enzymes that leave sticky ends. Step b: the plasmid is cut open with the same restriction enzymes, giving complementary sticky ends. Step c: the gene is joined into the plasmid using DNA ligase, making a recombinant plasmid. Step d: the recombinant plasmid is inserted into bacteria. Step e: the bacteria grow and multiply. Step f: the bacteria express the human gene and make the human protein." loading="lazy">
+  <figcaption>Six steps: cut out the gene, cut the plasmid, join with ligase, insert, multiply, express.</figcaption>
+</figure>
+
 ## GM crops: advantages and disadvantages (Extended only, 21.3.4)
 
 "Discuss" means set out both sides. The syllabus names soya, maize and rice, so tie points to those crops where you can.

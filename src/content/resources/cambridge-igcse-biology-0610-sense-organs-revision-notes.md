@@ -47,6 +47,11 @@ Five stimuli: **light, sound, touch, temperature, chemicals**.
 
 Light path: **cornea → pupil → lens → retina → (impulses) optic nerve → brain**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-sense-organs--01-eye.webp" width="900" height="491" alt="A section through the eye. Light passes through the cornea at the front, then through the pupil, the opening in the iris, then the lens, which focuses it on the retina at the back. The retina contains the light receptors. The optic nerve leaves the back of the eye and carries impulses to the brain; where it leaves is the blind spot, which has no receptors." loading="lazy">
+  <figcaption>The eye: light passes through the cornea, pupil and lens to the retina; the optic nerve carries impulses to the brain.</figcaption>
+</figure>
+
 ## Pupil reflex
 
 **Core:**

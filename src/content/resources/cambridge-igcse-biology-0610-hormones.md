@@ -64,6 +64,11 @@ In identification questions, the most common slip is confusing the adrenal gland
 
 Insulin and glucagon are developed in [homeostasis](/resources/cambridge-igcse-biology-0610-homeostasis/). Testosterone and oestrogen are developed in sex hormones (topic 16).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-hormones--01-glands.webp" width="900" height="411" alt="A table of glands and their hormones. The adrenal glands, on top of each kidney, secrete adrenaline. The pancreas, below the stomach, secretes insulin and, for Extended, glucagon. The testes, in the scrotum of a male, secrete testosterone. The ovaries, either side of the uterus in a female, secrete oestrogen." loading="lazy">
+  <figcaption>Adrenal glands secrete adrenaline, the pancreas insulin and glucagon, the testes testosterone and the ovaries oestrogen.</figcaption>
+</figure>
+
 ## 14.3.3 Adrenaline and "fight or flight" (Core)
 
 Adrenaline is secreted by the adrenal glands in **"fight or flight" situations**: moments of danger, fear, stress or excitement when the body must prepare to act quickly. The syllabus limits its Core effects to three. Each one makes sense once you link it to the need for action.

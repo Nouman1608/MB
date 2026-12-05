@@ -50,6 +50,11 @@ Links: [0610 course hub](/boards/cambridge/igcse/biology/) · [printable checkli
 
 **Triangle:** I on top; A and M below. Cover what you want.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-size-of-specimens--01-formula.webp" width="900" height="522" alt="A formula triangle with I (image size) at the top and A (actual size) and M (magnification) below. To find magnification, use image divided by actual size. To find actual size, use image divided by magnification. To find image size, use magnification multiplied by actual size." loading="lazy">
+  <figcaption>Magnification = image size ÷ actual size; rearrange it to find actual size or image size.</figcaption>
+</figure>
+
 ## Five-step method
 
 1. Write the formula.

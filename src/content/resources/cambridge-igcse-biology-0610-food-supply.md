@@ -74,6 +74,11 @@ Humans choose crop plants and livestock with useful features, cross them and rep
 | A farmer cannot harvest 500 hectares in time | machinery | allows a large area to be harvested efficiently |
 | Cows give low milk yields | selective breeding | breeding from the highest-yielding cows over many generations |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-food-supply--01-five-methods.webp" width="900" height="572" alt="A table of five ways food production has increased. Agricultural machinery: use larger areas of land and improve efficiency; fewer workers farm more land, and sowing and harvesting are fast and well timed. Chemical fertilisers: improve yields; they replace mineral ions removed by crops, nitrate for amino acids and proteins and magnesium for chlorophyll. Insecticides: improve quality and yield; they kill insect pests that damage leaves, roots, fruit and grain. Herbicides: reduce competition with weeds, which compete with the crop for light, water, mineral ions and space. Selective breeding: improve production by crop plants and livestock by breeding from the best individuals over many generations." loading="lazy">
+  <figcaption>Machinery, fertilisers, insecticides, herbicides and selective breeding have each increased food production.</figcaption>
+</figure>
+
 ## 20.1.2 Large-scale monocultures
 
 A **monoculture** is a large area growing a single crop variety, such as thousands of hectares of maize or oil palm.

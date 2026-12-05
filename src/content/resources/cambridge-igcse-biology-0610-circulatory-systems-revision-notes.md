@@ -68,6 +68,11 @@ body → vena cava → right atrium → right ventricle → pulmonary artery →
 lungs → pulmonary vein → left atrium → left ventricle → aorta → body
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-circulatory-systems--01-single-and-double.webp" width="900" height="603" alt="Two circuits. In a fish, blood flows from the heart to the gills, then to the body, then back to the heart; the heart pumps deoxygenated blood only and the blood passes through the heart once per complete circuit. In a mammal, blood flows from the right side of the heart, which holds deoxygenated blood, to the lungs and back to the left side of the heart, which holds oxygenated blood; it then flows from the left side to the body and back to the right side. The blood passes through the heart twice per complete circuit." loading="lazy">
+  <figcaption>A fish has a single circulation; a mammal has a double circulation with a separate loop through the lungs.</figcaption>
+</figure>
+
 ## Advantages of double circulation (Extended only)
 
 Learn each advantage **with its consequence**; the consequence earns the mark in an "explain" question.

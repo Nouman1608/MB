@@ -53,6 +53,11 @@ For explanations and worked examples, read the [anaerobic respiration study guid
 | Energy per glucose | much more | much less | much less |
 | Carbon dioxide per glucose (Extended) | 6 molecules | 2 molecules | 0 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-anaerobic-respiration--01-aerobic-vs-anaerobic.webp" width="900" height="428" alt="A table comparing aerobic respiration with anaerobic respiration in yeast and in muscle. Aerobic respiration uses oxygen, makes carbon dioxide and water, and releases much more energy per glucose. Yeast respiring anaerobically do not use oxygen, make alcohol and carbon dioxide, and release much less energy. Muscle respiring anaerobically does not use oxygen, makes lactic acid, and releases much less energy. For Extended, carbon dioxide per glucose is 6 molecules for aerobic, 2 for yeast and 0 for muscle." loading="lazy">
+  <figcaption>Anaerobic respiration releases much less energy per glucose; yeast make alcohol and carbon dioxide, muscle makes lactic acid.</figcaption>
+</figure>
+
 ## When anaerobic respiration happens
 
 - **Yeast:** when oxygen is absent (for example sealed sugar solution; boiled-and-cooled solution under oil).

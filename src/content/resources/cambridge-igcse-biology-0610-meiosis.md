@@ -81,6 +81,11 @@ adult body cells    46 (diploid)
 
 The same pattern applies to any organism that reproduces sexually. For a garden pea, with 14 chromosomes in each body cell: meiosis in the anthers and ovules gives haploid nuclei with 7; fertilisation gives a zygote with 14; mitosis grows the zygote into a new plant with 14 in every body cell.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-meiosis--01-life-cycle-numbers.webp" width="900" height="329" alt="Two rows. In sets of chromosomes, a body cell has 2 sets (diploid); meiosis gives a gamete with 1 set (haploid); fertilisation gives a zygote with 2 sets (diploid). In human chromosomes, a body cell has 46; meiosis gives a gamete with 23; fertilisation gives a zygote with 46." loading="lazy">
+  <figcaption>Meiosis halves the chromosome number to make gametes; fertilisation restores it in the zygote.</figcaption>
+</figure>
+
 ## Why the cells are genetically different
 
 Meiosis produces cells that are **genetically different** from each other, and from the parent cell. Each gamete receives one chromosome from each pair, and **which chromosome of each pair goes into a particular gamete varies** from one gamete to the next. The two chromosomes of a pair can carry different alleles, so different gametes carry different combinations of alleles.

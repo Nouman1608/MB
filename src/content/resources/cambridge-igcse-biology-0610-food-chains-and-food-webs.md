@@ -56,6 +56,11 @@ producer → primary → secondary → tertiary → quaternary consumer
 
 The periwinkle is a **herbivore** (it eats a producer); the crab and gull are **carnivores**. The bird of prey is a **quaternary consumer**, the highest level named in the syllabus.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-food-chains-and-food-webs--01-trophic-levels.webp" width="900" height="206" alt="A food chain on a rocky shore with five boxes joined by arrows that point towards the eater. Seaweed is trophic level 1, a producer. The periwinkle is level 2, a primary consumer. The crab is level 3, a secondary consumer. The gull is level 4, a tertiary consumer. The bird of prey is level 5, a quaternary consumer." loading="lazy">
+  <figcaption>In a food chain the arrows point towards the eater, the direction of energy transfer.</figcaption>
+</figure>
+
 ## Interpreting a food web
 
 In a web, follow every arrow leaving and entering the organism that changes. Ask: who eats it (they lose food), what does it eat (that is eaten less), and who competes with it (they gain or lose food).

@@ -75,6 +75,11 @@ A student counts the cells in one field of view of a stained blood smear. (Examp
 
 **Suggest why the student should count several fields of view.** White cells are few, so one field may contain an unusually high or low number by chance; a mean of several fields gives a more representative result.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-blood--01-blood-cells.webp" width="900" height="600" alt="Three panels. A red blood cell is a disc, paler in the centre, with no nucleus; there are very many in a field of view, and it transports oxygen using haemoglobin. A white blood cell is larger than a red blood cell and has a stained nucleus; there are few in a field of view, and it carries out phagocytosis and antibody production. Platelets are tiny irregular fragments with no nucleus, scattered in the blood, and they are involved in clotting." loading="lazy">
+  <figcaption>Red blood cells have no nucleus; white blood cells have one; platelets are tiny cell fragments.</figcaption>
+</figure>
+
 ## 9.4.3 Functions of the components
 
 ### Red blood cells
