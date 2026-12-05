@@ -17,7 +17,7 @@ b += t(560, 128, 'Tail (always a list)', { size: 19, weight: 700, fill: C.tealDa
 rows.forEach(([l, h, tl], i) => {
   const y = 148 + i * 84;
   b += cell(40, y, 220, 56, show(l), { size: 22, weight: 700 });
-  b += ctext(295, y + 34, ':', { size: 26, weight: 700 }); // arrow-free: colon joins head and tail
+  b += ctext(520, y + 34, ':', { size: 26, weight: 700 }); // arrow-free: colon joins head and tail
   b += cell(330, y, 150, 56, String(h), { size: 22, weight: 700, fill: C.cream, edge: C.olive });
   b += cell(560, y, 280, 56, show(tl), { size: 22, weight: 700, fill: C.tealLight, edge: C.tealDark });
 });

@@ -17,7 +17,7 @@ assert.equal(route.join(''), 'SABCD');
 const pos = { S: [100, 300], A: [300, 210], B: [300, 410], C: [520, 300], D: [740, 300] };
 const onRoute = (x, y) => { const i = route.indexOf(x), j = route.indexOf(y); return i >= 0 && j >= 0 && Math.abs(i - j) === 1; };
 let b = ctext(450, 126, 'Undirected weighted graph; start vertex S', { size: 19, fill: C.muted });
-E.forEach(([x, y, w]) => { b += gedge(pos[x], pos[y], { label: String(w), color: onRoute(x, y) ? C.rust : C.ink, w: onRoute(x, y) ? 6 : 3, lab: (x === 'A' && y === 'B') ? -26 : (x === 'C' && y === 'D') ? -18 : (x === 'B' && y === 'C') ? -34 : 18 }); });
+E.forEach(([x, y, w]) => { b += gedge(pos[x], pos[y], { label: String(w), color: onRoute(x, y) ? C.rust : C.ink, w: onRoute(x, y) ? 6 : 3, lab: (x === 'A' && y === 'B') ? -26 : (x === 'C' && y === 'D') ? -18 : (x === 'B' && y === 'C') ? 0 : (x === 'A' && y === 'C') ? 0 : (x === 'B' && y === 'D') ? 0 : 18 }); });
 const below = { S: 66, B: 66, C: 66, D: 66, A: -48, C: -48 };
 Object.entries(pos).forEach(([v, p]) => { b += gnode(...p, v, { fill: route.includes(v) ? C.cream : C.tealLight }); b += t(p[0], p[1] + below[v], `distance ${dist[v]}`, { size: 17, anchor: 'middle', fill: C.muted }); });
 b += `<line x1="60" y1="520" x2="110" y2="520" stroke="${C.rust}" stroke-width="6"/>` + t(124, 527, 'route found to D', { size: 17 });

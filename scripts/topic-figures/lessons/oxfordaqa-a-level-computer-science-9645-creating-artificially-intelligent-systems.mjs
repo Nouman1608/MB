@@ -21,8 +21,8 @@ b += circ(...H1, 'H1', '= 1.0', C.cream, C.olive) + circ(...H2, 'H2', '= 1.5', C
 b += circ(...O, 'Output', '= 2.5', '#f6e3d6', C.rust);
 // weight labels, placed near the source end of each line
 b += lab(290, 214, '0.5');
-b += lab(240, 303, '-1');
-b += lab(250, 358, '0.25');
+b += lab(172, 306, '-1');
+b += lab(176, 366, '0.25');
 b += lab(290, 446, '1');
 b += lab(610, 268, '2');
 b += lab(610, 396, '1');
