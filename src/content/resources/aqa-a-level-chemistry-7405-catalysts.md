@@ -69,6 +69,11 @@ Key points for the diagram:
 - The catalysed curve has a **lower peak**, so a lower Eₐ.
 - A catalysed reaction in several steps may show two small peaks, each lower than the uncatalysed peak.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-catalysts--01-catalysed-profile.webp" width="900" height="740" alt="Reaction profile for an exothermic reaction. Two curves start at the same reactants level and end at the same lower products level. The uncatalysed curve has a high peak, labelled activation energy uncatalysed. The catalysed curve has a lower peak, labelled activation energy catalysed. DeltaH is the same for both." loading="lazy">
+  <figcaption>A catalyst lowers the peak (Eₐ) but not the start and finish levels, so ΔH is unchanged.</figcaption>
+</figure>
+
 ## Maxwell–Boltzmann explanation
 
 The Maxwell–Boltzmann curve for the gas at a given temperature is **unchanged** by a catalyst, because the temperature is the same. What changes is the activation energy.
@@ -106,6 +111,11 @@ e^(30 000 ÷ (8.31 × 298)) = e^12.1 ≈ 1.8 × 10⁵
 ```
 
 A lowering of 30 kJ mol⁻¹ therefore increases the proportion able to react by a factor of about 180 000, without any change in temperature.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-catalysts--02-catalyst-maxwell-boltzmann.webp" width="900" height="716" alt="One Maxwell-Boltzmann curve with two vertical lines. The line for the catalysed activation energy is to the left of the line for the uncatalysed activation energy. The area under the curve to the right of each line is shaded; the area beyond the lower activation energy is larger." loading="lazy">
+  <figcaption>One curve: the lower Eₐ (catalysed) is to the left, so more molecules have at least that energy.</figcaption>
+</figure>
 
 ## What a catalyst does not do
 

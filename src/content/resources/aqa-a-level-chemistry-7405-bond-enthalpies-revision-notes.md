@@ -89,6 +89,11 @@ Broken: C=C 612 + H–Cl 432 = 1044. Formed: C–C 347 + C–H 413 + C–Cl 346 
 Broken: 8(413) + 2(347) + 5(498) = 6488. Formed: 6(805) + 8(464) = 8542.
 ΔH = **−2054 kJ mol⁻¹**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-bond-enthalpies--01-methane-combustion-bond-enthalpies.webp" width="900" height="690" alt="Energy diagram for CH4 + 2O2 giving CO2 + 2H2O(g). Breaking 4 C-H and 2 O=O bonds absorbs 4 times 413 plus 2 times 498, which is 2648 kilojoules per mole, taking the reactants up to gaseous atoms. Forming 2 C=O and 4 O-H bonds releases 2 times 805 plus 4 times 464, which is 3466, taking the atoms down to the products. ΔH is 2648 minus 3466, which is minus 818 kilojoules per mole." loading="lazy">
+  <figcaption>Methane burning to steam: bonds broken 2648, bonds formed 3466, ΔH = −818 kJ mol⁻¹.</figcaption>
+</figure>
+
 ## Why answers differ from Hess's law values
 
 | Reason | Explanation |

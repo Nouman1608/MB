@@ -84,6 +84,11 @@ The mass of the ion is taken as the mass of the atom: removing electrons makes n
 
 The coefficients in a balanced equation are amounts in moles. In 2H₂ + O₂ → 2H₂O, two moles of hydrogen molecules react with one mole of oxygen molecules to give two moles of water molecules. Read the equation in molecules too: 2 molecules with 1 molecule gives 2 molecules. Using these ratios to find reacting masses and volumes is 3.1.2.5; here you need only to read them correctly.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-the-mole-and-the-avogadro-constant--01-mass-to-atoms.webp" width="900" height="716" alt="Flow from mass to number of atoms for 0.800 g of methane, CH4, Mr 16.0. Divide by Mr to get 0.0500 mol of molecules; multiply by 5 atoms per molecule to get 0.250 mol of atoms; multiply by the Avogadro constant 6.022 x 10^23 per mol to get 1.51 x 10^23 atoms. A side panel lists n = m / Mr, N = n x L and n = c x V." loading="lazy">
+  <figcaption>From mass to atoms: 0.800 g of CH₄ → 0.0500 mol → 0.250 mol of atoms → 1.51 × 10²³ atoms.</figcaption>
+</figure>
+
 ## The mass of one particle
 
 Dividing the mass of one mole by the number of particles in it gives the mass of a single particle.

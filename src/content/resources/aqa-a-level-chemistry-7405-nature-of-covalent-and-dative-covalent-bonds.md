@@ -81,6 +81,11 @@ NH₃ + H⁺ → NH₄⁺
 
 The nitrogen lone pair is donated to H⁺ to form a fourth N–H bond. In a displayed formula, three lines and one arrow point from N to H. The ion has four bonding pairs and no lone pair on nitrogen, and carries a charge of 1+.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-nature-of-covalent-and-dative-covalent-bonds--01-ammonium-dative-bond.webp" width="900" height="650" alt="NH3 with a lone pair on nitrogen donates it to an H+ ion. The product, in square brackets with a plus charge, is NH4+: three N-H lines and one arrow from N to H. A key says a line is a covalent bond, a shared pair, and an arrow is a dative bond from donor to acceptor." loading="lazy">
+  <figcaption>NH₃ + H⁺ → NH₄⁺: the lone pair on N is donated to H⁺, shown as an arrow from N to H.</figcaption>
+</figure>
+
 ### Worked example 5: the oxonium ion, H₃O⁺
 
 A water molecule has two lone pairs on oxygen. One is donated to H⁺ to form H₃O⁺, which has three bonding pairs and one lone pair on oxygen. Acids in water produce this ion.

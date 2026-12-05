@@ -127,6 +127,11 @@ The rate order is **iodoalkane > bromoalkane > chloroalkane**. The reason is tha
 
 The common trap is to argue from polarity. The C–Cl bond is **more polar** than C–I, so it might be expected to react fastest. It does not. Bond enthalpy decides the rate. If an exam question asks you to "explain the trend in rate", the answer is about the **strength of the C–X bond**, not about electronegativity. Fluoroalkanes have a very strong C–F bond (about 467 kJ mol⁻¹) and react extremely slowly.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-nucleophilic-substitution--01-bond-enthalpy-rate.webp" width="900" height="630" alt="Horizontal bars of mean bond enthalpy in kJ per mol: C-F 467, extremely slow; C-Cl 346, slowest of the three; C-Br 290, intermediate; C-I 228, fastest. The weakest bond, C-I, reacts fastest, so the rate order is iodoalkane, bromoalkane, chloroalkane." loading="lazy">
+  <figcaption>Nucleophilic substitution: the weaker the carbon–halogen bond, the faster the reaction (C–I fastest).</figcaption>
+</figure>
+
 ## The silver nitrate rate experiment
 
 The nucleophile here is water, which hydrolyses the halogenoalkane slowly. The halide ion released is detected with silver nitrate.

@@ -72,6 +72,11 @@ n(HCl) = 1.00 × 0.0500 = 0.0500 mol  (equal to n(H₂O) formed)
 
 The temperature rose, so ΔH is negative. To two significant figures (ΔT is 6.8) the answer is −57 kJ mol⁻¹.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-calorimetry--01-five-step-method.webp" width="900" height="796" alt="Five-step method for a calorimetry calculation using 25.0 cm3 of 2.00 mol per dm3 HCl plus 25.0 cm3 of 2.00 mol per dm3 NaOH with a 13.4 degree C rise. Step 1 m = 50.0 g. Step 2 delta T = 13.4. Step 3 q = 50.0 x 4.18 x 13.4 = 2801 J = 2.801 kJ. Step 4 n(HCl) = 0.0500 mol. Step 5 delta H = -2.801 / 0.0500 = -56.0 kJ per mol, negative because the temperature rose." loading="lazy">
+  <figcaption>Calorimetry in five steps: m, ΔT, q = mcΔT, moles, then ΔH = −q ÷ n = −56.0 kJ mol⁻¹.</figcaption>
+</figure>
+
 ### Worked example 2: an endothermic dissolving
 
 4.00 g of ammonium nitrate (Mᵣ = 80.0) is dissolved in 50.0 g of water. The temperature falls by 7.0 °C. Calculate the enthalpy change of solution per mole.

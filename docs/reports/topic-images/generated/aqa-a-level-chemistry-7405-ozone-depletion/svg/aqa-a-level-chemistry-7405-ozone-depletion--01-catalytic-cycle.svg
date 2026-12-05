@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 750" width="900" height="750" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="750" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Chlorine atoms catalyse ozone breakdown</text>
+
+<rect x="50" y="110" width="800" height="500" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="230" y="130" width="440" height="64" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="154.79999999999998" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">CCl<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">F</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6"> → •CClF</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6"> + Cl•</tspan></text>
+<text xml:space="preserve" x="450" y="179.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">ultraviolet radiation breaks the C–Cl bond</text>
+<line x1="450" y1="198" x2="450" y2="244" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="380" y="250" width="140" height="62" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="288.70000000000005" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl•</text>
+<rect x="380" y="470" width="140" height="62" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="508.70000000000005" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">ClO•</text>
+<path d="M380,290 Q250,360 380,500" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahR)"/>
+<path d="M520,502 Q650,420 520,292" fill="none" stroke="#2e6b62" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahT)"/>
+<text xml:space="preserve" x="215" y="380" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Step 1</text>
+<text xml:space="preserve" x="215" y="406" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">O<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4"> in, O</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4"> out</tspan></text>
+<text xml:space="preserve" x="685" y="380" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Step 2</text>
+<text xml:space="preserve" x="685" y="406" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">O<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4"> in, 2O</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4"> out</tspan></text>
+<text xml:space="preserve" x="450" y="590" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Overall: 2O<tspan xml:space="preserve" dy="4" font-size="15.6">3</tspan><tspan xml:space="preserve" dy="-4"> → 3O</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4">  (Cl• is regenerated)</tspan></text>
+<rect x="50" y="632" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="664" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Cl• + O<tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3"> → ClO• + O</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3"> and ClO• + O</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3"> → 2O</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3"> + Cl•. The Cl• used in step 1 is regenerated in</tspan></text>
+<text xml:space="preserve" x="70" y="690" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">step 2, so Cl• and ClO• cancel and do not appear in the overall equation.</text>
+</svg>

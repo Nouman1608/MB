@@ -72,6 +72,11 @@ phosphate – 2-deoxyribose – base
 | Pairing | A–T and C–G |
 | Held by | Hydrogen bonds between bases |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-dna--01-complementary-strands.webp" width="900" height="836" alt="Two complementary DNA strands shown as a ladder. Strand 1 reads G, G, A, T, C and strand 2 reads C, C, T, A, G. Each strand has a sugar-phosphate backbone with bases pointing inwards. G-C pairs have 3 hydrogen bonds and A-T pairs have 2, giving 13 hydrogen bonds in total." loading="lazy">
+  <figcaption>Complementary strands: A–T has 2 hydrogen bonds, C–G has 3. For G–G–A–T–C the total is 13.</figcaption>
+</figure>
+
 ## Base pairs
 
 | Pair | Hydrogen bonds |

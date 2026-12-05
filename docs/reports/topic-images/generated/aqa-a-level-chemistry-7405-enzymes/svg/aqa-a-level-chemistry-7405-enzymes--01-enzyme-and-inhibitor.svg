@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 875" width="900" height="875" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="875" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Enzyme action and enzyme inhibitors</text>
+
+<rect x="50" y="110" width="800" height="340" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">How an enzyme works</text>
+<path d="M75,335 L75,255 Q75,235 95,235 L135,235 L135,271 L195,271 L195,235 L235,235 Q255,235 255,255 L255,335 Q255,345 245,345 L85,345 Q75,345 75,335 Z" fill="#dce9e7" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="138" y="170" width="54" height="32" rx="6" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="205" y="192" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="start">substrate</text>
+<line x1="165" y1="206" x2="165" y2="236" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="165" y="307" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">active site</text>
+<line x1="165" y1="291" x2="165" y2="275" stroke="#2e6b62" stroke-width="2.5" marker-end="url(#ahT)"/>
+<text xml:space="preserve" x="165" y="331" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">enzyme</text>
+<path d="M360,335 L360,255 Q360,235 380,235 L420,235 L420,271 L480,271 L480,235 L520,235 Q540,235 540,255 L540,335 Q540,345 530,345 L370,345 Q360,345 360,335 Z" fill="#dce9e7" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="423" y="237" width="54" height="32" rx="6" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="325" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">enzyme</text>
+<path d="M645,335 L645,255 Q645,235 665,235 L705,235 L705,271 L765,271 L765,235 L805,235 Q825,235 825,255 L825,335 Q825,345 815,345 L655,345 Q645,345 645,335 Z" fill="#dce9e7" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="680" y="185" width="40" height="30" rx="6" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<rect x="750" y="185" width="40" height="30" rx="6" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="735" y="175" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">products</text>
+<text xml:space="preserve" x="735" y="325" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">enzyme</text>
+<line x1="268" y1="285" x2="348" y2="285" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<line x1="552" y1="285" x2="632" y2="285" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="165" y="372" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">1  Substrate fits the</text>
+<text xml:space="preserve" x="165" y="393" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">active site</text>
+<text xml:space="preserve" x="450" y="372" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">2  Enzyme–substrate complex</text>
+<text xml:space="preserve" x="450" y="393" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">forms; the reaction occurs with a</text>
+<text xml:space="preserve" x="450" y="414" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">lower activation energy</text>
+<text xml:space="preserve" x="735" y="372" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">3  Products leave;</text>
+<text xml:space="preserve" x="735" y="393" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">the enzyme is unchanged</text>
+<rect x="50" y="470" width="800" height="265" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="506" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">Enzyme inhibitor drug</text>
+<path d="M110,700 L110,620 Q110,600 130,600 L170,600 L170,636 L230,636 L230,600 L270,600 Q290,600 290,620 L290,700 Q290,710 280,710 L120,710 Q110,710 110,700 Z" fill="#dce9e7" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="173" y="602" width="54" height="32" rx="6" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<rect x="173" y="525" width="54" height="32" rx="6" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="240" y="547" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="start">substrate</text>
+<path d="M187,575 L213,595 M213,575 L187,595" stroke="#b5602e" stroke-width="5" stroke-linecap="round"/>
+<text xml:space="preserve" x="160" y="592" font-size="15" font-weight="700" fill="#b5602e" text-anchor="end">inhibitor</text>
+<text xml:space="preserve" x="200" y="696" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">enzyme</text>
+<text xml:space="preserve" x="380" y="580" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">1  The drug has a shape and groups like the substrate</text>
+<text xml:space="preserve" x="380" y="616" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">2  It binds in the active site</text>
+<text xml:space="preserve" x="380" y="652" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">3  The site is blocked, so the substrate cannot bind</text>
+<text xml:space="preserve" x="380" y="688" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">4  The rate of the enzyme-catalysed reaction falls</text>
+<rect x="50" y="757" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="789" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">An enzyme is a protein that acts as a catalyst. The substrate binds in the active site; an</text>
+<text xml:space="preserve" x="70" y="815" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">inhibitor drug blocks that site.</text>
+</svg>

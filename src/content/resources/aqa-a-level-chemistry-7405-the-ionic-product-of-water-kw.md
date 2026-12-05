@@ -169,6 +169,11 @@ pH = 12.53
 
 At 298 K, the same solution has pH 13.00. The pH of a strong base falls as temperature rises, because Kw rises. The pH + pOH = 14 shortcut would give a wrong answer here.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-the-ionic-product-of-water-kw--01-kw-and-temperature.webp" width="900" height="630" alt="Bar chart of Kw in units of 10 to the minus 14 mol2 dm-6: 1.00 at 25 degrees C (pure water pH 7.00), 2.92 at 40 degrees C (pH 6.77) and 5.48 at 50 degrees C (pH 6.63). Ionisation of water is endothermic so Kw rises with temperature; pure water stays neutral because H+ equals OH-." loading="lazy">
+  <figcaption>Kw rises with temperature (1.00, 2.92 and 5.48 × 10⁻¹⁴ mol² dm⁻⁶ at 25, 40 and 50 °C), so the pH of pure water falls but it stays neutral.</figcaption>
+</figure>
+
 ## Finding [OH⁻] in an acidic solution
 
 Kw works in both directions. In an acid, [H⁺] is known and [OH⁻] = Kw ÷ [H⁺].

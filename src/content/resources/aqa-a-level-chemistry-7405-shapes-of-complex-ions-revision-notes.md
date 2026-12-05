@@ -57,6 +57,11 @@ These notes condense section **3.2.5.3 Shapes of complex ions** of the AQA AS an
 
 Why chloride gives four: Cl⁻ is large, so only four fit round the metal ion.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-shapes-of-complex-ions--01-four-shapes.webp" width="900" height="876" alt="Four panels showing the shapes of complex ions with a metal ion M at the centre and ligands L. Octahedral: co-ordination number 6, 90 degrees, for example [Cu(H2O)6]2+. Tetrahedral: co-ordination number 4, 109.5 degrees, for example [CuCl4]2-. Square planar: co-ordination number 4, 90 degrees, for example [Pt(NH3)2Cl2]. Linear: co-ordination number 2, 180 degrees, for example [Ag(NH3)2]+." loading="lazy">
+  <figcaption>The four shapes of complex ions: octahedral (6, 90°), tetrahedral (4, 109.5°), square planar (4, 90°) and linear (2, 180°).</figcaption>
+</figure>
+
 ## Cis–trans isomerism
 
 A special case of E–Z isomerism. It needs two different ligands that can be placed next to each other (cis) or opposite (trans).

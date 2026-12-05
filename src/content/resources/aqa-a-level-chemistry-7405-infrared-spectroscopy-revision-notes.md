@@ -68,6 +68,11 @@ Wavenumber (cm⁻¹) = 10 000 ÷ wavelength (µm). For 5.00 µm, wavenumber = 20
 | C=C | 1620 to 1680 | Weak to medium |
 | C–O | 1000 to 1300 | Strong |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-infrared-spectroscopy--01-absorption-ranges.webp" width="900" height="768" alt="Bars on a wavenumber axis from 4000 down to 500 per centimetre showing approximate infrared absorption ranges: O-H alcohol 3230 to 3550 broad, N-H 3300 to 3500 medium, C-H 2850 to 3100 sharp and strong, O-H carboxylic acid 2500 to 3000 very broad, C triple bond N 2220 to 2260 sharp, C=O 1680 to 1750 strong and sharp, C=C 1620 to 1680 weak to medium, C-O 1000 to 1300 strong. The region below about 1500 is shaded as the fingerprint region." loading="lazy">
+  <figcaption>Approximate infrared absorption ranges (cm⁻¹), with the fingerprint region below about 1500 cm⁻¹ shaded.</figcaption>
+</figure>
+
 ## Reading a spectrum
 
 1. Broad O–H above 3000? Alcohol or (very broad, lower) acid.

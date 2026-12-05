@@ -95,6 +95,11 @@ At 25.1 cm³: excess OH⁻ = 1.0 × 10⁻⁵ mol in 0.0501 dm³
 
 The specification does not ask you to calculate the pH at equivalence for weak–strong pairs, but it does expect you to say whether it is above, below or about 7 and to explain why.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-ph-curves-titrations-and-indicators--01-curves-and-indicators.webp" width="900" height="746" alt="Schematic pH against volume of base added for 25.0 cm3 of 0.100 mol per dm3 acid. The strong acid with strong base curve starts at pH 1, has a vertical section from about 3.7 to 10.3 and equivalence at pH 7. The weak acid with strong base curve starts at about pH 2.9, has a buffer region where half-equivalence is pH = pKa, a vertical section from about 7 to 10, and equivalence at about pH 8.7. Shaded bands mark the indicator ranges: methyl orange pH 3.1 to 4.4 and phenolphthalein pH 8.3 to 10.0." loading="lazy">
+  <figcaption>Titration curves for a strong and a weak acid with a strong base, with the methyl orange and phenolphthalein ranges.</figcaption>
+</figure>
+
 ## Indicators
 
 A pH indicator is a weak acid, HIn, whose conjugate base In⁻ has a different colour. It changes colour over a range of about two pH units.

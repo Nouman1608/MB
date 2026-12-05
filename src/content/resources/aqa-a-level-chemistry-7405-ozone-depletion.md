@@ -95,6 +95,11 @@ Cl• + •CH₃ → CH₃Cl        (a termination step)
 
 Note that the chain looks like the free-radical substitution in alkanes: radicals form (initiation), react in repeating steps (propagation) and are lost (termination). Here the repeating steps are the two ozone-destroying equations.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-ozone-depletion--01-catalytic-cycle.webp" width="900" height="750" alt="Ultraviolet radiation breaks a C-Cl bond in CCl2F2, giving the radical CClF2 and a chlorine atom Cl. Cl reacts with O3 to give ClO and O2 (step 1); ClO reacts with another O3 to give 2 O2 and regenerates Cl (step 2). The overall change is 2 O3 to 3 O2 with Cl regenerated." loading="lazy">
+  <figcaption>The chlorine-atom cycle: Cl• + O₃ → ClO• + O₂, then ClO• + O₃ → 2O₂ + Cl•; overall 2O₃ → 3O₂.</figcaption>
+</figure>
+
 ## What counts as "the hole"
 
 The "hole in the ozone layer" is an area of the stratosphere, especially over Antarctica, where the ozone concentration falls much lower than normal in spring. The specification asks only that you say that chlorine atoms contribute to it. Describe it as a thinning of the layer, not as a literal hole.

@@ -77,6 +77,11 @@ Same arithmetic; only the name differs.
 | Ca₃(PO₄)₂ | 3 × 40.1 + 2 × (31.0 + 4 × 16.0) | 310.3 |
 | Na₂CO₃·10H₂O | (2 × 23.0 + 12.0 + 3 × 16.0) + 10 × 18.0 | 286.0 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-relative-atomic-mass-and-relative-molecular-mass--01-formula-mass-working.webp" width="900" height="636" alt="Working for the relative formula mass of calcium nitrate, Ca(NO3)2: one Ca at 40.1, two N at 14.0 each making 28.0, and six O at 16.0 each making 96.0. These add to 164.1. A proportional bar shows the three contributions." loading="lazy">
+  <figcaption>Relative formula mass of Ca(NO₃)₂ = 40.1 + 28.0 + 96.0 = 164.1.</figcaption>
+</figure>
+
 ## Percentage by mass
 
 ```

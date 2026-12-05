@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 796" width="900" height="796" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="796" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Nitration of benzene: electrophilic substitution</text>
+
+<rect x="50" y="110" width="800" height="520" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="450" y="146" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">HNO<tspan xml:space="preserve" dy="3.8" font-size="14.82">3</tspan><tspan xml:space="preserve" dy="-3.8"> + H</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan><tspan xml:space="preserve" dy="-3.8">SO</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">4</tspan><tspan xml:space="preserve" dy="-3.8"> → NO</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan><tspan xml:space="preserve" dy="-11.4" font-size="19.3" font-weight="700">+</tspan><tspan xml:space="preserve" dy="7.6"> + HSO</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">4</tspan><tspan xml:space="preserve" dy="-11.4" font-size="19.3" font-weight="700">−</tspan><tspan xml:space="preserve" dy="7.6"> + H</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">2</tspan><tspan xml:space="preserve" dy="-3.8">O</tspan></text>
+<polygon points="130.0,232.0 180.2,261.0 180.2,319.0 130.0,348.0 79.8,319.0 79.8,261.0" fill="#ffffff" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="130" cy="290" r="31.9" fill="none" stroke="#1e2a44" stroke-width="3"/>
+<text xml:space="preserve" x="268" y="298" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">NO<tspan xml:space="preserve" dy="4.8" font-size="18.72">2</tspan><tspan xml:space="preserve" dy="-14.4" font-size="24.3" font-weight="700">+</tspan></text>
+<path d="M130,254 Q205,150 262,286" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahR)"/><text xml:space="preserve" x="200.5" y="198" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">1</text>
+<line x1="370" y1="290" x2="430" y2="290" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<polygon points="545.0,232.0 595.2,261.0 595.2,319.0 545.0,348.0 494.8,319.0 494.8,261.0" fill="#ffffff" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
+<path d="M576.9,288.9 A31.9,31.9 0 1 1 561.9,262.9" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text xml:space="preserve" x="541" y="300" font-size="28" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<line x1="595.2" y1="261.0" x2="619.3" y2="226.6" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="615.6139894916456" y="217.31900596270637" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">NO<tspan xml:space="preserve" dy="4.4" font-size="17.16">2</tspan></text>
+<line x1="595.2" y1="261.0" x2="626.0" y2="276.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="648.5448627713299" y="289.13091308703497" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<text xml:space="preserve" x="660" y="360" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">intermediate</text>
+<text xml:space="preserve" x="70" y="205" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Step 1</text>
+<polygon points="130.0,462.0 180.2,491.0 180.2,549.0 130.0,578.0 79.8,549.0 79.8,491.0" fill="#ffffff" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
+<path d="M161.9,518.9 A31.9,31.9 0 1 1 146.9,492.9" fill="none" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text xml:space="preserve" x="126" y="530" font-size="28" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<line x1="180.2" y1="491.0" x2="204.3" y2="456.6" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="200.61398949164555" y="447.3190059627064" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">NO<tspan xml:space="preserve" dy="4.4" font-size="17.16">2</tspan></text>
+<line x1="180.2" y1="491.0" x2="211.0" y2="506.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="233.54486277132995" y="519.130913087035" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<path d="M208.8871680954137,509.5654565435175 Q184.22947341949745,537 152.60326303877386,512.95" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="218.8871680954137" y="561.5654565435175" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">2</text>
+<line x1="300" y1="520" x2="360" y2="520" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<polygon points="480.0,462.0 530.2,491.0 530.2,549.0 480.0,578.0 429.8,549.0 429.8,491.0" fill="#ffffff" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="480" cy="520" r="31.9" fill="none" stroke="#1e2a44" stroke-width="3"/>
+<line x1="530.2" y1="491.0" x2="554.3" y2="456.6" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="550.6139894916456" y="447.3190059627064" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">NO<tspan xml:space="preserve" dy="4.4" font-size="17.16">2</tspan></text>
+<text xml:space="preserve" x="620" y="528" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">+  H<tspan xml:space="preserve" dy="-9.6" font-size="24.3" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="70" y="440" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Step 2</text>
+<text xml:space="preserve" x="650" y="568" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">nitrobenzene</text>
+<text xml:space="preserve" x="70" y="616" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">H<tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.4"> + HSO</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">4</tspan><tspan xml:space="preserve" dy="-9.6" font-size="16.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.4"> → H</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">SO</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">4</tspan><tspan xml:space="preserve" dy="-3.2"> (catalyst regenerated)</tspan></text>
+<rect x="50" y="652" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="684" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Arrow 1 starts at the delocalised ring and ends at the electrophile. The intermediate has H</text>
+<text xml:space="preserve" x="70" y="710" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">and NO<tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3"> on the same carbon, with the + spread over the other five carbons. Arrow 2 starts at</tspan></text>
+<text xml:space="preserve" x="70" y="736" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">the C–H bond and goes into the ring, restoring it and losing H<tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.6">.</tspan></text>
+</svg>

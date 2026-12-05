@@ -64,6 +64,11 @@ An alkene and a cycloalkane can share a formula. Use **bromine water** to tell t
 - Pi electron density lies **above and below** the plane of the molecule.
 - Ethene has 5 sigma bonds and 1 pi bond, all six atoms in one plane.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-structure-bonding-and-reactivity-alkenes--01-sigma-and-pi-in-ethene.webp" width="900" height="606" alt="Ethene drawn flat with each carbon bonded to two hydrogens at about 120 degrees. A dark line is the sigma bond between the carbons and blue lobes above and below the plane are the pi bond. Ethene has 5 sigma bonds and 1 pi bond; the pi electron density lies above and below the plane." loading="lazy">
+  <figcaption>Ethene: five σ bonds and one π bond; the π electron density lies above and below the plane of the molecule.</figcaption>
+</figure>
+
 ## Restricted rotation and E/Z isomerism
 
 - Rotation about C=C would break the pi bond, so groups are fixed in position.

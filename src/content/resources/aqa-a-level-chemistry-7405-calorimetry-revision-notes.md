@@ -84,6 +84,11 @@ q = 5.225 kJ; n = 0.0100 mol; ΔH = **−523 kJ mol⁻¹**.
 
 **Finding c.** 2.50 kJ raises 200 g of a liquid by 6.0 K: c = 2500 ÷ (200 × 6.0) = **2.08 J g⁻¹ K⁻¹**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-calorimetry--01-five-step-method.webp" width="900" height="796" alt="Five-step method for a calorimetry calculation using 25.0 cm3 of 2.00 mol per dm3 HCl plus 25.0 cm3 of 2.00 mol per dm3 NaOH with a 13.4 degree C rise. Step 1 m = 50.0 g. Step 2 delta T = 13.4. Step 3 q = 50.0 x 4.18 x 13.4 = 2801 J = 2.801 kJ. Step 4 n(HCl) = 0.0500 mol. Step 5 delta H = -2.801 / 0.0500 = -56.0 kJ per mol, negative because the temperature rose." loading="lazy">
+  <figcaption>Calorimetry in five steps: m, ΔT, q = mcΔT, moles, then ΔH = −q ÷ n = −56.0 kJ mol⁻¹.</figcaption>
+</figure>
+
 ## Why combustion experiments give low values
 
 | Error | Effect |

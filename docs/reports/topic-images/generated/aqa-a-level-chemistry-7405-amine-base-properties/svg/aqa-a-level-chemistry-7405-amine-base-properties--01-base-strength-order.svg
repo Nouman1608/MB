@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 590" width="900" height="590" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="590" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Amines as bases: strength order</text>
+
+<rect x="50" y="110" width="800" height="340" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Base strength depends on the lone pair on nitrogen</text>
+<rect x="70" y="200" width="210" height="150" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="175" y="236.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">C<tspan xml:space="preserve" dy="3.2" font-size="12.48">6</tspan><tspan xml:space="preserve" dy="-3.2">H</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">5</tspan><tspan xml:space="preserve" dy="-3.2">NH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan></text>
+<text xml:space="preserve" x="175" y="257.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">phenylamine</text>
+<text xml:space="preserve" x="175" y="279.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">phenyl delocalises</text>
+<text xml:space="preserve" x="175" y="301" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">the lone pair</text>
+<text xml:space="preserve" x="175" y="322.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Lone pair: LOW</text>
+<text xml:space="preserve" x="175" y="186" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Weakest</text>
+<rect x="345" y="200" width="210" height="150" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="236.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">NH<tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan></text>
+<text xml:space="preserve" x="450" y="257.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">ammonia</text>
+<text xml:space="preserve" x="450" y="279.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">no donating group</text>
+<text xml:space="preserve" x="450" y="301" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle"> </text>
+<text xml:space="preserve" x="450" y="322.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Lone pair: MEDIUM</text>
+<text xml:space="preserve" x="450" y="186" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Middle</text>
+<rect x="620" y="200" width="210" height="150" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="725" y="236.2" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.2" font-size="12.48">3</tspan><tspan xml:space="preserve" dy="-3.2">CH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">NH</tspan><tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan></text>
+<text xml:space="preserve" x="725" y="257.8" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">primary aliphatic amine</text>
+<text xml:space="preserve" x="725" y="279.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">alkyl group donates</text>
+<text xml:space="preserve" x="725" y="301" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">electron density to N</text>
+<text xml:space="preserve" x="725" y="322.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">Lone pair: HIGH</text>
+<text xml:space="preserve" x="725" y="186" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Strongest</text>
+<text xml:space="preserve" x="310" y="279" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">&lt;</text>
+<text xml:space="preserve" x="585" y="279" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="middle">&lt;</text>
+<line x1="90" y1="400" x2="810" y2="400" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="450" y="436" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">increasing base strength: more available lone pair</text>
+<rect x="50" y="472" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="504" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">A base is a proton acceptor: the lone pair on nitrogen forms a dative covalent bond to H<tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.6">.</tspan></text>
+<text xml:space="preserve" x="70" y="530" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">The more available the lone pair, the stronger the base.</text>
+</svg>

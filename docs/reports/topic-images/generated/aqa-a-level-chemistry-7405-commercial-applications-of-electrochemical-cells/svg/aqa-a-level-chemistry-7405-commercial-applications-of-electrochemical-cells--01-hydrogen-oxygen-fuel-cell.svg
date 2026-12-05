@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 716" width="900" height="716" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="716" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Alkaline hydrogen–oxygen fuel cell</text>
+
+<rect x="50" y="110" width="800" height="440" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="190" y="230" width="520" height="200" rx="0" fill="#e8effb" stroke="#2b5a9a" stroke-width="2.5"/>
+<rect x="150" y="230" width="40" height="200" rx="4" fill="#d8d2c0" stroke="#1e2a44" stroke-width="3"/>
+<rect x="710" y="230" width="40" height="200" rx="4" fill="#d8d2c0" stroke="#1e2a44" stroke-width="3"/>
+<text xml:space="preserve" x="450" y="256" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="middle">Electrolyte: aqueous KOH</text>
+<path d="M170,230 L170,170 L450,170" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M730,230 L730,170 L450,170" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="300" y1="170" x2="600" y2="170" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="450" y="150" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">electrons flow through the external circuit</text>
+<text xml:space="preserve" x="206" y="296" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">H<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4"> + 2OH</tspan><tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="206" y="320" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">→ 2H<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">O + 2e</tspan><tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="694" y="296" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">½O<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4"> + H</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">O + 2e</tspan><tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="694" y="320" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="end">→ 2OH<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan></text>
+<line x1="690" y1="396" x2="210" y2="396" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<text xml:space="preserve" x="450" y="380" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">OH<tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.8"> ions move through the electrolyte</tspan></text>
+<text xml:space="preserve" x="170" y="462" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Negative electrode</text>
+<text xml:space="preserve" x="170" y="486" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">H<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2"> supplied</tspan></text>
+<text xml:space="preserve" x="730" y="462" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Positive electrode</text>
+<text xml:space="preserve" x="730" y="486" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">O<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2"> supplied</tspan></text>
+<text xml:space="preserve" x="450" y="530" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Overall: H<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4"> + ½O</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4"> → H</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">O        EMF = 0.40 − (−0.83) = +1.23 V</tspan></text>
+<rect x="50" y="572" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="604" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Hydrogen releases electrons at the negative electrode. They flow through the external</text>
+<text xml:space="preserve" x="70" y="630" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">circuit to the positive electrode, where they reduce oxygen. The electrodes are porous with</text>
+<text xml:space="preserve" x="70" y="656" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">a catalyst such as platinum. Only water is made, and the cell runs while fuel is supplied.</text>
+</svg>

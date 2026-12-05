@@ -89,6 +89,11 @@ The last equation shows how a trace of **ethane** can form as an impurity in the
 5. In **termination**, no radical appears on the right.
 6. Label each step.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-chlorination-of-alkanes--01-radical-chain.webp" width="900" height="740" alt="Free-radical substitution of methane by chlorine. Initiation: Cl2 to 2Cl radicals with UV light. Propagation 1: Cl radical plus CH4 gives a methyl radical plus HCl. Propagation 2: methyl radical plus Cl2 gives CH3Cl plus a Cl radical, which returns to propagation 1. Termination: Cl radical pairs give Cl2, methyl plus Cl gives CH3Cl, two methyl radicals give C2H6." loading="lazy">
+  <figcaption>Chlorination of methane: initiation, two propagation steps (Cl• regenerated) and termination.</figcaption>
+</figure>
+
 ## Further substitution
 
 The chloromethane formed still contains C–H bonds, so chlorine radicals can attack it and replace more hydrogen atoms. This produces a mixture:

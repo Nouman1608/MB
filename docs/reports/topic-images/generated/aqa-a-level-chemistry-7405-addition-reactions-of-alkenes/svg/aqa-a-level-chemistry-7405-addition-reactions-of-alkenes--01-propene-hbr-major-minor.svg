@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 676" width="900" height="676" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="676" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Major and minor products</text>
+
+<rect x="50" y="110" width="800" height="400" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Propene + HBr: which carbocation forms?</text>
+<rect x="70" y="270" width="170" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="155" y="303.2" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Propene + HBr</text>
+<text xml:space="preserve" x="155" y="326.15" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">CH=CH</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan></text>
+<rect x="330" y="175" width="210" height="90" rx="12" fill="#e3efe2" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="435" y="201.725" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Secondary</text>
+<text xml:space="preserve" x="435" y="224.675" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">CH</tspan><tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.8">CH</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan></text>
+<text xml:space="preserve" x="435" y="247.625" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">H adds to CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan></text>
+<rect x="330" y="355" width="210" height="90" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="435" y="381.72499999999997" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Primary</text>
+<text xml:space="preserve" x="435" y="404.67499999999995" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">CH</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">CH</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-10.2" font-size="17.2" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="435" y="427.625" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">H adds to CH</text>
+<line x1="240" y1="300" x2="326" y2="232" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="240" y1="320" x2="326" y2="398" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<rect x="630" y="175" width="200" height="90" rx="12" fill="#e3efe2" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="730" y="212.79999999999998" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">2-bromopropane</text>
+<text xml:space="preserve" x="730" y="237.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">MAJOR</text>
+<rect x="630" y="355" width="200" height="90" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="730" y="392.8" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">1-bromopropane</text>
+<text xml:space="preserve" x="730" y="417.1" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">minor</text>
+<line x1="540" y1="220" x2="626" y2="220" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="540" y1="400" x2="626" y2="400" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="585" y="208" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">+ Br<tspan xml:space="preserve" dy="-6" font-size="15.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="585" y="388" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">+ Br<tspan xml:space="preserve" dy="-6" font-size="15.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="435" y="292" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="middle">more stable, forms faster</text>
+<text xml:space="preserve" x="435" y="338" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="middle">less stable</text>
+<rect x="50" y="532" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="564" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Stability: tertiary &gt; secondary &gt; primary. Alkyl groups donate electron density to the</text>
+<text xml:space="preserve" x="70" y="590" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">positive carbon (inductive effect), so the secondary carbocation is more stable than the</text>
+<text xml:space="preserve" x="70" y="616" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">primary and its product is the major one.</text>
+</svg>

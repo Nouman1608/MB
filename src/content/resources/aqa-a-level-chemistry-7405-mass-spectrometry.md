@@ -83,6 +83,11 @@ The molecular ion of a compound has m/z 58.0420. The compound contains C, H and 
 
 The measured value, 58.0420, is closest to 58.0417. The molecular formula is **C₃H₆O**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-mass-spectrometry--01-precise-mass-candidates.webp" width="900" height="580" alt="A number line of precise mass from 58.00 to 58.08 with candidate formulae: C2H2O2 58.0054, C3H6O 58.0417, C2H6N2 58.0530 and C4H10 58.0780. The measured molecular ion at 58.0420 lies on C3H6O, calculated as 3(12.0000) + 6(1.0078) + 15.9949 = 58.0417." loading="lazy">
+  <figcaption>Precise masses of four candidates at nominal mass 58; the measured 58.0420 matches C₃H₆O (58.0417).</figcaption>
+</figure>
+
 ## Worked example 2: an acid or an alcohol?
 
 A compound containing C, H and O has a molecular ion with m/z 60.0210. Three formulae have nominal mass 60.

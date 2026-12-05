@@ -74,6 +74,11 @@ These notes condense section **3.1.5.1 Collision theory** of the AQA AS and A-le
    └──────────────────────► progress of reaction
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-collision-theory--01-enthalpy-profile-numbers.webp" width="900" height="776" alt="Enthalpy profile for an exothermic reaction with reactants at 0, the peak at +85 and products at minus 120 kilojoules per mole. The forward activation energy is 85, the enthalpy change is minus 120, and the reverse activation energy is 205 kilojoules per mole." loading="lazy">
+  <figcaption>Reactants at 0, peak at +85, products at −120 kJ mol⁻¹: Eₐ(forward) 85, ΔH −120, Eₐ(reverse) 205.</figcaption>
+</figure>
+
 ## Why most collisions do not lead to reaction
 
 - Particles in a gas or solution have a range of energies.

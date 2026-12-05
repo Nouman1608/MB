@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 820" width="900" height="820" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="820" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Born–Haber cycle for MgCl<tspan xml:space="preserve" dy="6.2" font-size="24.18">2</tspan></text>
+
+<line x1="40" y1="536" x2="860" y2="536" stroke="#c9d6d4" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="50" y1="536" x2="150" y2="536" stroke="#2e6b62" stroke-width="6" stroke-linecap="round"/>
+<line x1="190" y1="517" x2="290" y2="517" stroke="#2e6b62" stroke-width="6" stroke-linecap="round"/>
+<line x1="330" y1="232" x2="430" y2="232" stroke="#2e6b62" stroke-width="6" stroke-linecap="round"/>
+<line x1="470" y1="200" x2="570" y2="200" stroke="#2e6b62" stroke-width="6" stroke-linecap="round"/>
+<line x1="610" y1="291" x2="710" y2="291" stroke="#2e6b62" stroke-width="6" stroke-linecap="round"/>
+<line x1="750" y1="619" x2="850" y2="619" stroke="#2e6b62" stroke-width="6" stroke-linecap="round"/>
+<text xml:space="preserve" x="100" y="564" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Mg(s) + Cl<tspan xml:space="preserve" dy="2.8" font-size="10.92">2</tspan><tspan xml:space="preserve" dy="-2.8">(g)</tspan></text>
+<text xml:space="preserve" x="240" y="503" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Mg(g) + Cl<tspan xml:space="preserve" dy="2.8" font-size="10.92">2</tspan><tspan xml:space="preserve" dy="-2.8">(g)</tspan></text>
+<text xml:space="preserve" x="240" y="485" font-size="13.5" font-weight="400" fill="#4a5568" text-anchor="middle">ΔatH(Mg)</text>
+<text xml:space="preserve" x="240" y="467" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">+148</text>
+<text xml:space="preserve" x="380" y="218" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">+ 2e<tspan xml:space="preserve" dy="-5.6" font-size="14.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="380" y="200" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Mg<tspan xml:space="preserve" dy="-5.6" font-size="10.92">2+</tspan><tspan xml:space="preserve" dy="5.6">(g) + Cl</tspan><tspan xml:space="preserve" dy="2.8" font-size="10.92">2</tspan><tspan xml:space="preserve" dy="-2.8">(g)</tspan></text>
+<text xml:space="preserve" x="380" y="182" font-size="13.5" font-weight="400" fill="#4a5568" text-anchor="middle">IE<tspan xml:space="preserve" dy="2.7" font-size="10.53">1</tspan><tspan xml:space="preserve" dy="-2.7"> + IE</tspan><tspan xml:space="preserve" dy="2.7" font-size="10.53">2</tspan></text>
+<text xml:space="preserve" x="380" y="164" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">+2189</text>
+<text xml:space="preserve" x="520" y="186" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">+ 2e<tspan xml:space="preserve" dy="-5.6" font-size="14.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="520" y="168" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Mg<tspan xml:space="preserve" dy="-5.6" font-size="10.92">2+</tspan><tspan xml:space="preserve" dy="5.6">(g) + 2Cl(g)</tspan></text>
+<text xml:space="preserve" x="520" y="150" font-size="13.5" font-weight="400" fill="#4a5568" text-anchor="middle">2 × ½ Cl–Cl</text>
+<text xml:space="preserve" x="520" y="132" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">+244</text>
+<text xml:space="preserve" x="660" y="277" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">+ 2Cl<tspan xml:space="preserve" dy="-5.6" font-size="14.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="5.6">(g)</tspan></text>
+<text xml:space="preserve" x="660" y="259" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Mg<tspan xml:space="preserve" dy="-5.6" font-size="10.92">2+</tspan><tspan xml:space="preserve" dy="5.6">(g)</tspan></text>
+<text xml:space="preserve" x="660" y="241" font-size="13.5" font-weight="400" fill="#4a5568" text-anchor="middle">2 × EA<tspan xml:space="preserve" dy="2.7" font-size="10.53">1</tspan></text>
+<text xml:space="preserve" x="660" y="223" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="middle">−698</text>
+<text xml:space="preserve" x="800" y="605" font-size="13.5" font-weight="400" fill="#4a5568" text-anchor="middle">lattice formation</text>
+<text xml:space="preserve" x="800" y="587" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="middle">−2524</text>
+<text xml:space="preserve" x="800" y="647" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">MgCl<tspan xml:space="preserve" dy="2.8" font-size="10.92">2</tspan><tspan xml:space="preserve" dy="-2.8">(s)</tspan></text>
+<line x1="170" y1="536" x2="170" y2="523" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<line x1="310" y1="517" x2="310" y2="238" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<line x1="450" y1="232" x2="450" y2="206" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<line x1="590" y1="200" x2="590" y2="285" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="730" y1="291" x2="730" y2="613" stroke="#2b5a9a" stroke-width="3" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="60" y="140" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Energy / kJ mol<tspan xml:space="preserve" dy="-6" font-size="11.7">−1</tspan><tspan xml:space="preserve" dy="6"> (not to scale)</tspan></text>
+<rect x="50" y="702" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="734" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">ΔfH(MgCl<tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">) = −641 kJ mol</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6">. Sum of the steps before the lattice = 148 + 2189 + 244 − 698 =</tspan></text>
+<text xml:space="preserve" x="70" y="760" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">1883, so lattice formation = −641 − 1883 = −2524 kJ mol<tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6">.</tspan></text>
+</svg>

@@ -60,6 +60,11 @@ These notes condense section **3.1.4.1 Enthalpy change** of the AQA AS and A-lev
 - Doubling the equation doubles ΔH. Reversing the equation changes the sign of ΔH.
 - On a profile diagram, ΔH is the difference in height between reactants and products. The activation energy is the height of the hump above the reactants.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-enthalpy-change--01-exo-endo-profiles.webp" width="900" height="686" alt="Two enthalpy profile diagrams. Exothermic: products lower than reactants, heat released, surroundings warm up, delta H negative. Endothermic: products higher than reactants, heat absorbed, surroundings cool down, delta H positive. In each, the activation energy is the height of the hump above the reactants and delta H is the height difference between reactants and products." loading="lazy">
+  <figcaption>Exothermic reactions have products lower than reactants (ΔH negative); endothermic reactions have products higher (ΔH positive).</figcaption>
+</figure>
+
 ## Standard states of common elements
 
 C(s, graphite), O₂(g), H₂(g), N₂(g), Cl₂(g), Br₂(l), I₂(s), S(s), Na(s), Mg(s). The enthalpy of formation of an element in its standard state is **zero**.

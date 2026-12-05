@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="650" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Transition metal or not?</text>
+
+<text xml:space="preserve" x="70" y="132" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">Ion</text>
+<text xml:space="preserve" x="180" y="132" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">Configuration</text>
+<text xml:space="preserve" x="370" y="132" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">3d sub-level (each box holds one electron)</text>
+<text xml:space="preserve" x="690" y="132" font-size="16" font-weight="700" fill="#4a5568" text-anchor="start">3d sub-level is</text>
+<rect x="50" y="150" width="800" height="48" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="183" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Sc<tspan xml:space="preserve" dy="-8.8" font-size="17.16">3+</tspan></text>
+<text xml:space="preserve" x="180" y="183" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">[Ar]</text>
+<rect x="370" y="160" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<rect x="400" y="160" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<rect x="430" y="160" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<rect x="460" y="160" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<rect x="490" y="160" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<rect x="520" y="160" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<rect x="550" y="160" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<rect x="580" y="160" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<rect x="610" y="160" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<rect x="640" y="160" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="690" y="183" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">no d electrons</text>
+<rect x="50" y="206" width="800" height="48" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="239" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Fe<tspan xml:space="preserve" dy="-8.8" font-size="17.16">2+</tspan></text>
+<text xml:space="preserve" x="180" y="239" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">[Ar] 3d<tspan xml:space="preserve" dy="-7.6" font-size="14.82">6</tspan></text>
+<rect x="370" y="216" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="383" cy="230" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="400" y="216" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="413" cy="230" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="430" y="216" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="443" cy="230" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="460" y="216" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="473" cy="230" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="490" y="216" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="503" cy="230" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="520" y="216" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="533" cy="230" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="550" y="216" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<rect x="580" y="216" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<rect x="610" y="216" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<rect x="640" y="216" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="690" y="239" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">incomplete</text>
+<rect x="50" y="262" width="800" height="48" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="295" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Fe<tspan xml:space="preserve" dy="-8.8" font-size="17.16">3+</tspan></text>
+<text xml:space="preserve" x="180" y="295" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">[Ar] 3d<tspan xml:space="preserve" dy="-7.6" font-size="14.82">5</tspan></text>
+<rect x="370" y="272" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="383" cy="286" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="400" y="272" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="413" cy="286" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="430" y="272" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="443" cy="286" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="460" y="272" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="473" cy="286" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="490" y="272" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="503" cy="286" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="520" y="272" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<rect x="550" y="272" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<rect x="580" y="272" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<rect x="610" y="272" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<rect x="640" y="272" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="690" y="295" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">incomplete</text>
+<rect x="50" y="318" width="800" height="48" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="351" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Cu<tspan xml:space="preserve" dy="-8.8" font-size="22.3" font-weight="700">+</tspan></text>
+<text xml:space="preserve" x="180" y="351" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">[Ar] 3d<tspan xml:space="preserve" dy="-7.6" font-size="14.82">10</tspan></text>
+<rect x="370" y="328" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="383" cy="342" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="400" y="328" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="413" cy="342" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="430" y="328" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="443" cy="342" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="460" y="328" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="473" cy="342" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="490" y="328" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="503" cy="342" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="520" y="328" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="533" cy="342" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="550" y="328" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="563" cy="342" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="580" y="328" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="593" cy="342" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="610" y="328" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="623" cy="342" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="640" y="328" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="653" cy="342" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<text xml:space="preserve" x="690" y="351" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">full</text>
+<rect x="50" y="374" width="800" height="48" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="407" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Cu<tspan xml:space="preserve" dy="-8.8" font-size="17.16">2+</tspan></text>
+<text xml:space="preserve" x="180" y="407" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">[Ar] 3d<tspan xml:space="preserve" dy="-7.6" font-size="14.82">9</tspan></text>
+<rect x="370" y="384" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="383" cy="398" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="400" y="384" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="413" cy="398" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="430" y="384" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="443" cy="398" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="460" y="384" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="473" cy="398" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="490" y="384" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="503" cy="398" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="520" y="384" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="533" cy="398" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="550" y="384" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="563" cy="398" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="580" y="384" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="593" cy="398" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="610" y="384" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="623" cy="398" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="640" y="384" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="690" y="407" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">incomplete</text>
+<rect x="50" y="430" width="800" height="48" rx="10" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="463" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Zn<tspan xml:space="preserve" dy="-8.8" font-size="17.16">2+</tspan></text>
+<text xml:space="preserve" x="180" y="463" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">[Ar] 3d<tspan xml:space="preserve" dy="-7.6" font-size="14.82">10</tspan></text>
+<rect x="370" y="440" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="383" cy="454" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="400" y="440" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="413" cy="454" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="430" y="440" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="443" cy="454" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="460" y="440" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="473" cy="454" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="490" y="440" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="503" cy="454" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="520" y="440" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="533" cy="454" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="550" y="440" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="563" cy="454" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="580" y="440" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="593" cy="454" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="610" y="440" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="623" cy="454" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<rect x="640" y="440" width="26" height="28" rx="3" fill="#ffffff" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="653" cy="454" r="6" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<text xml:space="preserve" x="690" y="463" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">full</text>
+<text xml:space="preserve" x="50" y="500" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Shaded rows: incomplete d sub-level. Ions are formed by removing the 4s electrons first.</text>
+<rect x="50" y="532" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="564" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Sc is not a transition metal (Sc<tspan xml:space="preserve" dy="-6.6" font-size="12.87">3+</tspan><tspan xml:space="preserve" dy="6.6"> has no d electrons). Fe and Cu are (Fe</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">2+</tspan><tspan xml:space="preserve" dy="6.6">, Fe</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">3+</tspan><tspan xml:space="preserve" dy="6.6"> and Cu</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">2+</tspan></text>
+<text xml:space="preserve" x="70" y="590" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">have an incomplete 3d). Zn is not (Zn<tspan xml:space="preserve" dy="-6.6" font-size="12.87">2+</tspan><tspan xml:space="preserve" dy="6.6"> is 3d</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">10</tspan><tspan xml:space="preserve" dy="6.6">, full). Cu</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.6"> alone is full, but Cu</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">2+</tspan><tspan xml:space="preserve" dy="6.6"> is 3d</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">9</tspan><tspan xml:space="preserve" dy="6.6">.</tspan></text>
+</svg>

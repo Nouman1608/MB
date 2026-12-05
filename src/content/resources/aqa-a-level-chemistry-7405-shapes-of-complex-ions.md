@@ -65,6 +65,11 @@ Four ligands lie in a plane with 90° between neighbouring bonds. The best-known
 
 Two ligands lie on opposite sides of the metal ion, 180° apart. [Ag(NH₃)₂]⁺ is the diamminesilver(I) ion, the active ion in Tollens' reagent.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-shapes-of-complex-ions--01-four-shapes.webp" width="900" height="876" alt="Four panels showing the shapes of complex ions with a metal ion M at the centre and ligands L. Octahedral: co-ordination number 6, 90 degrees, for example [Cu(H2O)6]2+. Tetrahedral: co-ordination number 4, 109.5 degrees, for example [CuCl4]2-. Square planar: co-ordination number 4, 90 degrees, for example [Pt(NH3)2Cl2]. Linear: co-ordination number 2, 180 degrees, for example [Ag(NH3)2]+." loading="lazy">
+  <figcaption>The four shapes of complex ions: octahedral (6, 90°), tetrahedral (4, 109.5°), square planar (4, 90°) and linear (2, 180°).</figcaption>
+</figure>
+
 ## Cis–trans isomerism
 
 Cis–trans isomerism is a special case of E–Z isomerism. It occurs when two different ligands can be arranged either on the same side or on opposite sides.

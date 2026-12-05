@@ -73,6 +73,11 @@ The three sigma bonds around each carbon repel each other as far as possible, gi
 
 The pi bond only exists while the p orbitals overlap sideways. Twisting one end of the molecule about the C=C axis would pull the p orbitals out of line and break the pi bond. There is therefore **no free rotation** about a C=C bond. This is the origin of E/Z isomerism: if each carbon of the double bond has two different groups, the groups are fixed on the same side (Z) or on opposite sides (E).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-structure-bonding-and-reactivity-alkenes--01-sigma-and-pi-in-ethene.webp" width="900" height="606" alt="Ethene drawn flat with each carbon bonded to two hydrogens at about 120 degrees. A dark line is the sigma bond between the carbons and blue lobes above and below the plane are the pi bond. Ethene has 5 sigma bonds and 1 pi bond; the pi electron density lies above and below the plane." loading="lazy">
+  <figcaption>Ethene: five σ bonds and one π bond; the π electron density lies above and below the plane of the molecule.</figcaption>
+</figure>
+
 ## Why alkenes are reactive
 
 Compare an alkane with an alkene.
