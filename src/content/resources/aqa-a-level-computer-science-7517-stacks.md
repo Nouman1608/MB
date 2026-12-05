@@ -115,6 +115,11 @@ Trying to push onto a full stack is **stack overflow**; trying to pop from an em
 
 Notice that after the first Pop, 30 is still physically in `s[2]` until Push(5) overwrites it. A popped value is no longer **in the stack** because it lies above `top`, even if it remains in memory.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-stacks--01-stack-trace.webp" width="900" height="589" alt="Trace of a stack with maxSize 3. Push(A): top 0, stack A. Push(B): top 1, A, B. Push(C): top 2, A, B, C. Push(D): top stays 2, overflow because top equals maxSize minus 1. Pop: top 1, A, B, returns C. Peek: top 1, returns B. Pop: top 0, A, returns B. Pop: top minus 1, empty, returns A. Pop: top minus 1, empty, underflow. Peek returned B and the next Pop also returned B." loading="lazy">
+  <figcaption>Stack trace with maxSize 3: overflow on the fourth push, underflow on the last pop.</figcaption>
+</figure>
+
 ## Worked example 2: reversing a string
 
 Because the last item pushed is the first popped, pushing every character and then popping them all reverses the order.

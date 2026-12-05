@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-computer-science-7517-programming--01-operators-div-mod.webp",
+  "width": 900,
+  "height": 465,
+  "after": "## The operators in practice",
+  "alt": "Table of operator examples. 17 / 4 is 4.25, real division. 17 DIV 4 is 4, integer division. 17 MOD 4 is 1, the remainder. 2 ^ 5 is 32, exponentiation. ROUND(5.678, 1) is 5.7, rounding. TRUNC(5.678, 1) is 5.6, truncation where digits are cut off.",
+  "caption": "Division, integer division, remainder, exponentiation, rounding and truncation on worked values.",
+  "bytes": 61750
+ }
+]

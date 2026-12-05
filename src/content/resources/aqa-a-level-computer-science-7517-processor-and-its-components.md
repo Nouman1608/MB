@@ -63,6 +63,11 @@ The processor repeats **fetch, decode, execute** for every instruction.
 
 The PC is normally incremented during the fetch stage, which is why a branch that overwrites the PC changes the next instruction. The address bus carries the MAR contents to memory, the data bus carries the data to the MBR, and the control bus carries the read signal.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-processor-and-its-components--01-fetch-decode-execute.webp" width="900" height="560" alt="Fetch has four steps: 1, MAR gets PC; 2, PC gets PC plus 1; 3, MBR gets memory at MAR, with the address on the address bus, data on the data bus and read on the control bus; 4, CIR gets MBR. Then decode: the control unit reads the opcode in the CIR. Then execute: carry out the operation." loading="lazy">
+  <figcaption>The fetch stage as register transfers, followed by decode and execute.</figcaption>
+</figure>
+
 ## The instruction set
 
 A **processor instruction set** is the complete list of machine code instructions that a particular processor can execute. It is **processor specific**: machine code written for one family of processor will not run on another, because the opcodes and the way operands are encoded differ.

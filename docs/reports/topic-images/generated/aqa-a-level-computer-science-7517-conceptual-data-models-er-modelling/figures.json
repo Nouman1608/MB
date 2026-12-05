@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-computer-science-7517-conceptual-data-models-er-modelling--01-resolve-many-to-many.webp",
+  "width": 900,
+  "height": 580,
+  "after": "## Resolving many-to-many relationships",
+  "alt": "Above, Member and Book are joined by a many-to-many relationship. Below, a named link entity with its own identifier sits between them: Member to the link entity is one-to-many, and Book to the link entity is one-to-many, so two one-to-many relationships replace the many-to-many.",
+  "caption": "A many-to-many relationship is resolved by adding a named link entity with its own identifier.",
+  "bytes": 64344
+ }
+]

@@ -56,6 +56,11 @@ Condensed recall for **4.7.3 Structure and role of the processor and its compone
 - ADD: the ALU adds, the result goes to a register.
 - Branch: operand copied into the PC.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-processor-and-its-components--01-fetch-decode-execute.webp" width="900" height="560" alt="Fetch has four steps: 1, MAR gets PC; 2, PC gets PC plus 1; 3, MBR gets memory at MAR, with the address on the address bus, data on the data bus and read on the control bus; 4, CIR gets MBR. Then decode: the control unit reads the opcode in the CIR. Then execute: carry out the operation." loading="lazy">
+  <figcaption>The fetch stage as register transfers, followed by decode and execute.</figcaption>
+</figure>
+
 ## Instruction set
 
 - The **instruction set** is the list of machine code instructions a processor can execute; it is **processor specific**.

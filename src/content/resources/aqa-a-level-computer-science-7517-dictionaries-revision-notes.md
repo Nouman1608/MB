@@ -102,8 +102,13 @@ Example: "one fish two fish" gives {'one': 1, 'fish': 2, 'two': 1}.
 | `del d["bee"]` | {'ant': 8} |
 | `d.get("bee", 0)` | Returns 0; dictionary unchanged |
 
-`len(d)` is now 1. Writing `d["bee"]` at this point would raise a
+`len(d)` is now 1. Reading `d["bee"]` at this point would raise a
 KeyError.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-dictionaries--01-dictionary-trace.webp" width="900" height="444" alt="Trace of dictionary statements. d = {} gives {}. d[&quot;ant&quot;] = 6 gives {ant: 6}. d[&quot;bee&quot;] = 6 gives {ant: 6, bee: 6}, values may repeat. d[&quot;ant&quot;] = 8 gives {ant: 8, bee: 6}, overwritten, still one ant. del d[&quot;bee&quot;] gives {ant: 8}. d.get(&quot;bee&quot;, 0) returns 0 and the dictionary is unchanged. len(d) is now 1." loading="lazy">
+  <figcaption>Dictionary operations traced one statement at a time: keys are unique, so storing under an existing key overwrites.</figcaption>
+</figure>
 
 ## Array or dictionary?
 

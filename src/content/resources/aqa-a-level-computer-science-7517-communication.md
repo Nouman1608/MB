@@ -86,6 +86,11 @@ idle | START | d0 d1 d2 d3 d4 d5 d6 d7 | (parity) | STOP | idle
 - At 9,600 bits per second: 10,000 ÷ 9,600 = **1.04 seconds**.
 - If a parity bit and a second stop bit were added, each frame would be 12 bits and efficiency would be 8 ÷ 12 = 66.7%.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-communication--01-start-stop-overhead.webp" width="900" height="500" alt="Two asynchronous frames carrying 8 data bits. The first has 1 start bit, 8 data bits and 1 stop bit, 10 bits in all, so 8 divided by 10 is 80 percent efficient. The second adds a parity bit and uses two stop bits, 12 bits in all, so 8 divided by 12 is 66.7 percent efficient." loading="lazy">
+  <figcaption>Start and stop bits around each character: 8 data bits in 10 bits is 80% efficient; with parity and two stop bits, 66.7%.</figcaption>
+</figure>
+
 ## Communication basics: definitions
 
 - **Baud rate:** the number of **signal changes (symbols) per second**. It is measured in baud.

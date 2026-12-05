@@ -48,6 +48,11 @@ Condensed recall for **4.9.4 The Transmission Control Protocol/Internet Protocol
 | SMTP | 25 |
 | POP3 | 110 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-tcp-ip-protocol--01-four-layers.webp" width="900" height="600" alt="Four layers from top to bottom. Application: the messages of programs such as HTTP, SMTP and FTP, identified by the port of the service. Transport: segments and port numbers, with TCP giving reliable, ordered delivery, identified by port number. Network: routes packets between networks, identified by IP address. Link: delivers frames on the local network, identified by MAC address. Sending passes down the stack with each layer adding a header; receiving passes up with each layer removing its header." loading="lazy">
+  <figcaption>The four TCP/IP layers and the identifier each one uses; data goes down when sending and up when receiving.</figcaption>
+</figure>
+
 ## Application protocols
 
 | Protocol | Use |

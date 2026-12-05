@@ -58,6 +58,11 @@ A **relational database** stores data in **tables**. Each table holds data about
 - The pair is unique: **composite primary key (StudentID, CourseID)**.
 - Each part is also a **foreign key**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-relational-databases--01-keys-in-tables.webp" width="900" height="500" alt="Three tables. Teacher (TeacherID primary key, Name, DepartmentID foreign key) refers to Department (DepartmentID primary key, DepartmentName, Room). Enrolment (StudentID, CourseID, Grade) has the composite primary key StudentID and CourseID, because each repeats alone but the pair is unique; each part is also a foreign key." loading="lazy">
+  <figcaption>Keys in linked tables: a primary key, a foreign key link, and a composite primary key.</figcaption>
+</figure>
+
 ## Referential integrity
 
 - Every foreign key value must match an existing primary key value in the table it refers to.

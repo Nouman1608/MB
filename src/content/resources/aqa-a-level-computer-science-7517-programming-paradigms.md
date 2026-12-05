@@ -155,6 +155,11 @@ The diamond is drawn at the **containing** class end of the line.
 
 When asked to interpret a diagram, name the relationship, the direction (which class inherits from which, which contains which) and what the specifiers mean for access.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-programming-paradigms--01-class-diagram-notation.webp" width="900" height="525" alt="A class box has three compartments: name, attributes and methods, with members such as minus price colon Real and plus GetPrice() colon Real. Plus means public, minus private, hash protected. Inheritance is a line with a hollow triangle at the superclass. Composition is a line with a black diamond at the containing class: the part is created and destroyed with the whole. Aggregation is a line with a white diamond at the containing class: the part can exist independently of the whole." loading="lazy">
+  <figcaption>Class diagram notation: the three compartments, and the symbols for inheritance, composition and aggregation.</figcaption>
+</figure>
+
 ## Why use the object-oriented paradigm?
 
 - Classes map naturally onto things in the problem (tickets, screens, customers), which makes the design easier to understand.

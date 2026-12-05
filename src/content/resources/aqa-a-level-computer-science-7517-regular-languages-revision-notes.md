@@ -60,6 +60,11 @@ A **Mealy machine** is an FSM with **output**. The output is produced **on each 
 
 Input `0110111` gives output `0010011`.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-regular-languages--01-fsm-ending-in-ab.webp" width="900" height="720" alt="A finite state machine with start state S0, state S1 and accepting state S2 drawn as a double circle. From S0, input a goes to S1 and input b stays in S0. From S1, input a stays in S1 and input b goes to S2. From S2, input a goes to S1 and input b goes to S0. The input baab ends in S2 so it is accepted; abb ends in S0 so it is rejected." loading="lazy">
+  <figcaption>An FSM accepting strings of a and b that end in ab: baab is accepted, abb is rejected.</figcaption>
+</figure>
+
 ## Set maths (4.4.2.2)
 
 | Idea | Notation or fact |

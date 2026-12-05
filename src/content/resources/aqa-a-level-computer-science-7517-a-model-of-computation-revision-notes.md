@@ -56,6 +56,11 @@ A Turing machine can be viewed as a computer with a **single fixed program**, ex
 
 This machine (S0 start, S1 halting) inverts a binary string. Input `1011` produces `0100`.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-a-model-of-computation--01-invert-machine.webp" width="900" height="600" alt="State transition diagram of a Turing machine with start state S0 and halting state S1. S0 has a loop for reading 0, writing 1 and moving right, and reading 1, writing 0 and moving right. An arrow from S0 to S1 is labelled blank, blank, move right. A transition table lists the same three rules. The input 1011 produces the output 0100." loading="lazy">
+  <figcaption>The inverting machine as a state transition diagram and a table: input 1011 produces 0100.</figcaption>
+</figure>
+
 ## How to trace
 
 1. Put the rules in a table.

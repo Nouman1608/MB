@@ -77,6 +77,11 @@ Dimensions = length of the index tuple. Size = product of the lengths.
 
 **Quick check.** For `p = [[4, 1, 6], [2, 5, 3]]` (2 rows, 3 columns): row totals are 11 and 10; column totals are 6, 6 and 9; `p[1][2]` is 3; `p[2][1]` is out of range because the last row index is 1. Recompute every total yourself in a trace question rather than trusting a pattern.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-single-and-multi-dimensional-arrays--01-2d-array-totals.webp" width="900" height="540" alt="The two-dimensional array p with 2 rows and 3 columns: row 0 is 4, 1, 6 and row 1 is 2, 5, 3. Row totals are 11 and 10. Column totals are 6, 6 and 9. p[1][2] is 3, and p[2][1] is out of range because the last row index is 1." loading="lazy">
+  <figcaption>p = [[4, 1, 6], [2, 5, 3]]: row totals 11 and 10, column totals 6, 6 and 9, and p[1][2] = 3.</figcaption>
+</figure>
+
 ## Higher dimensions
 
 - Fix the indices you are not looping over: mean of subject 2 for class 1 in `results[class][student][subject]` loops only over students, with `results[1][s][2]`.

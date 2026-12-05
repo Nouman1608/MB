@@ -133,6 +133,11 @@ Each pass halves n, so it ends after about log₂ n passes: **O(log n)**. For n 
 
 Comparing two algorithms by Big-O compares how they behave as n gets **large**. An O(n) algorithm with a large constant factor can still beat an O(n²) one for small n, but not for large n.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-classification-of-algorithms--01-orders-of-complexity.webp" width="900" height="547" alt="Table of orders of complexity with a typical example each. O(1) constant: reading an array element. O(log n) logarithmic: binary search, balanced binary tree search. O(n) linear: linear search. O(n log n) quasi-linear: merge sort. O(n squared) polynomial: bubble sort, nested loops. O(2 to the n) exponential: trying every subset. O(n factorial) factorial: trying every ordering." loading="lazy">
+  <figcaption>Orders of complexity from slowest-growing to fastest-growing, with a typical example of each.</figcaption>
+</figure>
+
 ## 4.4.4.4 Limits of computation
 
 **Algorithmic complexity** and **hardware** place limits on what can be computed. An algorithm with exponential or factorial growth may be impossible to finish in a useful time even on the fastest computer, because the number of steps becomes enormous for modest n. Memory is finite too. Faster hardware helps only a little with exponential growth: a computer 1,000 times faster can handle an exponential problem only about 10 items larger, because 2¹⁰ is about 1,000.

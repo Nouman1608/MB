@@ -152,6 +152,11 @@ Removed items are not erased: A and B stay in the array until overwritten, but t
 
 The linear queue rejects L, M and N while holding only two items, with slots 0 and 1 unused. That comparison is the standard justification for circular queues.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-queues--01-circular-queue-trace.webp" width="900" height="610" alt="A circular queue of 4 slots after adding A, B and C, removing twice (A, then B) and adding K, L and M. The slots q[0] to q[3] hold L, M, C, K. The front pointer is 2, the rear pointer is 1 and the size is 4, so the queue holds C, K, L, M from the front and a further add is rejected. The same operations on a linear queue fail at L, with only two items held." loading="lazy">
+  <figcaption>Circular queue of 4 slots: after the wrap-round, front = 2, rear = 1 and the queue holds C, K, L, M.</figcaption>
+</figure>
+
 ## Priority queue
 
 In a **priority queue** each item has a priority. The item with the **highest priority is removed first**; items with **equal priority leave in the order they arrived**. Two implementations are common.

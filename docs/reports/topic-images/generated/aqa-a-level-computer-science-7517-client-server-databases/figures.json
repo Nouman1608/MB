@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-computer-science-7517-client-server-databases--01-lost-update-and-record-lock.webp",
+  "width": 900,
+  "height": 704,
+  "after": "## The problem: lost updates",
+  "alt": "Two timelines for a bank balance of 500 where client A withdraws 100 and client B deposits 50. Without control, A reads 500, B reads 500, A writes 400, B writes 550, so the stored value is 550 and A is overwritten; the correct result is 450. With a record lock, A locks and reads 500 while B waits, A writes 400 and releases, B locks and reads 400, B writes 450 and releases, giving the correct 450.",
+  "caption": "Without control the overlapping updates store 550; with a record lock the stored result is the correct 450.",
+  "bytes": 95324
+ }
+]

@@ -81,6 +81,11 @@ Result:
 - `Product (`**`ProductCode`**`, ProductName, UnitPrice)`
 - `OrderLine (`**`OrderNo, ProductCode`**`, Quantity)`
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-database-design-and-normalisation--01-order-form-3nf.webp" width="900" height="590" alt="Four tables. Customer (CustomerID, CustomerName, CustomerAddress). Order (OrderNo, OrderDate, CustomerID). Product (ProductCode, ProductName, UnitPrice). OrderLine (OrderNo, ProductCode, Quantity) with the composite key OrderNo and ProductCode. Arrows run from Order.CustomerID to Customer, from OrderLine.OrderNo to Order and from OrderLine.ProductCode to Product." loading="lazy">
+  <figcaption>The order form normalised to 3NF: Customer, Order, Product and OrderLine, with primary and foreign keys marked.</figcaption>
+</figure>
+
 ## Worked recall: clinic
 
 `Appointment (AppointmentID, AppointmentDate, PatientID, PatientName, DoctorID, DoctorName)` has a single-attribute key, so 2NF is automatic. PatientID determines PatientName, and DoctorID determines DoctorName, so these are transitive dependencies.

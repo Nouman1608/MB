@@ -118,6 +118,11 @@ Both conditions matter. α = 2, β = −1 also sums to 1, but gives
 Convex combinations are used to blend between two positions or colours,
 for example in animation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-vectors--01-convex-and-angle.webp" width="900" height="545" alt="Left: the convex combination 0.5 times [0, 0] plus 0.5 times [6, 4] is [3, 2], a point on the segment from u = [0, 0] to v = [6, 4]. It needs alpha and beta both at least 0 and adding to 1. Right: the angle between u = [1, 1, 0] and v = [0, 1, 1]: the dot product is 1, both magnitudes are the square root of 2, cos theta is 1 divided by 2, 0.5, so theta is 60 degrees." loading="lazy">
+  <figcaption>A convex combination of [0, 0] and [6, 4], and the angle between [1, 1, 0] and [0, 1, 1].</figcaption>
+</figure>
+
 ## The dot product and the angle between vectors
 
 The **dot (scalar) product** of u = [u₁, ..., uₙ] and v = [v₁, ..., vₙ]

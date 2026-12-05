@@ -74,6 +74,11 @@ Order from slowest-growing to fastest: constant, logarithmic, linear, polynomial
 
 **Growth check.** Doubling n: O(n) doubles the work, O(n²) quadruples it, O(2ⁿ) squares it, O(log n) adds one step.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-classification-of-algorithms--01-orders-of-complexity.webp" width="900" height="547" alt="Table of orders of complexity with a typical example each. O(1) constant: reading an array element. O(log n) logarithmic: binary search, balanced binary tree search. O(n) linear: linear search. O(n log n) quasi-linear: merge sort. O(n squared) polynomial: bubble sort, nested loops. O(2 to the n) exponential: trying every subset. O(n factorial) factorial: trying every ordering." loading="lazy">
+  <figcaption>Orders of complexity from slowest-growing to fastest-growing, with a typical example of each.</figcaption>
+</figure>
+
 ## Limits of computation (4.4.4.4)
 
 - **Algorithmic complexity** and **hardware** limit what can be computed.

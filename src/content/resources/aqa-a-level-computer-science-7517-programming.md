@@ -95,6 +95,11 @@ Behaviour with negative operands differs between languages, so check yours befor
 
 **Relational operators** (=, ≠, <, >, ≤, ≥) produce Boolean results. **Boolean operators** combine them. XOR is true when exactly one input is true, so `a XOR b` is false when both are true, unlike OR.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-programming--01-operators-div-mod.webp" width="900" height="465" alt="Table of operator examples. 17 / 4 is 4.25, real division. 17 DIV 4 is 4, integer division. 17 MOD 4 is 1, the remainder. 2 ^ 5 is 32, exponentiation. ROUND(5.678, 1) is 5.7, rounding. TRUNC(5.678, 1) is 5.6, truncation where digits are cut off." loading="lazy">
+  <figcaption>Division, integer division, remainder, exponentiation, rounding and truncation on worked values.</figcaption>
+</figure>
+
 ## Constants
 
 A **named constant** is given its value once and cannot be changed while the program runs. Advantages: the name explains the value (`MAX_SEATS` rather than 120), the value is changed in one place only, and the program cannot overwrite it by accident.

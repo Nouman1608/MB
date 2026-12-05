@@ -95,6 +95,11 @@ W: S(8), T(1)
 
 Again each undirected edge appears twice, once in each endpoint's list: the 6 edges give 12 entries.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-graphs--01-weighted-graph-matrix-list.webp" width="900" height="615" alt="An undirected weighted graph with three vertices P, R and S and edges P-R weight 6, P-S weight 2 and R-S weight 3. Its adjacency matrix has P row: no edge, 6, 2; R row: 6, no edge, 3; S row: 2, 3, no edge. Its adjacency list is P: R(6), S(2); R: P(6), S(3); S: P(2), R(3)." loading="lazy">
+  <figcaption>The same undirected weighted graph as a drawing, an adjacency matrix and an adjacency list.</figcaption>
+</figure>
+
 ## Worked example 2: a directed graph
 
 Five web pages and their links (no weights): A → B, A → C, B → C, C → A, D → C. Page E has no links in or out.

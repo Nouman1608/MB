@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-computer-science-7517-internal-hardware-components--01-processor-memory-buses.webp",
+  "width": 900,
+  "height": 670,
+  "after": "## The three buses",
+  "alt": "The processor and main memory sit above a shared bus made of three lanes, and an I/O controller below connects the bus to a peripheral device. The address bus carries addresses in one direction only, from the processor to memory and controllers. The data bus carries data and instructions in both directions. The control bus carries read, write, clock, interrupt request, bus request and grant signals.",
+  "caption": "The processor, main memory and I/O controller share the address, data and control buses.",
+  "bytes": 78952
+ }
+]

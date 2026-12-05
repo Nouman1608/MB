@@ -129,6 +129,11 @@ Simplify `¬(¬A ∨ B) ∧ C`.
 
 **Result: A ∧ ¬B ∧ C.** This is true for only one combination of inputs (A = 1, B = 0, C = 1), which you can confirm in a truth table. It cannot be simplified further.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-boolean-algebra--01-simplification-worked-check.webp" width="900" height="630" alt="Four steps simplify NOT (A OR B) OR (NOT A AND B). Step 1, De Morgan: (NOT A AND NOT B) OR (NOT A AND B). Step 2, factorise NOT A: NOT A AND (NOT B OR B). Step 3, complement: NOT A AND 1. Step 4, identity: NOT A." loading="lazy">
+  <figcaption>Simplifying ¬(A ∨ B) ∨ (¬A ∧ B) to ¬A, with the law named at each step.</figcaption>
+</figure>
+
 ## Worked example 4: complement inside a NOR
 
 Simplify `¬(A ∨ B) ∨ (¬A ∧ B)`.

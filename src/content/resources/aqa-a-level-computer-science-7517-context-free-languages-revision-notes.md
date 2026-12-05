@@ -131,6 +131,11 @@ Using the rules `<number> ::= <digit> | <digit><number>` and `<digit> ::= 0 | 1 
 4 0 7
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-context-free-languages--01-bnf-derivation-407.webp" width="900" height="630" alt="BNF rules: number is defined as a digit, or a digit followed by a number; digit is 0 to 9. The derivation of 407 runs: number; digit number; 4 number; 4 digit number; 4 0 number; 4 0 digit; 4 0 7." loading="lazy">
+  <figcaption>Deriving the number 407: each step replaces a non-terminal until only terminals are left.</figcaption>
+</figure>
+
 ## Where syntax rules are used
 
 - **Compilers and interpreters** check that source code follows the rules of the language before translating it. A statement that cannot be derived from the rules causes a syntax error.

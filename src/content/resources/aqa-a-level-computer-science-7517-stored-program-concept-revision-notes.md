@@ -71,6 +71,11 @@ Toy processor: 8-bit instruction, 4-bit opcode, 4-bit operand (a direct address)
 
 Result: accumulator becomes 7, then 12, then 12 is stored at address 10 (0000 1100) and the processor halts. The instructions ran in address order because the program counter increased by one each time.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-stored-program-concept--01-toy-program-trace.webp" width="900" height="570" alt="Memory holds the program at addresses 0 to 3: 0001 1000 is LOAD 8, 0010 1001 is ADD 9, 0011 1010 is STORE 10, 1111 0000 is HALT; and data at addresses 8, 9 and 10: 0000 0111 is 7, 0000 0101 is 5, 0000 0000 is the result. Trace: LOAD 8 makes the accumulator 7, ADD 9 makes it 12, STORE 10 writes 0000 1100 to address 10, and HALT stops the processor." loading="lazy">
+  <figcaption>A four-instruction program stored in memory: the accumulator becomes 7, then 12, and 12 is stored at address 10.</figcaption>
+</figure>
+
 ## Advantages
 
 - **General purpose:** any program in the instruction set can be run.

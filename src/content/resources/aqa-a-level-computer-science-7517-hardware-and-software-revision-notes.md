@@ -95,6 +95,11 @@ Other functions: file management, security (accounts and permissions), the user 
 | Operating system | Windows, Linux, macOS |
 | Hardware | Processor, memory, disk, screen |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-hardware-and-software--01-software-layers.webp" width="900" height="660" alt="Four stacked layers with arrows pointing down. Application, for example a word processor. Library, for example printing or graphics routines. Operating system, for example Windows, Linux or macOS. Hardware: processor, memory, disk, screen. Each layer needs to know only about the layer below it." loading="lazy">
+  <figcaption>Application, library, operating system and hardware layers: each layer needs to know only about the layer below it.</figcaption>
+</figure>
+
 ## Examples to classify
 
 | Program | Class |
