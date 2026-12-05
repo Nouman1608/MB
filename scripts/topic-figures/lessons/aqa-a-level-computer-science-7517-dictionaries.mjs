@@ -20,7 +20,7 @@ assert.equal(rows[2][1], "{'ant': 6}"); assert.equal(rows[4][1].startsWith("{'an
 export const figures = [{
   name: '01-dictionary-trace',
   after: '## Operations',
-  svg: tableFig('Tracing dictionary operations', [260, 580], rows, { size: 19, aligns: ['l', 'l'], foot: ['len(d) is now 1. Writing d["bee"] at this point would raise a KeyError.'] }),
+  svg: tableFig('Tracing dictionary operations', [260, 580], rows, { size: 19, aligns: ['l', 'l'], foot: ['len(d) is now 1. Reading d["bee"] at this point would raise a KeyError.'] }),
   alt: 'Trace of dictionary statements. d = {} gives {}. d["ant"] = 6 gives {ant: 6}. d["bee"] = 6 gives {ant: 6, bee: 6}, values may repeat. d["ant"] = 8 gives {ant: 8, bee: 6}, overwritten, still one ant. del d["bee"] gives {ant: 8}. d.get("bee", 0) returns 0 and the dictionary is unchanged. len(d) is now 1.',
   caption: 'Dictionary operations traced one statement at a time: keys are unique, so storing under an existing key overwrites.',
 }];
