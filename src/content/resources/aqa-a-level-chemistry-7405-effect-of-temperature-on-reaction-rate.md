@@ -56,6 +56,11 @@ Raising the temperature increases the rate of almost every reaction. There are *
 
 Look at a Maxwell–Boltzmann distribution. The activation energy lies in the high-energy tail, where the curve is already low. When the temperature rises, the whole distribution shifts to the right and the tail gets bigger. A small shift in the curve produces a large proportional increase in the area to the right of Eₐ, because the area is small to begin with.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-effect-of-temperature-on-reaction-rate--01-temperature-maxwell-boltzmann.webp" width="900" height="782" alt="Two Maxwell-Boltzmann curves with the same area. The curve for the higher temperature T2 is lower and further to the right. A vertical line marks the activation energy. The area to the right of the line is shaded for each curve and is much larger for T2." loading="lazy">
+  <figcaption>At T₂ the curve moves right and is lower; the area beyond Eₐ is much larger, so more collisions are successful.</figcaption>
+</figure>
+
 ### Worked example 1: a full-mark explanation
 
 Explain why increasing the temperature by 10 °C approximately doubles the rate of many reactions.

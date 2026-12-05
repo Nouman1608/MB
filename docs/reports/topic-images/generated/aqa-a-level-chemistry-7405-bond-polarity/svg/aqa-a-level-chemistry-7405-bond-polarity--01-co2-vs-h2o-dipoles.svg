@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 660" width="900" height="660" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="660" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Polar bonds, but not always a polar molecule</text>
+
+<rect x="50" y="110" width="800" height="410" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<line x1="450" y1="130" x2="450" y2="500" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">CO<tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4">: linear, symmetrical</tspan></text>
+<circle cx="130" cy="290" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="130" y="297.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="250" cy="290" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="250" y="297.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="370" cy="290" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="370" y="297.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<line x1="146.0" y1="294.5" x2="234.0" y2="294.5" stroke="#1e2a44" stroke-width="3.2" stroke-linecap="round"/><line x1="146.0" y1="285.5" x2="234.0" y2="285.5" stroke="#1e2a44" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="266.0" y1="294.5" x2="354.0" y2="294.5" stroke="#1e2a44" stroke-width="3.2" stroke-linecap="round"/><line x1="266.0" y1="285.5" x2="354.0" y2="285.5" stroke="#1e2a44" stroke-width="3.2" stroke-linecap="round"/>
+<text xml:space="preserve" x="130" y="256" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">δ−</text>
+<text xml:space="preserve" x="370" y="256" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">δ−</text>
+<text xml:space="preserve" x="250" y="256" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">δ+</text>
+<line x1="215" y1="340" x2="150" y2="340" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<line x1="285" y1="340" x2="350" y2="340" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="250" y="390" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Equal and opposite pulls cancel:</text>
+<text xml:space="preserve" x="250" y="414" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">no permanent dipole</text>
+<text xml:space="preserve" x="250" y="448" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Pauling: C 2.5, O 3.5</text>
+<text xml:space="preserve" x="470" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">H<tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4">O: bent</tspan></text>
+<circle cx="650" cy="250" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="650" y="257.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="580" cy="325" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="580" y="332.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<circle cx="720" cy="325" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="720" y="332.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="637.7" y1="263.2" x2="592.3" y2="311.8" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="662.3" y1="263.2" x2="707.7" y2="311.8" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="650" y="222" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">δ−</text>
+<text xml:space="preserve" x="542" y="332" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">δ+</text>
+<text xml:space="preserve" x="758" y="332" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">δ+</text>
+<line x1="582" y1="301" x2="610" y2="265" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<line x1="718" y1="301" x2="690" y2="265" stroke="#b5602e" stroke-width="3.5" marker-end="url(#ahR)"/>
+<text xml:space="preserve" x="650" y="390" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Pulls do not cancel:</text>
+<text xml:space="preserve" x="650" y="414" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">permanent dipole</text>
+<text xml:space="preserve" x="650" y="448" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Pauling: O 3.5, H 2.1</text>
+<rect x="50" y="542" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="574" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Arrows point towards the more electronegative atom (δ−). A molecule has a permanent dipole</text>
+<text xml:space="preserve" x="70" y="600" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">only if the bond pulls do not cancel by symmetry.</text>
+</svg>

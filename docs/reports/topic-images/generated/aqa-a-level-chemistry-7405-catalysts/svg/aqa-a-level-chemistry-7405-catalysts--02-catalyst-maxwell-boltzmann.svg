@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 716" width="900" height="716" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="716" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Maxwell–Boltzmann: a catalyst lowers Eₐ</text>
+
+<rect x="50" y="110" width="800" height="440" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<path d="M394,480 L394.0,303.3 L400.6,308.6 L407.2,313.9 L413.8,319.2 L420.4,324.3 L427.0,329.4 L433.6,334.4 L440.2,339.2 L446.8,344.0 L453.4,348.7 L460.0,353.2 L466.6,357.7 L473.2,362.0 L479.8,366.3 L486.4,370.4 L493.0,374.4 L499.6,378.3 L506.2,382.1 L512.8,385.7 L519.4,389.3 L526.0,392.7 L532.6,396.1 L539.2,399.3 L545.8,402.4 L552.4,405.5 L559.0,408.4 L565.6,411.2 L572.2,413.9 L578.8,416.6 L585.4,419.1 L592.0,421.6 L598.6,423.9 L605.2,426.2 L611.8,428.4 L618.4,430.5 L625.0,432.6 L631.6,434.6 L638.2,436.4 L644.8,438.3 L651.4,440.0 L658.0,441.7 L664.6,443.3 L671.2,444.9 L677.8,446.4 L684.4,447.8 L691.0,449.2 L697.6,450.5 L704.2,451.8 L710.8,453.0 L717.4,454.2 L724.0,455.3 L730.6,456.4 L737.2,457.4 L743.8,458.4 L750.4,459.3 L757.0,460.2 L763.6,461.1 L770.2,461.9 L776.8,462.7 L783.4,463.5 L790.0,464.2 L790,480 Z" fill="#b5602e" fill-opacity="0.3"/>
+<path d="M512.8,480 L512.8,385.7 L519.4,389.3 L526.0,392.7 L532.6,396.1 L539.2,399.3 L545.8,402.4 L552.4,405.5 L559.0,408.4 L565.6,411.2 L572.2,413.9 L578.8,416.6 L585.4,419.1 L592.0,421.6 L598.6,423.9 L605.2,426.2 L611.8,428.4 L618.4,430.5 L625.0,432.6 L631.6,434.6 L638.2,436.4 L644.8,438.3 L651.4,440.0 L658.0,441.7 L664.6,443.3 L671.2,444.9 L677.8,446.4 L684.4,447.8 L691.0,449.2 L697.6,450.5 L704.2,451.8 L710.8,453.0 L717.4,454.2 L724.0,455.3 L730.6,456.4 L737.2,457.4 L743.8,458.4 L750.4,459.3 L757.0,460.2 L763.6,461.1 L770.2,461.9 L776.8,462.7 L783.4,463.5 L790.0,464.2 L790,480 Z" fill="#2e6b62" fill-opacity="0.55"/>
+<path d="M130,480 L130.0,480.0 L136.6,441.4 L143.2,407.0 L149.8,376.5 L156.4,349.4 L163.0,325.6 L169.6,304.7 L176.2,286.5 L182.8,270.9 L189.4,257.4 L196.0,246.1 L202.6,236.6 L209.2,228.8 L215.8,222.6 L222.4,217.7 L229.0,214.2 L235.6,211.8 L242.2,210.4 L248.8,210.0 L255.4,210.4 L262.0,211.5 L268.6,213.4 L275.2,215.8 L281.8,218.7 L288.4,222.0 L295.0,225.8 L301.6,229.9 L308.2,234.4 L314.8,239.0 L321.4,243.9 L328.0,249.0 L334.6,254.2 L341.2,259.5 L347.8,264.9 L354.4,270.3 L361.0,275.8 L367.6,281.3 L374.2,286.9 L380.8,292.4 L387.4,297.8 L394.0,303.3 L400.6,308.6 L407.2,313.9 L413.8,319.2 L420.4,324.3 L427.0,329.4 L433.6,334.4 L440.2,339.2 L446.8,344.0 L453.4,348.7 L460.0,353.2 L466.6,357.7 L473.2,362.0 L479.8,366.3 L486.4,370.4 L493.0,374.4 L499.6,378.3 L506.2,382.1 L512.8,385.7 L519.4,389.3 L526.0,392.7 L532.6,396.1 L539.2,399.3 L545.8,402.4 L552.4,405.5 L559.0,408.4 L565.6,411.2 L572.2,413.9 L578.8,416.6 L585.4,419.1 L592.0,421.6 L598.6,423.9 L605.2,426.2 L611.8,428.4 L618.4,430.5 L625.0,432.6 L631.6,434.6 L638.2,436.4 L644.8,438.3 L651.4,440.0 L658.0,441.7 L664.6,443.3 L671.2,444.9 L677.8,446.4 L684.4,447.8 L691.0,449.2 L697.6,450.5 L704.2,451.8 L710.8,453.0 L717.4,454.2 L724.0,455.3 L730.6,456.4 L737.2,457.4 L743.8,458.4 L750.4,459.3 L757.0,460.2 L763.6,461.1 L770.2,461.9 L776.8,462.7 L783.4,463.5 L790.0,464.2" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="130" y1="480" x2="830" y2="480" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="130" y1="480" x2="130" y2="150" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="480" y="538" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Energy</text>
+<text x="96" y="315" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle" transform="rotate(-90 96 315)">Fraction of molecules</text>
+<line x1="394" y1="480" x2="394" y2="303.2551030139356" stroke="#b5602e" stroke-width="2.5" stroke-dasharray="6 6"/>
+<line x1="512.8" y1="480" x2="512.8" y2="385.7198197969506" stroke="#1e2a44" stroke-width="2.5" stroke-dasharray="6 6"/>
+<text xml:space="preserve" x="402" y="510" font-size="16" font-weight="700" fill="#b5602e" text-anchor="end">Eₐ catalysed</text>
+<text xml:space="preserve" x="504.79999999999995" y="510" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="start">Eₐ</text>
+<rect x="520" y="150" width="22" height="18" rx="0" fill="rgba(0,0,0,0)" stroke="#1e2a44" stroke-width="0"/>
+<rect x="560" y="150" width="24" height="20" rx="3" fill="#2e6b62" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="594" y="167" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">enough energy, uncatalysed</text>
+<rect x="560" y="182" width="24" height="20" rx="3" fill="#e2c3a8" stroke="#1e2a44" stroke-width="1.5"/>
+<text xml:space="preserve" x="594" y="199" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">extra, with the lower Eₐ</text>
+<rect x="50" y="572" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="604" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">There is one curve because the temperature has not changed. The lower Eₐ lies to the left,</text>
+<text xml:space="preserve" x="70" y="630" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">so the area to its right is larger: a greater proportion of molecules have at least that</text>
+<text xml:space="preserve" x="70" y="656" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">energy.</text>
+</svg>

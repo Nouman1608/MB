@@ -93,6 +93,11 @@ Special cases:
 
 From name to structure: 2,2-dimethylbutane is (CH₃)₃CCH₂CH₃, molecular formula C₆H₁₄.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-nomenclature--01-skeletal-naming.webp" width="900" height="650" alt="A skeletal formula of a five-carbon chain with the carbons numbered 1 to 5 and two methyl branches on carbons 2 and 3. The name beneath is 2,3-dimethylpentane." loading="lazy">
+  <figcaption>Naming a branched alkane: a pentane chain with methyl groups on carbons 2 and 3 is 2,3-dimethylpentane.</figcaption>
+</figure>
+
 ## Formula practice
 
 | Compound | Molecular | Empirical | General formula |

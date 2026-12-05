@@ -126,6 +126,11 @@ A more stable carbocation forms faster, because the transition state leading to 
 
 The same reasoning applies to H₂SO₄: propene gives mainly propan-2-yl hydrogensulfate, which hydrolyses to propan-2-ol as the major alcohol.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-addition-reactions-of-alkenes--01-propene-hbr-major-minor.webp" width="900" height="676" alt="Propene plus HBr can form two carbocations. If H adds to the CH2 carbon the secondary carbocation CH3CH+CH3 forms, which is more stable and gives the major product 2-bromopropane. If H adds to the CH carbon the primary carbocation CH3CH2CH2+ forms, which is less stable and gives the minor product 1-bromopropane." loading="lazy">
+  <figcaption>Propene + HBr: the more stable secondary carbocation gives the major product, 2-bromopropane.</figcaption>
+</figure>
+
 ## Worked example 1: HBr and 2-methylbut-2-ene
 
 The alkene is (CH₃)₂C=CH–CH₃.

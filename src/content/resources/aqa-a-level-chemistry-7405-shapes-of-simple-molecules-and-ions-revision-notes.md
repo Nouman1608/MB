@@ -84,6 +84,11 @@ These notes condense section **3.1.3.5 Shapes of simple molecules and ions** of 
 - Each lone pair reduces the angle by about 2.5°: ammonia 107°, water 104.5°.
 - A double bond is **one charge cloud** in counting, but it repels a little more than a single bond.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-shapes-of-simple-molecules-and-ions--01-lone-pairs-and-angles.webp" width="900" height="636" alt="Three molecules with the central atom and hydrogens drawn with plain, wedge and dashed bonds. Methane has 4 bonding pairs and no lone pairs: tetrahedral, 109.5 degrees. Ammonia has 3 bonding pairs and 1 lone pair: pyramidal, 107 degrees. Water has 2 bonding pairs and 2 lone pairs: bent, 104.5 degrees. Each lone pair reduces the angle by about 2.5 degrees." loading="lazy">
+  <figcaption>Methane 109.5°, ammonia 107°, water 104.5°: each lone pair reduces the bond angle by about 2.5°.</figcaption>
+</figure>
+
 ## Worked reminders
 
 **Water.** O: 6 + 2 = 8, so 4 pairs (2 bonding, 2 lone). Tetrahedral arrangement; bent shape. Two lone pairs repel the two bond pairs more than bond pairs repel each other, so the angle is reduced to about 104.5°.

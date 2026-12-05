@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="650" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">From monomer to repeating unit</text>
+
+<rect x="50" y="110" width="800" height="400" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Addition polymerisation: monomer CH<tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4">=CHX</tspan></text>
+<circle cx="150" cy="260" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="150" y="267.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="270" cy="260" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="270" y="267.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<line x1="166.0" y1="264.5" x2="254.0" y2="264.5" stroke="#1e2a44" stroke-width="3.2" stroke-linecap="round"/><line x1="166.0" y1="255.5" x2="254.0" y2="255.5" stroke="#1e2a44" stroke-width="3.2" stroke-linecap="round"/>
+<line x1="141.6" y1="248.8" x2="122.4" y2="223.2" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="114" cy="212" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="114" y="219.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="141.6" y1="271.2" x2="122.4" y2="296.8" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="114" cy="308" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="114" y="315.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="278.4" y1="248.8" x2="297.6" y2="223.2" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="306" cy="212" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="306" y="219.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="278.4" y1="271.2" x2="297.6" y2="296.8" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="306" cy="308" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="306" y="315.7" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">X</text>
+<text xml:space="preserve" x="210" y="380" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">monomer</text>
+<line x1="345" y1="260" x2="445" y2="260" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="395" y="246" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle" font-style="italic">n</text>
+<circle cx="590" cy="260" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="590" y="267.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="710" cy="260" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="710" y="267.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<line x1="606.0" y1="260.0" x2="694.0" y2="260.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="581.6" y1="248.8" x2="562.4" y2="223.2" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="554" cy="212" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="554" y="219.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="581.6" y1="271.2" x2="562.4" y2="296.8" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="554" cy="308" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="554" y="315.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="718.4" y1="248.8" x2="737.6" y2="223.2" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="746" cy="212" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="746" y="219.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="718.4" y1="271.2" x2="737.6" y2="296.8" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="746" cy="308" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="746" y="315.7" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">X</text>
+<path d="M545,182 L535,182 L535,338 L545,338" fill="none" stroke="#1e2a44" stroke-width="3.5"/>
+<path d="M755,182 L765,182 L765,338 L755,338" fill="none" stroke="#1e2a44" stroke-width="3.5"/>
+<line x1="510" y1="260" x2="574" y2="260" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="726" y1="260" x2="792" y2="260" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="772" y="358" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start" font-style="italic">n</text>
+<text xml:space="preserve" x="650" y="380" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">repeating unit (two backbone carbons)</text>
+<rect x="70" y="396" width="760" height="100" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="90" y="428" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">X = H</text>
+<text xml:space="preserve" x="190" y="428" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">ethene, poly(ethene)</text>
+<text xml:space="preserve" x="90" y="458" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">X = CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan></text>
+<text xml:space="preserve" x="190" y="458" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">propene, poly(propene)</text>
+<text xml:space="preserve" x="90" y="488" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">X = Cl</text>
+<text xml:space="preserve" x="190" y="488" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">chloroethene, poly(chloroethene), PVC</text>
+<rect x="50" y="532" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="564" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">The C=C opens and becomes a single bond in the chain. Nothing else forms, so the atom</text>
+<text xml:space="preserve" x="70" y="590" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">economy is 100 %. The polymer is named poly( monomer name ).</text>
+</svg>

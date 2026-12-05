@@ -71,6 +71,11 @@ Rules for writing:
 5. Label every step.
 6. No curly arrows needed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-chlorination-of-alkanes--01-radical-chain.webp" width="900" height="740" alt="Free-radical substitution of methane by chlorine. Initiation: Cl2 to 2Cl radicals with UV light. Propagation 1: Cl radical plus CH4 gives a methyl radical plus HCl. Propagation 2: methyl radical plus Cl2 gives CH3Cl plus a Cl radical, which returns to propagation 1. Termination: Cl radical pairs give Cl2, methyl plus Cl gives CH3Cl, two methyl radicals give C2H6." loading="lazy">
+  <figcaption>Chlorination of methane: initiation, two propagation steps (Cl• regenerated) and termination.</figcaption>
+</figure>
+
 ## Further substitution
 
 ```

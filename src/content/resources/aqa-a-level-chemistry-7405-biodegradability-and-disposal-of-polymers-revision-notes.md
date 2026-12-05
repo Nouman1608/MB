@@ -70,6 +70,11 @@ These notes condense section **3.3.12.2 Biodegradability and disposal of polymer
 | Ester | Dicarboxylic acid + diol | Dicarboxylate salt + diol |
 | Amide | Dicarboxylic acid + diammonium salt | Dicarboxylate salt + diamine |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-biodegradability-and-disposal-of-polymers--01-polar-link-vs-nonpolar-chain.webp" width="900" height="696" alt="Left: a polyalkene chain of carbon atoms with hydrogens has only non-polar C-C and C-H bonds, so there is no delta-plus atom for a nucleophile to attack and it is not biodegradable. Right: the ester link -CO-O- has a delta-plus carbon, and a curly arrow from water attacks it, so the link is hydrolysed: -CO-O- + H2O gives -COOH + HO-, and -CO-NH- + H2O gives -COOH + H2N-. Polyesters and polyamides are biodegradable." loading="lazy">
+  <figcaption>Polar –CO–O– and –CO–NH– links (δ+ carbon) are attacked by water; non-polar polyalkene chains are not.</figcaption>
+</figure>
+
 ## One-sentence explanation to learn
 
 "Polyesters and polyamides have polar links with a δ+ carbon that can be attacked by nucleophiles such as water, whereas polyalkenes have only non-polar C–C and C–H bonds, so there is nothing for a nucleophile to attack."

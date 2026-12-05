@@ -83,6 +83,11 @@ These are example values. Use the numbers printed in the question.
 
 Measured 58.0420 matches C₃H₆O.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-mass-spectrometry--01-precise-mass-candidates.webp" width="900" height="580" alt="A number line of precise mass from 58.00 to 58.08 with candidate formulae: C2H2O2 58.0054, C3H6O 58.0417, C2H6N2 58.0530 and C4H10 58.0780. The measured molecular ion at 58.0420 lies on C3H6O, calculated as 3(12.0000) + 6(1.0078) + 15.9949 = 58.0417." loading="lazy">
+  <figcaption>Precise masses of four candidates at nominal mass 58; the measured 58.0420 matches C₃H₆O (58.0417).</figcaption>
+</figure>
+
 ## Worked pattern: nominal mass 60
 
 | Formula | Precise mass |

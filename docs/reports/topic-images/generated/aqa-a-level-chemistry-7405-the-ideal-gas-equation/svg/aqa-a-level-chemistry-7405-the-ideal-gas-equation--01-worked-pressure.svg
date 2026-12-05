@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 696" width="900" height="696" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="696" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Ideal gas equation: pV = nRT in SI units</text>
+
+<text xml:space="preserve" x="450" y="120" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">2.20 g of CO<tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4"> (Mᵣ 44.0) in 1.50 dm</tspan><tspan xml:space="preserve" dy="-8" font-size="15.6">3</tspan><tspan xml:space="preserve" dy="8"> at 50 °C: find the pressure</tspan></text>
+<rect x="50" y="150" width="800" height="82" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="88" cy="191" r="20" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="88" y="198" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1</text>
+<text xml:space="preserve" x="124" y="183" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Amount of gas</text>
+<text xml:space="preserve" x="124" y="212" font-size="21" font-weight="400" fill="#1e2a44" text-anchor="start">n = 2.20 g ÷ 44.0 = 0.0500 mol</text>
+<line x1="88" y1="235" x2="88" y2="255" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="50" y="258" width="800" height="82" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="88" cy="299" r="20" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="88" y="306" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">2</text>
+<text xml:space="preserve" x="124" y="291" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Temperature to kelvin</text>
+<text xml:space="preserve" x="124" y="320" font-size="21" font-weight="400" fill="#1e2a44" text-anchor="start">T = 50 + 273 = 323 K</text>
+<line x1="88" y1="343" x2="88" y2="363" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="50" y="366" width="800" height="82" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<circle cx="88" cy="407" r="20" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="88" y="414" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">3</text>
+<text xml:space="preserve" x="124" y="399" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Volume to m<tspan xml:space="preserve" dy="-6.8" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="6.8"> (dm</tspan><tspan xml:space="preserve" dy="-6.8" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="6.8"> × 10</tspan><tspan xml:space="preserve" dy="-6.8" font-size="13.26">−3</tspan><tspan xml:space="preserve" dy="6.8">)</tspan></text>
+<text xml:space="preserve" x="124" y="428" font-size="21" font-weight="400" fill="#1e2a44" text-anchor="start">V = 1.50 × 10<tspan xml:space="preserve" dy="-8.4" font-size="16.38">−3</tspan><tspan xml:space="preserve" dy="8.4"> m</tspan><tspan xml:space="preserve" dy="-8.4" font-size="16.38">3</tspan></text>
+<line x1="88" y1="451" x2="88" y2="471" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<rect x="50" y="474" width="800" height="82" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<circle cx="88" cy="515" r="20" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="88" y="522" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">4</text>
+<text xml:space="preserve" x="124" y="507" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">Substitute into p = nRT ÷ V</text>
+<text xml:space="preserve" x="124" y="536" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">p = (0.0500 × 8.31 × 323) ÷ (1.50 × 10<tspan xml:space="preserve" dy="-8.4" font-size="16.38">−3</tspan><tspan xml:space="preserve" dy="8.4">) = 8.95 × 10</tspan><tspan xml:space="preserve" dy="-8.4" font-size="16.38">4</tspan><tspan xml:space="preserve" dy="8.4"> Pa = 89.5 kPa</tspan></text>
+<rect x="50" y="578" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="610" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Convert every quantity to SI first: kPa × 10<tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6"> = Pa, dm</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6"> × 10</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−3</tspan><tspan xml:space="preserve" dy="6.6"> = m</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6">, cm</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6"> × 10</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−6</tspan><tspan xml:space="preserve" dy="6.6"> = m</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="6.6">, °C +</tspan></text>
+<text xml:space="preserve" x="70" y="636" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">273 = K. R = 8.31 J K<tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6"> mol</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−1</tspan><tspan xml:space="preserve" dy="6.6"> is given.</tspan></text>
+</svg>

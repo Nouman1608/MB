@@ -64,6 +64,11 @@ These notes condense section **3.3.13.5 Action of anticancer drugs** of the AQA 
 - **NH₃ ligands remain**.
 - The two Cl⁻ are cis, so Pt can bond to **two nearby N atoms** (cross-link).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-action-of-anticancer-drugs--01-cisplatin-ligand-replacement.webp" width="900" height="590" alt="Square planar cis-[Pt(NH3)2Cl2] with the two chloride ligands next to each other. On reaction with two nitrogen atoms of guanine both chloride ions leave as Cl- and are replaced by N-guanine, giving [Pt(NH3)2(N-guanine)2]2+ with the two NH3 ligands unchanged." loading="lazy">
+  <figcaption>Cisplatin: both Cl⁻ ligands are replaced by nitrogen atoms of guanine; the NH₃ ligands remain.</figcaption>
+</figure>
+
 ## Why replication stops
 
 1. Pt bonded to guanine bases distorts the DNA and cross-links it.

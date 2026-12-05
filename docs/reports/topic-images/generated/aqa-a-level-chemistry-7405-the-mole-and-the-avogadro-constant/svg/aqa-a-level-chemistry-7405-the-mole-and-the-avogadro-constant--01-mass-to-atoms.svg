@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 716" width="900" height="716" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="716" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The mole: from mass to number of atoms</text>
+
+<rect x="70" y="130" width="400" height="66" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="270" y="159" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">0.800 g of methane, CH<tspan xml:space="preserve" dy="4" font-size="15.6">4</tspan></text>
+<text xml:space="preserve" x="270" y="183" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">Mᵣ = 16.0</text>
+<line x1="270" y1="200" x2="270" y2="248" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="290" y="231" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">÷ Mᵣ  (16.0)</text>
+<rect x="70" y="252" width="400" height="66" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="270" y="292" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">n = 0.0500 mol of molecules</text>
+<line x1="270" y1="322" x2="270" y2="370" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="290" y="353" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">× 5  (atoms per molecule)</text>
+<rect x="70" y="374" width="400" height="66" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="270" y="403" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">0.250 mol of atoms</text>
+<text xml:space="preserve" x="270" y="427" font-size="16" font-weight="400" fill="#4a5568" text-anchor="middle">5 atoms in each CH<tspan xml:space="preserve" dy="3.2" font-size="12.48">4</tspan></text>
+<line x1="270" y1="444" x2="270" y2="492" stroke="#1e2a44" stroke-width="3.5" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="290" y="475" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">× L  (6.022 × 10<tspan xml:space="preserve" dy="-6.8" font-size="13.26">23</tspan><tspan xml:space="preserve" dy="6.8"> mol</tspan><tspan xml:space="preserve" dy="-6.8" font-size="13.26">−1</tspan><tspan xml:space="preserve" dy="6.8">)</tspan></text>
+<rect x="70" y="496" width="400" height="66" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="270" y="536" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1.51 × 10<tspan xml:space="preserve" dy="-8" font-size="15.6">23</tspan><tspan xml:space="preserve" dy="8"> atoms</tspan></text>
+<rect x="520" y="130" width="330" height="432" rx="14" fill="#ffffff" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="538" y="164" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Core relationships</text>
+<text xml:space="preserve" x="544" y="192" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">n = m ÷ Mᵣ</text>
+<text xml:space="preserve" x="544" y="234" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">m = n × Mᵣ</text>
+<text xml:space="preserve" x="544" y="276" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">N = n × L</text>
+<text xml:space="preserve" x="544" y="318" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">n = N ÷ L</text>
+<text xml:space="preserve" x="544" y="360" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">n = c × V  (V in dm<tspan xml:space="preserve" dy="-8.4" font-size="16.38">3</tspan><tspan xml:space="preserve" dy="8.4">)</tspan></text>
+<text xml:space="preserve" x="544" y="406" font-size="15.5" font-weight="400" fill="#4a5568" text-anchor="start">L is the Avogadro constant, 6.022</text>
+<text xml:space="preserve" x="544" y="426.925" font-size="15.5" font-weight="400" fill="#4a5568" text-anchor="start">× 10<tspan xml:space="preserve" dy="-6.2" font-size="12.09">23</tspan><tspan xml:space="preserve" dy="6.2"> mol</tspan><tspan xml:space="preserve" dy="-6.2" font-size="12.09">−1</tspan><tspan xml:space="preserve" dy="6.2">. Multiply by L only</tspan></text>
+<text xml:space="preserve" x="544" y="447.85" font-size="15.5" font-weight="400" fill="#4a5568" text-anchor="start">when a number of particles is</text>
+<text xml:space="preserve" x="544" y="468.77500000000003" font-size="15.5" font-weight="400" fill="#4a5568" text-anchor="start">wanted, not an amount.</text>
+<rect x="50" y="598" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="630" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">0.800 g of methane (Mᵣ 16.0) is 0.0500 mol of molecules; each molecule has 5 atoms, so the</text>
+<text xml:space="preserve" x="70" y="656" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">atoms are 5 × 0.0500 × 6.022 × 10<tspan xml:space="preserve" dy="-6.6" font-size="12.87">23</tspan><tspan xml:space="preserve" dy="6.6"> = 1.51 × 10</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">23</tspan><tspan xml:space="preserve" dy="6.6">.</tspan></text>
+</svg>

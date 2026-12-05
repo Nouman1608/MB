@@ -54,6 +54,11 @@ These notes condense section **3.3.6.1 Identification of functional groups by te
 | Carboxylic acid | Na₂CO₃ or NaHCO₃ solution | Room temperature | **Effervescence**, CO₂ turns limewater milky | Alcohol, aldehyde: no fizz |
 | Halogenoalkane | NaOH(aq) warm, then HNO₃, then AgNO₃(aq) | Warm, then acidify | White, cream or yellow precipitate | No precipitate |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-functional-group-test-tube-reactions--01-test-tube-results.webp" width="900" height="896" alt="Six panels showing positive test-tube results. Alkene with bromine water: orange to colourless. Alcohol with acidified potassium dichromate: orange to green. Aldehyde with Fehling solution: blue to red precipitate. Aldehyde with Tollens reagent: silver mirror. Carboxylic acid with carbonate: effervescence. Halogenoalkane then silver nitrate: chloride white, bromide cream, iodide yellow precipitate." loading="lazy">
+  <figcaption>Positive results for the alkene, alcohol, aldehyde, carboxylic acid and halogenoalkane tests.</figcaption>
+</figure>
+
 ## Reaction details
 
 - **Alkene**: CH₂=CH₂ + Br₂ → CH₂BrCH₂Br (electrophilic addition).

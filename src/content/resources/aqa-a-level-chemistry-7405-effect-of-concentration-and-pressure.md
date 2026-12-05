@@ -102,6 +102,11 @@ Which of these reactions is likely to have its rate increased by increasing the 
 
 Only (b), because the reactants are gases. In (a) and (c) the reactants are solid or in solution, and the gas formed in (a) does not affect the rate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-effect-of-concentration-and-pressure--01-pressure-concentration.webp" width="900" height="772" alt="Two equal boxes of gas at the same temperature. At 100 kPa the concentration is 40.4 mol per cubic metre and there are fewer particles; at 200 kPa it is 80.8 mol per cubic metre and there are twice as many particles per volume. Doubling the pressure doubles the concentration, so collisions are more frequent." loading="lazy">
+  <figcaption>At 298 K, doubling the pressure from 100 to 200 kPa doubles the gas concentration (40.4 to 80.8 mol m⁻³), so collisions are more frequent.</figcaption>
+</figure>
+
 ## The rate changes as a reaction proceeds
 
 As a reaction goes on, the reactants are used up, their concentration falls, and the collision frequency falls. Therefore **the rate of reaction decreases with time**. The graph of the amount of a product against time is steepest at the start and levels off as the reaction finishes.

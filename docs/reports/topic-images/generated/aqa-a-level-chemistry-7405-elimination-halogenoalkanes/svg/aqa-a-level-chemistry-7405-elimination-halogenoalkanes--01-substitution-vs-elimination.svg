@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 796" width="900" height="796" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="796" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">One reagent, two roles</text>
+
+<rect x="50" y="110" width="800" height="520" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="450" y="146" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">2-bromopropane, CH<tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan><tspan xml:space="preserve" dy="-3.6">CHBrCH</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">3</tspan><tspan xml:space="preserve" dy="-3.6">, with hydroxide: both reactions happen together</tspan></text>
+<rect x="70" y="170" width="370" height="440" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="255" y="206" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">OH<tspan xml:space="preserve" dy="-8" font-size="20.3" font-weight="700">−</tspan><tspan xml:space="preserve" dy="8"> as a nucleophile</tspan></text>
+<text xml:space="preserve" x="90" y="240" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">What it does</text>
+<text xml:space="preserve" x="90" y="266" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Donates a lone pair to the δ+ carbon</text>
+<text xml:space="preserve" x="90" y="308" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Reaction type</text>
+<text xml:space="preserve" x="90" y="334" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Substitution</text>
+<text xml:space="preserve" x="90" y="376" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Equation</text>
+<text xml:space="preserve" x="90" y="402" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">CHBrCH</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4"> + OH</tspan><tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="90" y="426" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">→ CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">CH(OH)CH</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4"> + Br</tspan><tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="90" y="468" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Products</text>
+<text xml:space="preserve" x="90" y="494" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Propan-2-ol and Br<tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="90" y="536" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Conditions</text>
+<text xml:space="preserve" x="90" y="562" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Aqueous KOH or NaOH,</text>
+<text xml:space="preserve" x="90" y="586" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">warm or heat under reflux</text>
+<rect x="460" y="170" width="370" height="440" rx="14" fill="#f4e3cf" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="645" y="206" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">OH<tspan xml:space="preserve" dy="-8" font-size="20.3" font-weight="700">−</tspan><tspan xml:space="preserve" dy="8"> as a base</tspan></text>
+<text xml:space="preserve" x="480" y="240" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">What it does</text>
+<text xml:space="preserve" x="480" y="266" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Takes H<tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.4"> from an adjacent carbon</tspan></text>
+<text xml:space="preserve" x="480" y="308" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Reaction type</text>
+<text xml:space="preserve" x="480" y="334" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Elimination</text>
+<text xml:space="preserve" x="480" y="376" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Equation</text>
+<text xml:space="preserve" x="480" y="402" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">CHBrCH</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4"> + OH</tspan><tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="480" y="426" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">→ CH<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">CH=CH</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4"> + H</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">O + Br</tspan><tspan xml:space="preserve" dy="-6.8" font-size="17.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="480" y="468" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Products</text>
+<text xml:space="preserve" x="480" y="494" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Propene, H<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">O and Br</tspan><tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="480" y="536" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Conditions</text>
+<text xml:space="preserve" x="480" y="562" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">KOH in ethanol,</text>
+<text xml:space="preserve" x="480" y="586" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">heat under reflux</text>
+<rect x="50" y="652" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="684" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Both reactions occur together, so a mixture of products forms. Always name the solvent and</text>
+<text xml:space="preserve" x="70" y="710" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">the heating method. Bromine water decolourises (orange to colourless) with the alkene but is</text>
+<text xml:space="preserve" x="70" y="736" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">unchanged by the alcohol.</text>
+</svg>

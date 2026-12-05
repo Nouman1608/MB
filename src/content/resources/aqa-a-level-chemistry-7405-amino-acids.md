@@ -84,6 +84,11 @@ When drawing a zwitterion:
 
 For glycine the zwitterion is ⁺H₃N–CH₂–COO⁻, and for alanine it is ⁺H₃N–CH(CH₃)–COO⁻.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-amino-acids--01-three-forms.webp" width="900" height="720" alt="The three forms of an amino acid. In acid solution the cation H3N+-CH(R)-COOH has overall charge 1+. The zwitterion H3N+-CH(R)-COO- is found in the solid and near neutral and has overall charge 0. In alkaline solution the anion H2N-CH(R)-COO- has overall charge 1-. Adding H+ to the zwitterion gives the cation; adding OH- gives the anion." loading="lazy">
+  <figcaption>Amino acid forms: cation in acid (1+), zwitterion (0), anion in alkali (1−).</figcaption>
+</figure>
+
 ## The ion in acid solution
 
 In acidic solution there are plenty of H⁺ ions. The –COO⁻ group of the zwitterion accepts H⁺ and becomes –COOH again. The amino group stays as –NH₃⁺. The amino acid is now a **cation** with an overall charge of 1+.

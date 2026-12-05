@@ -101,6 +101,11 @@ T = 178 ÷ 0.1604 = **1110 K**. Above this ΔG is negative.
 
 Example: ΔG = +25, 0, −25, −50 kJ mol⁻¹ at 300, 400, 500, 600 K. Gradient = −75 ÷ 300 = −0.25 kJ K⁻¹ mol⁻¹, so ΔS = +250 J K⁻¹ mol⁻¹. At 300 K: 25 = ΔH − 75, so ΔH = +100 kJ mol⁻¹.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-gibbs-free-energy-change-and-entropy-change--01-dg-against-t.webp" width="900" height="740" alt="Straight-line graph of delta G against temperature. Points are +25 kJ per mole at 300 K, 0 at 400 K, -25 at 500 K and -50 at 600 K. The line extrapolates to delta H = +100 at T = 0, has gradient -0.25 kJ per K per mole so delta S = +250 J per K per mole, and crosses zero at 400 K, above which the reaction is feasible." loading="lazy">
+  <figcaption>ΔG against T: gradient −ΔS (−0.25 kJ K⁻¹ mol⁻¹), intercept ΔH (+100 kJ mol⁻¹), crossing zero at 400 K.</figcaption>
+</figure>
+
 ## Why endothermic reactions can happen
 
 If ΔS is positive and TΔS is greater than ΔH, then ΔG is negative. For example, ammonium nitrate dissolves in water although the process is endothermic: the ions are free to move and the disorder increases.

@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 930" width="900" height="930" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="930" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The four types of crystal structure</text>
+
+<rect x="50" y="110" width="390" height="330" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="68" y="142" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Ionic (NaCl)</text>
+<circle cx="115" cy="182" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="115" y="189" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="158" cy="182" r="13" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text xml:space="preserve" x="158" y="189" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="201" cy="182" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="201" y="189" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="244" cy="182" r="13" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text xml:space="preserve" x="244" y="189" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="287" cy="182" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="287" y="189" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="330" cy="182" r="13" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text xml:space="preserve" x="330" y="189" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="373" cy="182" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="373" y="189" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="115" cy="214" r="13" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text xml:space="preserve" x="115" y="221" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="158" cy="214" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="158" y="221" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="201" cy="214" r="13" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text xml:space="preserve" x="201" y="221" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="244" cy="214" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="244" y="221" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="287" cy="214" r="13" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text xml:space="preserve" x="287" y="221" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="330" cy="214" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="330" y="221" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="373" cy="214" r="13" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text xml:space="preserve" x="373" y="221" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="115" cy="246" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="115" y="253" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="158" cy="246" r="13" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text xml:space="preserve" x="158" y="253" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="201" cy="246" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="201" y="253" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="244" cy="246" r="13" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text xml:space="preserve" x="244" y="253" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="287" cy="246" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="287" y="253" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="330" cy="246" r="13" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/>
+<text xml:space="preserve" x="330" y="253" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">−</text>
+<circle cx="373" cy="246" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="373" y="253" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<text xml:space="preserve" x="68" y="288" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Particles: Ions</text>
+<text xml:space="preserve" x="68" y="313.15" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Overcome on melting: Electrostatic</text>
+<text xml:space="preserve" x="68" y="333.29999999999995" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">attraction between ions</text>
+<text xml:space="preserve" x="68" y="358.44999999999993" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Melting point: High</text>
+<text xml:space="preserve" x="68" y="383.5999999999999" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Conducts: solid No; liquid Yes</text>
+<rect x="460" y="110" width="390" height="330" rx="14" fill="#f6ecd0" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="478" y="142" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="start">Metallic (Mg)</text>
+<circle cx="530" cy="182" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="530" y="189" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="592" cy="182" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="592" y="189" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="654" cy="182" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="654" y="189" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="716" cy="182" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="716" y="189" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="530" cy="214" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="530" y="221" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="592" cy="214" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="592" y="221" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="654" cy="214" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="654" y="221" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="716" cy="214" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="716" y="221" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="530" cy="246" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="530" y="253" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="592" cy="246" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="592" y="253" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="654" cy="246" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="654" y="253" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="716" cy="246" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
+<text xml:space="preserve" x="716" y="253" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
+<circle cx="561" cy="176" r="4" fill="#2b5a9a"/>
+<circle cx="561" cy="188" r="4" fill="#2b5a9a"/>
+<circle cx="623" cy="176" r="4" fill="#2b5a9a"/>
+<circle cx="623" cy="188" r="4" fill="#2b5a9a"/>
+<circle cx="685" cy="176" r="4" fill="#2b5a9a"/>
+<circle cx="685" cy="188" r="4" fill="#2b5a9a"/>
+<circle cx="747" cy="176" r="4" fill="#2b5a9a"/>
+<circle cx="747" cy="188" r="4" fill="#2b5a9a"/>
+<circle cx="561" cy="208" r="4" fill="#2b5a9a"/>
+<circle cx="561" cy="220" r="4" fill="#2b5a9a"/>
+<circle cx="623" cy="208" r="4" fill="#2b5a9a"/>
+<circle cx="623" cy="220" r="4" fill="#2b5a9a"/>
+<circle cx="685" cy="208" r="4" fill="#2b5a9a"/>
+<circle cx="685" cy="220" r="4" fill="#2b5a9a"/>
+<circle cx="747" cy="208" r="4" fill="#2b5a9a"/>
+<circle cx="747" cy="220" r="4" fill="#2b5a9a"/>
+<circle cx="561" cy="240" r="4" fill="#2b5a9a"/>
+<circle cx="561" cy="252" r="4" fill="#2b5a9a"/>
+<circle cx="623" cy="240" r="4" fill="#2b5a9a"/>
+<circle cx="623" cy="252" r="4" fill="#2b5a9a"/>
+<circle cx="685" cy="240" r="4" fill="#2b5a9a"/>
+<circle cx="685" cy="252" r="4" fill="#2b5a9a"/>
+<circle cx="747" cy="240" r="4" fill="#2b5a9a"/>
+<circle cx="747" cy="252" r="4" fill="#2b5a9a"/>
+<text xml:space="preserve" x="478" y="288" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Particles: Ions and delocalised electrons</text>
+<text xml:space="preserve" x="478" y="313.15" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Overcome on melting: Metallic bonding</text>
+<text xml:space="preserve" x="478" y="333.29999999999995" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">(attraction between ions and delocalised</text>
+<text xml:space="preserve" x="478" y="353.44999999999993" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">electrons)</text>
+<text xml:space="preserve" x="478" y="378.5999999999999" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Melting point: High</text>
+<text xml:space="preserve" x="478" y="403.7499999999999" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Conducts: solid Yes; liquid Yes</text>
+<rect x="50" y="460" width="390" height="330" rx="14" fill="#f3e0d4" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="68" y="492" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">Macromolecular (diamond, graphite)</text>
+<line x1="125" y1="532" x2="175" y2="532" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="125" y1="532" x2="125" y2="564" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="175" y1="532" x2="225" y2="532" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="175" y1="532" x2="175" y2="564" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="225" y1="532" x2="275" y2="532" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="225" y1="532" x2="225" y2="564" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="275" y1="532" x2="325" y2="532" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="275" y1="532" x2="275" y2="564" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="325" y1="532" x2="375" y2="532" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="325" y1="532" x2="325" y2="564" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="375" y1="532" x2="375" y2="564" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="125" y1="564" x2="175" y2="564" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="125" y1="564" x2="125" y2="596" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="175" y1="564" x2="225" y2="564" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="175" y1="564" x2="175" y2="596" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="225" y1="564" x2="275" y2="564" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="225" y1="564" x2="225" y2="596" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="275" y1="564" x2="325" y2="564" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="275" y1="564" x2="275" y2="596" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="325" y1="564" x2="375" y2="564" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="325" y1="564" x2="325" y2="596" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="375" y1="564" x2="375" y2="596" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="125" y1="596" x2="175" y2="596" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="175" y1="596" x2="225" y2="596" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="225" y1="596" x2="275" y2="596" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="275" y1="596" x2="325" y2="596" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="325" y1="596" x2="375" y2="596" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="125" cy="532" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="175" cy="532" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="225" cy="532" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="275" cy="532" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="325" cy="532" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="375" cy="532" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="125" cy="564" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="175" cy="564" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="225" cy="564" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="275" cy="564" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="325" cy="564" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="375" cy="564" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="125" cy="596" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="175" cy="596" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="225" cy="596" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="275" cy="596" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="325" cy="596" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<circle cx="375" cy="596" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="68" y="638" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Particles: Atoms</text>
+<text xml:space="preserve" x="68" y="663.15" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Overcome on melting: Covalent bonds</text>
+<text xml:space="preserve" x="68" y="683.3" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">between atoms</text>
+<text xml:space="preserve" x="68" y="708.4499999999999" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Melting point: Very high</text>
+<text xml:space="preserve" x="68" y="733.5999999999999" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Conducts: solid No (graphite yes); liquid</text>
+<text xml:space="preserve" x="68" y="753.7499999999999" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">No</text>
+<rect x="460" y="460" width="390" height="330" rx="14" fill="#e3ebf6" stroke="#2b5a9a" stroke-width="3"/>
+<text xml:space="preserve" x="478" y="492" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="start">Molecular (ice, iodine)</text>
+<line x1="520" y1="532" x2="544" y2="532" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="520" cy="532" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<circle cx="544" cy="532" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<line x1="600" y1="532" x2="624" y2="532" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="600" cy="532" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<circle cx="624" cy="532" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<line x1="680" y1="532" x2="704" y2="532" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="680" cy="532" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<circle cx="704" cy="532" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<line x1="760" y1="532" x2="784" y2="532" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="760" cy="532" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<circle cx="784" cy="532" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<line x1="520" y1="564" x2="544" y2="564" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="520" cy="564" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<circle cx="544" cy="564" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<line x1="600" y1="564" x2="624" y2="564" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="600" cy="564" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<circle cx="624" cy="564" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<line x1="680" y1="564" x2="704" y2="564" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="680" cy="564" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<circle cx="704" cy="564" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<line x1="760" y1="564" x2="784" y2="564" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="760" cy="564" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<circle cx="784" cy="564" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<line x1="520" y1="596" x2="544" y2="596" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="520" cy="596" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<circle cx="544" cy="596" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<line x1="600" y1="596" x2="624" y2="596" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="600" cy="596" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<circle cx="624" cy="596" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<line x1="680" y1="596" x2="704" y2="596" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="680" cy="596" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<circle cx="704" cy="596" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<line x1="760" y1="596" x2="784" y2="596" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<circle cx="760" cy="596" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<circle cx="784" cy="596" r="9" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<text xml:space="preserve" x="478" y="638" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Particles: Molecules</text>
+<text xml:space="preserve" x="478" y="663.15" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Overcome on melting: Intermolecular</text>
+<text xml:space="preserve" x="478" y="683.3" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">forces only; covalent bonds within</text>
+<text xml:space="preserve" x="478" y="703.4499999999999" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">molecules stay intact</text>
+<text xml:space="preserve" x="478" y="728.5999999999999" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Melting point: Low</text>
+<text xml:space="preserve" x="478" y="753.7499999999999" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Conducts: solid No; liquid No</text>
+<rect x="50" y="812" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="844" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Each panel is a schematic; not drawn to scale. For molecular substances the covalent bonds</text>
+<text xml:space="preserve" x="70" y="870" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">within molecules stay intact on melting.</text>
+</svg>

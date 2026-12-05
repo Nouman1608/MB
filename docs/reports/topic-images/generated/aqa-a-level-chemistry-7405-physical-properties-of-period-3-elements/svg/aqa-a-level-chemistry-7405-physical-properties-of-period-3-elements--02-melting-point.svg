@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 776" width="900" height="776" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="776" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Melting point across Period 3</text>
+
+<rect x="50" y="110" width="800" height="500" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Melting point / °C</text>
+<rect x="100" y="449.28" width="60" height="18.62" rx="3" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="130" y="441.28" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">98</text>
+<text xml:space="preserve" x="130" y="560" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Na</text>
+<rect x="190" y="344.4" width="60" height="123.5" rx="3" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="220" y="336.4" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">650</text>
+<text xml:space="preserve" x="220" y="560" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Mg</text>
+<rect x="280" y="342.5" width="60" height="125.4" rx="3" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="310" y="334.5" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">660</text>
+<text xml:space="preserve" x="310" y="560" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Al</text>
+<rect x="370" y="200" width="60" height="267.9" rx="3" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="400" y="192" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">1410</text>
+<text xml:space="preserve" x="400" y="560" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Si</text>
+<rect x="460" y="459.53999999999996" width="60" height="8.36" rx="3" fill="#e6bcd0" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="490" y="451.53999999999996" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">44</text>
+<text xml:space="preserve" x="490" y="560" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">P</text>
+<rect x="550" y="446.04999999999995" width="60" height="21.85" rx="3" fill="#e6bcd0" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="580" y="438.04999999999995" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">115</text>
+<text xml:space="preserve" x="580" y="560" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">S</text>
+<rect x="640" y="467.9" width="60" height="19.19" rx="3" fill="#e6bcd0" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="670" y="509.09" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">−101</text>
+<text xml:space="preserve" x="670" y="560" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Cl</text>
+<rect x="730" y="467.9" width="60" height="35.910000000000004" rx="3" fill="#dcdcdc" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="760" y="525.81" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">−189</text>
+<text xml:space="preserve" x="760" y="560" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Ar</text>
+<line x1="80" y1="467.9" x2="800" y2="467.9" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text xml:space="preserve" x="86" y="459.9" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">0</text>
+<rect x="70" y="580" width="18" height="18" rx="3" fill="#b5d3cf" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="96" y="595" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">giant metallic</text>
+<rect x="265" y="580" width="18" height="18" rx="3" fill="#d4b02e" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="291" y="595" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">giant covalent</text>
+<rect x="460" y="580" width="18" height="18" rx="3" fill="#e6bcd0" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="486" y="595" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">simple molecular</text>
+<rect x="655" y="580" width="18" height="18" rx="3" fill="#dcdcdc" stroke="#1e2a44" stroke-width="2"/>
+<text xml:space="preserve" x="681" y="595" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">monatomic</text>
+<rect x="50" y="632" width="800" height="108" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="664" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">The melting point rises from Na to a maximum at Si, then falls sharply to P: the structure</text>
+<text xml:space="preserve" x="70" y="690" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">changes from giant to simple molecular, where only weak London forces are overcome. S<tspan xml:space="preserve" dy="3.3" font-size="12.87">8</tspan><tspan xml:space="preserve" dy="-3.3"> &gt; P</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">4</tspan></text>
+<text xml:space="preserve" x="70" y="716" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">&gt; Cl<tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-3.3">.</tspan></text>
+</svg>

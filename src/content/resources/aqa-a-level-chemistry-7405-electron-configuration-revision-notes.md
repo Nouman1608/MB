@@ -116,6 +116,11 @@ Nuclear charge (up: harder to remove), distance from the nucleus (up: easier), s
 
 **Sodium's 11 successive IEs** on a log scale fall into groups of 1, 8 and 2: one electron in shell 3, eight in shell 2, two in shell 1.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-electron-configuration--01-group2-first-ie.webp" width="900" height="710" alt="Bar chart of first ionisation energy for Group 2: Be 900, Mg 738, Ca 590, Sr 550, Ba 503 kilojoules per mole. The values decrease down the group, evidence for shells." loading="lazy">
+  <figcaption>First ionisation energies (kJ mol⁻¹): Be 900, Mg 738, Ca 590, Sr 550, Ba 503. The fall down the group is evidence for shells.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Fe²⁺ or Fe³⁺ written with 4s electrons still present.

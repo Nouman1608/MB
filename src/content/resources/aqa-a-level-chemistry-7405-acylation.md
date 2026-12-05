@@ -87,6 +87,11 @@ Exactly the same pattern applies to every nucleophile. Only the atom that attack
 
 For ammonia and amines, two molecules are needed per acyl chloride. The first attacks. The second removes H⁺ from the nitrogen, forming NH₄⁺ (or R′NH₃⁺), which pairs with Cl⁻.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-acylation--01-four-arrows.webp" width="900" height="656" alt="Mechanism of an acyl chloride R-COCl with a nucleophile Nu in four curly arrows. Arrow 1 goes from the lone pair on Nu to the delta-plus carbon; arrow 2 from the C=O pi bond onto oxygen, giving an intermediate with O-minus. Arrow 3 goes from a lone pair on O-minus to reform C=O; arrow 4 goes from the C-Cl bond onto chlorine, which leaves as Cl-. The product is R-CO-Nu." loading="lazy">
+  <figcaption>Nucleophilic addition–elimination: four arrows; the intermediate carries O⁻ and the leaving group is Cl⁻.</figcaption>
+</figure>
+
 ## The reactions with acyl chlorides
 
 ```

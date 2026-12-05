@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="580" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Using precise mass to find the molecular formula</text>
+
+<rect x="50" y="110" width="800" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="144" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Candidates with nominal mass 58: precise masses</text>
+<line x1="100" y1="330" x2="800" y2="330" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="110" y1="324" x2="110" y2="336" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="110" y="360" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">58.00</text>
+<line x1="280.0000000000266" y1="324" x2="280.0000000000266" y2="336" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="280.0000000000266" y="360" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">58.02</text>
+<line x1="449.9999999999927" y1="324" x2="449.9999999999927" y2="336" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="449.9999999999927" y="360" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">58.04</text>
+<line x1="620.0000000000193" y1="324" x2="620.0000000000193" y2="336" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="620.0000000000193" y="360" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">58.06</text>
+<line x1="789.9999999999854" y1="324" x2="789.9999999999854" y2="336" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="789.9999999999854" y="360" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">58.08</text>
+<text xml:space="preserve" x="450" y="386" font-size="15" font-weight="700" fill="#1e2a44" text-anchor="middle">precise mass (m/z)</text>
+<circle cx="155.90000000001382" cy="330" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="155.90000000001382" y="302" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">C<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">H</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">O</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan></text>
+<text xml:space="preserve" x="155.90000000001382" y="282" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">58.0054</text>
+<circle cx="464.44999999998925" cy="330" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="464.44999999998925" y="302" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">C<tspan xml:space="preserve" dy="3.4" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="-3.4">H</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">6</tspan><tspan xml:space="preserve" dy="-3.4">O</tspan></text>
+<text xml:space="preserve" x="464.44999999998925" y="282" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">58.0417</text>
+<circle cx="560.4999999999768" cy="330" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="560.4999999999768" y="302" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">C<tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan><tspan xml:space="preserve" dy="-3.4">H</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">6</tspan><tspan xml:space="preserve" dy="-3.4">N</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">2</tspan></text>
+<text xml:space="preserve" x="560.4999999999768" y="282" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">58.0530</text>
+<circle cx="773.0000000000251" cy="330" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text xml:space="preserve" x="773.0000000000251" y="302" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">C<tspan xml:space="preserve" dy="3.4" font-size="13.26">4</tspan><tspan xml:space="preserve" dy="-3.4">H</tspan><tspan xml:space="preserve" dy="3.4" font-size="13.26">10</tspan></text>
+<text xml:space="preserve" x="773.0000000000251" y="282" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">58.0780</text>
+<line x1="467.00000000001353" y1="205" x2="467.00000000001353" y2="260" stroke="#b5602e" stroke-width="3" stroke-dasharray="6 5"/>
+<text xml:space="preserve" x="467.00000000001353" y="195" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">measured 58.0420</text>
+<text xml:space="preserve" x="70" y="408" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="start">C<tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">H</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">6</tspan><tspan xml:space="preserve" dy="-3.3">O: 3(12.0000) + 6(1.0078) + 15.9949 = 58.0417, the closest match to 58.0420</tspan></text>
+<rect x="50" y="462" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="494" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">A low-resolution spectrum gives whole numbers only. A high-resolution spectrum gives m/z to</text>
+<text xml:space="preserve" x="70" y="520" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">four or more decimal places, which separates formulae with the same nominal mass.</text>
+</svg>

@@ -148,6 +148,11 @@ n(AgCl) = 2.50 × 10⁻³ mol (1:1)
 mass = 2.50 × 10⁻³ × 143.4 = 0.359 g
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-trends-in-properties--01-silver-nitrate-test.webp" width="900" height="640" alt="Table of the silver nitrate test. Chloride gives white AgCl, which dissolves in dilute and concentrated ammonia. Bromide gives cream AgBr, insoluble in dilute ammonia but dissolving in concentrated ammonia. Iodide gives yellow AgI, insoluble in both. Ionic equation Ag+(aq) + X-(aq) gives AgX(s)." loading="lazy">
+  <figcaption>Silver nitrate test: AgCl is white and dissolves in dilute NH₃; AgBr is cream and dissolves only in concentrated NH₃; AgI is yellow and does not dissolve.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Saying chlorine is a stronger oxidising agent because it is "more reactive" without referring to gaining electrons.

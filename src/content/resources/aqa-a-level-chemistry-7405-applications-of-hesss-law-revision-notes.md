@@ -64,6 +64,11 @@ Memory aid: **formation** data point **to** products from elements (elements at 
 4. Route 1 = route 2.
 5. Solve, check the sign and give the unit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-applications-of-hesss-law--01-formation-cycle.webp" width="900" height="650" alt="Enthalpy cycle for C2H5OH(l) + 3O2(g) forming 2CO2(g) + 3H2O(l). The elements 2C, 3H2 and 3.5 O2 sit below. The route from the elements to the reactants has enthalpy change minus 277, and to the products 2 times minus 394 plus 3 times minus 286, which is minus 1646. So the enthalpy change of reaction is minus 1646 minus minus 277, which is minus 1369 kilojoules per mole." loading="lazy">
+  <figcaption>Formation cycle for burning ethanol: ΔrH = −1646 − (−277) = −1369 kJ mol⁻¹.</figcaption>
+</figure>
+
 ## Combining equations
 
 | Operation on an equation | Effect on ΔH |
