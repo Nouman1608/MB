@@ -6,6 +6,6 @@
   "after": "## Chain reactions and critical mass",
   "alt": "A thermal neutron is absorbed by a uranium-235 nucleus, which becomes unstable and splits into two unequal fragments plus 2 or 3 neutrons, releasing about 200 MeV in total, mostly as kinetic energy of the fragments. Below, the chain reaction is critical if on average exactly one neutron per fission causes another fission (steady), supercritical if more than one (growing) and subcritical if fewer than one (dying).",
   "caption": "Induced fission releases 2 or 3 neutrons per fission; whether a chain reaction is critical, supercritical or subcritical depends on how many go on to cause another fission.",
-  "bytes": 86164
+  "bytes": 92454
  }
 ]

@@ -5,7 +5,7 @@ export { slug, figures };
 {
   const sx = 120, sy = 430, ex = 440, ey = 230;
   let b = panel(30, 100, 840, 460);
-  b += ray(sx, sy, ex - 6, sy, C.rust, 5) + ray(ex, sy - 4, ex, ey + 22, C.tealDark, 5) + ray(sx, sy, ex - 14, ey + 10, C.ink, 5);
+  b += ray(sx, sy, ex, sy, C.rust, 5) + ray(ex, sy, ex, ey, C.tealDark, 5) + ray(sx, sy, ex, ey, C.ink, 5);
   b += poly([[ex - 22, sy], [ex - 22, sy - 22], [ex, sy - 22]], C.muted, 2);
   b += ang(sx, sy, 70, 0, -Math.atan2(sy - ey, ex - sx), 'θ', sx + 90, sy - 20, C.muted);
   b += t((sx + ex) / 2, sy + 34, 'a', { size: 22, weight: 700, anchor: 'middle', fill: C.rust });
