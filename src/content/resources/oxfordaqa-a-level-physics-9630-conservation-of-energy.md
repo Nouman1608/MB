@@ -44,6 +44,11 @@ In mechanics questions this becomes an energy account:
 
 Work done against friction or air resistance is not "lost" from the universe: it is transferred to the internal energy of the surroundings and the object (they warm up) and sometimes to sound.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-conservation-of-energy--01-energy-account-slope.webp" width="900" height="630" alt="A slope with a start point at the top and an end point at the bottom. The vertical height Δh and the path length s along the slope are marked, and the notes warn that the slope length is not the height. Bars show the start energy mgΔh equal in total height to the end energy, which is made of kinetic energy half m v squared plus the work Fs done against resistive forces. Start energy equals end energy plus work against resistive forces." loading="lazy">
+  <figcaption>Energy conservation with resistive forces: the gravitational energy lost, mgΔh, equals the kinetic energy gained plus Fs, where s is the path length rather than the height.</figcaption>
+</figure>
+
 ## The energy stores in this subtopic
 
 | Store | Equation | Notes |

@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-physics-9630-newtons-gravitational-law--01-inverse-square-gravity.webp",
+  "width": 900,
+  "height": 570,
+  "after": "## The law, piece by piece",
+  "alt": "Two masses attract each other with equal and opposite forces F, with the distance r measured between their centres, and F equals G m1 m2 over r squared. A graph of F against r falls steeply: at double the distance the force is one quarter, and at three times the distance it is one ninth.",
+  "caption": "Gravitational forces are equal and opposite, and follow an inverse square law: doubling r divides F by 4 and trebling r divides it by 9.",
+  "bytes": 49290
+ }
+]

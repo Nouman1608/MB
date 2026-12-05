@@ -127,6 +127,11 @@ When a ductile material is loaded beyond its elastic limit and then unloaded:
 
 This is the energy idea behind car crumple zones: metal deformed plastically absorbs kinetic energy that is not returned as a rebound.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-bulk-properties-of-solids-oxfordaqa--01-force-extension-loading-unloading.webp" width="900" height="670" alt="Force against extension graph. Loading follows a straight line through the origin up to the limit of proportionality, with gradient k, then curves to the end of loading. The unloading line is parallel to the straight part and meets the extension axis at a positive permanent extension. The area under the unloading line is the elastic strain energy recovered; the area between the loading and unloading lines is the energy to deform the sample permanently." loading="lazy">
+  <figcaption>Plastic behaviour on a force–extension graph: the unloading line is parallel to the initial straight line, and the areas show recovered elastic energy and energy used to deform the sample permanently.</figcaption>
+</figure>
+
 ## Spring energy to kinetic and gravitational energy
 
 **Worked example 6.** A trolley of mass 0.10 kg is pushed against a spring of spring constant 800 N m⁻¹, compressing it by 0.025 m, and released on a level, frictionless track. Energy stored = ½ × 800 × 0.025² = 0.25 J. All becomes kinetic energy: ½ × 0.10 × v² = 0.25, so v = **2.2 m s⁻¹**. If the trolley then runs up a ramp, it rises 0.25 ÷ (0.10 × 9.81) = **0.25 m** before stopping.

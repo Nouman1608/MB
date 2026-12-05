@@ -119,6 +119,11 @@ The electron's kinetic energy rises, because the field does work on it: it moves
 
 A positive particle bends towards the negative plate; an electron bends towards the positive plate. For particles with the same charge and entry speed, the deflection is proportional to 1/m, so a proton is deflected about 1840 times less than an electron.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-electric-field-strength-oxfordaqa--01-charged-particle-between-plates.webp" width="900" height="620" alt="A charged particle enters at speed v between two horizontal parallel plates, the upper plate positive and the lower negative, with a uniform field E between them. It moves at constant velocity along the plates and accelerates uniformly across them, so its path between the plates is a parabola; after leaving it follows a straight line at angle tan to the minus one of at over v to its original direction. Notes: along the plates no force and time t = L/v; across the plates force QE and acceleration a = QE/m; sideways displacement y = one half a t squared." loading="lazy">
+  <figcaption>A charged particle entering a uniform field at right angles follows a parabola between the plates and a straight line afterwards.</figcaption>
+</figure>
+
 ## The radial field
 
 E = Q/(4πε₀r²) applies outside a point charge or a charged sphere, with r measured from the centre. Because E ∝ 1/r², a single measurement gives the field anywhere else:

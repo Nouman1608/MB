@@ -60,6 +60,11 @@ These notes condense section 3.11.4, Kinetic theory of gases, of OxfordAQA Inter
 5. The duration of a collision is negligible compared with the time between collisions.
 6. Newton's laws of motion apply to the molecules.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-kinetic-theory-of-gases--01-molecules-and-pressure.webp" width="900" height="590" alt="A container of gas molecules moving in random directions. One molecule rebounds from the wall: its momentum changes, and these momentum changes give the pressure. The kinetic theory equation is pV = one third N m c-rms squared, and the mean kinetic energy of a molecule is half m c-rms squared = 3kT/2, which depends only on the kelvin temperature." loading="lazy">
+  <figcaption>In kinetic theory, pressure is caused by molecules changing momentum as they rebound from the walls; mean kinetic energy depends only on the kelvin temperature.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

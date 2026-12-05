@@ -87,6 +87,11 @@ For a given force and area, the stress and the strain do not depend on length: a
 
 Use only the straight part, and two points far apart.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-the-young-modulus-oxfordaqa--01-young-modulus-gradients.webp" width="900" height="580" alt="Three straight-line graphs. Stress against strain has gradient E, so E equals the gradient. Force against extension has gradient EA over L, so E equals the gradient times L over A. Extension against force has gradient L over EA, so E equals L over A times the gradient. Only the straight part is used, with two points far apart." loading="lazy">
+  <figcaption>Three ways to read E from a graph: stress against strain, force against extension, and extension against force.</figcaption>
+</figure>
+
 ## Required practical 2 in six lines
 
 1. Long, thin wire clamped at the top; marker on the wire; fixed scale or vernier against a reference wire.

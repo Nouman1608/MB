@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-physics-9630-mass-and-energy--01-binding-energy-curve.webp",
+  "width": 900,
+  "height": 610,
+  "after": "## The binding energy per nucleon curve",
+  "alt": "A schematic graph of binding energy per nucleon against nucleon number. The curve rises steeply to helium-4 at about 7.1 MeV, peaks at about 8.8 MeV near nucleon number 56, then falls slowly to about 7.6 MeV for uranium. Fusion of light nuclei to the left of the peak releases energy, and fission of heavy nuclei to the right of the peak releases energy.",
+  "caption": "The binding energy per nucleon curve: fusion releases energy to the left of the peak near A = 56 and fission releases energy to the right.",
+  "bytes": 66314
+ }
+]

@@ -71,6 +71,11 @@ These notes condense section 3.12.1, Radius of the nucleus, of OxfordAQA Interna
 | Beam energy | A few MeV | Hundreds of MeV |
 | Weakness | Particle never reaches the nucleus | Needs very high energies; nuclear edge is not sharp |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-radius-of-the-nucleus--01-electron-diffraction-pattern.webp" width="900" height="610" alt="A schematic graph of the intensity of scattered electrons against angle. There is a large central maximum, a first minimum on each side, and then weaker maxima. The minima do not fall to zero because the nucleus has no sharp edge." loading="lazy">
+  <figcaption>Electron diffraction by a nucleus: a large central maximum, a first minimum, then weaker maxima, with minima that do not reach zero.</figcaption>
+</figure>
+
 ## Proportional reasoning
 
 | Change | Effect |

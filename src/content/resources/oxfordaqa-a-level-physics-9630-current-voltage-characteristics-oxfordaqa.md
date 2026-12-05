@@ -67,6 +67,11 @@ The physics: a larger current transfers more energy to the filament, so its temp
 - **Forward bias below the threshold pd:** almost no current.
 - **Forward bias above the threshold:** the current rises steeply for a small further rise in pd, so the resistance falls sharply. For a silicon diode the threshold is roughly 0.6 V; in a question, use the value given.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-current-voltage-characteristics-oxfordaqa--01-three-characteristics.webp" width="900" height="530" alt="Three graphs of current I against potential difference V. Ohmic conductor: a straight line through the origin, constant resistance. Filament lamp: an S-shaped symmetrical curve that bends towards the V axis, so resistance increases as V increases. Semiconductor diode: not symmetrical, almost no current in reverse or below the threshold pd, then a steep rise, so resistance is very high in reverse and falls sharply above the threshold." loading="lazy">
+  <figcaption>Current–voltage characteristics of an ohmic conductor, a filament lamp and a semiconductor diode, with I on the vertical axis.</figcaption>
+</figure>
+
 ## Resistance from a characteristic
 
 At any point, R = V/I using the coordinates of that point. For a curved graph, the gradient at that point is not the resistance and nor is its reciprocal.

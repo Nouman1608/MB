@@ -72,6 +72,11 @@ Data: h = 6.63 × 10⁻³⁴ J s; c = 3.00 × 10⁸ m s⁻¹; e = 1.60 × 10⁻�
 - Extrapolated Ek-axis intercept = −ϕ.
 - Different metals give parallel lines; a larger work function shifts the line to the right.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-photoelectric-effect-oxfordaqa--01-ek-against-frequency.webp" width="900" height="610" alt="A graph of maximum kinetic energy of photoelectrons against frequency for two metals. Both are parallel straight lines with gradient h, the same for every metal. The frequency axis intercept is the threshold frequency f0, and the extrapolated intercept on the energy axis is minus the work function. The metal with the larger work function has its line shifted to the right." loading="lazy">
+  <figcaption>Maximum kinetic energy against frequency: parallel straight lines of gradient h, shifted to the right for a larger work function.</figcaption>
+</figure>
+
 ## What happens when...
 
 | Change | Ek(max) | Number of photoelectrons per second |

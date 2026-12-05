@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-physics-9630-electric-potential-oxfordaqa--01-potential-field-graphs.webp",
+  "width": 900,
+  "height": 620,
+  "after": "## Several charges: add potentials as numbers",
+  "alt": "Three graphs for a positive point charge. V against r is a positive 1 over r curve falling to zero; the gradient of a tangent gives E. E against r is a 1 over r squared curve that falls faster, and the area under it between two radii gives the potential difference. V times r against r is a horizontal line equal to Q over 4 pi epsilon-zero. For a negative charge V is negative and rises towards zero.",
+  "caption": "For a positive point charge V falls as 1/r, E falls as 1/r² and V × r is constant.",
+  "bytes": 65012
+ }
+]

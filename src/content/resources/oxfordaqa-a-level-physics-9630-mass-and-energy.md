@@ -132,6 +132,11 @@ The curve rises steeply from hydrogen-2 (about 1.1 MeV) to helium-4 (about 7.1 M
 
 Each fission releases more energy, but fusion releases about four times as much per nucleon, and so per kilogram of fuel. The steep slope on the left of the curve is the reason: a small change in A there gives a large change in binding energy per nucleon.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-mass-and-energy--01-binding-energy-curve.webp" width="900" height="610" alt="A schematic graph of binding energy per nucleon against nucleon number. The curve rises steeply to helium-4 at about 7.1 MeV, peaks at about 8.8 MeV near nucleon number 56, then falls slowly to about 7.6 MeV for uranium. Fusion of light nuclei to the left of the peak releases energy, and fission of heavy nuclei to the right of the peak releases energy." loading="lazy">
+  <figcaption>The binding energy per nucleon curve: fusion releases energy to the left of the peak near A = 56 and fission releases energy to the right.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Subtracting the wrong way: mass defect is nucleons minus nucleus, and energy released is before minus after.

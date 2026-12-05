@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-physics-9630-wind-energy--01-swept-area-cube-law.webp",
+  "width": 900,
+  "height": 610,
+  "after": "## The equation as a flow of kinetic energy",
+  "alt": "Left, a swept circle of radius r, the blade length, with wind arrows entering it; the maximum power is one half pi r squared rho v cubed. Right, a graph of power ratio against wind speed ratio, a rising cubic curve with marked points: speed times 0.75 gives power times 0.42, times 1 gives 1, times 1.5 gives 3.4, and times 2 gives 8.",
+  "caption": "Maximum power depends on the swept area πr² and on the cube of the wind speed.",
+  "bytes": 70224
+ }
+]

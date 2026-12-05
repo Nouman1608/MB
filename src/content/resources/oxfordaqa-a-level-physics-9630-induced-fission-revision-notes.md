@@ -39,6 +39,11 @@ These notes condense section 3.12.3, Induced fission, of OxfordAQA International
 - Equations: conserve nucleon number and proton number; include the incoming neutron.
 - Control: lowering the rods absorbs more neutrons and reduces the fission rate; raising them increases it. Steady power needs the rods set so that exactly one neutron per fission goes on to cause another.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-induced-fission--01-fission-chain.webp" width="900" height="610" alt="A thermal neutron is absorbed by a uranium-235 nucleus, which becomes unstable and splits into two unequal fragments plus 2 or 3 neutrons, releasing about 200 MeV in total, mostly as kinetic energy of the fragments. Below, the chain reaction is critical if on average exactly one neutron per fission causes another fission (steady), supercritical if more than one (growing) and subcritical if fewer than one (dying)." loading="lazy">
+  <figcaption>Induced fission releases 2 or 3 neutrons per fission; whether a chain reaction is critical, supercritical or subcritical depends on how many go on to cause another fission.</figcaption>
+</figure>
+
 ## Reactor components
 
 | Component | Function | Desirable properties | Examples |

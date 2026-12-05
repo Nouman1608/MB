@@ -79,6 +79,11 @@ Six-mark questions on this subtopic reward linked points, not lists. For each sa
 
 For a risk-benefit question, end with a sentence that starts "On balance…" and gives a reason.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-safety-aspects-nuclear-reactors--01-hazard-measure-reason.webp" width="900" height="700" alt="A table of five rows linking each hazard in a nuclear reactor to a safety measure and the physics reason for it: intense gamma from spent fuel is handled remotely at a distance because intensity falls as one over r squared; neutrons and gamma from the core are shielded by a steel vessel and concrete; a runaway chain reaction is stopped by rods that drop under gravity; decay heat after shut-down needs continued cooling; long-lived waste needs deep isolated storage." loading="lazy">
+  <figcaption>Reactor safety as a chain: hazard, measure, physics reason, for five hazards from spent fuel to long-lived waste.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

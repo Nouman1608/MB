@@ -82,6 +82,11 @@ Same unit does not mean same quantity: distance and displacement are both in met
 
 - State the scale; draw tip to tail with ruler and protractor; measure the resultant and its angle; convert with the scale.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-scalars-and-vectors-oxfordaqa--01-perpendicular-vectors.webp" width="900" height="590" alt="Two perpendicular vectors a and b drawn tip to tail with their resultant R as the hypotenuse of a right-angled triangle. The magnitude of the resultant is the square root of a squared plus b squared and the direction is given by tan theta equals b over a, with the angle theta measured from the direction of a." loading="lazy">
+  <figcaption>Two perpendicular vectors added tip to tail: R = √(a² + b²) and tan θ = b/a, with θ measured from a stated direction.</figcaption>
+</figure>
+
 ## Equilibrium checklist
 
 | Situation | Condition |

@@ -41,6 +41,11 @@ These notes condense section 3.11.3, Ideal gases, of OxfordAQA International AS 
 
 Constants: R = 8.31 J mol⁻¹ K⁻¹; k = 1.38 × 10⁻²³ J K⁻¹; N_A = 6.02 × 10²³ mol⁻¹.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-ideal-gases--01-gas-law-graphs.webp" width="900" height="570" alt="Three graphs for a fixed mass of ideal gas. Boyle: a graph of p against 1/V is a straight line through the origin. Charles: a graph of V against temperature in degrees Celsius is a straight line that, extrapolated, reaches V = 0 at absolute zero, about −273 °C. Isotherms on a p–V graph are curves; the curve for a higher temperature lies further from the origin." loading="lazy">
+  <figcaption>Gas law graphs for a fixed mass of gas: p against 1/V is a straight line, V against θ extrapolates to absolute zero at about −273 °C, and isotherms at higher temperature lie further from the origin.</figcaption>
+</figure>
+
 ## Condensed recall
 
 - **Boyle's law:** for a fixed mass at constant temperature, p ∝ 1/V.

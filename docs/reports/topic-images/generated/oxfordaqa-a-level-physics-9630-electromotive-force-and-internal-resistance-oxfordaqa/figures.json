@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-physics-9630-electromotive-force-and-internal-resistance-oxfordaqa--01-v-i-graph-emf-internal-resistance.webp",
+  "width": 900,
+  "height": 570,
+  "after": "## Internal resistance and lost volts",
+  "alt": "Graph of terminal pd V against current I for a source with internal resistance: a straight line V = ε − Ir with intercept ε on the V axis, gradient −r, and an intercept ε/r on the I axis (the short-circuit current when R = 0). Side panel: ε = I(R + r); V = ε − Ir; Ir is the lost volts; at open circuit there is no current and terminal pd equals emf; a smaller R gives a larger I, a larger Ir and a smaller V.",
+  "caption": "A V–I graph for a cell: the intercept on the V axis is the emf, the gradient is −r, and the lost volts Ir make the terminal pd fall as the current rises.",
+  "bytes": 54224
+ }
+]

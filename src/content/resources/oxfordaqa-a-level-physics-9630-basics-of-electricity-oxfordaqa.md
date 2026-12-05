@@ -85,6 +85,11 @@ The charge that has passed through a resistor rises uniformly from 0 to 15 mC in
 
 I = ΔQ/Δt = 15 × 10⁻³ / 25 × 10⁻³ = **0.60 A**. The prefixes cancel here, but only because both are milli.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-basics-of-electricity-oxfordaqa--01-charge-current-graphs.webp" width="900" height="550" alt="Two graphs. Charge against time: the gradient is the current I. Current against time: the area under the line is the charge Q; for a current that changes in straight-line sections the area splits into rectangles and triangles. The three equations: I = ΔQ/Δt, V = W/Q and R = V/I." loading="lazy">
+  <figcaption>On a charge–time graph the gradient is the current; on a current–time graph the area under the line is the charge.</figcaption>
+</figure>
+
 ## Potential difference: work done per unit charge
 
 The potential difference between two points is the work done (energy transferred) per unit charge moving between them:

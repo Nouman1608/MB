@@ -102,6 +102,11 @@ Work from infinity = QV = 1.0 × 10⁻⁹ × 763 = **7.6 × 10⁻⁷ J**.
 
 Field strength at the same point would need four vectors resolved and added. That contrast, scalar against vector, is a favourite short question.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-electric-potential-oxfordaqa--01-potential-field-graphs.webp" width="900" height="620" alt="Three graphs for a positive point charge. V against r is a positive 1 over r curve falling to zero; the gradient of a tangent gives E. E against r is a 1 over r squared curve that falls faster, and the area under it between two radii gives the potential difference. V times r against r is a horizontal line equal to Q over 4 pi epsilon-zero. For a negative charge V is negative and rises towards zero." loading="lazy">
+  <figcaption>For a positive point charge V falls as 1/r, E falls as 1/r² and V × r is constant.</figcaption>
+</figure>
+
 ## Equipotential surfaces
 
 An equipotential surface joins points of equal potential. Moving a charge along it involves ΔV = 0, so ΔW = QΔV = 0. The field therefore has no component along the surface: field lines cross equipotentials at right angles.

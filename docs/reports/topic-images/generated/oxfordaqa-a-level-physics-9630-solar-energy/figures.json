@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-physics-9630-solar-energy--01-solar-cell-vi.webp",
+  "width": 900,
+  "height": 610,
+  "after": "## The solar cell V-I characteristic",
+  "alt": "A graph of current against voltage for a solar cell. The current is nearly constant up to the knee, then falls steeply to zero at the open-circuit voltage. Maximum power is near the knee, and power is zero at short circuit and at open circuit. A second curve for lower light intensity has a lower short-circuit current and almost the same open-circuit voltage.",
+  "caption": "Solar cell V–I curve: nearly constant current up to the knee, maximum power near the knee, then a steep fall to the open-circuit voltage.",
+  "bytes": 56126
+ }
+]

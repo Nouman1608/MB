@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-physics-9630-basics-of-electricity-oxfordaqa--01-charge-current-graphs.webp",
+  "width": 900,
+  "height": 550,
+  "after": "## Graphs of current and charge",
+  "alt": "Two graphs. Charge against time: the gradient is the current I. Current against time: the area under the line is the charge Q; for a current that changes in straight-line sections the area splits into rectangles and triangles. The three equations: I = ΔQ/Δt, V = W/Q and R = V/I.",
+  "caption": "On a charge–time graph the gradient is the current; on a current–time graph the area under the line is the charge.",
+  "bytes": 59540
+ }
+]

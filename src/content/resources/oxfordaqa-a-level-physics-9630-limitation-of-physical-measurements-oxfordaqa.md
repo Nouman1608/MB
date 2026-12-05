@@ -140,6 +140,11 @@ Uncertainty in the gradient = (steepest − shallowest)/2. Some teachers use the
 
 **Interpretation.** Zero lies inside the intercept's range, so the graph gives no evidence of a systematic error in the height. Had the intercept been, say, 0.05 ± 0.02 m, you would suspect a consistent error in measuring s.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-limitation-of-physical-measurements-oxfordaqa--01-gradient-uncertainty.webp" width="900" height="580" alt="A graph with five data points, each with an error bar, a line of best fit, and a steepest and a shallowest line that each pass through all the error bars. The uncertainty in the gradient is the steepest gradient minus the shallowest gradient, divided by 2. The intercept uncertainty is found in the same way from the worst lines." loading="lazy">
+  <figcaption>Gradient uncertainty from a graph: draw the steepest and shallowest lines through all the error bars, then take half the difference of their gradients.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Saying repeat readings reduce systematic error.
