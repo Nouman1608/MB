@@ -19,7 +19,7 @@
 <text x="160" y="278" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">M</text>
 <text x="140" y="368" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">8</text>
 <text x="246" y="266" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">8</text>
-<text x="163.03" y="203.03" transform="rotate(-45 163.03 203.03)" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle" dominant-baseline="central">AC = 8√2</text>
+<text x="123.03" y="243.03" transform="rotate(-45 123.03 243.03)" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle" dominant-baseline="central">AC = 8√2</text>
 <text x="410" y="142" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Triangle 2: vertical</text>
 <polygon points="440,340 575.76,340 575.76,172" fill="#eaf2f0" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
 <line x1="440" y1="340" x2="575.7645019878171" y2="340" stroke="#b5602e" stroke-width="6" stroke-linecap="round"/>

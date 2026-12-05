@@ -2,6 +2,8 @@
 import { C, S, fig, t, curve, plane, clip, dot, halo, ck, steps } from './_igcse-maths-cam-helpers.mjs';
 export const slug = 'cambridge-igcse-mathematics-0580-algebraic-manipulation';
 export const needles = ['2x² + 8x + 1', '2(x + 2)² − 7'];
+// nudge tick labels that a curve would otherwise run through (edits keyed 'text|anchor')
+const relabel = (lab, edits) => lab.replace(/<text x="([^"]+)" y="([^"]+)"([^>]*?)text-anchor="([^"]+)"([^>]*)>([^<]*)<[/]text>/g, (m, x, y, pre, anc, post, c) => { const e = edits[c + '|' + anc]; return e ? `<text x="${+x + (e.dx || 0)}" y="${+y + (e.dy || 0)}"${pre}text-anchor="${e.anchor || anc}"${post}>${c}</text>` : m; });
 const f = (x) => 2 * x * x + 8 * x + 1;
 for (const x of [-3, -2, 0, 1.5, 4]) ck(f(x), 2 * (x + 2) ** 2 - 7, 'completed square');
 ck(f(-2), -7);
@@ -19,7 +21,7 @@ const g = plane({ ox: 680, oy: 390, sx: 36, sy: 12, xmin: -5, xmax: 2, ymin: -12
 b.push(g.svg);
 b.push(clip(g.X(-5), g.Y(20), 7 * 36, 32 * 12, curve(f, -5, 2, g.X, g.Y, C.rust, { step: 0.02 })));
 b.push(dot(g.X(-2), g.Y(-7), C.mustard, 9));
-b.push(g.lab);
+b.push(relabel(g.lab, { '−4|middle': { dx: -14 }, '−4|end': { dx: 20, anchor: 'start' }, '0|end': { dx: 22, anchor: 'start' } }));
 b.push(`<line x1="${g.X(-2)}" y1="${g.Y(-7) + 12}" x2="${g.X(-2)}" y2="${g.Y(-8.6)}" stroke="#1e2a44" stroke-width="2"/>`);
 b.push(halo(g.X(-2.55), g.Y(-10) + 6, 'minimum (−2, −7)', { size: 17, weight: 700, anchor: 'middle' }));
 b.push(t(g.X(-5) + 4, g.Y(20) - 30, 'y = 2x² + 8x + 1', { size: 18, weight: 700, fill: C.rust }));

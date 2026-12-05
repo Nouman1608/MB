@@ -67,7 +67,7 @@ y = (3/2)x - 3
 "Fully simplified" means 6/4 must become 3/2 (or 1.5). Writing y = 6/4 x – 3 risks losing the final mark. A useful check: at x = 2, y = 3 – 3 = 0, so the line should cross the x-axis at (2, 0). Look at the graph to confirm.
 
 <figure class="topic-figure">
-  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-equations-of-linear-graphs--01-equation-from-graph.webp" width="900" height="440" alt="A straight line through (0, 5) and (2, −1). A gradient triangle shows a run of 2 and a rise of −6, so the gradient is −3, the y-intercept is 5, and the equation is y = −3x + 5." loading="lazy">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-equations-of-linear-graphs--01-equation-from-graph.webp" width="900" height="470" alt="A straight line through (0, 5) and (2, −1). A gradient triangle shows a run of 2 and a rise of −6, so the gradient is −3, the y-intercept is 5, and the equation is y = −3x + 5." loading="lazy">
   <figcaption>A line through (0, 5) and (2, −1): c = 5, m = −6/2 = −3, so y = −3x + 5.</figcaption>
 </figure>
 

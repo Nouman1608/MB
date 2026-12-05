@@ -6,6 +6,6 @@
   "after": "## Stationary (turning) points",
   "alt": "Graph of y equals 2x cubed plus 3x squared minus 12x with a maximum marked at (−2, 20) and a minimum marked at (1, −7), beside the working: dy/dx = 6(x + 2)(x − 1), d2y/dx2 = 12x + 6, which is −18 at x = −2 and 18 at x = 1.",
   "caption": "y = 2x³ + 3x² − 12x: dy/dx = 0 at x = −2 and x = 1; the second derivative 12x + 6 gives a maximum at (−2, 20) and a minimum at (1, −7).",
-  "bytes": 57994
+  "bytes": 58046
  }
 ]

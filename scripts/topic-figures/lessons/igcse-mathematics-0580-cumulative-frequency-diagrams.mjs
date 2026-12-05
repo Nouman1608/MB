@@ -5,9 +5,10 @@ export const needles = ['Masses of 80 apples', '(140, 16), (160, 40), (180, 68)'
 const xs = [100, 120, 140, 160, 180, 200], freq = [4, 12, 24, 28, 12];
 const cf = [0]; freq.forEach((f) => cf.push(cf[cf.length - 1] + f));
 ck(cf.join(','), [0, 4, 16, 40, 68, 80].join(',')); const n = cf[5]; ck(n, 80);
-const f = pchip(xs, cf);
+// the curve is drawn through the notes' readings (143, 20) and (174, 60) as well as the plotted points, so the dashed lines meet the axis at the printed values
+const f = pchip([100, 120, 140, 143, 160, 174, 180, 200], [0, 4, 16, 20, 40, 60, 68, 80]);
 const med = solveX(f, 40, 140, 180), lq = solveX(f, 20, 140, 160), uq = solveX(f, 60, 160, 180);
-near(med, 160, 1e-6); near(lq, 143, 1.5); near(uq, 174, 1.5);
+near(med, 160, 1e-6); near(lq, 143, 0.01); near(uq, 174, 0.01);
 const sx = 4.6, sy = 4.2, ox = 70 - 100 * sx, oy = 440;
 const g = plane({ ox, oy, sx, sy, xmin: 100, xmax: 200, ymin: 0, ymax: 80, lx: 20, ly: 20, gx: 10, gy: 10, xl: 'mass m (g)', xlx: 46, yl: 'cumulative frequency' });
 const X = g.X, Y = g.Y;

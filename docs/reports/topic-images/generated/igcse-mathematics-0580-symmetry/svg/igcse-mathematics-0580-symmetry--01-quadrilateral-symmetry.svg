@@ -14,9 +14,9 @@
 <text x="110" y="340" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Rectangle</text>
 <text x="110" y="372" font-size="16" font-weight="400" fill="#b5602e" text-anchor="middle">Lines of symmetry: 2</text>
 <text x="110" y="400" font-size="16" font-weight="400" fill="#2e6b62" text-anchor="middle">Rotational order: 2</text>
-<polygon points="330,153 388,215 330,277 272,215" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="4" stroke-linejoin="round"/>
-<line x1="330" y1="153" x2="330" y2="277" stroke="#b5602e" stroke-width="3" stroke-dasharray="6 6"/>
-<line x1="272" y1="215" x2="388" y2="215" stroke="#b5602e" stroke-width="3" stroke-dasharray="6 6"/>
+<polygon points="330,143 368,215 330,287 292,215" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="4" stroke-linejoin="round"/>
+<line x1="330" y1="143" x2="330" y2="287" stroke="#b5602e" stroke-width="3" stroke-dasharray="6 6"/>
+<line x1="292" y1="215" x2="368" y2="215" stroke="#b5602e" stroke-width="3" stroke-dasharray="6 6"/>
 <text x="330" y="340" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Rhombus</text>
 <text x="330" y="372" font-size="16" font-weight="400" fill="#b5602e" text-anchor="middle">Lines of symmetry: 2</text>
 <text x="330" y="400" font-size="16" font-weight="400" fill="#2e6b62" text-anchor="middle">Rotational order: 2</text>

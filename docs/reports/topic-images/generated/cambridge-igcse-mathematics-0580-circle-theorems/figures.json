@@ -6,6 +6,6 @@
   "after": "## The Extended theorems",
   "alt": "A circle with centre O and a cyclic quadrilateral ABCD. Angle ADC is 104 degrees, angle ABC is 76 degrees, and the angle AOC at the centre, standing on the same arc as angle ABC, is 152 degrees.",
   "caption": "ABCD is cyclic with angle ADC = 104°, so angle ABC = 180° − 104° = 76° and angle AOC = 2 × 76° = 152°.",
-  "bytes": 75408
+  "bytes": 75400
  }
 ]

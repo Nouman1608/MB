@@ -6,6 +6,6 @@
   "after": "## The frustum (Extended)",
   "alt": "Side view of a cone of base radius 6 centimetres, height 8 centimetres and slant height 10 centimetres, with a small cone of height 4 centimetres, radius 3 centimetres and slant height 5 centimetres cut off the top. The remaining frustum has volume 96 pi minus 12 pi, which is 84 pi cubic centimetres, and curved area 45 pi square centimetres.",
   "caption": "Frustum made by removing the top cone (h = 4 cm, r = 3 cm) from a cone with r = 6 cm and h = 8 cm: volume 96π − 12π = 84π cm³, curved surface 45π cm².",
-  "bytes": 60718
+  "bytes": 62928
  }
 ]

@@ -16,7 +16,7 @@ const aD = angMark(D, A, Cc, 30, 58, C.rust), aB = angMark(B, A, Cc, 40, 70, C.o
 o.push(aD.svg, aB.svg, aO.svg);
 o.push(label(aD.mid[0], aD.mid[1] + 4, '104°', { size: 19, fill: C.rust }));
 o.push(label(aB.mid[0], aB.mid[1] - 6, '76°', { size: 19, fill: C.olive }));
-o.push(label(aO.mid[0], aO.mid[1] + 2, '152°', { size: 19, fill: C.tealDark }));
+o.push(label(aO.mid[0], aO.mid[1] + 24, '152°', { size: 19, fill: C.tealDark }));
 o.push(`<circle cx="${cx}" cy="${cy}" r="5" fill="${C.ink}"/>`);
 o.push(label(O[0] + 4, O[1] + 24, 'O', { size: 22 }));
 o.push(label(A[0] - 22, A[1] - 6, 'A', { size: 22 }), label(Cc[0] + 22, Cc[1] - 6, 'C', { size: 22 }), label(D[0], D[1] - 24, 'D', { size: 22 }), label(B[0], B[1] + 26, 'B', { size: 22 }));
