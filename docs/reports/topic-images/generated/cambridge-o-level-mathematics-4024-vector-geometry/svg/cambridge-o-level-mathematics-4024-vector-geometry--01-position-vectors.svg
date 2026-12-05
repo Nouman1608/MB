@@ -22,7 +22,7 @@
 <text x="416" y="303" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">M</text>
 <text x="330" y="474" font-size="26" font-weight="700" fill="#2b5a9a" text-anchor="middle">a</text>
 <text x="182" y="345" font-size="26" font-weight="700" fill="#b5602e" text-anchor="end">b</text>
-<text x="444" y="279" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">b − a</text>
+<text x="356" y="244" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">b − a</text>
 <text x="280" y="328" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">OM</text>
 <rect x="60" y="540" width="780" height="190" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
 <text x="90" y="582" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">AB = OB − OA = b − a</text>

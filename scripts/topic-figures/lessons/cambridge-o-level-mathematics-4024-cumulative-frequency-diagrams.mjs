@@ -9,13 +9,13 @@ const cf = freq.reduce((a, v) => (a.push((a.at(-1) || 0) + v), a), []);
 assert.deepEqual(cf, [4, 16, 44, 68, 80]);
 const xs = [0, 10, 20, 30, 40, 50], ys = [0, ...cf];
 // smooth, never-decreasing curve through the six points: cubic Hermite with chosen node gradients
-const m = [0.2, 0.5, 2.6, 2.7, 2.3, 0.4];
+const m = [0.2, 0.3, 3.5, 3.5, 3.1, 0.4];
 const f = (x) => { const i = Math.min(Math.floor(x / 10), xs.length - 2); const h = 10, s = (x - xs[i]) / h; return (2 * s ** 3 - 3 * s ** 2 + 1) * ys[i] + (s ** 3 - 2 * s ** 2 + s) * h * m[i] + (-2 * s ** 3 + 3 * s ** 2) * ys[i + 1] + (s ** 3 - s ** 2) * h * m[i + 1]; };
 const inv = (y) => { let lo = 0, hi = 50; for (let k = 0; k < 60; k++) { const mid = (lo + hi) / 2; if (f(mid) < y) lo = mid; else hi = mid; } return (lo + hi) / 2; };
 xs.forEach((x, i) => assert.ok(near(f(x), ys[i], 1e-9)));
 let prev = -1; for (let x = 0; x <= 50; x += 0.1) { const v = f(x); assert.ok(v >= prev - 1e-9, 'curve must not decrease'); prev = v; }
 const lq = inv(20), med = inv(40), uq = inv(60);
-assert.ok(Math.abs(lq - 21) <= 0.55 && Math.abs(med - 29) <= 0.55 && Math.abs(uq - 37) <= 0.55, `${lq} ${med} ${uq}`);
+assert.ok(Math.abs(lq - 21) <= 0.3 && Math.abs(med - 29) <= 0.3 && Math.abs(uq - 37) <= 0.3, `${lq} ${med} ${uq}`);
 const g = cart({ ox: 110, oy: 490, sx: 12, sy: 4.2, xmin: 0, xmax: 50, ymin: 0, ymax: 80, xstep: 10, ystep: 20, grid: true, xl: 'Mark', yl: 'Cumulative frequency', size: 16 });
 const o = [g.svg];
 const curve = []; for (let x = 0; x <= 50; x += 0.5) curve.push([g.X(x), g.Y(f(x))]);

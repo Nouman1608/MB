@@ -17,7 +17,7 @@
 <text x="290" y="302" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">72°</text>
 <text x="216.5421461039951" y="319.14088901149455" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">10</text>
 <text x="290" y="163" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">arc</text>
-<text x="290" y="500" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">sector</text>
+<text x="290" y="240" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">sector</text>
 <rect x="540" y="190" width="320" height="360" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
 <text x="560" y="240" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">r = 10, θ = 72°</text>
 <text x="560" y="295" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">Fraction = 72/360 = 1/5</text>
