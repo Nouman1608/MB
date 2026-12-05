@@ -62,6 +62,11 @@ These notes cover the **gutter margin** statement in Topic 17 of Cambridge IGCSE
 
 In a double-sided bound document the binding is on the **left of right-hand (odd) pages** and the **right of left-hand (even) pages**. Mirror margins put the gutter on the inside each time.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-gutter-margin-t17--01-gutter-position.webp" width="900" height="380" alt="A table of four situations and where the gutter goes. Single-sided and bound on the left, such as a report or ring binder: left. Single-sided and bound at the top, such as a calendar or notepad: top. Double-sided and bound like a book, such as a booklet or handbook: mirror margins, inside edge of every page. Not bound, such as a letter or loose leaflet: none needed." loading="lazy">
+  <figcaption>Where to put the gutter margin for each way of binding a document.</figcaption>
+</figure>
+
 ## Calculations
 
 - Text width = page width - left (inside) - right (outside) - gutter.

@@ -44,6 +44,11 @@ With **match case** on, the search treats capital and lower-case letters as diff
 
 With **whole words** on, the search finds the text only where it stands as a complete word, with a space, punctuation mark or line ending on each side. A search for *art* finds "art" but not the *art* inside "party" or "start". With it off, the text is found anywhere, including inside longer words.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-find-and-replace-text-t17--01-find-options.webp" width="900" height="330" alt="A table for searching for the word ten. With no options it is found in Ten, ten, TEN, often and tent. With match case it is found in ten, often and tent. With whole words it is found in Ten, ten and TEN. With both match case and whole words it is found only in ten." loading="lazy">
+  <figcaption>Searching for ten: which of Ten, ten, TEN, often and tent each combination of options finds.</figcaption>
+</figure>
+
 ## Worked example: counting what each option finds
 
 Original text:

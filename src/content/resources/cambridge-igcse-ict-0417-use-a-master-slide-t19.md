@@ -37,6 +37,11 @@ When you open the master view in most presentation packages, you see a **main ma
 
 This explains a frequent problem: a logo placed on the main master appears on every slide except the title slide, because that layout hides background graphics. Check every layout, not just the main master, whenever the task says "every slide".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-use-a-master-slide-t19--01-main-or-layout.webp" width="900" height="454" alt="Three rules. If the instruction says every slide, use the main master, then check each layout does not hide it. If it says only title slides or only slides with the two content layout, use that layout master. If a logo is missing from the title slide, that layout probably hides background graphics." loading="lazy">
+  <figcaption>Choosing between the main master and a layout master.</figcaption>
+</figure>
+
 ## Inserting and editing objects consistently
 
 Objects on the master sit behind the slide content and cannot be selected or moved in normal view. That is what makes them consistent: the same object, in the same position, on every slide, and nobody can nudge it out of place on one slide by accident.

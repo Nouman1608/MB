@@ -81,6 +81,11 @@ Section 7.5 of Cambridge IGCSE ICT 0417 covers the characteristics, uses and pur
 - Output format
 - Sample runs (called sample runs/test runs in the technical list)
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-documentation--01-component-groups.webp" width="900" height="526" alt="Three columns of documentation components. Only in technical documentation: program listing, program language, program flowcharts or algorithms, system flowcharts, file structures, list of variables, validation routines. In both: purpose of the system, limitations of the system, hardware and software requirements, input format, output format, sample runs. Only in user documentation: how to load, run or install software, how to save a file, how to print data, how to add records, how to delete or edit records, error messages, error handling, troubleshooting guide or helpline, frequently asked questions, glossary of terms. Brackets show technical documentation has 13 components and user documentation has 16." loading="lazy">
+  <figcaption>Technical documentation has 13 components and user documentation has 16; six are in both, at different depths.</figcaption>
+</figure>
+
 ## Memory hook
 
 Technical items describe **the inside** of the system (code, data, logic, rules). User items describe **actions** a user takes (install, save, print, add, edit, delete) and **help** when things go wrong (errors, troubleshooting, FAQs, glossary). The six shared items describe **what the system is for and what it looks like from outside**: purpose, limits, requirements, inputs, outputs and examples of it running.

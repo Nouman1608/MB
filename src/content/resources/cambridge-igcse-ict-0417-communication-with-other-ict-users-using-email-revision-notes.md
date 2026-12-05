@@ -64,6 +64,11 @@ These notes condense section 10.1 of Cambridge IGCSE ICT 0417: the "characterist
 
 **Attachment fixes:** compress to .zip, save as PDF, or share a cloud link.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-communication-with-other-ict-users-using-email--01-email-features.webp" width="900" height="543" alt="A table of eight email features with the purpose and a pitfall of each: email group, To, cc, bcc, reply, reply all, forward and attachment. For example bcc hides recipients from each other, but forgetting it reveals a whole mailing list." loading="lazy">
+  <figcaption>Each email feature has a purpose and a pitfall.</figcaption>
+</figure>
+
 ## Spam
 
 - **Characteristics:** unsolicited, sent in bulk, usually automated, often from false addresses, advertising or scams.

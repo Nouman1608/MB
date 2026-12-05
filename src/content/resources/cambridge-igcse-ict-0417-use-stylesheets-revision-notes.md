@@ -100,6 +100,11 @@ Read each instruction for the **element** (selector), the **property** and the *
 
 Quick example (invented): first.css sets `h1 { color: green; font-size: 30px; }`, second.css (attached later) sets `h1 { color: maroon; }`, and the tag is `<h1 style="text-align: right;">`. Result: maroon, 30px, right aligned.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-use-stylesheets--01-hierarchy.webp" width="900" height="494" alt="Three levels in order of priority. 1 Inline style: highest. 2 Attached stylesheets: the later link wins over an earlier one for the same selector. 3 Non-conflicting properties from every source combine. An arrow on the left points down from highest priority across the first two levels." loading="lazy">
+  <figcaption>The CSS hierarchy: inline style first, then the later attached stylesheet, with non-conflicting properties combined.</figcaption>
+</figure>
+
 ## File paths
 
 - Attach with a **relative path**: `<link rel="stylesheet" href="css/site.css">`.

@@ -52,6 +52,11 @@ The software reads the text file as an **outline**: **top-level lines become sli
 
 Number of slides = number of top-level lines.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-create-a-presentation-t19--01-outline-levels.webp" width="900" height="352" alt="A table of three levels. A line with no tab in a .txt file, or Heading 1 in a .rtf or word-processed file, becomes a new slide with that line as its title. One tab or Heading 2 becomes a first-level bullet. Two tabs or Heading 3 becomes a second-level bullet. The number of slides equals the number of top-level lines." loading="lazy">
+  <figcaption>Top-level lines become slide titles; indented lines become bullets. Slides = top-level lines.</figcaption>
+</figure>
+
 ## Two ways to create the presentation
 
 | Method | What happens | Watch out for |

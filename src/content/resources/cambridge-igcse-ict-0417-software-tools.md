@@ -86,6 +86,11 @@ Data that enters a system is used to produce outputs: invoices, timetables, deli
 | Format check | The data matches a set pattern | Product code of two letters followed by four digits; date as DD/MM/YYYY | 4AB321 |
 | Presence check | The field has not been left empty | Email address on a sign-up form | A blank field |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-software-tools--01-six-checks.webp" width="900" height="428" alt="A table of six validation checks and what each tests. Range: a value is between limits. Character: only allowed characters appear. Length: the number of characters is exact, minimum or maximum. Type: data is the correct data type. Format: data follows a pattern. Presence: the field is not empty. A note says validation shows data is reasonable, not correct." loading="lazy">
+  <figcaption>Six validation checks and what each tests. Validation shows data is reasonable, not correct.</figcaption>
+</figure>
+
 ### Telling similar checks apart
 
 - **Type check or character check?** A type check tests the kind of data for the whole field: is it a number, a date, text? A character check looks at each individual character and tests whether it is in the allowed set. A mobile number is usually stored as text (it can begin with 0), so a type check is not useful, but a character check can make sure every character is a digit.

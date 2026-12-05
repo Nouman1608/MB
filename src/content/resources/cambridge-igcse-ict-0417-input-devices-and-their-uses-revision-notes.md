@@ -67,6 +67,11 @@ Condensed for revision. For the full device-by-device explanations and a model a
 
 Sensors only **measure**. The computer or microprocessor compares the reading with a set value and decides what to do.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-input-devices-and-their-uses--01-sensors.webp" width="900" height="523" alt="A table of nine sensors with example jobs: temperature for central heating, greenhouse and patient monitoring; light for automatic street lights and greenhouse lighting; pressure for burglar alarm mats and traffic counting; moisture for soil in a greenhouse; humidity for greenhouses, museums and weather stations; pH for water quality and soil acidity; infrared or motion for burglar alarms and automatic doors; gas for pollution monitoring and gas leak detection; sound for noise monitoring and alarms. A note says sensors only measure; the computer or microprocessor compares the reading with a set value and decides what to do." loading="lazy">
+  <figcaption>Sensors and example jobs. Sensors only measure; the computer decides what to do.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

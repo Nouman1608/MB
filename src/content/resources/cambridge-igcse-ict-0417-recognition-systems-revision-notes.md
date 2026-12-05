@@ -98,6 +98,11 @@ For each: characteristics, uses, advantages and disadvantages.
 
 **General plus:** cannot be lost, forgotten or lent; hard to copy. **General minus:** cost; false rejections; sensitive data that cannot be changed if stolen; some find it intrusive.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-recognition-systems--01-biometrics.webp" width="900" height="429" alt="A table of six biometric methods with a key strength and a key weakness. Face: no contact and quick; affected by lighting, glasses, masks and ageing. Iris: very accurate and works with glasses; expensive. Retina: very accurate and hard to fake; intrusive and slow. Finger or thumb: cheap and quick; cuts, dirt and worn skin. Hand: easy to use; large scanner and less unique. Voice: works over the phone; colds, noise and recordings." loading="lazy">
+  <figcaption>Face, iris, retina, finger or thumb, hand and voice recognition: key strength and key weakness.</figcaption>
+</figure>
+
 ## Which system? Quick decisions
 
 | Need | Best choice | Reason |

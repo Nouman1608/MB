@@ -82,6 +82,11 @@ Allows **page settings** to change part-way through a document:
 2. A page setting changes (orientation, columns, margins, headers, numbering)? **Section break**, next page or continuous.
 3. Move text to the next column? **Column break.**
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-pagination-t17--01-decision-rule.webp" width="900" height="470" alt="Three decision rules. If only a new page is needed with the same settings, use a page break. If a page setting changes, such as orientation, columns, margins, headers or numbering, use a section break, either next page or continuous. If text must move to the next column, use a column break." loading="lazy">
+  <figcaption>Decision rule: page break, section break or column break.</figcaption>
+</figure>
+
 ## Why breaks, not blank lines
 
 - Blank lines move when text above them changes.

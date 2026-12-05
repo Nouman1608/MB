@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-ict-0417-booking-systems--01-seat-status.webp",
+  "width": 900,
+  "height": 690,
+  "after": "### What the database stores",
+  "alt": "Four seat states in order. Available: shown on the seat map. Held: selected by one customer, hidden from others for a time limit. Booked: paid for. Used: e-ticket scanned at the venue. Arrows between them are labelled: customer selects the seat, payment authorised and database updated, e-ticket scanned. A return arrow from held to available is labelled: unpaid hold is released after the time limit.",
+  "caption": "Each seat moves through available, held, booked and used. A hold stops double booking; an unpaid hold is released.",
+  "bytes": 59972
+ }
+]

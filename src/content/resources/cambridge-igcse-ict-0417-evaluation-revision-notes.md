@@ -56,6 +56,11 @@ Section 7.6 of Cambridge IGCSE ICT 0417 covers evaluating a solution once it is 
 | Improvements | What specific change would fix each limitation? | Matched to each limitation |
 | Users' responses | What do users think of the results of testing? | Feedback forms, comments, reported problems |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-evaluation--01-evaluation-elements.webp" width="900" height="509" alt="A table of seven elements of an evaluation with the question each answers and the evidence for it: efficiency, ease of use, appropriateness, requirements comparison, limitations, improvements and users' responses." loading="lazy">
+  <figcaption>The seven elements of an evaluation, the question each answers and the evidence to use.</figcaption>
+</figure>
+
 ## When evaluation happens
 
 - After **implementation**, once the system has been used for some time.

@@ -55,6 +55,11 @@ The syllabus lists these components. For each, know what it contains and why a t
 - **Sample runs/test runs**: the results of running the system with test data, showing what correct output looks like. These help a technician check that a change has not broken anything.
 - **Validation routines**: the validation checks applied to each field, with their rules, so they can be corrected or changed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-documentation--01-component-groups.webp" width="900" height="526" alt="Three columns of documentation components. Only in technical documentation: program listing, program language, program flowcharts or algorithms, system flowcharts, file structures, list of variables, validation routines. In both: purpose of the system, limitations of the system, hardware and software requirements, input format, output format, sample runs. Only in user documentation: how to load, run or install software, how to save a file, how to print data, how to add records, how to delete or edit records, error messages, error handling, troubleshooting guide or helpline, frequently asked questions, glossary of terms. Brackets show technical documentation has 13 components and user documentation has 16." loading="lazy">
+  <figcaption>Technical documentation has 13 components and user documentation has 16; six are in both, at different depths.</figcaption>
+</figure>
+
 ## Components of user documentation
 
 - **Purpose of the system**: what the system does for the user.

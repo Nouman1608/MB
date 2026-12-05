@@ -137,6 +137,11 @@ An operating system is system software that manages the computer's hardware and 
 | Memory and processing needed | Low | High | High (speech recognition) | High (movement recognition) |
 | Control over the system | High | Lower | Limited to recognised commands | Limited to recognised gestures |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-operating-systems--01-interface-comparison.webp" width="900" height="392" alt="A table comparing command line, graphical, dialogue-based and gesture-based interfaces. Input: typing, pointing and clicking, speech, movement. Learning: hard, easy, fairly easy, easy. Resources needed: low, high, high, high. Control: most, less, limited commands, limited gestures. Typical user: technician, most users, driver or user with a disability, phone or tablet user or gamer." loading="lazy">
+  <figcaption>CLI, GUI, dialogue-based and gesture-based interfaces compared.</figcaption>
+</figure>
+
 ## Worked example: matching interface to user
 
 *A surgeon needs to look through a patient's scan images during an operation. Recommend an interface and justify your choice. [3]*

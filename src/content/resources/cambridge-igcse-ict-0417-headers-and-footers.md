@@ -60,6 +60,11 @@ Word processors usually provide a centre tab stop and a right tab stop in the he
 
 A page is 21 cm wide with left and right margins of 3 cm. The text width is 21 - 3 - 3 = **15 cm**. The centre tab stop should be at 15 / 2 = **7.5 cm** from the left margin, and the right tab stop at **15 cm** from the left margin. If the header still uses tab stops placed for a 16 cm text width, at 8 cm and 16 cm, the centre item will be 0.5 cm right of centre and the right item will extend 1 cm beyond the right margin. Move the tab stops to 7.5 cm and 15 cm.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-headers-and-footers--01-tab-positions.webp" width="900" height="396" alt="A page with a margin on each side and the text width between them. A header row shows three items: one starting at the left margin, one centred on the centre tab at half the text width, and one ending at the right tab at the full text width." loading="lazy">
+  <figcaption>Aligning header items: centre tab at half the text width, right tab at the full text width.</figcaption>
+</figure>
+
 ## Text and automated objects
 
 **Text** typed into a header or footer, such as a name or a title, stays the same on every page. **Automated objects** (fields) are inserted using the software's insert options and update by themselves.

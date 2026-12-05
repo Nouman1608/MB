@@ -65,6 +65,11 @@ When placing an image in a cell, resize it to fit the cell, keeping its aspect r
 | Centre | Text sits midway between the left and right edges | Headings, short codes |
 | Fully justified | Text spreads so both left and right edges are straight | Long text in a wide cell |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-tables--01-cell-alignment.webp" width="900" height="378" alt="A table of usual alignment for table content. Text such as names: left. Numbers and prices: right. Headings: centre, and middle vertically if asked. Long text in a wide cell: fully justified. A note says horizontal alignment can be left, right, centre or fully justified, and vertical alignment top, middle or bottom, and vertical alignment is only visible when the row is taller than its contents." loading="lazy">
+  <figcaption>Usual horizontal alignment for each kind of table content.</figcaption>
+</figure>
+
 ### Vertical cell alignment
 
 | Alignment | Effect |

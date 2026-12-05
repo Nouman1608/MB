@@ -87,6 +87,11 @@ Older formats such as .doc, .xls and .ppt are still used so that files open in o
 
 .csv, .txt, .rtf, .pdf, .css, .htm, .jpg and .png. Exporting to a generic format may lose features. A spreadsheet exported as .csv keeps the values but loses formulas, formatting, charts and extra worksheets. A document exported as .txt loses all formatting and images. A .pdf keeps the layout exactly but is hard to edit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-manage-files-effectively--01-export-loss.webp" width="900" height="336" alt="A table of four export formats showing what is kept and what is lost. csv keeps data values in rows and columns and loses formulas, formatting, charts and extra sheets. txt keeps characters only and loses all formatting, images and tables. rtf keeps text and basic formatting and loses some complex layout features. pdf keeps exact layout and appearance and loses easy editing." loading="lazy">
+  <figcaption>What each generic format keeps and what it loses when you export.</figcaption>
+</figure>
+
 ## Saving and printing evidence
 
 The syllabus lists the outputs you may need to save or print: a **document**, **screenshots**, **database reports**, **data tables**, **graphs and charts**, a **web page in browser view** and a **web page in HTML view**.

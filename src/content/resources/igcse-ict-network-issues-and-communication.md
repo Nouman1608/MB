@@ -88,6 +88,11 @@ multi-factor authentication than any single method alone.
   <figcaption>Classify authentication by something you know, have or are; combining them is stronger.</figcaption>
 </figure>
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/igcse-ict-network-issues-and-communication--13-authentication-methods.webp" width="900" height="570" alt="A table of six authentication methods with how each works, an advantage and a disadvantage: zero login, biometrics, magnetic stripe, smart card, physical token and electronic token. Using two methods together, such as a password and a token, is two-factor authentication." loading="lazy">
+  <figcaption>Six authentication methods. Using two together, such as a password and a token, is two-factor authentication.</figcaption>
+</figure>
+
 
 ## Anti-malware software
 

@@ -137,6 +137,11 @@ A **prosthetic** is an artificial body part, such as a hand, arm or leg. The pat
 | Reduces reliance on donors for some tissue | Strict testing is needed before use in patients |
 | Less waste, as only the material needed is used | Needs skilled staff for scanning and design |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-computers-in-medicine--01-3d-printing.webp" width="900" height="502" alt="A four-step process: scan the patient, design the item in CAD, print layer by layer, test and fit. Below is a table of four uses with what is printed and the key benefit: prosthetics, tissue engineering, artificial blood vessels and customised medicines." loading="lazy">
+  <figcaption>The 3D printing process in medicine, and what is printed for each named use.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Listing what is in a patient record without saying how it is used.

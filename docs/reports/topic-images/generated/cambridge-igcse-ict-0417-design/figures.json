@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-ict-0417-design--01-validation-checks.webp",
+  "width": 900,
+  "height": 449,
+  "after": "## Validation routines",
+  "alt": "A table of seven validation checks with a one-line test and a typical field: range, between limits, age 11 to 18; character, only allowed characters, name with no digits; length, right number of characters, PIN of exactly 4 digits; type, right data type, quantity is an integer; format, matches a pattern, ID like AB1234 or date as DD/MM/YYYY; presence, not empty, surname; check digit, final digit matches a calculation on the others, barcode or ISBN.",
+  "caption": "Seven validation routines. Validation checks data is sensible; it does not prove it is correct.",
+  "bytes": 77084
+ }
+]

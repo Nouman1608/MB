@@ -37,6 +37,11 @@ Every computer controlled system follows the same loop:
 
 The key difference from 6.2 is that a model only **predicts**, while a control system **acts** on real objects.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-computer-controlled-systems--01-control-loop.webp" width="900" height="380" alt="Four boxes in a row: 1 sensor takes a reading; 2 ADC converts it to digital if it is analogue; 3 computer compares it with the preset value; 4 computer signals an actuator if action is needed. A return arrow labelled step 5, sensors read again, feedback loop repeats, leads back to the sensor. A note says sensors measure, the computer decides, actuators act." loading="lazy">
+  <figcaption>The control loop in five steps: sensors measure, the computer decides, actuators act.</figcaption>
+</figure>
+
 ## Robotics in manufacture
 
 Industrial robots are computer controlled arms that carry out physical tasks. They are widely used in car factories and in making electronics, food and packaging.

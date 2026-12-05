@@ -60,6 +60,11 @@ These notes cover the "Use a master slide" content row of Cambridge IGCSE ICT 04
 - "Only title slides" or "only slides with the two content layout" → that **layout master**.
 - Logo missing from the title slide? That layout probably **hides background graphics**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-use-a-master-slide-t19--01-main-or-layout.webp" width="900" height="454" alt="Three rules. If the instruction says every slide, use the main master, then check each layout does not hide it. If it says only title slides or only slides with the two content layout, use that layout master. If a logo is missing from the title slide, that layout probably hides background graphics." loading="lazy">
+  <figcaption>Choosing between the main master and a layout master.</figcaption>
+</figure>
+
 ## Why use the master? (theory answers)
 
 - **Consistency**: every slide uses the same fonts, colours, logo and positions, giving a house style.

@@ -100,6 +100,11 @@ The key difference: **OMR detects whether a mark is present in a fixed position;
 | Bar code | Yes | No | Short number |
 | QR code | Yes | No | Much more: web address, text, ticket data |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-direct-data-entry-and-associated-devices--01-seven-devices.webp" width="900" height="552" alt="A table of seven devices with how each reads data and example uses: magnetic stripe reader, chip and PIN reader, RFID reader, OMR, OCR, bar code reader and QR scanner." loading="lazy">
+  <figcaption>Seven direct data entry devices: how each reads data and where it is used.</figcaption>
+</figure>
+
 ## Worked example: choosing between DDE devices
 
 *A school wants a fast way to record which of its 1,200 students are present each morning. Compare using OMR registers with RFID student cards. [4]*

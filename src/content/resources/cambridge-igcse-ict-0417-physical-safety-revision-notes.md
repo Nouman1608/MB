@@ -59,6 +59,11 @@ Section 8.1 of Cambridge IGCSE ICT 0417 covers four physical safety issues, thei
 - **Cause**: weak or unstable desks; equipment overhanging the edge; stacking; equipment pulled off by a trip over its cable.
 - **Prevent**: strong, sturdy desks; equipment well back from the edge; desks large enough; no stacking; secure brackets for mounted equipment.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-physical-safety--01-hazard-cause-prevention.webp" width="900" height="492" alt="A table of four physical safety hazards with their causes and prevention. Electrocution: drink spilled into equipment, or touching a live cable; prevent with no drinks near computers, replacing damaged cables, not opening cases while connected, a residual current breaker. Fire: overloaded sockets or equipment overheating; prevent by not overloading sockets, not daisy-chaining extension leads, keeping vents clear, ventilation, a CO2 fire extinguisher and smoke detectors. Tripping: cables trailing across floors; prevent with cable ducts or covers and routing cables along walls. Heavy equipment falling: weak or unstable desks, equipment overhanging the edge, stacking; prevent with sturdy desks and equipment well back from the edge." loading="lazy">
+  <figcaption>Electrocution, fire, tripping and falling equipment: the causes and the ways to prevent each.</figcaption>
+</figure>
+
 ## Why CO2, not water?
 
 Water conducts electricity, so using it on an electrical fire risks electrocution. A **CO2 extinguisher** smothers the fire without conducting electricity and leaves no residue on the equipment. Switch off the power at the mains first if it is safe to do so.

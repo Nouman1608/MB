@@ -69,6 +69,11 @@ All three: plastic disc, reflective layer, one spiral track of **pits and lands*
 - For: cheap, light, easy to post; not affected by magnetism; ROM and R protect data from changes.
 - Against: lower capacity than hard disks and tape; slower than solid-state; scratches, heat and sunlight; compatibility (Blu-ray needs a Blu-ray drive).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-storage-media--01-optical-discs.webp" width="900" height="356" alt="A table of three optical discs. CD: red laser, about 700 MB single-layer, music and small data. DVD: red laser with a shorter wavelength than CD, about 4.7 GB, standard-definition films and software. Blu-ray: blue-violet laser, about 25 GB, high-definition films, games and large backups." loading="lazy">
+  <figcaption>Laser, approximate single-layer capacity and typical use of CD, DVD and Blu-ray discs.</figcaption>
+</figure>
+
 ## Solid-state media: memory cards
 
 Flash memory, no moving parts, removable; read by the host device or a card reader.

@@ -69,6 +69,11 @@ These notes cover the **format text** skill in Topic 17 of Cambridge IGCSE ICT 0
 - Tab stops carry on to the next line when you press Enter.
 - To remove a tab stop, drag it off the ruler or clear it in the dialogue.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-format-text-t17--01-four-tabs.webp" width="900" height="336" alt="A table of four tab types. Left: text aligns from the stop rightwards, used for lists of names or items. Right: text ends at the stop, used for text against the right margin and page numbers. Centred: text is centred around the stop, used for short column headings. Decimal: text aligns on the decimal point, used for prices and measurements." loading="lazy">
+  <figcaption>Left, right, centred and decimal tabs: how text aligns and when to use each.</figcaption>
+</figure>
+
 ## Indents
 
 - **Left** and **right** indents move the whole paragraph in from a margin.

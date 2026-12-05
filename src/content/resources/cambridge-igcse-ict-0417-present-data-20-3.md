@@ -49,6 +49,11 @@ Fixes:
 
 Check the widest entry in each column, which may be far down the sheet, not just the heading.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-present-data-20-3--01-fully-visible.webp" width="900" height="368" alt="A table of four things you might see, their cause and the fix. Hash symbols: a number or date too wide for the column; widen the column. Text cut off at the cell edge: the next cell is not empty; widen the column or wrap the text. Formula cut off in formulae view: formulae are longer than results; widen columns in formulae view before printing. Tall font clipped: the row is too short; increase the row height." loading="lazy">
+  <figcaption>What you see, why it happens and how to fix it so everything is fully visible.</figcaption>
+</figure>
+
 ## Hiding and displaying rows and columns
 
 Hiding a row or column removes it from view and from printouts without deleting it. Use it to hide working columns, such as a lookup table, or rows that are not needed in a particular printout. Hidden cells are **still part of the model**: a SUM over a range that includes a hidden row still adds that row. To display hidden rows or columns again, select the rows or columns on either side and choose unhide.

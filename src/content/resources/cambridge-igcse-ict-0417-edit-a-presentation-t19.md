@@ -37,6 +37,11 @@ The [Presentations study guide](/resources/cambridge-igcse-ict-presentations-stu
 
 **Delete a slide.** Select it and delete. If the task says *hide*, do not delete: a hidden slide stays in the file.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-edit-a-presentation-t19--01-slide-operations.webp" width="900" height="355" alt="A table of four slide actions and their effect on slide count and numbering. Insert after slide n: count goes up by 1 and slides after n go up by 1. Delete slide n: count goes down by 1 and slides after n go down by 1. Move slide: count is the same and slides between the old and new position shift by 1. Hide slide: count is the same, numbering is unchanged and the slide is skipped only in the show." loading="lazy">
+  <figcaption>Insert, delete, move and hide: effect on the slide count and on slide numbers.</figcaption>
+</figure>
+
 ## Objects on a slide
 
 | Object | Points to get right |

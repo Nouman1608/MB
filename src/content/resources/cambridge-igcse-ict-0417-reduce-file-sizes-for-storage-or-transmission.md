@@ -115,6 +115,11 @@ A student's video project is 60 MB. The school email system allows attachments o
 
 The reasoning to show: calculate, compare with the limit, then recommend.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-reduce-file-sizes-for-storage-or-transmission--01-compression-formulae.webp" width="900" height="348" alt="A table of five formulae. Compression ratio equals original size divided by compressed size. Saving equals original size minus compressed size. Percentage reduction equals saving divided by original size times 100. Size in megabits equals size in megabytes times 8. Transmission time in seconds equals size in megabits divided by speed in Mbit/s." loading="lazy">
+  <figcaption>The five formulae for compression and transmission time.</figcaption>
+</figure>
+
 ## Annotated model answer
 
 *Question: A company emails 30 spreadsheet files to its accountant each month. Explain why the files should be compressed into a .zip file before sending.* **[4]**

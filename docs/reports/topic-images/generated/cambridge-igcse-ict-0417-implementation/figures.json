@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-ict-0417-implementation--01-four-methods.webp",
+  "width": 900,
+  "height": 515,
+  "after": "## The four methods in detail",
+  "alt": "A table of four methods of changing to a new system, with what happens, when to use it, its main advantage and main disadvantage. Direct changeover: old system stops and new one starts the same day; cheapest and quickest but no fall-back. Parallel running: both run together and outputs are compared; old system is a fall-back but work is done twice. Pilot running: whole new system in one branch first; failure affects only one site but other sites wait. Phased implementation: one part at a time across the organisation; failure affects only one part but it is slow.",
+  "caption": "Direct changeover, parallel running, pilot running and phased implementation compared.",
+  "bytes": 120298
+ }
+]

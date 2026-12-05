@@ -76,6 +76,11 @@ Condensed for revision. For full explanations and worked examples, use the [hard
 
 Measurement software **records** sensor readings over time for later analysis. Control software **acts** on sensor readings by switching an output device on or off. A weather station logging rainfall is measurement; a greenhouse switching on a sprinkler when the soil is dry is control.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-hardware-and-software--01-software-types.webp" width="900" height="420" alt="Two lists. Applications software solves the user's task: word processing, spreadsheet, database management system, control and measurement software, applets and apps, video, graphics and audio editing, computer aided design. System software lets the computer operate: compiler, linker, device driver, operating system, utilities." loading="lazy">
+  <figcaption>The named examples of applications software and of system software.</figcaption>
+</figure>
+
 ## Analogue and digital data
 
 | | Analogue | Digital |
