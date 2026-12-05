@@ -57,6 +57,11 @@ Trigger phrases: "given that", "if it is known that", "of those who", "chosen fr
 | Sample space grid | the cells satisfying the condition | of those, the cells in the event |
 | Tree diagram | the sum of the paths satisfying the condition | the path(s) also in the event |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-conditional-probability--01-conditional-from-table.webp" width="900" height="560" alt="A two-way table of 64 people: under 18 chose 15 cereal and 9 toast, 18 and over chose 22 cereal and 18 toast. The toast column is highlighted. Given that a person chose toast, the toast total is 9 plus 18 equals 27, so the probability of under 18 is 9 over 27, which is one third." loading="lazy">
+  <figcaption>Given that a person chose toast, P(under 18) = 9 ÷ (9 + 18) = 1/3: the toast total, 27, becomes the new denominator.</figcaption>
+</figure>
+
 ## Tree diagrams: two kinds of question
 
 **Forwards (read a branch).** "Given that the first is blue, find the probability that the second is blue." This is the second-stage branch after blue.

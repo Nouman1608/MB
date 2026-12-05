@@ -333,6 +333,11 @@ Leaves are single digits, evenly spaced, with no commas.
   <figcaption>Count leaves, not stems, to find the median, and always include the key.</figcaption>
 </figure>
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/igcse-mathematics-0580-statistical-charts-and-diagrams--01-stem-and-leaf.webp" width="900" height="440" alt="A stem-and-leaf diagram of ten values with stems 2, 3 and 4. Stem 2 has leaves 3, 7, 9; stem 3 has leaves 1, 1, 5, 8; stem 4 has leaves 0, 2, 5. The key says 2 | 3 means 23. Beside it: smallest 23, largest 45, range 22, mode 31 and median 33." loading="lazy">
+  <figcaption>Stem-and-leaf diagram of 23, 31, 27, 45, 38, 31, 42, 29, 35, 40 with key 2 | 3 means 23: smallest 23, largest 45, range 22, mode 31, median (31 + 35) ÷ 2 = 33.</figcaption>
+</figure>
+
 
 ## Common errors
 

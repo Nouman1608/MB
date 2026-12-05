@@ -91,6 +91,11 @@ Also: cos x = sin(90° − x), so cos 70° = sin 20°.
 
 **Calculator.** 8 cos x − 3 = 2 cos x + 2 → 6 cos x = 5 → cos x = 0.8333… → α = 33.557…° → x = 33.6° or 326.4°.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-trigonometric-functions--01-cos-equation.webp" width="900" height="530" alt="The graph of y = cos x for 0 to 360 degrees with the horizontal line y = 0.8333 cutting the curve at x = 33.6 degrees and x = 326.4 degrees." loading="lazy">
+  <figcaption>cos x = 0.8333… meets the cosine curve at x = 33.6° and x = 326.4°.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Answering only the inverse-key value. Most equations need two answers.

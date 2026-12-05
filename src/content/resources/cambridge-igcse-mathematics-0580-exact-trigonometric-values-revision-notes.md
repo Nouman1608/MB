@@ -54,6 +54,11 @@ half-equilateral  sides 1, √3, 2         1 opposite 30°, √3 opposite 60°, 
 
 Scale them: a 45° triangle with short sides 7 has hypotenuse 7√2; a 30°–60°–90° triangle with hypotenuse 10 has sides 5 and 5√3.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-exact-trigonometric-values--01-two-exact-triangles.webp" width="900" height="420" alt="Two right-angled triangles drawn to scale. The 45 degree triangle has sides 1, 1 and root 2. The half-equilateral triangle has sides 1, root 3 and 2, with 1 opposite 30 degrees, root 3 opposite 60 degrees and 2 the hypotenuse." loading="lazy">
+  <figcaption>The 45° triangle (sides 1, 1, √2) and the half-equilateral triangle (sides 1, √3, 2: 1 opposite 30°, √3 opposite 60°, 2 the hypotenuse).</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

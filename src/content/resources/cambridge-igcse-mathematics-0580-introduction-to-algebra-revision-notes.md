@@ -98,6 +98,11 @@ xy - y    = (-2)(5) - 5 = -15
 x^3 + 2y  = -8 + 10 = 2
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-introduction-to-algebra--01-substitution-reminder.webp" width="900" height="510" alt="Two boxes compare 4x squared, which is 4 × (−2) squared = 4 × 4 = 16, with (4x) squared, which is (−8) squared = 64, to show that brackets matter. Below, three more substitutions: xy − y = −15, (y − x) squared = 49 and x cubed + 2y = 2." loading="lazy">
+  <figcaption>With x = −2 and y = 5: 4x² = 16 but (4x)² = 64; xy − y = −15; (y − x)² = 49; x³ + 2y = 2.</figcaption>
+</figure>
+
 ## Exam traps
 
 - 2x with x = 5 written as 25: 2x means 2 × 5 = 10.

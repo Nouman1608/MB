@@ -42,6 +42,11 @@ AS  Addition and Subtraction, LEFT TO RIGHT
 | 4 × 3² | 4 × 9 = 36 | 144 |
 | (12 + 8) ÷ (7 − 2) | 20 ÷ 5 = 4 | — |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-the-four-operations--01-order-of-operations.webp" width="900" height="520" alt="A table of four calculations with correct working and the common wrong answer: 20 − 8 ÷ 4 is 20 − 2 = 18, not 3; 18 ÷ 3 × 2 is 6 × 2 = 12, not 3; 15 − 6 + 4 is 9 + 4 = 13, not 5; 4 × 3² is 4 × 9 = 36, not 144." loading="lazy">
+  <figcaption>Order of operations: 20 − 8 ÷ 4 = 18, 18 ÷ 3 × 2 = 12, 15 − 6 + 4 = 13, 4 × 3² = 36.</figcaption>
+</figure>
+
 ## Negative numbers
 
 | Rule | Example |

@@ -83,6 +83,11 @@ Angle PRQ = 90° (angle in a semicircle), so 5x = 90, x = 18, angle QPR = 54°.
 
 **Extended.** ABCD is cyclic, angle ADC = 104°. Then angle ABC = 76° (opposite angles of a cyclic quadrilateral sum to 180°). If O is the centre, angle AOC (on the same arc as angle ABC) = 2 × 76° = 152°.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-circle-theorems--01-cyclic-quadrilateral-centre.webp" width="900" height="560" alt="A circle with centre O and a cyclic quadrilateral ABCD. Angle ADC is 104 degrees, angle ABC is 76 degrees, and the angle AOC at the centre, standing on the same arc as angle ABC, is 152 degrees." loading="lazy">
+  <figcaption>ABCD is cyclic with angle ADC = 104°, so angle ABC = 180° − 104° = 76° and angle AOC = 2 × 76° = 152°.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Putting the semicircle right angle at an end of the diameter instead of on the circumference.

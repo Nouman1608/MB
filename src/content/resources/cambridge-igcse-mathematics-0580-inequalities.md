@@ -76,6 +76,11 @@ n also counts people, so 0 ≤ n ≤ 8 with n a whole number.
 
 Interpreting an inequality in context often adds a hidden condition, such as "a whole number" or "not negative".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-inequalities--01-number-line-conventions.webp" width="900" height="580" alt="Two number lines. The first shows −2 &lt; x ≤ 5 with an open circle at −2, a closed circle at 5 and the line between them. The second shows x ≤ −4, the result of dividing −2x ≥ 8 by −2 and reversing the sign, with a closed circle at −4 and an arrow to the left." loading="lazy">
+  <figcaption>Number-line conventions: an open circle for &lt; or >, a closed circle for ≤ or ≥. Shown: −2 &lt; x ≤ 5, and −2x ≥ 8 giving x ≤ −4 (the sign reverses when dividing by a negative).</figcaption>
+</figure>
+
 ## Solving linear inequalities (Extended)
 
 Solve exactly as you would an equation, with one extra rule: **multiplying or dividing both sides by a negative number reverses the inequality sign.** Adding, subtracting, and multiplying or dividing by a positive number leave it unchanged.

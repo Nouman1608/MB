@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-mathematics-0580-indices-i--01-simplify-powers.webp",
+  "width": 900,
+  "height": 640,
+  "after": "## The rules of indices",
+  "alt": "Four lines of working: 4 cubed times 2 to the power minus 5; rewrite 4 as 2 squared to get (2 squared) cubed times 2 to the minus 5; multiply the indices and add 6 + (−5) to get 2 to the 6 times 2 to the minus 5; the answer is 2 to the 1, which is 2.",
+  "caption": "Simplifying 4³ × 2⁻⁵ = (2²)³ × 2⁻⁵ = 2⁶ × 2⁻⁵ = 2¹ = 2, using the same base and the rules for powers of a power and products.",
+  "bytes": 54076
+ }
+]

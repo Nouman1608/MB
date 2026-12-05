@@ -64,6 +64,11 @@ Then multiply one part by each share's number of parts. Check that the shares ad
 
 **Changing ratios:** if one quantity stays fixed, write the shares as multiples of an unknown (3k and 4k), form an equation from the new ratio, and solve for k.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-ratio-and-proportion--01-find-one-part.webp" width="900" height="570" alt="A bar of 13 equal parts, 4 shaded as the first share and 9 as the second, each part worth 7. The shares are 4 × 7 = 28 and 9 × 7 = 63, totalling 91. Below, three ways to find one part: 91 ÷ 13 = 7 from the total, 63 ÷ 9 = 7 from one share, and 35 ÷ 5 = 7 from the difference." loading="lazy">
+  <figcaption>Ratio 4 : 9 has 13 parts. One part is 7 whether found from the total (91 ÷ 13), one share (63 ÷ 9) or the difference (35 ÷ 5).</figcaption>
+</figure>
+
 ## Proportion in context
 
 **Recipes**

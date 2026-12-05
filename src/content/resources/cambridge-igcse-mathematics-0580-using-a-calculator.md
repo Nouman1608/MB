@@ -143,6 +143,11 @@ A display is just a number. You must turn it into an answer that suits the quest
 
 In part (a) copy every digit the display shows. If you round in part (a), you lose that mark even though the value is close. Part (b) is the only place to round.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-using-a-calculator--01-decimal-hours.webp" width="900" height="400" alt="Two rows. A display of 2.85 hours has decimal part 0.85, and 0.85 × 60 = 51 minutes, so it is 2 h 51 min. A display of 4.583333 hours has decimal part 0.583333, and 0.583333 × 60 = 35 minutes, so it is 4 h 35 min." loading="lazy">
+  <figcaption>Reading decimal hours: 2.85 h is 2 h 51 min and 4.583333 h is 4 h 35 min (hours = whole part, minutes = decimal part × 60).</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Typing a fraction without brackets, so only part of the numerator is divided.

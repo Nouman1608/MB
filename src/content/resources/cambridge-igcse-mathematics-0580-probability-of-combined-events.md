@@ -144,6 +144,11 @@ P(exactly two) = 3 × 0.128 = 0.384
 
 Listing the paths is safer than drawing all eight branches when only some are needed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-probability-of-combined-events--01-coin-and-spinner-tree.webp" width="900" height="680" alt="A tree diagram. A fair coin gives head or tail with probability 1/2 each; a fair four-sided spinner then gives a 4 with probability 1/4 or not a 4 with probability 3/4. The path head then 4 has probability 1/2 × 1/4 = 1/8. The path tail then not 4 has probability 1/2 × 3/4, so P(head or a 4, or both) = 1 − 1/2 × 3/4 = 5/8." loading="lazy">
+  <figcaption>Coin and spinner: P(head and a 4) = 1/2 × 1/4 = 1/8; P(head or a 4, or both) = 1 − P(tail and not 4) = 1 − 1/2 × 3/4 = 5/8.</figcaption>
+</figure>
+
 ## Without replacement (Extended only)
 
 If the first item is **not** replaced, the second-stage probabilities change: one fewer item in total, and one fewer of the colour already taken.

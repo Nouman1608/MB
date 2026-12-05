@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="640" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Bounds of a rounded value</text>
+
+<text x="450" y="134" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="middle">860 m, to the nearest 10 m</text>
+<line x1="64" y1="290" x2="836" y2="290" stroke="#1e2a44" stroke-width="3" marker-start="url(#ah)" marker-end="url(#ah)"/><line x1="80" y1="282" x2="80" y2="298" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><text x="80" y="322" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">850</text><line x1="265" y1="282" x2="265" y2="298" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><text x="265" y="322" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">855</text><line x1="450" y1="282" x2="450" y2="298" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><text x="450" y="322" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">860</text><line x1="635" y1="282" x2="635" y2="298" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><text x="635" y="322" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">865</text><line x1="820" y1="282" x2="820" y2="298" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/><text x="820" y="322" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="middle">870</text>
+<line x1="265" y1="290" x2="635" y2="290" stroke="#b5602e" stroke-width="8"/>
+<circle cx="265" cy="290" r="9" fill="#b5602e" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="635" cy="290" r="9" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<path d="M450,262 l-9,-20 h18 z" fill="#8a6d0d" stroke="#1e2a44" stroke-width="2"/>
+<text x="450" y="222" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="middle">860</text>
+<path d="M265,350 v12 H446 v-12" fill="none" stroke="#2e6b62" stroke-width="3" stroke-linejoin="round"/><text x="355.5" y="390" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">− 5</text>
+<path d="M454,350 v12 H635 v-12" fill="none" stroke="#2e6b62" stroke-width="3" stroke-linejoin="round"/><text x="544.5" y="390" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="middle">+ 5</text>
+<rect x="150" y="440" width="600" height="153" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="170" y="476" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">The half-unit rule</text><text x="170" y="503" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">LB = 860 − 5 = 855  (included: closed circle)</text><text x="170" y="534" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">UB = 860 + 5 = 865  (not included: open circle)</text><text x="170" y="566" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">Error interval: 855 ⩽ d &lt; 865</text>
+</svg>

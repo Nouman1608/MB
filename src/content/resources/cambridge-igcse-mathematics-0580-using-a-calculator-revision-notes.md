@@ -86,6 +86,11 @@ seconds = any decimal part of the minutes × 60
 
 **Context:** a display of 6.2 buses needed means **7 buses**; a display of 6.8 full boxes filled means **6 boxes**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-using-a-calculator--01-decimal-hours.webp" width="900" height="400" alt="Two rows. A display of 2.85 hours has decimal part 0.85, and 0.85 × 60 = 51 minutes, so it is 2 h 51 min. A display of 4.583333 hours has decimal part 0.583333, and 0.583333 × 60 = 35 minutes, so it is 4 h 35 min." loading="lazy">
+  <figcaption>Reading decimal hours: 2.85 h is 2 h 51 min and 4.583333 h is 4 h 35 min (hours = whole part, minutes = decimal part × 60).</figcaption>
+</figure>
+
 ## Accuracy rules on Papers 3 and 4
 
 - Non-exact answers: 3 significant figures unless the question says otherwise.

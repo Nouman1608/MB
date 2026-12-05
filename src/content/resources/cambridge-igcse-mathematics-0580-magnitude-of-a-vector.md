@@ -106,6 +106,11 @@ a + b = (8, −8),  |a + b| = √128 = 8√2 = 11.31...
 
 The direct route is shorter than going along **a** and then along **b**, just as one side of a triangle is shorter than the other two together. The two values are equal only when **a** and **b** point in the same direction.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-magnitude-of-a-vector--01-combination-magnitude.webp" width="900" height="500" alt="Vectors a = (2, 7) and b = (−1, 3) drawn from the origin on a grid, with the vector a − b = (3, 4) drawn from the tip of b to the tip of a. Its magnitude is the square root of 3 squared plus 4 squared, which is 5." loading="lazy">
+  <figcaption>With a = (2, 7) and b = (−1, 3): a − b = (3, 4), so |a − b| = √(3² + 4²) = 5. This is not |a| − |b| = √53 − √10.</figcaption>
+</figure>
+
 ## Unknown entries
 
 If a magnitude is given and an entry is unknown, square both sides to remove the root. There are often **two** answers.

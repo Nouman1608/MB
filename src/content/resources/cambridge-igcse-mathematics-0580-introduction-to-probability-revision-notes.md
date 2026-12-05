@@ -96,6 +96,11 @@ Adding items changes the total too: recount before finding the new probability.
 
 **Missing probability.** A biased coin lands heads with probability 0.58. P(tails) = 1 − 0.58 = 0.42. A three-colour spinner has P(red) = 0.25 and P(blue) = 0.4, so P(green) = 1 − 0.65 = 0.35.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-introduction-to-probability--01-missing-probability.webp" width="900" height="480" alt="Two bars, each of length 1. The first bar splits a biased coin into heads 0.58 and tails 1 − 0.58 = 0.42. The second splits a three-colour spinner into red 0.25, blue 0.4 and green 0.35, where 0.25 + 0.4 = 0.65 and 1 − 0.65 = 0.35." loading="lazy">
+  <figcaption>P(tails) = 1 − 0.58 = 0.42; P(green) = 1 − 0.65 = 0.35 when P(red) = 0.25 and P(blue) = 0.4.</figcaption>
+</figure>
+
 ## Answer forms
 
 | Acceptable | Not acceptable |

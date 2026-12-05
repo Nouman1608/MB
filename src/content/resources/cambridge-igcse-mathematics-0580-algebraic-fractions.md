@@ -124,6 +124,11 @@ x^2 - 4 = (x - 2)(x + 2)
 
 Many candidates stop at (x² − 4)/(x(x − 2)). "Simplest form" means you must factorise the new numerator and look for a common factor with the denominator.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-algebraic-fractions--01-subtract-algebraic-fractions.webp" width="900" height="730" alt="Five lines of working show 1 over (x minus 3) minus 6 over (x squared minus 9): factorise the denominator, build the common denominator, combine, simplify the numerator to x minus 3, and cancel to give 1 over (x plus 3)." loading="lazy">
+  <figcaption>Worked quick example from the notes: 1/(x − 3) − 6/(x² − 9) simplifies to 1/(x + 3).</figcaption>
+</figure>
+
 ## Multiplying and dividing
 
 ### Worked example 6: division with quadratics

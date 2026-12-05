@@ -111,6 +111,11 @@ Solve 4ˣ × 2 = 8ˣ⁻¹.
 
 Check: 4⁴ × 2 = 256 × 2 = 512, and 8³ = 512. The 2 on the left is 2¹, so its index adds to the 2x.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-indices-ii--01-solve-index-equation.webp" width="900" height="660" alt="Four steps solve 27 to the power x equals 9 to the power x plus 1: write 27 as 3 cubed and 9 as 3 squared; this gives 3 to the 3x equals 3 to the 2x plus 2; equate the indices 3x = 2x + 2 so x = 2; check that 27 squared and 9 cubed are both 729." loading="lazy">
+  <figcaption>Solving 27ˣ = 9ˣ⁺¹: with 27 = 3³ and 9 = 3², 3³ˣ = 3²ˣ⁺², so 3x = 2x + 2 and x = 2. Check: 27² = 729 and 9³ = 729.</figcaption>
+</figure>
+
 ## Writing expressions in the form axⁿ (Extended)
 
 Rewriting a term as a single power of x is the first step when you meet the Extended graphs of functions in subtopic 2.10, where the syllabus lists terms axⁿ with n = −2, −1, −½, 0, ½, 1, 2 or 3. It is worth practising on its own.

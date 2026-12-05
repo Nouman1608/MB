@@ -128,6 +128,11 @@ Simplify the fraction first. If the denominator's only prime factors are 2 and 5
 
 Shortcut check: a one-digit block over 9, a two-digit block over 99, a three-digit block over 999 (only when the repeat starts straight after the point).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-fractions-decimals-and-percentages--01-recurring-to-fraction.webp" width="900" height="600" alt="Four steps convert the recurring decimal 0.2727… to a fraction: let x = 0.2727…; multiply by 100 to get 100x = 27.2727…, which has the same recurring tail; subtract to get 99x = 27; so x = 27/99 = 3/11." loading="lazy">
+  <figcaption>Recurring decimal to fraction: x = 0.2727…, 100x = 27.2727…, so 99x = 27 and x = 27/99 = 3/11.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Simplify fully: 18/24 → 3/4, not 9/12.

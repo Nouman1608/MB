@@ -90,6 +90,11 @@ This formula is not on the printed list in the paper.
 
 **Collinear points.** Show the gradients of AB and BC are equal, and state that B is a common point.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-gradient-of-linear-graphs--01-gradient-from-coordinates.webp" width="900" height="560" alt="A line through (−4, 3) and (2, −9) with a gradient triangle showing a run of 6 and a rise of −12. The gradient is (−9 − 3) / (2 − (−4)) = −12 / 6 = −2." loading="lazy">
+  <figcaption>The line through (−4, 3) and (2, −9): m = (−9 − 3) / (2 − (−4)) = −12 / 6 = −2.</figcaption>
+</figure>
+
 ## Quick sign check
 
 | Picture | Expect |

@@ -114,6 +114,11 @@ Go across from 65 to the line and down: about **5.9 hours**.
 
 An estimate is also less reliable when the correlation is weak, because the points are spread far from the line.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-scatter-diagrams--01-reading-from-the-line.webp" width="900" height="495" alt="A graph with a ruled line of best fit running from the point (10, 78) down to the point (24, 34). A reading line goes up from x = 17 to the line and across to the y-axis at 56." loading="lazy">
+  <figcaption>A line of best fit through (10, 78) and (24, 34): for x = 17, halfway between 10 and 24, the reading is halfway between 78 and 34, which is 56.</figcaption>
+</figure>
+
 ## Outliers
 
 An **outlier** is a point that does not fit the pattern of the others.

@@ -76,6 +76,11 @@ Possible or not?
 
 After constructing, the three measured angles should add to 180°: a useful check on your protractor readings.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-geometrical-constructions--01-triangle-from-three-sides.webp" width="900" height="480" alt="A triangle with sides 10 cm, 5 cm and 6 cm, drawn to scale. The base AB is 10 cm. Construction arcs of radius 5 cm from A and 6 cm from B cross at C, and C is joined to A and B." loading="lazy">
+  <figcaption>Constructing a triangle with sides 5, 6 and 10 cm: draw the 10 cm side, then arcs of radius 5 cm and 6 cm from its ends cross at the third vertex. 5 + 6 = 11 > 10, so the triangle exists.</figcaption>
+</figure>
+
 ## Quadrilaterals from two triangles
 
 | Shape | Draw the diagonal, then arcs… |

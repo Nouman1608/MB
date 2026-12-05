@@ -95,6 +95,11 @@ C = (2 × (3, 2) − (5, 1)) ÷ (2 − 1) = (6 − 5, 4 − 1) = (1, 3)
 Check: (1, 3) + 2 × ((3, 2) − (1, 3)) = (1, 3) + (4, −2) = (5, 1) ✓
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-transformations--01-centre-of-enlargement.webp" width="900" height="490" alt="A grid with the centre C at (1, 3), the point P at (3, 2) and its image P-dash at (5, 1), all on one straight line. Beside it is the working that finds the centre: (2 × (3, 2) − (5, 1)) ÷ (2 − 1) = (1, 3)." loading="lazy">
+  <figcaption>An enlargement with scale factor 2 maps (3, 2) to (5, 1): C = (2 × (3, 2) − (5, 1)) ÷ (2 − 1) = (1, 3).</figcaption>
+</figure>
+
 ## Sizes and areas
 
 | Transformation | Lengths | Area |

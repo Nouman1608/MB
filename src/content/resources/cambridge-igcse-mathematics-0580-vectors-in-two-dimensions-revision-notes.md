@@ -97,6 +97,11 @@ Write each scaled vector on its own line first; the subtraction of −6 is where
 
 **Journey.** A drone flies (4, 1), then (−2, 3), then (5, −6). The resultant is (4 − 2 + 5, 1 + 3 − 6) = (7, −2). The vector straight back to the start is (−7, 2). Adding the stages in a different order gives the same resultant.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-vectors-in-two-dimensions--01-drone-journey.webp" width="900" height="470" alt="A grid with a path from the origin. The drone flies (4, 1) to the point (4, 1), then (−2, 3) to (2, 4), then (5, −6) to (7, −2). A single arrow from the origin to (7, −2) shows the resultant (7, −2). The vector straight back to the start is (−7, 2)." loading="lazy">
+  <figcaption>A drone flies (4, 1), then (−2, 3), then (5, −6): the resultant is (7, −2) and the vector straight back is (−7, 2).</figcaption>
+</figure>
+
 ## Translations
 
 - The vector of a translation is the same for every point of the shape: pick any vertex and its image.

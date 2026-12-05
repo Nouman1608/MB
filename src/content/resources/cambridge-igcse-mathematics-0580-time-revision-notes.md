@@ -86,6 +86,11 @@ total              5 h 25 min
 
 Across midnight: count to 00 00, then on from 00 00. For more than one day, take whole days of 24 hours first.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-time--01-count-on.webp" width="900" height="440" alt="A time line with four points: 08 47, 09 00, 14 00 and 14 12. The steps between them are 13 minutes, 5 hours and 12 minutes, giving a total of 5 hours 25 minutes." loading="lazy">
+  <figcaption>Count on: 08 47 to 09 00 is 13 min, 09 00 to 14 00 is 5 h, 14 00 to 14 12 is 12 min; total 5 h 25 min.</figcaption>
+</figure>
+
 ## Timetables
 
 - One column = one journey. Read down it.

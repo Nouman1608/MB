@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="640" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Simplifying a product of powers</text>
+
+<rect x="30" y="100" width="840" height="500" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="60" y="148" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">Simplify a product of powers</text>
+<text x="60" y="200" font-size="18" font-weight="400" fill="#4a5568" text-anchor="start">1. Same base? Rewrite 4 as 2²</text>
+<text x="110" y="246" font-size="34" font-weight="400" fill="#1e2a44">4<tspan dy="-0.42em" font-size="0.8em">3</tspan><tspan dy="0.42em">&#8203;</tspan> × 2<tspan dy="-0.42em" font-size="0.8em">−5</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<text x="60" y="296" font-size="18" font-weight="400" fill="#4a5568" text-anchor="start">2. Power of a power: multiply the indices</text>
+<text x="110" y="342" font-size="34" font-weight="400" fill="#1e2a44">= (2<tspan dy="-0.42em" font-size="0.8em">2</tspan><tspan dy="0.42em">&#8203;</tspan>)<tspan dy="-0.42em" font-size="0.8em">3</tspan><tspan dy="0.42em">&#8203;</tspan> × 2<tspan dy="-0.42em" font-size="0.8em">−5</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<text x="60" y="392" font-size="18" font-weight="400" fill="#4a5568" text-anchor="start">3. Multiplying: add the indices, 6 + (−5) = 1</text>
+<text x="110" y="438" font-size="34" font-weight="400" fill="#1e2a44">= 2<tspan dy="-0.42em" font-size="0.8em">6</tspan><tspan dy="0.42em">&#8203;</tspan> × 2<tspan dy="-0.42em" font-size="0.8em">−5</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<text x="60" y="488" font-size="18" font-weight="400" fill="#4a5568" text-anchor="start">4. Evaluate the single power</text>
+<text x="110" y="534" font-size="34" font-weight="700" fill="#b5602e">= 2<tspan dy="-0.42em" font-size="0.8em">1</tspan><tspan dy="0.42em">&#8203;</tspan> = 2</text>
+<text x="60" y="580" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">The first three rules need the same base.</text>
+</svg>

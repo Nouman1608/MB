@@ -103,6 +103,11 @@ half-chord = √(15² − 9²) = √(225 − 81) = √144 = 12 cm
 chord = 24 cm
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/igcse-mathematics-0580-circle-theorems-ii--01-chord-distance-from-centre.webp" width="900" height="520" alt="A circle with centre O, radius 15 centimetres, and a chord AB 9 centimetres from the centre. The perpendicular OM to the chord is 9 centimetres, half the chord AM is 12 centimetres, so the chord AB is 24 centimetres." loading="lazy">
+  <figcaption>A chord 9 cm from the centre of a circle of radius 15 cm: half-chord = √(15² − 9²) = 12 cm, so the chord is 24 cm.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Using the whole chord in Pythagoras instead of half of it.
