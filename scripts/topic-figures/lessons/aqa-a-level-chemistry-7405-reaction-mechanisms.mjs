@@ -49,7 +49,7 @@ function addn() {
   o.push(arrow(520, y, 580, y, { w: 4 }));
   o.push(t(610, y + 8, 'CH₃CH₂^+^  +  Br^−^', { size: 24, weight: 700 }));
   o.push(t(70, 392, 'Arrow 1: from the C=C to the δ+ hydrogen. Arrow 2: from the H–Br bond to the bromine.', { size: 16, fill: C.muted }));
-  return finish(o, 410, 'Curly arrows: electrophilic addition', ['The intermediate is the carbocation CH₃CH₂⁺. A lone pair on Br^−^ then forms a bond to the positive carbon, giving bromoethane (arrow 3).']);
+  return finish(o, 410, 'Curly arrows: electrophilic addition', ['The intermediate is the carbocation CH₃CH₂⁺. A lone pair on Br^−^ then forms a bond to the positive carbon, giving bromoethane.']);
 }
 export const figures = [
   { name: '01-nucleophilic-substitution', after: '### Worked example 2: a nucleophile attacking a polar bond (describe in words)', svg: subst(),

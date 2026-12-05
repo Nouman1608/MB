@@ -5,13 +5,13 @@ function fig() {
   const o = [];
   const st = [['+5', 'VO₂^+^', 'Yellow', '#e8d03a'], ['+4', 'VO^2+^', 'Blue', '#4f86c6'], ['+3', 'V^3+^', 'Green', '#5aa65a'], ['+2', 'V^2+^', 'Violet', '#8a5cc0']];
   st.forEach(([os, ion, name, col], i) => {
-    const x = 50 + i * 206.7;
-    o.push(rect(x, 120, 180, 204, '#ffffff', C.tealDark, 3, 14));
-    o.push(tc(x + 90, 152, `Oxidation state ${os}`, { size: 16, weight: 700, fill: C.tealDark }));
-    o.push(circ(x + 90, 215, 36, col, C.ink, 3));
-    o.push(tc(x + 90, 284, ion, { size: 24, weight: 700 }));
-    o.push(tc(x + 90, 304, name, { size: 15, fill: C.muted }));
-    if (i < 3) o.push(arrow(x + 184, 215, x + 202, 215, { w: 3.5 }));
+    const x = 50 + i * 211.67;
+    o.push(rect(x, 120, 165, 204, '#ffffff', C.tealDark, 3, 14));
+    o.push(tc(x + 82, 152, `Oxidation state ${os}`, { size: 16, weight: 700, fill: C.tealDark }));
+    o.push(circ(x + 82, 215, 36, col, C.ink, 3));
+    o.push(tc(x + 82, 284, ion, { size: 24, weight: 700 }));
+    o.push(tc(x + 82, 304, name, { size: 15, fill: C.muted }));
+    if (i < 3) o.push(arrow(x + 169, 215, x + 207, 215, { w: 3.5 }));
   });
   o.push(rect(50, 344, 800, 150, C.tealLight, C.tealDark, 3, 14));
   o.push(t(70, 376, 'Zinc (E = −0.76 V) reduces vanadium in acid, step by step, all the way to V(II)', { size: 17, weight: 700, fill: C.tealDark }));

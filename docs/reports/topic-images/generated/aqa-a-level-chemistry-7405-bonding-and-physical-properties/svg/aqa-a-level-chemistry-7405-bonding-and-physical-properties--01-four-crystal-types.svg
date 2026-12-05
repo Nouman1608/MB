@@ -67,8 +67,6 @@
 <text xml:space="preserve" x="654" y="189" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
 <circle cx="716" cy="182" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
 <text xml:space="preserve" x="716" y="189" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
-<circle cx="778" cy="182" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
-<text xml:space="preserve" x="778" y="189" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
 <circle cx="530" cy="214" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
 <text xml:space="preserve" x="530" y="221" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
 <circle cx="592" cy="214" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
@@ -77,8 +75,6 @@
 <text xml:space="preserve" x="654" y="221" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
 <circle cx="716" cy="214" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
 <text xml:space="preserve" x="716" y="221" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
-<circle cx="778" cy="214" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
-<text xml:space="preserve" x="778" y="221" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
 <circle cx="530" cy="246" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
 <text xml:space="preserve" x="530" y="253" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
 <circle cx="592" cy="246" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
@@ -87,20 +83,30 @@
 <text xml:space="preserve" x="654" y="253" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
 <circle cx="716" cy="246" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
 <text xml:space="preserve" x="716" y="253" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
-<circle cx="778" cy="246" r="13" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/>
-<text xml:space="preserve" x="778" y="253" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">+</text>
-<circle cx="561" cy="182" r="4.5" fill="#2b5a9a"/>
-<circle cx="623" cy="182" r="4.5" fill="#2b5a9a"/>
-<circle cx="685" cy="182" r="4.5" fill="#2b5a9a"/>
-<circle cx="747" cy="182" r="4.5" fill="#2b5a9a"/>
-<circle cx="561" cy="214" r="4.5" fill="#2b5a9a"/>
-<circle cx="623" cy="214" r="4.5" fill="#2b5a9a"/>
-<circle cx="685" cy="214" r="4.5" fill="#2b5a9a"/>
-<circle cx="747" cy="214" r="4.5" fill="#2b5a9a"/>
-<circle cx="561" cy="246" r="4.5" fill="#2b5a9a"/>
-<circle cx="623" cy="246" r="4.5" fill="#2b5a9a"/>
-<circle cx="685" cy="246" r="4.5" fill="#2b5a9a"/>
-<circle cx="747" cy="246" r="4.5" fill="#2b5a9a"/>
+<circle cx="561" cy="176" r="4" fill="#2b5a9a"/>
+<circle cx="561" cy="188" r="4" fill="#2b5a9a"/>
+<circle cx="623" cy="176" r="4" fill="#2b5a9a"/>
+<circle cx="623" cy="188" r="4" fill="#2b5a9a"/>
+<circle cx="685" cy="176" r="4" fill="#2b5a9a"/>
+<circle cx="685" cy="188" r="4" fill="#2b5a9a"/>
+<circle cx="747" cy="176" r="4" fill="#2b5a9a"/>
+<circle cx="747" cy="188" r="4" fill="#2b5a9a"/>
+<circle cx="561" cy="208" r="4" fill="#2b5a9a"/>
+<circle cx="561" cy="220" r="4" fill="#2b5a9a"/>
+<circle cx="623" cy="208" r="4" fill="#2b5a9a"/>
+<circle cx="623" cy="220" r="4" fill="#2b5a9a"/>
+<circle cx="685" cy="208" r="4" fill="#2b5a9a"/>
+<circle cx="685" cy="220" r="4" fill="#2b5a9a"/>
+<circle cx="747" cy="208" r="4" fill="#2b5a9a"/>
+<circle cx="747" cy="220" r="4" fill="#2b5a9a"/>
+<circle cx="561" cy="240" r="4" fill="#2b5a9a"/>
+<circle cx="561" cy="252" r="4" fill="#2b5a9a"/>
+<circle cx="623" cy="240" r="4" fill="#2b5a9a"/>
+<circle cx="623" cy="252" r="4" fill="#2b5a9a"/>
+<circle cx="685" cy="240" r="4" fill="#2b5a9a"/>
+<circle cx="685" cy="252" r="4" fill="#2b5a9a"/>
+<circle cx="747" cy="240" r="4" fill="#2b5a9a"/>
+<circle cx="747" cy="252" r="4" fill="#2b5a9a"/>
 <text xml:space="preserve" x="478" y="288" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Particles: Ions and delocalised electrons</text>
 <text xml:space="preserve" x="478" y="313.15" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Overcome on melting: Metallic bonding</text>
 <text xml:space="preserve" x="478" y="333.29999999999995" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">(attraction between ions and delocalised</text>

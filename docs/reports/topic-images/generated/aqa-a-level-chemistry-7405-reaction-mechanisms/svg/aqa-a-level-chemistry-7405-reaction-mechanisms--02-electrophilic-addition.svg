@@ -27,5 +27,5 @@
 <text xml:space="preserve" x="70" y="392" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Arrow 1: from the C=C to the δ+ hydrogen. Arrow 2: from the H–Br bond to the bromine.</text>
 <rect x="50" y="432" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
 <text xml:space="preserve" x="70" y="464" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">The intermediate is the carbocation CH<tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">CH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="-9.9" font-size="16.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.6">. A lone pair on Br</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6"> then forms a bond to the</tspan></text>
-<text xml:space="preserve" x="70" y="490" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">positive carbon, giving bromoethane (arrow 3).</text>
+<text xml:space="preserve" x="70" y="490" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">positive carbon, giving bromoethane.</text>
 </svg>

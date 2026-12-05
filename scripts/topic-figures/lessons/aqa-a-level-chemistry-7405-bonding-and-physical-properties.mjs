@@ -15,11 +15,11 @@ function sketch(o, k, x, y) {
       o.push(circ(cx, cy, 13, pos ? '#f3d9c8' : '#dfe9f6', pos ? C.rust : C.blue, 2.5)); o.push(tc(cx, cy + 7, pos ? '+' : '−', { size: 20, weight: 700, fill: pos ? C.rust : C.blue }));
     }
   } else if (k === 1) {
-    for (let r = 0; r < 3; r++) for (let c = 0; c < 5; c++) {
+    for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) {
       const cx = x + 50 + c * 62, cy = y + 14 + r * 32;
       o.push(circ(cx, cy, 13, '#f3d9c8', C.rust, 2.5)); o.push(tc(cx, cy + 7, '+', { size: 20, weight: 700, fill: C.rust }));
     }
-    for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) o.push(`<circle cx="${x + 81 + c * 62}" cy="${y + 14 + r * 32}" r="4.5" fill="${C.blue}"/>`);
+    for (let r = 0; r < 3; r++) for (let c = 0; c < 4; c++) for (const dy of [-6, 6]) o.push(`<circle cx="${x + 81 + c * 62}" cy="${y + 14 + r * 32 + dy}" r="4" fill="${C.blue}"/>`);
   } else if (k === 2) {
     for (let r = 0; r < 3; r++) for (let c = 0; c < 6; c++) {
       const cx = x + 55 + c * 50, cy = y + 14 + r * 32;
