@@ -18,7 +18,7 @@ export { slug, figures };
   b += t(352, 356, 'nucleus', { size: 17, weight: 700, fill: C.ink });
   b += line(330, 308, 350, 340, C.ink, 2);
   b += t(72, 244, 'alpha particles', { size: 17, weight: 700, fill: C.rust });
-  b += badge(558, 425, 15, '1') + badge(395, 126, 15, '2') + badge(122, 372, 15, '3');
+  b += badge(500, 425, 15, '1') + badge(395, 126, 15, '2') + badge(122, 372, 15, '3');
   b += t(300, 524, 'Alpha source, vacuum, detector counting at many angles', { size: 16, fill: C.muted, anchor: 'middle' });
   // conclusions
   b += t(730, 140, 'Observation → conclusion', { size: 18, weight: 700, anchor: 'middle' });
