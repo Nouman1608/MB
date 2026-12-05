@@ -126,6 +126,11 @@ listed in 4.3.4.3 with time complexity O(log *n*), which assumes a
 reasonably balanced tree; a tree built from sorted data loses that
 advantage.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-trees--01-bst-arrays.webp" width="900" height="545" alt="Inserting M, D, R, A, G into an empty binary search tree: M is the root, D is left of M, R is right of M, A is left of D and G is right of D. Stored in arrays: index 0 data M left 1 right 2; index 1 data D left 3 right 4; index 2 data R left and right minus 1; index 3 data A left and right minus 1; index 4 data G left and right minus 1. The root pointer is 0 and the free pointer is 5." loading="lazy">
+  <figcaption>The tree built from M, D, R, A, G and the array representation with root pointer 0 and free pointer 5.</figcaption>
+</figure>
+
 ## Representing a binary tree without built-in support
 
 Most languages have no built-in tree type, so a binary tree is usually

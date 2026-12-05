@@ -80,6 +80,11 @@ Condensed recall for **4.1.2 Programming paradigms**, AQA A-Level Computer Scien
 - **Aggregation:** line with a **white (hollow) diamond** at the containing class.
 - Only single inheritance is required.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-programming-paradigms--01-class-diagram-notation.webp" width="900" height="525" alt="A class box has three compartments: name, attributes and methods, with members such as minus price colon Real and plus GetPrice() colon Real. Plus means public, minus private, hash protected. Inheritance is a line with a hollow triangle at the superclass. Composition is a line with a black diamond at the containing class: the part is created and destroyed with the whole. Aggregation is a line with a white diamond at the containing class: the part can exist independently of the whole." loading="lazy">
+  <figcaption>Class diagram notation: the three compartments, and the symbols for inheritance, composition and aggregation.</figcaption>
+</figure>
+
 ## Why use OOP?
 
 - Models real entities, so designs are easier to understand.

@@ -106,6 +106,11 @@ Starting empty, `Push(4)`, `Push(9)`, `Pop()`, `Push(2)`:
 
 There is no "test for full" in the usual sense: the stack is full only when the heap cannot supply memory for another node. The array version on the [stacks study guide](/resources/aqa-a-level-computer-science-7517-stacks/) must test for full explicitly.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-abstract-data-types-data-structures--01-adt-representations.webp" width="900" height="498" alt="Table of how each abstract data type is represented when a language has no built-in type, static against dynamic. Queue: array with front, rear and optional size, or linked nodes with front and rear references. Stack: array with top, or linked nodes with a top reference. Graph: adjacency matrix, or adjacency list. Tree: arrays for data, left and right, or node records with child references. Hash table: array of slots marked empty, or array of linked lists. Dictionary: hash table or array of records. Vector: one-dimensional array, or a list or dictionary mapping index to value." loading="lazy">
+  <figcaption>Static and dynamic representations of the seven named ADTs.</figcaption>
+</figure>
+
 ## Static versus dynamic structures
 
 A **static** structure has its size fixed when it is created; the memory is reserved in one block in advance. A **dynamic** structure changes size while the program runs, taking memory from the **heap** when it grows and returning it when it shrinks.

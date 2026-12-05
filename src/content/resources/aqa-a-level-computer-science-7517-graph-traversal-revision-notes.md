@@ -65,6 +65,11 @@ Undirected graph with adjacency list: A: B, C, D; B: A, E; C: A, E, F; D: A, F; 
 - **DFS from A:** A, B, E, C, F, D, G, H.
 - **Shortest path A to H** (by parents): H from G, G from E, E from B, B from A. Path A, B, E, G, H: four edges.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-graph-traversal--01-bfs-dfs-orders.webp" width="900" height="640" alt="An undirected graph with edges A-B, A-C, A-D, B-E, C-E, C-F, D-F, E-G, F-G and G-H. Taking neighbours in alphabetical order, breadth-first search from A visits A, B, C, D, E, F, G, H and depth-first search from A visits A, B, E, C, F, D, G, H. The shortest path from A to H is A, B, E, G, H, four edges, highlighted." loading="lazy">
+  <figcaption>Traversal orders from A: BFS gives A, B, C, D, E, F, G, H; DFS gives A, B, E, C, F, D, G, H.</figcaption>
+</figure>
+
 ## Layout for a BFS trace
 
 | Removed | Queued | Queue (front first) |

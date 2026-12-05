@@ -134,6 +134,11 @@ mean xs = foldl (+) 0 xs / length xs      -- 24 / 4 = 6
 
 (In a typed language, you may need to convert the length to a decimal type. Say so if the question's language requires it.)
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-writing-functional-programs--01-filter-map-fold-pipeline.webp" width="900" height="596" alt="Pipeline for the sum of squares of the even numbers 1 to 10. Filter even keeps [2, 4, 6, 8, 10]. Map squaring gives [4, 16, 36, 64, 100]. Fold with plus and a starting value 0 gives 220." loading="lazy">
+  <figcaption>Sum of squares of the even numbers 1 to 10: filter gives [2, 4, 6, 8, 10], map gives [4, 16, 36, 64, 100], fold gives 220.</figcaption>
+</figure>
+
 ## Writing your own functions
 
 A function is defined by giving it a name, parameters and a body expression. There are no assignments to change variables: the function **returns a new value**.

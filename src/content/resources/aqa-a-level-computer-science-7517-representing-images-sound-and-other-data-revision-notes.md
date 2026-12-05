@@ -91,6 +91,11 @@ Condensed recall for **4.5.6 Representing images, sound and other data**, AQA A-
 
 **Dictionary methods:** replace repeated sequences with short codes that point to dictionary entries. Good for text and data with repeated patterns.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-representing-images-sound-and-other-data--01-run-length-encoding.webp" width="900" height="630" alt="Run length encoding stores each run as a count and a value. AAAABBBCCD becomes (4, A), (3, B), (2, C), (1, D). The bit row 0000011111100 becomes (5, 0), (6, 1), (2, 0). RLE works well with long runs and badly where few values repeat." loading="lazy">
+  <figcaption>Run length encoding: AAAABBBCCD becomes (4, A), (3, B), (2, C), (1, D); 0000011111100 becomes (5, 0), (6, 1), (2, 0).</figcaption>
+</figure>
+
 ## Encryption
 
 - **Plaintext**, **ciphertext**, **cipher**, **key**.

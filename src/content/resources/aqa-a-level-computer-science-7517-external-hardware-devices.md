@@ -125,6 +125,11 @@ Main memory (RAM) is **volatile**, so it loses its contents when the power is of
 
 **Characteristics.** Very large capacity at low cost per byte. Moving parts make it slower, noisier, heavier and more easily damaged by knocks than an SSD. **Uses:** desktop and server storage, backup, large media libraries.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-external-hardware-devices--01-hard-disk-access-time.webp" width="900" height="560" alt="One revolution at 7,200 rpm takes 60 divided by 7,200 seconds, 8.33 ms, so the average rotational latency is half of that, 4.17 ms. A bar shows access time as the 9 ms average seek time plus the 4.17 ms latency, about 13.17 ms." loading="lazy">
+  <figcaption>Hard disk access time at 7,200 rpm with a 9 ms average seek: 9 + 4.17, about 13.17 ms.</figcaption>
+</figure>
+
 ## Optical disk
 
 **Principle of operation.** Data is stored on a single spiral track as a pattern of **pits** (hollows) and **lands** (flat areas) in a reflective layer. A **laser** shines on the track and a sensor reads the reflected light: the change at the edge of a pit or land is read as a 1 and an unchanged length as 0s. Writeable disks use a dye or a phase-change layer that the laser can alter; rewriteable disks can be returned to their original state. CD, DVD and Blu-ray use lasers of shorter and shorter wavelength, which makes the tracks narrower and the capacity larger (about 700 MB, 4.7 GB and 25 GB for a single layer).

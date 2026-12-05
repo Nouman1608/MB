@@ -57,6 +57,11 @@ Find the smallest n with 2ⁿ ≥ N (round **up**).
 | 257 | 9 | 2⁸ = 256 is one short |
 | 1,000 | 10 | 2⁹ = 512 is too few; 2¹⁰ = 1,024 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-units-of-information--01-bits-needed.webp" width="900" height="379" alt="Table of how many bits are needed. 26 values need 5 bits because 2 to the 4 is 16, too few, and 2 to the 5 is 32. 100 values need 7 bits because 2 to the 6 is 64, too few, and 2 to the 7 is 128. 257 values need 9 bits because 2 to the 8 is 256, one short. 1,000 values need 10 bits because 2 to the 9 is 512, too few, and 2 to the 10 is 1,024." loading="lazy">
+  <figcaption>Bits needed for 26, 100, 257 and 1,000 values: the smallest n with 2^n at least the number of values.</figcaption>
+</figure>
+
 ## Prefixes
 
 ### Decimal (powers of 10)

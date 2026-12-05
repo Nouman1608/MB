@@ -80,6 +80,11 @@ In Python the same operations are `xs[0]` (head), `xs[1:]` (tail), `len(xs) == 0
 | `tail [8]` | `[]` |
 | `head []` | error |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-lists-in-functional-programming--01-head-tail-operations.webp" width="900" height="750" alt="The list xs = [4, 3, 5] is 4 followed by the list [3, 5]: the head is 4, an item, and the tail is [3, 5], a list; the empty list is []. Operations on xs: head xs is 4; tail xs is [3, 5]; null xs is False; length xs is 3; the empty list is []; 9 : xs prepends to give [9, 4, 3, 5]; xs ++ [9] appends to give [4, 3, 5, 9]. Every operation returns a new list." loading="lazy">
+  <figcaption>The list [4, 3, 5] as a head and a tail, and the results of the seven list operations.</figcaption>
+</figure>
+
 ## Defining the operations by recursion
 
 A list is either empty or has a head and a tail, so functions on lists have two cases: a **base case** for `[]` and a **recursive case** for `x : xs`, which works on the smaller list `xs`.

@@ -58,6 +58,11 @@ Condensed recall for **4.9.1 Communication**, AQA A-Level Computer Science (7517
 
 **Overhead check:** 1 start + 8 data + 1 stop = 10 bits to send 8 bits of data = 80% efficient. With parity and two stop bits it is 8 ÷ 12 = 66.7%.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-communication--01-start-stop-overhead.webp" width="900" height="500" alt="Two asynchronous frames carrying 8 data bits. The first has 1 start bit, 8 data bits and 1 stop bit, 10 bits in all, so 8 divided by 10 is 80 percent efficient. The second adds a parity bit and uses two stop bits, 12 bits in all, so 8 divided by 12 is 66.7 percent efficient." loading="lazy">
+  <figcaption>Start and stop bits around each character: 8 data bits in 10 bits is 80% efficient; with parity and two stop bits, 66.7%.</figcaption>
+</figure>
+
 ## Definitions
 
 | Term | Definition and unit |

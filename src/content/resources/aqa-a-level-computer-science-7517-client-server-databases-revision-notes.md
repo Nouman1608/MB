@@ -68,6 +68,11 @@ A's change is overwritten, because B calculated from the old value. Result: 550,
 
 **Deadlock:** A holds X and wants Y; B holds Y and wants X. Neither can proceed until the DBMS cancels one transaction.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-client-server-databases--01-lost-update-and-record-lock.webp" width="900" height="704" alt="Two timelines for a bank balance of 500 where client A withdraws 100 and client B deposits 50. Without control, A reads 500, B reads 500, A writes 400, B writes 550, so the stored value is 550 and A is overwritten; the correct result is 450. With a record lock, A locks and reads 500 while B waits, A writes 400 and releases, B locks and reads 400, B writes 450 and releases, giving the correct 450." loading="lazy">
+  <figcaption>Without control the overlapping updates store 550; with a record lock the stored result is the correct 450.</figcaption>
+</figure>
+
 ## Lock types
 
 - **Exclusive lock:** no other client may read or write the record.

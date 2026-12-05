@@ -73,6 +73,11 @@ The condition `n > 0` is now false, so the loop ends and the output is **22**, t
 
 To argue for correctness, say what the loop does on each pass (removes the last digit and adds it to the total), what is true when it stops (all digits have been added) and test with extreme data such as 0 (output 0, no passes), a single digit and a number with zeros inside, like 1005.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-abstraction-and-automation--01-digit-sum-trace.webp" width="900" height="463" alt="Trace table for the digit sum of 4729. n is 4729 and the digit added is 9, total 9; n is 472, digit 2, total 11; n is 47, digit 7, total 18; n is 4, digit 4, total 22; then n is 0 and the loop ends with a total of 22." loading="lazy">
+  <figcaption>Digit sum of 4729: n takes the values 4729, 472, 47, 4, 0 and the total is 22.</figcaption>
+</figure>
+
 ## 4.4.1.3 Abstraction
 
 **Abstraction** is the process of removing unnecessary detail so that you can focus on what matters for the problem. The specification identifies two forms:

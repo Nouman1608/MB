@@ -66,6 +66,11 @@ State your own starting values in an answer, and keep every operation consistent
 
 **Trace check:** circular queue of 4 slots; add A, B, C; remove twice (A, then B); add K, L, M. Now front = 2, rear = 1, size = 4, and the queue holds C, K, L, M. A further add is rejected. The same operations on a linear queue fail at L, with only two items held.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-queues--01-circular-queue-trace.webp" width="900" height="610" alt="A circular queue of 4 slots after adding A, B and C, removing twice (A, then B) and adding K, L and M. The slots q[0] to q[3] hold L, M, C, K. The front pointer is 2, the rear pointer is 1 and the size is 4, so the queue holds C, K, L, M from the front and a further add is rejected. The same operations on a linear queue fail at L, with only two items held." loading="lazy">
+  <figcaption>Circular queue of 4 slots: after the wrap-round, front = 2, rear = 1 and the queue holds C, K, L, M.</figcaption>
+</figure>
+
 ## Priority queue facts
 
 - Highest priority removed first; **equal priorities leave in arrival order**.

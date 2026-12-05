@@ -40,6 +40,11 @@ Condensed notes are in the [issues and opportunities revision notes](/resources/
 
 An issue often touches more than one lens. Naming the lens shows the examiner you are organising your argument, but do not spend marks on definitions alone.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-moral-ethical-legal-cultural-issues--01-four-lenses.webp" width="900" height="451" alt="Table of four lenses. Moral (individual): what is right or wrong for a person; honesty, consent, conscience, whistleblowing. Ethical (social): what is fair for groups and society; fairness, bias, access, accountability, jobs. Legal: what do laws require or forbid; data protection, misuse, copyright, interception. Cultural: how does it fit different communities values; privacy norms, language, censorship, customs." loading="lazy">
+  <figcaption>Four lenses for discussing computing issues: moral, ethical, legal and cultural.</figcaption>
+</figure>
+
 ## The three capabilities highlighted by the specification
 
 ### 1. Monitoring behaviour

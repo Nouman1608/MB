@@ -55,6 +55,11 @@ Eight vertices, A to H. The graph is undirected and unweighted. Its adjacency li
 
 Unless a question says otherwise, take neighbours **in alphabetical order**. State this rule in your answer. Different rules give different (but equally valid) traversals, so an exam question will always say which order to use or accept any valid one.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-graph-traversal--01-bfs-dfs-orders.webp" width="900" height="640" alt="An undirected graph with edges A-B, A-C, A-D, B-E, C-E, C-F, D-F, E-G, F-G and G-H. Taking neighbours in alphabetical order, breadth-first search from A visits A, B, C, D, E, F, G, H and depth-first search from A visits A, B, E, C, F, D, G, H. The shortest path from A to H is A, B, E, G, H, four edges, highlighted." loading="lazy">
+  <figcaption>Traversal orders from A: BFS gives A, B, C, D, E, F, G, H; DFS gives A, B, E, C, F, D, G, H.</figcaption>
+</figure>
+
 ## Breadth-first search
 
 Breadth-first search (**BFS**) explores the graph in **layers**. It visits the start vertex, then every vertex one edge away, then every vertex two edges away, and so on. The data structure that produces this behaviour is a **queue**: vertices are removed in the order they were discovered, so older discoveries are processed before newer ones.

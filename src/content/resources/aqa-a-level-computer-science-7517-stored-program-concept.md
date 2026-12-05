@@ -100,6 +100,11 @@ Trace (PC is the program counter, ACC is the accumulator):
 
 Notice that the instructions sit at addresses 0 to 3 and the data at addresses 8, 9 and 10, but both are in the same memory and are reached the same way. Notice also that the PC moved on by one after each fetch, so the instructions ran **serially**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-stored-program-concept--01-toy-program-trace.webp" width="900" height="570" alt="Memory holds the program at addresses 0 to 3: 0001 1000 is LOAD 8, 0010 1001 is ADD 9, 0011 1010 is STORE 10, 1111 0000 is HALT; and data at addresses 8, 9 and 10: 0000 0111 is 7, 0000 0101 is 5, 0000 0000 is the result. Trace: LOAD 8 makes the accumulator 7, ADD 9 makes it 12, STORE 10 writes 0000 1100 to address 10, and HALT stops the processor." loading="lazy">
+  <figcaption>A four-instruction program stored in memory: the accumulator becomes 7, then 12, and 12 is stored at address 10.</figcaption>
+</figure>
+
 ## Why the concept matters
 
 **Advantages**

@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-computer-science-7517-context-free-languages--01-bnf-derivation-407.webp",
+  "width": 900,
+  "height": 630,
+  "after": "### Worked example 1: checking a string",
+  "alt": "BNF rules: number is defined as a digit, or a digit followed by a number; digit is 0 to 9. The derivation of 407 runs: number; digit number; 4 number; 4 digit number; 4 0 number; 4 0 digit; 4 0 7.",
+  "caption": "Deriving the number 407: each step replaces a non-terminal until only terminals are left.",
+  "bytes": 55764
+ }
+]

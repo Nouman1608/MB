@@ -113,6 +113,11 @@ Using the partial application `volume 2 3`, called with 10, gives 2 × 3 × 10 =
 
 **Worked example 4: naming a partial application.** `addTen = add 10` defines a new function of type integer → integer. Then `addTen 5` is **15**. This is useful with higher-order functions such as `map (add 10) [1, 2, 3]`, which gives [11, 12, 13].
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-functional-programming-paradigm--01-partial-application-volume.webp" width="900" height="402" alt="Table of partial application of volume, a function of length, width and height. volume has type integer to integer to integer to integer and is the function. volume 2 has type integer to integer to integer and needs w and h. volume 2 3 has type integer to integer and needs h. volume 2 3 4 has type integer and its value is 24. Each argument supplied removes one type from the front of the type." loading="lazy">
+  <figcaption>Each argument supplied to volume removes one type from the front; volume 2 3 4 is the integer 24.</figcaption>
+</figure>
+
 ## Composition of functions
 
 **Composition** combines two functions to make a new one. Given

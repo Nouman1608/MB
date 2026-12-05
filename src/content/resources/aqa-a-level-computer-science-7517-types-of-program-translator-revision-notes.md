@@ -45,6 +45,11 @@ A **translator** takes source code as input and produces object code. A processo
 | Compiler | A whole high-level program into machine code (or bytecode) | Before running | Object code file |
 | Interpreter | A high-level program, one statement at a time | While running | No object code file |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-types-of-program-translator--01-translator-routes.webp" width="900" height="630" alt="Three routes. Compiler: source code is translated as a whole before running into object code that the processor runs; translated once and run many times. Interpreter: source code is translated and run one statement at a time while running, with no object code file. Bytecode: source code goes through a compiler to bytecode, which a virtual machine on each computer runs, so the same bytecode runs on any machine with a virtual machine." loading="lazy">
+  <figcaption>Compiler, interpreter and bytecode routes from source code to a running program.</figcaption>
+</figure>
+
 ## Compiler against interpreter
 
 | | Compiler | Interpreter |

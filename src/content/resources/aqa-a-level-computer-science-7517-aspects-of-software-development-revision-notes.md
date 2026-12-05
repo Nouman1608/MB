@@ -37,6 +37,11 @@ Condensed recall for **4.13.1 Aspects of software development**, AQA A-Level Com
 
 The stages can loop back: testing may expose a design fault.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-aspects-of-software-development--01-five-stages.webp" width="900" height="520" alt="Five boxes in a row joined by arrows: Analysis, Design, Implementation, Testing, Evaluation, each with its key points. A return arrow runs from Testing back to Design, labelled that the stages can loop back because testing may expose a design fault." loading="lazy">
+  <figcaption>The five stages of software development, with the loop back from testing to design.</figcaption>
+</figure>
+
 ## Analysis detail
 
 - **Requirements come from users:** interviews, questionnaires, observation, existing documents.

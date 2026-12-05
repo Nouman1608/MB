@@ -34,6 +34,11 @@ Condensed recall for **4.10.1 Conceptual data models and entity relationship mod
 - **Spot a fault in a model:** repeating attributes, a missing identifier, an unresolved many-to-many, or an attribute treated as an entity.
 - **State an assumption:** for example that a member can borrow the same book more than once on different dates.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-conceptual-data-models-er-modelling--01-resolve-many-to-many.webp" width="900" height="580" alt="Above, Member and Book are joined by a many-to-many relationship. Below, a named link entity with its own identifier sits between them: Member to the link entity is one-to-many, and Book to the link entity is one-to-many, so two one-to-many relationships replace the many-to-many." loading="lazy">
+  <figcaption>A many-to-many relationship is resolved by adding a named link entity with its own identifier.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Definition |

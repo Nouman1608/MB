@@ -127,6 +127,11 @@ The real-world ISBN-10 for books uses weights 10 down to 1 and modulus 11 in the
 - Check digits detect **single-digit errors** and many **transposition errors** (two digits swapped), depending on the scheme.
 - They check one number, not a stream of data.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-information-coding-systems--01-check-digit-2784.webp" width="900" height="540" alt="Check digit calculation for the code 2784 with weights 5, 4, 3, 2 and modulus 11. The products are 10, 28, 24 and 8, total 70. 70 mod 11 is 4, so the check digit is 11 minus 4, which is 7. The full code is 27847; with weight 1 on the check digit the total is 77, a multiple of 11." loading="lazy">
+  <figcaption>Check digit for 2784: 10 + 28 + 24 + 8 = 70, 70 mod 11 = 4, check digit 11 − 4 = 7.</figcaption>
+</figure>
+
 ### Choosing a method
 
 | Method | Used for | Detects | Corrects |

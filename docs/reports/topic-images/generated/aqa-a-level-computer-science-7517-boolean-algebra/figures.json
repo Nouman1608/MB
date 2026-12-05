@@ -1,0 +1,11 @@
+[
+ {
+  "file": "aqa-a-level-computer-science-7517-boolean-algebra--01-simplification-worked-check.webp",
+  "width": 900,
+  "height": 630,
+  "after": "## Worked example 3: De Morgan then simplify",
+  "alt": "Four steps simplify NOT (A OR B) OR (NOT A AND B). Step 1, De Morgan: (NOT A AND NOT B) OR (NOT A AND B). Step 2, factorise NOT A: NOT A AND (NOT B OR B). Step 3, complement: NOT A AND 1. Step 4, identity: NOT A.",
+  "caption": "Simplifying ¬(A ∨ B) ∨ (¬A ∧ B) to ¬A, with the law named at each step.",
+  "bytes": 45394
+ }
+]

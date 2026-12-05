@@ -94,6 +94,11 @@ Errors arise from interference or faults in transmission and storage. Methods ad
 - Example (weights 5, 4, 3, 2; modulus 11): code 2784 gives 10 + 28 + 24 + 8 = 70. 70 mod 11 = 4, so the check digit is 11 − 4 = **7**. Code 27847 has a total of 77 with weight 1 on the check digit, a multiple of 11.
 - Catches **typing and scanning** mistakes, including many swapped digits.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-information-coding-systems--01-check-digit-2784.webp" width="900" height="540" alt="Check digit calculation for the code 2784 with weights 5, 4, 3, 2 and modulus 11. The products are 10, 28, 24 and 8, total 70. 70 mod 11 is 4, so the check digit is 11 minus 4, which is 7. The full code is 27847; with weight 1 on the check digit the total is 77, a multiple of 11." loading="lazy">
+  <figcaption>Check digit for 2784: 10 + 28 + 24 + 8 = 70, 70 mod 11 = 4, check digit 11 − 4 = 7.</figcaption>
+</figure>
+
 ## Comparison
 
 | Method | Detects | Corrects | Overhead |

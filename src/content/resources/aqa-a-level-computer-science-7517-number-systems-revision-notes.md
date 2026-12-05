@@ -40,6 +40,11 @@ Condensed recall for **4.5.1 Number systems**, AQA A-Level Computer Science (751
 
 The sets nest: **ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ**. Irrational numbers lie in ℝ but not in ℚ. Every real number is either rational or irrational.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-computer-science-7517-number-systems--01-nested-number-sets.webp" width="900" height="660" alt="Nested sets inside the real numbers. The natural numbers, for example 0, 7 and 400, sit inside the integers, which include for example minus 9, inside the rational numbers, for example 3/4, minus 2/5 and 0.75, inside the real numbers. The irrational numbers, for example the square root of 2 and pi, are real numbers outside the rationals." loading="lazy">
+  <figcaption>The natural numbers sit inside the integers, rationals and reals; irrational numbers are real but not rational.</figcaption>
+</figure>
+
 ## Decimal forms
 
 - **Rational:** the decimal **terminates** (0.125) or **repeats** for ever (0.333…, 0.142857142857…).
