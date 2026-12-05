@@ -100,6 +100,11 @@ Calder Print has £120,000 to spend and must choose between Project A (the press
 
 Reading the table: B pays back faster and has the higher NPV at both rates; A has the higher ARR. B's NPV advantage is tiny at 8% (£405) but larger at 12% (£4,005), because B's cash arrives sooner, so higher discount rates hurt it less.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-investment-appraisal--01-calder.webp" width="900" height="550" alt="Project A cumulative net cash inflow bars: 30,000 after year 1, 65,000, 110,000, 150,000 and 180,000 after year 5, against a dashed cost line at 120,000 pounds; after year 3 £10,000 is still to recover and year 4 brings 40,000, so payback is 3.25 years. Table: Project A payback 3.25 years, ARR 10 percent, NPV at 8 percent plus 23,335 pounds; Project B payback 2.33 years, ARR 8.3 percent, NPV at 8 percent plus 23,740 pounds. At 12 percent Project A NPV is plus 9,175 pounds." loading="lazy">
+  <figcaption>Calder Print: payback, ARR and NPV for Project A, with Project B alongside.</figcaption>
+</figure>
+
 ## Comparing the methods
 
 | Method | Strengths | Weaknesses |

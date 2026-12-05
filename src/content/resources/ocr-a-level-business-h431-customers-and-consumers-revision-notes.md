@@ -56,6 +56,11 @@ Condensed notes on the Customers and consumers content (3.5 on this site) in Cus
 
 Derived demand: a business buys because its own customers want something, so B2B suppliers are sensitive to changes in the final market.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-customers-and-consumers--01-b2c-b2b.webp" width="900" height="657" alt="Table comparing B2C and B2B marketing. B2C: many buyers, small orders, quick emotional decisions based on image, direct demand, brand loyalty, fixed or promotional prices, and methods such as advertising, social media, retail, promotions and loyalty schemes. B2B: often few buyers, large repeated orders, slower rational decisions involving several people, often derived demand, contracts and account management, negotiated prices with volume discounts and credit, and methods such as personal selling, trade shows, tendering and technical information." loading="lazy">
+  <figcaption>B2C and B2B marketing compared, with the difference between a customer and a consumer.</figcaption>
+</figure>
+
 ### B2B methods
 
 | Method | Strength | Weakness |
@@ -88,6 +93,11 @@ Derived demand: a business buys because its own customers want something, so B2B
 Calder Fixings (invented): sales cost 3 × £48,000 + £12,000 = £156,000; 24 new accounts gives £6,500 each. An account buys £30,000 a year at 22% margin, a contribution of £6,600, so payback is about 0.98 years. Four years gives £26,400. A client worth £540,000 of £1,800,000 sales is 30% of revenue; losing it removes £118,800 of contribution.
 
 Nimbus (invented): £12,000 campaign, 9,600 visits, 3% buy = 288 orders at £24, 40% margin = £9.60 each. Contribution £2,764.80; cost per order £41.67; break-even 1,250 orders. First sales alone lose money, so judge by lifetime value.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-customers-and-consumers--02-win-economics.webp" width="900" height="736" alt="Two tables. Calder Fixings (B2B): yearly selling cost 156,000 pounds, cost per new account 6,500 pounds, contribution per account 6,600 pounds a year, payback 0.98 years, four years of contribution 26,400 pounds. Nimbus (B2C): 288 orders, contribution 9.60 pounds per order, total contribution 2,764.80 pounds against a 12,000 pound campaign, cost per order 41.67 pounds, break-even at 1,250 orders." loading="lazy">
+  <figcaption>Calder Fixings and Nimbus: the cost of winning a B2B account and a B2C order against what each earns.</figcaption>
+</figure>
 
 ## Key terms
 

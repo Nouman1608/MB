@@ -127,6 +127,11 @@ The manager decides to test option B: a £150 monthly bonus for each agent who r
 
 Evaluation. The scheme pays for itself on these figures, with a 10% rise in calls per agent (6 ÷ 60). But: the improvement may fall as agents get used to the bonus; the pressure to reach target may lower call quality or raise stress; and the revenue per call may fall if calls are rushed. A sensible manager would track customer satisfaction and sickness absence as well as call numbers. Combined with non-monetary methods such as recognition and coaching, the effect is more likely to last.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-motivation--01-vroom-maple.webp" width="900" height="742" alt="Diagram of Vroom expectancy theory: force equals expectancy times instrumentality times valence, each explained. Bar chart for Maple Contact Centre with expectancy 0.8 and valence 6: a pooled team bonus with instrumentality 0.5 gives 2.4; an individual bonus with instrumentality 0.9 gives 4.32, which is 80 percent higher. A box shows a £150 monthly bonus for 40 agents costs £6,000 and 5,280 extra calls worth £13,200 give a net gain of £7,200." loading="lazy">
+  <figcaption>Vroom's expectancy theory, applied to two bonus schemes at Maple Contact Centre (invented figures).</figcaption>
+</figure>
+
 ## Evaluating the theories
 
 | Theory | Useful for | Limits |

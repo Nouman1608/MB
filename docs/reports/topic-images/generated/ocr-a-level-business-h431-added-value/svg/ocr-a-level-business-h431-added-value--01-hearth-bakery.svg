@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 638" width="900" height="638" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="638" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Hearth Bakery: where added value goes</text>
+
+<text x="100" y="130" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">One loaf: selling price £2.80</text>
+<rect x="100" y="148" width="225.00000000000003" height="70" rx="0" fill="#f3d9c8" stroke="#b5602e" stroke-width="2.5"/><text x="212.5" y="179" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Bought-in</text><text x="212.5" y="201" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">£0.90</text>
+<rect x="325" y="148" width="475.00000000000006" height="70" rx="0" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/><text x="562.5" y="179" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Added value £1.90</text><text x="562.5" y="201" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">67.9% of price</text>
+<line x1="562.5" y1="226" x2="562.5" y2="290" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<text x="578.5" y="250" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">× 100,000 loaves a year</text>
+<text x="578.5" y="274" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">= £190,000 total added value</text>
+<text x="100" y="322" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Total added value £190,000 pays for:</text>
+<rect x="100" y="340" width="405.2631578947368" height="76" rx="0" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2.5"/><text x="302.63157894736844" y="374" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Wages</text><text x="302.63157894736844" y="396" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">£110,000</text>
+<rect x="505.2631578947368" y="340" width="184.21052631578948" height="76" rx="0" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/><text x="597.3684210526316" y="374" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Overheads</text><text x="597.3684210526316" y="396" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">£50,000</text>
+<rect x="689.4736842105262" y="340" width="110.52631578947368" height="76" rx="0" fill="#b5d3cf" stroke="#2e6b62" stroke-width="2.5"/><text x="744.7368421052631" y="374" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Profit</text><text x="744.7368421052631" y="396" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="middle">£30,000</text>
+<text x="100" y="446" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Added value per employee (8 employees): £190,000 ÷ 8 = £23,750</text>
+<rect x="50" y="480" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="516" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Added value is not profit: profit is only what is left after wages and overheads.</text><text x="70" y="546" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Added value per unit = selling price − bought-in cost per unit.</text><text x="70" y="576" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Wages and rent are not deducted when calculating it.</text>
+</svg>

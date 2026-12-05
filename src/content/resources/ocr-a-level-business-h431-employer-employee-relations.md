@@ -65,6 +65,11 @@ Corrin Metals employs 200 staff. A dispute over shift changes leads to a 3-day s
 
 This excludes harder-to-measure costs: late deliveries, a customer who switches supplier, and weeks of lower effort afterwards. The workforce also loses £66,000 in pay, and the community loses local spending. A business should compare the net cost with the cost of resolving the dispute earlier, for example by consulting about the shift change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-employer-employee-relations--01-strike-cost.webp" width="900" height="541" alt="Table of the cost of a 3-day strike at Corrin Metals. Lost contribution is 3 days times 120 units times 450 pounds, 162,000 pounds. Wages not paid are 200 staff times 110 pounds times 3 days, 66,000 pounds. Net cost to the business is 162,000 minus 66,000, 96,000 pounds." loading="lazy">
+  <figcaption>Corrin Metals: the net cost of a 3-day strike is lost contribution less the wages not paid.</figcaption>
+</figure>
+
 ### Worked example 2: the benefit of good relations
 
 Thornby Foods employs 200 staff who each work 230 days a year. A staff forum and a fairer rota cut absence from 6% to 3%. Cover for an absent worker costs £95 a day.
@@ -99,6 +104,11 @@ Larchmoor Cafés has 15 part-time staff, each working 30 hours a week for 52 wee
 The extra cost equals 5.3% of the wage bill (14,040 ÷ 266,760). Larchmoor can absorb it by raising prices, cutting hours, improving productivity or accepting lower profit. Staff gain income; customers may pay more; if hours are cut, some staff lose. The impact is larger for businesses where wages are a high share of costs.
 
 **Importance of legislation.** Law protects workers and sets a standard for all competitors, so no one gains by paying less than the minimum. It raises costs and administration, particularly for small firms. Not complying brings fines, tribunal awards and damage to reputation. A well-run business treats the law as a minimum, not a target.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-employer-employee-relations--02-pay-floor.webp" width="900" height="639" alt="Table of the effect of a minimum wage rise from 11.40 to 12.00 pounds an hour on Larchmoor Cafés. The rise is 0.60 pounds an hour, 936 pounds per person a year for 15 staff working 30 hours a week, 14,040 pounds in total, which is 5.3 percent of the 266,760 pound wage bill." loading="lazy">
+  <figcaption>Larchmoor Cafés: the cost of a minimum wage rise as a share of the wage bill.</figcaption>
+</figure>
 
 ## Employee participation
 

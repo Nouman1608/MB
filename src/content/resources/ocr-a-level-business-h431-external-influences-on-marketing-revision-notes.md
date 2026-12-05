@@ -81,6 +81,11 @@ Exchange rate: a £50 pan is $62.50 at $1.25; at $1.40 it is $70.00, a rise of 1
 
 Teague Snacks: 2,000,000 bags; price £4.00; variable cost £2.60; new packaging £0.06. Absorb: £1.34 × 2,000,000 = £2,680,000. Pass on at £4.06 with PED −1.2: 1,964,000 bags × £1.40 = £2,749,600.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-external-influences-on-marketing--01-three-calcs.webp" width="900" height="408" alt="Three worked calculations. Income falls 3 percent: premium sales fall 5.4 percent to 1.892 million pounds, budget sales rise 1.2 percent to 1.518 million, total 3.410 million, a fall of 90,000 pounds. A £50 pan is $62.50 at $1.25 and $70.00 at $1.40, a 12 percent rise, so quantity falls 18 percent at price elasticity minus 1.5. A packaging rule adds 6 pence a bag: absorbing gives 2,680,000 pounds, passing it on at 4.06 pounds gives 2,749,600 pounds." loading="lazy">
+  <figcaption>Three external changes worked through: a recession, an exchange rate and a new packaging rule.</figcaption>
+</figure>
+
 ## Effects by element of the mix
 
 | Element | Typical external pressures |

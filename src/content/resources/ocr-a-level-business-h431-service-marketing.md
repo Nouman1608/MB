@@ -71,6 +71,11 @@ On weekdays, 8 of the empty slots are mid-afternoon. Linden offers a **25% off-p
 
 **Evaluation.** The discount turns lost revenue into profit because the treatment room and therapists are already paid for. A price-sensitive off-peak customer is not likely to pay £48 anyway. Risks: regular customers may switch to off-peak times and pay less (so the gain is smaller), and a discount may weaken the premium image. The spa can control this by limiting offers to certain days, to new customers or to certain treatments. The example shows why services use price, promotion and booking systems to manage demand.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-service-marketing--01-linden-slots.webp" width="900" height="538" alt="Grid of the 36 daily treatment slots at Linden Day Spa. 27 slots are used at 48 pounds each, giving 1,296 pounds revenue. Of the 9 empty slots worth 432 pounds, a 25 percent off-peak discount to 36 pounds fills 6, adding 216 pounds revenue and 162 pounds contribution after a variable cost of 9 pounds each. 3 slots stay empty." loading="lazy">
+  <figcaption>Linden Day Spa: 36 slots a day, 27 used, and 6 of the 9 empty slots filled by an off-peak discount.</figcaption>
+</figure>
+
 ## Process
 
 Process affects how fast, reliably and smoothly a service is delivered. Poor processes cause queues, mistakes and complaints. Good processes lower cost and raise satisfaction, but they can feel impersonal if too automated.

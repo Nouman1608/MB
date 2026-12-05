@@ -124,6 +124,11 @@ The break-even volume is where £132,000 + £0.75x = £7.20x, so x = 132,000 ÷ 
 
 **Recommendation.** If Tarn expects 24,000 deliveries a year or more, in-house is cheaper and gives control; if demand is uncertain, an external provider reduces risk. A mix, with in-house for local runs and an external firm for peaks and distant deliveries, may be best.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-location-and-logistics--01-fleet-breakeven.webp" width="900" height="708" alt="Line graph of annual cost against deliveries a year. The in-house fleet line starts at £132,000 and rises by £0.75 a delivery. The external provider line starts at zero and rises by £7.20 a delivery. The lines cross at the break-even point of 20,465 deliveries. Below it the external provider is cheaper; above it the in-house fleet is cheaper." loading="lazy">
+  <figcaption>In-house fleet against external provider: break-even at 20,465 deliveries (Tarn Interiors, invented figures).</figcaption>
+</figure>
+
 ## Outsourcing, subcontracting, offshoring and re-shoring
 
 - **Outsourcing:** paying another business to carry out a function or process that the business could do itself, such as payroll, IT or delivery.

@@ -116,6 +116,11 @@ The lesson is that average cost can rise while profit still rises. Diseconomies 
 
 The average cost curve is therefore U-shaped in the long run. Cost falls while economies dominate, is lowest at the **minimum efficient scale**, and rises when diseconomies dominate. This is a standard idea in economics. The OCR specification does not use the term, but it helps to explain the pattern.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-economies-and-diseconomies-of-scale--01-avg-cost-bars.webp" width="900" height="800" alt="Bar chart of Brackwell Biscuits average cost per pack. At 300,000 packs average cost is 1 pound; at 600,000 packs it is 0.71 pounds; at 1,200,000 packs it is 0.585 pounds. With a second site at 1,800,000 packs it rises to 0.633 pounds, above the cost at 1,200,000 packs." loading="lazy">
+  <figcaption>Brackwell Biscuits: average cost per pack falls as output grows, then rises when a second site is added.</figcaption>
+</figure>
+
 ## Worked example 3: evaluating a decision to grow
 
 Marsh & Fenn Joinery (invented) has 30 employees and is considering buying a rival and merging the two workshops. The directors expect:

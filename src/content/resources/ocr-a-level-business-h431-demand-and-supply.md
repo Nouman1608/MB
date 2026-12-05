@@ -106,6 +106,11 @@ Examiners like cases where two things happen at once. Suppose a health campaign 
 
 Both changes push price up, so price must rise. Quantity is pulled in opposite directions: the demand rise adds to it and the supply fall reduces it. Here the demand effect is larger, so quantity rises from 600 to 680. If the harvest had removed 400 cases instead (QS = 60P − 700), the new equilibrium would be P = £21 and Q = 560, so quantity would fall. The lesson: **with a double shift, one variable is certain and the other depends on the relative size of the shifts.** Say so in your answer rather than guessing.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-demand-and-supply--02-double-shift.webp" width="900" height="848" alt="Supply and demand diagram for weekly electric bike hire. Demand shifts right from D to D1 and supply shifts right from S to S1. The equilibrium moves from 12 pounds and 260 hires to 13 pounds and 340 hires." loading="lazy">
+  <figcaption>Demand and supply both shifting right in the electric bike hire market: quantity rises for certain; price rises because the demand shift is larger.</figcaption>
+</figure>
+
 ## Price and output decisions
 
 A firm's response depends on how much control it has over price.
@@ -133,6 +138,11 @@ Evaluation means judging which factor matters most **for this business**. Useful
 **A shortage** means lost sales and disappointed customers, but also a chance to raise price, to bring in extra capacity, or to prioritise the most profitable customers. A short shortage can even build a product's reputation. A long one invites rivals and new entrants to fill the gap.
 
 The effect depends on how quickly price can adjust. Where prices are fixed by contract or printed in menus and catalogues, imbalances last longer and the costs are larger.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-demand-and-supply--01-gap.webp" width="900" height="748" alt="Supply and demand diagram with price on the vertical axis and quantity on the horizontal axis. At a price above equilibrium, P1, a horizontal line between the demand and supply curves shows excess supply. At a price below equilibrium, P2, a horizontal line between the curves shows a shortage." loading="lazy">
+  <figcaption>Excess supply above the equilibrium price and a shortage below it, each measured horizontally between the curves.</figcaption>
+</figure>
 
 ## Common mistakes
 

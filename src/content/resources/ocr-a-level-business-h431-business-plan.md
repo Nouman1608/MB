@@ -94,6 +94,11 @@ The balance turns negative in month 3. A sales shortfall of one fifth would leav
 
 **Evaluation.** The plan looks sound at first glance, but its safety margin is thin: the lowest balance is only £3,500. A lender would ask whether the sales forecast is supported by research and would want an overdraft facility arranged before opening, for example £2,000 to £3,000. The owner could also reduce the risk by ordering less stock in the first months. This is the main **advantage** of a plan: it shows the danger before the shop opens. Its main **disadvantage** is also visible: the whole plan rests on a sales estimate that may be wrong.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-business-plan--02-forecast-test.webp" width="900" height="708" alt="Bar chart of closing cash balances for Juniper &amp; Moss over four months. Planned: 3,500, 3,500, 5,000 and 8,500 pounds. With receipts 20 percent lower and payments unchanged: 2,300, 500, minus 200 and 500 pounds. The balance goes negative in month 3, so an overdraft should be arranged before opening." loading="lazy">
+  <figcaption>Juniper &amp; Moss: planned closing balances against balances if receipts are 20% lower.</figcaption>
+</figure>
+
 ## When a plan helps most
 
 The advantages of a plan outweigh its costs most clearly when:
@@ -128,6 +133,11 @@ The review asks why:
 **Acting on it.** The next plan could shift marketing towards weddings and events, order less stock for walk-in sales and set a waste target. This is how the cycle **improves performance**: the plan sets a measurable target, the review finds the cause of the gap, and the next plan acts on it. Without the review the owner might simply have cut prices to raise walk-in sales, which would not have solved the waste problem.
 
 The cycle fails if reviews are skipped, if data is poor, or if managers use the review to blame staff, who then hide problems.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-business-plan--01-plan-do-review.webp" width="900" height="502" alt="Cycle diagram. Plan (set objectives, targets and budgets) leads to Do (carry out the plan), which leads to Review (compare actual with plan, find the causes, feed lessons into the next plan). An arrow returns from Review to Plan, showing a repeating loop. The cycle improves performance because targets are measurable, causes are found and the next plan acts on them; it fails if reviews are skipped, data is poor or the review is used to blame staff." loading="lazy">
+  <figcaption>Plan-Do-Review: a repeating loop in which the lessons from each review feed the next plan.</figcaption>
+</figure>
 
 ## Strategic review
 

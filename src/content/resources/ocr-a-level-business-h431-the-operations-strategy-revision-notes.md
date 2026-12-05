@@ -96,6 +96,11 @@ Westbrook Furniture (invented), five-year comparison.
 - Strategy B (quality and flexibility): invest £150,000; full £60,000 a year (0.8), partial £25,000 (0.2). Expected annual benefit **£53,000**; five-year net **£115,000**; expected payback 2.8 years.
 - A has the better best case (£250,000 against £150,000) but a worst case of −£150,000. B is preferred on expected value and risk.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-the-operations-strategy--01-compare.webp" width="900" height="650" alt="Table comparing two operations strategies for Westbrook Furniture. Strategy A, cost leadership: investment 400,000 pounds, full success 130,000 pounds a year with probability 0.6, partial success 50,000 pounds a year with probability 0.4, expected annual benefit 98,000 pounds, five-year net 90,000 pounds, expected payback 4.1 years, best case 250,000 pounds and worst case minus 150,000 pounds. Strategy B, quality and flexibility: investment 150,000 pounds, full success 60,000 pounds a year with probability 0.8, partial success 25,000 pounds a year with probability 0.2, expected annual benefit 53,000 pounds, five-year net 115,000 pounds, expected payback 2.8 years and best case 150,000 pounds." loading="lazy">
+  <figcaption>Westbrook Furniture: expected value, five-year net and payback for Strategy A and Strategy B.</figcaption>
+</figure>
+
 ## Monitoring against targets
 
 | Measure | How to calculate |

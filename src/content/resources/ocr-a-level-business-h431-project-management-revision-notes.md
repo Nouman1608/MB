@@ -95,6 +95,11 @@ Hartley Cafes (invented): A 4, B 5, C 3, D 6, E 4, F 2, G 5, H 3 days. ESTs: A 0
 
 PERT expected times (A to H): 4, 5, 3, 7, 4, 2, 6, 3 give 25 days; critical path unchanged. Expected time for D = (4 + 24 + 14) ÷ 6 = 7.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-project-management--01-hartley-cpa.webp" width="900" height="742" alt="Activity network for Hartley Cafes. A, 4 days, leads to B, 5 days, and C, 3 days. B leads to D, 6 days, and E, 4 days. C leads to E. D leads to F, 2 days, and G, 5 days. E leads to G. F and G lead to H, 3 days. Each box shows earliest start time, latest finish time, total float and free float. A, B, D, G and H have total float 0 and form the critical path of 23 days. C has total float 4 and free float 2, E has 2 and 2, F has 3 and 3." loading="lazy">
+  <figcaption>Hartley Cafes: the network with EST, LFT and float for each activity. The critical path A, B, D, G, H takes 23 days.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

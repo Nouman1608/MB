@@ -74,6 +74,11 @@ Test any draft against five questions:
 
 A public limited company may stress long-term value for shareholders alongside service. A social enterprise puts its social purpose first and may say how profits are used. A sole trader rarely needs a formal statement, because the owner makes decisions directly.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-mission-statement--01-chain-parts.webp" width="900" height="740" alt="Top: the planning chain runs from mission, to aims, to objectives, to strategy, to tactics. The mission states why the business exists, what it does and for whom, with no figures and no deadline. Aims are broad intentions that follow from the mission. Objectives are measurable, time-bound targets. Bottom: a table of the four parts a mission statement can contain. Purpose asks why we exist and sets what success means. Scope asks which products, customers and places and rules out moves outside it. Values ask what we believe in and guide choices between options of similar profit. Standards of behaviour ask how our people act and shape service, training and targets." loading="lazy">
+  <figcaption>Where the mission statement sits in the planning chain, and the four parts it can contain.</figcaption>
+</figure>
+
 ## Worked example 1: recommending a mission statement
 
 **Case.** Ferrand Optical runs nine opticians' shops in market towns. It offers eye tests, glasses and contact lenses, and it is known for home visits to elderly customers who cannot travel. The founder is retiring and the new managing director wants a written mission statement before opening three more shops. Three drafts are on the table.

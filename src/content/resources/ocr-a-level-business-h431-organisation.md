@@ -117,6 +117,11 @@ Evaluation:
 
 **Judgement.** Delayering is likely to be worthwhile for Hartwell if the work is routine and staff are experienced, and if the redundancies are managed fairly. It would be risky where tasks are complex and need close guidance. It should be introduced with training and a review of results.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-organisation--01-span-layers.webp" width="900" height="636" alt="Two stacks of management layers above 240 front-line staff at Hartwell Insurance. With a span of control of 6 there are 40, then 7, then 2, then 1 managers: 50 managers in 4 layers. With a span of 10 there are 24, then 3, then 1 managers: 28 managers in 3 layers. 22 posts are removed, saving £990,000 a year at £45,000 each; redundancy at £25,000 each costs £550,000, recovered in 0.56 years." loading="lazy">
+  <figcaption>Hartwell Insurance: a wider span of control removes a layer and 22 management posts (invented figures).</figcaption>
+</figure>
+
 ## Evaluating structures
 
 Consider the following when asked to judge a structure.

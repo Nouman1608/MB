@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 636" width="900" height="636" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="636" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Hartwell Insurance: widening the span of control</text>
+
+<text x="220" y="106" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Span of control 6</text>
+<rect x="50" y="118" width="340" height="46" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="220" y="148" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">1 manager</text>
+<rect x="50" y="172" width="340" height="46" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="220" y="202" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">2 managers</text>
+<rect x="50" y="226" width="340" height="46" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="220" y="256" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">7 managers</text>
+<rect x="50" y="280" width="340" height="46" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="220" y="310" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">40 managers</text>
+<rect x="50" y="334" width="340" height="46" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="220" y="364" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">240 front-line staff</text>
+<text x="220" y="410" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">50 managers, 4 layers</text>
+<text x="680" y="106" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">Span of control 10</text>
+<rect x="510" y="172" width="340" height="46" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="680" y="202" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">1 manager</text>
+<rect x="510" y="226" width="340" height="46" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="680" y="256" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">3 managers</text>
+<rect x="510" y="280" width="340" height="46" rx="10" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/>
+<text x="680" y="310" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">24 managers</text>
+<rect x="510" y="334" width="340" height="46" rx="10" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="680" y="364" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">240 front-line staff</text>
+<text x="680" y="410" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">28 managers, 3 layers</text>
+<text x="450" y="450" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">Teal = managers, cream = front-line staff</text>
+<rect x="50" y="478" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="514" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Round up at each level: every level needs a whole number of managers.</text><text x="70" y="544" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Posts removed: 50 − 28 = 22; at £45,000 each this saves £990,000 a year.</text><text x="70" y="574" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Redundancy at £25,000 each is £550,000: 550,000 ÷ 990,000 = 0.56 years to recover.</text>
+</svg>

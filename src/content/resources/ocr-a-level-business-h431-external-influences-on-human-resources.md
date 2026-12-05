@@ -95,6 +95,11 @@ Carrow Warehousing hires 30 pickers a year. When unemployment is high, it receiv
 
 Evaluation: the cost of £73,800 is large, but a failure to recruit would cost more if orders went unfilled. Carrow could reduce the cost by raising retention (so it hires fewer people), training existing staff and offering flexible hours. The effect lasts as long as unemployment stays low, so the strategy should assume it is not temporary.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-external-influences-on-human-resources--01-recruit-cost.webp" width="900" height="590" alt="Table of the extra cost to Carrow Warehousing when unemployment falls. Recruitment of 30 pickers costs 27,000 pounds at 900 pounds each and 54,000 pounds at 1,800 pounds each. A wage premium of 0.80 pounds an hour costs 1,560 pounds a person, 46,800 pounds for 30. The extra cost a year is 27,000 plus 46,800, 73,800 pounds." loading="lazy">
+  <figcaption>Carrow Warehousing: the extra annual cost of recruiting when unemployment is low.</figcaption>
+</figure>
+
 ## Political influences
 
 Political influences are decisions by government that affect employment: policy on wages and benefits, taxes on employers, training funding, apprenticeship schemes, immigration rules and public sector pay. A new employer tax raises the cost of each employee. Subsidised training lowers the cost of developing skills. Political change can be fast and hard to predict, so businesses plan for several scenarios.
@@ -114,6 +119,11 @@ Brannock Packing has 20 packers on £24,000 each. On-costs (employer contributio
 - Simple payback = £600,000 ÷ £114,800 = about **5.2 years**.
 
 Human resource effects: 12 packer roles are lost (20 − 8) and 4 technician roles are created, so the net loss is 8 posts; Brannock must plan redundancy or redeployment, retrain some packers as technicians, and consult staff. Stakeholders: owners gain from lower costs after five years; remaining staff face change and need training; redundant staff lose income; the community loses jobs. Judgement: the investment is justified only if the plant has a long life, demand is stable and the business handles the workforce change fairly, because poor handling would damage morale and may breach legal duties.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-external-influences-on-human-resources--02-robot-cell.webp" width="900" height="564" alt="Table for Brannock Packing. Labour cost falls from 552,000 pounds to 377,200 pounds with a robot packing cell, a saving of 174,800 pounds. After 60,000 pounds running costs the saving is 114,800 pounds. Payback on the 600,000 pound cell is about 5.2 years, and a net 8 posts are lost." loading="lazy">
+  <figcaption>Brannock Packing: the labour saving and payback from a robot packing cell, and the posts it removes.</figcaption>
+</figure>
 
 ## International influences
 

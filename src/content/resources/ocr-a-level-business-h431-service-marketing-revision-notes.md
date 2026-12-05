@@ -91,6 +91,11 @@ Hotel desk: 2 staff, 9 minutes per check-in gives 13.3 check-ins an hour against
 
 Training: 25 staff × £800 = £20,000. Turnover 40% to 28% saves 3 leavers × £3,000 = £9,000. Retention up 3 points of 8,000 = 240 customers × £70 = £16,800. Net gain £5,800. If the retention rise were only 1 point, benefit £14,600 and loss £5,400.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-service-marketing--01-linden-slots.webp" width="900" height="538" alt="Grid of the 36 daily treatment slots at Linden Day Spa. 27 slots are used at 48 pounds each, giving 1,296 pounds revenue. Of the 9 empty slots worth 432 pounds, a 25 percent off-peak discount to 36 pounds fills 6, adding 216 pounds revenue and 162 pounds contribution after a variable cost of 9 pounds each. 3 slots stay empty." loading="lazy">
+  <figcaption>Linden Day Spa: 36 slots a day, 27 used, and 6 of the 9 empty slots filled by an off-peak discount.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

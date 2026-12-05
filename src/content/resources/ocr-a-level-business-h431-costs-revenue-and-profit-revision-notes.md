@@ -94,6 +94,16 @@ Size, margin, trend, comparison with rivals and targets, quality (one-off or reg
 
 Tarn Furniture (invented): fixed £60,000, variable £140 a table, price £300, output 900. Total cost £186,000; average cost £206.67; revenue £270,000; profit £84,000. Ashby Joinery: overheads £58,500 over 3,900 labour hours give £15 per hour. A table costs £185 (profit £115) and a chair £45.50 (profit £24.50); total profit £162,300. Marginal contribution: tables £160, chairs £32. A £50 special order for chairs gives contribution £12 each, but only £4.50 profit under absorption.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-costs-revenue-and-profit--01-tarn-costs.webp" width="900" height="611" alt="Table of Tarn Furniture workings with fixed costs 60,000 pounds, variable cost 140 pounds a table, price 300 pounds and output 900 tables. Total variable cost 126,000 pounds; total cost 186,000 pounds; average cost 206.67 pounds; total revenue 270,000 pounds; average revenue 300 pounds, equal to the price; profit 84,000 pounds." loading="lazy">
+  <figcaption>Tarn Furniture: total cost, average cost, revenue and profit for 900 tables.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-costs-revenue-and-profit--02-ashby-methods.webp" width="900" height="576" alt="Table comparing Ashby Joinery products. Overheads of 58,500 pounds over 3,900 labour hours give 15 pounds per labour hour. Under absorption costing a table is charged 45 pounds overhead, has full cost 185 pounds and profit 115 pounds; a chair is charged 7.50 pounds, has full cost 45.50 pounds and profit 24.50 pounds. Under marginal costing contribution is 160 pounds per table and 32 pounds per chair. Total profit is 162,300 pounds either way." loading="lazy">
+  <figcaption>Ashby Joinery: absorption costing and marginal costing give different product figures but the same total profit.</figcaption>
+</figure>
+
 ## Exam prompts and how to approach them
 
 - **"Calculate and interpret average cost":** divide total cost by output, then say what the figure means for pricing.

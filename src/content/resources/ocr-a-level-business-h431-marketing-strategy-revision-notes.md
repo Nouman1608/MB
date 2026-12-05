@@ -96,6 +96,11 @@ Wren Outdoor (invented): sales £3.0m; target +20% = £3.6m. Extra spend £60,00
 
 Weighted table (weights 30, 20, 20, 15, 15): A scores 4.15, B 3.40, C 2.70. With weights 50, 10, 10, 15, 15: A 4.15, B 3.90, C 3.20. Recommend A.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-marketing-strategy--01-return.webp" width="900" height="720" alt="Table comparing two outcomes for Wren Outdoor, which plans to raise sales from £3.0m by 20 percent with £60,000 extra spend at a 30 percent margin. If the target of £3.6m is met, extra contribution is £180,000, net gain £120,000 and return 200 percent. If the year ends at £3.24m, extra contribution is £72,000, net gain £12,000 and return 20 percent. Below, halfway monitoring: target £1.8m, actual £1.62m, variance minus £0.18m, 90 percent achieved." loading="lazy">
+  <figcaption>Wren Outdoor: return on extra marketing spend, and the halfway variance (invented figures).</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

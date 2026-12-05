@@ -74,6 +74,16 @@ Workforce planning, recruitment, training, pay and rewards, structure, relations
 
 Carrow Warehousing (invented): low unemployment doubles the cost per hire from £900 to £1,800 and needs a wage premium of £0.80 an hour. For 30 hires: recruitment rises from £27,000 to £54,000, and the premium is 30 × £1,560 = £46,800, so extra cost is £73,800. Brannock Packing (invented): a robot cell cuts labour cost from £552,000 to £377,200 (saving £174,800); after £60,000 running costs, payback on £600,000 is about 5.2 years, but 8 posts are lost.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-external-influences-on-human-resources--01-recruit-cost.webp" width="900" height="590" alt="Table of the extra cost to Carrow Warehousing when unemployment falls. Recruitment of 30 pickers costs 27,000 pounds at 900 pounds each and 54,000 pounds at 1,800 pounds each. A wage premium of 0.80 pounds an hour costs 1,560 pounds a person, 46,800 pounds for 30. The extra cost a year is 27,000 plus 46,800, 73,800 pounds." loading="lazy">
+  <figcaption>Carrow Warehousing: the extra annual cost of recruiting when unemployment is low.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-external-influences-on-human-resources--02-robot-cell.webp" width="900" height="564" alt="Table for Brannock Packing. Labour cost falls from 552,000 pounds to 377,200 pounds with a robot packing cell, a saving of 174,800 pounds. After 60,000 pounds running costs the saving is 114,800 pounds. Payback on the 600,000 pound cell is about 5.2 years, and a net 8 posts are lost." loading="lazy">
+  <figcaption>Brannock Packing: the labour saving and payback from a robot packing cell, and the posts it removes.</figcaption>
+</figure>
+
 ## Exam prompts and how to approach them
 
 - **"Evaluate the impact of technological change on human resources":** say which skills and jobs change, give a figure for cost or job numbers, name the stakeholders affected and judge the size and speed.

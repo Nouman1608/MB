@@ -109,6 +109,11 @@ Labour costs as a share of revenue: wages of £2,400,000 on revenue of £4,800,0
 
 These figures show how objectives can be linked: reducing absence and turnover reduces cost, raises productivity and, for a care home, improves the care that residents receive.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-human-resource-management-objectives--01-hr-measures.webp" width="900" height="391" alt="Three worked HR measures for Larkfield Care, which has 80 staff. Labour turnover: 22 leavers divided by 80 times 100 is 27.5 percent; a 15 percent target means 12 leavers, 10 fewer, saving 32,000 pounds, or 14,000 pounds net of an 18,000 pound programme. Absence rate: 1,440 days divided by 80 times 240 working days is 7.5 percent; a 5 percent target is 960 days, 480 fewer, saving 52,800 pounds. Labour cost ratio: 2,400,000 pounds of wages over 4,800,000 pounds of revenue is 50 percent." loading="lazy">
+  <figcaption>Larkfield Care: labour turnover, absence rate and labour cost ratio, with a target for each.</figcaption>
+</figure>
+
 ## Linking to the business objectives
 
 HR objectives help the business meet its objectives when they:

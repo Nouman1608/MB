@@ -102,6 +102,11 @@ Choose two or three SMART objectives, link them to the business aim, justify wit
 
 Brackenfield Dairy (invented): revenue £4,000,000, net profit £280,000, operating profit £330,000, capital employed £2,100,000, non-current liabilities £700,000, current assets £600,000, current liabilities £380,000. Net margin 7.0% (target 8%: missed); ROCE 15.7% (target 12%: met); gearing 33.3% (limit 40%: met); current ratio 1.58 (target 1.5: met). A £600,000 loan would take gearing to 48.1%, above the limit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-accounting-and-finance-objectives--01-targets-tested.webp" width="900" height="582" alt="Table testing four finance objectives for Brackenfield Dairy. Net profit margin target at least 8%: result 7.0%, missed. ROCE at least 12%: 15.7%, met. Gearing at most 40%: 33.3%, met. Current ratio at least 1.5: 1.58, met. A 600,000 pound loan would raise gearing to 48.1 percent, above the limit." loading="lazy">
+  <figcaption>Brackenfield Dairy: three of four finance objectives are met, and a £600,000 loan would breach the gearing limit.</figcaption>
+</figure>
+
 ## Exam prompts and how to approach them
 
 - **"Explain why a business sets finance objectives":** give two uses (for example budgets and judging performance) and link them to the case.

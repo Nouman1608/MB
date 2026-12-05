@@ -96,6 +96,11 @@ Capital employed = equity + non-current liabilities.
 
 Marsden Textiles plc (invented), Year 2: current ratio 2.00 (down from 2.45); acid test 1.18; gearing 28.7%; interest cover 7.5; debtor days 54.8 (up from 49.2); stock turnover 5.78 (down from 6.40); gross margin 35.0% (down from 36.0%); net margin 8.7%; ROCE 19.1%; EPS 41.6p; yield 3.1%; P/E 12.5. Profitable and not over-borrowed, but cash is tied up.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-ratio-analysis--01-marsden-yr2.webp" width="900" height="888" alt="Table of Marsden Textiles plc ratios for Year 2 with the standard formula for each. Liquidity: current ratio 2.00 (Year 1: 2.45), acid test 1.18. Solvency: gearing 28.7 percent, interest cover 7.5 times. Efficiency: debtor days 54.8 (Year 1: 49.2), stock turnover 5.78 times (Year 1: 6.40). Profitability: gross profit margin 35.0 percent (Year 1: 36.0), net profit margin 8.7 percent, ROCE 19.1 percent. Shareholder: earnings per share 41.6 pence, dividend yield 3.1 percent, price earnings ratio 12.5." loading="lazy">
+  <figcaption>Marsden Textiles plc: the standard formula and the Year 2 result for twelve ratios, with Year 1 shown for four.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

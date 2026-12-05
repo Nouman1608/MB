@@ -75,6 +75,11 @@ Hearth Bakery sells a loaf for **£2.80**. The bought-in costs are flour, yeast 
 
 The three amounts add to £190,000. This explains why added value is not profit: profit is only what is left after wages and overheads. A business with high added value but also high wages and overheads may make little profit.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-added-value--01-hearth-bakery.webp" width="900" height="638" alt="Two stacked bars for Hearth Bakery. A loaf sells for 2 pounds 80: bought-in costs 90 pence and added value 1 pound 90, which is 67.9 percent of the price. Over 100,000 loaves the total added value is 190,000 pounds, which pays wages 110,000, overheads 50,000 and profit 30,000. Added value per employee with 8 employees is 23,750 pounds." loading="lazy">
+  <figcaption>Hearth Bakery: the selling price splits into bought-in cost and added value, and the total added value pays wages, overheads and profit.</figcaption>
+</figure>
+
 ### Worked example 2: comparing two businesses
 
 Two furniture makers sell a chair.

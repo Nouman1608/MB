@@ -118,6 +118,11 @@ H     ....................###
 
 **Interpretation.** Managers should watch the critical activities most closely and put the best staff on them. The float on the other activities can be used to move workers. For example, training can be delayed by up to two days without affecting anything else.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-project-management--01-hartley-cpa.webp" width="900" height="742" alt="Activity network for Hartley Cafes. A, 4 days, leads to B, 5 days, and C, 3 days. B leads to D, 6 days, and E, 4 days. C leads to E. D leads to F, 2 days, and G, 5 days. E leads to G. F and G lead to H, 3 days. Each box shows earliest start time, latest finish time, total float and free float. A, B, D, G and H have total float 0 and form the critical path of 23 days. C has total float 4 and free float 2, E has 2 and 2, F has 3 and 3." loading="lazy">
+  <figcaption>Hartley Cafes: the network with EST, LFT and float for each activity. The critical path A, B, D, G, H takes 23 days.</figcaption>
+</figure>
+
 ## Worked example 3: PERT
 
 PERT uses three estimates for each activity: **optimistic (O)**, **most likely (M)** and **pessimistic (P)**. The **expected time** is a weighted average:

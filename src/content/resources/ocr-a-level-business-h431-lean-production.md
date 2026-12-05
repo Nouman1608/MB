@@ -109,6 +109,11 @@ Some points to evaluate:
 
 **Judgement.** A payback of about 14 months is attractive for a small firm, provided that savings are real and the staff co-operate. The case is stronger if the business also gains new orders from faster delivery. It would be weaker if the timber supplier were unreliable, because the lower stock would then risk stoppages.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-lean-production--01-greaves.webp" width="900" height="600" alt="Savings against cost for Greaves Joinery. Yearly savings of 7,200 pounds from less scrap, 7,000 pounds from lower stock and 15,000 pounds from time saved add to 29,200 pounds, shown against a one-off cost of 35,000 pounds. Payback is 35,000 divided by 29,200, which is 1.2 years or about 14 months." loading="lazy">
+  <figcaption>Greaves Joinery: three yearly savings total £29,200 against a £35,000 cost, a payback of 1.2 years.</figcaption>
+</figure>
+
 ## Impact on stakeholders
 
 | Stakeholder | Possible positive impact | Possible negative impact |

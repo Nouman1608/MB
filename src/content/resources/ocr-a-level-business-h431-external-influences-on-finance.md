@@ -137,6 +137,11 @@ The importer could raise prices, fix an exchange rate in advance with its bank, 
 
 Influences link. A rise in interest rates (economic) may follow a government decision (political), reduce demand (economic), increase bad debts and make borrowing harder. A top answer picks the two or three most important influences for the case, sizes them, and judges which matters most and why.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-external-influences-on-finance--01-sized-effects.webp" width="900" height="581" alt="Four cards. Interest rates rise: interest on a 600,000 pound variable loan goes from 30,000 to 42,000 pounds, plus 12,000, and interest cover on 210,000 pounds operating profit falls from 7.0 to 5.0. Recession: bad debts on 2,000,000 pounds of credit sales rise from 0.5 percent to 2 percent, from 10,000 to 40,000 pounds, plus 30,000. Corporation tax rises: 20 percent to 25 percent on 260,000 pounds, profit after tax from 208,000 to 195,000 pounds. The pound falls: a 500,000 dollar import costs 400,000 pounds at 1.25 dollars to the pound and 454,545 pounds at 1.10, plus 54,545." loading="lazy">
+  <figcaption>Four external influences on finance, each sized with a figure.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Listing all eight influences with one line each.
