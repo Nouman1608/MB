@@ -38,6 +38,11 @@ Page size is the size of paper the document is designed for. The common internat
 
 Each A size is half the one above it: A5 is A4 folded in half. Software sometimes defaults to Letter, so always check the paper size when a task says A4; the two are close enough that the difference is easy to miss on screen, but margins and page breaks will not match the expected output.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-organise-page-layout-t17--01-paper-sizes-formulae.webp" width="900" height="420" alt="A table of paper sizes: A4 21.0 by 29.7 cm, A5 14.8 by 21.0 cm which is half of A4, A3 29.7 by 42.0 cm which is double A4, and Letter 21.59 by 27.94 cm. Three formulae: text width equals page width minus left margin minus right margin; equal column width equals text width minus columns minus 1 times spacing, divided by columns; check that columns times width plus columns minus 1 times spacing equals text width." loading="lazy">
+  <figcaption>Paper sizes, and the formulae for text width and column width.</figcaption>
+</figure>
+
 ## Page orientation
 
 **Portrait** pages are taller than they are wide; **landscape** pages are wider than they are tall. In landscape, the A4 width becomes 29.7 cm and the height 21.0 cm. Orientation can be set for the whole document or for one section only. A wide table or chart in an otherwise portrait report is placed in its own section and that section alone is turned to landscape.

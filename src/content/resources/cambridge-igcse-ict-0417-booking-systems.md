@@ -73,6 +73,11 @@ Each booking becomes a record in the database. A typical cinema booking record h
 
 Each seat has its own status field: available, held or booked. The seat map that customers see is drawn directly from these status fields, which is why it is always up to date. When the e-ticket is scanned at the door, the status changes to "used".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-booking-systems--01-seat-status.webp" width="900" height="690" alt="Four seat states in order. Available: shown on the seat map. Held: selected by one customer, hidden from others for a time limit. Booked: paid for. Used: e-ticket scanned at the venue. Arrows between them are labelled: customer selects the seat, payment authorised and database updated, e-ticket scanned. A return arrow from held to available is labelled: unpaid hold is released after the time limit." loading="lazy">
+  <figcaption>Each seat moves through available, held, booked and used. A hold stops double booking; an unpaid hold is released.</figcaption>
+</figure>
+
 ## The four named uses
 
 | Use | What is booked | Typical features |

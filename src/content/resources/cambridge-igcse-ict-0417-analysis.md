@@ -71,6 +71,11 @@ The analyst studies the paper and electronic documents the current system uses a
 
 No method is enough on its own. An analyst might examine documents to learn the data items, observe staff to see the process, then interview the manager about the problems. When a question asks you to choose a method, link it to a fact in the scenario, such as the number of staff, whether they work shifts, or whether they are on one site.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-analysis--01-research-methods.webp" width="900" height="402" alt="A table comparing observation, interviews, questionnaires and examining documents. For each it gives when it is best, its key advantage and its key disadvantage, for example observation sees what really happens but people act differently when watched." loading="lazy">
+  <figcaption>The four research methods an analyst uses: when each is best, its key advantage and its key disadvantage.</figcaption>
+</figure>
+
 ## Part 2: record and analyse information about the current system
 
 Once the research is complete, the analyst records what was found under five headings the syllabus names.

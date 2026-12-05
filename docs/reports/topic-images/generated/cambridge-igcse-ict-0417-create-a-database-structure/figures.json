@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-ict-0417-create-a-database-structure--01-data-types.webp",
+  "width": 900,
+  "height": 471,
+  "after": "## Data types, sub-types and display formats",
+  "alt": "A table matching eight kinds of data to a data type and format: name or code with letters is text; phone number or postcode is text, keeping leading zeros; count of items is numeric integer with 0 decimal places; weight or distance is numeric decimal; price or fee is numeric currency with a symbol and 2 decimal places; discount rate is numeric percentage; date or time is date/time; a yes/no fact is Boolean/logical.",
+  "caption": "Choosing the data type and format for each kind of data. Display format changes the look, not the stored value.",
+  "bytes": 82472
+ }
+]

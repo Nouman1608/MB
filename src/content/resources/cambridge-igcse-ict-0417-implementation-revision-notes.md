@@ -41,6 +41,11 @@ Section 7.4 of Cambridge IGCSE ICT 0417 covers the four methods of changing from
 | Pilot running | Whole new system in one branch first, then the rest | Several similar branches or departments | Failure affects only one site | Other sites wait; pilot site may not be typical |
 | Phased implementation | One part of the system at a time, across the organisation | System splits into clear modules | Failure affects only one part | Slow; old and new parts must share data |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-implementation--01-four-methods.webp" width="900" height="515" alt="A table of four methods of changing to a new system, with what happens, when to use it, its main advantage and main disadvantage. Direct changeover: old system stops and new one starts the same day; cheapest and quickest but no fall-back. Parallel running: both run together and outputs are compared; old system is a fall-back but work is done twice. Pilot running: whole new system in one branch first; failure affects only one site but other sites wait. Phased implementation: one part at a time across the organisation; failure affects only one part but it is slow." loading="lazy">
+  <figcaption>Direct changeover, parallel running, pilot running and phased implementation compared.</figcaption>
+</figure>
+
 ## Extra points for each method
 
 **Direct changeover**

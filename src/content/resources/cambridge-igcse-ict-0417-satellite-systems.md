@@ -36,6 +36,11 @@ The systems in this section rely on satellites in different orbits, and the orbi
 
 You will not be asked for orbit heights, but they explain why a dish faces one direction and why satellite calls have a short delay.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-satellite-systems--01-five-systems.webp" width="900" height="475" alt="A table giving one line for each system. GPS: satellites broadcast time and position, the receiver measures signal travel time to at least three (normally four) satellites and calculates its own position. Sat nav: GPS position plus stored map plus route software gives spoken and on-screen directions, rerouting and arrival time. GIS: stores data about places in layers, then overlay, zoom and query support decisions. Satellite TV: uplink from broadcaster to satellite, then downlink over a wide area to a dish and receiver in the home. Satellite phone: the handset connects straight to a satellite and works where there are no mobile masts." loading="lazy">
+  <figcaption>How GPS, sat nav, GIS, satellite TV and satellite phones work, one line each.</figcaption>
+</figure>
+
 ## Global Positioning System (GPS)
 
 ### How it works

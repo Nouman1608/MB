@@ -73,6 +73,11 @@ These notes cover section 18.1 **Create a database structure** of Cambridge IGCS
 
 **Display format changes the look, not the stored value.**
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-create-a-database-structure--01-data-types.webp" width="900" height="471" alt="A table matching eight kinds of data to a data type and format: name or code with letters is text; phone number or postcode is text, keeping leading zeros; count of items is numeric integer with 0 decimal places; weight or distance is numeric decimal; price or fee is numeric currency with a symbol and 2 decimal places; discount rate is numeric percentage; date or time is date/time; a yes/no fact is Boolean/logical." loading="lazy">
+  <figcaption>Choosing the data type and format for each kind of data. Display format changes the look, not the stored value.</figcaption>
+</figure>
+
 ## Keys and relationships
 
 - **Primary key**: unique, never blank, should not change, one per table.

@@ -74,6 +74,11 @@ These notes cover section 15.1 Software tools of Cambridge IGCSE ICT 0417: using
 - **Range** applies to numbers **and dates**.
 - Several checks can be applied to one field, for example presence plus format.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-software-tools--01-six-checks.webp" width="900" height="428" alt="A table of six validation checks and what each tests. Range: a value is between limits. Character: only allowed characters appear. Length: the number of characters is exact, minimum or maximum. Type: data is the correct data type. Format: data follows a pattern. Presence: the field is not empty. A note says validation shows data is reasonable, not correct." loading="lazy">
+  <figcaption>Six validation checks and what each tests. Validation shows data is reasonable, not correct.</figcaption>
+</figure>
+
 ## Why validation matters
 
 - Errors stopped on entry never reach outputs such as invoices, letters or reports.

@@ -71,6 +71,11 @@ Condensed for revision. For the full explanations and model answers, use the [op
 | Control | Most | Less | Limited commands | Limited gestures |
 | Typical user | Technician | Most users | Driver, user with a disability | Phone or tablet user, gamer |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-operating-systems--01-interface-comparison.webp" width="900" height="392" alt="A table comparing command line, graphical, dialogue-based and gesture-based interfaces. Input: typing, pointing and clicking, speech, movement. Learning: hard, easy, fairly easy, easy. Resources needed: low, high, high, high. Control: most, less, limited commands, limited gestures. Typical user: technician, most users, driver or user with a disability, phone or tablet user or gamer." loading="lazy">
+  <figcaption>CLI, GUI, dialogue-based and gesture-based interfaces compared.</figcaption>
+</figure>
+
 ## Matching interface to scenario
 
 | Scenario | Best fit | Key reason |

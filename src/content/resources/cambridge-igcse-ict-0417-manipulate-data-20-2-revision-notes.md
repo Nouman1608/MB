@@ -73,6 +73,11 @@ Example (invented): sort by Class ascending, then Score descending.
 | >= | greater than or equal to | "at least", "or more" |
 | <= | less than or equal to | "at most", "or less", "up to" |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-manipulate-data-20-2--01-operators.webp" width="900" height="386" alt="A table of six comparison operators with their meaning and the task wording that needs each. = is equal to: is, exactly. &lt;> is not equal to: is not, other than. > is greater than: more than, over, above. &lt; is less than: less than, under, below. >= is greater than or equal to: at least, or more. &lt;= is less than or equal to: at most, or less, up to." loading="lazy">
+  <figcaption>The six comparison operators and the words in a task that call for each.</figcaption>
+</figure>
+
 ## AND, OR, NOT
 
 | Logic | Row selected when | Effect on size of subset |

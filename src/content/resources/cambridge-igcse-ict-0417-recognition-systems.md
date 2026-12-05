@@ -99,6 +99,11 @@ The syllabus places barcodes and QR codes under OMR because the reader detects a
 
 **General advantages:** features cannot be lost, forgotten or lent; hard to copy; quick to use. **General disadvantages:** equipment can be costly; false rejections of genuine users and, rarely, false acceptances; biometric data is sensitive, and if it is stolen it cannot be changed like a password; some users find scanning intrusive.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-recognition-systems--01-biometrics.webp" width="900" height="429" alt="A table of six biometric methods with a key strength and a key weakness. Face: no contact and quick; affected by lighting, glasses, masks and ageing. Iris: very accurate and works with glasses; expensive. Retina: very accurate and hard to fake; intrusive and slow. Finger or thumb: cheap and quick; cuts, dirt and worn skin. Hand: easy to use; large scanner and less unique. Voice: works over the phone; colds, noise and recordings." loading="lazy">
+  <figcaption>Face, iris, retina, finger or thumb, hand and voice recognition: key strength and key weakness.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Confusing OMR (detects the position of marks) with OCR (recognises text characters).

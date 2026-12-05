@@ -57,6 +57,11 @@ These notes condense Cambridge IGCSE ICT 0417 subtopic 20.3 Present data: adjust
 | Formula cut off in formulae view | Formulae are longer than results | Widen columns in formulae view before printing |
 | Tall font clipped | Row too short | Increase the row height |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-present-data-20-3--01-fully-visible.webp" width="900" height="368" alt="A table of four things you might see, their cause and the fix. Hash symbols: a number or date too wide for the column; widen the column. Text cut off at the cell edge: the next cell is not empty; widen the column or wrap the text. Formula cut off in formulae view: formulae are longer than results; widen columns in formulae view before printing. Tall font clipped: the row is too short; increase the row height." loading="lazy">
+  <figcaption>What you see, why it happens and how to fix it so everything is fully visible.</figcaption>
+</figure>
+
 ## Number formats
 
 | Stored | Format | Shows |

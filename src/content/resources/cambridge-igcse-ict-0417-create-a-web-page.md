@@ -78,6 +78,11 @@ Each metatag uses the **name** attribute to say what kind of information it is a
 
 This sets where **every** hyperlink on the page opens unless a link says otherwise. "_blank" means a new window or tab; "_self" means the same window. A link with its own target attribute overrides the default.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-create-a-web-page--01-head-elements.webp" width="900" height="522" alt="A table of eight head elements with an example tag and its function: title shown on the browser tab; stylesheet links attach the presentation layer and later ones take priority; charset defines the character set; description is a summary for search engines; keywords are words for search engines to match; author names the author; viewport makes the page display on all devices; default target makes all links open in a new window unless stated." loading="lazy">
+  <figcaption>Head elements, an example tag for each, and what each does.</figcaption>
+</figure>
+
 ## The body section in detail
 
 ### Text with pre-defined styles

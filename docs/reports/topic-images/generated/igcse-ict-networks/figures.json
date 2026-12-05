@@ -1,0 +1,11 @@
+[
+ {
+  "file": "igcse-ict-networks--07-wifi-bluetooth-steps.webp",
+  "width": 900,
+  "height": 492,
+  "after": "## Wi-fi and Bluetooth",
+  "alt": "Two rows of steps. Connecting with wi-fi: turn on wi-fi; choose the network name from the list; enter the network password (key); the device receives an address and joins the network. Connecting with Bluetooth: turn on Bluetooth on both devices; make one discoverable; select it on the other device; confirm a pairing code if asked; the devices are paired and connect automatically next time.",
+  "caption": "The steps to connect a device with wi-fi and to pair two devices with Bluetooth.",
+  "bytes": 73060
+ }
+]

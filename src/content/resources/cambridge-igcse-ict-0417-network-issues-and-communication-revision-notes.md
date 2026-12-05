@@ -75,6 +75,11 @@ Example of the difference: *sunshine* is weak (a dictionary word); a long mix su
 
 Using two methods together (such as a password and a token) is **two-factor authentication**: an attacker would need both.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/igcse-ict-network-issues-and-communication--13-authentication-methods.webp" width="900" height="570" alt="A table of six authentication methods with how each works, an advantage and a disadvantage: zero login, biometrics, magnetic stripe, smart card, physical token and electronic token. Using two methods together, such as a password and a token, is two-factor authentication." loading="lazy">
+  <figcaption>Six authentication methods. Using two together, such as a password and a token, is two-factor authentication.</figcaption>
+</figure>
+
 ## Anti-malware software
 
 - **Anti-malware** protects against all malicious software; **anti-virus** is the part focused on viruses.

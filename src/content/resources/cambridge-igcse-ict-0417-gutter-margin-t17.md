@@ -64,6 +64,11 @@ When a document is printed on both sides and bound like a book, the binding edge
 | Desk calendar | Single-sided | Top | Gutter position top |
 | Letter sent loose | Single-sided | None | No gutter needed |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-gutter-margin-t17--01-gutter-position.webp" width="900" height="380" alt="A table of four situations and where the gutter goes. Single-sided and bound on the left, such as a report or ring binder: left. Single-sided and bound at the top, such as a calendar or notepad: top. Double-sided and bound like a book, such as a booklet or handbook: mirror margins, inside edge of every page. Not bound, such as a letter or loose leaflet: none needed." loading="lazy">
+  <figcaption>Where to put the gutter margin for each way of binding a document.</figcaption>
+</figure>
+
 ## Calculating the text area
 
 With a gutter on the left or inside:

@@ -58,6 +58,11 @@ Sensors **measure**. The computer **decides**. Actuators **act**.
 
 Each step in a description needs three things: the **sensor** and what it detects, the **comparison** the computer makes, and the **actuator** and what it does. For example: a pressure sensor detects the weight of a box; the computer compares the weight with the preset value; when they match, it signals the motor to restart the conveyor. A step that names only the sensor earns at most one mark.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-computer-controlled-systems--01-control-loop.webp" width="900" height="380" alt="Four boxes in a row: 1 sensor takes a reading; 2 ADC converts it to digital if it is analogue; 3 computer compares it with the preset value; 4 computer signals an actuator if action is needed. A return arrow labelled step 5, sensors read again, feedback loop repeats, leads back to the sensor. A note says sensors measure, the computer decides, actuators act." loading="lazy">
+  <figcaption>The control loop in five steps: sensors measure, the computer decides, actuators act.</figcaption>
+</figure>
+
 ## The three named systems
 
 ### Robotics in manufacture

@@ -73,6 +73,11 @@ Linking each use to where the rules are stored is useful in longer answers:
 - Websites: external stylesheet.
 - Database reports: a saved report layout reused for every report.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-corporate-house-style-t14--01-where-used.webp" width="900" height="404" alt="Five groups of items that use a corporate house style. Stationery: letterheads, compliment slips, envelopes, business cards. Business documents: letters, invoices, receipts, order forms, reports, memos. Marketing: leaflets, posters, adverts, newsletters, social media posts. On screen: presentations, websites, emails and email signatures. Identity items: staff badges and printed signs." loading="lazy">
+  <figcaption>A corporate house style is applied to stationery, business documents, marketing, on-screen material and identity items.</figcaption>
+</figure>
+
 ## Typical contents of a house style
 
 - Logo: which version, its size, its position and the space kept clear around it.

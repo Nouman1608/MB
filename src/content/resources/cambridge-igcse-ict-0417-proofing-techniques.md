@@ -47,6 +47,11 @@ The same data is entered twice, often by two different people. The computer comp
 - **Uses:** large volumes of important data, such as exam results or medical records; also the "enter your password again" or "confirm your email address" boxes on a sign-up form, where the user types the same item twice.
 - **Weaknesses:** it takes about twice as long and costs more; if the same mistake is made in both entries, or the source itself is wrong, the error is not found.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-proofing-techniques--01-verification-methods.webp" width="900" height="344" alt="A table comparing visual checking and double data entry. Who compares: a person, or the computer. Speed and cost: quick and cheap, or about twice the entry time. Best for: small amounts of data and reading back to a customer, or large volumes of important data and confirm password boxes. Misses: errors the checker overlooks, or the same error made in both entries and errors on the source." loading="lazy">
+  <figcaption>Visual checking compared with double data entry.</figcaption>
+</figure>
+
 ## The four data entry errors to spot
 
 | Error | What it looks like | Source | Typed |

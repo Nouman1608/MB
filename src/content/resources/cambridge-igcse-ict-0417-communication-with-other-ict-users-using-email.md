@@ -105,6 +105,11 @@ Attachments let you send documents, images and other files. Constraints to know:
 - Attachments are a common way of spreading **malware**, so many systems block executable files.
 - The recipient needs suitable software to open the file, so a **generic format** such as PDF is often a safer choice.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-communication-with-other-ict-users-using-email--01-email-features.webp" width="900" height="543" alt="A table of eight email features with the purpose and a pitfall of each: email group, To, cc, bcc, reply, reply all, forward and attachment. For example bcc hides recipients from each other, but forgetting it reveals a whole mailing list." loading="lazy">
+  <figcaption>Each email feature has a purpose and a pitfall.</figcaption>
+</figure>
+
 ## Spam
 
 ### Characteristics

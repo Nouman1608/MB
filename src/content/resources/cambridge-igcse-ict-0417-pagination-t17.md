@@ -72,6 +72,11 @@ A **column break** ends the current column and moves the following text to the t
 
 In many word processors, a continuous section break at the end of the final column also **balances** the columns, giving columns of roughly equal length on the last page, rather than one full column and one almost empty.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-pagination-t17--01-decision-rule.webp" width="900" height="470" alt="Three decision rules. If only a new page is needed with the same settings, use a page break. If a page setting changes, such as orientation, columns, margins, headers or numbering, use a section break, either next page or continuous. If text must move to the next column, use a column break." loading="lazy">
+  <figcaption>Decision rule: page break, section break or column break.</figcaption>
+</figure>
+
 ## Why not use blank lines?
 
 Pressing Enter repeatedly to push text to a new page or column appears to work, but only until something changes. Add one line earlier in the document and the "new page" text starts one line down a page; delete a paragraph and it moves up into the previous page. The blank lines may also end up at the top of a page, leaving an unwanted gap, or create a blank page. Breaks remove the problem because they state the intention ("start a new page here") rather than imitate it.

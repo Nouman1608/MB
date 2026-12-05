@@ -67,6 +67,11 @@ These notes condense section 11.1 of Cambridge IGCSE ICT 0417, "Manage files eff
 | .rtf | Text and basic formatting | Some complex layout features |
 | .pdf | Exact layout and appearance | Easy editing |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-manage-files-effectively--01-export-loss.webp" width="900" height="336" alt="A table of four export formats showing what is kept and what is lost. csv keeps data values in rows and columns and loses formulas, formatting, charts and extra sheets. txt keeps characters only and loses all formatting, images and tables. rtf keeps text and basic formatting and loses some complex layout features. pdf keeps exact layout and appearance and loses easy editing." loading="lazy">
+  <figcaption>What each generic format keeps and what it loses when you export.</figcaption>
+</figure>
+
 ## Evidence outputs
 
 - **Screenshot**: captures the screen to show settings, formulas or structure; crop so it is readable.

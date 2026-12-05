@@ -45,6 +45,11 @@ The **device** reads and writes. The **medium** holds the data. A DVD drive (dev
 - **Direct (random) access**: goes straight to the data. Hard disk drives, optical drives, SSDs.
 - **Serial (sequential) access**: reads through the data in order. Magnetic tape.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-storage-devices--01-access-methods.webp" width="900" height="404" alt="Four cards. Direct (random) access goes straight to the data: hard disk drives, optical drives and SSDs. Serial (sequential) access reads through the data in order: magnetic tape. The device reads and writes. The medium holds the data: a DVD drive (device) reads a DVD (medium); in a hard disk drive or SSD the medium is sealed inside the device." loading="lazy">
+  <figcaption>Direct and serial access, and the difference between a storage device and its medium.</figcaption>
+</figure>
+
 ## Magnetic devices
 
 **Fixed hard disk drive**

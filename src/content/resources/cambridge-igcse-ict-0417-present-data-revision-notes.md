@@ -66,6 +66,11 @@ The syllabus wording for "Display data" asks you to:
 
 Memory hook: **report** sections happen **once**, **page** sections happen on **every page**, **detail** happens for **every record**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-present-data--01-report-sections.webp" width="900" height="470" alt="A table of six report items, the section each belongs in and why. Report title: report header, needed once at the start. Column headings in a tabular report: page header, must appear above the data on every page. Field values: detail, one line or block per record. Page number: page footer, belongs on every page. Name, candidate number or date if asked: wherever the task states, often page header or footer. Total, average or count for all records: report footer, calculated once over every record." loading="lazy">
+  <figcaption>Report sections happen once, page sections happen on every page, detail happens for every record.</figcaption>
+</figure>
+
 ## Tabular or columnar?
 
 | | Tabular | Columnar |

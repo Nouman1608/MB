@@ -135,6 +135,11 @@ In a query grid, criteria on the **same row** are joined by AND; criteria on **d
 - `ProductName LIKE "*Ball*"` gives **P06 and P08**: Tennis Balls, and also Football Boots, because *ball* appears inside "Football". Pattern searches often ignore case.
 - `ProductID LIKE "P0?"` matches all eight IDs; `ProductID LIKE "P1?"` matches none.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-manipulate-data--01-like-wildcards.webp" width="900" height="386" alt="A table of four LIKE patterns and what they mean. LIKE &quot;B*&quot; starts with B. LIKE &quot;*son&quot; ends with son. LIKE &quot;*an*&quot; contains an anywhere, including inside words. LIKE &quot;??&quot; is exactly two characters. An asterisk stands for any number of characters and a question mark for exactly one character; some packages use percent and underscore instead. Text criteria go in quotation marks." loading="lazy">
+  <figcaption>Wildcards in LIKE criteria: * is any number of characters, ? is exactly one.</figcaption>
+</figure>
+
 ### Worked example: building a query from a request
 
 *Request:* "List the name and price of products that are on sale and are either footwear or cost more than 50, with the dearest first."

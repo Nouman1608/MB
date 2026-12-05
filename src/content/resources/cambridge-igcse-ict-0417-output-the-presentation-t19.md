@@ -95,6 +95,11 @@ Check whether hidden slides are printed. Many packages have a print option that 
 - **Which slides**: all, a range such as slides 2 to 5, or the current slide.
 - **Print to PDF** if the task asks for an electronic copy of the printout; the PDF must show the layout requested.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-output-the-presentation-t19--01-print-layouts.webp" width="900" height="323" alt="A table of three print layouts. Full page slides: 1 slide per page, full size, for checking work, display and evidence, typically landscape. Presenter notes: 1 slide with notes beneath, for the speaker, typically portrait. Handouts: several slides per page, commonly 1, 2, 3, 4, 6 or 9, for the audience, typically portrait." loading="lazy">
+  <figcaption>Full page slides, presenter notes and handouts: slides per page, who each is for, and typical orientation.</figcaption>
+</figure>
+
 ## Worked example: choosing and setting outputs
 
 *This brief is invented.* A school has a 10-slide presentation about its library. It will run on a screen in the entrance during open day, with each slide shown for 20 seconds. Later, the librarian will give a talk to parents using the same slides.

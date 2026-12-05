@@ -56,6 +56,11 @@ Learn these three sentences; they are the safest wording for a theory answer.
 | Usually stored in | The .html file | An attached .css file | A script file or script element |
 | Built in the 0417 practical? | Yes (21.2) | Yes (21.3) | No: know and understand only |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-web-development-layers--01-three-layers.webp" width="900" height="467" alt="A table comparing the content, presentation and behaviour layers. The question each answers: what is on the page, how does it look, what does it do. Language: HTML, CSS, a scripting language such as JavaScript. Examples: content has headings, paragraphs, lists, tables, images, video, sound, hyperlinks, title and metatags; presentation has fonts, colours, backgrounds, borders, alignment and sizes; behaviour has pop-up messages, form checks, image changes on mouse-over and show or hide menus. Usually stored in the .html file, an attached .css file, and a script file or script element. Built in the 0417 practical: content yes (21.2), presentation yes (21.3), behaviour no, know and understand only." loading="lazy">
+  <figcaption>Content, presentation and behaviour layers: question, language, examples and where each is stored.</figcaption>
+</figure>
+
 ## Classifying features: quick test
 
 Ask: **what**, **how it looks**, or **what it does when used**?

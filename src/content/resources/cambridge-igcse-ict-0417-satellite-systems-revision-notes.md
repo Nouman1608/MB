@@ -42,6 +42,11 @@ Section 6.11 of Cambridge IGCSE ICT 0417 names five satellite systems: GPS, sate
 - **Satellite TV**: uplink from broadcaster → satellite → downlink over a wide area → dish and receiver in the home.
 - **Satellite phone**: handset connects straight to a satellite → works where there are no mobile masts.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-satellite-systems--01-five-systems.webp" width="900" height="475" alt="A table giving one line for each system. GPS: satellites broadcast time and position, the receiver measures signal travel time to at least three (normally four) satellites and calculates its own position. Sat nav: GPS position plus stored map plus route software gives spoken and on-screen directions, rerouting and arrival time. GIS: stores data about places in layers, then overlay, zoom and query support decisions. Satellite TV: uplink from broadcaster to satellite, then downlink over a wide area to a dish and receiver in the home. Satellite phone: the handset connects straight to a satellite and works where there are no mobile masts." loading="lazy">
+  <figcaption>How GPS, sat nav, GIS, satellite TV and satellite phones work, one line each.</figcaption>
+</figure>
+
 ## How the systems connect
 
 GPS is the **input** for sat nav (position) and can be one **data source** for a GIS (where each data item was recorded). Sat nav **uses** position; a GIS **analyses** places. If a question asks "what is the difference between GPS and GIS?", give one function for each: GPS works out a location; GIS combines and analyses layers of geographic data.

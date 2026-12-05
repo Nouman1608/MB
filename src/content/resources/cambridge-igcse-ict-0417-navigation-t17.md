@@ -83,6 +83,11 @@ Two points catch candidates out:
 
 Deleting the bookmarked text itself (for example deleting a heading that carried a bookmark) usually deletes the bookmark too, with the same effect on links.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-ict-0417-navigation-t17--01-delete-effects.webp" width="900" height="336" alt="A table of four deleting actions. Remove hyperlink: the text is still there as plain text and the link is gone. Delete the linked text: the text and the link are gone. Delete a bookmark: the text is still there and any link to it is broken. Delete bookmarked text: the text is gone, the bookmark is gone and links to it are broken." loading="lazy">
+  <figcaption>Deleting a link or a bookmark: what remains of the text, and of the link.</figcaption>
+</figure>
+
 ## Why navigation features are used
 
 - In a long document, a reader can jump from a contents list or an index entry to the section without scrolling.
