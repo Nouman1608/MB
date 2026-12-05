@@ -81,6 +81,11 @@ Line check: (the curve's expression) − (the line's expression) must equal your
 
 Example: graph of y = x² − 3x is drawn; to solve x² − 5x + 2 = 0, add 2x − 2 to both sides to give x² − 3x = 2x − 2. Draw **y = 2x − 2**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-graphs-of-functions--01-solve-graphically-line.webp" width="900" height="500" alt="The curve y = x² − 3x and the straight line y = 2x − 2 drawn on the same axes, crossing at two marked points. The x-coordinates of the crossings solve x² − 5x + 2 = 0." loading="lazy">
+  <figcaption>To solve x² − 5x + 2 = 0 from the graph of y = x² − 3x, add 2x − 2 to both sides to get x² − 3x = 2x − 2, then draw y = 2x − 2 and read the x-coordinates of the crossings.</figcaption>
+</figure>
+
 ### Number of solutions
 
 The number of crossing points is the number of real solutions in the drawn range. A sign change in a table shows that a root lies between those two x-values.

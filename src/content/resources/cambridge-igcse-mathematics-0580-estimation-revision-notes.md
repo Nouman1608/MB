@@ -88,6 +88,11 @@ Line 3:  the estimate
 - Roundings push opposite ways: you cannot tell without the exact value.
 - Example: 52.3 ÷ 2.86 ≈ 50 ÷ 3. The numerator went down and the denominator went up, so both make the estimate **smaller**: an underestimate.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-estimation--01-estimate-three-lines.webp" width="900" height="640" alt="The estimate of 52.3 divided by 2.86 in three lines: round each number to one significant figure, 52.3 to 50 and 2.86 to 3; the rounded calculation is 50 divided by 3; the estimate is about 16.7. The numerator was rounded down and the denominator up, so the estimate is an underestimate." loading="lazy">
+  <figcaption>Estimating 52.3 ÷ 2.86 in three lines: 50 ÷ 3 ≈ 16.7. Rounding the numerator down and the denominator up makes the estimate smaller: an underestimate.</figcaption>
+</figure>
+
 ## Estimating quantities
 
 - Round each measurement to 1 s.f., then calculate.

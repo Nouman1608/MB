@@ -121,6 +121,11 @@ On Extended papers the same fact is written with notation: if P(B) = 0.8, then P
 
 All the probabilities for **every** possible outcome of one trial add up to 1. This lets you find a missing entry in a probability table.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-introduction-to-probability--01-missing-probability.webp" width="900" height="480" alt="Two bars, each of length 1. The first bar splits a biased coin into heads 0.58 and tails 1 − 0.58 = 0.42. The second splits a three-colour spinner into red 0.25, blue 0.4 and green 0.35, where 0.25 + 0.4 = 0.65 and 1 − 0.65 = 0.35." loading="lazy">
+  <figcaption>P(tails) = 1 − 0.58 = 0.42; P(green) = 1 − 0.65 = 0.35 when P(red) = 0.25 and P(blue) = 0.4.</figcaption>
+</figure>
+
 ## Working backwards to find a number of items
 
 ### Worked example 4: an unknown number of counters (non-calculator)

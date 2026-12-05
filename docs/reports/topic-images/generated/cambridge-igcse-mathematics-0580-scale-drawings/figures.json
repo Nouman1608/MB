@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-mathematics-0580-scale-drawings--01-reverse-bearing.webp",
+  "width": 900,
+  "height": 440,
+  "after": "### Why reverse bearings differ by 180°",
+  "alt": "Two points A and B joined by a line, with a north line at each point. The bearing of B from A is 070 degrees, measured clockwise from north at A. The bearing of A from B is 250 degrees, measured clockwise from north at B.",
+  "caption": "Reverse bearing: the bearing of B from A is 070°, so the bearing of A from B is 070 + 180 = 250°, because the north lines are parallel.",
+  "bytes": 52462
+ }
+]

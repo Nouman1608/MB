@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" width="900" height="510" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="510" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Worked reminder: substitution</text>
+
+<text x="450" y="128" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="middle">x = −2 and y = 5</text>
+<rect x="40" y="160" rx="12" width="390" height="110" fill="#dce9e7" stroke="#2e6b62" stroke-width="2.5"/><text x="235" y="208.17999999999998" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">4x² = 4 × (−2)² = 4 × 4</text><text x="235" y="236.77999999999997" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">= 16</text>
+<rect x="470" y="160" rx="12" width="390" height="110" fill="#f2e7b8" stroke="#b5602e" stroke-width="2.5"/><text x="665" y="208.17999999999998" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">(4x)² = (−8)²</text><text x="665" y="236.77999999999997" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">= 64</text>
+<text x="450" y="222" font-size="36" font-weight="700" fill="#b5602e" text-anchor="middle">≠</text>
+<text x="450" y="298" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">Brackets matter: square only the x, or square the whole 4x.</text>
+<rect x="40" y="325" width="820" height="162" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="361" font-size="23" font-weight="700" fill="#2e6b62" text-anchor="start">More substitutions: write each value in brackets</text><text x="60" y="391" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="start">xy − y = (−2)(5) − 5 = −15</text><text x="60" y="425" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="start">(y − x)² = (5 − (−2))² = 7² = 49</text><text x="60" y="459" font-size="22" font-weight="400" fill="#1e2a44" text-anchor="start">x³ + 2y = −8 + 10 = 2</text>
+</svg>

@@ -84,6 +84,11 @@ On a non-calculator paper, numbers in a Pythagoras question are usually chosen t
 
 **Worked reminder.** An isosceles triangle has equal sides 10 cm and base 12 cm. Half the base is 6 cm, so the height is √(100 − 36) = 8 cm and the area is ½ × 12 × 8 = **48 cm²**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/igcse-mathematics-0580-pythagoras-theorem--01-isosceles-height.webp" width="900" height="470" alt="An isosceles triangle with equal sides 10 cm and base 12 cm. A height drawn to the base splits it into two right-angled triangles with half-base 6 cm. The height is the square root of 100 − 36, which is 8 cm, and the area is ½ × 12 × 8 = 48 square centimetres." loading="lazy">
+  <figcaption>Isosceles triangle, equal sides 10 cm, base 12 cm: half the base is 6 cm, the height is √(100 − 36) = 8 cm, and the area is ½ × 12 × 8 = 48 cm².</figcaption>
+</figure>
+
 ## Non-calculator tricks
 
 - **Difference of two squares:** c² − b² = (c − b)(c + b). For 41² − 40², (1)(81) = 81, so the side is 9.

@@ -104,6 +104,11 @@ No two magnitudes are equal, so the triangle is not isosceles. For a right angle
 
 **Missing coordinate.** A(1, −2), B(4, y), |AB| = 5: AB = (3, y + 2), so 9 + (y + 2)² = 25, (y + 2)² = 16, y + 2 = ±4, giving **y = 2 or y = −6**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-magnitude-of-a-vector--01-combination-magnitude.webp" width="900" height="500" alt="Vectors a = (2, 7) and b = (−1, 3) drawn from the origin on a grid, with the vector a − b = (3, 4) drawn from the tip of b to the tip of a. Its magnitude is the square root of 3 squared plus 4 squared, which is 5." loading="lazy">
+  <figcaption>With a = (2, 7) and b = (−1, 3): a − b = (3, 4), so |a − b| = √(3² + 4²) = 5. This is not |a| − |b| = √53 − √10.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Leaving out the square root.

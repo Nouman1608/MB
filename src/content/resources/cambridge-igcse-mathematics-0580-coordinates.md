@@ -126,6 +126,11 @@ The y-coordinate of G does not affect the area. Any point on the line x = 4 give
 
 For a shape with no horizontal or vertical side, draw the smallest rectangle round it with sides along grid lines, then subtract the right-angled triangles in the corners. That method uses only differences of coordinates.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-coordinates--01-triangle-area-coordinates.webp" width="900" height="540" alt="A coordinate grid with triangle J(0, 0), K(6, 0) and L(2, 5). The base JK along the x-axis is 6, the perpendicular height from L is 5, so the area is a half times 6 times 5, which is 15 square units." loading="lazy">
+  <figcaption>Triangle J(0, 0), K(6, 0), L(2, 5): base JK = 6, height = 5, area = ½ × 6 × 5 = 15 square units.</figcaption>
+</figure>
+
 ## Points that satisfy a condition
 
 Some questions describe points by a rule. "The x-coordinate is twice the y-coordinate" means x = 2y. Every point on the y-axis has x = 0, and every point on the x-axis has y = 0, so the point on the x-axis with x = 2y is the origin.

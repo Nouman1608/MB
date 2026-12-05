@@ -61,6 +61,11 @@ Without brackets:   2 + 30 − 3 = 29
 
 Testing each position in turn is quicker than guessing.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-the-four-operations--01-order-of-operations.webp" width="900" height="520" alt="A table of four calculations with correct working and the common wrong answer: 20 − 8 ÷ 4 is 20 − 2 = 18, not 3; 18 ÷ 3 × 2 is 6 × 2 = 12, not 3; 15 − 6 + 4 is 9 + 4 = 13, not 5; 4 × 3² is 4 × 9 = 36, not 144." loading="lazy">
+  <figcaption>Order of operations: 20 − 8 ÷ 4 = 18, 18 ÷ 3 × 2 = 12, 15 − 6 + 4 = 13, 4 × 3² = 36.</figcaption>
+</figure>
+
 ## Negative numbers
 
 **Adding and subtracting.** Subtracting a negative is the same as adding: 5 − (−3) = 8. Adding a negative is the same as subtracting: 5 + (−3) = 2.

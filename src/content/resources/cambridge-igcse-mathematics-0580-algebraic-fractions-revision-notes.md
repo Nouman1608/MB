@@ -77,6 +77,11 @@ A bracket and its reverse, such as (a − b) and (b − a), cancel to leave **�
 
 Quick example: 1/(x − 3) − 6/(x² − 9). LCD (x − 3)(x + 3). Numerator (x + 3) − 6 = x − 3. Result (x − 3)/((x − 3)(x + 3)) = 1/(x + 3).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-algebraic-fractions--01-subtract-algebraic-fractions.webp" width="900" height="730" alt="Five lines of working show 1 over (x minus 3) minus 6 over (x squared minus 9): factorise the denominator, build the common denominator, combine, simplify the numerator to x minus 3, and cancel to give 1 over (x plus 3)." loading="lazy">
+  <figcaption>Worked quick example from the notes: 1/(x − 3) − 6/(x² − 9) simplifies to 1/(x + 3).</figcaption>
+</figure>
+
 ### Multiplying and dividing
 
 - **Multiply:** factorise everything, cancel any factor on a top with the same factor on any bottom, then multiply what is left.

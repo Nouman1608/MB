@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-mathematics-0580-sequences--01-linear-nth-term.webp",
+  "width": 900,
+  "height": 495,
+  "after": "## Linear sequences (Core and Extended)",
+  "alt": "A graph of the terms 7, 11, 15 and 19 against their position n. The points lie on a straight line that rises 4 for each step in n and meets the vertical axis at 3, the zero term, giving the nth term 4n + 3.",
+  "caption": "The sequence 7, 11, 15, 19 has difference 4 and zero term 3, so the nth term is 4n + 3.",
+  "bytes": 44240
+ }
+]

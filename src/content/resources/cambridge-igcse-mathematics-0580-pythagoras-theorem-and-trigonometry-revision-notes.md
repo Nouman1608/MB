@@ -83,6 +83,11 @@ Triangle 2 (vertical):     right angle at M,  tan θ = VM / MA = 7 / 5.656...
 
 Triangle 1 supplies the projection MA; triangle 2 supplies the angle. Most 3D questions follow this two-step pattern.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-pythagoras-theorem-and-trigonometry--01-two-triangle-chain.webp" width="900" height="580" alt="Two flat right-angled triangles for a square-based pyramid with base side 8 cm and vertex V 7 cm above the centre M. Triangle 1, the base, has legs 8 and 8, so AC = 8√2 and MA = 4√2 = 5.656. Triangle 2, vertical, has the right angle at M with VM = 7 and MA = 5.656, so tan θ = 7 / 5.656 and θ = 51.1 degrees." loading="lazy">
+  <figcaption>Square pyramid, base 8 cm, height 7 cm: AC = 8√2, MA = 4√2 = 5.656..., then tan θ = 7 / 5.656..., so the angle between VA and the base is 51.1°.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Measuring the angle to a base edge (AB) instead of the projection (AC).

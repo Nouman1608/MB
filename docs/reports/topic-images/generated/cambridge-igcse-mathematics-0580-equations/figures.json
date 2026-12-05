@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-mathematics-0580-equations--01-quadratic-three-methods.webp",
+  "width": 900,
+  "height": 560,
+  "after": "## Quadratic equations (Extended)",
+  "alt": "A diagram: first rearrange to a x squared plus b x plus c equals 0, then choose one of three methods. Factorise gives (x − p)(x − q) = 0 so x = p or x = q. Complete the square gives (x + h) squared = k so x = −h ± root k. The formula gives x = (−b ± root of b squared − 4ac) over 2a.",
+  "caption": "Quadratic equations (Extended): rearrange to ax² + bx + c = 0, then factorise, complete the square, or use the formula x = (−b ± √(b² − 4ac)) / 2a.",
+  "bytes": 62796
+ }
+]

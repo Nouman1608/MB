@@ -76,6 +76,11 @@ Check one bar by area: the 20 < t ≤ 40 bar is 20 wide and 1.2 high, and 20 × 
 
 The **modal class** is the class with the tallest bar, so the highest **frequency density**, not the highest frequency. Here it is **5 < t ≤ 10** (density 5), even though 10 < t ≤ 20 has the highest frequency (30). The tallest bar shows where the data are most concentrated.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-histograms--01-unequal-width-histogram.webp" width="900" height="500" alt="A histogram with three touching bars. 0 &lt; x ≤ 10 has frequency density 1.2, 10 &lt; x ≤ 15 has density 1.8 and is the tallest bar, and 15 &lt; x ≤ 30 has density 1.4. The area of each bar equals its frequency: 12, 9 and 21." loading="lazy">
+  <figcaption>Histogram for classes 0 &lt; x ≤ 10, 10 &lt; x ≤ 15 and 15 &lt; x ≤ 30 with frequencies 12, 9 and 21: the frequency densities are 1.2, 1.8 and 1.4, so 10 &lt; x ≤ 15 is the modal class.</figcaption>
+</figure>
+
 ## Reading a histogram
 
 To read frequencies back, reverse the calculation: frequency = frequency density × class width.

@@ -56,6 +56,11 @@ Always give the units and say what the rate means in context: "the depth falls b
 - Through the origin: the quantities are in direct proportion, so you may scale a reading (if 20 units ↔ 34 units, then 60 ↔ 102).
 - Not through the origin (for example Celsius to Fahrenheit, which passes through (0, 32) and (100, 212)): **do not scale**. Read the graph or use the equation. Here the gradient is 180/100 = 1.8 and the equation is F = 1.8C + 32, so 25 °C is 77 °F.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/igcse-mathematics-0580-graphs-in-practical-situations--01-celsius-fahrenheit.webp" width="900" height="540" alt="A straight-line conversion graph from Celsius to Fahrenheit through (0, 32) and (100, 212). The gradient is 180 over 100, which is 1.8, so F = 1.8C + 32. Dashed lines show that 25 degrees Celsius is 77 degrees Fahrenheit." loading="lazy">
+  <figcaption>Celsius to Fahrenheit passes through (0, 32) and (100, 212), so the gradient is 180/100 = 1.8 and F = 1.8C + 32: 25 °C is 77 °F. Because it does not pass through the origin, do not scale a reading.</figcaption>
+</figure>
+
 ### Travel graphs
 
 | Feature | Meaning |

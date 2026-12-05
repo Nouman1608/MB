@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-mathematics-0580-vector-geometry--01-pq-parallel-to-ab.webp",
+  "width": 900,
+  "height": 450,
+  "after": "## Points that divide a line in a ratio",
+  "alt": "Triangle OAB with OA = a and OB = b. Point P lies on OA with OP : PA = 3 : 1 and point Q lies on OB with OQ : QB = 3 : 1. PQ is parallel to AB and three quarters as long, so triangles OPQ and OAB are similar with length ratio 3 : 4 and area ratio 9 : 16.",
+  "caption": "OP = ¾a and OQ = ¾b, so PQ = ¾(b − a) = ¾ AB: parallel to AB, with length ratio 3 : 4 and area ratio 9 : 16.",
+  "bytes": 48718
+ }
+]

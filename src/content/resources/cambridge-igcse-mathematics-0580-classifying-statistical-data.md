@@ -136,6 +136,11 @@ Two checks: the row totals add to 20, and the column totals add to 20. If either
 
 Now read it carefully. "How many Year 11 students take the bus?" is one cell: 5. "What fraction of bus users are in Year 11?" uses the bus column total: 5/9. "What fraction of Year 11 take the bus?" uses the Year 11 row total: 5/10 = 1/2. The same cell gives different fractions depending on the group named.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-classifying-statistical-data--01-two-way-table.webp" width="900" height="500" alt="A completed two-way table for 60 people choosing tea or coffee. Men: 7 tea, 18 coffee, 25 total. Women: 14 tea, 21 coffee, 35 total. Totals: 21 tea, 39 coffee, 60 people. Cells given in the question are shaded differently from those worked out." loading="lazy">
+  <figcaption>Two-way table for 60 people: men 7 tea and 18 coffee (25), women 14 tea and 21 coffee (35), totals 21 tea and 39 coffee (60).</figcaption>
+</figure>
+
 ## Two-way tables from fractions and percentages
 
 Many questions give the information as fractions, percentages or ratios. Turn each statement into a number of people before you write it in the table, and be sure which total each fraction is "of".

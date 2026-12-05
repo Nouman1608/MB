@@ -35,6 +35,11 @@ These notes condense subtopic **2.6 Inequalities** of the Cambridge IGCSE Mathem
 
 Linear programming (optimising a quantity over a region) is **not** in the syllabus.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-inequalities--01-number-line-conventions.webp" width="900" height="580" alt="Two number lines. The first shows −2 &lt; x ≤ 5 with an open circle at −2, a closed circle at 5 and the line between them. The second shows x ≤ −4, the result of dividing −2x ≥ 8 by −2 and reversing the sign, with a closed circle at −4 and an arrow to the left." loading="lazy">
+  <figcaption>Number-line conventions: an open circle for &lt; or >, a closed circle for ≤ or ≥. Shown: −2 &lt; x ≤ 5, and −2x ≥ 8 giving x ≤ −4 (the sign reverses when dividing by a negative).</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

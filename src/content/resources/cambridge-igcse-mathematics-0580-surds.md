@@ -72,6 +72,11 @@ Simplify (a) √200 − √32 (the syllabus example), (b) 3√12 + √27 − √
 
 Surds collect like algebra terms: 6√3 + 3√3 is like 6x + 3x. You can only collect them once they have the **same number under the root**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-surds--01-largest-square-factor.webp" width="900" height="530" alt="Four rows showing a surd, its split into a square number times another number, and its simplest form: root 98 = root 49 times root 2 = 7 root 2; root 180 = root 36 times root 5 = 6 root 5; root 128 = root 64 times root 2 = 8 root 2; root 20 = root 4 times root 5 = 2 root 5." loading="lazy">
+  <figcaption>Largest square factor: √98 = 7√2, √180 = 6√5, √128 = 8√2, √20 = 2√5.</figcaption>
+</figure>
+
 ## Multiplying and expanding
 
 Multiply the whole numbers together and the surds together. Then simplify.

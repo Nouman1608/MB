@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-mathematics-0580-scatter-diagrams--01-reading-from-the-line.webp",
+  "width": 900,
+  "height": 495,
+  "after": "## Interpolation and extrapolation",
+  "alt": "A graph with a ruled line of best fit running from the point (10, 78) down to the point (24, 34). A reading line goes up from x = 17 to the line and across to the y-axis at 56.",
+  "caption": "A line of best fit through (10, 78) and (24, 34): for x = 17, halfway between 10 and 24, the reading is halfway between 78 and 34, which is 56.",
+  "bytes": 52678
+ }
+]

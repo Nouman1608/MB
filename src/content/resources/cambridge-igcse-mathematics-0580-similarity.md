@@ -68,6 +68,11 @@ AC = 5 x 2.5 = 12.5 cm,  so EC = 12.5 - 5 = 7.5 cm
 
 The scale factor comes from **whole** sides, AB and AD. Using DB (6 cm) instead of AB is the classic error: it compares a part with a part. Draw the two triangles separately if it helps.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-similarity--01-nested-triangles.webp" width="900" height="490" alt="A large triangle ABC with a line DE parallel to the base BC, D on AB and E on AC, making a small triangle ADE at the top. AD is 3, the whole side AB is 9 and DE is 4. The scale factor is 9 divided by 3, which is 3, so BC is 4 times 3, which is 12." loading="lazy">
+  <figcaption>Nested triangles with DE parallel to BC: AD = 3, AB = 9, DE = 4 give scale factor 9 ÷ 3 = 3, so BC = 4 × 3 = 12.</figcaption>
+</figure>
+
 ### Worked example 3: crossed lines (an "hourglass")
 
 AE and BD are straight lines that cross at C. AB is parallel to DE. AC = 6 cm, CE = 9 cm, AB = 8 cm and BC = 5 cm. Triangles ABC and EDC are similar. Find DE and CD.

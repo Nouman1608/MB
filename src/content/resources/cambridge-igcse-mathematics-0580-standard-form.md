@@ -92,6 +92,11 @@ Then the 10⁻³ group by A: 3.2, 4.1, 5
 Order: 8.9 × 10⁻⁴, 3.2 × 10⁻³, 4.1 × 10⁻³, 0.005
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-standard-form--01-ordering-standard-form.webp" width="900" height="560" alt="Four numbers in order from smallest to largest: 6 × 10 to the power minus 5, 1.5 × 10 to the power minus 4, 2 × 10 to the power minus 4, and 0.0003, which is 3 × 10 to the power minus 4 in standard form. Below are the rules: compare the power n first, then A, and convert ordinary numbers first." loading="lazy">
+  <figcaption>Smallest first: 6 × 10⁻⁵, 1.5 × 10⁻⁴, 2 × 10⁻⁴, 0.0003.</figcaption>
+</figure>
+
 ## Calculating without a calculator (Extended Paper 2)
 
 **Multiplying and dividing.** Deal with the A values and the powers of 10 separately, then correct the form.

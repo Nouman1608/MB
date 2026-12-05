@@ -85,6 +85,11 @@ Two 15% increases: 1.15² = 1.3225, an overall increase of **32.25%**, not 30%.
 
 Example: 1800 × 1.12ⁿ passes 3000 between n = 4 (2832) and n = 5 (3172), so **5 years**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-exponential-growth-and-decay--01-passes-three-thousand.webp" width="900" height="500" alt="A growth curve V = 1800 × 1.12 to the power n starting at 1800, with a dashed line at 3000. At n = 4 the value is 2832, below 3000, and at n = 5 it is 3172, above 3000, so 3000 is passed after 5 years." loading="lazy">
+  <figcaption>V = 1800 × 1.12ⁿ passes 3000 between n = 4 (2832) and n = 5 (3172), so after 5 years.</figcaption>
+</figure>
+
 ## Graph features
 
 - The graph of V = A × mⁿ crosses the vertical axis at the starting value A.

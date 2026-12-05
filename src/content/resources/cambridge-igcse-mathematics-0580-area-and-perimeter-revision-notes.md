@@ -71,6 +71,11 @@ Working backwards from an area is common. Rearrange first, then substitute.
 b = 2 × 66 ÷ 6 − 7 = 22 − 7 = 15 cm
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-area-and-perimeter--01-trapezium-missing-side.webp" width="900" height="400" alt="A trapezium with parallel sides 7 centimetres and 15 centimetres and perpendicular height 6 centimetres, with the working b equals 2 times 66 divided by 6 minus 7, giving 15 centimetres." loading="lazy">
+  <figcaption>Trapezium of area 66 cm², height 6 cm and one parallel side 7 cm: b = 2 × 66 ÷ 6 − 7 = 15 cm.</figcaption>
+</figure>
+
 ## How to pick the right numbers
 
 - Find the **right angle** marker: the height meets the base there.

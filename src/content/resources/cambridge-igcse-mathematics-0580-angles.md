@@ -93,6 +93,11 @@ angle PTR = 38° + 47° = 85°
 
 Adding your own parallel line is a standard move when an angle sits between two parallel lines. Say clearly that you have drawn it and that it is parallel, so each reason refers to a real pair of parallel lines.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-angles--01-co-interior-reminder.webp" width="900" height="470" alt="Two parallel lines AB and CD cut by a transversal PQ, with P on AB and Q on CD and B and D on the same side of PQ. Angle BPQ is 64 degrees and angle PQD is 116 degrees, because co-interior angles sum to 180 degrees." loading="lazy">
+  <figcaption>AB is parallel to CD and angle BPQ = 64°, so angle PQD = 180° − 64° = 116° (co-interior angles sum to 180°).</figcaption>
+</figure>
+
 ## Polygons
 
 For any polygon with **n** sides:

@@ -117,6 +117,11 @@ PQ is parallel to AB; triangles OPQ and OAB are similar,
 length ratio 3 : 4, area ratio 9 : 16.
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-vector-geometry--01-pq-parallel-to-ab.webp" width="900" height="450" alt="Triangle OAB with OA = a and OB = b. Point P lies on OA with OP : PA = 3 : 1 and point Q lies on OB with OQ : QB = 3 : 1. PQ is parallel to AB and three quarters as long, so triangles OPQ and OAB are similar with length ratio 3 : 4 and area ratio 9 : 16." loading="lazy">
+  <figcaption>OP = ¾a and OQ = ¾b, so PQ = ¾(b − a) = ¾ AB: parallel to AB, with length ratio 3 : 4 and area ratio 9 : 16.</figcaption>
+</figure>
+
 ## Exam traps
 
 - Writing AB = **a** − **b**.

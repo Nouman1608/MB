@@ -105,6 +105,11 @@ A film starts at 21 50 and lasts 2 hours 25 minutes. When does it end? Give your
 
 There is no 24 15 on a 24-hour clock: after 23 59 comes 00 00.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-time--01-count-on.webp" width="900" height="440" alt="A time line with four points: 08 47, 09 00, 14 00 and 14 12. The steps between them are 13 minutes, 5 hours and 12 minutes, giving a total of 5 hours 25 minutes." loading="lazy">
+  <figcaption>Count on: 08 47 to 09 00 is 13 min, 09 00 to 14 00 is 5 h, 14 00 to 14 12 is 12 min; total 5 h 25 min.</figcaption>
+</figure>
+
 ## Clocks and timetables (1.15.3)
 
 A timetable has one row per stop and one column per journey. Read down a column to follow one bus or train. Times that are not printed (a blank or a dash) mean the service does not stop there.

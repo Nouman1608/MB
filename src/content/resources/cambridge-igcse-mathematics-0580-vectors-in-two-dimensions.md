@@ -79,6 +79,11 @@ return vector = −(4, 1) = (−4, −1)
 
 The order of the stages does not change the resultant: vector addition can be done in any order.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-vectors-in-two-dimensions--01-drone-journey.webp" width="900" height="470" alt="A grid with a path from the origin. The drone flies (4, 1) to the point (4, 1), then (−2, 3) to (2, 4), then (5, −6) to (7, −2). A single arrow from the origin to (7, −2) shows the resultant (7, −2). The vector straight back to the start is (−7, 2)." loading="lazy">
+  <figcaption>A drone flies (4, 1), then (−2, 3), then (5, −6): the resultant is (7, −2) and the vector straight back is (−7, 2).</figcaption>
+</figure>
+
 ## Subtracting vectors
 
 **a** − **b** means **a** + (−**b**): go along **a**, then go backwards along **b**. If **a** and **b** start from the same point, **a** − **b** is the arrow from the end of **b** to the end of **a**. This picture is the reason for the rule AB = **b** − **a** when OA = **a** and OB = **b**, which you will use in [vector geometry](/resources/cambridge-igcse-mathematics-0580-vector-geometry/).

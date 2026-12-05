@@ -119,6 +119,11 @@ Check: HCF × LCM = 36 × 2520 = 90 720, and 252 × 360 = 90 720. This is true f
 - **"Largest", "greatest", "split into equal groups with none left over"** → HCF. A floor 252 cm by 360 cm is to be covered with identical square tiles with no cutting. The largest possible tile has side 36 cm.
 - **"Next time together", "smallest number that both fit"** → LCM. Two lights flash every 18 seconds and every 24 seconds. They flash together, then again after LCM(18, 24) = 72 seconds.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-types-of-number--01-hcf-lcm.webp" width="900" height="500" alt="A table of prime factors. 288 is 2 to the power 5 times 3 squared; 600 is 2 cubed times 3 times 5 squared. The HCF uses the lowest powers, 2 cubed times 3, which is 24. The LCM uses the highest powers, 2 to the 5 times 3 squared times 5 squared, which is 7200." loading="lazy">
+  <figcaption>HCF and LCM of 288 = 2⁵ × 3² and 600 = 2³ × 3 × 5²: HCF = 2³ × 3 = 24, LCM = 2⁵ × 3² × 5² = 7200.</figcaption>
+</figure>
+
 ## Rational and irrational numbers
 
 A number is **rational** if it can be written as p/q with p and q integers and q ≠ 0. That includes every integer (5 = 5/1), every terminating decimal (0.35 = 7/20) and every recurring decimal (0.3̇ = 1/3).

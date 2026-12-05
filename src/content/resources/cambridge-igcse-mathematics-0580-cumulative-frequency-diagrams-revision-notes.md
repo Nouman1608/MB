@@ -88,6 +88,11 @@ For the apples (n = 80): median at 40, LQ at 20, UQ at 60, 90th percentile at 72
 
 Use the plotted points to check each reading is in the right class.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/igcse-mathematics-0580-cumulative-frequency-diagrams--01-apples-cumulative-curve.webp" width="900" height="540" alt="A cumulative frequency curve of the masses of 80 apples through the points (100, 0), (120, 4), (140, 16), (160, 40), (180, 68) and (200, 80). Dashed lines read the lower quartile at height 20 as about 143 grams, the median at height 40 as 160 grams, and the upper quartile at height 60 as about 174 grams." loading="lazy">
+  <figcaption>Cumulative frequency curve for 80 apples: median 160 g, lower quartile about 143 g, upper quartile about 174 g, so IQR ≈ 31 g.</figcaption>
+</figure>
+
 ## Reading the other way
 
 ```

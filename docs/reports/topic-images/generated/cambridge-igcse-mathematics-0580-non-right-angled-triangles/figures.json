@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-mathematics-0580-non-right-angled-triangles--01-ambiguous-case.webp",
+  "width": 900,
+  "height": 450,
+  "after": "## The ambiguous case",
+  "alt": "A triangle ABC drawn to scale with angle A = 70 degrees, side a = 12 opposite A and side b = 9. The sine rule gives sin B = 0.7047, so B could be 44.8 degrees or 135.2 degrees, but 70 + 135.2 is more than 180, so only B = 44.8 degrees is possible.",
+  "caption": "Ambiguous case: A = 70°, a = 12, b = 9 gives sin B = 0.7047…, so B = 44.8° or 135.2°. Since 70° + 135.2° > 180°, only B = 44.8° works (b is shorter than a, so B is smaller than A).",
+  "bytes": 56874
+ }
+]

@@ -83,6 +83,11 @@ volume = (1/3)π(36)(8) − (1/3)π(9)(4) = 96π − 12π = 84π cm³
 curved = π(6)(10) − π(3)(5) = 45π cm²
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-compound-shapes-and-parts-of-shapes--01-frustum-cone-difference.webp" width="900" height="470" alt="Side view of a cone of base radius 6 centimetres, height 8 centimetres and slant height 10 centimetres, with a small cone of height 4 centimetres, radius 3 centimetres and slant height 5 centimetres cut off the top. The remaining frustum has volume 96 pi minus 12 pi, which is 84 pi cubic centimetres, and curved area 45 pi square centimetres." loading="lazy">
+  <figcaption>Frustum made by removing the top cone (h = 4 cm, r = 3 cm) from a cone with r = 6 cm and h = 8 cm: volume 96π − 12π = 84π cm³, curved surface 45π cm².</figcaption>
+</figure>
+
 ## Compound solids: what counts as surface
 
 | Solid | Faces that count |

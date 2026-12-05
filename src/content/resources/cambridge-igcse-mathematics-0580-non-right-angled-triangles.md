@@ -135,6 +135,11 @@ Check each: 40° + 62.1° = 102.1° < 180°  valid
 
 **When is there only one answer?** If the obtuse option makes the angle sum 180° or more, it is impossible. Also, the angle opposite the **shorter** of the two known sides must be acute, because the larger angle is always opposite the longer side. If a question says the angle is obtuse, or a diagram clearly shows it, choose accordingly.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-non-right-angled-triangles--01-ambiguous-case.webp" width="900" height="450" alt="A triangle ABC drawn to scale with angle A = 70 degrees, side a = 12 opposite A and side b = 9. The sine rule gives sin B = 0.7047, so B could be 44.8 degrees or 135.2 degrees, but 70 + 135.2 is more than 180, so only B = 44.8 degrees is possible." loading="lazy">
+  <figcaption>Ambiguous case: A = 70°, a = 12, b = 9 gives sin B = 0.7047…, so B = 44.8° or 135.2°. Since 70° + 135.2° > 180°, only B = 44.8° works (b is shorter than a, so B is smaller than A).</figcaption>
+</figure>
+
 ## Area = ½ab sin C, forwards and backwards
 
 The angle must be the one **between** the two sides you use. If it is not, find the included angle first.

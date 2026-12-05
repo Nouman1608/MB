@@ -104,6 +104,11 @@ Always show the value either side of the target. Showing only n = 7 does not pro
 
 Read the question's wording carefully: "after how many years" asks for n = 7, while "during which year does it fall below" also gives the 7th year.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-exponential-growth-and-decay--01-passes-three-thousand.webp" width="900" height="500" alt="A growth curve V = 1800 × 1.12 to the power n starting at 1800, with a dashed line at 3000. At n = 4 the value is 2832, below 3000, and at n = 5 it is 3172, above 3000, so 3000 is passed after 5 years." loading="lazy">
+  <figcaption>V = 1800 × 1.12ⁿ passes 3000 between n = 4 (2832) and n = 5 (3172), so after 5 years.</figcaption>
+</figure>
+
 ## Step 4: comparing two exponential changes
 
 ### Worked example 5: one growing, one shrinking (calculator)

@@ -126,6 +126,11 @@ Largest first: 5/6, 0.83, 82.5%, then 0.8 and 4/5 (equal)
 
 Two checks before writing the answer: the question says **largest** first, and the final list uses the **original** forms.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-ordering--01-mixed-list-on-a-line.webp" width="900" height="570" alt="A number line from 0.79 to 0.84 showing 0.8 and 4/5 together at 0.800, 82.5% at 0.825, 0.83 at 0.830 and 5/6 at 0.833…. Largest first, the order is 5/6, 0.83, 82.5%, then 0.8 and 4/5, which are equal." loading="lazy">
+  <figcaption>Ordering 0.83, 5/6, 82.5%, 0.8 and 4/5 by converting to decimals: 0.830, 0.833…, 0.825, 0.800 and 0.800. Largest first: 5/6, 0.83, 82.5%, then 0.8 and 4/5 (equal).</figcaption>
+</figure>
+
 ## Exam traps
 
 - **More digits is not bigger:** 0.15 < 0.2.

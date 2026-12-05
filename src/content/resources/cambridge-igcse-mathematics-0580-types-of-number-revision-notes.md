@@ -73,6 +73,11 @@ Check: 24 × 7200 = 172 800 = 288 × 600
 
 **Reciprocal of a mixed number or decimal.** Convert to an improper fraction first, then invert: 2 1/3 = 7/3 → 3/7; 0.25 = 1/4 → 4.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-types-of-number--01-hcf-lcm.webp" width="900" height="500" alt="A table of prime factors. 288 is 2 to the power 5 times 3 squared; 600 is 2 cubed times 3 times 5 squared. The HCF uses the lowest powers, 2 cubed times 3, which is 24. The LCM uses the highest powers, 2 to the 5 times 3 squared times 5 squared, which is 7200." loading="lazy">
+  <figcaption>HCF and LCM of 288 = 2⁵ × 3² and 600 = 2³ × 3 × 5²: HCF = 2³ × 3 = 24, LCM = 2⁵ × 3² × 5² = 7200.</figcaption>
+</figure>
+
 ## HCF or LCM? Reading the wording
 
 | Wording in the question | Use |

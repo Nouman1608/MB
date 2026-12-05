@@ -101,6 +101,11 @@ In (b), take out −1 before factorising, so that the bracket has a positive x²
 
 In form a(x + p)² + q, the turning point is (−p, q). The x-coordinate changes sign; the y-coordinate does not. Completed square form also tells you about roots: if a > 0 and q > 0, the whole curve is above the x-axis.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-sketching-curves--01-turning-points.webp" width="900" height="580" alt="Two quadratic graphs side by side. The first, y = x² + 8x + 10, is a U shape with its minimum at (−4, −6) and crossing the y-axis at (0, 10). The second, y = −x² + 6x − 2, is an n shape with its maximum at (3, 7) and crossing the y-axis at (0, −2)." loading="lazy">
+  <figcaption>x² + 8x + 10 = (x + 4)² − 6 has minimum (−4, −6); −x² + 6x − 2 = −(x − 3)² + 7 has maximum (3, 7).</figcaption>
+</figure>
+
 ## Cubic graphs (Extended)
 
 | Form | What to look for |
