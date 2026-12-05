@@ -121,6 +121,11 @@ Bromoethane reacts with hydroxide ions: CH₃CH₂Br + OH⁻ → CH₃CH₂OH + 
 - Arrow 2 starts at the middle of the C–Br bond and points to the bromine atom. This breaks the C–Br bond and the bromine leaves as Br⁻.
 - The product is ethanol and a bromide ion. The hydroxide ion is a **nucleophile**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-reaction-mechanisms--01-nucleophilic-substitution.webp" width="900" height="550" alt="Curly arrows for nucleophilic substitution. Hydroxide with a lone pair on oxygen attacks the delta-plus carbon of a halogenoalkane R-C-Br. Arrow 1 goes from the lone pair on oxygen to carbon; arrow 2 goes from the C-Br bond to bromine. The products are an alcohol R-OH and a bromide ion Br-." loading="lazy">
+  <figcaption>Nucleophilic substitution: arrow 1 from the lone pair on O to the δ+ carbon; arrow 2 from the C–Br bond to Br.</figcaption>
+</figure>
+
 ### Worked example 3: an electrophile attacking a C=C bond (describe in words)
 
 Ethene reacts with hydrogen bromide: CH₂=CH₂ + HBr → CH₃CH₂Br.
@@ -130,6 +135,11 @@ Ethene reacts with hydrogen bromide: CH₂=CH₂ + HBr → CH₃CH₂Br.
 - Arrow 2 starts at the middle of the H–Br bond and points to the bromine atom. This breaks the H–Br bond; bromine leaves as Br⁻.
 - The intermediate is a carbocation, CH₃CH₂⁺.
 - Arrow 3 starts at a lone pair on Br⁻ and points to the carbon with the positive charge. This forms the C–Br bond, giving bromoethane.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-reaction-mechanisms--02-electrophilic-addition.webp" width="900" height="550" alt="Curly arrows for electrophilic addition of HBr to ethene. Arrow 1 goes from the C=C bond to the delta-plus hydrogen of H-Br; arrow 2 goes from the H-Br bond to bromine. The products of this step are the carbocation CH3CH2+ and Br-. A lone pair on Br- then bonds to the positive carbon to give bromoethane." loading="lazy">
+  <figcaption>Electrophilic addition: arrow 1 from C=C to the δ+ hydrogen; arrow 2 from H–Br to Br; the carbocation CH₃CH₂⁺ forms.</figcaption>
+</figure>
 
 ### Worked example 4: elimination (describe in words)
 

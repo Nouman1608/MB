@@ -67,6 +67,11 @@ Scandium and zinc are d-block elements but they are **not** transition metals in
 
 Iron (Z = 26) is [Ar] 3d⁶ 4s². To form Fe²⁺, remove the two 4s electrons: [Ar] 3d⁶. To form Fe³⁺, remove one 3d electron as well: [Ar] 3d⁵. Both have an incomplete d sub-level, so iron is a transition metal.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-general-properties-of-transition-metals--01-transition-metal-definition.webp" width="900" height="710" alt="Top: iron atom [Ar] 3d6 4s2 loses its two 4s electrons to give Fe2+ [Ar] 3d6, then loses one 3d electron to give Fe3+ [Ar] 3d5. Both ions have an incomplete d sub-level. Bottom: Sc is not a transition metal because Sc3+ has no d electrons; Ti to Cu are transition metals because they form ions with an incomplete d sub-level; Zn is not because Zn2+ has a full 3d10." loading="lazy">
+  <figcaption>Fe atom to Fe²⁺ to Fe³⁺ (4s electrons first), and why Sc and Zn are not transition metals.</figcaption>
+</figure>
+
 ### Worked example 2: Cu⁺ and Cu²⁺
 
 Copper (Z = 29) is [Ar] 3d¹⁰ 4s¹, not 3d⁹ 4s². Remove the 4s electron to form Cu⁺: [Ar] 3d¹⁰ (full, colourless). Remove one 3d electron to form Cu²⁺: [Ar] 3d⁹ (incomplete, coloured blue in water). Copper counts as a transition metal because of Cu²⁺.

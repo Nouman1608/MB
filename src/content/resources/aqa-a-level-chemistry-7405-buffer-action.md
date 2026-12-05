@@ -162,6 +162,11 @@ pH = 4.71
 
 The pH fell by only 0.05. If 0.0100 mol of HCl were added to 1.00 dm³ of water, [H⁺] = 0.0100 and the pH would be 2.00, a fall of 5 units.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-buffer-action--01-buffer-addition.webp" width="900" height="610" alt="Bars for an ethanoic acid and ethanoate buffer. Start: 0.200 mol acid and 0.200 mol salt, pH 4.76. After adding 0.0100 mol HCl: acid 0.210 mol, salt 0.190 mol, pH 4.71. After adding 0.0100 mol NaOH: acid 0.190 mol, salt 0.210 mol, pH 4.80. For comparison, 0.0100 mol HCl in 1.00 dm3 of water gives pH 2.00." loading="lazy">
+  <figcaption>Adding 0.0100 mol HCl or NaOH to the buffer moves the pH only from 4.76 to 4.71 or 4.80; in water the pH would be 2.00.</figcaption>
+</figure>
+
 ### Worked example 5: the effect of adding alkali
 
 The same buffer with 0.0100 mol NaOH added:

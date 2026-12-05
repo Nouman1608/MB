@@ -95,6 +95,11 @@ NOₓ come from air, not from the fuel.
 C₈H₁₈ + 25NO → 8CO₂ + 9H₂O + 12½N₂
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-combustion-of-alkanes--01-catalytic-converter.webp" width="900" height="546" alt="Catalytic converter. Exhaust gas containing CO, NOx and unburned hydrocarbons passes through a ceramic honeycomb coated with a thin layer of platinum, palladium and rhodium. The gas leaving contains CO2, N2 and H2O. Equations: 2CO plus 2NO gives 2CO2 plus N2, and 2CO plus O2 gives 2CO2." loading="lazy">
+  <figcaption>A catalytic converter: a Pt, Pd and Rh honeycomb turns CO, NOₓ and unburned hydrocarbons into CO₂, N₂ and H₂O.</figcaption>
+</figure>
+
 ## Sulfur dioxide
 
 ```

@@ -53,6 +53,11 @@ The unit is **kJ mol⁻¹**, which means per mole of reaction **as the equation 
 
 A profile shows enthalpy on the vertical axis and progress of reaction on the horizontal axis. For an exothermic reaction the products are drawn below the reactants, with an arrow downwards labelled ΔH (negative). A hump between them shows the activation energy. For an endothermic reaction the products are higher and the arrow points upwards. The arrow for ΔH goes from the reactants level to the products level and is not the same as the activation energy.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-enthalpy-change--01-exo-endo-profiles.webp" width="900" height="686" alt="Two enthalpy profile diagrams. Exothermic: products lower than reactants, heat released, surroundings warm up, delta H negative. Endothermic: products higher than reactants, heat absorbed, surroundings cool down, delta H positive. In each, the activation energy is the height of the hump above the reactants and delta H is the height difference between reactants and products." loading="lazy">
+  <figcaption>Exothermic reactions have products lower than reactants (ΔH negative); endothermic reactions have products higher (ΔH positive).</figcaption>
+</figure>
+
 ## Standard conditions and standard states
 
 **Standard conditions** are a pressure of **100 kPa** and a **stated temperature**, usually 298 K. The temperature is part of the symbol, as in ΔH₂₉₈⦵. The symbol ⦵ (standard) is added to ΔH. Each substance must be in its **standard state**, its physical state at 100 kPa and the stated temperature, and for elements, its most stable form.

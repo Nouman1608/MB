@@ -84,6 +84,11 @@ weakest                                  strongest
 | Ammonia, NH₃ | None (three H) | Neutral reference | Intermediate |
 | Ethylamine, CH₃CH₂NH₂ | Alkyl | Lone pair made more available | Strongest |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-amine-base-properties--01-base-strength-order.webp" width="900" height="590" alt="Base strength increases from phenylamine C6H5NH2 (lone pair low, because the phenyl group delocalises it) to ammonia NH3 (lone pair medium, no donating group) to a primary aliphatic amine such as CH3CH2NH2 (lone pair high, because the alkyl group donates electron density to nitrogen)." loading="lazy">
+  <figcaption>Phenylamine &lt; ammonia &lt; primary aliphatic amine: the more available the nitrogen lone pair, the stronger the base.</figcaption>
+</figure>
+
 ## Explaining the order: the lone pair
 
 The strength of a base depends on how readily the lone pair on nitrogen can bond to H⁺. The more available the lone pair, the stronger the base.

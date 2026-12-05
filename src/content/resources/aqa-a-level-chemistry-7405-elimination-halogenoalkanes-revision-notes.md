@@ -55,6 +55,11 @@ These notes condense section **3.3.3.2 Elimination** of the AQA AS and A-level C
 
 Both reactions occur together, so a mixture of products forms.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-elimination-halogenoalkanes--01-substitution-vs-elimination.webp" width="900" height="796" alt="Two columns for 2-bromopropane with hydroxide. As a nucleophile, hydroxide donates a lone pair to the delta-plus carbon: substitution, giving propan-2-ol and Br-, with aqueous KOH or NaOH warm or under reflux. As a base, hydroxide takes H+ from an adjacent carbon: elimination, giving propene, water and Br-, with KOH in ethanol heated under reflux." loading="lazy">
+  <figcaption>Hydroxide is both nucleophile (substitution, aqueous) and base (elimination, ethanolic) with 2-bromopropane.</figcaption>
+</figure>
+
 ## Equations for 2-bromopropane
 
 ```

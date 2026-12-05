@@ -97,6 +97,11 @@ relative formula mass = 342.3
 
 The trap is counting 4 oxygens instead of 12.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-relative-atomic-mass-and-relative-molecular-mass--01-formula-mass-working.webp" width="900" height="636" alt="Working for the relative formula mass of calcium nitrate, Ca(NO3)2: one Ca at 40.1, two N at 14.0 each making 28.0, and six O at 16.0 each making 96.0. These add to 164.1. A proportional bar shows the three contributions." loading="lazy">
+  <figcaption>Relative formula mass of Ca(NO₃)₂ = 40.1 + 28.0 + 96.0 = 164.1.</figcaption>
+</figure>
+
 ### Worked example 2: a hydrate
 
 Hydrated copper(II) sulfate, CuSO₄·5H₂O. (Aᵣ: Cu = 63.5, S = 32.1, O = 16.0, H = 1.0)

@@ -94,6 +94,11 @@ n(salt) = 3.75 × 10⁻³ mol; n(SO₄²⁻) = 3 × 3.75 × 10⁻³ = **0.0113 m
 
 **Mixing.** Add amounts of the ion from each solution, then divide by the total volume. Never average concentrations.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-the-mole-and-the-avogadro-constant--01-mass-to-atoms.webp" width="900" height="716" alt="Flow from mass to number of atoms for 0.800 g of methane, CH4, Mr 16.0. Divide by Mr to get 0.0500 mol of molecules; multiply by 5 atoms per molecule to get 0.250 mol of atoms; multiply by the Avogadro constant 6.022 x 10^23 per mol to get 1.51 x 10^23 atoms. A side panel lists n = m / Mr, N = n x L and n = c x V." loading="lazy">
+  <figcaption>From mass to atoms: 0.800 g of CH₄ → 0.0500 mol → 0.250 mol of atoms → 1.51 × 10²³ atoms.</figcaption>
+</figure>
+
 ## Precision
 
 - Round to the significant figures of the **least precise** data value.

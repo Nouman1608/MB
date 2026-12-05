@@ -97,6 +97,11 @@ Model explanation: the C–X bond must break in the reaction. The C–I bond is 
 
 Do not use polarity as the reason. C–Cl is the most polar of these bonds but reacts the slowest.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-nucleophilic-substitution--01-bond-enthalpy-rate.webp" width="900" height="630" alt="Horizontal bars of mean bond enthalpy in kJ per mol: C-F 467, extremely slow; C-Cl 346, slowest of the three; C-Br 290, intermediate; C-I 228, fastest. The weakest bond, C-I, reacts fastest, so the rate order is iodoalkane, bromoalkane, chloroalkane." loading="lazy">
+  <figcaption>Nucleophilic substitution: the weaker the carbon–halogen bond, the faster the reaction (C–I fastest).</figcaption>
+</figure>
+
 ## Silver nitrate rate experiment
 
 | Step | Detail |

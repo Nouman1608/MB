@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 630" width="900" height="630" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="630" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Kw and the pH of pure water</text>
+
+<rect x="50" y="110" width="800" height="380" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<line x1="130" y1="420" x2="530" y2="420" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="130" y1="420" x2="130" y2="168" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="116" y="426" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">0</text>
+<text xml:space="preserve" x="116" y="346" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">2</text>
+<line x1="124" y1="340" x2="130" y2="340" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="116" y="266" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">4</text>
+<line x1="124" y1="260" x2="130" y2="260" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="116" y="186" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="end">6</text>
+<line x1="124" y1="180" x2="130" y2="180" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="76" y="300" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle" transform="rotate(-90 76 300)">Kw / 10⁻¹⁴ mol² dm⁻⁶</text>
+<rect x="160" y="380" width="90" height="40" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="205" y="370" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">1.00</text>
+<text xml:space="preserve" x="205" y="446" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">25 °C</text>
+<text xml:space="preserve" x="205" y="470" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">pH 7.00</text>
+<rect x="285" y="303.2" width="90" height="116.8" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="330" y="293.2" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">2.92</text>
+<text xml:space="preserve" x="330" y="446" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">40 °C</text>
+<text xml:space="preserve" x="330" y="470" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">pH 6.77</text>
+<rect x="410" y="200.79999999999998" width="90" height="219.20000000000002" rx="4" fill="#b5d3cf" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="455" y="190.79999999999998" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="middle">5.48</text>
+<text xml:space="preserve" x="455" y="446" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">50 °C</text>
+<text xml:space="preserve" x="455" y="470" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">pH 6.63</text>
+<text xml:space="preserve" x="320" y="146" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">Kw rises with temperature</text>
+<text xml:space="preserve" x="580" y="190" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Pure water</text>
+<text xml:space="preserve" x="580" y="211.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">H<tspan xml:space="preserve" dy="3.2" font-size="12.48">2</tspan><tspan xml:space="preserve" dy="-3.2">O ⇌ H</tspan><tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.4"> + OH</tspan><tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.4"> is</tspan></text>
+<text xml:space="preserve" x="580" y="233.2" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">endothermic, so a rise in</text>
+<text xml:space="preserve" x="580" y="254.79999999999998" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">temperature moves the</text>
+<text xml:space="preserve" x="580" y="276.4" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">equilibrium to the right and</text>
+<text xml:space="preserve" x="580" y="298" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Kw increases.</text>
+<text xml:space="preserve" x="580" y="360" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Still neutral</text>
+<text xml:space="preserve" x="580" y="381.6" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">In pure water [H<tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.4">] =</tspan></text>
+<text xml:space="preserve" x="580" y="403.20000000000005" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">[OH<tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.4">] = √Kw at any</tspan></text>
+<text xml:space="preserve" x="580" y="424.80000000000007" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">temperature, so the pH is</text>
+<text xml:space="preserve" x="580" y="446.4000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">lower but the water is not</text>
+<text xml:space="preserve" x="580" y="468.0000000000001" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">acidic.</text>
+<rect x="50" y="512" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="544" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">pH of pure water = –log<tspan xml:space="preserve" dy="3.3" font-size="12.87">10</tspan><tspan xml:space="preserve" dy="-3.3">√Kw. At 25 °C Kw = 1.00 × 10</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−14</tspan><tspan xml:space="preserve" dy="6.6"> mol</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="6.6"> dm</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−6</tspan><tspan xml:space="preserve" dy="6.6"> and the pH is 7.00; at 50</tspan></text>
+<text xml:space="preserve" x="70" y="570" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">°C Kw = 5.48 × 10<tspan xml:space="preserve" dy="-6.6" font-size="12.87">−14</tspan><tspan xml:space="preserve" dy="6.6"> mol</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">2</tspan><tspan xml:space="preserve" dy="6.6"> dm</tspan><tspan xml:space="preserve" dy="-6.6" font-size="12.87">−6</tspan><tspan xml:space="preserve" dy="6.6"> and the pH is 6.63.</tspan></text>
+</svg>

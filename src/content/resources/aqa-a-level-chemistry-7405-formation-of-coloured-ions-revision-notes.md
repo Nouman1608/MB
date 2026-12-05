@@ -60,6 +60,11 @@ These notes condense section **3.2.5.4 Formation of coloured ions** of the AQA A
 | Blue | Orange |
 | Violet | Yellow-green |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-formation-of-coloured-ions--01-d-electron-colour.webp" width="900" height="728" alt="Left: an energy-level diagram with a lower d orbital holding the electron (ground state) and a higher d orbital (excited state). A d electron absorbs a photon with energy delta E equal to h nu equal to h c over lambda and moves up. Right: colour absorbed and colour seen pairs: red to blue-green, orange to blue, yellow to violet, green to purple, blue to orange, violet to yellow-green. Bottom: for 600 nm, delta E is 3.32 times 10 to the minus 19 joules per ion, or 200 kilojoules per mole." loading="lazy">
+  <figcaption>A d electron absorbs a photon of energy ΔE = hc/λ; the colour seen is the complement of the colour absorbed (600 nm: 3.32 × 10⁻¹⁹ J per ion, 200 kJ mol⁻¹).</figcaption>
+</figure>
+
 ## Which ions are colourless?
 
 - Sc³⁺ (3d⁰): no d electrons.

@@ -85,6 +85,11 @@ Multiply the vanadium half-equation by 2 so that 2 electrons are used: 2VO₂⁺
 2VO₂⁺ + 4H⁺ + Zn → 2VO²⁺ + 2H₂O + Zn²⁺
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-variable-oxidation-states--01-vanadium-oxidation-states.webp" width="900" height="634" alt="Four vanadium ions in order of oxidation state with their colours: +5 VO2+ yellow, +4 VO2+ blue, +3 V3+ green, +2 V2+ violet. Below, the half-equations VO2+ + 2H+ + e- gives VO2+ + H2O; VO2+ + 2H+ + e- gives V3+ + H2O; V3+ + e- gives V2+; and Zn gives Zn2+ + 2e-. Zinc, E = -0.76 V, reduces vanadium(V) all the way to vanadium(II)." loading="lazy">
+  <figcaption>Vanadium: +5 yellow, +4 blue, +3 green, +2 violet. Zinc reduces V(V) step by step to V(II).</figcaption>
+</figure>
+
 ## The effect of pH and ligand on redox potential
 
 The tendency of a metal ion to be reduced depends on its environment, so the electrode potential changes with pH and with the ligand.

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 790" width="900" height="790" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="790" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Empirical to molecular formula</text>
+
+<rect x="50" y="110" width="800" height="540" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="450" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">82.8% C, 17.2% H, M<tspan xml:space="preserve" dy="4" font-size="15.6">r</tspan><tspan xml:space="preserve" dy="-4"> = 58.0</tspan></text>
+<rect x="80" y="170" width="300" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="230" y="200" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Step</text>
+<rect x="380" y="170" width="190" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="475" y="200" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">C</text>
+<rect x="570" y="170" width="190" height="44" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="665" y="200" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">H</text>
+<rect x="80" y="220" width="300" height="50" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="92" y="253" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Mass or %</text>
+<rect x="380" y="220" width="190" height="50" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="475" y="253" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">82.8</text>
+<rect x="570" y="220" width="190" height="50" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="665" y="253" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">17.2</text>
+<rect x="80" y="276" width="300" height="50" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="92" y="309" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">÷ A<tspan xml:space="preserve" dy="3.4" font-size="13.26">r</tspan></text>
+<rect x="380" y="276" width="190" height="50" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="475" y="309" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="middle">82.8 ÷ 12.0 = 6.90</text>
+<rect x="570" y="276" width="190" height="50" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="665" y="309" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">17.2 ÷ 1.0 = 17.2</text>
+<rect x="80" y="332" width="300" height="50" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="92" y="365" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">÷ smallest</text>
+<rect x="380" y="332" width="190" height="50" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="475" y="365" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">1</text>
+<rect x="570" y="332" width="190" height="50" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="665" y="365" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">2.49</text>
+<rect x="80" y="388" width="300" height="50" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="92" y="421" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">× 2 (ratio is not a whole number)</text>
+<rect x="380" y="388" width="190" height="50" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="475" y="421" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">2</text>
+<rect x="570" y="388" width="190" height="50" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="665" y="421" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">≈ 5</text>
+<line x1="450" y1="456" x2="450" y2="484" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="450" y="516" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="middle">Ratio C : H = 2 : 5, so the empirical formula is C<tspan xml:space="preserve" dy="3.6" font-size="14.04">2</tspan><tspan xml:space="preserve" dy="-3.6">H</tspan><tspan xml:space="preserve" dy="3.6" font-size="14.04">5</tspan><tspan xml:space="preserve" dy="-3.6"> (mass 29.0)</tspan></text>
+<text xml:space="preserve" x="450" y="552" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="middle">n = M<tspan xml:space="preserve" dy="3.6" font-size="14.04">r</tspan><tspan xml:space="preserve" dy="-3.6"> ÷ empirical formula mass = 58.0 ÷ 29.0 = 2</tspan></text>
+<text xml:space="preserve" x="450" y="592" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">Molecular formula = 2 × C<tspan xml:space="preserve" dy="4" font-size="15.6">2</tspan><tspan xml:space="preserve" dy="-4">H</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">5</tspan><tspan xml:space="preserve" dy="-4"> = C</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">4</tspan><tspan xml:space="preserve" dy="-4">H</tspan><tspan xml:space="preserve" dy="4" font-size="15.6">10</tspan></text>
+<rect x="50" y="672" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="704" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Divide each percentage by A<tspan xml:space="preserve" dy="3.3" font-size="12.87">r</tspan><tspan xml:space="preserve" dy="-3.3">, divide by the smallest, and multiply by a whole number when</tspan></text>
+<text xml:space="preserve" x="70" y="730" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">the ratio is about 1.5, 1.33 or 1.25. Do not round 2.49 to 2 or 3: multiply instead.</text>
+</svg>

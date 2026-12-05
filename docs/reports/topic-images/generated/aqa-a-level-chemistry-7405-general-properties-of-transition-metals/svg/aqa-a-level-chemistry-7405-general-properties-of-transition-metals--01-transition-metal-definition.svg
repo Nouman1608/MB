@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 710" width="900" height="710" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="710" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Transition metals: incomplete d sub-level</text>
+
+<rect x="50" y="110" width="800" height="190" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="144" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Forming ions: remove the 4s electrons first</text>
+<rect x="70" y="165" width="190" height="80" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="165" y="197" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Fe atom</text>
+<text xml:space="preserve" x="165" y="224" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">[Ar] 3d<tspan xml:space="preserve" dy="-8" font-size="15.6">6</tspan><tspan xml:space="preserve" dy="8"> 4s</tspan><tspan xml:space="preserve" dy="-8" font-size="15.6">2</tspan></text>
+<rect x="350" y="165" width="190" height="80" rx="12" fill="#f6ecd0" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="445" y="197" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Fe<tspan xml:space="preserve" dy="-8" font-size="15.6">2+</tspan></text>
+<text xml:space="preserve" x="445" y="224" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">[Ar] 3d<tspan xml:space="preserve" dy="-8" font-size="15.6">6</tspan></text>
+<rect x="630" y="165" width="190" height="80" rx="12" fill="#f6ecd0" stroke="#8a6d0d" stroke-width="3"/>
+<text xml:space="preserve" x="725" y="197" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">Fe<tspan xml:space="preserve" dy="-8" font-size="15.6">3+</tspan></text>
+<text xml:space="preserve" x="725" y="224" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="middle">[Ar] 3d<tspan xml:space="preserve" dy="-8" font-size="15.6">5</tspan></text>
+<line x1="268" y1="215" x2="342" y2="215" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<line x1="548" y1="215" x2="622" y2="215" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<text xml:space="preserve" x="305" y="198" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">lose 4s<tspan xml:space="preserve" dy="-5.6" font-size="10.92">2</tspan></text>
+<text xml:space="preserve" x="585" y="198" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">lose one 3d</text>
+<text xml:space="preserve" x="70" y="280" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Both ions have an incomplete d sub-level, so iron is a transition metal.</text>
+<rect x="50" y="320" width="800" height="250" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="354" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Which d-block elements are transition metals?</text>
+<rect x="70" y="375" width="240" height="175" rx="12" fill="#f3e0d4" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="190" y="410" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">Sc</text>
+<text xml:space="preserve" x="84" y="440" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Sc<tspan xml:space="preserve" dy="-6.2" font-size="12.09">3+</tspan><tspan xml:space="preserve" dy="6.2"> has no d</tspan></text>
+<text xml:space="preserve" x="84" y="460.15" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">electrons</text>
+<text xml:space="preserve" x="190" y="530" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">Not a transition metal</text>
+<rect x="332" y="375" width="240" height="175" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="452" y="410" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Ti to Cu</text>
+<text xml:space="preserve" x="346" y="440" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Ions with an incomplete</text>
+<text xml:space="preserve" x="346" y="460.15" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">d sub-level (Cu through</text>
+<text xml:space="preserve" x="346" y="480.29999999999995" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Cu<tspan xml:space="preserve" dy="-6.2" font-size="12.09">2+</tspan><tspan xml:space="preserve" dy="6.2">)</tspan></text>
+<text xml:space="preserve" x="452" y="530" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="middle">Transition metals</text>
+<rect x="594" y="375" width="240" height="175" rx="12" fill="#f3e0d4" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="714" y="410" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">Zn</text>
+<text xml:space="preserve" x="608" y="440" font-size="15.5" font-weight="400" fill="#1e2a44" text-anchor="start">Zn<tspan xml:space="preserve" dy="-6.2" font-size="12.09">2+</tspan><tspan xml:space="preserve" dy="6.2"> has a full 3d</tspan><tspan xml:space="preserve" dy="-6.2" font-size="12.09">10</tspan></text>
+<text xml:space="preserve" x="714" y="530" font-size="16" font-weight="700" fill="#b5602e" text-anchor="middle">Not a transition metal</text>
+<rect x="50" y="592" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="624" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">A transition metal has an incomplete d sub-level in its atoms or ions. Ions form by removing</text>
+<text xml:space="preserve" x="70" y="650" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">4s electrons first.</text>
+</svg>

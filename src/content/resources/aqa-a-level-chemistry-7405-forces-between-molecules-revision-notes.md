@@ -86,6 +86,11 @@ Boiling a molecular substance overcomes **intermolecular forces only**. The cova
 
 Boiling points in °C: Cl₂ −34, Br₂ 59, I₂ 184; pentane 36, 2,2-dimethylpropane 9; butane −1, propanone 56; ethanol 78, methoxymethane −24; HF 20, HCl −85; H₂O 100, H₂S −60.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-forces-between-molecules--01-hydrogen-bond-boiling-points.webp" width="900" height="720" alt="Left: two water molecules joined by a hydrogen bond drawn as a dotted line from a delta-plus hydrogen on one molecule to a lone pair on the delta-minus oxygen of the other, with the three atoms in a straight line. Right: bar chart of boiling points in degrees Celsius: HCl minus 85, HF 20, H2S minus 60, H2O 100, with HF and H2O (hydrogen bonding) highlighted." loading="lazy">
+  <figcaption>A hydrogen bond (O–H···O in a straight line) and the boiling points of HCl −85, HF 20, H₂S −60 and H₂O 100 °C.</figcaption>
+</figure>
+
 ## Anomalous hydrides
 
 - Group 14 hydrides (CH₄ to SnH₄) rise smoothly with the number of electrons: London forces only.

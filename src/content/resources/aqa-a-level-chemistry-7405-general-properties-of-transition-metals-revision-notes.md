@@ -113,6 +113,11 @@ Oxidation state = overall charge minus the sum of ligand charges.
 
 **Oxidation state from a complex.** [CuCl₄]²⁻: four chloride ligands contribute –4, so the metal must be +2 to give –2 overall.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-general-properties-of-transition-metals--01-transition-metal-definition.webp" width="900" height="710" alt="Top: iron atom [Ar] 3d6 4s2 loses its two 4s electrons to give Fe2+ [Ar] 3d6, then loses one 3d electron to give Fe3+ [Ar] 3d5. Both ions have an incomplete d sub-level. Bottom: Sc is not a transition metal because Sc3+ has no d electrons; Ti to Cu are transition metals because they form ions with an incomplete d sub-level; Zn is not because Zn2+ has a full 3d10." loading="lazy">
+  <figcaption>Fe atom to Fe²⁺ to Fe³⁺ (4s electrons first), and why Sc and Zn are not transition metals.</figcaption>
+</figure>
+
 ## Common ions and colours in water
 
 | Ion | Colour of aqueous ion |

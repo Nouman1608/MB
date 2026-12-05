@@ -110,6 +110,11 @@ The hexaaqua complex is pink and the tetrachloro complex is blue.
 
 Adding concentrated hydrochloric acid increases the concentration of Cl⁻, so the equilibrium shifts to the right and the solution turns blue. Adding water dilutes the chloride, so the equilibrium shifts to the left and the solution turns pink. The forward reaction is endothermic, so heating a pink solution makes it more blue.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-chemical-equilibria-and-le-chateliers-principle--01-cobalt-colour-change.webp" width="900" height="630" alt="Equilibrium between the pink hexaaquacobalt(II) ion and the blue tetrachlorocobaltate(II) ion. Adding concentrated hydrochloric acid raises the chloride concentration, so the position shifts right and the solution turns blue. Adding water shifts the position left and the solution turns pink." loading="lazy">
+  <figcaption>Le Chatelier: more Cl⁻ shifts the cobalt equilibrium right (blue); adding water shifts it left (pink).</figcaption>
+</figure>
+
 ### Worked example 3: no effect of pressure
 
 H₂(g) + I₂(g) ⇌ 2HI(g)

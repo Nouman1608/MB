@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 744" width="900" height="744" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="744" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Counting protons, neutrons and electrons</text>
+
+<rect x="50" y="110" width="800" height="230" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="150" y="235" font-size="40" font-weight="700" fill="#b5602e" text-anchor="middle">32</text>
+<text xml:space="preserve" x="150" y="290" font-size="40" font-weight="700" fill="#2b5a9a" text-anchor="middle">16</text>
+<text xml:space="preserve" x="240" y="270" font-size="96" font-weight="700" fill="#1e2a44" text-anchor="middle">S</text>
+<text xml:space="preserve" x="305" y="222" font-size="40" font-weight="700" fill="#8a6d0d" text-anchor="start">2−</text>
+<text xml:space="preserve" x="70" y="144" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Reading the symbol: <tspan xml:space="preserve" dy="-7.6" font-size="14.82">32</tspan><tspan xml:space="preserve" dy="7.6">S</tspan><tspan xml:space="preserve" dy="-7.6" font-size="14.82">2−</tspan></text>
+<text xml:space="preserve" x="400" y="200" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">Mass number A (top left) = protons + neutrons = 32</text>
+<text xml:space="preserve" x="400" y="245" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">Atomic number Z (bottom left) = protons = 16</text>
+<text xml:space="preserve" x="400" y="290" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="start">Charge (top right) = 2−</text>
+<text xml:space="preserve" x="70" y="328" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">protons = Z      neutrons = A − Z      electrons = Z − charge</text>
+<rect x="50" y="365" width="800" height="40" rx="8" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="392" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Species</text>
+<text xml:space="preserve" x="322" y="392" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Protons</text>
+<text xml:space="preserve" x="502" y="392" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Neutrons</text>
+<text xml:space="preserve" x="682" y="392" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">Electrons</text>
+<rect x="50" y="411" width="800" height="43.2" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="437" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start"><tspan xml:space="preserve" dy="-7.2" font-size="14.04">32</tspan><tspan xml:space="preserve" dy="7.2">S</tspan><tspan xml:space="preserve" dy="-7.2" font-size="14.04">2−</tspan></text>
+<text xml:space="preserve" x="322" y="437" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">16</text>
+<text xml:space="preserve" x="502" y="437" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">16</text>
+<text xml:space="preserve" x="682" y="437" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">18</text>
+<rect x="50" y="459.2" width="800" height="43.2" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="485.2" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start"><tspan xml:space="preserve" dy="-7.2" font-size="14.04">65</tspan><tspan xml:space="preserve" dy="7.2">Zn</tspan><tspan xml:space="preserve" dy="-7.2" font-size="14.04">2+</tspan></text>
+<text xml:space="preserve" x="322" y="485.2" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">30</text>
+<text xml:space="preserve" x="502" y="485.2" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">35</text>
+<text xml:space="preserve" x="682" y="485.2" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">28</text>
+<rect x="50" y="507.4" width="800" height="43.2" rx="8" fill="#dce9e7" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="533.4" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start"><tspan xml:space="preserve" dy="-7.2" font-size="14.04">127</tspan><tspan xml:space="preserve" dy="7.2">I</tspan><tspan xml:space="preserve" dy="-7.2" font-size="18.3" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="322" y="533.4" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">53</text>
+<text xml:space="preserve" x="502" y="533.4" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">74</text>
+<text xml:space="preserve" x="682" y="533.4" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">54</text>
+<rect x="50" y="555.6" width="800" height="43.2" rx="8" fill="#ffffff" stroke="#c9d6d4" stroke-width="2"/>
+<text xml:space="preserve" x="62" y="581.6" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start"><tspan xml:space="preserve" dy="-7.2" font-size="14.04">3</tspan><tspan xml:space="preserve" dy="7.2">H</tspan></text>
+<text xml:space="preserve" x="322" y="581.6" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">1</text>
+<text xml:space="preserve" x="502" y="581.6" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">2</text>
+<text xml:space="preserve" x="682" y="581.6" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">1</text>
+<rect x="50" y="625.8000000000001" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="657.8000000000001" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Isotopes of an element have the same number of protons but different numbers of neutrons, so</text>
+<text xml:space="preserve" x="70" y="683.8000000000001" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">they have the same chemical properties and different masses.</text>
+</svg>

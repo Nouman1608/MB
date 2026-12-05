@@ -97,6 +97,11 @@ Termination:   2Cl• → Cl₂   •C₂H₅ + Cl• → C₂H₅Cl   2•C₂H
 3. Arrow 2: from the C–Br bond to the bromine.
 4. Products: alcohol and Br⁻.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-reaction-mechanisms--01-nucleophilic-substitution.webp" width="900" height="550" alt="Curly arrows for nucleophilic substitution. Hydroxide with a lone pair on oxygen attacks the delta-plus carbon of a halogenoalkane R-C-Br. Arrow 1 goes from the lone pair on oxygen to carbon; arrow 2 goes from the C-Br bond to bromine. The products are an alcohol R-OH and a bromide ion Br-." loading="lazy">
+  <figcaption>Nucleophilic substitution: arrow 1 from the lone pair on O to the δ+ carbon; arrow 2 from the C–Br bond to Br.</figcaption>
+</figure>
+
 ### Electrophilic addition, step by step
 
 1. Arrow 1: from the C=C to the hydrogen of H–Br (the hydrogen is δ+).
@@ -104,6 +109,11 @@ Termination:   2Cl• → Cl₂   •C₂H₅ + Cl• → C₂H₅Cl   2•C₂H
 3. Intermediate: carbocation, CH₃CH₂⁺.
 4. Arrow 3: from a lone pair on Br⁻ to the carbon with the positive charge.
 5. Product: bromoethane.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-reaction-mechanisms--02-electrophilic-addition.webp" width="900" height="550" alt="Curly arrows for electrophilic addition of HBr to ethene. Arrow 1 goes from the C=C bond to the delta-plus hydrogen of H-Br; arrow 2 goes from the H-Br bond to bromine. The products of this step are the carbocation CH3CH2+ and Br-. A lone pair on Br- then bonds to the positive carbon to give bromoethane." loading="lazy">
+  <figcaption>Electrophilic addition: arrow 1 from C=C to the δ+ hydrogen; arrow 2 from H–Br to Br; the carbocation CH₃CH₂⁺ forms.</figcaption>
+</figure>
 
 ## Why bonds are polar and where attack occurs
 

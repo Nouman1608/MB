@@ -86,6 +86,11 @@ Energy (higher at the top)
   cyclohexane (product)  ───────────────────────────────
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-benzene-bonding--01-hydrogenation-evidence.webp" width="900" height="680" alt="Energy level diagram. The predicted cyclohexa-1,3,5-triene sits highest; benzene sits 152 kilojoules per mole lower; cyclohexane is lowest. Hydrogenating the predicted triene releases 3 times minus 120, which is minus 360; hydrogenating benzene releases only minus 208, so benzene is 152 kilojoules per mole more stable because of delocalisation." loading="lazy">
+  <figcaption>Benzene (−208 kJ mol⁻¹) is 152 kJ mol⁻¹ more stable than the predicted triene (3 × −120 = −360).</figcaption>
+</figure>
+
 ### 3. Reactivity
 
 Benzene does not decolourise bromine water at room temperature, unlike cyclohexene. A localised C=C double bond would be expected to react. The lack of reaction is consistent with the electrons being delocalised and so less available to attack.

@@ -118,6 +118,11 @@ First ionisation energy decreases down Group 2 (kJ mol⁻¹): Be 900, Mg 738, Ca
 
 Each element down the group has its outer two electrons in a new, higher shell (2s, 3s, 4s, 5s, 6s). The outer electron is further from the nucleus and more shielded by extra inner shells. Although the nuclear charge increases, these effects outweigh it, so less energy is needed. This is evidence that electrons are arranged in **shells** at increasing distance from the nucleus.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-electron-configuration--01-group2-first-ie.webp" width="900" height="710" alt="Bar chart of first ionisation energy for Group 2: Be 900, Mg 738, Ca 590, Sr 550, Ba 503 kilojoules per mole. The values decrease down the group, evidence for shells." loading="lazy">
+  <figcaption>First ionisation energies (kJ mol⁻¹): Be 900, Mg 738, Ca 590, Sr 550, Ba 503. The fall down the group is evidence for shells.</figcaption>
+</figure>
+
 ## Evidence from Period 3 (Na–Ar)
 
 First ionisation energies (kJ mol⁻¹):

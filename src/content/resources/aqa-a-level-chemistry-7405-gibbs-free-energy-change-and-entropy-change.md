@@ -172,6 +172,11 @@ intercept: ΔG = ΔH − TΔS, at 300 K: 25 = ΔH − 300 × 0.25, so ΔH = +100
 
 The line crosses ΔG = 0 at 400 K, which agrees with T = ΔH ÷ ΔS = 100 ÷ 0.25 = 400 K.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-gibbs-free-energy-change-and-entropy-change--01-dg-against-t.webp" width="900" height="740" alt="Straight-line graph of delta G against temperature. Points are +25 kJ per mole at 300 K, 0 at 400 K, -25 at 500 K and -50 at 600 K. The line extrapolates to delta H = +100 at T = 0, has gradient -0.25 kJ per K per mole so delta S = +250 J per K per mole, and crosses zero at 400 K, above which the reaction is feasible." loading="lazy">
+  <figcaption>ΔG against T: gradient −ΔS (−0.25 kJ K⁻¹ mol⁻¹), intercept ΔH (+100 kJ mol⁻¹), crossing zero at 400 K.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Using ΔS in J K⁻¹ mol⁻¹ with ΔH in kJ mol⁻¹, without converting.

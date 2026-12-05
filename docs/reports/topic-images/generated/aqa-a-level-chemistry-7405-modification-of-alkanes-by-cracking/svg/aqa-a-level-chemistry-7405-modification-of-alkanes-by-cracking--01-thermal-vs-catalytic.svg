@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 740" width="900" height="740" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="740" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Thermal and catalytic cracking</text>
+
+<rect x="50" y="110" width="800" height="110" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="142" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="start">Cracking breaks C–C bonds in a long-chain alkane. Example (balanced):</text>
+<text xml:space="preserve" x="450" y="195" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">C<tspan xml:space="preserve" dy="5.6" font-size="21.84">10</tspan><tspan xml:space="preserve" dy="-5.6">H</tspan><tspan xml:space="preserve" dy="5.6" font-size="21.84">22</tspan><tspan xml:space="preserve" dy="-5.6">  →  C</tspan><tspan xml:space="preserve" dy="5.6" font-size="21.84">8</tspan><tspan xml:space="preserve" dy="-5.6">H</tspan><tspan xml:space="preserve" dy="5.6" font-size="21.84">18</tspan><tspan xml:space="preserve" dy="-5.6">  +  C</tspan><tspan xml:space="preserve" dy="5.6" font-size="21.84">2</tspan><tspan xml:space="preserve" dy="-5.6">H</tspan><tspan xml:space="preserve" dy="5.6" font-size="21.84">4</tspan></text>
+<rect x="50" y="240" width="390" height="360" rx="14" fill="#f3e0d4" stroke="#b5602e" stroke-width="3"/>
+<text xml:space="preserve" x="68" y="274" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">Thermal cracking</text>
+<text xml:space="preserve" x="68" y="306" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Pressure</text>
+<text xml:space="preserve" x="68" y="328" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">High (about 7000 kPa)</text>
+<text xml:space="preserve" x="68" y="362.1" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Temperature</text>
+<text xml:space="preserve" x="68" y="384.1" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">High (about 700 to 1200 K)</text>
+<text xml:space="preserve" x="68" y="418.20000000000005" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Catalyst</text>
+<text xml:space="preserve" x="68" y="440.20000000000005" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">None</text>
+<text xml:space="preserve" x="68" y="474.30000000000007" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Main products</text>
+<text xml:space="preserve" x="68" y="496.30000000000007" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">High percentage of alkenes</text>
+<text xml:space="preserve" x="68" y="530.4000000000001" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Energy use</text>
+<text xml:space="preserve" x="68" y="552.4000000000001" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Higher</text>
+<rect x="460" y="240" width="390" height="360" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text xml:space="preserve" x="478" y="274" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Catalytic cracking</text>
+<text xml:space="preserve" x="478" y="306" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Pressure</text>
+<text xml:space="preserve" x="478" y="328" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Slight</text>
+<text xml:space="preserve" x="478" y="362.1" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Temperature</text>
+<text xml:space="preserve" x="478" y="384.1" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">High (about 720 K)</text>
+<text xml:space="preserve" x="478" y="418.20000000000005" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Catalyst</text>
+<text xml:space="preserve" x="478" y="440.20000000000005" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Zeolite</text>
+<text xml:space="preserve" x="478" y="474.30000000000007" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Main products</text>
+<text xml:space="preserve" x="478" y="496.30000000000007" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Motor fuels (branched, cyclic</text>
+<text xml:space="preserve" x="478" y="518.4000000000001" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">alkanes) and aromatic hydrocarbons</text>
+<text xml:space="preserve" x="478" y="552.5000000000001" font-size="15" font-weight="700" fill="#4a5568" text-anchor="start">Energy use</text>
+<text xml:space="preserve" x="478" y="574.5000000000001" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Lower</text>
+<rect x="50" y="622" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="654" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">At least one product is an alkene, because the starting alkane is saturated and there is not</text>
+<text xml:space="preserve" x="70" y="680" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">enough hydrogen to make every product saturated.</text>
+</svg>

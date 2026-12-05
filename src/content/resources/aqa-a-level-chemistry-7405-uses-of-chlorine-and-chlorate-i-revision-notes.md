@@ -81,6 +81,11 @@ Cl₂ + 2OH⁻ → Cl⁻ + ClO⁻ + H₂O
 
 **Uses of the solution:** household bleach, disinfectant for kitchens and bathrooms, and treatment of swimming pool water.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-uses-of-chlorine-and-chlorate-i--01-disproportionation.webp" width="900" height="696" alt="Oxidation-state ladder for chlorine: Cl2 at 0 in the middle, chlorate(I) ClO- at +1 above (oxidised, 0 to +1) and chloride Cl- at -1 below (reduced, 0 to -1). Equations: Cl2 + 2OH- gives Cl- + ClO- + H2O with cold dilute NaOH, and Cl2(g) + H2O(l) is in equilibrium with HClO(aq) + HCl(aq). The sodium chlorate(I) solution is used as bleach, disinfectant and for swimming pool water." loading="lazy">
+  <figcaption>Chlorine disproportionates: 0 → +1 (ClO⁻, oxidised) and 0 → −1 (Cl⁻, reduced) in the same reaction.</figcaption>
+</figure>
+
 ## Water treatment with chlorine
 
 | Benefits | Risks |

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="610" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">An acidic buffer resists a change in pH</text>
+
+<rect x="50" y="110" width="800" height="360" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">Buffer: 0.200 mol each of CH<tspan xml:space="preserve" dy="3.8" font-size="14.82">3</tspan><tspan xml:space="preserve" dy="-3.8">COOH and CH</tspan><tspan xml:space="preserve" dy="3.8" font-size="14.82">3</tspan><tspan xml:space="preserve" dy="-3.8">COO</tspan><tspan xml:space="preserve" dy="-7.6" font-size="19.3" font-weight="700">−</tspan><tspan xml:space="preserve" dy="7.6"> (pH 4.76)</tspan></text>
+<text xml:space="preserve" x="70" y="195" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Start</text>
+<rect x="300" y="175" width="200" height="28" rx="4" fill="#f3d9c8" stroke="#b5602e" stroke-width="2"/>
+<rect x="500" y="175" width="200" height="28" rx="4" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<text xml:space="preserve" x="400" y="195" font-size="14" font-weight="700" fill="#b5602e" text-anchor="middle">acid</text>
+<text xml:space="preserve" x="600" y="195" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="middle">salt</text>
+<text xml:space="preserve" x="70" y="225" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">CH<tspan xml:space="preserve" dy="2.9" font-size="11.31">3</tspan><tspan xml:space="preserve" dy="-2.9">COOH 0.200 mol   CH</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">3</tspan><tspan xml:space="preserve" dy="-2.9">COO</tspan><tspan xml:space="preserve" dy="-5.8" font-size="14.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="5.8"> 0.200 mol</tspan></text>
+<text xml:space="preserve" x="730" y="196" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">pH 4.76</text>
+<text xml:space="preserve" x="70" y="285" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Add 0.0100 mol HCl</text>
+<rect x="300" y="265" width="210" height="28" rx="4" fill="#f3d9c8" stroke="#b5602e" stroke-width="2"/>
+<rect x="510" y="265" width="190" height="28" rx="4" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<text xml:space="preserve" x="405" y="285" font-size="14" font-weight="700" fill="#b5602e" text-anchor="middle">acid</text>
+<text xml:space="preserve" x="605" y="285" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="middle">salt</text>
+<text xml:space="preserve" x="70" y="315" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">CH<tspan xml:space="preserve" dy="2.9" font-size="11.31">3</tspan><tspan xml:space="preserve" dy="-2.9">COOH 0.210 mol   CH</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">3</tspan><tspan xml:space="preserve" dy="-2.9">COO</tspan><tspan xml:space="preserve" dy="-5.8" font-size="14.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="5.8"> 0.190 mol</tspan></text>
+<text xml:space="preserve" x="730" y="286" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">pH 4.71</text>
+<text xml:space="preserve" x="70" y="375" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Add 0.0100 mol NaOH</text>
+<rect x="300" y="355" width="190" height="28" rx="4" fill="#f3d9c8" stroke="#b5602e" stroke-width="2"/>
+<rect x="490" y="355" width="210" height="28" rx="4" fill="#dfe9f6" stroke="#2b5a9a" stroke-width="2"/>
+<text xml:space="preserve" x="395" y="375" font-size="14" font-weight="700" fill="#b5602e" text-anchor="middle">acid</text>
+<text xml:space="preserve" x="595" y="375" font-size="14" font-weight="700" fill="#2b5a9a" text-anchor="middle">salt</text>
+<text xml:space="preserve" x="70" y="405" font-size="14.5" font-weight="400" fill="#4a5568" text-anchor="start">CH<tspan xml:space="preserve" dy="2.9" font-size="11.31">3</tspan><tspan xml:space="preserve" dy="-2.9">COOH 0.190 mol   CH</tspan><tspan xml:space="preserve" dy="2.9" font-size="11.31">3</tspan><tspan xml:space="preserve" dy="-2.9">COO</tspan><tspan xml:space="preserve" dy="-5.8" font-size="14.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="5.8"> 0.210 mol</tspan></text>
+<text xml:space="preserve" x="730" y="376" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">pH 4.80</text>
+<text xml:space="preserve" x="70" y="440" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="start">For comparison: 0.0100 mol HCl in 1.00 dm<tspan xml:space="preserve" dy="-6.8" font-size="13.26">3</tspan><tspan xml:space="preserve" dy="6.8"> of water gives pH 2.00.</tspan></text>
+<rect x="50" y="492" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="524" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Added H<tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">+</tspan><tspan xml:space="preserve" dy="6.6"> converts salt (CH</tspan><tspan xml:space="preserve" dy="3.3" font-size="12.87">3</tspan><tspan xml:space="preserve" dy="-3.3">COO</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6">) into acid; added OH</tspan><tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6"> converts acid into salt. The</tspan></text>
+<text xml:space="preserve" x="70" y="550" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">ratio [HA] ÷ [A<tspan xml:space="preserve" dy="-6.6" font-size="16.7" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.6">] changes only slightly, so the pH changes only slightly.</tspan></text>
+</svg>

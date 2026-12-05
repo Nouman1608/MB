@@ -100,6 +100,11 @@ C₂H₄(g) + H₂O(g) ⇌ C₂H₅OH(g)  ΔH = −45 kJ mol⁻¹
 
 **Effect on yield versus rate.** A high pressure raises the Haber yield and also increases the rate, but costs more.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-chemical-equilibria-and-le-chateliers-principle--01-cobalt-colour-change.webp" width="900" height="630" alt="Equilibrium between the pink hexaaquacobalt(II) ion and the blue tetrachlorocobaltate(II) ion. Adding concentrated hydrochloric acid raises the chloride concentration, so the position shifts right and the solution turns blue. Adding water shifts the position left and the solution turns pink." loading="lazy">
+  <figcaption>Le Chatelier: more Cl⁻ shifts the cobalt equilibrium right (blue); adding water shifts it left (pink).</figcaption>
+</figure>
+
 ## Answer pattern for an industrial compromise
 
 1. State the condition that favours the yield and why (Le Chatelier).

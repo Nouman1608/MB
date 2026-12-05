@@ -58,6 +58,11 @@ n CH₂=CHX → –[CH₂–CHX]ₙ–
 - The backbone is **two carbons per monomer**.
 - **Nothing else** forms, so atom economy is 100 %.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-addition-polymers--01-monomer-to-repeating-unit.webp" width="900" height="650" alt="n CH2=CHX forms the polymer with repeating unit -[CH2-CHX]n-. The monomer has a C=C double bond with two hydrogens on one carbon and H and X on the other. In the repeating unit the carbons are joined by a single bond inside brackets with bonds extending out through both brackets and n outside. A key gives X as H for ethene, CH3 for propene and Cl for chloroethene (PVC)." loading="lazy">
+  <figcaption>Addition polymerisation: the C=C opens to a C–C single bond; X = H, CH₃ or Cl gives poly(ethene), poly(propene) or PVC.</figcaption>
+</figure>
+
 ## Monomers, repeating units and names
 
 | Monomer | Repeating unit | Polymer |

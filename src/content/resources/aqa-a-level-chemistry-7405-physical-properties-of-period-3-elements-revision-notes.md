@@ -63,6 +63,11 @@ Model answer structure for an exception:
 2. State what differs (higher energy sub-level, or paired electrons).
 3. Conclude: less energy needed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-physical-properties-of-period-3-elements--01-first-ionisation-energy.webp" width="900" height="710" alt="Bar chart of first ionisation energy in kJ per mol across Period 3: Na 496, Mg 738, Al 578, Si 789, P 1012, S 1000, Cl 1251, Ar 1521. The values generally rise. Al and S are drawn in a different colour because each is lower than the element before it: Al because its outer electron is in the higher-energy 3p sub-level, S because two electrons are paired in one 3p orbital." loading="lazy">
+  <figcaption>First ionisation energy across Period 3 rises, with drops at Al (3p electron) and S (paired 3p electrons).</figcaption>
+</figure>
+
 ## Melting point
 
 | Elements | Structure | What is overcome on melting | Trend |
@@ -77,6 +82,11 @@ Molecular masses: P₄ 124, S₈ 256, Cl₂ 71, Ar 40 (atom).
 ### Melting-point graph
 
 Rise from Na to a maximum at Si, then a sharp fall to P, and low values for P, S, Cl and Ar. The fall is from a giant structure (Si) to simple molecular (P).
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-physical-properties-of-period-3-elements--02-melting-point.webp" width="900" height="776" alt="Bar chart of melting point in degrees Celsius across Period 3: Na 98, Mg 650, Al 660, Si 1410, P 44, S 115, Cl minus 101, Ar minus 189. A key colours giant metallic Na, Mg and Al, giant covalent Si, simple molecular P, S and Cl, and monatomic Ar. The melting point peaks at silicon and then falls sharply." loading="lazy">
+  <figcaption>Melting point across Period 3: highest for giant covalent Si, then low for simple molecular P, S, Cl and for Ar.</figcaption>
+</figure>
 
 ## Model explanations
 

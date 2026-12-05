@@ -43,6 +43,11 @@ An enzyme is a protein, a polypeptide chain folded into a specific three-dimensi
 
 Enzymes are usually very efficient and work under mild conditions of temperature and pH, and they are specific to a particular reaction.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-enzymes--01-enzyme-and-inhibitor.webp" width="900" height="875" alt="Top: three stages of enzyme action. The substrate fits the active site of the enzyme, an enzyme-substrate complex forms and the reaction occurs with a lower activation energy, then the products leave and the enzyme is unchanged. Bottom: an inhibitor drug with a shape like the substrate binds in the active site, so the substrate cannot bind and the rate falls." loading="lazy">
+  <figcaption>An enzyme binds its substrate in the active site and is unchanged; an inhibitor drug blocks the active site so the substrate cannot bind.</figcaption>
+</figure>
+
 ## The active site
 
 The enzyme has a region, the **active site**, where the reaction takes place. It is a pocket or groove on the surface, formed by the way the chain folds. The side chains of the amino acids that line the pocket are arranged to attract specific parts of the substrate molecule.

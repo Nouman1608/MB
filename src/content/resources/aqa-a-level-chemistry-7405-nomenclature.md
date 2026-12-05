@@ -115,6 +115,11 @@ CH₃CH(CH₃)CH(CH₃)CH₂CH₃
 - Methyl groups on carbons 2 and 3 (numbering from the left).
 - Name: **2,3-dimethylpentane**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-nomenclature--01-skeletal-naming.webp" width="900" height="650" alt="A skeletal formula of a five-carbon chain with the carbons numbered 1 to 5 and two methyl branches on carbons 2 and 3. The name beneath is 2,3-dimethylpentane." loading="lazy">
+  <figcaption>Naming a branched alkane: a pentane chain with methyl groups on carbons 2 and 3 is 2,3-dimethylpentane.</figcaption>
+</figure>
+
 ### Worked example 2: halogenoalkane
 
 CH₃CH₂CH(Cl)CH₃

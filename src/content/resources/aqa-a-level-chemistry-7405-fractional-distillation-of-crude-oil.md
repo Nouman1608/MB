@@ -86,6 +86,11 @@ No chemical bonds are broken. It is a **physical separation** based on differenc
 
 The ranges are approximate and differ between refineries, so use them to compare, not to memorise.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-fractional-distillation-of-crude-oil--01-fractionating-column.webp" width="900" height="788" alt="A fractionating column, cooler at the top and hotter at the bottom, with heated crude oil entering at the bottom. From top to bottom the fractions are refinery gases (1 to 4 carbons, heating and cooking), petrol (5 to 10, car fuel), naphtha (7 to 14, chemical feedstock), kerosene (10 to 16, jet fuel), diesel (14 to 20, diesel engines), fuel oil (20 to 70, ships and power stations) and bitumen (over 70, roads)." loading="lazy">
+  <figcaption>A fractionating column: shorter molecules leave higher up, longer molecules lower down.</figcaption>
+</figure>
+
 ## Why boiling point rises with chain length
 
 This is the key explanation, and it is asked in most exams on the topic.

@@ -116,6 +116,11 @@ Boron has 3 outer electrons and three fluorines add 3: 6, so 3 pairs, all bondin
 
 Phosphorus has 5 and five chlorines add 5: 10, so 5 pairs, all bonding. The shape is trigonal bipyramidal with 120° in the plane of three chlorines and 90° between these and the two chlorines above and below. This is an example of an atom with more than eight electrons in its outer shell.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-shapes-of-simple-molecules-and-ions--01-lone-pairs-and-angles.webp" width="900" height="636" alt="Three molecules with the central atom and hydrogens drawn with plain, wedge and dashed bonds. Methane has 4 bonding pairs and no lone pairs: tetrahedral, 109.5 degrees. Ammonia has 3 bonding pairs and 1 lone pair: pyramidal, 107 degrees. Water has 2 bonding pairs and 2 lone pairs: bent, 104.5 degrees. Each lone pair reduces the angle by about 2.5 degrees." loading="lazy">
+  <figcaption>Methane 109.5°, ammonia 107°, water 104.5°: each lone pair reduces the bond angle by about 2.5°.</figcaption>
+</figure>
+
 ## Ions and multiple bonds
 
 ### Worked example 7: the carbonate ion, CO₃²⁻

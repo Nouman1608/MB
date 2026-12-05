@@ -88,6 +88,11 @@ Equilibrium: PCl₅ 0.20, PCl₃ 0.30, Cl₂ 0.30 mol dm⁻³. Kc = 0.30 × 0.30
 
 **Ester.** Kc = 4.0, starting with 1.00 mol each of acid and ethanol: x² ÷ (1.00 − x)² = 4.0, so x ÷ (1.00 − x) = 2.0 and x = **0.667 mol**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-equilibrium-constant-kc-for-homogeneous-systems--01-kc-table-ammonia.webp" width="900" height="684" alt="Table for N2 + 3H2 equilibrium 2NH3. Initial moles 1.00, 3.00, 0; change minus 0.20, minus 0.60, plus 0.40; equilibrium moles 0.80, 2.40, 0.40; equilibrium concentrations in a 2.00 cubic decimetre vessel 0.40, 1.20, 0.20 mol per cubic decimetre. Kc = 0.20 squared divided by 0.40 times 1.20 cubed = 0.0579 mol to the minus 2 dm to the 6." loading="lazy">
+  <figcaption>Kc from moles: 0.20² ÷ (0.40 × 1.20³) = 0.0579 mol⁻² dm⁶.</figcaption>
+</figure>
+
 ## What changes Kc?
 
 | Change | Effect on Kc |

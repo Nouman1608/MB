@@ -54,6 +54,11 @@ These notes condense section **3.1.3.4 Bonding and physical properties** of the 
 | Macromolecular | Diamond, graphite | Atoms | Covalent bonds | Very high | No (graphite yes) | No |
 | Molecular | Ice, iodine | Molecules | Intermolecular forces | Low | No | No |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-bonding-and-physical-properties--01-four-crystal-types.webp" width="900" height="930" alt="Four panels. Ionic, for example NaCl: a lattice of alternating positive and negative ions, electrostatic attraction between ions overcome on melting, high melting point, conducts when liquid but not solid. Metallic, for example Mg: positive ions with delocalised electrons, high melting point, conducts solid and liquid. Macromolecular, for example diamond and graphite: atoms joined by covalent bonds, very high melting point, does not conduct (graphite does). Molecular, for example ice and iodine: molecules held by intermolecular forces, low melting point, no conduction; covalent bonds within molecules stay intact." loading="lazy">
+  <figcaption>The four crystal types: particles, what is overcome on melting, melting point and conductivity.</figcaption>
+</figure>
+
 ## The six structures
 
 | Structure | Key features |

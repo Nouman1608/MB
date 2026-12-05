@@ -78,6 +78,11 @@ phenylamine  <  ammonia  <  primary aliphatic amine
 | Ammonia | Reference: no donating group | Intermediate |
 | Phenylamine | Lone pair delocalised into the benzene ring | Least available |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-amine-base-properties--01-base-strength-order.webp" width="900" height="590" alt="Base strength increases from phenylamine C6H5NH2 (lone pair low, because the phenyl group delocalises it) to ammonia NH3 (lone pair medium, no donating group) to a primary aliphatic amine such as CH3CH2NH2 (lone pair high, because the alkyl group donates electron density to nitrogen)." loading="lazy">
+  <figcaption>Phenylamine &lt; ammonia &lt; primary aliphatic amine: the more available the nitrogen lone pair, the stronger the base.</figcaption>
+</figure>
+
 ## Model explanation
 
 1. A base needs a lone pair to bond to H⁺.

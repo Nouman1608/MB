@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 788" width="900" height="788" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="788" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Infrared absorption ranges</text>
+
+<rect x="50" y="110" width="800" height="538" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<rect x="671.4285714285714" y="140" width="148.57142857142856" height="382" rx="6" fill="#ece7d3" stroke="#ece7d3" stroke-width="0"/>
+<text xml:space="preserve" x="745.7142857142858" y="164" font-size="14" font-weight="700" fill="#8a6d0d" text-anchor="middle">Fingerprint</text>
+<text xml:space="preserve" x="745.7142857142858" y="184" font-size="14" font-weight="700" fill="#8a6d0d" text-anchor="middle">region</text>
+<text xml:space="preserve" x="745.7142857142858" y="204" font-size="14" font-weight="700" fill="#8a6d0d" text-anchor="middle">(below about</text>
+<text xml:space="preserve" x="745.7142857142858" y="224" font-size="14" font-weight="700" fill="#8a6d0d" text-anchor="middle">1500)</text>
+<text xml:space="preserve" x="70" y="174" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="start">O–H alcohol</text>
+<rect x="366.8571428571429" y="154" width="47.54285714285709" height="26" rx="5" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<text xml:space="preserve" x="356.8571428571429" y="174" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">3230 to 3550, broad</text>
+<text xml:space="preserve" x="70" y="220" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="start">N–H</text>
+<rect x="374.2857142857143" y="200" width="29.714285714285722" height="26" rx="5" fill="#2b5a9a" stroke="#2b5a9a" stroke-width="1"/>
+<text xml:space="preserve" x="364.2857142857143" y="220" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">3300 to 3500, medium</text>
+<text xml:space="preserve" x="70" y="266" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="start">C–H</text>
+<rect x="433.7142857142857" y="246" width="37.14285714285717" height="26" rx="5" fill="#2e6b62" stroke="#2e6b62" stroke-width="1"/>
+<text xml:space="preserve" x="423.7142857142857" y="266" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">2850 to 3100, sharp, strong</text>
+<text xml:space="preserve" x="70" y="312" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="start">O–H carboxylic acid</text>
+<rect x="448.57142857142856" y="292" width="74.28571428571433" height="26" rx="5" fill="#b5602e" stroke="#b5602e" stroke-width="1"/>
+<text xml:space="preserve" x="438.57142857142856" y="312" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">2500 to 3000, very broad</text>
+<text xml:space="preserve" x="70" y="358" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="start">C≡N</text>
+<rect x="558.5142857142857" y="338" width="5.942857142857065" height="26" rx="5" fill="#8a6d0d" stroke="#8a6d0d" stroke-width="1"/>
+<text xml:space="preserve" x="548.5142857142857" y="358" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">2220 to 2260, sharp</text>
+<text xml:space="preserve" x="70" y="404" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="start">C=O</text>
+<rect x="634.2857142857142" y="384" width="10.400000000000091" height="26" rx="5" fill="#2e6b62" stroke="#2e6b62" stroke-width="1"/>
+<text xml:space="preserve" x="624.2857142857142" y="404" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">1680 to 1750, strong, sharp</text>
+<text xml:space="preserve" x="70" y="450" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="start">C=C</text>
+<rect x="644.6857142857143" y="430" width="8.914285714285711" height="26" rx="5" fill="#2b5a9a" stroke="#2b5a9a" stroke-width="1"/>
+<text xml:space="preserve" x="634.6857142857143" y="450" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">1620 to 1680, weak to medium</text>
+<text xml:space="preserve" x="70" y="496" font-size="16.5" font-weight="700" fill="#1e2a44" text-anchor="start">C–O</text>
+<rect x="701.1428571428571" y="476" width="44.57142857142867" height="26" rx="5" fill="#8a6d0d" stroke="#8a6d0d" stroke-width="1"/>
+<text xml:space="preserve" x="691.1428571428571" y="496" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="end">1000 to 1300, strong</text>
+<line x1="300" y1="558" x2="820" y2="558" stroke="#1e2a44" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="300" y1="553" x2="300" y2="563" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="300" y="584" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">4000</text>
+<line x1="374.2857142857143" y1="553" x2="374.2857142857143" y2="563" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="374.2857142857143" y="584" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">3500</text>
+<line x1="448.57142857142856" y1="553" x2="448.57142857142856" y2="563" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="448.57142857142856" y="584" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">3000</text>
+<line x1="522.8571428571429" y1="553" x2="522.8571428571429" y2="563" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="522.8571428571429" y="584" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">2500</text>
+<line x1="597.1428571428571" y1="553" x2="597.1428571428571" y2="563" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="597.1428571428571" y="584" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">2000</text>
+<line x1="671.4285714285714" y1="553" x2="671.4285714285714" y2="563" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="671.4285714285714" y="584" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">1500</text>
+<line x1="745.7142857142858" y1="553" x2="745.7142857142858" y2="563" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="745.7142857142858" y="584" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">1000</text>
+<line x1="820" y1="553" x2="820" y2="563" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text xml:space="preserve" x="820" y="584" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">500</text>
+<text xml:space="preserve" x="560" y="608" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Wavenumber / cm<tspan xml:space="preserve" dy="-6.4" font-size="12.48">−1</tspan></text>
+<rect x="50" y="670" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="702" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Approximate ranges; use the Data Booklet in the exam. Each bond absorbs at its own</text>
+<text xml:space="preserve" x="70" y="728" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">characteristic wavenumber, so the spectrum shows troughs where radiation is absorbed.</text>
+</svg>

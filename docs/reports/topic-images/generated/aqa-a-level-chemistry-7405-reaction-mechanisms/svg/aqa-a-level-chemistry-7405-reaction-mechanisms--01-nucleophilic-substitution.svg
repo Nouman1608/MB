@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="900" height="550" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="550" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Curly arrows: nucleophilic substitution</text>
+
+<rect x="50" y="110" width="800" height="300" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="146" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Nucleophilic substitution: halogenoalkane + OH<tspan xml:space="preserve" dy="-8" font-size="20.3" font-weight="700">−</tspan></text>
+<circle cx="120" cy="290" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="120" y="297.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<circle cx="80" cy="290" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="80" y="297.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">H</text>
+<line x1="94.0" y1="290.0" x2="108.0" y2="290.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="115" cy="260" r="3.6" fill="#1e2a44"/><circle cx="125" cy="260" r="3.6" fill="#1e2a44"/>
+<text xml:space="preserve" x="138" y="278" font-size="24" font-weight="700" fill="#b5602e" text-anchor="start">−</text>
+<circle cx="330" cy="290" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="330" y="297.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<circle cx="500" cy="290" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="500" y="297.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">Br</text>
+<line x1="346.0" y1="290.0" x2="480.0" y2="290.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="330" cy="352" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="330" y="359.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">R</text>
+<line x1="330.0" y1="308.0" x2="330.0" y2="336.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="352" y="326" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">δ+</text>
+<text xml:space="preserve" x="500" y="336" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">δ−</text>
+<path d="M120,252 Q215,172 318,268" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahR)"/><text xml:space="preserve" x="217" y="204" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">1</text>
+<path d="M420,282 Q480,220 500,266" fill="none" stroke="#b5602e" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ahR)"/><text xml:space="preserve" x="470" y="235" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">2</text>
+<line x1="580" y1="290" x2="640" y2="290" stroke="#1e2a44" stroke-width="4" marker-end="url(#ah)"/>
+<circle cx="690" cy="290" r="17" fill="#f4f6f6" stroke="none" stroke-width="0"/>
+<text xml:space="preserve" x="690" y="297.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">R</text>
+<line x1="704.0" y1="290.0" x2="740.0" y2="290.0" stroke="#1e2a44" stroke-width="3.5" stroke-linecap="round"/>
+<text xml:space="preserve" x="745" y="298" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">OH</text>
+<text xml:space="preserve" x="690" y="350" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">+</text>
+<text xml:space="preserve" x="745" y="358" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Br<tspan xml:space="preserve" dy="-8.8" font-size="22.3" font-weight="700">−</tspan></text>
+<text xml:space="preserve" x="70" y="392" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">The carbon is δ+; “R” stands for the rest of the molecule. Products: an alcohol and Br<tspan xml:space="preserve" dy="-6.4" font-size="16.2" font-weight="700">−</tspan><tspan xml:space="preserve" dy="6.4">.</tspan></text>
+<rect x="50" y="432" width="800" height="82" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text xml:space="preserve" x="70" y="464" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">Arrow 1 starts on the lone pair of the oxygen and ends at the carbon. Arrow 2 starts in the</text>
+<text xml:space="preserve" x="70" y="490" font-size="16.5" font-weight="400" fill="#1e2a44" text-anchor="start">middle of the C–Br bond and ends at the bromine.</text>
+</svg>

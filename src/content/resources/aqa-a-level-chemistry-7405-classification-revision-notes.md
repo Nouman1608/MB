@@ -53,6 +53,11 @@ These notes condense section **3.2.1.1 Classification** of the AQA AS and A-leve
 
 The width is twice the number of orbitals: s has 1 orbital, p has 3, d has 5 and f has 7.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-classification--01-periodic-blocks.webp" width="900" height="776" alt="Schematic of the four blocks. The s block is 2 columns wide (Groups 1 and 2), the d block 10 wide (middle of the table), the p block 6 wide (Groups 3(13) to 0(18)) and the f block 14 wide, set below the table. Examples: sodium 3s is s-block, chlorine 3p is p-block, iron 3d is d-block, gallium 4p is p-block, barium 6s is s-block." loading="lazy">
+  <figcaption>Blocks: s (2 wide), d (10), p (6) and f (14, below the table). The block is where the last electron enters.</figcaption>
+</figure>
+
 ## Rules for finding the block
 
 1. Build the configuration to the last electron.

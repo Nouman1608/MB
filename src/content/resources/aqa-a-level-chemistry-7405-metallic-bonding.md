@@ -55,6 +55,11 @@ Mg atoms each lose their two outer electrons. The structure is a lattice of Mg²
 
 A diagram would show rows of circles labelled 2+ with small dots (or "e⁻") between them.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/aqa-a-level-chemistry-7405-metallic-bonding--01-metallic-lattice.webp" width="900" height="620" alt="Left: three rows of magnesium ions each marked 2+ with small dots for delocalised electrons between them, two per atom. Right: bar chart of melting points: sodium Na+ with 1 delocalised electron per atom melts at 98 degrees C, magnesium Mg2+ with 2 at 650 degrees C, aluminium Al3+ with 3 at 660 degrees C." loading="lazy">
+  <figcaption>Metallic bonding: positive ions in a lattice with delocalised electrons; melting points of Na, Mg and Al rise with ion charge.</figcaption>
+</figure>
+
 ## What controls the strength
 
 Three factors decide how strong the metallic bond is.
