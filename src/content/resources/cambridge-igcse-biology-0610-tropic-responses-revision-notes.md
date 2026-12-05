@@ -46,6 +46,11 @@ For full explanations and worked experiments, read the [tropic responses study g
 
 **Tropisms are growth responses.** One side of the organ grows faster than the other, so the organ curves. They take hours to days.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-tropic-responses--01-four-responses.webp" width="900" height="279" alt="A table of the four tropic responses. A shoot grows towards light from one side and away from gravity, which is up. A root grows away from light from one side and towards gravity, which is down." loading="lazy">
+  <figcaption>Shoots grow towards light and up, away from gravity; roots grow away from light and down, towards gravity.</figcaption>
+</figure>
+
 ## Investigation checklist (Core)
 
 | Step | Phototropism (shoots) | Gravitropism (roots and shoots) |

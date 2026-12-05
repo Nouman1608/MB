@@ -71,6 +71,11 @@ zygote --mitosis--> body cells (2 sets)
 
 **Why it matters:** halving in meiosis + fusion at fertilisation = **constant chromosome number** from generation to generation.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-meiosis--01-life-cycle-numbers.webp" width="900" height="329" alt="Two rows. In sets of chromosomes, a body cell has 2 sets (diploid); meiosis gives a gamete with 1 set (haploid); fertilisation gives a zygote with 2 sets (diploid). In human chromosomes, a body cell has 46; meiosis gives a gamete with 23; fertilisation gives a zygote with 46." loading="lazy">
+  <figcaption>Meiosis halves the chromosome number to make gametes; fertilisation restores it in the zygote.</figcaption>
+</figure>
+
 ## Why the cells differ
 
 - Each gamete gets one chromosome of each pair.

@@ -1,0 +1,20 @@
+[
+ {
+  "file": "cambridge-igcse-biology-0610-biotechnology--01-yeast-uses.webp",
+  "width": 900,
+  "height": 368,
+  "after": "## Yeast: one reaction, two industries (Core)",
+  "alt": "A table for yeast, using the equation glucose gives alcohol plus carbon dioxide. For a biofuel, the conditions are sugar from plant material in tanks kept without oxygen; the useful product is ethanol, separated and used as fuel, and carbon dioxide is released. For bread, the conditions are dough with sugar kept warm; the useful product is carbon dioxide bubbles trapped so the dough rises, and the alcohol evaporates during baking.",
+  "caption": "The same reaction gives ethanol as the useful product for biofuel and carbon dioxide as the useful product for bread.",
+  "bytes": 64562
+ },
+ {
+  "file": "cambridge-igcse-biology-0610-biotechnology--02-washing-powders.webp",
+  "width": 900,
+  "height": 317,
+  "after": "## Biological washing powders (Core, 21.2.4)",
+  "alt": "A table of enzymes in biological washing powders. Protease breaks down protein stains such as blood, egg and grass. Lipase breaks down fat and oil stains such as butter, oil and gravy. Amylase breaks down starch stains such as pasta, potato and custard.",
+  "caption": "Protease, lipase and amylase break down protein, fat and oil, and starch stains.",
+  "bytes": 43924
+ }
+]

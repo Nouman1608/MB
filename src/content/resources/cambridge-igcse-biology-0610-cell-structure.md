@@ -58,6 +58,11 @@ The lists are "limited to", so these are the structures you need. Do not spend r
 
 Note that not every plant cell has chloroplasts. Root cells grow underground, receive no light and have none.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-cell-structure--01-cell-comparison.webp" width="900" height="657" alt="A table of structures in plant, animal and bacterial cells. Cell wall: plant yes (cellulose), animal no, bacterial yes (not cellulose). Cell membrane, cytoplasm and ribosomes: yes in all three. Nucleus: yes in plant and animal, no in bacterial. Chloroplasts: in the green parts of plants, no in animal and bacterial. Mitochondria: yes in plant and animal, not in the syllabus list for bacterial. Large permanent vacuole: yes in plant, no in animal and bacterial. Circular DNA and plasmids: only in bacterial cells." loading="lazy">
+  <figcaption>Plant cells alone have chloroplasts and a large permanent vacuole; bacterial cells have circular DNA and plasmids but no nucleus.</figcaption>
+</figure>
+
 ## 2.1.2 and 2.1.4 The bacterial cell
 
 | Structure | Function |

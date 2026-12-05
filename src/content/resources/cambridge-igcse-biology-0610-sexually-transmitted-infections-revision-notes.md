@@ -59,6 +59,11 @@ For explanations and worked answers, read the [STI study guide](/resources/cambr
 
 **Test for any situation:** does blood, semen, vaginal fluid or breast milk from an infected person enter another person's body? If not, there is no risk of HIV transmission.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-sexually-transmitted-infections--01-hiv-transmission.webp" width="900" height="385" alt="A table of ways HIV is transmitted and the fluid involved. Unprotected sexual intercourse: semen and vaginal fluids. Sharing needles: blood. Transfusion of infected blood or blood products: blood. Mother to child, across the placenta, at birth or in breast milk: blood and breast milk." loading="lazy">
+  <figcaption>HIV passes between people in blood, semen, vaginal fluids and breast milk.</figcaption>
+</figure>
+
 ## Control methods: method + how
 
 | Method | How it reduces spread |

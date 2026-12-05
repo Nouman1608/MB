@@ -42,6 +42,11 @@ Memory line: "**M**y **O**ld **S**ister **D**rives **I**n **C**old **R**ainy **A
 - Large intestine = colon + rectum + anus.
 - Associated organs (food does **not** pass through): salivary glands, pancreas, liver, gall bladder.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-digestive-system--01-canal-order.webp" width="900" height="283" alt="The alimentary canal in order: mouth, oesophagus, stomach, duodenum, ileum, colon, rectum and anus. The duodenum and ileum make up the small intestine; the colon, rectum and anus make up the large intestine. Below are the associated organs, which food does not pass through: salivary glands, pancreas, liver and gall bladder." loading="lazy">
+  <figcaption>Food passes from mouth to anus; the salivary glands, pancreas, liver and gall bladder are associated organs that food does not pass through.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Syllabus definition or recall |

@@ -92,6 +92,11 @@ From the mesophyll cells, water is used in photosynthesis, and much of it evapor
 
 A useful self-check: the pathway goes **outside to centre** in the root (root hair → cortex → central xylem), then **up** the stem in xylem, then **out** into the leaf cells.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-water-uptake--01-pathway.webp" width="900" height="206" alt="Six boxes joined by arrows. Soil water enters the root hair cells by osmosis, then passes cell to cell through the root cortex cells towards the centre, into the xylem, which carries it up the root and stem, then to the mesophyll cells in the leaf, where it evaporates and diffuses out as water vapour in transpiration." loading="lazy">
+  <figcaption>Water passes from the soil through root hair cells, root cortex cells and xylem to the mesophyll cells.</figcaption>
+</figure>
+
 ## Investigating the pathway with a stain (8.2.4)
 
 The statement asks you to investigate the pathway through the **above-ground parts** of a plant, so you use a cut shoot, not the roots.

@@ -36,6 +36,11 @@ These notes condense section 21.1 of the Cambridge IGCSE Biology 0610 syllabus f
 
 Learn the Core wording "rapid reproduction rate" and "ability to make complex molecules" exactly.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-biotechnology-and-genetic-modification--01-four-reasons.webp" width="900" height="502" alt="A table of four reasons bacteria are useful. Rapid reproduction rate, Core: a large population and a large amount of product in a short time. Ability to make complex molecules, Core: bacteria build proteins including enzymes and, once modified, human proteins such as insulin. Few ethical concerns over manipulation and growth, Extended only: single cells with no nervous system, so far fewer objections than using animals. Presence of plasmids, Extended only: small DNA loops that can be cut, given a new gene and put back into bacteria." loading="lazy">
+  <figcaption>Bacteria reproduce rapidly and make complex molecules (Core); they raise few ethical concerns and have plasmids (Extended only).</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

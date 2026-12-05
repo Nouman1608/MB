@@ -53,6 +53,11 @@ Memory aid: "**M**y **P**et **C**at **A**lways **G**rows **N**ice **T**emperamen
 | Nerve impulses | yes | no | no |
 | Constant body temperature | mammals and birds | no | no |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-respiration--01-uses-of-energy.webp" width="900" height="542" alt="A table of the seven uses of energy. Muscle contraction: animals yes, plants no, yeast no. Protein synthesis: yes in all three. Cell division: yes in all three. Active transport: yes in animals, yes in plants as root hair cells taking up ions, and yes in yeast. Growth: yes in all three. Passage of nerve impulses: animals yes, plants no, yeast no. Maintenance of a constant body temperature: mammals and birds, but not plants or yeast." loading="lazy">
+  <figcaption>Muscle contraction, nerve impulses and a constant body temperature apply to animals only; the other uses apply to plants and yeast too.</figcaption>
+</figure>
+
 ## Yeast and temperature: the investigation
 
 **Principle:** yeast respires glucose and releases carbon dioxide. Rate of carbon dioxide release = rate of respiration.

@@ -101,6 +101,11 @@ A young bean plant is left for several hours with its roots in water containing 
 
 This is the same idea as the staining investigation in [water uptake](/resources/cambridge-igcse-biology-0610-water-uptake/): the dye marks where water travels, which shows where the xylem is.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-xylem-and-phloem--01-positions.webp" width="900" height="368" alt="A table of the positions of xylem and phloem. In a root, the xylem forms a central star or cross and the phloem lies in patches between the arms of the star. In a stem, the xylem is on the inner side of each bundle and the phloem on the outer side. In a leaf vein or midrib, the xylem is on the upper side and the phloem on the lower side." loading="lazy">
+  <figcaption>Xylem is central in a root, on the inner side of a stem bundle and on the upper side of a leaf vein; phloem is outer in a stem and lower in a leaf vein.</figcaption>
+</figure>
+
 ## Structure of xylem vessels (Extended only)
 
 The syllabus limits you to three features. Each one is worth a mark only when you link it to how it helps the function.

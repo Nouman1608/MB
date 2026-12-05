@@ -95,6 +95,11 @@ For explanations and worked examples, read the [sexual reproduction study guide]
 
 **Chromosome-number method (Extended):** gamete = body cell ÷ 2; zygote = gamete + gamete. Check that the zygote number equals the body-cell number.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-sexual-reproduction--01-sexual-vs-asexual.webp" width="900" height="479" alt="A table comparing sexual and asexual reproduction. Sexual reproduction usually has two parents, involves gametes and fertilisation, gives offspring that are genetically different from each other, is slower, and gives the population a higher ability to adapt. Asexual reproduction has one parent, no gametes or fertilisation, gives genetically identical offspring, is faster, and gives the population a lower ability to adapt." loading="lazy">
+  <figcaption>Sexual reproduction gives genetically different offspring; asexual reproduction is faster but gives genetically identical offspring.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -87,6 +87,11 @@ Probability of a boy = 2/4 = 1/2 (50%)
 
 **Follow-up:** *a couple have three daughters. What is the probability that their next child is a son?* Still **1/2**. Each fertilisation is independent, so earlier children do not change the chance.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-chromosomes-genes-and-proteins--01-sex-inheritance.webp" width="900" height="469" alt="A genetic diagram for the inheritance of sex. The female parent is XX and all eggs carry X. The male parent is XY and half of the sperm carry X and half carry Y. The grid of offspring shows XX, XX, XY and XY, giving 1 female to 1 male. The chance of a boy is 1 in 2 for every child, and the sperm decides the sex." loading="lazy">
+  <figcaption>Females are XX and males are XY, so each child has a 1 in 2 chance of being a boy.</figcaption>
+</figure>
+
 ## How DNA decides what a protein is (Extended only)
 
 The chain to learn has four links:

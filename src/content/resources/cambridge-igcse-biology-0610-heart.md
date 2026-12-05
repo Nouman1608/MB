@@ -73,6 +73,11 @@ The rule is about **direction**, not oxygen: arteries carry blood **away** from 
 | Pulmonary vein | left atrium | into heart, so a vein | oxygenated |
 | Aorta | left ventricle | out of heart, so an artery | oxygenated |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-heart--01-vessels.webp" width="900" height="385" alt="A table of the vessels attached to the heart. The right atrium receives the vena cava, a vein carrying deoxygenated blood. The right ventricle sends blood out through the pulmonary artery, an artery carrying deoxygenated blood. The left atrium receives the pulmonary vein, a vein carrying oxygenated blood. The left ventricle sends blood out through the aorta, an artery carrying oxygenated blood." loading="lazy">
+  <figcaption>Arteries carry blood away from the heart and veins carry it back; the name does not depend on oxygen content.</figcaption>
+</figure>
+
 ## Monitoring the heart (9.2.3)
 
 | Method | What it detects |

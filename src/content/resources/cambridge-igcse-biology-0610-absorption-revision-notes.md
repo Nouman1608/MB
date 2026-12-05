@@ -72,6 +72,11 @@ Significance: much larger internal surface area → more molecules absorbed at o
 
 Draw it as: a finger shape, a single outer layer of cells, a mesh of capillaries inside, one lacteal running up the middle.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-absorption--01-villus.webp" width="900" height="670" alt="A finger-shaped villus rising from the wall of the small intestine. A fringe of microvilli covers the outside of the epithelium, which is one cell thick. Inside it are a network of blood capillaries and one lacteal running up the centre." loading="lazy">
+  <figcaption>A villus: microvilli on the epithelial cells, a capillary network under the epithelium and a central lacteal.</figcaption>
+</figure>
+
 ## Who absorbs what (Extended only)
 
 | Product of digestion | Absorbed into |

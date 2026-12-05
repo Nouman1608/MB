@@ -51,6 +51,11 @@ Day 1 = first day of menstruation. Typical length about 28 days; real cycles var
 
 **Date rule:** in a question that says ovulation is 14 days before the next menstruation, ovulation day = cycle length + 1 − 14.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-sex-hormones-in-humans--01-menstrual-cycle.webp" width="900" height="495" alt="A table of the menstrual cycle, with day 1 as the first day of menstruation. Days 1 to 5: a follicle starts developing in the ovary and an egg matures; the lining of the uterus breaks down and is lost in menstruation. Days 6 to 13: the follicle grows and the lining repairs and thickens. About day 14: ovulation, when an egg is released into the oviduct, and the lining is thick. Days 15 to 28: the corpus luteum forms and the lining is maintained for implantation. At the end of the cycle, if there is no pregnancy, the corpus luteum breaks down and the lining breaks down so a new cycle begins." loading="lazy">
+  <figcaption>In a typical 28-day cycle an egg is released about day 14 and the uterus lining is lost if there is no pregnancy.</figcaption>
+</figure>
+
 ## Hormone sources -- Extended only
 
 | Hormone | Menstrual cycle | Pregnancy |

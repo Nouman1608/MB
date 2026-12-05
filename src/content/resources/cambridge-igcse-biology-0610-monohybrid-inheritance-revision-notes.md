@@ -64,6 +64,11 @@ For worked examples, read the [monohybrid inheritance study guide](/resources/ca
 
 **From counts:** divide both counts by the smaller one. 150 : 52 → 2.9 : 1 ≈ 3 : 1. Real counts vary from expected because fertilisation is random.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-monohybrid-inheritance--01-ratios.webp" width="900" height="369" alt="A table of ratios. Rr crossed with Rr gives a genotype ratio of 1 RR to 2 Rr to 1 rr and a phenotype ratio of 3 to 1. Rr crossed with rr gives 1 Rr to 1 rr and a phenotype ratio of 1 to 1. RR crossed with any genotype gives offspring that all have R, so all show the dominant feature. rr crossed with rr gives all rr, so all are recessive." loading="lazy">
+  <figcaption>Rr × Rr gives 3 : 1 and Rr × rr gives 1 : 1; offspring of RR all show the dominant feature.</figcaption>
+</figure>
+
 ## Pedigrees -- Core
 
 - Read the key: squares, circles, shading.

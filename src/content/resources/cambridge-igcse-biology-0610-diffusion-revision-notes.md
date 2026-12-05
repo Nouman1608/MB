@@ -73,6 +73,11 @@ Four words to check in your answer: **net**, **higher → lower**, **concentrati
 
 **These four only:** the syllabus limits the investigation to surface area, temperature, concentration gradient and distance.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-diffusion--01-four-factors.webp" width="900" height="411" alt="A table of four factors that affect the rate of diffusion. Surface area: faster when larger, because more particles cross at once. Temperature: faster when higher, because particles have more kinetic energy and move faster. Concentration gradient: faster when steeper, because there is more net movement down the gradient. Distance: faster when shorter, because the particles have less far to travel." loading="lazy">
+  <figcaption>Diffusion is faster with a larger surface area, a higher temperature, a steeper concentration gradient and a shorter distance.</figcaption>
+</figure>
+
 ## Investigation checklist
 
 - **Method:** pink agar cubes (alkali + phenolphthalein) in dilute acid; time until colourless.

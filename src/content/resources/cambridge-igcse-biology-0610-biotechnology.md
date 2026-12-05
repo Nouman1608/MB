@@ -79,6 +79,11 @@ Warmth matters because respiration is controlled by enzymes. Too cold, and the r
 
 **Describe:** the rise increases from 15 °C to a peak of 36 cm³ at 35 °C, then falls to 2 cm³ at 55 °C. **Explain:** as the temperature rises towards the optimum, the yeast enzymes and substrate gain kinetic energy and collide more often, so anaerobic respiration, and carbon dioxide production, is faster. Above the optimum the enzymes are denatured, the active sites change shape, and respiration almost stops. Quote figures from the table when you describe; the examiner wants the data, not just "it goes up then down".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-biotechnology--01-yeast-uses.webp" width="900" height="368" alt="A table for yeast, using the equation glucose gives alcohol plus carbon dioxide. For a biofuel, the conditions are sugar from plant material in tanks kept without oxygen; the useful product is ethanol, separated and used as fuel, and carbon dioxide is released. For bread, the conditions are dough with sugar kept warm; the useful product is carbon dioxide bubbles trapped so the dough rises, and the alcohol evaporates during baking." loading="lazy">
+  <figcaption>The same reaction gives ethanol as the useful product for biofuel and carbon dioxide as the useful product for bread.</figcaption>
+</figure>
+
 ## Pectinase and fruit juice (Core, 21.2.3)
 
 **Pectin** helps to hold plant cells together and is found in plant cell walls. **Pectinase** breaks down pectin. When pectinase is added to crushed fruit, the cell walls break down more easily, so more juice is released and the juice is clearer.
@@ -120,6 +125,11 @@ The syllabus says "investigate", so you may be asked to interpret results. In a 
 3. The advantage of a biological powder is that clothes can be washed at **lower temperatures**, using less energy, and delicate fabrics are less likely to be damaged.
 
 A trap: a stain that is mostly fat will not be removed faster by a powder containing only protease. Read which enzymes the powder contains.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-biotechnology--02-washing-powders.webp" width="900" height="317" alt="A table of enzymes in biological washing powders. Protease breaks down protein stains such as blood, egg and grass. Lipase breaks down fat and oil stains such as butter, oil and gravy. Amylase breaks down starch stains such as pasta, potato and custard." loading="lazy">
+  <figcaption>Protease, lipase and amylase break down protein, fat and oil, and starch stains.</figcaption>
+</figure>
 
 ## Lactase and lactose-free milk (Extended only, 21.2.5)
 

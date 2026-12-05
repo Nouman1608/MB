@@ -70,6 +70,11 @@ The amounts that are "correct" are not the same for everyone. A very active pers
 - **Iron** links to oxygen transport. A shortage means less haemoglobin, so less oxygen reaches the cells and the person feels tired.
 - **Water** is a nutrient in its own right: the body cannot store much of it, so it must be taken in every day.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-diet--01-sources.webp" width="900" height="688" alt="A table of nutrients, two good sources of each and their importance. Carbohydrates: bread and rice; main energy source. Fats and oils: butter and cooking oil; energy source and store, and insulation. Proteins: meat and beans; growth and repair, enzymes and antibodies. Vitamin C: oranges and fresh vegetables; healthy skin, gums and blood vessels, and wound healing. Vitamin D: oily fish and egg yolk; absorbing calcium for bones and teeth. Calcium: milk and cheese; strong bones and teeth, and blood clotting. Iron: red meat and spinach; making haemoglobin to carry oxygen. Fibre: wholemeal bread and vegetables; bulk for food to be pushed along the gut and prevents constipation. Water: drinks and fruit; solvent for reactions, transport in plasma, urine and cooling by sweat." loading="lazy">
+  <figcaption>Sources and importance of carbohydrates, fats and oils, proteins, vitamins C and D, calcium, iron, fibre and water.</figcaption>
+</figure>
+
 ## Scurvy and rickets (7.1.3)
 
 | Disease | Cause | What you might notice |

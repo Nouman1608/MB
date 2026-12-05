@@ -58,6 +58,11 @@ Word equation: **glucose → alcohol + carbon dioxide**.
 - Warm dough → enzymes nearer optimum → faster gas production.
 - Too hot → enzymes denatured → no more gas. Baking kills the yeast.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-biotechnology--01-yeast-uses.webp" width="900" height="368" alt="A table for yeast, using the equation glucose gives alcohol plus carbon dioxide. For a biofuel, the conditions are sugar from plant material in tanks kept without oxygen; the useful product is ethanol, separated and used as fuel, and carbon dioxide is released. For bread, the conditions are dough with sugar kept warm; the useful product is carbon dioxide bubbles trapped so the dough rises, and the alcohol evaporates during baking." loading="lazy">
+  <figcaption>The same reaction gives ethanol as the useful product for biofuel and carbon dioxide as the useful product for bread.</figcaption>
+</figure>
+
 ## Pectinase (21.2.3)
 
 - Breaks down pectin in cell walls → more juice released (higher yield) and clearer juice.
@@ -76,6 +81,11 @@ Word equation: **glucose → alcohol + carbon dioxide**.
 - Benefit: effective at lower temperatures → less energy used; less damage to delicate fabrics.
 - High temperature → enzymes denatured → no better than non-biological powder.
 - Investigation: same size of cloth, same stain, same volume and concentration of solution; measure time for stain to disappear; rate = 1 ÷ time; control with boiled or non-biological powder; repeat and average.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-biotechnology--02-washing-powders.webp" width="900" height="317" alt="A table of enzymes in biological washing powders. Protease breaks down protein stains such as blood, egg and grass. Lipase breaks down fat and oil stains such as butter, oil and gravy. Amylase breaks down starch stains such as pasta, potato and custard." loading="lazy">
+  <figcaption>Protease, lipase and amylase break down protein, fat and oil, and starch stains.</figcaption>
+</figure>
 
 ## Lactase (Extended only, 21.2.5)
 

@@ -112,6 +112,11 @@ This example matters because many candidates assume an effector must be a muscle
 
 Reflexes protect the body because the response happens before damage builds up. You may become aware of the stimulus afterwards, but awareness is not part of the reflex arc.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-coordination-and-response--01-reflex-arc.webp" width="900" height="193" alt="A row of seven boxes joined by arrows: stimulus, receptor, sensory neurone (receptor to the central nervous system), relay neurone (within the central nervous system), motor neurone (central nervous system to effector), effector (a muscle or gland), and response." loading="lazy">
+  <figcaption>A reflex arc: stimulus, receptor, sensory neurone, relay neurone, motor neurone, effector, response.</figcaption>
+</figure>
+
 ## 14.1.7 to 14.1.10 Synapses
 
 A **synapse** is a **junction between two neurones** (Core). The neurones do not touch: there is a tiny gap between them.
