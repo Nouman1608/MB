@@ -64,6 +64,11 @@ The syllabus lists five ideas, (a) to (e). A long answer earns a mark for each o
 
 A well-known real case is the peppered moth in Britain: during the industrial revolution, the dark form became common in areas where soot darkened tree trunks, because pale moths were easier for birds to see there.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-selection--01-natural-selection.webp" width="900" height="706" alt="Five boxes joined by downward arrows. One: genetic variation within the population. Two: many offspring, more than can survive. Three: struggle for survival, including competition for resources such as food, water, space and mates, predation and disease. Four: better adapted individuals have a greater chance of reproducing. Five: they pass on their alleles to the next generation, and over many generations the allele becomes more common." loading="lazy">
+  <figcaption>Natural selection: variation, many offspring, struggle for survival, better adapted individuals reproduce, alleles passed on.</figcaption>
+</figure>
+
 ## 18.3.2 and 18.3.3 Selective breeding
 
 Selective breeding is carried out by humans. The syllabus describes three steps, repeated:

@@ -75,6 +75,11 @@ A student measures two vessels in a cross-section diagram. (Example data written
 
 Use both features in your answer and quote the numbers. One feature alone is weaker evidence.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-blood-vessels--01-three-vessels.webp" width="900" height="544" alt="Three cross-sections of blood vessels, not to scale. An artery is round with a thick wall, a narrow lumen and no valves. A vein is flattened with a thin wall, a wide lumen and valves. A capillary is tiny, with a wall one cell thick, a very narrow lumen and no valves." loading="lazy">
+  <figcaption>Artery: thick wall, narrow lumen. Vein: thin wall, wide lumen, valves. Capillary: wall one cell thick.</figcaption>
+</figure>
+
 ## 9.3.2 Functions of capillaries
 
 Capillaries carry blood through the tissues, close to every cell. Their function is the **exchange of substances** between blood and cells:

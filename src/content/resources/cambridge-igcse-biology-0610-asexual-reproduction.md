@@ -70,6 +70,11 @@ Outcome 16.1.2 means you will often meet an organism you have never studied. You
 - **Fungi** such as bread mould produce spores asexually.
 - **Cuttings** taken by gardeners are an artificial form of asexual reproduction: a piece of stem roots and grows into a new plant.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-asexual-reproduction--01-examples.webp" width="900" height="591" alt="A table of clues and examples of asexual reproduction. One cell splitting into two: bacteria. A bud growing from the parent and separating: yeast and Hydra. A swollen underground stem growing new shoots: potato tuber. A side stem along the ground with plantlets that root: strawberry runner. New bulbs beside an old one: onion and daffodil. Plantlets on leaf edges: Bryophyllum. A body breaking into parts that each regrow: some sea anemones. A piece of stem rooting, which is artificial: cuttings. Spores formed without fusion of gametes: bread mould." loading="lazy">
+  <figcaption>Asexual reproduction makes genetically identical offspring from one parent; identify it from the clue.</figcaption>
+</figure>
+
 ### Worked example 1: sorting unfamiliar examples
 
 *For each of these, decide whether it is asexual reproduction.*

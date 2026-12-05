@@ -104,6 +104,11 @@ Two details are often tested. First, enamel covers only the crown; the root is c
 
 Each sentence names a tissue **and** where it is.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-physical-digestion--01-tooth.webp" width="900" height="620" alt="A section through a tooth in the jaw. Enamel covers the crown only, with dentine beneath it. The pulp is the soft centre and contains a nerve and a blood vessel. Cement covers the root, and the root sits in the jaw bone surrounded by the gum." loading="lazy">
+  <figcaption>A tooth: enamel on the crown, dentine, a pulp cavity with a nerve and blood vessel, and cement on the root.</figcaption>
+</figure>
+
 ## The stomach in physical digestion
 
 The stomach wall contains layers of **muscle**. These contract to **churn** the food, squeezing and mixing it with gastric juice. Churning breaks the food into smaller pieces, increasing its surface area for the enzymes in gastric juice, and turns it into a thick liquid that can pass into the duodenum. This is physical digestion; the protease in gastric juice is the chemical digestion happening alongside it.

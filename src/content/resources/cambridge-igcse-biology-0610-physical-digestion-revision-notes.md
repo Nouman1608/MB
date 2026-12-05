@@ -76,6 +76,11 @@ cement covers the root; root sits in jaw bone, surrounded by gum
 | Blood vessels | bring oxygen and nutrients to the tooth's living cells |
 | Cement | covers the root and helps fix it in the jaw bone |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-physical-digestion--01-tooth.webp" width="900" height="620" alt="A section through a tooth in the jaw. Enamel covers the crown only, with dentine beneath it. The pulp is the soft centre and contains a nerve and a blood vessel. Cement covers the root, and the root sits in the jaw bone surrounded by the gum." loading="lazy">
+  <figcaption>A tooth: enamel on the crown, dentine, a pulp cavity with a nerve and blood vessel, and cement on the root.</figcaption>
+</figure>
+
 ## Stomach
 
 - Muscular wall contracts → **churns** food.

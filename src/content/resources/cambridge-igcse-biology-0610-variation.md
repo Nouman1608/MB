@@ -63,6 +63,11 @@ Ask two questions about any feature.
 
 **Trap:** the way data are recorded does not change the type. Heights rounded to the nearest centimetre still show continuous variation, because the feature itself could take any value.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-variation--01-continuous-discontinuous.webp" width="900" height="471" alt="A table comparing continuous and discontinuous variation. Continuous variation shows a range of phenotypes between two extremes, for example body length and body mass; it is caused by genes and environment, data are collected by measuring, and it is shown on a histogram with bars touching. Discontinuous variation shows a limited number of phenotypes with no intermediates, for example ABO blood groups and seed shape and colour in peas; it is usually caused by genes only, data are collected by counting individuals in each category, and it is shown on a bar chart with separate bars." loading="lazy">
+  <figcaption>Continuous variation is a range caused by genes and environment; discontinuous variation has separate categories and is usually caused by genes only.</figcaption>
+</figure>
+
 ## 18.1.4 Genes, environment or both?
 
 - **Discontinuous variation is usually caused by genes only.** Your ABO blood group is set by the alleles you inherit. Diet, climate and exercise cannot change it.

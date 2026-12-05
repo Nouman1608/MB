@@ -96,6 +96,11 @@ number
 
 The S-shape is formed by the lag, exponential and stationary phases. The death phase follows when resources run out.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-populations--01-sigmoid.webp" width="900" height="563" alt="A graph of population size against time for a population with limited resources, with no scale. The curve is nearly flat and rises slowly in the lag phase, rises steeply in the exponential phase, levels off in the stationary phase, and then falls in the death phase. Under the phases, for Extended: in the lag phase births are only slightly above deaths, in the exponential phase births far exceed deaths, in the stationary phase births equal deaths, and in the death phase deaths exceed births." loading="lazy">
+  <figcaption>Lag, exponential, stationary and death phases of population growth with limited resources.</figcaption>
+</figure>
+
 ## 19.4.6 Interpreting population graphs
 
 ### Worked example 2: a bacterial culture

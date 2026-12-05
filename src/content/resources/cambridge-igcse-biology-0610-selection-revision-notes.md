@@ -39,6 +39,11 @@ For full explanations and worked examples, read the [selection study guide](/res
 
 Apply each link to the organism in the question: name the feature, the selecting factor (predator, climate, food) and the allele that becomes more common.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-selection--01-natural-selection.webp" width="900" height="706" alt="Five boxes joined by downward arrows. One: genetic variation within the population. Two: many offspring, more than can survive. Three: struggle for survival, including competition for resources such as food, water, space and mates, predation and disease. Four: better adapted individuals have a greater chance of reproducing. Five: they pass on their alleles to the next generation, and over many generations the allele becomes more common." loading="lazy">
+  <figcaption>Natural selection: variation, many offspring, struggle for survival, better adapted individuals reproduce, alleles passed on.</figcaption>
+</figure>
+
 ## Core recall: selective breeding
 
 1. Humans **select** individuals with **desirable features**.

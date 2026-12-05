@@ -124,6 +124,11 @@ As cubes get bigger, the surface area per unit volume falls, and the distance to
 - A crystal of a coloured substance, such as potassium manganate(VII), in water at different temperatures: compare the time for the colour to spread a set distance.
 - Ammonia diffusing along a tube with damp red litmus paper at intervals: time how long each paper takes to turn blue. This shows the effect of distance.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-diffusion--01-four-factors.webp" width="900" height="411" alt="A table of four factors that affect the rate of diffusion. Surface area: faster when larger, because more particles cross at once. Temperature: faster when higher, because particles have more kinetic energy and move faster. Concentration gradient: faster when steeper, because there is more net movement down the gradient. Distance: faster when shorter, because the particles have less far to travel." loading="lazy">
+  <figcaption>Diffusion is faster with a larger surface area, a higher temperature, a steeper concentration gradient and a shorter distance.</figcaption>
+</figure>
+
 ## Common errors
 
 - Leaving out **net** or **random movement** from the definition.

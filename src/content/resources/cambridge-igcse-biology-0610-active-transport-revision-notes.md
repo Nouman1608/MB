@@ -55,6 +55,11 @@ Three things every answer needs: **through a cell membrane**, **lower → higher
 
 **Spot the process:** if a substance builds up to a **higher** concentration inside the cell than outside, it is active transport.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-active-transport--01-three-processes.webp" width="900" height="386" alt="A table comparing three processes. Diffusion moves particles from high to low concentration and needs no energy from respiration. Osmosis moves water from dilute to concentrated and needs no energy from respiration. Active transport moves particles such as ions and glucose from low to high concentration and does need energy from respiration." loading="lazy">
+  <figcaption>Only active transport moves particles from low to high concentration using energy from respiration.</figcaption>
+</figure>
+
 ## Evidence for energy from respiration
 
 | Change | Effect on active transport | Reason |

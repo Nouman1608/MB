@@ -73,6 +73,11 @@ Examples: the lion is *Panthera leo* and the tiger is *Panthera tigris*. They sh
 
 **Why it is internationally agreed:** common names vary between languages and places. For example, the bird called a robin in Britain is a different species from the bird called a robin in North America. A binomial name refers to one species only, so scientists in every country know exactly which organism is meant.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-concept-and-uses-of-classification-systems--01-binomial-rules.webp" width="900" height="454" alt="A table of the rules for binomial names. The genus comes first with a capital letter, for example Panthera. The species comes second in lower case, for example leo. In print the name is in italics, as in Panthera leo. The genus may be shortened after first use, as in P. leo. Organisms in the same genus are closely related, such as Panthera leo, the lion, and Panthera tigris, the tiger." loading="lazy">
+  <figcaption>A binomial name gives the genus then the species, for example Panthera leo.</figcaption>
+</figure>
+
 ## 1.2.4 Constructing and using dichotomous keys
 
 A dichotomous key is a series of numbered steps, each offering **two** contrasting statements about an **identifiable feature**. Following the steps leads to the name of the organism.

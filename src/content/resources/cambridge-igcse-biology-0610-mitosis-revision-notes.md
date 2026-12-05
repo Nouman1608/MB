@@ -56,6 +56,11 @@ For explanations and worked examples, read the [mitosis study guide](/resources/
 
 **Worked recall: reading a DNA graph.** A flat line, then a rise to double the value, shows exact replication before mitosis. A sudden drop back to the starting value shows the copies separating into two daughter nuclei. The chromosome number in each daughter nucleus is the same as at the start.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-mitosis--01-numbers.webp" width="900" height="321" alt="Three boxes joined by arrows. The parent cell before replication has chromosome number n and DNA quantity x. After replication it still has chromosome number n, with each chromosome now two joined copies, and the DNA quantity is 2x. Each daughter cell has chromosome number n and DNA quantity x. DNA doubles before mitosis and halves when the cell divides." loading="lazy">
+  <figcaption>DNA doubles before mitosis and halves at division; the chromosome number stays the same.</figcaption>
+</figure>
+
 ## The four roles, with examples
 
 | Role | Example |

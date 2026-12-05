@@ -68,6 +68,11 @@ Links: [0610 course hub](/boards/cambridge/igcse/biology/) · [printable checkli
 
 **Why use it:** one name per species worldwide; common names differ between places and languages.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-concept-and-uses-of-classification-systems--01-binomial-rules.webp" width="900" height="454" alt="A table of the rules for binomial names. The genus comes first with a capital letter, for example Panthera. The species comes second in lower case, for example leo. In print the name is in italics, as in Panthera leo. The genus may be shortened after first use, as in P. leo. Organisms in the same genus are closely related, such as Panthera leo, the lion, and Panthera tigris, the tiger." loading="lazy">
+  <figcaption>A binomial name gives the genus then the species, for example Panthera leo.</figcaption>
+</figure>
+
 ## Building a key: five steps
 
 1. List visible features of every organism.

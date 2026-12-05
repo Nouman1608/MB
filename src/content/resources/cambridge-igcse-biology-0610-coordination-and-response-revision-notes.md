@@ -69,6 +69,11 @@ Add stimulus at the start and response at the end when applying it.
 | Speed | rapid | slower |
 | Same response each time | yes | can vary |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-coordination-and-response--01-reflex-arc.webp" width="900" height="193" alt="A row of seven boxes joined by arrows: stimulus, receptor, sensory neurone (receptor to the central nervous system), relay neurone (within the central nervous system), motor neurone (central nervous system to effector), effector (a muscle or gland), and response." loading="lazy">
+  <figcaption>A reflex arc: stimulus, receptor, sensory neurone, relay neurone, motor neurone, effector, response.</figcaption>
+</figure>
+
 ## Synapses
 
 **Core:** a synapse is a **junction between two neurones**.

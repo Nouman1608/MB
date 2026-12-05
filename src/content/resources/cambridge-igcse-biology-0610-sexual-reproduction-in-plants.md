@@ -74,6 +74,11 @@ You may be shown a flower you have never seen. Use position, not shape:
 - Stalks topped with small sacs, round the carpel, are **stamens**.
 - Small, green, leaf-like parts at the base are **sepals**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-sexual-reproduction-in-plants--01-flower.webp" width="900" height="458" alt="A flower in section. Sepals at the base protect the flower in bud; petals attract insects. The stamens are male: each has a filament that holds up an anther. The carpel is female: the stigma at the top receives pollen, the style holds up the stigma, and the ovary at the base contains the ovules." loading="lazy">
+  <figcaption>A flower: sepals and petals, stamens (anther and filament) and a carpel (stigma, style and ovary containing ovules).</figcaption>
+</figure>
+
 ## Wind-pollinated flowers
 
 Wind-pollinated flowers, such as grasses, have no need to attract animals. Their structure is set up to release pollen into moving air and to catch it from the air.

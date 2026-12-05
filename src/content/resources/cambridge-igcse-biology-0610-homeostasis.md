@@ -87,6 +87,11 @@ Spell these carefully. **Glucagon** is the hormone; **glycogen** is the storage 
 
 This is negative feedback: the rise caused a response that brought the concentration down.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-homeostasis--01-blood-glucose.webp" width="900" height="327" alt="Two rows. When blood glucose is too high, the pancreas secretes insulin, the liver changes glucose to glycogen, which is stored, and blood glucose falls. When blood glucose is too low, the pancreas secretes glucagon, the liver changes glycogen to glucose, which is released, and blood glucose rises." loading="lazy">
+  <figcaption>Insulin lowers blood glucose (glucose to glycogen); glucagon raises it (glycogen to glucose).</figcaption>
+</figure>
+
 ## 14.4.5 Type 1 diabetes (Extended only)
 
 In **Type 1 diabetes**, the pancreas produces little or no insulin. After a meal, blood glucose rises and is not brought back down, because the liver is not stimulated to convert glucose to glycogen.

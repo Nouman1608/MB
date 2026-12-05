@@ -93,6 +93,11 @@ The mnemonic MRS GREN gives the names. The marks, though, are for the **definiti
 - "**materials**" is broad. Animals take in food: carbohydrates, fats, proteins, vitamins, minerals and water. Plants take in carbon dioxide, water and mineral ions, and use light energy to make their own food by photosynthesis.
 - "**for energy, growth and development**" links nutrition to respiration (energy) and growth (new cells need raw materials).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-characteristics-of-living-organisms--01-seven-definitions.webp" width="900" height="604" alt="A table of the seven characteristics of living organisms and their syllabus definitions. Movement: an action by an organism or part of an organism causing a change of position or place. Respiration: the chemical reactions in cells that break down nutrient molecules and release energy for metabolism. Sensitivity: the ability to detect and respond to changes in the internal or external environment. Growth: a permanent increase in size and dry mass. Reproduction: the processes that make more of the same kind of organism. Excretion: the removal of the waste products of metabolism and substances in excess of requirements. Nutrition: the taking in of materials for energy, growth and development." loading="lazy">
+  <figcaption>The seven characteristics of living organisms, each with its syllabus definition.</figcaption>
+</figure>
+
 ## Applying the characteristics
 
 ### Plants and animals compared

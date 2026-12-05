@@ -116,6 +116,11 @@ For any organ, ask two questions:
 
 This works for organs you have never studied, which is exactly what "explain" questions on 8.4.3 test.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-translocation--01-role-switch.webp" width="900" height="428" alt="A table of plant parts that act as a sink at one time and a source at another. A leaf is a sink when young and growing and a source when mature and photosynthesising. A potato tuber is a sink when being filled with starch in summer and a source when sprouting new shoots in spring. A seed is a sink when developing on the parent plant and a source when germinating, before its leaves photosynthesise. A carrot root is a sink when storing starch in its first year and a source when supplying the flowering shoot in its second year." loading="lazy">
+  <figcaption>A part of a plant is a sink when it is growing or storing and a source when it releases more than it uses.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Writing "glucose" or "food" instead of **sucrose and amino acids**.
