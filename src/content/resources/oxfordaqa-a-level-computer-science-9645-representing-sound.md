@@ -77,6 +77,11 @@ The **sample resolution** is the **number of bits used to represent one sample**
 
 Suppose a pure wave swings between 0 and 7 in amplitude and is sampled 8 times per cycle, with 3-bit resolution (8 levels, 0 to 7). The rounded sample values are 4, 6, 7, 6, 4, 1, 0, 1, which are stored as 100, 110, 111, 110, 100, 001, 000 and 001. Those eight 3-bit numbers (24 bits) are all that is stored for the cycle. On playback, the DAC rebuilds a wave from them. It is close to the original, but not identical, because each value was rounded to the nearest level.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-representing-sound--01-recording-playback-chain.webp" width="900" height="530" alt="Five steps left to right: microphone makes an analogue signal, the ADC samples it, the binary numbers are stored, the DAC converts them back to an analogue signal, and an amplifier and speaker produce sound. Below, the formula bits equals rate times resolution times seconds, with 44,100 times 16 times 10 equal to 7,056,000 bits or 882,000 bytes." loading="lazy">
+  <figcaption>The ADC is used in recording and the DAC in playback; file size in bits = rate × resolution × seconds, divided by 8 for bytes.</figcaption>
+</figure>
+
 ## Calculating the size of a sound file
 
 The specification gives the formula:

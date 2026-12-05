@@ -108,6 +108,11 @@ List `[5, 12, 18, 23, 31, 39, 46, 52, 58, 67, 73, 88]` (12 items, indexes 0 to 1
 
 Search for 40 on the same list: mid values are 5 (39), 8 (58) and 6 (46); after pass 3, high becomes 5 and low is 6, so the result is -1.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-searching-algorithms--01-binary-search-trace.webp" width="900" height="605" alt="A sorted list 5, 12, 18, 23, 31, 39, 46, 52, 58, 67, 73, 88 shown three times. Pass 1: low 0, high 11, mid 5, item 39 is less than 46 so low becomes 6. Pass 2: low 6, high 11, mid 8, item 58 is greater than 46 so high becomes 7. Pass 3: low 6, high 7, mid 6, item 46 is found at index 6." loading="lazy">
+  <figcaption>Binary search for 46 takes three passes; each pass compares the middle item and discards half of the remaining range, and 46 is found at index 6.</figcaption>
+</figure>
+
 ## Comparison
 
 | | Linear | Binary |

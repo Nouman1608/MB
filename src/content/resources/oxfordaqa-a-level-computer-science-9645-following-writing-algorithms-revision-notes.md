@@ -90,6 +90,11 @@ RETURN a
 
 Returns **12**. `b` shrinks each pass, so the loop terminates.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-following-writing-algorithms--01-gcd-trace.webp" width="900" height="466" alt="Pseudocode loop WHILE b &lt;> 0: t becomes b, b becomes a MOD b, a becomes t; then RETURN a. Trace table: start a 84, b 36. Pass 1: a 36, b 12, t 36. Pass 2: a 12, b 0, t 12. Returns 12." loading="lazy">
+  <figcaption>Tracing Gcd(84, 36): after two passes b is 0 and a is 12, which is returned.</figcaption>
+</figure>
+
 ### Prime test (21)
 
 | i | i * i | 21 MOD i | Result |

@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-binary-number-system--01-twos-complement-minus-92.webp",
+  "width": 900,
+  "height": 610,
+  "after": "## 3.5.3.3 Signed binary using two's complement",
+  "alt": "Place values from minus 128 to 1. Positive 92 is 01011100. Inverting all bits gives 10100011. Adding 1 gives 10100100, which is minus 128 plus 32 plus 4, equal to minus 92.",
+  "caption": "Writing -92 in 8-bit two's complement: 92 is 01011100, invert to 10100011, add 1 to get 10100100.",
+  "bytes": 47486
+ }
+]

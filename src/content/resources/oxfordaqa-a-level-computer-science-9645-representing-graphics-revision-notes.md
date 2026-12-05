@@ -88,6 +88,11 @@ Effects:
 
 **Colour depth needed.** For 20 colours use 5 bits (32 colours possible); for 100 colours use 7 bits.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-representing-graphics--01-bitmap-storage-table.webp" width="900" height="560" alt="Table of six bitmap sizes with colour depth, bits, bytes and KiB. 300 by 200 at 1 bit is 60,000 bits or 7,500 bytes. 1280 by 720 at 24 bits is 22,118,400 bits or 2,764,800 bytes. 2048 by 1536 at 24 bits is 75,497,472 bits or 9,437,184 bytes." loading="lazy">
+  <figcaption>Bitmap storage = width × height × colour depth in bits, divided by 8 for bytes and by 1,024 for KiB (metadata excluded).</figcaption>
+</figure>
+
 ## Metadata
 
 Typical metadata: **width, height, colour depth**. It lets software interpret the pixel data (where each row ends and how many bits form a pixel). It is extra data, so the real file is a little larger than the calculated value.

@@ -78,6 +78,11 @@ These notes condense sub-topic **3.12.3 Lists in functional programming** of Oxf
 
 `4:[3, 5]` is the list `[4,3,5]`, and `9:[]` is `[9]`. The tail is **always a list**, even when it has one item or none.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-lists-in-functional-programming--01-head-and-tail.webp" width="900" height="490" alt="Three lists split into head and tail. [4, 3, 5] has head 4 and tail [3, 5]. [9] has head 9 and tail the empty list []. [7, 2, 1] has head 7 and tail [2, 1]. The head is one element and the tail is always a list." loading="lazy">
+  <figcaption>Head and tail of [4, 3, 5], [9] and [7, 2, 1]: the head is an element, the tail is always a list.</figcaption>
+</figure>
+
 ## Recursion pattern for lists
 
 ```haskell

@@ -116,6 +116,11 @@ for name, s in scores:
 
 The result is `{'Ana': 62, 'Ben': 55, 'Cy': 30}`. Each pair is dealt with in one of three ways: a new player is added, a better score replaces the stored one, or a worse score changes nothing. The `or` stops as soon as `name not in best` is true, so a missing key is never read.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-dictionaries--01-best-score-trace.webp" width="900" height="542" alt="Trace of five pairs. Ana 40 is added; Ben 55 is added; Ana 62 replaces 40; Cy 30 is added; Ben 48 changes nothing. Final dictionary Ana 62, Ben 55, Cy 30." loading="lazy">
+  <figcaption>Each (name, score) pair either adds a new player, replaces a lower stored score or changes nothing, giving Ana 62, Ben 55, Cy 30.</figcaption>
+</figure>
+
 ## Looping over a dictionary
 
 | Loop | Gives each time |

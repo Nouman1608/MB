@@ -96,6 +96,11 @@ The OS manages the communication between programs and **input and output devices
 
 An **interrupt** is a signal sent to the processor to indicate that something needs attention immediately, for example a key being pressed, a disk read finishing, or a timer expiring. The OS contains **interrupt handlers**. When an interrupt arrives, the processor suspends the current process (saving its state), the OS runs the handler for that interrupt, and then the suspended process resumes. Interrupts mean the processor does not have to keep checking every device. The mechanism is covered further in sub-topic 3.7.3.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-software--01-round-robin-trace.webp" width="900" height="430" alt="Timeline from 0 to 12 ms. Slot 1: process A from 0 to 3. Slot 2: B from 3 to 6. Slot 3: C from 6 to 8. Slot 4: A from 8 to 9. Slot 5: B from 9 to 12. C finishes at 8 ms, A at 9 ms and B at 12 ms." loading="lazy">
+  <figcaption>Round robin with a 3 ms time slice: C finishes at 8 ms, A at 9 ms and B at 12 ms.</figcaption>
+</figure>
+
 ## Utility programs
 
 **Utility programs** are system programs that add **extra functionality** to help **manage the computer system**. They are not part of the core of the operating system, and many are supplied with it or installed separately. Examples include:

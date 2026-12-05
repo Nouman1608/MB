@@ -79,6 +79,11 @@ Recomputed fees:
 
 Each sub-problem becomes a subroutine that can be tested alone.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-abstraction-decomposition--01-car-park-decomposition.webp" width="900" height="536" alt="A tree. The car park system splits into four tasks: get entry and exit times, work out the stay, work out the fee, display the ticket. Working out the fee splits again into 3.1 up to 60 minutes is 2.00 pounds, 3.2 add 1.50 pounds per further hour or part hour, and 3.3 cap at 12.00 pounds." loading="lazy">
+  <figcaption>Decomposing a car park system into four tasks; the fee task is split again into three sub-problems.</figcaption>
+</figure>
+
 ## Bus route abstraction in code
 
 ```python

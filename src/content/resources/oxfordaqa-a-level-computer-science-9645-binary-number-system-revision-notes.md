@@ -82,6 +82,11 @@ Place values in 8 bits: −128, 64, 32, 16, 8, 4, 2, 1.
 
 **Subtraction.** Add the two's complement and discard any carry out. 52 − 77: 00110100 + 10110011 = 11100111 = −25.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-binary-number-system--01-twos-complement-minus-92.webp" width="900" height="610" alt="Place values from minus 128 to 1. Positive 92 is 01011100. Inverting all bits gives 10100011. Adding 1 gives 10100100, which is minus 128 plus 32 plus 4, equal to minus 92." loading="lazy">
+  <figcaption>Writing -92 in 8-bit two's complement: 92 is 01011100, invert to 10100011, add 1 to get 10100100.</figcaption>
+</figure>
+
 ## Fixed point (8 bits, 4 after the point, two's complement)
 
 | Binary | Value |

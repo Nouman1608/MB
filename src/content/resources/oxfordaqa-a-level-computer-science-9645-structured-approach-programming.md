@@ -153,6 +153,11 @@ For `mean_of`:
 
 Notice that the table gives the same information as a chart. In an exam you may be asked to **complete** a structure chart by adding the missing labels or modules, or to **read** a given chart and write the matching subroutine headers. The headers follow directly: `mean_of(values)` takes a list and returns a float.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-structured-approach-programming--01-marks-structure-chart.webp" width="900" height="600" alt="Structure chart. main calls total_of, mean_of and highest. Each is passed marks and returns total, mean and best respectively. mean_of calls total_of, passing it values and receiving the result back. For marks 62, 48, 75, 91, 55 the total is 331, the mean 66.2 and the highest 91." loading="lazy">
+  <figcaption>Structure chart for the marks program: main passes marks down to total_of, mean_of and highest, and mean_of calls total_of, passing values and receiving the result.</figcaption>
+</figure>
+
 ## Worked example 2: from chart to code
 
 A structure chart shows a module `price_with_vat` that receives `price` (float) and returns `gross` (float), called from `main`. The VAT rate is 20 per cent.

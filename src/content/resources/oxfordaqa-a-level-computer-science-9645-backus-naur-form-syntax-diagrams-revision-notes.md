@@ -147,6 +147,11 @@ A string is valid if some route from entry to exit uses its symbols in order.
 
 `11011` is valid: outer 1s around `101`, whose outer 1s surround `0`. `0101` is not valid for `<same>`.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-backus-naur-form-syntax-diagrams--01-palindrome-derivation.webp" width="900" height="660" alt="The rule pal is defined as 0, 1, 00, 11, 0 pal 0 or 1 pal 1. Derivation: pal becomes 1 pal 1, then 11 pal 11, then using the base case 0 gives 11011. The outer 1s surround 101, whose outer 1s surround 0." loading="lazy">
+  <figcaption>Deriving the palindrome 11011 from the recursive rule: two uses of 1&lt;pal>1, then the base case 0.</figcaption>
+</figure>
+
 ## Common faults in grammars
 
 | Fault | Symptom | Repair |

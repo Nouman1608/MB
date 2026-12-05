@@ -90,6 +90,11 @@ The problems are typically ones that **could not be solved by computers in the p
 
 Answering "healthy" for everyone would score 95% accuracy and find no ill patients, so accuracy alone can mislead.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-applications-of-artificial-intelligence--01-diagnosis-results.webp" width="900" height="600" alt="A two by two table for 1,000 patients. Ill patients: 45 true positives and 5 false negatives. Healthy patients: 20 false positives and 930 true negatives. Overall accuracy is 97.5 per cent, ill patients found 90 per cent, and flagged patients who are ill about 69 per cent." loading="lazy">
+  <figcaption>Results for 1,000 patients (50 ill, 950 healthy): 45 true positives, 5 false negatives, 20 false positives, 930 true negatives.</figcaption>
+</figure>
+
 ## Matching an application to the characteristics
 
 1. Complex problem.

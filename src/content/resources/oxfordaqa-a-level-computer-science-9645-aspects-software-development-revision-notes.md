@@ -86,6 +86,11 @@ Password length 8 to 12: boundary tests are 7 (rejected), 8 (accepted), 12 (acce
 
 Pass mark 40: tests at 39 (Fail), 40 (Pass) and 41 (Pass) check the boundary.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-aspects-software-development--01-age-test-data.webp" width="900" height="630" alt="Age must be 16 to 60 inclusive. Normal data: 30 is accepted. Boundary data: 15 is rejected, 16 accepted, 60 accepted, 61 rejected. Erroneous data: minus 5 is rejected and the text abc is rejected with no crash." loading="lazy">
+  <figcaption>Test data for an age that must be 16 to 60 inclusive: normal, boundary (both sides of each limit) and erroneous values.</figcaption>
+</figure>
+
 ## Critical path
 
 The part everything else depends on. Build and test it first.

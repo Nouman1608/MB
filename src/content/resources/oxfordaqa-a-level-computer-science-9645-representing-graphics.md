@@ -107,6 +107,11 @@ To store an image using *n* different colours you need the smallest *d* with 2^d
 
 A bitmap file also holds **metadata**: data that describes the image rather than being the image. Typical examples are the **width**, the **height** and the **colour depth**. Without these, a program reading the file would not know how many bits make one pixel or where each row ends. Other metadata can include the date, the camera and the file format. The storage formula excludes metadata, so the real file is slightly larger than the calculated value.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-representing-graphics--01-bitmap-storage-table.webp" width="900" height="560" alt="Table of six bitmap sizes with colour depth, bits, bytes and KiB. 300 by 200 at 1 bit is 60,000 bits or 7,500 bytes. 1280 by 720 at 24 bits is 22,118,400 bits or 2,764,800 bytes. 2048 by 1536 at 24 bits is 75,497,472 bits or 9,437,184 bytes." loading="lazy">
+  <figcaption>Bitmap storage = width × height × colour depth in bits, divided by 8 for bytes and by 1,024 for KiB (metadata excluded).</figcaption>
+</figure>
+
 ## Vector graphics
 
 A **vector graphic** does not store pixels. It stores a **list of geometric objects** (such as lines, rectangles, circles and polygons), and the **properties** of each object are stored as a list. To display the image, the computer redraws every object from its properties.

@@ -126,6 +126,11 @@ print(z.current_gear, x is z)
 
 It prints `4 True` and then `1 False`. `y = x` does not create a new bicycle. Both names refer to the same object, so a change made through `y` is seen through `x`. `z` was created by instantiation, so it is a new object in its starting state.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-classes-objects-instantiation--01-bicycle-objects-state.webp" width="900" height="606" alt="The class Bicycle is a template with attributes colour, gears and current_gear, a constructor and a change_gear method. Instantiation creates the object red with colour red, 18 gears and current gear 7, and the object blue with colour blue, 3 gears and current gear 1, because changing blue to gear 5 is rejected." loading="lazy">
+  <figcaption>The Bicycle class creates separate objects: red.change_gear(7) changes only red, and blue.change_gear(5) is rejected because blue has 3 gears.</figcaption>
+</figure>
+
 ## Constructors
 
 A **constructor** is called when an object is instantiated, and it **initialises the object to a given state**. In Python it is the method named `__init__`. The values you pass when you create the object are given to the constructor's parameters.

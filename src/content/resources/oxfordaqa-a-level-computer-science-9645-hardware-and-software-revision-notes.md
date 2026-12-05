@@ -119,6 +119,11 @@ A program of 2,000 machine code instructions with 4 bytes per instruction occupi
 
 Each layer uses the services of the layer below. A user never deals with the hardware directly. The application asks the operating system, and the operating system controls the hardware.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-hardware-and-software--01-system-layers.webp" width="900" height="700" alt="Four layers from top to bottom: users, who run programs; application software such as a word processor, browser and games; system software such as the operating system, utilities, libraries and translators; and hardware, the processor, memory, storage, input and output devices. Each layer uses the services of the layer below." loading="lazy">
+  <figcaption>Users run application software, which relies on system software, which controls the hardware at the bottom.</figcaption>
+</figure>
+
 ## General-purpose and embedded systems
 
 | | General-purpose computer | Embedded system |

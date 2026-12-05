@@ -74,6 +74,11 @@ These notes condense sub-topic **3.7.7 Boolean algebra** of OxfordAQA Internatio
 
 **Break the bar, change the operator.** The same works for longer groups: NOT(A + B + C) = A̅⋅B̅⋅C̅.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-boolean-algebra--01-de-morgan-truth-table.webp" width="900" height="530" alt="A truth table for A and B. NOT(A + B) is 1, 0, 0, 0 and NOT A AND NOT B is 1, 0, 0, 0 in the same rows. NOT(A AND B) is 1, 1, 1, 0 and NOT A OR NOT B is 1, 1, 1, 0 in the same rows. So the laws hold." loading="lazy">
+  <figcaption>De Morgan's laws checked row by row: NOT(A + B) = NOT A . NOT B and NOT(A . B) = NOT A + NOT B.</figcaption>
+</figure>
+
 ## Simplifying: a routine
 
 1. Remove bars over groups (De Morgan).

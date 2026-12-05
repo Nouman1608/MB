@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-basic-encryption-methods--01-caesar-zebra.webp",
+  "width": 900,
+  "height": 560,
+  "after": "## The Caesar cipher",
+  "alt": "Z E B R A with key 5 becomes E J G W F. Positions 25, 4, 1, 17, 0 each plus 5 (wrapping past 25) give 4, 9, 6, 22, 5. Decrypting EJGWF with key 5 gives ZEBRA.",
+  "caption": "Caesar cipher with key 5: ZEBRA encrypts to EJGWF; Z wraps round to E.",
+  "bytes": 71176
+ }
+]

@@ -109,6 +109,11 @@ Reduce: North 190, South 160, East 100, grand total 450.
 
 Example: oval User Ravi with rectangle Country: India (dashed); solid edge "listened to" to oval Track "Blue Hour"; solid edge "performed by" from the track to oval Artist Nadia Vale.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-big-data--01-graph-schema-example.webp" width="900" height="480" alt="A graph schema. The oval User Ravi has a dashed line to the rectangle Country: India. A solid edge labelled listened to goes from the User oval to the oval Track Blue Hour. A solid edge labelled performed by goes from the track to the oval Artist Nadia Vale." loading="lazy">
+  <figcaption>Graph schema: ovals are nodes, the dashed rectangle is a property, and labelled solid lines are edges.</figcaption>
+</figure>
+
 ## Relational versus graph approach
 
 | | Relational database | Graph schema |

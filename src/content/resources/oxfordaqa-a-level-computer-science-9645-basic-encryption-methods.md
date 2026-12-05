@@ -92,6 +92,11 @@ Only key 3 gives readable English, so the plaintext is THIS IS FUN.
 
 Plaintext THE TEST OF THE TEAM IS THE TEN is encrypted with key 4, giving XLI XIWX SJ XLI XIEQ MW XLI XIR. The most frequent ciphertext letter is X (7 times), then I (6 times). In English, T and E are among the most common letters, and X is 4 places after T, I is 4 places after E, so the shift is 4. Both letters suggest the same key.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-basic-encryption-methods--01-caesar-zebra.webp" width="900" height="560" alt="Z E B R A with key 5 becomes E J G W F. Positions 25, 4, 1, 17, 0 each plus 5 (wrapping past 25) give 4, 9, 6, 22, 5. Decrypting EJGWF with key 5 gives ZEBRA." loading="lazy">
+  <figcaption>Caesar cipher with key 5: ZEBRA encrypts to EJGWF; Z wraps round to E.</figcaption>
+</figure>
+
 ## The Vernam cipher (one-time pad)
 
 In the **Vernam cipher** the key is a long string of random characters or bits, and each part of the key is used once. There are two common forms.

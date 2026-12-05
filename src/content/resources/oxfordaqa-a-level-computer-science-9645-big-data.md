@@ -136,6 +136,11 @@ A **graph schema** captures the **structure** of a dataset. In the schema:
 
 Compared with a relational database, the graph schema stores relationships directly as edges and lets different nodes have different properties, which suits varied, loosely structured data.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-big-data--01-graph-schema-example.webp" width="900" height="480" alt="A graph schema. The oval User Ravi has a dashed line to the rectangle Country: India. A solid edge labelled listened to goes from the User oval to the oval Track Blue Hour. A solid edge labelled performed by goes from the track to the oval Artist Nadia Vale." loading="lazy">
+  <figcaption>Graph schema: ovals are nodes, the dashed rectangle is a property, and labelled solid lines are edges.</figcaption>
+</figure>
+
 ## Relational tables compared with a graph schema
 
 Suppose a school wants to record students, forms and the clubs they belong to, and later also wants to add photographs, free-text comments and links between friends. A relational design needs a table for each entity, a link table for the many-to-many relationship, and a fixed set of columns for each table; adding a new kind of data means changing the table definitions. A graph schema simply adds a new kind of node or a new labelled edge, and different nodes can carry different properties. That flexibility is why graph-based and fact-based approaches suit Big Data that lacks a fixed structure, while a relational database remains the better choice for regular, well-structured records that need strict rules such as keys and constraints.

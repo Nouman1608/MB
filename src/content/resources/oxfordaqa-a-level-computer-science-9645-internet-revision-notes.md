@@ -103,6 +103,11 @@ These notes condense sub-topic **3.14.3 The Internet** of OxfordAQA Internationa
 
 Domain names are **hierarchical**, read right to left: top-level domain (`org`), second-level domain (`example`), subdomain (`library`), host name (`www`).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-internet--01-url-and-domain-name.webp" width="900" height="520" alt="The URL https://www.library.example.org/books/fiction.html?page=2 split into protocol https, FQDN www.library.example.org, path /books/fiction.html and query page=2. Read right to left, the domain name hierarchy is top-level domain org, second-level domain example, subdomain library and host name www. The domain name is example.org." loading="lazy">
+  <figcaption>A URL split into protocol, FQDN, path and query, with the FQDN read right to left as org, example, library, www.</figcaption>
+</figure>
+
 ## DNS look-up in order
 
 1. Browser checks its cache.

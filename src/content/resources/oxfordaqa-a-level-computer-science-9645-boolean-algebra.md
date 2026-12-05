@@ -95,6 +95,11 @@ You can always check an identity with a truth table. If both sides give the same
 
 The rule of thumb: **break the bar and change the operator**. A bar over a whole group is split into bars over each part, and the AND or OR between them is swapped. De Morgan's laws are used to remove a bar from over a bracket, or to convert between AND-based and OR-based forms.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-boolean-algebra--01-de-morgan-truth-table.webp" width="900" height="530" alt="A truth table for A and B. NOT(A + B) is 1, 0, 0, 0 and NOT A AND NOT B is 1, 0, 0, 0 in the same rows. NOT(A AND B) is 1, 1, 1, 0 and NOT A OR NOT B is 1, 1, 1, 0 in the same rows. So the laws hold." loading="lazy">
+  <figcaption>De Morgan's laws checked row by row: NOT(A + B) = NOT A . NOT B and NOT(A . B) = NOT A + NOT B.</figcaption>
+</figure>
+
 ## A method for simplifying
 
 1. Remove any bars over groups with De Morgan's laws.

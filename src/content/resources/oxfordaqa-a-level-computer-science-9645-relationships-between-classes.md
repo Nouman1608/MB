@@ -202,6 +202,11 @@ A text version of the Staff diagram, one box at a time:
 
 In the drawn diagram, Teacher and Technician sit below Staff, each joined to a triangle at the bottom of the Staff box. Because `monthly_pay` appears in both subclasses, the diagram also shows that the method is overridden. Teacher and Technician do not list `name`, `describe` or `get_badge`, because they inherit them.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-relationships-between-classes--01-library-class-diagram.webp" width="900" height="490" alt="Class diagram. EBook inherits from Book, shown by a line with a hollow triangle at the Book end, because an e-book is a kind of book. Library and Book are linked by a plain association line, and Member and Book by another, because a library has a collection of books and a member uses books by borrowing them." loading="lazy">
+  <figcaption>Class diagram for a library: EBook inherits from Book; Library and Member are associated with Book.</figcaption>
+</figure>
+
 ## Worked example: choosing the relationships
 
 *A school library system has books, e-books, members and a library. An e-book is a book that has a file size and no shelf location. A member can borrow several books. The library keeps a collection of books.*

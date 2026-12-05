@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-relationships-between-classes--01-library-class-diagram.webp",
+  "width": 900,
+  "height": 490,
+  "after": "## Class diagrams",
+  "alt": "Class diagram. EBook inherits from Book, shown by a line with a hollow triangle at the Book end, because an e-book is a kind of book. Library and Book are linked by a plain association line, and Member and Book by another, because a library has a collection of books and a member uses books by borrowing them.",
+  "caption": "Class diagram for a library: EBook inherits from Book; Library and Member are associated with Book.",
+  "bytes": 55808
+ }
+]

@@ -86,6 +86,11 @@ Explain the effect on processor performance of:
 
 *Word length.* Largest unsigned value: 16 bits = 65 535; 32 bits = 4 294 967 295.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-factors-affecting-processor-performance--01-cores-time.webp" width="900" height="570" alt="Bar chart. 2 cores take 6 s: 2 s sequential plus 4 s shared. 4 cores take 4 s: 2 s plus 2 s. 8 cores take 3 s: 2 s plus 1 s." loading="lazy">
+  <figcaption>A 10 s task with 2 s sequential and 8 s shareable takes 6 s on 2 cores, 4 s on 4 cores and 3 s on 8 cores.</figcaption>
+</figure>
+
 ## Writing a good explanation
 
 Use the pattern **change, effect, reason**.

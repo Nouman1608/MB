@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-applications-of-artificial-intelligence--01-diagnosis-results.webp",
+  "width": 900,
+  "height": 600,
+  "after": "## Medical diagnosis",
+  "alt": "A two by two table for 1,000 patients. Ill patients: 45 true positives and 5 false negatives. Healthy patients: 20 false positives and 930 true negatives. Overall accuracy is 97.5 per cent, ill patients found 90 per cent, and flagged patients who are ill about 69 per cent.",
+  "caption": "Results for 1,000 patients (50 ill, 950 healthy): 45 true positives, 5 false negatives, 20 false positives, 930 true negatives.",
+  "bytes": 76232
+ }
+]

@@ -162,6 +162,11 @@ The efficiency depends on the shape. If the values are inserted in order, such a
 
 The **in-order** traversal of a BST visits the values in ascending order. For the tree above, this is 20, 30, 35, 40, 50, 60, 70, 80. This is dealt with in the tree algorithms sub-topic.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-trees--01-bst-search-65.webp" width="900" height="660" alt="Binary search tree built by inserting 45, 20, 60, 10, 30, 55, 70, 25, 65. Root 45 with children 20 and 60. 20 has children 10 and 30; 30 has left child 25. 60 has children 55 and 70; 70 has left child 65. The path 45, 60, 70, 65 is highlighted for the search for 65, which takes 4 comparisons." loading="lazy">
+  <figcaption>Searching for 65 follows 45 (right), 60 (right), 70 (left) to find 65 in 4 comparisons; the tree has height 4 levels.</figcaption>
+</figure>
+
 ## Exam technique
 
 - **Define a tree precisely:** connected, undirected, no cycles. Mention the root only for a rooted tree.

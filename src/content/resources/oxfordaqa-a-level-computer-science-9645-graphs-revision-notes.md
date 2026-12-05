@@ -87,6 +87,11 @@ List: A: B, C; B: A, D; C: A, D; D: B, C, E; E: D.
 
 Degrees: A 2, B 2, C 2, D 3, E 1; the total is 10, twice the number of edges.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-graphs--01-graph-matrix-list.webp" width="900" height="600" alt="Undirected graph with edges A-B, A-C, B-D, C-D and D-E, its 5 by 5 adjacency matrix, and adjacency list: A: B, C; B: A, D; C: A, D; D: B, C, E; E: D. Degrees A 2, B 2, C 2, D 3, E 1." loading="lazy">
+  <figcaption>The same undirected graph as an adjacency matrix and as an adjacency list. Row totals give the degrees: A 2, B 2, C 2, D 3, E 1.</figcaption>
+</figure>
+
 ## Directed weighted example
 
 Edges P→Q (4), P→R (2), Q→S (5), R→Q (1), R→S (8). The path P→R→Q→S costs 2 + 1 + 5 = 8; the path P→Q→S costs 4 + 5 = 9.
