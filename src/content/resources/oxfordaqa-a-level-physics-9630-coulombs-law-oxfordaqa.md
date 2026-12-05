@@ -68,6 +68,11 @@ Because F ∝ Q₁Q₂ and F ∝ 1/r², many questions can be answered without s
 
 To find the separation that gives a new force, use r₂ = r₁√(F₁/F₂). If the force must fall by a factor of 4, the separation doubles.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-coulombs-law-oxfordaqa--01-coulomb-force-scaling.webp" width="900" height="620" alt="Two rows of point charges. Like charges, plus and plus, repel: each force arrow F points away from the other charge. Unlike charges, plus and minus, attract: each force arrow F points toward the other charge. The forces are equal in size and opposite in direction, and act along the line joining the charges, separation r. F = Q1 Q2 over 4 pi epsilon-zero r squared. Scaling: Q1 times 3 gives 3F; Q1 and Q2 both times 2 gives 4F; r times 2 gives F over 4; r times one half gives 4F; reversing one charge gives the same size force in the opposite direction." loading="lazy">
+  <figcaption>Coulomb’s law: like charges repel and unlike charges attract with equal and opposite forces, and the force scales with the product of the charges and the inverse square of the separation.</figcaption>
+</figure>
+
 ## Forces from more than one charge
 
 Force is a vector. Calculate the force from each charge separately, as if the others were absent, then add the forces as vectors. Coulomb's law does not change because a third charge is nearby.

@@ -74,6 +74,11 @@ Landmarks: 1/4 cycle = 90° = π/2 rad; 1/2 cycle = 180° = π rad; 3/4 cycle = 
 
 To find c you need either both graphs, or a frequency with a wavelength.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-progressive-waves--01-two-wave-graphs.webp" width="900" height="610" alt="Two sine-wave graphs of a progressive wave. The displacement–distance graph shows the wavelength and amplitude but not the period. The displacement–time graph shows the period and amplitude but not the wavelength. To find the speed you need both graphs, or a frequency with a wavelength, using c equals f lambda." loading="lazy">
+  <figcaption>A displacement–distance graph gives the wavelength and a displacement–time graph gives the period.</figcaption>
+</figure>
+
 ## Method: particle direction from a snapshot
 
 1. Note the direction of travel of the wave.

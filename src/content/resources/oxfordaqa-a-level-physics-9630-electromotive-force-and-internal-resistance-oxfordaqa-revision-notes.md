@@ -70,6 +70,11 @@ These notes condense section 3.4.6, Electromotive force and internal resistance,
 
 Method points: voltmeter across the cell; variable resistor and ammeter in series; small protective resistor; switch off between readings so the cell does not warm (changing r) or run down (lowering ε).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-electromotive-force-and-internal-resistance-oxfordaqa--01-v-i-graph-emf-internal-resistance.webp" width="900" height="570" alt="Graph of terminal pd V against current I for a source with internal resistance: a straight line V = ε − Ir with intercept ε on the V axis, gradient −r, and an intercept ε/r on the I axis (the short-circuit current when R = 0). Side panel: ε = I(R + r); V = ε − Ir; Ir is the lost volts; at open circuit there is no current and terminal pd equals emf; a smaller R gives a larger I, a larger Ir and a smaller V." loading="lazy">
+  <figcaption>A V–I graph for a cell: the intercept on the V axis is the emf, the gradient is −r, and the lost volts Ir make the terminal pd fall as the current rises.</figcaption>
+</figure>
+
 ## Where low and high r matter
 
 - **Low r wanted:** sources that must supply large currents, such as a car battery for a starter motor.

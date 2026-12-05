@@ -53,6 +53,11 @@ Every rule for series and parallel circuits comes from two principles.
 
 Two checks: a series combination is always larger than its largest resistor; a parallel combination is always smaller than its smallest. For two equal resistors R in parallel, R_T = R/2; for n equal resistors, R/n.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-circuits--01-series-parallel.webp" width="900" height="570" alt="Two circuit diagrams, each with a cell and two resistors R1 and R2. Series: one loop, the same current I flows through each resistor, the pds add, and RT equals R1 plus R2. Parallel: the current I from the cell splits into I1 and I2 in the two branches, I equals I1 plus I2, the same pd is across each branch, and 1 over RT equals 1 over R1 plus 1 over R2. Conventional current arrows leave the positive (long plate) side of the cell." loading="lazy">
+  <figcaption>Resistors in series share one current and their pds add; resistors in parallel share the same pd and their branch currents add.</figcaption>
+</figure>
+
 ## Analysing a network
 
 1. Combine the innermost series or parallel group first and redraw.

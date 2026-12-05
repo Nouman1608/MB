@@ -40,6 +40,11 @@ These notes condense section 3.13.4, Hydroelectric power and pumped storage, of 
 
 Density of water 1000 kg m⁻³; g = 9.81 N kg⁻¹.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-hydroelectric-power-and-pumped-storage--01-pumped-storage.webp" width="900" height="610" alt="Diagram of a hydroelectric station with pumped storage: an upper reservoir, a penstock pipe carrying water down through a head h to a turbine and generator, and a lower reservoir. At high demand, water flows down through the turbine and the generator supplies electricity. At low demand, spare electricity pumps water uphill, storing gravitational potential energy. Energy chain: gravitational potential energy to kinetic energy of water to kinetic energy of the turbine to electrical energy." loading="lazy">
+  <figcaption>In a hydroelectric station with pumped storage, water falling through the head drives a turbine and generator; at low demand spare electricity pumps the water back uphill.</figcaption>
+</figure>
+
 ## Condensed recall
 
 - **Turbine:** turned by moving water; kinetic energy of the water → kinetic energy of the shaft.

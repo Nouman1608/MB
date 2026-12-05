@@ -46,7 +46,7 @@ These notes condense section 3.12.1, Radius of the nucleus, of OxfordAQA Interna
 - Electrons are **leptons** and do not feel the strong interaction, so they give a cleaner measurement.
 - Electron energies of hundreds of MeV are needed for wavelengths of a few fm.
 - Intensity against angle: large central maximum, first minimum, then weaker maxima; minima do not fall to zero because the nucleus has no sharp edge.
-- A smaller nucleus or a higher electron energy moves the first minimum to a larger angle.
+- A smaller nucleus moves the first minimum to a larger angle; a higher electron energy (shorter wavelength) moves it to a smaller angle.
 - Typical nuclear radius: about 1 fm to 7 fm. Atomic radius: about 10⁻¹⁰ m.
 - R = R₀A^(1/3) came from experimental data: lg R against lg A gives gradient 1/3 and intercept lg R₀.
 - Volume ∝ A and mass ∝ A, so all nuclei have the same density. Nucleons are packed in contact, about 2 fm apart.
@@ -71,6 +71,11 @@ These notes condense section 3.12.1, Radius of the nucleus, of OxfordAQA Interna
 | Beam energy | A few MeV | Hundreds of MeV |
 | Weakness | Particle never reaches the nucleus | Needs very high energies; nuclear edge is not sharp |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-radius-of-the-nucleus--01-electron-diffraction-pattern.webp" width="900" height="610" alt="A schematic graph of the intensity of scattered electrons against angle. There is a large central maximum, a first minimum on each side, and then weaker maxima. The minima do not fall to zero because the nucleus has no sharp edge." loading="lazy">
+  <figcaption>Electron diffraction by a nucleus: a large central maximum, a first minimum, then weaker maxima, with minima that do not reach zero.</figcaption>
+</figure>
+
 ## Proportional reasoning
 
 | Change | Effect |
@@ -80,7 +85,7 @@ These notes condense section 3.12.1, Radius of the nucleus, of OxfordAQA Interna
 | A multiplied by 8 | R doubled |
 | A multiplied by 27 | R tripled |
 | R doubled | Volume × 8 |
-| Electron energy increased | Wavelength shorter, first minimum at larger angle |
+| Electron energy increased | Wavelength shorter, first minimum at smaller angle |
 
 ## Exam traps
 
@@ -118,7 +123,7 @@ These notes condense section 3.12.1, Radius of the nucleus, of OxfordAQA Interna
 7. λ = hc/E = (6.63 × 10⁻³⁴ × 3.00 × 10⁸)/(500 × 1.60 × 10⁻¹³) = 2.5 × 10⁻¹⁵ m.
 8. lg R against lg A (the intercept is lg R₀).
 9. Mass ≈ A × u and volume = (4/3)πR₀³A, so ρ = 3u/(4πR₀³): A cancels.
-10. The wavelength becomes shorter, so the first minimum moves to a larger angle.
+10. The wavelength becomes shorter, so the first minimum moves to a smaller angle.
 11. d ∝ 1/E_k, so the closest approach halves.
 12. R = 1.2 × 4 = 4.8 fm; V = (4/3)π(4.8 × 10⁻¹⁵)³ = 4.6 × 10⁻⁴³ m³.
 

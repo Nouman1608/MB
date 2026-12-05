@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-physics-9630-safety-aspects-nuclear-reactors--01-hazard-measure-reason.webp",
+  "width": 900,
+  "height": 700,
+  "after": "## Where the hazards come from",
+  "alt": "A table of five rows linking each hazard in a nuclear reactor to a safety measure and the physics reason for it: intense gamma from spent fuel is handled remotely at a distance because intensity falls as one over r squared; neutrons and gamma from the core are shielded by a steel vessel and concrete; a runaway chain reaction is stopped by rods that drop under gravity; decay heat after shut-down needs continued cooling; long-lived waste needs deep isolated storage.",
+  "caption": "Reactor safety as a chain: hazard, measure, physics reason, for five hazards from spent fuel to long-lived waste.",
+  "bytes": 122154
+ }
+]

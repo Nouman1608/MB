@@ -70,6 +70,11 @@ Constants: 1/(4πε₀) = 8.99 × 10⁹ N m² C⁻²; e = 1.60 × 10⁻¹⁹ C; 
 
 For a negative charge, V is negative and rises towards zero.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-electric-potential-oxfordaqa--01-potential-field-graphs.webp" width="900" height="620" alt="Three graphs for a positive point charge. V against r is a positive 1 over r curve falling to zero; the gradient of a tangent gives E. E against r is a 1 over r squared curve that falls faster, and the area under it between two radii gives the potential difference. V times r against r is a horizontal line equal to Q over 4 pi epsilon-zero. For a negative charge V is negative and rises towards zero." loading="lazy">
+  <figcaption>For a positive point charge V falls as 1/r, E falls as 1/r² and V × r is constant.</figcaption>
+</figure>
+
 ## Worked reminders
 
 - −30 nC at 0.25 m: V = −8.99 × 10⁹ × 30 × 10⁻⁹ / 0.25 = **−1.1 × 10³ V**.

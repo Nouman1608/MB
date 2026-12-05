@@ -66,6 +66,11 @@ These notes condense **3.2.3 Motion along a straight line** from the OxfordAQA I
 - **s–t:** a run of shrinking arches; gradient zero at each top.
 - **a–t:** constant −g in flight; large positive spike at each contact.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-motion-along-a-straight-line-oxfordaqa--01-bouncing-ball-graphs.webp" width="900" height="570" alt="Two graphs for a bouncing ball with upwards positive. The v–t graph is a series of parallel straight lines of gradient minus g with a sudden jump from negative to positive at each bounce, and each rebound speed is smaller than the impact speed before it. The s–t graph is a run of shrinking arches with zero gradient at the top of each." loading="lazy">
+  <figcaption>Bouncing ball with upwards positive: parallel v–t lines of gradient −g that jump at each bounce, and shrinking s–t arches.</figcaption>
+</figure>
+
 ## The uniform-acceleration equations
 
 | Equation | Leaves out |

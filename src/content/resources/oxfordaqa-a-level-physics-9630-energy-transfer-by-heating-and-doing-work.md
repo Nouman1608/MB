@@ -124,6 +124,11 @@ l = 40 × 1500 / 0.25 = **2.4 × 10⁵ J kg⁻¹**.
 
 c(liquid) = 40 / (0.25 × 0.064) = **2500 J kg⁻¹ K⁻¹**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-energy-transfer-by-heating-and-doing-work--01-heating-curve.webp" width="900" height="610" alt="Temperature against time for a substance heated at constant power. Five stages: the solid warms (sloping part, Q = mcΔθ); it melts at constant temperature (flat part, Q = ml, latent heat of fusion); the liquid warms (sloping part); it boils at constant temperature (flat part, Q = ml, latent heat of vaporisation); the gas warms (sloping part). Sloping parts give the specific heat capacity c; flat parts give the specific latent heat l." loading="lazy">
+  <figcaption>On a heating curve the sloping parts give the specific heat capacity and the flat parts, where the state changes at constant temperature, give the specific latent heat.</figcaption>
+</figure>
+
 ## Continuous flow
 
 When a fluid flows steadily past a heater or a hot surface, use rates:

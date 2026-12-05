@@ -47,6 +47,11 @@ The satellite's mass m cancels from every version, so **the orbit does not depen
 
 Speed falls and period rises as the radius increases. The circular-motion background is in the [circular motion study guide](/resources/oxfordaqa-a-level-physics-circular-motion-angular-speed-and-centripetal-force/).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-orbits-of-planets-and-satellites-oxfordaqa--01-orbit-and-graph.webp" width="900" height="590" alt="A satellite on a circular orbit of radius r around a planet, with the gravitational force F pointing towards the centre and the velocity v along the tangent. Gravity provides the centripetal force, GMm over r squared equals m v squared over r. A second graph of T squared against r cubed is a straight line through the origin with gradient 4 pi squared over GM." loading="lazy">
+  <figcaption>In a circular orbit gravity provides the centripetal force; T² against r³ is a straight line through the origin with gradient 4π²/GM.</figcaption>
+</figure>
+
 ## Weighing a planet
 
 Rearranging T² = 4π²r³/GM gives M = 4π²r³/(GT²). Measuring the radius and period of any moon's orbit tells you the mass of the planet it orbits, without knowing anything about the moon.

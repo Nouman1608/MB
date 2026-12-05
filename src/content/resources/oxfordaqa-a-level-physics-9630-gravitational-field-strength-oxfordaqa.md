@@ -52,6 +52,11 @@ Three consequences follow:
 | Near the surface | Parallel, evenly spaced, vertical lines | Field is almost uniform over small heights |
 | Crossing | Lines never cross | Each point has one field direction |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-gravitational-field-strength-oxfordaqa--01-field-lines.webp" width="900" height="600" alt="Left: field lines of a point mass or uniform sphere M are radial, with arrows pointing towards the mass, spreading out with distance (the field gets weaker). Right: near the surface the field lines are parallel, evenly spaced and vertical, pointing down: a uniform field. Gravitational field strength g = F/m; in the radial field g = GM/r², with r measured from the centre." loading="lazy">
+  <figcaption>Gravitational field lines point towards the mass: radial around a sphere, and parallel and evenly spaced (uniform) near the surface.</figcaption>
+</figure>
+
 ## When can the field be treated as uniform?
 
 In a radial field g = GM/r², so g at height h above a planet of radius R is

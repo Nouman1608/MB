@@ -37,6 +37,11 @@ The explanations and worked examples are in the [longitudinal and transverse wav
 - Sound needs a medium: it cannot travel through a vacuum.
 - Only transverse waves can be polarised. Polarisation is the evidence that a wave is transverse.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-longitudinal-and-transverse-waves-oxfordaqa--01-transverse-longitudinal.webp" width="900" height="610" alt="A transverse wave with the particle oscillation at 90 degrees to the direction of energy travel, above a longitudinal wave drawn as a row of particles bunched into compressions and spread into rarefactions, with the wavelength marked from one compression to the next." loading="lazy">
+  <figcaption>Transverse waves oscillate at 90 degrees to the direction of energy travel; longitudinal waves oscillate along it, giving compressions and rarefactions.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

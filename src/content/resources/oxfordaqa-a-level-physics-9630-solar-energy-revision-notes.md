@@ -60,6 +60,11 @@ These notes condense section 3.13.3, Solar energy, of OxfordAQA International AS
 | Steep part | Current falls rapidly | Falling |
 | I = 0 (open circuit) | Largest voltage | Zero |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-solar-energy--01-solar-cell-vi.webp" width="900" height="610" alt="A graph of current against voltage for a solar cell. The current is nearly constant up to the knee, then falls steeply to zero at the open-circuit voltage. Maximum power is near the knee, and power is zero at short circuit and at open circuit. A second curve for lower light intensity has a lower short-circuit current and almost the same open-circuit voltage." loading="lazy">
+  <figcaption>Solar cell V–I curve: nearly constant current up to the knee, maximum power near the knee, then a steep fall to the open-circuit voltage.</figcaption>
+</figure>
+
 ## Designing an array in four steps
 
 1. Cells per string = required voltage ÷ voltage of one cell at maximum power (round up).

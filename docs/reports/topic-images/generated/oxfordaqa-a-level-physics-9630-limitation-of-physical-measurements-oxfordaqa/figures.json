@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-physics-9630-limitation-of-physical-measurements-oxfordaqa--01-gradient-uncertainty.webp",
+  "width": 900,
+  "height": 580,
+  "after": "## Uncertainty on a graph",
+  "alt": "A graph with five data points, each with an error bar, a line of best fit, and a steepest and a shallowest line that each pass through all the error bars. The uncertainty in the gradient is the steepest gradient minus the shallowest gradient, divided by 2. The intercept uncertainty is found in the same way from the worst lines.",
+  "caption": "Gradient uncertainty from a graph: draw the steepest and shallowest lines through all the error bars, then take half the difference of their gradients.",
+  "bytes": 61154
+ }
+]

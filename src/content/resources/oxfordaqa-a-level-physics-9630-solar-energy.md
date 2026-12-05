@@ -89,6 +89,11 @@ Input power = 1.00 × 10³ × 0.0156 = 15.6 W, so efficiency = 2.61/15.6 = **17%
 
 If the intensity halves, the short-circuit current halves, while the open-circuit voltage drops only slightly. The whole flat part of the curve moves down to about half its height, so the maximum power is roughly halved, and it now occurs at a larger load resistance. This is why the load must be adjusted as conditions change if maximum power is to be drawn.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-solar-energy--01-solar-cell-vi.webp" width="900" height="610" alt="A graph of current against voltage for a solar cell. The current is nearly constant up to the knee, then falls steeply to zero at the open-circuit voltage. Maximum power is near the knee, and power is zero at short circuit and at open circuit. A second curve for lower light intensity has a lower short-circuit current and almost the same open-circuit voltage." loading="lazy">
+  <figcaption>Solar cell V–I curve: nearly constant current up to the knee, maximum power near the knee, then a steep fall to the open-circuit voltage.</figcaption>
+</figure>
+
 ## Arranging cells in arrays
 
 | Arrangement | Voltage | Current | Weakness |

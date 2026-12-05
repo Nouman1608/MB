@@ -135,6 +135,11 @@ The ratio of the wavelengths, 2.0/3.0, equals the ratio of the speeds. If a ques
 - Amplitude is measured from the equilibrium line to a crest, never crest to trough.
 - Check the axis label before reading: a horizontal axis in metres gives λ; in seconds it gives T.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-progressive-waves--01-two-wave-graphs.webp" width="900" height="610" alt="Two sine-wave graphs of a progressive wave. The displacement–distance graph shows the wavelength and amplitude but not the period. The displacement–time graph shows the period and amplitude but not the wavelength. To find the speed you need both graphs, or a frequency with a wavelength, using c equals f lambda." loading="lazy">
+  <figcaption>A displacement–distance graph gives the wavelength and a displacement–time graph gives the period.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Taking the crest-to-trough distance as the wavelength. It is half a wavelength.

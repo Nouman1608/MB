@@ -74,7 +74,12 @@ Treating the nucleus as a small circular obstacle, the first minimum is at angle
 - Intensity falls to a first minimum, then rises to a much weaker second maximum.
 - Further minima and maxima follow, each maximum lower than the last.
 - The minima do not reach zero, because the edge of a nucleus is not sharp.
-- A smaller nucleus, or electrons of shorter wavelength, push the first minimum to a larger angle.
+- A smaller nucleus pushes the first minimum to a larger angle; electrons of shorter wavelength (higher energy) push it to a smaller angle.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-radius-of-the-nucleus--01-electron-diffraction-pattern.webp" width="900" height="610" alt="A schematic graph of the intensity of scattered electrons against angle. There is a large central maximum, a first minimum on each side, and then weaker maxima. The minima do not fall to zero because the nucleus has no sharp edge." loading="lazy">
+  <figcaption>Electron diffraction by a nucleus: a large central maximum, a first minimum, then weaker maxima, with minima that do not reach zero.</figcaption>
+</figure>
 
 ### Worked example 2: choosing the electron energy
 

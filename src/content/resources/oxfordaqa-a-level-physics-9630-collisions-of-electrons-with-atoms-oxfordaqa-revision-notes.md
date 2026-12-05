@@ -93,6 +93,11 @@ Levels (eV): −13.6, −3.40, −1.51, −0.85.
 
 (Values from the rounded data above.)
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-collisions-of-electrons-with-atoms-oxfordaqa--01-hydrogen-levels.webp" width="900" height="650" alt="Energy level diagram for hydrogen with levels at −13.6 eV (ground state, n = 1), −3.40 eV (n = 2), −1.51 eV (n = 3) and −0.85 eV (n = 4), and 0 eV for the ionised atom. Downward arrows show transitions: 3 to 2 emits a 1.89 eV photon of wavelength 658 nm, visible red; 4 to 2 emits 2.55 eV, 488 nm, visible blue-green; 2 to 1 emits 10.2 eV, 122 nm, ultraviolet. Each photon has energy hf equal to the difference between the two levels." loading="lazy">
+  <figcaption>Transitions between hydrogen energy levels emit photons whose energy hf is the difference between the two levels, giving the lines of the spectrum.</figcaption>
+</figure>
+
 ## X-ray tube and spectrum
 
 - Evacuated tube; heated filament releases electrons; high p.d. accelerates them to a metal target, which needs cooling.

@@ -47,6 +47,11 @@ These notes condense **3.1.3 Estimation of physical quantities** from the Oxford
 - Below 3.16: round down. Above 3.16: round up.
 - 3 × 10⁴ is order 10⁴; 4 × 10⁴ is order 10⁵.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-estimation-of-physical-quantities-oxfordaqa--01-order-of-magnitude-rounding.webp" width="900" height="570" alt="A logarithmic number line showing powers of ten 10 to the 4, 10 to the 5 and 10 to the 6 with boundaries at 3.16 times 10 to the 4 and 3.16 times 10 to the 5. Values below the boundary round down and values above round up: 3 times 10 to the 4 is order 10 to the 4, 4 times 10 to the 4 is order 10 to the 5, and 4.5 times 10 to the 5 is order 10 to the 6." loading="lazy">
+  <figcaption>The boundary between orders of magnitude is at 3.16 × 10ⁿ: below it round down, above it round up.</figcaption>
+</figure>
+
 ## Reference values worth knowing
 
 | Thing | Value | Thing | Value |

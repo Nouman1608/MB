@@ -68,6 +68,11 @@ With damping, the total energy falls with time and both peaks shrink.
 
 Useful numbers: total energy = ½kA² for a horizontal spring; for a pendulum, total = mgh at the highest point = ½mv² at the lowest.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-oscillating-systems-oxfordaqa--01-energy-displacement.webp" width="900" height="600" alt="A graph of energy against displacement for an undamped oscillation. The total energy is a horizontal line. The kinetic energy is an inverted parabola, maximum at zero displacement and zero at plus and minus A. The potential energy is a parabola, zero at zero displacement and maximum at plus and minus A." loading="lazy">
+  <figcaption>Energy against displacement for an undamped oscillation: kinetic and potential energy are parabolas that add to a constant total.</figcaption>
+</figure>
+
 ## Required practical 4
 
 - Time 10 to 20 oscillations; repeat and average.

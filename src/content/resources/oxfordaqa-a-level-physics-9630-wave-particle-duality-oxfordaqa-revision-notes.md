@@ -73,6 +73,11 @@ Scaling rules: λ ∝ 1/v at fixed mass; λ ∝ 1/√V for accelerated electrons
 
 Momentum up → λ = h/p down → λ smaller compared with the spacing → less diffraction → smaller angles, smaller rings.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-wave-particle-duality-oxfordaqa--01-momentum-wavelength-chain.webp" width="900" height="650" alt="A chain of five boxes: momentum up, lambda equals h over p goes down, lambda is smaller compared with the spacing, less diffraction, smaller angles and smaller rings. Below, a graph of the de Broglie wavelength of an electron against accelerating potential difference, a falling curve through 1.00 times ten to the minus 10 metres at 150 volts and 0.50 times ten to the minus 10 metres at 600 volts, with the scaling rules for wavelength." loading="lazy">
+  <figcaption>Greater momentum gives a shorter de Broglie wavelength and less diffraction; for accelerated electrons the wavelength falls as 1/√V.</figcaption>
+</figure>
+
 ## Changing ideas: the outline
 
 | Period | Idea | Evidence or reason |

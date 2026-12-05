@@ -50,6 +50,11 @@ The **order of magnitude** of a quantity is the power of ten closest to it. Beca
 
 Some questions ask for the answer to one significant figure instead; read the wording. "To the nearest order of magnitude" wants a bare power of ten.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-estimation-of-physical-quantities-oxfordaqa--01-order-of-magnitude-rounding.webp" width="900" height="570" alt="A logarithmic number line showing powers of ten 10 to the 4, 10 to the 5 and 10 to the 6 with boundaries at 3.16 times 10 to the 4 and 3.16 times 10 to the 5. Values below the boundary round down and values above round up: 3 times 10 to the 4 is order 10 to the 4, 4 times 10 to the 4 is order 10 to the 5, and 4.5 times 10 to the 5 is order 10 to the 6." loading="lazy">
+  <figcaption>The boundary between orders of magnitude is at 3.16 × 10ⁿ: below it round down, above it round up.</figcaption>
+</figure>
+
 ## Useful reference values
 
 These are rounded values that are sensible starting points. In an answer you state the value you have chosen; any value in a sensible range is accepted.

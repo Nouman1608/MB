@@ -73,6 +73,11 @@ gaps: 1.33 × 10⁶ m, then 1.99 × 10⁶ m
 
 Equal steps of potential are further apart further out. Since g = −ΔV/Δr, wider spacing for the same ΔV means a weaker field, which is exactly what g = GM/r² predicts.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-gravitational-potential-oxfordaqa--01-potential-graph-equipotentials.webp" width="900" height="600" alt="Left: a graph of gravitational potential V against distance r outside a planet of radius R. V is negative everywhere and curves up towards zero, which is its value at infinity; the gradient of a tangent gives the size of g. Right: concentric equipotential surfaces around the Earth at potentials of −6.0, −5.0 and −4.0 times 10 to the 7 joules per kilogram, spaced further apart the further out they are, because the field is weaker there." loading="lazy">
+  <figcaption>Gravitational potential is negative and rises towards zero with distance; equipotentials are concentric spheres, with equal steps of ΔV further apart further out.</figcaption>
+</figure>
+
 ## The two graphs and their links
 
 For r greater than the planet's radius:

@@ -77,6 +77,11 @@ Data: G = 6.67 × 10⁻¹¹ N m² kg⁻²; GM(Earth) = 3.98 × 10¹⁴ N m² kg�
 - T² against r³: straight line through the origin, gradient 4π²/GM.
 - log T against log r: straight line, gradient 1.5.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-orbits-of-planets-and-satellites-oxfordaqa--01-orbit-and-graph.webp" width="900" height="590" alt="A satellite on a circular orbit of radius r around a planet, with the gravitational force F pointing towards the centre and the velocity v along the tangent. Gravity provides the centripetal force, GMm over r squared equals m v squared over r. A second graph of T squared against r cubed is a straight line through the origin with gradient 4 pi squared over GM." loading="lazy">
+  <figcaption>In a circular orbit gravity provides the centripetal force; T² against r³ is a straight line through the origin with gradient 4π²/GM.</figcaption>
+</figure>
+
 ## Energy in three statements
 
 1. Ep = −2Ek and E = −Ek.

@@ -70,6 +70,11 @@ From rms: × √2 → peak; × 2 → peak-to-peak.
 
 From peak-to-peak: ÷ 2 → peak; ÷ √2 → rms.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-alternating-currents--01-sine-wave-values.webp" width="900" height="530" alt="Graph of a sinusoidal voltage V against time t over one period T. The peak value V0 and the trough value minus V0 are marked, the peak-to-peak height is 2V0, and a dashed line marks the rms value Vrms = V0 divided by root 2, about 0.71 V0. A panel lists the conversion ladder: from rms multiply by root 2 for peak and by 2 for peak-to-peak; from peak-to-peak divide by 2 for peak and by root 2 for rms. A 230 V rms supply has peak 325 V and peak-to-peak 650 V." loading="lazy">
+  <figcaption>Peak, peak-to-peak and rms values of a sinusoidal supply, with the conversions between them.</figcaption>
+</figure>
+
 ## Method box: reading a trace
 
 1. Note the Y-gain and time-base, with units.
