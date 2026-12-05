@@ -102,7 +102,7 @@ Example: "one fish two fish" gives {'one': 1, 'fish': 2, 'two': 1}.
 | `del d["bee"]` | {'ant': 8} |
 | `d.get("bee", 0)` | Returns 0; dictionary unchanged |
 
-`len(d)` is now 1. Writing `d["bee"]` at this point would raise a
+`len(d)` is now 1. Reading `d["bee"]` at this point would raise a
 KeyError.
 
 <figure class="topic-figure">
