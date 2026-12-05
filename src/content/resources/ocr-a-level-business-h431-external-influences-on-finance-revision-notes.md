@@ -72,7 +72,12 @@ One statement: evaluate the following influences on accounting and finance: soci
 
 ## Quick worked reminder
 
-All invented. Interest on a £600,000 variable loan rises from 5% to 7%: £30,000 to £42,000 (+£12,000); interest cover on operating profit of £210,000 falls from 7.0 to 5.0. A $500,000 import falls from £400,000 (at $1.25) to £454,545 (at $1.10), +£54,545. Bad debts on £2,000,000 of credit sales rise from 0.5% to 2%, +£30,000. A tax rise from 20% to 25% on £260,000 cuts profit after tax from £208,000 to £195,000.
+All invented. Interest on a £600,000 variable loan rises from 5% to 7%: £30,000 to £42,000 (+£12,000); interest cover on operating profit of £210,000 falls from 7.0 to 5.0. The sterling cost of a $500,000 import rises from £400,000 (at £1 = $1.25) to £454,545 (at £1 = $1.10), +£54,545. Bad debts on £2,000,000 of credit sales rise from 0.5% to 2%, +£30,000. A tax rise from 20% to 25% on £260,000 cuts profit after tax from £208,000 to £195,000.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-external-influences-on-finance--01-sized-effects.webp" width="900" height="581" alt="Four cards. Interest rates rise: interest on a 600,000 pound variable loan goes from 30,000 to 42,000 pounds, plus 12,000, and interest cover on 210,000 pounds operating profit falls from 7.0 to 5.0. Recession: bad debts on 2,000,000 pounds of credit sales rise from 0.5 percent to 2 percent, from 10,000 to 40,000 pounds, plus 30,000. Corporation tax rises: 20 percent to 25 percent on 260,000 pounds, profit after tax from 208,000 to 195,000 pounds. The pound falls: a 500,000 dollar import costs 400,000 pounds at 1.25 dollars to the pound and 454,545 pounds at 1.10, plus 54,545." loading="lazy">
+  <figcaption>Four external influences on finance, each sized with a figure.</figcaption>
+</figure>
 
 ## Writing an evaluation: a pattern
 

@@ -95,6 +95,11 @@ Support centre (invented): 600 calls a day; 6 minutes each; 400 productive minut
 
 Gym chain: 4,000 members; contribution £37.50 each. Renewal 70% to 78% keeps 320 more members: +£12,000 less £9,000 cost = +£3,000. Life 3.3 years to 4.5 years; lifetime contribution £125 to £170. If renewal reached only 74%, the plan would lose £3,000.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-services-production-process--01-capacity.webp" width="900" height="640" alt="Bar chart for a customer support centre. Daily demand is 600 calls. With 9 agents, each handling 66.7 calls, capacity is 600 calls and the daily cost is 1,080 pounds, 1.80 pounds a call. With 8 agents, capacity is 533 calls, so about 67 calls a day are missed." loading="lazy">
+  <figcaption>Support centre: 600 calls a day need 9 agents; with 8 agents capacity is 533 calls and about 67 calls are missed.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

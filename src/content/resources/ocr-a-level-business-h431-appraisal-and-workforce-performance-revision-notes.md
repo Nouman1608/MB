@@ -96,6 +96,11 @@ Penhallow Distribution (invented), 50 staff, 250 days each.
 - Holiday: 5.6 × 5 = **28 days**; part-time 3 days a week: 5.6 × 3 = **16.8 days**.
 - PRP £2 a parcel above 2,800: bonus £400 each, **£20,000** in total; extra contribution 10,000 × £3.50 = **£35,000**; net **£15,000**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-appraisal-and-workforce-performance--01-measures.webp" width="900" height="634" alt="Table of workforce measures worked for Penhallow Distribution, which has 50 staff each expected to work 250 days, giving 12,500 working days. Absenteeism: 750 divided by 12,500 times 100 is 6.0 percent, costing 71,250 pounds. Lateness: 1,200 divided by 12,500 times 100 is 9.6 percent. Labour turnover: 9 divided by 50 times 100 is 18 percent. Productivity: 150,000 divided by 50 is 3,000 parcels each, up 6.7 percent on last year. Statutory holiday: 5.6 times 5 is 28 days full-time, and 5.6 times 3 is 16.8 days for a part-timer working 3 days a week." loading="lazy">
+  <figcaption>Workforce performance measures: the formulae and Penhallow Distribution's results.</figcaption>
+</figure>
+
 ## Choosing an appraisal method
 
 | Job | Suitable method |

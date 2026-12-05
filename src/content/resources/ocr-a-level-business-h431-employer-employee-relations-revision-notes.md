@@ -93,6 +93,16 @@ Importance: protects staff and sets a level playing field, but raises cost and a
 
 Corrin Metals (invented): a 3-day strike on 200 staff. Lost contribution 3 × 120 × £450 = £162,000; wages not paid 200 × £110 × 3 = £66,000; net cost £96,000. Larchmoor Cafés: a minimum wage rise from £11.40 to £12.00 for 15 staff working 30 hours a week costs £936 a person, £14,040 in total, which is 5.3% of the £266,760 wage bill.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-employer-employee-relations--01-strike-cost.webp" width="900" height="541" alt="Table of the cost of a 3-day strike at Corrin Metals. Lost contribution is 3 days times 120 units times 450 pounds, 162,000 pounds. Wages not paid are 200 staff times 110 pounds times 3 days, 66,000 pounds. Net cost to the business is 162,000 minus 66,000, 96,000 pounds." loading="lazy">
+  <figcaption>Corrin Metals: the net cost of a 3-day strike is lost contribution less the wages not paid.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-employer-employee-relations--02-pay-floor.webp" width="900" height="639" alt="Table of the effect of a minimum wage rise from 11.40 to 12.00 pounds an hour on Larchmoor Cafés. The rise is 0.60 pounds an hour, 936 pounds per person a year for 15 staff working 30 hours a week, 14,040 pounds in total, which is 5.3 percent of the 266,760 pound wage bill." loading="lazy">
+  <figcaption>Larchmoor Cafés: the cost of a minimum wage rise as a share of the wage bill.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

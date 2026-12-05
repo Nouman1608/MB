@@ -66,6 +66,11 @@ Customers can also be **businesses**. A customer that buys goods to use in its o
 
 A business can be in both markets. A paper company may sell to printers (B2B) and to shoppers in stationery shops (B2C). It would use different packaging, price levels and promotion for each.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-customers-and-consumers--01-b2c-b2b.webp" width="900" height="657" alt="Table comparing B2C and B2B marketing. B2C: many buyers, small orders, quick emotional decisions based on image, direct demand, brand loyalty, fixed or promotional prices, and methods such as advertising, social media, retail, promotions and loyalty schemes. B2B: often few buyers, large repeated orders, slower rational decisions involving several people, often derived demand, contracts and account management, negotiated prices with volume discounts and credit, and methods such as personal selling, trade shows, tendering and technical information." loading="lazy">
+  <figcaption>B2C and B2B marketing compared, with the difference between a customer and a consumer.</figcaption>
+</figure>
+
 ## Worked example 1: the economics of winning a B2B account
 
 **Case.** Calder Fixings sells screws and brackets to builders' merchants and manufacturers. It employs three sales staff at £48,000 each, with £12,000 of travel and trade-show costs. Last year the team won 24 new accounts. An average account buys **£30,000** a year and Calder's margin before sales costs is **22%**.
@@ -117,6 +122,11 @@ The more valuable and complex the sale, the more likely personal selling and rel
 | Loyalty schemes | Encourage repeat purchase and give customer data | Cost; competitors copy them |
 | Branding and packaging | Long-term differentiation | Slow to build and expensive |
 | Retail availability | Allows impulse and planned purchases | Retailers take a share of the margin |
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-customers-and-consumers--02-win-economics.webp" width="900" height="736" alt="Two tables. Calder Fixings (B2B): yearly selling cost 156,000 pounds, cost per new account 6,500 pounds, contribution per account 6,600 pounds a year, payback 0.98 years, four years of contribution 26,400 pounds. Nimbus (B2C): 288 orders, contribution 9.60 pounds per order, total contribution 2,764.80 pounds against a 12,000 pound campaign, cost per order 41.67 pounds, break-even at 1,250 orders." loading="lazy">
+  <figcaption>Calder Fixings and Nimbus: the cost of winning a B2B account and a B2C order against what each earns.</figcaption>
+</figure>
 
 ## Choosing between them
 

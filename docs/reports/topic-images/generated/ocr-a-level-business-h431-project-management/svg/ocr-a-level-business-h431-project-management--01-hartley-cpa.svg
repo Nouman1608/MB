@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 742" width="900" height="742" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="742" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Hartley Cafes: critical path analysis</text>
+
+<line x1="167" y1="323" x2="211" y2="323" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<line x1="167" y1="351" x2="211" y2="473" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="341" y1="323" x2="385" y2="323" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<line x1="341" y1="351" x2="385" y2="445" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="341" y1="473" x2="385" y2="473" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="515" y1="295" x2="559" y2="173" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="515" y1="323" x2="559" y2="323" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<line x1="515" y1="473" x2="559" y2="351" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="689" y1="173" x2="733" y2="295" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="689" y1="323" x2="733" y2="323" stroke="#b5602e" stroke-width="4" marker-end="url(#ahR)"/>
+<rect x="40" y="270" width="124" height="106" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="102" y="294" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">A: 4 days</text>
+<text x="102" y="317" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">EST 0   LFT 4</text>
+<text x="102" y="341" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Total float 0</text>
+<text x="102" y="363" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Free float 0</text>
+<rect x="214" y="270" width="124" height="106" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="276" y="294" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">B: 5 days</text>
+<text x="276" y="317" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">EST 4   LFT 9</text>
+<text x="276" y="341" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Total float 0</text>
+<text x="276" y="363" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Free float 0</text>
+<rect x="214" y="420" width="124" height="106" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="276" y="444" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">C: 3 days</text>
+<text x="276" y="467" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">EST 4   LFT 11</text>
+<text x="276" y="491" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Total float 4</text>
+<text x="276" y="513" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Free float 2</text>
+<rect x="388" y="270" width="124" height="106" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="450" y="294" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">D: 6 days</text>
+<text x="450" y="317" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">EST 9   LFT 15</text>
+<text x="450" y="341" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Total float 0</text>
+<text x="450" y="363" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Free float 0</text>
+<rect x="388" y="420" width="124" height="106" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="450" y="444" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">E: 4 days</text>
+<text x="450" y="467" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">EST 9   LFT 15</text>
+<text x="450" y="491" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Total float 2</text>
+<text x="450" y="513" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Free float 2</text>
+<rect x="562" y="120" width="124" height="106" rx="12" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="624" y="144" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">F: 2 days</text>
+<text x="624" y="167" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">EST 15   LFT 20</text>
+<text x="624" y="191" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Total float 3</text>
+<text x="624" y="213" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Free float 3</text>
+<rect x="562" y="270" width="124" height="106" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="624" y="294" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">G: 5 days</text>
+<text x="624" y="317" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">EST 15   LFT 20</text>
+<text x="624" y="341" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Total float 0</text>
+<text x="624" y="363" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Free float 0</text>
+<rect x="736" y="270" width="124" height="106" rx="12" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="798" y="294" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">H: 3 days</text>
+<text x="798" y="317" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">EST 20   LFT 23</text>
+<text x="798" y="341" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="middle">Total float 0</text>
+<text x="798" y="363" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Free float 0</text>
+<rect x="40" y="540" width="28" height="20" rx="5" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="78" y="556" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Critical (total float 0): A, B, D, G, H</text>
+<rect x="430" y="540" width="28" height="20" rx="5" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="468" y="556" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Not critical: C, E, F</text>
+<rect x="50" y="584" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="620" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Project duration = 23 days (A 4 + B 5 + D 6 + G 5 + H 3)</text><text x="70" y="650" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Total float = LFT − EST − duration</text><text x="70" y="680" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Free float = smallest following EST − earliest finish</text>
+</svg>

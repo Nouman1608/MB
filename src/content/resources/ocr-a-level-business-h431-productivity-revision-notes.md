@@ -95,6 +95,11 @@ Orchard Joinery (invented): Year 1 48,000 units with 40 employees gives 1,200 ea
 
 Methods (base output 52,000; contribution £8; capital £400,000): training £30,000 gives +6% = £24,960 a year, payback 1.20 years. Machinery £120,000 gives +15% = £62,400 a year, payback 1.92 years, but capital productivity falls from 0.13 to 0.115. Bonus £18,000 a year gives +4% = £16,640, a net loss of £1,360 a year.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-productivity--01-methods.webp" width="900" height="531" alt="Table comparing three ways to raise productivity at Orchard Joinery, with base output 52,000 units and contribution 8 pounds a unit. Training costs 30,000 pounds once, raises output 6 percent, adds 24,960 pounds contribution a year and pays back in 1.20 years. New machinery costs 120,000 pounds once, raises output 15 percent, adds 62,400 pounds a year and pays back in 1.92 years. An annual bonus costs 18,000 pounds a year, raises output 4 percent, adds 16,640 pounds and makes a net loss of 1,360 pounds a year." loading="lazy">
+  <figcaption>Orchard Joinery: extra contribution and payback for training, machinery and a bonus scheme.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

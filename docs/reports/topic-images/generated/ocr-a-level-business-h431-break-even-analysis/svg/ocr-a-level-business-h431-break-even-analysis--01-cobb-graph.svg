@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 805" width="900" height="805" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="805" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Break-even chart: Cobb Candles</text>
+
+<polygon points="130,485 130,369.5 466,287" fill="#f3d9c8" opacity="0.9"/>
+<polygon points="466,287 690,232 690,155" fill="#b5d3cf" opacity="0.9"/>
+<line x1="130" y1="485" x2="710" y2="485" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="130" y1="485" x2="130" y2="131" stroke="#1e2a44" stroke-width="3" marker-end="url(#ah)"/>
+<line x1="130" y1="485" x2="130" y2="492" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="130" y="511" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">0</text>
+<line x1="242" y1="485" x2="242" y2="492" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="242" y="511" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">2,000</text>
+<line x1="354" y1="485" x2="354" y2="492" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="354" y="511" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">4,000</text>
+<line x1="466" y1="485" x2="466" y2="492" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="466" y="511" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">6,000</text>
+<line x1="578" y1="485" x2="578" y2="492" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="578" y="511" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">8,000</text>
+<line x1="690" y1="485" x2="690" y2="492" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="690" y="511" font-size="14" font-weight="400" fill="#4a5568" text-anchor="middle">10,000</text>
+<line x1="123" y1="485" x2="130" y2="485" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<line x1="123" y1="430" x2="130" y2="430" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="118" y="435" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">20,000</text>
+<line x1="123" y1="375" x2="130" y2="375" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="118" y="380" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">40,000</text>
+<line x1="123" y1="320" x2="130" y2="320" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="118" y="325" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">60,000</text>
+<line x1="123" y1="265" x2="130" y2="265" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="118" y="270" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">80,000</text>
+<line x1="123" y1="210" x2="130" y2="210" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="118" y="215" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">100,000</text>
+<line x1="123" y1="155" x2="130" y2="155" stroke="#1e2a44" stroke-width="2" stroke-linecap="round"/>
+<text x="118" y="160" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">120,000</text>
+<text x="118" y="490" font-size="14" font-weight="400" fill="#4a5568" text-anchor="end">0</text>
+<text x="90" y="115" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Costs and revenue (£)</text>
+<text x="270" y="545" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">Output (candles a year)</text>
+<line x1="130" y1="369.5" x2="690" y2="369.5" stroke="#8a6d0d" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6"/>
+<line x1="130" y1="369.5" x2="690" y2="232" stroke="#b5602e" stroke-width="4" stroke-linecap="round"/>
+<line x1="130" y1="485" x2="690" y2="155" stroke="#2e6b62" stroke-width="4" stroke-linecap="round"/>
+<text x="700" y="160" font-size="16" font-weight="700" fill="#2e6b62" text-anchor="start">Total revenue</text>
+<text x="700" y="237" font-size="16" font-weight="700" fill="#b5602e" text-anchor="start">Total cost</text>
+<text x="700" y="374.5" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="start">Fixed cost</text>
+<line x1="466" y1="287" x2="466" y2="485" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="130" y1="287" x2="466" y2="287" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="466" cy="287" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="450" y="257" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">Break-even:</text>
+<text x="450" y="276" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="end">6,000 candles, £72,000</text>
+<line x1="578" y1="221" x2="578" y2="485" stroke="#1e2a44" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="522" y1="537" x2="577" y2="537" stroke="#8a6d0d" stroke-width="3" marker-end="url(#ahO)"/>
+<line x1="522" y1="537" x2="467" y2="537" stroke="#8a6d0d" stroke-width="3" marker-end="url(#ahO)"/>
+<line x1="466" y1="519" x2="466" y2="545" stroke="#8a6d0d" stroke-width="2" stroke-linecap="round"/>
+<line x1="578" y1="519" x2="578" y2="545" stroke="#8a6d0d" stroke-width="2" stroke-linecap="round"/>
+<text x="522" y="567" font-size="16" font-weight="700" fill="#8a6d0d" text-anchor="middle">Margin of safety: 2,000 candles</text>
+<text x="522" y="587" font-size="15" font-weight="400" fill="#8a6d0d" text-anchor="middle">(planned sales 8,000)</text>
+<text x="191.6" y="423.25" font-size="17" font-weight="700" fill="#b5602e" text-anchor="middle">Loss</text>
+<text x="634" y="215.5" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">Profit</text>
+<rect x="50" y="617" width="800" height="152" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="653" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Price £12, variable cost £5, fixed costs £42,000: contribution per candle £7.</text><text x="70" y="683" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Break-even output = £42,000 ÷ £7 = 6,000 candles; revenue £72,000.</text><text x="70" y="713" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Profit at 8,000 candles = (£7 × 8,000) − £42,000 = £14,000.</text><text x="70" y="743" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Margin of safety = 8,000 − 6,000 = 2,000 candles, 25% of planned sales.</text>
+</svg>

@@ -52,6 +52,11 @@ Services differ from goods in four ways.
 
 These features explain why quality is harder to control in services. There is no finished product to inspect before it reaches the customer, so quality depends on the people, the system and the customer's experience throughout.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-services-productive-quality--01-four-features.webp" width="900" height="495" alt="Four cards showing the features of a service and the consequence of each. Intangible: cannot be touched or inspected beforehand, so customers rely on reputation and reviews. Inseparable: produced and consumed together, so staff behaviour is part of the product. Variable: quality depends on who delivers it and when, so it is hard to keep consistent. Perishable: cannot be stored, so unused capacity is lost revenue." loading="lazy">
+  <figcaption>The four features of a service and what each means for the business.</figcaption>
+</figure>
+
 ## How a service is provided
 
 A useful way to describe the process is to follow the customer through **front-of-house** activities that the customer sees and **back-office** activities that they do not.

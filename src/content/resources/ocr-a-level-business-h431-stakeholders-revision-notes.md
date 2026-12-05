@@ -82,6 +82,11 @@ Avoid strikes, lost customers, withdrawn finance, planning objections, bad publi
 
 **Sources of power**: finance; scarce inputs (skills, sole supplier); legal authority; numbers and organisation; public and media attention. Power and interest **change with the decision**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-stakeholders--01-power-interest.webp" width="900" height="588" alt="Power and interest grid. High power and low interest: keep satisfied. High power and high interest: manage closely. Low power and low interest: monitor. Low power and high interest: keep informed." loading="lazy">
+  <figcaption>The power and interest grid: how to treat each stakeholder group.</figcaption>
+</figure>
+
 ## Influence: four areas named in the specification
 
 | Area | Example |

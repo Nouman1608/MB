@@ -99,6 +99,11 @@ Greaves Joinery (invented): 20,000 units a year, material £12 a unit.
 - If scrap falls only to 4.5%, the scrap saving is £3,600 and the payback is longer.
 - The labour saving is real only if hours are cut or the extra output can be sold.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-lean-production--01-greaves.webp" width="900" height="600" alt="Savings against cost for Greaves Joinery. Yearly savings of 7,200 pounds from less scrap, 7,000 pounds from lower stock and 15,000 pounds from time saved add to 29,200 pounds, shown against a one-off cost of 35,000 pounds. Payback is 35,000 divided by 29,200, which is 1.2 years or about 14 months." loading="lazy">
+  <figcaption>Greaves Joinery: three yearly savings total £29,200 against a £35,000 cost, a payback of 1.2 years.</figcaption>
+</figure>
+
 ## Evaluation checklist
 
 1. Savings against the cost of change (use payback).

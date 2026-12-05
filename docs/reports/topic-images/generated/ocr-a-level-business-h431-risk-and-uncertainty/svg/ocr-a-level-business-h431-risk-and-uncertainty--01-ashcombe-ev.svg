@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 716" width="900" height="716" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="716" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Ashcombe Print: same average, different risk</text>
+
+<text x="110" y="134" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Option A: new digital press for existing customers</text>
+<text x="110" y="160" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Worst case +£50,000; expected value £60,000; cannot make a loss on these figures</text>
+<rect x="110" y="174" width="128" height="96" rx="0" fill="#f3d9c8" stroke="#f3d9c8" stroke-width="0"/>
+<rect x="238" y="174" width="512" height="96" rx="0" fill="#e6efd9" stroke="#e6efd9" stroke-width="0"/>
+<line x1="238" y1="174" x2="238" y2="270" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<text x="118" y="196" font-size="15" font-weight="700" fill="#b5602e" text-anchor="start">Loss</text>
+<text x="246" y="196" font-size="15" font-weight="700" fill="#2e6b62" text-anchor="start">Gain</text>
+<line x1="558" y1="232" x2="622" y2="232" stroke="#4a5568" stroke-width="5" stroke-linecap="round"/>
+<circle cx="558" cy="232" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="622" cy="232" r="11" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="566" y="212" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="end">Worst case</text>
+<text x="614" y="212" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">EV</text>
+<text x="110" y="334" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">Option B: packaging printing for a new market</text>
+<text x="110" y="360" font-size="15" font-weight="400" fill="#4a5568" text-anchor="start">Worst case −£20,000; expected value £72,000; 60% chance of a loss</text>
+<rect x="110" y="374" width="128" height="96" rx="0" fill="#f3d9c8" stroke="#f3d9c8" stroke-width="0"/>
+<rect x="238" y="374" width="512" height="96" rx="0" fill="#e6efd9" stroke="#e6efd9" stroke-width="0"/>
+<line x1="238" y1="374" x2="238" y2="470" stroke="#1e2a44" stroke-width="3" stroke-linecap="round"/>
+<line x1="110" y1="432" x2="698.8" y2="432" stroke="#4a5568" stroke-width="5" stroke-linecap="round"/>
+<circle cx="110" cy="432" r="11" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<circle cx="698.8" cy="432" r="11" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="114" y="412" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">Worst case</text>
+<text x="690.8" y="412" font-size="14" font-weight="700" fill="#1e2a44" text-anchor="start">EV</text>
+<text x="110" y="492" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">−£20k</text>
+<text x="238" y="492" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">£0k</text>
+<text x="366" y="492" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">£20k</text>
+<text x="494" y="492" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">£40k</text>
+<text x="622" y="492" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">£60k</text>
+<text x="750" y="492" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">£80k</text>
+<text x="430" y="522" font-size="16" font-weight="700" fill="#1e2a44" text-anchor="middle">Net gain over three years</text>
+<circle cx="112" cy="554" r="9" fill="#ffffff" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="130" y="560" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">Worst case</text>
+<circle cx="262" cy="554" r="9" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="280" y="560" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">EV = expected value</text>
+<rect x="50" y="588" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="624" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">B has the higher reward (EV £72,000 against £60,000) and the higher risk.</text><text x="70" y="654" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">The choice depends on reserves, objectives and how reliable B’s probabilities are.</text>
+</svg>

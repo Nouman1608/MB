@@ -90,6 +90,11 @@ EV = (0.6 × 1,100,000) + (0.4 × 300,000) = 660,000 + 120,000 = £780,000. Net 
 | Ansoff | Related diversification | Caution |
 | Qualitative | Gap in local market; costly insurance | Mixed |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-conflicts-in-business-decision-making--01-kestle-tools.webp" width="900" height="682" alt="Table of results for Kestle Leisure's 500,000 pound trampoline park. Decision tree: net gain 280,000 pounds, points to yes. Payback: 3.56 years against a 3-year target, no. ARR: 11.2 percent against a 15 percent target, no. NPV at 10 percent: plus 73,840 pounds, yes. NPV at 15 percent: plus 480 pounds, marginal. Ansoff matrix: related diversification, caution. A final column lists what each tool leaves out." loading="lazy">
+  <figcaption>Kestle Leisure: five decision-making tools give different answers because each measures something different.</figcaption>
+</figure>
+
 ### Explaining the conflict
 
 - The **decision tree** says yes by a large margin because it adds up cash without discounting it: £1 in year 5 counts the same as £1 today.

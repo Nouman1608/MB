@@ -72,6 +72,11 @@ Control action is aimed where it matters: overheads are the biggest overrun both
 
 The example also shows the links between functions. A poor plan (too little allowed for overheads) leads to a variance that control highlights; the fix may involve organising (a new energy supplier) and directing (staff to cut waste).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-functions-of-management--01-cycle.webp" width="900" height="572" alt="Cycle of the functions of management. Planning leads to organising, then commanding, then controlling, and the results of controlling feed the next plan. Coordinating sits in the centre and makes the parts work together. Each function has an example: next quarter’s sales target and staffing; kitchen stations and rotas; briefing the team and setting priorities; budget variance review." loading="lazy">
+  <figcaption>The functions of management as a cycle: control results feed the next plan.</figcaption>
+</figure>
+
 ## Constraints on management
 
 A **constraint** is something that limits what managers can do or how well they can do it.

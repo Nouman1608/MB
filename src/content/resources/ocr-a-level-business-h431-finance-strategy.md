@@ -92,6 +92,11 @@ Working for A: interest = £48,000 + 7% × £900,000 = £111,000; profit before 
 
 **Judgement.** Strategy B is the better choice for a business with a covenant at 40% and uncertain demand for new gyms, because the extra earnings under A do not justify breaking the lender's limit. If there were no covenant, A's higher return might suit owners who want to keep control and accept more risk. The judgement would change if interest rates were expected to rise, since that would hit A harder.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-finance-strategy--01-funding-ab.webp" width="900" height="560" alt="Three bar charts comparing Stanton Leisure funding strategies. Strategy A borrows 900,000 pounds at 7 percent; strategy B borrows 500,000 pounds and issues 80,000 shares at 5 pounds. Gearing: A 45.9 percent, B 35.1 percent, with a dashed covenant limit at 40 percent. Earnings per share: A 109.8 pence, B 96.2 pence. Interest cover: A 5.9 times, B 8.0 times." loading="lazy">
+  <figcaption>Stanton Leisure: A earns more per share, but if a covenant limits gearing to 40% only B meets it.</figcaption>
+</figure>
+
 ## Impact and importance
 
 **Impact** is the effect the strategy has on the business and its stakeholders; **importance** is how much it matters to success. A sound finance strategy:

@@ -91,6 +91,11 @@ Liquidity against profit, source of finance, the type of business, effect on sup
 
 Fenn Furniture (invented): current assets £270,000 (inventory £120,000, receivables £135,000, cash £15,000), current liabilities £100,000 (payables £60,000, overdraft £40,000). Working capital £170,000; current ratio 2.7. With revenue £1,095,000 and cost of sales £730,000: inventory 60 days, receivables 45 days, payables 30 days; cycle 75 days. Cutting to 45, 36 and 40 days frees £77,000 and shortens the cycle to 41 days.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-working-capital--01-cycle.webp" width="900" height="658" alt="Six stages of the working capital cycle in order: cash paid for materials, materials held as inventory, production, finished goods held, goods sold usually on credit, customer pays and cash returns. Below, a timeline for Fenn Furniture: inventory is held for 60 days, receivables take a further 45 days to be paid, and suppliers are paid after 30 days. The working capital cycle runs from the day suppliers are paid to the day customers pay and is 60 plus 45 minus 30, which is 75 days." loading="lazy">
+  <figcaption>The six stages of the working capital cycle, and Fenn Furniture's 75-day cycle.</figcaption>
+</figure>
+
 ## Method checklists
 
 ### Working capital

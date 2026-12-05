@@ -84,6 +84,11 @@ Stakeholders differ in **power** (their ability to affect the business) and **in
 
 Sources of power to look for in a case: control of finance (lenders, shareholders), control of a scarce input (skilled staff, a sole supplier), legal authority (government, regulators, planning committees), numbers and organisation (trade unions, customers acting together), and public attention (media, pressure groups). Power and interest change with the decision: local residents have little interest in a firm's pricing, but high interest in a plan to extend its factory.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-stakeholders--01-power-interest.webp" width="900" height="588" alt="Power and interest grid. High power and low interest: keep satisfied. High power and high interest: manage closely. Low power and low interest: monitor. Low power and high interest: keep informed." loading="lazy">
+  <figcaption>The power and interest grid: how to treat each stakeholder group.</figcaption>
+</figure>
+
 ## Influence on aims, decision making, behaviour and performance
 
 The specification lists four things stakeholders influence. Have an example for each:

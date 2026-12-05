@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 642" width="900" height="642" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="642" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Trevelyan Hotels: cost of filling one receptionist post</text>
+
+<text x="60" y="132" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">Internal promotion</text>
+<rect x="60" y="144" width="194.05247813411077" height="40" rx="6" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<text x="268.05247813411074" y="172" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">£2,080</text>
+<text x="60" y="206" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">£180 + £800 + £1,100 = £2,080</text>
+<text x="60" y="226" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">manager time + training + filling the vacancy created</text>
+<text x="60" y="262" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">External, own advertising</text>
+<rect x="60" y="274" width="348.92128279883383" height="40" rx="6" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<text x="422.92128279883383" y="302" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">£3,740</text>
+<text x="60" y="336" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">£1,200 + £540 + £1,000 + £1,000 = £3,740</text>
+<text x="60" y="356" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">advertisement + manager time + induction + slow start</text>
+<text x="60" y="392" font-size="19" font-weight="700" fill="#1e2a44" text-anchor="start">External, agency at 18%</text>
+<rect x="60" y="404" width="640" height="40" rx="6" fill="#2e6b62" stroke="#1e2a44" stroke-width="2"/>
+<text x="714" y="432" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">£6,860</text>
+<text x="60" y="466" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="start">£4,680 + £180 + £1,000 + £1,000 = £6,860</text>
+<text x="60" y="486" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">fee + manager time + induction + slow start</text>
+<rect x="50" y="514" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="550" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Internal is £1,660 cheaper than own external and £4,780 cheaper than the agency.</text><text x="70" y="580" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">But it needs a suitable internal candidate.</text>
+</svg>

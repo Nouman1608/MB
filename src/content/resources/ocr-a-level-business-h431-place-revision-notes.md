@@ -94,6 +94,11 @@ Hollis Housewares (invented): pan costs £12; consumer price £30. Direct: £30 
 
 Patterns (invented chocolate brand): intensive 8,000 × £1,800 = £14.4m retail sales; producer receives 75% = £10.8m. Selective 900 × £9,000 = £8.1m; 70% = £5.67m. Exclusive 60 × £60,000 = £3.6m; 60% = £2.16m.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-place--01-channel-earn.webp" width="900" height="736" alt="Three channels of distribution for a pan that costs £12 to make and sells for £30. Direct, producer to consumer: £12 a pan, 5,000 pans, £60,000 less £25,000 website costs gives £35,000. Via a retailer, producer to retailer to consumer: £6 a pan, 20,000 pans, £120,000. Via a wholesaler, producer to wholesaler to retailer to consumer: £3 a pan, 50,000 pans, £150,000." loading="lazy">
+  <figcaption>Hollis Housewares: what the producer earns per pan and in total through three channels (invented figures).</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -107,6 +107,11 @@ Owners (lost profit or capital), employees (job losses), lenders (missed repayme
 
 Ashcombe Print (invented): option A EV £60,000, worst case +£50,000; option B EV £72,000, 60% chance of a loss, worst case −£20,000. B has the higher reward and the higher risk; the choice depends on reserves, objectives and the reliability of B's probabilities.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-risk-and-uncertainty--01-ashcombe-ev.webp" width="900" height="716" alt="Chart comparing two options for Ashcombe Print on a scale of net gain from minus 20,000 pounds to plus 80,000 pounds. Option A has expected value 60,000 pounds and a worst case of a gain of 50,000 pounds, so it cannot make a loss. Option B has a higher expected value of 72,000 pounds but a 60 percent chance of a loss and a worst case of minus 20,000 pounds." loading="lazy">
+  <figcaption>Ashcombe Print: option B has the higher expected value and the higher risk; option A cannot make a loss on these figures.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

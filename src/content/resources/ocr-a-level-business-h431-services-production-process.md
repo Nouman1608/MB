@@ -60,6 +60,11 @@ A customer-support centre for an online retailer receives **600** calls a day. E
 
 **Interpretation.** Because services cannot be stored, the business must match capacity to demand. Demand varies through the day, so the centre may use part-time staff, flexible rotas, call-back systems or online self-service to smooth the peaks. These choices affect cost and service quality.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-services-production-process--01-capacity.webp" width="900" height="640" alt="Bar chart for a customer support centre. Daily demand is 600 calls. With 9 agents, each handling 66.7 calls, capacity is 600 calls and the daily cost is 1,080 pounds, 1.80 pounds a call. With 8 agents, capacity is 533 calls, so about 67 calls a day are missed." loading="lazy">
+  <figcaption>Support centre: 600 calls a day need 9 agents; with 8 agents capacity is 533 calls and about 67 calls are missed.</figcaption>
+</figure>
+
 ## Customer service
 
 **Customer service** is the support a business gives customers before, during and after a purchase. In a service business it is part of the product itself, since the way the service is delivered is the service. It includes:

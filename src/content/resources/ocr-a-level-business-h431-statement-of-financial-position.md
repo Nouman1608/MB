@@ -90,6 +90,11 @@ Working: 450,000 + 125,000 = 575,000; 575,000 − 180,000 = 395,000; retained ea
 
 Analysis: working capital is positive (£125,000), the current ratio is 215,000 ÷ 90,000 = 2.4, and the business is funded mainly by equity (£395,000) with a loan of £180,000, so gearing (non-current liabilities ÷ capital employed of 575,000) is 31.3%. Retained earnings are 62% of equity (245,000 ÷ 395,000), which shows that most of the shareholders' stake comes from profits kept in the business, not from new shares.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-statement-of-financial-position--01-layout.webp" width="900" height="691" alt="Statement of financial position for Alder Engineering plc. Non-current assets 450,000. Current assets 215,000. Current liabilities 90,000. Working capital 125,000. Total assets less current liabilities 575,000. Non-current liabilities, a loan, 180,000. Net assets 395,000. Share capital 150,000 plus retained earnings 245,000 gives total shareholders' equity of 395,000, equal to net assets." loading="lazy">
+  <figcaption>Alder Engineering plc: net assets equal total shareholders' equity.</figcaption>
+</figure>
+
 ## Valuing assets
 
 Assets appear at the amount at which they are valued, which is not always what they would sell for. Different assets raise different problems.

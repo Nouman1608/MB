@@ -96,6 +96,11 @@ Greystone Pet Foods' sales rose from £18 million to £20.16 million. The market
 
 Greystone's sales grew strongly, but slower than the market, so it **lost** market share. To keep a 15% share, sales would have needed to be 0.15 × 138 = £20.7 million. Rivals have captured more of the growth. The figures do not say why: perhaps Greystone lacked capacity, or a rival launched a better product. A manager who looked only at the 12% rise would miss the warning.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-the-market-market-size-and-growth--01-share.webp" width="900" height="461" alt="Table for Greystone Pet Foods. Sales rose from 18 million pounds to 20.16 million pounds, up 12 percent. The market rose from 120 million pounds to 138 million pounds, up 15 percent. Market share fell from 15.0 percent to 14.6 percent. To keep a 15 percent share, sales needed to be 20.7 million pounds." loading="lazy">
+  <figcaption>Greystone Pet Foods: sales grew 12% but the market grew 15%, so market share fell.</figcaption>
+</figure>
+
 ## Raising market share
 
 The approach that works best depends on the market.

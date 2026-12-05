@@ -89,6 +89,11 @@ A plan matters most when: outside finance is needed; sums are large and hard to 
 - Improves performance because targets are measurable, causes are found, and the next plan acts on them.
 - Fails if: reviews skipped, data poor, blame culture.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-business-plan--01-plan-do-review.webp" width="900" height="502" alt="Cycle diagram. Plan (set objectives, targets and budgets) leads to Do (carry out the plan), which leads to Review (compare actual with plan, find the causes, feed lessons into the next plan). An arrow returns from Review to Plan, showing a repeating loop. The cycle improves performance because targets are measurable, causes are found and the next plan acts on them; it fails if reviews are skipped, data is poor or the review is used to blame staff." loading="lazy">
+  <figcaption>Plan-Do-Review: a repeating loop in which the lessons from each review feed the next plan.</figcaption>
+</figure>
+
 ### Strategic review
 
 - Asks whether the strategy itself still fits, not just whether targets were met.
@@ -100,6 +105,11 @@ A plan matters most when: outside finance is needed; sums are large and hard to 
 ## Quick worked reminder
 
 Juniper & Moss (invented) opens with £15,000. Planned closing balances: £3,500, £3,500, £5,000, £8,500. With receipts 20% lower and payments unchanged: £2,300, £500, −£200, £500. A one-fifth sales shortfall needs extra finance in month 3, so arrange an overdraft before opening.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-business-plan--02-forecast-test.webp" width="900" height="708" alt="Bar chart of closing cash balances for Juniper &amp; Moss over four months. Planned: 3,500, 3,500, 5,000 and 8,500 pounds. With receipts 20 percent lower and payments unchanged: 2,300, 500, minus 200 and 500 pounds. The balance goes negative in month 3, so an overdraft should be arranged before opening." loading="lazy">
+  <figcaption>Juniper &amp; Moss: planned closing balances against balances if receipts are 20% lower.</figcaption>
+</figure>
 
 ## Key terms
 

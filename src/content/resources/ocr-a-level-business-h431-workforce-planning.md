@@ -72,6 +72,11 @@ Evaluation:
 
 **Recommendation.** Recruit 29 permanent handlers in stages, with half starting before the busy season, and use part-time or annualised-hours contracts for the remainder, so that numbers can be adjusted if volumes change.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-workforce-planning--01-demand-supply.webp" width="900" height="514" alt="Bar chart for Marsden Contact Centre. Demand is 150, from 1,200,000 divided by 8,000. Current staff are 138, of whom 21 are expected to leave, leaving a supply of 117. The gap between demand and supply is 33. Four internal moves leave 29 external hires at 2,800 pounds each, which costs 81,200 pounds." loading="lazy">
+  <figcaption>Marsden Contact Centre: demand 150, supply 117, gap 33.</figcaption>
+</figure>
+
 ## Impact and importance of workforce planning
 
 Benefits:

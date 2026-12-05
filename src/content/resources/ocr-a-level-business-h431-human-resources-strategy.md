@@ -105,6 +105,11 @@ Kestrel Home Care employs 120 care workers. Revenue is £6,000,000 a year and la
 
 **Evaluation.** The strategy pays for itself by year 2 on these figures, but the numbers rest on assumptions: turnover may fall less than hoped and care quality is hard to put in money. Non-financial benefits count too: staff who stay build relationships with clients, and the business gains a reputation as a good employer. A fair judgement says the strategy is worthwhile if the business can fund a first year with no profit gain, and if it tracks turnover and client satisfaction every quarter.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-human-resources-strategy--01-kestrel.webp" width="900" height="572" alt="Costs and benefits of the Kestrel Home Care strategy. Year 1 costs: training 48,000, pay rise 60,000 and coordinator 38,000 pounds, total 146,000. Year 1 benefits: turnover saving 66,000 and extra contribution 75,000, total 141,000. Net effect minus 5,000 pounds. In year 2 training halves to 24,000, costs are 122,000, benefits stay at 141,000 and the net effect is plus 19,000 pounds." loading="lazy">
+  <figcaption>Kestrel Home Care: the strategy costs £5,000 more than it earns in year 1 and earns £19,000 more in year 2.</figcaption>
+</figure>
+
 ## Importance for the business and its stakeholders
 
 A strategy is important because it:

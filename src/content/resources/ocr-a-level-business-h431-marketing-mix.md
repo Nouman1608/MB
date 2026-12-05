@@ -110,6 +110,11 @@ The shelf price abroad is £58.97 against £36.96 at home. That is £22.01 more,
 
 This is £18.47 less than the distributor route (58.97 − 40.50) and only 9.6% above the UK price. The change in place has changed the price the customer pays, which shows how the elements of the mix are linked. Direct selling has its own costs, however: delivery problems, customer service in another language, and returns.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-marketing-mix--01-export-price.webp" width="900" height="810" alt="Bar chart building up the price of a hamper sold abroad through a distributor. Cost £22.00; cost plus £3.00 shipping £25.00; landed cost £27.00 after an 8 percent tariff on £25.00; after a distributor margin of times 1.30 £35.10; after a retailer margin of times 1.40 £49.14; with sales tax times 1.20 £58.97. For comparison the UK price is £36.96 and selling direct online abroad with a 25 percent margin is £40.50." loading="lazy">
+  <figcaption>Bramble &amp; Co: how an export price builds up step by step (invented figures).</figcaption>
+</figure>
+
 ## Evaluating the choice
 
 To evaluate an appropriate mix, ask:

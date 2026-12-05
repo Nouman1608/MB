@@ -97,6 +97,11 @@ Diagnose with a theory, choose a method, count its cost, name a risk and give a 
 
 Maple Contact Centre (invented): E 0.8 for every option, valence 6. Pooled team bonus I 0.5 gives 0.8 × 0.5 × 6 = 2.4. Individual bonus I 0.9 gives 4.32, which is 80% higher. A £150 monthly bonus for 40 agents costs £6,000; a rise from 60 to 66 calls a day adds 5,280 calls a month, worth £13,200 at £2.50 each; net gain £7,200. Watch quality and stress.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-motivation--01-vroom-maple.webp" width="900" height="742" alt="Diagram of Vroom expectancy theory: force equals expectancy times instrumentality times valence, each explained. Bar chart for Maple Contact Centre with expectancy 0.8 and valence 6: a pooled team bonus with instrumentality 0.5 gives 2.4; an individual bonus with instrumentality 0.9 gives 4.32, which is 80 percent higher. A box shows a £150 monthly bonus for 40 agents costs £6,000 and 5,280 extra calls worth £13,200 give a net gain of £7,200." loading="lazy">
+  <figcaption>Vroom's expectancy theory, applied to two bonus schemes at Maple Contact Centre (invented figures).</figcaption>
+</figure>
+
 ## Exam prompts and how to approach them
 
 - **"Explain Herzberg's two-factor theory":** separate hygiene factors from motivators, say pay is a hygiene factor, and give an example of each from the case.

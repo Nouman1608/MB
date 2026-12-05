@@ -95,6 +95,11 @@ AIDA: 100,000 see; interest 12% = 12,000; desire 25% = 3,000; action 30% = 900. 
 
 Segments: expected sales = people × spend × achievable share (for example 55,000 × £110 × 6% = £363,000).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-anticipating-consumer-needs--01-aida-funnel.webp" width="900" height="676" alt="Funnel for an AIDA campaign costing 15,000 pounds. Attention: 100,000 people see it. Interest: 12 percent of 100,000 gives 12,000. Desire: 25 percent of 12,000 gives 3,000. Action: 30 percent of 3,000 gives 900 purchases. Overall conversion is 0.9 percent and the cost per purchase is 16 pounds 67. If interest rose to 15 percent there would be 1,125 purchases at 13 pounds 33 each." loading="lazy">
+  <figcaption>AIDA: a £15,000 campaign seen by 100,000 people ends in 900 purchases, a conversion of 0.9%.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 514" width="900" height="514" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="514" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Marsden Contact Centre: demand, supply and gap</text>
+
+<text x="198" y="142" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="end">Demand</text>
+<rect x="210" y="110" width="600" height="52" rx="6" fill="#2e6b62" stroke="#2e6b62" stroke-width="2"/>
+<text x="510" y="142" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">150 = 1,200,000 ÷ 8,000</text>
+<text x="198" y="222" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="end">Current staff</text>
+<rect x="210" y="190" width="468" height="52" rx="6" fill="#2b5a9a" stroke="#2b5a9a" stroke-width="2"/>
+<text x="444" y="222" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">117 stay</text>
+<rect x="678" y="190" width="84" height="52" rx="6" fill="#cbbf9f" stroke="#9c8f6e" stroke-width="2"/>
+<text x="720" y="222" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">21 leave</text>
+<text x="198" y="302" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="end">Supply and gap</text>
+<rect x="210" y="270" width="468" height="52" rx="6" fill="#2b5a9a" stroke="#2b5a9a" stroke-width="2"/>
+<text x="444" y="302" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Supply 117</text>
+<rect x="678" y="270" width="132" height="52" rx="6" fill="#b5602e" stroke="#b5602e" stroke-width="2"/>
+<text x="744" y="302" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Gap 33</text>
+<rect x="50" y="356" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="392" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Leavers: 15% × 138 = 20.7, about 21, so supply = 138 − 21 = 117.</text><text x="70" y="422" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Gap = demand − supply = 150 − 117 = 33.</text><text x="70" y="452" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Four internal moves leave 29 external hires: 29 × £2,800 = £81,200.</text>
+</svg>

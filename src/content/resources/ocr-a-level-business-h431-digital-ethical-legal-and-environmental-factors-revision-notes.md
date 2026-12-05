@@ -60,6 +60,11 @@ Employment; equality; company and partnership; health and safety; data protectio
 - **Ways to comply**: policies, training, named manager, audits, expert advice.
 - **Consequences of failure**: fines, compensation, court orders, lost licences or contracts, reputational damage, possible closure.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-digital-ethical-legal-and-environmental-factors--01-legal-areas.webp" width="900" height="838" alt="Grid of the eleven areas of law in the specification. Six name an example UK law: employment, Employment Rights Act 1996; equality, Equality Act 2010; company and partnership, Companies Act 2006; health and safety, Health and Safety at Work etc. Act 1974; data protection, Data Protection Act 2018; consumer protection, Consumer Rights Act 2015. The other five are intellectual property, planning, environmental, contract and financial conduct." loading="lazy">
+  <figcaption>The eleven areas of law in the specification, with an example UK law for six of them.</figcaption>
+</figure>
+
 ## Environmental factors: recall
 
 - **Issues**: carbon emissions, pollution, waste and packaging, energy use, resource depletion.

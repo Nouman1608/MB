@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 597" width="900" height="597" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="597" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The communication model</text>
+
+<rect x="45" y="215" width="150" height="116" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="120" y="249" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Source</text>
+<text x="120" y="277" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Sender who</text>
+<text x="120" y="297" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">starts the message</text>
+<rect x="265" y="215" width="150" height="116" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="340" y="249" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Message</text>
+<text x="340" y="277" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Information or</text>
+<text x="340" y="297" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">instruction, put into</text>
+<text x="340" y="317" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">words or signals</text>
+<rect x="485" y="215" width="150" height="116" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="560" y="249" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Media</text>
+<text x="560" y="277" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">The channel used,</text>
+<text x="560" y="297" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">such as written,</text>
+<text x="560" y="317" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">oral or electronic</text>
+<rect x="705" y="215" width="150" height="116" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/>
+<text x="780" y="249" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Receiver</text>
+<text x="780" y="277" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Receives and</text>
+<text x="780" y="297" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">interprets the</text>
+<text x="780" y="317" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">message</text>
+<line x1="199" y1="273" x2="259" y2="273" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<line x1="419" y1="273" x2="479" y2="273" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<line x1="639" y1="273" x2="699" y2="273" stroke="#2e6b62" stroke-width="4" marker-end="url(#ahT)"/>
+<rect x="265" y="84" width="370" height="96" rx="14" fill="#f3d9c8" stroke="#b5602e" stroke-width="3"/>
+<text x="450" y="110" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">Barriers (noise) on the way</text>
+<text x="450" y="132" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Jargon, wrong medium, overload, noise or distance,</text>
+<text x="450" y="149" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">technology failure, status gaps, lack of trust,</text>
+<text x="450" y="166" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">unclear or too long a message</text>
+<line x1="450" y1="182" x2="450" y2="267" stroke="#b5602e" stroke-width="3" marker-end="url(#ahR)"/>
+<path d="M 780 335 L 780 387 L 120 387 L 120 339" fill="none" stroke="#8a6d0d" stroke-width="4" stroke-linejoin="round" marker-end="url(#ahO)"/>
+<text x="450" y="373" font-size="18" font-weight="700" fill="#8a6d0d" text-anchor="middle">Feedback: the receiver's response</text>
+<text x="450" y="415" font-size="15" font-weight="400" fill="#8a6d0d" text-anchor="middle">It tells the source whether the message was understood.</text>
+<rect x="50" y="439" width="800" height="122" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="475" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Six parts: source, message, media, barriers, receiver, feedback.</text><text x="70" y="505" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">It helps diagnose where communication fails and shows why feedback matters.</text><text x="70" y="535" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Real communication is often two-way, which the model simplifies.</text>
+</svg>

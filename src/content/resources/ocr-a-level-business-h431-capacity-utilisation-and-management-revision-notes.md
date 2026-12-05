@@ -104,6 +104,11 @@ Orrin Print (invented): maximum 12,000 units a month, fixed costs £48,000, pric
 - If demand rises to 15,000: a night shift (capacity 16,000, extra £9,000 fixed) gives profit £75,000 − £57,000 = **£18,000**; subcontracting 3,000 units at £8.50 gives £12,000 + £7,500 = **£19,500**.
 - The two options cost the same at 3,600 units above capacity; above that, the shift is cheaper.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-capacity-utilisation-and-management--01-orrin-utilise.webp" width="900" height="674" alt="Bars showing capacity utilisation for Orrin Print, which can make 12,000 units a month. At 9,000 units, 75 percent utilisation, there is a loss of 3,000 pounds. At 9,600 units, 80 percent, it breaks even. At 10,200 units, 85 percent, profit is 3,000 pounds. At 12,000 units, 100 percent, there is no spare capacity. A shaded band marks 85 to 90 percent as an efficient guide range." loading="lazy">
+  <figcaption>Orrin Print: profit turns positive above 80% utilisation (9,600 units); 100% leaves no spare capacity.</figcaption>
+</figure>
+
 ## Choosing between options
 
 1. Is the extra demand permanent or temporary? Temporary points to overtime, temporary staff or subcontracting.

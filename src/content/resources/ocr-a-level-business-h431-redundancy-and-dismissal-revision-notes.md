@@ -110,6 +110,11 @@ Pelham Plastics (invented), 10 redundancies, £520 a week, 6 years' service, enh
 - If the 90 survivors' output falls 4% on a contribution of £4.5 million, the loss is **£180,000**; net first-year benefit **£7,200**.
 - Unfair dismissal claim (illustrative): £6,500 + £1,600 + £12,000 = **£20,100**, against a fair process costing about **£1,480**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-redundancy-and-dismissal--01-pelham-cost.webp" width="900" height="748" alt="Waterfall chart for Pelham Plastics making 10 redundancies. Annual wage saving of 270,400 pounds, less redundancy pay of 62,400 pounds, less notice pay of 20,800 pounds, less 180,000 pounds of lost output from the 90 remaining staff, leaves a net first-year benefit of 7,200 pounds." loading="lazy">
+  <figcaption>Pelham Plastics: the wage saving from 10 redundancies, less direct costs and lost output, leaves a net first-year benefit of £7,200.</figcaption>
+</figure>
+
 ## Evaluating redundancy: a checklist
 
 1. Is the fall in demand permanent?

@@ -73,6 +73,11 @@ Each unit contributes £11 − £6 = £5. Break-even output = £48,000 ÷ £5 = 
 
 **Why 100% is not always the aim.** At 100% there is no spare capacity for a rush order, no time for planned maintenance, and a breakdown or sickness cuts output at once. Overworked staff and machines also cause errors and accidents. Many businesses aim for around 85% to 90%, depending on the industry, but this figure is a guide, not a rule from the specification.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-capacity-utilisation-and-management--01-orrin-utilise.webp" width="900" height="674" alt="Bars showing capacity utilisation for Orrin Print, which can make 12,000 units a month. At 9,000 units, 75 percent utilisation, there is a loss of 3,000 pounds. At 9,600 units, 80 percent, it breaks even. At 10,200 units, 85 percent, profit is 3,000 pounds. At 12,000 units, 100 percent, there is no spare capacity. A shaded band marks 85 to 90 percent as an efficient guide range." loading="lazy">
+  <figcaption>Orrin Print: profit turns positive above 80% utilisation (9,600 units); 100% leaves no spare capacity.</figcaption>
+</figure>
+
 ## Worked example 2: seasonal demand
 
 Orrin's monthly demand varies through the year.

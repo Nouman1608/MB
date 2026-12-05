@@ -72,6 +72,11 @@ Workings: sales = people × purchase rate (for example 2,000,000 × 0.004 = 8,00
 
 **Interpretation.** Television wins the most sales but at the highest cost per sale. Social media and the email series are cheapest per sale, though the email series is small. Sampling converts a high share of those reached, but only 25,000 people are reached. The best mix depends on the objective. If Sunbeam wants **awareness** for a launch, television's reach has value that the cost per sale does not show. If it wants **sales now**, social media and email look better. Television also builds the brand beyond this campaign, which the table does not measure. A sensible promotional mix could combine social media for reach, sampling to encourage trial, and drip emails to bring buyers back.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-promotion--01-cost-per-sale.webp" width="900" height="670" alt="Bar chart of cost per sale for four Sunbeam Juice promotion options. Television: 70,000 pounds for 8,000 sales, 8.75 pounds each. Social media: 30,000 pounds for 6,000 sales, 5.00 pounds. Coupons and sampling in store: 20,000 pounds for 3,000 sales, 6.67 pounds. Email drip series: 6,000 pounds for 1,200 sales, 5.00 pounds." loading="lazy">
+  <figcaption>Sunbeam Juice: sales and cost per sale for four promotion options.</figcaption>
+</figure>
+
 ## Advertising elasticity of demand
 
 **Advertising elasticity of demand (AED)** measures how responsive the quantity demanded is to a change in advertising spending.
