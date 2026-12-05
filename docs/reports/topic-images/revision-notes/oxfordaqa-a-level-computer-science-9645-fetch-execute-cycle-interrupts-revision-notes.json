@@ -1,0 +1,13 @@
+{
+  "page": "oxfordaqa-a-level-computer-science-9645-fetch-execute-cycle-interrupts-revision-notes",
+  "placements": [
+    {
+      "src": "https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-fetch-execute-cycle-interrupts--01-load-store-trace.webp",
+      "after": "## Worked reminder: a load and a store"
+    },
+    {
+      "src": "https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-fetch-execute-cycle-interrupts--02-interrupt-order.webp",
+      "after": "## Tracing the order of execution"
+    }
+  ]
+}

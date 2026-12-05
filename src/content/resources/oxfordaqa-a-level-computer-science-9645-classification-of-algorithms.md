@@ -115,6 +115,11 @@ For an input of a given size, the number of steps can depend on the contents of 
 
 **Searching a tree.** On a balanced binary search tree of 1,000 items a search needs at most about 10 comparisons, O(log n). If the same items are inserted in ascending order, the tree becomes one long chain and a search may visit all 1,000 items, O(n).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-classification-of-algorithms--01-growth-of-complexity-classes.webp" width="900" height="530" alt="A table of steps against problem size n. For n = 10: log2 n is 3.3, n squared is 100 and 2 to the n is 1,024. For n = 100: 6.6, 10,000 and about 1.3 times 10 to the 30. For n = 1,000: 10.0, 1,000,000 and astronomically large." loading="lazy">
+  <figcaption>Steps needed as n grows: logarithmic, polynomial (n squared) and exponential (2 to the n) growth compared.</figcaption>
+</figure>
+
 ## 3.13.5.3 Classification of algorithmic problems
 
 Problems are classified by whether a **polynomial-time solution** exists.

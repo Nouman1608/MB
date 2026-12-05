@@ -59,6 +59,11 @@ Unit symbols: KiB, MiB, GiB, TiB against kB, MB, GB, TB. The capital B means byt
 
 The binary unit is larger than its decimal neighbour by 2.4% (kibi against kilo), 4.9% (mebi), 7.4% (gibi) and 10.0% (tebi). Recomputed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-units-of-information--01-binary-decimal-prefixes.webp" width="900" height="570" alt="Table pairing binary and decimal prefixes. Kibi (Ki) is 2^10 = 1,024 and kilo (k) is 10^3 = 1,000. Mebi (Mi) is 2^20 = 1,048,576 and mega (M) is 10^6. Gibi (Gi) is 2^30 = 1,073,741,824 and giga (G) is 10^9. Tebi (Ti) is 2^40 = 1,099,511,627,776 and tera (T) is 10^12. The binary unit is larger than its decimal neighbour by 2.4%, 4.9%, 7.4% and 10.0%." loading="lazy">
+  <figcaption>Binary prefixes (kibi, mebi, gibi, tebi) are powers of 2; decimal prefixes (kilo, mega, giga, tera) are powers of 10.</figcaption>
+</figure>
+
 ## Counting values from bits
 
 - Each extra bit **doubles** the number of patterns.

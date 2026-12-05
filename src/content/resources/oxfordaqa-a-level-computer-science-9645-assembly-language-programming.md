@@ -186,6 +186,11 @@ Bitwise instructions work on each bit position separately. A shift moves every b
 
 The uses to remember: **AND** with a mask clears bits and extracts bits; **ORR** sets bits; **EOR** toggles bits; **MVN** inverts every bit; **LSL** by *n* multiplies by 2^*n* and **LSR** by *n* divides by 2^*n* (rounding down), provided no significant bits fall off the end.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-assembly-language-programming--01-bitwise-and-shifts.webp" width="900" height="672" alt="The value 182 is 10110110. AND with 15 gives 00000110, which is 6. ORR with 8 gives 10111110. EOR with 255 gives 01001001. MVN gives 01001001. LSR by 4 gives 00001011, which is 11. LSL by 3 gives 10110000, which is 176, with bits lost." loading="lazy">
+  <figcaption>Bitwise instructions and shifts applied to 182 (10110110) in an 8-bit register.</figcaption>
+</figure>
+
 ## Converting assembly into pseudocode
 
 Read the program line by line and describe what it does in terms of variables.

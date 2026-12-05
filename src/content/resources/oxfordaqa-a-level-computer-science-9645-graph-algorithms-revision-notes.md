@@ -125,6 +125,11 @@ BFS order: **P, Q, R, S, T, U**. DFS order (neighbours in alphabetical order): P
 
 Route to D: S, A, B, C, D, with cost 3 + 2 + 1 + 3 = 9. The route is found by following the "came from" links back from D.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-graph-algorithms--01-dijkstra-route.webp" width="900" height="625" alt="Weighted graph with edges S-A 3, S-B 6, A-B 2, A-C 4, B-C 1, B-D 7 and C-D 3. Final distances from S: S 0, A 3, B 5, C 6, D 9. The shortest route to D is S, A, B, C, D with cost 3 + 2 + 1 + 3 = 9." loading="lazy">
+  <figcaption>Dijkstra's algorithm from S gives final distances A 3, B 5, C 6 and D 9; the route to D is S, A, B, C, D, costing 9.</figcaption>
+</figure>
+
 ## DFS trace in words (graph from P)
 
 1. Visit P. Its first neighbour is Q: visit Q.

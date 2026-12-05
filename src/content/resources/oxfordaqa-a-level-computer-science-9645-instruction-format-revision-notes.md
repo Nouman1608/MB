@@ -68,6 +68,11 @@ R2 = 60, location 20 holds 60, location 60 holds 17.
 - `LDR R1, 20` gives R1 = 60 (direct).
 - `LDR R1, [R2]` gives R1 = 17 (indirect: R2 holds 60, location 60 holds 17).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-instruction-format--01-three-addressing-modes.webp" width="900" height="554" alt="With R2 = 60, location 20 holding 60 and location 60 holding 17: MOV R1, #20 (immediate) gives R1 = 20; LDR R1, 20 (direct) gives R1 = 60; LDR R1, [R2] (indirect) gives R1 = 17." loading="lazy">
+  <figcaption>With R2 = 60, location 20 = 60 and location 60 = 17: immediate gives 20, direct gives 60 and indirect gives 17.</figcaption>
+</figure>
+
 ## Bit-field sums
 
 - n bits of opcode give **2^n** operations.

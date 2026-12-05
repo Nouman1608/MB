@@ -62,6 +62,11 @@ These notes condense sub-topic **3.7.1 Internal hardware components of a compute
 | Talk to a keyboard, screen or drive | Through that device's **I/O controller** |
 | Ask the processor for attention | Device sets an interrupt request on the **control bus** |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-internal-hardware-components-computer--01-components-and-buses.webp" width="900" height="530" alt="The processor, main memory and I/O controllers each connect to a shared set of buses: the address bus is one-way and carries the address from the processor, the data bus is two-way and carries the data being read or written, and the control bus carries signals such as read, write, clock and interrupt request." loading="lazy">
+  <figcaption>The processor, main memory and I/O controllers share three buses: address (one-way), data (two-way) and control (signals).</figcaption>
+</figure>
+
 ## Memory sum method
 
 1. Locations = 2 to the power of the **number of address lines**.

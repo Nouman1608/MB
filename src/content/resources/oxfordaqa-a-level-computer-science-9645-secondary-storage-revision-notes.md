@@ -89,6 +89,11 @@ These notes condense sub-topic **3.7.5 Secondary storage** of OxfordAQA Internat
 | Noise and power | Noisier, more power | Silent, less power |
 | Best for | Bulk storage, archives, backups, large media libraries | Laptops, phones, system drives, servers needing fast random access |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-secondary-storage--01-hard-disk-v-ssd.webp" width="900" height="730" alt="Comparison table. Access speed: hard disk slower, SSD faster. Cost per GB: hard disk lower, SSD higher. Moving parts: hard disk yes, SSD no. Robust when moved: hard disk less, SSD more. Noise and power: hard disk noisier and more power, SSD silent and less power. Best for: hard disk bulk storage, archives, backups and large media libraries; SSD laptops, phones, system drives and servers needing fast random access." loading="lazy">
+  <figcaption>A hard disk gives lower cost per GB and bulk capacity; an SSD is faster, has no moving parts and uses less power.</figcaption>
+</figure>
+
 ## Calculations to practise
 
 - **Capacity:** number of files = drive size ÷ file size (state whether 1 GB = 1 000 MB or 1 024 MB).

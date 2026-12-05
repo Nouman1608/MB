@@ -47,6 +47,11 @@ These notes condense sub-topic **3.14.4 The Transmission Control Protocol/Intern
 
 Layers let each part be designed, tested and replaced **independently**, let products from different makers **work together**, and break a big problem into **smaller** ones.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-tcp-ip--01-four-layers.webp" width="900" height="590" alt="Table of the four layers from top to bottom. Application: protocol used by the program, formats data; HTTP, SMTP, FTP. Transport: splits data into segments, ports, TCP numbers, acknowledges and resends; port numbers. Internet: sends packets between networks; source and destination IP addresses. Link: sends frames on the local network; MAC addresses." loading="lazy">
+  <figcaption>The four TCP/IP layers, application at the top and link at the bottom, with what each layer adds or uses.</figcaption>
+</figure>
+
 ## Sockets, ports and MAC addresses
 
 - **Socket:** IP address plus port number, such as 203.0.113.8:443. It identifies one end of a connection, so one computer can hold many connections.

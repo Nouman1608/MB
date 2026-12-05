@@ -131,6 +131,11 @@ The processor state is: R2 = 60, memory location 20 = 60, memory location 60 = 1
 
 The operand 20 in the first two rows produces different results, which is the point of an addressing mode: the same bits mean different things depending on the mode.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-instruction-format--01-three-addressing-modes.webp" width="900" height="554" alt="With R2 = 60, location 20 holding 60 and location 60 holding 17: MOV R1, #20 (immediate) gives R1 = 20; LDR R1, 20 (direct) gives R1 = 60; LDR R1, [R2] (indirect) gives R1 = 17." loading="lazy">
+  <figcaption>With R2 = 60, location 20 = 60 and location 60 = 17: immediate gives 20, direct gives 60 and indirect gives 17.</figcaption>
+</figure>
+
 ### Why indirect addressing is useful
 
 With indirect addressing, the instruction does not fix the memory address. The address is in a register that can be changed while the program runs. After `LDR R1, [R2]` has read location 60, adding 1 to R2 and repeating the same instruction reads location 61, which holds 44. One instruction inside a loop can therefore step through a whole block of memory, such as an array.

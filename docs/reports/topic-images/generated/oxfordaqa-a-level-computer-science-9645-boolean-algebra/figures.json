@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-boolean-algebra--01-de-morgan-truth-table.webp",
+  "width": 900,
+  "height": 530,
+  "after": "## De Morgan's laws",
+  "alt": "A truth table for A and B. NOT(A + B) is 1, 0, 0, 0 and NOT A AND NOT B is 1, 0, 0, 0 in the same rows. NOT(A AND B) is 1, 1, 1, 0 and NOT A OR NOT B is 1, 1, 1, 0 in the same rows. So the laws hold.",
+  "caption": "De Morgan's laws checked row by row: NOT(A + B) = NOT A . NOT B and NOT(A . B) = NOT A + NOT B.",
+  "bytes": 57274
+ }
+]

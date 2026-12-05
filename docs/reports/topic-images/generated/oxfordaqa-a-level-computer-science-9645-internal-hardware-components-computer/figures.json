@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-internal-hardware-components-computer--01-components-and-buses.webp",
+  "width": 900,
+  "height": 530,
+  "after": "## Buses: the need for communication",
+  "alt": "The processor, main memory and I/O controllers each connect to a shared set of buses: the address bus is one-way and carries the address from the processor, the data bus is two-way and carries the data being read or written, and the control bus carries signals such as read, write, clock and interrupt request.",
+  "caption": "The processor, main memory and I/O controllers share three buses: address (one-way), data (two-way) and control (signals).",
+  "bytes": 83348
+ }
+]

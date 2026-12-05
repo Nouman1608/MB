@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-processor-its-components--01-registers-during-ldr.webp",
+  "width": 900,
+  "height": 530,
+  "after": "## Worked example: the registers during a short program",
+  "alt": "Table of register contents. Fetch: PC 51, MAR 50, MBR and CIR hold LDR R1, 90, R1 empty. Execute: PC 51, MAR 90, MBR 26, CIR LDR R1, 90, R1 26. The fetch order is PC to MAR, memory to MBR, MBR to CIR.",
+  "caption": "Registers while fetching and executing LDR R1, 90 (location 90 holds 26).",
+  "bytes": 68882
+ }
+]

@@ -56,6 +56,11 @@ These notes condense sub-topic **3.15.1 Relational databases** of OxfordAQA Inte
 
 Bike hire model: Customer(**CustomerID**, Name, Phone), Bike(**BikeID**, BikeType, DailyRate), Hire(**HireID**, CustomerID, BikeID, StartDate, Days). Customer to Bike is many-to-many; Hire is the link.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-relational-databases--01-bike-hire-er-model.webp" width="900" height="466" alt="Three entities. Customer (CustomerID primary key, Name, Phone) has a one-to-many relationship with Hire (HireID primary key, CustomerID foreign key, BikeID foreign key, StartDate, Days). Bike (BikeID primary key, BikeType, DailyRate) also has a one-to-many relationship with Hire. Hire is the link entity that resolves the many-to-many relationship between Customer and Bike." loading="lazy">
+  <figcaption>Bike hire ER model: Hire is the link entity turning the many-to-many Customer-Bike relationship into two one-to-many relationships; foreign keys sit on the many side.</figcaption>
+</figure>
+
 ## Normalisation
 
 - **Why:** to avoid redundancy and the **update**, **insertion** and **deletion** anomalies it causes.

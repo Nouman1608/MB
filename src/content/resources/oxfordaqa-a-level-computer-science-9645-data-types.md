@@ -109,6 +109,11 @@ In Python, `"4" + "2"` gives `"42"` (concatenation), while `int("4") + int("2")`
 
 Conversions have limits. `int("42")` works, but `int("forty")` and `int("3.7")` both fail with a `ValueError`. Converting a float to an integer **truncates** in most languages: `int(3.99)` gives `3`, not `4`. Rounding is a different operation: Python's `round(3.5)` gives `4` and `round(2.5)` gives `2`, because Python rounds halves to the nearest even number. Test unusual rounding behaviour in your own language before you rely on it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-data-types--01-python-conversions.webp" width="900" height="680" alt="Table of ten Python expressions, their results and result types: 7 / 2 is 3.5 float; 7 // 2 is 3 integer; 7 % 2 is 1 integer; int(3.99) is 3; &quot;4&quot; + &quot;2&quot; is &quot;42&quot; string; int(&quot;4&quot;) + int(&quot;2&quot;) is 6; &quot;Score: &quot; + str(42) is &quot;Score: 42&quot;; 0.1 + 0.2 is 0.30000000000000004 float; &quot;9&quot; &lt; &quot;12&quot; is False; int(&quot;9&quot;) &lt; int(&quot;12&quot;) is True." loading="lazy">
+  <figcaption>Recomputed Python results and the type of each: division gives a float, DIV and MOD give integers, and comparing strings differs from comparing integers.</figcaption>
+</figure>
+
 ## Worked example 3: counting values from bits
 
 An unsigned integer stored in *n* bits can hold 2^*n* different values, from 0 to 2^*n* − 1 (sub-topic 3.5.3.1 develops this). For 16 bits, that is 65,536 values, from 0 to 65,535. A type with a fixed size therefore has a **range**, and a result outside the range causes an overflow in languages with fixed-size integers. Python integers grow as needed, but C# `int` does not: its range is −2,147,483,648 to 2,147,483,647.

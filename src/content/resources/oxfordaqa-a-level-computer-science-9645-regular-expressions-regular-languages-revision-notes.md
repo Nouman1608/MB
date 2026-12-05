@@ -94,6 +94,11 @@ Even number of 1s (start state S0 is accepting):
 
 Each trip S0 to S1 and back is `10*1`. The language is `0*(10*10*)*`. It matches the empty string, 0, 11, 1010 and 10001, and rejects 111.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-regular-expressions-regular-languages--01-even-ones-fsm.webp" width="900" height="556" alt="Two-state finite state machine for an even number of 1s. S0 is the start and accepting state, S1 is the other state. Input 0 loops on each state; input 1 moves between S0 and S1. The regular expression is 0*(10*10*)*, which matches the empty string, 0, 11, 1010 and 10001 and rejects 111." loading="lazy">
+  <figcaption>An FSM accepting an even number of 1s, and its regular expression 0*(10*10*)*.</figcaption>
+</figure>
+
 ## Converting from an expression to an FSM
 
 For `a(b|c)*d` over a, b, c and d:

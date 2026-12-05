@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-graph-algorithms--01-dijkstra-route.webp",
+  "width": 900,
+  "height": 640,
+  "after": "## Dijkstra's shortest path algorithm",
+  "alt": "Weighted graph with edges S-A 3, S-B 6, A-B 2, A-C 4, B-C 1, B-D 7 and C-D 3. Final distances from S: S 0, A 3, B 5, C 6, D 9. The shortest route to D is S, A, B, C, D with cost 3 + 2 + 1 + 3 = 9.",
+  "caption": "Dijkstra's algorithm from S gives final distances A 3, B 5, C 6 and D 9; the route to D is S, A, B, C, D, costing 9.",
+  "bytes": 74610
+ }
+]

@@ -164,6 +164,11 @@ Two points the trace makes visible:
 - **The logical contents at the end are R, T, V**, in that order, even though the array reads V, Q, R, T.
   Always read a circular queue from `front`, wrapping round.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-queues--01-circular-queue-count-trace.webp" width="900" height="570" alt="Trace of a circular queue of size 3 using front, rear and count. After enqueue X, Y, Z: array X, Y, Z, front 0, rear 2, count 3 (full). After dequeue returning X: array unchanged, front 1, rear 2, count 2. After enqueue W: array W, Y, Z, front 1, rear 0, count 3 (full). The queue contains Y, Z, W." loading="lazy">
+  <figcaption>Circular queue of size 3 with a count: after enqueue W the rear wraps to index 0 and the queue holds Y, Z, W.</figcaption>
+</figure>
+
 ## Using a library queue
 
 The specification expects experience of a library implementation. Know these behaviours, because they

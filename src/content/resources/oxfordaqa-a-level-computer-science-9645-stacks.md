@@ -117,6 +117,11 @@ stores **before** moving the pointer and pop moves the pointer **before** readin
 
 After the pop, B is still in the array but is no longer part of the stack; push C overwrites it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-stacks--01-top-trace.webp" width="900" height="545" alt="Seven snapshots of a three-slot array stack. Push K: top 0, stack K. Push M: top 1, K M. Pop returns M: top 0, K. Push N: top 1, K N. Push P: top 2, K N P, full. Push R: overflow, top stays 2. Peek returns P, top stays 2." loading="lazy">
+  <figcaption>A size-3 stack traced with the top pointer: pop returns M, the push of R overflows, and peek returns P without changing top.</figcaption>
+</figure>
+
 ## Describing when a stack is appropriate
 
 As with queues, name the situation and the reason that LIFO order is needed.

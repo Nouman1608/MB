@@ -93,6 +93,11 @@ The marks program has `main` calling `total_of`, `mean_of` and `highest`; `mean_
 
 A structure chart label such as `values (list)` down and `result (integer)` up tells you the subroutine header: `total_of(values)` returns an integer.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-structured-approach-programming--01-marks-structure-chart.webp" width="900" height="600" alt="Structure chart. main calls total_of, mean_of and highest. Each is passed marks and returns total, mean and best respectively. mean_of calls total_of, passing it values and receiving the result back. For marks 62, 48, 75, 91, 55 the total is 331, the mean 66.2 and the highest 91." loading="lazy">
+  <figcaption>Structure chart for the marks program: main passes marks down to total_of, mean_of and highest, and mean_of calls total_of, passing values and receiving the result.</figcaption>
+</figure>
+
 ## Parameter, argument, return: a quick check
 
 ```python

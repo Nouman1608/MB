@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-computer-science-9645-functional-programming-paradigm--01-composition-order.webp",
+  "width": 900,
+  "height": 590,
+  "after": "### Worked example 1: arithmetic",
+  "alt": "With f(x) = x minus 4 and g(y) = 3y and input 10: g after f gives f(10) = 6 then g(6) = 18; f after g gives g(10) = 30 then f(30) = 26. The results differ, so order matters.",
+  "caption": "(g ∘ f)(10) = 18 but (f ∘ g)(10) = 26: the function written on the right runs first, so order matters.",
+  "bytes": 61212
+ }
+]

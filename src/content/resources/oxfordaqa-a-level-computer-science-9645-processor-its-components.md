@@ -130,6 +130,11 @@ Points to notice:
 - The `ADD` uses only registers, so the MAR and MBR are not changed during its execute stage.
 - After `STR`, location 91 holds 30. The MBR held 30 on its way to memory.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-processor-its-components--01-registers-during-ldr.webp" width="900" height="530" alt="Table of register contents. Fetch: PC 51, MAR 50, MBR and CIR hold LDR R1, 90, R1 empty. Execute: PC 51, MAR 90, MBR 26, CIR LDR R1, 90, R1 26. The fetch order is PC to MAR, memory to MBR, MBR to CIR." loading="lazy">
+  <figcaption>Registers while fetching and executing LDR R1, 90 (location 90 holds 26).</figcaption>
+</figure>
+
 ## Worked example: a comparison and a branch
 
 Register R0 holds 7. These two instructions are next in the program.

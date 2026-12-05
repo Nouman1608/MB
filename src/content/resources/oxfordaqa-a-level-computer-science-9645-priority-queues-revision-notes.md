@@ -89,6 +89,11 @@ Priority 1 is highest. Entries are shown as priority:item.
 
 `2:C` goes after `2:B` because it arrived later.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-priority-queues--01-ordered-array-trace.webp" width="900" height="570" alt="Trace of eight operations on an ordered array of capacity 4, priority 1 highest. enqueue 2:B gives 2:B. enqueue 5:E gives 2:B, 5:E. enqueue 1:A gives 1:A, 2:B, 5:E. enqueue 2:C gives 1:A, 2:B, 2:C, 5:E. enqueue 4:X is rejected because the queue is full. dequeue returns 1:A leaving 2:B, 2:C, 5:E. enqueue 3:D gives 2:B, 2:C, 3:D, 5:E. dequeue returns 2:B leaving 2:C, 3:D, 5:E." loading="lazy">
+  <figcaption>Priority-queue trace on an ordered array of capacity 4 (priority 1 highest, entries shown as priority:item).</figcaption>
+</figure>
+
 ## When a priority queue fits
 
 | Situation | Why priority order matters |

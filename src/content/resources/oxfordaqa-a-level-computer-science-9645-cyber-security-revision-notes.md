@@ -86,6 +86,11 @@ p = 11, q = 13, so n = 143. Public exponent e = 7, private exponent d = 103 (7 Ã
 
 These numbers are far too small to be secure.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-cyber-security--01-toy-rsa.webp" width="900" height="640" alt="Toy RSA with n 143, e 7, d 103. Encrypting 9 with the public key gives 48, and decrypting 48 with the private key gives 9. Signing the hash 42 with the private key gives 3, and verifying 3 with the public key gives 42." loading="lazy">
+  <figcaption>Toy RSA (n = 143): 9 encrypts to 48 and decrypts back to 9; the hash 42 signs to 3 and verifies back to 42. Far too small to be secure.</figcaption>
+</figure>
+
 ### Key exchange
 
 - **Hybrid method (HTTPS):** use asymmetric encryption to exchange a symmetric key, then use that key for the data.

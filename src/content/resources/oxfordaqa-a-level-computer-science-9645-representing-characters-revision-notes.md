@@ -120,6 +120,11 @@ Recomputed sizes in UTF-8:
 
 In UTF-8 each would be a full byte: 01001000, 01101001 and 00110101.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-computer-science-9645-representing-characters--01-hi5-ascii-utf8.webp" width="900" height="456" alt="H is code 72, 7-bit pattern 1001000, UTF-8 byte 01001000. i is code 105, pattern 1101001, byte 01101001. 5 is code 53, pattern 0110101, byte 00110101." loading="lazy">
+  <figcaption>Hi5 in 7-bit ASCII: H = 72 = 1001000, i = 105 = 1101001, 5 = 53 = 0110101. In UTF-8 each is a full byte.</figcaption>
+</figure>
+
 ## Exam traps
 
 - **ASCII is 7 bit,** not 8 (although stored in a byte).
