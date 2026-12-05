@@ -72,6 +72,11 @@ A point on an axis is not in any quadrant. A point with y = 0 is on the x-axis, 
 (6, 0)   lies on the x-axis, to the right of the origin
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-coordinates--01-quadrants.webp" width="900" height="720" alt="A coordinate grid with the four quadrants named. Points plotted: (minus 3, 2) in the 2nd quadrant, (4, minus 1) in the 4th, (minus 2, minus 6) in the 3rd, (0, minus 5) on the negative y-axis and (6, 0) on the positive x-axis." loading="lazy">
+  <figcaption>Five points on a coordinate grid: (−3, 2) is in the 2nd quadrant, (4, −1) in the 4th, (−2, −6) in the 3rd, (0, −5) is on the negative y-axis and (6, 0) is on the positive x-axis.</figcaption>
+</figure>
+
 ## Horizontal and vertical lines
 
 All the points on a horizontal line have the same y-value. The line through (-3, 4) and (5, 4) is the line **y = 4**. All the points on a vertical line have the same x-value. The line through (-2, 1) and (-2, 7) is the line **x = -2**. The axes themselves are the lines y = 0 (the x-axis) and x = 0 (the y-axis).

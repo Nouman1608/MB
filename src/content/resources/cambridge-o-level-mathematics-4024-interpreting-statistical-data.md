@@ -113,6 +113,11 @@ A bar chart shows sales of 42 thousand in Year 1 and 48 thousand in Year 2. Its 
 
 The visible heights are 42 − 40 = 2 and 48 − 40 = 8, giving a ratio of 4 : 1. The real increase is from 42 to 48, which is 6 ÷ 42 ≈ 14%. Because the axis does not start at zero, the chart exaggerates the growth. A fair answer quotes the real values and the reason.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-interpreting-statistical-data--01-counts-v-proportions.webp" width="900" height="700" alt="Two bar charts. On the left, yes answers: Town X 120 and Town Y 90. On the right, the proportion saying yes: Town X 30 percent and Town Y 45 percent, because 120 of 400 is 30 percent and 90 of 200 is 45 percent." loading="lazy">
+  <figcaption>Town X has more &quot;yes&quot; answers (120 against 90), but Town Y has the greater proportion (45% against 30%), because the totals are 400 and 200.</figcaption>
+</figure>
+
 ## Restrictions on drawing conclusions
 
 The syllabus asks you to appreciate why some conclusions cannot be drawn. The common reasons are:

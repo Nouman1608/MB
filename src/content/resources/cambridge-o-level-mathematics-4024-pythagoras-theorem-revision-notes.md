@@ -127,6 +127,11 @@ Remember to expand (x + 7)² fully: x² + 14x + 49.
 
 Draw a square on each side of a right-angled triangle. The area of the square on the hypotenuse equals the sum of the areas of the other two squares. For the 3, 4, 5 triangle: 9 + 16 = 25. Four copies of the triangle can be arranged inside a square of side a + b in two different ways, and comparing the leftover areas gives a² + b² = c². You do not need to prove it in the examination, but the picture helps you remember what the equation says.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-pythagoras-theorem--01-squares-on-the-sides.webp" width="900" height="720" alt="A right-angled triangle with sides 3, 4 and 5 and a square drawn on each side. The squares on the shorter sides have areas 9 and 16 and the square on the hypotenuse has area 25, so 9 plus 16 equals 25." loading="lazy">
+  <figcaption>For the 3, 4, 5 triangle the squares on the shorter sides have areas 9 and 16, and the square on the hypotenuse has area 25: 9 + 16 = 25.</figcaption>
+</figure>
+
 ## Useful checks
 
 1. The hypotenuse is less than the sum of the two shorter sides: 25 < 7 + 24.

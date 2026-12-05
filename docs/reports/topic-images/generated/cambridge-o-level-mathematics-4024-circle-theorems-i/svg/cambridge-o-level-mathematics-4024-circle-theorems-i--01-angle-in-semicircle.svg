@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="580" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Angle in a semicircle</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Triangle ABC inside a circle with AB as a diameter</text>
+<circle cx="300" cy="330" r="190" fill="#dce9e7" stroke="#1e2a44" stroke-width="4"/>
+<polygon points="110,330 490,330 358.71,149.3" fill="none" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
+<line x1="110" y1="330" x2="490" y2="330" stroke="#2e6b62" stroke-width="5" stroke-linecap="round"/>
+<polyline points="342.53,161.05 354.29,177.24 370.47,165.48" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M110,330 L170,330 A60,60 0 0 0 158.54,294.73 Z" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2"/>
+<path d="M490,330 L454.73,281.46 A60,60 0 0 0 430,330 Z" fill="#efdfa8" stroke="#8a6d0d" stroke-width="2"/>
+<text x="188" y="320" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="start">36°</text>
+<text x="390" y="306" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="start">54°</text>
+<text x="352.71322893124" y="127.29926190392084" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<text x="96" y="338" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="end">A</text>
+<text x="504" y="338" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">B</text>
+<text x="300" y="364" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">O</text>
+<circle cx="300" cy="330" r="4" fill="#2e6b62"/>
+<rect x="560" y="170" width="300" height="240" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="580" y="212" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">AB is a diameter</text>
+<text x="580" y="250" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">Angle at C = 90°</text>
+<text x="580" y="280" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">(angle in a semicircle)</text>
+<text x="580" y="325" font-size="21" font-weight="400" fill="#1e2a44" text-anchor="start">Angle at A = 36°</text>
+<text x="580" y="365" font-size="21" font-weight="400" fill="#1e2a44" text-anchor="start">Angle at B = 180 − 90 − 36</text>
+<text x="580" y="397" font-size="23" font-weight="700" fill="#8a6d0d" text-anchor="start">= 54°</text>
+</svg>

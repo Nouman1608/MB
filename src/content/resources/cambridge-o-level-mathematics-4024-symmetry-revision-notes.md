@@ -71,6 +71,11 @@ A regular polygon with n sides has n lines of symmetry and order n.
 | Regular hexagon | 6 | 6 |
 | Circle | infinite | infinite |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-symmetry--01-regular-polygons.webp" width="900" height="800" alt="Four regular polygons with their lines of symmetry drawn as dashed lines: an equilateral triangle with 3 lines and order 3, a square with 4 lines and order 4, a regular pentagon with 5 lines and order 5, and a regular hexagon with 6 lines and order 6." loading="lazy">
+  <figcaption>A regular polygon with n sides has n lines of symmetry and rotational order n: triangle 3, square 4, pentagon 5, hexagon 6.</figcaption>
+</figure>
+
 ## What symmetry explains
 
 - **Isosceles triangle**: the base angles are equal, and the line from the apex to the base is perpendicular to it and bisects it.

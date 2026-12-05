@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 704" width="900" height="704" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="704" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Substituting into expressions</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Replace each letter by its value in brackets, then work it out</text>
+<rect x="60" y="120" width="780" height="554" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="90" y="165" font-size="24" font-weight="700" fill="#2e6b62" text-anchor="start">With p = −2, q = 5 and r = −1</text>
+<text x="100" y="210" font-size="18" font-weight="700" fill="#4a5568" text-anchor="start">Expression</text>
+<text x="340" y="210" font-size="18" font-weight="700" fill="#4a5568" text-anchor="start">Substitute, in brackets</text>
+<text x="800" y="210" font-size="18" font-weight="700" fill="#4a5568" text-anchor="end">Value</text>
+<line x1="84" y1="230" x2="816" y2="230" stroke="#c9d6d4" stroke-width="2"/>
+<text x="100" y="272" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">p²</text>
+<text x="340" y="272" font-size="24" font-weight="400" fill="#1e2a44" text-anchor="start">(−2)²</text>
+<text x="800" y="272" font-size="26" font-weight="700" fill="#8a6d0d" text-anchor="end">4</text>
+<line x1="84" y1="292" x2="816" y2="292" stroke="#c9d6d4" stroke-width="2"/>
+<text x="100" y="334" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">3pq</text>
+<text x="340" y="334" font-size="24" font-weight="400" fill="#1e2a44" text-anchor="start">3(−2)(5)</text>
+<text x="800" y="334" font-size="26" font-weight="700" fill="#8a6d0d" text-anchor="end">−30</text>
+<line x1="84" y1="354" x2="816" y2="354" stroke="#c9d6d4" stroke-width="2"/>
+<text x="100" y="396" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">p − q</text>
+<text x="340" y="396" font-size="24" font-weight="400" fill="#1e2a44" text-anchor="start">−2 − 5</text>
+<text x="800" y="396" font-size="26" font-weight="700" fill="#8a6d0d" text-anchor="end">−7</text>
+<line x1="84" y1="416" x2="816" y2="416" stroke="#c9d6d4" stroke-width="2"/>
+<text x="100" y="458" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">q² − 4pr</text>
+<text x="340" y="458" font-size="24" font-weight="400" fill="#1e2a44" text-anchor="start">25 − 4(−2)(−1) = 25 − 8</text>
+<text x="800" y="458" font-size="26" font-weight="700" fill="#8a6d0d" text-anchor="end">17</text>
+<line x1="84" y1="478" x2="816" y2="478" stroke="#c9d6d4" stroke-width="2"/>
+<text x="100" y="520" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">pqr</text>
+<text x="340" y="520" font-size="24" font-weight="400" fill="#1e2a44" text-anchor="start">(−2)(5)(−1)</text>
+<text x="800" y="520" font-size="26" font-weight="700" fill="#8a6d0d" text-anchor="end">10</text>
+<line x1="84" y1="540" x2="816" y2="540" stroke="#c9d6d4" stroke-width="2"/>
+<text x="100" y="582" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">2p³</text>
+<text x="340" y="582" font-size="24" font-weight="400" fill="#1e2a44" text-anchor="start">2(−8)</text>
+<text x="800" y="582" font-size="26" font-weight="700" fill="#8a6d0d" text-anchor="end">−16</text>
+<line x1="84" y1="602" x2="816" y2="602" stroke="#c9d6d4" stroke-width="2"/>
+<text x="100" y="644" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="start">(q − p) ÷ r</text>
+<text x="340" y="644" font-size="24" font-weight="400" fill="#1e2a44" text-anchor="start">7 ÷ (−1)</text>
+<text x="800" y="644" font-size="26" font-weight="700" fill="#8a6d0d" text-anchor="end">−7</text>
+</svg>

@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-o-level-mathematics-4024-powers-and-roots--01-estimating-a-root.webp",
+  "width": 900,
+  "height": 650,
+  "after": "## Estimating roots between integers",
+  "alt": "A graph of y equals x squared for x from 6 to 9 passing through (7, 49) and (8, 64). A dashed line at y equals 50 meets the curve at x about 7.07, so the square root of 50 is between 7 and 8, a little over 7.",
+  "caption": "Since 49 < 50 < 64, √50 lies between 7 and 8; on the graph of y = x² the height 50 gives x = 7.07, a little over 7.",
+  "bytes": 55970
+ }
+]

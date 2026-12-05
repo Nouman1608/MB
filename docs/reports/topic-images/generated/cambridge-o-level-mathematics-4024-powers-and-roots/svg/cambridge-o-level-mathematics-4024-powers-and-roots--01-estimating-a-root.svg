@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="650" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Estimating a square root</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">50 lies between the squares 49 and 64</text>
+<line x1="110" y1="510" x2="560" y2="510" stroke="#dbe5e3" stroke-width="1.5"/>
+<text x="100" y="515" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">36</text>
+<line x1="110" y1="438" x2="560" y2="438" stroke="#dbe5e3" stroke-width="1.5"/>
+<text x="100" y="443" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">45</text>
+<line x1="110" y1="366" x2="560" y2="366" stroke="#dbe5e3" stroke-width="1.5"/>
+<text x="100" y="371" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">54</text>
+<line x1="110" y1="294" x2="560" y2="294" stroke="#dbe5e3" stroke-width="1.5"/>
+<text x="100" y="299" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">63</text>
+<line x1="110" y1="222" x2="560" y2="222" stroke="#dbe5e3" stroke-width="1.5"/>
+<text x="100" y="227" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">72</text>
+<line x1="110" y1="150" x2="560" y2="150" stroke="#dbe5e3" stroke-width="1.5"/>
+<text x="100" y="155" font-size="15" font-weight="400" fill="#4a5568" text-anchor="end">81</text>
+<line x1="110" y1="510" x2="110" y2="150" stroke="#dbe5e3" stroke-width="1.5"/>
+<text x="110" y="534" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">6</text>
+<line x1="260" y1="510" x2="260" y2="150" stroke="#dbe5e3" stroke-width="1.5"/>
+<text x="260" y="534" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">7</text>
+<line x1="410" y1="510" x2="410" y2="150" stroke="#dbe5e3" stroke-width="1.5"/>
+<text x="410" y="534" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">8</text>
+<line x1="560" y1="510" x2="560" y2="150" stroke="#dbe5e3" stroke-width="1.5"/>
+<text x="560" y="534" font-size="15" font-weight="400" fill="#4a5568" text-anchor="middle">9</text>
+<line x1="110" y1="510" x2="560" y2="510" stroke="#1e2a44" stroke-width="2.5"/><line x1="110" y1="510" x2="110" y2="150" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="560" y="562" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end" font-style="italic">x</text>
+<text x="116" y="138" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">y = x² (axes start at x = 6 and y = 36)</text>
+<polyline points="110,510 113.75,507.59 117.5,505.18 121.25,502.75 125,500.32 128.75,497.88 132.5,495.42 136.25,492.96 140,490.48 143.75,488 147.5,485.5 151.25,482.99 155,480.48 158.75,477.95 162.5,475.42 166.25,472.88 170,470.32 173.75,467.75 177.5,465.18 181.25,462.6 185,460 188.75,457.39 192.5,454.78 196.25,452.15 200,449.52 203.75,446.88 207.5,444.22 211.25,441.56 215,438.88 218.75,436.2 222.5,433.5 226.25,430.79 230,428.08 233.75,425.35 237.5,422.62 241.25,419.88 245,417.12 248.75,414.36 252.5,411.58 256.25,408.8 260,406 263.75,403.19 267.5,400.38 271.25,397.56 275,394.72 278.75,391.88 282.5,389.02 286.25,386.16 290,383.28 293.75,380.4 297.5,377.5 301.25,374.59 305,371.68 308.75,368.75 312.5,365.82 316.25,362.88 320,359.92 323.75,356.96 327.5,353.98 331.25,351 335,348 338.75,344.99 342.5,341.98 346.25,338.95 350,335.92 353.75,332.88 357.5,329.82 361.25,326.75 365,323.68 368.75,320.6 372.5,317.5 376.25,314.39 380,311.28 383.75,308.15 387.5,305.02 391.25,301.88 395,298.72 398.75,295.56 402.5,292.38 406.25,289.2 410,286 413.75,282.79 417.5,279.58 421.25,276.36 425,273.12 428.75,269.88 432.5,266.62 436.25,263.35 440,260.08 443.75,256.8 447.5,253.5 451.25,250.19 455,246.88 458.75,243.56 462.5,240.22 466.25,236.88 470,233.52 473.75,230.15 477.5,226.78 481.25,223.4 485,220 488.75,216.59 492.5,213.18 496.25,209.76 500,206.32 503.75,202.88 507.5,199.42 511.25,195.95 515,192.48 518.75,189 522.5,185.5 526.25,182 530,178.48 533.75,174.96 537.5,171.42 541.25,167.88 545,164.32 548.75,160.75 552.5,157.18 556.25,153.6 560,150" fill="none" stroke="#2b5a9a" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="110" y1="398" x2="270.6601717798213" y2="398" stroke="#b5602e" stroke-width="3" stroke-dasharray="7 6"/>
+<line x1="270.6601717798213" y1="398" x2="270.6601717798213" y2="510" stroke="#b5602e" stroke-width="3" stroke-dasharray="7 6"/>
+<circle cx="260" cy="406" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/><text x="288" y="436" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">(7, 49)</text>
+<circle cx="410" cy="286" r="8" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/><text x="396" y="272" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">(8, 64)</text>
+<text x="124" y="388" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">y = 50</text>
+<text x="282.6601717798213" y="478" font-size="18" font-weight="700" fill="#b5602e" text-anchor="start">x = 7.07</text>
+<rect x="600" y="200" width="270" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="620" y="245" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">Estimate √50</text>
+<text x="620" y="292" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">49 &lt; 50 &lt; 64</text>
+<text x="620" y="330" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">7² &lt; 50 &lt; 8²</text>
+<text x="620" y="375" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">7 &lt; √50 &lt; 8</text>
+<text x="620" y="425" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">√50 is a little over 7</text>
+<text x="620" y="450" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">(7.07)</text>
+</svg>

@@ -178,6 +178,11 @@ bearing of A from C = 310° − 45° = 265°
 
 You can check by drawing: A is to the west of C, slightly south, which matches 265°.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-scale-drawings--01-ship-bearings.webp" width="900" height="780" alt="A path drawn to scale: a ship sails 12 km on bearing 040 degrees to a turning point, then 9 km on bearing 130 degrees. North lines are drawn at the start and the turning point. A dashed line of 15 km joins the start to the finish, on a bearing of 076.9 degrees." loading="lazy">
+  <figcaption>A ship sails 12 km on 040° then 9 km on 130°: the angle at the turning point is 90°, the distance from the start is 15 km and the bearing of the finish from the start is 076.9°.</figcaption>
+</figure>
+
 ## Interpreting a scale drawing
 
 A scale drawing may show a situation such as two ships, a tree and its shadow, or a ladder against a wall. To interpret it, find the quantity asked for, measure it, and use the scale factor.

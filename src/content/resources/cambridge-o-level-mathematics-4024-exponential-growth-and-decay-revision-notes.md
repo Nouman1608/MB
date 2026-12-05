@@ -112,6 +112,11 @@ Logarithms are not needed.
 
 Exponential change adds a bigger amount each period when the quantity is growing.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-exponential-growth-and-decay--01-linear-v-exponential.webp" width="900" height="790" alt="A graph of value in dollars against year for 0 to 3. The linear line rises from 1 200 to 1 560 in equal steps of 120. The exponential curve rises from 1 200 to 1 597.20 and is steeper each year. The two are equal at year 1 (1 320) and the exponential is higher after that." loading="lazy">
+  <figcaption>Starting from $1 200, adding $120 a year gives $1 560 after 3 years, while adding 10% a year gives $1 597.20. Exponential growth adds a bigger amount each period.</figcaption>
+</figure>
+
 ## Two stages
 
 Multiply the stages: $1 000 at 5% for 2 years then 3% for 3 years:

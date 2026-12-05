@@ -207,6 +207,11 @@ Check each answer by substituting it back. For the last one: 16^(−1/4) = 1/⁴
 
 Pick the smallest base that both numbers are powers of: 2 for 4, 8, 16, 32, 64; 3 for 9, 27, 81; 5 for 25, 125; 10 for 100, 1000. For 100^x = 1000, base 10 gives 10^(2x) = 10³, so x = 3/2.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-indices-ii--01-index-equation.webp" width="900" height="610" alt="Steps to solve 27 to the power x equals 9 to the power x plus 2. Write 27 as 3 cubed and 9 as 3 squared, equate the indices to get 3x equals 2x plus 4, and solve to get x equals 4." loading="lazy">
+  <figcaption>Solving 27^x = 9^(x+2): use the common base 3, so 3x = 2x + 4 and x = 4.</figcaption>
+</figure>
+
 ## Exam technique
 
 - **Find the value of** or **Work out** a numerical power on Paper 1: show the root and power steps. A final answer of 1/9 with no working may still score, but a wrong one with no working scores nothing.

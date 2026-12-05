@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="700" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Bounds of a rounded value</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Subtract and add half the rounding unit</text>
+<text x="60" y="148" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">7 m, to the nearest metre</text>
+<line x1="90" y1="240" x2="810" y2="240" stroke="#1e2a44" stroke-width="3"/>
+<line x1="110" y1="232" x2="110" y2="248" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="110" y="274" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">6</text>
+<line x1="280" y1="232" x2="280" y2="248" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="280" y="274" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">6.5</text>
+<line x1="450" y1="232" x2="450" y2="248" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="450" y="274" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">7</text>
+<line x1="620" y1="232" x2="620" y2="248" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="620" y="274" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">7.5</text>
+<line x1="790" y1="232" x2="790" y2="248" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="790" y="274" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">8</text>
+<rect x="280" y="233" width="340" height="14" fill="#d4b02e" stroke="none"/>
+<circle cx="280" cy="240" r="10" fill="#1e2a44" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="620" cy="240" r="10" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<line x1="450" y1="200" x2="450" y2="228" stroke="#b5602e" stroke-width="3.5"/>
+<text x="450" y="192" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">7</text>
+<text x="280" y="218" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start"></text>
+<text x="280" y="304" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">lower bound 6.5</text>
+<text x="620" y="304" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">upper bound 7.5</text>
+<text x="450" y="334" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">6.5 ≤ x &lt; 7.5</text>
+<text x="60" y="408" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">4.3 kg, to 1 decimal place</text>
+<line x1="90" y1="500" x2="810" y2="500" stroke="#1e2a44" stroke-width="3"/>
+<line x1="110" y1="492" x2="110" y2="508" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="110" y="534" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">4.2</text>
+<line x1="279.9999999999992" y1="492" x2="279.9999999999992" y2="508" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="279.9999999999992" y="534" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">4.25</text>
+<line x1="449.99999999999847" y1="492" x2="449.99999999999847" y2="508" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="449.99999999999847" y="534" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">4.3</text>
+<line x1="619.9999999999977" y1="492" x2="619.9999999999977" y2="508" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="619.9999999999977" y="534" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">4.35</text>
+<line x1="790" y1="492" x2="790" y2="508" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="790" y="534" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">4.4</text>
+<rect x="279.9999999999992" y="493" width="339.9999999999985" height="14" fill="#d4b02e" stroke="none"/>
+<circle cx="279.9999999999992" cy="500" r="10" fill="#1e2a44" stroke="#1e2a44" stroke-width="3"/>
+<circle cx="619.9999999999977" cy="500" r="10" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<line x1="449.99999999999847" y1="460" x2="449.99999999999847" y2="488" stroke="#b5602e" stroke-width="3.5"/>
+<text x="449.99999999999847" y="452" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">4.3</text>
+<text x="279.9999999999992" y="478" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start"></text>
+<text x="279.9999999999992" y="564" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">lower bound 4.25</text>
+<text x="619.9999999999977" y="564" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="middle">upper bound 4.35</text>
+<text x="449.99999999999847" y="594" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">4.25 ≤ x &lt; 4.35</text>
+<circle cx="100" cy="640" r="9" fill="#1e2a44"/><text x="120" y="646" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">included (lower bound)</text>
+<circle cx="400" cy="640" r="9" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/><text x="420" y="646" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">not included (upper bound)</text>
+</svg>

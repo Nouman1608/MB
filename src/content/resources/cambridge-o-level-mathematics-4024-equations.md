@@ -137,6 +137,11 @@ Add when the signs of the matched terms differ; subtract when they are the same.
 
 Always substitute the answers into the equation you did not use for the last step, as a check: 5(4) − 3(2) = 14. ✓
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-equations--01-simultaneous-lines.webp" width="900" height="640" alt="A graph of the lines 2x plus 3y equals 12 and 4x minus y equals 10 crossing at the point (3, 2). The solution x equals 3, y equals 2 satisfies both equations." loading="lazy">
+  <figcaption>The lines 2x + 3y = 12 and 4x − y = 10 cross at (3, 2), which is the solution x = 3, y = 2 of the pair of simultaneous equations.</figcaption>
+</figure>
+
 ## 5. Quadratic equations
 
 Rearrange so that one side is zero, then choose a method.

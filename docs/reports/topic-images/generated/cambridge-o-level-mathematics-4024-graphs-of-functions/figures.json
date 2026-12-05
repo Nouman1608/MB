@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-o-level-mathematics-4024-graphs-of-functions--01-solving-from-a-curve.webp",
+  "width": 900,
+  "height": 600,
+  "after": "## Solving equations graphically",
+  "alt": "A graph of the curve y equals x plus 4 over x with the horizontal line y equals 5 drawn across it. The line meets the curve at x equals 1 and x equals 4, which are the solutions of x squared minus 5x plus 4 equals 0.",
+  "caption": "To solve x² − 5x + 4 = 0 from the curve y = x + 4/x: divide by x to get x + 4/x = 5, draw y = 5, and read x = 1 and x = 4 where it meets the curve.",
+  "bytes": 61634
+ }
+]

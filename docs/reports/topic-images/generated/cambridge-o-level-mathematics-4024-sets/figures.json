@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-o-level-mathematics-4024-sets--01-two-set-venn.webp",
+  "width": 900,
+  "height": 520,
+  "after": "## Venn diagrams with two sets",
+  "alt": "A Venn diagram of a group of 36 with two overlapping circles. Bike only is 15, both is 6, scooter only is 11, and 4 are outside both circles. The total is 36. Working shows at least one is 36 minus 4, which is 32, and both is 21 plus 17 minus 32, which is 6.",
+  "caption": "In a group of 36, 21 have a bike, 17 have a scooter and 4 have neither: 32 have at least one, so 21 + 17 − 32 = 6 have both, giving 15 bike only and 11 scooter only.",
+  "bytes": 67834
+ }
+]

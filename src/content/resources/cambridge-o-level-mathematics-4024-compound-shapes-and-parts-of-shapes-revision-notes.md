@@ -96,6 +96,11 @@ curved = π(6 × 13.42 − 3 × 6.708) = 189.7
 total = 189.7 + 28.3 + 113.1 = 331
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-compound-shapes-and-parts-of-shapes--01-frustum-volume.webp" width="900" height="520" alt="A cone of base radius 6 and height 12 with its top cut off by a plane parallel to the base. The removed small cone has radius 3 and height 6. The frustum volume is 144 pi minus 18 pi, which is 126 pi, about 396." loading="lazy">
+  <figcaption>Frustum = big cone − small cone: V = 144π − 18π = 126π ≈ 396, for a cone R = 6, H = 12 with a cone r = 3, h = 6 removed.</figcaption>
+</figure>
+
 ## Must-know distinctions
 
 | Idea | Be clear that |

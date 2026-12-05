@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 670" width="900" height="670" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="670" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Estimating by rounding</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Round every number to 1 significant figure, then calculate</text>
+<text x="450" y="150" font-size="18" font-weight="700" fill="#4a5568" text-anchor="middle">Original calculation</text>
+<rect x="90" y="173" rx="12" width="200" height="64" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="190" y="214.52" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">58.7</text>
+<line x1="190" y1="245" x2="190" y2="335" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="90" y="348" rx="12" width="200" height="64" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/><text x="190" y="389.52" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">60</text>
+<rect x="350" y="173" rx="12" width="200" height="64" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="450" y="214.52" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">× 3.12</text>
+<line x1="450" y1="245" x2="450" y2="335" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="350" y="348" rx="12" width="200" height="64" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/><text x="450" y="389.52" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">× 3</text>
+<rect x="610" y="173" rx="12" width="200" height="64" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="710" y="214.52" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">÷ 0.205</text>
+<line x1="710" y1="245" x2="710" y2="335" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="610" y="348" rx="12" width="200" height="64" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/><text x="710" y="389.52" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="middle">÷ 0.2</text>
+<text x="206" y="300" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">round to 1 s.f.</text>
+<text x="466" y="300" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">round to 1 s.f.</text>
+<text x="726" y="300" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">round to 1 s.f.</text>
+<rect x="120" y="470" width="660" height="160" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="450" y="520" font-size="27" font-weight="700" fill="#8a6d0d" text-anchor="middle">Estimate:  60 × 3 ÷ 0.2 = 900</text>
+<text x="450" y="568" font-size="24" font-weight="400" fill="#1e2a44" text-anchor="middle">Exact (3 s.f.):  893</text>
+<text x="450" y="604" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">Write down the rounded values and the result</text>
+</svg>

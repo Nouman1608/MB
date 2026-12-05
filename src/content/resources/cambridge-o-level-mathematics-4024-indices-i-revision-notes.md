@@ -76,6 +76,11 @@ The bases must be the same to add or subtract indices.
 | (9/16)^(1/2) | root of top and bottom | 3/4 |
 | 64^(-2/3) | reciprocal; ∛64 = 4; 4² = 16 | 1/16 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-indices-i--01-fractional-negative-index.webp" width="900" height="630" alt="A flow of steps for 27 to the power of minus two thirds. Take the reciprocal to get 1 divided by 27 to the power two thirds, take the cube root of 27 to get 3, then square to get 9, giving 1 over 9." loading="lazy">
+  <figcaption>Evaluating 27^(−2/3): take the reciprocal, take the cube root (∛27 = 3), then raise to the power 2 (3² = 9), giving 1/9.</figcaption>
+</figure>
+
 ## Powers to know
 
 | Base | Powers |

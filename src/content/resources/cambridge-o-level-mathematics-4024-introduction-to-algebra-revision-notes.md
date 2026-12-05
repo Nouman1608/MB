@@ -104,6 +104,11 @@ pqr             = (−2)(5)(−1) = 10
 (q − p)/r       = 7 ÷ (−1) = −7
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-introduction-to-algebra--01-substitution-set.webp" width="900" height="704" alt="A table of seven expressions evaluated for p equals minus 2, q equals 5 and r equals minus 1: p squared is 4, 3pq is minus 30, p minus q is minus 7, q squared minus 4pr is 17, pqr is 10, 2p cubed is minus 16 and (q minus p) divided by r is minus 7." loading="lazy">
+  <figcaption>With p = −2, q = 5 and r = −1: p² = 4, 3pq = −30, p − q = −7, q² − 4pr = 17, pqr = 10, 2p³ = −16 and (q − p) ÷ r = −7.</figcaption>
+</figure>
+
 ## Formulas worth practising
 
 | Formula | Typical substitution |

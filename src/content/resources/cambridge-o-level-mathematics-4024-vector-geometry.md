@@ -45,6 +45,11 @@ This guide covers section 7.4, Vector geometry, in the Transformations and vecto
 
 The last tool is what lets you find unknown ratios. It works only because a and b point in different directions: no amount of a can ever make up a piece of b.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-vector-geometry--01-position-vectors.webp" width="900" height="760" alt="A triangle OAB with arrows for OA equal to a and OB equal to b, and an arrow from A to B labelled b minus a. The midpoint M of AB is marked and joined to O by a dashed line. Working shows AB equals OB minus OA, which is b minus a, and the midpoint has OM equal to a half of a plus b." loading="lazy">
+  <figcaption>With OA = a and OB = b: AB = OB − OA = b − a = −a + b, and the midpoint M of AB has OM = ½(a + b).</figcaption>
+</figure>
+
 ## Shapes give you free information
 
 In a **parallelogram** OABC, opposite sides are equal and parallel, so if OA = a then CB = a, and if OC = c then AB = c. In a **trapezium** one pair of sides is parallel, so one side is a multiple of the other: CB = 2a means CB is parallel to OA and twice as long. In a **regular hexagon** opposite sides are equal and parallel. Read the diagram for these facts before you start, and mark every known vector with an arrow.

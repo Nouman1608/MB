@@ -129,6 +129,11 @@ angle BAC = 180° − 52° − 61° = 67°   (angles on a straight line)
 
 This is also the standard proof that the angles of a triangle sum to 180°.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-angles--01-co-interior-algebra.webp" width="900" height="710" alt="Two parallel lines AB and CD marked with arrowheads, cut by the transversal BC. Co-interior angle ABC is (2x + 10) degrees and angle BCD is (3x minus 5) degrees. Solving gives x equals 35, so the angles are 80 and 100 degrees." loading="lazy">
+  <figcaption>AB is parallel to CD, so the co-interior angles add to 180°: (2x + 10) + (3x − 5) = 180 gives x = 35, so ABC = 80° and BCD = 100°.</figcaption>
+</figure>
+
 ## Angle problems with algebra
 
 Many questions give angles as expressions. Write an equation from the angle fact, solve it, and substitute back.

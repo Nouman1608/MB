@@ -130,6 +130,11 @@ Example: leaves 22 40, flight 9 h 35 min, destination 5 h ahead: 22 40 + 9 h 35 
 
 Check that the answer is sensible: a place ahead has a later clock time.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-time--01-time-zone-timeline.webp" width="900" height="690" alt="A timeline: the flight leaves at 22 40, and after a flight of 9 h 35 min the clock at the departure point reads 08 15 next day. Adding the 5 hour time difference gives a local arrival time of 13 15 next day." loading="lazy">
+  <figcaption>Leaving at 22 40 on a flight of 9 h 35 min to a place 5 h ahead: 22 40 + 9 h 35 min = 08 15 next day, and + 5 h gives 13 15 local time, next day.</figcaption>
+</figure>
+
 ## Repeated durations
 
 | Task | Working | Answer |

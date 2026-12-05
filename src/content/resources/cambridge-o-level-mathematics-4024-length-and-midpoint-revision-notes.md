@@ -68,6 +68,11 @@ Length is Pythagoras: the differences in x and y are the two shorter sides.
 
 Remember to take the square root. Squares of negatives are positive.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-length-and-midpoint--01-length-and-midpoint.webp" width="900" height="610" alt="A line segment from A(1, 2) to B(7, 10) on a grid, with dashed legs showing 6 across and 8 up. By Pythagoras the length is the square root of 100, which is 10. The midpoint is marked at (4, 6)." loading="lazy">
+  <figcaption>The segment from (1, 2) to (7, 10): differences 6 and 8, so the length is √(36 + 64) = 10, and the midpoint is (4, 6).</figcaption>
+</figure>
+
 ## Worked examples: midpoint
 
 | Points | x mean | y mean | Midpoint |

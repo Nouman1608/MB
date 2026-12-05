@@ -76,6 +76,11 @@ p − q = (5, −2)
 
 **Two unknown scalars:** ap + bq = (7, 5) gives 4a − b = 7 and a + 3b = 5. Solving simultaneously: a = 2, b = 1. Check: 2p + q = (8, 2) + (−1, 3) = (7, 5).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-vectors-in-two-dimensions--01-adding-vectors.webp" width="900" height="600" alt="A grid showing the vector p from the origin to (4, 1), then the vector q drawn from the head of p to (3, 4). The sum p plus q runs from the origin straight to (3, 4). The panel lists p + q = (3, 4), p − q = (5, −2), 3p = (12, 3), 2q = (−2, 6) and 3p − 2q = (14, −3)." loading="lazy">
+  <figcaption>With p = (4, 1) and q = (−1, 3), p + q = (3, 4): draw q from the head of p and the sum runs from the tail of p to the head of q.</figcaption>
+</figure>
+
 ## Method box: vector equations
 
 1. Simplify each side into a single column, keeping the unknowns.

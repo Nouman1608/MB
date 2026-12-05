@@ -78,6 +78,11 @@ Check with a second point on the line.
 
 Alternative for a point (x₁, y₁): y - y₁ = m(x - x₁).
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-equations-of-linear-graphs--01-equation-from-two-points.webp" width="900" height="560" alt="A straight line through the points (minus 1, 5) and (3, minus 3) crossing the y-axis at (0, 3). Dashed lines show 4 across and 8 down, so the gradient is minus 2, and the equation is y equals minus 2x plus 3." loading="lazy">
+  <figcaption>The line through (−1, 5) and (3, −3) has gradient −2 and y-intercept 3, so its equation is y = −2x + 3.</figcaption>
+</figure>
+
 ## Converting between forms
 
 | From | To | Working |

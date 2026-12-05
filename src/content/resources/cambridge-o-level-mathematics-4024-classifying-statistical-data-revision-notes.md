@@ -84,6 +84,11 @@ These notes summarise section 9.1, Classifying statistical data, of the Cambridg
 
 Order used: children total 80 − 45 = 35; children coffee 30 − 20 = 10; children neither 15 − 6 = 9; adults tea 45 − 20 − 6 = 19; tea total 19 + 16 = 35.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-classifying-statistical-data--01-two-way-table.webp" width="900" height="800" alt="A completed two-way table of 80 people in a cafe. Adults: coffee 20, tea 19, neither 6, total 45. Children: coffee 10, tea 16, neither 9, total 35. Totals: coffee 30, tea 35, neither 15, overall 80. Numbered cells show the order in which the missing values were found." loading="lazy">
+  <figcaption>Two-way table of 80 people in a café. Given values are white; the numbered shaded cells show the order used to find the rest by subtraction and addition.</figcaption>
+</figure>
+
 ## Fractions from a two-way table
 
 | Question wording | Which total |

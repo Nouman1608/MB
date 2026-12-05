@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-o-level-mathematics-4024-area-and-perimeter--01-isosceles-trapezium-area.webp",
+  "width": 900,
+  "height": 540,
+  "after": "## Using Pythagoras' theorem to find a height",
+  "alt": "An isosceles trapezium with parallel sides 6 and 14 and sloping sides 5. A dashed perpendicular height h is drawn, cutting off an overhang of 4 at the bottom left. Pythagoras gives h squared equals 25 minus 16, so h is 3, and the area is half of 6 plus 14 times 3, which is 30.",
+  "caption": "Isosceles trapezium with parallel sides 6 and 14 and sloping sides 5: overhang 4, h² = 25 − 16 = 9, h = 3, area = ½ × (6 + 14) × 3 = 30.",
+  "bytes": 44234
+ }
+]

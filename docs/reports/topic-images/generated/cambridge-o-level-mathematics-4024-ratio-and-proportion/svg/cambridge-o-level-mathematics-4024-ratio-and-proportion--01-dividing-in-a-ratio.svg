@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 665" width="900" height="665" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="665" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Dividing a quantity in a ratio</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">$360 shared in the ratio 5 : 3 : 4</text>
+<rect x="60" y="190" width="325" height="90" fill="#2b5a9a" fill-opacity="0.18" stroke="#2b5a9a" stroke-width="3"/>
+<text x="92.5" y="243" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">30</text>
+<text x="157.5" y="243" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">30</text>
+<text x="222.5" y="243" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">30</text>
+<text x="287.5" y="243" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">30</text>
+<text x="352.5" y="243" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">30</text>
+<line x1="125" y1="190" x2="125" y2="280" stroke="#2b5a9a" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="190" y1="190" x2="190" y2="280" stroke="#2b5a9a" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="255" y1="190" x2="255" y2="280" stroke="#2b5a9a" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="320" y1="190" x2="320" y2="280" stroke="#2b5a9a" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="222.5" y="172" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">5 parts</text>
+<text x="222.5" y="314" font-size="26" font-weight="700" fill="#2b5a9a" text-anchor="middle">$150</text>
+<rect x="385" y="190" width="195" height="90" fill="#b5602e" fill-opacity="0.18" stroke="#b5602e" stroke-width="3"/>
+<text x="417.5" y="243" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">30</text>
+<text x="482.5" y="243" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">30</text>
+<text x="547.5" y="243" font-size="22" font-weight="700" fill="#b5602e" text-anchor="middle">30</text>
+<line x1="450" y1="190" x2="450" y2="280" stroke="#b5602e" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="515" y1="190" x2="515" y2="280" stroke="#b5602e" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="482.5" y="172" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">3 parts</text>
+<text x="482.5" y="314" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">$90</text>
+<rect x="580" y="190" width="260" height="90" fill="#2e6b62" fill-opacity="0.18" stroke="#2e6b62" stroke-width="3"/>
+<text x="612.5" y="243" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">30</text>
+<text x="677.5" y="243" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">30</text>
+<text x="742.5" y="243" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">30</text>
+<text x="807.5" y="243" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">30</text>
+<line x1="645" y1="190" x2="645" y2="280" stroke="#2e6b62" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="710" y1="190" x2="710" y2="280" stroke="#2e6b62" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="775" y1="190" x2="775" y2="280" stroke="#2e6b62" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="710" y="172" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="middle">4 parts</text>
+<text x="710" y="314" font-size="26" font-weight="700" fill="#2e6b62" text-anchor="middle">$120</text>
+<text x="450" y="370" font-size="20" font-weight="400" fill="#4a5568" text-anchor="middle">Each of the 12 equal parts is worth $30</text>
+<rect x="60" y="420" width="780" height="215" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="90" y="465" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">Share $360 in the ratio 5 : 3 : 4</text>
+<text x="90" y="505" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">1. Add the parts: 5 + 3 + 4 = 12</text>
+<text x="90" y="540" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">2. Divide the quantity by the total number of parts: 360 ÷ 12 = 30</text>
+<text x="90" y="575" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">3. Multiply by each ratio number: 5 × 30 = 150, 3 × 30 = 90, 4 × 30 = 120</text>
+<text x="90" y="610" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">4. Check the total: 150 + 90 + 120 = 360</text>
+</svg>

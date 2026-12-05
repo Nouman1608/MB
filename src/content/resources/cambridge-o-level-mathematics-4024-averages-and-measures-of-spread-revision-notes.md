@@ -92,6 +92,11 @@ Example: 0 ≤ x < 10 (3), 10 ≤ x < 20 (7), 20 ≤ x < 30 (10). Midpoints 5, 1
 
 Example: 10 boys with mean 45 kg and 15 girls with mean 40 kg: (450 + 600) ÷ 25 = **42 kg**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-averages-and-measures-of-spread--01-grouped-mean.webp" width="900" height="620" alt="A bar chart with three classes: 0 to under 10 with frequency 3, 10 to under 20 with frequency 7, and 20 to under 30 with frequency 10, the modal class. A table multiplies each frequency by its midpoint (15, 105, 250), giving a total of 370, so the estimated mean is 370 divided by 20, which is 18.5." loading="lazy">
+  <figcaption>Grouped data: midpoints 5, 15, 25 give Σ(f × midpoint) = 15 + 105 + 250 = 370, so the estimated mean = 370 ÷ 20 = 18.5. The modal class is 20 ≤ x &lt; 30.</figcaption>
+</figure>
+
 ## Effect of changes
 
 | Change | Mean | Median | Range |

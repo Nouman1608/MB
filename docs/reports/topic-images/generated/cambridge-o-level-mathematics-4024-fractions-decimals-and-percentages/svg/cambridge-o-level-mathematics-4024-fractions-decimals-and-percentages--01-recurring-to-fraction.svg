@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 690" width="900" height="690" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="690" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Recurring decimal to fraction</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">0.3555… with the 5 repeating</text>
+<rect x="60" y="130" width="780" height="520" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="90" y="185" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">Turn 0.3555… (the 5 repeats) into a fraction</text>
+<text x="330" y="255" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="end">x</text>
+<text x="350" y="255" font-size="28" font-weight="400" fill="#1e2a44" text-anchor="start">=</text>
+<text x="520" y="255" font-size="30" font-weight="400" fill="#1e2a44" text-anchor="end">0</text>
+<text x="520" y="255" font-size="30" font-weight="400" fill="#1e2a44" text-anchor="start">.</text>
+<text x="530" y="255" font-size="30" fill="#1e2a44">3<tspan fill="#b5602e" font-weight="700">555555</tspan><tspan fill="#4a5568">…</tspan></text>
+<text x="330" y="320" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="end">100x</text>
+<text x="350" y="320" font-size="28" font-weight="400" fill="#1e2a44" text-anchor="start">=</text>
+<text x="520" y="320" font-size="30" font-weight="400" fill="#1e2a44" text-anchor="end">35</text>
+<text x="520" y="320" font-size="30" font-weight="400" fill="#1e2a44" text-anchor="start">.</text>
+<text x="530" y="320" font-size="30" fill="#1e2a44"><tspan fill="#b5602e" font-weight="700">555555</tspan><tspan fill="#4a5568">…</tspan></text>
+<text x="330" y="385" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="end">10x</text>
+<text x="350" y="385" font-size="28" font-weight="400" fill="#1e2a44" text-anchor="start">=</text>
+<text x="520" y="385" font-size="30" font-weight="400" fill="#1e2a44" text-anchor="end">3</text>
+<text x="520" y="385" font-size="30" font-weight="400" fill="#1e2a44" text-anchor="start">.</text>
+<text x="530" y="385" font-size="30" fill="#1e2a44"><tspan fill="#b5602e" font-weight="700">555555</tspan><tspan fill="#4a5568">…</tspan></text>
+<text x="160" y="385" font-size="34" font-weight="700" fill="#1e2a44" text-anchor="start">−</text>
+<line x1="150" y1="410" x2="720" y2="410" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="330" y="465" font-size="28" font-weight="700" fill="#1e2a44" text-anchor="end">90x</text>
+<text x="350" y="465" font-size="28" font-weight="400" fill="#1e2a44" text-anchor="start">=</text>
+<text x="390" y="465" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">32</text>
+<text x="250" y="560" font-size="32" font-weight="700" fill="#2e6b62" text-anchor="start">x  =</text><text x="347.52" y="540.16" font-size="32" font-weight="700" fill="#2e6b62" text-anchor="middle">32</text><line x1="323.6" y1="549.12" x2="371.44" y2="549.12" stroke="#2e6b62" stroke-width="2"/><text x="347.52" y="586.24" font-size="32" font-weight="700" fill="#2e6b62" text-anchor="middle">90</text><text x="390.64" y="560" font-size="32" font-weight="700" fill="#2e6b62" text-anchor="start">=</text><text x="452.96" y="540.16" font-size="32" font-weight="700" fill="#2e6b62" text-anchor="middle">16</text><line x1="429.04" y1="549.12" x2="476.88" y2="549.12" stroke="#2e6b62" stroke-width="2"/><text x="452.96" y="586.24" font-size="32" font-weight="700" fill="#2e6b62" text-anchor="middle">45</text>
+<text x="90" y="620" font-size="17" font-weight="400" fill="#4a5568" text-anchor="start">Red digits repeat. Subtracting makes the repeating tails cancel.</text>
+</svg>

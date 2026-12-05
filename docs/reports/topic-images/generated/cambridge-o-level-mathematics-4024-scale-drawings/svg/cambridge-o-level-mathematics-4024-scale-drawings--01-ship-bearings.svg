@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 780" width="900" height="780" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="780" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">A bearings problem</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">North lines at each point; bearings measured clockwise from north</text>
+<line x1="110" y1="470" x2="110" y2="360" stroke="#4a5568" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="102" y="352" font-size="18" font-weight="700" fill="#4a5568" text-anchor="start">N</text>
+<line x1="295.1228315897233" y1="249.37920038173434" x2="295.1228315897233" y2="139.37920038173434" stroke="#4a5568" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="287.1228315897233" y="131.37920038173434" font-size="18" font-weight="700" fill="#4a5568" text-anchor="start">N</text>
+<path d="M110,470 L295.1,249.4 L460.6,388.2" fill="none" stroke="#2b5a9a" stroke-width="5" stroke-linejoin="round"/>
+<line x1="110" y1="470" x2="460.6" y2="388.2" stroke="#b5602e" stroke-width="4" stroke-dasharray="9 7"/>
+<path d="M146,427.1 A56,56 0 0 0 110,414" fill="none" stroke="#2b5a9a" stroke-width="3" stroke-linecap="round"/>
+<text x="160" y="436" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">040°</text>
+<path d="M338.02,285.38 A56,56 0 0 0 295.12,193.38" fill="none" stroke="#2b5a9a" stroke-width="3" stroke-linecap="round"/>
+<text x="357.1228315897233" y="283.37920038173434" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">130°</text>
+<circle cx="110.0" cy="470.0" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="96.0" y="496.0" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">start</text>
+<circle cx="295.1" cy="249.4" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="279.1" y="255.4" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="end">turn</text>
+<circle cx="460.6" cy="388.2" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="474.6" y="396.2" font-size="18" font-weight="700" fill="#1e2a44" text-anchor="start">finish</text>
+<text x="180.56141579486166" y="367.68960019086717" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="end">12 km</text>
+<text x="399.85563144657294" y="310.8002622278806" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">9 km</text>
+<text x="275.2942156517113" y="463.1106620370134" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">15 km</text>
+<rect x="60" y="540" width="780" height="210" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="90" y="585" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">A ship sails 12 km on 040° and then 9 km on 130°</text>
+<text x="90" y="625" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">Angle at the turning point = (040° + 180°) − 130° = 90°</text>
+<text x="90" y="660" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">Distance from start = √(12² + 9²) = 15 km</text>
+<text x="90" y="695" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Bearing of finish from start = 040° + tan⁻¹(9/12) = 040° + 36.9° = 076.9°</text>
+<text x="90" y="732" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">Lengths and angles are drawn in proportion.</text>
+</svg>

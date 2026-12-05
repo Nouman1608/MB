@@ -132,6 +132,11 @@ The **modal class** is **20 ≤ t < 30**, the class with the highest frequency (
 
 **Sense check.** The estimated mean must lie inside the range of the classes, and usually near the classes with the largest frequencies. 24.6 is in the modal class, which is reasonable.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-averages-and-measures-of-spread--01-grouped-mean.webp" width="900" height="620" alt="A bar chart with three classes: 0 to under 10 with frequency 3, 10 to under 20 with frequency 7, and 20 to under 30 with frequency 10, the modal class. A table multiplies each frequency by its midpoint (15, 105, 250), giving a total of 370, so the estimated mean is 370 divided by 20, which is 18.5." loading="lazy">
+  <figcaption>Grouped data: midpoints 5, 15, 25 give Σ(f × midpoint) = 15 + 105 + 250 = 370, so the estimated mean = 370 ÷ 20 = 18.5. The modal class is 20 ≤ x &lt; 30.</figcaption>
+</figure>
+
 ## Working backwards and combining groups
 
 Because mean = total ÷ number, you can always find the **total** as mean × number. This unlocks most problem-solving questions.
