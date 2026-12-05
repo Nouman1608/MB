@@ -50,6 +50,11 @@ Related: [Different stakeholder and business objectives study guide](/resources/
 
 The same target can sit at different levels in a small and a large business. Say which test you used.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-different-stakeholder-and-business-objectives--01-four-tests.webp" width="900" height="645" alt="Table of the hierarchy of objectives tested by who sets it, scope, time span and resources at stake. Aim: owners and board, whole organisation, open-ended, none directly. Corporate objective: board, whole business and measurable, several years, large. Strategic objective: senior managers, direction for the business or a major part, medium to long term, large and hard to reverse. Tactical objective: middle managers, one department or function, months to a year, moderate. Operational objective: supervisors and team leaders, one team, person or process, days to weeks, small." loading="lazy">
+  <figcaption>The hierarchy of objectives classified by four tests: who sets it, scope, time span and resources at stake.</figcaption>
+</figure>
+
 ## SMART: test it, do not just name it
 
 - **Measurable**: can the target be stated as a figure? Target revenue = current revenue × (1 + growth rate).

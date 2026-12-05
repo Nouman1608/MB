@@ -1,0 +1,20 @@
+[
+ {
+  "file": "ocr-a-level-business-h431-business-plan--01-plan-do-review.webp",
+  "width": 900,
+  "height": 502,
+  "after": "## Plan-Do-Review",
+  "alt": "Cycle diagram. Plan (set objectives, targets and budgets) leads to Do (carry out the plan), which leads to Review (compare actual with plan, find the causes, feed lessons into the next plan). An arrow returns from Review to Plan, showing a repeating loop. The cycle improves performance because targets are measurable, causes are found and the next plan acts on them; it fails if reviews are skipped, data is poor or the review is used to blame staff.",
+  "caption": "Plan-Do-Review: a repeating loop in which the lessons from each review feed the next plan.",
+  "bytes": 69548
+ },
+ {
+  "file": "ocr-a-level-business-h431-business-plan--02-forecast-test.webp",
+  "width": 900,
+  "height": 708,
+  "after": "## Worked example 1: testing a plan's cash-flow forecast",
+  "alt": "Bar chart of closing cash balances for Juniper & Moss over four months. Planned: 3,500, 3,500, 5,000 and 8,500 pounds. With receipts 20 percent lower and payments unchanged: 2,300, 500, minus 200 and 500 pounds. The balance goes negative in month 3, so an overdraft should be arranged before opening.",
+  "caption": "Juniper & Moss: planned closing balances against balances if receipts are 20% lower.",
+  "bytes": 77664
+ }
+]

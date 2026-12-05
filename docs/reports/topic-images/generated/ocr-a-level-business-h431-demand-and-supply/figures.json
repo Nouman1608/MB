@@ -1,0 +1,20 @@
+[
+ {
+  "file": "ocr-a-level-business-h431-demand-and-supply--01-gap.webp",
+  "width": 900,
+  "height": 748,
+  "after": "## Excesses and shortages: why they matter to a firm",
+  "alt": "Supply and demand diagram with price on the vertical axis and quantity on the horizontal axis. At a price above equilibrium, P1, a horizontal line between the demand and supply curves shows excess supply. At a price below equilibrium, P2, a horizontal line between the curves shows a shortage.",
+  "caption": "Excess supply above the equilibrium price and a shortage below it, each measured horizontally between the curves.",
+  "bytes": 77406
+ },
+ {
+  "file": "ocr-a-level-business-h431-demand-and-supply--02-double-shift.webp",
+  "width": 900,
+  "height": 848,
+  "after": "## Worked example 2: when both curves shift",
+  "alt": "Supply and demand diagram for weekly electric bike hire. Demand shifts right from D to D1 and supply shifts right from S to S1. The equilibrium moves from 12 pounds and 260 hires to 13 pounds and 340 hires.",
+  "caption": "Demand and supply both shifting right in the electric bike hire market: quantity rises for certain; price rises because the demand shift is larger.",
+  "bytes": 95130
+ }
+]

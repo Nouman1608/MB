@@ -89,6 +89,11 @@ Working for January receipts: half of January sales (£15,000) plus half of Dece
 
 Interpretation: total sales in the six months are £188,000 and the business is trading, but the closing balance falls to zero in April and to **−£5,000** in June. The forecast gives early warning of a problem in June, with plenty of time to act. The causes are the equipment purchase in April and the loan repayments, which are not costs in the profit calculation in the same way.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-cash-flow--01-marlow-bikes.webp" width="900" height="717" alt="Bar chart of Marlow Bikes forecast closing cash balance by month, January to June: 7,000, 7,000, 6,000, 0, 0 and minus 5,000 pounds, after equipment costing 12,000 pounds is paid in April. If sales in March to May fall 10 percent, June closes at minus 14,400 pounds. Leasing the equipment at 1,000 pounds a month would turn June into plus 4,000 pounds." loading="lazy">
+  <figcaption>Marlow Bikes: forecast closing balances, falling to −£5,000 in June after the April equipment purchase.</figcaption>
+</figure>
+
 ### Worked example 2: a fall in sales
 
 Suppose sales in March, April and May turn out 10% below forecast (£36,000, £25,200 and £23,400). Receipts are then £35,000 in March, £30,600 in April, £24,300 in May and £26,700 in June. Payments stay the same, because stock was already bought.
@@ -122,6 +127,11 @@ Hartwell Joinery (a different business) reports a profit before tax of £60,000.
 | **Closing cash** | **30,000** |
 
 Profit was £60,000, but cash rose by only £24,000. The difference comes mainly from the equipment purchase and the money tied up in receivables and inventory. Reading the statement tells lenders and owners whether the business generates cash from trading (£54,000 from operations) or depends on borrowing.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-cash-flow--02-hartwell.webp" width="900" height="658" alt="Waterfall chart for Hartwell Joinery. Profit before tax 60,000 pounds. Depreciation added back and working capital changes reduce it by 6,000 to cash from operations of 54,000. Equipment bought minus 40,000, new loan plus 20,000 and dividends paid minus 10,000 leave a net increase in cash of 24,000 pounds." loading="lazy">
+  <figcaption>Hartwell Joinery: profit of £60,000 becomes a cash increase of only £24,000.</figcaption>
+</figure>
 
 ## Evaluating forecasts and statements
 

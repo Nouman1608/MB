@@ -104,6 +104,16 @@ Match the strategy to the cause: a one-off purchase suggests leasing; a recurrin
 
 Marlow Bikes (invented): opening £8,000; closing balances £7,000, £7,000, £6,000, £0, £0 and −£5,000 (January to June) after an April equipment purchase of £12,000. If sales in March to May fall 10%, June closes at −£14,400. Leasing the equipment at £1,000 a month turns June into +£4,000. Hartwell Joinery: profit before tax £60,000 gives cash from operations of £54,000, but after buying equipment (£40,000), a loan (£20,000) and dividends (£10,000), cash rises only £24,000.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-cash-flow--01-marlow-bikes.webp" width="900" height="717" alt="Bar chart of Marlow Bikes forecast closing cash balance by month, January to June: 7,000, 7,000, 6,000, 0, 0 and minus 5,000 pounds, after equipment costing 12,000 pounds is paid in April. If sales in March to May fall 10 percent, June closes at minus 14,400 pounds. Leasing the equipment at 1,000 pounds a month would turn June into plus 4,000 pounds." loading="lazy">
+  <figcaption>Marlow Bikes: forecast closing balances, falling to −£5,000 in June after the April equipment purchase.</figcaption>
+</figure>
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-cash-flow--02-hartwell.webp" width="900" height="658" alt="Waterfall chart for Hartwell Joinery. Profit before tax 60,000 pounds. Depreciation added back and working capital changes reduce it by 6,000 to cash from operations of 54,000. Equipment bought minus 40,000, new loan plus 20,000 and dividends paid minus 10,000 leave a net increase in cash of 24,000 pounds." loading="lazy">
+  <figcaption>Hartwell Joinery: profit of £60,000 becomes a cash increase of only £24,000.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

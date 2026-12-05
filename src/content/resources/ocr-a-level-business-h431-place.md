@@ -86,6 +86,11 @@ Hollis Housewares makes a cast-iron pan. It costs **£12** to make. The final pr
 
 **Interpretation.** The direct channel earns the most per pan (£12) but the least in total, because Hollis cannot reach as many customers. The wholesaler earns the least per pan but the most overall. Choosing a channel therefore depends on the objective: profit and volume point to wholesalers and retailers; brand control and customer data point to direct sales. Many firms use **several channels** (multi-channel) to combine reach and margin. The risk is channel conflict, if retailers resent Hollis selling directly at the same price.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-place--01-channel-earn.webp" width="900" height="736" alt="Three channels of distribution for a pan that costs £12 to make and sells for £30. Direct, producer to consumer: £12 a pan, 5,000 pans, £60,000 less £25,000 website costs gives £35,000. Via a retailer, producer to retailer to consumer: £6 a pan, 20,000 pans, £120,000. Via a wholesaler, producer to wholesaler to retailer to consumer: £3 a pan, 50,000 pans, £150,000." loading="lazy">
+  <figcaption>Hollis Housewares: what the producer earns per pan and in total through three channels (invented figures).</figcaption>
+</figure>
+
 ## Logistics: online, digital and physical distribution
 
 **Logistics** is the planning and control of the flow of goods from the producer to the customer. It includes warehousing, stock holding, order handling, packaging, transport and returns.

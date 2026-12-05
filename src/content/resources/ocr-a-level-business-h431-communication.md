@@ -132,6 +132,11 @@ Barriers include: jargon or language differences; poor choice of medium; informa
 
 **Usefulness of the model.** It helps managers to diagnose where communication fails (was the message unclear, the medium wrong or was there no feedback?). It shows why feedback matters. However, it simplifies, because real communication is often two-way and continuous, and a model cannot show the emotional side or the effect of group norms.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-communication--01-comm-model.webp" width="900" height="597" alt="Diagram of the communication model. Source leads to message, then media, then receiver. Barriers, such as jargon, wrong medium, overload, noise or distance, technology failure, status gaps, lack of trust and an unclear or too long message, can block or distort the message on the way. Feedback returns from the receiver to the source and tells the source whether the message was understood." loading="lazy">
+  <figcaption>The communication model: source, message, media and receiver, with barriers on the way and feedback returning to the source.</figcaption>
+</figure>
+
 ## Impact of poor communication
 
 - Mistakes, rework and wasted time.

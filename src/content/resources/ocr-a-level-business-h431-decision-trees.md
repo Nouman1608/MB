@@ -73,6 +73,11 @@ Method B is useful because it shows the range of real results, not just the aver
 
 **Interpreting the outcomes.** On expected value, Option 1 is better by £26,000. But Option 1 has a 40% chance of a £40,000 loss, while Option 2 cannot lose money on these figures: its worst outcome is a gain of £10,000. The spread for Option 1 runs from −£40,000 to +£180,000, a range of £220,000; for Option 2 it runs from +£10,000 to +£90,000, a range of £80,000.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-decision-trees--01-westerby-tree.webp" width="900" height="856" alt="Decision tree for Westerby Foods. Option 1 costs 120,000 pounds: high demand with probability 0.6 pays 300,000 pounds, an economic outcome of plus 180,000 pounds; low demand with probability 0.4 pays 80,000 pounds, an outcome of minus 40,000 pounds. Option 2 costs 50,000 pounds: good sales with probability 0.7 pay 140,000 pounds, an outcome of plus 90,000 pounds; weak sales with probability 0.3 pay 60,000 pounds, an outcome of plus 10,000 pounds. Expected value of payoffs less cost gives a net gain of 92,000 pounds for Option 1 and 66,000 pounds for Option 2." loading="lazy">
+  <figcaption>Westerby Foods: a decision tree for Options 1 and 2, with payoffs, economic outcomes and net gain.</figcaption>
+</figure>
+
 ## Worked example 2: when does the best option change?
 
 The 0.6 chance of high demand is an estimate. How low could it fall before Option 2 becomes the better choice?

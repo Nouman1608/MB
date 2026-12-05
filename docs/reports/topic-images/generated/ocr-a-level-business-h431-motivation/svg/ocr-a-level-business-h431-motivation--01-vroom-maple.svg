@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 742" width="900" height="742" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="742" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Vroom: motivation as a product of three links</text>
+
+<rect x="285" y="89" width="330" height="46" rx="23" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/><text x="450" y="120.4" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">Force = E × I × V</text>
+<rect x="50" y="150" width="250" height="93" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="175" y="181" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">E: expectancy</text><text x="175" y="206" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Effort leads to performance</text><text x="175" y="227" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Scale 0 to 1</text><rect x="325" y="150" width="250" height="93" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="450" y="181" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">I: instrumentality</text><text x="450" y="206" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Performance leads to reward</text><text x="450" y="227" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">Scale 0 to 1</text><rect x="600" y="150" width="250" height="93" rx="14" fill="#dce9e7" stroke="#2e6b62" stroke-width="3"/><text x="725" y="181" font-size="17" font-weight="700" fill="#2e6b62" text-anchor="middle">V: valence</text><text x="725" y="206" font-size="14" font-weight="400" fill="#1e2a44" text-anchor="middle">How much the reward is valued</text>
+<text x="50" y="279" font-size="18" font-weight="700" fill="#2e6b62" text-anchor="start">Maple Contact Centre: E is 0.8 for every option, valence is 6</text>
+<text x="50" y="319" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Pooled team bonus</text>
+<text x="50" y="339" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">I = 0.5</text>
+<rect x="270" y="301" width="216" height="44" rx="6" fill="#2e6b62" stroke="#2e6b62" stroke-width="0"/>
+<text x="498" y="330" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">0.8 × 0.5 × 6 = 2.4</text>
+<text x="50" y="381" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Individual bonus</text>
+<text x="50" y="401" font-size="14" font-weight="400" fill="#4a5568" text-anchor="start">I = 0.9</text>
+<rect x="270" y="363" width="388.8" height="44" rx="6" fill="#b5602e" stroke="#b5602e" stroke-width="0"/>
+<text x="670.8" y="392" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">0.8 × 0.9 × 6 = 4.32</text>
+<text x="270" y="435" font-size="16" font-weight="400" fill="#1e2a44" text-anchor="start">Raising I from 0.5 to 0.9 lifts the force by 80%.</text>
+<rect x="50" y="473" width="800" height="117" rx="14" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="3"/><text x="450" y="504" font-size="17" font-weight="700" fill="#8a6d0d" text-anchor="middle">Is a £150 monthly bonus for 40 agents worth it?</text><text x="450" y="530" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Cost: 40 × £150 = £6,000.</text><text x="450" y="552" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Calls rise from 60 to 66 a day: 5,280 extra calls a month, worth £13,200 at £2.50 each.</text><text x="450" y="574" font-size="15" font-weight="400" fill="#1e2a44" text-anchor="middle">Net gain: £13,200 − £6,000 = £7,200. Watch quality and stress.</text>
+<rect x="50" y="614" width="800" height="92" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="70" y="650" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">Any factor at zero means zero motivation.</text><text x="70" y="680" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">Use the theory to find which link is weak: effort, performance or reward.</text>
+</svg>

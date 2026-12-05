@@ -76,6 +76,11 @@ Condensed notes on the **demand and supply** content of External influences in O
 
 **Mini example (invented).** Weekly hire of electric bikes: QD = 500 − 20P, QS = 30P − 100. Equilibrium: 600 = 50P, so P = £12, Q = 260. Demand rises by 100 at every price and supply also rises by 50: QD = 600 − 20P, QS = 30P − 50. Then 650 = 50P, so P = £13, Q = 340. Quantity was certain to rise; price rose here because the demand shift was larger.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-demand-and-supply--02-double-shift.webp" width="900" height="848" alt="Supply and demand diagram for weekly electric bike hire. Demand shifts right from D to D1 and supply shifts right from S to S1. The equilibrium moves from 12 pounds and 260 hires to 13 pounds and 340 hires." loading="lazy">
+  <figcaption>Demand and supply both shifting right in the electric bike hire market: quantity rises for certain; price rises because the demand shift is larger.</figcaption>
+</figure>
+
 ## Excesses and shortages
 
 - At a price **above** equilibrium: excess supply. Measure it horizontally between the curves at that price.
@@ -83,6 +88,11 @@ Condensed notes on the **demand and supply** content of External influences in O
 - Using the bike market at £15: QD = 200, QS = 350, so excess supply = 150. At £8: QD = 340, QS = 140, so shortage = 200.
 
 **Effects on a business.** Excess: unsold stock, storage cost, discounting, waste if perishable, output cuts. Shortage: lost sales, frustrated customers who may switch, chance to raise price or margin, incentive for new entrants. Size of the effect depends on how long the imbalance lasts, whether the product can be stored and whether price can change quickly.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-demand-and-supply--01-gap.webp" width="900" height="748" alt="Supply and demand diagram with price on the vertical axis and quantity on the horizontal axis. At a price above equilibrium, P1, a horizontal line between the demand and supply curves shows excess supply. At a price below equilibrium, P2, a horizontal line between the curves shows a shortage." loading="lazy">
+  <figcaption>Excess supply above the equilibrium price and a shortage below it, each measured horizontally between the curves.</figcaption>
+</figure>
 
 ## Price and output decisions
 

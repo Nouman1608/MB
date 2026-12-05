@@ -93,6 +93,11 @@ Cobalt Devices plans to develop a new fitness tracker. R&D will cost **£1.2 mil
 
 **Evaluation.** The expected value is positive but hides the fact that there is a 60% chance of losing the whole £1.2 million. If Cobalt has strong cash reserves it can afford the risk; if £1.2 million is a large part of its capital, a failure could endanger the business. Cobalt could reduce risk by testing the idea early, sharing the cost with a partner, or developing in stages with a review at each. The estimates of probability and sales are uncertain, so the decision also needs judgement about the market and the firm's capacity.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-innovation-research-and-development--02-expected-val.webp" width="900" height="575" alt="Line graph of expected net value in millions of pounds against the chance of success, for a project costing 1.2 million pounds with a benefit of 4.5 million if successful. The line rises from minus 1.2 million at 0 percent. It crosses zero at the break-even chance of 26.7 percent. At 25 percent the expected net value is minus 0.075 million; at 40 percent it is plus 0.6 million." loading="lazy">
+  <figcaption>Cobalt Devices: expected net value turns positive above a 26.7% chance of success.</figcaption>
+</figure>
+
 ### Worked example 2: a process innovation
 
 Cobalt considers a new assembly robot that costs **£250,000**. It makes 50,000 devices a year.
@@ -103,6 +108,11 @@ Cobalt considers a new assembly robot that costs **£250,000**. It makes 50,000 
 - Payback = £250,000 ÷ £105,000 = **2.38 years**.
 
 Payback is under two and a half years, which is attractive if the robot lasts five years or more. Against this: the robot reduces flexibility if the product changes, staff may fear job losses, and the saving depends on volume (at 25,000 devices a year the saving would be half, and payback nearly five years). Process innovation is therefore most valuable where volumes are high and stable.
+
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-innovation-research-and-development--01-rd-cycle.webp" width="900" height="490" alt="Seven stages of the R&amp;D cycle in order: idea generation, research and screening, development (prototypes), testing (laboratory and market), protection (patents, trademarks), commercialisation, and review, which feeds the next cycle by leading back to idea generation. Fewer ideas survive at each stage, so R&amp;D is risky." loading="lazy">
+  <figcaption>The R&amp;D cycle: seven stages, with review feeding the next cycle.</figcaption>
+</figure>
 
 ## Advantages and disadvantages
 

@@ -58,6 +58,11 @@ Condensed notes on the **Sources of finance** content (6.2 on this site) in the 
 - **Internal:** from within the business. **External:** from outside.
 - **Short-term:** up to about a year. **Long-term:** over a year.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-sources-of-finance--01-classify.webp" width="900" height="648" alt="A two by two grid classifying sources of finance. Internal and short-term: collecting receivables faster. Internal and long-term: retained profit, sale of assets and owner's capital. External and short-term: overdraft, trade credit and factoring. External and long-term: bank loan, leasing, share issue, venture capital and debentures. Government grants are external and their term varies, so they are not placed in the grid." loading="lazy">
+  <figcaption>Sources of finance classified as internal or external and short-term or long-term.</figcaption>
+</figure>
+
 ### The five factors
 
 | Factor | Effect on the choice |

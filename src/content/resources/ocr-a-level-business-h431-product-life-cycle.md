@@ -90,6 +90,11 @@ A **life cycle diagram** is a graph with time on the horizontal axis and sales (
 
 **Marketing implications.** In years 6 to 8 Zest Fizz should defend share against rivals with promotions and loyalty offers, and in year 9 begin to decide on an extension strategy, since the decline has started. A new product should have been in development by year 5 or 6, so that it reaches growth as Zest Fizz declines.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-product-life-cycle--01-zest-fizz-plc.webp" width="900" height="692" alt="Line chart of Zest Fizz annual sales in thousands of pounds for years 1 to 10: 120, 480, 1,150, 2,100, 2,900, 3,350, 3,420, 3,380, 3,100 and 2,550. Year 1 is shaded introduction, years 2 to 5 growth, years 6 to 8 maturity and years 9 to 10 decline. Year-on-year changes are shown under the axis: plus 300.0, 139.6, 82.6, 38.1, 15.5, 2.1 percent, then minus 1.2, 8.3 and 17.7 percent." loading="lazy">
+  <figcaption>Zest Fizz sales over its life cycle, with the year-on-year percentage change and the stage given to each year.</figcaption>
+</figure>
+
 ## Extension strategies
 
 An **extension strategy** is an action to lengthen the life of a product by sustaining or restoring sales, usually when it is mature or beginning to decline. Its **purpose** is to keep earning from a product whose development costs have already been paid, which is usually cheaper than launching a new one.

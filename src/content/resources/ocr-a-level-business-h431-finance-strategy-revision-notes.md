@@ -93,6 +93,11 @@ Condensed notes on **The strategy** content (6.14 on this site) in the Area of S
 
 Stanton Leisure (invented): 400,000 shares, equity £2,000,000, 6% loan £800,000, operating profit £450,000, tax 20%. Three new gyms cost £1,200,000 and add £210,000 profit; £300,000 comes from retained profit. Strategy A borrows £900,000 at 7%: EPS 109.8p, gearing 45.9%, interest cover 5.9. Strategy B borrows £500,000 and issues 80,000 shares at £5: EPS 96.2p, gearing 35.1%, interest cover 8.0. With a covenant limiting gearing to 40%, B is the safer choice.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-finance-strategy--01-funding-ab.webp" width="900" height="560" alt="Three bar charts comparing Stanton Leisure funding strategies. Strategy A borrows 900,000 pounds at 7 percent; strategy B borrows 500,000 pounds and issues 80,000 shares at 5 pounds. Gearing: A 45.9 percent, B 35.1 percent, with a dashed covenant limit at 40 percent. Earnings per share: A 109.8 pence, B 96.2 pence. Interest cover: A 5.9 times, B 8.0 times." loading="lazy">
+  <figcaption>Stanton Leisure: A earns more per share, but if a covenant limits gearing to 40% only B meets it.</figcaption>
+</figure>
+
 ## Calculation reminders for funding comparisons
 
 - Total interest = existing interest + rate × new loan.

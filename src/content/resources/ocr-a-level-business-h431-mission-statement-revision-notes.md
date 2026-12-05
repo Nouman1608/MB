@@ -52,6 +52,11 @@ Condensed notes on the Mission statement content (1.3 on this site) in Business 
 
 More parts means more guidance, but also less flexibility.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-mission-statement--01-chain-parts.webp" width="900" height="740" alt="Top: the planning chain runs from mission, to aims, to objectives, to strategy, to tactics. The mission states why the business exists, what it does and for whom, with no figures and no deadline. Aims are broad intentions that follow from the mission. Objectives are measurable, time-bound targets. Bottom: a table of the four parts a mission statement can contain. Purpose asks why we exist and sets what success means. Scope asks which products, customers and places and rules out moves outside it. Values ask what we believe in and guide choices between options of similar profit. Standards of behaviour ask how our people act and shape service, training and targets." loading="lazy">
+  <figcaption>Where the mission statement sits in the planning chain, and the four parts it can contain.</figcaption>
+</figure>
+
 ### Purpose: who it is for
 
 - **Employees:** shared direction, consistency across sites, culture, recruitment.

@@ -121,6 +121,11 @@ Evaluation:
 
 **Judgement.** Cardew should use a work trial and test for a technical post where skills are vital, but could drop the test for routine posts. The right mix depends on the cost of error and how many candidates there are.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/ocr-a-level-business-h431-selection--01-cardew-cost.webp" width="900" height="598" alt="Stacked bar chart comparing two selection processes at Cardew Engineering. Short process: running cost 1,220 pounds plus expected cost of a poor appointment 1,875 pounds, total 3,095 pounds. Full process: running cost 2,000 pounds plus expected cost of a poor appointment 600 pounds, total 2,600 pounds. The full process has a net benefit of 495 pounds." loading="lazy">
+  <figcaption>Cardew Engineering: running cost plus expected cost of a poor appointment for a short and a full selection process.</figcaption>
+</figure>
+
 ## Impact of selection
 
 Good selection:
