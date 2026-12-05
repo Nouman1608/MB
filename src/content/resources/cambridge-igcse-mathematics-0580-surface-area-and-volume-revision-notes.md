@@ -65,6 +65,11 @@ square-based pyramid, base side s:
 
 **Worked reminder.** Cone with r = 5 cm, h = 12 cm: l = √(25 + 144) = 13 cm. V = (1/3)π × 25 × 12 = 100π cm³. Curved area = π × 5 × 13 = 65π cm². Total = 65π + 25π = 90π cm².
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/igcse-mathematics-0580-surface-area-and-volume--01-cone-slant-height.webp" width="900" height="450" alt="A right-angled triangle with vertical height 12, base radius 5 and slant height 13 for a cone, beside the working: slant height 13 cm, volume 100 pi cm cubed, curved area 65 pi cm squared and total area 90 pi cm squared." loading="lazy">
+  <figcaption>Cone with r = 5 cm and h = 12 cm: l = 13 cm, V = 100π cm³, curved area 65π cm², total 90π cm².</figcaption>
+</figure>
+
 ## Working backwards
 
 | Given | Find | Rearrangement |

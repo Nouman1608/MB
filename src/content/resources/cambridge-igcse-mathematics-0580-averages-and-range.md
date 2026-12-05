@@ -169,6 +169,11 @@ Range  = 315 − 212 = 103 ms
 
 The range is more than twice the IQR, mainly because of the slowest time, 315 ms. The IQR describes the spread of the typical students better.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-averages-and-range--01-quartiles-from-a-list.webp" width="900" height="500" alt="Eleven ordered values 4, 6, 7, 8, 10, 11, 13, 14, 15, 18 and 21 in boxes. The 3rd value 7 is the lower quartile, the 6th value 11 is the median, the 9th value 15 is the upper quartile, and the interquartile range is 15 minus 7 equals 8." loading="lazy">
+  <figcaption>Ordered list of 11 values: lower quartile at the 3rd position (7), median at the 6th (11), upper quartile at the 9th (15); IQR = 15 − 7 = 8.</figcaption>
+</figure>
+
 ## (Extended) Estimating the mean of grouped data
 
 When data are grouped, the individual values are lost, so the mean can only be **estimated**. Assume every value in a class is at the class **midpoint**.

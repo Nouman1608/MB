@@ -138,6 +138,11 @@ Other features that make diagrams misleading:
 - a pie chart drawn in 3D, which makes the front sectors look bigger;
 - no labels or units, so you cannot tell what is being measured.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-interpreting-statistical-data--01-misleading-axis.webp" width="900" height="590" alt="Two bar charts of the same two values, 95 and 100. On the left the axis starts at 90, so the bars are 5 and 10 units tall and one looks twice the other. On the right the axis starts at 0 and the bars look similar. The real increase is 5 ÷ 95 × 100 = 5.26% to 3 significant figures." loading="lazy">
+  <figcaption>Bars of 95 and 100 on an axis starting at 90 look like 5 and 10 units, so one looks twice the other; the real increase is 5 ÷ 95 × 100 = 5.26% (3 s.f.).</figcaption>
+</figure>
+
 ## Proportions and numbers
 
 A percentage, a fraction or a pie chart shows a **proportion** of a group. To compare actual numbers you need the size of each group.

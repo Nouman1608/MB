@@ -86,6 +86,11 @@ The angle opposite the shorter known side must be acute
 
 Example: A = 70°, a = 12, b = 9. sin B = 9 sin 70° ÷ 12 = 0.7047… → B = 44.8° or 135.2°. But 70° + 135.2° > 180°, so **only B = 44.8°**. Also, b is shorter than a, so B must be smaller than A.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-non-right-angled-triangles--01-ambiguous-case.webp" width="900" height="450" alt="A triangle ABC drawn to scale with angle A = 70 degrees, side a = 12 opposite A and side b = 9. The sine rule gives sin B = 0.7047, so B could be 44.8 degrees or 135.2 degrees, but 70 + 135.2 is more than 180, so only B = 44.8 degrees is possible." loading="lazy">
+  <figcaption>Ambiguous case: A = 70°, a = 12, b = 9 gives sin B = 0.7047…, so B = 44.8° or 135.2°. Since 70° + 135.2° > 180°, only B = 44.8° works (b is shorter than a, so B is smaller than A).</figcaption>
+</figure>
+
 ## Area reminders
 
 - Use the two sides that **form** the angle.

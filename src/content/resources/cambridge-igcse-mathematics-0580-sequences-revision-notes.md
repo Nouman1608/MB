@@ -58,6 +58,11 @@ zero term = first term - difference
 20, 17, 14:     d = -3, zero term 23 ->  23 - 3n
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-sequences--01-linear-nth-term.webp" width="900" height="495" alt="A graph of the terms 7, 11, 15 and 19 against their position n. The points lie on a straight line that rises 4 for each step in n and meets the vertical axis at 3, the zero term, giving the nth term 4n + 3." loading="lazy">
+  <figcaption>The sequence 7, 11, 15, 19 has difference 4 and zero term 3, so the nth term is 4n + 3.</figcaption>
+</figure>
+
 ### Simple quadratic and cubic (Core and Extended)
 
 Line the sequence up against n² (1, 4, 9, 16, 25) or n³ (1, 8, 27, 64, 125), or a multiple of them, and spot the change: 0, 3, 8, 15 is n² − 1; 2, 16, 54, 128 is 2n³.

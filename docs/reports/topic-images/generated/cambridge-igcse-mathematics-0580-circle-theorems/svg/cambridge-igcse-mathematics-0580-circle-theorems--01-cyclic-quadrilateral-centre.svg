@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="560" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Cyclic quadrilateral and the centre angle</text>
+
+<circle cx="230" cy="340" r="150" fill="#ffffff" stroke="#1e2a44" stroke-width="3"/>
+<polygon points="84.46,303.71 230,490 375.54,303.71 230,190" fill="#dce9e7" stroke="#1e2a44" stroke-width="4" stroke-linejoin="round"/>
+<line x1="230" y1="340" x2="84.45564105860052" y2="303.71171566004983" stroke="#2e6b62" stroke-width="3" stroke-linecap="round"/>
+<line x1="230" y1="340" x2="375.5443589413995" y2="303.71171566004983" stroke="#2e6b62" stroke-width="3" stroke-linecap="round"/>
+<path d="M206.36,208.47 A30,30 0 0 0 253.64,208.47" fill="none" stroke="#b5602e" stroke-width="3" stroke-linecap="round"/>
+<path d="M254.63,458.48 A40,40 0 0 0 205.37,458.48" fill="none" stroke="#8a6d0d" stroke-width="3" stroke-linecap="round"/>
+<path d="M259.11,332.74 A30,30 0 0 0 200.89,332.74" fill="none" stroke="#2e6b62" stroke-width="3" stroke-linecap="round"/>
+<text x="230" y="258.65" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">104°</text>
+<text x="229.99999999999997" y="420.65" font-size="19" font-weight="700" fill="#8a6d0d" text-anchor="middle">76°</text>
+<text x="230" y="284.65" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">152°</text>
+<circle cx="230" cy="340" r="5" fill="#1e2a44"/>
+<text x="234" y="371.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">O</text>
+<text x="62.45564105860052" y="305.4117156600498" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">A</text>
+<text x="397.5443589413995" y="305.4117156600498" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">C</text>
+<text x="230" y="173.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">D</text>
+<text x="229.99999999999997" y="523.7" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="middle">B</text>
+<rect x="470" y="150" width="400" height="277" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="490" y="186" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">ABCD cyclic, ADC = 104°</text><text x="490" y="213.5" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="start">Angle ABC = 180° − 104° = 76°</text><text x="490" y="242.5" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">opposite angles of a cyclic</text><text x="490" y="273.5" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">quadrilateral sum to 180°</text><text x="490" y="306.5" font-size="20" font-weight="700" fill="#2e6b62" text-anchor="start">Angle AOC = 2 × 76° = 152°</text><text x="490" y="335.5" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">on the same arc as angle ABC:</text><text x="490" y="366.5" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">angle at the centre is twice the</text><text x="490" y="397.5" font-size="16" font-weight="400" fill="#4a5568" text-anchor="start">angle at the circumference</text>
+</svg>

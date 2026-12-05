@@ -165,6 +165,11 @@ total surface area = 722 cm²  (3 s.f.)
 
 Find the small cone's radius from similarity, not by measuring or guessing. Keep √306 unrounded to the end.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-compound-shapes-and-parts-of-shapes--01-frustum-cone-difference.webp" width="900" height="470" alt="Side view of a cone of base radius 6 centimetres, height 8 centimetres and slant height 10 centimetres, with a small cone of height 4 centimetres, radius 3 centimetres and slant height 5 centimetres cut off the top. The remaining frustum has volume 96 pi minus 12 pi, which is 84 pi cubic centimetres, and curved area 45 pi square centimetres." loading="lazy">
+  <figcaption>Frustum made by removing the top cone (h = 4 cm, r = 3 cm) from a cone with r = 6 cm and h = 8 cm: volume 96π − 12π = 84π cm³, curved surface 45π cm².</figcaption>
+</figure>
+
 ## Exam technique
 
 - Start by **sketching and naming** the pieces: "rectangle + semicircle", "cylinder + hemisphere − cone".

@@ -76,6 +76,11 @@ The tallest bar is 10 < x ≤ 15, so that is the **modal class**, although 15 < 
 
 **Small reminder.** A bar for 20 < x ≤ 40 has frequency density 2. The estimated number between 25 and 30 is 2 × 5 = **10**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-histograms--01-unequal-width-histogram.webp" width="900" height="500" alt="A histogram with three touching bars. 0 &lt; x ≤ 10 has frequency density 1.2, 10 &lt; x ≤ 15 has density 1.8 and is the tallest bar, and 15 &lt; x ≤ 30 has density 1.4. The area of each bar equals its frequency: 12, 9 and 21." loading="lazy">
+  <figcaption>Histogram for classes 0 &lt; x ≤ 10, 10 &lt; x ≤ 15 and 15 &lt; x ≤ 30 with frequencies 12, 9 and 21: the frequency densities are 1.2, 1.8 and 1.4, so 10 &lt; x ≤ 15 is the modal class.</figcaption>
+</figure>
+
 ## When the vertical axis has no numbers
 
 ```

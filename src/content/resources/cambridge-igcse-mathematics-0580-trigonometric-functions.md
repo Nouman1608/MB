@@ -151,6 +151,11 @@ so they cannot be equal there.
 
 The points are **(45°, √2/2)** and **(225°, −√2/2)**. A sketch with both curves confirms there are exactly two crossings.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-trigonometric-functions--01-cos-equation.webp" width="900" height="530" alt="The graph of y = cos x for 0 to 360 degrees with the horizontal line y = 0.8333 cutting the curve at x = 33.6 degrees and x = 326.4 degrees." loading="lazy">
+  <figcaption>cos x = 0.8333… meets the cosine curve at x = 33.6° and x = 326.4°.</figcaption>
+</figure>
+
 ## When the range or a condition removes answers
 
 Read the range every time. For tan x = √3 with 0° ⩽ x ⩽ 180°, only x = 60° is allowed; 240° is outside the range. For sin x = 0 with 0° ⩽ x ⩽ 360°, there are **three** answers (0°, 180°, 360°) because both ends are included.

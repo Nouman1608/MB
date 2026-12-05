@@ -198,6 +198,11 @@ x^2 + 3x - 40 = 0
 x = 5 or x = -8;  a width cannot be negative, so the width is 5 cm.
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-equations--01-quadratic-three-methods.webp" width="900" height="560" alt="A diagram: first rearrange to a x squared plus b x plus c equals 0, then choose one of three methods. Factorise gives (x − p)(x − q) = 0 so x = p or x = q. Complete the square gives (x + h) squared = k so x = −h ± root k. The formula gives x = (−b ± root of b squared − 4ac) over 2a." loading="lazy">
+  <figcaption>Quadratic equations (Extended): rearrange to ax² + bx + c = 0, then factorise, complete the square, or use the formula x = (−b ± √(b² − 4ac)) / 2a.</figcaption>
+</figure>
+
 ## Simultaneous equations, one linear and one non-linear (Extended)
 
 Rearrange the linear equation to make one letter the subject, substitute into the non-linear one, and solve the resulting quadratic.

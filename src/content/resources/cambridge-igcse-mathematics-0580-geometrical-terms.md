@@ -86,6 +86,11 @@ Decide whether each statement is always, sometimes or never true.
 
 For "sometimes", a one-line example of when it is true and when it is not makes the answer convincing.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-geometrical-terms--01-quadrilateral-family.webp" width="900" height="780" alt="A family diagram of special quadrilaterals. A square has arrows to a rectangle and a rhombus, and each of those has an arrow to a parallelogram. A trapezium and a kite are shown separately. Each shape is drawn with its defining features from the notes." loading="lazy">
+  <figcaption>Every square is a rectangle and a rhombus; every rectangle and rhombus is a parallelogram. The trapezium and kite are also special quadrilaterals. Always give the most precise name.</figcaption>
+</figure>
+
 ## Polygons: regular means sides AND angles
 
 A polygon is **regular** when **all sides are equal and all angles are equal**. Both conditions are needed.

@@ -96,6 +96,11 @@ North lines at two different points are parallel. Suppose the bearing of B from 
 
 For the syllabus example, the bearing of B from A is 025°, so the bearing of A from B is 025° + 180° = **205°**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-scale-drawings--01-reverse-bearing.webp" width="900" height="440" alt="Two points A and B joined by a line, with a north line at each point. The bearing of B from A is 070 degrees, measured clockwise from north at A. The bearing of A from B is 250 degrees, measured clockwise from north at B." loading="lazy">
+  <figcaption>Reverse bearing: the bearing of B from A is 070°, so the bearing of A from B is 070 + 180 = 250°, because the north lines are parallel.</figcaption>
+</figure>
+
 ### Worked example 3: due south, then due west
 
 Q is 5 km due south of P. R is 5 km due west of Q. Find the bearing of R from P and of P from R.

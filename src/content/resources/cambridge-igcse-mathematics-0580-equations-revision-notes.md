@@ -93,6 +93,11 @@ Formula:              x = (-b ± √(b^2 - 4ac)) / 2a
 
 Choose the formula whenever the question asks for answers to a number of decimal places or significant figures.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-equations--01-quadratic-three-methods.webp" width="900" height="560" alt="A diagram: first rearrange to a x squared plus b x plus c equals 0, then choose one of three methods. Factorise gives (x − p)(x − q) = 0 so x = p or x = q. Complete the square gives (x + h) squared = k so x = −h ± root k. The formula gives x = (−b ± root of b squared − 4ac) over 2a." loading="lazy">
+  <figcaption>Quadratic equations (Extended): rearrange to ax² + bx + c = 0, then factorise, complete the square, or use the formula x = (−b ± √(b² − 4ac)) / 2a.</figcaption>
+</figure>
+
 ### Linear and non-linear together *(Extended)*
 
 Make x or y the subject of the linear equation, substitute into the other, solve the quadratic, then find each partner value from the **linear** equation. Answers come in pairs.

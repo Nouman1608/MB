@@ -156,6 +156,11 @@ x^2 + 5x + 1 = (x + 5/2)^2 - 25/4 + 1 = (x + 5/2)^2 - 21/4
 
 Check any completed square by expanding it: 3(x + 2)² − 16 = 3x² + 12x + 12 − 16 = 3x² + 12x − 4. The same form is used again for solving quadratic equations and for finding turning points when sketching curves.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-algebraic-manipulation--01-completing-square-minimum.webp" width="900" height="580" alt="Working that turns 2x squared plus 8x plus 1 into 2 times (x plus 2) squared minus 7, beside a U-shaped graph whose lowest point is marked at x equal to minus 2, y equal to minus 7." loading="lazy">
+  <figcaption>Completing the square: 2x² + 8x + 1 = 2(x + 2)² − 7, so the least value is −7, reached at x = −2.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Subtracting a bracket without changing every sign inside it, in "show that" questions especially.

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="560" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Ordering numbers in standard form</text>
+
+<rect x="27" y="172" rx="12" width="170" height="86" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/><text x="112" y="223.16" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">6 × 10<tspan dy="-0.42em" font-size="0.8em">−5</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<text x="112" y="289" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">n = −5, A = 6</text>
+<text x="224.5" y="224" font-size="30" font-weight="700" fill="#b5602e" text-anchor="middle">&lt;</text>
+<rect x="252" y="172" rx="12" width="170" height="86" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/><text x="337" y="223.16" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">1.5 × 10<tspan dy="-0.42em" font-size="0.8em">−4</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<text x="337" y="289" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">n = −4, A = 1.5</text>
+<text x="449.5" y="224" font-size="30" font-weight="700" fill="#b5602e" text-anchor="middle">&lt;</text>
+<rect x="477" y="172" rx="12" width="170" height="86" fill="#ffffff" stroke="#2e6b62" stroke-width="2.5"/><text x="562" y="223.16" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">2 × 10<tspan dy="-0.42em" font-size="0.8em">−4</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<text x="562" y="289" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">n = −4, A = 2</text>
+<text x="674.5" y="224" font-size="30" font-weight="700" fill="#b5602e" text-anchor="middle">&lt;</text>
+<rect x="702" y="172" rx="12" width="170" height="86" fill="#f7e6dc" stroke="#b5602e" stroke-width="2.5"/><text x="787" y="207.56" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">0.0003</text><text x="787" y="238.76" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">= 3 × 10<tspan dy="-0.42em" font-size="0.8em">−4</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+<text x="787" y="289" font-size="18" font-weight="400" fill="#4a5568" text-anchor="middle">n = −4, A = 3</text>
+<text x="450" y="120" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">Smallest first</text>
+<rect x="150" y="340" width="600" height="153" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="170" y="376" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="start">Ordering</text><text x="170" y="403" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">1. Compare n first: the larger power is the larger number</text><text x="170" y="434" font-size="19" font-weight="400" fill="#1e2a44" text-anchor="start">2. If the powers are equal, compare A</text><text x="170" y="465" font-size="19" font-weight="400" fill="#b5602e" text-anchor="start">3. Convert ordinary numbers first: 0.0003 = 3 × 10<tspan dy="-0.42em" font-size="0.8em">−4</tspan><tspan dy="0.42em">&#8203;</tspan></text>
+</svg>

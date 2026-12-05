@@ -143,6 +143,11 @@ The median is an estimate: with grouped data, the individual times are not known
   <figcaption>Read across at n/4, n/2 and 3n/4, then down; the IQR is UQ minus LQ.</figcaption>
 </figure>
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/igcse-mathematics-0580-cumulative-frequency-diagrams--01-apples-cumulative-curve.webp" width="900" height="540" alt="A cumulative frequency curve of the masses of 80 apples through the points (100, 0), (120, 4), (140, 16), (160, 40), (180, 68) and (200, 80). Dashed lines read the lower quartile at height 20 as about 143 grams, the median at height 40 as 160 grams, and the upper quartile at height 60 as about 174 grams." loading="lazy">
+  <figcaption>Cumulative frequency curve for 80 apples: median 160 g, lower quartile about 143 g, upper quartile about 174 g, so IQR ≈ 31 g.</figcaption>
+</figure>
+
 
 ## Percentiles (E9.6.2)
 

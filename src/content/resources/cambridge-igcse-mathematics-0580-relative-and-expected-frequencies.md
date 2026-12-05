@@ -78,6 +78,11 @@ Three students drop a drawing pin and record how often it lands point up.
 
 Combining the data gives an even larger number of trials, so (c) is better still. Do **not** average the three relative frequencies: that gives Asha's 20 drops the same weight as Chen's 150.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-relative-and-expected-frequencies--01-running-totals.webp" width="900" height="570" alt="A graph of relative frequency against number of spins for the number of 2s: 0.4 after 10 spins, 0.275 after 40, 0.23 after 100 and 0.244 after 250. A horizontal line marks 0.25, the probability for a fair four-sided spinner. The best estimate uses all 250 spins: 61 ÷ 250 = 0.244." loading="lazy">
+  <figcaption>Running totals for a spinner: relative frequency of a 2 is 0.4, 0.275, 0.23 then 0.244 after 10, 40, 100 and 250 spins. The best estimate is 0.244, close to 0.25 for a fair four-sided spinner.</figcaption>
+</figure>
+
 ## Expected frequency
 
 If an event has probability p and there are n trials, the number of times you **expect** it to happen is

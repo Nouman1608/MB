@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-mathematics-0580-introduction-to-algebra--01-substitution-reminder.webp",
+  "width": 900,
+  "height": 510,
+  "after": "## Substituting into expressions and formulas (2.1.2)",
+  "alt": "Two boxes compare 4x squared, which is 4 × (−2) squared = 4 × 4 = 16, with (4x) squared, which is (−8) squared = 64, to show that brackets matter. Below, three more substitutions: xy − y = −15, (y − x) squared = 49 and x cubed + 2y = 2.",
+  "caption": "With x = −2 and y = 5: 4x² = 16 but (4x)² = 64; xy − y = −15; (y − x)² = 49; x³ + 2y = 2.",
+  "bytes": 54616
+ }
+]

@@ -104,6 +104,11 @@ Check: M(–1, 3) gives 3(–1) + 2(3) = 3. Also, any point on the line should b
 
 The most common error is to use A or B in step 4 instead of the midpoint. The bisector passes through neither end.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-perpendicular-lines--01-perpendicular-bisector.webp" width="900" height="520" alt="A grid with A(0, 2) and B(4, 6) joined by a line. The midpoint M(2, 4) is marked, and the perpendicular bisector y = −x + 6 passes through M at a right angle to AB." loading="lazy">
+  <figcaption>Perpendicular bisector of A(0, 2) and B(4, 6): M = (2, 4), gradient AB = 1, perpendicular gradient −1, 4 = −2 + c so c = 6: y = −x + 6.</figcaption>
+</figure>
+
 ## Testing for right angles
 
 Two lines are perpendicular if the product of their gradients is –1.

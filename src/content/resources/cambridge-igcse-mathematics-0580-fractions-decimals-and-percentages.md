@@ -123,6 +123,11 @@ Changing to a common form, here percentages, is the standard method whenever fra
 
 **Recurring decimal to fraction.** Let x equal the decimal. Multiply by powers of 10 to get two numbers with the **same** recurring tail, and subtract.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-fractions-decimals-and-percentages--01-recurring-to-fraction.webp" width="900" height="600" alt="Four steps convert the recurring decimal 0.2727… to a fraction: let x = 0.2727…; multiply by 100 to get 100x = 27.2727…, which has the same recurring tail; subtract to get 99x = 27; so x = 27/99 = 3/11." loading="lazy">
+  <figcaption>Recurring decimal to fraction: x = 0.2727…, 100x = 27.2727…, so 99x = 27 and x = 27/99 = 3/11.</figcaption>
+</figure>
+
 ## Worked example 2 (Extended only)
 
 Write 0.58̇ as a fraction in its simplest form.

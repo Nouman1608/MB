@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="580" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Two triangles: square pyramid, base 8 cm, height 7 cm</text>
+
+<text x="160" y="142" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Triangle 1: the base, flat</text>
+<polygon points="60,340 220,340 220,180" fill="#eaf2f0" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<line x1="60" y1="340" x2="140" y2="260" stroke="#b5602e" stroke-width="6" stroke-linecap="round"/>
+<polyline points="204,340 204,324 220,324" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="140" cy="260" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>
+<text x="52" y="368" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">A</text>
+<text x="224" y="368" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">B</text>
+<text x="238" y="176" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">C</text>
+<text x="160" y="278" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">M</text>
+<text x="140" y="368" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">8</text>
+<text x="246" y="266" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">8</text>
+<text x="163.03" y="203.03" transform="rotate(-45 163.03 203.03)" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle" dominant-baseline="central">AC = 8√2</text>
+<text x="410" y="142" font-size="21" font-weight="700" fill="#2e6b62" text-anchor="middle">Triangle 2: vertical</text>
+<polygon points="440,340 575.76,340 575.76,172" fill="#eaf2f0" stroke="#1e2a44" stroke-width="3" stroke-linejoin="round"/>
+<line x1="440" y1="340" x2="575.7645019878171" y2="340" stroke="#b5602e" stroke-width="6" stroke-linecap="round"/>
+<polyline points="559.76,340 559.76,324 575.76,324" fill="none" stroke="#1e2a44" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M440,340 L484,340 A44,44 0 0 0 467.66,305.78 Z" fill="#eee7c0" stroke="#8a6d0d" stroke-width="2" stroke-linejoin="round"/><path d="M484,340 A44,44 0 0 0 467.66,305.78" fill="none" stroke="#8a6d0d" stroke-width="3" stroke-linecap="round"/>
+<text x="509.1658248943528" y="315.8324915610194" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">θ</text>
+<text x="432" y="368" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">A</text>
+<text x="579.7645019878171" y="368" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">M</text>
+<text x="579.7645019878171" y="160" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="middle" stroke="#ffffff" stroke-width="5" paint-order="stroke" stroke-linejoin="round">V</text>
+<text x="593.7645019878171" y="262" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="start">VM = 7</text>
+<text x="507.88225099390854" y="400" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">MA = 4√2 = 5.656...</text>
+<rect x="40" y="415" width="820" height="126" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/><text x="60" y="451" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="start">Triangle 2 gives the angle between VA and the base</text><text x="60" y="480" font-size="21" font-weight="400" fill="#1e2a44" text-anchor="start">tan θ = VM / MA = 7 / 5.656...</text><text x="60" y="513" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="start">θ = 51.05...° → 51.1°</text>
+</svg>

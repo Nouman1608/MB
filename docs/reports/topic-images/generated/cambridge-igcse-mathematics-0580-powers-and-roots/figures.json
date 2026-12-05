@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-igcse-mathematics-0580-powers-and-roots--01-estimating-roots.webp",
+  "width": 900,
+  "height": 520,
+  "after": "## Estimating a root between integers",
+  "alt": "Two number lines. The first, from 9 to 10, shows that 81 < 90 < 100 so 9 < √90 < 10, with √90 marked at about 9.5. The second, from 4 to 5, shows that 64 < 100 < 125 so 4 < ∛100 < 5, with ∛100 marked at about 4.6.",
+  "caption": "Estimating roots: 81 < 90 < 100 gives 9 < √90 < 10 (about 9.5); 64 < 100 < 125 gives 4 < ∛100 < 5 (about 4.6).",
+  "bytes": 39024
+ }
+]

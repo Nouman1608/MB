@@ -95,6 +95,11 @@ Check: 6/2 = 3 = 2 + 1;  6/(-3) = -2 = -3 + 1.
 
 Multiplying out gives x² + x − 6 = 0, so the graph has solved a quadratic.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-graphs-of-functions--01-solve-graphically-line.webp" width="900" height="500" alt="The curve y = x² − 3x and the straight line y = 2x − 2 drawn on the same axes, crossing at two marked points. The x-coordinates of the crossings solve x² − 5x + 2 = 0." loading="lazy">
+  <figcaption>To solve x² − 5x + 2 = 0 from the graph of y = x² − 3x, add 2x − 2 to both sides to get x² − 3x = 2x − 2, then draw y = 2x − 2 and read the x-coordinates of the crossings.</figcaption>
+</figure>
+
 ## Extended graphs: sums of powers
 
 Extended tables combine up to three terms of the form axⁿ. Work out each term on its own row.

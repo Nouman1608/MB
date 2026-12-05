@@ -177,6 +177,11 @@ Check with (3, 1) → 3(3, 1) − 2(1, −1) = (7, 5)  ✓
 
 **Enlargement, scale factor 3, centre (1, −1).** On a grid you would draw lines through corresponding vertices; they meet at the centre.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-mathematics-0580-transformations--01-centre-of-enlargement.webp" width="900" height="490" alt="A grid with the centre C at (1, 3), the point P at (3, 2) and its image P-dash at (5, 1), all on one straight line. Beside it is the working that finds the centre: (2 × (3, 2) − (5, 1)) ÷ (2 − 1) = (1, 3)." loading="lazy">
+  <figcaption>An enlargement with scale factor 2 maps (3, 2) to (5, 1): C = (2 × (3, 2) − (5, 1)) ÷ (2 − 1) = (1, 3).</figcaption>
+</figure>
+
 ## Translations
 
 Add the column vector (x, y) to every point: x across (right positive), y up (positive). Translating T by the vector (−4, 2) gives (−2, 3), (1, 3) and (1, 5). The [vectors in two dimensions study guide](/resources/cambridge-igcse-mathematics-0580-vectors-in-two-dimensions/) takes column vectors further.

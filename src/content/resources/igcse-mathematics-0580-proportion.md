@@ -99,6 +99,11 @@ means "is inversely proportional to".
 If the question says "find y in terms of x" or "find a formula", the answer is the full equation
 (for example y = 3√x), not just the value of k.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/igcse-mathematics-0580-proportion--01-inverse-square-example.webp" width="900" height="520" alt="The graph of y = 80/x² through the points (2, 20), (4, 5) and (10, 0.8). Starting from y proportional to 1/x² with y = 5 when x = 4: 5 = k/16 so k = 80, giving y = 20 when x = 2 and x = 10 when y = 0.8." loading="lazy">
+  <figcaption>If y ∝ 1/x² and y = 5 when x = 4, then k = 80 and y = 80/x²: when x = 2, y = 20; when y = 0.8, x = 10.</figcaption>
+</figure>
+
 ## Direct proportion
 
 ### Worked example 1: square root (non-calculator)
