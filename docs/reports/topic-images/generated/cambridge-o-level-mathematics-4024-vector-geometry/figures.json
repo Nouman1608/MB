@@ -6,6 +6,6 @@
   "after": "## Tools you will use",
   "alt": "A triangle OAB with arrows for OA equal to a and OB equal to b, and an arrow from A to B labelled b minus a. The midpoint M of AB is marked and joined to O by a dashed line. Working shows AB equals OB minus OA, which is b minus a, and the midpoint has OM equal to a half of a plus b.",
   "caption": "With OA = a and OB = b: AB = OB − OA = b − a = −a + b, and the midpoint M of AB has OM = ½(a + b).",
-  "bytes": 62120
+  "bytes": 62086
  }
 ]

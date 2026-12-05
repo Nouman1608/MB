@@ -15,7 +15,7 @@
 <path d="M110,470 L295.1,249.4 L460.6,388.2" fill="none" stroke="#2b5a9a" stroke-width="5" stroke-linejoin="round"/>
 <line x1="110" y1="470" x2="460.6" y2="388.2" stroke="#b5602e" stroke-width="4" stroke-dasharray="9 7"/>
 <path d="M146,427.1 A56,56 0 0 0 110,414" fill="none" stroke="#2b5a9a" stroke-width="3" stroke-linecap="round"/>
-<text x="98" y="420" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="end">040°</text>
+<text x="160" y="436" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">040°</text>
 <path d="M338.02,285.38 A56,56 0 0 0 295.12,193.38" fill="none" stroke="#2b5a9a" stroke-width="3" stroke-linecap="round"/>
 <text x="357.1228315897233" y="283.37920038173434" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="start">130°</text>
 <circle cx="110.0" cy="470.0" r="7" fill="#d4b02e" stroke="#1e2a44" stroke-width="2.5"/>

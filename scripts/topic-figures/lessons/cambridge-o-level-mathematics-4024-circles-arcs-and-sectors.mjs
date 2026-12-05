@@ -24,7 +24,7 @@ o.push(t(pa[0], pa[1] + 2, '72°', { size: 22, weight: 700, anchor: 'middle', fi
 const pr = pol(O[0], O[1], R / 2, 90 + th / 2 + 4);
 o.push(t(pr[0] - 14, pr[1] + 20, '10', { size: 22, weight: 700, anchor: 'end' }));
 o.push(t(O[0], O[1] - R - 22, 'arc', { size: 20, weight: 700, anchor: 'middle', fill: C.rust }));
-o.push(t(O[0], O[1] + 130, 'sector', { size: 20, weight: 700, anchor: 'middle', fill: C.olive }));
+o.push(t(O[0], O[1] - 130, 'sector', { size: 20, weight: 700, anchor: 'middle', fill: C.olive }));
 o.push(panel(540, 190, 320, 360));
 const rows = [['r = 10, θ = 72°', 700, 22, C.ink], ['Fraction = 72/360 = 1/5', 400, 20, C.ink], ['Circumference = 2πr = 20π', 400, 20, C.ink], ['Arc = 1/5 × 20π = 4π', 700, 21, C.rust], ['Area of circle = πr² = 100π', 400, 20, C.ink], ['Sector = 1/5 × 100π = 20π', 700, 21, C.olive]];
 rows.forEach(([txt, w, sz, f], i) => o.push(t(560, 240 + i * 55, txt, { size: sz, weight: w, fill: f })));

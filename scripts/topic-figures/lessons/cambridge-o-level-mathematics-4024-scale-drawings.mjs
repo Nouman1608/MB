@@ -15,7 +15,7 @@ for (const p of [S, T]) { o.push(arrow(p[0], p[1], p[0], p[1] - 110, { color: C.
 o.push(`<path d="M${S[0]},${S[1]} L${T[0].toFixed(1)},${T[1].toFixed(1)} L${F[0].toFixed(1)},${F[1].toFixed(1)}" fill="none" stroke="${C.blue}" stroke-width="5" stroke-linejoin="round"/>`);
 o.push(`<line x1="${S[0]}" y1="${S[1]}" x2="${F[0].toFixed(1)}" y2="${F[1].toFixed(1)}" stroke="${C.rust}" stroke-width="4" stroke-dasharray="9 7"/>`);
 o.push(arc(S[0], S[1], 56, 90 - 40, 90, C.blue, 3));
-o.push(t(S[0] - 12, S[1] - 50, '040°', { size: 18, weight: 700, fill: C.blue, anchor: 'end' }));
+o.push(t(S[0] + 50, S[1] - 34, '040°', { size: 18, weight: 700, fill: C.blue }));
 o.push(arc(T[0], T[1], 56, 90 - 130, 90, C.blue, 3));
 o.push(t(T[0] + 62, T[1] + 34, '130°', { size: 18, weight: 700, fill: C.blue }));
 for (const [p, n, dx, dy, a] of [[S, 'start', -14, 26, 'end'], [T, 'turn', -16, 6, 'end'], [F, 'finish', 14, 8, 'start']]) { o.push(`<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="7" fill="${C.mustard}" stroke="${C.ink}" stroke-width="2.5"/>`); o.push(t((p[0] + dx).toFixed(1), (p[1] + dy).toFixed(1), n, { size: 18, weight: 700, anchor: a })); }

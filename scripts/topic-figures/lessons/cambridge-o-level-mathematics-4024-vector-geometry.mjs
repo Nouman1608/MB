@@ -20,7 +20,7 @@ for (const [p, n, dx, dy, an] of [[O, 'O', -22, 14, 'end'], [A, 'A', 14, 10, 'st
 }
 o.push(t((O[0] + A[0]) / 2, (O[1] + A[1]) / 2 + 34, 'a', { size: 26, weight: 700, fill: C.blue, anchor: 'middle' }));
 o.push(t(O[0] + b[0] / 2 - 18, O[1] + b[1] / 2, 'b', { size: 26, weight: 700, fill: C.rust, anchor: 'end' }));
-o.push(t(M[0] + 44, M[1] - 36, 'b − a', { size: 24, weight: 700, fill: C.tealDark }));
+o.push(t(356, 244, 'b − a', { size: 24, weight: 700, fill: C.tealDark }));
 o.push(t(O[0] + 150, O[1] - 142, 'OM', { size: 20, weight: 700, fill: C.olive }));
 o.push(panel(60, 540, 780, 190));
 o.push(t(90, 582, 'AB = OB − OA = b − a', { size: 22, weight: 700, fill: C.tealDark }));
