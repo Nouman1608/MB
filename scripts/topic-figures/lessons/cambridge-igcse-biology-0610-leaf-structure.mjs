@@ -10,7 +10,8 @@ function leaf() {
   const dot = (x, y) => `<circle cx="${x}" cy="${y}" r="4.5" fill="${G}"/>`;
   // cuticle (top and bottom)
   s += `<rect x="${x0}" y="148" width="${x1 - x0}" height="6" fill="#e3c25b" stroke="${C.olive}" stroke-width="1.5"/>`;
-  s += `<rect x="${x0}" y="434" width="${x1 - x0}" height="6" fill="#e3c25b" stroke="${C.olive}" stroke-width="1.5"/>`;
+  s += `<rect x="${x0}" y="434" width="${606 - x0}" height="6" fill="#e3c25b" stroke="${C.olive}" stroke-width="1.5"/>`;
+  s += `<rect x="624" y="434" width="${x1 - 624}" height="6" fill="#e3c25b" stroke="${C.olive}" stroke-width="1.5"/>`;
   // upper epidermis: 8 cells, no chloroplasts
   for (let i = 0; i < 8; i++) s += rect(x0 + i * 65, 154, 65, 36, '#eef5f3');
   // palisade mesophyll: upright cells with chloroplasts
@@ -37,8 +38,8 @@ function leaf() {
   // lower epidermis with a stoma and two guard cells
   [270, 335, 400, 465, 530].forEach((x) => { s += rect(x, 400, 65, 34, '#eef5f3'); });
   s += rect(635, 400, 77, 34, '#eef5f3') + rect(712, 400, 78, 34, '#eef5f3');
-  s += `<ellipse cx="603" cy="417" rx="9" ry="17" fill="#cfe5c4" stroke="${C.tealDark}" stroke-width="2"/>` + dot(603, 410) + dot(603, 424);
-  s += `<ellipse cx="627" cy="417" rx="9" ry="17" fill="#cfe5c4" stroke="${C.tealDark}" stroke-width="2"/>` + dot(627, 410) + dot(627, 424);
+  s += `<ellipse cx="598" cy="417" rx="9" ry="17" fill="#cfe5c4" stroke="${C.tealDark}" stroke-width="2"/>` + dot(598, 410) + dot(598, 424);
+  s += `<ellipse cx="632" cy="417" rx="9" ry="17" fill="#cfe5c4" stroke="${C.tealDark}" stroke-width="2"/>` + dot(632, 410) + dot(632, 424);
   // labels, right side
   s += lab(785, 151, 830, 118, 'cuticle', { size: 19 });
   s += lab(785, 172, 830, 172, 'upper epidermis', { size: 19 });
@@ -52,7 +53,7 @@ function leaf() {
   s += lab(bx - 28, by + 12, 240, 376, 'phloem', { side: 'l', size: 19 });
   // labels, below
   s += lab(615, 424, 672, 486, 'stoma (pore)', { size: 19 });
-  s += lab(597, 430, 540, 486, 'guard cell', { side: 'l', size: 19 });
+  s += lab(594, 430, 540, 486, 'guard cell', { side: 'l', size: 19 });
   s += t(550, 530, 'Top of the leaf is at the top of the diagram', { size: 17, anchor: 'middle', fill: C.muted });
   return s;
 }

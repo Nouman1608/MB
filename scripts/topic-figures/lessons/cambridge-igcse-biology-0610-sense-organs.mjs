@@ -18,7 +18,7 @@ function eye() {
   // optic nerve leaving at the back
   s += `<rect x="622" y="332" width="130" height="20" fill="${C.cream}" stroke="${C.ink}" stroke-width="2.5"/>`;
   // light rays focused on the retina
-  s += `<path d="M352,262 L398,288 L574,300 M352,338 L398,312 L574,300" fill="none" stroke="${C.blue}" stroke-width="3" stroke-dasharray="8 6"/>`;
+  s += `<path d="M340,283 L398,290 L630,300 M340,317 L398,310 L630,300" fill="none" stroke="${C.blue}" stroke-width="3" stroke-dasharray="8 6"/>`;
   // labels
   s += lab(338, 250, 250, 196, 'cornea', { side: 'l', size: 20 });
   s += lab(366, 242, 420, 122, 'iris', { size: 20 });

@@ -27,7 +27,7 @@ function tooth() {
   s += lab(384, 380, 560, 380, 'cement (covers the root)', { size: 19 });
   s += lab(341, 430, 560, 436, 'nerve', { size: 19, fill: C.olive });
   s += lab(480, 520, 560, 520, 'jaw bone', { size: 19 });
-  s += lab(322, 420, 200, 420, 'blood vessel', { side: 'l', size: 19, fill: C.rust });
+  s += lab(322, 420, 140, 420, 'blood vessel', { side: 'l', size: 19, fill: C.rust });
   return s;
 }
 export const figures = [{
