@@ -1,0 +1,11 @@
+[
+ {
+  "file": "cambridge-o-level-mathematics-4024-compound-shapes-and-parts-of-shapes--01-frustum-volume.webp",
+  "width": 900,
+  "height": 520,
+  "after": "## Frustums",
+  "alt": "A cone of base radius 6 and height 12 with its top cut off by a plane parallel to the base. The removed small cone has radius 3 and height 6. The frustum volume is 144 pi minus 18 pi, which is 126 pi, about 396.",
+  "caption": "Frustum = big cone − small cone: V = 144π − 18π = 126π ≈ 396, for a cone R = 6, H = 12 with a cone r = 3, h = 6 removed.",
+  "bytes": 51024
+ }
+]

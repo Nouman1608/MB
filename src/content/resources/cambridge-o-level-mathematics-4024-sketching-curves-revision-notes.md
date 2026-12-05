@@ -61,6 +61,11 @@ Examples:
 
 Roots of a quadratic are always symmetrical about the line of symmetry: 3 and 7 are each 2 away from 5.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-sketching-curves--01-quadratic-sketch.webp" width="900" height="660" alt="The curve of y equals minus x squared plus 6x minus 5, drawn as an upside-down U. The maximum is at (3, 4) on the dashed line of symmetry x equals 3. It crosses the x-axis at 1 and 5 and the y-axis at minus 5." loading="lazy">
+  <figcaption>y = −x² + 6x − 5 = −(x − 3)² + 4 has a maximum at (3, 4), line of symmetry x = 3, roots 1 and 5 and y-intercept −5.</figcaption>
+</figure>
+
 ## Cubic facts
 
 - y = ax³ + bx² + cx: factorise as x(ax² + bx + c); the roots are 0 and the roots of the bracket.

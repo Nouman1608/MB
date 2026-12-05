@@ -105,6 +105,11 @@ Convert (a) 0.8 m³ to cm³, (b) 7 200 000 cm³ to m³, (c) 3.2 cm³ to mm³.
 (c) 3.2 × 1000 = 3200 mm³
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-units-of-measure--01-length-area-volume-factors.webp" width="900" height="700" alt="Three shapes side by side. A line of 1 m is 100 cm, so the factor is 100. A square of 1 m² is 100 squared, 10 000 cm². A cube of 1 m³ is 100 cubed, 1 000 000 cm³. The area factor is the length factor squared and the volume factor is the length factor cubed." loading="lazy">
+  <figcaption>1 m = 100 cm, so 1 m² = 100² = 10 000 cm² and 1 m³ = 100³ = 1 000 000 cm³: the area factor is the length factor squared and the volume factor is the length factor cubed.</figcaption>
+</figure>
+
 ## Volume and capacity
 
 Capacity is the amount of liquid a container holds. The link between volume and capacity is:

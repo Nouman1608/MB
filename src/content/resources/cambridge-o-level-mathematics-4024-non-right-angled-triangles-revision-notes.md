@@ -93,6 +93,11 @@ a = 10, b = 7, A = 65°:   B = 39.4° only        (65 + 140.6 > 180)
 
 Two triangles are possible when the given angle is opposite the shorter of the two given sides and the other value still leaves room for a third angle.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-non-right-angled-triangles--01-ambiguous-case.webp" width="900" height="560" alt="Two triangles that share angle A of 35 degrees and side AC of 12. Point B can lie in two places on the base so that BC is 9: one gives angle B of 49.9 degrees (blue) and the other gives angle B of 130.1 degrees (red)." loading="lazy">
+  <figcaption>Ambiguous case: with a = 9, b = 12 and A = 35°, the sine rule gives B = 49.9° or B = 130.1°, because 35° + 130.1° is less than 180°, so both triangles fit.</figcaption>
+</figure>
+
 ## Area
 
 1. The angle must be between the two sides used.

@@ -94,6 +94,11 @@ If A is not between 1 and 10, adjust it and change n to compensate.
 
 When you make A ten times smaller, you must make the power one larger. When A becomes ten times larger, the power drops by one.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-standard-form--01-moving-the-point.webp" width="900" height="680" alt="Two number strips. For 450 000 the decimal point moves 5 places left to sit after the 4, giving 4.5 times 10 to the power 5. For 0.00072 the decimal point moves 4 places right to sit after the 7, giving 7.2 times 10 to the power minus 4." loading="lazy">
+  <figcaption>450 000 = 4.5 × 10⁵ (point after 4, 5 places left) and 0.00072 = 7.2 × 10⁻⁴ (point after 7, 4 places right).</figcaption>
+</figure>
+
 ## Converting out of standard form
 
 Move the decimal point by the number of places given by the power: to the right for a positive power, to the left for a negative one. Fill the gaps with zeros.

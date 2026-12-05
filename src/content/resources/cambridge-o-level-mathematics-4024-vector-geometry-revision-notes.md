@@ -55,6 +55,11 @@ P on AB, AP : PB = m : n:   AP = m/(m + n) × AB
 
 For a point on AB, the coefficients of a and b in OP always add to 1.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-vector-geometry--01-position-vectors.webp" width="900" height="760" alt="A triangle OAB with arrows for OA equal to a and OB equal to b, and an arrow from A to B labelled b minus a. The midpoint M of AB is marked and joined to O by a dashed line. Working shows AB equals OB minus OA, which is b minus a, and the midpoint has OM equal to a half of a plus b." loading="lazy">
+  <figcaption>With OA = a and OB = b: AB = OB − OA = b − a = −a + b, and the midpoint M of AB has OM = ½(a + b).</figcaption>
+</figure>
+
 ## Using the shape
 
 | Shape | Free information |

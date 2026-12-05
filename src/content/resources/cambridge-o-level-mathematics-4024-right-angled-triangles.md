@@ -115,6 +115,11 @@ the other acute angle = 90° − 44.4° = 45.6°
 
 Give angles to one decimal place. Do not round the ratio before using the inverse.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-right-angled-triangles--01-finding-an-angle.webp" width="900" height="660" alt="A right-angled triangle drawn to scale with opposite side 5 and adjacent side 12. The angle theta at the left is marked. Working shows tan theta equals 5 over 12, so theta is the inverse tangent of 5 over 12, which is 22.6 degrees." loading="lazy">
+  <figcaption>tan θ = 5/12 gives θ = tan⁻¹(5/12) = 22.6° to 1 decimal place; O is the opposite side, A the adjacent side and H the hypotenuse.</figcaption>
+</figure>
+
 ## Using Pythagoras and trigonometry together
 
 Many problems need both. Find a missing side with Pythagoras, then an angle with trigonometry, or the reverse.

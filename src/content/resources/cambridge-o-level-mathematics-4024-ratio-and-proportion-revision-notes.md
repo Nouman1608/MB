@@ -69,6 +69,11 @@ Understand and use ratio and proportion to give ratios in their simplest form, d
 | 180° in 2 : 3 : 7 | 180 ÷ 12 = 15 | 30°, 45°, 105° |
 | 45 kg in 2 : 7 | 45 ÷ 9 = 5 | 10 kg, 35 kg |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-ratio-and-proportion--01-dividing-in-a-ratio.webp" width="900" height="665" alt="A bar split into 12 equal parts of $30 each. The first 5 parts are $150, the next 3 parts are $90 and the last 4 parts are $120. Working below shows adding the parts to get 12, dividing 360 by 12 to get 30, multiplying, and checking the total of 360." loading="lazy">
+  <figcaption>$360 shared in the ratio 5 : 3 : 4: 5 + 3 + 4 = 12 parts, one part is 360 ÷ 12 = 30, so the shares are $150, $90 and $120.</figcaption>
+</figure>
+
 ## Finding the whole from one part or a difference
 
 | Information | Method | Example |

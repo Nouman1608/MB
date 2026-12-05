@@ -80,6 +80,11 @@ isosceles triangle 10, 10, 12:  h² = 10² − 6² = 64, h = 8, area = 48
 isosceles trapezium 6 and 14, legs 5:  overhang 4, h² = 25 − 16 = 9, h = 3, area = 30
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-area-and-perimeter--01-isosceles-trapezium-area.webp" width="900" height="540" alt="An isosceles trapezium with parallel sides 6 and 14 and sloping sides 5. A dashed perpendicular height h is drawn, cutting off an overhang of 4 at the bottom left. Pythagoras gives h squared equals 25 minus 16, so h is 3, and the area is half of 6 plus 14 times 3, which is 30." loading="lazy">
+  <figcaption>Isosceles trapezium with parallel sides 6 and 14 and sloping sides 5: overhang 4, h² = 25 − 16 = 9, h = 3, area = ½ × (6 + 14) × 3 = 30.</figcaption>
+</figure>
+
 ## Borders and paths
 
 ```

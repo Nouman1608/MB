@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="700" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Length, area and volume factors</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Metres to centimetres: the factor is squared for area and cubed for volume</text>
+<text x="140" y="190" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">Length</text>
+<line x1="50" y1="330" x2="230" y2="330" stroke="#2b5a9a" stroke-width="6" stroke-linecap="round"/>
+<line x1="50" y1="318" x2="50" y2="342" stroke="#2b5a9a" stroke-width="4"/><line x1="230" y1="318" x2="230" y2="342" stroke="#2b5a9a" stroke-width="4"/>
+<text x="140" y="372" font-size="22" font-weight="700" fill="#2b5a9a" text-anchor="middle">1 m</text>
+<text x="140" y="480" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1 m = 100 cm</text>
+<text x="140" y="520" font-size="19" font-weight="700" fill="#2b5a9a" text-anchor="middle">factor 100</text>
+<text x="440" y="190" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">Area</text>
+<rect x="365" y="250" width="150" height="150" fill="#b5602e" fill-opacity="0.2" stroke="#b5602e" stroke-width="4"/>
+<text x="440" y="333" font-size="26" font-weight="700" fill="#b5602e" text-anchor="middle">1 m²</text>
+<text x="440" y="436" font-size="17" font-weight="400" fill="#4a5568" text-anchor="middle">1 m by 1 m</text>
+<text x="440" y="480" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1 m² = 100² = 10 000 cm²</text>
+<text x="440" y="520" font-size="19" font-weight="700" fill="#b5602e" text-anchor="middle">factor 100²</text>
+<text x="740" y="190" font-size="24" font-weight="700" fill="#1e2a44" text-anchor="middle">Volume</text>
+<polygon points="670,410 780,410 780,300 670,300" fill="#2e6b62" fill-opacity="0.2" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="670,300 780,300 824,256 714,256" fill="#2e6b62" fill-opacity="0.12" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="780,410 824,366 824,256 780,300" fill="#2e6b62" fill-opacity="0.3" stroke="#2e6b62" stroke-width="4" stroke-linejoin="round"/>
+<path d="M670,410 L714,366 L824,366 M714,366 L714,256" fill="none" stroke="#2e6b62" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="740" y="448" font-size="22" font-weight="700" fill="#2e6b62" text-anchor="middle">1 m³</text>
+<text x="740" y="480" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="middle">1 m³ = 100³ = 1 000 000 cm³</text>
+<text x="740" y="520" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="middle">factor 100³</text>
+<rect x="60" y="560" width="780" height="100" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="90" y="600" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">area factor = (length factor)²</text>
+<text x="90" y="636" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">volume factor = (length factor)³      (1 m = 100 cm, so the length factor is 100)</text>
+</svg>

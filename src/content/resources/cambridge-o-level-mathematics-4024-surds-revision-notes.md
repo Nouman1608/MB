@@ -127,6 +127,11 @@ Check with a calculator when allowed: 3/(2 + √5) = 0.708 and 3√5 - 6 = 0.708
 | Right isosceles triangle | legs 4 | hypotenuse 4√2 |
 | Square | side √7 | area 7, diagonal √14 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-surds--01-exact-rectangle.webp" width="900" height="700" alt="A rectangle drawn to scale with width square root of 27, which is 3 root 3, and height square root of 12, which is 2 root 3. Its area is root 12 times root 27, which is root 324, which is 18. Its perimeter is 10 root 3." loading="lazy">
+  <figcaption>A rectangle √12 by √27 has area √12 × √27 = √324 = 18 and perimeter 2(2√3 + 3√3) = 10√3.</figcaption>
+</figure>
+
 ## Rational or irrational?
 
 | Expression | Value | Type |

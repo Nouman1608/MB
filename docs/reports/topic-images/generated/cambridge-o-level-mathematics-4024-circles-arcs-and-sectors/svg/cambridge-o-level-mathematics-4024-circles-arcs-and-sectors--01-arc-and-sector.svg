@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="620" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Arc length and sector area</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">A 72° sector is 1/5 of a circle of radius 10</text>
+<circle cx="290" cy="370" r="185" fill="#ffffff" stroke="#1e2a44" stroke-width="4"/>
+<path d="M290,370 L398.74,220.33 A185,185 0 0 0 181.26,220.33 Z" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2"/>
+<line x1="290" y1="370" x2="398.74027167410753" y2="220.33185604063473" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="290" y1="370" x2="181.2597283258925" y2="220.33185604063473" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<path d="M398.74,220.33 A185,185 0 0 0 181.26,220.33" fill="none" stroke="#b5602e" stroke-width="8" stroke-linecap="round"/>
+<circle cx="290" cy="370" r="5" fill="#1e2a44"/>
+<text x="290" y="302" font-size="22" font-weight="700" fill="#8a6d0d" text-anchor="middle">72°</text>
+<text x="216.5421461039951" y="319.14088901149455" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">10</text>
+<text x="290" y="163" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">arc</text>
+<text x="290" y="500" font-size="20" font-weight="700" fill="#8a6d0d" text-anchor="middle">sector</text>
+<rect x="540" y="190" width="320" height="360" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="560" y="240" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="start">r = 10, θ = 72°</text>
+<text x="560" y="295" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">Fraction = 72/360 = 1/5</text>
+<text x="560" y="350" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">Circumference = 2πr = 20π</text>
+<text x="560" y="405" font-size="21" font-weight="700" fill="#b5602e" text-anchor="start">Arc = 1/5 × 20π = 4π</text>
+<text x="560" y="460" font-size="20" font-weight="400" fill="#1e2a44" text-anchor="start">Area of circle = πr² = 100π</text>
+<text x="560" y="515" font-size="21" font-weight="700" fill="#8a6d0d" text-anchor="start">Sector = 1/5 × 100π = 20π</text>
+</svg>

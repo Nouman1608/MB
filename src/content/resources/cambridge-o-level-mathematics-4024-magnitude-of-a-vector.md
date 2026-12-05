@@ -71,6 +71,11 @@ AB = (5 − (−1), −5 − 3) = (6, −8)
 
 |BA| is also 10: reversing a vector does not change its length.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-magnitude-of-a-vector--01-magnitude-from-two-points.webp" width="900" height="620" alt="Points A(2, minus 3) and B(minus 4, 5) on a grid with the vector AB drawn as an arrow. Dashed legs show 6 left and 8 up, so AB is the vector (minus 6, 8) and its magnitude is the square root of 36 plus 64, which is 10." loading="lazy">
+  <figcaption>For A(2, −3) and B(−4, 5), AB = (−6, 8) and |AB| = √(36 + 64) = 10.</figcaption>
+</figure>
+
 ## Magnitude of a combination
 
 Always combine the vectors first, then find the magnitude. The magnitude of a sum is **not** usually the sum of the magnitudes.

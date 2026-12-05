@@ -172,6 +172,11 @@ area = 1/2 × (6 + 14) × 3 = 30 cm²
 perimeter = 6 + 14 + 5 + 5 = 30 cm
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-area-and-perimeter--01-isosceles-trapezium-area.webp" width="900" height="540" alt="An isosceles trapezium with parallel sides 6 and 14 and sloping sides 5. A dashed perpendicular height h is drawn, cutting off an overhang of 4 at the bottom left. Pythagoras gives h squared equals 25 minus 16, so h is 3, and the area is half of 6 plus 14 times 3, which is 30." loading="lazy">
+  <figcaption>Isosceles trapezium with parallel sides 6 and 14 and sloping sides 5: overhang 4, h² = 25 − 16 = 9, h = 3, area = ½ × (6 + 14) × 3 = 30.</figcaption>
+</figure>
+
 ## Choosing different bases
 
 A triangle has three possible bases, and each gives the same area when matched to the correct height.

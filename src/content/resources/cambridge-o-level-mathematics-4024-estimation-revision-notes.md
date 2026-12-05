@@ -80,6 +80,11 @@ Leading zeros are not significant. Zeros between digits are.
 | 8.7 × 4.2 | 9 × 4 | 36 | 36.5 |
 | 80.2 × 6.1 ÷ 0.39 | 80 × 6 ÷ 0.4 | 1200 | 1250 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-estimation--01-estimate-by-rounding.webp" width="900" height="670" alt="The calculation 58.7 times 3.12 divided by 0.205 is rounded to 60 times 3 divided by 0.2, giving an estimate of 900. The exact answer to 3 significant figures is 893." loading="lazy">
+  <figcaption>Estimating 58.7 × 3.12 ÷ 0.205 by rounding each number to 1 significant figure: 60 × 3 ÷ 0.2 = 900, close to the exact value 893 (3 s.f.).</figcaption>
+</figure>
+
 ## Effect of rounding direction
 
 | Rounded item | Rounded up | Rounded down |

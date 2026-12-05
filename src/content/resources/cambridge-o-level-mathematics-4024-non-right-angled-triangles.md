@@ -80,6 +80,11 @@ When you are given two sides and an angle that is **not between them** (SSA), an
 
 If the angle given is opposite the longer side, only the acute answer is possible, because an obtuse angle cannot be opposite a shorter side than the angle already given.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-non-right-angled-triangles--01-ambiguous-case.webp" width="900" height="560" alt="Two triangles that share angle A of 35 degrees and side AC of 12. Point B can lie in two places on the base so that BC is 9: one gives angle B of 49.9 degrees (blue) and the other gives angle B of 130.1 degrees (red)." loading="lazy">
+  <figcaption>Ambiguous case: with a = 9, b = 12 and A = 35°, the sine rule gives B = 49.9° or B = 130.1°, because 35° + 130.1° is less than 180°, so both triangles fit.</figcaption>
+</figure>
+
 ## The cosine rule
 
 ```

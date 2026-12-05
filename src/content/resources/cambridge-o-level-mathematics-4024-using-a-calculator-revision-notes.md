@@ -132,6 +132,11 @@ round 2.34 x 5.67 = 13.2678 to 13.3 first: 13.3 x 1.5 = 19.95 → 20.0
 
 The answers differ, so the early rounding is wrong.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-using-a-calculator--01-early-rounding.webp" width="900" height="580" alt="Two panels. On the left, 2.34 times 5.67 times 1.5 is 19.9017, which is 19.9 to 3 significant figures. On the right, rounding 2.34 times 5.67 = 13.2678 to 13.3 first gives 13.3 times 1.5 = 19.95, which is 20.0. The answers differ, so the early rounding is wrong." loading="lazy">
+  <figcaption>2.34 × 5.67 × 1.5 = 19.9017 = 19.9 (3 s.f.), but rounding 13.2678 to 13.3 first gives 20.0, so rounding part way is wrong.</figcaption>
+</figure>
+
 ## Fractions and standard form
 
 | Task | Result |

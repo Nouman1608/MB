@@ -81,6 +81,11 @@ angle AMO = 90°                   (the perpendicular from the centre bisects th
 angle OAM = 180° − 90° − 50° = 40°   (angle sum of a triangle)
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-circle-theorems-ii--01-chord-distance.webp" width="900" height="640" alt="A circle with centre O of radius 13 and a chord AB of length 24. The perpendicular OM from the centre meets the chord at its midpoint M, with AM and MB each 12. Pythagoras in triangle OMA gives d squared equals 169 minus 144, so the distance d is 5." loading="lazy">
+  <figcaption>Chord problem: r = 13 and AB = 24, so AM = 12 and d = √(13² − 12²) = √25 = 5.</figcaption>
+</figure>
+
 ## Property 2: equal chords are equidistant from the centre
 
 Chords of the same length are the same distance from the centre. The converse is also true: chords that are the same distance from the centre have equal length.

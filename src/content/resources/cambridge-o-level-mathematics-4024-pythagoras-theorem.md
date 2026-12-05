@@ -46,6 +46,11 @@ Here c is the **hypotenuse**: the longest side, opposite the right angle. The le
 
 Before you start, label the sides. Find the right angle, then mark the side opposite to it as c.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-pythagoras-theorem--01-squares-on-the-sides.webp" width="900" height="720" alt="A right-angled triangle with sides 3, 4 and 5 and a square drawn on each side. The squares on the shorter sides have areas 9 and 16 and the square on the hypotenuse has area 25, so 9 plus 16 equals 25." loading="lazy">
+  <figcaption>For the 3, 4, 5 triangle the squares on the shorter sides have areas 9 and 16, and the square on the hypotenuse has area 25: 9 + 16 = 25.</figcaption>
+</figure>
+
 ## Finding the hypotenuse
 
 Square the two shorter sides, add, then take the square root.

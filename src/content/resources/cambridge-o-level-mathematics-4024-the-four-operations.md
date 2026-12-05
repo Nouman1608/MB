@@ -119,6 +119,11 @@ Brackets override the usual order. Compare 2 + 3 × 4 + 5, which is 19, with the
 
 To make the statement 2 + 3 × 4 + 5 = 25 true, put brackets round the first two terms.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-o-level-mathematics-4024-the-four-operations--01-brackets-change-the-value.webp" width="900" height="620" alt="Four cards showing the same numbers with brackets in different places: 2 + 3 × 4 + 5 equals 19, (2 + 3) × 4 + 5 equals 25, 2 + 3 × (4 + 5) equals 29, and (2 + 3) × (4 + 5) equals 45." loading="lazy">
+  <figcaption>Brackets change the value of 2 + 3 × 4 + 5: no brackets gives 19, (2 + 3) × 4 + 5 gives 25, 2 + 3 × (4 + 5) gives 29 and (2 + 3) × (4 + 5) gives 45.</figcaption>
+</figure>
+
 ### Fraction bars
 
 A fraction bar acts as a bracket on the top and the bottom. So (7 + 5)/(10 - 4) means 12 divided by 6, which is 2. Work out the top and bottom first, then divide.

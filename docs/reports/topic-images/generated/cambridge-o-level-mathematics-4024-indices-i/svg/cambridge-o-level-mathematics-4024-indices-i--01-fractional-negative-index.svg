@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 630" width="900" height="630" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="630" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">Evaluating a negative fractional index</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Reciprocal, then root, then power</text>
+<rect x="100" y="132" width="400" height="76" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="258.47" y="179" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">27</text><text x="293.07" y="166.4" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">−2/3</text>
+<line x1="300" y1="210" x2="300" y2="262" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="100" y="262" width="400" height="76" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="238.97" y="309" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">1 ÷</text><text x="290.57" y="309" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">27</text><text x="325.17" y="296.4" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">2/3</text>
+<line x1="300" y1="340" x2="300" y2="392" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="100" y="392" width="400" height="76" rx="12" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="258.92" y="439" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">1 ÷</text><text x="310.52" y="439" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">3</text><text x="328.32" y="426.4" font-size="21" font-weight="700" fill="#1e2a44" text-anchor="start">2</text>
+<line x1="300" y1="470" x2="300" y2="522" stroke="#2e6b62" stroke-width="3.5" marker-end="url(#ahT)"/>
+<rect x="100" y="522" width="400" height="76" rx="12" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2.5"/>
+<text x="215.1" y="569" font-size="30" font-weight="700" fill="#1e2a44" text-anchor="start">1 ÷ 9  =  1/9</text>
+<text x="520" y="232" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">1. Negative index:</text>
+<text x="520" y="258" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">take the reciprocal</text>
+<text x="520" y="362" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">2. Denominator 3:</text>
+<text x="520" y="388" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">cube root, ∛27 = 3</text>
+<text x="520" y="492" font-size="19" font-weight="700" fill="#2e6b62" text-anchor="start">3. Numerator 2:</text>
+<text x="520" y="518" font-size="18" font-weight="400" fill="#1e2a44" text-anchor="start">raise to the power: 3² = 9</text>
+</svg>

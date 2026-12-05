@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Inter, 'DejaVu Sans', Arial, sans-serif">
+<defs>
+ <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e2a44"/></marker>
+ <marker id="ahT" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e6b62"/></marker>
+ <marker id="ahR" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5602e"/></marker>
+ <marker id="ahO" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a6d0d"/></marker>
+</defs>
+<rect width="900" height="560" fill="#f4f6f6"/>
+<text x="450" y="56" text-anchor="middle" font-size="31" font-weight="700" fill="#1e2a44">The ambiguous case</text>
+<text x="450" y="92" text-anchor="middle" font-size="21" fill="#4a5568">Two different triangles fit a = 9, b = 12, A = 35° (drawn to scale)</text>
+<polygon points="90,400 345.5754378181654,221.04415185847364 496.34282293824685,400" fill="#dce9e7" fill-opacity="0.6" stroke="none"/>
+<line x1="80" y1="400" x2="516.3428229382469" y2="400" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="90" y1="400" x2="345.5754378181654" y2="221.04415185847364" stroke="#1e2a44" stroke-width="4" stroke-linecap="round"/>
+<line x1="345.5754378181654" y1="221.04415185847364" x2="496.34282293824685" y2="400" stroke="#2b5a9a" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="345.5754378181654" y1="221.04415185847364" x2="194.808052698084" y2="400" stroke="#b5602e" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M90,400 L152,400 A62,62 0 0 0 140.79,364.44 Z" fill="#f2e7b8" stroke="#8a6d0d" stroke-width="2"/>
+<path d="M496.34,400 L467.99,366.35 A44,44 0 0 0 452.34,400 Z" fill="#cfdcf0" stroke="#2b5a9a" stroke-width="2"/>
+<path d="M194.81,400 L216.71,374 A34,34 0 0 0 160.81,400 Z" fill="#f0d8c8" stroke="#b5602e" stroke-width="2"/>
+<text x="124" y="394" font-size="15" font-weight="700" fill="#8a6d0d" text-anchor="start">35°</text>
+<text x="76" y="428" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">A</text>
+<text x="339.5754378181654" y="207.04415185847364" font-size="22" font-weight="700" fill="#1e2a44" text-anchor="end">C</text>
+<text x="190.808052698084" y="430" font-size="20" font-weight="700" fill="#b5602e" text-anchor="middle">B</text>
+<text x="502.34282293824685" y="430" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="middle">B</text>
+<text x="194.808052698084" y="458" font-size="18" font-weight="700" fill="#b5602e" text-anchor="middle">130.1°</text>
+<text x="496.34282293824685" y="458" font-size="18" font-weight="700" fill="#2b5a9a" text-anchor="middle">49.9°</text>
+<text x="201.7877189090827" y="306.52207592923685" font-size="20" font-weight="700" fill="#1e2a44" text-anchor="end">12</text>
+<text x="436.95913037820617" y="302.52207592923685" font-size="20" font-weight="700" fill="#2b5a9a" text-anchor="start">9</text>
+<text x="292.1917452581247" y="324.52207592923685" font-size="20" font-weight="700" fill="#b5602e" text-anchor="start">9</text>
+<rect x="560" y="150" width="310" height="330" rx="14" fill="#ffffff" stroke="#c9d6d4" stroke-width="2.5"/>
+<text x="580" y="190" font-size="17" font-weight="700" fill="#1e2a44" text-anchor="start">SSA: a = 9, b = 12, A = 35°</text>
+<text x="580" y="236" font-size="17" font-weight="400" fill="#2b5a9a" text-anchor="start">Sine rule gives B = 49.9°</text>
+<text x="580" y="276" font-size="17" font-weight="400" fill="#b5602e" text-anchor="start">Test 180° − 49.9° = 130.1°</text>
+<text x="580" y="322" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">35 + 130.1 &lt; 180,</text>
+<text x="580" y="348" font-size="17" font-weight="400" fill="#1e2a44" text-anchor="start">so both triangles fit:</text>
+<text x="580" y="400" font-size="17" font-weight="700" fill="#2b5a9a" text-anchor="start">B = 49.9° (blue line)</text>
+<text x="580" y="436" font-size="17" font-weight="700" fill="#b5602e" text-anchor="start">or B = 130.1° (red line)</text>
+</svg>
