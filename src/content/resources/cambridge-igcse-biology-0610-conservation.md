@@ -68,6 +68,11 @@ An **endangered** species has so few individuals that it is at risk of extinctio
 
 In an answer, always add the consequence: "so the death rate becomes higher than the birth rate".
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-conservation--01-causes.webp" width="900" height="497" alt="A table of six causes of endangerment and extinction and their effects. Climate change: habitat or food changes faster than the species can move or adapt. Habitat destruction: food, shelter and breeding sites removed. Hunting: adults killed faster than replaced. Overharvesting: resource species removed faster than it reproduces. Pollution: organisms killed or breeding reduced. Introduced species: new predators, competitors or diseases." loading="lazy">
+  <figcaption>Six causes of endangerment and extinction, and how each affects a population.</figcaption>
+</figure>
+
 ## 20.4.4 Conserving endangered species (Core)
 
 - **Monitoring and protecting species and habitats:** counting populations shows whether numbers are falling; nature reserves protect the habitat; laws ban hunting or trade.

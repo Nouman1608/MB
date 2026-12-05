@@ -51,6 +51,11 @@ set point → factor changes → change detected → response reverses change �
 
 **Spelling check:** glucag**on** = hormone; glycog**en** = store.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-homeostasis--01-blood-glucose.webp" width="900" height="327" alt="Two rows. When blood glucose is too high, the pancreas secretes insulin, the liver changes glucose to glycogen, which is stored, and blood glucose falls. When blood glucose is too low, the pancreas secretes glucagon, the liver changes glycogen to glucose, which is released, and blood glucose rises." loading="lazy">
+  <figcaption>Insulin lowers blood glucose (glucose to glycogen); glucagon raises it (glycogen to glucose).</figcaption>
+</figure>
+
 ## Type 1 diabetes (Extended only)
 
 - **Cause (outline):** pancreas produces little or no insulin, so blood glucose stays high after meals.

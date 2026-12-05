@@ -31,6 +31,11 @@ These notes condense sub-topic **8.3 Transpiration** of the Cambridge IGCSE Biol
 2. Water **evaporates** from mesophyll cell surfaces into the **air spaces**, then **diffuses** out through the **stomata** as water vapour.
 3. Higher **temperature** → faster transpiration; higher **wind speed** → faster transpiration.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-transpiration--01-water-loss.webp" width="900" height="306" alt="Three boxes joined by arrows. Water evaporates from the surfaces of mesophyll cells into the air spaces, then diffuses out through the stomata as water vapour. Transpiration is faster at a higher temperature and at a higher wind speed." loading="lazy">
+  <figcaption>Water evaporates from mesophyll cells into air spaces and diffuses out through the stomata as water vapour.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Recall |

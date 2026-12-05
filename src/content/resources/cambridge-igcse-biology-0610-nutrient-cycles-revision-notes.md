@@ -46,6 +46,11 @@ For full explanations and worked examples, read the [nutrient cycles study guide
 
 **Human effect:** combustion of fossil fuels and burning of forests add carbon dioxide; removing forests reduces photosynthesis. Both raise carbon dioxide in the air.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-nutrient-cycles--01-carbon-cycle.webp" width="900" height="513" alt="A table of six carbon cycle processes. Photosynthesis moves carbon from carbon dioxide to carbohydrates in producers. Feeding moves carbon compounds in food to carbon compounds in consumers. Respiration moves carbon from glucose in all organisms to carbon dioxide. Decomposition moves carbon from dead organisms and waste to carbon dioxide, as decomposers respire. Formation of fossil fuels moves carbon from incompletely decomposed remains into coal, oil and gas over millions of years. Combustion moves carbon from fossil fuels and wood to carbon dioxide." loading="lazy">
+  <figcaption>Photosynthesis removes carbon dioxide from the air; respiration, decomposition and combustion return it.</figcaption>
+</figure>
+
 ## Extended recall: the nitrogen cycle in eight stages
 
 1. **Nitrogen fixation:** nitrogen gas → nitrogen compounds, by **lightning** and **nitrogen-fixing bacteria** (free in soil and in root nodules of peas, beans, clover).

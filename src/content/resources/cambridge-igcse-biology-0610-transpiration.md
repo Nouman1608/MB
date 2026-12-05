@@ -45,6 +45,11 @@ Mesophyll cells are covered in a thin film of water. Water **evaporates** from t
 
 Keep the two processes in their places: **evaporation** happens inside the leaf at the cell surfaces; **diffusion** carries the vapour out through the stomata. The cuticle is waxy, so very little water escapes through the rest of the leaf surface.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-transpiration--01-water-loss.webp" width="900" height="306" alt="Three boxes joined by arrows. Water evaporates from the surfaces of mesophyll cells into the air spaces, then diffuses out through the stomata as water vapour. Transpiration is faster at a higher temperature and at a higher wind speed." loading="lazy">
+  <figcaption>Water evaporates from mesophyll cells into air spaces and diffuses out through the stomata as water vapour.</figcaption>
+</figure>
+
 ## Investigating temperature and wind speed (Core)
 
 ### A potometer method

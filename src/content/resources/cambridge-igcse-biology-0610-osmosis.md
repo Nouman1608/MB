@@ -135,6 +135,11 @@ Plants are supported by the **pressure of water inside the cells pressing outwar
 - **Leaf cells and wilting:** when water is lost faster than it is taken up, cells become flaccid and the plant wilts.
 - **Animal cells** have no cell wall. In a solution of higher water potential, such as pure water, red blood cells take in water and **burst**; in a solution of lower water potential, they lose water and **shrink**. This is why the water potential of blood plasma must be kept steady.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-osmosis--01-plant-cells.webp" width="900" height="435" alt="A table of plant cells in three outside solutions. In pure water or a very dilute solution, the water potential is higher than the cell sap, water moves in, and the cell becomes turgid with high turgor pressure. In a solution with the same water potential, there is no net movement of water and no change. In a concentrated solution, the water potential is lower, water moves out, and the cell becomes flaccid and then plasmolysed." loading="lazy">
+  <figcaption>Water enters a plant cell from a higher water potential and leaves into a lower one.</figcaption>
+</figure>
+
 ## Common errors
 
 - Writing that water moves "from a high concentration to a low concentration" without saying it is the **water** concentration; examiners prefer dilute/concentrated (Core) or water potential (Extended).

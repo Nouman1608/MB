@@ -42,6 +42,11 @@ Four ideas: chemical · gland · blood · target organs.
 | Testes | scrotum (male) | testosterone |
 | Ovaries | either side of the uterus (female) | oestrogen |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-hormones--01-glands.webp" width="900" height="411" alt="A table of glands and their hormones. The adrenal glands, on top of each kidney, secrete adrenaline. The pancreas, below the stomach, secretes insulin and, for Extended, glucagon. The testes, in the scrotum of a male, secrete testosterone. The ovaries, either side of the uterus in a female, secrete oestrogen." loading="lazy">
+  <figcaption>Adrenal glands secrete adrenaline, the pancreas insulin and glucagon, the testes testosterone and the ovaries oestrogen.</figcaption>
+</figure>
+
 ## Adrenaline
 
 **Core:** secreted in **fight or flight** situations. Effects (syllabus limit):

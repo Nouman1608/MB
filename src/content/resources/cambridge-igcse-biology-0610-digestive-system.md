@@ -50,6 +50,11 @@ Associated organs and where their secretions go:
 - **Liver** → makes bile.
 - **Gall bladder** → stores bile and releases it into the duodenum through the bile duct.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-digestive-system--01-canal-order.webp" width="900" height="283" alt="The alimentary canal in order: mouth, oesophagus, stomach, duodenum, ileum, colon, rectum and anus. The duodenum and ileum make up the small intestine; the colon, rectum and anus make up the large intestine. Below are the associated organs, which food does not pass through: salivary glands, pancreas, liver and gall bladder." loading="lazy">
+  <figcaption>Food passes from mouth to anus; the salivary glands, pancreas, liver and gall bladder are associated organs that food does not pass through.</figcaption>
+</figure>
+
 ## Finding the organs on a diagram
 
 Diagrams are normally drawn as if the person is facing you, so the body's left is on **your right**.

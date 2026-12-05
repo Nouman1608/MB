@@ -88,6 +88,11 @@ All arthropods have **jointed legs**, a **segmented body** and an **exoskeleton*
 - **Centipede and millipede:** many segments with legs on each, so both are **myriapods**.
 - **Ant:** no wings in most workers, but 3 pairs of legs and 3 body parts, so it is an **insect**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-features-of-organisms--01-arthropods.webp" width="900" height="404" alt="A table for arthropods, all of which have jointed legs, a segmented body and an exoskeleton. Insects have 3 pairs of legs (6), 3 body parts and 1 pair of antennae. Arachnids have 4 pairs of legs (8), 2 body parts and no antennae. Crustaceans have more than 4 pairs of legs (more than 8), a fused head and thorax and 2 pairs of antennae. Myriapods have 1 or 2 pairs of legs per segment, many segments and 1 pair of antennae." loading="lazy">
+  <figcaption>Arthropod groups are separated by counting legs, body parts and antennae.</figcaption>
+</figure>
+
 ## 1.3.3 Method: classifying an unfamiliar organism
 
 1. **Animal or plant?** Look for chloroplasts or cell walls.

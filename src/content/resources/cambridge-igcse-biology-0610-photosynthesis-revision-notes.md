@@ -44,6 +44,11 @@ These notes condense sub-topic **6.1 Photosynthesis** of the Cambridge IGCSE Bio
 - Balanced equation (Extended only): 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.
 - Ratio check: 6 carbon dioxide used per glucose made; carbon dioxide used and oxygen released are equal in number.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-photosynthesis--01-equations.webp" width="900" height="493" alt="The word equation: carbon dioxide plus water gives glucose plus oxygen, in the presence of light and chlorophyll. The balanced equation, for Extended only: 6 CO2 plus 6 H2O gives C6H12O6 plus 6 O2. Six carbon dioxide molecules are used per glucose made, and the carbon dioxide used and oxygen released are equal in number." loading="lazy">
+  <figcaption>Photosynthesis: carbon dioxide and water make glucose and oxygen, in the presence of light and chlorophyll.</figcaption>
+</figure>
+
 ## Carbohydrate uses: one chain
 
 ```

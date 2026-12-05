@@ -122,6 +122,11 @@ Most xerophyte features reduce transpiration. Revise the factors from the [trans
 
 **Why it scores:** each feature is joined to a consequence for water. "The hairs protect the leaf" would score nothing, because it does not say from what or why it helps.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-adaptive-features--01-xerophytes.webp" width="900" height="573" alt="A two-column table of xerophyte features and how each helps. A thick waxy cuticle gives less evaporation. Sunken stomata trap humid air so the water vapour gradient is smaller. Hairs trap moist air and reduce air movement. Rolled leaves keep humid air inside and expose less surface to wind. Spines or small leaves give a small surface area. Fewer stomata means fewer pores. Fleshy stems or leaves store water. Deep roots reach deep water and shallow widespread roots absorb rain quickly." loading="lazy">
+  <figcaption>Xerophytes reduce water loss or store water, so that they do not lose water faster than they absorb it.</figcaption>
+</figure>
+
 ## Comparing the two
 
 | | Hydrophyte | Xerophyte |

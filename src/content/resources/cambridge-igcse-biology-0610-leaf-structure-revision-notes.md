@@ -49,6 +49,11 @@ lower epidermis with guard cells and stomata
 
 Inside a vascular bundle: **xylem above, phloem below**.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-leaf-structure--01-leaf-section.webp" width="900" height="458" alt="A cross-section of a leaf, top to bottom. A thin cuticle, the upper epidermis with no chloroplasts, palisade mesophyll made of upright cells packed with chloroplasts, and spongy mesophyll made of loosely arranged rounded cells with air spaces between them. A vascular bundle in the spongy layer has xylem above and phloem below. The lower epidermis has a stoma, a pore between two guard cells that contain chloroplasts, and a cuticle below." loading="lazy">
+  <figcaption>A leaf in cross-section: palisade cells at the top, spongy mesophyll with air spaces below, and stomata in the lower epidermis.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Recall |

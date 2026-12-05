@@ -74,6 +74,11 @@ soil water
 
 Direction check: **outside to centre** in the root, **up** the stem, **out** into the leaf.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-water-uptake--01-pathway.webp" width="900" height="206" alt="Six boxes joined by arrows. Soil water enters the root hair cells by osmosis, then passes cell to cell through the root cortex cells towards the centre, into the xylem, which carries it up the root and stem, then to the mesophyll cells in the leaf, where it evaporates and diffuses out as water vapour in transpiration." loading="lazy">
+  <figcaption>Water passes from the soil through root hair cells, root cortex cells and xylem to the mesophyll cells.</figcaption>
+</figure>
+
 ## Stain investigation: method in steps
 
 1. Stand a freshly cut leafy celery stalk, or a white-flowered shoot, in water containing a dye.

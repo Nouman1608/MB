@@ -45,6 +45,11 @@ Always use comparisons: "thicker wall than a vein", "wider lumen than an artery"
 - **Flattened or irregular, thin wall, large lumen** → vein.
 - **Tiny, single layer of cells** → capillary.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-blood-vessels--01-three-vessels.webp" width="900" height="544" alt="Three cross-sections of blood vessels, not to scale. An artery is round with a thick wall, a narrow lumen and no valves. A vein is flattened with a thin wall, a wide lumen and valves. A capillary is tiny, with a wall one cell thick, a very narrow lumen and no valves." loading="lazy">
+  <figcaption>Artery: thick wall, narrow lumen. Vein: thin wall, wide lumen, valves. Capillary: wall one cell thick.</figcaption>
+</figure>
+
 ## Core recall: capillary functions
 
 - Carry blood close to every cell.

@@ -81,6 +81,11 @@ HIV is **not** passed on by everyday contact. Shaking hands, hugging, sharing cu
 
 The key skill is to name the **fluid** and the **route** into the body. "Yes, because HIV is infectious" earns nothing.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-sexually-transmitted-infections--01-hiv-transmission.webp" width="900" height="385" alt="A table of ways HIV is transmitted and the fluid involved. Unprotected sexual intercourse: semen and vaginal fluids. Sharing needles: blood. Transfusion of infected blood or blood products: blood. Mother to child, across the placenta, at birth or in breast milk: blood and breast milk." loading="lazy">
+  <figcaption>HIV passes between people in blood, semen, vaginal fluids and breast milk.</figcaption>
+</figure>
+
 ## How the spread of STIs is controlled
 
 Outcome 16.6.5 uses the command word **explain**. For every method, state the method **and** say how it reduces the chance of the pathogen passing to another person.

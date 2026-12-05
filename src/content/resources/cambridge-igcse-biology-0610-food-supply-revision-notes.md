@@ -39,6 +39,11 @@ For full explanations and worked examples, read the [food supply study guide](/r
 
 **Memory hook:** "Machines, Minerals, Minus insects, Minus weeds, More from breeding."
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-food-supply--01-five-methods.webp" width="900" height="572" alt="A table of five ways food production has increased. Agricultural machinery: use larger areas of land and improve efficiency; fewer workers farm more land, and sowing and harvesting are fast and well timed. Chemical fertilisers: improve yields; they replace mineral ions removed by crops, nitrate for amino acids and proteins and magnesium for chlorophyll. Insecticides: improve quality and yield; they kill insect pests that damage leaves, roots, fruit and grain. Herbicides: reduce competition with weeds, which compete with the crop for light, water, mineral ions and space. Selective breeding: improve production by crop plants and livestock by breeding from the best individuals over many generations." loading="lazy">
+  <figcaption>Machinery, fertilisers, insecticides, herbicides and selective breeding have each increased food production.</figcaption>
+</figure>
+
 ## Core recall: monocultures
 
 **Monoculture:** a large area growing a single crop variety.

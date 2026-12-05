@@ -72,6 +72,11 @@ Look for the palisade layer. It lies just under the **upper** epidermis, so the 
 
 A peel of the lower epidermis viewed from above shows wavy-edged epidermal cells without chloroplasts and many pairs of guard cells. Each pair surrounds one stoma. The guard cells are the only cells of the epidermis with chloroplasts, which helps you pick them out. Remember the difference in terms: the **stoma** is the hole; the **guard cells** are the cells that open and close it.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-leaf-structure--01-leaf-section.webp" width="900" height="458" alt="A cross-section of a leaf, top to bottom. A thin cuticle, the upper epidermis with no chloroplasts, palisade mesophyll made of upright cells packed with chloroplasts, and spongy mesophyll made of loosely arranged rounded cells with air spaces between them. A vascular bundle in the spongy layer has xylem above and phloem below. The lower epidermis has a stoma, a pore between two guard cells that contain chloroplasts, and a cuticle below." loading="lazy">
+  <figcaption>A leaf in cross-section: palisade cells at the top, spongy mesophyll with air spaces below, and stomata in the lower epidermis.</figcaption>
+</figure>
+
 ## Following the routes through a leaf (6.2.3)
 
 The adaptations make sense if you follow each thing the leaf needs, or makes, along its path.

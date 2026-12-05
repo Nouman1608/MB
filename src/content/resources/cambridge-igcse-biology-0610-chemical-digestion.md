@@ -68,6 +68,11 @@ The organ that **secretes** an enzyme is not always the place where it **acts**:
 
 Notice the pancreas: it is the only organ that secretes all three, which is why damage to the pancreas affects the digestion of every food group.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-chemical-digestion--01-enzyme-map.webp" width="900" height="471" alt="A table of the core digestive enzymes. Amylase is secreted by the salivary glands and acts in the mouth, changing starch to simple reducing sugars. Amylase is also secreted by the pancreas and acts in the small intestine on starch. Protease is secreted by the stomach and acts in the stomach, changing protein to amino acids. Protease is also secreted by the pancreas and acts in the small intestine. Lipase is secreted by the pancreas and acts in the small intestine, changing fats and oils to fatty acids and glycerol." loading="lazy">
+  <figcaption>The pancreas makes amylase, protease and lipase; the stomach makes protease; the salivary glands make amylase.</figcaption>
+</figure>
+
 ## Hydrochloric acid in gastric juice (Core)
 
 The stomach secretes hydrochloric acid as part of gastric juice. The syllabus limits its functions to two:

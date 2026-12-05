@@ -131,6 +131,11 @@ A region had 8.4 million hectares of forest. Ten years later it had 6.3 million 
 
 Always divide by the **original** area when calculating a percentage decrease.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-habitat-destruction--01-deforestation.webp" width="900" height="449" alt="Five chains. Reducing biodiversity: trees removed, food and shelter lost, many species die or leave, fewer species. Extinction: species found only in that forest, nowhere else to live, species lost permanently. Loss of soil: no roots to bind soil and no canopy or leaf litter to shield it, so rain and wind erode the soil. Flooding: less uptake and transpiration and less interception of rain, more surface run-off, rivers overflow. Increase of carbon dioxide: less photosynthesis, combustion of felled trees and decomposition of wood, giving more carbon dioxide in the atmosphere." loading="lazy">
+  <figcaption>Deforestation reduces biodiversity, causes extinction, loses soil, causes flooding and increases carbon dioxide.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Defining biodiversity as "the number of organisms" or "the variety of life" without "different species".

@@ -85,6 +85,11 @@ Both multiply the area through which molecules can pass. A larger surface area m
 
 Why it scores: each sentence names a feature and its position. A list of words ("capillaries, lacteal, microvilli") with no structure scores less.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-absorption--01-villus.webp" width="900" height="670" alt="A finger-shaped villus rising from the wall of the small intestine. A fringe of microvilli covers the outside of the epithelium, which is one cell thick. Inside it are a network of blood capillaries and one lacteal running up the centre." loading="lazy">
+  <figcaption>A villus: microvilli on the epithelial cells, a capillary network under the epithelium and a central lacteal.</figcaption>
+</figure>
+
 ## Capillaries and lacteals (Extended only)
 
 | Vessel in the villus | What it absorbs | Where the products go |

@@ -52,6 +52,11 @@ The [topic 3 overview guide](/resources/igcse-biology-movement-into-and-out-of-c
 | Membrane needed? | Not always | Yes, partially permeable | Yes, cell membrane |
 | Energy from respiration? | No | No | **Yes** |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-active-transport--01-three-processes.webp" width="900" height="386" alt="A table comparing three processes. Diffusion moves particles from high to low concentration and needs no energy from respiration. Osmosis moves water from dilute to concentrated and needs no energy from respiration. Active transport moves particles such as ions and glucose from low to high concentration and does need energy from respiration." loading="lazy">
+  <figcaption>Only active transport moves particles from low to high concentration using energy from respiration.</figcaption>
+</figure>
+
 ## Evidence that active transport needs respiration
 
 If a process uses energy from respiration, anything that slows respiration should slow it too. Experiments with roots show this:

@@ -52,6 +52,11 @@ Route of egg: **ovary → oviduct (fertilisation) → uterus (implantation)**.
 | Cervix | ring of muscle at neck of uterus; holds fetus in place; widens at birth |
 | Vagina | receives penis and semen; birth canal |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-sexual-reproduction-in-humans--01-routes.webp" width="900" height="272" alt="Two routes. For sperm: the testes produce sperm; the sperm ducts carry sperm to the urethra; the prostate gland adds fluid, and sperm plus fluid is semen; the urethra carries the semen; it leaves the body through the penis. For an egg: the ovary produces and releases the egg cell; the oviduct is where fertilisation happens; in the uterus the embryo implants in the lining." loading="lazy">
+  <figcaption>Sperm travel from the testes out through the penis; an egg travels from the ovary to the oviduct, where fertilisation happens, and then to the uterus.</figcaption>
+</figure>
+
 ## Fertilisation -- Core
 
 The **fusion of the nuclei** of a sperm and an egg cell, normally in an **oviduct**.

@@ -92,6 +92,11 @@ light energy (Sun)
 At every stage: respiration → energy transferred to the environment as heat
 ```
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/cambridge-igcse-biology-0610-energy-flow--01-flow-in-order.webp" width="900" height="720" alt="Four boxes joined by downward arrows. One: light energy from the Sun is absorbed by chlorophyll in producers. Two: photosynthesis transfers it to chemical energy in glucose. Three: feeding passes chemical energy from producer to herbivore to carnivore. Four: respiration in every organism releases energy from glucose for life processes. Below, two boxes show where the energy ends up. Five: energy is eventually transferred to the environment as heat. Six: the energy in dead material and waste passes to decomposers, which respire and release it as heat." loading="lazy">
+  <figcaption>Energy enters as light from the Sun and leaves as heat; it flows one way and is not recycled.</figcaption>
+</figure>
+
 ## Energy flows; nutrients cycle
 
 Energy follows a **one-way path**: it enters as light and leaves as heat, and plants cannot use heat to photosynthesise. Chemical elements such as carbon and nitrogen are different: decomposers return them to the soil and air, and producers use them again. This contrast is tested often.
