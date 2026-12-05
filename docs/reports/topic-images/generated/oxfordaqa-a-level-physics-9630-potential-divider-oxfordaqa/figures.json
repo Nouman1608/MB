@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-physics-9630-potential-divider-oxfordaqa--01-potential-divider.webp",
+  "width": 900,
+  "height": 600,
+  "after": "## How a potential divider works",
+  "alt": "A circuit with a cell supplying an input voltage across two resistors R1 and R2 in series, with the output voltage taken across R2. The output voltage equals the input voltage times R2 over R1 plus R2, and the larger resistance takes the larger share of the potential difference.",
+  "caption": "A potential divider: two resistors in series across the input, with Vout taken across R2 so Vout = Vin × R2/(R1 + R2).",
+  "bytes": 30840
+ }
+]

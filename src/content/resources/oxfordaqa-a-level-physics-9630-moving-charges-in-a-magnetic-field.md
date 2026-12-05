@@ -101,6 +101,11 @@ e/m = 2V/(B²r²) = 2 × 250 / ((1.2 × 10⁻³)² × 0.044²) = **1.8 × 10¹¹
 
 This is close to the accepted value of 1.76 × 10¹¹ C kg⁻¹. The radius appears squared, so a 2% error in r gives a 4% error in e/m.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-moving-charges-in-a-magnetic-field--01-circular-path.webp" width="900" height="610" alt="A positive charge moving through a magnetic field directed into the page follows a circle, with the force towards the centre perpendicular to its velocity. A faster particle moves on a larger circle and a slower one on a smaller circle. The radius is mv over BQ and the period is 2 pi m over BQ, the same for both." loading="lazy">
+  <figcaption>A charged particle in a magnetic field moves in a circle of radius r = mv/(BQ); faster particles move in bigger circles with the same period.</figcaption>
+</figure>
+
 ## Combining electric and magnetic fields: selecting a speed
 
 If a uniform electric field and a uniform magnetic field are arranged at right angles to each other and to the beam, the electric force QE and the magnetic force BQv can be made to act in opposite directions. A particle passes straight through when

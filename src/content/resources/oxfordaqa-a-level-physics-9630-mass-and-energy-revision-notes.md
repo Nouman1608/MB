@@ -53,6 +53,11 @@ These notes condense section 3.12.2, Mass and energy, of OxfordAQA International
 - Left of the peak: fusion releases energy. Right of the peak: fission releases energy.
 - Fusion releases about 3.5 MeV per nucleon (D–T); fission about 0.85 MeV per nucleon.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-mass-and-energy--01-binding-energy-curve.webp" width="900" height="610" alt="A schematic graph of binding energy per nucleon against nucleon number. The curve rises steeply to helium-4 at about 7.1 MeV, peaks at about 8.8 MeV near nucleon number 56, then falls slowly to about 7.6 MeV for uranium. Fusion of light nuclei to the left of the peak releases energy, and fission of heavy nuclei to the right of the peak releases energy." loading="lazy">
+  <figcaption>The binding energy per nucleon curve: fusion releases energy to the left of the peak near A = 56 and fission releases energy to the right.</figcaption>
+</figure>
+
 ## A layout that avoids slips
 
 Set out every mass calculation in the same four lines, keeping six decimal places in u until the end:

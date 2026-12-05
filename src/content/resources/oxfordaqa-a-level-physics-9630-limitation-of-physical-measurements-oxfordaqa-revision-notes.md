@@ -84,6 +84,11 @@ Repeats improve precision, not accuracy. A systematic error can show up as an un
 5. Intercept uncertainty: the same method using the worst lines' intercepts.
 6. If the intercept range includes the value theory predicts (often zero), there is no evidence of systematic error.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-limitation-of-physical-measurements-oxfordaqa--01-gradient-uncertainty.webp" width="900" height="580" alt="A graph with five data points, each with an error bar, a line of best fit, and a steepest and a shallowest line that each pass through all the error bars. The uncertainty in the gradient is the steepest gradient minus the shallowest gradient, divided by 2. The intercept uncertainty is found in the same way from the worst lines." loading="lazy">
+  <figcaption>Gradient uncertainty from a graph: draw the steepest and shallowest lines through all the error bars, then take half the difference of their gradients.</figcaption>
+</figure>
+
 ## Significant figures
 
 - Uncertainty to 1 s.f. (occasionally 2).

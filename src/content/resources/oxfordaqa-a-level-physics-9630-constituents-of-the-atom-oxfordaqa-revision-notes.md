@@ -94,6 +94,11 @@ What-if reasoning (all from the repulsive force):
 - Slower alpha particles: more large-angle deflections.
 - Thicker foil: multiple scattering and absorption blur the pattern.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-constituents-of-the-atom-oxfordaqa--01-rutherford-scattering.webp" width="900" height="570" alt="Alpha particles are fired in a vacuum at a thin gold foil, with a detector counting at many angles. Path 1: most pass through with little deflection, showing the atom is mostly empty space. Path 2: a few are deflected through large angles, showing positive charge is concentrated in a tiny volume. Path 3: very few turn back through more than 90 degrees, showing that volume holds most of the mass." loading="lazy">
+  <figcaption>Rutherford scattering: most alpha particles pass through, a few are deflected strongly and very few rebound, which points to a tiny, massive, positively charged nucleus.</figcaption>
+</figure>
+
 ## Changing models in four steps
 
 1. Thomson identifies the electron (1897): atoms have internal structure.

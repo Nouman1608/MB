@@ -121,6 +121,11 @@ Each particle: **1.99 MeV**.
 
 The same photon could not produce a proton-antiproton pair, which needs at least 2 × 938.3 = 1876.6 MeV.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-elementary-particles-oxfordaqa--01-annihilation-pair-production.webp" width="900" height="550" alt="Left: an electron and positron at rest annihilate and produce two photons of 0.511 MeV each, leaving in opposite directions. Right: a photon of energy at least 1.022 MeV passes near a nucleus and produces an electron and a positron; the nucleus takes up momentum. In both processes the photon energy equals 2 × rest energy plus the total kinetic energy." loading="lazy">
+  <figcaption>Annihilation turns a particle and its antiparticle into photons; pair production turns a photon near a nucleus into a particle–antiparticle pair. The threshold for electron–positron production is 1.022 MeV.</figcaption>
+</figure>
+
 ## Comparing the two processes
 
 | | Annihilation | Pair production |

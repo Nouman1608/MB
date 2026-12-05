@@ -36,6 +36,11 @@ For R₁ and R₂ in series across V_in, with the output across R₂:
 
 Only ratios matter, so kΩ can be used throughout as long as every resistance is in kΩ.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-potential-divider-oxfordaqa--01-potential-divider.webp" width="900" height="600" alt="A circuit with a cell supplying an input voltage across two resistors R1 and R2 in series, with the output voltage taken across R2. The output voltage equals the input voltage times R2 over R1 plus R2, and the larger resistance takes the larger share of the potential difference." loading="lazy">
+  <figcaption>A potential divider: two resistors in series across the input, with Vout taken across R2 so Vout = Vin × R2/(R1 + R2).</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | Meaning |

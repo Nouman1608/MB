@@ -57,6 +57,11 @@ On a p–V graph, each curve at one temperature is an **isotherm**. A higher tem
 
 The **mass** of gas enters through n or N. At fixed V and T, doubling the amount of gas doubles the pressure, because pV = nRT gives p ∝ n. This is what happens when air is pumped into a rigid tyre.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-ideal-gases--01-gas-law-graphs.webp" width="900" height="570" alt="Three graphs for a fixed mass of ideal gas. Boyle: a graph of p against 1/V is a straight line through the origin. Charles: a graph of V against temperature in degrees Celsius is a straight line that, extrapolated, reaches V = 0 at absolute zero, about −273 °C. Isotherms on a p–V graph are curves; the curve for a higher temperature lies further from the origin." loading="lazy">
+  <figcaption>Gas law graphs for a fixed mass of gas: p against 1/V is a straight line, V against θ extrapolates to absolute zero at about −273 °C, and isotherms at higher temperature lie further from the origin.</figcaption>
+</figure>
+
 ## Absolute zero
 
 Extrapolating a Charles's law or pressure law line to zero volume or zero pressure gives the same temperature, about −273 °C, for every gas. This is **absolute zero**: the temperature at which an ideal gas would exert no pressure. It is the zero of the kelvin scale, so T / K = θ / °C + 273.

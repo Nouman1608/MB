@@ -66,6 +66,11 @@ Steady amplitude: energy supplied per cycle = energy lost to damping per cycle.
 
 All the curves come together at very low and very high driving frequencies.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-forced-vibrations-and-resonance-oxfordaqa--01-resonance-curves.webp" width="900" height="600" alt="Graph of amplitude against driving frequency with the natural frequency f0 marked. Light damping gives a tall, narrow peak at f0. Heavier damping gives a lower, broader peak just below f0. The curves meet at very low and very high driving frequencies. Resonance is a large increase in amplitude when the driving frequency equals the natural frequency." loading="lazy">
+  <figcaption>Resonance curves: more damping gives a lower, broader peak slightly below the natural frequency, and all curves come together at very low and very high driving frequencies.</figcaption>
+</figure>
+
 ## Examples
 
 | Type | Example | Notes |

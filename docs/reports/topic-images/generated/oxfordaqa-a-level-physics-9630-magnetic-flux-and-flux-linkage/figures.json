@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-physics-9630-magnetic-flux-and-flux-linkage--01-rotating-coil-flux-linkage.webp",
+  "width": 900,
+  "height": 650,
+  "after": "## The rotated coil: NΦ = BAN cos θ",
+  "alt": "A graph of flux linkage NΦ against the angle θ between the field and the normal to the coil. It is a cosine curve between plus BAN and minus BAN. At 0 degrees the face of the coil is perpendicular to the field and NΦ is plus BAN, at 90 degrees the plane is along the field and NΦ is zero, at 180 degrees the coil is turned over and NΦ is minus BAN, and at 270 degrees NΦ is zero again.",
+  "caption": "Flux linkage of a rotating coil follows a cosine curve between plus and minus BAN: zero when the plane of the coil lies along the field.",
+  "bytes": 53212
+ }
+]

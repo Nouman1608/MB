@@ -39,6 +39,11 @@ F = BIL (field perpendicular to current)
 
 For a coil of N turns, the force on one side is NBIL.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-magnetic-flux-density--01-force-graphs.webp" width="900" height="570" alt="Two straight-line graphs through the origin for the force on a wire in a magnetic field. Force F against current I has gradient BL. Force F against length L of wire in the field has gradient BI." loading="lazy">
+  <figcaption>F = BIL gives straight lines through the origin: F against I has gradient BL and F against L has gradient BI.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | What to write |

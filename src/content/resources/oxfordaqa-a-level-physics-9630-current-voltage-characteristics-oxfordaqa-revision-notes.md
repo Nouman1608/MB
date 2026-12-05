@@ -34,6 +34,11 @@ These notes condense section 3.4.2, Current-voltage characteristics, of OxfordAQ
 | Filament lamp | S-shape, bending towards the V axis | Increases | Yes |
 | Semiconductor diode | Near zero in reverse and below threshold; steep rise above it | Very high in reverse; falls sharply above threshold | No |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-current-voltage-characteristics-oxfordaqa--01-three-characteristics.webp" width="900" height="530" alt="Three graphs of current I against potential difference V. Ohmic conductor: a straight line through the origin, constant resistance. Filament lamp: an S-shaped symmetrical curve that bends towards the V axis, so resistance increases as V increases. Semiconductor diode: not symmetrical, almost no current in reverse or below the threshold pd, then a steep rise, so resistance is very high in reverse and falls sharply above the threshold." loading="lazy">
+  <figcaption>Current–voltage characteristics of an ohmic conductor, a filament lamp and a semiconductor diode, with I on the vertical axis.</figcaption>
+</figure>
+
 ## Ohm's law
 
 The current through a conductor is directly proportional to the pd across it, **provided physical conditions (such as temperature) stay constant**. It is a special case: R = V/I defines resistance for every component, whether or not R is constant.

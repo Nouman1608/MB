@@ -58,6 +58,11 @@ These notes condense section 3.10.6, The operation of a transformer, of OxfordAQ
 
 DC gives a steady flux: no change of flux linkage, no output.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-the-operation-of-a-transformer--01-transformer-steps.webp" width="900" height="570" alt="Two coils wound on the two sides of a closed soft-iron core. The primary coil has Np turns and the secondary has Ns turns. Alternating flux circulates in the core. Below are four steps: alternating current in the primary, alternating flux in the core, changing flux linkage in the secondary, and an alternating emf induced in the secondary. For an ideal transformer Ns over Np equals Vs over Vp, and IpVp equals IsVs." loading="lazy">
+  <figcaption>A transformer: alternating current in the primary gives alternating flux in the iron core, which induces an alternating emf in the secondary.</figcaption>
+</figure>
+
 ## Causes of inefficiency
 
 | Cause | Remedy |

@@ -76,6 +76,11 @@ Units: N C⁻¹ = V m⁻¹ (V m⁻¹ = J C⁻¹ m⁻¹ = N m C⁻¹ m⁻¹ = N C
 - Weight is negligible for subatomic particles: the electric force is many orders of magnitude larger.
 - Same charge and speed: deflection ∝ 1/m.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-electric-field-strength-oxfordaqa--01-charged-particle-between-plates.webp" width="900" height="620" alt="A charged particle enters at speed v between two horizontal parallel plates, the upper plate positive and the lower negative, with a uniform field E between them. It moves at constant velocity along the plates and accelerates uniformly across them, so its path between the plates is a parabola; after leaving it follows a straight line at angle tan to the minus one of at over v to its original direction. Notes: along the plates no force and time t = L/v; across the plates force QE and acceleration a = QE/m; sideways displacement y = one half a t squared." loading="lazy">
+  <figcaption>A charged particle entering a uniform field at right angles follows a parabola between the plates and a straight line afterwards.</figcaption>
+</figure>
+
 ## Field-line patterns to sketch
 
 - Isolated positive charge: radial lines outwards. Negative: radial lines inwards.

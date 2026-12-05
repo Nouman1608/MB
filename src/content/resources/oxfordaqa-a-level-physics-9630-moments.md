@@ -108,6 +108,11 @@ The phrase "about any point" is the key to solving problems. Take moments about 
 
 **Comment.** The cable tension is far larger than the total weight of 158 N. A shallow cable has a small vertical component, so it needs a large tension to supply the moment.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-moments--01-principle-of-moments.webp" width="900" height="590" alt="A beam on a pivot with a downward force F1 at distance d1 to the left of the pivot, giving an anticlockwise moment, and a downward force F2 at distance d2 to the right, giving a clockwise moment. In equilibrium the resultant moment is zero, so the total clockwise moment equals the total anticlockwise moment, and the resultant force is zero." loading="lazy">
+  <figcaption>The principle of moments: in equilibrium the clockwise moments equal the anticlockwise moments.</figcaption>
+</figure>
+
 ## Centre of mass
 
 The **centre of mass** is the single point at which the whole mass of an object can be taken to act. For moments, the weight acts at the centre of mass.

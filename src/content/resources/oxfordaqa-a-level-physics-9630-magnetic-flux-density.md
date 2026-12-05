@@ -74,6 +74,11 @@ The name "flux density" anticipates section 3.10.3: B is also the magnetic flux 
 
 Typical values help you check answers: a strong school magnet gives about 0.1 T between its poles; the Earth's field is of the order of 10⁻⁵ T.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-magnetic-flux-density--01-force-graphs.webp" width="900" height="570" alt="Two straight-line graphs through the origin for the force on a wire in a magnetic field. Force F against current I has gradient BL. Force F against length L of wire in the field has gradient BI." loading="lazy">
+  <figcaption>F = BIL gives straight lines through the origin: F against I has gradient BL and F against L has gradient BI.</figcaption>
+</figure>
+
 ## Worked example 1: a rod held up by the magnetic force
 
 A horizontal copper rod of mass 12 g and length 0.15 m lies across a horizontal magnetic field of 0.080 T, perpendicular to the rod. What current makes the magnetic force support its weight?

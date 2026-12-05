@@ -93,6 +93,11 @@ A = π × (0.1575 × 10⁻³)² = 7.79 × 10⁻⁸ m².
 
 The intercept shows a constant extra resistance, such as the contacts or leads. It shifts the line but does not change the gradient, which is why the graph method is better than using a single length.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-resistivity--01-resistance-graphs.webp" width="900" height="590" alt="Two graphs. A graph of resistance R against length L for a wire is a straight line with gradient rho over A, and a non-zero intercept means a constant contact resistance that does not affect the gradient. A graph of resistance against temperature shows the resistance of a metal increasing and the resistance of an ntc thermistor decreasing." loading="lazy">
+  <figcaption>Resistance against length has gradient ρ/A; as temperature rises the resistance of a metal increases and that of an ntc thermistor decreases.</figcaption>
+</figure>
+
 ## Temperature and resistance
 
 ### Metal conductors

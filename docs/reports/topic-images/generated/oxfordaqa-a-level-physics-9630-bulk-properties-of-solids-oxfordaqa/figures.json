@@ -1,0 +1,11 @@
+[
+ {
+  "file": "oxfordaqa-a-level-physics-9630-bulk-properties-of-solids-oxfordaqa--01-force-extension-loading-unloading.webp",
+  "width": 900,
+  "height": 670,
+  "after": "## Plastic behaviour, fracture and brittleness",
+  "alt": "Force against extension graph. Loading follows a straight line through the origin up to the limit of proportionality, with gradient k, then curves to the end of loading. The unloading line is parallel to the straight part and meets the extension axis at a positive permanent extension. The area under the unloading line is the elastic strain energy recovered; the area between the loading and unloading lines is the energy to deform the sample permanently.",
+  "caption": "Plastic behaviour on a force–extension graph: the unloading line is parallel to the initial straight line, and the areas show recovered elastic energy and energy used to deform the sample permanently.",
+  "bytes": 81274
+ }
+]

@@ -112,6 +112,11 @@ Brass: ΔL = 40 × 0.80 / (1.0 × 10¹¹ × 1.96 × 10⁻⁷) = 1.63 × 10⁻³ 
 
 Total = **2.85 × 10⁻³ m**. In series, the tension is the same in each wire (ignoring their weight) and the extensions add. The shorter brass wire stretches more because its E is half that of steel.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-the-young-modulus-oxfordaqa--01-young-modulus-gradients.webp" width="900" height="580" alt="Three straight-line graphs. Stress against strain has gradient E, so E equals the gradient. Force against extension has gradient EA over L, so E equals the gradient times L over A. Extension against force has gradient L over EA, so E equals L over A times the gradient. Only the straight part is used, with two points far apart." loading="lazy">
+  <figcaption>Three ways to read E from a graph: stress against strain, force against extension, and extension against force.</figcaption>
+</figure>
+
 ## Required practical 2 in depth
 
 The specification describes this practical as an "Investigation of load-extension graph for a wire and determination of the Young modulus for the material of the wire". Examiners can ask you to describe it, process specimen results or evaluate the method.

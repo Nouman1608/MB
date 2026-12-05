@@ -110,6 +110,11 @@ Electrical energy = 1.2 × 10⁹ × 1800 = 2.16 × 10¹² J
 Potential energy needed = 2.16 × 10¹² / 0.88 = 2.45 × 10¹² J
 Volume = E/(ρgh) = 2.45 × 10¹² / (1000 × 9.81 × 350) = **7.1 × 10⁵ m³**
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-hydroelectric-power-and-pumped-storage--01-pumped-storage.webp" width="900" height="610" alt="Diagram of a hydroelectric station with pumped storage: an upper reservoir, a penstock pipe carrying water down through a head h to a turbine and generator, and a lower reservoir. At high demand, water flows down through the turbine and the generator supplies electricity. At low demand, spare electricity pumps water uphill, storing gravitational potential energy. Energy chain: gravitational potential energy to kinetic energy of water to kinetic energy of the turbine to electrical energy." loading="lazy">
+  <figcaption>In a hydroelectric station with pumped storage, water falling through the head drives a turbine and generator; at low demand spare electricity pumps the water back uphill.</figcaption>
+</figure>
+
 ## Common mistakes
 
 - Using the density of air in the water-turbine expression, or the reverse.

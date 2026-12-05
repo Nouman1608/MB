@@ -79,6 +79,11 @@ Examiners test understanding by changing the set-up. Reason from the repulsive f
 - *Slower alpha particles:* with less kinetic energy, a given force deflects them more, so more large-angle deflections.
 - *Much thicker foil:* particles may be deflected several times, so the pattern no longer shows the effect of single nuclei, and more particles are absorbed.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-constituents-of-the-atom-oxfordaqa--01-rutherford-scattering.webp" width="900" height="570" alt="Alpha particles are fired in a vacuum at a thin gold foil, with a detector counting at many angles. Path 1: most pass through with little deflection, showing the atom is mostly empty space. Path 2: a few are deflected through large angles, showing positive charge is concentrated in a tiny volume. Path 3: very few turn back through more than 90 degrees, showing that volume holds most of the mass." loading="lazy">
+  <figcaption>Rutherford scattering: most alpha particles pass through, a few are deflected strongly and very few rebound, which points to a tiny, massive, positively charged nucleus.</figcaption>
+</figure>
+
 ## How the model of the atom changed
 
 The specification asks you to appreciate that scientific knowledge changes as evidence accumulates. A clear sequence:

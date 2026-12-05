@@ -41,6 +41,11 @@ Data: e = 1.60 × 10⁻¹⁹ C; electron 9.11 × 10⁻³¹ kg; proton 1.67 × 10
 | v = E/B | Speed passed undeflected by crossed E and B fields | Independent of Q and m |
 | Ek(max) = B²Q²R²/(2m) | Cyclotron of dee radius R | Independent of the gap p.d. |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-moving-charges-in-a-magnetic-field--01-circular-path.webp" width="900" height="610" alt="A positive charge moving through a magnetic field directed into the page follows a circle, with the force towards the centre perpendicular to its velocity. A faster particle moves on a larger circle and a slower one on a smaller circle. The radius is mv over BQ and the period is 2 pi m over BQ, the same for both." loading="lazy">
+  <figcaption>A charged particle in a magnetic field moves in a circle of radius r = mv/(BQ); faster particles move in bigger circles with the same period.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | What to write |

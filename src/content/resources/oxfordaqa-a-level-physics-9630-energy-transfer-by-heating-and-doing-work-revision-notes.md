@@ -37,6 +37,11 @@ These notes condense section 3.11.1, Energy transfer by heating and doing work, 
 | c = P / (m × gradient) | From a θ–t heating graph | Constant power, no losses |
 | E = VIt | Electrical energy supplied | Required practical 8 |
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-energy-transfer-by-heating-and-doing-work--01-heating-curve.webp" width="900" height="610" alt="Temperature against time for a substance heated at constant power. Five stages: the solid warms (sloping part, Q = mcΔθ); it melts at constant temperature (flat part, Q = ml, latent heat of fusion); the liquid warms (sloping part); it boils at constant temperature (flat part, Q = ml, latent heat of vaporisation); the gas warms (sloping part). Sloping parts give the specific heat capacity c; flat parts give the specific latent heat l." loading="lazy">
+  <figcaption>On a heating curve the sloping parts give the specific heat capacity and the flat parts, where the state changes at constant temperature, give the specific latent heat.</figcaption>
+</figure>
+
 ## Key terms
 
 | Term | What to write |

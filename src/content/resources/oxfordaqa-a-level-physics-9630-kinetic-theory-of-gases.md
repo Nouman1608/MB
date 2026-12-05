@@ -75,6 +75,11 @@ Boyle, Charles and the pressure law were found by experiment. They describe what
 - **Charles's law (constant p):** the molecules move faster at a higher temperature. For the pressure to stay the same, the collision rate per unit area of wall must fall, so the gas expands.
 - **More gas (constant V and T):** more molecules strike the walls each second, each with the same average momentum change, so the pressure rises in proportion to N.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-kinetic-theory-of-gases--01-molecules-and-pressure.webp" width="900" height="590" alt="A container of gas molecules moving in random directions. One molecule rebounds from the wall: its momentum changes, and these momentum changes give the pressure. The kinetic theory equation is pV = one third N m c-rms squared, and the mean kinetic energy of a molecule is half m c-rms squared = 3kT/2, which depends only on the kelvin temperature." loading="lazy">
+  <figcaption>In kinetic theory, pressure is caused by molecules changing momentum as they rebound from the walls; mean kinetic energy depends only on the kelvin temperature.</figcaption>
+</figure>
+
 ## A density form of the equation
 
 Nm is the total mass of gas, so dividing pV = ⅓Nm(c_rms)² by V gives

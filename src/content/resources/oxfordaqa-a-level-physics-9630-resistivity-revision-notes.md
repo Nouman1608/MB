@@ -68,6 +68,11 @@ Stretching: L × n and A ÷ n, so R × n².
 3. Graph of R against L: gradient = ρ/A, so ρ = gradient × A.
 4. A non-zero intercept means constant contact resistance; it does not affect the gradient.
 
+<figure class="topic-figure">
+  <img src="https://img.marlbridge.com/oxfordaqa-a-level-physics-9630-resistivity--01-resistance-graphs.webp" width="900" height="590" alt="Two graphs. A graph of resistance R against length L for a wire is a straight line with gradient rho over A, and a non-zero intercept means a constant contact resistance that does not affect the gradient. A graph of resistance against temperature shows the resistance of a metal increasing and the resistance of an ntc thermistor decreasing." loading="lazy">
+  <figcaption>Resistance against length has gradient ρ/A; as temperature rises the resistance of a metal increases and that of an ntc thermistor decreases.</figcaption>
+</figure>
+
 ## Temperature effects
 
 | Component | As temperature rises | Reason |
